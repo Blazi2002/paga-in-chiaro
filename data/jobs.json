@@ -1,56 +1,243 @@
 {
  "aggiornato": "2026-12-15",
- "esempio": true,
+ "esempio": false,
  "annunci": [
   {
-   "id": "acpihu",
-   "titolo": "Backend Developer (Go)",
-   "azienda": "Nuvolapay",
-   "citta": "Milano",
-   "luogo": "Milano, Italia",
-   "modalita": "Ibrido",
+   "id": "idzr5c",
+   "titolo": "Gestore Upper- Affluent",
+   "azienda": "Ali Professional",
+   "citta": "Firenze",
+   "luogo": "Florence | Metropolitan City of Florence | Italy | IT | Florence Italy",
+   "modalita": "In sede",
    "contratto": "Indeterminato",
    "partTime": false,
-   "area": "Tecnologia",
+   "area": "Commercio e negozi",
    "ral": {
-    "da": 42000,
-    "a": 52000,
+    "da": 55000,
+    "a": 75000,
     "periodo": "anno",
     "tipo": "lordo",
     "mensilita": null,
     "dichiarata": "testo dell’annuncio"
    },
    "ralAnnua": {
-    "da": 42000,
-    "a": 52000
+    "da": 55000,
+    "a": 75000
    },
-   "benefit": [
-    "Buoni pasto",
-    "Assicurazione sanitaria",
-    "Stock option",
-    "Formazione"
-   ],
+   "benefit": [],
    "ccnl": {
-    "nome": "CCNL Terziario, Distribuzione e Servizi (Confcommercio)"
+    "nome": "Credito (bancari)"
    },
    "fasciaLarga": false,
-   "dove": "Backend Developer (Go) Contratto a tempo indeterminato, CCNL Commercio. RAL 42.000 - 52.000 €. Lavoro ibrido con 2 giorni in ufficio. Buoni pasto da 8 €, assicurazione sanitaria int…",
-   "url": "#esempio",
-   "fonte": "esempio",
-   "pubblicato": "2026-12-14"
+   "dove": "…ionalità e standing relazionale. CCNL Credito; Assunzione con contratto dipendente a tempo indeterminato; RAL 55.000 € - 75.000 € (Variabile a seconda della seniority)",
+   "url": "https://apply.workable.com/aliprofessional/j/11C87540D3/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
   },
   {
-   "id": "1mu56o7",
-   "titolo": "Data Analyst",
-   "azienda": "Orbita Analytics",
+   "id": "5fnb8o",
+   "titolo": "Direttore/trice Ristorante & Birreria - Bologna Meraville",
+   "azienda": "Ali Professional",
    "citta": "Bologna",
-   "luogo": "Bologna, Italia",
-   "modalita": "Da remoto",
-   "contratto": "Indeterminato",
+   "luogo": "Bologna | Metropolitan City of Bologna | Italy | IT | Bologna Italy",
+   "modalita": "In sede",
+   "contratto": "Determinato",
    "partTime": false,
    "area": "Tecnologia",
    "ral": {
-    "da": 32000,
+    "da": 26829,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 26829,
+    "a": 35000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "Pubblici esercizi"
+   },
+   "fasciaLarga": false,
+   "dove": "…llo del CCNL Pubblici Esercizi, Ristorazione Collettiva, Commerciale e Turismo. - RAL indicativa compresa tra 26.829 € e 35.000 €, commisurata all'esperienza e alla seniority. - Inserimento in un gruppo italiano cons…",
+   "url": "https://apply.workable.com/aliprofessional/j/17C61D0DB6/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "gwu5oc",
+   "titolo": "Store Manager - Merlata / Milano Ovest",
+   "azienda": "Ali Professional",
+   "citta": "Milano",
+   "luogo": "Milan | Metropolitan City of Milan | Italy | IT | Milan Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Commercio e negozi",
+   "ral": {
+    "da": 29000,
+    "a": 30000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 29000,
+    "a": 30000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…rimento diretto in un contesto multinazionale in forte crescita. - Retribuzione: RAL indicativa compresa tra €29.000 e €30.000 , commisurata all'effettiva seniority del profilo selezionato. - Sede di lavoro: Milano.…",
+   "url": "https://apply.workable.com/aliprofessional/j/3E0EBA9D70/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "rgmadc",
+   "titolo": "Finance & Project Controlling Manager",
+   "azienda": "Ali Professional",
+   "citta": null,
+   "luogo": "Curnasco | Lombardia | Italy | IT | Curnasco Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Amministrazione e finanza",
+   "ral": {
+    "da": 55000,
+    "a": 60000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 60000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Bonus"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…o all'innovazione. Retribuzione Annua Lorda (RAL) commisurata all'esperienza, indicativamente compresa tra € 55.000 e € 60.000, oltre a eventuale sistema premiante (MBO) legato agli obiettivi. Buoni pasto da 10 euro.…",
+   "url": "https://apply.workable.com/aliprofessional/j/6DA1EC7E09/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "rxj3jo",
+   "titolo": "Montatore meccanico",
+   "azienda": "Ali Professional",
+   "citta": "Bologna",
+   "luogo": "Bologna | Metropolitan City of Bologna | Italy | IT | Bologna Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 25000,
+    "a": 32000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 32000
+   },
+   "benefit": [
+    "Welfare aziendale",
+    "Mensa"
+   ],
+   "ccnl": {
+    "nome": "CCNL Metalmeccanica Industria (Federmeccanica-Assistal)"
+   },
+   "fasciaLarga": false,
+   "dove": "…40 ore settimanali, da Lunedì a Venerdì su turni giornalieri. - Retribuzione Annua Lorda (RAL) indicativa: € 25.000 – € 32.000, commisurata alle competenze tecniche maturate. - Servizio mensa aziendale gratuito giorn…",
+   "url": "https://apply.workable.com/aliprofessional/j/F8ACE03668/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "13xh5ng",
+   "titolo": "Direttore/trice Ristorante & Birreria - Como",
+   "azienda": "Ali Professional",
+   "citta": "Como",
+   "luogo": "Como | Province of Como | Italy | IT | Como Italy",
+   "modalita": "In sede",
+   "contratto": "Determinato",
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 26829,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 26829,
+    "a": 35000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "Pubblici esercizi"
+   },
+   "fasciaLarga": false,
+   "dove": "…llo del CCNL Pubblici Esercizi, Ristorazione Collettiva, Commerciale e Turismo. - RAL indicativa compresa tra 26.829 € e 35.000 €, commisurata all'esperienza e alla seniority. - Inserimento in un gruppo italiano cons…",
+   "url": "https://apply.workable.com/aliprofessional/j/431BE3FCCE/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "24yx2k",
+   "titolo": "Store Manager 40h - Schio",
+   "azienda": "Ali Professional",
+   "citta": "Vicenza",
+   "luogo": "Schio | Province of Vicenza | Italy | IT | Schio Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Commercio e negozi",
+   "ral": {
+    "da": 35000,
+    "a": 37000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 37000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…tati e ti riprendi facilmente da eventuali battute d’arresto. · Luogo di Lavoro: Schio · RAL di Riferimento: 35.000€ - 37.000€ #ALIPROFESSIONALJOBS",
+   "url": "https://apply.workable.com/aliprofessional/j/A09EE9C1DA/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "efdpfw",
+   "titolo": "Store Manager 40h - Cornedo Vicentino",
+   "azienda": "Ali Professional",
+   "citta": "Vicenza",
+   "luogo": "Cornedo Vicentino | Province of Vicenza | Italy | IT | Cornedo Vicentino Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Commercio e negozi",
+   "ral": {
+    "da": 35000,
     "a": 38000,
     "periodo": "anno",
     "tipo": "lordo",
@@ -58,33 +245,1300 @@
     "dichiarata": "testo dell’annuncio"
    },
    "ralAnnua": {
-    "da": 32000,
+    "da": 35000,
     "a": 38000
    },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…i riprendi facilmente da eventuali battute d’arresto. Luogo di Lavoro: Cornedo Vicentino RAL di Riferimento: 35.000 / 38.000€ #ALIPROFESSIONALJOBS",
+   "url": "https://apply.workable.com/aliprofessional/j/117C04E495/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "nnnnkg",
+   "titolo": "Responsabile di Sala | Ristorante & Birreria (Arese)",
+   "azienda": "Ali Professional",
+   "citta": "Milano",
+   "luogo": "Arese | Metropolitan City of Milan | Italy | IT | Arese Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": true,
+   "area": "Ristorazione e turismo",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "Pubblici esercizi"
+   },
+   "fasciaLarga": false,
+   "dove": "…- IV Livello – CCNL Pubblici Esercizi, Ristorazione Collettiva, Commerciale e Turismo; - RAL indicativa: € 23.698 e € 28.000 lordi annui in funzione dell'esperienza e del livello di responsabilità; - Bonus e benef…",
+   "url": "https://apply.workable.com/aliprofessional/j/8B970829D3/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "ohxfno",
+   "titolo": "Gestore Upper- Affluent - Sede Monza",
+   "azienda": "Ali Professional",
+   "citta": "Monza",
+   "luogo": "Monza | Province of Monza and Brianza | Italy | IT | Monza Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Commercio e negozi",
+   "ral": {
+    "da": 60000,
+    "a": 75000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 60000,
+    "a": 75000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…squadra e spiccate capacità relazionali. Sede di lavoro: Monza. Inquadramento e retribuzione: RAL indicativa 60.000 – 75.000 €, oltre a componente variabile e benefit",
+   "url": "https://apply.workable.com/aliprofessional/j/BC9AD313A3/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "zyylbw",
+   "titolo": "Addetto/a Paghe e Contributi",
+   "azienda": "Ali Professional",
+   "citta": "Milano",
+   "luogo": "Gorgonzola | Metropolitan City of Milan | Italy | IT | Gorgonzola Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 27000,
+    "a": 29000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 27000,
+    "a": 29000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "Studi professionali"
+   },
+   "fasciaLarga": false,
+   "dove": "…stionali - Precisione, organizzazione e autonomia operativa. Si offre - CCNL Centri Elaborazione Dati - RAL 27-29K - Orario di lavoro: 9-18 / Lun-Ven Sede di lavoro : Gorgonzola (MI) #ALIPROFESSIONALJOB…",
+   "url": "https://apply.workable.com/aliprofessional/j/22FA97D1DD/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "1hso9l8",
+   "titolo": "Cablatore Bordo Macchina",
+   "azienda": "Ali Professional",
+   "citta": null,
+   "luogo": "Fano | Province of Pesaro and Urbino | Italy | IT | Fano Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Altro",
+   "ral": {
+    "da": 30000,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 35000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ione, autonomia operativa e attitudine al lavoro in team - Inserimento diretto in azienda; - RAL indicativa: €30.000 – €35.000, commisurata all'esperienza e alle competenze maturate; - Inserimento in un contesto indu…",
+   "url": "https://apply.workable.com/aliprofessional/j/AD9F8AC58D/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "1yfi1ys",
+   "titolo": "Piping strees analyst",
+   "azienda": "Ali Professional",
+   "citta": "Firenze",
+   "luogo": "Florence | Metropolitan City of Florence | Italy | IT | Florence Italy",
+   "modalita": "Ibrido",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Marketing e comunicazione",
+   "ral": {
+    "da": 35000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 45000
+   },
    "benefit": [
-    "Welfare aziendale",
-    "Orario flessibile",
-    "Supporto psicologico"
+    "Buoni pasto"
    ],
    "ccnl": null,
    "fasciaLarga": false,
-   "dove": "Data Analyst Tempo indeterminato. RAL 32-38k. Full remote dall’Italia. Welfare aziendale, orario flessibile, supporto psicologico.",
-   "url": "#esempio",
-   "fonte": "esempio",
-   "pubblicato": "2026-12-13"
+   "dove": "…e l’azienda - Inserimento diretto a tempo indeterminato; - Retribuzione annua lorda indicativa compresa tra €35.000 e €45.000 , commisurata all'esperienza e alle competenze maturate; - Buoni pasto 6 €. Sede di lav…",
+   "url": "https://apply.workable.com/aliprofessional/j/C141893E6B/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
   },
   {
-   "id": "inzwyc",
-   "titolo": "Addetto/a magazzino",
-   "azienda": "Logistica Adriatica",
-   "citta": "Ancona",
-   "luogo": "Ancona, Italia",
+   "id": "tl6s7g",
+   "titolo": "Quality Assurance Specialist",
+   "azienda": "Ali Professional",
+   "citta": "Livorno",
+   "luogo": "Collesalvetti | Province of Livorno | Italy | IT | Collesalvetti Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 28000,
+    "a": 38000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 38000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "CCNL Metalmeccanica Industria (Federmeccanica-Assistal)"
+   },
+   "fasciaLarga": false,
+   "dove": "…testi industriali strutturati. Cosa offre l'azienda - inserimento tempo indeterminato; - RAL indicativa tra 28.000 € e 38.000 € , commisurata all'esperienza maturata. Sede di lavoro: Livorno #ALIPRORETEA",
+   "url": "https://apply.workable.com/aliprofessional/j/82702EE7EA/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "oqvrkc",
+   "titolo": "Percorso Formativo Manovratore Treno",
+   "azienda": "Ali Professional",
+   "citta": "Reggio Emilia",
+   "luogo": "Reggio Emilia | Province of Reggio Emilia | Italy | IT | Reggio Emilia Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 8900,
+    "a": 8900,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 115700,
+    "a": 115700
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…icate per alloggi, ristoranti e servizi sportivi. La partecipazione prevede una quota di iscrizione di circa 8.900 €. Grazie alla partnership con Intesa Sanpaolo e al programma Per Merito, è inoltre poss…",
+   "url": "https://apply.workable.com/aliprofessional/j/35FA048AE4/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "ocx4u4",
+   "titolo": "Montaggio e collaudo di schede elettroniche",
+   "azienda": "Ali Professional",
+   "citta": "Firenze",
+   "luogo": "Florence | Metropolitan City of Florence | Italy | IT | Florence Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 27000,
+    "a": 30000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 27000,
+    "a": 30000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "CCNL Metalmeccanica Industria (Federmeccanica-Assistal)"
+   },
+   "fasciaLarga": false,
+   "dove": "…ettronica per eseguire test Sede di lavoro: Firenze Orario: full time CCNL metalmeccanica industria Ral 27.000- 30.000€",
+   "url": "https://apply.workable.com/aliprofessional/j/FA7E9810DD/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "1fo2uww",
+   "titolo": "Pulizie Part Time - Categorie protette l. 68/99",
+   "azienda": "Ali Professional",
+   "citta": "Milano",
+   "luogo": "Vignate | Metropolitan City of Milan | Italy | IT | Vignate Italy",
+   "modalita": "In sede",
+   "contratto": "Determinato",
+   "partTime": true,
+   "area": "Logistica e operations",
+   "ral": {
+    "da": 12810,
+    "a": 12810,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 12810,
+    "a": 12810
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "Logistica, trasporto merci e spedizione"
+   },
+   "fasciaLarga": false,
+   "dove": "…e da Gennaio 2027; - Inquadramento al Livello 6 – CCNL Logistica, Trasporto Merci e Spedizione; - RAL pari a €12.810 (riparametrata sulle 21 ore settimanali); - Orario di lavoro part-time di 21 ore settiman…",
+   "url": "https://apply.workable.com/aliprofessional/j/51A32139F1/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "o79e8c",
+   "titolo": "Store Manager | Ristorazione Veloce | Brescia",
+   "azienda": "Ali Professional",
+   "citta": "Brescia",
+   "luogo": "Brescia | Province of Brescia | Italy | IT | Brescia Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Commercio e negozi",
+   "ral": {
+    "da": 29000,
+    "a": 32000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 29000,
+    "a": 32000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…o indeterminato, con inquadramento al 1° livello del CCNL di riferimento. • Retribuzione: RAL indicativa tra 29 e 32 K. • Orario di lavoro: Inserimento Full-Time (40 ore). • Turnistica: Orari distribuiti su…",
+   "url": "https://apply.workable.com/aliprofessional/j/73CFCD2759/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "1ad0b3o",
+   "titolo": "Tecnico Commissioning HVAC - Trasfertista Mondo",
+   "azienda": "Ali Professional",
+   "citta": "Milano",
+   "luogo": "Cinisello Balsamo | Metropolitan City of Milan | Italy | IT | Cinisello Balsamo Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 45000,
+    "a": 60000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 60000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "CCNL Metalmeccanica Industria (Federmeccanica-Assistal)"
+   },
+   "fasciaLarga": false,
+   "dove": "…friamo - Inserimento diretto a tempo indeterminato presso l'azienda cliente. - CCNL Metalmeccanico, RAL range 45K-60K, commisurati all'esperienza e alle competenze maturate. - Inserimento in una realtà strut…",
+   "url": "https://apply.workable.com/aliprofessional/j/69F93AC8B5/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-15"
+  },
+  {
+   "id": "1jdkvw8",
+   "titolo": "Farmacista | Provincia di Varese",
+   "azienda": "Ali Professional",
+   "citta": "Varese",
+   "luogo": "Vedano Olona | Province of Varese | Italy | IT | Vedano Olona Italy | Saronno Italy | Varese Italy | Castiglione Olona Italy | Somma Lombardo Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": true,
+   "area": "Sanità",
+   "ral": {
+    "da": 30000,
+    "a": 42000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 42000
+   },
+   "benefit": [
+    "Orario flessibile"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…dell'Offerta - Tipologia contrattuale: contratto da dipendente a Tempo Indeterminato . - RAL: range tra i € 30k-42k da commisurare in base alla seniority. - Orario di lavoro: Full-Time o Part-Time 30h (sol…",
+   "url": "https://apply.workable.com/aliprofessional/j/CAF5D1E71E/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-14"
+  },
+  {
+   "id": "o78a1w",
+   "titolo": "Capo Contabile Sostituzione Maternità con possibilità di inserimento",
+   "azienda": "Ali Professional",
+   "citta": "Reggio Emilia",
+   "luogo": "Reggio Emilia | Province of Reggio Emilia | Italy | IT | Reggio Emilia Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Amministrazione e finanza",
+   "ral": {
+    "da": 40000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 40000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "Studi professionali"
+   },
+   "fasciaLarga": false,
+   "dove": "…avviso (requisito preferenziale data l'urgenza dell'affiancamento). Contratto: Sostituzione Maternità RAL : 40.000€ Sede di lavoro: Sud Ovest Reggio Emilia #ALIPROFESSIONALJOBS",
+   "url": "https://apply.workable.com/aliprofessional/j/90CA2329D3/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-14"
+  },
+  {
+   "id": "1bhk34o",
+   "titolo": "Percorso Professionalizzante IFTS Automotive Tecnico Carrozzeria",
+   "azienda": "Ali Professional",
+   "citta": "Brescia",
+   "luogo": "Brescia | Province of Brescia | Italy | IT | Brescia Italy",
+   "modalita": "In sede",
+   "contratto": "Apprendistato",
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 6,
+    "a": 6,
+    "periodo": "ora",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 10320,
+    "a": 10320
+   },
+   "benefit": [
+    "Buoni pasto"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…e laboratori a un'esperienza lavorativa in azienda con contratto di apprendistato retribuito. - Buoni pasto: 6 € di buoni pasto per ogni giornata di attività formativa. - iPad in dotazione: un tablet…",
+   "url": "https://apply.workable.com/aliprofessional/j/B30BD84B27/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-14"
+  },
+  {
+   "id": "ze9hic",
+   "titolo": "Proposal Engineer",
+   "azienda": "Ali Professional",
+   "citta": "Bologna",
+   "luogo": "Castel Maggiore | Metropolitan City of Bologna | Italy | IT | Castel Maggiore Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 35000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 35000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "CCNL Metalmeccanica Industria (Federmeccanica-Assistal)"
+   },
+   "fasciaLarga": false,
+   "dove": "…LIPRORETEA - Inserimento diretto a tempo indeterminato , full-time. - CCNL Metalmeccanico. - RAL a partire da 35.000 € , commisurata all'esperienza e alle competenze maturate. - Eventuali benefit aziendali.…",
+   "url": "https://apply.workable.com/aliprofessional/j/8F356921F2/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-14"
+  },
+  {
+   "id": "suowx8",
+   "titolo": "Technical Expeditor",
+   "azienda": "Ali Professional",
+   "citta": "Monza",
+   "luogo": "Lissone | Province of Monza and Brianza | Italy | IT | Lissone Italy",
+   "modalita": "Da remoto",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Logistica e operations",
+   "ral": {
+    "da": 40000,
+    "a": 50000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 50000
+   },
+   "benefit": [
+    "Welfare aziendale",
+    "Bonus",
+    "Mensa"
+   ],
+   "ccnl": {
+    "nome": "CCNL Metalmeccanica Industria (Federmeccanica-Assistal)"
+   },
+   "fasciaLarga": false,
+   "dove": "…tempo indeterminato, con inserimento diretto in azienda. - CCNL Metalmeccanica Industria, range retributivo €40.000-€50.000. - Premio di risultato di circa €900 annui. - Welfare aziendale di €635 annui e mensa azi…",
+   "url": "https://apply.workable.com/aliprofessional/j/B414DA2525/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-14"
+  },
+  {
+   "id": "1ky39e8",
+   "titolo": "Junior Account Manager",
+   "azienda": "Ali Professional",
+   "citta": "Firenze",
+   "luogo": "Florence | Metropolitan City of Florence | Italy | IT | Florence Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Vendite",
+   "ral": {
+    "da": 19000,
+    "a": 19000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 19000,
+    "a": 19000
+   },
+   "benefit": [
+    "Auto aziendale"
+   ],
+   "ccnl": {
+    "nome": "CCNL Terziario, Distribuzione e Servizi (Confcommercio)"
+   },
+   "fasciaLarga": false,
+   "dove": "…e crescita. - Retribuzione commisurata all'esperienza e alle competenze maturate, con RAL minima garantita di 19.000 € . - Sistema premiante fortemente incentivante al raggiungimento degli obiettivi commerc…",
+   "url": "https://apply.workable.com/aliprofessional/j/9E98F49DC1/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-14"
+  },
+  {
+   "id": "11gi8ic",
+   "titolo": "Supply Chain & Operations Analyst",
+   "azienda": "Ali Professional",
+   "citta": "Firenze",
+   "luogo": "Calenzano | Metropolitan City of Florence | Italy | IT | Calenzano Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Logistica e operations",
+   "ral": {
+    "da": 40000,
+    "a": 50000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 50000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…(es. Power BI) o SQL costituirà un plus. Cosa offriamo Contratto a tempo indeterminato Range retributivo, 40.000€ – 50.000€",
+   "url": "https://apply.workable.com/aliprofessional/j/8D8ADF2DBF/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-14"
+  },
+  {
+   "id": "30ttg4",
+   "titolo": "Pharmaceutical Representative",
+   "azienda": "Ali Professional",
+   "citta": "Torino",
+   "luogo": "Turin | Metropolitan City of Turin | Italy | IT | Turin Italy",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 53,
+    "a": 53,
+    "periodo": "ora",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 91160,
+    "a": 91160
+   },
+   "benefit": [
+    "Welfare aziendale",
+    "Assicurazione sanitaria",
+    "Bonus",
+    "Auto aziendale"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…armaceutical company in a dynamic and evolving business environment. - Annual gross salary (RAL) starting at €53,000-€56,000 + MBO - Company car for business and personal use + Fuel card and insurance cove…",
+   "url": "https://apply.workable.com/aliprofessional/j/2D93DBBC2C/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-14"
+  },
+  {
+   "id": "18t846s",
+   "titolo": "System & Network Engineer",
+   "azienda": "Ali Professional",
+   "citta": "Roma",
+   "luogo": "Rome | Metropolitan City of Rome Capital | Italy | IT | Rome Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 30000,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 35000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…nomia e di mantenere la calma sotto pressione, attitudine al lavoro in team. - RAL compresa in un range tra i 30K - 35K (commisurata all'effettiva esperienza del candidato) - Percorso di crescita strutturato -…",
+   "url": "https://apply.workable.com/aliprofessional/j/E0E2382457/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-14"
+  },
+  {
+   "id": "w3ysik",
+   "titolo": "Chef de Rang | Ristorante Fine Dining - Hotel 5 Stelle Monza (MB)",
+   "azienda": "Ali Professional",
+   "citta": "Monza",
+   "luogo": "Monza | Province of Monza and Brianza | Italy | IT | Monza Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Ristorazione e turismo",
+   "ral": {
+    "da": 27000,
+    "a": 27000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 27000,
+    "a": 27000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…abilizzazione a tempo indeterminato. - Inquadramento: CCNL Federalberghi. - Retribuzione: RAL indicativa di € 27.000, commisurata all'esperienza e alle competenze maturate. - Orario di lavoro: full time, 40…",
+   "url": "https://apply.workable.com/aliprofessional/j/32C80617F5/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "mvmjys",
+   "titolo": "Tecnico Elettrico",
+   "azienda": "Ali Professional",
+   "citta": "Varese",
+   "luogo": "Cuvio | Province of Varese | Italy | IT | Cuvio Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 30000,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 35000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "Tessile"
+   },
+   "fasciaLarga": false,
+   "dove": "…principali tool di programmazione della strumentazione. - CCNL Tessile Abbigliamento Moda; - RAL indicativa: 30.000 – 35.000 € , commisurata all'esperienza e alle competenze maturate. Ali Professional promuove le…",
+   "url": "https://apply.workable.com/aliprofessional/j/B1C51A1A7D/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "1gxd9vo",
+   "titolo": "Consultant Assistant",
+   "azienda": "Ali Professional",
+   "citta": "Bergamo",
+   "luogo": "Seriate | Province of Bergamo | Italy | IT | Seriate Italy",
+   "modalita": "In sede",
+   "contratto": "Stage",
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 8,
+    "a": null,
+    "periodo": "ora",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 13760,
+    "a": 13760
+   },
+   "benefit": [
+    "Buoni pasto"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ci in queste qualità sei già sulla strada giusta Uno stage di 6 mesi, Indennità di tirocinio + buoni pasto da 8,00 euro Orario full time (9:00-18:00) Un percorso formativo e professionale in cui potrai…",
+   "url": "https://apply.workable.com/aliprofessional/j/F494A4A9FA/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "16gqptc",
+   "titolo": "Manutentore Elettromeccanico",
+   "azienda": "Ali Professional",
+   "citta": "Monza",
+   "luogo": "Giussano | Province of Monza and Brianza | Italy | IT | Giussano Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 30000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 40000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "Legno e arredo"
+   },
+   "fasciaLarga": false,
+   "dove": "…ad elevato livello di automazione. Contratto a tempo indeterminato; CCNL legno - arredo, 14 mensilità; RAL: 30.000€ - 40.000€. #ALIPROFESSIONALJOBS",
+   "url": "https://apply.workable.com/aliprofessional/j/F4417D4C01/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "8ae7wo",
+   "titolo": "Farmacista | Trieste (TS)",
+   "azienda": "Ali Professional",
+   "citta": "Trieste",
+   "luogo": "Trieste | Province of Trieste | Italy | IT | Trieste Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Sanità",
+   "ral": {
+    "da": 31000,
+    "a": 32000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 31000,
+    "a": 32000
+   },
+   "benefit": [
+    "Welfare aziendale"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…acchetto retributivo ● CCNL Distribuzione Moderna Organizzata 14 mensilità. ● RAL indicativa compresa tra €31.000 e €32.000 . ● Retribuzione mensile lorda indicativa pari a circa €2.320 . ● Premio aziendale annu…",
+   "url": "https://apply.workable.com/aliprofessional/j/AF750AB336/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "wa4lcc",
+   "titolo": "Farmacista per Villese (GO)",
+   "azienda": "Ali Professional",
+   "citta": null,
+   "luogo": "Villesse | Province of Gorizia | Italy | IT | Villesse Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Sanità",
+   "ral": {
+    "da": 31000,
+    "a": 32000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 31000,
+    "a": 32000
+   },
+   "benefit": [
+    "Welfare aziendale"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…rritorio provinciale. - CCNL Distribuzione Moderna Organizzata, 14 mensilità. - RAL indicativa compresa tra €31.000 e €32.000. - Premio aziendale annuale - Welfare aziendale e convenzioni dedicate. - Visite medic…",
+   "url": "https://apply.workable.com/aliprofessional/j/A974AFEC40/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "1n15b2k",
+   "titolo": "Farmacista - Venezia",
+   "azienda": "Ali Professional",
+   "citta": "Venezia",
+   "luogo": "Venice | Metropolitan City of Venice | Italy | IT | Venice Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Sanità",
+   "ral": {
+    "da": 31000,
+    "a": 32000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 31000,
+    "a": 32000
+   },
+   "benefit": [
+    "Welfare aziendale"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…rritorio provinciale. - CCNL Distribuzione Moderna Organizzata, 14 mensilità. - RAL indicativa compresa tra €31.000 e €32.000. - Premio aziendale annuale - Welfare aziendale e convenzioni dedicate. - Visite medic…",
+   "url": "https://apply.workable.com/aliprofessional/j/A074BB716F/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "1x1knaw",
+   "titolo": "Farmacista - Vittorio Veneto",
+   "azienda": "Ali Professional",
+   "citta": "Treviso",
+   "luogo": "Vittorio Veneto | Province of Treviso | Italy | IT | Vittorio Veneto Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Sanità",
+   "ral": {
+    "da": 31000,
+    "a": 32000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 31000,
+    "a": 32000
+   },
+   "benefit": [
+    "Welfare aziendale"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…rritorio provinciale. - CCNL Distribuzione Moderna Organizzata, 14 mensilità. - RAL indicativa compresa tra €31.000 e €32.000. - Premio aziendale annuale - Welfare aziendale e convenzioni dedicate. - Visite medic…",
+   "url": "https://apply.workable.com/aliprofessional/j/381C032BE9/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "1owb6lo",
+   "titolo": "Ottico - Conegliano",
+   "azienda": "Ali Professional",
+   "citta": "Treviso",
+   "luogo": "Conegliano | Province of Treviso | Italy | IT | Conegliano Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Vendite",
+   "ral": {
+    "da": 27000,
+    "a": 27500,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 27000,
+    "a": 27500
+   },
+   "benefit": [
+    "Welfare aziendale"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…enti sul territorio provinciale. - CCNL Distribuzione Moderna Organizzata, 14 mensilità. - RAL compresa tra €27.000 e €27.500. - Welfare e convenzioni aziendali. #ALIPROFESSIONALJOBS",
+   "url": "https://apply.workable.com/aliprofessional/j/E910365685/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "1ai0asg",
+   "titolo": "Magazziniere - Categorie protette l.68/99",
+   "azienda": "Ali Professional",
+   "citta": "Como",
+   "luogo": "Como | Province of Como | Italy | IT | Como Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Logistica e operations",
+   "ral": {
+    "da": 25000,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 28000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "Alimentare"
+   },
+   "fasciaLarga": false,
+   "dove": "…inalizzato alla stabilizzazione a tempo indeterminato; - CCNL Alimentare – 14 mensilità; - RAL compresa tra € 25.000 e € 28.000 - Sede : Caslino al Piano ( Co ) La ricerca riveste carattere di particolare urgenza.…",
+   "url": "https://apply.workable.com/aliprofessional/j/BB9CFD87BE/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "1rk0t5w",
+   "titolo": "Store Manager settore Luxury Food | Milano Linate",
+   "azienda": "Ali Professional",
+   "citta": "Milano",
+   "luogo": "Milan | Metropolitan City of Milan | Italy | IT | Milan Italy | Linate Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Commercio e negozi",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…kend e festivi. - Inserimento diretto in azienda; - Contratto a tempo indeterminato; - Range RAL indicativo: €35.000 - €40.000; - Sistema incentivante legato alle performance; - Percorso di crescita professionale all…",
+   "url": "https://apply.workable.com/aliprofessional/j/47E2F74712/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "9so1qk",
+   "titolo": "Manutentori Elettromeccanici",
+   "azienda": "Ali Professional",
+   "citta": null,
+   "luogo": "Cesena | Province of Forlì-Cesena | Italy | IT | Cesena Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 35000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 45000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…e aggiornare i libretti di manutenzione. Contratto a Tempo Indeterminato, con un range di RAL compreso tra i 35K e 45K, in base alla seniority del profilo. Lavoro su 3 turni da 6 ore e mezza, distribuiti dal…",
+   "url": "https://apply.workable.com/aliprofessional/j/D727EBAB48/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "19je7vg",
+   "titolo": "Store Manager | Bologna",
+   "azienda": "Ali Professional",
+   "citta": "Bologna",
+   "luogo": "Bologna | Metropolitan City of Bologna | Italy | IT | Bologna Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Commercio e negozi",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "benefit": [
+    "Formazione"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…le; - Formazione continua e sviluppo manageriale; - Sistema premiante legato ai risultati; - RAL indicativa: €35.000 - €40.000 Sede di lavoro Aeroporto di Bologna Tutti gli annunci di lavoro pubblicati si intendon…",
+   "url": "https://apply.workable.com/aliprofessional/j/1F4B19443C/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "riq288",
+   "titolo": "Customer Care Manager",
+   "azienda": "Ali Professional",
+   "citta": "Bologna",
+   "luogo": "San Giovanni in Persiceto | Metropolitan City of Bologna | Italy | IT | San Giovanni in Persiceto Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Assistenza clienti",
+   "ral": {
+    "da": 45000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 45000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…la soluzione dei problemi e capacità di lavorare efficacemente anche in contesti dinamici. Range di RAL : 38-45000€",
+   "url": "https://apply.workable.com/aliprofessional/j/A11D7AD0BF/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "1lwxigw",
+   "titolo": "Impiegato/a operativo import",
+   "azienda": "Ali Professional",
+   "citta": "Monza",
+   "luogo": "Vimercate | Province of Monza and Brianza | Italy | IT | Vimercate Italy",
    "modalita": "In sede",
    "contratto": "Determinato",
    "partTime": false,
    "area": "Logistica e operations",
    "ral": {
-    "da": 26000,
+    "da": 27000,
+    "a": 37000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 27000,
+    "a": 37000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "Logistica, trasporto merci e spedizione"
+   },
+   "fasciaLarga": false,
+   "dove": "…a e in crescita, con contratto iniziale a tempo determinato - CCNL Autotrasporto Merci e Logistica, range RAL 27.000€-37.000€ - Orario di lavoro: full time, da lunedì a venerdì - Sede di lavoro: zona Vimercate #AL…",
+   "url": "https://apply.workable.com/aliprofessional/j/11552F06B8/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "1g0yjag",
+   "titolo": "Programmatore CNC-Ufficio Tecnico",
+   "azienda": "Ali Professional",
+   "citta": "Brescia",
+   "luogo": "Paderno Franciacorta | Province of Brescia | Italy | IT | Paderno Franciacorta Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 40000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 45000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "CCNL Metalmeccanica Industria (Federmeccanica-Assistal)"
+   },
+   "fasciaLarga": false,
+   "dove": "…referenziale); - Affidabilità, precisione e buone doti relazionali. Cosa offre l'azienda - RAL indicativa tra 40.000 € e 45.000 €, commisurata alla seniority; - Orario di lavoro su giornata (8:00-17:00); - Sede di lav…",
+   "url": "https://apply.workable.com/aliprofessional/j/D1CD9B34E3/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "14q9i18",
+   "titolo": "Project Engineer - settore industriale",
+   "azienda": "Ali Professional",
+   "citta": "Monza",
+   "luogo": "Lissone | Province of Monza and Brianza | Italy | IT | Lissone Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 35000,
+    "a": 47000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 47000
+   },
+   "benefit": [
+    "Welfare aziendale",
+    "Bonus"
+   ],
+   "ccnl": {
+    "nome": "CCNL Metalmeccanica Industria (Federmeccanica-Assistal)"
+   },
+   "fasciaLarga": false,
+   "dove": "…zione diretta da parte dell’azienda a tempo indeterminato. - CCNL Metalmeccanica Industria, RAL compresa tra €35.000 e €47.000 , commisurata all'esperienza maturata. - Premio di Risultato di circa a €900 annui, Welfa…",
+   "url": "https://apply.workable.com/aliprofessional/j/B9352982A2/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "l2bpmk",
+   "titolo": "Manutentore Meccanico - Azienda Cosmetica",
+   "azienda": "Ali Professional",
+   "citta": "Milano",
+   "luogo": "Cesano Boscone | Metropolitan City of Milan | Italy | IT | Cesano Boscone Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…e su turni Si offre: - Contratto a tempo indeterminato direttamente in azienda cliente - RAL di riferimento: 35-40K più maggiorazioni turni - Possibilità di crescita e formazione professionale tecnica Sede…",
+   "url": "https://apply.workable.com/aliprofessional/j/E670B27A65/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "sqrzfs",
+   "titolo": "Data Engineer",
+   "azienda": "Ali Professional",
+   "citta": "Roma",
+   "luogo": "Rome | Metropolitan City of Rome Capital | Italy | IT | Rome Italy",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 35000,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 35000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…di Spark, Airflow, dbt, Kafka, Snowflake, Databricks o BigQuery, e di Docker e CI/CD. - RAL in un range tra i 35.000€ e i 45.000€ - Modalità di lavoro Ibrida (2/3 giorni da remoto a settimana) - Percorso d…",
+   "url": "https://apply.workable.com/aliprofessional/j/19664D3E7B/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "1nrwvms",
+   "titolo": "F&B Supervisor & Banqueting Supervisor | Hotel 4 Stelle Milano San Siro",
+   "azienda": "Ali Professional",
+   "citta": "Milano",
+   "luogo": "Milan | Metropolitan City of Milan | Italy | IT | Milan Italy",
+   "modalita": "In sede",
+   "contratto": "Determinato",
+   "partTime": false,
+   "area": "Ristorazione e turismo",
+   "ral": {
+    "da": 28000,
+    "a": 30000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 30000
+   },
+   "benefit": [
+    "Welfare aziendale",
+    "Mensa"
+   ],
+   "ccnl": {
+    "nome": "Turismo"
+   },
+   "fasciaLarga": false,
+   "dove": "…Supervisor - Contratto: Full-time, 40 ore settimanali. - Inquadramento: CCNL Turismo – Livello C1. - RAL: € 28.000 – 30.000, commisurata all'esperienza maturata. - Orario di lavoro: turnazione su fasce mattutine e…",
+   "url": "https://apply.workable.com/aliprofessional/j/820FEDAEA5/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
+  },
+  {
+   "id": "19apgwg",
+   "titolo": "Front Office Agent | Hotel 4 Stelle Milano San Siro (No Alloggio)",
+   "azienda": "Ali Professional",
+   "citta": "Milano",
+   "luogo": "Milan | Metropolitan City of Milan | Italy | IT | Milan Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Ristorazione e turismo",
+   "ral": {
+    "da": 23000,
     "a": 26000,
     "periodo": "anno",
     "tipo": "lordo",
@@ -92,313 +1546,158 @@
     "dichiarata": "testo dell’annuncio"
    },
    "ralAnnua": {
-    "da": 26000,
+    "da": 23000,
     "a": 26000
    },
-   "benefit": [
-    "Mensa"
-   ],
-   "ccnl": {
-    "nome": "Commercio / Terziario",
-    "livello": "IV",
-    "esito": "ok",
-    "minimoAnnuo": 25434
-   },
-   "fasciaLarga": false,
-   "dove": "…terminato di 12 mesi con possibilità di proroga, CCNL Commercio IV livello, full time 40 ore settimanali. RAL 26.000 €. Mensa aziendale.",
-   "url": "#esempio",
-   "fonte": "esempio",
-   "pubblicato": "2026-12-13"
-  },
-  {
-   "id": "121dcdd",
-   "titolo": "Product Designer",
-   "azienda": "Atelier Brera",
-   "citta": "Milano",
-   "luogo": "Milano, Italia",
-   "modalita": "Ibrido",
-   "contratto": "Indeterminato",
-   "partTime": false,
-   "area": "Design",
-   "ral": {
-    "da": 38000,
-    "a": 46000,
-    "periodo": "anno",
-    "tipo": "lordo",
-    "mensilita": null,
-    "dichiarata": "testo dell’annuncio"
-   },
-   "ralAnnua": {
-    "da": 38000,
-    "a": 46000
-   },
-   "benefit": [
-    "Buoni pasto",
-    "Welfare aziendale",
-    "Ferie extra"
-   ],
+   "benefit": [],
    "ccnl": null,
    "fasciaLarga": false,
-   "dove": "Product Designer Tempo indeterminato. RAL 38.000 – 46.000 €. Smart working 3 giorni a settimana. Buoni pasto, welfare, ferie aggiuntive, MacBook.",
-   "url": "#esempio",
-   "fonte": "esempio",
-   "pubblicato": "2026-12-12"
+   "dove": "…Iniziale contratto a tempo determinato finalizzato all'assunzione a tempo indeterminato. - RAL indicativa: € 23.000 – 26.000. - Orario di lavoro: Full-time, su turni. - Turnazioni principali: 07:00 – 15:30 / 15:00…",
+   "url": "https://apply.workable.com/aliprofessional/j/DB5F7E3026/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
   },
   {
-   "id": "3vdkge",
-   "titolo": "Infermiere/a",
-   "azienda": "Clinica Villa dei Tigli",
+   "id": "1gk41n0",
+   "titolo": "Cameriere/a | Bistrot Fine Dining Torino (Con Alloggio)",
+   "azienda": "Ali Professional",
    "citta": "Torino",
-   "luogo": "Torino, Italia",
+   "luogo": "Turin | Metropolitan City of Turin | Italy | IT | Turin Italy",
    "modalita": "In sede",
-   "contratto": "Indeterminato",
-   "partTime": false,
-   "area": "Sanità",
-   "ral": {
-    "da": 1950,
-    "a": 1950,
-    "periodo": "mese",
-    "tipo": "lordo",
-    "mensilita": 14,
-    "dichiarata": "testo dell’annuncio"
-   },
-   "ralAnnua": {
-    "da": 27300,
-    "a": 27300
-   },
-   "benefit": [
-    "Assicurazione sanitaria",
-    "Mensa"
-   ],
-   "ccnl": null,
-   "fasciaLarga": false,
-   "dove": "Infermiere/a Contratto a tempo indeterminato. Retribuzione lorda mensile di 1.950 € per 14 mensilità. Turni su 5 giorni, mensa aziendale, assicurazione sanitaria.",
-   "url": "#esempio",
-   "fonte": "esempio",
-   "pubblicato": "2026-12-12"
-  },
-  {
-   "id": "f4r60j",
-   "titolo": "Account Executive",
-   "azienda": "Fenice Software",
-   "citta": "Roma",
-   "luogo": "Roma, Italia",
-   "modalita": "Ibrido",
-   "contratto": "Indeterminato",
-   "partTime": false,
-   "area": "Vendite",
-   "ral": {
-    "da": 40000,
-    "a": 40000,
-    "periodo": "anno",
-    "tipo": "lordo",
-    "mensilita": null,
-    "dichiarata": "testo dell’annuncio"
-   },
-   "ralAnnua": {
-    "da": 40000,
-    "a": 40000
-   },
-   "benefit": [
-    "Assicurazione sanitaria",
-    "Bonus",
-    "Auto aziendale"
-   ],
-   "ccnl": null,
-   "fasciaLarga": false,
-   "dove": "Account Executive Tempo indeterminato. RAL 40.000 € + bonus annuale legato ai risultati. Auto aziendale, ibrido, assicurazione sanitaria.",
-   "url": "#esempio",
-   "fonte": "esempio",
-   "pubblicato": "2026-12-11"
-  },
-  {
-   "id": "18amhv4",
-   "titolo": "Operaio/a CNC",
-   "azienda": "Meccanica Valtrompia",
-   "citta": "Brescia",
-   "luogo": "Brescia, Italia",
-   "modalita": "In sede",
-   "contratto": "Indeterminato",
-   "partTime": false,
-   "area": "Produzione e tecnici",
-   "ral": {
-    "da": 28500,
-    "a": 28500,
-    "periodo": "anno",
-    "tipo": "lordo",
-    "mensilita": null,
-    "dichiarata": "testo dell’annuncio"
-   },
-   "ralAnnua": {
-    "da": 28500,
-    "a": 28500
-   },
-   "benefit": [
-    "Bonus",
-    "Mensa"
-   ],
-   "ccnl": {
-    "nome": "Metalmeccanico industria",
-    "livello": "C2",
-    "esito": "ok",
-    "minimoAnnuo": 26843
-   },
-   "fasciaLarga": false,
-   "dove": "Operaio/a CNC Inquadramento CCNL Metalmeccanico industria, livello C2, tempo indeterminato. RAL 28.500 €. Premio di risultato, mensa aziendale.",
-   "url": "#esempio",
-   "fonte": "esempio",
-   "pubblicato": "2026-12-11"
-  },
-  {
-   "id": "azf6jx",
-   "titolo": "Chef de partie",
-   "azienda": "Osteria del Ponte",
-   "citta": "Firenze",
-   "luogo": "Firenze, Italia",
-   "modalita": "In sede",
-   "contratto": "Determinato",
+   "contratto": null,
    "partTime": false,
    "area": "Ristorazione e turismo",
    "ral": {
     "da": 1800,
-    "a": 1800,
+    "a": 1900,
     "periodo": "mese",
-    "tipo": "lordo",
+    "tipo": "non indicato",
     "mensilita": null,
     "dichiarata": "testo dell’annuncio"
    },
    "ralAnnua": {
     "da": 23400,
-    "a": 23400
+    "a": 24700
    },
-   "benefit": [
-    "Vitto e alloggio"
-   ],
-   "ccnl": null,
+   "benefit": [],
+   "ccnl": {
+    "nome": "Turismo"
+   },
    "fasciaLarga": false,
-   "dove": "Chef de partie Contratto stagionale a tempo determinato. Stipendio 1.800 € lordi al mese. Vitto e alloggio inclusi.",
-   "url": "#esempio",
-   "fonte": "esempio",
+   "dove": "…amento: IV Livello CCNL Turismo / Pubblici Esercizi. - Retribuzione: netto mensile indicativo compreso tra € 1.800 e € 1.900, commisurato all'esperienza e alla seniority della risorsa. - Alloggio: possibilità di u…",
+   "url": "https://apply.workable.com/aliprofessional/j/F26476A42C/",
+   "fonte": "workable",
    "pubblicato": "2026-12-10"
   },
   {
-   "id": "mxdhju",
-   "titolo": "Frontend Engineer (React)",
-   "azienda": "Lumen Health",
-   "citta": "Milano",
-   "luogo": "Milano, Italia",
-   "modalita": "Da remoto",
-   "contratto": "Indeterminato",
-   "partTime": false,
-   "area": "Tecnologia",
-   "ral": {
-    "da": 45000,
-    "a": 58000,
-    "periodo": "anno",
-    "tipo": "lordo",
-    "mensilita": null,
-    "dichiarata": "testo dell’annuncio"
-   },
-   "ralAnnua": {
-    "da": 45000,
-    "a": 58000
-   },
-   "benefit": [
-    "Stock option",
-    "Formazione",
-    "Settimana corta",
-    "Palestra"
-   ],
-   "ccnl": null,
-   "fasciaLarga": false,
-   "dove": "Frontend Engineer (React) Tempo indeterminato. RAL 45.000 - 58.000 €, fully remote in Italia. Settimana corta di 4 giorni a settimana, stock option, budget…",
-   "url": "#esempio",
-   "fonte": "esempio",
-   "pubblicato": "2026-12-10"
-  },
-  {
-   "id": "7jian3",
-   "titolo": "Contabile",
-   "azienda": "Studio Ferri & Associati",
-   "citta": "Padova",
-   "luogo": "Padova, Italia",
+   "id": "d03mmg",
+   "titolo": "Farmacista con Alloggio Gratuito | Venezia",
+   "azienda": "Ali Professional",
+   "citta": "Venezia",
+   "luogo": "Venice | Metropolitan City of Venice | Italy | IT | Venice Italy",
    "modalita": "In sede",
    "contratto": "Indeterminato",
    "partTime": false,
-   "area": "Amministrazione e finanza",
+   "area": "Sanità",
    "ral": {
-    "da": 30000,
-    "a": 33000,
+    "da": 38000,
+    "a": 38000,
     "periodo": "anno",
     "tipo": "lordo",
-    "mensilita": null,
+    "mensilita": 14,
     "dichiarata": "testo dell’annuncio"
    },
    "ralAnnua": {
-    "da": 30000,
-    "a": 33000
+    "da": 38000,
+    "a": 38000
    },
    "benefit": [
-    "Buoni pasto",
-    "Orario flessibile"
-   ],
-   "ccnl": {
-    "nome": "Commercio / Terziario",
-    "livello": "III",
-    "esito": "ok",
-    "minimoAnnuo": 28312
-   },
-   "fasciaLarga": false,
-   "dove": "Contabile Contratto a tempo indeterminato, CCNL Commercio, III livello. RAL 30.000 - 33.000 €. Orario flessibile, buoni pasto.",
-   "url": "#esempio",
-   "fonte": "esempio",
-   "pubblicato": "2026-12-09"
-  },
-  {
-   "id": "npl1e7",
-   "titolo": "Customer Care Specialist",
-   "azienda": "Viaggi Corallo",
-   "citta": "Napoli",
-   "luogo": "Napoli, Italia",
-   "modalita": "Ibrido",
-   "contratto": "Determinato",
-   "partTime": false,
-   "area": "Assistenza clienti",
-   "ral": {
-    "da": 24000,
-    "a": 24000,
-    "periodo": "anno",
-    "tipo": "lordo",
-    "mensilita": null,
-    "dichiarata": "testo dell’annuncio"
-   },
-   "ralAnnua": {
-    "da": 24000,
-    "a": 24000
-   },
-   "benefit": [
-    "Buoni pasto",
-    "Welfare aziendale"
+    "Welfare aziendale",
+    "Formazione"
    ],
    "ccnl": null,
    "fasciaLarga": false,
-   "dove": "Customer Care Specialist Tempo determinato 6 mesi. RAL 24.000 €. Lavoro ibrido, welfare aziendale, buoni pasto.",
-   "url": "#esempio",
-   "fonte": "esempio",
-   "pubblicato": "2026-12-09"
+   "dove": "…ezia . Perché scegliere questa opportunità? - Contratto a Tempo Indeterminato diretto con l'azienda - RAL di 38.000 € (14 mensilità) - Possibilità di alloggio per i primi 24 mesi - Percorso aperto a farmac…",
+   "url": "https://apply.workable.com/aliprofessional/j/03CD5C24A2/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
   },
   {
-   "id": "17rguq2",
-   "titolo": "HR Generalist",
-   "azienda": "Gruppo Vela",
-   "citta": "Verona",
-   "luogo": "Verona, Italia",
+   "id": "1k9hrrg",
+   "titolo": "Junior Tax Credit & Incentives - Categoria Protetta (L. 68/99)",
+   "azienda": "Ali Professional",
+   "citta": "Roma",
+   "luogo": "Rome | Metropolitan City of Rome Capital | Italy | IT | Rome Italy",
    "modalita": "Ibrido",
+   "contratto": "Apprendistato",
+   "partTime": false,
+   "area": "Amministrazione e finanza",
+   "ral": {
+    "da": 20469.82,
+    "a": 22859.06,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20470,
+    "a": 22859
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Welfare aziendale",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…to all'indeterminato, secondo il CCNL Cine Audiovisivo; Inquadramento al 2° o 3° livello, RAL compresa tra € 20.469,82 e € 22.859,06 Ticket restaurant del valore di € 8 per ogni giornata lavorata, sia in presenza sia in…",
+   "url": "https://apply.workable.com/aliprofessional/j/66E97F59B1/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
+  },
+  {
+   "id": "ndtmco",
+   "titolo": "Progettista elettronico",
+   "azienda": "Ali Professional",
+   "citta": "Firenze",
+   "luogo": "Florence | Metropolitan City of Florence | Italy | IT | Florence Italy",
+   "modalita": "In sede",
+   "contratto": "Determinato",
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 26000,
+    "a": 30000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 26000,
+    "a": 30000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…cati da figure senior Contratto iniziale a tempo determinato inalizzato all'indeterminato Range retributivo: 26.000 - 30.000 Sede di lavoro: Firenze",
+   "url": "https://apply.workable.com/aliprofessional/j/4CA037667B/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
+  },
+  {
+   "id": "13j6x2o",
+   "titolo": "Impiegato Tecnico - Configuratore 3CAD e Distinte Base",
+   "azienda": "Ali Professional",
+   "citta": null,
+   "luogo": "Fontanafredda | Province of Pordenone | Italy | IT | Fontanafredda Italy",
+   "modalita": "In sede",
    "contratto": "Indeterminato",
    "partTime": false,
-   "area": "Persone e HR",
+   "area": "Produzione e tecnici",
    "ral": {
-    "da": 34000,
+    "da": 30000,
     "a": 40000,
     "periodo": "anno",
     "tipo": "lordo",
@@ -406,68 +1705,29 @@
     "dichiarata": "testo dell’annuncio"
    },
    "ralAnnua": {
-    "da": 34000,
+    "da": 30000,
     "a": 40000
    },
-   "benefit": [
-    "Welfare aziendale",
-    "Assicurazione sanitaria",
-    "Orario flessibile"
-   ],
+   "benefit": [],
    "ccnl": null,
    "fasciaLarga": false,
-   "dove": "HR Generalist Tempo indeterminato. RAL 34.000 - 40.000 €. Ibrido, welfare, assicurazione sanitaria, orario flessibile.",
-   "url": "#esempio",
-   "fonte": "esempio",
-   "pubblicato": "2026-12-08"
+   "dove": "…tempo indeterminato presso azienda cliente solida e strutturata. - Retribuzione: RAL indicativa compresa tra 30.000 € e 40.000 € , commisurata e negoziabile in base alla reale seniority ed esperienza del candidato.…",
+   "url": "https://apply.workable.com/aliprofessional/j/20DF2097EC/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
   },
   {
-   "id": "1q615l5",
-   "titolo": "DevOps Engineer",
-   "azienda": "Nuvolapay",
-   "citta": "Torino",
-   "luogo": "Torino, Italia",
-   "modalita": "Ibrido",
+   "id": "1qrdt7s",
+   "titolo": "Manutentore Elettrico/Idraulico",
+   "azienda": "Ali Professional",
+   "citta": "Roma",
+   "luogo": "Rome | Metropolitan City of Rome Capital | Italy | IT | Rome Italy | Latina Italy | Pomezia Italy",
+   "modalita": "In sede",
    "contratto": "Indeterminato",
    "partTime": false,
-   "area": "Tecnologia",
+   "area": "Produzione e tecnici",
    "ral": {
-    "da": 50000,
-    "a": 62000,
-    "periodo": "anno",
-    "tipo": "lordo",
-    "mensilita": null,
-    "dichiarata": "testo dell’annuncio"
-   },
-   "ralAnnua": {
-    "da": 50000,
-    "a": 62000
-   },
-   "benefit": [
-    "Buoni pasto",
-    "Assicurazione sanitaria",
-    "Stock option",
-    "Formazione"
-   ],
-   "ccnl": null,
-   "fasciaLarga": false,
-   "dove": "DevOps Engineer Contratto a tempo indeterminato. RAL 50.000 - 62.000 €. Ibrido. Buoni pasto, assicurazione sanitaria, stock option, budget formazione.",
-   "url": "#esempio",
-   "fonte": "esempio",
-   "pubblicato": "2026-12-08"
-  },
-  {
-   "id": "da7n5o",
-   "titolo": "Marketing Specialist",
-   "azienda": "Terra Bio",
-   "citta": "Bologna",
-   "luogo": "Bologna, Italia",
-   "modalita": "Ibrido",
-   "contratto": "Indeterminato",
-   "partTime": false,
-   "area": "Marketing e comunicazione",
-   "ral": {
-    "da": 31000,
+    "da": 30000,
     "a": 36000,
     "periodo": "anno",
     "tipo": "lordo",
@@ -475,88 +1735,111 @@
     "dichiarata": "testo dell’annuncio"
    },
    "ralAnnua": {
-    "da": 31000,
+    "da": 30000,
     "a": 36000
    },
    "benefit": [
-    "Buoni pasto",
-    "Supporto psicologico"
-   ],
-   "ccnl": null,
-   "fasciaLarga": false,
-   "dove": "Marketing Specialist Tempo indeterminato. RAL 31.000 - 36.000 €. Smart working, buoni pasto, supporto psicologico.",
-   "url": "#esempio",
-   "fonte": "esempio",
-   "pubblicato": "2026-12-07"
-  },
-  {
-   "id": "1p9q6u3",
-   "titolo": "Commesso/a part-time",
-   "azienda": "Libreria Il Faro",
-   "citta": "Genova",
-   "luogo": "Genova, Italia",
-   "modalita": "In sede",
-   "contratto": null,
-   "partTime": true,
-   "area": "Commercio e negozi",
-   "ral": {
-    "da": 1050,
-    "a": 1050,
-    "periodo": "mese",
-    "tipo": "lordo",
-    "mensilita": 14,
-    "dichiarata": "testo dell’annuncio"
-   },
-   "ralAnnua": {
-    "da": 14700,
-    "a": 14700
-   },
-   "benefit": [],
-   "ccnl": {
-    "nome": "Commercio / Terziario",
-    "livello": "V",
-    "esito": "ok",
-    "minimoAnnuo": 14193
-   },
-   "fasciaLarga": false,
-   "dove": "Commesso/a part-time Contratto part time 24 ore settimanali, CCNL Commercio V livello. 1.050 € lordi al mese per 14 mensilità.",
-   "url": "#esempio",
-   "fonte": "esempio",
-   "pubblicato": "2026-12-06"
-  },
-  {
-   "id": "1vl9rpy",
-   "titolo": "Tecnico manutentore",
-   "azienda": "Energia Sud",
-   "citta": "Bari",
-   "luogo": "Bari, Italia",
-   "modalita": "In sede",
-   "contratto": "Indeterminato",
-   "partTime": false,
-   "area": "Produzione e tecnici",
-   "ral": {
-    "da": 29000,
-    "a": 34000,
-    "periodo": "anno",
-    "tipo": "lordo",
-    "mensilita": null,
-    "dichiarata": "testo dell’annuncio"
-   },
-   "ralAnnua": {
-    "da": 29000,
-    "a": 34000
-   },
-   "benefit": [
-    "Assicurazione sanitaria",
-    "Bonus",
     "Auto aziendale"
    ],
    "ccnl": null,
    "fasciaLarga": false,
-   "dove": "Tecnico manutentore Tempo indeterminato. RAL 29.000 - 34.000 €. Auto aziendale, premio di produzione, assicurazione sanitaria.",
-   "url": "#esempio",
-   "fonte": "esempio",
-   "pubblicato": "2026-12-05"
+   "dove": "…tisito. - Disponibilità alla reperibilità programmata. - Contratto a tempo indeterminato. - RAL compresa tra €30.000 e €36.000, commisurata all'esperienza. - Auto aziendale o rimborso spese per gli spostamenti. - For…",
+   "url": "https://apply.workable.com/aliprofessional/j/A22B9F55CE/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
+  },
+  {
+   "id": "q445d6",
+   "titolo": "Account Executive - Italy (Milano)",
+   "azienda": "Foresea Technologies",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Vendite",
+   "ral": {
+    "da": 38000,
+    "a": 38000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 38000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.lever.co/foresea-technologies/d8b2b1f5-0dd2-46e7-a43f-f7fbb7ffce66",
+   "fonte": "lever",
+   "pubblicato": "2026-05-18"
+  },
+  {
+   "id": "12fa4x2",
+   "titolo": "Finance & Administration Intern",
+   "azienda": "Elty",
+   "citta": "Milano",
+   "luogo": "Milano | Milano | IT",
+   "modalita": "Ibrido",
+   "contratto": "Stage",
+   "partTime": false,
+   "area": "Amministrazione e finanza",
+   "ral": {
+    "da": 750,
+    "a": 750,
+    "periodo": "mese",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 9750,
+    "a": 9750
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Orario flessibile"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.lever.co/elty/fab6bf8d-0cdb-48c5-ab3f-9c972fa44f4b",
+   "fonte": "lever",
+   "pubblicato": "2026-04-30"
+  },
+  {
+   "id": "1imed7e",
+   "titolo": "Internship - Business Development Intern",
+   "azienda": "Foresea Technologies",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "In sede",
+   "contratto": "Stage",
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 8,
+    "a": 8,
+    "periodo": "ora",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 13760,
+    "a": 13760
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…an (Duomo) with an breathtaking terrace 🚌 Commuter benefits (Tundr mobility card) 🍽 Lunch voucher valued at 8€ per day worked (Edenred) Still not convinced? 🤔 Discover our story, our product, our…",
+   "url": "https://jobs.lever.co/foresea-technologies/5d934e8b-dda0-41d6-89ec-d298cbd498a2",
+   "fonte": "lever",
+   "pubblicato": "2025-11-04"
   }
  ]
 }

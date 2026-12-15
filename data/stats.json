@@ -1,10 +1,62 @@
 {
  "aggiornato": "2026-12-15",
- "esempio": true,
- "letti": 0,
- "inItalia": 0,
- "conRal": 16,
- "quotaConRal": null,
- "scarti": {},
- "fonti": []
+ "letti": 145,
+ "inItalia": 67,
+ "conRal": 58,
+ "quotaConRal": 87,
+ "scarti": {
+  "cifra non plausibile": 1,
+  "fuori Italia": 78,
+  "senza RAL": 7,
+  "solo netto": 1
+ },
+ "fonti": [
+  {
+   "nome": "Elty",
+   "ats": "lever",
+   "letti": 2
+  },
+  {
+   "nome": "Foresea Technologies",
+   "ats": "lever",
+   "letti": 25
+  },
+  {
+   "nome": "DiliTrust",
+   "ats": "lever",
+   "letti": 28
+  },
+  {
+   "nome": "AlfaDocs",
+   "ats": "workable",
+   "letti": 0,
+   "errore": "HTTP 404 su https://apply.workable.com/api/v3/accounts/alfadocs/jobs"
+  },
+  {
+   "nome": "Ali Professional",
+   "ats": "workable",
+   "letti": 60
+  },
+  {
+   "nome": "ESW",
+   "ats": "greenhouse",
+   "letti": 3
+  },
+  {
+   "nome": "Tripadvisor",
+   "ats": "greenhouse",
+   "letti": 23
+  },
+  {
+   "nome": "Unispace",
+   "ats": "greenhouse",
+   "letti": 4
+  },
+  {
+   "nome": "Soho House",
+   "ats": "greenhouse",
+   "letti": 0,
+   "errore": "fetch failed"
+  }
+ ]
 }
