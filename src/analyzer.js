@@ -3,7 +3,7 @@
 
 import { CCNL, CCNL_SENZA_TABELLA } from './ccnl.js';
 
-const AMT = String.raw`\d{1,3}(?:\.\d{3})+(?:,\d{1,2})?|\d+(?:,\d{1,2})?`;
+const AMT = String.raw`\d{1,3}(?:\.\d{3})+(?:,\d{1,2})?|\d{1,3}(?:,\d{3})+(?:\.\d{1,2})?(?!\d)|\d+(?:,\d{1,2})?`;
 const TOKEN_RE = new RegExp(String.raw`(?<![\d.,])(${AMT})(\s?[kK](?![a-zA-Z]))?`, 'g');
 
 const VAGHE = [
@@ -24,7 +24,8 @@ const ROMANI = { I: 'I', II: 'II', III: 'III', IV: 'IV', V: 'V', VI: 'VI', VII: 
 
 export function parseNumero(raw, k) {
   let s = raw.trim();
-  if (s.includes(',')) s = s.replace(/\./g, '').replace(',', '.');
+  if (/^\d{1,3}(,\d{3})+(\.\d{1,2})?$/.test(s)) s = s.replace(/,/g, ''); // formato inglese 53,000
+  else if (s.includes(',')) s = s.replace(/\./g, '').replace(',', '.');
   else if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, '');
   const n = Number(s);
   return k ? n * 1000 : n;
@@ -41,9 +42,12 @@ function trovaToken(testo) {
     const a = out[i];
     const b = out[i + 1];
     const gap = testo.slice(a.end, b.start);
-    if (!a.k && b.k && a.valore < 1000 && /^\s*(?:-|–|—|\/|a|e)\s*$/i.test(gap)) {
-      a.valore *= 1000;
-      a.k = true;
+    if (!a.k && a.valore < 1000 && /^\s*(?:-|–|—|\/|a|e)\s*$/i.test(gap)) {
+      const comeMigliaia = a.valore * 1000;
+      if (b.k || (b.valore >= 1000 && comeMigliaia <= b.valore && comeMigliaia >= b.valore * 0.3)) {
+        a.valore = comeMigliaia;
+        a.k = true;
+      }
     }
   }
   return out;
@@ -55,6 +59,9 @@ function eCifraDiStipendio(t, testo) {
   const valuta = /(€|euro|eur)\s*$/.test(prima) || /^\s*(€|euro|eur\b)/.test(dopo);
   const parolaChiave = /\bral\b|retribu|stipend|compens|lord|nett|salari|\bpaga\b|fascia/.test(prima + ' ' + dopo);
 
+  // importi che non sono stipendio: quote, costi, buoni pasto, fatturato...
+  if (/(?:quota|iscrizion|costo|prezzo|\brata|investiment|fatturato|budget|capitale|finanziament|buon\w* pasto|ticket|voucher|rimborso|welfare|una tantum|valore di|del valore)[^.\n]{0,25}$/.test(prima)) return false;
+  if (/^\s*(?:€|euro|eur)?\s*(?:di |in )?(?:buon\w* pasto|ticket|voucher|di welfare|al giorno|per giorno|per ogni giorn|a pasto)/.test(dopo)) return false;
   // date tipo 15/12/2026
   if (/^\/\d{1,2}\/\d/.test(testo.slice(t.end, t.end + 6)) || /\d\/$/.test(prima) && /^\/\d/.test(dopo) || /\d{1,2}\/\d{1,2}\/$/.test(prima)) return false;
   if (/^\s*(?:ore\b|h\b|anni\b|anno\b|mesi\b|giorni\b|dipendent|persone|km\b|%|mq\b|posti|mensilit|livell|°|º|settiman)/.test(dopo)) return false;
@@ -71,7 +78,7 @@ function raggruppa(token, testo) {
     const b = token[i + 1];
     if (b) {
       const gap = testo.slice(a.end, b.start);
-      if (gap.length <= 14 && /^\s*(?:€|euro)?\s*(?:-|–|—|\/|a|e|ed|fino a)\s*(?:€|euro)?\s*$/i.test(gap)) {
+      if (gap.length <= 16 && /^\s*(?:€|euro)?\s*(?:-|–|—|\/|a|e|ed|fino a|fino ad|e i|e gli|ai|agli)\s*(?:€|euro)?\s*$/i.test(gap)) {
         gruppi.push({ start: a.start, end: b.end, valori: [a.valore, b.valore] });
         i++;
         continue;
@@ -83,7 +90,7 @@ function raggruppa(token, testo) {
 }
 
 function descriviGruppo(g, testo) {
-  const prima = testo.slice(Math.max(0, g.start - 60), g.start).toLowerCase();
+  const prima = testo.slice(Math.max(0, g.start - 90), g.start).toLowerCase();
   const vicinoPrima = prima.slice(-32);
   const dopo = testo.slice(g.end, g.end + 40).toLowerCase();
   const finestra = vicinoPrima + ' ' + dopo.slice(0, 30);
@@ -103,14 +110,15 @@ function descriviGruppo(g, testo) {
   if (periodo === 'mese' && min >= 10000) periodo = 'anno';
 
   let tipo = 'non indicato';
-  if (/nett/.test(finestra)) tipo = 'netto';
-  else if (/lord|\bral\b/.test(finestra)) tipo = 'lordo';
+  const lontano = prima.slice(-90) + ' ' + dopo.slice(0, 30);
+  if (/nett/.test(finestra) || (/nett/.test(lontano) && !/lord|\bral\b/.test(finestra))) tipo = 'netto';
+  else if (/lord|\bral\b|gross/.test(lontano)) tipo = 'lordo';
 
   let da = min;
   let a = g.valori.length > 1 ? max : min;
   if (g.valori.length === 1) {
     if (/(?:fino a|fino ad|massim\w*(?: di)?|max\.?|tetto di)\s*(?:€|euro)?\s*$/.test(prima)) da = null;
-    else if (/(?:a partire da|minim\w*(?: di)?|\bda|almeno|oltre|non inferiore a)\s*(?:€|euro)?\s*$/.test(prima)) a = null;
+    else if (/(?:a partire da|starting (?:at|from)|minim\w*(?: garantit\w*)?(?: di)?|\bda|almeno|oltre|non inferiore a)\s*(?:€|euro)?\s*$/.test(prima)) a = null;
   }
 
   let mensilita = null;

@@ -104,7 +104,7 @@ export async function ashby(az) {
 }
 
 // --- Workable ---------------------------------------------------------------
-export async function workable(az, { maxDettagli = 60 } = {}) {
+export async function workable(az, { maxDettagli = 150 } = {}) {
   const elenco = [];
   let token;
   for (let pagina = 0; pagina < 10; pagina++) {
@@ -118,6 +118,9 @@ export async function workable(az, { maxDettagli = 60 } = {}) {
     elenco.push(...(d.results || []));
     token = d.nextPage;
     if (!token) break;
+  }
+  if (maxDettagli === 0) {
+    return elenco.map((j) => ({ fonte: 'workable', idEsterno: j.shortcode, titolo: j.title, azienda: az.nome, luogo: [j.location?.city, j.location?.country, ...(j.locations || []).map((l) => `${l.city || ''} ${l.country || ''}`)].filter(Boolean).join(' | '), testo: '', url: `https://apply.workable.com/${az.slug}/j/${j.shortcode}/` }));
   }
   const out = [];
   for (const j of elenco.slice(0, maxDettagli)) {
@@ -167,6 +170,9 @@ export async function recruitee(az) {
 // --- SmartRecruiters --------------------------------------------------------
 export async function smartrecruiters(az, { maxDettagli = 60 } = {}) {
   const d = await getJson(`https://api.smartrecruiters.com/v1/companies/${az.slug}/postings?country=it&limit=100`);
+  if (maxDettagli === 0) {
+    return (d.content || []).map((j) => ({ fonte: 'smartrecruiters', idEsterno: j.id, titolo: j.name, azienda: az.nome, luogo: [j.location?.city, j.location?.country].filter(Boolean).join(' | '), testo: '', url: `https://jobs.smartrecruiters.com/${az.slug}/${j.id}` }));
+  }
   const out = [];
   for (const j of (d.content || []).slice(0, maxDettagli)) {
     let testo = '';

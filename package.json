@@ -11,6 +11,7 @@
     "aggiorna": "node scripts/ingest.mjs",
     "esempio": "node scripts/esempio.mjs",
     "trova": "node scripts/trova.mjs",
+    "scopri": "node scripts/scopri.mjs",
     "start": "npx --yes serve@14.2.4 ."
   },
   "engines": {

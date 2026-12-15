@@ -132,3 +132,22 @@ test('email per chiedere la RAL', () => {
   assert.ok(t.includes('“Addetto vendite”'));
   assert.ok(t.includes('D.Lgs. 96/2026'));
 });
+
+test('casi reali: quote, buoni pasto, formati misti', () => {
+  assert.equal(analizza('Percorso formativo. La partecipazione prevede una quota di iscrizione di circa 8.900 €. Alloggio incluso.').cifra, null);
+  assert.equal(analizza('Apprendistato retribuito. - Buoni pasto: 6 € di buoni pasto per ogni giornata di attività formativa.').cifra, null);
+  assert.equal(analizza('Stage di 6 mesi, Indennità di tirocinio + buoni pasto da 8,00 euro. Orario full time.').cifra, null);
+  assert.equal(analizza('Lunch voucher valued at 8€ per day worked. Great team in Milan.').cifra, null);
+  const eng = analizza('Annual gross salary (RAL) starting at €53,000-€56,000 + MBO. Company car.');
+  assert.deepEqual([eng.cifra.da, eng.cifra.a, eng.cifra.tipo], [53000, 56000, 'lordo']);
+  const r = analizza('Capacità di lavorare in team. Range di RAL : 38-45000€');
+  assert.deepEqual([r.cifra.da, r.cifra.a], [38000, 45000]);
+  const t = analizza('Docker e CI/CD. - RAL in un range tra i 35.000€ e i 45.000€ - Modalità ibrida');
+  assert.deepEqual([t.cifra.da, t.cifra.a], [35000, 45000]);
+  const n = analizza('IV Livello CCNL Turismo. - Retribuzione: netto mensile indicativo compreso tra € 1.800 e € 1.900, commisurato all’esperienza.');
+  assert.equal(n.cifra.tipo, 'netto');
+  const m = analizza('Retribuzione commisurata all’esperienza, con RAL minima garantita di 19.000 € . Sistema premiante.');
+  assert.equal(m.cifra.a, null);
+  const f = analizza('Retribuzione Annua Lorda (RAL) commisurata all’esperienza, indicativamente compresa tra € 55.000 e € 60.000.');
+  assert.equal(f.cifra.tipo, 'lordo');
+});
