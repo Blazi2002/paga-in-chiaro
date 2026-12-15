@@ -110,7 +110,7 @@
     "da": 55000,
     "a": 60000,
     "periodo": "anno",
-    "tipo": "non indicato",
+    "tipo": "lordo",
     "mensilita": null,
     "dichiarata": "testo dell’annuncio"
    },
@@ -445,36 +445,6 @@
    "pubblicato": "2026-12-15"
   },
   {
-   "id": "oqvrkc",
-   "titolo": "Percorso Formativo Manovratore Treno",
-   "azienda": "Ali Professional",
-   "citta": "Reggio Emilia",
-   "luogo": "Reggio Emilia | Province of Reggio Emilia | Italy | IT | Reggio Emilia Italy",
-   "modalita": "In sede",
-   "contratto": null,
-   "partTime": false,
-   "area": "Tecnologia",
-   "ral": {
-    "da": 8900,
-    "a": 8900,
-    "periodo": "mese",
-    "tipo": "non indicato",
-    "mensilita": null,
-    "dichiarata": "testo dell’annuncio"
-   },
-   "ralAnnua": {
-    "da": 115700,
-    "a": 115700
-   },
-   "benefit": [],
-   "ccnl": null,
-   "fasciaLarga": false,
-   "dove": "…icate per alloggi, ristoranti e servizi sportivi. La partecipazione prevede una quota di iscrizione di circa 8.900 €. Grazie alla partnership con Intesa Sanpaolo e al programma Per Merito, è inoltre poss…",
-   "url": "https://apply.workable.com/aliprofessional/j/35FA048AE4/",
-   "fonte": "workable",
-   "pubblicato": "2026-12-15"
-  },
-  {
    "id": "ocx4u4",
    "titolo": "Montaggio e collaudo di schede elettroniche",
    "azienda": "Ali Professional",
@@ -601,6 +571,36 @@
    "pubblicato": "2026-12-15"
   },
   {
+   "id": "1tmg7q7",
+   "titolo": "Business Development Manager",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan, Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 35200,
+    "a": 44000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35200,
+    "a": 44000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8488110",
+   "fonte": "greenhouse",
+   "pubblicato": "2026-12-15"
+  },
+  {
    "id": "1jdkvw8",
    "titolo": "Farmacista | Provincia di Varese",
    "azienda": "Ali Professional",
@@ -661,38 +661,6 @@
    "fasciaLarga": false,
    "dove": "…avviso (requisito preferenziale data l'urgenza dell'affiancamento). Contratto: Sostituzione Maternità RAL : 40.000€ Sede di lavoro: Sud Ovest Reggio Emilia #ALIPROFESSIONALJOBS",
    "url": "https://apply.workable.com/aliprofessional/j/90CA2329D3/",
-   "fonte": "workable",
-   "pubblicato": "2026-12-14"
-  },
-  {
-   "id": "1bhk34o",
-   "titolo": "Percorso Professionalizzante IFTS Automotive Tecnico Carrozzeria",
-   "azienda": "Ali Professional",
-   "citta": "Brescia",
-   "luogo": "Brescia | Province of Brescia | Italy | IT | Brescia Italy",
-   "modalita": "In sede",
-   "contratto": "Apprendistato",
-   "partTime": false,
-   "area": "Produzione e tecnici",
-   "ral": {
-    "da": 6,
-    "a": 6,
-    "periodo": "ora",
-    "tipo": "non indicato",
-    "mensilita": null,
-    "dichiarata": "testo dell’annuncio"
-   },
-   "ralAnnua": {
-    "da": 10320,
-    "a": 10320
-   },
-   "benefit": [
-    "Buoni pasto"
-   ],
-   "ccnl": null,
-   "fasciaLarga": false,
-   "dove": "…e laboratori a un'esperienza lavorativa in azienda con contratto di apprendistato retribuito. - Buoni pasto: 6 € di buoni pasto per ogni giornata di attività formativa. - iPad in dotazione: un tablet…",
-   "url": "https://apply.workable.com/aliprofessional/j/B30BD84B27/",
    "fonte": "workable",
    "pubblicato": "2026-12-14"
   },
@@ -776,7 +744,7 @@
    "area": "Vendite",
    "ral": {
     "da": 19000,
-    "a": 19000,
+    "a": null,
     "periodo": "anno",
     "tipo": "lordo",
     "mensilita": null,
@@ -839,16 +807,16 @@
    "partTime": false,
    "area": "Tecnologia",
    "ral": {
-    "da": 53,
-    "a": 53,
-    "periodo": "ora",
+    "da": 53000,
+    "a": 56000,
+    "periodo": "anno",
     "tipo": "lordo",
     "mensilita": null,
     "dichiarata": "testo dell’annuncio"
    },
    "ralAnnua": {
-    "da": 91160,
-    "a": 91160
+    "da": 53000,
+    "a": 56000
    },
    "benefit": [
     "Welfare aziendale",
@@ -858,7 +826,7 @@
    ],
    "ccnl": null,
    "fasciaLarga": false,
-   "dove": "…armaceutical company in a dynamic and evolving business environment. - Annual gross salary (RAL) starting at €53,000-€56,000 + MBO - Company car for business and personal use + Fuel card and insurance cove…",
+   "dove": "…armaceutical company in a dynamic and evolving business environment. - Annual gross salary (RAL) starting at €53,000-€56,000 + MBO - Company car for business and personal use + Fuel card and insurance coverage. - B…",
    "url": "https://apply.workable.com/aliprofessional/j/2D93DBBC2C/",
    "fonte": "workable",
    "pubblicato": "2026-12-14"
@@ -891,6 +859,143 @@
    "dove": "…nomia e di mantenere la calma sotto pressione, attitudine al lavoro in team. - RAL compresa in un range tra i 30K - 35K (commisurata all'effettiva esperienza del candidato) - Percorso di crescita strutturato -…",
    "url": "https://apply.workable.com/aliprofessional/j/E0E2382457/",
    "fonte": "workable",
+   "pubblicato": "2026-12-14"
+  },
+  {
+   "id": "1odo8u6",
+   "titolo": "Inside Business Developer B2B - Napoli",
+   "azienda": "Satispay",
+   "citta": "Napoli",
+   "luogo": "Naples, Italy | Naples | Italy",
+   "modalita": "Da remoto",
+   "contratto": "Determinato",
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 25000,
+    "a": 32000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 32000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ere periodi extra di lavoro da remoto. Tipologia di contratto: Contratto a tempo determinato Stipendio: €25,000 - €32,000 lordi all'anno + variabile Questi valori sono definiti sulla base di criteri oggettivi e…",
+   "url": "https://jobs.ashbyhq.com/satispay/2afa9f84-613e-4088-a367-cf109d8d87c4",
+   "fonte": "ashby",
+   "pubblicato": "2026-12-14"
+  },
+  {
+   "id": "funldo",
+   "titolo": "Product Manager - Consumer",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 50000,
+    "a": 70000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 50000,
+    "a": 70000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…two days per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: €50,000 - €70,000 gross per annum This range is set using objective, gender-neutral criteria for the role'…",
+   "url": "https://jobs.ashbyhq.com/satispay/7eafe262-dca4-4389-83f4-a4811c491f0f",
+   "fonte": "ashby",
+   "pubblicato": "2026-12-14"
+  },
+  {
+   "id": "1xo9pow",
+   "titolo": "Senior Product Manager - Consumer",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 68000,
+    "a": 87000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 68000,
+    "a": 87000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…two days per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: €68.000 - €87.000 gross per annum This range is set using objective, gender-neutral criteria for the role'…",
+   "url": "https://jobs.ashbyhq.com/satispay/8ecea15f-e8c7-411e-8d26-656429218554",
+   "fonte": "ashby",
+   "pubblicato": "2026-12-14"
+  },
+  {
+   "id": "1tfww3z",
+   "titolo": "AFC Compliance Officer 🇮🇹",
+   "azienda": "Qonto",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Paris, France | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Amministrazione e finanza",
+   "ral": {
+    "da": 8,
+    "a": 8,
+    "periodo": "ora",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 13760,
+    "a": 13760
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ps://www.linkedin.com/in/steveanavi/, Qonto has grown to 1,700 Qontoers serving over 750,000 customers across 8 European countries. We have been profitable since 2023, and we are just getting started.…",
+   "url": "https://jobs.ashbyhq.com/qonto/c4ab67bf-c780-421c-ab92-ad15510f1c34",
+   "fonte": "ashby",
    "pubblicato": "2026-12-14"
   },
   {
@@ -952,38 +1057,6 @@
    "fasciaLarga": false,
    "dove": "…principali tool di programmazione della strumentazione. - CCNL Tessile Abbigliamento Moda; - RAL indicativa: 30.000 – 35.000 € , commisurata all'esperienza e alle competenze maturate. Ali Professional promuove le…",
    "url": "https://apply.workable.com/aliprofessional/j/B1C51A1A7D/",
-   "fonte": "workable",
-   "pubblicato": "2026-12-11"
-  },
-  {
-   "id": "1gxd9vo",
-   "titolo": "Consultant Assistant",
-   "azienda": "Ali Professional",
-   "citta": "Bergamo",
-   "luogo": "Seriate | Province of Bergamo | Italy | IT | Seriate Italy",
-   "modalita": "In sede",
-   "contratto": "Stage",
-   "partTime": false,
-   "area": "Tecnologia",
-   "ral": {
-    "da": 8,
-    "a": null,
-    "periodo": "ora",
-    "tipo": "non indicato",
-    "mensilita": null,
-    "dichiarata": "testo dell’annuncio"
-   },
-   "ralAnnua": {
-    "da": 13760,
-    "a": 13760
-   },
-   "benefit": [
-    "Buoni pasto"
-   ],
-   "ccnl": null,
-   "fasciaLarga": false,
-   "dove": "…ci in queste qualità sei già sulla strada giusta Uno stage di 6 mesi, Indennità di tirocinio + buoni pasto da 8,00 euro Orario full time (9:00-18:00) Un percorso formativo e professionale in cui potrai…",
-   "url": "https://apply.workable.com/aliprofessional/j/F494A4A9FA/",
    "fonte": "workable",
    "pubblicato": "2026-12-11"
   },
@@ -1314,7 +1387,7 @@
    "partTime": false,
    "area": "Assistenza clienti",
    "ral": {
-    "da": 45000,
+    "da": 38000,
     "a": 45000,
     "periodo": "anno",
     "tipo": "lordo",
@@ -1322,13 +1395,13 @@
     "dichiarata": "testo dell’annuncio"
    },
    "ralAnnua": {
-    "da": 45000,
+    "da": 38000,
     "a": 45000
    },
    "benefit": [],
    "ccnl": null,
    "fasciaLarga": false,
-   "dove": "…la soluzione dei problemi e capacità di lavorare efficacemente anche in contesti dinamici. Range di RAL : 38-45000€",
+   "dove": "…alla soluzione dei problemi e capacità di lavorare efficacemente anche in contesti dinamici. Range di RAL : 38-45000€",
    "url": "https://apply.workable.com/aliprofessional/j/A11D7AD0BF/",
    "fonte": "workable",
    "pubblicato": "2026-12-11"
@@ -1474,7 +1547,7 @@
    "area": "Tecnologia",
    "ral": {
     "da": 35000,
-    "a": 35000,
+    "a": 45000,
     "periodo": "anno",
     "tipo": "lordo",
     "mensilita": null,
@@ -1482,14 +1555,124 @@
    },
    "ralAnnua": {
     "da": 35000,
-    "a": 35000
+    "a": 45000
    },
    "benefit": [],
    "ccnl": null,
    "fasciaLarga": false,
-   "dove": "…di Spark, Airflow, dbt, Kafka, Snowflake, Databricks o BigQuery, e di Docker e CI/CD. - RAL in un range tra i 35.000€ e i 45.000€ - Modalità di lavoro Ibrida (2/3 giorni da remoto a settimana) - Percorso d…",
+   "dove": "…di Spark, Airflow, dbt, Kafka, Snowflake, Databricks o BigQuery, e di Docker e CI/CD. - RAL in un range tra i 35.000€ e i 45.000€ - Modalità di lavoro Ibrida (2/3 giorni da remoto a settimana) - Percorso di crescita s…",
    "url": "https://apply.workable.com/aliprofessional/j/19664D3E7B/",
    "fonte": "workable",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "cvcz88",
+   "titolo": "AI Transformation Manager",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 60000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 60000,
+    "a": 60000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…Thursday + 1 of your choice), with the option to request extra remote time. Initial salary: Starting from €60,000.00 gross per annum This baseline is set using objective, gender-neutral criteria for the ro…",
+   "url": "https://jobs.ashbyhq.com/satispay/a0277d3a-13bd-42d5-b375-611e834f231d",
+   "fonte": "ashby",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "12ypcib",
+   "titolo": "Corporate Account Manager",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan, Italy",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Vendite",
+   "ral": {
+    "da": 36000,
+    "a": 45000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 36000,
+    "a": 45000
+   },
+   "benefit": [
+    "Stock option"
+   ],
+   "ccnl": {
+    "nome": "Commercio / Terziario",
+    "livello": "III",
+    "esito": "ok",
+    "minimoAnnuo": 28312
+   },
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8476112",
+   "fonte": "greenhouse",
+   "pubblicato": "2026-12-11"
+  },
+  {
+   "id": "1rxs1lb",
+   "titolo": "Senior Business Development Manager",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Rome, Italy | Milan, Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 35000,
+    "a": 47000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 47000
+   },
+   "benefit": [
+    "Stock option"
+   ],
+   "ccnl": {
+    "nome": "Commercio / Terziario",
+    "livello": "III",
+    "esito": "ok",
+    "minimoAnnuo": 28312
+   },
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8476620",
+   "fonte": "greenhouse",
    "pubblicato": "2026-12-11"
   },
   {
@@ -1558,38 +1741,6 @@
    "pubblicato": "2026-12-10"
   },
   {
-   "id": "1gk41n0",
-   "titolo": "Cameriere/a | Bistrot Fine Dining Torino (Con Alloggio)",
-   "azienda": "Ali Professional",
-   "citta": "Torino",
-   "luogo": "Turin | Metropolitan City of Turin | Italy | IT | Turin Italy",
-   "modalita": "In sede",
-   "contratto": null,
-   "partTime": false,
-   "area": "Ristorazione e turismo",
-   "ral": {
-    "da": 1800,
-    "a": 1900,
-    "periodo": "mese",
-    "tipo": "non indicato",
-    "mensilita": null,
-    "dichiarata": "testo dell’annuncio"
-   },
-   "ralAnnua": {
-    "da": 23400,
-    "a": 24700
-   },
-   "benefit": [],
-   "ccnl": {
-    "nome": "Turismo"
-   },
-   "fasciaLarga": false,
-   "dove": "…amento: IV Livello CCNL Turismo / Pubblici Esercizi. - Retribuzione: netto mensile indicativo compreso tra € 1.800 e € 1.900, commisurato all'esperienza e alla seniority della risorsa. - Alloggio: possibilità di u…",
-   "url": "https://apply.workable.com/aliprofessional/j/F26476A42C/",
-   "fonte": "workable",
-   "pubblicato": "2026-12-10"
-  },
-  {
    "id": "d03mmg",
    "titolo": "Farmacista con Alloggio Gratuito | Venezia",
    "azienda": "Ali Professional",
@@ -1634,7 +1785,7 @@
    "area": "Amministrazione e finanza",
    "ral": {
     "da": 20469.82,
-    "a": 22859.06,
+    "a": 20469.82,
     "periodo": "anno",
     "tipo": "lordo",
     "mensilita": null,
@@ -1642,7 +1793,7 @@
    },
    "ralAnnua": {
     "da": 20470,
-    "a": 22859
+    "a": 20470
    },
    "benefit": [
     "Buoni pasto",
@@ -1651,7 +1802,7 @@
    ],
    "ccnl": null,
    "fasciaLarga": false,
-   "dove": "…to all'indeterminato, secondo il CCNL Cine Audiovisivo; Inquadramento al 2° o 3° livello, RAL compresa tra € 20.469,82 e € 22.859,06 Ticket restaurant del valore di € 8 per ogni giornata lavorata, sia in presenza sia in…",
+   "dove": "…to all'indeterminato, secondo il CCNL Cine Audiovisivo; Inquadramento al 2° o 3° livello, RAL compresa tra € 20.469,82 e € 22.859,06 Ticket restaurant del valore di € 8 per ogni giornata lavorata, sia in pr…",
    "url": "https://apply.workable.com/aliprofessional/j/66E97F59B1/",
    "fonte": "workable",
    "pubblicato": "2026-12-10"
@@ -1749,6 +1900,4213 @@
    "pubblicato": "2026-12-10"
   },
   {
+   "id": "1pno2hg",
+   "titolo": "Customer Service - Area Dach",
+   "azienda": "Ali Professional",
+   "citta": "Monza",
+   "luogo": "Limbiate | Province of Monza and Brianza | Italy | IT | Limbiate Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Assistenza clienti",
+   "ral": {
+    "da": 32000,
+    "a": 42000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 32000,
+    "a": 42000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Welfare aziendale"
+   ],
+   "ccnl": {
+    "nome": "Metalmeccanico piccola e media industria (Confapi/Unionmeccanica)"
+   },
+   "fasciaLarga": false,
+   "dove": "…i. Si offre: - Inserimento diretto a tempo indeterminato. - CCNL Metalmeccanica CONFAPI. - RAL indicativa: €32.000 - €42.000, commisurata all'esperienza. - Buoni pasto da €7 giornalieri. - Welfare aziendale di €200…",
+   "url": "https://apply.workable.com/aliprofessional/j/4125C99DC4/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
+  },
+  {
+   "id": "16ieth8",
+   "titolo": "Customer service - Mercato Cina",
+   "azienda": "Ali Professional",
+   "citta": "Monza",
+   "luogo": "Limbiate | Province of Monza and Brianza | Italy | IT | Limbiate Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Assistenza clienti",
+   "ral": {
+    "da": 32000,
+    "a": 42000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 32000,
+    "a": 42000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Welfare aziendale"
+   ],
+   "ccnl": {
+    "nome": "Metalmeccanico piccola e media industria (Confapi/Unionmeccanica)"
+   },
+   "fasciaLarga": false,
+   "dove": "…po. Si offre: - Inserimento diretto a tempo indeterminato. - CCNL Metalmeccanica CONFAPI. - RAL indicativa: €32.000 - €42.000, commisurata all'esperienza. - Buoni pasto da €7 giornalieri. - Welfare aziendale di €200…",
+   "url": "https://apply.workable.com/aliprofessional/j/7DA994FCE1/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
+  },
+  {
+   "id": "jc8v20",
+   "titolo": "Impiegato Commerciale Italia - Settore Arredo",
+   "azienda": "Ali Professional",
+   "citta": null,
+   "luogo": "Sacile | Province of Pordenone | Italy | IT | Sacile Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Vendite",
+   "ral": {
+    "da": 32000,
+    "a": 33000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 32000,
+    "a": 33000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…in azienda solida e strutturata. - Orario di lavoro: Full-time. - Retribuzione Annua Lorda (RAL) indicativa: 32.000 € - 33.000 € , commisurata all’effettiva esperienza del candidato.",
+   "url": "https://apply.workable.com/aliprofessional/j/AE2CAEA007/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
+  },
+  {
+   "id": "33rjdc",
+   "titolo": "TRAFILATORE - in Categoria protetta L. 68/99",
+   "azienda": "Ali Professional",
+   "citta": "Brescia",
+   "luogo": "Brescia | Province of Brescia | Italy | IT | Brescia Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Altro",
+   "ral": {
+    "da": 33000,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 33000,
+    "a": 35000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…lla durata di 6 mesi , con successiva prospettiva di assunzione a tempo indeterminato. - Ral di riferimento: 33.000-35.000€ Zona di lavoro: Brescia Orario di lavoro: full time (lun-ven) su 2 turni. Se ritieni…",
+   "url": "https://apply.workable.com/aliprofessional/j/65660688CA/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
+  },
+  {
+   "id": "u34dto",
+   "titolo": "Chef Responsabile Golf Club | Tenuta 5 Stelle Lusso | Montalcino (SI)",
+   "azienda": "Ali Professional",
+   "citta": "Siena",
+   "luogo": "Montalcino | Province of Siena | Italy | IT | Montalcino Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Ristorazione e turismo",
+   "ral": {
+    "da": 45000,
+    "a": 50000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 50000
+   },
+   "benefit": [
+    "Vitto e alloggio"
+   ],
+   "ccnl": {
+    "nome": "Turismo"
+   },
+   "fasciaLarga": false,
+   "dove": "…to in azienda con inquadramento B1 del CCNL Turismo Industria . - Retribuzione annua lorda (RAL) compresa tra 45.000 € e 50.000 € , commisurata all'esperienza e alle competenze maturate. - Contratto stagionale da marz…",
+   "url": "https://apply.workable.com/aliprofessional/j/2FF4E9A6F8/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
+  },
+  {
+   "id": "3xb9pw",
+   "titolo": "Addetta/o front office part time - in Categoria protetta L. 68/99",
+   "azienda": "Ali Professional",
+   "citta": "Brescia",
+   "luogo": "Concesio | Province of Brescia | Italy | IT | Concesio Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": true,
+   "area": "Amministrazione e finanza",
+   "ral": {
+    "da": 13000,
+    "a": 15000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 13000,
+    "a": 15000
+   },
+   "benefit": [
+    "Mensa"
+   ],
+   "ccnl": {
+    "nome": "CCNL Metalmeccanica Industria (Federmeccanica-Assistal)"
+   },
+   "fasciaLarga": false,
+   "dove": "…empo indeterminato. - Orario: part-time pomeridiano, dalle 13:00 alle 17:00 circa. - Retribuzione indicativa: 13.000€ - 15.000€ Requisito indispensabile: la selezione è riservata esclusivamente a candidati appartene…",
+   "url": "https://apply.workable.com/aliprofessional/j/FCA859A209/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
+  },
+  {
+   "id": "827dr0",
+   "titolo": "Data Analyst - Categoria Protetta (L. 68/99)",
+   "azienda": "Ali Professional",
+   "citta": "Milano",
+   "luogo": "Milan | Metropolitan City of Milan | Italy | IT | Milan Italy",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 30000,
+    "a": 34000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 34000
+   },
+   "benefit": [
+    "Buoni pasto"
+   ],
+   "ccnl": {
+    "nome": "Chimico-farmaceutico"
+   },
+   "fasciaLarga": false,
+   "dove": "…o Qlik Sense; - Contratto iniziale della durata di 12 mesi - CCNL Chimico-Farmaceutico; - RAL compresa tra € 30.000 e € 34.000 , commisurata all'esperienza e alle competenze maturate; - Ticket restaurant del valore d…",
+   "url": "https://apply.workable.com/aliprofessional/j/DDE8D40ACE/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
+  },
+  {
+   "id": "1xvymqc",
+   "titolo": "SALES AREA MANAGER - LAZIO | FRENCH SPEAKER",
+   "azienda": "Ali Professional",
+   "citta": "Roma",
+   "luogo": "Rome | Metropolitan City of Rome Capital | Italy | IT | Rome Italy | Latina Italy | Frosinone Italy | Aprilia Italy | Viterbo Italy | Rieti Italy",
+   "modalita": "Ibrido",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Vendite",
+   "ral": {
+    "da": 30000,
+    "a": 36000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 36000
+   },
+   "benefit": [
+    "Auto aziendale"
+   ],
+   "ccnl": {
+    "nome": "CCNL Terziario, Distribuzione e Servizi (Confcommercio)"
+   },
+   "fasciaLarga": false,
+   "dove": "…egressa esperienza commerciale. - Contratto: assunzione a tempo indeterminato; - CCNL: Commercio, RAL fissa: €30.000-36.000 (non negoziabile), in base all'esperienza maturata; - Retribuzione variabile: sistema pro…",
+   "url": "https://apply.workable.com/aliprofessional/j/2DB0CCD1E0/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
+  },
+  {
+   "id": "1uc2i0c",
+   "titolo": "Carrellista - Categorie protette l. 68/99",
+   "azienda": "Ali Professional",
+   "citta": null,
+   "luogo": "Caslino al Piano | Lombardia | Italy | IT | Caslino al Piano Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Logistica e operations",
+   "ral": {
+    "da": 25000,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 28000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "Alimentare"
+   },
+   "fasciaLarga": false,
+   "dove": "…inalizzato alla stabilizzazione a tempo indeterminato; - CCNL Alimentare – 14 mensilità; - RAL compresa tra € 25.000 e € 28.000 - Sede : Caslino al Piano ( Co ) La ricerca riveste carattere di particolare urgenza.…",
+   "url": "https://apply.workable.com/aliprofessional/j/C11DDE082C/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-10"
+  },
+  {
+   "id": "1e0zx4b",
+   "titolo": "H&S Expert",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 40000,
+    "a": 43000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 43000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/fe2d6cab-4bd8-467a-8bae-c2850b083fbb",
+   "fonte": "lever",
+   "pubblicato": "2026-12-10"
+  },
+  {
+   "id": "dl1ndv",
+   "titolo": "Talent Manager - 12-month contract",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 35000,
+    "a": 45000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 45000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/a2bc322e-46df-4355-aa96-5675acd4c823",
+   "fonte": "lever",
+   "pubblicato": "2026-12-10"
+  },
+  {
+   "id": "1u8hw9c",
+   "titolo": "AGENTE IMMOBILIARE/ LUSSO",
+   "azienda": "Ali Professional",
+   "citta": "Firenze",
+   "luogo": "Florence | Metropolitan City of Florence | Italy | IT | Florence Italy",
+   "modalita": "In sede",
+   "contratto": "Partita IVA",
+   "partTime": false,
+   "area": "Vendite",
+   "ral": {
+    "da": 70000,
+    "a": 70000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 70000,
+    "a": 70000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…roattività e standing professionale Conoscenza avanzata della lingua inglese. Assunzione PARTITA IVA, (60.000/70.000 euro) #ALIPRORETEA",
+   "url": "https://apply.workable.com/aliprofessional/j/14C6F0E76A/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-09"
+  },
+  {
+   "id": "hc3jyk",
+   "titolo": "Back Office Spedizioni - Import Mare",
+   "azienda": "Ali Professional",
+   "citta": "Milano",
+   "luogo": "Cassina de' Pecchi | Metropolitan City of Milan | Italy | IT | Cassina de' Pecchi Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Logistica e operations",
+   "ral": {
+    "da": 30000,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 35000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "CCNL Terziario, Distribuzione e Servizi (Confcommercio)"
+   },
+   "fasciaLarga": false,
+   "dove": "…to Microsoft Office. Si offre: - Contratto a tempo indeterminato direttamente in azienda cliente. - RAL tra 30.000 e 35.000 euro, commisurata all’esperienza. - CCNL Commercio, 14 mensilità. - Possibilità di cresci…",
+   "url": "https://apply.workable.com/aliprofessional/j/911FA88E64/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-09"
+  },
+  {
+   "id": "e7cmrk",
+   "titolo": "Impiegato/a Tecnico/a - Cave, ambiente e impianti",
+   "azienda": "Ali Professional",
+   "citta": "Roma",
+   "luogo": "Rome | Metropolitan City of Rome Capital | Italy | IT | Rome Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 27000,
+    "a": 33000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 27000,
+    "a": 33000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…atto a tempo indeterminato. - CCNL Lapidei Industria. - Retribuzione commisurata all'esperienza - Range tra € 27.000 - 33.000€. - Inserimento in un contesto aziendale strutturato, con concrete opportunità di crescit…",
+   "url": "https://apply.workable.com/aliprofessional/j/B2D2F84553/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-09"
+  },
+  {
+   "id": "xodh8",
+   "titolo": "Palista / Escavatorista",
+   "azienda": "Ali Professional",
+   "citta": "Roma",
+   "luogo": "Rome | Metropolitan City of Rome Capital | Italy | IT | Rome Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 27000,
+    "a": 33000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 27000,
+    "a": 33000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…rimento diretto in azienda. - CCNL Lapidei Industria. - Retribuzione commisurata all'esperienza - Range tra € 27.000 - 33.000€. - Inserimento in un contesto aziendale strutturato, con concrete opportunità di crescit…",
+   "url": "https://apply.workable.com/aliprofessional/j/4E90A3C1AE/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-09"
+  },
+  {
+   "id": "a0x046",
+   "titolo": "Senior Product Engineer I - Node & PHP",
+   "azienda": "Docebo",
+   "citta": "Milano",
+   "luogo": "Biassono, Italy | Milan, Italy | Biassono | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 41100,
+    "a": 54800,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 41100,
+    "a": 54800
+   },
+   "benefit": [
+    "Buoni pasto"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.ashbyhq.com/docebo/6b65dbcd-8a2a-4826-a2aa-e7a449cb7889",
+   "fonte": "ashby",
+   "pubblicato": "2026-12-09"
+  },
+  {
+   "id": "zref78",
+   "titolo": "Progettista Meccanico",
+   "azienda": "Ali Professional",
+   "citta": "Bergamo",
+   "luogo": "Presezzo | Province of Bergamo | Italy | IT | Presezzo Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 38000,
+    "a": 42000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 42000
+   },
+   "benefit": [
+    "Bonus"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ileria - Ottima conoscenza di Solidworks L'azienda offre inserimento a tempo indeterminato, Range retributivo 38k/42k e premio di risultato Orario di lavoro 7:30/12.00 - 13:30/17.00 #ALIPRORETEB",
+   "url": "https://apply.workable.com/aliprofessional/j/87E5E1AA07/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "1he0cqc",
+   "titolo": "Montatore Meccanico",
+   "azienda": "Ali Professional",
+   "citta": "Monza",
+   "luogo": "Bernareggio | Province of Monza and Brianza | Italy | IT | Bernareggio Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "benefit": [
+    "Bonus"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…bro, micrometro, comparatore) Disponibilità a trasferte L'azienda offre contratto a tempo indeterminato, RAL 35.000/40.000 più indennità di trasferte e premio di produzione #PROFRETEB",
+   "url": "https://apply.workable.com/aliprofessional/j/6914965264/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "15kmq08",
+   "titolo": "Instrumentation Engineer",
+   "azienda": "Ali Professional",
+   "citta": "Livorno",
+   "luogo": "Collesalvetti | Province of Livorno | Italy | IT | Collesalvetti Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 45000,
+    "a": 55000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 55000
+   },
+   "benefit": [
+    "Buoni pasto"
+   ],
+   "ccnl": {
+    "nome": "CCNL Metalmeccanica Industria (Federmeccanica-Assistal)"
+   },
+   "fasciaLarga": false,
+   "dove": "…icrosoft Excel + Word - Buona conoscenza della lingua inglese, scritta e parlata. Offerta - Retribuzione: € 45.000 – € 55.000 RAL, commisurata all’esperienza, CCNL METALMECCANICO INDUSTRIA - Buoni pasto: 6 €; Sede…",
+   "url": "https://apply.workable.com/aliprofessional/j/F21AD28BCC/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "d1c9ow",
+   "titolo": "Progettista elettrico",
+   "azienda": "Ali Professional",
+   "citta": "Bergamo",
+   "luogo": "Nembro | Province of Bergamo | Italy | IT | Nembro Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 28000,
+    "a": 32000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 32000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…oscenza di EPLAN Electric P8, SPAC Automazione o Inserimento diretto a tempo indeterminato, range retributivo 28K/32K.",
+   "url": "https://apply.workable.com/aliprofessional/j/967614F7AC/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "482dlk",
+   "titolo": "Impiegato/a Amministrativo",
+   "azienda": "Ali Professional",
+   "citta": null,
+   "luogo": "Pordenone | Province of Pordenone | Italy | IT | Pordenone Italy",
+   "modalita": "In sede",
+   "contratto": "Stage",
+   "partTime": false,
+   "area": "Amministrazione e finanza",
+   "ral": {
+    "da": 25000,
+    "a": 30000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 30000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…e diretta da parte dell'azienda cliente con contratto a tempo indeterminato - Retribuzione: RAL compresa tra 25.000 € e 30.000 € , commisurata all'effettiva esperienza maturata - Prospettive: Ottime opportunità di cr…",
+   "url": "https://apply.workable.com/aliprofessional/j/DDA78D0A80/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "5tg4uk",
+   "titolo": "Sistemista IT",
+   "azienda": "Ali Professional",
+   "citta": null,
+   "luogo": "Pordenone | Province of Pordenone | Italy | IT | Pordenone Italy",
+   "modalita": "Da remoto",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 30000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 40000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…e diretta da parte dell'azienda cliente con contratto a tempo indeterminato - Retribuzione: RAL compresa tra 30.000 € e 40.000 € , commisurata all'effettiva seniority e alle competenze tecniche dimostrate - Strumenti…",
+   "url": "https://apply.workable.com/aliprofessional/j/6FEE9929EB/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "168co3o",
+   "titolo": "Responsabile Area Montaggio",
+   "azienda": "Ali Professional",
+   "citta": "Bologna",
+   "luogo": "Bologna | Metropolitan City of Bologna | Italy | IT | Bologna Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 40000,
+    "a": 50000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 50000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…aggio e dell'efficienza del reparto. - Inserimento diretto in azienda. - Retribuzione indicativa compresa tra 40.000 e 50.000 euro lordi annui, commisurata all'esperienza maturata. - Contesto solido e strutturato co…",
+   "url": "https://apply.workable.com/aliprofessional/j/566BA4FF2F/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "d9znsc",
+   "titolo": "Software Engineer - Python",
+   "azienda": "Ali Professional",
+   "citta": "Roma",
+   "luogo": "Rome | Metropolitan City of Rome Capital | Italy | IT | Rome Italy",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 30000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 45000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…isultato - Diploma ad indirizzo informatico o Laurea in discipline tecniche. - RAL compresa in un range tra i 30.000€ e i 45.000€ (in base alla seniority) - Modalità di lavoro ibrida su Roma (2/3 giorni da remoto in ba…",
+   "url": "https://apply.workable.com/aliprofessional/j/FF3748B1C9/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "1hr21g4",
+   "titolo": "System Engineer (Linux/Windows)",
+   "azienda": "Ali Professional",
+   "citta": "Roma",
+   "luogo": "Rome | Metropolitan City of Rome Capital | Italy | IT | Rome Italy",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 30000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 40000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…relazionali, orientamento al problem solving e attitudine al lavoro in team. - RAL compresa in un range tra i 30.000€ e i 40.000€ (in base alla seniority) - Modalità di lavoro ibrida su Roma (1/2 giorni da remoto in ba…",
+   "url": "https://apply.workable.com/aliprofessional/j/E07F6B8C0D/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "18bioa0",
+   "titolo": "PRODUCTION TEAM LEADER - Settore HVAC / Thermal Management - 3 TURNI",
+   "azienda": "Ali Professional",
+   "citta": "Padova",
+   "luogo": "Piove di Sacco | Province of Padua | Italy | IT | Piove di Sacco Italy | Padua Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 35000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 45000
+   },
+   "benefit": [
+    "Welfare aziendale",
+    "Bonus",
+    "Formazione"
+   ],
+   "ccnl": {
+    "nome": "CCNL Metalmeccanica Industria (Federmeccanica-Assistal)"
+   },
+   "fasciaLarga": false,
+   "dove": "…Industria - livello da definire in base all'esperienza maturata in sede di colloquio conoscitivo. Range RAL: 35 - 45 K Premio di Risultato e Welfare aziendale. #ALIPRORETEB",
+   "url": "https://apply.workable.com/aliprofessional/j/154BA633FD/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "1vz4mb0",
+   "titolo": "Addetto/a Gestione Materiali e Produzione",
+   "azienda": "Ali Professional",
+   "citta": "Brescia",
+   "luogo": "Pontevico | Province of Brescia | Italy | IT | Pontevico Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 30000,
+    "a": 30000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 30000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ngui per affidabilità, curiosità e un forte senso di responsabilità. Cosa offre l'azienda - RAL indicativa di 30.000 €, commisurata in base all’esperienza maturata; - Orario di lavoro su giornata. - Sede di…",
+   "url": "https://apply.workable.com/aliprofessional/j/0057FD06F1/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "1wbq7u8",
+   "titolo": "Tecnico Addetto al Controllo Qualità",
+   "azienda": "Ali Professional",
+   "citta": "Brescia",
+   "luogo": "Calvisano | Province of Brescia | Italy | IT | Calvisano Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 25000,
+    "a": 25000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 25000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "CCNL Metalmeccanica Industria (Federmeccanica-Assistal)"
+   },
+   "fasciaLarga": false,
+   "dove": "…à a collaborare con i diversi reparti aziendali. - Inserimento diretto in azienda; - RAL indicativa di circa €25.000, commisurata all'esperienza e alle competenze maturate; - Inserimento in un Gruppo indust…",
+   "url": "https://apply.workable.com/aliprofessional/j/B696ABAB72/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "16o5elc",
+   "titolo": "Software Engineer - C/C++",
+   "azienda": "Ali Professional",
+   "citta": "Roma",
+   "luogo": "Rome | Metropolitan City of Rome Capital | Italy | IT | Rome Italy",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 30000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 45000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ipline tecniche (Ingegneria Informatica, Elettronica, Informatica o affini). - RAL compresa in un range tra i 30.000€ e i 45.000€ (in base alla seniority) - Modalità di lavoro ibrida su Roma (2/3 giorni da remoto in ba…",
+   "url": "https://apply.workable.com/aliprofessional/j/088F45FF3C/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "827gf8",
+   "titolo": "Ingegnere Specialist FSE",
+   "azienda": "Ali Professional",
+   "citta": "Firenze",
+   "luogo": "Florence | Metropolitan City of Florence | Italy | IT | Florence Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 40000,
+    "a": 55000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 55000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…rizione negli elenchi del Ministero dell’Interno come Professionista Antincendio (ex 818) - Range retributivo 40k - 55k",
+   "url": "https://apply.workable.com/aliprofessional/j/02FAA476E0/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "61mntw",
+   "titolo": "Project Manager (settore costruzione macchinari)",
+   "azienda": "Ali Professional",
+   "citta": "Brescia",
+   "luogo": "Rovato | Province of Brescia | Italy | IT | Rovato Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 38000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 45000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "CCNL Metalmeccanica Industria (Federmeccanica-Assistal)"
+   },
+   "fasciaLarga": false,
+   "dove": "…o a tempo indeterminato con retribuzione commisurata all'esperienza (CCNL Metalmeccanica Industria) Range ral 38.000 € - 45.000 € - Opportunità di crescita professionale all'interno di un'azienda leader del settore; -…",
+   "url": "https://apply.workable.com/aliprofessional/j/5EC8959E01/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "djtx84",
+   "titolo": "Tecnologo di processo",
+   "azienda": "Ali Professional",
+   "citta": "Brescia",
+   "luogo": "Passirano | Province of Brescia | Italy | IT | Passirano Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Altro",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "benefit": [
+    "Welfare aziendale"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…allo sviluppo e all'innovazione dei processi produttivi; - Pacchetto retributivo indicativamente compreso tra 35.000 e 40.000 euro lordi annui , commisurato all'esperienza; - Sistema welfare aziendale; - Premi di ri…",
+   "url": "https://apply.workable.com/aliprofessional/j/E2892A94B3/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "50bc4c",
+   "titolo": "Quality Assurance Specialist",
+   "azienda": "Ali Professional",
+   "citta": "Roma",
+   "luogo": "Latina | Province of Latina | Italy | IT | Latina Italy | Pomezia Italy | Rome Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…onale nell'ambito Quality. - Contratto e package retributivo commisurati all'esperienza maturata. - RAL tra i 35-40k € da definire in base alla reale esperienza del candidato",
+   "url": "https://apply.workable.com/aliprofessional/j/96DB06D396/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "b00214",
+   "titolo": "Addetto/a alla saldatura TIG e MIG/MAG",
+   "azienda": "Ali Professional",
+   "citta": "Monza",
+   "luogo": "Lissone | Province of Monza and Brianza | Italy | IT | Lissone Italy",
+   "modalita": "In sede",
+   "contratto": "Determinato",
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": null,
+    "a": 39000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 39000,
+    "a": 39000
+   },
+   "benefit": [
+    "Welfare aziendale",
+    "Mensa"
+   ],
+   "ccnl": {
+    "nome": "CCNL Metalmeccanica Industria (Federmeccanica-Assistal)"
+   },
+   "fasciaLarga": false,
+   "dove": "…mpo determinato. - CCNL Metalmeccanica Industria con accordo integrativo aziendale e 14 mensilità, RAL fino a 39.000 €. - Mensa aziendale, Welfare 250€ e benefit aggiuntivi. - Orario di lavoro a giornata:…",
+   "url": "https://apply.workable.com/aliprofessional/j/2B7AAEC060/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "111ulys",
+   "titolo": "Addetto/a Manutenzione Elettromeccanica",
+   "azienda": "Ali Professional",
+   "citta": "Milano",
+   "luogo": "Senago | Metropolitan City of Milan | Italy | IT | Senago Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": null,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 45000
+   },
+   "benefit": [
+    "Buoni pasto"
+   ],
+   "ccnl": {
+    "nome": "Chimico-farmaceutico"
+   },
+   "fasciaLarga": false,
+   "dove": "…zione diretta da parte dell'azienda con contratto a tempo indeterminato. - CCNL Chimico Industria, RAL fino a 45.000 €. - Ticket restaurant da 6 €. - Orario di lavoro a giornata, dal lunedì al venerdì in or…",
+   "url": "https://apply.workable.com/aliprofessional/j/4A1A774759/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "odelr5",
+   "titolo": "AI Engineer",
+   "azienda": "Musixmatch",
+   "citta": "Bologna",
+   "luogo": "Bologna or Remote | Bologna or Remote | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "benefit": [
+    "Welfare aziendale",
+    "Bonus"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…op-class tech and equipment Company-wide retreat once per year The gross annual base salary for this role is €35,000-€40,000, calibrated on experience and seniority. The package includes a variable performance bonu…",
+   "url": "https://jobs.lever.co/musixmatch/36fa6d33-47c8-4a2f-9d4f-129c0f02bef8",
+   "fonte": "lever",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "d2s5al",
+   "titolo": "Software Engineer, Backend",
+   "azienda": "Musixmatch",
+   "citta": "Bologna",
+   "luogo": "Bologna or Remote | Bologna or Remote | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "benefit": [
+    "Welfare aziendale",
+    "Bonus"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…op-class tech and equipment Company-wide retreat once per year The gross annual base salary for this role is €35,000-€40,000, calibrated on experience and seniority. The package includes a variable performance bonu…",
+   "url": "https://jobs.lever.co/musixmatch/53ddd7af-a0f3-4499-9a97-31cddee0cfde",
+   "fonte": "lever",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "1yefum1",
+   "titolo": "Software Engineer, Frontend",
+   "azienda": "Musixmatch",
+   "citta": "Bologna",
+   "luogo": "Bologna or Remote | Bologna or Remote | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "benefit": [
+    "Welfare aziendale",
+    "Bonus"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…op-class tech and equipment Company-wide retreat once per year The gross annual base salary for this role is €35,000-€40,000, calibrated on experience and seniority. The package includes a variable performance bonu…",
+   "url": "https://jobs.lever.co/musixmatch/c372f5da-da29-4ab8-9f4d-c4124734807e",
+   "fonte": "lever",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "hxxf9n",
+   "titolo": "Senior AI Engineer",
+   "azienda": "Qonto",
+   "citta": "Milano",
+   "luogo": "Paris, France | Berlin, Germany | Milan, Italy | Madrid, Spain | Barcelona, Spain | Paris | France",
+   "modalita": "Da remoto",
+   "contratto": "Stage",
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 8,
+    "a": 8,
+    "periodo": "ora",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 13760,
+    "a": 13760
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ps://www.linkedin.com/in/steveanavi/, Qonto has grown to 1,700 Qontoers serving over 750,000 customers across 8 European countries. We have been profitable since 2023, and we are just getting started.…",
+   "url": "https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0",
+   "fonte": "ashby",
+   "pubblicato": "2026-12-07"
+  },
+  {
+   "id": "10hw294",
+   "titolo": "Addetto/a alle Vendite - Sales Assistant (Categorie Protette L. 68/99)",
+   "azienda": "Ali Professional",
+   "citta": "Milano",
+   "luogo": "Milan | Metropolitan City of Milan | Italy | IT | Milan Italy",
+   "modalita": "In sede",
+   "contratto": "Determinato",
+   "partTime": true,
+   "area": "Vendite",
+   "ral": {
+    "da": 23000,
+    "a": 24000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23000,
+    "a": 24000
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…inserimento diretto in azienda. Orario di lavoro: Full-time o Part-time su turni. Retribuzione: RAL pari a 23.000/24.000 € per il tempo pieno (riproporzionata in caso di orario part-time). Sede di lavoro: Mila…",
+   "url": "https://apply.workable.com/aliprofessional/j/7AFD13A2FD/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-04"
+  },
+  {
+   "id": "mpvfbs",
+   "titolo": "Addetto/a Controllo Qualità",
+   "azienda": "Ali Professional",
+   "citta": null,
+   "luogo": "Merate | Province of Lecco | Italy | IT | Merate Italy",
+   "modalita": "In sede",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Produzione e tecnici",
+   "ral": {
+    "da": 29000,
+    "a": 33000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 29000,
+    "a": 33000
+   },
+   "benefit": [
+    "Welfare aziendale",
+    "Mensa"
+   ],
+   "ccnl": {
+    "nome": "CCNL Metalmeccanica Industria (Federmeccanica-Assistal)"
+   },
+   "fasciaLarga": false,
+   "dove": "…nto diretto in azienda con contratto a tempo indeterminato; - CCNL Metalmeccanica Industria, RAL compresa tra 29.000 € e 33.000 € ; - Mensa aziendale interna con contributo a carico del dipendente pari a 1 € a pasto ;…",
+   "url": "https://apply.workable.com/aliprofessional/j/CB579716E7/",
+   "fonte": "workable",
+   "pubblicato": "2026-12-04"
+  },
+  {
+   "id": "1b6lh7b",
+   "titolo": "Financial Reporting Expert",
+   "azienda": "Prima",
+   "citta": "Roma",
+   "luogo": "Rome | Rome | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Amministrazione e finanza",
+   "ral": {
+    "da": 40000,
+    "a": 50000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 50000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/9cd33ca0-2018-49a8-b53c-5f1786d73d79",
+   "fonte": "lever",
+   "pubblicato": "2026-12-03"
+  },
+  {
+   "id": "1yt3br",
+   "titolo": "Software Engineer",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | London | Madrid | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/6844df06-3745-412e-a71d-da999a4ea927",
+   "fonte": "lever",
+   "pubblicato": "2026-12-02"
+  },
+  {
+   "id": "1adcc1v",
+   "titolo": "Multi Site Manager",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan, Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Altro",
+   "ral": {
+    "da": 34400,
+    "a": 51600,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 34400,
+    "a": 51600
+   },
+   "benefit": [
+    "Stock option"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8437132",
+   "fonte": "greenhouse",
+   "pubblicato": "2026-12-02"
+  },
+  {
+   "id": "s46i46",
+   "titolo": "Strategic Projects Manager",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 58000,
+    "a": 75000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 58000,
+    "a": 75000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…working hours) - 👨‍👩‍👧 Family (Enhanced parental leave, Additional leave for child sickness) Salary: €58,000 - €75,000.00 gross per annum This range is set using objective, gender-neutral criteria for the role'…",
+   "url": "https://jobs.ashbyhq.com/satispay/92321063-2642-4677-b471-c78d48951b94",
+   "fonte": "ashby",
+   "pubblicato": "2026-12-01"
+  },
+  {
+   "id": "4m8g0w",
+   "titolo": "Staff Data Engineer",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 88000,
+    "a": 88000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 88000,
+    "a": 88000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ys per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: up to €88,000 gross per annum. This range is set using objective, gender-neutral criteria for the role…",
+   "url": "https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051",
+   "fonte": "ashby",
+   "pubblicato": "2026-12-01"
+  },
+  {
+   "id": "163fzx4",
+   "titolo": "B2B Event Manager",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 40000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 40000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…day and Thursday + 1 of your choice), with the option to request extra remote time. Salary: Starting from €40,000 gross per annum. This range is set using objective, gender-neutral criteria for the role'…",
+   "url": "https://jobs.ashbyhq.com/satispay/bece8580-c00a-4e84-9430-a3d6ce8aabec",
+   "fonte": "ashby",
+   "pubblicato": "2026-12-01"
+  },
+  {
+   "id": "1ua2djz",
+   "titolo": "Staff Product Manager - Fincrime",
+   "azienda": "Qonto",
+   "citta": "Milano",
+   "luogo": "Paris, France | London, UK | Berlin, Germany | Milan, Italy | Madrid, Spain | Barcelona, Spain | Belgrade, Serbia | Paris | France",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Amministrazione e finanza",
+   "ral": {
+    "da": 8,
+    "a": 8,
+    "periodo": "ora",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 13760,
+    "a": 13760
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ps://www.linkedin.com/in/steveanavi/, Qonto has grown to 1,700 Qontoers serving over 750,000 customers across 8 European countries. We have been profitable since 2023, and we are just getting started.…",
+   "url": "https://jobs.ashbyhq.com/qonto/ad661aca-d7bc-47a9-9bcb-e9d772ef6ee9",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-30"
+  },
+  {
+   "id": "1r1n4ow",
+   "titolo": "People Experience & Development Intern",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": "Stage",
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 950,
+    "a": 950,
+    "periodo": "mese",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 12350,
+    "a": 12350
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Orario flessibile"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…n-office (Tuesday and Thursday + 1 of your choice), with the option to request extra remote time. Salary: €950 monthly internship net gross allowance. Equal opportunity employer At Satispay, we're…",
+   "url": "https://jobs.ashbyhq.com/satispay/dfa1807b-5dd2-47c1-a83c-8316c2082e29",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-26"
+  },
+  {
+   "id": "15ssa7r",
+   "titolo": "Staff Product Engineer - AI Core - remote friendly",
+   "azienda": "Qonto",
+   "citta": "Milano",
+   "luogo": "Paris, France | Berlin, Germany | Milan, Italy | Madrid, Spain | Barcelona, Spain | Paris | France",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 8,
+    "a": 8,
+    "periodo": "ora",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 13760,
+    "a": 13760
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ps://www.linkedin.com/in/steveanavi/, Qonto has grown to 1,700 Qontoers serving over 750,000 customers across 8 European countries. We have been profitable since 2023, and we are just getting started.…",
+   "url": "https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-26"
+  },
+  {
+   "id": "ljlg1b",
+   "titolo": "Associate Vendor Manager- fixed term contract (12 months)",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan, Italy",
+   "modalita": "In sede",
+   "contratto": "Determinato",
+   "partTime": false,
+   "area": "Altro",
+   "ral": {
+    "da": 33600,
+    "a": 42000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 33600,
+    "a": 42000
+   },
+   "benefit": [
+    "Stock option"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8418990",
+   "fonte": "greenhouse",
+   "pubblicato": "2026-11-26"
+  },
+  {
+   "id": "1qvxyh4",
+   "titolo": "Growth Tech Lead",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 55000,
+    "a": 75000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 75000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…n-office (Tuesday and Thursday + 1 of your choice), with the option to request extra remote time. Salary: €55.000 - €75.000 gross per annumThis range is set using objective, gender-neutral criteria for the role’s…",
+   "url": "https://jobs.ashbyhq.com/satispay/0173e666-b35a-42da-88d4-1c5e7984c2c1",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-24"
+  },
+  {
+   "id": "r8bq73",
+   "titolo": "Senior Marketing Data Analyst",
+   "azienda": "Qonto",
+   "citta": "Milano",
+   "luogo": "Paris, France | Berlin, Germany | Milan, Italy | Madrid, Spain | Barcelona, Spain | Paris | France",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 8,
+    "a": 8,
+    "periodo": "ora",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 13760,
+    "a": 13760
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ps://www.linkedin.com/in/steveanavi/, Qonto has grown to 1,700 Qontoers serving over 750,000 customers across 8 European countries. We have been profitable since 2023, and we are just getting started.…",
+   "url": "https://jobs.ashbyhq.com/qonto/5acea438-a2f1-44cf-80ad-9cf0ce8caef9",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-24"
+  },
+  {
+   "id": "angles",
+   "titolo": "Senior Financial Accountant",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Amministrazione e finanza",
+   "ral": {
+    "da": 40000,
+    "a": 52000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 52000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…n-office (Tuesday and Thursday + 1 of your choice), with the option to request extra remote time. Salary: €40,000.00 - €52,000.00 gross per annum This range is set using objective, gender-neutral criteria for the role…",
+   "url": "https://jobs.ashbyhq.com/satispay/5489d9d5-7d39-48a4-a5c1-111afeb4ca2d",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-23"
+  },
+  {
+   "id": "1gqxyn2",
+   "titolo": "Business Developer, Mid-market",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 30000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 30000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Welfare aziendale",
+    "Stock option",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…tua scelta), con la possibilità di richiedere periodi extra di lavoro da remoto. Stipendio: a partire da € 30.000 lordi all'anno (+ variabile) Questi valori sono definiti sulla base di criteri oggettiv…",
+   "url": "https://jobs.ashbyhq.com/satispay/8025c526-5d37-49b5-99d5-075f8990b012",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-23"
+  },
+  {
+   "id": "42l04c",
+   "titolo": "HR Operations Specialist",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 38000,
+    "a": 50000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 50000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": {
+    "nome": "CCNL Terziario, Distribuzione e Servizi (Confcommercio)"
+   },
+   "fasciaLarga": false,
+   "dove": "…-office (Tuesday and Thursday + 1 of your choice), with the option to request extra remote time. Salary: €38,000.00 - €50,000.00 gross per annum This range is set using objective, gender-neutral criteria for the role…",
+   "url": "https://jobs.ashbyhq.com/satispay/10c786c6-e87d-4522-b789-d2922cbba5a5",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-20"
+  },
+  {
+   "id": "9k0ntw",
+   "titolo": "Chief Technology Officer (CTO)",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 200000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 200000,
+    "a": 200000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ffice (Tuesday and Thursday), with the option to request extra remote time. Initial salary: Starting from €200,000.00 gross per annum This baseline is set using objective, gender-neutral criteria for the r…",
+   "url": "https://jobs.ashbyhq.com/satispay/c055743f-1113-4fad-950a-f02b1bd556af",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-20"
+  },
+  {
+   "id": "by35om",
+   "titolo": "Product Engineer II - PHP",
+   "azienda": "Docebo",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Biassono, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 32000,
+    "a": 45000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 32000,
+    "a": 45000
+   },
+   "benefit": [
+    "Buoni pasto"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.ashbyhq.com/docebo/965e5009-33b3-46d9-a0e0-bf87bd77d5ad",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-20"
+  },
+  {
+   "id": "5bdme7",
+   "titolo": "Senior Product Engineer - iOS/Swift",
+   "azienda": "Qonto",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Lisbon, Portugal | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 8,
+    "a": 8,
+    "periodo": "ora",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 13760,
+    "a": 13760
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ps://www.linkedin.com/in/steveanavi/, Qonto has grown to 1,700 Qontoers serving over 750,000 customers across 8 European countries. We have been profitable since 2023, and we are just getting started.…",
+   "url": "https://jobs.ashbyhq.com/qonto/81b588a4-3095-408d-b540-7a08cd77abb8",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-20"
+  },
+  {
+   "id": "hj0csf",
+   "titolo": "Business Development Manager - Perugia (12 months)",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Perugia, Italy | Milan, Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 17200,
+    "a": 26000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17200,
+    "a": 26000
+   },
+   "benefit": [
+    "Stock option"
+   ],
+   "ccnl": {
+    "nome": "Commercio / Terziario",
+    "livello": "IV",
+    "esito": "ok",
+    "minimoAnnuo": 25434
+   },
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8401838",
+   "fonte": "greenhouse",
+   "pubblicato": "2026-11-19"
+  },
+  {
+   "id": "1gez0ie",
+   "titolo": "People Experience & Development Specialist",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 32000,
+    "a": 44000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 32000,
+    "a": 44000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Welfare aziendale",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…n-office (Tuesday and Thursday + 1 of your choice), with the option to request extra remote time. Salary: €32,000.00 - €44,000.00 gross per annum This range is set using objective, gender-neutral criteria for the role'…",
+   "url": "https://jobs.ashbyhq.com/satispay/40968d65-4071-4d14-8ead-f3c625130a54",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-18"
+  },
+  {
+   "id": "1154njq",
+   "titolo": "Senior Manager - Indirect Sales Channel",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Vendite",
+   "ral": {
+    "da": 50000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 50000,
+    "a": 50000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…Thursday + 1 of your choice), with the option to request extra remote time. Initial salary: Starting from €50,000 gross per annum (+ variable) This baseline is set using objective, gender-neutral criter…",
+   "url": "https://jobs.ashbyhq.com/satispay/07892b08-7040-4c2a-8a87-fed6baa7b878",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-18"
+  },
+  {
+   "id": "n62ubz",
+   "titolo": "Commercial Strategy Manager",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan, Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Logistica e operations",
+   "ral": {
+    "da": 47200,
+    "a": 59000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 47200,
+    "a": 59000
+   },
+   "benefit": [
+    "Stock option"
+   ],
+   "ccnl": {
+    "nome": "Commercio / Terziario",
+    "livello": "II",
+    "esito": "ok",
+    "minimoAnnuo": 31933
+   },
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8400015",
+   "fonte": "greenhouse",
+   "pubblicato": "2026-11-18"
+  },
+  {
+   "id": "10ytw4w",
+   "titolo": "Field Business Developer - Milan",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 30000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 30000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…Thursday + 1 of your choice), with the option to request extra remote time. Initial salary: Starting from €30,000 gross per annum (+ variable) We set this baseline using objective, gender-neutral criter…",
+   "url": "https://jobs.ashbyhq.com/satispay/74fd92af-66df-4729-ad75-0832bf7502ec",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-17"
+  },
+  {
+   "id": "1vbs5ds",
+   "titolo": "Field Business Developer - Turin",
+   "azienda": "Satispay",
+   "citta": "Torino",
+   "luogo": "Turin, Italy | Torino | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 30000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 30000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…hursday + 1 of your choice), with the option to request extra remote time. Initial salary: Starting from €30,000 gross per annum (+ variable) We set this baseline using objective, gender-neutral criter…",
+   "url": "https://jobs.ashbyhq.com/satispay/3b0eeee3-a6df-431e-8cf9-3ae65799be5b",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-17"
+  },
+  {
+   "id": "drzsi3",
+   "titolo": "Website & CRO Manager",
+   "azienda": "Moneyfarm",
+   "citta": "Milano",
+   "luogo": "London | England | United Kingdom | GB | London United Kingdom | Milan Italy",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 40000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 40000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "Credito (bancari)"
+   },
+   "fasciaLarga": false,
+   "dove": "…& Compensation: We will apply CCNL Credito with an estimated base salary (RAL) for this role ranging from €40.000 to € 50.000 gross per year, plus a discretionary bonus.",
+   "url": "https://apply.workable.com/moneyfarm/j/EAF8239980/",
+   "fonte": "workable",
+   "pubblicato": "2026-11-17"
+  },
+  {
+   "id": "1qvu1mf",
+   "titolo": "Product Management - Business Analyst",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 35000,
+    "a": 42500,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 42500
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/f56f4940-e1d6-4278-9dad-7c1f3268a618",
+   "fonte": "lever",
+   "pubblicato": "2026-11-16"
+  },
+  {
+   "id": "pviwo8",
+   "titolo": "Integration & Solution Specialist - Welfare",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 35000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 35000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Welfare aziendale",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…day and Thursday + 1 of your choice), with the option to request extra remote time. Salary: Starting from €35,000 gross per annum This range is set using objective, gender-neutral criteria for the role’…",
+   "url": "https://jobs.ashbyhq.com/satispay/d3d85586-ec5d-4611-83b7-7ea41265dfa3",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-12"
+  },
+  {
+   "id": "657xlb",
+   "titolo": "Account Manager Grocery & Retail - Roma",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Rome, Italy | Milan, Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Vendite",
+   "ral": {
+    "da": 36000,
+    "a": 45000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 36000,
+    "a": 45000
+   },
+   "benefit": [
+    "Stock option"
+   ],
+   "ccnl": {
+    "nome": "Commercio / Terziario",
+    "livello": "III",
+    "esito": "ok",
+    "minimoAnnuo": 28312
+   },
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8333821",
+   "fonte": "greenhouse",
+   "pubblicato": "2026-11-12"
+  },
+  {
+   "id": "1jvhsgj",
+   "titolo": "Business Development Manager - Bologna (12 months)",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Bologna, Italy | Milan, Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 17200,
+    "a": 26000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17200,
+    "a": 26000
+   },
+   "benefit": [
+    "Stock option"
+   ],
+   "ccnl": {
+    "nome": "Commercio / Terziario",
+    "livello": "IV",
+    "esito": "ok",
+    "minimoAnnuo": 25434
+   },
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8236405",
+   "fonte": "greenhouse",
+   "pubblicato": "2026-11-12"
+  },
+  {
+   "id": "j6okqv",
+   "titolo": "Business Development Manager - Parma/Modena  (12 months)",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Parma, Italy | Milan, Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 17200,
+    "a": 26000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17200,
+    "a": 26000
+   },
+   "benefit": [
+    "Stock option"
+   ],
+   "ccnl": {
+    "nome": "Commercio / Terziario",
+    "livello": "IV",
+    "esito": "ok",
+    "minimoAnnuo": 25434
+   },
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8382643",
+   "fonte": "greenhouse",
+   "pubblicato": "2026-11-12"
+  },
+  {
+   "id": "y2balr",
+   "titolo": "Senior Marketing Manager, Merchant Marketing, IT",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan, Italy",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 56000,
+    "a": 70000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 56000,
+    "a": 70000
+   },
+   "benefit": [
+    "Stock option"
+   ],
+   "ccnl": {
+    "nome": "Commercio / Terziario",
+    "livello": "I",
+    "esito": "ok",
+    "minimoAnnuo": 35823
+   },
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8377866",
+   "fonte": "greenhouse",
+   "pubblicato": "2026-11-11"
+  },
+  {
+   "id": "1n8z253",
+   "titolo": "Lead Data Engineer",
+   "azienda": "Moneyfarm",
+   "citta": "Milano",
+   "luogo": "Milan | Metropolitan City of Milan | Italy | IT | Milan Italy | Cagliari Italy",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 73000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 73000
+   },
+   "benefit": [
+    "Assicurazione sanitaria"
+   ],
+   "ccnl": {
+    "nome": "Credito (bancari)"
+   },
+   "fasciaLarga": false,
+   "dove": "…ased on candidate's experience and skills, we will assign the title of Senior Data Engineer . Salary range: €55,000 – €73,000 gross/year + bonus, based on experience/competences demonstrated For this role, please u…",
+   "url": "https://apply.workable.com/moneyfarm/j/6BD7278DBA/",
+   "fonte": "workable",
+   "pubblicato": "2026-11-05"
+  },
+  {
+   "id": "6zxgm",
+   "titolo": "Bid & Quality Manager",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 50000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 50000,
+    "a": 50000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…day and Thursday + 1 of your choice), with the option to request extra remote time. Salary: Starting from €50,000 gross per annum This range is set using objective, gender-neutral criteria for the role’…",
+   "url": "https://jobs.ashbyhq.com/satispay/6854842b-f324-4702-8ade-c852f8fffbe4",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-03"
+  },
+  {
+   "id": "1cxgpx0",
+   "titolo": "Country Manager - Merchant",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 120000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 120000,
+    "a": 120000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…hursday + 1 of your choice), with the option to request extra remote time. Initial salary: Starting from €120,000.00 gross per annum This baseline is set using objective, gender-neutral criteria for the r…",
+   "url": "https://jobs.ashbyhq.com/satispay/d5165e4a-9e7d-4ddc-92ec-9a8fa464d7b5",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-02"
+  },
+  {
+   "id": "hkg868",
+   "titolo": "MarTech Lead",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 55000,
+    "a": 75000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 75000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…n-office (Tuesday and Thursday + 1 of your choice), with the option to request extra remote time. Salary: €55.000 - €75.000 gross per annum This range is set using objective, gender-neutral criteria for the role’…",
+   "url": "https://jobs.ashbyhq.com/satispay/2d697361-7ee7-4c92-b643-49eb25916416",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-02"
+  },
+  {
+   "id": "1kxsgnc",
+   "titolo": "Senior Data Analyst - Product",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 51000,
+    "a": 58000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 51000,
+    "a": 58000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…e two days per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: €51.000- €58.000 gross per annum. This range is set using objective, gender-neutral criteria for the rol…",
+   "url": "https://jobs.ashbyhq.com/satispay/cb02c52a-e2b0-4a39-8ec9-6f06e9641304",
+   "fonte": "ashby",
+   "pubblicato": "2026-11-02"
+  },
+  {
+   "id": "1wd6b1r",
+   "titolo": "Product Manager",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | Madrid | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 42500,
+    "a": 53000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 42500,
+    "a": 53000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/515b90df-3135-4436-bb8e-2ba7d7ef3f23",
+   "fonte": "lever",
+   "pubblicato": "2026-11-02"
+  },
+  {
+   "id": "1tksh6i",
+   "titolo": "CRM Manager B2C",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 40000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 40000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…Thursday + 1 of your choice), with the option to request extra remote time. Initial salary: Starting from €40,000 gross per annum This baseline is set using objective, gender-neutral criteria for the ro…",
+   "url": "https://jobs.ashbyhq.com/satispay/e1ddeef9-ad2f-4e35-8b9a-a9553f75fb48",
+   "fonte": "ashby",
+   "pubblicato": "2026-10-30"
+  },
+  {
+   "id": "zjyyub",
+   "titolo": "Data Scientist",
+   "azienda": "Prima",
+   "citta": "Torino",
+   "luogo": "Turin | Turin | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 60000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 60000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/5df3ae85-e2db-4e2a-b868-16e57d193a47",
+   "fonte": "lever",
+   "pubblicato": "2026-10-30"
+  },
+  {
+   "id": "14u7pjg",
+   "titolo": "Talent Acquisition Partner",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": "Determinato",
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 28000,
+    "a": 32000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 32000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…f your choice), with the option to request extra remote time. Contract Type: 12-month fixed-term Salary: €28,000.00 - €32,000.00 gross per annum. This range is set using objective, gender-neutral criteria for the role'…",
+   "url": "https://jobs.ashbyhq.com/satispay/cbaea0f1-baf1-4cfd-8942-6580a75c527c",
+   "fonte": "ashby",
+   "pubblicato": "2026-10-29"
+  },
+  {
+   "id": "whc2va",
+   "titolo": "Finance Operations Specialist",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Amministrazione e finanza",
+   "ral": {
+    "da": 35694,
+    "a": 42295,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35694,
+    "a": 42295
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…n-office (Tuesday and Thursday + 1 of your choice), with the option to request extra remote time. Salary: 35,694.00€ - 42,295.00€ gross per annum This range is set using objective, gender-neutral criteria for the role…",
+   "url": "https://jobs.ashbyhq.com/satispay/3ba8a02f-61cb-4888-959e-44d5bbbc90e1",
+   "fonte": "ashby",
+   "pubblicato": "2026-10-29"
+  },
+  {
+   "id": "7aigdi",
+   "titolo": "SAP Manager",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 57000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 57000,
+    "a": 57000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…hursday + 1 of your choice), with the option to request extra remote time. Initial salary: Starting from €57,000.00 gross per annum This baseline is set using objective, gender-neutral criteria for the r…",
+   "url": "https://jobs.ashbyhq.com/satispay/6022eee9-feb3-4158-b65f-fb8449437cbe",
+   "fonte": "ashby",
+   "pubblicato": "2026-10-28"
+  },
+  {
+   "id": "1x17jtv",
+   "titolo": "Liquidatore Antifrode",
+   "azienda": "Prima",
+   "citta": "Roma",
+   "luogo": "Rome | Rome | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 33250,
+    "a": 33250,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 33250,
+    "a": 33250
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/21319cb1-e889-4b6d-8a46-316f60367d83",
+   "fonte": "lever",
+   "pubblicato": "2026-10-23"
+  },
+  {
+   "id": "i7al4f",
+   "titolo": "Sales Team Lead - Central Italy",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Firenze, Italy | Milan, Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Vendite",
+   "ral": {
+    "da": 36308,
+    "a": 45385,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 36308,
+    "a": 45385
+   },
+   "benefit": [
+    "Stock option"
+   ],
+   "ccnl": {
+    "nome": "Commercio / Terziario",
+    "livello": "II",
+    "esito": "ok",
+    "minimoAnnuo": 31933
+   },
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8305796",
+   "fonte": "greenhouse",
+   "pubblicato": "2026-10-21"
+  },
+  {
+   "id": "q6e1ks",
+   "titolo": "Accounting Manager",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Amministrazione e finanza",
+   "ral": {
+    "da": 56435,
+    "a": 81773,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 56435,
+    "a": 81773
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…n-office (Tuesday and Thursday + 1 of your choice), with the option to request extra remote time. Salary: €56,435.00 - €81,773.00 gross per annum. This range is set using objective, gender-neutral criteria for the role…",
+   "url": "https://jobs.ashbyhq.com/satispay/29ee4c79-44ff-48f6-a7e0-8b2608989026",
+   "fonte": "ashby",
+   "pubblicato": "2026-10-13"
+  },
+  {
+   "id": "khyl57",
+   "titolo": "Business Development Manager - Genova (12 months)",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Genova, Italy | Milan, Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 35200,
+    "a": 44000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35200,
+    "a": 44000
+   },
+   "benefit": [
+    "Stock option"
+   ],
+   "ccnl": {
+    "nome": "Commercio / Terziario",
+    "livello": "IV",
+    "esito": "ok",
+    "minimoAnnuo": 25434
+   },
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8272708",
+   "fonte": "greenhouse",
+   "pubblicato": "2026-10-11"
+  },
+  {
+   "id": "7i1k7",
+   "titolo": "Business Development Manager - Parma/Modena (12 months)",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Parma, Italy | Milan, Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 17200,
+    "a": 26000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17200,
+    "a": 26000
+   },
+   "benefit": [
+    "Stock option"
+   ],
+   "ccnl": {
+    "nome": "Commercio / Terziario",
+    "livello": "IV",
+    "esito": "ok",
+    "minimoAnnuo": 25434
+   },
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8263587",
+   "fonte": "greenhouse",
+   "pubblicato": "2026-10-08"
+  },
+  {
+   "id": "7j6m5b",
+   "titolo": "Business Development Manager Rome (Chinese Speaker)",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Rome, Italy | Milan, Italy",
+   "modalita": "In sede",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 35200,
+    "a": 44000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35200,
+    "a": 44000
+   },
+   "benefit": [
+    "Stock option"
+   ],
+   "ccnl": {
+    "nome": "Commercio / Terziario",
+    "livello": "IV",
+    "esito": "ok",
+    "minimoAnnuo": 25434
+   },
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8261620",
+   "fonte": "greenhouse",
+   "pubblicato": "2026-10-07"
+  },
+  {
+   "id": "1twe5e",
+   "titolo": "Senior Engineering Manager - Consumer Domain",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 97200,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 97200,
+    "a": 97200
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…-office (Tuesday and Thursday, with the option to request extra remote time. Initial salary: Starting from €97,200.00 gross per annum This baseline is set using objective, gender-neutral criteria for the ro…",
+   "url": "https://jobs.ashbyhq.com/satispay/bbe0dade-c817-4fae-9acb-558b5b3910f3",
+   "fonte": "ashby",
+   "pubblicato": "2026-10-05"
+  },
+  {
+   "id": "1tq18ny",
+   "titolo": "Senior Backend Software Engineer - Consumer Wealth",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 51000,
+    "a": 66500,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 51000,
+    "a": 66500
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…e 2 days per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: €51.000 - €66.500 gross per annum. This range is set using objective, gender-neutral criteria for the rol…",
+   "url": "https://jobs.ashbyhq.com/satispay/9e4676f6-b6d0-40c0-9108-a25c3f6205d3",
+   "fonte": "ashby",
+   "pubblicato": "2026-09-30"
+  },
+  {
+   "id": "15mm803",
+   "titolo": "Software Engineer – AI/ML Platform",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/b33393a8-b1eb-4ab6-b11a-4638f25a1dff",
+   "fonte": "lever",
+   "pubblicato": "2026-09-23"
+  },
+  {
+   "id": "11qb37q",
+   "titolo": "Sales Development Representative Welfare, Napoli (L.68/99)",
+   "azienda": "Satispay",
+   "citta": "Napoli",
+   "luogo": "Naples, Italy | Naples | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 25000,
+    "a": 32000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 32000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Welfare aziendale",
+    "Stock option",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…tro giorno a tua scelta), con la possibilità di richiedere periodi extra di lavoro da remoto. Stipendio: €25,000 - €32,000 lordi all'anno + variabile Questi valori sono definiti sulla base di criteri oggettivi e…",
+   "url": "https://jobs.ashbyhq.com/satispay/e7882edd-6243-4951-a9a5-56abce22cd86",
+   "fonte": "ashby",
+   "pubblicato": "2026-09-22"
+  },
+  {
+   "id": "1fbwt2n",
+   "titolo": "Business Development Manager - Bergamo",
+   "azienda": "Deliveroo",
+   "citta": "Milano",
+   "luogo": "Bergamo, Italy | Milan, Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 35200,
+    "a": 44000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35200,
+    "a": 44000
+   },
+   "benefit": [
+    "Welfare aziendale",
+    "Stock option"
+   ],
+   "ccnl": {
+    "nome": "Commercio / Terziario",
+    "livello": "IV",
+    "esito": "ok",
+    "minimoAnnuo": 25434
+   },
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8202339",
+   "fonte": "greenhouse",
+   "pubblicato": "2026-09-18"
+  },
+  {
+   "id": "p4w2kj",
+   "titolo": "Anti Financial Crime Intern - Italy 🇮🇹",
+   "azienda": "Qonto",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Ibrido",
+   "contratto": "Stage",
+   "partTime": false,
+   "area": "Amministrazione e finanza",
+   "ral": {
+    "da": 8,
+    "a": 8,
+    "periodo": "ora",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 13760,
+    "a": 13760
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ps://www.linkedin.com/in/steveanavi/, Qonto has grown to 1,700 Qontoers serving over 750,000 customers across 8 European countries. We have been profitable since 2023, and we are just getting started.…",
+   "url": "https://jobs.ashbyhq.com/qonto/335426ba-3ab6-4d47-a058-5dbb14137861",
+   "fonte": "ashby",
+   "pubblicato": "2026-09-16"
+  },
+  {
+   "id": "zkizum",
+   "titolo": "Data Engineer I",
+   "azienda": "Docebo",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Biassono, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 29300,
+    "a": 39100,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 29300,
+    "a": 39100
+   },
+   "benefit": [
+    "Buoni pasto"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.ashbyhq.com/docebo/ea1d57c5-1553-49ec-b940-353bdb35e4c0",
+   "fonte": "ashby",
+   "pubblicato": "2026-09-15"
+  },
+  {
+   "id": "101ggxd",
+   "titolo": "Esperto di ADHD in età adulta",
+   "azienda": "Serenis",
+   "citta": null,
+   "luogo": "Italia | Italy",
+   "modalita": "Da remoto",
+   "contratto": "Partita IVA",
+   "partTime": true,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 40,
+    "a": 40,
+    "periodo": "ora",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 68800,
+    "a": 68800
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…, Psichiatri, Medici e Biologi nutrizionisti attentamente selezionati. - Per le sedute di assessment ricevi 40 € ciascuna, per quelle di mantenimento 30 €. Entrambe hanno una durata di 45 minuti. -…",
+   "url": "https://jobs.ashbyhq.com/serenis/4640f242-0c45-4897-ad20-45059a7f693f",
+   "fonte": "ashby",
+   "pubblicato": "2026-09-14"
+  },
+  {
+   "id": "dk33mw",
+   "titolo": "Junior Customer Care Representative (L.68/99)",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Assistenza clienti",
+   "ral": {
+    "da": 28000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 28000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…hursday + 1 of your choice), with the option to request extra remote time. Initial salary: Starting from €28,000 gross per annum This baseline is set using objective, gender-neutral criteria for the ro…",
+   "url": "https://jobs.ashbyhq.com/satispay/45484473-f8e0-4457-983e-ae0ddadbfec1",
+   "fonte": "ashby",
+   "pubblicato": "2026-09-10"
+  },
+  {
+   "id": "7fus5y",
+   "titolo": "Product Manager - Payments",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 50000,
+    "a": 70000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 50000,
+    "a": 70000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…wo days per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: €50,000 - €70,000 gross per annum This range is set using objective, gender-neutral criteria for the role'…",
+   "url": "https://jobs.ashbyhq.com/satispay/324a4022-2da1-4ef3-9f08-b02ff46a58f1",
+   "fonte": "ashby",
+   "pubblicato": "2026-09-04"
+  },
+  {
+   "id": "uuq646",
+   "titolo": "Senior Product Manager - Payments",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 68000,
+    "a": 87000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 68000,
+    "a": 87000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…two days per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: €68.000 - €87.000 gross per annum This range is set using objective, gender-neutral criteria for the role'…",
+   "url": "https://jobs.ashbyhq.com/satispay/f01e7171-d82f-47d4-b695-c9bc965a6e46",
+   "fonte": "ashby",
+   "pubblicato": "2026-09-04"
+  },
+  {
+   "id": "dq2z9s",
+   "titolo": "Functional Training Coordinator",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 35000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 35000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…Thursday + 1 of your choice), with the option to request extra remote time. Initial salary: Starting from €35,000.00 gross per annum This baseline is set using objective, gender-neutral criteria for the ro…",
+   "url": "https://jobs.ashbyhq.com/satispay/05d4af99-6eaa-415a-adc6-13872250632d",
+   "fonte": "ashby",
+   "pubblicato": "2026-08-27"
+  },
+  {
+   "id": "xnjaoj",
+   "titolo": "Senior Data Engineer",
+   "azienda": "Moneyfarm",
+   "citta": "Milano",
+   "luogo": "Milan | Metropolitan City of Milan | Italy | IT | Milan Italy | Cagliari Italy",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 45000,
+    "a": 65000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 65000
+   },
+   "benefit": [
+    "Assicurazione sanitaria"
+   ],
+   "ccnl": {
+    "nome": "Credito (bancari)"
+   },
+   "fasciaLarga": false,
+   "dove": "…ased on candidate's experience and skills, we will assign the title of Senior Data Engineer . Salary range: €45,000 – €65,000 gross/year + bonus, based on experience/competences demonstrated For this role, please u…",
+   "url": "https://apply.workable.com/moneyfarm/j/5B34AEDBBF/",
+   "fonte": "workable",
+   "pubblicato": "2026-08-07"
+  },
+  {
+   "id": "133hx0f",
+   "titolo": "Lead Software Engineer - Backend",
+   "azienda": "Moneyfarm",
+   "citta": "Milano",
+   "luogo": "Milan | Metropolitan City of Milan | Italy | IT | Milan Italy",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 65000,
+    "a": 65000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 65000,
+    "a": 65000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "Credito (bancari)"
+   },
+   "fasciaLarga": false,
+   "dove": "…tware Engineer Backend. The salary ranges for this role as follows: - Lead Software engineer- backend from €65.000 to € 80.000 gross per year plus bonus",
+   "url": "https://apply.workable.com/moneyfarm/j/6088C3156A/",
+   "fonte": "workable",
+   "pubblicato": "2026-07-31"
+  },
+  {
+   "id": "1mmkfyv",
+   "titolo": "Senior Software Engineer - Backend",
+   "azienda": "Moneyfarm",
+   "citta": "Milano",
+   "luogo": "Milan | Metropolitan City of Milan | Italy | IT | Milan Italy",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 48000,
+    "a": 48000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 48000,
+    "a": 48000
+   },
+   "benefit": [],
+   "ccnl": {
+    "nome": "Credito (bancari)"
+   },
+   "fasciaLarga": false,
+   "dove": "…Engineer — Backend. The salary ranges for this role as follows: - Senior Software Engineer — Backend from €48.000 to € 68.000 gross per year plus bonus",
+   "url": "https://apply.workable.com/moneyfarm/j/795EB5B945/",
+   "fonte": "workable",
+   "pubblicato": "2026-07-31"
+  },
+  {
+   "id": "hjhlxg",
+   "titolo": "Junior Customer Care Representative",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Assistenza clienti",
+   "ral": {
+    "da": 28000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 28000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…Thursday + 1 of your choice), with the option to request extra remote time. Initial salary: Starting from €28,000 gross per annum This baseline is set using objective, gender-neutral criteria for the ro…",
+   "url": "https://jobs.ashbyhq.com/satispay/72246089-bf9d-4ff2-a54d-75ace4594856",
+   "fonte": "ashby",
+   "pubblicato": "2026-07-21"
+  },
+  {
+   "id": "hjsilf",
+   "titolo": "Data Scientist GenAI",
+   "azienda": "Prima",
+   "citta": "Roma",
+   "luogo": "Rome | Rome | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 38000,
+    "a": 55000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 55000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/87154c84-2156-429b-9eac-86d1fe37f70f",
+   "fonte": "lever",
+   "pubblicato": "2026-07-17"
+  },
+  {
+   "id": "18nxhrf",
+   "titolo": "Senior Data Scientist GenAI",
+   "azienda": "Prima",
+   "citta": "Roma",
+   "luogo": "Rome | Rome | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 75000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 75000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/46a95b56-b979-4b61-a75a-ea3e85326415",
+   "fonte": "lever",
+   "pubblicato": "2026-07-17"
+  },
+  {
+   "id": "qcdvvo",
+   "titolo": "Lead Backend Engineer - Consumer Growth",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 51000,
+    "a": 66500,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 51000,
+    "a": 66500
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…two days per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: €51,000 - €66,500 gross per annum This range is set using objective, gender-neutral criteria for the role's…",
+   "url": "https://jobs.ashbyhq.com/satispay/47b4fbeb-c796-478b-8645-d25686e084bb",
+   "fonte": "ashby",
+   "pubblicato": "2026-07-15"
+  },
+  {
+   "id": "1smd8js",
+   "titolo": "Senior Backend Software Engineer - Consumer Growth",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 51000,
+    "a": 66500,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 51000,
+    "a": 66500
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…two days per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: €51,000 - €66,500 gross per annum This range is set using objective, gender-neutral criteria for the role's…",
+   "url": "https://jobs.ashbyhq.com/satispay/794356e3-dcd9-4fdc-863a-f703feaf148c",
+   "fonte": "ashby",
+   "pubblicato": "2026-07-15"
+  },
+  {
+   "id": "14f4w5g",
+   "titolo": "Software Engineer, Backend (L. 68/99)",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 38000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 38000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…eek in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: starting from €38,000 gross per annum This range is set using objective, gender-neutral criteria for the role'…",
+   "url": "https://jobs.ashbyhq.com/satispay/01a49e81-494b-4b54-84c9-2b2c1c8690d0",
+   "fonte": "ashby",
+   "pubblicato": "2026-07-10"
+  },
+  {
+   "id": "1agi4li",
+   "titolo": "Senior Data Engineer",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 66000,
+    "a": 66000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 66000,
+    "a": 66000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ys per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: up to €66,000 gross per annum. This range is set using objective, gender-neutral criteria for the role…",
+   "url": "https://jobs.ashbyhq.com/satispay/4f6b75ff-8209-4639-a408-daab23fc3b41",
+   "fonte": "ashby",
+   "pubblicato": "2026-07-10"
+  },
+  {
+   "id": "nfwf0v",
+   "titolo": "Data Scientist",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 60000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 60000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/1b650a6c-4649-43f4-854b-a3decfb9a006",
+   "fonte": "lever",
+   "pubblicato": "2026-06-30"
+  },
+  {
+   "id": "bfxho3",
+   "titolo": "Math, Physics & Engineering Graduates",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 60000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 60000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/d341a739-5627-4eec-9680-1812cf2fa9f9",
+   "fonte": "lever",
+   "pubblicato": "2026-06-30"
+  },
+  {
+   "id": "ox3ejn",
+   "titolo": "Quantitative Analyst (Math, Physics & Engineering degrees)",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 60000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 60000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/35172e3e-2472-45c3-86c9-b0dd86fb2bf7",
+   "fonte": "lever",
+   "pubblicato": "2026-06-30"
+  },
+  {
+   "id": "n74qwc",
+   "titolo": "Market Development Partner - Welfare (L.68/99)",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 25000,
+    "a": 37000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 37000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Welfare aziendale",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…n-office (Tuesday and Thursday + 1 of your choice), with the option to request extra remote time. Salary: €25,000 - €37,000 gross per annum + variable. This range is set using objective, gender-neutral criteria…",
+   "url": "https://jobs.ashbyhq.com/satispay/64c940b5-4dc6-4e3b-a26b-28ec7c2af0ab",
+   "fonte": "ashby",
+   "pubblicato": "2026-06-29"
+  },
+  {
+   "id": "11g9s3w",
+   "titolo": "Product Lead - Business Domain",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 68000,
+    "a": 87000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 68000,
+    "a": 87000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…two days per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: €68,000 - €87,000 gross per annum This range is set using objective, gender-neutral criteria for the role'…",
+   "url": "https://jobs.ashbyhq.com/satispay/79f982d4-60d1-4165-99b8-162c772518e0",
+   "fonte": "ashby",
+   "pubblicato": "2026-06-23"
+  },
+  {
+   "id": "krgylr",
+   "titolo": "Software / Machine Learning Engineer",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/6f896e1c-3d1e-4f74-a5fb-5ae5ffc04c7b",
+   "fonte": "lever",
+   "pubblicato": "2026-06-22"
+  },
+  {
+   "id": "18ml76g",
+   "titolo": "Inside Business Developer B2B - Milano",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 25000,
+    "a": 37000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 37000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Welfare aziendale",
+    "Stock option",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ltro giorno a tua scelta), con la possibilità di richiedere periodi extra di lavoro da remoto. Stipendio: €25,000 - €37,000 lordi all'anno (+ variabile) Questi valori sono definiti sulla base di criteri oggettiv…",
+   "url": "https://jobs.ashbyhq.com/satispay/5ee73f71-9077-47bd-9674-d9b94c7f8808",
+   "fonte": "ashby",
+   "pubblicato": "2026-06-16"
+  },
+  {
+   "id": "n6q4sc",
+   "titolo": "Software Engineer III, Backend - Consumer Payment & Services Domain",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 45000,
+    "a": 53000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 53000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…two days per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: €45,000 - €53,000 gross per annum This range is set using objective, gender-neutral criteria for the role's…",
+   "url": "https://jobs.ashbyhq.com/satispay/f97f126b-a3db-41ce-bf91-63f8f4400cda",
+   "fonte": "ashby",
+   "pubblicato": "2026-06-16"
+  },
+  {
+   "id": "zz69ji",
+   "titolo": "Senior Account Executive, Corporate Welfare",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Vendite",
+   "ral": {
+    "da": 60000,
+    "a": null,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 60000,
+    "a": 60000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Welfare aziendale",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…day and Thursday + 1 of your choice), with the option to request extra remote time. Salary: starting from €60,000 gross per annum + variable This range is set using objective, gender-neutral criteria fo…",
+   "url": "https://jobs.ashbyhq.com/satispay/8f8cc48c-a4cd-42d3-83a7-e664e2af7186",
+   "fonte": "ashby",
+   "pubblicato": "2026-06-04"
+  },
+  {
+   "id": "cj40bb",
+   "titolo": "AML Analyst- Italian Market (First line of defense, transaction monitoring)",
+   "azienda": "Qonto",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Amministrazione e finanza",
+   "ral": {
+    "da": 8,
+    "a": 8,
+    "periodo": "ora",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 13760,
+    "a": 13760
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ps://www.linkedin.com/in/steveanavi/, Qonto has grown to 1,700 Qontoers serving over 750,000 customers across 8 European countries. We have been profitable since 2023, and we are just getting started.…",
+   "url": "https://jobs.ashbyhq.com/qonto/5ee33bac-c852-4aaf-84b0-c1f40418b0c1",
+   "fonte": "ashby",
+   "pubblicato": "2026-05-27"
+  },
+  {
+   "id": "1fxkrwd",
+   "titolo": "Psichiatra online",
+   "azienda": "Serenis",
+   "citta": null,
+   "luogo": "Italia | Italy",
+   "modalita": "Da remoto",
+   "contratto": "Partita IVA",
+   "partTime": true,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 3500,
+    "a": 3500,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45500,
+    "a": 45500
+   },
+   "benefit": [],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…apeuti specializzati, Psichiatri e Biologi nutrizionisti attentamente selezionati. - Potrai guadagnare 3000-3500 € al mese con un impegno part-time di circa 10 ore settimanali, ma anche di più o di meno…",
+   "url": "https://jobs.ashbyhq.com/serenis/858a5068-1e52-4565-99f5-5cf39f3302e7",
+   "fonte": "ashby",
+   "pubblicato": "2026-05-26"
+  },
+  {
+   "id": "123r337",
+   "titolo": "Data Scientist GenAI",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 38000,
+    "a": 55000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 55000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/b1d718c7-bf92-44de-8607-13c5c4005cc0",
+   "fonte": "lever",
+   "pubblicato": "2026-05-22"
+  },
+  {
+   "id": "9u5z3q",
+   "titolo": "Sales Development Representative - Welfare, Napoli",
+   "azienda": "Satispay",
+   "citta": "Napoli",
+   "luogo": "Naples, Italy | Naples | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 25000,
+    "a": 32000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 32000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Welfare aziendale",
+    "Stock option",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…ltro giorno a tua scelta), con la possibilità di richiedere periodi extra di lavoro da remoto. Stipendio: €25,000 - €32,000 lordi all'anno + variabile Questi valori sono definiti sulla base di criteri oggettivi e…",
+   "url": "https://jobs.ashbyhq.com/satispay/f4949d38-65a1-43e6-9c8d-bc93dd333d1e",
+   "fonte": "ashby",
+   "pubblicato": "2026-05-19"
+  },
+  {
    "id": "q445d6",
    "titolo": "Account Executive - Italy (Milano)",
    "azienda": "Foresea Technologies",
@@ -1777,6 +6135,76 @@
    "url": "https://jobs.lever.co/foresea-technologies/d8b2b1f5-0dd2-46e7-a43f-f7fbb7ffce66",
    "fonte": "lever",
    "pubblicato": "2026-05-18"
+  },
+  {
+   "id": "1vw10y0",
+   "titolo": "Senior Backend Software Engineer - Core Domain",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 51000,
+    "a": 66500,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 51000,
+    "a": 66500
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…two days per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: €51,000 - €66,500 gross per annum This range is set using objective, gender-neutral criteria for the role's…",
+   "url": "https://jobs.ashbyhq.com/satispay/8b74b5c9-3798-40ff-9fa7-9db74e54c2aa",
+   "fonte": "ashby",
+   "pubblicato": "2026-05-06"
+  },
+  {
+   "id": "1xiiedf",
+   "titolo": "Machine Learning Engineer",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/52508aab-f4fd-4463-b38f-c94c256028bc",
+   "fonte": "lever",
+   "pubblicato": "2026-05-06"
   },
   {
    "id": "12fa4x2",
@@ -1812,34 +6240,822 @@
    "pubblicato": "2026-04-30"
   },
   {
-   "id": "1imed7e",
-   "titolo": "Internship - Business Development Intern",
-   "azienda": "Foresea Technologies",
+   "id": "pr6qsc",
+   "titolo": "Software Engineer III, Backend - Consumer Growth Domain",
+   "azienda": "Satispay",
    "citta": "Milano",
-   "luogo": "Milan | Milan | IT",
-   "modalita": "In sede",
-   "contratto": "Stage",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
    "partTime": false,
    "area": "Tecnologia",
    "ral": {
-    "da": 8,
-    "a": 8,
-    "periodo": "ora",
+    "da": 45000,
+    "a": 53000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 53000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…two days per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: €45,000 - €53,000 gross per annum This range is set using objective, gender-neutral criteria for the role's…",
+   "url": "https://jobs.ashbyhq.com/satispay/f1e38957-2927-41d6-8e77-dcf77b498931",
+   "fonte": "ashby",
+   "pubblicato": "2026-04-09"
+  },
+  {
+   "id": "1jo2t6s",
+   "titolo": "Software Engineer III, Backend - Core Domain",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 45000,
+    "a": 53000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 53000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…two days per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: €45,000 - €53,000 gross per annum This range is set using objective, gender-neutral criteria for the role's…",
+   "url": "https://jobs.ashbyhq.com/satispay/cdbd208a-2e6f-46ab-ae46-f9edc5f1d4c1",
+   "fonte": "ashby",
+   "pubblicato": "2026-04-09"
+  },
+  {
+   "id": "uqeji7",
+   "titolo": "Wealth Advisor",
+   "azienda": "Moneyfarm",
+   "citta": "Milano",
+   "luogo": "Milan | Metropolitan City of Milan | Italy | IT | Milan Italy",
+   "modalita": "Ibrido",
+   "contratto": "Indeterminato",
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 33000,
+    "a": 33000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 33000,
+    "a": 33000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Assicurazione sanitaria"
+   ],
+   "ccnl": {
+    "nome": "Credito (bancari)"
+   },
+   "fasciaLarga": false,
+   "dove": "…h our career ladder, we will apply CCNL Credito with a estimated base salary (RAL) for this role ranges from €33.000 to € 42.000 gross per year plus bonus, commensurate with the candidate's experience and s…",
+   "url": "https://apply.workable.com/moneyfarm/j/32B82FA748/",
+   "fonte": "workable",
+   "pubblicato": "2026-04-02"
+  },
+  {
+   "id": "1xv254v",
+   "titolo": "Senior Data Scientist GenAI",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 75000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 75000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/7012c267-754d-4677-91b8-7aae0d19daa7",
+   "fonte": "lever",
+   "pubblicato": "2026-03-23"
+  },
+  {
+   "id": "x3yl94",
+   "titolo": "Backend Tech Lead - Business Domain",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 51000,
+    "a": 66500,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 51000,
+    "a": 66500
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Welfare aziendale",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…two days per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: €51,000 - €66,500 gross per annum This range is set using objective, gender-neutral criteria for the role'…",
+   "url": "https://jobs.ashbyhq.com/satispay/424a7547-f4ba-4dc6-acd1-9b0da74872fd",
+   "fonte": "ashby",
+   "pubblicato": "2026-03-18"
+  },
+  {
+   "id": "ue766b",
+   "titolo": "Cyber Security Governance Specialist",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 40000,
+    "a": 50000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 50000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/47cfe444-120e-477f-b169-6dff57383874",
+   "fonte": "lever",
+   "pubblicato": "2026-01-20"
+  },
+  {
+   "id": "3ln2w",
+   "titolo": "Software Engineer III, Backend - Business Domain",
+   "azienda": "Satispay",
+   "citta": "Milano",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 45000,
+    "a": 53000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": null,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 53000
+   },
+   "benefit": [
+    "Buoni pasto",
+    "Stock option",
+    "Orario flessibile",
+    "Supporto psicologico",
+    "Ferie extra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": "…two days per week in-office (Tuesday and Thursday), with the option to request extra remote time. Salary: €45,000 - €53,000 gross per annum This range is set using objective, gender-neutral criteria for the role's…",
+   "url": "https://jobs.ashbyhq.com/satispay/45744663-4768-48d1-81c9-218eb54a2027",
+   "fonte": "ashby",
+   "pubblicato": "2026-01-07"
+  },
+  {
+   "id": "eh3czh",
+   "titolo": "Psicoterapeuta (online e/o in studio)",
+   "azienda": "Serenis",
+   "citta": null,
+   "luogo": "Italia | Italy",
+   "modalita": "Da remoto",
+   "contratto": "Partita IVA",
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": null,
+    "a": 2700,
+    "periodo": "mese",
     "tipo": "non indicato",
     "mensilita": null,
     "dichiarata": "testo dell’annuncio"
    },
    "ralAnnua": {
-    "da": 13760,
-    "a": 13760
+    "da": 35100,
+    "a": 35100
    },
    "benefit": [],
    "ccnl": null,
    "fasciaLarga": false,
-   "dove": "…an (Duomo) with an breathtaking terrace 🚌 Commuter benefits (Tundr mobility card) 🍽 Lunch voucher valued at 8€ per day worked (Edenred) Still not convinced? 🤔 Discover our story, our product, our…",
-   "url": "https://jobs.lever.co/foresea-technologies/5d934e8b-dda0-41d6-89ec-d298cbd498a2",
+   "dove": "…oterapeuti specializzati, Psichiatri e Biologi nutrizionisti attentamente selezionati. - Guadagnerai fino a 2700 € al mese, ma anche di più o di meno in base alle ore che metterai a disposizione. - Po…",
+   "url": "https://jobs.ashbyhq.com/serenis/be380b23-e49d-42f0-b47a-7ad048c41de9",
+   "fonte": "ashby",
+   "pubblicato": "2025-11-05"
+  },
+  {
+   "id": "1lorqjz",
+   "titolo": "Junior Software Engineer",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 30000,
+    "a": 55000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 55000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/8fdcea19-8d0d-4d68-a348-429c13f692f8",
    "fonte": "lever",
-   "pubblicato": "2025-11-04"
+   "pubblicato": "2025-09-22"
+  },
+  {
+   "id": "j3x1vf",
+   "titolo": "Talent Acquisition Partner",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Persone e HR",
+   "ral": {
+    "da": 26000,
+    "a": 33000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 26000,
+    "a": 33000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/a4a516bf-3bfe-4e59-96e3-60d877736a70",
+   "fonte": "lever",
+   "pubblicato": "2025-08-26"
+  },
+  {
+   "id": "196qpqf",
+   "titolo": "Senior Python Engineer – ML Platform",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | Madrid | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/627956ce-b197-4125-8e54-90ba6441a328",
+   "fonte": "lever",
+   "pubblicato": "2025-08-12"
+  },
+  {
+   "id": "hn8hi3",
+   "titolo": "Senior Data Engineer",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/1211d8cc-cda2-4a65-9743-cab60f83a8b1",
+   "fonte": "lever",
+   "pubblicato": "2025-05-23"
+  },
+  {
+   "id": "crftzr",
+   "titolo": "Software/Data Engineer",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/ec5a1282-4168-47fe-b9b0-4a92e43165b3",
+   "fonte": "lever",
+   "pubblicato": "2025-05-23"
+  },
+  {
+   "id": "1pxhq4z",
+   "titolo": "Software Engineer - Riservato iscritti ART.1 L. 68/99",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/9cc64db4-e48c-4248-b6cb-d2ff0aa1965e",
+   "fonte": "lever",
+   "pubblicato": "2025-05-09"
+  },
+  {
+   "id": "svr4yb",
+   "titolo": "Data Software Engineer",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/ccacdc20-430a-4086-b85c-a8f3e5d68418",
+   "fonte": "lever",
+   "pubblicato": "2025-05-08"
+  },
+  {
+   "id": "118gc1z",
+   "titolo": "DevOps Engineer",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/2f486d8e-d9ee-4eb9-b04f-cdcbfb4889b3",
+   "fonte": "lever",
+   "pubblicato": "2025-03-27"
+  },
+  {
+   "id": "15396jf",
+   "titolo": "Senior Python Software Engineer",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/77dc9214-4ed8-470e-93b0-4de8bbb1ccc4",
+   "fonte": "lever",
+   "pubblicato": "2025-02-11"
+  },
+  {
+   "id": "1wyvueb",
+   "titolo": "Senior Machine Learning Engineer",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/c203c2f7-0ff7-4c09-b017-544d43894113",
+   "fonte": "lever",
+   "pubblicato": "2024-09-18"
+  },
+  {
+   "id": "105dmtz",
+   "titolo": "Senior Site Reliability Engineer",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/be717350-6cd6-41aa-9c67-24021056d32c",
+   "fonte": "lever",
+   "pubblicato": "2024-07-12"
+  },
+  {
+   "id": "wofic3",
+   "titolo": "Claims Handler - Riservato iscritti ART.1 L. 68/99",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 26200,
+    "a": 26200,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 26200,
+    "a": 26200
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/42e96432-b766-4cc8-9576-4837822e70fa",
+   "fonte": "lever",
+   "pubblicato": "2024-04-11"
+  },
+  {
+   "id": "1mlkjxn",
+   "titolo": "Data Engineer",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Da remoto",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 55000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 85000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra",
+    "Supporto psicologico"
+   ],
+   "ccnl": null,
+   "fasciaLarga": true,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/d54ed35b-57ac-4689-ae55-32e184852797",
+   "fonte": "lever",
+   "pubblicato": "2024-04-11"
+  },
+  {
+   "id": "1bxw4jv",
+   "titolo": "Liquidatore Sinistri - Riservato iscritti ART.1 L. 68/99",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 30000,
+    "a": 42000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 42000
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/f9f596ff-91f8-4185-8e2c-2f9a7d04049d",
+   "fonte": "lever",
+   "pubblicato": "2024-04-11"
+  },
+  {
+   "id": "9kbhk7",
+   "titolo": "Junior Claims Handler - Academy",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 24400,
+    "a": 24400,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 24400,
+    "a": 24400
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/0cb63ae3-9dde-4c19-97ae-695da9f9a306",
+   "fonte": "lever",
+   "pubblicato": "2024-04-10"
+  },
+  {
+   "id": "1lug6cv",
+   "titolo": "Claims Handler",
+   "azienda": "Prima",
+   "citta": "Milano",
+   "luogo": "Milan | Milan | IT",
+   "modalita": "Ibrido",
+   "contratto": null,
+   "partTime": false,
+   "area": "Tecnologia",
+   "ral": {
+    "da": 26200,
+    "a": 26200,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 26200,
+    "a": 26200
+   },
+   "benefit": [
+    "Assicurazione sanitaria",
+    "Palestra"
+   ],
+   "ccnl": null,
+   "fasciaLarga": false,
+   "dove": null,
+   "url": "https://jobs.eu.lever.co/prima/69f53091-2c7c-4ec1-9d4b-4e0e3cd5fd1a",
+   "fonte": "lever",
+   "pubblicato": "2024-04-09"
   }
  ]
 }

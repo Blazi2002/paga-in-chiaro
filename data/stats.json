@@ -1,14 +1,14 @@
 {
  "aggiornato": "2026-12-15",
- "letti": 145,
- "inItalia": 67,
- "conRal": 58,
- "quotaConRal": 87,
+ "letti": 692,
+ "inItalia": 246,
+ "conRal": 211,
+ "quotaConRal": 86,
  "scarti": {
   "cifra non plausibile": 1,
-  "fuori Italia": 78,
-  "senza RAL": 7,
-  "solo netto": 1
+  "fuori Italia": 446,
+  "senza RAL": 30,
+  "solo netto": 3
  },
  "fonti": [
   {
@@ -35,7 +35,7 @@
   {
    "nome": "Ali Professional",
    "ats": "workable",
-   "letti": 60
+   "letti": 100
   },
   {
    "nome": "ESW",
@@ -57,6 +57,51 @@
    "ats": "greenhouse",
    "letti": 0,
    "errore": "fetch failed"
+  },
+  {
+   "nome": "Satispay",
+   "ats": "ashby",
+   "letti": 80
+  },
+  {
+   "nome": "Prima",
+   "ats": "lever",
+   "letti": 91
+  },
+  {
+   "nome": "Moneyfarm",
+   "ats": "workable",
+   "letti": 10
+  },
+  {
+   "nome": "Musixmatch",
+   "ats": "lever",
+   "letti": 6
+  },
+  {
+   "nome": "Docebo",
+   "ats": "ashby",
+   "letti": 40
+  },
+  {
+   "nome": "Serenis",
+   "ats": "ashby",
+   "letti": 3
+  },
+  {
+   "nome": "Qonto",
+   "ats": "ashby",
+   "letti": 60
+  },
+  {
+   "nome": "Deliveroo",
+   "ats": "greenhouse",
+   "letti": 187
+  },
+  {
+   "nome": "Nozomi Networks",
+   "ats": "greenhouse",
+   "letti": 30
   }
  ]
 }
