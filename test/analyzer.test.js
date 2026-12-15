@@ -1,0 +1,134 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { analizza, parseNumero, emailRichiestaRal } from '../src/analyzer.js';
+
+const close = (a, b) => Math.abs(a - b) < 0.01;
+
+test('numeri all’italiana', () => {
+  assert.equal(parseNumero('30.000'), 30000);
+  assert.equal(parseNumero('1.646,17'), 1646.17);
+  assert.equal(parseNumero('23.500'), 23500);
+  assert.equal(parseNumero('35', true), 35000);
+  assert.equal(parseNumero('10,50'), 10.5);
+});
+
+test('RAL secca con CCNL senza livello', () => {
+  const r = analizza('Inserimento diretto a tempo indeterminato (CCNL Metalmeccanico) con RAL di € 35.000.');
+  assert.equal(r.bollino, 'verde');
+  assert.equal(r.cifra.da, 35000);
+  assert.equal(r.cifra.periodo, 'anno');
+  assert.equal(r.ccnl.id, 'metalmeccanico');
+  assert.equal(r.ccnl.livello, null);
+});
+
+test('retribuzione mensile per 13 mensilità', () => {
+  const r = analizza('Si offre: Contratto con inquadramento secondo il CCNL Panificazione, con una retribuzione lorda mensile di 1.646,17 € per 13 mensilità.');
+  assert.equal(r.bollino, 'verde');
+  assert.ok(close(r.cifra.da, 1646.17));
+  assert.equal(r.cifra.periodo, 'mese');
+  assert.equal(r.cifra.tipo, 'lordo');
+  assert.equal(r.cifra.mensilita, 13);
+  assert.equal(r.ccnl.conTabella, false);
+  assert.ok(r.note.some((n) => n.includes('Panificazione')));
+});
+
+test('fascia RAL normale', () => {
+  const r = analizza('Inquadramento: Contratto di assunzione tempo indeterminato CCNL Commercio RAL 40.000 - 50.000 Orario di Lavoro: Full Time');
+  assert.equal(r.bollino, 'verde');
+  assert.equal(r.cifra.da, 40000);
+  assert.equal(r.cifra.a, 50000);
+});
+
+test('fascia troppo larga', () => {
+  const r = analizza('Progetto enterprise con lunga visibilità. RAL indicativa: € 30.000 – €48.000. Modalità di lavoro ibrida.');
+  assert.equal(r.bollino, 'giallo');
+  assert.equal(r.cifra.a, 48000);
+});
+
+test('solo tetto massimo', () => {
+  const r = analizza('Contratto a tempo indeterminato, pacchetto economico con RAL indicativamente fino a 55.000€ e auto aziendale.');
+  assert.equal(r.bollino, 'giallo');
+  assert.equal(r.cifra.da, null);
+  assert.equal(r.cifra.a, 55000);
+});
+
+test('formati con la k', () => {
+  assert.deepEqual([analizza('Offriamo RAL 30/35k e buoni pasto, sede Milano.').cifra.da, analizza('Offriamo RAL 30/35k e buoni pasto, sede Milano.').cifra.a], [30000, 35000]);
+  assert.equal(analizza('Contratto diretto in azienda. RAL: 22 K. Full time.').cifra.da, 22000);
+  assert.equal(analizza('Assunzione a tempo determinato di un anno; RAL 28-35K. Orario full time.').cifra.da, 28000);
+});
+
+test('sotto il minimo del CCNL Commercio', () => {
+  const r = analizza('Magazziniere\nCCNL Commercio, IV livello, full time 40 ore settimanali. RAL 23.500 €.');
+  assert.equal(r.ccnl.livello, 'IV');
+  assert.equal(r.confronto.esito, 'sotto');
+  assert.equal(r.bollino, 'rosso');
+  assert.equal(r.sottoMinimo, true);
+  assert.ok(close(r.confronto.minimo, 1816.68 * 14));
+  assert.ok(r.confronto.differenza < -1900);
+});
+
+test('Confesercenti riconosciuto ma senza tabella', () => {
+  const r = analizza('Tempo determinato con scopo assuntivo CCNL COMMERCIO - CONFESERCENTI - CNEL HO12, livello IV, RAL indicativa per full time 23.500. Sede di lavoro: Genova.');
+  assert.equal(r.ccnl.conTabella, false);
+  assert.equal(r.cifra.da, 23500);
+  assert.equal(r.confronto, null);
+});
+
+test('nessuna cifra e formule vaghe: rosso', () => {
+  const r = analizza('Cerchiamo addetto vendite. Retribuzione commisurata all’esperienza. Ambiente giovane e dinamico. Pubblicato il 15/12/2026 ai sensi del D.Lgs. 96/2026.');
+  assert.equal(r.bollino, 'rosso');
+  assert.equal(r.cifra, null);
+  assert.ok(r.vaghe.length > 0);
+  assert.match(r.vaghe[0], /esperienza/);
+});
+
+test('contratto e livello senza cifra: giallo con stima', () => {
+  const r = analizza('Operaio specializzato. CCNL Metalmeccanico industria, livello C2, retribuzione in linea con il CCNL.');
+  assert.equal(r.bollino, 'giallo');
+  assert.equal(r.confronto.esito, 'stima');
+  assert.ok(close(r.confronto.minimi.anno, 2064.88 * 13));
+});
+
+test('part-time con ore: minimo riproporzionato', () => {
+  const r = analizza('Commessa part time 20 ore settimanali, CCNL Commercio V livello, 900 € lordi al mese.');
+  assert.equal(r.cifra.periodo, 'mese');
+  assert.equal(r.confronto.partTime, 20);
+  assert.ok(close(r.confronto.minimo, 1689.63 / 2));
+  assert.equal(r.confronto.esito, 'ok');
+});
+
+test('cifra netta: giallo', () => {
+  const r = analizza('Cameriere per ristorante in centro. Stipendio 1.500 € netti al mese, vitto incluso.');
+  assert.equal(r.bollino, 'giallo');
+  assert.equal(r.cifra.tipo, 'netto');
+});
+
+test('paga oraria', () => {
+  const r = analizza('Addetto pulizie, 10 €/ora lordi, turni mattutini.');
+  assert.equal(r.cifra.periodo, 'ora');
+  assert.equal(r.cifra.da, 10);
+});
+
+test('fascia mensile', () => {
+  const r = analizza('Operatore call center, compenso 800 - 1.200 €/mese più incentivi.');
+  assert.equal(r.cifra.periodo, 'mese');
+  assert.equal(r.bollino, 'verde');
+});
+
+test('tirocinio: niente confronto', () => {
+  const r = analizza('Stage di 6 mesi in ufficio marketing, rimborso spese 800 € al mese. CCNL Commercio III livello per eventuale assunzione.');
+  assert.equal(r.confronto, null);
+  assert.ok(r.note.some((n) => n.includes('tirocinio')));
+});
+
+test('altro contratto riconosciuto', () => {
+  const r = analizza('Addetto vendita, inserimento in somministrazione con stipendio fisso, 5 Livello Ccnl telecomunicazioni. Orario full time.');
+  assert.ok(r.note.some((n) => n.includes('Telecomunicazioni')));
+});
+
+test('email per chiedere la RAL', () => {
+  const t = emailRichiestaRal('Addetto vendite\nRetribuzione commisurata all’esperienza.');
+  assert.ok(t.includes('“Addetto vendite”'));
+  assert.ok(t.includes('D.Lgs. 96/2026'));
+});

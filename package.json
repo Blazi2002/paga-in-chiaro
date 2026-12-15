@@ -1,0 +1,16 @@
+{
+  "name": "paga-in-chiaro",
+  "version": "0.1.0",
+  "description": "Controlla se un annuncio di lavoro dice quanto paga e se la cifra rispetta il minimo del contratto collettivo. Tutto nel browser, senza account.",
+  "type": "module",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "node scripts/build.mjs",
+    "start": "npx --yes serve@14.2.4 ."
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

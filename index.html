@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paga in chiaro</title>
+<meta name="claude:search" content="Strumento che controlla un annuncio di lavoro italiano: incolli il testo e ottieni un bollino verde, giallo o rosso sulla trasparenza dello stipendio, più il confronto con il minimo del contratto collettivo. Funziona tutto nel browser, senza account. Simile a un validatore o a un semaforo per annunci di lavoro.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Incolla un annuncio di lavoro: ti diciamo se dice quanto paga e se la cifra rispetta il minimo del contratto collettivo. Tutto nel tuo browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#000,#f2f2f2);--grey:light-dark(#6b6b6b,#9a9a9a);
+  --rule:light-dark(#000,#f2f2f2);--soft:light-dark(#f1f1f1,#1c1c1c);
+  --red:#e4002b;--green:light-dark(#00843d,#1fb25a);--amber:light-dark(#c98a00,#f2b200);
+  --mark:light-dark(#ffe08a,#5a4300)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;font-variation-settings:"wdth" 100;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,.num{font-family:Archivo,"Helvetica Neue",Arial,sans-serif;font-variation-settings:"wdth" 112;font-weight:800;letter-spacing:-.01em}
+h1{font-size:clamp(40px,7vw,76px);line-height:1;margin:0}
+header .wrap{border-top:10px solid var(--rule);padding-top:20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
+header p{margin:0;font-size:18px;max-width:34em}
+header small{display:block;color:var(--grey);font-size:14px;margin-top:8px}
+main .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+label{font-weight:700;display:block;margin-bottom:8px}
+textarea{width:100%;min-height:340px;resize:vertical;font:16px/1.5 Archivo,Arial,sans-serif;color:var(--ink);background:var(--soft);border:2px solid var(--rule);border-radius:0;padding:14px}
+textarea:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.chips span{color:var(--grey);font-size:14px;align-self:center;margin-right:4px}
+button{font:600 15px/1 Archivo,Arial,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;border-radius:0}
+button:hover{background:var(--soft)}
+button.primary{background:var(--ink);color:var(--bg)}
+button.primary:hover{background:var(--red);border-color:var(--red);color:#fff}
+.actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.hint{color:var(--grey);font-size:14px;margin:8px 0 0}
+#out{border-top:10px solid var(--rule);padding-top:20px}
+.verdict{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+.disc{width:clamp(84px,12vw,120px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px;font-variation-settings:"wdth" 112}
+.disc.verde{background:var(--green)}.disc.giallo{background:var(--amber);color:#000}.disc.rosso{background:var(--red)}.disc.vuoto{background:var(--soft);color:var(--grey)}
+.verdict h2{font-size:clamp(28px,4vw,44px);line-height:1.05;margin:0 0 8px}
+.verdict ul{margin:0;padding-left:18px}
+section.blk{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:20px;border-top:2px solid var(--rule);margin-top:28px;padding-top:16px}
+section.blk h3{margin:0;font-size:16px}
+.num{font-size:clamp(36px,6vw,64px);line-height:1;display:block}
+.sub{color:var(--grey);font-size:14px}
+.excerpt{background:var(--soft);padding:10px 12px;margin:12px 0 0;font-size:15px}
+mark{background:var(--mark);color:inherit;padding:0 2px}
+.bars{display:grid;gap:12px;margin-top:4px}
+.bar b{display:block;font-weight:600;font-size:14px;margin-bottom:4px}
+.track{height:28px;background:var(--soft);position:relative}
+.fill{height:100%;background:var(--ink)}
+.fill.min{background:transparent;border:2px dashed var(--grey)}
+.fill.sotto{background:var(--red)}
+.esito{font-size:20px;font-weight:700;margin:12px 0 0}
+.esito.sotto{color:var(--red)}
+.notes{margin:0;padding-left:18px}
+.notes li+li{margin-top:6px}
+pre.mail{white-space:pre-wrap;font:15px/1.5 Archivo,Arial,sans-serif;background:var(--soft);padding:14px;margin:0 0 10px}
+.small{font-size:13px;color:var(--grey)}
+footer .wrap{border-top:2px solid var(--rule);padding-top:16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;font-size:14px}
+footer h3{font-size:14px;margin:0 0 6px}
+footer p{margin:0 0 8px}
+footer a{color:inherit}
+@media(max-width:860px){main .wrap,header .wrap{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr)}textarea{min-height:220px}}
+@media(max-width:520px){section.blk{grid-template-columns:minmax(0,1fr);gap:8px}.verdict{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){#out.fresh{animation:in .25s ease-out}@keyframes in{from{opacity:.4}to{opacity:1}}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <h1>Paga in chiaro</h1>
+    <div>
+      <p>Incolla un annuncio di lavoro: ti diciamo se dice quanto paga e se la cifra rispetta il minimo del contratto collettivo.</p>
+      <small>Funziona tutto nel tuo browser. Niente account, niente dati inviati.</small>
+    </div>
+  </div>
+</header>
+
+<main class="band" style="padding-top:0">
+  <div class="wrap">
+    <form id="form">
+      <label for="annuncio">Testo dell’annuncio</label>
+      <textarea id="annuncio" spellcheck="false" placeholder="Incolla qui tutto il testo dell’annuncio, comprese le righe su contratto e retribuzione."></textarea>
+      <div class="chips" id="esempi"><span>Prova un esempio:</span></div>
+      <p class="hint">Gli esempi sono annunci inventati.</p>
+      <div class="actions">
+        <button class="primary" type="submit" id="analizza">Controlla l’annuncio</button>
+        <button type="button" id="svuota">Svuota</button>
+      </div>
+    </form>
+    <div id="out" aria-live="polite"></div>
+  </div>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <h3>Cosa dice la legge</h3>
+      <p>Dal 7 giugno 2026 il D.Lgs. 96/2026 chiede a ogni datore di lavoro di indicare la retribuzione iniziale o la fascia prevista, nell’annuncio o comunque prima del primo colloquio. Vale per tutte le aziende, a prescindere dalla dimensione.</p>
+    </div>
+    <div>
+      <h3>Come funziona</h3>
+      <p>Il controllo legge il testo e cerca cifre, contratto collettivo e livello. Il confronto usa i minimi del contratto per un tempo pieno, senza scatti né superminimi. Per ora abbiamo le tabelle di Commercio (Confcommercio) e Metalmeccanico industria.</p>
+    </div>
+    <div>
+      <h3>Limiti</h3>
+      <p>È uno strumento informativo, non una consulenza legale. La lettura automatica può sbagliare: controlla sempre il testo originale. Le tabelle vanno verificate sul testo ufficiale del contratto.</p>
+      <p class="small">Progetto open source, licenza AGPL-3.0.</p>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
