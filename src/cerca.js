@@ -7,19 +7,23 @@ const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-
 let DATI = { annunci: [] };
 let STATO = { q: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti' };
 const aperti = new Set();
+const PAGINA = 24;
+let mostrati = PAGINA;
 
 function cifraGrande(a) {
   const r = a.ral;
-  if (r.periodo === 'anno') {
-    const da = r.da ?? r.a;
-    const fino = r.a ?? r.da;
-    const testo = da === fino ? kappa(da) : `${kappa(da).replace('K', '')}–${kappa(fino)}`;
-    const sotto = r.tipo === 'non indicato' ? 'all’anno, lordo o netto non indicato' : 'RAL lorda annua';
-    return { testo, sotto };
-  }
-  const val = r.da === r.a || r.a == null ? euro(r.da ?? r.a) : `${euro(r.da).replace(' €', '')}–${euro(r.a)}`;
-  if (r.periodo === 'mese') return { testo: val, sotto: `lordi al mese${r.mensilita ? `, ${r.mensilita} mensilità` : ''}` };
-  return { testo: val, sotto: 'lordi all’ora' };
+  const anno = r.periodo === 'anno';
+  const f = (v) => (anno ? kappa(v) : euro(v));
+  let testo;
+  if (r.da == null) testo = `fino a ${f(r.a)}`;
+  else if (r.a == null) testo = `da ${f(r.da)}`;
+  else if (r.da === r.a) testo = f(r.da);
+  else testo = anno ? `${kappa(r.da).replace('K', '')}–${kappa(r.a)}` : `${euro(r.da).replace(' €', '')}–${euro(r.a)}`;
+  let sotto;
+  if (anno) sotto = r.tipo === 'non indicato' ? 'all’anno, lordo o netto non indicato' : 'RAL lorda annua';
+  else if (r.periodo === 'mese') sotto = `${r.tipo === 'non indicato' ? 'al mese' : 'lordi al mese'}${r.mensilita ? `, ${r.mensilita} mensilità` : ''}`;
+  else sotto = r.tipo === 'non indicato' ? 'all’ora' : 'lordi all’ora';
+  return { testo, sotto };
 }
 
 function scheda(a) {
@@ -81,9 +85,11 @@ function filtra() {
 function disegna() {
   const lista = filtra();
   $('conteggio').textContent = lista.length === 1 ? '1 annuncio' : `${lista.length} annunci`;
+  const visibili = lista.slice(0, mostrati);
   $('risultati').innerHTML = lista.length
-    ? lista.map(scheda).join('')
+    ? visibili.map(scheda).join('') + (lista.length > mostrati ? `<div class="altri"><button type="button" class="btn" id="mostra-altri">Mostra altri ${Math.min(PAGINA, lista.length - mostrati)} di ${lista.length - mostrati}</button></div>` : '')
     : '<div class="vuoto"><p>Nessun annuncio con questi filtri.</p><button type="button" class="btn" id="azzera2">Azzera i filtri</button></div>';
+  $('mostra-altri')?.addEventListener('click', () => { mostrati += PAGINA; disegna(); });
   $('azzera2')?.addEventListener('click', azzera);
   $('min-val').textContent = STATO.min ? `almeno ${STATO.min}K` : 'qualsiasi';
   for (const b of document.querySelectorAll('#f-benefit button')) b.setAttribute('aria-pressed', STATO.benefit.includes(b.dataset.b));
@@ -91,10 +97,15 @@ function disegna() {
   salva('filtri', STATO);
 }
 
+function nuovaRicerca() {
+  mostrati = PAGINA;
+  disegna();
+}
+
 function azzera() {
   STATO = { q: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti' };
   sincronizza();
-  disegna();
+  nuovaRicerca();
 }
 
 function sincronizza() {
@@ -118,8 +129,8 @@ function intestazione(stats) {
   }
   if (stats && !stats.esempio && stats.inItalia) {
     $('osservatorio').hidden = false;
-    $('oss-quota').textContent = `${stats.quotaConRal}%`;
-    $('oss-testo').textContent = `Nell’ultimo aggiornamento abbiamo letto ${stats.inItalia} annunci in Italia dalle pagine carriere delle aziende che seguiamo. Solo ${stats.conRal} dicevano quanto pagano: sono quelli che trovi qui.`;
+    $('oss-quota').textContent = `${stats.conRal} su ${stats.inItalia}`;
+    $('oss-testo').textContent = `Sono gli annunci in Italia che abbiamo letto nell’ultimo aggiornamento dalle ${stats.fonti.filter((f) => f.letti).length} pagine carriere che seguiamo. Non è un campione del mercato: seguiamo apposta aziende che tendono a scrivere la RAL, e ne aggiungiamo di nuove ogni settimana.`;
   }
 }
 
@@ -147,23 +158,23 @@ export function initCerca(dati, stats) {
   sincronizza();
 
   $('form-cerca').addEventListener('submit', (e) => e.preventDefault());
-  $('q').addEventListener('input', () => { STATO.q = $('q').value; disegna(); });
-  $('f-citta').addEventListener('change', () => { STATO.citta = $('f-citta').value; disegna(); });
-  $('f-area').addEventListener('change', () => { STATO.area = $('f-area').value; disegna(); });
-  $('f-ordine').addEventListener('change', () => { STATO.ordine = $('f-ordine').value; disegna(); });
-  $('f-min').addEventListener('input', () => { STATO.min = Number($('f-min').value); disegna(); });
+  $('q').addEventListener('input', () => { STATO.q = $('q').value; nuovaRicerca(); });
+  $('f-citta').addEventListener('change', () => { STATO.citta = $('f-citta').value; nuovaRicerca(); });
+  $('f-area').addEventListener('change', () => { STATO.area = $('f-area').value; nuovaRicerca(); });
+  $('f-ordine').addEventListener('change', () => { STATO.ordine = $('f-ordine').value; nuovaRicerca(); });
+  $('f-min').addEventListener('input', () => { STATO.min = Number($('f-min').value); nuovaRicerca(); });
   $('f-modalita').addEventListener('click', (e) => {
     const b = e.target.closest('button[data-m]');
     if (!b) return;
     STATO.modalita = b.dataset.m;
-    disegna();
+    nuovaRicerca();
   });
   $('f-benefit').addEventListener('click', (e) => {
     const b = e.target.closest('button[data-b]');
     if (!b) return;
     const v = b.dataset.b;
     STATO.benefit = STATO.benefit.includes(v) ? STATO.benefit.filter((x) => x !== v) : [...STATO.benefit, v];
-    disegna();
+    nuovaRicerca();
   });
   $('azzera').addEventListener('click', azzera);
   $('risultati').addEventListener('click', (e) => {

@@ -57,16 +57,19 @@ function eCifraDiStipendio(t, testo) {
   const prima = testo.slice(Math.max(0, t.start - 45), t.start).toLowerCase();
   const dopo = testo.slice(t.end, t.end + 25).toLowerCase();
   const valuta = /(€|euro|eur)\s*$/.test(prima) || /^\s*(€|euro\b|eur\b)/.test(dopo);
-  const parolaChiave = /\bral\b|retribu|stipend|compens|lord|nett|salari|\bpaga\b|fascia/.test(prima + ' ' + dopo);
+  const parolaChiave = /\bral\b|retribu|stipend|compens|lord|nett|salari|\bpaga\b|fascia|guadagn|salary|\bpay\b|earn/.test(prima + ' ' + dopo);
 
   // importi che non sono stipendio: quote, costi, buoni pasto, fatturato...
   if (/(?:quota|iscrizion|costo|prezzo|\brata|investiment|fatturato|budget|capitale|finanziament|buon\w* pasto|ticket|voucher|rimborso|welfare|una tantum|valore di|del valore)[^.\n]{0,25}$/.test(prima)) return false;
+  if (/^\s*(?:€|euro\b|eur\b)?\s*(?:ciascun|cadauno|a seduta|per seduta|a sessione|per session|a visita|per visita|a consegna|per consegna|a pezzo)/.test(dopo)) return false;
   if (/^\s*(?:€|euro|eur)?\s*(?:di |in )?(?:buon\w* pasto|ticket|voucher|di welfare|al giorno|per giorno|per ogni giorn|a pasto)/.test(dopo)) return false;
   // date tipo 15/12/2026
   if (/^\/\d{1,2}\/\d/.test(testo.slice(t.end, t.end + 6)) || /\d\/$/.test(prima) && /^\/\d/.test(dopo) || /\d{1,2}\/\d{1,2}\/$/.test(prima)) return false;
   if (/^\s*(?:ore\b|h\b|anni\b|anno\b|mesi\b|giorni\b|dipendent|persone|km\b|%|mq\b|posti|mensilit|livell|°|º|settiman)/.test(dopo)) return false;
   if (/(?:d\.?\s?lgs\.?\s*(?:n\.?\s*)?|\bn\.\s*|\bart\.\s*|livello\s*|\bcap\s*|per\s*|\bx\s*)$/.test(prima) && !valuta) return false;
   if (!t.k && !valuta && Number.isInteger(t.valore) && t.valore >= 1900 && t.valore <= 2100) return false;
+  // piccole cifre in euro senza parole sullo stipendio e senza "all'ora": non sono paghe
+  if (!t.k && !parolaChiave && t.valore < 100 && !/^\s*(?:€|euro\b|eur\b)?\s*(?:lord\w*|nett\w*|gross)?\s*(?:\/\s*h\b|\/\s*ora|l'ora|all'ora|per ora|orari|per hour|an hour|hourly)/.test(dopo)) return false;
   if (t.k || valuta) return t.valore > 0;
   return parolaChiave && t.valore >= 300;
 }
@@ -184,7 +187,17 @@ export function analizza(testoGrezzo) {
     return { bollino: null, motivi: ['Incolla il testo completo dell’annuncio.'], note, cifra: null, altreCifre: [], ccnl: null, confronto: null, vaghe: [] };
   }
 
-  const token = trovaToken(testo).filter((t) => eCifraDiStipendio(t, testo));
+  const tutti = trovaToken(testo);
+  const ok = tutti.map((t) => eCifraDiStipendio(t, testo));
+  // "3000-3500 € al mese": se un estremo della fascia è una cifra, lo è anche l'altro
+  for (let i = 0; i < tutti.length - 1; i++) {
+    const gap = testo.slice(tutti[i].end, tutti[i + 1].start);
+    if (ok[i] !== ok[i + 1] && /^\s*(?:€|euro)?\s*(?:-|–|—|\/|a|e)\s*(?:€|euro)?\s*$/i.test(gap)) {
+      const [x, y] = [tutti[i].valore, tutti[i + 1].valore];
+      if (Math.max(x, y) / Math.min(x, y) < 3) ok[i] = ok[i + 1] = true;
+    }
+  }
+  const token = tutti.filter((_, i) => ok[i]);
   const gruppi = raggruppa(token, testo).map((g) => descriviGruppo(g, testo));
   const ordinati = [...gruppi].sort((x, y) => y.punteggio - x.punteggio || x.start - y.start);
   const cifra = ordinati[0] || null;

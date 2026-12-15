@@ -159,3 +159,9 @@ test('casi reali in inglese', () => {
   const v = analizza('estimated base salary (RAL) for this role ranging from €40.000 to € 50.000 gross per year');
   assert.deepEqual([v.cifra.da, v.cifra.a], [40000, 50000]);
 });
+
+test('compensi a seduta e fasce senza valuta sul primo numero', () => {
+  assert.equal(analizza('Per le sedute di assessment ricevi 40 € ciascuna, per quelle di mantenimento 30 €.').cifra, null);
+  const r = analizza('Potrai guadagnare 3000-3500 € al mese con un impegno part-time.');
+  assert.deepEqual([r.cifra.da, r.cifra.a, r.cifra.periodo], [3000, 3500, 'mese']);
+});

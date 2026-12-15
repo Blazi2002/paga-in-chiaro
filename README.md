@@ -21,20 +21,21 @@ sources/aziende.json  ──>  scripts/ingest.mjs  ──>  data/jobs.json  ─�
 
 - **Fonti**: pagine carriere pubbliche su Greenhouse, Lever, Ashby, Workable, Recruitee e SmartRecruiters. Facoltativo: Adzuna (chiave gratuita), tenendo solo gli stipendi scritti dall'azienda, non quelli stimati.
 - **Filtro**: entra solo un annuncio in Italia con una cifra lorda, dal campo stipendio dell'ATS o letta nel testo. Le cifre nette restano fuori.
-- **Aggiornamento**: una GitHub Action gira ogni mattina, aggiorna `data/` e ripubblica il sito.
+- **Aggiornamento**: una GitHub Action gira ogni mattina, aggiorna `data/` e ripubblica il sito. Un'altra, ogni lunedì, prova i nomi in `sources/candidati.json` e aggiunge da sola le aziende che trova.
 - **Osservatorio**: `data/stats.json` conta quanti annunci in Italia abbiamo letto e quanti dicevano la RAL. È il dato da mostrare a giornalisti e creator.
 
-All'inizio `data/jobs.json` contiene **annunci di esempio con aziende inventate**, segnalati da una banda rossa sul sito. Il primo aggiornamento con annunci reali li sostituisce.
+`npm run esempio` crea annunci di esempio con aziende inventate, segnalati da una banda rossa sul sito, utili per lavorare all'interfaccia senza rete.
 
 ## Comandi
 
 Serve Node 20 o più recente. Nessuna dipendenza.
 
 ```bash
-npm test                       # 24 test
+npm test                       # test del motore e dei lettori
 npm start                      # sito in locale
 npm run aggiorna               # legge le fonti e aggiorna data/
 npm run trova -- "Nome Azienda"  # scopre quale ATS usa un'azienda
+npm run scopri                 # prova tutti i nomi in sources/candidati.json
 npm run esempio                # rigenera i dati di esempio
 npm run build                  # versione a file unico in dist/
 ```
