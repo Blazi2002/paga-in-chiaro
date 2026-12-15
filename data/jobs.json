@@ -1755,7 +1755,7 @@
    "area": "Amministrazione e finanza",
    "ral": {
     "da": 20469.82,
-    "a": 20469.82,
+    "a": 22859.06,
     "periodo": "anno",
     "tipo": "lordo",
     "mensilita": null,
@@ -1763,7 +1763,7 @@
    },
    "ralAnnua": {
     "da": 20470,
-    "a": 20470
+    "a": 22859
    },
    "benefit": [
     "Buoni pasto",
@@ -1772,7 +1772,7 @@
    ],
    "ccnl": null,
    "fasciaLarga": false,
-   "dove": "…to all'indeterminato, secondo il CCNL Cine Audiovisivo; Inquadramento al 2° o 3° livello, RAL compresa tra € 20.469,82 e € 22.859,06 Ticket restaurant del valore di € 8 per ogni giornata lavorata, sia in pr…",
+   "dove": "…to all'indeterminato, secondo il CCNL Cine Audiovisivo; Inquadramento al 2° o 3° livello, RAL compresa tra € 20.469,82 e € 22.859,06 Ticket restaurant del valore di € 8 per ogni giornata lavorata, sia in presenza sia in…",
    "url": "https://apply.workable.com/aliprofessional/j/66E97F59B1/",
    "fonte": "workable",
    "pubblicato": "2026-12-10"
@@ -2246,7 +2246,7 @@
    "partTime": false,
    "area": "Vendite",
    "ral": {
-    "da": 70000,
+    "da": 60000,
     "a": 70000,
     "periodo": "anno",
     "tipo": "non indicato",
@@ -2254,13 +2254,13 @@
     "dichiarata": "testo dell’annuncio"
    },
    "ralAnnua": {
-    "da": 70000,
+    "da": 60000,
     "a": 70000
    },
    "benefit": [],
    "ccnl": null,
    "fasciaLarga": false,
-   "dove": "…roattività e standing professionale Conoscenza avanzata della lingua inglese. Assunzione PARTITA IVA, (60.000/70.000 euro) #ALIPRORETEA",
+   "dove": "…tato, proattività e standing professionale Conoscenza avanzata della lingua inglese. Assunzione PARTITA IVA, (60.000/70.000 euro) #ALIPRORETEA",
    "url": "https://apply.workable.com/aliprofessional/j/14C6F0E76A/",
    "fonte": "workable",
    "pubblicato": "2026-12-09"
@@ -4929,36 +4929,6 @@
    "pubblicato": "2026-09-15"
   },
   {
-   "id": "101ggxd",
-   "titolo": "Esperto di ADHD in età adulta",
-   "azienda": "Serenis",
-   "citta": null,
-   "luogo": "Italia | Italy",
-   "modalita": "Da remoto",
-   "contratto": "Partita IVA",
-   "partTime": true,
-   "area": "Tecnologia",
-   "ral": {
-    "da": 40,
-    "a": 40,
-    "periodo": "ora",
-    "tipo": "non indicato",
-    "mensilita": null,
-    "dichiarata": "testo dell’annuncio"
-   },
-   "ralAnnua": {
-    "da": 68800,
-    "a": 68800
-   },
-   "benefit": [],
-   "ccnl": null,
-   "fasciaLarga": false,
-   "dove": "…, Psichiatri, Medici e Biologi nutrizionisti attentamente selezionati. - Per le sedute di assessment ricevi 40 € ciascuna, per quelle di mantenimento 30 €. Entrambe hanno una durata di 45 minuti. -…",
-   "url": "https://jobs.ashbyhq.com/serenis/4640f242-0c45-4897-ad20-45059a7f693f",
-   "fonte": "ashby",
-   "pubblicato": "2026-09-14"
-  },
-  {
    "id": "dk33mw",
    "titolo": "Junior Customer Care Representative (L.68/99)",
    "azienda": "Satispay",
@@ -5777,7 +5747,7 @@
    "partTime": true,
    "area": "Tecnologia",
    "ral": {
-    "da": 3500,
+    "da": 3000,
     "a": 3500,
     "periodo": "mese",
     "tipo": "non indicato",
@@ -5785,13 +5755,13 @@
     "dichiarata": "testo dell’annuncio"
    },
    "ralAnnua": {
-    "da": 45500,
+    "da": 39000,
     "a": 45500
    },
    "benefit": [],
    "ccnl": null,
    "fasciaLarga": false,
-   "dove": "…apeuti specializzati, Psichiatri e Biologi nutrizionisti attentamente selezionati. - Potrai guadagnare 3000-3500 € al mese con un impegno part-time di circa 10 ore settimanali, ma anche di più o di meno…",
+   "dove": "…coterapeuti specializzati, Psichiatri e Biologi nutrizionisti attentamente selezionati. - Potrai guadagnare 3000-3500 € al mese con un impegno part-time di circa 10 ore settimanali, ma anche di più o di meno…",
    "url": "https://jobs.ashbyhq.com/serenis/858a5068-1e52-4565-99f5-5cf39f3302e7",
    "fonte": "ashby",
    "pubblicato": "2026-05-26"

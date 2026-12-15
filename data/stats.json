@@ -2,12 +2,12 @@
  "aggiornato": "2026-12-15",
  "letti": 692,
  "inItalia": 246,
- "conRal": 203,
+ "conRal": 202,
  "quotaConRal": 83,
  "scarti": {
   "cifra non plausibile": 1,
   "fuori Italia": 446,
-  "senza RAL": 38,
+  "senza RAL": 39,
   "solo netto": 3
  },
  "fonti": [
