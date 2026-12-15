@@ -62,7 +62,7 @@ function eCifraDiStipendio(t, testo) {
   // altre valute: non le confrontiamo
   if (/(?:\$|£|usd|gbp|chf)\s*$/.test(prima) || /^\s*(?:\$|£|usd\b|gbp\b|chf\b|dollar|pound)/.test(dopo)) return false;
   // importi che non sono stipendio: quote, costi, buoni pasto, fatturato...
-  if (/(?:quota|iscrizion|costo|prezzo|\brata|investiment|fatturato|budget|capitale|finanziament|buon\w* pasto|ticket|voucher|rimborso|welfare|una tantum|valore di|del valore)[^.\n]{0,25}$/.test(prima)) return false;
+  if (/(?:quota|iscrizion|costo|prezzo|\brata|investiment|fatturato|budget|capitale|finanziament|buon\w* pasto|ticket|voucher|rimborso|reimbursement|welfare|una tantum|valore di|del valore)[^.\n]{0,25}$/.test(prima)) return false;
   if (/^\s*(?:€|euro\b|eur\b)?\s*(?:ciascun|cadauno|a seduta|per seduta|a sessione|per session|a visita|per visita|a consegna|per consegna|a pezzo)/.test(dopo)) return false;
   if (/^\s*(?:€|euro|eur)?\s*(?:di |in )?(?:buon\w* pasto|ticket|voucher|di welfare|al giorno|per giorno|per ogni giorn|a pasto)/.test(dopo)) return false;
   // date tipo 15/12/2026
