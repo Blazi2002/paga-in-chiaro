@@ -1,14 +1,14 @@
 {
  "aggiornato": "2026-12-15",
- "letti": 692,
- "inItalia": 246,
- "conRal": 202,
- "quotaConRal": 83,
+ "letti": 2981,
+ "inItalia": 2388,
+ "conRal": 1034,
+ "quotaConRal": 51,
  "scarti": {
-  "cifra non plausibile": 1,
-  "fuori Italia": 446,
-  "senza RAL": 39,
-  "solo netto": 3
+  "cifra non plausibile": 18,
+  "fuori Italia": 593,
+  "senza RAL": 1115,
+  "solo netto": 34
  },
  "fonti": [
   {
@@ -102,6 +102,41 @@
    "nome": "Nozomi Networks",
    "ats": "greenhouse",
    "letti": 30
+  },
+  {
+   "nome": "Unobravo",
+   "ats": "teamtailor",
+   "letti": 3
+  },
+  {
+   "nome": "Iliad",
+   "ats": "teamtailor",
+   "letti": 8
+  },
+  {
+   "nome": "Idealista",
+   "ats": "teamtailor",
+   "letti": 39
+  },
+  {
+   "nome": "Joivy",
+   "ats": "recruitee",
+   "letti": 13
+  },
+  {
+   "nome": "Doctolib",
+   "ats": "ashby",
+   "letti": 122
+  },
+  {
+   "nome": "MioDottore",
+   "ats": "ashby",
+   "letti": 17
+  },
+  {
+   "nome": "Bacheca Workable (Italia)",
+   "ats": "workable",
+   "letti": 2087
   }
  ]
 }
