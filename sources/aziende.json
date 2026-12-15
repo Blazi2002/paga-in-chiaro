@@ -92,6 +92,36 @@
       "nome": "Nozomi Networks",
       "ats": "greenhouse",
       "slug": "nozominetworks"
+    },
+    {
+      "nome": "Unobravo",
+      "ats": "teamtailor",
+      "slug": "unobravo"
+    },
+    {
+      "nome": "Iliad",
+      "ats": "teamtailor",
+      "slug": "iliad"
+    },
+    {
+      "nome": "Idealista",
+      "ats": "teamtailor",
+      "slug": "idealista"
+    },
+    {
+      "nome": "Joivy",
+      "ats": "recruitee",
+      "slug": "joivy"
+    },
+    {
+      "nome": "Doctolib",
+      "ats": "ashby",
+      "slug": "doctolib"
+    },
+    {
+      "nome": "MioDottore",
+      "ats": "ashby",
+      "slug": "miodottore"
     }
   ]
 }
