@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => readFileSync(join(root, p), 'utf8');
 
-const ORDINE = ['src/ccnl.js', 'src/analyzer.js', 'src/extract.js', 'src/ui.js', 'src/controlla.js', 'src/cerca.js', 'src/app.js'];
+const ORDINE = ['src/ccnl.js', 'src/analyzer.js', 'src/ui.js', 'src/controlla.js', 'src/cerca.js', 'src/app.js'];
 const moduli = ORDINE
   .map((p) => `// ${p}\n` + read(p).replace(/^import [^;]*;$/gm, '').replace(/^export /gm, ''))
   .join('\n');

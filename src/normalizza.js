@@ -3,7 +3,8 @@
 
 import { analizza } from './analyzer.js';
 import { CCNL } from './ccnl.js';
-import { trovaBenefit, trovaModalita, trovaContratto, trovaArea, trovaCitta, inItalia, annuo } from './extract.js';
+import { trovaBenefit, trovaModalita, trovaContratto, trovaArea, inItalia, annuo } from './extract.js';
+import { trovaLuogo, luogoDalTesto } from './geo.js';
 
 function hash(s) {
   let h = 2166136261;
@@ -40,12 +41,16 @@ export function normalizza(g) {
   if (!annuaDa || annuaDa < 6000 || annuaA > 500000) return { scarto: 'cifra non plausibile' };
 
   const tutto = `${g.titolo}\n${testo}`;
+  const dalCampo = trovaLuogo(g.luogo);
+  const posto = dalCampo?.comune ? dalCampo : (luogoDalTesto(testo) || trovaLuogo(g.titolo) || dalCampo);
   return {
     annuncio: {
       id: hash(`${g.fonte}:${g.idEsterno}:${g.url}`),
       titolo: g.titolo.trim(),
       azienda: (g.azienda || '').trim() || 'Azienda non indicata',
-      citta: trovaCitta(g.luogo),
+      citta: posto?.comune ?? null,
+      provincia: posto?.sigla ?? null,
+      regione: posto?.regione ?? null,
       luogo: g.luogo,
       modalita: trovaModalita(tutto, { remoto: g.remoto, ibrido: g.ibrido }),
       contratto: trovaContratto(tutto),

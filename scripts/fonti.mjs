@@ -200,30 +200,60 @@ export async function smartrecruiters(az, { maxDettagli = 60 } = {}) {
 }
 
 // --- Adzuna (serve una chiave gratuita: ADZUNA_APP_ID e ADZUNA_APP_KEY) -----
-export async function adzuna({ appId, appKey, pagine = 5, cosa = '' }) {
+// "ricerche" è una lista di { where?, company?, what?, pagine }. Ci fermiamo a maxChiamate
+// per restare nei limiti del piano gratuito.
+export async function adzuna({ appId, appKey, ricerche = [{ pagine: 5 }], maxChiamate = 75 }) {
   const out = [];
-  for (let p = 1; p <= pagine; p++) {
-    const q = new URLSearchParams({ app_id: appId, app_key: appKey, results_per_page: '50', salary_include_unknown: '0', sort_by: 'date', 'content-type': 'application/json' });
-    if (cosa) q.set('what', cosa);
-    const d = await getJson(`https://api.adzuna.com/v1/api/jobs/it/search/${p}?${q}`);
-    for (const j of d.results || []) {
-      if (String(j.salary_is_predicted) === '1') continue; // solo cifre scritte dall'azienda
-      out.push({
-        fonte: 'adzuna',
-        idEsterno: String(j.id),
-        titolo: j.title,
-        azienda: j.company?.display_name,
-        luogo: `${j.location?.display_name || ''} | Italia`,
-        testo: j.description || '',
-        url: j.redirect_url,
-        pubblicato: j.created,
-        retribuzione: retribuzione(j.salary_min, j.salary_max, 'anno', 'EUR'),
-      });
+  let chiamate = 0;
+  for (const r of ricerche) {
+    for (let p = 1; p <= (r.pagine || 1); p++) {
+      if (chiamate >= maxChiamate) return { annunci: out, chiamate };
+      const q = new URLSearchParams({ app_id: appId, app_key: appKey, results_per_page: '50', salary_include_unknown: '0', sort_by: 'date', 'content-type': 'application/json' });
+      for (const k of ['where', 'company', 'what']) if (r[k]) q.set(k, r[k]);
+      chiamate++;
+      let d;
+      try {
+        d = await getJson(`https://api.adzuna.com/v1/api/jobs/it/search/${p}?${q}`);
+      } catch (e) {
+        console.warn(`  Adzuna ${JSON.stringify(r)} p${p}: ${e.message}`);
+        break;
+      }
+      for (const j of d.results || []) {
+        if (String(j.salary_is_predicted) === '1') continue; // solo cifre scritte dall'azienda
+        out.push({
+          fonte: 'adzuna',
+          idEsterno: String(j.id),
+          titolo: j.title?.replace(/<[^>]+>/g, ''),
+          azienda: j.company?.display_name,
+          luogo: `${j.location?.display_name || ''} | ${(j.location?.area || []).join(' | ')} | Italia`,
+          testo: htmlInTesto(j.description || ''),
+          url: j.redirect_url,
+          pubblicato: j.created,
+          retribuzione: retribuzione(j.salary_min, j.salary_max, 'anno', 'EUR'),
+          daVerificare: true,
+        });
+      }
+      if ((d.results || []).length < 50) break;
+      await pausa(2500); // massimo circa 25 chiamate al minuto
     }
-    if (!(d.results || []).length) break;
-    await pausa(500);
   }
-  return out;
+  return { annunci: out, chiamate };
+}
+
+// Controlla che il link di un annuncio risponda ancora. Torna false solo se
+// la pagina dice chiaramente che non esiste più (404 o 410).
+export async function linkAperto(url) {
+  try {
+    const res = await fetch(url, { redirect: 'follow', headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(12000) });
+    if (res.status === 404 || res.status === 410) return false;
+    if (res.ok) {
+      const t = (await res.text()).slice(0, 200000).toLowerCase();
+      if (/(annuncio|offerta|posizione) (non è più disponibile|scadut|chius)|job (is )?no longer available|this job has expired|position (has been )?(filled|closed)/.test(t)) return false;
+    }
+    return true;
+  } catch {
+    return true; // nel dubbio lo teniamo: un errore di rete non vuol dire chiuso
+  }
 }
 
 // --- Bacheca pubblica di Workable: tutti gli annunci in Italia di tutte le aziende che usano Workable

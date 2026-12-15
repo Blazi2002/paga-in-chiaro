@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LETTORI, adzuna, workableBacheca } from './fonti.mjs';
+import { LETTORI, adzuna, workableBacheca, linkAperto } from './fonti.mjs';
 import { normalizza } from '../src/normalizza.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -43,11 +43,17 @@ try {
 }
 
 if (process.env.ADZUNA_APP_ID && process.env.ADZUNA_APP_KEY) {
+  const piano = leggi('sources/adzuna.json');
+  const ricerche = [
+    ...piano.aziende.map((company) => ({ company, pagine: 1 })),
+    ...piano.citta.map((where, i) => ({ where, pagine: i < 6 ? 3 : i < 20 ? 2 : 1 })),
+    { pagine: 3 },
+  ];
   try {
-    const lista = await adzuna({ appId: process.env.ADZUNA_APP_ID, appKey: process.env.ADZUNA_APP_KEY, pagine: Number(process.env.ADZUNA_PAGINE || 10) });
-    grezzi.push(...lista.map((g) => ({ ...g, _az: 'Adzuna' })));
-    perFonte.push({ nome: 'Adzuna', ats: 'adzuna', letti: lista.length });
-    console.log(`✓ Adzuna: ${lista.length} annunci con stipendio dichiarato`);
+    const { annunci: lista, chiamate } = await adzuna({ appId: process.env.ADZUNA_APP_ID, appKey: process.env.ADZUNA_APP_KEY, ricerche, maxChiamate: Number(process.env.ADZUNA_MAX_CHIAMATE || piano.maxChiamate || 75) });
+    grezzi.push(...lista);
+    perFonte.push({ nome: 'Adzuna', ats: 'adzuna', letti: lista.length, chiamate });
+    console.log(`✓ Adzuna: ${lista.length} annunci con stipendio dichiarato (${chiamate} chiamate)`);
   } catch (e) {
     perFonte.push({ nome: 'Adzuna', ats: 'adzuna', letti: 0, errore: e.message });
     console.warn(`✗ Adzuna: ${e.message}`);
@@ -74,8 +80,39 @@ for (const g of grezzi) {
   const chiave = `${r.annuncio.azienda}|${r.annuncio.titolo}|${r.annuncio.citta}`.toLowerCase().replace(/[^a-z0-9|]+/g, '');
   if (visti.has(chiave)) continue;
   visti.add(chiave);
-  annunci.push(r.annuncio);
+  annunci.push({ ...r.annuncio, _verifica: g.daVerificare === true });
 }
+
+// Gli annunci letti dalle pagine carriere sono aperti per definizione: se l'azienda
+// li chiude spariscono dalla lista e quindi anche da qui. Quelli presi da aggregatori
+// li controlliamo aprendo il link originale.
+const daControllare = annunci.filter((a) => a._verifica);
+let chiusi = 0;
+for (let i = 0; i < daControllare.length; i += 4) {
+  const gruppo = daControllare.slice(i, i + 4);
+  const esiti = await Promise.all(gruppo.map((a) => linkAperto(a.url)));
+  esiti.forEach((ok, k) => { if (!ok) { gruppo[k]._chiuso = true; chiusi++; } });
+}
+if (daControllare.length) console.log(`Link controllati: ${daControllare.length}, chiusi: ${chiusi}`);
+for (let i = annunci.length - 1; i >= 0; i--) {
+  if (annunci[i]._chiuso) annunci.splice(i, 1);
+  else delete annunci[i]._verifica;
+}
+
+// Storico: quando abbiamo visto ogni annuncio la prima e l'ultima volta.
+const oggiStorico = new Date().toISOString().slice(0, 10);
+const fileStorico = join(root, 'data/storico.json');
+const storico = existsSync(fileStorico) ? JSON.parse(readFileSync(fileStorico, 'utf8')) : {};
+const giorniFa = (iso) => (Date.parse(oggiStorico) - Date.parse(iso)) / 86400000;
+for (const a of annunci) {
+  const prima = storico[a.id]?.p || oggiStorico;
+  storico[a.id] = { p: prima, u: oggiStorico };
+  a.vistoDal = prima;
+  const inizio = [a.pubblicato, prima].filter(Boolean).sort()[0];
+  a.vecchio = inizio ? giorniFa(inizio) > 90 : false;
+}
+for (const [id, v] of Object.entries(storico)) if (giorniFa(v.u) > 60) delete storico[id];
+
 const italiaTotale = inItalia + (scarti['senza RAL'] || 0) + (scarti['solo netto'] || 0) + (scarti['cifra non plausibile'] || 0);
 
 annunci.sort((a, b) => String(b.pubblicato).localeCompare(String(a.pubblicato)));
@@ -87,6 +124,7 @@ if (!annunci.length) {
   process.exit(0);
 }
 mkdirSync(join(root, 'data'), { recursive: true });
+writeFileSync(fileStorico, JSON.stringify(storico) + '\n');
 writeFileSync(join(root, 'data/jobs.json'), JSON.stringify({ aggiornato: oggi, esempio: false, annunci }, null, 1) + '\n');
 writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
   aggiornato: oggi,
@@ -94,6 +132,8 @@ writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
   inItalia: italiaTotale,
   conRal: annunci.length,
   quotaConRal: italiaTotale ? Math.round((inItalia / italiaTotale) * 100) : null,
+  chiusiAlControllo: chiusi,
+  vecchi: annunci.filter((a) => a.vecchio).length,
   scarti,
   fonti: perFonte,
 }, null, 1) + '\n');

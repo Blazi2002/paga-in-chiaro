@@ -63,19 +63,15 @@ export function trovaArea(titolo, testo = '') {
   return 'Altro';
 }
 
-const CITTA = ['Milano', 'Roma', 'Torino', 'Bologna', 'Firenze', 'Napoli', 'Genova', 'Venezia', 'Verona', 'Padova', 'Bari', 'Palermo', 'Catania', 'Brescia', 'Bergamo', 'Trento', 'Bolzano', 'Trieste', 'Udine', 'Parma', 'Modena', 'Reggio Emilia', 'Pisa', 'Perugia', 'Ancona', 'Pescara', 'Cagliari', 'Monza', 'Como', 'Varese', 'Vicenza', 'Treviso', 'Lecce', 'Salerno', 'Rimini', 'Ravenna', 'Ferrara', 'Livorno', 'Lucca', 'Pavia', 'Novara', 'Cuneo', 'Asti', 'Alessandria', 'Mantova', 'Cremona', 'Lodi', 'Piacenza', 'Siena', 'Arezzo', 'Prato', 'Pistoia', 'Latina', 'Frosinone', 'Caserta', 'Messina', 'Sassari', 'Taranto', 'Foggia', 'Cosenza', 'Reggio Calabria', "L'Aquila", 'Potenza', 'Campobasso', 'Aosta'];
-const ALIAS = { milan: 'Milano', rome: 'Roma', turin: 'Torino', florence: 'Firenze', naples: 'Napoli', genoa: 'Genova', venice: 'Venezia', padua: 'Padova' };
+import { trovaLuogo } from './geo.js';
 
 export function trovaCitta(...testi) {
-  const t = testi.filter(Boolean).join(' ');
-  for (const [k, v] of Object.entries(ALIAS)) if (new RegExp(`\\b${k}\\b`, 'i').test(t)) return v;
-  for (const c of CITTA) if (new RegExp(`\\b${c.replace("'", ".")}\\b`, 'i').test(t)) return c;
-  return null;
+  return trovaLuogo(...testi)?.comune ?? null;
 }
 
 export function inItalia(...testi) {
   const t = testi.filter(Boolean).join(' ');
-  return /\bital(?:y|ia|ie|ien)\b/i.test(t) || /\bIT\b/.test(t) || trovaCitta(t) !== null;
+  return /\bital(?:y|ia|ie|ien)\b/i.test(t) || /\bIT\b/.test(t) || trovaLuogo(t) !== null;
 }
 
 export function htmlInTesto(html) {

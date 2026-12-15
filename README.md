@@ -21,7 +21,11 @@ sources/aziende.json  ──>  scripts/ingest.mjs  ──>  data/jobs.json  ─�
 
 - **Fonti**: pagine carriere pubbliche su Greenhouse, Lever, Ashby, Workable, Recruitee e SmartRecruiters. Facoltativo: Adzuna (chiave gratuita), tenendo solo gli stipendi scritti dall'azienda, non quelli stimati.
 - **Filtro**: entra solo un annuncio in Italia con una cifra lorda, dal campo stipendio dell'ATS o letta nel testo. Le cifre nette restano fuori.
-- **Aggiornamento**: una GitHub Action gira ogni mattina, aggiorna `data/` e ripubblica il sito. Un'altra, ogni lunedì, prova i nomi in `sources/candidati.json` e aggiunge da sola le aziende che trova.
+- **Grandi aziende**: molte (Leonardo, Engineering, TeamSystem, Iliad...) usano Workday, che blocca le letture automatiche dai server. Le prendiamo da Adzuna, con ricerche per azienda e per città (`sources/adzuna.json`).
+- **Luoghi**: ogni annuncio ha comune, provincia e regione, riconosciuti sui 7.896 comuni ISTAT (`src/geo-dati.js`, dal pacchetto MIT comuni-province-regioni). Se il campo luogo è generico, usiamo la "sede di lavoro" scritta nel testo.
+- **Annunci chiusi**: quelli presi dalle pagine carriere spariscono da soli quando l'azienda li toglie, perché la lista si rifà da zero ogni notte. Quelli presi da aggregatori vengono controllati aprendo il link originale.
+- **Storico**: `data/storico.json` ricorda quando abbiamo visto ogni annuncio la prima volta. Gli annunci aperti da più di 90 giorni sono segnalati e nascosti per default.
+- **Aggiornamento**: una GitHub Action gira ogni notte alle 3, aggiorna `data/` e ripubblica il sito. Un'altra, ogni lunedì, prova i nomi in `sources/candidati.json` e aggiunge da sola le aziende che trova.
 - **Statistiche**: `data/stats.json` conta quanti annunci in Italia abbiamo letto e quanti dicevano la RAL. Non è un campione del mercato, perché seguiamo apposta aziende trasparenti: per un dato da mostrare alla stampa serve un campione più largo.
 
 `npm run esempio` crea annunci di esempio con aziende inventate, segnalati da una banda rossa sul sito, utili per lavorare all'interfaccia senza rete.
@@ -51,7 +55,8 @@ npm run build                  # versione a file unico in dist/
 ```
 index.html            pagina e stili
 src/analyzer.js       legge cifre, contratto e livello da un testo
-src/extract.js        benefit, modalità, contratto, area, città
+src/extract.js        benefit, modalità, contratto, area
+src/geo.js            comune, provincia e regione
 src/normalizza.js     da annuncio grezzo a scheda del sito
 src/ccnl.js           minimi contrattuali (Commercio, Metalmeccanico industria)
 src/cerca.js          ricerca e filtri

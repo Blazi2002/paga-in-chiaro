@@ -1,0 +1,6 @@
+{
+  "nota": "Ricerche fatte ogni notte su Adzuna. Il piano gratuito ha limiti di chiamate: maxChiamate le tiene sotto controllo. Le città sono in ordine di abitanti: le prime hanno più pagine.",
+  "maxChiamate": 75,
+  "aziende": ["Leonardo", "Accenture", "IBM", "Thales Alenia Space", "MBDA", "Telespazio", "Engineering", "Reply", "Capgemini", "Deloitte", "Enel", "Eni", "Poste Italiane", "Intesa Sanpaolo", "UniCredit", "Generali", "Fincantieri", "Ferrovie dello Stato", "Stellantis", "Pirelli"],
+  "citta": ["Roma", "Milano", "Napoli", "Torino", "Palermo", "Genova", "Bologna", "Firenze", "Bari", "Catania", "Verona", "Venezia", "Messina", "Padova", "Trieste", "Parma", "Brescia", "Prato", "Taranto", "Modena", "Reggio Calabria", "Reggio Emilia", "Perugia", "Ravenna", "Livorno", "Cagliari", "Foggia", "Rimini", "Salerno", "Ferrara", "Sassari", "Latina", "Monza", "Siracusa", "Bergamo", "Pescara", "Trento", "Forlì", "Vicenza", "Terni", "Bolzano", "Novara", "Piacenza", "Ancona", "Andria", "Udine", "Arezzo", "Cesena", "Lecce", "La Spezia"]
+}

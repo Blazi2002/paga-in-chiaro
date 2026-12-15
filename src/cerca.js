@@ -5,7 +5,7 @@ const REPO = 'https://github.com/Blazi2002/paga-in-chiaro';
 const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
 let DATI = { annunci: [] };
-let STATO = { q: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti' };
+let STATO = { q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', nascondiVecchi: true };
 const aperti = new Set();
 const PAGINA = 24;
 let mostrati = PAGINA;
@@ -28,11 +28,13 @@ function cifraGrande(a) {
 
 function scheda(a) {
   const c = cifraGrande(a);
-  const meta = [a.citta || (a.modalita === 'Da remoto' ? 'Italia' : null), a.modalita.toLowerCase(), a.contratto?.toLowerCase(), a.partTime ? 'part-time' : null].filter(Boolean).join(', ');
+  const dove = a.citta ? `${a.citta}${a.provincia ? ` (${a.provincia})` : ''}` : a.regione || (a.modalita === 'Da remoto' ? 'Italia' : null);
+  const meta = [dove, a.modalita.toLowerCase(), a.contratto?.toLowerCase(), a.partTime ? 'part-time' : null].filter(Boolean).join(', ');
   const ben = a.benefit.slice(0, 4).map((b) => `<li>${esc(b)}</li>`).join('') + (a.benefit.length > 4 ? `<li class="piu">+${a.benefit.length - 4}</li>` : '');
   const segnali = [];
   if (a.ccnl?.esito === 'ok') segnali.push('<span class="ok">Sopra il minimo del contratto</span>');
   if (a.fasciaLarga) segnali.push('<span class="warn">Fascia ampia</span>');
+  if (a.vecchio) segnali.push('<span class="warn">Aperto da più di 3 mesi</span>');
   const aperto = aperti.has(a.id);
   const esempio = a.url === '#esempio';
   const link = esempio
@@ -66,13 +68,15 @@ function scheda(a) {
 function filtra() {
   const parole = norm(STATO.q).split(/\s+/).filter(Boolean);
   const lista = DATI.annunci.filter((a) => {
+    if (STATO.nascondiVecchi && a.vecchio) return false;
+    if (STATO.regione && a.regione !== STATO.regione) return false;
     if (STATO.citta && a.citta !== STATO.citta) return false;
     if (STATO.area && a.area !== STATO.area) return false;
     if (STATO.modalita && a.modalita !== STATO.modalita) return false;
     if (STATO.min && (a.ralAnnua.da ?? 0) < STATO.min * 1000) return false;
     if (STATO.benefit.some((b) => !a.benefit.includes(b))) return false;
     if (parole.length) {
-      const t = norm(`${a.titolo} ${a.azienda} ${a.area} ${a.citta} ${a.benefit.join(' ')}`);
+      const t = norm(`${a.titolo} ${a.azienda} ${a.area} ${a.citta} ${a.regione} ${a.benefit.join(' ')}`);
       if (!parole.every((p) => t.includes(p))) return false;
     }
     return true;
@@ -103,14 +107,25 @@ function nuovaRicerca() {
 }
 
 function azzera() {
-  STATO = { q: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti' };
+  STATO = { q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', nascondiVecchi: true };
   sincronizza();
   nuovaRicerca();
 }
 
+function opzioniCitta() {
+  const conteggi = {};
+  for (const a of DATI.annunci) if (a.citta && (!STATO.regione || a.regione === STATO.regione)) conteggi[a.citta] = (conteggi[a.citta] || 0) + 1;
+  const lista = Object.entries(conteggi).sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0], 'it'));
+  $('f-citta').innerHTML = `<option value="">${STATO.regione ? `Tutta la regione` : 'Tutte le città'}</option>` + lista.map(([c, n]) => `<option value="${esc(c)}">${esc(c)} (${n})</option>`).join('');
+  if (STATO.citta && !conteggi[STATO.citta]) STATO.citta = '';
+}
+
 function sincronizza() {
   $('q').value = STATO.q;
+  $('f-regione').value = STATO.regione;
+  opzioniCitta();
   $('f-citta').value = STATO.citta;
+  $('f-vecchi').checked = !STATO.nascondiVecchi;
   $('f-area').value = STATO.area;
   $('f-min').value = STATO.min;
   $('f-ordine').value = STATO.ordine;
@@ -137,14 +152,17 @@ function intestazione(stats) {
 export function initCerca(dati, stats) {
   DATI = dati;
   const ann = DATI.annunci;
-  const citta = [...new Set(ann.map((a) => a.citta).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'it'));
+  const contaReg = {};
+  for (const a of ann) if (a.regione) contaReg[a.regione] = (contaReg[a.regione] || 0) + 1;
+  const regioni = Object.keys(contaReg).sort((a, b) => a.localeCompare(b, 'it'));
+  const citta = [...new Set(ann.map((a) => a.citta).filter(Boolean))];
   const aree = [...new Set(ann.map((a) => a.area))].sort((a, b) => a.localeCompare(b, 'it'));
   const freq = {};
   for (const a of ann) for (const b of a.benefit) freq[b] = (freq[b] || 0) + 1;
   const benefit = Object.entries(freq).sort((a, b) => b[1] - a[1]).slice(0, 9).map(([b]) => b);
   const maxK = Math.max(60, Math.ceil(Math.max(0, ...ann.map((a) => a.ralAnnua.da)) / 5000) * 5);
 
-  $('f-citta').innerHTML = opzioni(citta, 'Tutte le città');
+  $('f-regione').innerHTML = '<option value="">Tutta Italia</option>' + regioni.map((r) => `<option value="${esc(r)}">${esc(r)} (${contaReg[r]})</option>`).join('');
   $('f-area').innerHTML = opzioni(aree, 'Tutte le aree');
   $('f-min').max = maxK;
   $('f-benefit').innerHTML = benefit.map((b) => `<button type="button" class="chip" data-b="${esc(b)}" aria-pressed="false">${esc(b)}</button>`).join('');
@@ -153,6 +171,7 @@ export function initCerca(dati, stats) {
   if (salvato && typeof salvato === 'object') {
     STATO = { ...STATO, ...salvato, benefit: Array.isArray(salvato.benefit) ? salvato.benefit.filter((b) => benefit.includes(b)) : [] };
     if (STATO.citta && !citta.includes(STATO.citta)) STATO.citta = '';
+    if (STATO.regione && !regioni.includes(STATO.regione)) STATO.regione = '';
     if (STATO.area && !aree.includes(STATO.area)) STATO.area = '';
   }
   sincronizza();
@@ -160,6 +179,8 @@ export function initCerca(dati, stats) {
   $('form-cerca').addEventListener('submit', (e) => e.preventDefault());
   $('q').addEventListener('input', () => { STATO.q = $('q').value; nuovaRicerca(); });
   $('f-citta').addEventListener('change', () => { STATO.citta = $('f-citta').value; nuovaRicerca(); });
+  $('f-regione').addEventListener('change', () => { STATO.regione = $('f-regione').value; STATO.citta = ''; opzioniCitta(); nuovaRicerca(); });
+  $('f-vecchi').addEventListener('change', () => { STATO.nascondiVecchi = !$('f-vecchi').checked; nuovaRicerca(); });
   $('f-area').addEventListener('change', () => { STATO.area = $('f-area').value; nuovaRicerca(); });
   $('f-ordine').addEventListener('change', () => { STATO.ordine = $('f-ordine').value; nuovaRicerca(); });
   $('f-min').addEventListener('input', () => { STATO.min = Number($('f-min').value); nuovaRicerca(); });
