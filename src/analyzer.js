@@ -56,7 +56,7 @@ function trovaToken(testo) {
 function eCifraDiStipendio(t, testo) {
   const prima = testo.slice(Math.max(0, t.start - 45), t.start).toLowerCase();
   const dopo = testo.slice(t.end, t.end + 25).toLowerCase();
-  const valuta = /(€|euro|eur)\s*$/.test(prima) || /^\s*(€|euro|eur\b)/.test(dopo);
+  const valuta = /(€|euro|eur)\s*$/.test(prima) || /^\s*(€|euro\b|eur\b)/.test(dopo);
   const parolaChiave = /\bral\b|retribu|stipend|compens|lord|nett|salari|\bpaga\b|fascia/.test(prima + ' ' + dopo);
 
   // importi che non sono stipendio: quote, costi, buoni pasto, fatturato...
@@ -78,7 +78,7 @@ function raggruppa(token, testo) {
     const b = token[i + 1];
     if (b) {
       const gap = testo.slice(a.end, b.start);
-      if (gap.length <= 16 && /^\s*(?:€|euro)?\s*(?:-|–|—|\/|a|e|ed|fino a|fino ad|e i|e gli|ai|agli)\s*(?:€|euro)?\s*$/i.test(gap)) {
+      if (gap.length <= 16 && /^\s*(?:€|euro)?\s*(?:-|–|—|\/|a|e|ed|fino a|fino ad|e i|e gli|ai|agli|to|and)\s*(?:€|euro)?\s*$/i.test(gap)) {
         gruppi.push({ start: a.start, end: b.end, valori: [a.valore, b.valore] });
         i++;
         continue;
@@ -96,9 +96,9 @@ function descriviGruppo(g, testo) {
   const finestra = vicinoPrima + ' ' + dopo.slice(0, 30);
 
   let periodo = null;
-  if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*)?\s*(?:\/|al|a|x|per)?\s*(?:mese|mensil|mensilmente)/.test(dopo)) periodo = 'mese';
-  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*)?\s*(?:\/\s*h\b|\/\s*ora|l'ora|all'ora|per ora|orari|ora\b)/.test(dopo)) periodo = 'ora';
-  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*)?\s*(?:\/\s*anno|all'anno|annu|l'anno|per anno)/.test(dopo)) periodo = 'anno';
+  if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/|al|a|x|per)?\s*(?:mese|mensil|mensilmente|month|monthly)/.test(dopo)) periodo = 'mese';
+  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*h\b|\/\s*ora|l'ora|all'ora|per ora|orari|ora\b|per hour|an hour|hourly)/.test(dopo)) periodo = 'ora';
+  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*anno|all'anno|annu|l'anno|per anno|per annum|per year|a year|\/\s*year|yearly)/.test(dopo)) periodo = 'anno';
   else if (/mensil|al mese/.test(vicinoPrima)) periodo = 'mese';
   else if (/orari|all'ora/.test(vicinoPrima)) periodo = 'ora';
   else if (/\bral\b|annu/.test(vicinoPrima)) periodo = 'anno';
@@ -117,7 +117,7 @@ function descriviGruppo(g, testo) {
   let da = min;
   let a = g.valori.length > 1 ? max : min;
   if (g.valori.length === 1) {
-    if (/(?:fino a|fino ad|massim\w*(?: di)?|max\.?|tetto di)\s*(?:€|euro)?\s*$/.test(prima)) da = null;
+    if (/(?:fino a|fino ad|up to|massim\w*(?: di)?|max\.?|tetto di)\s*(?:€|euro)?\s*$/.test(prima)) da = null;
     else if (/(?:a partire da|starting (?:at|from)|minim\w*(?: garantit\w*)?(?: di)?|\bda|almeno|oltre|non inferiore a)\s*(?:€|euro)?\s*$/.test(prima)) a = null;
   }
 
@@ -131,7 +131,7 @@ function descriviGruppo(g, testo) {
 
   return {
     da, a, periodo, tipo, mensilita,
-    testo: testo.slice(g.start, g.end + (dopo.match(/^\s*(?:€|euro)/)?.[0].length ?? 0)).trim(),
+    testo: testo.slice(g.start, g.end + (dopo.match(/^\s*(?:€|euro\b)/)?.[0].length ?? 0)).trim(),
     start: g.start, end: g.end,
     punteggio,
   };

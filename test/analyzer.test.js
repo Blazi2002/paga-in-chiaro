@@ -151,3 +151,11 @@ test('casi reali: quote, buoni pasto, formati misti', () => {
   const f = analizza('Retribuzione Annua Lorda (RAL) commisurata all’esperienza, indicativamente compresa tra € 55.000 e € 60.000.');
   assert.equal(f.cifra.tipo, 'lordo');
 });
+
+test('casi reali in inglese', () => {
+  assert.equal(analizza('Qonto has grown to 1,700 Qontoers serving over 750,000 customers across 8 European countries.').cifra, null);
+  const u = analizza('Salary: up to €88,000 gross per annum. This range is set using objective criteria.');
+  assert.deepEqual([u.cifra.da, u.cifra.a], [null, 88000]);
+  const v = analizza('estimated base salary (RAL) for this role ranging from €40.000 to € 50.000 gross per year');
+  assert.deepEqual([v.cifra.da, v.cifra.a], [40000, 50000]);
+});
