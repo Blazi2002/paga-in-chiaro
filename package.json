@@ -8,6 +8,9 @@
   "scripts": {
     "test": "node --test test/*.test.js",
     "build": "node scripts/build.mjs",
+    "aggiorna": "node scripts/ingest.mjs",
+    "esempio": "node scripts/esempio.mjs",
+    "trova": "node scripts/trova.mjs",
     "start": "npx --yes serve@14.2.4 ."
   },
   "engines": {

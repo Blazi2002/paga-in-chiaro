@@ -1,65 +1,75 @@
 # Paga in chiaro
 
-Incolla un annuncio di lavoro: ti diciamo se dice quanto paga e se la cifra rispetta il minimo del contratto collettivo.
+Il motore di ricerca di lavoro che mostra **solo annunci con lo stipendio scritto**.
 
-Funziona tutto nel browser. Niente account, niente server, niente dati inviati.
+Ogni scheda mette la RAL in grande (“42–52K”), poi ruolo, azienda, città, modalità e benefit. Il link porta sempre all'annuncio originale sul sito dell'azienda. Niente account, niente tracciamento, codice aperto.
+
+C'è anche **Controlla un annuncio**: incolli un testo qualsiasi e ottieni un bollino verde, giallo o rosso, più il confronto con il minimo del contratto collettivo quando l'annuncio indica contratto e livello.
 
 ## Perché
 
-Dal 7 giugno 2026 il D.Lgs. 96/2026 (recepimento della direttiva UE 2023/970 sulla trasparenza retributiva) chiede a ogni datore di lavoro di indicare la retribuzione iniziale o la fascia prevista, nell'annuncio o comunque prima del primo colloquio. Molti annunci però non lo fanno ancora, o usano formule come “commisurata all'esperienza”.
+Dal 7 giugno 2026 il D.Lgs. 96/2026 (direttiva UE 2023/970) chiede a ogni datore di lavoro di indicare la retribuzione iniziale o la fascia, nell'annuncio o prima del primo colloquio. Molti annunci non lo fanno ancora. Qui premiamo chi lo fa.
 
-Paga in chiaro legge l'annuncio e dà un bollino:
+## Come funziona
 
-| Bollino | Quando |
-|---|---|
-| Verde | C'è la cifra o una fascia ragionevole |
-| Giallo | Fascia molto larga, solo un tetto massimo, cifra netta, oppure solo contratto e livello senza cifra |
-| Rosso | Nessuna cifra, oppure cifra sotto il minimo del contratto indicato |
-
-Se l'annuncio indica contratto collettivo e livello, confronta la cifra con il minimo tabellare (anche per part-time con le ore indicate). Se la cifra manca, prepara un messaggio cortese per chiederla.
-
-## Cosa sa fare oggi
-
-- Riconosce RAL, fasce, cifre mensili e orarie, formati come `30/35k`, `22 K`, `1.646,17 € per 13`, `fino a 55.000€`.
-- Distingue lordo e netto, annuale, mensile e orario.
-- Tabelle dei minimi: **Commercio/Terziario Confcommercio** (dal 1 novembre 2026) e **Metalmeccanico industria** (dal 1 giugno 2026). Riconosce per nome altri 20 contratti.
-- Segnala apprendistato, tirocinio, partita IVA, compenso a provvigione e raccolte di curriculum per il futuro.
-
-## Avviso sulle tabelle
-
-I minimi in `src/ccnl.js` vengono da fonti secondarie pubbliche, citate nel file. **Vanno verificati sul testo ufficiale del contratto** (Archivio nazionale dei contratti del CNEL) prima di un lancio pubblico. Dove due fonti differiscono usiamo la cifra più bassa, così il controllo dice “sotto il minimo” solo quando lo è davvero.
-
-Lo strumento è informativo, non è una consulenza legale.
-
-## Avvio
-
-Serve Node 20 o più recente, nessuna dipendenza.
-
-```bash
-npm test          # test del motore di analisi
-npm start         # server locale su http://localhost:3000
-npm run build     # crea dist/index.html, un file unico apribile anche offline
+```
+sources/aziende.json  ──>  scripts/ingest.mjs  ──>  data/jobs.json  ──>  sito statico
+(aziende da seguire)       legge le API pubbliche     solo annunci in       (GitHub Pages)
+                           degli ATS, estrae RAL,     Italia con RAL
+                           benefit, città, CCNL
 ```
 
-Si può pubblicare così com'è su GitHub Pages: è un sito statico.
+- **Fonti**: pagine carriere pubbliche su Greenhouse, Lever, Ashby, Workable, Recruitee e SmartRecruiters. Facoltativo: Adzuna (chiave gratuita), tenendo solo gli stipendi scritti dall'azienda, non quelli stimati.
+- **Filtro**: entra solo un annuncio in Italia con una cifra lorda, dal campo stipendio dell'ATS o letta nel testo. Le cifre nette restano fuori.
+- **Aggiornamento**: una GitHub Action gira ogni mattina, aggiorna `data/` e ripubblica il sito.
+- **Osservatorio**: `data/stats.json` conta quanti annunci in Italia abbiamo letto e quanti dicevano la RAL. È il dato da mostrare a giornalisti e creator.
+
+All'inizio `data/jobs.json` contiene **annunci di esempio con aziende inventate**, segnalati da una banda rossa sul sito. Il primo aggiornamento con annunci reali li sostituisce.
+
+## Comandi
+
+Serve Node 20 o più recente. Nessuna dipendenza.
+
+```bash
+npm test                       # 24 test
+npm start                      # sito in locale
+npm run aggiorna               # legge le fonti e aggiorna data/
+npm run trova -- "Nome Azienda"  # scopre quale ATS usa un'azienda
+npm run esempio                # rigenera i dati di esempio
+npm run build                  # versione a file unico in dist/
+```
+
+## Mettere online
+
+1. Su GitHub: **Settings → Pages → Source: GitHub Actions**.
+2. Facoltativo: in **Settings → Secrets → Actions** aggiungi `ADZUNA_APP_ID` e `ADZUNA_APP_KEY` (registrazione gratuita su developer.adzuna.com).
+3. **Actions → Aggiorna annunci e pubblica → Run workflow** per il primo giro.
 
 ## Struttura
 
 ```
-index.html          pagina e stili
-src/analyzer.js     motore: legge il testo e calcola bollino e confronto
-src/ccnl.js         tabelle dei minimi e contratti riconosciuti
-src/app.js          interfaccia
-test/               test del motore (node:test)
-scripts/build.mjs   versione a file unico
+index.html            pagina e stili
+src/analyzer.js       legge cifre, contratto e livello da un testo
+src/extract.js        benefit, modalità, contratto, area, città
+src/normalizza.js     da annuncio grezzo a scheda del sito
+src/ccnl.js           minimi contrattuali (Commercio, Metalmeccanico industria)
+src/cerca.js          ricerca e filtri
+src/controlla.js      sezione "Controlla un annuncio"
+scripts/fonti.mjs     lettori delle API pubbliche degli ATS
+scripts/ingest.mjs    aggiornamento quotidiano
+sources/aziende.json  aziende seguite
 ```
 
 ## Come contribuire
 
-Il contributo più utile adesso: **aggiungere un contratto collettivo** in `src/ccnl.js`, con livelli, minimi mensili, mensilità, divisore orario, data di validità e fonti. Poi un test in `test/analyzer.test.js` con un annuncio di esempio.
+- **Aggiungi un'azienda** che pubblica la RAL: `npm run trova -- "Nome"`, poi una riga in `sources/aziende.json`.
+- **Aggiungi un contratto collettivo** in `src/ccnl.js`, con fonti e data di validità, e un test.
+- **Segnala un annuncio letto male** aprendo una issue con il testo.
 
-Anche gli annunci che il motore legge male sono preziosi: apri una issue con il testo (togli i dati personali).
+## Avvisi
+
+I minimi in `src/ccnl.js` vengono da fonti secondarie pubbliche e **vanno verificati sul testo ufficiale** (Archivio CNEL) prima del lancio. La lettura automatica può sbagliare: il sito lo dice e rimanda sempre all'annuncio originale. Non è consulenza legale.
 
 ## Licenza
 
-[AGPL-3.0-or-later](LICENSE). Chi usa questo codice per offrire un servizio online deve rendere pubbliche le sue modifiche.
+[AGPL-3.0-or-later](LICENSE).

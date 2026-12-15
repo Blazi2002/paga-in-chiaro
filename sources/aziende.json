@@ -1,0 +1,14 @@
+{
+  "nota": "Aziende di cui leggiamo gli annunci dalla pagina carriere pubblica. Pubblichiamo solo gli annunci in Italia che indicano la retribuzione. Per aggiungerne una: nome, ats (greenhouse, lever, ashby, workable, recruitee, smartrecruiters) e slug, cioè il nome nell'indirizzo della pagina carriere. Usa 'npm run trova -- nome-azienda' per scoprirlo.",
+  "aziende": [
+    { "nome": "Elty", "ats": "lever", "slug": "elty" },
+    { "nome": "Foresea Technologies", "ats": "lever", "slug": "foresea-technologies" },
+    { "nome": "DiliTrust", "ats": "lever", "slug": "dilitrust" },
+    { "nome": "AlfaDocs", "ats": "workable", "slug": "alfadocs" },
+    { "nome": "Ali Professional", "ats": "workable", "slug": "aliprofessional" },
+    { "nome": "ESW", "ats": "greenhouse", "slug": "esw" },
+    { "nome": "Tripadvisor", "ats": "greenhouse", "slug": "tripadvisor" },
+    { "nome": "Unispace", "ats": "greenhouse", "slug": "unispace" },
+    { "nome": "Soho House", "ats": "greenhouse", "slug": "sohohouseco", "eu": true }
+  ]
+}

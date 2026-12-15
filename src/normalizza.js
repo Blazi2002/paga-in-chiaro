@@ -1,0 +1,65 @@
+// Trasforma un annuncio grezzo (da scripts/fonti.mjs) nella scheda che il
+// sito mostra. Tiene solo annunci in Italia con una retribuzione lorda.
+
+import { analizza } from './analyzer.js';
+import { CCNL } from './ccnl.js';
+import { trovaBenefit, trovaModalita, trovaContratto, trovaArea, trovaCitta, inItalia, annuo } from './extract.js';
+
+function hash(s) {
+  let h = 2166136261;
+  for (const c of s) h = Math.imul(h ^ c.codePointAt(0), 16777619);
+  return (h >>> 0).toString(36);
+}
+
+function estratto(testo, start, end) {
+  if (start == null) return null;
+  const s = Math.max(0, start - 110);
+  const e = Math.min(testo.length, end + 90);
+  return (s > 0 ? '…' : '') + testo.slice(s, e).replace(/\s+/g, ' ').trim() + (e < testo.length ? '…' : '');
+}
+
+export function normalizza(g) {
+  const testo = String(g.testo || '');
+  if (!g.titolo || !g.url) return { scarto: 'dati mancanti' };
+  if (!inItalia(g.luogo)) return { scarto: 'fuori Italia' };
+
+  const a = analizza(`${g.titolo}\n${testo}`);
+  let ral = null;
+  let dove = null;
+  if (g.retribuzione) {
+    ral = { ...g.retribuzione, tipo: 'lordo', dichiarata: 'campo dell’annuncio' };
+  } else if (a.cifra && a.cifra.tipo !== 'netto') {
+    ral = { da: a.cifra.da, a: a.cifra.a, periodo: a.cifra.periodo, tipo: a.cifra.tipo, mensilita: a.cifra.mensilita, dichiarata: 'testo dell’annuncio' };
+    dove = estratto(`${g.titolo}\n${testo}`, a.cifra.start, a.cifra.end);
+  }
+  if (!ral) return { scarto: a.cifra?.tipo === 'netto' ? 'solo netto' : 'senza RAL' };
+
+  const mens = ral.mensilita || (a.ccnl?.id ? CCNL[a.ccnl.id].mensilita : 13);
+  const annuaDa = annuo(ral.da ?? ral.a, ral.periodo, mens);
+  const annuaA = annuo(ral.a ?? ral.da, ral.periodo, mens);
+  if (!annuaDa || annuaDa < 6000 || annuaA > 500000) return { scarto: 'cifra non plausibile' };
+
+  const tutto = `${g.titolo}\n${testo}`;
+  return {
+    annuncio: {
+      id: hash(`${g.fonte}:${g.idEsterno}:${g.url}`),
+      titolo: g.titolo.trim(),
+      azienda: (g.azienda || '').trim() || 'Azienda non indicata',
+      citta: trovaCitta(g.luogo),
+      luogo: g.luogo,
+      modalita: trovaModalita(tutto, { remoto: g.remoto, ibrido: g.ibrido }),
+      contratto: trovaContratto(tutto),
+      partTime: /part[\s-]?time/i.test(tutto) || Boolean(a.orario?.partTime),
+      area: trovaArea(g.titolo, testo),
+      ral,
+      ralAnnua: { da: Math.round(annuaDa), a: Math.round(annuaA) },
+      benefit: trovaBenefit(tutto),
+      ccnl: a.confronto ? { nome: a.confronto.ccnl, livello: a.confronto.livello, esito: a.confronto.esito, minimoAnnuo: Math.round(a.confronto.minimi.anno) } : a.ccnl?.nome ? { nome: a.ccnl.nome } : null,
+      fasciaLarga: Boolean(ral.da && ral.a && ral.a / ral.da > 1.5),
+      dove,
+      url: g.url,
+      fonte: g.fonte,
+      pubblicato: g.pubblicato ? new Date(g.pubblicato).toISOString().slice(0, 10) : null,
+    },
+  };
+}

@@ -1,0 +1,92 @@
+// Aggiorna data/jobs.json e data/stats.json leggendo le fonti pubbliche.
+// Uso: node scripts/ingest.mjs
+// Facoltativo: ADZUNA_APP_ID e ADZUNA_APP_KEY per aggiungere Adzuna.
+
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { LETTORI, adzuna } from './fonti.mjs';
+import { normalizza } from '../src/normalizza.js';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const leggi = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
+
+const aziende = leggi('sources/aziende.json').aziende;
+const grezzi = [];
+const perFonte = [];
+
+for (const az of aziende) {
+  const lettore = LETTORI[az.ats];
+  if (!lettore) {
+    console.warn(`! ${az.nome}: ATS "${az.ats}" non supportato`);
+    continue;
+  }
+  try {
+    const lista = await lettore(az);
+    grezzi.push(...lista.map((g) => ({ ...g, _az: az.nome })));
+    perFonte.push({ nome: az.nome, ats: az.ats, letti: lista.length });
+    console.log(`✓ ${az.nome} (${az.ats}): ${lista.length} annunci`);
+  } catch (e) {
+    perFonte.push({ nome: az.nome, ats: az.ats, letti: 0, errore: e.message });
+    console.warn(`✗ ${az.nome} (${az.ats}): ${e.message}`);
+  }
+}
+
+if (process.env.ADZUNA_APP_ID && process.env.ADZUNA_APP_KEY) {
+  try {
+    const lista = await adzuna({ appId: process.env.ADZUNA_APP_ID, appKey: process.env.ADZUNA_APP_KEY, pagine: Number(process.env.ADZUNA_PAGINE || 10) });
+    grezzi.push(...lista.map((g) => ({ ...g, _az: 'Adzuna' })));
+    perFonte.push({ nome: 'Adzuna', ats: 'adzuna', letti: lista.length });
+    console.log(`✓ Adzuna: ${lista.length} annunci con stipendio dichiarato`);
+  } catch (e) {
+    perFonte.push({ nome: 'Adzuna', ats: 'adzuna', letti: 0, errore: e.message });
+    console.warn(`✗ Adzuna: ${e.message}`);
+  }
+}
+
+if (existsSync(join(root, 'data/annunci-manuali.json'))) {
+  const manuali = leggi('data/annunci-manuali.json').annunci || [];
+  grezzi.push(...manuali.map((m) => ({ fonte: 'diretto', ...m, _az: m.azienda })));
+  console.log(`✓ Annunci inviati direttamente: ${manuali.length}`);
+}
+
+const scarti = {};
+const visti = new Set();
+const annunci = [];
+let inItalia = 0;
+for (const g of grezzi) {
+  const r = normalizza(g);
+  if (r.scarto) {
+    scarti[r.scarto] = (scarti[r.scarto] || 0) + 1;
+    continue;
+  }
+  inItalia++;
+  const chiave = `${r.annuncio.azienda}|${r.annuncio.titolo}|${r.annuncio.citta}`.toLowerCase();
+  if (visti.has(chiave)) continue;
+  visti.add(chiave);
+  annunci.push(r.annuncio);
+}
+const italiaTotale = inItalia + (scarti['senza RAL'] || 0) + (scarti['solo netto'] || 0) + (scarti['cifra non plausibile'] || 0);
+
+annunci.sort((a, b) => String(b.pubblicato).localeCompare(String(a.pubblicato)));
+
+const oggi = new Date().toISOString().slice(0, 10);
+if (!annunci.length) {
+  console.warn('Nessun annuncio con RAL trovato: lascio invariati i dati pubblicati.');
+  console.log('Scartati:', scarti, '\nFonti:', perFonte);
+  process.exit(0);
+}
+mkdirSync(join(root, 'data'), { recursive: true });
+writeFileSync(join(root, 'data/jobs.json'), JSON.stringify({ aggiornato: oggi, esempio: false, annunci }, null, 1) + '\n');
+writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
+  aggiornato: oggi,
+  letti: grezzi.length,
+  inItalia: italiaTotale,
+  conRal: annunci.length,
+  quotaConRal: italiaTotale ? Math.round((inItalia / italiaTotale) * 100) : null,
+  scarti,
+  fonti: perFonte,
+}, null, 1) + '\n');
+
+console.log(`\nLetti ${grezzi.length}, in Italia ${italiaTotale}, pubblicati ${annunci.length} con RAL.`);
+console.log('Scartati:', scarti);

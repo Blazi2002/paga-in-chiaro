@@ -4,56 +4,112 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Paga in chiaro</title>
-<meta name="claude:search" content="Strumento che controlla un annuncio di lavoro italiano: incolli il testo e ottieni un bollino verde, giallo o rosso sulla trasparenza dello stipendio, più il confronto con il minimo del contratto collettivo. Funziona tutto nel browser, senza account. Simile a un validatore o a un semaforo per annunci di lavoro.">
+<meta name="claude:search" content="Motore di ricerca di lavoro italiano che mostra solo annunci con lo stipendio scritto: schede con la RAL in grande, benefit, città e modalità, filtri per città, area, RAL minima e benefit. Una seconda sezione controlla un annuncio incollato e dà un bollino verde, giallo o rosso, con il confronto con il minimo del contratto collettivo. Simile a una bacheca di offerte di lavoro trasparente.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Incolla un annuncio di lavoro: ti diciamo se dice quanto paga e se la cifra rispetta il minimo del contratto collettivo. Tutto nel tuo browser.">
+<meta name="description" content="Solo annunci di lavoro con la RAL scritta. Cerca per città, area e stipendio minimo, oppure controlla se un annuncio rispetta il minimo del contratto.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
-  --bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#000,#f2f2f2);--grey:light-dark(#6b6b6b,#9a9a9a);
-  --rule:light-dark(#000,#f2f2f2);--soft:light-dark(#f1f1f1,#1c1c1c);
-  --red:#e4002b;--green:light-dark(#00843d,#1fb25a);--amber:light-dark(#c98a00,#f2b200);
+  --bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#000,#f2f2f2);--grey:light-dark(#666,#9a9a9a);
+  --rule:light-dark(#000,#f2f2f2);--soft:light-dark(#f2f2f2,#1b1b1b);--line:light-dark(#d6d6d6,#333);
+  --red:#e4002b;--green:light-dark(#00843d,#1fb25a);--amber:light-dark(#b37a00,#f2b200);
   --mark:light-dark(#ffe08a,#5a4300)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;font-variation-settings:"wdth" 100;overflow-x:clip}
-.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(20px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
-h1,h2,.num{font-family:Archivo,"Helvetica Neue",Arial,sans-serif;font-variation-settings:"wdth" 112;font-weight:800;letter-spacing:-.01em}
-h1{font-size:clamp(40px,7vw,76px);line-height:1;margin:0}
-header .wrap{border-top:10px solid var(--rule);padding-top:20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
-header p{margin:0;font-size:18px;max-width:34em}
-header small{display:block;color:var(--grey);font-size:14px;margin-top:8px}
-main .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
-label{font-weight:700;display:block;margin-bottom:8px}
-textarea{width:100%;min-height:340px;resize:vertical;font:16px/1.5 Archivo,Arial,sans-serif;color:var(--ink);background:var(--soft);border:2px solid var(--rule);border-radius:0;padding:14px}
-textarea:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+h1,h2,.ral,.num,.brand,.big{font-family:Archivo,"Helvetica Neue",Arial,sans-serif;font-variation-settings:"wdth" 112;font-weight:800;letter-spacing:-.01em}
+a{color:inherit}
+button,.btn{font:600 15px/1 Archivo,Arial,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;border-radius:0;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;gap:6px}
+button:hover,.btn:hover{background:var(--soft)}
+.btn.primary,button.primary{background:var(--ink);color:var(--bg)}
+.btn.primary:hover,button.primary:hover{background:var(--red);border-color:var(--red);color:#fff}
+.btn.ghost{border-color:transparent;text-decoration:underline;padding:0 8px}
+.btn.disabled{border-style:dashed;color:var(--grey);cursor:default}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+input,select,textarea{font:16px/1.4 Archivo,Arial,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--rule);border-radius:0}
+select{min-height:44px;padding:0 10px;width:100%}
+.small{font-size:13px;color:var(--grey)}
+.m0{margin:0}
+
+/* testata */
+.top .wrap{border-top:10px solid var(--rule);padding-top:14px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-size:22px;text-decoration:none}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{min-height:44px;display:inline-flex;align-items:center;padding:0 12px;font-weight:600;text-decoration:none;border-bottom:4px solid transparent}
+nav a[aria-current=page]{border-bottom-color:var(--red)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,56px);align-items:end}
+h1{font-size:clamp(40px,7.2vw,84px);line-height:.98;margin:0}
+.hero p{margin:0;font-size:18px;max-width:30em}
+#contatore{display:block;margin-top:10px;color:var(--grey);font-size:15px}
+
+.avviso{background:var(--red);color:#fff}
+.avviso .wrap{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.avviso b{font-size:18px}
+
+/* ricerca */
+.cerca .wrap{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.filtri{border-top:4px solid var(--rule);padding-top:14px;display:grid;gap:18px;position:sticky;top:12px}
+#altri summary{display:none}.altri-in{display:grid;gap:18px}
+.filtri label,.filtri .lbl{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+#q{width:100%;min-height:52px;padding:0 14px;font-size:18px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:38px;padding:0 12px;font-size:14px;font-weight:600;border-width:2px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+input[type=range]{width:100%;accent-color:var(--red);border:0;height:32px}
+.res-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:4px solid var(--rule);padding-top:14px;margin-bottom:16px}
+#conteggio{font-weight:800;font-size:22px;font-variation-settings:"wdth" 112}
+.res-head select{width:auto}
+#risultati{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.job{border:2px solid var(--rule);padding:18px 18px 12px;display:flex;flex-direction:column;background:var(--bg)}
+.job:hover{border-color:var(--red)}
+.job .ral{font-size:clamp(40px,4.4vw,54px);line-height:1;margin:0}
+.ral-sub{margin:4px 0 14px;color:var(--grey);font-size:13px}
+.job h3{font-size:19px;line-height:1.2;margin:0 0 2px}
+.az{margin:0;font-weight:600}
+.meta{margin:2px 0 10px;color:var(--grey);font-size:14px}
+.ben{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.ben li{font-size:13px;padding:3px 8px;background:var(--soft)}
+.ben li.piu{background:transparent;color:var(--grey)}
+.segnali{margin:0 0 10px;display:flex;gap:10px;flex-wrap:wrap;font-size:13px;font-weight:700}
+.segnali .ok{color:var(--green)}.segnali .ok::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--green);margin-right:6px}
+.segnali .warn{color:var(--amber)}
+.det{border-top:1px solid var(--line);padding-top:10px;font-size:14px}
+.det p{margin:0 0 8px}
+.job-foot{margin-top:auto;padding-top:10px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.quando{color:var(--grey);font-size:13px;margin-right:auto}
+.vuoto{grid-column:1/-1;border:2px dashed var(--line);padding:32px;text-align:center}
+
+/* osservatorio */
+.oss .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px;border-top:4px solid var(--rule);padding-top:16px;align-items:center}
+.big{font-size:clamp(64px,11vw,140px);line-height:.9;color:var(--red);margin:0}
+
+/* controlla */
+.ctl .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.ctl label{font-weight:700;display:block;margin-bottom:8px}
+textarea{width:100%;min-height:320px;resize:vertical;line-height:1.5;background:var(--soft);padding:14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
 .chips span{color:var(--grey);font-size:14px;align-self:center;margin-right:4px}
-button{font:600 15px/1 Archivo,Arial,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;border-radius:0}
-button:hover{background:var(--soft)}
-button.primary{background:var(--ink);color:var(--bg)}
-button.primary:hover{background:var(--red);border-color:var(--red);color:#fff}
 .actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
-.hint{color:var(--grey);font-size:14px;margin:8px 0 0}
-#out{border-top:10px solid var(--rule);padding-top:20px}
+#esito{border-top:10px solid var(--rule);padding-top:20px}
 .verdict{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
-.disc{width:clamp(84px,12vw,120px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px;font-variation-settings:"wdth" 112}
+.disc{width:clamp(84px,12vw,116px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px}
 .disc.verde{background:var(--green)}.disc.giallo{background:var(--amber);color:#000}.disc.rosso{background:var(--red)}.disc.vuoto{background:var(--soft);color:var(--grey)}
-.verdict h2{font-size:clamp(28px,4vw,44px);line-height:1.05;margin:0 0 8px}
+.verdict h2{font-size:clamp(28px,4vw,42px);line-height:1.05;margin:0 0 8px}
 .verdict ul{margin:0;padding-left:18px}
-section.blk{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:20px;border-top:2px solid var(--rule);margin-top:28px;padding-top:16px}
+section.blk{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:20px;border-top:2px solid var(--rule);margin-top:26px;padding-top:16px}
 section.blk h3{margin:0;font-size:16px}
-.num{font-size:clamp(36px,6vw,64px);line-height:1;display:block}
+.num{font-size:clamp(34px,5.5vw,60px);line-height:1;display:block}
 .sub{color:var(--grey);font-size:14px}
 .excerpt{background:var(--soft);padding:10px 12px;margin:12px 0 0;font-size:15px}
 mark{background:var(--mark);color:inherit;padding:0 2px}
 .bars{display:grid;gap:12px;margin-top:4px}
 .bar b{display:block;font-weight:600;font-size:14px;margin-bottom:4px}
-.track{height:28px;background:var(--soft);position:relative}
+.track{height:26px;background:var(--soft)}
 .fill{height:100%;background:var(--ink)}
 .fill.min{background:transparent;border:2px dashed var(--grey)}
 .fill.sotto{background:var(--red)}
@@ -62,57 +118,161 @@ mark{background:var(--mark);color:inherit;padding:0 2px}
 .notes{margin:0;padding-left:18px}
 .notes li+li{margin-top:6px}
 pre.mail{white-space:pre-wrap;font:15px/1.5 Archivo,Arial,sans-serif;background:var(--soft);padding:14px;margin:0 0 10px}
-.small{font-size:13px;color:var(--grey)}
-footer .wrap{border-top:2px solid var(--rule);padding-top:16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;font-size:14px}
+
+/* aziende e piede */
+.az-band .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:4px solid var(--rule);padding-top:16px}
+.az-band h2{font-size:28px;line-height:1.05;margin:0}
+.az-band h3{font-size:16px;margin:0 0 6px}
+.az-band p{margin:0 0 10px}
+footer .wrap{border-top:2px solid var(--rule);padding-top:14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;font-size:14px}
 footer h3{font-size:14px;margin:0 0 6px}
 footer p{margin:0 0 8px}
-footer a{color:inherit}
-@media(max-width:860px){main .wrap,header .wrap{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr)}textarea{min-height:220px}}
-@media(max-width:520px){section.blk{grid-template-columns:minmax(0,1fr);gap:8px}.verdict{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:no-preference){#out.fresh{animation:in .25s ease-out}@keyframes in{from{opacity:.4}to{opacity:1}}}
+
+@media(max-width:900px){
+  .cerca .wrap,.hero .wrap,.ctl .wrap,.oss .wrap{grid-template-columns:minmax(0,1fr)}
+  .filtri{position:static}
+  #altri summary{display:flex;align-items:center;min-height:44px;font-weight:700;cursor:pointer;border:2px solid var(--rule);padding:0 14px;margin-bottom:14px}
+  .az-band .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:520px){section.blk{grid-template-columns:minmax(0,1fr);gap:8px}.verdict{grid-template-columns:minmax(0,1fr)}textarea{min-height:220px}}
 </style>
 </head>
 <body>
-<header class="band">
+<header class="band top" style="padding-bottom:0">
   <div class="wrap">
-    <h1>Paga in chiaro</h1>
-    <div>
-      <p>Incolla un annuncio di lavoro: ti diciamo se dice quanto paga e se la cifra rispetta il minimo del contratto collettivo.</p>
-      <small>Funziona tutto nel tuo browser. Niente account, niente dati inviati.</small>
-    </div>
+    <a class="brand" href="#">Paga in chiaro</a>
+    <nav aria-label="Sezioni">
+      <a href="#">Cerca lavoro</a>
+      <a href="#controlla">Controlla un annuncio</a>
+    </nav>
   </div>
 </header>
 
-<main class="band" style="padding-top:0">
-  <div class="wrap">
-    <form id="form">
-      <label for="annuncio">Testo dell’annuncio</label>
-      <textarea id="annuncio" spellcheck="false" placeholder="Incolla qui tutto il testo dell’annuncio, comprese le righe su contratto e retribuzione."></textarea>
-      <div class="chips" id="esempi"><span>Prova un esempio:</span></div>
-      <p class="hint">Gli esempi sono annunci inventati.</p>
-      <div class="actions">
-        <button class="primary" type="submit" id="analizza">Controlla l’annuncio</button>
-        <button type="button" id="svuota">Svuota</button>
-      </div>
-    </form>
-    <div id="out" aria-live="polite"></div>
+<div id="vista-cerca">
+  <section class="band hero">
+    <div class="wrap">
+      <h1>Lavori con lo stipendio scritto.</h1>
+      <p>Qui trovi solo annunci che dicono quanto pagano, presi dai siti delle aziende. Niente account, niente “retribuzione commisurata”.<span id="contatore"></span></p>
+    </div>
+  </section>
+
+  <div class="band avviso" id="avviso" hidden style="padding-block:14px">
+    <div class="wrap"><b>Annunci di esempio.</b><span>Le aziende qui sotto sono inventate: servono a mostrare il sito. Gli annunci veri arrivano con il primo aggiornamento automatico.</span></div>
   </div>
-</main>
+
+  <section class="band cerca" style="padding-top:12px">
+    <div class="wrap">
+      <form class="filtri" id="form-cerca" role="search">
+        <div>
+          <label for="q">Cerca</label>
+          <input id="q" type="search" placeholder="Ruolo, azienda, benefit" autocomplete="off">
+        </div>
+        <div>
+          <label for="f-citta">Città</label>
+          <select id="f-citta"></select>
+        </div>
+        <div>
+          <span class="lbl" id="l-mod">Dove si lavora</span>
+          <div class="seg" id="f-modalita" role="group" aria-labelledby="l-mod">
+            <button type="button" class="chip" data-m="">Tutto</button>
+            <button type="button" class="chip" data-m="Da remoto">Da remoto</button>
+            <button type="button" class="chip" data-m="Ibrido">Ibrido</button>
+            <button type="button" class="chip" data-m="In sede">In sede</button>
+          </div>
+        </div>
+        <details id="altri" open>
+        <summary>Altri filtri</summary>
+        <div class="altri-in">
+        <div>
+          <label for="f-min">RAL di partenza: <span id="min-val">qualsiasi</span></label>
+          <input id="f-min" type="range" min="0" max="60" step="1" value="0">
+        </div>
+        <div>
+          <label for="f-area">Area</label>
+          <select id="f-area"></select>
+        </div>
+        <div>
+          <span class="lbl" id="l-ben">Benefit</span>
+          <div class="seg" id="f-benefit" role="group" aria-labelledby="l-ben"></div>
+        </div>
+        </div>
+        </details>
+        <div><button type="button" id="azzera">Azzera i filtri</button></div>
+      </form>
+
+      <div>
+        <div class="res-head">
+          <span id="conteggio" role="status">Caricamento</span>
+          <label class="small" for="f-ordine" style="display:flex;align-items:center;gap:8px">Ordina
+            <select id="f-ordine"><option value="recenti">Più recenti</option><option value="ral">RAL più alta</option></select>
+          </label>
+        </div>
+        <div id="risultati"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band oss" id="osservatorio" hidden>
+    <div class="wrap">
+      <p class="big" id="oss-quota"></p>
+      <div><h2 style="font-size:28px;margin:0 0 8px">degli annunci letti dice quanto paga</h2><p class="m0" id="oss-testo"></p></div>
+    </div>
+  </section>
+
+  <section class="band az-band">
+    <div class="wrap">
+      <h2>Per le aziende che pubblicano la RAL</h2>
+      <div>
+        <h3>Come entri</h3>
+        <p>Leggiamo gli annunci dalla tua pagina carriere (Greenhouse, Lever, Ashby, Workable, Recruitee, SmartRecruiters). Mostriamo solo quelli in Italia con la retribuzione lorda scritta. È gratis.</p>
+        <p><a data-repo="/issues/new?template=aggiungi-azienda.yml" href="#">Segnala la tua azienda</a></p>
+      </div>
+      <div>
+        <h3>Cosa mostriamo</h3>
+        <p>La cifra come la scrivi tu, i benefit che citi e, quando indichi contratto e livello, se la cifra è sopra il minimo. Il link porta sempre al tuo annuncio originale.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div id="vista-controlla" hidden>
+  <section class="band hero">
+    <div class="wrap">
+      <h1>Controlla un annuncio.</h1>
+      <p>Incolla il testo: ti diciamo se dice quanto paga e se la cifra rispetta il minimo del contratto collettivo. Il testo non lascia il tuo browser.</p>
+    </div>
+  </section>
+  <section class="band ctl" style="padding-top:0">
+    <div class="wrap">
+      <form id="form-controlla">
+        <label for="annuncio">Testo dell’annuncio</label>
+        <textarea id="annuncio" spellcheck="false" placeholder="Incolla qui tutto il testo dell’annuncio, comprese le righe su contratto e retribuzione."></textarea>
+        <div class="chips" id="esempi"><span>Prova un esempio:</span></div>
+        <p class="small m0">Gli esempi sono annunci inventati.</p>
+        <div class="actions">
+          <button class="primary" type="submit">Controlla l’annuncio</button>
+          <button type="button" id="svuota">Svuota</button>
+        </div>
+      </form>
+      <div id="esito" aria-live="polite"></div>
+    </div>
+  </section>
+</div>
 
 <footer class="band">
   <div class="wrap">
     <div>
       <h3>Cosa dice la legge</h3>
-      <p>Dal 7 giugno 2026 il D.Lgs. 96/2026 chiede a ogni datore di lavoro di indicare la retribuzione iniziale o la fascia prevista, nell’annuncio o comunque prima del primo colloquio. Vale per tutte le aziende, a prescindere dalla dimensione.</p>
+      <p>Dal 7 giugno 2026 il D.Lgs. 96/2026 chiede a ogni datore di lavoro di indicare la retribuzione iniziale o la fascia prevista, nell’annuncio o prima del primo colloquio.</p>
     </div>
     <div>
-      <h3>Come funziona</h3>
-      <p>Il controllo legge il testo e cerca cifre, contratto collettivo e livello. Il confronto usa i minimi del contratto per un tempo pieno, senza scatti né superminimi. Per ora abbiamo le tabelle di Commercio (Confcommercio) e Metalmeccanico industria.</p>
+      <h3>Come scegliamo gli annunci</h3>
+      <p>Solo annunci in Italia con una cifra lorda, presa dal campo stipendio dell’annuncio o letta nel testo. Le cifre nette e le stime non entrano. Ordiniamo per data o per RAL, mai a pagamento.</p>
     </div>
     <div>
       <h3>Limiti</h3>
-      <p>È uno strumento informativo, non una consulenza legale. La lettura automatica può sbagliare: controlla sempre il testo originale. Le tabelle vanno verificate sul testo ufficiale del contratto.</p>
-      <p class="small">Progetto open source, licenza AGPL-3.0.</p>
+      <p>La lettura automatica può sbagliare: controlla sempre l’annuncio originale. Le tabelle dei contratti vanno verificate sul testo ufficiale. Non è consulenza legale.</p>
+      <p class="small">Open source, licenza AGPL-3.0. <a data-repo="" href="#">Codice su GitHub</a>.</p>
     </div>
   </div>
 </footer>

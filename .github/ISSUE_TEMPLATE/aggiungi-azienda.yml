@@ -1,0 +1,31 @@
+name: Aggiungi un'azienda
+description: Segnala un'azienda che pubblica annunci con la retribuzione
+title: "Aggiungi azienda: "
+labels: [azienda]
+body:
+  - type: input
+    id: nome
+    attributes:
+      label: Nome dell'azienda
+    validations:
+      required: true
+  - type: input
+    id: carriere
+    attributes:
+      label: Indirizzo della pagina carriere
+      description: Per esempio https://jobs.lever.co/nome o https://apply.workable.com/nome
+    validations:
+      required: true
+  - type: input
+    id: esempio
+    attributes:
+      label: Link a un annuncio in Italia con la RAL
+    validations:
+      required: true
+  - type: checkboxes
+    id: conferma
+    attributes:
+      label: Conferma
+      options:
+        - label: Gli annunci in Italia indicano la retribuzione lorda (cifra o fascia)
+          required: true
