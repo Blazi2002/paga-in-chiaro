@@ -22,7 +22,7 @@ sources/aziende.json  ──>  scripts/ingest.mjs  ──>  data/jobs.json  ─�
 - **Fonti**: pagine carriere pubbliche su Greenhouse, Lever, Ashby, Workable, Recruitee e SmartRecruiters. Facoltativo: Adzuna (chiave gratuita), tenendo solo gli stipendi scritti dall'azienda, non quelli stimati.
 - **Filtro**: entra solo un annuncio in Italia con una cifra lorda, dal campo stipendio dell'ATS o letta nel testo. Le cifre nette restano fuori.
 - **Aggiornamento**: una GitHub Action gira ogni mattina, aggiorna `data/` e ripubblica il sito. Un'altra, ogni lunedì, prova i nomi in `sources/candidati.json` e aggiunge da sola le aziende che trova.
-- **Osservatorio**: `data/stats.json` conta quanti annunci in Italia abbiamo letto e quanti dicevano la RAL. È il dato da mostrare a giornalisti e creator.
+- **Statistiche**: `data/stats.json` conta quanti annunci in Italia abbiamo letto e quanti dicevano la RAL. Non è un campione del mercato, perché seguiamo apposta aziende trasparenti: per un dato da mostrare alla stampa serve un campione più largo.
 
 `npm run esempio` crea annunci di esempio con aziende inventate, segnalati da una banda rossa sul sito, utili per lavorare all'interfaccia senza rete.
 
