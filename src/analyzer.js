@@ -59,6 +59,8 @@ function eCifraDiStipendio(t, testo) {
   const valuta = /(€|euro|eur)\s*$/.test(prima) || /^\s*(€|euro\b|eur\b)/.test(dopo);
   const parolaChiave = /\bral\b|retribu|stipend|compens|lord|nett|salari|\bpaga\b|fascia|guadagn|salary|\bpay\b|earn/.test(prima + ' ' + dopo);
 
+  // altre valute: non le confrontiamo
+  if (/(?:\$|£|usd|gbp|chf)\s*$/.test(prima) || /^\s*(?:\$|£|usd\b|gbp\b|chf\b|dollar|pound)/.test(dopo)) return false;
   // importi che non sono stipendio: quote, costi, buoni pasto, fatturato...
   if (/(?:quota|iscrizion|costo|prezzo|\brata|investiment|fatturato|budget|capitale|finanziament|buon\w* pasto|ticket|voucher|rimborso|welfare|una tantum|valore di|del valore)[^.\n]{0,25}$/.test(prima)) return false;
   if (/^\s*(?:€|euro\b|eur\b)?\s*(?:ciascun|cadauno|a seduta|per seduta|a sessione|per session|a visita|per visita|a consegna|per consegna|a pezzo)/.test(dopo)) return false;

@@ -81,3 +81,25 @@ test('cifra netta e cifre assurde vengono scartate', () => {
   assert.equal(normalizza({ fonte: 't', idEsterno: '1', titolo: 'Barista', url: 'x', luogo: 'Roma', testo: 'Stipendio 1.300 € netti al mese.' }).scarto, 'solo netto');
   assert.equal(normalizza({ fonte: 't', idEsterno: '2', titolo: 'Dev', url: 'x', luogo: 'Roma', retribuzione: { da: 50, a: 60, periodo: 'anno' } }).scarto, 'cifra non plausibile');
 });
+
+test('Personio, Breezy e bacheca Workable', async () => {
+  const { personio, breezy, workableBacheca } = await import('../scripts/fonti.mjs');
+  globalThis.fetch = async (url) => {
+    const u = String(url);
+    if (u.includes('personio')) return { ok: true, status: 200, text: async () => '<workzag-jobs><position><id>9</id><office>Milano</office><name>Contabile</name><jobDescriptions><jobDescription><name>Offriamo</name><value><![CDATA[<p>RAL 30.000 - 34.000 €, buoni pasto</p>]]></value></jobDescription></jobDescriptions><createdAt>2026-12-01T10:00:00+00:00</createdAt></position></workzag-jobs>' };
+    if (u.includes('breezy')) return { ok: true, status: 200, json: async () => [{ id: 'b1', name: 'Cuoco', url: 'https://x.breezy.hr/p/b1', location: { city: 'Torino', country: { name: 'Italy', id: 'IT' } }, salary: '€24,000 – €27,000 / year' }, { id: 'b2', name: 'Dev', url: 'https://x.breezy.hr/p/b2', location: { city: 'Roma', country: { name: 'Italy', id: 'IT' } }, salary: '$50,000 – $60,000 / year' }] };
+    if (u.includes('jobs.workable.com')) {
+      const pagina = u.includes('pageToken') ? [] : [{ id: 'w1', title: 'Magazziniere', company: { title: 'Logi Srl' }, location: { city: 'Bologna', countryName: 'Italy' }, description: '<p>RAL 26.000 €</p>', url: 'https://jobs.workable.com/view/w1', created: '2026-12-10', workplace: 'on_site' }];
+      return { ok: true, status: 200, json: async () => ({ jobs: pagina, nextPageToken: pagina.length ? 'tok' : null }) };
+    }
+    return { ok: false, status: 404 };
+  };
+  const [p] = (await personio({ nome: 'Acme', slug: 'acme' })).map(normalizza);
+  assert.deepEqual([p.annuncio.ral.da, p.annuncio.ral.a, p.annuncio.citta], [30000, 34000, 'Milano']);
+  const [b1, b2] = (await breezy({ nome: 'Acme', slug: 'x' })).map(normalizza);
+  assert.deepEqual([b1.annuncio.ral.da, b1.annuncio.ral.a, b1.annuncio.ral.periodo], [24000, 27000, 'anno']);
+  assert.equal(b2.scarto, 'senza RAL');
+  const [w] = (await workableBacheca()).map(normalizza);
+  assert.equal(w.annuncio.azienda, 'Logi Srl');
+  assert.equal(w.annuncio.ral.da, 26000);
+});

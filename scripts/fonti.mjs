@@ -226,4 +226,103 @@ export async function adzuna({ appId, appKey, pagine = 5, cosa = '' }) {
   return out;
 }
 
-export const LETTORI = { greenhouse, lever, ashby, workable, recruitee, smartrecruiters };
+// --- Bacheca pubblica di Workable: tutti gli annunci in Italia di tutte le aziende che usano Workable
+export async function workableBacheca({ pagineMax = 200 } = {}) {
+  const out = [];
+  let token = '';
+  for (let p = 0; p < pagineMax; p++) {
+    const q = new URLSearchParams({ location: 'Italy' });
+    if (token) q.set('pageToken', token);
+    const d = await getJson(`https://jobs.workable.com/api/v1/jobs?${q}`);
+    for (const j of d.jobs || []) {
+      const loc = j.location || {};
+      out.push({
+        fonte: 'workable',
+        idEsterno: j.id,
+        titolo: j.title,
+        azienda: j.company?.title,
+        luogo: [loc.city, loc.subregion, loc.countryName, ...(j.locations || [])].filter(Boolean).join(' | '),
+        testo: [j.description, j.requirementsSection, j.benefitsSection].map(htmlInTesto).filter(Boolean).join('\n'),
+        url: j.url,
+        pubblicato: j.created,
+        remoto: j.workplace === 'remote',
+        ibrido: j.workplace === 'hybrid',
+      });
+    }
+    token = d.nextPageToken;
+    if (!token || !(d.jobs || []).length) break;
+    await pausa(300);
+  }
+  return out;
+}
+
+// --- piccoli aiuti per XML/RSS, senza dipendenze
+async function getTesto(url) {
+  const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/xml, text/xml, application/rss+xml, */*' }, signal: AbortSignal.timeout(25000) });
+  if (!res.ok) throw new Error(`HTTP ${res.status} su ${url}`);
+  return res.text();
+}
+const blocchi = (xml, tag) => [...xml.matchAll(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`, 'g'))].map((m) => m[1]);
+const campo = (xml, tag) => {
+  const m = xml.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`));
+  return m ? m[1].replace(/^<!\[CDATA\[([\s\S]*)\]\]>$/, '$1').trim() : '';
+};
+
+// --- Teamtailor (feed RSS pubblico della pagina carriere)
+export async function teamtailor(az) {
+  const base = az.url || `https://${az.slug}.teamtailor.com`;
+  const xml = await getTesto(`${base.replace(/\/$/, '')}/jobs.rss`);
+  return blocchi(xml, 'item').map((it) => {
+    const luoghi = [...it.matchAll(/<tt:(?:city|country|name|address)[^>]*>([^<]*)<\/tt:[a-z]+>/g)].map((m) => m[1]);
+    return {
+      fonte: 'teamtailor',
+      idEsterno: campo(it, 'guid') || campo(it, 'link'),
+      titolo: htmlInTesto(campo(it, 'title')),
+      azienda: az.nome,
+      luogo: [...luoghi, campo(it, 'tt:location')].filter(Boolean).join(' | '),
+      testo: htmlInTesto(campo(it, 'description')),
+      url: campo(it, 'link'),
+      pubblicato: campo(it, 'pubDate') ? new Date(campo(it, 'pubDate')).toISOString() : null,
+      remoto: /<remoteStatus>fully|remote_status[^>]*>fully/i.test(it),
+      ibrido: /<remoteStatus>hybrid|remote_status[^>]*>hybrid/i.test(it),
+    };
+  });
+}
+
+// --- Personio (feed XML pubblico)
+export async function personio(az) {
+  const dominio = az.dominio || 'de';
+  const xml = await getTesto(`https://${az.slug}.jobs.personio.${dominio}/xml?language=it`);
+  return blocchi(xml, 'position').map((p) => {
+    const id = campo(p, 'id');
+    const descr = blocchi(p, 'jobDescription').map((d) => `${campo(d, 'name')}\n${htmlInTesto(campo(d, 'value'))}`).join('\n');
+    return {
+      fonte: 'personio',
+      idEsterno: id,
+      titolo: htmlInTesto(campo(p, 'name')),
+      azienda: az.nome || htmlInTesto(campo(p, 'subcompany')),
+      luogo: [campo(p, 'office'), ...blocchi(p, 'office')].filter(Boolean).join(' | '),
+      testo: `${descr}\n${campo(p, 'employmentType')} ${campo(p, 'schedule')}`,
+      url: campo(p, 'applyUrl') || `https://${az.slug}.jobs.personio.${dominio}/job/${id}`,
+      pubblicato: campo(p, 'createdAt'),
+    };
+  });
+}
+
+// --- Breezy HR (JSON pubblico, con campo stipendio testuale)
+export async function breezy(az) {
+  const dati = await getJson(`https://${az.slug}.breezy.hr/json`);
+  return (dati || []).map((j) => ({
+    fonte: 'breezy',
+    idEsterno: j.id,
+    titolo: j.name,
+    azienda: az.nome || j.company?.name,
+    luogo: [j.location?.city, j.location?.state?.name, j.location?.country?.name, j.location?.country?.id].filter(Boolean).join(' | '),
+    testo: j.salary ? `Retribuzione: ${String(j.salary).replace(/\/\s*year/i, 'lordi all’anno').replace(/\/\s*month/i, 'al mese').replace(/\/\s*hour/i, 'all’ora')}` : '',
+    url: j.url,
+    pubblicato: j.published_date,
+    remoto: j.location?.is_remote === true,
+  }));
+}
+
+export const LETTORI = { greenhouse, lever, ashby, workable, recruitee, smartrecruiters, teamtailor, personio, breezy };

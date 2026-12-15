@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LETTORI, adzuna } from './fonti.mjs';
+import { LETTORI, adzuna, workableBacheca } from './fonti.mjs';
 import { normalizza } from '../src/normalizza.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -30,6 +30,16 @@ for (const az of aziende) {
     perFonte.push({ nome: az.nome, ats: az.ats, letti: 0, errore: e.message });
     console.warn(`✗ ${az.nome} (${az.ats}): ${e.message}`);
   }
+}
+
+try {
+  const lista = await workableBacheca({ pagineMax: Number(process.env.WORKABLE_PAGINE || 200) });
+  grezzi.push(...lista);
+  perFonte.push({ nome: 'Bacheca Workable (Italia)', ats: 'workable', letti: lista.length });
+  console.log(`✓ Bacheca Workable, Italia: ${lista.length} annunci`);
+} catch (e) {
+  perFonte.push({ nome: 'Bacheca Workable (Italia)', ats: 'workable', letti: 0, errore: e.message });
+  console.warn(`✗ Bacheca Workable: ${e.message}`);
 }
 
 if (process.env.ADZUNA_APP_ID && process.env.ADZUNA_APP_KEY) {
@@ -61,7 +71,7 @@ for (const g of grezzi) {
     continue;
   }
   inItalia++;
-  const chiave = `${r.annuncio.azienda}|${r.annuncio.titolo}|${r.annuncio.citta}`.toLowerCase();
+  const chiave = `${r.annuncio.azienda}|${r.annuncio.titolo}|${r.annuncio.citta}`.toLowerCase().replace(/[^a-z0-9|]+/g, '');
   if (visti.has(chiave)) continue;
   visti.add(chiave);
   annunci.push(r.annuncio);
