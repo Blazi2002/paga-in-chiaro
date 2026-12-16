@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LETTORI, adzuna, workableBacheca, linkAperto } from './fonti.mjs';
+import { LETTORI, adzuna, workableBacheca, linkAperto, jooble } from './fonti.mjs';
 import { normalizza } from '../src/normalizza.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -61,6 +61,23 @@ if (process.env.ADZUNA_APP_ID && process.env.ADZUNA_APP_KEY) {
   } catch (e) {
     perFonte.push({ nome: 'Adzuna', ats: 'adzuna', letti: 0, errore: e.message });
     console.warn(`✗ Adzuna: ${e.message}`);
+  }
+}
+
+if (process.env.JOOBLE_API_KEY) {
+  const piano = leggi('sources/adzuna.json'); // stesse città e aziende di Adzuna
+  const ricerche = [
+    ...piano.aziende.map((a) => ({ keywords: a, azienda: a, location: 'Italia', pagine: 1 })),
+    ...piano.citta.map((location, i) => ({ location, pagine: i < 10 ? 3 : 1 })),
+  ];
+  try {
+    const { annunci: lista, chiamate } = await jooble({ chiave: process.env.JOOBLE_API_KEY, ricerche, maxChiamate: Number(process.env.JOOBLE_MAX_CHIAMATE || 120) });
+    grezzi.push(...lista);
+    perFonte.push({ nome: 'Jooble', ats: 'jooble', letti: lista.length, chiamate });
+    console.log(`✓ Jooble: ${lista.length} annunci (${chiamate} chiamate)`);
+  } catch (e) {
+    perFonte.push({ nome: 'Jooble', ats: 'jooble', letti: 0, errore: e.message });
+    console.warn(`✗ Jooble: ${e.message}`);
   }
 }
 

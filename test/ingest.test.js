@@ -103,3 +103,12 @@ test('Personio, Breezy e bacheca Workable', async () => {
   assert.equal(w.annuncio.azienda, 'Logi Srl');
   assert.equal(w.annuncio.ral.da, 26000);
 });
+
+test('Jooble: stipendio dal campo salary', async () => {
+  const { jooble } = await import('../scripts/fonti.mjs');
+  globalThis.fetch = async () => ({ ok: true, status: 200, json: async () => ({ totalCount: 1, jobs: [{ id: 1, title: 'Ingegnere di sistema', company: 'Leonardo S.p.A.', location: 'Roma, Lazio', salary: '€ 35.000 - 42.000 all\'anno', snippet: 'Progettazione...', link: 'https://jooble.org/desc/1', updated: '2026-12-15T10:00:00' }, { id: 2, title: 'Altro', company: 'Altra Srl', location: 'Roma', salary: '', snippet: '', link: 'https://jooble.org/desc/2' }] }) });
+  const { annunci } = await jooble({ chiave: 'x', ricerche: [{ keywords: 'Leonardo', azienda: 'Leonardo', pagine: 1 }] });
+  assert.equal(annunci.length, 1);
+  const r = normalizza(annunci[0]);
+  assert.deepEqual([r.annuncio.azienda, r.annuncio.citta, r.annuncio.ral.da, r.annuncio.ral.a], ['Leonardo S.p.A.', 'Roma', 35000, 42000]);
+});

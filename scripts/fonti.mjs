@@ -526,4 +526,47 @@ export async function amazon(az) {
   return out;
 }
 
+// --- Jooble (serve una chiave gratuita: JOOBLE_API_KEY)
+// "ricerche" è una lista di { keywords?, location?, pagine }. Teniamo solo gli annunci
+// con uno stipendio scritto (campo salary o cifra nel testo breve).
+export async function jooble({ chiave, ricerche = [{ location: 'Italia', pagine: 3 }], maxChiamate = 100 }) {
+  const out = [];
+  let chiamate = 0;
+  for (const r of ricerche) {
+    for (let p = 1; p <= (r.pagine || 1); p++) {
+      if (chiamate >= maxChiamate) return { annunci: out, chiamate };
+      chiamate++;
+      let d;
+      try {
+        d = await getJson(`https://jooble.org/api/${chiave}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ keywords: r.keywords || '', location: r.location || 'Italia', page: String(p) }),
+        });
+      } catch (e) {
+        console.warn(`  Jooble ${JSON.stringify(r)} p${p}: ${e.message}`);
+        break;
+      }
+      for (const j of d.jobs || []) {
+        if (r.azienda && !String(j.company || '').toLowerCase().includes(r.azienda.toLowerCase().split(/\s+/)[0])) continue;
+        const stipendio = String(j.salary || '').trim();
+        out.push({
+          fonte: 'jooble',
+          idEsterno: String(j.id),
+          titolo: htmlInTesto(j.title),
+          azienda: j.company,
+          luogo: `${j.location || ''} | Italia`,
+          testo: [stipendio ? `Retribuzione: ${stipendio}` : '', htmlInTesto(j.snippet)].filter(Boolean).join('\n'),
+          url: j.link,
+          pubblicato: j.updated,
+          daVerificare: true,
+        });
+      }
+      if (!(d.jobs || []).length) break;
+      await pausa(800);
+    }
+  }
+  return { annunci: out, chiamate };
+}
+
 export const LETTORI = { greenhouse, lever, ashby, workable, recruitee, smartrecruiters, teamtailor, personio, breezy, inrecruiting, oracle, successfactors, avature, amazon };
