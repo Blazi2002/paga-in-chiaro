@@ -793,4 +793,22 @@ export function pubblicatoDaTesto(testo, oggi = new Date()) {
   return new Date(oggi.getTime() - tot * 86400000).toISOString().slice(0, 10);
 }
 
-export const LETTORI = { sitemap, greenhouse, lever, ashby, workable, recruitee, smartrecruiters, teamtailor, personio, breezy, inrecruiting, oracle, successfactors, avature, amazon };
+// --- Capgemini (API pubblica del loro motore di ricerca annunci, solo Italia)
+export async function capgemini(az) {
+  const out = [];
+  for (let pagina = 1; pagina <= 20; pagina++) {
+    const d = await getJson(`https://cg-jobstream-api.azurewebsites.net/api/job-search?page=${pagina}&size=100&country_code=it-it`);
+    for (const j of d.data || []) {
+      out.push({
+        fonte: 'capgemini', idEsterno: j.id, titolo: j.title, azienda: az.nome || j.brand || 'Capgemini',
+        luogo: `${j.location || ''} | Italia`, testo: htmlInTesto(j.description) || j.description_stripped || '',
+        url: j.apply_job_url || j.wp_url, pubblicato: j.updated_at || null,
+      });
+    }
+    if ((d.data || []).length < 100 || out.length >= (d.count || 0)) break;
+    await pausa(500);
+  }
+  return out;
+}
+
+export const LETTORI = { capgemini, sitemap, greenhouse, lever, ashby, workable, recruitee, smartrecruiters, teamtailor, personio, breezy, inrecruiting, oracle, successfactors, avature, amazon };

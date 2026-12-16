@@ -1,6 +1,9 @@
 {
  "nota": "Fonti candidate in prova (scripts/prova-fonti.mjs).",
  "candidate": [
-  { "nome": "Iren", "ats": "sitemap", "fonte": "diretto", "elenchi": ["https://irenfutura.gruppoiren.it/irenlavoraconnoi/Default.aspx?tabid=188"], "filtro": "tabid=201&jobid=[A-Z0-9]+$", "titoloRe": "Titolo:\\s*(.+?)\\s+(?:La selezione|Data Scadenza|Abstract)", "maxNuovi": 15 }
+  {
+   "nome": "Capgemini",
+   "ats": "capgemini"
+  }
  ]
 }
