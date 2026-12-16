@@ -591,7 +591,7 @@ const CAPOLUOGHI = new RegExp(`(^|[^a-z])(${[...new Set(Object.values(PROVINCE).
 export function urlItaliano(url) {
   let p = url;
   try { p = decodeURIComponent(new URL(url).pathname); } catch {}
-  return CAPOLUOGHI.test(p.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''));
+  return CAPOLUOGHI.test(p.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')) || /-IT\/\d+\/?$/.test(p);
 }
 
 export async function sitemap(az, ctx = {}) {
@@ -599,20 +599,29 @@ export async function sitemap(az, ctx = {}) {
   const oggi = new Date().toISOString().slice(0, 10);
   const filtro = new RegExp(az.filtro || 'offert|annunci|lavoro|job', 'i');
   const voci = new Map();
-  const daLeggere = [...az.sitemaps];
+  const daLeggere = [...(az.sitemaps || []), ...(az.elenchi || [])];
   for (let i = 0; i < daLeggere.length && i < 40; i++) {
     let xml = '';
     // i sitemap grandi a volte si interrompono: fino a 3 tentativi, con più tempo
     for (let tentativo = 1; tentativo <= 3 && !xml; tentativo++) {
       try {
         xml = await getTesto(daLeggere[i], 90000);
-        if (!/<(urlset|sitemapindex)/i.test(xml)) { console.warn(`  ${az.nome}: il sitemap non è XML (protezione anti-bot?)`); xml = ''; break; }
+        if (!az.elenchi?.includes(daLeggere[i]) && !/<(urlset|sitemapindex)/i.test(xml)) { console.warn(`  ${az.nome}: il sitemap non è XML (protezione anti-bot?)`); xml = ''; break; }
       } catch (e) {
         console.warn(`  ${az.nome}: sitemap ${daLeggere[i]} tentativo ${tentativo}: ${e.message}`);
         await pausa(5000 * tentativo);
       }
     }
     if (!xml) continue;
+    if (az.elenchi?.includes(daLeggere[i])) {
+      // pagina HTML con l'elenco degli annunci (siti senza sitemap degli annunci)
+      for (const m of xml.matchAll(/href="([^"]+)"/g)) {
+        let u;
+        try { u = new URL(m[1].replace(/&amp;/g, '&'), daLeggere[i]).href; } catch { continue; }
+        if (filtro.test(u)) voci.set(az.senzaQuery ? u.split('?')[0] : u, '');
+      }
+      continue;
+    }
     for (const m of xml.matchAll(/<(url|sitemap)>([\s\S]*?)<\/\1>/g)) {
       const loc = (m[2].match(/<loc>\s*([^<\s]+)/) || [])[1]?.replace(/&amp;/g, '&');
       if (!loc) continue;
