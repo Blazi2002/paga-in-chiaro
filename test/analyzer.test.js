@@ -165,3 +165,8 @@ test('compensi a seduta e fasce senza valuta sul primo numero', () => {
   const r = analizza('Potrai guadagnare 3000-3500 € al mese con un impegno part-time.');
   assert.deepEqual([r.cifra.da, r.cifra.a, r.cifra.periodo], [3000, 3500, 'mese']);
 });
+
+test('euro con il punto: "da €. 38.000 a €. 43.000"', () => {
+  const r = analizza('Condizioni: - Retribuzione Annua Lorda: da €. 38.000 a €. 43.000 e Premio Aziendale Variabile');
+  assert.deepEqual([r.cifra.da, r.cifra.a, r.cifra.tipo], [38000, 43000, 'lordo']);
+});
