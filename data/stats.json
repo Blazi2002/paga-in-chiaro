@@ -1,15 +1,15 @@
 {
  "aggiornato": "2026-12-16",
- "letti": 4886,
- "inItalia": 3908,
- "conRal": 1574,
- "quotaConRal": 44,
+ "letti": 4524,
+ "inItalia": 3548,
+ "conRal": 1570,
+ "quotaConRal": 49,
  "chiusiAlControllo": 0,
  "vecchi": 395,
  "scarti": {
   "cifra non plausibile": 112,
-  "fuori Italia": 978,
-  "senza RAL": 2023,
+  "fuori Italia": 976,
+  "senza RAL": 1667,
   "solo netto": 39
  },
  "fonti": [
@@ -128,7 +128,7 @@
   {
    "nome": "Doctolib",
    "ats": "ashby",
-   "letti": 122
+   "letti": 120
   },
   {
    "nome": "MioDottore",
@@ -174,8 +174,8 @@
   {
    "nome": "Jooble",
    "ats": "jooble",
-   "letti": 360,
-   "chiamate": 76
+   "letti": 0,
+   "chiamate": 1
   }
  ]
 }
