@@ -584,7 +584,7 @@ export async function jooble({ chiave, ricerche = [{ location: 'Italia', pagine:
 // --- Agenzie per il lavoro e grandi siti con sitemap pubblico degli annunci.
 // Configurazione: { nome, sitemaps: [...], filtro: "regex sugli URL degli annunci", maxNuovi }.
 // Cambia questo numero quando cambia il modo di leggere le pagine: la cache si rilegge.
-const VERSIONE_LETTORE = 5;
+const VERSIONE_LETTORE = 6;
 
 // ctx.cache: Map url -> { lastmod, grezzo, visto } condivisa tra le notti (actions/cache),
 // così rileggiamo solo gli annunci nuovi o cambiati.
@@ -782,9 +782,9 @@ function isoOppure(v) {
 export function microdatiJobPosting(html) {
   if (!/itemtype="https?:\/\/schema\.org\/JobPosting"/i.test(html)) return null;
   const meta = (p) => (html.match(new RegExp(`itemprop="${p}"[^>]*content="([^"]*)"`, 'i')) || [])[1] || '';
-  let titolo = meta('title');
-  if (!titolo) titolo = htmlInTesto((html.match(/itemprop="title"[^>]*>([\s\S]*?)<\//i) || [])[1] || '');
+  let titolo = htmlInTesto((html.match(/itemprop="title"[^>]*>([\s\S]*?)<\//i) || [])[1] || '');
   if (!titolo) titolo = htmlInTesto((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1] || '');
+  if (!titolo) titolo = meta('title');
   if (!titolo) titolo = htmlInTesto((html.match(/<meta property="og:title" content="([^"]+)"/i) || html.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '').replace(/\s*[|–-]\s*[^|–-]*$/, '');
   const i = html.search(/itemprop="description"/i);
   let corpo = i > 0 ? html.slice(i, i + 60000) : '';
@@ -796,7 +796,7 @@ export function microdatiJobPosting(html) {
     luogo = [...html.matchAll(/data-careersite-propertyid="(?:city|location|state|country|customfield\d*)"[^>]*>([^<]{2,80})</gi)].map((m) => htmlInTesto(m[1]).trim()).filter(Boolean).slice(0, 4).join(', ');
   }
   return {
-    titolo: entitaTitolo(titolo), luogo: luogo || '', testo: htmlInTesto(corpo.replace(/^[^>]*>/, '')).slice(0, 15000),
+    titolo: entitaTitolo(titolo), luogo: luogo || '', testo: htmlInTesto(corpo.replace(/^[^>]*>/, '').replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')).slice(0, 15000),
     pubblicato: isoOppure(meta('datePosted')), scade: isoOppure(meta('validThrough')),
   };
 }
