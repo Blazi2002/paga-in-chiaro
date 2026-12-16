@@ -195,7 +195,9 @@ if (prec && !prec.esempio && prec.annunci?.length >= 200 && annunci.length < pre
   process.exit(1);
 }
 writeFileSync(fileStorico, JSON.stringify(storico) + '\n');
-writeFileSync(join(root, 'data/jobs.json'), JSON.stringify({ aggiornato: oggi, esempio: false, annunci }, null, 1) + '\n');
+// file compatto: un annuncio per riga, senza campi vuoti (il sito tratta assente come vuoto)
+const compatto = (o) => JSON.stringify(o, (k, v) => (v === null || v === false ? undefined : v));
+writeFileSync(join(root, 'data/jobs.json'), `{"aggiornato":${JSON.stringify(oggi)},"esempio":false,"annunci":[\n${annunci.map(compatto).join(',\n')}\n]}\n`);
 writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
   aggiornato: oggi,
   letti: grezzi.length,
