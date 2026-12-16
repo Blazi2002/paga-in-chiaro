@@ -1,15 +1,15 @@
 {
  "aggiornato": "2026-12-16",
- "letti": 3790,
- "inItalia": 3197,
- "conRal": 1227,
- "quotaConRal": 42,
+ "letti": 4540,
+ "inItalia": 3562,
+ "conRal": 1533,
+ "quotaConRal": 47,
  "chiusiAlControllo": 0,
- "vecchi": 320,
+ "vecchi": 395,
  "scarti": {
-  "cifra non plausibile": 29,
-  "fuori Italia": 593,
-  "senza RAL": 1765,
+  "cifra non plausibile": 27,
+  "fuori Italia": 978,
+  "senza RAL": 1801,
   "solo netto": 45
  },
  "fonti": [
@@ -136,6 +136,31 @@
    "letti": 17
   },
   {
+   "nome": "Avio",
+   "ats": "inrecruiting",
+   "letti": 12
+  },
+  {
+   "nome": "Unipol",
+   "ats": "oracle",
+   "letti": 109
+  },
+  {
+   "nome": "Ferrero",
+   "ats": "successfactors",
+   "letti": 404
+  },
+  {
+   "nome": "Deloitte",
+   "ats": "avature",
+   "letti": 20
+  },
+  {
+   "nome": "Amazon",
+   "ats": "amazon",
+   "letti": 179
+  },
+  {
    "nome": "Bacheca Workable (Italia)",
    "ats": "workable",
    "letti": 2087
@@ -143,7 +168,7 @@
   {
    "nome": "Adzuna",
    "ats": "adzuna",
-   "letti": 809,
+   "letti": 835,
    "chiamate": 20
   }
  ]
