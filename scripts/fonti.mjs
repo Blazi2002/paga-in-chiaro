@@ -606,7 +606,7 @@ export async function sitemap(az, ctx = {}) {
     for (let tentativo = 1; tentativo <= 3 && !xml; tentativo++) {
       try {
         xml = await getTesto(daLeggere[i], 90000, az.elenchi?.includes(daLeggere[i]) ? 'text/html,application/xhtml+xml,*/*;q=0.8' : undefined);
-        if (!az.elenchi?.includes(daLeggere[i]) && !/<(urlset|sitemapindex)/i.test(xml)) { console.warn(`  ${az.nome}: il sitemap non è XML (protezione anti-bot?)`); xml = ''; break; }
+        if (!az.elenchi?.includes(daLeggere[i]) && !/<(urlset|sitemapindex|rss)/i.test(xml)) { console.warn(`  ${az.nome}: il sitemap non è XML (protezione anti-bot?)`); xml = ''; break; }
       } catch (e) {
         console.warn(`  ${az.nome}: sitemap ${daLeggere[i]} tentativo ${tentativo}: ${e.message}`);
         await pausa(5000 * tentativo);
@@ -621,6 +621,11 @@ export async function sitemap(az, ctx = {}) {
         if (filtro.test(u)) voci.set(az.senzaQuery ? u.split('?')[0] : u, '');
       }
       continue;
+    }
+    // alcuni siti (SuccessFactors) pubblicano come sitemap un feed RSS: prendiamo i link degli annunci
+    for (const m of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
+      const loc = (m[1].match(/<link>\s*(?:<!\[CDATA\[)?\s*([^<\s\]]+)/) || [])[1]?.replace(/&amp;/g, '&');
+      if (loc && filtro.test(loc) && (!az.soloItalia || urlItaliano(loc))) voci.set(loc, '');
     }
     for (const m of xml.matchAll(/<(url|sitemap)>([\s\S]*?)<\/\1>/g)) {
       const loc = (m[2].match(/<loc>\s*([^<\s]+)/) || [])[1]?.replace(/&amp;/g, '&');

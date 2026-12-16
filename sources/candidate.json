@@ -2,28 +2,138 @@
  "nota": "Fonti candidate in prova (scripts/prova-fonti.mjs).",
  "candidate": [
   {
-   "nome": "Stellantis",
+   "nome": "Intesa Sanpaolo",
    "ats": "sitemap",
-   "fonte": "talentsoft",
-   "elenchi": [
-    "https://psa-recrute.talent-soft.com/job/list-of-jobs.aspx?page=1&LCID=2057",
-    "https://psa-recrute.talent-soft.com/job/list-of-jobs.aspx?page=2&LCID=2057",
-    "https://psa-recrute.talent-soft.com/job/list-of-jobs.aspx?page=3&LCID=2057"
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.intesasanpaolo.com/sitemap.xml"
    ],
-   "filtro": "/job/job-[^/]+_\\d+\\.aspx",
-   "senzaQuery": true,
-   "luogoRe": "Country\\s+(.{3,40}?)\\s+City\\s+(.{2,40}?)\\s+(?:Candidate|Minimum|Languages|Location|Position)",
-   "maxNuovi": 15
+   "filtro": "/job/",
+   "maxNuovi": 8
   },
   {
-   "nome": "Gruppo FS Italiane",
+   "nome": "Barilla",
    "ats": "sitemap",
-   "fonte": "diretto",
-   "elenchi": [
-    "https://fscareers.gruppofs.it/jobs.php"
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.barillagroup.com/sitemap.xml"
    ],
-   "filtro": "view-job\\.php\\?id=\\d+",
-   "maxNuovi": 12
+   "filtro": "/job/",
+   "maxNuovi": 8,
+   "soloItalia": true
+  },
+  {
+   "nome": "Campari",
+   "ats": "sitemap",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.camparigroup.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "maxNuovi": 8,
+   "soloItalia": true
+  },
+  {
+   "nome": "Chiesi",
+   "ats": "sitemap",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.chiesi.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "maxNuovi": 8,
+   "soloItalia": true
+  },
+  {
+   "nome": "EssilorLuxottica",
+   "ats": "sitemap",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.essilorluxottica.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "maxNuovi": 8,
+   "soloItalia": true
+  },
+  {
+   "nome": "Ferrari",
+   "ats": "sitemap",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.ferrari.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "maxNuovi": 8
+  },
+  {
+   "nome": "ITA Airways",
+   "ats": "sitemap",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://career.ita-airways.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "maxNuovi": 8
+  },
+  {
+   "nome": "Pirelli",
+   "ats": "sitemap",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.pirelli.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "maxNuovi": 8,
+   "soloItalia": true
+  },
+  {
+   "nome": "Prada",
+   "ats": "sitemap",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.1913group.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "maxNuovi": 8,
+   "soloItalia": true
+  },
+  {
+   "nome": "Recordati",
+   "ats": "sitemap",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.recordati.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "maxNuovi": 8,
+   "soloItalia": true
+  },
+  {
+   "nome": "Terna",
+   "ats": "sitemap",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.terna.it/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "maxNuovi": 8
+  },
+  {
+   "nome": "Lidl Italia",
+   "ats": "sitemap",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://lavoro.lidl.it/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "maxNuovi": 8
+  },
+  {
+   "nome": "Aeroporti di Roma",
+   "ats": "oracle",
+   "host": "iacrgs.fa.ocs.oraclecloud.com",
+   "site": "CX_1",
+   "maxDettagli": 10
   }
  ]
 }
