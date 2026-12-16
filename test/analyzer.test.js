@@ -170,3 +170,10 @@ test('euro con il punto: "da €. 38.000 a €. 43.000"', () => {
   const r = analizza('Condizioni: - Retribuzione Annua Lorda: da €. 38.000 a €. 43.000 e Premio Aziendale Variabile');
   assert.deepEqual([r.cifra.da, r.cifra.a, r.cifra.tipo], [38000, 43000, 'lordo']);
 });
+
+test('401K è un piano pensione, non uno stipendio', () => {
+  assert.equal(analizza('We offer a comprehensive Health Benefits package and 401K retirement plan so you can take care of yourself.').cifra, null);
+  assert.equal(analizza('Benefits include a 401(k) with company match and paid time off.').cifra, null);
+  assert.equal(analizza('Skills: 10k users served, 5k requests per second. Great team.').cifra, null);
+  assert.equal(analizza('Offriamo RAL 30/35k e buoni pasto.').cifra.da, 30000);
+});

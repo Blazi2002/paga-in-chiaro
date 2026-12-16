@@ -57,7 +57,7 @@ function eCifraDiStipendio(t, testo) {
   const prima = testo.slice(Math.max(0, t.start - 45), t.start).toLowerCase();
   const dopo = testo.slice(t.end, t.end + 25).toLowerCase();
   const valuta = /(€|euro|eur)\s*$/.test(prima) || /^\s*(€|euro\b|eur\b)/.test(dopo);
-  const parolaChiave = /\bral\b|retribu|stipend|compens|lord|nett|salari|\bpaga\b|fascia|guadagn|salary|\bpay\b|earn/.test(prima + ' ' + dopo);
+  const parolaChiave = /\bral\b|retribu|stipend|compens|lord|nett|salari|\bpaga\b|fascia|guadagn|salary|\bpay\b|earn|gross|\bbase\b|range|\bote\b/.test(prima + ' ' + dopo);
 
   // altre valute: non le confrontiamo
   if (/(?:\$|£|usd|gbp|chf)\s*$/.test(prima) || /^\s*(?:\$|£|usd\b|gbp\b|chf\b|dollar|pound)/.test(dopo)) return false;
@@ -72,6 +72,10 @@ function eCifraDiStipendio(t, testo) {
   if (!t.k && !valuta && Number.isInteger(t.valore) && t.valore >= 1900 && t.valore <= 2100) return false;
   // piccole cifre in euro senza parole sullo stipendio e senza "all'ora": non sono paghe
   if (!t.k && !parolaChiave && t.valore < 100 && !/^\s*(?:€|euro\b|eur\b)?\s*(?:lord\w*|nett\w*|gross)?\s*(?:\/\s*h\b|\/\s*ora|l'ora|all'ora|per ora|orari|per hour|an hour|hourly)/.test(dopo)) return false;
+  // "401K" / "401(k)": piano pensione americano, non uno stipendio
+  if (/^401(?:\s?k|\(k\))?$/i.test(t.raw.trim()) || (t.valore === 401000 && t.k) || /^\s*\(k\)/i.test(dopo)) return false;
+  // una cifra con la "k" ma senza € deve avere vicino una parola sullo stipendio
+  if (t.k && !valuta) return parolaChiave && t.valore > 0;
   if (t.k || valuta) return t.valore > 0;
   return parolaChiave && t.valore >= 300;
 }
