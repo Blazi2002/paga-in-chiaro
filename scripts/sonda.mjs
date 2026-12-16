@@ -1,36 +1,30 @@
-// Agenzie per il lavoro: robots.txt, sitemap degli annunci, dati strutturati JobPosting
 const UA = 'PagaInChiaro/0.1 (+https://github.com/Blazi2002/paga-in-chiaro)';
-const get = async (u) => { try { const r = await fetch(u, { headers: { 'User-Agent': UA, Accept: '*/*' }, redirect: 'follow', signal: AbortSignal.timeout(20000) }); return [r.status, await r.text(), r.url]; } catch (e) { return [0, '', u]; } };
-const SITI = ['www.randstad.it', 'www.gigroup.it', 'www.adecco.it', 'www.manpower.it', 'www.openjobmetis.it', 'www.umana.it', 'www.synergie-italia.it', 'www.etjca.it', 'www.orienta.net', 'www.temporary.it', 'www.lavoropiu.it', 'www.maw.it', 'www.tempor.it', 'www.during.it', 'www.e-work.it', 'www.hays.it', 'www.michaelpage.it', 'www.huntersgroup.com', 'www.spring-professional.it', 'www.alilavoro.it', 'www.workopportunity.it', 'www.sgb-humangest.it', 'www.oasilavoro.it', 'www.iziwork.com'];
-async function sonda(host) {
-  const [sr, robots] = await get(`https://${host}/robots.txt`);
-  const sitemaps = (robots.match(/^sitemap:\s*(\S+)/gim) || []).map((l) => l.replace(/^sitemap:\s*/i, ''));
-  const vietati = (robots.match(/^disallow:\s*(\S+)/gim) || []).map((l) => l.replace(/^disallow:\s*/i, '')).filter((x) => /job|lavor|offert|annunc|candid|posizion/i.test(x));
-  const tuttoVietato = /user-agent:\s*\*\s*[\s\S]{0,200}?disallow:\s*\/\s*$/im.test(robots);
-  let annunci = [];
-  const elenco = sitemaps.length ? sitemaps : [`https://${host}/sitemap.xml`];
-  for (const sm of elenco.slice(0, 6)) {
-    const [, x] = await get(sm);
-    const locs = (x.match(/<loc>([^<]+)<\/loc>/g) || []).map((l) => l.slice(5, -6));
-    const figli = locs.filter((l) => /\.xml/i.test(l));
-    const job = locs.filter((l) => /job|lavor|offert|annunc|posizion|vacanc|ricerca\/|\/o\//i.test(l) && !/\.xml/i.test(l));
-    annunci.push(...job);
-    for (const f of figli.filter((f) => /job|lavor|offert|annunc|vacanc|posizion/i.test(f)).slice(0, 3)) {
-      const [, y] = await get(f);
-      annunci.push(...(y.match(/<loc>([^<]+)<\/loc>/g) || []).map((l) => l.slice(5, -6)));
+const get = async (u) => { try { const r = await fetch(u, { headers: { 'User-Agent': UA }, redirect: 'follow', signal: AbortSignal.timeout(25000) }); return [r.status, await r.text()]; } catch (e) { return [0, e.message]; } };
+const re = /job|lavor|offert|annunc|posizion|vacanc/i;
+for (const host of ['www.manpower.it', 'www.synergie-italia.it', 'www.openjobmetis.it', 'www.umana.it', 'www.huntersgroup.com', 'www.randstad.it']) {
+  const [, robots] = await get(`https://${host}/robots.txt`);
+  const sms = (robots.match(/^sitemap:\s*(\S+)/gim) || []).map((l) => l.replace(/^sitemap:\s*/i, ''));
+  console.log(`\n=== ${host} sitemaps: ${sms.join(' ')}`);
+  let jobUrl = null;
+  for (const sm of sms.slice(0, 3)) {
+    const [s, x] = await get(sm);
+    const entries = [...x.matchAll(/<(?:url|sitemap)>([\s\S]*?)<\/(?:url|sitemap)>/g)].map((m) => m[1]);
+    const figli = entries.map((e) => (e.match(/<loc>([^<]+)/) || [])[1]).filter((l) => /\.xml/.test(l || ''));
+    console.log(`  ${sm} -> ${s} voci=${entries.length} figli=${figli.slice(0, 8).join(' ')}`);
+    const job = entries.find((e) => re.test(e) && !/\.xml/.test(e));
+    if (job) { console.log(`  esempio voce: ${job.replace(/\s+/g, ' ').slice(0, 250)}`); jobUrl = (job.match(/<loc>([^<]+)/) || [])[1]; }
+    for (const f of figli.filter((f) => re.test(f)).slice(0, 2)) {
+      const [s2, y] = await get(f);
+      const e2 = [...y.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((m) => m[1]);
+      console.log(`  figlio ${f} -> ${s2} voci=${e2.length} esempio: ${(e2[1] || '').replace(/\s+/g, ' ').slice(0, 200)}`);
+      if (!jobUrl && e2[1]) jobUrl = (e2[1].match(/<loc>([^<]+)/) || [])[1];
     }
   }
-  annunci = [...new Set(annunci)];
-  let info = '';
-  if (annunci.length) {
-    const campione = annunci[Math.floor(annunci.length / 2)];
-    const [s, h] = await get(campione);
-    const jp = /"JobPosting"/.test(h);
-    const sal = /"baseSalary"/.test(h);
-    const ral = /\bRAL\b|retribuzione|€\s?\d|\d\s?€/i.test(h.replace(/<[^>]+>/g, ' '));
-    info = `campione=${s} JobPosting=${jp} baseSalary=${sal} cifreNelTesto=${ral} ${campione.slice(0, 90)}`;
+  if (jobUrl) {
+    const [s, h] = await get(jobUrl);
+    const m = h.match(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi) || [];
+    const jp = m.map((b) => b.replace(/<[^>]+>/g, '')).find((b) => /JobPosting/.test(b)) || '';
+    const breve = jp.replace(/"description"\s*:\s*"(?:[^"\\]|\\.)*"/, '"description":"…"').replace(/\s+/g, ' ');
+    console.log(`  annuncio ${jobUrl} -> ${s}\n  JSONLD: ${breve.slice(0, 1200)}`);
   }
-  console.log(`AG ${host.padEnd(28)} robots=${sr} sitemap=${sitemaps.length} vietatiJob=${vietati.join(',') || '-'} tuttoVietato=${tuttoVietato} annunciInSitemap=${annunci.length} ${info}`);
 }
-let i = 0;
-await Promise.all(Array.from({ length: 4 }, async () => { while (i < SITI.length) await sonda(SITI[i++]); }));
