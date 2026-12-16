@@ -1,29 +1,29 @@
 {
  "aggiornato": "2026-12-16",
- "letti": 13129,
- "inItalia": 12123,
- "conRal": 9230,
- "quotaConRal": 79,
+ "letti": 17601,
+ "inItalia": 16589,
+ "conRal": 11840,
+ "quotaConRal": 75,
  "chiusiAlControllo": 0,
  "vecchi": 712,
  "scarti": {
-  "cifra non plausibile": 116,
-  "fuori Italia": 1002,
-  "senza RAL": 2359,
-  "solo netto": 83,
-  "annuncio di prova": 4
+  "cifra non plausibile": 165,
+  "fuori Italia": 1007,
+  "senza RAL": 3919,
+  "solo netto": 107,
+  "annuncio di prova": 5
  },
  "fonti": [
+  {
+   "nome": "Elty",
+   "ats": "lever",
+   "letti": 2
+  },
   {
    "nome": "AlfaDocs",
    "ats": "workable",
    "letti": 0,
    "errore": "HTTP 404 su https://apply.workable.com/api/v3/accounts/alfadocs/jobs"
-  },
-  {
-   "nome": "Elty",
-   "ats": "lever",
-   "letti": 2
   },
   {
    "nome": "ESW",
@@ -39,11 +39,6 @@
    "nome": "Unispace",
    "ats": "greenhouse",
    "letti": 4
-  },
-  {
-   "nome": "DiliTrust",
-   "ats": "lever",
-   "letti": 27
   },
   {
    "nome": "Soho House",
@@ -62,6 +57,11 @@
    "letti": 89
   },
   {
+   "nome": "Moneyfarm",
+   "ats": "workable",
+   "letti": 10
+  },
+  {
    "nome": "Musixmatch",
    "ats": "lever",
    "letti": 7
@@ -70,6 +70,11 @@
    "nome": "Docebo",
    "ats": "ashby",
    "letti": 40
+  },
+  {
+   "nome": "DiliTrust",
+   "ats": "lever",
+   "letti": 27
   },
   {
    "nome": "Serenis",
@@ -82,14 +87,9 @@
    "letti": 59
   },
   {
-   "nome": "Deliveroo",
-   "ats": "greenhouse",
-   "letti": 189
-  },
-  {
    "nome": "Nozomi Networks",
    "ats": "greenhouse",
-   "letti": 30
+   "letti": 31
   },
   {
    "nome": "Unobravo",
@@ -97,14 +97,19 @@
    "letti": 3
   },
   {
-   "nome": "Foresea Technologies",
-   "ats": "lever",
-   "letti": 25
+   "nome": "Deliveroo",
+   "ats": "greenhouse",
+   "letti": 189
   },
   {
    "nome": "Iliad",
    "ats": "teamtailor",
    "letti": 8
+  },
+  {
+   "nome": "Joivy",
+   "ats": "recruitee",
+   "letti": 13
   },
   {
    "nome": "Idealista",
@@ -122,14 +127,9 @@
    "letti": 17
   },
   {
-   "nome": "Joivy",
-   "ats": "recruitee",
-   "letti": 13
-  },
-  {
-   "nome": "Moneyfarm",
-   "ats": "workable",
-   "letti": 10
+   "nome": "Foresea Technologies",
+   "ats": "lever",
+   "letti": 26
   },
   {
    "nome": "Ferrero",
@@ -144,7 +144,7 @@
   {
    "nome": "Amazon",
    "ats": "amazon",
-   "letti": 177
+   "letti": 178
   },
   {
    "nome": "Ali Professional",
@@ -167,9 +167,9 @@
    "letti": 108
   },
   {
-   "nome": "Manpower",
+   "nome": "Hunters Group",
    "ats": "sitemap",
-   "letti": 0
+   "letti": 419
   },
   {
    "nome": "Umana",
@@ -177,29 +177,29 @@
    "letti": 1297
   },
   {
-   "nome": "Hunters Group",
-   "ats": "sitemap",
-   "letti": 419
-  },
-  {
    "nome": "Openjobmetis",
    "ats": "sitemap",
-   "letti": 1689
-  },
-  {
-   "nome": "Synergie",
-   "ats": "sitemap",
-   "letti": 1882
+   "letti": 4
   },
   {
    "nome": "Randstad",
    "ats": "sitemap",
-   "letti": 3315
+   "letti": 4886
+  },
+  {
+   "nome": "Synergie",
+   "ats": "sitemap",
+   "letti": 2825
+  },
+  {
+   "nome": "Manpower",
+   "ats": "sitemap",
+   "letti": 3634
   },
   {
    "nome": "Adzuna",
    "ats": "adzuna",
-   "letti": 834,
+   "letti": 840,
    "chiamate": 20
   },
   {
