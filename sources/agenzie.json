@@ -1,11 +1,137 @@
 {
-  "nota": "Agenzie per il lavoro lette dal loro sitemap pubblico degli annunci. Il robots.txt di ciascuna permette la lettura degli annunci; Gi Group la vieta ed è esclusa. Si leggono al massimo maxNuovi annunci nuovi o cambiati a notte, con una pausa tra una pagina e l'altra.",
-  "agenzie": [
-    { "nome": "Synergie", "sitemaps": ["https://www.synergie-italia.it/sitemap-jobs.xml"], "filtro": "/offerte-di-lavoro/.+-\\d+$" },
-    { "nome": "Manpower", "sitemaps": ["https://www.manpower.it/sitemap/italy/it-manpower/sitemap_job-offer.xml"], "filtro": "/annuncio-lavoro/" },
-    { "nome": "Randstad", "sitemaps": ["https://www.randstad.it/sitemaps/jobs/it/sitemap-jobdetails.xml", "https://www.randstad.it/sitemaps/jobs/it/sitemap-jobdetails-2.xml"], "filtro": "/offerte-lavoro/[^/]+_[^/]+_[0-9a-f-]{36}/?$" },
-    { "nome": "Umana", "sitemaps": ["https://www.umana.it/jobs-sitemap.xml"], "filtro": "/offerte-di-lavoro/.+/\\d+/?$" },
-    { "nome": "Openjobmetis", "attiva": false, "motivo": "dal 16/12/2026 il sito risponde con una protezione anti-bot: non la aggiriamo; da riattivare solo con un accordo o un feed", "sitemaps": ["https://www.openjobmetis.it/job-offers/sitemap.xml"], "filtro": "/it/candidati/offerte-di-lavoro/" },
-    { "nome": "Hunters Group", "attiva": false, "motivo": "dal 16/12/2026 il sito risponde con una protezione anti-bot: non la aggiriamo; da riattivare solo con un accordo o un feed", "sitemaps": ["https://huntersgroup.com/new-job-offer-sitemap.xml"], "filtro": "/it/new-job-offer/" }
-  ]
+ "nota": "Siti letti dal loro sitemap pubblico (agenzie per il lavoro e siti carriere delle aziende, es. SuccessFactors). Il robots.txt di ciascuno permette la lettura degli annunci. Si leggono al massimo maxNuovi annunci nuovi o cambiati a notte, con una pausa tra una pagina e l'altra; se il sito mostra una protezione anti-bot ci fermiamo.",
+ "agenzie": [
+  {
+   "nome": "Synergie",
+   "sitemaps": [
+    "https://www.synergie-italia.it/sitemap-jobs.xml"
+   ],
+   "filtro": "/offerte-di-lavoro/.+-\\d+$"
+  },
+  {
+   "nome": "Manpower",
+   "sitemaps": [
+    "https://www.manpower.it/sitemap/italy/it-manpower/sitemap_job-offer.xml"
+   ],
+   "filtro": "/annuncio-lavoro/"
+  },
+  {
+   "nome": "Randstad",
+   "sitemaps": [
+    "https://www.randstad.it/sitemaps/jobs/it/sitemap-jobdetails.xml",
+    "https://www.randstad.it/sitemaps/jobs/it/sitemap-jobdetails-2.xml"
+   ],
+   "filtro": "/offerte-lavoro/[^/]+_[^/]+_[0-9a-f-]{36}/?$"
+  },
+  {
+   "nome": "Umana",
+   "sitemaps": [
+    "https://www.umana.it/jobs-sitemap.xml"
+   ],
+   "filtro": "/offerte-di-lavoro/.+/\\d+/?$"
+  },
+  {
+   "nome": "Openjobmetis",
+   "attiva": false,
+   "motivo": "dal 16/12/2026 il sito risponde con una protezione anti-bot: non la aggiriamo; da riattivare solo con un accordo o un feed",
+   "sitemaps": [
+    "https://www.openjobmetis.it/job-offers/sitemap.xml"
+   ],
+   "filtro": "/it/candidati/offerte-di-lavoro/"
+  },
+  {
+   "nome": "Hunters Group",
+   "attiva": false,
+   "motivo": "dal 16/12/2026 il sito risponde con una protezione anti-bot: non la aggiriamo; da riattivare solo con un accordo o un feed",
+   "sitemaps": [
+    "https://huntersgroup.com/new-job-offer-sitemap.xml"
+   ],
+   "filtro": "/it/new-job-offer/"
+  },
+  {
+   "nome": "Esselunga",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://esselungajob.it/sitemap.xml"
+   ],
+   "filtro": "/job/"
+  },
+  {
+   "nome": "EY",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.ey.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "Webuild",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.webuildgroup.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "MediaWorld",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.mediamarktsaturn.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "ATM Milano",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://carriere.atm.it/sitemap.xml"
+   ],
+   "filtro": "/job/"
+  },
+  {
+   "nome": "Humanitas",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.humanitas.it/sitemap.xml"
+   ],
+   "filtro": "/job/"
+  },
+  {
+   "nome": "Italgas",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://carriere.italgas.it/sitemap.xml"
+   ],
+   "filtro": "/job/"
+  },
+  {
+   "nome": "KPMG",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.kpmg.it/sitemap.xml"
+   ],
+   "filtro": "/job/"
+  },
+  {
+   "nome": "Lavazza",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.lavazza.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "IKEA",
+   "fonte": "radancy",
+   "sitemaps": [
+    "https://jobs.ikea.com/it/sitemap.xml"
+   ],
+   "filtro": "/it/lavoro/",
+   "soloItalia": true
+  }
+ ]
 }

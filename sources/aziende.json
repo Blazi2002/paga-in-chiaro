@@ -147,6 +147,11 @@
     {
       "nome": "Amazon",
       "ats": "amazon"
+    },
+    {
+      "nome": "Acea",
+      "ats": "successfactors",
+      "url": "https://jobs.acea.it"
     }
   ]
 }
