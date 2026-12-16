@@ -44,11 +44,15 @@ try {
 
 if (process.env.ADZUNA_APP_ID && process.env.ADZUNA_APP_KEY) {
   const piano = leggi('sources/adzuna.json');
-  const ricerche = [
-    ...piano.aziende.map((company) => ({ company, pagine: 1 })),
-    ...piano.citta.map((where, i) => ({ where, pagine: i < 6 ? 3 : i < 20 ? 2 : 1 })),
-    { pagine: 3 },
-  ];
+  // alterna aziende e città, così anche con poche chiamate copriamo entrambe
+  const aziende = piano.aziende.map((company) => ({ company, pagine: 1 }));
+  const citta = piano.citta.map((where, i) => ({ where, pagine: i < 6 ? 3 : i < 20 ? 2 : 1 }));
+  const ricerche = [];
+  for (let i = 0; i < Math.max(aziende.length, citta.length); i++) {
+    if (citta[i]) ricerche.push(citta[i]);
+    if (aziende[i]) ricerche.push(aziende[i]);
+  }
+  ricerche.push({ pagine: 3 });
   try {
     const { annunci: lista, chiamate } = await adzuna({ appId: process.env.ADZUNA_APP_ID, appKey: process.env.ADZUNA_APP_KEY, ricerche, maxChiamate: Number(process.env.ADZUNA_MAX_CHIAMATE || piano.maxChiamate || 75) });
     grezzi.push(...lista);

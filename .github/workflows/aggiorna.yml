@@ -30,6 +30,7 @@ jobs:
         env:
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          ADZUNA_MAX_CHIAMATE: ${{ vars.ADZUNA_MAX_CHIAMATE }}
         run: node scripts/ingest.mjs
       - name: Salva i dati aggiornati
         if: github.event_name != 'push'
