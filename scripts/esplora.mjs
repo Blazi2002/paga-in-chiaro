@@ -11,7 +11,7 @@ export const FIRME = [
   ['successfactors', /(?:career\d*\.successfactors\.(?:eu|com)|career\d*\.sapsf\.(?:eu|com)|jobs\.sap\.com|rmkcdn\.successfactors\.com|jobs2web)[^"'\s<>]*/i],
   ['avature', /[a-z0-9-]+\.avature\.net[^"'\s<>]*|\/careers\/(?:JobDetail|SearchJobs)[^"'\s<>]*/i],
   ['phenom', /cdn\.phenompeople\.com|phenompeople|"phApp"|ph-page/i],
-  ['oracle', /[a-z0-9-]+\.fa\.[a-z0-9]+\.oraclecloud\.com\/hcmUI\/CandidateExperience[^"'\s<>]*/i],
+  ['oracle', /[a-z0-9-]+\.fa\.[a-z0-9]+\.oraclecloud\.com\/hcmUI\/CandidateExperience[^"'\s<>]*|https?:\/\/[a-z0-9.-]+\/(?:[a-z]{2}\/)?sites\/CX_\d+[^"'\s<>]*/i],
   ['taleo', /[a-z0-9-]+\.taleo\.net[^"'\s<>]*/i],
   ['eightfold', /[a-z0-9-]+\.eightfold\.ai[^"'\s<>]*|eightfold/i],
   ['smartrecruiters', /(?:careers|jobs)\.smartrecruiters\.com\/[A-Za-z0-9_-]+/i],
@@ -37,7 +37,8 @@ export const FIRME = [
   ['factorial', /[a-z0-9-]+\.factorialhr\.[a-z]+/i],
   ['pinpoint', /[a-z0-9-]+\.pinpointhq\.com/i],
 ];
-const CHIAVI = /posizion|offert|opportunit|lavora|career|carrier|\bjobs?\b|job-|vacanc|candidat|annunc|cerca|search|join|selezion|recruit|talent/i;
+const CHIAVI = /posizion|opportunit|lavora|career|carrier|\bjobs?\b|job-|vacanc|candidat|annunc|\bcerca|(?<!re)search|join-?us|selezion|recruit|talent|persone|people/i;
+const NO = /research|ricerca-e-|investor|press|news|offerta-|offerte-treno|prodott|product|shop|store|\/media\//i;
 
 async function scarica(url) {
   try {
@@ -69,7 +70,7 @@ async function esplora(az) {
   const pagine = [];
   const ats = new Map();
   let jsonld = 0;
-  while (coda.length && visti.size < 14) {
+  while (coda.length && visti.size < 22) {
     coda.sort((a, b) => b.peso - a.peso);
     const { url } = coda.shift();
     if (visti.has(url)) continue;
@@ -83,7 +84,7 @@ async function esplora(az) {
       if (m && !ats.has(nome)) ats.set(nome, m[0].slice(0, 140));
     }
     for (const l of link(p.testo, p.finale)) {
-      if (visti.has(l.url) || /\.(pdf|jpg|png|zip|docx?)(\?|$)/i.test(l.url)) continue;
+      if (visti.has(l.url) || /\.(pdf|jpg|png|zip|docx?)(\?|$)/i.test(l.url) || NO.test(l.url)) continue;
       const suAts = FIRME.some(([, re]) => re.test(l.url));
       const stessoDom = dom.has(dominio(l.url));
       const chiave = CHIAVI.test(l.url) || CHIAVI.test(l.testo);
