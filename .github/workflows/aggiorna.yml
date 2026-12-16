@@ -2,7 +2,11 @@ name: Aggiorna annunci e pubblica
 
 on:
   schedule:
-    - cron: '7 2 * * *'   # ogni notte alle 3:07 ora italiana (2:07 UTC)
+    # GitHub non garantisce l'orario dei giri programmati e a volte li salta:
+    # mettiamo tre orari, il primo che parte aggiorna e gli altri si fermano subito.
+    - cron: '7 2 * * *'    # 3:07 ora italiana
+    - cron: '41 4 * * *'   # 5:41, di riserva
+    - cron: '23 6 * * *'   # 7:23, di riserva
   workflow_dispatch:
   push:
     branches: [main]
@@ -26,15 +30,21 @@ jobs:
         with:
           node-version: 22
       - run: npm test
+      - name: Già aggiornato oggi?
+        id: oggi
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(node -p "require('./data/stats.json').aggiornato")" = "$(date -u +%F)" ]; then
+            echo "salta=si" >> "$GITHUB_OUTPUT"; echo "Dati già aggiornati oggi: niente da fare."
+          fi
       - name: Leggi gli annunci dalle fonti
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         env:
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
           ADZUNA_MAX_CHIAMATE: ${{ vars.ADZUNA_MAX_CHIAMATE }}
         run: node scripts/ingest.mjs
       - name: Salva i dati aggiornati
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         run: |
           git config user.name "paga-in-chiaro-bot"
           git config user.email "actions@users.noreply.github.com"
