@@ -582,7 +582,7 @@ export async function jooble({ chiave, ricerche = [{ location: 'Italia', pagine:
 // --- Agenzie per il lavoro e grandi siti con sitemap pubblico degli annunci.
 // Configurazione: { nome, sitemaps: [...], filtro: "regex sugli URL degli annunci", maxNuovi }.
 // Cambia questo numero quando cambia il modo di leggere le pagine: la cache si rilegge.
-const VERSIONE_LETTORE = 4;
+const VERSIONE_LETTORE = 5;
 
 // ctx.cache: Map url -> { lastmod, grezzo, visto } condivisa tra le notti (actions/cache),
 // così rileggiamo solo gli annunci nuovi o cambiati.
@@ -722,7 +722,9 @@ export function daPaginaAnnuncio(html, url, az) {
     if (i > 0) pagina = pagina.slice(0, i);
   }
   const corpo = (pagina.match(/<main[\s\S]*?<\/main>/i) || pagina.match(/<article[\s\S]*?<\/article>/i) || [pagina])[0]
-    .replace(/<(script|style|nav|header|footer|form|noscript)[\s\S]*?<\/\1>/gi, ' ');
+    .replace(/<(script|style|nav|header|footer|noscript)[\s\S]*?<\/\1>/gi, ' ')
+    // i siti ASP.NET mettono tutta la pagina dentro un <form>: togliamo solo i moduli piccoli
+    .replace(/<form[\s\S]*?<\/form>/gi, (m) => (m.length > 20000 ? m : ' '));
   let testo = htmlInTesto(corpo);
   // "offerte simili" può comparire anche nel menu: tagliamo solo dopo il titolo dell'annuncio
   const dopoTitolo = Math.max(0, testo.indexOf(titolo.slice(0, 40)));

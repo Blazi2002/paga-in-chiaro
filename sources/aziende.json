@@ -152,6 +152,10 @@
       "nome": "Acea",
       "ats": "successfactors",
       "url": "https://jobs.acea.it"
+    },
+    {
+      "nome": "Capgemini",
+      "ats": "capgemini"
     }
   ]
 }

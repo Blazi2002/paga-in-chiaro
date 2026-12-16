@@ -27,7 +27,7 @@ export function normalizza(grezzo) {
   const testo = entita(String(g.testo || ''));
   if (!g.titolo || !g.url) return { scarto: 'dati mancanti' };
   if (!inItalia(g.luogo)) return { scarto: 'fuori Italia' };
-  if (/\b(offerta|annuncio|posizione) (di )?(prova|test)\b|^test\b/i.test(g.titolo)) return { scarto: 'annuncio di prova' };
+  if (/\b(offerta|annuncio|posizione) (di )?(prova|test)\b|^(test|prova)$/i.test(g.titolo.trim())) return { scarto: 'annuncio di prova' };
 
   const a = analizza(`${g.titolo}\n${testo}`);
   let ral = null;

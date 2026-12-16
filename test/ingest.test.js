@@ -136,3 +136,8 @@ test('cifre impossibili degli aggregatori e paghe orarie assurde', () => {
   // ruoli di vertice con cifra scritta nell'annuncio restano
   assert.equal(normalizza({ fonte: 'ashby', idEsterno: 'c', titolo: 'Chief Technology Officer (CTO)', url: 'u', luogo: 'Milano', testo: 'Initial salary: Starting from €200,000.00 gross per annum' }).annuncio.ral.da, 200000);
 });
+
+test('"Test Engineer" non è un annuncio di prova', () => {
+  const r = normalizza({ fonte: 'capgemini', idEsterno: 't', titolo: 'Test Automation Engineer', url: 'u', luogo: 'Milano', testo: 'RAL da € 30.000 a € 40.000' });
+  assert.ok(r.annuncio);
+});
