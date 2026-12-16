@@ -1,16 +1,16 @@
 {
  "aggiornato": "2026-12-16",
- "letti": 4540,
- "inItalia": 3562,
- "conRal": 1531,
- "quotaConRal": 47,
+ "letti": 4390,
+ "inItalia": 3412,
+ "conRal": 1478,
+ "quotaConRal": 48,
  "chiusiAlControllo": 0,
  "vecchi": 395,
  "scarti": {
-  "cifra non plausibile": 26,
+  "cifra non plausibile": 30,
   "fuori Italia": 978,
-  "senza RAL": 1804,
-  "solo netto": 45
+  "senza RAL": 1706,
+  "solo netto": 42
  },
  "fonti": [
   {
@@ -168,7 +168,7 @@
   {
    "nome": "Adzuna",
    "ats": "adzuna",
-   "letti": 835,
+   "letti": 685,
    "chiamate": 20
   }
  ]
