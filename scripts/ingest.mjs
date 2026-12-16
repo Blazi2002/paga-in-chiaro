@@ -12,35 +12,49 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const leggi = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
 
 const aziende = leggi('sources/aziende.json').aziende;
+
+// Nessuna fonte può bloccare il giro: oltre il tempo massimo la lasciamo perdere.
+function conTempo(promessa, minuti, nome) {
+  let timer;
+  const scadenza = new Promise((_, no) => { timer = setTimeout(() => no(new Error(`fermata dopo ${minuti} minuti`)), minuti * 60000); });
+  return Promise.race([promessa, scadenza]).finally(() => clearTimeout(timer));
+}
 const grezzi = [];
 const perFonte = [];
 
-for (const az of aziende) {
-  const lettore = LETTORI[az.ats];
-  if (!lettore) {
-    console.warn(`! ${az.nome}: ATS "${az.ats}" non supportato`);
-    continue;
+let prossima = 0;
+async function lavoratore() {
+  while (prossima < aziende.length) {
+    const az = aziende[prossima++];
+    const lettore = LETTORI[az.ats];
+    if (!lettore) {
+      console.warn(`! ${az.nome}: ATS "${az.ats}" non supportato`);
+      continue;
+    }
+    try {
+      const lista = await conTempo(lettore(az), Number(process.env.MINUTI_PER_AZIENDA || 10), az.nome);
+      grezzi.push(...lista.map((g) => ({ ...g, _az: az.nome })));
+      perFonte.push({ nome: az.nome, ats: az.ats, letti: lista.length });
+      console.log(`✓ ${az.nome} (${az.ats}): ${lista.length} annunci`);
+    } catch (e) {
+      perFonte.push({ nome: az.nome, ats: az.ats, letti: 0, errore: e.message });
+      console.warn(`✗ ${az.nome} (${az.ats}): ${e.message}`);
+    }
   }
+}
+// Bacheca Workable in parallelo con le aziende, con il suo tempo massimo
+const bacheca = (async () => {
   try {
-    const lista = await lettore(az);
-    grezzi.push(...lista.map((g) => ({ ...g, _az: az.nome })));
-    perFonte.push({ nome: az.nome, ats: az.ats, letti: lista.length });
-    console.log(`✓ ${az.nome} (${az.ats}): ${lista.length} annunci`);
+    const lista = await conTempo(workableBacheca({ pagineMax: Number(process.env.WORKABLE_PAGINE || 200) }), 20, 'Bacheca Workable');
+    grezzi.push(...lista);
+    perFonte.push({ nome: 'Bacheca Workable (Italia)', ats: 'workable', letti: lista.length });
+    console.log(`✓ Bacheca Workable, Italia: ${lista.length} annunci`);
   } catch (e) {
-    perFonte.push({ nome: az.nome, ats: az.ats, letti: 0, errore: e.message });
-    console.warn(`✗ ${az.nome} (${az.ats}): ${e.message}`);
+    perFonte.push({ nome: 'Bacheca Workable (Italia)', ats: 'workable', letti: 0, errore: e.message });
+    console.warn(`✗ Bacheca Workable: ${e.message}`);
   }
-}
-
-try {
-  const lista = await workableBacheca({ pagineMax: Number(process.env.WORKABLE_PAGINE || 200) });
-  grezzi.push(...lista);
-  perFonte.push({ nome: 'Bacheca Workable (Italia)', ats: 'workable', letti: lista.length });
-  console.log(`✓ Bacheca Workable, Italia: ${lista.length} annunci`);
-} catch (e) {
-  perFonte.push({ nome: 'Bacheca Workable (Italia)', ats: 'workable', letti: 0, errore: e.message });
-  console.warn(`✗ Bacheca Workable: ${e.message}`);
-}
+})();
+await Promise.all([...Array.from({ length: 4 }, lavoratore), bacheca]);
 
 // Agenzie per il lavoro: sitemap + pagina annuncio, con una cache tra una notte e l'altra
 // (data-cache/agenzie.json, salvata da actions/cache, non nel repository).
@@ -49,7 +63,7 @@ const cache = new Map(existsSync(fileCache) ? Object.entries(JSON.parse(readFile
 const { agenzie } = leggi('sources/agenzie.json');
 await Promise.all(agenzie.map(async (az) => {
   try {
-    const lista = await LETTORI.sitemap(az, { cache });
+    const lista = await conTempo(LETTORI.sitemap(az, { cache }), Number(process.env.AGENZIE_MINUTI || 40) + 10, az.nome);
     grezzi.push(...lista);
     perFonte.push({ nome: az.nome, ats: 'sitemap', letti: lista.length });
     console.log(`✓ ${az.nome} (agenzia): ${lista.length} annunci aperti`);
@@ -190,3 +204,5 @@ writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
 
 console.log(`\nLetti ${grezzi.length}, in Italia ${italiaTotale}, pubblicati ${annunci.length} con RAL.`);
 console.log('Scartati:', scarti);
+
+process.exit(0); // chiude anche eventuali letture rimaste appese
