@@ -1,14 +1,12 @@
-// Copertura di Adzuna sulle grandi aziende (usa le ultime chiamate di prova)
-const id = process.env.ADZUNA_APP_ID, key = process.env.ADZUNA_APP_KEY;
-for (const nome of ['Leonardo', 'Eni', 'Intesa Sanpaolo', 'Enav', 'Poste Italiane']) {
-  const q = new URLSearchParams({ app_id: id, app_key: key, results_per_page: '50', what_phrase: nome, 'content-type': 'application/json' });
-  const r = await fetch(`https://api.adzuna.com/v1/api/jobs/it/search/1?${q}`);
-  const t = await r.text();
-  if (!r.ok) { console.log(`AZ ${nome}: HTTP ${r.status} ${t.slice(0, 120)}`); continue; }
-  const d = JSON.parse(t);
-  const ris = d.results || [];
-  const suoi = ris.filter((j) => String(j.company?.display_name || '').toLowerCase().includes(nome.toLowerCase().split(' ')[0]));
-  const conCifra = suoi.filter((j) => j.salary_min && String(j.salary_is_predicted) !== '1');
-  const ralTesto = suoi.filter((j) => /\bral\b|retribuzione|€/i.test(j.description || ''));
-  console.log(`AZ ${nome}: totale ricerca ${d.count}, nei primi 50 dell'azienda ${suoi.length}, con stipendio dichiarato ${conCifra.length}, con RAL/€ nel testo ${ralTesto.length}. Esempi: ${suoi.slice(0, 3).map((j) => `${j.title} @ ${j.company?.display_name} (${j.location?.display_name})`).join(' ; ')}`);
+// Jooble: quale indirizzo dà annunci italiani? (poche chiamate: limite 100 al giorno)
+const k = process.env.JOOBLE_API_KEY;
+for (const [host, body] of [['it.jooble.org', { keywords: '', location: 'Milano' }], ['jooble.org', { keywords: '', location: 'Milano, Italia' }], ['it.jooble.org', { keywords: 'Leonardo', location: 'Roma' }]]) {
+  try {
+    const r = await fetch(`https://${host}/api/${k}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const t = await r.text();
+    let d; try { d = JSON.parse(t); } catch { console.log(`JB ${host} ${r.status} ${t.slice(0, 150)}`); continue; }
+    const j = d.jobs || [];
+    console.log(`JB ${host} ${JSON.stringify(body)} -> ${r.status} totale=${d.totalCount} pagina=${j.length} conSalary=${j.filter((x) => x.salary).length}`);
+    for (const x of j.slice(0, 4)) console.log(`   ${x.title} | ${x.company} | ${x.location} | salary="${x.salary}" | ${x.source}`);
+  } catch (e) { console.log(`JB ${host} ERRORE ${e.message}`); }
 }

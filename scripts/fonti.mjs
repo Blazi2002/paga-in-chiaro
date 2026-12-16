@@ -538,7 +538,7 @@ export async function jooble({ chiave, ricerche = [{ location: 'Italia', pagine:
       chiamate++;
       let d;
       try {
-        d = await getJson(`https://jooble.org/api/${chiave}`, {
+        d = await getJson(`https://${process.env.JOOBLE_HOST || 'it.jooble.org'}/api/${chiave}`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ keywords: r.keywords || '', location: r.location || 'Italia', page: String(p) }),
@@ -555,7 +555,7 @@ export async function jooble({ chiave, ricerche = [{ location: 'Italia', pagine:
           idEsterno: String(j.id),
           titolo: htmlInTesto(j.title),
           azienda: j.company,
-          luogo: `${j.location || ''} | Italia`,
+          luogo: j.location || '',
           testo: [stipendio ? `Retribuzione: ${stipendio}` : '', htmlInTesto(j.snippet)].filter(Boolean).join('\n'),
           url: j.link,
           pubblicato: j.updated,
