@@ -5,7 +5,7 @@
     { "nome": "Manpower", "sitemaps": ["https://www.manpower.it/sitemap/italy/it-manpower/sitemap_job-offer.xml"], "filtro": "/annuncio-lavoro/" },
     { "nome": "Randstad", "sitemaps": ["https://www.randstad.it/sitemaps/jobs/it/sitemap-jobdetails.xml", "https://www.randstad.it/sitemaps/jobs/it/sitemap-jobdetails-2.xml"], "filtro": "/offerte-lavoro/[^/]+_[^/]+_[0-9a-f-]{36}/?$" },
     { "nome": "Umana", "sitemaps": ["https://www.umana.it/jobs-sitemap.xml"], "filtro": "/offerte-di-lavoro/.+/\\d+/?$" },
-    { "nome": "Openjobmetis", "sitemaps": ["https://www.openjobmetis.it/job-offers/sitemap.xml"], "filtro": "/it/candidati/offerte-di-lavoro/" },
-    { "nome": "Hunters Group", "sitemaps": ["https://huntersgroup.com/new-job-offer-sitemap.xml"], "filtro": "/it/new-job-offer/" }
+    { "nome": "Openjobmetis", "attiva": false, "motivo": "dal 16/12/2026 il sito risponde con una protezione anti-bot: non la aggiriamo; da riattivare solo con un accordo o un feed", "sitemaps": ["https://www.openjobmetis.it/job-offers/sitemap.xml"], "filtro": "/it/candidati/offerte-di-lavoro/" },
+    { "nome": "Hunters Group", "attiva": false, "motivo": "dal 16/12/2026 il sito risponde con una protezione anti-bot: non la aggiriamo; da riattivare solo con un accordo o un feed", "sitemaps": ["https://huntersgroup.com/new-job-offer-sitemap.xml"], "filtro": "/it/new-job-offer/" }
   ]
 }

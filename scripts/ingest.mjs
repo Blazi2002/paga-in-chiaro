@@ -61,7 +61,7 @@ await Promise.all([...Array.from({ length: 4 }, lavoratore), bacheca]);
 const fileCache = join(root, 'data-cache/agenzie.json');
 const cache = new Map(existsSync(fileCache) ? Object.entries(JSON.parse(readFileSync(fileCache, 'utf8'))) : []);
 const { agenzie } = leggi('sources/agenzie.json');
-await Promise.all(agenzie.map(async (az) => {
+await Promise.all(agenzie.filter((az) => az.attiva !== false).map(async (az) => {
   try {
     const lista = await conTempo(LETTORI.sitemap(az, { cache }), Number(process.env.AGENZIE_MINUTI || 40) + 10, az.nome);
     grezzi.push(...lista);

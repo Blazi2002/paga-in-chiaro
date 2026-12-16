@@ -597,6 +597,7 @@ export async function sitemap(az, ctx = {}) {
     for (let tentativo = 1; tentativo <= 3 && !xml; tentativo++) {
       try {
         xml = await getTesto(daLeggere[i], 90000);
+        if (!/<(urlset|sitemapindex)/i.test(xml)) { console.warn(`  ${az.nome}: il sitemap non è XML (protezione anti-bot?)`); xml = ''; break; }
       } catch (e) {
         console.warn(`  ${az.nome}: sitemap ${daLeggere[i]} tentativo ${tentativo}: ${e.message}`);
         await pausa(5000 * tentativo);
@@ -632,6 +633,8 @@ export async function sitemap(az, ctx = {}) {
   let nuovi = 0;
   let scaduti = 0;
   let erroriDiFila = 0;
+  let protezioniDiFila = 0;
+  let bloccato = false;
   const max = Number(process.env.AGENZIE_MAX_NUOVI || az.maxNuovi || 2500);
   // tetto di tempo per agenzia: il resto lo leggiamo la notte dopo
   const fine = Date.now() + Number(process.env.AGENZIE_MINUTI || az.minuti || 40) * 60000;
@@ -640,22 +643,31 @@ export async function sitemap(az, ctx = {}) {
     // le pagine lette dai dati strutturati (hanno 'scade') non cambiano con la versione del lettore di testo
     const superata = c && c.v !== VERSIONE_LETTORE && !(c.grezzo && 'scade' in c.grezzo);
     if (!c || superata || (lastmod && c.lastmod !== lastmod)) {
-      if (nuovi >= max || Date.now() > fine || erroriDiFila >= 15) {
-        if (c) out.push(c.grezzo); // vecchia versione, meglio di niente: la aggiorniamo la notte dopo
+      if (nuovi >= max || Date.now() > fine || erroriDiFila >= 15 || bloccato) {
+        if (c?.grezzo) out.push(c.grezzo); // vecchia versione, ancora nel sitemap: la aggiorniamo la notte dopo
         continue;
       }
       nuovi++;
       let grezzo = null;
+      let html = '';
       try {
-        const html = await getTesto(url, 12000);
-        grezzo = daPaginaAnnuncio(html, url, az);
+        html = await getTesto(url, 12000);
         erroriDiFila = 0;
       } catch {
         erroriDiFila++; // pagina sparita, lenta o bloccata: l'annuncio non entra
       }
+      if (html && paginaDiProtezione(html)) {
+        // il sito ci chiede di fermarci: non insistiamo e non aggiriamo la protezione
+        if (++protezioniDiFila >= 3) bloccato = true;
+        if (c?.grezzo) out.push(c.grezzo);
+        await pausa(Number(process.env.AGENZIE_PAUSA_MS || 1500));
+        continue;
+      }
+      protezioniDiFila = 0;
+      if (html) grezzo = daPaginaAnnuncio(html, url, az);
       c = { lastmod, grezzo, v: VERSIONE_LETTORE };
       cache.set(url, c);
-      await pausa(Number(process.env.AGENZIE_PAUSA_MS || 900));
+      await pausa(Number(process.env.AGENZIE_PAUSA_MS || 1500));
     }
     c.visto = oggi;
     if (!c.grezzo) continue;
@@ -665,7 +677,7 @@ export async function sitemap(az, ctx = {}) {
     }
     out.push(c.grezzo);
   }
-  console.log(`  ${az.nome}: ${voci.size} annunci nel sitemap, ${nuovi} letti stanotte, ${scaduti} scaduti${erroriDiFila >= 15 ? ', fermato per troppi errori di fila' : ''}${Date.now() > fine ? ', fermato per tempo' : ''}`);
+  console.log(`  ${az.nome}: ${voci.size} annunci nel sitemap, ${nuovi} letti stanotte, ${scaduti} scaduti${erroriDiFila >= 15 ? ', fermato per troppi errori di fila' : ''}${Date.now() > fine ? ', fermato per tempo' : ''}${bloccato ? ', FERMATO: il sito mostra una protezione anti-bot, riprovo la notte dopo' : ''}`);
   return out;
 }
 
@@ -698,6 +710,12 @@ export function daPaginaAnnuncio(html, url, az) {
 }
 
 // Luogo scritto nella pagina: campo "offer-location" o classi "job-offer-location-<città>".
+// Pagine di verifica anti-bot (Incapsula, Cloudflare, ricarica JavaScript): non sono annunci.
+export function paginaDiProtezione(html) {
+  if (/_Incapsula_Resource|cf-challenge|challenge-platform|Just a moment\.\.\.|Attention Required|window\.location\.reload\(\)/i.test(html.slice(0, 4000))) return true;
+  return html.length < 1500 && !/<h1|JobPosting/i.test(html);
+}
+
 export function luogoDaHtml(html) {
   const campo = html.match(/class="offer-location"[^>]*>(?:\s*<i[^>]*>\s*<\/i>)?\s*([^<]+)</i);
   if (campo) return `${htmlInTesto(campo[1]).trim()}, Italia`;

@@ -61,3 +61,24 @@ test('sitemap vuoto per una notte: restano gli annunci confermati di recente', a
     globalThis.fetch = vecchioFetch;
   }
 });
+
+test('pagine anti-bot: riconosciute e mai salvate come annunci', async () => {
+  const { paginaDiProtezione, sitemap } = await import('../scripts/fonti.mjs');
+  assert.ok(paginaDiProtezione('<html><head><script src="/_Incapsula_Resource?SWJIYLWA=1"></script><body></body></html>'));
+  assert.ok(paginaDiProtezione('<!DOCTYPE html><html><head><script>(function(){ setTimeout(function(){ window.location.reload(); }, 5000); }())</script>'));
+  assert.ok(!paginaDiProtezione('<html><body><h1>Magazziniere</h1>' + 'x'.repeat(3000) + '</body></html>'));
+  const cache = new Map();
+  const vecchioFetch = globalThis.fetch;
+  globalThis.fetch = async (u) => new Response(String(u).endsWith('.xml')
+    ? '<urlset>' + [1, 2, 3, 4, 5].map((n) => `<url><loc>https://ag.example/annuncio-lavoro/${n}</loc></url>`).join('') + '</urlset>'
+    : '<html><head><script src="/_Incapsula_Resource?x=1"></script></head><body></body></html>', { status: 200 });
+  process.env.AGENZIE_PAUSA_MS = '0';
+  try {
+    const lista = await sitemap({ nome: 'Ag', sitemaps: ['https://ag.example/sitemap.xml'], filtro: '/annuncio-lavoro/' }, { cache });
+    assert.equal(lista.length, 0);
+    assert.equal(cache.size, 0);
+  } finally {
+    globalThis.fetch = vecchioFetch;
+    delete process.env.AGENZIE_PAUSA_MS;
+  }
+});
