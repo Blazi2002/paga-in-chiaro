@@ -35,7 +35,7 @@ Retribuzione in linea con il CCNL, possibilità di straordinari.`,
 ];
 
 const TITOLI = { verde: 'Dice quanto paga', giallo: 'Lo dice a metà', rosso: 'Non dice quanto paga' };
-const PERIODI = { anno: 'all’anno', mese: 'al mese', ora: 'all’ora' };
+const PERIODI = { anno: 'all’anno', mese: 'al mese', ora: 'all’ora', giorno: 'al giorno' };
 
 function cifraTesto(c) {
   if (c.da === null) return `fino a ${euro(c.a)}`;

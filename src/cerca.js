@@ -22,6 +22,7 @@ function cifraGrande(a) {
   let sotto;
   if (anno) sotto = r.tipo === 'non indicato' ? 'all’anno, lordo o netto non indicato' : 'RAL lorda annua';
   else if (r.periodo === 'mese') sotto = `${r.tipo === 'non indicato' ? 'al mese' : 'lordi al mese'}${r.mensilita ? `, ${r.mensilita} mensilità` : ''}`;
+  else if (r.periodo === 'giorno') sotto = r.tipo === 'non indicato' ? 'al giorno' : 'lordi al giorno';
   else sotto = r.tipo === 'non indicato' ? 'all’ora' : 'lordi all’ora';
   return { testo, sotto };
 }

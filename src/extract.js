@@ -92,5 +92,6 @@ export function annuo(valore, periodo, mensilita = 13) {
   if (periodo === 'anno') return valore;
   if (periodo === 'mese') return valore * mensilita;
   if (periodo === 'ora') return valore * 1720;
+  if (periodo === 'giorno') return valore * 220;
   return null;
 }

@@ -177,3 +177,10 @@ test('401K è un piano pensione, non uno stipendio', () => {
   assert.equal(analizza('Skills: 10k users served, 5k requests per second. Great team.').cifra, null);
   assert.equal(analizza('Offriamo RAL 30/35k e buoni pasto.').cifra.da, 30000);
 });
+
+test('dollari ignorati e paga giornaliera', () => {
+  const e = analizza('💰 €80,000–120,000 (Italy) / $150,000–200,000 (US) gross per year, commensurate with experience.');
+  assert.deepEqual([e.cifra.da, e.cifra.a], [80000, 120000]);
+  const g = analizza('Part-time, Somministrazione Retribuzione: €50,00 - €90,00 al giorno Benefit: pasti');
+  assert.deepEqual([g.cifra.da, g.cifra.a, g.cifra.periodo], [50, 90, 'giorno']);
+});

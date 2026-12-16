@@ -61,6 +61,7 @@ function eCifraDiStipendio(t, testo) {
 
   // altre valute: non le confrontiamo
   if (/(?:\$|£|usd|gbp|chf)\s*$/.test(prima) || /^\s*(?:\$|£|usd\b|gbp\b|chf\b|dollar|pound)/.test(dopo)) return false;
+  if (/[$£]\s*[\d.,]+\s*[kK]?\s*(?:-|–|—|to)\s*$/.test(prima)) return false;
   // importi che non sono stipendio: quote, costi, buoni pasto, fatturato...
   if (/(?:quota|iscrizion|costo|prezzo|\brata|investiment|fatturato|budget|capitale|finanziament|buon\w* pasto|ticket|voucher|rimborso|reimbursement|welfare|una tantum|valore di|del valore)[^.\n]{0,25}$/.test(prima)) return false;
   if (/^\s*(?:€|euro\b|eur\b)?\s*(?:ciascun|cadauno|a seduta|per seduta|a sessione|per session|a visita|per visita|a consegna|per consegna|a pezzo)/.test(dopo)) return false;
@@ -107,6 +108,7 @@ function descriviGruppo(g, testo) {
   let periodo = null;
   if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/|al|a|x|per)?\s*(?:mese|mensil|mensilmente|month|monthly)/.test(dopo)) periodo = 'mese';
   else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*h\b|\/\s*ora|l'ora|all'ora|per ora|orari|ora\b|per hour|an hour|hourly)/.test(dopo)) periodo = 'ora';
+  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:al giorno|a giornata|giornalier|\/\s*giorno|per giorno|per day|a day|daily)/.test(dopo)) periodo = 'giorno';
   else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*anno|all'anno|annu|l'anno|per anno|per annum|per year|a year|\/\s*year|yearly)/.test(dopo)) periodo = 'anno';
   else if (/mensil|al mese/.test(vicinoPrima)) periodo = 'mese';
   else if (/orari|all'ora/.test(vicinoPrima)) periodo = 'ora';
@@ -198,7 +200,8 @@ export function analizza(testoGrezzo) {
   // "3000-3500 € al mese": se un estremo della fascia è una cifra, lo è anche l'altro
   for (let i = 0; i < tutti.length - 1; i++) {
     const gap = testo.slice(tutti[i].end, tutti[i + 1].start);
-    if (ok[i] !== ok[i + 1] && /^\s*(?:€|euro)?\s*(?:-|–|—|\/|a|e)\s*(?:€|euro)?\s*$/i.test(gap)) {
+    const valutaEstera = (t) => /[$£]\s*$/.test(testo.slice(Math.max(0, t.start - 3), t.start)) || /^\s*(?:usd|gbp|chf|\$)/i.test(testo.slice(t.end, t.end + 6));
+    if (ok[i] !== ok[i + 1] && !valutaEstera(tutti[i]) && !valutaEstera(tutti[i + 1]) && /^\s*(?:€|euro)?\s*(?:-|–|—|\/|a|e)\s*(?:€|euro)?\s*$/i.test(gap)) {
       const [x, y] = [tutti[i].valore, tutti[i + 1].valore];
       if (Math.max(x, y) / Math.min(x, y) < 3) ok[i] = ok[i + 1] = true;
     }
@@ -261,6 +264,7 @@ export function analizza(testoGrezzo) {
       mese: mensile,
       anno: mensile * tab.mensilita,
       ora: tab.livelli[livello] / tab.divisoreOrario,
+      giorno: tab.livelli[livello] / 26,
     };
     confronto = {
       ccnl: tab.nomeBreve,
