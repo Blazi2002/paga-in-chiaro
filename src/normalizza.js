@@ -49,9 +49,10 @@ export function normalizza(grezzo) {
   const annuaA = annuo(ral.a ?? ral.da, ral.periodo, mens);
   if (!annuaDa || annuaDa < 6000 || annuaA > 500000) return { scarto: 'cifra non plausibile' };
   if (/\b(stage|tirocini[oa]|internship|intern)\b/i.test(g.titolo) && annuaDa > 40000) return { scarto: 'cifra non plausibile' };
-  // Gli aggregatori (Adzuna, Jooble) a volte sbagliano la cifra: es. 30.000 moltiplicato per 12, o un range in dollari.
-  // Sopra i 150.000 € teniamo la loro cifra solo per ruoli di vertice.
-  if (/^(adzuna|jooble)$/.test(g.fonte) && annuaA > 150000 && !RUOLO_DI_VERTICE.test(g.titolo)) return { scarto: 'cifra non plausibile' };
+  // Sopra i 150.000 € teniamo la cifra solo per ruoli di vertice: sotto, è quasi sempre un errore
+  // (30.000 moltiplicato per 12, un range in dollari, uno zero di troppo).
+  // vale per tutte le fonti: anche i siti delle agenzie a volte sbagliano uno zero (es. 250.000 € per un autista)
+  if (annuaA > 150000 && !RUOLO_DI_VERTICE.test(g.titolo)) return { scarto: 'cifra non plausibile' };
 
   const tutto = `${g.titolo}\n${testo}`;
   const dalCampo = trovaLuogo(g.luogo);

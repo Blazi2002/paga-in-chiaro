@@ -141,3 +141,8 @@ test('"Test Engineer" non è un annuncio di prova', () => {
   const r = normalizza({ fonte: 'capgemini', idEsterno: 't', titolo: 'Test Automation Engineer', url: 'u', luogo: 'Milano', testo: 'RAL da € 30.000 a € 40.000' });
   assert.ok(r.annuncio);
 });
+
+test('uno zero di troppo sul sito di un\'agenzia non passa', () => {
+  const r = normalizza({ fonte: 'agenzia', idEsterno: 'z', titolo: 'Car Park Agent', url: 'u', luogo: 'Gallarate', retribuzione: { da: 270000, a: 290000, periodo: 'anno' } });
+  assert.equal(r.scarto, 'cifra non plausibile');
+});

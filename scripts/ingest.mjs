@@ -7,6 +7,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LETTORI, adzuna, workableBacheca, linkAperto, jooble } from './fonti.mjs';
 import { scriviDatiSito } from './dati-sito.mjs';
+import { scriviControlli } from './controlli.mjs';
 import { normalizza } from '../src/normalizza.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -200,6 +201,7 @@ writeFileSync(fileStorico, JSON.stringify(storico) + '\n');
 const compatto = (o) => JSON.stringify(o, (k, v) => (v === null || v === false ? undefined : v));
 writeFileSync(join(root, 'data/jobs.json'), `{"aggiornato":${JSON.stringify(oggi)},"esempio":false,"annunci":[\n${annunci.map(compatto).join(',\n')}\n]}\n`);
 scriviDatiSito({ aggiornato: oggi, esempio: false, annunci });
+scriviControlli(annunci, prec?.esempio ? [] : prec?.annunci || []);
 writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
   aggiornato: oggi,
   letti: grezzi.length,
