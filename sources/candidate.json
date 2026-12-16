@@ -1,25 +1,6 @@
 {
  "candidate": [
   {
-   "nome": "Gruppo FS Italiane",
-   "ats": "sitemap",
-   "fonte": "diretto",
-   "uaBot": true,
-   "paginaElenco": "https://fscareers.gruppofs.it/jobs.php?page={n}",
-   "filtro": "view-job\\.php\\?id=\\d+",
-   "luogoPredefinito": "Italia",
-   "maxNuovi": 12
-  },
-  {
-   "nome": "OVS",
-   "ats": "sitemap",
-   "fonte": "diretto",
-   "paginaElenco": "https://careers-ovsgroup.ovs.it/jobs.php?page={n}",
-   "filtro": "view-job\\.php\\?id=\\d+",
-   "luogoPredefinito": "Italia",
-   "maxNuovi": 12
-  },
-  {
    "nome": "Ducati",
    "ats": "sitemap",
    "fonte": "diretto",

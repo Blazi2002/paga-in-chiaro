@@ -15,7 +15,7 @@ for (const az of candidate.filter((c) => !solo || solo.has(c.nome))) {
     for (const g of lista) {
       let r;
       try { r = normalizza(g); } catch (e) { r = { scarto: 'errore ' + e.message }; }
-      if (r.annuncio) ok.push(r.annuncio); else scarti[r.scarto] = (scarti[r.scarto] || 0) + 1;
+      if (r.annuncio) ok.push(r.annuncio); else { scarti[r.scarto] = (scarti[r.scarto] || 0) + 1; if (r.scarto === 'cifra non plausibile') console.log('  NONPLAUS', g.titolo, '|', JSON.stringify(g.retribuzione), '|', (g.testo || '').match(/.{0,80}(?:€|euro|RAL).{0,80}/i)?.[0]); }
     }
     const italia = lista.length - (scarti['fuori Italia'] || 0);
     console.log(`PROVA ${JSON.stringify({ nome: az.nome, ats: az.ats, letti: lista.length, italia, conRal: ok.length, scarti, sec: Math.round((Date.now() - t0) / 1000), esempi: ok.slice(0, 4).map((a) => `${a.titolo} | ${a.citta || a.luogo} | ${a.ralAnnua.da}-${a.ralAnnua.a} | ${(a.dove || a.ral.dichiarata).slice(0, 120)}`), luoghi: lista.slice(0, 3).map((g) => g.luogo) })}`);

@@ -791,6 +791,8 @@ export function microdatiJobPosting(html) {
     htmlInTesto((html.match(/<meta property="og:title" content="([^"]+)"/i) || [])[1] || ''),
   ].map((t) => t.trim()).filter((t) => t && t.toLowerCase() !== org && !/^(gruppo |)[a-z .&']+ (s\.?p\.?a\.?|spa|srl|s\.r\.l\.)$/i.test(t));
   let titolo = candidati[0] || '';
+  // Arca24: "Azienda \n Titolo Invia" nello stesso elemento
+  titolo = titolo.split(/\n+/).map((r) => r.replace(/\s+(Invia|Candidati( ora)?|Apply( now)?)\s*$/i, '').trim()).filter((r) => r && r.toLowerCase() !== org && !/^(gruppo |)[a-z .&']+ (s\.?p\.?a\.?|spa|srl|s\.r\.l\.)$/i.test(r)).join(' ') || titolo;
   if (!titolo) titolo = htmlInTesto((html.match(/<meta property="og:title" content="([^"]+)"/i) || html.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '').replace(/\s*[|–-]\s*[^|–-]*$/, '');
   const i = html.search(/itemprop="description"/i);
   let corpo = i > 0 ? html.slice(i, i + 60000) : '';
