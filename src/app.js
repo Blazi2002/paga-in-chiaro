@@ -2,11 +2,12 @@
 import { initCerca } from './cerca.js';
 import { initControlla } from './controlla.js';
 import { $ } from './ui.js';
+import { decodifica } from './formato.js';
 
 async function caricaDati() {
-  if (window.__DATI__) return { dati: window.__DATI__, stats: window.__STATS__ };
+  if (window.__DATI__) return { dati: decodifica(window.__DATI__), stats: window.__STATS__ };
   const [d, s] = await Promise.all([
-    fetch('data/jobs.json').then((r) => r.json()),
+    fetch('data/elenco.json').then((r) => r.json()).then(decodifica),
     fetch('data/stats.json').then((r) => r.json()).catch(() => null),
   ]);
   return { dati: d, stats: s };

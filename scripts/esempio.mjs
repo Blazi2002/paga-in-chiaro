@@ -1,6 +1,7 @@
 // Genera data/jobs.json con annunci INVENTATI, per vedere il sito prima
 // del primo aggiornamento reale. Le aziende non esistono.
 // Uso: node scripts/esempio.mjs
+import { scriviDatiSito } from './dati-sito.mjs';
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -36,5 +37,6 @@ const annunci = E.map(([titolo, azienda, luogo, testo, pubblicato], i) => normal
 
 mkdirSync(join(root, 'data'), { recursive: true });
 writeFileSync(join(root, 'data/jobs.json'), JSON.stringify({ aggiornato: '2026-12-15', esempio: true, annunci }, null, 1) + '\n');
+scriviDatiSito({ aggiornato: '2026-12-15', esempio: true, annunci });
 writeFileSync(join(root, 'data/stats.json'), JSON.stringify({ aggiornato: '2026-12-15', esempio: true, letti: 0, inItalia: 0, conRal: annunci.length, quotaConRal: null, scarti: {}, fonti: [] }, null, 1) + '\n');
 console.log(`${annunci.length} annunci di esempio scritti in data/jobs.json`);

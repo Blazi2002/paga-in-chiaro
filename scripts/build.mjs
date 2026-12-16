@@ -8,13 +8,16 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => readFileSync(join(root, p), 'utf8');
 
-const ORDINE = ['src/ccnl.js', 'src/analyzer.js', 'src/ui.js', 'src/settori.js', 'src/controlla.js', 'src/cerca.js', 'src/app.js'];
+const ORDINE = ['src/ccnl.js', 'src/analyzer.js', 'src/ui.js', 'src/formato.js', 'src/settori.js', 'src/controlla.js', 'src/cerca.js', 'src/app.js'];
 const moduli = ORDINE
   .map((p) => `// ${p}\n` + read(p).replace(/^import [^;]*;$/gm, '').replace(/^export /gm, ''))
   .join('\n');
 
 const json = (p) => JSON.stringify(JSON.parse(read(p))).replace(/</g, '\\u003c');
-const datiInline = `<script>window.__DATI__=${json('data/jobs.json')};window.__STATS__=${json('data/stats.json')};</script>`;
+import { readdirSync } from 'node:fs';
+const cartellaDett = join(root, 'data/dettagli');
+const tuttiDettagli = Object.assign({}, ...readdirSync(cartellaDett).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(read('data/dettagli/' + f))));
+const datiInline = `<script>window.__DATI__=${json('data/elenco.json')};window.__STATS__=${json('data/stats.json')};window.__DETTAGLI__=${JSON.stringify(tuttiDettagli).replace(/</g, '\\u003c')};</script>`;
 
 const html = read('index.html').replace(
   '<script type="module" src="src/app.js"></script>',

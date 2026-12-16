@@ -1,0 +1,70 @@
+// Formato compatto degli annunci per il sito: una riga per annuncio, i testi ripetuti
+// (aziende, città, settori…) scritti una volta sola in un dizionario.
+// I dettagli lunghi (dove abbiamo letto la cifra, contratto) stanno in file a parte,
+// caricati solo quando si apre la scheda.
+
+const DIZ = ['azienda', 'citta', 'provincia', 'regione', 'modalita', 'area', 'contratto', 'fonte', 'periodo', 'tipo'];
+// colonne di ogni riga, nell'ordine
+const COL = ['id', 'titolo', ...DIZ, 'url', 'pubblicato', 'da', 'a', 'mensilita', 'annuaDa', 'annuaA', 'benefit', 'flag'];
+const F = { partTime: 1, fasciaLarga: 2, vecchio: 4, ccnlOk: 8 };
+export const PEZZI_DETTAGLI = 64;
+
+export function pezzoDi(id) {
+  let h = 0;
+  for (const c of String(id)) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  return (h % PEZZI_DETTAGLI).toString(16).padStart(2, '0');
+}
+
+export function codifica(annunci, extra = {}) {
+  const diz = Object.fromEntries([...DIZ, 'benefit'].map((k) => [k, []]));
+  const idx = Object.fromEntries([...DIZ, 'benefit'].map((k) => [k, new Map()]));
+  const voce = (k, v) => {
+    if (v == null || v === '') return -1;
+    if (!idx[k].has(v)) { idx[k].set(v, diz[k].length); diz[k].push(v); }
+    return idx[k].get(v);
+  };
+  const righe = annunci.map((a) => {
+    const val = {
+      ...a, periodo: a.ral?.periodo, tipo: a.ral?.tipo, da: a.ral?.da ?? null, a: a.ral?.a ?? null, mensilita: a.ral?.mensilita ?? null,
+      annuaDa: a.ralAnnua?.da ?? null, annuaA: a.ralAnnua?.a ?? null,
+    };
+    const flag = (a.partTime ? F.partTime : 0) | (a.fasciaLarga ? F.fasciaLarga : 0) | (a.vecchio ? F.vecchio : 0) | (a.ccnl?.esito === 'ok' ? F.ccnlOk : 0);
+    return COL.map((c) => {
+      if (DIZ.includes(c)) return voce(c, val[c]);
+      if (c === 'benefit') return (a.benefit || []).map((b) => voce('benefit', b));
+      if (c === 'flag') return flag;
+      return val[c] ?? null;
+    });
+  });
+  return { formato: 2, ...extra, colonne: COL, diz, righe };
+}
+
+export function decodifica(dati) {
+  if (!dati || dati.formato !== 2) return dati; // formato vecchio: già oggetti
+  const pos = Object.fromEntries(dati.colonne.map((c, i) => [c, i]));
+  const d = (k, r) => (r[pos[k]] >= 0 ? dati.diz[k][r[pos[k]]] : null);
+  const annunci = dati.righe.map((r) => {
+    const flag = r[pos.flag] || 0;
+    return {
+      id: r[pos.id], titolo: r[pos.titolo], azienda: d('azienda', r), citta: d('citta', r), provincia: d('provincia', r), regione: d('regione', r),
+      modalita: d('modalita', r) || 'In sede', area: d('area', r), contratto: d('contratto', r), fonte: d('fonte', r), url: r[pos.url], pubblicato: r[pos.pubblicato],
+      ral: { da: r[pos.da], a: r[pos.a], periodo: d('periodo', r), tipo: d('tipo', r), mensilita: r[pos.mensilita] },
+      ralAnnua: { da: r[pos.annuaDa], a: r[pos.annuaA] },
+      benefit: (r[pos.benefit] || []).map((i) => dati.diz.benefit[i]),
+      partTime: Boolean(flag & F.partTime), fasciaLarga: Boolean(flag & F.fasciaLarga), vecchio: Boolean(flag & F.vecchio),
+      ccnl: flag & F.ccnlOk ? { esito: 'ok' } : null,
+      dettagliDa: pezzoDi(r[pos.id]),
+    };
+  });
+  return { aggiornato: dati.aggiornato, esempio: dati.esempio, annunci };
+}
+
+// Dettagli lunghi, divisi in PEZZI_DETTAGLI file per id
+export function dettagli(annunci) {
+  const pezzi = {};
+  for (const a of annunci) {
+    const k = pezzoDi(a.id);
+    (pezzi[k] ??= {})[a.id] = { dove: a.dove ?? null, dichiarata: a.ral?.dichiarata ?? null, ccnl: a.ccnl ?? null, vistoDal: a.vistoDal ?? null };
+  }
+  return pezzi;
+}

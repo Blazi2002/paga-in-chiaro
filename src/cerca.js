@@ -28,6 +28,8 @@ function cifraGrande(a) {
   return { testo, sotto };
 }
 
+const nomeFonte = (f) => ({ agenzia: 'sito dell’agenzia per il lavoro', adzuna: 'Adzuna', jooble: 'Jooble', manuale: 'segnalazione verificata' })[f] || 'sito carriere dell’azienda';
+
 function scheda(a, conSettore = false) {
   const c = cifraGrande(a);
   const dove = a.citta ? `${a.citta}${a.provincia ? ` (${a.provincia})` : ''}` : a.regione || (a.modalita === 'Da remoto' ? 'Italia' : null);
@@ -55,10 +57,10 @@ function scheda(a, conSettore = false) {
     ${ben ? `<ul class="ben">${ben}</ul>` : ''}
     ${segnali.length ? `<p class="segnali">${segnali.join('')}</p>` : ''}
     <div class="det" ${aperto ? '' : 'hidden'}>
-      ${a.dove ? `<p><b>Dove l’abbiamo letta:</b> “${esc(a.dove)}”</p>` : `<p><b>Cifra:</b> indicata nel ${esc(a.ral.dichiarata)}.</p>`}
+      ${a.dettagliDa && !a.dettagliCaricati ? '<p class="small">Carico i dettagli…</p>' : a.dove ? `<p><b>Dove l’abbiamo letta:</b> “${esc(a.dove)}”</p>` : a.ral.dichiarata ? `<p><b>Cifra:</b> indicata nel ${esc(a.ral.dichiarata)}.</p>` : ''}
       ${ccnl}
       ${a.benefit.length > 4 ? `<p><b>Tutti i benefit:</b> ${a.benefit.map(esc).join(', ')}.</p>` : ''}
-      <p class="small">Fonte: ${esc(a.fonte)}${a.pubblicato ? `, pubblicato il ${dataLunga(a.pubblicato)}` : ''}.</p>
+      <p class="small">Fonte: ${esc(nomeFonte(a.fonte))}${a.pubblicato ? `, pubblicato il ${dataLunga(a.pubblicato)}` : ''}.</p>
     </div>
     <div class="job-foot">
       <span class="quando">${esc(quanto(a.pubblicato))}${a.fonte === 'adzuna' ? ' · <a href="https://www.adzuna.it" target="_blank" rel="noopener">Jobs by Adzuna</a>' : ''}</span>
@@ -66,6 +68,24 @@ function scheda(a, conSettore = false) {
       ${link}
     </div>
   </article>`;
+}
+
+// I dettagli lunghi arrivano da data/dettagli/NN.json solo quando servono
+const pezziCaricati = {};
+async function caricaDettagli(a) {
+  try {
+    const k = a.dettagliDa;
+    pezziCaricati[k] ??= window.__DETTAGLI__ ? Promise.resolve(window.__DETTAGLI__) : fetch(`data/dettagli/${k}.json`).then((r) => r.json());
+    const d = (await pezziCaricati[k])[a.id];
+    if (d) {
+      a.dove = d.dove;
+      a.ral.dichiarata = d.dichiarata;
+      if (d.ccnl) a.ccnl = { ...d.ccnl, esito: d.ccnl.esito ?? a.ccnl?.esito };
+    }
+  } catch {
+    delete pezziCaricati[a.dettagliDa];
+  }
+  a.dettagliCaricati = true;
 }
 
 function filtra(conSettore = true) {
@@ -248,7 +268,7 @@ export function initCerca(dati, stats) {
     nuovaRicerca();
   });
   $('azzera').addEventListener('click', azzera);
-  $('risultati').addEventListener('click', (e) => {
+  $('risultati').addEventListener('click', async (e) => {
     const vai = e.target.closest('button[data-settore]');
     if (vai) { scegliSettore(vai.dataset.settore); return; }
     const t = e.target.closest('button.toggle');
@@ -262,6 +282,13 @@ export function initCerca(dati, stats) {
     card.querySelector('.det').hidden = !ora;
     t.setAttribute('aria-expanded', ora);
     t.textContent = ora ? 'Chiudi' : 'Dettagli';
+    const a = DATI.annunci.find((x) => x.id === id);
+    if (ora && a?.dettagliDa && !a.dettagliCaricati) {
+      await caricaDettagli(a);
+      const nuova = document.createElement('div');
+      nuova.innerHTML = scheda(a, !STATO.area && Boolean(STATO.q.trim()));
+      if (card.isConnected) card.replaceWith(nuova.firstElementChild);
+    }
   });
   for (const a of document.querySelectorAll('a[data-repo]')) a.href = REPO + (a.dataset.repo || '');
 

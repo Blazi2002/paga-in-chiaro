@@ -75,7 +75,7 @@ export function normalizza(grezzo) {
       ccnl: a.confronto ? { nome: a.confronto.ccnl, livello: a.confronto.livello, esito: a.confronto.esito, minimoAnnuo: Math.round(a.confronto.minimi.anno) } : a.ccnl?.nome ? { nome: a.ccnl.nome } : null,
       fasciaLarga: Boolean(ral.da && ral.a && ral.a / ral.da > 1.5),
       dove,
-      url: g.url,
+      url: String(g.url || '').replace(/&amp;/g, '&'),
       fonte: g.fonte,
       pubblicato: dataIso(g.pubblicato),
     },
