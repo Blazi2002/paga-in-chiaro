@@ -1,7 +1,7 @@
-import { htmlInTesto } from '../src/extract.js';
 const UA = 'PagaInChiaroBot/0.1 (+https://github.com/Blazi2002/paga-in-chiaro)';
-const r = await fetch('https://psa-recrute.talent-soft.com/job/job-program-manager_18964.aspx', { headers: { 'User-Agent': UA, Accept: 'text/html' } });
-const h = await r.text();
-console.log('STELLST', r.status, r.url, h.length);
-const t = htmlInTesto(h.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')).replace(/\s+/g, ' ');
-console.log('STELLTXT', t.slice(0, 3000));
+const get = async (u) => { try { const r = await fetch(u, { headers: { 'User-Agent': UA, Accept: 'text/html,*/*' }, signal: AbortSignal.timeout(20000) }); return [r.status, r.url, await r.text()]; } catch (e) { return [0, u, e.message]; } };
+const firme = (t) => [...new Set((t.match(/[a-z0-9.-]*(?:rmkcdn|successfactors|myworkdayjobs|oraclecloud|avature|phenom|smartrecruiters|greenhouse|lever\.co|workable|teamtailor|inrecruiting|intervieweb|icims|csod|talent-soft|taleo|eightfold|radancy|jobvite|recruitee|personio|cornerstone|zucchetti|altamira|ncorehr|jobs\.php|hrweb|meritocracy|jobsoid)[a-z0-9./?=_-]*/gi) || []))].slice(0, 8).join(' ');
+for (const u of ['https://jobs.saipem.com/', 'https://careers.mcdonalds.it/', 'https://lavoro.lidl.it/', 'https://lavoro.lidl.it/sitemap.xml', 'https://careers-ovsgroup.ovs.it/jobs.php', 'https://careers.axa.com/', 'https://mediolanum.csod.com/ux/ats/careersite/5/home?c=mediolanum', 'https://www.bancamediolanum.it/lavora-con-noi', 'https://careers.ducati.com/sitemap.xml', 'https://jobs.saipem.com/sitemap.xml', 'https://www.armani.com/it-it/careers', 'https://careers.armani.com/', 'https://jobs.armani.com/', 'https://www.monclergroup.com/en/careers', 'https://careers.moncler.com/', 'https://www.unicreditgroup.eu/it/careers.html', 'https://careers.unicredit.eu/']) {
+  const [s, fin, t] = await get(u);
+  console.log('P', u, s, fin.slice(0, 90), t.length, '|', firme(t), '|', (t.match(/<loc>/g) || []).length, (t.match(/href="[^"]*(?:job|offert|posizion)[^"]*"/gi) || []).slice(0, 4).join(' '));
+}
