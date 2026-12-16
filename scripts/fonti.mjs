@@ -9,6 +9,7 @@
 // proprio per mostrare gli annunci altrove. Niente scraping di bacheche.
 
 import { htmlInTesto } from '../src/extract.js';
+import { PROVINCE } from '../src/geo-dati.js';
 
 const UA = 'PagaInChiaro/0.1 (+https://github.com/Blazi2002/paga-in-chiaro)';
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -585,6 +586,14 @@ const VERSIONE_LETTORE = 4;
 
 // ctx.cache: Map url -> { lastmod, grezzo, visto } condivisa tra le notti (actions/cache),
 // così rileggiamo solo gli annunci nuovi o cambiati.
+// Per i siti con annunci di tutto il mondo: teniamo solo gli URL che nominano un capoluogo italiano o l'Italia.
+const CAPOLUOGHI = new RegExp(`(^|[^a-z])(${[...new Set(Object.values(PROVINCE).map(([n]) => n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[\s/-]+/)[0]).filter((n) => n.length > 3))].join('|')}|milan|rome|turin|naples|florence|venice|genoa|italy|italia)([^a-z]|$)`, 'i');
+export function urlItaliano(url) {
+  let p = url;
+  try { p = decodeURIComponent(new URL(url).pathname); } catch {}
+  return CAPOLUOGHI.test(p.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''));
+}
+
 export async function sitemap(az, ctx = {}) {
   const cache = ctx.cache || new Map();
   const oggi = new Date().toISOString().slice(0, 10);
@@ -610,7 +619,7 @@ export async function sitemap(az, ctx = {}) {
       const lastmod = (m[2].match(/<lastmod>\s*([^<\s]+)/) || [])[1] || '';
       if (m[1] === 'sitemap' || /\.xml(\?|$)/.test(loc)) {
         if (az.filtroSitemap ? new RegExp(az.filtroSitemap, 'i').test(loc) : filtro.test(loc)) daLeggere.push(loc);
-      } else if (filtro.test(loc)) voci.set(loc, lastmod);
+      } else if (filtro.test(loc) && (!az.soloItalia || urlItaliano(loc))) voci.set(loc, lastmod);
     }
     await pausa(500);
   }
@@ -682,14 +691,17 @@ export async function sitemap(az, ctx = {}) {
 }
 
 export function daPaginaAnnuncio(html, url, az) {
+  const fonte = az.fonte || 'agenzia';
   const jp = jobPostingDa(html);
   if (jp) {
     return {
-      fonte: 'agenzia', idEsterno: url, titolo: htmlInTesto(jp.title), azienda: az.nome,
-      luogo: luogoJsonLd(jp) || 'Italia', testo: htmlInTesto(jp.description), url,
-      pubblicato: jp.datePosted, scade: jp.validThrough || null, retribuzione: salarioJsonLd(jp),
+      fonte, idEsterno: url, titolo: htmlInTesto(jp.title), azienda: az.nome,
+      luogo: luogoJsonLd(jp) || (az.paese === 'estero' ? '' : 'Italia'), testo: htmlInTesto(jp.description), url,
+      pubblicato: jp.datePosted, scade: isoOppure(jp.validThrough), retribuzione: salarioJsonLd(jp),
     };
   }
+  const md = microdatiJobPosting(html);
+  if (md) return { fonte, idEsterno: url, azienda: az.nome, url, ...md };
   // niente dati strutturati: titolo e testo della pagina
   const titolo = htmlInTesto((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || html.match(/<meta property="og:title" content="([^"]+)"/i) || [])[1] || '');
   if (!titolo) return null;
@@ -711,6 +723,32 @@ export function daPaginaAnnuncio(html, url, az) {
 
 // Luogo scritto nella pagina: campo "offer-location" o classi "job-offer-location-<città>".
 // Pagine di verifica anti-bot (Incapsula, Cloudflare, ricarica JavaScript): non sono annunci.
+// Data in ISO (AAAA-MM-GG…) da formati come "Wed Dec 16 23:00:00 UTC 2026"; null se illeggibile.
+function isoOppure(v) {
+  if (!v) return null;
+  const d = new Date(v);
+  return Number.isNaN(d.getTime()) ? null : d.toISOString();
+}
+
+// Pagine con dati strutturati in microdati schema.org (SuccessFactors Career Site Builder).
+export function microdatiJobPosting(html) {
+  if (!/itemtype="https?:\/\/schema\.org\/JobPosting"/i.test(html)) return null;
+  const meta = (p) => (html.match(new RegExp(`itemprop="${p}"[^>]*content="([^"]*)"`, 'i')) || [])[1] || '';
+  let titolo = meta('title');
+  if (!titolo) titolo = htmlInTesto((html.match(/itemprop="title"[^>]*>([\s\S]*?)<\//i) || [])[1] || '');
+  if (!titolo) titolo = htmlInTesto((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1] || '');
+  const i = html.search(/itemprop="description"/i);
+  let corpo = i > 0 ? html.slice(i, i + 60000) : '';
+  const fine = corpo.search(/<div class="joblayouttoken[^"]*"[^>]*>\s*<div[^>]*>\s*<a[^>]*apply|id="similar|<footer|class="applylink/i);
+  if (fine > 0) corpo = corpo.slice(0, fine);
+  const luogo = [meta('addressLocality'), meta('addressRegion'), meta('streetAddress'), meta('addressCountry')].filter(Boolean).join(', ');
+  return {
+    titolo: entitaTitolo(titolo), luogo: luogo || '', testo: htmlInTesto(corpo.replace(/^[^>]*>/, '')).slice(0, 15000),
+    pubblicato: isoOppure(meta('datePosted')), scade: isoOppure(meta('validThrough')),
+  };
+}
+const entitaTitolo = (t) => htmlInTesto(t).trim();
+
 export function paginaDiProtezione(html) {
   if (/_Incapsula_Resource|cf-challenge|challenge-platform|Just a moment\.\.\.|Attention Required|window\.location\.reload\(\)/i.test(html.slice(0, 4000))) return true;
   return html.length < 1500 && !/<h1|JobPosting/i.test(html);
