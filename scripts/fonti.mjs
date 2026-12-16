@@ -635,7 +635,7 @@ export async function sitemap(az, ctx = {}) {
   if (voci.size === 0) {
     // sitemap vuoto o irraggiungibile stanotte: teniamo gli annunci visti aperti negli ultimi 2 giorni,
     // così un intoppo di una notte non svuota il sito; dopo 2 giorni senza conferma escono.
-    const host = new Set(az.sitemaps.map((u) => new URL(u).host));
+    const host = new Set([...(az.sitemaps || []), ...(az.elenchi || [])].map((u) => new URL(u).host));
     const limite = new Date(Date.now() - 2 * 86400000).toISOString().slice(0, 10);
     const tenuti = [];
     for (const [url, c] of cache) {
