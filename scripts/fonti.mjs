@@ -584,7 +584,7 @@ export async function jooble({ chiave, ricerche = [{ location: 'Italia', pagine:
 // --- Agenzie per il lavoro e grandi siti con sitemap pubblico degli annunci.
 // Configurazione: { nome, sitemaps: [...], filtro: "regex sugli URL degli annunci", maxNuovi }.
 // Cambia questo numero quando cambia il modo di leggere le pagine: la cache si rilegge.
-const VERSIONE_LETTORE = 6;
+const VERSIONE_LETTORE = 7;
 
 // ctx.cache: Map url -> { lastmod, grezzo, visto } condivisa tra le notti (actions/cache),
 // così rileggiamo solo gli annunci nuovi o cambiati.
@@ -782,9 +782,15 @@ function isoOppure(v) {
 export function microdatiJobPosting(html) {
   if (!/itemtype="https?:\/\/schema\.org\/JobPosting"/i.test(html)) return null;
   const meta = (p) => (html.match(new RegExp(`itemprop="${p}"[^>]*content="([^"]*)"`, 'i')) || [])[1] || '';
-  let titolo = htmlInTesto((html.match(/itemprop="title"[^>]*>([\s\S]*?)<\//i) || [])[1] || '');
-  if (!titolo) titolo = htmlInTesto((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1] || '');
-  if (!titolo) titolo = meta('title');
+  // il titolo dell'annuncio, mai il nome dell'azienda (alcuni siti mettono itemprop="title" sull'azienda)
+  const org = (meta('hiringOrganization') || htmlInTesto((html.match(/itemprop="hiringOrganization"[\s\S]{0,300}?itemprop="name"[^>]*(?:content="([^"]*)"|>([^<]*)<)/i) || []).slice(1).find(Boolean) || '')).trim().toLowerCase();
+  const candidati = [
+    htmlInTesto((html.match(/itemprop="title"[^>]*>([\s\S]*?)<\//i) || [])[1] || ''),
+    htmlInTesto((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1] || ''),
+    meta('title'),
+    htmlInTesto((html.match(/<meta property="og:title" content="([^"]+)"/i) || [])[1] || ''),
+  ].map((t) => t.trim()).filter((t) => t && t.toLowerCase() !== org && !/^(gruppo |)[a-z .&']+ (s\.?p\.?a\.?|spa|srl|s\.r\.l\.)$/i.test(t));
+  let titolo = candidati[0] || '';
   if (!titolo) titolo = htmlInTesto((html.match(/<meta property="og:title" content="([^"]+)"/i) || html.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '').replace(/\s*[|–-]\s*[^|–-]*$/, '');
   const i = html.search(/itemprop="description"/i);
   let corpo = i > 0 ? html.slice(i, i + 60000) : '';
