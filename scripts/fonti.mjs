@@ -304,8 +304,8 @@ export async function workableBacheca({ pagineMax = 200 } = {}) {
 }
 
 // --- piccoli aiuti per XML/RSS, senza dipendenze
-async function getTesto(url, ms = 25000) {
-  const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/xml, text/xml, application/rss+xml, */*' }, signal: AbortSignal.timeout(ms) });
+async function getTesto(url, ms = 25000, accept = 'application/xml, text/xml, application/rss+xml, */*') {
+  const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: accept }, signal: AbortSignal.timeout(ms) });
   if (!res.ok) throw new Error(`HTTP ${res.status} su ${url}`);
   return res.text();
 }
@@ -605,7 +605,7 @@ export async function sitemap(az, ctx = {}) {
     // i sitemap grandi a volte si interrompono: fino a 3 tentativi, con più tempo
     for (let tentativo = 1; tentativo <= 3 && !xml; tentativo++) {
       try {
-        xml = await getTesto(daLeggere[i], 90000);
+        xml = await getTesto(daLeggere[i], 90000, az.elenchi?.includes(daLeggere[i]) ? 'text/html,application/xhtml+xml,*/*;q=0.8' : undefined);
         if (!az.elenchi?.includes(daLeggere[i]) && !/<(urlset|sitemapindex)/i.test(xml)) { console.warn(`  ${az.nome}: il sitemap non è XML (protezione anti-bot?)`); xml = ''; break; }
       } catch (e) {
         console.warn(`  ${az.nome}: sitemap ${daLeggere[i]} tentativo ${tentativo}: ${e.message}`);
@@ -669,7 +669,7 @@ export async function sitemap(az, ctx = {}) {
       let grezzo = null;
       let html = '';
       try {
-        html = await getTesto(url, 12000);
+        html = await getTesto(url, 12000, 'text/html,application/xhtml+xml,*/*;q=0.8');
         erroriDiFila = 0;
       } catch {
         erroriDiFila++; // pagina sparita, lenta o bloccata: l'annuncio non entra
