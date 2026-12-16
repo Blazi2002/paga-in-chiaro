@@ -1,19 +1,11 @@
 const UA = 'PagaInChiaro/0.1 (+https://github.com/Blazi2002/paga-in-chiaro)';
-const prove = [
-  ['intesa', 'https://group.intesasanpaolo.com/it/careers/posizioni-aperte/experienced'],
-  ['thales', 'https://careers.thalesgroup.com/global/en/search-results?keywords=&location=Italy'],
-  ['mbda', 'https://www.mbda-systems.com/careers'],
-  ['ibm', 'https://www.ibm.com/careers/search?field_keyword_05[0]=Italy'],
-  ['accenture', 'https://www.accenture.com/it-it/careers/jobsearch?jk=&sb=1&vw=0&is_rj=0&pg=1'],
-  ['telespazio', 'https://www.telespazio.com/it/careers'],
-  ['leonardo-sito', 'https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite'],
-];
-for (const [n, u] of prove) {
-  try {
-    const r = await fetch(u, { headers: { 'User-Agent': UA, Accept: 'text/html' }, signal: AbortSignal.timeout(20000) });
-    const t = await r.text();
-    const ats = (t.match(/myworkdayjobs|successfactors|jobs2web|phenom|avature|taleo|oraclecloud|eightfold|smartrecruiters|greenhouse|lever\.co|workable|inrecruiting|intervieweb|teamtailor|cornerstone|icims/gi) || []).map((x) => x.toLowerCase());
-    const links = [...new Set((t.match(/https?:\/\/[a-z0-9.-]*(?:myworkdayjobs|successfactors|jobs2web|avature|taleo|oraclecloud|eightfold|inrecruiting|intervieweb|icims|cornerstoneondemand)[^"'\s<>]*/gi) || []))].slice(0, 5);
-    console.log(`SITO ${n} ${r.status} ${r.headers.get('server')} len=${t.length} ats=${[...new Set(ats)].join(',')} jsonld=${/JobPosting/.test(t)} ${links.join(' ')}`);
-  } catch (e) { console.log(`SITO ${n} ERRORE ${e.message}`); }
-}
+const get = async (u, opt = {}) => { try { const r = await fetch(u, { ...opt, headers: { 'User-Agent': UA, Accept: 'application/json, text/html, application/xml, */*', ...(opt.headers || {}) }, signal: AbortSignal.timeout(25000) }); return [r.status, await r.text(), r.url]; } catch (e) { return [0, e.message, u]; } };
+const mostra = (n, [s, t, u], re) => { const pezzi = re ? (t.match(re) || []).slice(0, 4).map((x) => x.slice(0, 300)) : [t.slice(0, 700)]; console.log(`\n=== ${n} ${s} ${u.slice(0, 120)} len=${t.length}\n${pezzi.join('\n---\n').replace(/\s+/g, ' ')}`); };
+mostra('oracle-unipol', await get('https://hdix.fa.em3.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1,limit=3,offset=0'));
+mostra('amazon', await get('https://www.amazon.jobs/it/search.json?loc_query=Italia&country=ITA&result_limit=3'));
+mostra('sf-ferrero', await get('https://career5.successfactors.eu/career?company=ferreroint&lang=it_IT&career_ns=job_listing_summary&navBarLevel=JOB_SEARCH'), /jobReqId=\d+|career_job_req_id[^&"]*|"jobReqId"[^,]*|rss[^"']{0,80}|<title>[^<]*/gi);
+mostra('sf-lidl', await get('https://career5.successfactors.eu/career?company=lidlstiftuP2&lang=it_IT&career_ns=job_listing_summary&navBarLevel=JOB_SEARCH'), /jobReqId=\d+|career_job_req_id[^&"]*|rss[^"']{0,80}|<title>[^<]*/gi);
+mostra('inrec-avio', await get('https://zinrec.intervieweb.it/avio/it/career'), /https?:\/\/[^"'\s]*(?:json|feed|rss|xml|annunci|jobs?)[^"'\s]*|\/[a-z_]*api[^"'\s]*|<title>[^<]*/gi);
+mostra('avature-deloitte', await get('https://deloittecm.avature.net/en_US/careers/SearchJobs/?listFilterMode=1&jobRecordsPerPage=6'), /href="[^"]*JobDetail[^"]*"|feed[^"']{0,80}|<title>[^<]*/gi);
+mostra('phenom-thales', await get('https://careers.thalesgroup.com/global/en/search-results?keywords=&location=Italy'), /eagerLoadRefineSearch.{0,600}|"totalHits":\d+/g);
+mostra('phenom-pwc', await get('https://www.pwc.com/it/it/careers.html'), /https?:\/\/[^"'\s]*(?:jobs|careers)[^"'\s]*phenom[^"'\s]*|https?:\/\/jobs\.pwc[^"'\s]*/gi);
