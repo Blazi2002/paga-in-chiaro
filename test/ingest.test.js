@@ -125,3 +125,14 @@ test('date di pubblicazione strane non fermano il giro', async () => {
   assert.ok(r.annuncio);
   assert.equal(r.annuncio.pubblicato, null);
 });
+
+test('cifre impossibili degli aggregatori e paghe orarie assurde', () => {
+  const adz = (titolo, da, a) => normalizza({ fonte: 'adzuna', idEsterno: titolo, titolo, url: 'u', luogo: 'Roma', retribuzione: { da, a, periodo: 'anno' } });
+  assert.equal(adz('Accountant', 360000, 360000).scarto, 'cifra non plausibile');
+  assert.equal(adz('Sales Lead - Nutanix Database Service', 179000, 269000).scarto, 'cifra non plausibile');
+  assert.ok(adz('Chief Financial Officer', 180000, 220000).annuncio);
+  assert.ok(adz('Software Sales Associate Director', 85000, 152500).annuncio);
+  assert.equal(normalizza({ fonte: 'agenzia', idEsterno: 'p', titolo: 'Addetto pulizie', url: 'u', luogo: 'Roma', testo: "Retribuzione 72 euro lordi all'ora" }).scarto, 'cifra non plausibile');
+  // ruoli di vertice con cifra scritta nell'annuncio restano
+  assert.equal(normalizza({ fonte: 'ashby', idEsterno: 'c', titolo: 'Chief Technology Officer (CTO)', url: 'u', luogo: 'Milano', testo: 'Initial salary: Starting from €200,000.00 gross per annum' }).annuncio.ral.da, 200000);
+});

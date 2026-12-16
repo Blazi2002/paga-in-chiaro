@@ -19,6 +19,8 @@ function estratto(testo, start, end) {
   return (s > 0 ? '…' : '') + testo.slice(s, e).replace(/\s+/g, ' ').trim() + (e < testo.length ? '…' : '');
 }
 
+export const RUOLO_DI_VERTICE = /\b(chief|ceo|cto|cfo|coo|cio|ciso|vp|vice president|director|direttore|direttrice|head of|general manager|managing director|country manager|partner)\b/i;
+
 export function normalizza(grezzo) {
   // il testo può arrivare dalla cache con entità HTML non ancora decodificate
   const g = { ...grezzo, titolo: grezzo.titolo && entita(String(grezzo.titolo)) };
@@ -39,13 +41,16 @@ export function normalizza(grezzo) {
   if (!ral) return { scarto: a.cifra?.tipo === 'netto' ? 'solo netto' : 'senza RAL' };
   ral = periodoPlausibile(ral);
   if (ral.da && ral.a && ral.a / ral.da > 4) return { scarto: 'cifra non plausibile' };
-  if (ral.periodo === 'ora' && Math.max(ral.da || 0, ral.a || 0) > 80) return { scarto: 'cifra non plausibile' };
+  if (ral.periodo === 'ora' && Math.max(ral.da || 0, ral.a || 0) > 50) return { scarto: 'cifra non plausibile' };
 
   const mens = ral.mensilita || (a.ccnl?.id ? CCNL[a.ccnl.id].mensilita : 13);
   const annuaDa = annuo(ral.da ?? ral.a, ral.periodo, mens);
   const annuaA = annuo(ral.a ?? ral.da, ral.periodo, mens);
   if (!annuaDa || annuaDa < 6000 || annuaA > 500000) return { scarto: 'cifra non plausibile' };
   if (/\b(stage|tirocini[oa]|internship|intern)\b/i.test(g.titolo) && annuaDa > 40000) return { scarto: 'cifra non plausibile' };
+  // Gli aggregatori (Adzuna, Jooble) a volte sbagliano la cifra: es. 30.000 moltiplicato per 12, o un range in dollari.
+  // Sopra i 150.000 € teniamo la loro cifra solo per ruoli di vertice.
+  if (/^(adzuna|jooble)$/.test(g.fonte) && annuaA > 150000 && !RUOLO_DI_VERTICE.test(g.titolo)) return { scarto: 'cifra non plausibile' };
 
   const tutto = `${g.titolo}\n${testo}`;
   const dalCampo = trovaLuogo(g.luogo);
