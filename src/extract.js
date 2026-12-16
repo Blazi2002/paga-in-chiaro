@@ -74,14 +74,24 @@ export function inItalia(...testi) {
   return /\bital(?:y|ia|ie|ien)\b/i.test(t) || /\bIT\b/.test(t) || trovaLuogo(t) !== null;
 }
 
+const ENTITA = { lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', amp: '&', euro: '€', ndash: '–', mdash: '—', rsquo: '’', lsquo: '‘', ldquo: '“', rdquo: '”', hellip: '…', laquo: '«', raquo: '»', middot: '·', bull: '•', agrave: 'à', egrave: 'è', eacute: 'é', igrave: 'ì', ograve: 'ò', ugrave: 'ù', Agrave: 'À', Egrave: 'È', Eacute: 'É' };
+export function entita(t) {
+  // due passaggi: alcune fonti codificano due volte (&amp;#8211;)
+  for (let i = 0; i < 2; i++) {
+    t = t.replace(/&#(\d{1,6});/g, (_, n) => String.fromCodePoint(Number(n)))
+      .replace(/&#x([0-9a-f]{1,6});/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+      .replace(/&([a-z]+);/gi, (m, n) => ENTITA[n] ?? m);
+  }
+  return t;
+}
+
 export function htmlInTesto(html) {
-  return String(html || '')
-    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&')
+  return entita(String(html || ''))
     .replace(/<\s*(br|\/p|\/li|\/h\d|\/div)\s*\/?>/gi, '\n')
     .replace(/<li[^>]*>/gi, '\n- ')
     .replace(/<[^>]+>/g, ' ')
-    .replace(/&euro;/g, '€')
-    .replace(/[ \t]+/g, ' ')
+    .replace(/&([a-z]+|#\d+);/gi, (m) => entita(m))
+    .replace(/[ \t\u00a0]+/g, ' ')
     .replace(/\n\s*\n+/g, '\n')
     .trim();
 }

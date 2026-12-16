@@ -184,3 +184,12 @@ test('dollari ignorati e paga giornaliera', () => {
   const g = analizza('Part-time, Somministrazione Retribuzione: €50,00 - €90,00 al giorno Benefit: pasti');
   assert.deepEqual([g.cifra.da, g.cifra.a, g.cifra.periodo], [50, 90, 'giorno']);
 });
+
+test('entità HTML e indennità aggiuntive', async () => {
+  const { htmlInTesto } = await import('../src/extract.js');
+  assert.equal(htmlInTesto('RAL 55.000 € &#8211; 60.000 €'), 'RAL 55.000 € – 60.000 €');
+  assert.equal(htmlInTesto('dell&amp;#8217;azienda'), 'dell’azienda');
+  const c = analizza(htmlInTesto('Benefit &#8211; RAL 55.000 € &#8211; 60.000 € + welfare')).cifra;
+  assert.equal(c.da, 55000); assert.equal(c.a, 60000);
+  assert.equal(analizza('Contratto a tempo indeterminato. Indennità aggiuntiva di €500 mensili per le trasferte.').cifra, null);
+});

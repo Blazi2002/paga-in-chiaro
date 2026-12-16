@@ -43,3 +43,21 @@ test('pagine agenzia: niente cifre dalle offerte simili, luogo e data dalla pagi
   assert.equal(normalizza({ fonte: 'agenzia', idEsterno: 'r', titolo: 'Cablatore', url: 'u', luogo: 'Imola', retribuzione: { da: 26000, a: 320000, periodo: 'anno' } }).scarto, 'cifra non plausibile');
   assert.equal(normalizza({ fonte: 'agenzia', idEsterno: 'p', titolo: 'Offerta prova Hunters', url: 'u', luogo: 'Milano', testo: 'RAL 30.000 €' }).scarto, 'annuncio di prova');
 });
+
+test('sitemap vuoto per una notte: restano gli annunci confermati di recente', async () => {
+  const { sitemap } = await import('../scripts/fonti.mjs');
+  const oggi = new Date().toISOString().slice(0, 10);
+  const cache = new Map([
+    ['https://ag.example/annuncio-lavoro/1', { visto: oggi, grezzo: { titolo: 'A' } }],
+    ['https://ag.example/annuncio-lavoro/2', { visto: '2020-01-01', grezzo: { titolo: 'B' } }],
+    ['https://altro.example/annuncio-lavoro/3', { visto: oggi, grezzo: { titolo: 'C' } }],
+  ]);
+  const vecchioFetch = globalThis.fetch;
+  globalThis.fetch = async () => new Response('<urlset></urlset>', { status: 200 });
+  try {
+    const lista = await sitemap({ nome: 'Ag', sitemaps: ['https://ag.example/sitemap.xml'], filtro: '/annuncio-lavoro/' }, { cache });
+    assert.deepEqual(lista.map((g) => g.titolo), ['A']);
+  } finally {
+    globalThis.fetch = vecchioFetch;
+  }
+});

@@ -581,7 +581,7 @@ export async function jooble({ chiave, ricerche = [{ location: 'Italia', pagine:
 // --- Agenzie per il lavoro e grandi siti con sitemap pubblico degli annunci.
 // Configurazione: { nome, sitemaps: [...], filtro: "regex sugli URL degli annunci", maxNuovi }.
 // Cambia questo numero quando cambia il modo di leggere le pagine: la cache si rilegge.
-const VERSIONE_LETTORE = 2;
+const VERSIONE_LETTORE = 3;
 
 // ctx.cache: Map url -> { lastmod, grezzo, visto } condivisa tra le notti (actions/cache),
 // così rileggiamo solo gli annunci nuovi o cambiati.
@@ -593,12 +593,16 @@ export async function sitemap(az, ctx = {}) {
   const daLeggere = [...az.sitemaps];
   for (let i = 0; i < daLeggere.length && i < 40; i++) {
     let xml = '';
-    try {
-      xml = await getTesto(daLeggere[i]);
-    } catch (e) {
-      console.warn(`  ${az.nome}: sitemap ${daLeggere[i]} ${e.message}`);
-      continue;
+    // i sitemap grandi a volte si interrompono: fino a 3 tentativi, con più tempo
+    for (let tentativo = 1; tentativo <= 3 && !xml; tentativo++) {
+      try {
+        xml = await getTesto(daLeggere[i], 90000);
+      } catch (e) {
+        console.warn(`  ${az.nome}: sitemap ${daLeggere[i]} tentativo ${tentativo}: ${e.message}`);
+        await pausa(5000 * tentativo);
+      }
     }
+    if (!xml) continue;
     for (const m of xml.matchAll(/<(url|sitemap)>([\s\S]*?)<\/\1>/g)) {
       const loc = (m[2].match(/<loc>\s*([^<\s]+)/) || [])[1]?.replace(/&amp;/g, '&');
       if (!loc) continue;
@@ -608,6 +612,21 @@ export async function sitemap(az, ctx = {}) {
       } else if (filtro.test(loc)) voci.set(loc, lastmod);
     }
     await pausa(500);
+  }
+  if (voci.size === 0) {
+    // sitemap vuoto o irraggiungibile stanotte: teniamo gli annunci visti aperti negli ultimi 2 giorni,
+    // così un intoppo di una notte non svuota il sito; dopo 2 giorni senza conferma escono.
+    const host = new Set(az.sitemaps.map((u) => new URL(u).host));
+    const limite = new Date(Date.now() - 2 * 86400000).toISOString().slice(0, 10);
+    const tenuti = [];
+    for (const [url, c] of cache) {
+      if (!c.grezzo || !c.visto || c.visto < limite || !filtro.test(url)) continue;
+      try { if (!host.has(new URL(url).host)) continue; } catch { continue; }
+      if (c.grezzo.scade && c.grezzo.scade.slice(0, 10) < oggi) continue;
+      tenuti.push(c.grezzo);
+    }
+    console.warn(`  ${az.nome}: sitemap vuoto stanotte, tengo ${tenuti.length} annunci confermati negli ultimi 2 giorni`);
+    return tenuti;
   }
   const out = [];
   let nuovi = 0;

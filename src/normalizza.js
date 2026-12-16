@@ -3,7 +3,7 @@
 
 import { analizza } from './analyzer.js';
 import { CCNL } from './ccnl.js';
-import { trovaBenefit, trovaModalita, trovaContratto, trovaArea, inItalia, annuo } from './extract.js';
+import { trovaBenefit, trovaModalita, trovaContratto, trovaArea, inItalia, annuo, entita } from './extract.js';
 import { trovaLuogo, luogoDalTesto } from './geo.js';
 
 function hash(s) {
@@ -19,8 +19,10 @@ function estratto(testo, start, end) {
   return (s > 0 ? '…' : '') + testo.slice(s, e).replace(/\s+/g, ' ').trim() + (e < testo.length ? '…' : '');
 }
 
-export function normalizza(g) {
-  const testo = String(g.testo || '');
+export function normalizza(grezzo) {
+  // il testo può arrivare dalla cache con entità HTML non ancora decodificate
+  const g = { ...grezzo, titolo: grezzo.titolo && entita(String(grezzo.titolo)) };
+  const testo = entita(String(g.testo || ''));
   if (!g.titolo || !g.url) return { scarto: 'dati mancanti' };
   if (!inItalia(g.luogo)) return { scarto: 'fuori Italia' };
   if (/\b(offerta|annuncio|posizione) (di )?(prova|test)\b|^test\b/i.test(g.titolo)) return { scarto: 'annuncio di prova' };
@@ -37,11 +39,13 @@ export function normalizza(g) {
   if (!ral) return { scarto: a.cifra?.tipo === 'netto' ? 'solo netto' : 'senza RAL' };
   ral = periodoPlausibile(ral);
   if (ral.da && ral.a && ral.a / ral.da > 4) return { scarto: 'cifra non plausibile' };
+  if (ral.periodo === 'ora' && Math.max(ral.da || 0, ral.a || 0) > 80) return { scarto: 'cifra non plausibile' };
 
   const mens = ral.mensilita || (a.ccnl?.id ? CCNL[a.ccnl.id].mensilita : 13);
   const annuaDa = annuo(ral.da ?? ral.a, ral.periodo, mens);
   const annuaA = annuo(ral.a ?? ral.da, ral.periodo, mens);
   if (!annuaDa || annuaDa < 6000 || annuaA > 500000) return { scarto: 'cifra non plausibile' };
+  if (/\b(stage|tirocini[oa]|internship|intern)\b/i.test(g.titolo) && annuaDa > 40000) return { scarto: 'cifra non plausibile' };
 
   const tutto = `${g.titolo}\n${testo}`;
   const dalCampo = trovaLuogo(g.luogo);
