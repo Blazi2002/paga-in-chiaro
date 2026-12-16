@@ -1,16 +1,16 @@
 {
- "aggiornato": "2026-12-15",
- "letti": 2981,
- "inItalia": 2388,
- "conRal": 1087,
- "quotaConRal": 51,
+ "aggiornato": "2026-12-16",
+ "letti": 3790,
+ "inItalia": 3197,
+ "conRal": 1227,
+ "quotaConRal": 42,
  "chiusiAlControllo": 0,
- "vecchi": 311,
+ "vecchi": 320,
  "scarti": {
-  "cifra non plausibile": 18,
+  "cifra non plausibile": 29,
   "fuori Italia": 593,
-  "senza RAL": 1118,
-  "solo netto": 34
+  "senza RAL": 1765,
+  "solo netto": 45
  },
  "fonti": [
   {
@@ -139,6 +139,12 @@
    "nome": "Bacheca Workable (Italia)",
    "ats": "workable",
    "letti": 2087
+  },
+  {
+   "nome": "Adzuna",
+   "ats": "adzuna",
+   "letti": 809,
+   "chiamate": 20
   }
  ]
 }
