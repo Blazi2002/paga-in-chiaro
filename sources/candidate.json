@@ -1,11 +1,18 @@
 {
- "nota": "Fonti candidate in prova (scripts/prova-fonti.mjs). Quelle che funzionano passano in sources/agenzie.json o sources/aziende.json.",
+ "nota": "Fonti candidate in prova (scripts/prova-fonti.mjs).",
  "candidate": [
-  { "nome": "Esselunga", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://esselungajob.it/sitemap.xml"], "filtro": "/job/", "maxNuovi": 15 },
-  { "nome": "EY", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://careers.ey.com/sitemap.xml"], "filtro": "/job/", "soloItalia": true, "maxNuovi": 15 },
-  { "nome": "Webuild", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://jobs.webuildgroup.com/sitemap.xml"], "filtro": "/job/", "soloItalia": true, "maxNuovi": 15 },
-  { "nome": "MediaWorld", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://careers.mediamarktsaturn.com/sitemap.xml"], "filtro": "/job/", "soloItalia": true, "maxNuovi": 15 },
-  { "nome": "Enel", "ats": "sitemap", "fonte": "avature", "sitemaps": ["https://jobs.enel.com/careers/sitemap_index.xml"], "filtro": "JobDetail", "maxNuovi": 25, "paese": "estero" },
-  { "nome": "IKEA", "ats": "sitemap", "fonte": "radancy", "sitemaps": ["https://jobs.ikea.com/it/sitemap.xml"], "filtro": "/it/job/", "maxNuovi": 15 }
+  { "nome": "MediaWorld", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://careers.mediamarktsaturn.com/sitemap.xml"], "filtro": "/job/", "soloItalia": true, "maxNuovi": 10 },
+  { "nome": "Acea", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://jobs.acea.it/sitemap.xml"], "filtro": "/job/", "maxNuovi": 10 },
+  { "nome": "ATM Milano", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://carriere.atm.it/sitemap.xml"], "filtro": "/job/", "maxNuovi": 10 },
+  { "nome": "Avolta (Autogrill)", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://careers.avoltaworld.com/sitemap.xml"], "filtro": "/job/", "soloItalia": true, "maxNuovi": 10 },
+  { "nome": "CNH", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://join.cnh.com/sitemap.xml"], "filtro": "/job/", "soloItalia": true, "maxNuovi": 10 },
+  { "nome": "Humanitas", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://jobs.humanitas.it/sitemap.xml"], "filtro": "/job/", "maxNuovi": 10 },
+  { "nome": "Italgas", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://carriere.italgas.it/sitemap.xml"], "filtro": "/job/", "maxNuovi": 10 },
+  { "nome": "KPMG", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://careers.kpmg.it/sitemap.xml"], "filtro": "/job/", "maxNuovi": 10 },
+  { "nome": "Lavazza", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://jobs.lavazza.com/sitemap.xml"], "filtro": "/job/", "soloItalia": true, "maxNuovi": 10 },
+  { "nome": "Mediaset (MFE)", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://careers.mfemediaforeurope.com/sitemap.xml"], "filtro": "/job/", "soloItalia": true, "maxNuovi": 10 },
+  { "nome": "Ferrero", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://jobs.ferrero.com/sitemap.xml"], "filtro": "/job/", "soloItalia": true, "maxNuovi": 10 },
+  { "nome": "Enel", "ats": "sitemap", "fonte": "avature", "sitemaps": ["https://jobs.enel.com/careers/sitemap_index.xml"], "filtroSitemap": ".", "filtro": "JobDetail", "maxNuovi": 20, "paese": "estero" },
+  { "nome": "IKEA", "ats": "sitemap", "fonte": "radancy", "sitemaps": ["https://jobs.ikea.com/it/sitemap.xml"], "filtro": "/it/(job|lavoro|offert)", "maxNuovi": 10 }
  ]
 }

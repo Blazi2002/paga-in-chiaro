@@ -737,6 +737,7 @@ export function microdatiJobPosting(html) {
   let titolo = meta('title');
   if (!titolo) titolo = htmlInTesto((html.match(/itemprop="title"[^>]*>([\s\S]*?)<\//i) || [])[1] || '');
   if (!titolo) titolo = htmlInTesto((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1] || '');
+  if (!titolo) titolo = htmlInTesto((html.match(/<meta property="og:title" content="([^"]+)"/i) || html.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '').replace(/\s*[|–-]\s*[^|–-]*$/, '');
   const i = html.search(/itemprop="description"/i);
   let corpo = i > 0 ? html.slice(i, i + 60000) : '';
   const fine = corpo.search(/<div class="joblayouttoken[^"]*"[^>]*>\s*<div[^>]*>\s*<a[^>]*apply|id="similar|<footer|class="applylink/i);
