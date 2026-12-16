@@ -1,13 +1,16 @@
 {
  "candidate": [
   {
-   "nome": "Ducati",
+   "nome": "UniCredit",
    "ats": "sitemap",
-   "fonte": "diretto",
-   "paginaElenco": "https://careers.ducati.com/jobs.php?page={n}",
-   "filtro": "view-job\\.php\\?id=\\d+",
-   "luogoPredefinito": "Italia",
-   "maxNuovi": 12
+   "fonte": "avature",
+   "sitemaps": [
+    "https://careers.unicredit.eu/it_IT/jobsuche/sitemap.xml"
+   ],
+   "filtro": "JobDetail",
+   "luogoRe": "(?:City|Città|Citta)\\s+(.{2,40}?)\\s+(?:Country|Paese)\\s+([A-Za-zàèéìòù ]{3,30}?)\\s+(?:Job Type|Tipo|Functional|Area|Working|Orario)",
+   "paese": "estero",
+   "maxNuovi": 40
   }
  ]
 }
