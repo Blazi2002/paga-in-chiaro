@@ -42,6 +42,27 @@ try {
   console.warn(`✗ Bacheca Workable: ${e.message}`);
 }
 
+// Agenzie per il lavoro: sitemap + pagina annuncio, con una cache tra una notte e l'altra
+// (data-cache/agenzie.json, salvata da actions/cache, non nel repository).
+const fileCache = join(root, 'data-cache/agenzie.json');
+const cache = new Map(existsSync(fileCache) ? Object.entries(JSON.parse(readFileSync(fileCache, 'utf8'))) : []);
+const { agenzie } = leggi('sources/agenzie.json');
+await Promise.all(agenzie.map(async (az) => {
+  try {
+    const lista = await LETTORI.sitemap(az, { cache });
+    grezzi.push(...lista);
+    perFonte.push({ nome: az.nome, ats: 'sitemap', letti: lista.length });
+    console.log(`✓ ${az.nome} (agenzia): ${lista.length} annunci aperti`);
+  } catch (e) {
+    perFonte.push({ nome: az.nome, ats: 'sitemap', letti: 0, errore: e.message });
+    console.warn(`✗ ${az.nome}: ${e.message}`);
+  }
+}));
+const oggiCache = new Date().toISOString().slice(0, 10);
+for (const [url, v] of cache) if (!v.visto || (Date.parse(oggiCache) - Date.parse(v.visto)) / 86400000 > 14) cache.delete(url);
+mkdirSync(join(root, 'data-cache'), { recursive: true });
+writeFileSync(fileCache, JSON.stringify(Object.fromEntries(cache)));
+
 if (process.env.ADZUNA_APP_ID && process.env.ADZUNA_APP_KEY) {
   const piano = leggi('sources/adzuna.json');
   // alterna aziende e città, così anche con poche chiamate copriamo entrambe

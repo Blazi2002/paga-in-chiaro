@@ -375,7 +375,15 @@ export async function breezy(az) {
 export function jobPostingDa(html) {
   for (const m of String(html).matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
     try {
-      const j = JSON.parse(m[1].trim());
+      let grezzo = m[1].trim();
+      let j;
+      try {
+        j = JSON.parse(grezzo);
+      } catch {
+        // alcuni siti lasciano commenti // o virgole finali: li togliamo e riproviamo
+        grezzo = grezzo.replace(/(^|[,{\s])\/\/[^\n]*/g, '$1').replace(/,\s*([}\]])/g, '$1');
+        j = JSON.parse(grezzo);
+      }
       const lista = [j].flat().flatMap((x) => x?.['@graph'] || [x]);
       const jp = lista.find((x) => [x?.['@type']].flat().includes('JobPosting'));
       if (jp) return jp;
@@ -570,4 +578,84 @@ export async function jooble({ chiave, ricerche = [{ location: 'Italia', pagine:
   return { annunci: out, chiamate };
 }
 
-export const LETTORI = { greenhouse, lever, ashby, workable, recruitee, smartrecruiters, teamtailor, personio, breezy, inrecruiting, oracle, successfactors, avature, amazon };
+// --- Agenzie per il lavoro e grandi siti con sitemap pubblico degli annunci.
+// Configurazione: { nome, sitemaps: [...], filtro: "regex sugli URL degli annunci", maxNuovi }.
+// ctx.cache: Map url -> { lastmod, grezzo, visto } condivisa tra le notti (actions/cache),
+// così rileggiamo solo gli annunci nuovi o cambiati.
+export async function sitemap(az, ctx = {}) {
+  const cache = ctx.cache || new Map();
+  const oggi = new Date().toISOString().slice(0, 10);
+  const filtro = new RegExp(az.filtro || 'offert|annunci|lavoro|job', 'i');
+  const voci = new Map();
+  const daLeggere = [...az.sitemaps];
+  for (let i = 0; i < daLeggere.length && i < 40; i++) {
+    let xml = '';
+    try {
+      xml = await getTesto(daLeggere[i]);
+    } catch (e) {
+      console.warn(`  ${az.nome}: sitemap ${daLeggere[i]} ${e.message}`);
+      continue;
+    }
+    for (const m of xml.matchAll(/<(url|sitemap)>([\s\S]*?)<\/\1>/g)) {
+      const loc = (m[2].match(/<loc>\s*([^<\s]+)/) || [])[1]?.replace(/&amp;/g, '&');
+      if (!loc) continue;
+      const lastmod = (m[2].match(/<lastmod>\s*([^<\s]+)/) || [])[1] || '';
+      if (m[1] === 'sitemap' || /\.xml(\?|$)/.test(loc)) {
+        if (az.filtroSitemap ? new RegExp(az.filtroSitemap, 'i').test(loc) : filtro.test(loc)) daLeggere.push(loc);
+      } else if (filtro.test(loc)) voci.set(loc, lastmod);
+    }
+    await pausa(500);
+  }
+  const out = [];
+  let nuovi = 0;
+  let scaduti = 0;
+  const max = Number(process.env.AGENZIE_MAX_NUOVI || az.maxNuovi || 2500);
+  for (const [url, lastmod] of voci) {
+    let c = cache.get(url);
+    if (!c || (lastmod && c.lastmod !== lastmod)) {
+      if (nuovi >= max) {
+        if (c) out.push(c.grezzo); // vecchia versione, meglio di niente: la aggiorniamo la notte dopo
+        continue;
+      }
+      nuovi++;
+      let grezzo = null;
+      try {
+        const html = await getTesto(url);
+        grezzo = daPaginaAnnuncio(html, url, az);
+      } catch {
+        // pagina sparita o errore: l'annuncio non entra
+      }
+      c = { lastmod, grezzo };
+      cache.set(url, c);
+      await pausa(Number(process.env.AGENZIE_PAUSA_MS || 900));
+    }
+    c.visto = oggi;
+    if (!c.grezzo) continue;
+    if (c.grezzo.scade && c.grezzo.scade.slice(0, 10) < oggi) {
+      scaduti++;
+      continue;
+    }
+    out.push(c.grezzo);
+  }
+  console.log(`  ${az.nome}: ${voci.size} annunci nel sitemap, ${nuovi} letti stanotte, ${scaduti} scaduti`);
+  return out;
+}
+
+function daPaginaAnnuncio(html, url, az) {
+  const jp = jobPostingDa(html);
+  if (jp) {
+    return {
+      fonte: 'agenzia', idEsterno: url, titolo: htmlInTesto(jp.title), azienda: az.nome,
+      luogo: luogoJsonLd(jp) || 'Italia', testo: htmlInTesto(jp.description), url,
+      pubblicato: jp.datePosted, scade: jp.validThrough || null, retribuzione: salarioJsonLd(jp),
+    };
+  }
+  // niente dati strutturati: titolo e testo della pagina
+  const titolo = htmlInTesto((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || html.match(/<meta property="og:title" content="([^"]+)"/i) || [])[1] || '');
+  if (!titolo) return null;
+  const corpo = (html.match(/<main[\s\S]*?<\/main>/i) || html.match(/<article[\s\S]*?<\/article>/i) || [html])[0]
+    .replace(/<(script|style|nav|header|footer|form|noscript)[\s\S]*?<\/\1>/gi, ' ');
+  return { fonte: 'agenzia', idEsterno: url, titolo, azienda: az.nome, luogo: 'Italia', testo: htmlInTesto(corpo).slice(0, 12000), url };
+}
+
+export const LETTORI = { sitemap, greenhouse, lever, ashby, workable, recruitee, smartrecruiters, teamtailor, personio, breezy, inrecruiting, oracle, successfactors, avature, amazon };

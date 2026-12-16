@@ -23,7 +23,7 @@ concurrency:
 jobs:
   aggiorna:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -36,6 +36,13 @@ jobs:
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$(node -p "require('./data/stats.json').aggiornato")" = "$(date -u +%F)" ]; then
             echo "salta=si" >> "$GITHUB_OUTPUT"; echo "Dati già aggiornati oggi: niente da fare."
           fi
+      - name: Cache degli annunci delle agenzie
+        if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
+        uses: actions/cache@v4
+        with:
+          path: data-cache
+          key: agenzie-${{ github.run_id }}
+          restore-keys: agenzie-
       - name: Leggi gli annunci dalle fonti
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         env:

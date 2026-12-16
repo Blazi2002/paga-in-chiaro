@@ -1,0 +1,11 @@
+{
+  "nota": "Agenzie per il lavoro lette dal loro sitemap pubblico degli annunci. Il robots.txt di ciascuna permette la lettura degli annunci; Gi Group la vieta ed è esclusa. Si leggono al massimo maxNuovi annunci nuovi o cambiati a notte, con una pausa tra una pagina e l'altra.",
+  "agenzie": [
+    { "nome": "Synergie", "sitemaps": ["https://www.synergie-italia.it/sitemap-jobs.xml"], "filtro": "/offerte-di-lavoro/.+-\\d+$" },
+    { "nome": "Manpower", "sitemaps": ["https://www.manpower.it/sitemap/italy/it-manpower/sitemap_job-offer.xml"], "filtro": "/annuncio-lavoro/" },
+    { "nome": "Randstad", "sitemaps": ["https://www.randstad.it/sitemaps/jobs/it/sitemap-jobdetails.xml", "https://www.randstad.it/sitemaps/jobs/it/sitemap-jobdetails-2.xml"], "filtro": "/offerte-lavoro/[^/]+_[^/]+_[0-9a-f-]{36}/?$" },
+    { "nome": "Umana", "sitemaps": ["https://www.umana.it/jobs-sitemap.xml"], "filtro": "/offerte-di-lavoro/.+/\\d+/?$" },
+    { "nome": "Openjobmetis", "sitemaps": ["https://www.openjobmetis.it/job-offers/sitemap.xml"], "filtro": "/it/candidati/offerte-di-lavoro/" },
+    { "nome": "Hunters Group", "sitemaps": ["https://huntersgroup.com/new-job-offer-sitemap.xml"], "filtro": "/it/new-job-offer/" }
+  ]
+}
