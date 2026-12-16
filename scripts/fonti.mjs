@@ -580,6 +580,9 @@ export async function jooble({ chiave, ricerche = [{ location: 'Italia', pagine:
 
 // --- Agenzie per il lavoro e grandi siti con sitemap pubblico degli annunci.
 // Configurazione: { nome, sitemaps: [...], filtro: "regex sugli URL degli annunci", maxNuovi }.
+// Cambia questo numero quando cambia il modo di leggere le pagine: la cache si rilegge.
+const VERSIONE_LETTORE = 2;
+
 // ctx.cache: Map url -> { lastmod, grezzo, visto } condivisa tra le notti (actions/cache),
 // così rileggiamo solo gli annunci nuovi o cambiati.
 export async function sitemap(az, ctx = {}) {
@@ -615,7 +618,9 @@ export async function sitemap(az, ctx = {}) {
   const fine = Date.now() + Number(process.env.AGENZIE_MINUTI || az.minuti || 40) * 60000;
   for (const [url, lastmod] of voci) {
     let c = cache.get(url);
-    if (!c || (lastmod && c.lastmod !== lastmod)) {
+    // le pagine lette dai dati strutturati (hanno 'scade') non cambiano con la versione del lettore di testo
+    const superata = c && c.v !== VERSIONE_LETTORE && !(c.grezzo && 'scade' in c.grezzo);
+    if (!c || superata || (lastmod && c.lastmod !== lastmod)) {
       if (nuovi >= max || Date.now() > fine || erroriDiFila >= 15) {
         if (c) out.push(c.grezzo); // vecchia versione, meglio di niente: la aggiorniamo la notte dopo
         continue;
@@ -629,7 +634,7 @@ export async function sitemap(az, ctx = {}) {
       } catch {
         erroriDiFila++; // pagina sparita, lenta o bloccata: l'annuncio non entra
       }
-      c = { lastmod, grezzo };
+      c = { lastmod, grezzo, v: VERSIONE_LETTORE };
       cache.set(url, c);
       await pausa(Number(process.env.AGENZIE_PAUSA_MS || 900));
     }
@@ -657,9 +662,45 @@ function daPaginaAnnuncio(html, url, az) {
   // niente dati strutturati: titolo e testo della pagina
   const titolo = htmlInTesto((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || html.match(/<meta property="og:title" content="([^"]+)"/i) || [])[1] || '');
   if (!titolo) return null;
-  const corpo = (html.match(/<main[\s\S]*?<\/main>/i) || html.match(/<article[\s\S]*?<\/article>/i) || [html])[0]
+  let pagina = html;
+  // le schede di altri annunci in fondo alla pagina non devono finire nel testo di questo
+  for (const segno of ['class="info-location"', ...(az.tagliaHtml || [])]) {
+    const i = pagina.indexOf(segno, Math.max(0, pagina.search(/<h1/i)));
+    if (i > 0) pagina = pagina.slice(0, i);
+  }
+  const corpo = (pagina.match(/<main[\s\S]*?<\/main>/i) || pagina.match(/<article[\s\S]*?<\/article>/i) || [pagina])[0]
     .replace(/<(script|style|nav|header|footer|form|noscript)[\s\S]*?<\/\1>/gi, ' ');
-  return { fonte: 'agenzia', idEsterno: url, titolo, azienda: az.nome, luogo: 'Italia', testo: htmlInTesto(corpo).slice(0, 12000), url };
+  let testo = htmlInTesto(corpo);
+  const simili = testo.search(/\b(Offerte simili|Annunci simili|Offerte correlate|Lavori simili|Potrebbero interessarti|Ti potrebbero interessare)\b/i);
+  if (simili > 0) testo = testo.slice(0, simili);
+  return { fonte: 'agenzia', idEsterno: url, titolo, azienda: az.nome, luogo: luogoDaHtml(html), testo: testo.slice(0, 12000), url, pubblicato: pubblicatoDaTesto(testo) };
+}
+
+// Luogo scritto nella pagina: campo "offer-location" o classi "job-offer-location-<città>".
+export function luogoDaHtml(html) {
+  const campo = html.match(/class="offer-location"[^>]*>(?:\s*<i[^>]*>\s*<\/i>)?\s*([^<]+)</i);
+  if (campo) return `${htmlInTesto(campo[1]).trim()}, Italia`;
+  const classi = html.match(/class="[^"]*\bjob-offer-location-[^"]*"/i);
+  if (classi) {
+    const posti = [...classi[0].matchAll(/job-offer-location-([a-z0-9-]+)/gi)].map((m) => m[1]).filter((x) => !/^(europa|italia|estero|world)$/i.test(x));
+    if (posti.length) return `${posti.map((x) => x.replace(/-/g, ' ')).join(', ')}, Italia`;
+  }
+  return 'Italia';
+}
+
+// "Pubblicato il 03/09/25" oppure "Pubblicato 3 mesi 1 settimana fa"
+export function pubblicatoDaTesto(testo, oggi = new Date()) {
+  const fisso = testo.match(/Pubblicat[oa] il (\d{1,2})\/(\d{1,2})\/(\d{2,4})/i);
+  if (fisso) {
+    const anno = fisso[3].length === 2 ? 2000 + Number(fisso[3]) : Number(fisso[3]);
+    return `${anno}-${fisso[2].padStart(2, '0')}-${fisso[1].padStart(2, '0')}`;
+  }
+  const rel = testo.match(/Pubblicat[oa]((?:\s+\d+\s+(?:minut[oi]|or[ae]|giorn[oi]|settiman[ae]|mes[ei]|ann[oi]))+)\s+fa/i);
+  if (!rel) return null;
+  const giorni = { minut: 0, or: 0, giorn: 1, settiman: 7, mes: 30, ann: 365 };
+  let tot = 0;
+  for (const m of rel[1].matchAll(/(\d+)\s+(minut|or|giorn|settiman|mes|ann)/gi)) tot += Number(m[1]) * giorni[m[2].toLowerCase()];
+  return new Date(oggi.getTime() - tot * 86400000).toISOString().slice(0, 10);
 }
 
 export const LETTORI = { sitemap, greenhouse, lever, ashby, workable, recruitee, smartrecruiters, teamtailor, personio, breezy, inrecruiting, oracle, successfactors, avature, amazon };

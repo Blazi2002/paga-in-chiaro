@@ -29,3 +29,17 @@ test('agenzia da sitemap: nuovi letti, scaduti esclusi, cache riusata', async ()
   await sitemap(az, { cache });
   assert.equal(pagineLette, 2); // seconda notte: niente da rileggere
 });
+
+test('pagine agenzia: niente cifre dalle offerte simili, luogo e data dalla pagina', async () => {
+  const { luogoDaHtml, pubblicatoDaTesto } = await import('../scripts/fonti.mjs');
+  const { periodoPlausibile, normalizza } = await import('../src/normalizza.js');
+  assert.equal(luogoDaHtml('<div class="post-1 job-offer-location-europa job-offer-location-italia job-offer-location-padova job-offer-location-veneto">'), 'padova, veneto, Italia');
+  assert.equal(luogoDaHtml('<span class="offer-location"><i class="pin"></i> Capolona, Arezzo, Toscana</span>'), 'Capolona, Arezzo, Toscana, Italia');
+  assert.equal(pubblicatoDaTesto('Padova Pubblicato il 03/09/25 € 45.000'), '2025-09-03');
+  assert.equal(pubblicatoDaTesto('Pubblicato 3 mesi 1 settimana fa', new Date('2026-12-16T12:00:00Z')), '2026-09-10');
+  assert.equal(periodoPlausibile({ da: 25000, a: 35000, periodo: 'mese' }).periodo, 'anno');
+  assert.equal(periodoPlausibile({ da: 1600, a: 2000, periodo: 'mese' }).periodo, 'mese');
+  assert.equal(periodoPlausibile({ da: 9, a: 10, periodo: 'ora' }).periodo, 'ora');
+  assert.equal(normalizza({ fonte: 'agenzia', idEsterno: 'r', titolo: 'Cablatore', url: 'u', luogo: 'Imola', retribuzione: { da: 26000, a: 320000, periodo: 'anno' } }).scarto, 'cifra non plausibile');
+  assert.equal(normalizza({ fonte: 'agenzia', idEsterno: 'p', titolo: 'Offerta prova Hunters', url: 'u', luogo: 'Milano', testo: 'RAL 30.000 €' }).scarto, 'annuncio di prova');
+});

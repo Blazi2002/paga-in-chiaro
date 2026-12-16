@@ -23,6 +23,7 @@ export function normalizza(g) {
   const testo = String(g.testo || '');
   if (!g.titolo || !g.url) return { scarto: 'dati mancanti' };
   if (!inItalia(g.luogo)) return { scarto: 'fuori Italia' };
+  if (/\b(offerta|annuncio|posizione) (di )?(prova|test)\b|^test\b/i.test(g.titolo)) return { scarto: 'annuncio di prova' };
 
   const a = analizza(`${g.titolo}\n${testo}`);
   let ral = null;
@@ -34,6 +35,8 @@ export function normalizza(g) {
     dove = estratto(`${g.titolo}\n${testo}`, a.cifra.start, a.cifra.end);
   }
   if (!ral) return { scarto: a.cifra?.tipo === 'netto' ? 'solo netto' : 'senza RAL' };
+  ral = periodoPlausibile(ral);
+  if (ral.da && ral.a && ral.a / ral.da > 4) return { scarto: 'cifra non plausibile' };
 
   const mens = ral.mensilita || (a.ccnl?.id ? CCNL[a.ccnl.id].mensilita : 13);
   const annuaDa = annuo(ral.da ?? ral.a, ral.periodo, mens);
@@ -79,4 +82,16 @@ export function dataIso(v) {
   const anno = d.getUTCFullYear();
   if (anno < 2000 || anno > 2100) return null;
   return d.toISOString().slice(0, 10);
+}
+
+// Il periodo dichiarato a volte è sbagliato alla fonte (es. "25.000–35.000 al mese").
+// Se la cifra è impossibile per quel periodo, la riportiamo al periodo giusto.
+export function periodoPlausibile(ral) {
+  const v = Math.max(ral.da || 0, ral.a || 0);
+  let periodo = ral.periodo;
+  if (periodo === 'ora' && v >= 200) periodo = v >= 9000 ? 'anno' : 'mese';
+  else if (periodo === 'giorno' && v >= 1000) periodo = v >= 9000 ? 'anno' : 'mese';
+  else if (periodo === 'mese' && v >= 9000) periodo = 'anno';
+  else if (periodo === 'anno' && v >= 600 && v < 5000) periodo = 'mese';
+  return periodo === ral.periodo ? ral : { ...ral, periodo, periodoCorretto: ral.periodo };
 }
