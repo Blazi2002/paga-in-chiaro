@@ -1,10 +1,6 @@
 {
  "nota": "Fonti candidate in prova (scripts/prova-fonti.mjs).",
  "candidate": [
-  { "nome": "Lavazza", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://jobs.lavazza.com/sitemap.xml"], "filtro": "/job/", "soloItalia": true, "maxNuovi": 10 },
-  { "nome": "Avolta (Autogrill)", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://careers.avoltaworld.com/sitemap.xml"], "filtro": "/job/", "paese": "estero", "maxNuovi": 40 },
-  { "nome": "CNH", "ats": "sitemap", "fonte": "successfactors", "sitemaps": ["https://join.cnh.com/sitemap.xml"], "filtro": "/job/", "soloItalia": true, "maxNuovi": 15 },
-  { "nome": "Enel", "ats": "sitemap", "fonte": "avature", "elenchi": ["https://jobs.enel.com/it_IT/careers"], "filtro": "/it_IT/careers/JobDetail/\\d+", "senzaQuery": true, "paese": "estero", "maxNuovi": 25 },
-  { "nome": "Acea", "ats": "successfactors", "url": "https://jobs.acea.it" }
+  { "nome": "Iren", "ats": "sitemap", "fonte": "diretto", "elenchi": ["https://irenfutura.gruppoiren.it/irenlavoraconnoi/Default.aspx?tabid=188"], "filtro": "tabid=201&jobid=[A-Z0-9]+$", "titoloRe": "Titolo:\\s*(.+?)\\s+(?:La selezione|Data Scadenza|Abstract)", "maxNuovi": 15 }
  ]
 }

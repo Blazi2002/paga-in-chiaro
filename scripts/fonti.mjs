@@ -712,7 +712,8 @@ export function daPaginaAnnuncio(html, url, az) {
   const md = microdatiJobPosting(html);
   if (md) return { fonte, idEsterno: url, azienda: az.nome, url, ...md };
   // niente dati strutturati: titolo e testo della pagina
-  const titolo = htmlInTesto((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || html.match(/<meta property="og:title" content="([^"]+)"/i) || [])[1] || '');
+  let titolo = htmlInTesto((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || html.match(/<meta property="og:title" content="([^"]+)"/i) || [])[1] || '');
+  if (az.titoloRe) titolo = ((htmlInTesto(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')).replace(/\s+/g, ' ').match(new RegExp(az.titoloRe, 'i')) || [])[1] || '').trim();
   if (!titolo) return null;
   let pagina = html;
   // le schede di altri annunci in fondo alla pagina non devono finire nel testo di questo
@@ -727,7 +728,9 @@ export function daPaginaAnnuncio(html, url, az) {
   const dopoTitolo = Math.max(0, testo.indexOf(titolo.slice(0, 40)));
   const simili = testo.slice(dopoTitolo + 200).search(/\b(Offerte simili|Annunci simili|Offerte correlate|Lavori simili|Potrebbero interessarti|Ti potrebbero interessare)\b/i);
   if (simili >= 0) testo = testo.slice(0, dopoTitolo + 200 + simili);
-  return { fonte: 'agenzia', idEsterno: url, titolo, azienda: az.nome, luogo: luogoDaHtml(html), testo: testo.slice(0, 12000), url, pubblicato: pubblicatoDaTesto(testo) };
+  const scadeTesto = (testo.match(/(?:Data Scadenza|Scadenza|Scade il)\s*:?\s*(\d{1,2}\/\d{1,2}\/\d{4})/i) || [])[1];
+  const scade = scadeTesto ? scadeTesto.split('/').reverse().map((x) => x.padStart(2, '0')).join('-') : null;
+  return { fonte, idEsterno: url, titolo, azienda: az.nome, luogo: luogoDaHtml(html), testo: testo.slice(0, 12000), url, pubblicato: pubblicatoDaTesto(testo), ...(scade ? { scade } : {}) };
 }
 
 // Luogo scritto nella pagina: campo "offer-location" o classi "job-offer-location-<città>".
