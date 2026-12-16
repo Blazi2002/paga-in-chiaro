@@ -1,16 +1,17 @@
 {
  "aggiornato": "2026-12-16",
- "letti": 12397,
- "inItalia": 11402,
- "conRal": 7528,
- "quotaConRal": 69,
+ "letti": 13129,
+ "inItalia": 12123,
+ "conRal": 9230,
+ "quotaConRal": 79,
  "chiusiAlControllo": 0,
- "vecchi": 499,
+ "vecchi": 712,
  "scarti": {
-  "cifra non plausibile": 309,
-  "fuori Italia": 995,
-  "senza RAL": 3100,
-  "solo netto": 105
+  "cifra non plausibile": 116,
+  "fuori Italia": 1002,
+  "senza RAL": 2359,
+  "solo netto": 83,
+  "annuncio di prova": 4
  },
  "fonti": [
   {
@@ -35,14 +36,14 @@
    "letti": 24
   },
   {
-   "nome": "Foresea Technologies",
-   "ats": "lever",
-   "letti": 25
-  },
-  {
    "nome": "Unispace",
    "ats": "greenhouse",
    "letti": 4
+  },
+  {
+   "nome": "DiliTrust",
+   "ats": "lever",
+   "letti": 27
   },
   {
    "nome": "Soho House",
@@ -56,9 +57,9 @@
    "letti": 79
   },
   {
-   "nome": "DiliTrust",
+   "nome": "Prima",
    "ats": "lever",
-   "letti": 28
+   "letti": 89
   },
   {
    "nome": "Musixmatch",
@@ -81,9 +82,9 @@
    "letti": 59
   },
   {
-   "nome": "Prima",
-   "ats": "lever",
-   "letti": 89
+   "nome": "Deliveroo",
+   "ats": "greenhouse",
+   "letti": 189
   },
   {
    "nome": "Nozomi Networks",
@@ -91,19 +92,14 @@
    "letti": 30
   },
   {
-   "nome": "Deliveroo",
-   "ats": "greenhouse",
-   "letti": 188
-  },
-  {
    "nome": "Unobravo",
    "ats": "teamtailor",
    "letti": 3
   },
   {
-   "nome": "Idealista",
-   "ats": "teamtailor",
-   "letti": 39
+   "nome": "Foresea Technologies",
+   "ats": "lever",
+   "letti": 25
   },
   {
    "nome": "Iliad",
@@ -111,9 +107,14 @@
    "letti": 8
   },
   {
+   "nome": "Idealista",
+   "ats": "teamtailor",
+   "letti": 39
+  },
+  {
    "nome": "Doctolib",
    "ats": "ashby",
-   "letti": 121
+   "letti": 119
   },
   {
    "nome": "MioDottore",
@@ -143,7 +144,7 @@
   {
    "nome": "Amazon",
    "ats": "amazon",
-   "letti": 175
+   "letti": 177
   },
   {
    "nome": "Ali Professional",
@@ -158,12 +159,22 @@
   {
    "nome": "Bacheca Workable (Italia)",
    "ats": "workable",
-   "letti": 2083
+   "letti": 2084
   },
   {
    "nome": "Unipol",
    "ats": "oracle",
    "letti": 108
+  },
+  {
+   "nome": "Manpower",
+   "ats": "sitemap",
+   "letti": 0
+  },
+  {
+   "nome": "Umana",
+   "ats": "sitemap",
+   "letti": 1297
   },
   {
    "nome": "Hunters Group",
@@ -173,32 +184,22 @@
   {
    "nome": "Openjobmetis",
    "ats": "sitemap",
-   "letti": 1694
-  },
-  {
-   "nome": "Umana",
-   "ats": "sitemap",
-   "letti": 1291
+   "letti": 1689
   },
   {
    "nome": "Synergie",
    "ats": "sitemap",
-   "letti": 981
+   "letti": 1882
   },
   {
    "nome": "Randstad",
    "ats": "sitemap",
-   "letti": 1631
-  },
-  {
-   "nome": "Manpower",
-   "ats": "sitemap",
-   "letti": 1858
+   "letti": 3315
   },
   {
    "nome": "Adzuna",
    "ats": "adzuna",
-   "letti": 831,
+   "letti": 834,
    "chiamate": 20
   },
   {
