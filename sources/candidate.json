@@ -135,8 +135,9 @@
    "sitemaps": [
     "https://jobs.ikea.com/it/sitemap.xml"
    ],
-   "filtro": "/it/(job|lavoro)/",
-   "maxNuovi": 10
+   "filtro": "/it/lavoro/",
+   "maxNuovi": 10,
+   "soloItalia": true
   }
  ]
 }
