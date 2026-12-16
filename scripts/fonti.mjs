@@ -545,6 +545,7 @@ export async function jooble({ chiave, ricerche = [{ location: 'Italia', pagine:
         });
       } catch (e) {
         console.warn(`  Jooble ${JSON.stringify(r)} p${p}: ${e.message}`);
+        if (/HTTP 40[13]/.test(e.message)) return { annunci: out, chiamate }; // chiave non valida per l'Italia: inutile insistere
         break;
       }
       for (const j of d.jobs || []) {
