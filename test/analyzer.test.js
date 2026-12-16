@@ -198,3 +198,8 @@ test('"7, 72 euro all\'ora" è 7,72 €/ora', () => {
   const c = analizza("CCNL pulizie industriali 1^ livello Retribuzione 7, 72 euro lordi all'ora").cifra;
   assert.equal(c.da, 7.72); assert.equal(c.periodo, 'ora');
 });
+
+test('"14 monthly installments" vale come 14 mensilità', () => {
+  const c = analizza('the starting gross monthly full-time salary (14 monthly installments) is expected, ranging approximately between € 1491 and € 1600').cifra;
+  assert.equal(c.mensilita, 14);
+});

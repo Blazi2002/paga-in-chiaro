@@ -727,13 +727,14 @@ export function daPaginaAnnuncio(html, url, az) {
   if (jp) {
     return {
       fonte, idEsterno: url, titolo: htmlInTesto(jp.title), azienda: az.nome,
-      luogo: luogoJsonLd(jp) || (az.paese === 'estero' ? '' : 'Italia'), testo: htmlInTesto(jp.description), url,
+      luogo: luogoJsonLd(jp) || luogoDaRegex(html, az) || az.luogoPredefinito || (az.paese === 'estero' ? '' : 'Italia'), testo: htmlInTesto(jp.description), url,
       pubblicato: jp.datePosted, scade: isoOppure(jp.validThrough), retribuzione: salarioJsonLd(jp),
     };
   }
   const md = microdatiJobPosting(html);
   if (md) {
     if (!md.luogo && az.soloItalia) md.luogo = `${decodeURIComponent(url).replace(/^.*\/job\//, '').replace(/[-_/]+/g, ' ').slice(0, 80)}, Italia`;
+    if (!md.luogo) md.luogo = luogoDaRegex(html, az);
     if (!md.luogo && az.luogoPredefinito) md.luogo = az.luogoPredefinito;
     return { fonte, idEsterno: url, azienda: az.nome, url, ...md };
   }
@@ -798,6 +799,13 @@ export function microdatiJobPosting(html) {
   };
 }
 const entitaTitolo = (t) => htmlInTesto(t).trim();
+
+function luogoDaRegex(html, az) {
+  if (!az.luogoRe) return '';
+  const t = htmlInTesto(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')).replace(/\s+/g, ' ');
+  const m = t.match(new RegExp(az.luogoRe, 'i'));
+  return m ? m.slice(1).filter(Boolean).join(', ') : '';
+}
 
 export function paginaDiProtezione(html) {
   if (/_Incapsula_Resource|cf-challenge|challenge-platform|Just a moment\.\.\.|Attention Required|window\.location\.reload\(\)/i.test(html.slice(0, 4000))) return true;

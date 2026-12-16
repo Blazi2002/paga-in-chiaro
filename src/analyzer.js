@@ -133,7 +133,7 @@ function descriviGruppo(g, testo) {
   }
 
   let mensilita = null;
-  const mm = (dopo + ' ' + prima).match(/(?:per|x)\s*(13|14|15)\b|\b(13|14|15)\s*mensilit/);
+  const mm = (dopo + ' ' + prima).match(/(?:per|x)\s*(13|14|15)\b|\b(13|14|15)\s*(?:mensilit|monthly (?:installments|payments|salaries)|salaries|payments)/i);
   if (mm) mensilita = Number(mm[1] || mm[2]);
   else if (/quattordicesima/.test(dopo + prima)) mensilita = 14;
 
