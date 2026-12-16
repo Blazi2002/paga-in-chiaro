@@ -1,16 +1,16 @@
 {
  "aggiornato": "2026-12-16",
- "letti": 3952,
- "inItalia": 2976,
- "conRal": 1423,
- "quotaConRal": 53,
+ "letti": 4886,
+ "inItalia": 3908,
+ "conRal": 1574,
+ "quotaConRal": 44,
  "chiusiAlControllo": 0,
  "vecchi": 395,
  "scarti": {
-  "cifra non plausibile": 88,
-  "fuori Italia": 976,
-  "senza RAL": 1276,
-  "solo netto": 34
+  "cifra non plausibile": 112,
+  "fuori Italia": 978,
+  "senza RAL": 2023,
+  "solo netto": 39
  },
  "fonti": [
   {
@@ -93,7 +93,7 @@
   {
    "nome": "Qonto",
    "ats": "ashby",
-   "letti": 60
+   "letti": 61
   },
   {
    "nome": "Deliveroo",
@@ -128,7 +128,7 @@
   {
    "nome": "Doctolib",
    "ats": "ashby",
-   "letti": 121
+   "letti": 122
   },
   {
    "nome": "MioDottore",
@@ -168,8 +168,14 @@
   {
    "nome": "Adzuna",
    "ats": "adzuna",
-   "letti": 259,
+   "letti": 831,
    "chiamate": 20
+  },
+  {
+   "nome": "Jooble",
+   "ats": "jooble",
+   "letti": 360,
+   "chiamate": 76
   }
  ]
 }
