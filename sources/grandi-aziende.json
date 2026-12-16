@@ -3,15 +3,24 @@
  "aziende": [
   {
    "nome": "Eni",
-   "carriere": "https://www.eni.com/it-IT/carriere.html"
+   "carriere": "https://www.eni.com/it-IT/carriere.html",
+   "altri": [
+    "https://www.eni.com/it-IT/carriere/opportunita-lavoro.html"
+   ]
   },
   {
    "nome": "Enel",
-   "carriere": "https://www.enel.com/it/careers"
+   "carriere": "https://www.enel.com/it/careers",
+   "altri": [
+    "https://jobs.enel.com/it_IT/careers"
+   ]
   },
   {
    "nome": "Snam",
-   "carriere": "https://www.snam.it/it/carriere/"
+   "carriere": "https://www.snam.it/it/carriere/",
+   "altri": [
+    "https://www.snam.it/it/persone/posizioni-aperte/"
+   ]
   },
   {
    "nome": "Terna",
@@ -23,11 +32,17 @@
   },
   {
    "nome": "A2A",
-   "carriere": "https://www.a2a.it/careers"
+   "carriere": "https://www.a2a.it/careers",
+   "altri": [
+    "https://www.gruppoa2a.it/it/carriere"
+   ]
   },
   {
    "nome": "Hera",
-   "carriere": "https://www.gruppohera.it/lavora-con-noi"
+   "carriere": "https://www.gruppohera.it/lavora-con-noi",
+   "altri": [
+    "https://www.gruppohera.it/gruppo/lavora-con-noi"
+   ]
   },
   {
    "nome": "Iren",
