@@ -58,7 +58,7 @@ function scheda(a) {
       <p class="small">Fonte: ${esc(a.fonte)}${a.pubblicato ? `, pubblicato il ${dataLunga(a.pubblicato)}` : ''}.</p>
     </div>
     <div class="job-foot">
-      <span class="quando">${esc(quanto(a.pubblicato))}</span>
+      <span class="quando">${esc(quanto(a.pubblicato))}${a.fonte === 'adzuna' ? ' · <a href="https://www.adzuna.it" target="_blank" rel="noopener">Jobs by Adzuna</a>' : ''}</span>
       <button type="button" class="btn ghost toggle" aria-expanded="${aperto}">${aperto ? 'Chiudi' : 'Dettagli'}</button>
       ${link}
     </div>
