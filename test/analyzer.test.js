@@ -193,3 +193,8 @@ test('entità HTML e indennità aggiuntive', async () => {
   assert.equal(c.da, 55000); assert.equal(c.a, 60000);
   assert.equal(analizza('Contratto a tempo indeterminato. Indennità aggiuntiva di €500 mensili per le trasferte.').cifra, null);
 });
+
+test('"7, 72 euro all\'ora" è 7,72 €/ora', () => {
+  const c = analizza("CCNL pulizie industriali 1^ livello Retribuzione 7, 72 euro lordi all'ora").cifra;
+  assert.equal(c.da, 7.72); assert.equal(c.periodo, 'ora');
+});

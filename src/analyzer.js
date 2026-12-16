@@ -187,7 +187,7 @@ function trovaOrario(testo) {
 
 export function analizza(testoGrezzo) {
   // sostituzioni a parità di lunghezza: le posizioni restano valide sul testo originale
-  const testo = String(testoGrezzo || '').replace(/ /g, ' ').replace(/[’‘`´]/g, "'").replace(/€\./g, '€ ');
+  const testo = String(testoGrezzo || '').replace(/ /g, ' ').replace(/[’‘`´]/g, "'").replace(/€\./g, '€ ').replace(/\b(\d{1,2}), (\d{2}) ?(€|euro)/gi, '$1,$2 $3');
   const motivi = [];
   const note = [];
 

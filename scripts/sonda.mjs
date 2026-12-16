@@ -1,14 +1,15 @@
-// Sonda: dove sta lo stipendio nelle pagine Hunters Group, e cosa legge oggi il lettore.
-import { htmlInTesto } from '../src/extract.js';
+// Sonda: cosa estrae il lettore dalle pagine di Openjobmetis e Hunters, e risposta del sitemap Hunters.
+import { daPaginaAnnuncio } from './fonti.mjs';
+import { normalizza } from '../src/normalizza.js';
 const UA = 'PagaInChiaroBot/0.1 (+https://github.com/Blazi2002/paga-in-chiaro)';
-for (const u of ['https://huntersgroup.com/it/new-job-offer/backend-developer-c-python-node-js/', 'https://huntersgroup.com/it/new-job-offer/ingegnere-idraulico/']) {
+for (const [nome, u] of [['Openjobmetis', 'https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/manutentore-meccanico-134426'], ['Openjobmetis', 'https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/manutentore-elettromeccanico-134424'], ['Hunters Group', 'https://huntersgroup.com/it/new-job-offer/backend-developer-c-python-node-js/'], ['Hunters Group', 'https://huntersgroup.com/it/new-job-offer/ingegnere-idraulico/']]) {
   const html = await (await fetch(u, { headers: { 'User-Agent': UA } })).text();
-  const corpo = (html.match(/<main[\s\S]*?<\/main>/i) || html.match(/<article[\s\S]*?<\/article>/i) || [html])[0]
-    .replace(/<(script|style|nav|header|footer|form|noscript)[\s\S]*?<\/\1>/gi, ' ');
-  const t = htmlInTesto(corpo).slice(0, 12000);
-  console.log('\n=====', u, 'main?', /<main/i.test(html), 'article?', /<article/i.test(html), 'len', t.length);
-  console.log('TESTO:', t.slice(0, 2500).replace(/\s+/g, ' '));
-  const re = /\d{2}[.\s]?\d{3}|\d{2}\s?[kK]\b|€/g; let m, n = 0;
-  while ((m = re.exec(t)) && n++ < 8) console.log('NUM @' + m.index + ':', t.slice(Math.max(0, m.index - 150), m.index + 80).replace(/\s+/g, ' '));
-  const i = html.indexOf('RAL:'); if (i > 0) console.log('HTML RAL:', html.slice(i - 400, i + 200).replace(/\s+/g, ' '));
+  const g = daPaginaAnnuncio(html, u, { nome });
+  console.log('\n=====', u);
+  console.log('GREZZO', JSON.stringify({ ...g, testo: g?.testo?.slice(0, 300) + ' … [' + g?.testo?.length + ']' }));
+  console.log('NORM', JSON.stringify(normalizza(g)).slice(0, 600));
+}
+for (const acc of ['application/xml, text/xml, application/rss+xml, */*', '*/*', 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8']) {
+  const r = await fetch('https://huntersgroup.com/new-job-offer-sitemap.xml', { headers: { 'User-Agent': UA, Accept: acc } });
+  console.log('HUNTERS SITEMAP', acc, r.status, (await r.text()).slice(0, 150).replace(/\s+/g, ' '));
 }

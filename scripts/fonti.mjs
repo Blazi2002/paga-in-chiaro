@@ -581,7 +581,7 @@ export async function jooble({ chiave, ricerche = [{ location: 'Italia', pagine:
 // --- Agenzie per il lavoro e grandi siti con sitemap pubblico degli annunci.
 // Configurazione: { nome, sitemaps: [...], filtro: "regex sugli URL degli annunci", maxNuovi }.
 // Cambia questo numero quando cambia il modo di leggere le pagine: la cache si rilegge.
-const VERSIONE_LETTORE = 3;
+const VERSIONE_LETTORE = 4;
 
 // ctx.cache: Map url -> { lastmod, grezzo, visto } condivisa tra le notti (actions/cache),
 // così rileggiamo solo gli annunci nuovi o cambiati.
@@ -669,7 +669,7 @@ export async function sitemap(az, ctx = {}) {
   return out;
 }
 
-function daPaginaAnnuncio(html, url, az) {
+export function daPaginaAnnuncio(html, url, az) {
   const jp = jobPostingDa(html);
   if (jp) {
     return {
@@ -690,8 +690,10 @@ function daPaginaAnnuncio(html, url, az) {
   const corpo = (pagina.match(/<main[\s\S]*?<\/main>/i) || pagina.match(/<article[\s\S]*?<\/article>/i) || [pagina])[0]
     .replace(/<(script|style|nav|header|footer|form|noscript)[\s\S]*?<\/\1>/gi, ' ');
   let testo = htmlInTesto(corpo);
-  const simili = testo.search(/\b(Offerte simili|Annunci simili|Offerte correlate|Lavori simili|Potrebbero interessarti|Ti potrebbero interessare)\b/i);
-  if (simili > 0) testo = testo.slice(0, simili);
+  // "offerte simili" può comparire anche nel menu: tagliamo solo dopo il titolo dell'annuncio
+  const dopoTitolo = Math.max(0, testo.indexOf(titolo.slice(0, 40)));
+  const simili = testo.slice(dopoTitolo + 200).search(/\b(Offerte simili|Annunci simili|Offerte correlate|Lavori simili|Potrebbero interessarti|Ti potrebbero interessare)\b/i);
+  if (simili >= 0) testo = testo.slice(0, dopoTitolo + 200 + simili);
   return { fonte: 'agenzia', idEsterno: url, titolo, azienda: az.nome, luogo: luogoDaHtml(html), testo: testo.slice(0, 12000), url, pubblicato: pubblicatoDaTesto(testo) };
 }
 
