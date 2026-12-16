@@ -12,6 +12,8 @@ import { htmlInTesto } from '../src/extract.js';
 import { PROVINCE } from '../src/geo-dati.js';
 
 const UA = 'PagaInChiaro/0.1 (+https://github.com/Blazi2002/paga-in-chiaro)';
+// alcuni siti mostrano l'elenco annunci in HTML solo ai crawler dichiarati (es. FS)
+const UA_BOT = 'PagaInChiaroBot/0.1 (+https://github.com/Blazi2002/paga-in-chiaro)';
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function getJson(url, opzioni = {}) {
@@ -304,8 +306,8 @@ export async function workableBacheca({ pagineMax = 200 } = {}) {
 }
 
 // --- piccoli aiuti per XML/RSS, senza dipendenze
-async function getTesto(url, ms = 25000, accept = 'application/xml, text/xml, application/rss+xml, */*') {
-  const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: accept }, signal: AbortSignal.timeout(ms) });
+async function getTesto(url, ms = 25000, accept = 'application/xml, text/xml, application/rss+xml, */*', ua = UA) {
+  const res = await fetch(url, { headers: { 'User-Agent': ua, Accept: accept }, signal: AbortSignal.timeout(ms) });
   if (!res.ok) throw new Error(`HTTP ${res.status} su ${url}`);
   return res.text();
 }
@@ -605,7 +607,7 @@ export async function sitemap(az, ctx = {}) {
     for (let n = 1; n <= (az.pagineMax || 30); n++) {
       const u = az.paginaElenco.replace('{n}', n);
       let html = '';
-      try { html = await getTesto(u, 30000, 'text/html,application/xhtml+xml,*/*;q=0.8'); } catch { break; }
+      try { html = await getTesto(u, 30000, 'text/html,application/xhtml+xml,*/*;q=0.8', az.uaBot ? UA_BOT : UA); } catch { break; }
       const prima = voci.size;
       for (const m of html.matchAll(/href="([^"]+)"/g)) {
         let x;
@@ -622,7 +624,7 @@ export async function sitemap(az, ctx = {}) {
     // i sitemap grandi a volte si interrompono: fino a 3 tentativi, con più tempo
     for (let tentativo = 1; tentativo <= 3 && !xml; tentativo++) {
       try {
-        xml = await getTesto(daLeggere[i], 90000, az.elenchi?.includes(daLeggere[i]) ? 'text/html,application/xhtml+xml,*/*;q=0.8' : undefined);
+        xml = await getTesto(daLeggere[i], 90000, az.elenchi?.includes(daLeggere[i]) ? 'text/html,application/xhtml+xml,*/*;q=0.8' : undefined, az.uaBot ? UA_BOT : UA);
         if (!az.elenchi?.includes(daLeggere[i]) && !/<(urlset|sitemapindex|rss)/i.test(xml)) { console.warn(`  ${az.nome}: il sitemap non è XML (protezione anti-bot?)`); xml = ''; break; }
       } catch (e) {
         console.warn(`  ${az.nome}: sitemap ${daLeggere[i]} tentativo ${tentativo}: ${e.message}`);
@@ -691,7 +693,7 @@ export async function sitemap(az, ctx = {}) {
       let grezzo = null;
       let html = '';
       try {
-        html = await getTesto(url, 12000, 'text/html,application/xhtml+xml,*/*;q=0.8');
+        html = await getTesto(url, 12000, 'text/html,application/xhtml+xml,*/*;q=0.8', az.uaBot ? UA_BOT : UA);
         erroriDiFila = 0;
       } catch {
         erroriDiFila++; // pagina sparita, lenta o bloccata: l'annuncio non entra
