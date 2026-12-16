@@ -8,7 +8,7 @@
    "paginaElenco": "https://fscareers.gruppofs.it/jobs.php?page={n}",
    "filtro": "view-job\\.php\\?id=\\d+",
    "luogoPredefinito": "Italia",
-   "maxNuovi": 8
+   "maxNuovi": 12
   },
   {
    "nome": "OVS",
@@ -17,7 +17,7 @@
    "paginaElenco": "https://careers-ovsgroup.ovs.it/jobs.php?page={n}",
    "filtro": "view-job\\.php\\?id=\\d+",
    "luogoPredefinito": "Italia",
-   "maxNuovi": 8
+   "maxNuovi": 12
   },
   {
    "nome": "Ducati",
@@ -26,19 +26,7 @@
    "paginaElenco": "https://careers.ducati.com/jobs.php?page={n}",
    "filtro": "view-job\\.php\\?id=\\d+",
    "luogoPredefinito": "Italia",
-   "maxNuovi": 8
-  },
-  {
-   "nome": "UniCredit",
-   "ats": "sitemap",
-   "fonte": "avature",
-   "sitemaps": [
-    "https://careers.unicredit.eu/en_GB/jobsuche/SearchJobs/feed/?jobRecordsPerPage=2000"
-   ],
-   "filtro": "JobDetail",
-   "luogoRe": "City\\s+(.{2,40}?)\\s+Country\\s+([A-Za-z ]{3,30}?)\\s+(?:Job Type|Functional|Working|Type)",
-   "paese": "estero",
-   "maxNuovi": 40
+   "maxNuovi": 12
   }
  ]
 }
