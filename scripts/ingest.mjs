@@ -127,7 +127,13 @@ const visti = new Set();
 const annunci = [];
 let inItalia = 0;
 for (const g of grezzi) {
-  const r = normalizza(g);
+  let r;
+  try {
+    r = normalizza(g);
+  } catch (e) {
+    console.warn(`! annuncio saltato (${g.url || g.titolo}): ${e.message}`);
+    continue;
+  }
   if (r.scarto) {
     scarti[r.scarto] = (scarti[r.scarto] || 0) + 1;
     continue;

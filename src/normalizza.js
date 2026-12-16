@@ -64,7 +64,19 @@ export function normalizza(g) {
       dove,
       url: g.url,
       fonte: g.fonte,
-      pubblicato: g.pubblicato ? new Date(g.pubblicato).toISOString().slice(0, 10) : null,
+      pubblicato: dataIso(g.pubblicato),
     },
   };
+}
+
+// Data di pubblicazione in AAAA-MM-GG; null se illeggibile (mai un errore che ferma il giro).
+export function dataIso(v) {
+  if (v == null || v === '') return null;
+  const t = String(v).trim();
+  const it = t.match(/^(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})/);
+  const d = it ? new Date(Date.UTC(+it[3], +it[2] - 1, +it[1])) : new Date(typeof v === 'number' ? v : t);
+  if (Number.isNaN(d.getTime())) return null;
+  const anno = d.getUTCFullYear();
+  if (anno < 2000 || anno > 2100) return null;
+  return d.toISOString().slice(0, 10);
 }

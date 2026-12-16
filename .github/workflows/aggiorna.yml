@@ -38,7 +38,7 @@ jobs:
           fi
       - name: Cache degli annunci delle agenzie
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: data-cache
           key: agenzie-${{ github.run_id }}
@@ -51,6 +51,12 @@ jobs:
           ADZUNA_MAX_CHIAMATE: ${{ vars.ADZUNA_MAX_CHIAMATE }}
           JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
         run: node scripts/ingest.mjs
+      - name: Salva la cache delle agenzie (anche se il giro fallisce)
+        if: always() && hashFiles('data-cache/agenzie.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: data-cache
+          key: agenzie-${{ github.run_id }}
       - name: Salva i dati aggiornati
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         run: |

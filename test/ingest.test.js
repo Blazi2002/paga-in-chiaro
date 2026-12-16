@@ -112,3 +112,16 @@ test('Jooble: stipendio dal campo salary', async () => {
   const r = normalizza(annunci[0]);
   assert.deepEqual([r.annuncio.azienda, r.annuncio.citta, r.annuncio.ral.da, r.annuncio.ral.a], ['Leonardo S.p.A.', 'Roma', 35000, 42000]);
 });
+
+test('date di pubblicazione strane non fermano il giro', async () => {
+  const { dataIso } = await import('../src/normalizza.js');
+  assert.equal(dataIso('2026-12-01T10:00:00Z'), '2026-12-01');
+  assert.equal(dataIso('16/12/2026'), '2026-12-16');
+  assert.equal(dataIso('16-12-2026'), '2026-12-16');
+  assert.equal(dataIso('ieri'), null);
+  assert.equal(dataIso('0000-00-00'), null);
+  assert.equal(dataIso(''), null);
+  const r = normalizza({ titolo: 'Magazziniere', azienda: 'X', luogo: 'Milano', idEsterno: '9', testo: 'RAL 28.000 € lordi annui', url: 'https://x.it/1', fonte: 'agenzia', pubblicato: 'data non valida' });
+  assert.ok(r.annuncio);
+  assert.equal(r.annuncio.pubblicato, null);
+});
