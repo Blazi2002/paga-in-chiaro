@@ -1,23 +1,27 @@
 {
  "aggiornato": "2026-12-16",
- "letti": 17601,
- "inItalia": 16589,
- "conRal": 11837,
- "quotaConRal": 75,
+ "letti": 21888,
+ "inItalia": 20873,
+ "conRal": 15078,
+ "quotaConRal": 76,
  "chiusiAlControllo": 0,
- "vecchi": 712,
+ "vecchi": 525,
  "scarti": {
-  "cifra non plausibile": 165,
-  "fuori Italia": 1007,
-  "senza RAL": 3919,
-  "solo netto": 107,
-  "annuncio di prova": 5
+  "cifra non plausibile": 228,
+  "fuori Italia": 1015,
+  "senza RAL": 4744,
+  "solo netto": 110
  },
  "fonti": [
   {
    "nome": "Elty",
    "ats": "lever",
    "letti": 2
+  },
+  {
+   "nome": "DiliTrust",
+   "ats": "lever",
+   "letti": 27
   },
   {
    "nome": "AlfaDocs",
@@ -52,29 +56,19 @@
    "letti": 79
   },
   {
+   "nome": "Foresea Technologies",
+   "ats": "lever",
+   "letti": 26
+  },
+  {
    "nome": "Prima",
    "ats": "lever",
    "letti": 89
   },
   {
-   "nome": "Moneyfarm",
-   "ats": "workable",
-   "letti": 10
-  },
-  {
-   "nome": "Musixmatch",
-   "ats": "lever",
-   "letti": 7
-  },
-  {
    "nome": "Docebo",
    "ats": "ashby",
    "letti": 40
-  },
-  {
-   "nome": "DiliTrust",
-   "ats": "lever",
-   "letti": 27
   },
   {
    "nome": "Serenis",
@@ -87,6 +81,11 @@
    "letti": 59
   },
   {
+   "nome": "Deliveroo",
+   "ats": "greenhouse",
+   "letti": 186
+  },
+  {
    "nome": "Nozomi Networks",
    "ats": "greenhouse",
    "letti": 31
@@ -97,9 +96,9 @@
    "letti": 3
   },
   {
-   "nome": "Deliveroo",
-   "ats": "greenhouse",
-   "letti": 189
+   "nome": "Musixmatch",
+   "ats": "lever",
+   "letti": 7
   },
   {
    "nome": "Iliad",
@@ -112,14 +111,14 @@
    "letti": 13
   },
   {
-   "nome": "Idealista",
-   "ats": "teamtailor",
-   "letti": 39
-  },
-  {
    "nome": "Doctolib",
    "ats": "ashby",
    "letti": 119
+  },
+  {
+   "nome": "Idealista",
+   "ats": "teamtailor",
+   "letti": 39
   },
   {
    "nome": "MioDottore",
@@ -127,9 +126,9 @@
    "letti": 17
   },
   {
-   "nome": "Foresea Technologies",
-   "ats": "lever",
-   "letti": 26
+   "nome": "Moneyfarm",
+   "ats": "workable",
+   "letti": 10
   },
   {
    "nome": "Ferrero",
@@ -144,7 +143,32 @@
   {
    "nome": "Amazon",
    "ats": "amazon",
-   "letti": 178
+   "letti": 179
+  },
+  {
+   "nome": "Acea",
+   "ats": "successfactors",
+   "letti": 5
+  },
+  {
+   "nome": "Capgemini",
+   "ats": "capgemini",
+   "letti": 211
+  },
+  {
+   "nome": "Aeroporti di Roma",
+   "ats": "oracle",
+   "letti": 13
+  },
+  {
+   "nome": "Leroy Merlin",
+   "ats": "teamtailor",
+   "letti": 87
+  },
+  {
+   "nome": "AXA Italia",
+   "ats": "jibe",
+   "letti": 25
   },
   {
    "nome": "Ali Professional",
@@ -167,9 +191,129 @@
    "letti": 108
   },
   {
-   "nome": "Hunters Group",
+   "nome": "Campari",
    "ats": "sitemap",
-   "letti": 419
+   "letti": 1
+  },
+  {
+   "nome": "Ferrari",
+   "ats": "sitemap",
+   "letti": 1
+  },
+  {
+   "nome": "Terna",
+   "ats": "sitemap",
+   "letti": 4
+  },
+  {
+   "nome": "Lavazza",
+   "ats": "sitemap",
+   "letti": 7
+  },
+  {
+   "nome": "McDonald's Italia",
+   "ats": "sitemap",
+   "letti": 10
+  },
+  {
+   "nome": "Gruppo FS Italiane",
+   "ats": "sitemap",
+   "letti": 7
+  },
+  {
+   "nome": "IKEA",
+   "ats": "sitemap",
+   "letti": 11
+  },
+  {
+   "nome": "ITA Airways",
+   "ats": "sitemap",
+   "letti": 12
+  },
+  {
+   "nome": "Recordati",
+   "ats": "sitemap",
+   "letti": 13
+  },
+  {
+   "nome": "Iren",
+   "ats": "sitemap",
+   "letti": 18
+  },
+  {
+   "nome": "Ducati",
+   "ats": "sitemap",
+   "letti": 17
+  },
+  {
+   "nome": "Barilla",
+   "ats": "sitemap",
+   "letti": 16
+  },
+  {
+   "nome": "Italgas",
+   "ats": "sitemap",
+   "letti": 28
+  },
+  {
+   "nome": "ATM Milano",
+   "ats": "sitemap",
+   "letti": 35
+  },
+  {
+   "nome": "Chiesi",
+   "ats": "sitemap",
+   "letti": 50
+  },
+  {
+   "nome": "Esselunga",
+   "ats": "sitemap",
+   "letti": 41
+  },
+  {
+   "nome": "EssilorLuxottica",
+   "ats": "sitemap",
+   "letti": 46
+  },
+  {
+   "nome": "MediaWorld",
+   "ats": "sitemap",
+   "letti": 58
+  },
+  {
+   "nome": "Intesa Sanpaolo",
+   "ats": "sitemap",
+   "letti": 64
+  },
+  {
+   "nome": "Prada",
+   "ats": "sitemap",
+   "letti": 49
+  },
+  {
+   "nome": "Webuild",
+   "ats": "sitemap",
+   "letti": 75
+  },
+  {
+   "nome": "Pirelli",
+   "ats": "sitemap",
+   "letti": 59
+  },
+  {
+   "nome": "EY",
+   "ats": "sitemap",
+   "letti": 101
+  },
+  {
+   "nome": "Humanitas",
+   "ats": "sitemap",
+   "letti": 152
+  },
+  {
+   "nome": "KPMG",
+   "ats": "sitemap",
+   "letti": 210
   },
   {
    "nome": "Umana",
@@ -177,24 +321,24 @@
    "letti": 1297
   },
   {
-   "nome": "Openjobmetis",
+   "nome": "OVS",
    "ats": "sitemap",
-   "letti": 4
-  },
-  {
-   "nome": "Randstad",
-   "ats": "sitemap",
-   "letti": 4886
+   "letti": 300
   },
   {
    "nome": "Synergie",
    "ats": "sitemap",
-   "letti": 2825
+   "letti": 3594
+  },
+  {
+   "nome": "Randstad",
+   "ats": "sitemap",
+   "letti": 5919
   },
   {
    "nome": "Manpower",
    "ats": "sitemap",
-   "letti": 3634
+   "letti": 4818
   },
   {
    "nome": "Adzuna",
