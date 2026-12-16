@@ -165,6 +165,29 @@ function disegna() {
   for (const b of document.querySelectorAll('#f-benefit button')) b.setAttribute('aria-pressed', STATO.benefit.includes(b.dataset.b));
   for (const b of document.querySelectorAll('#f-modalita button')) b.setAttribute('aria-pressed', b.dataset.m === STATO.modalita);
   salva('filtri', STATO);
+  scriviIndirizzo();
+}
+
+// Filtri principali nell'indirizzo, così una ricerca si può condividere (es. ?settore=Tech e IT&citta=Milano)
+const PARAM = { settore: 'area', regione: 'regione', citta: 'citta', q: 'q' };
+function scriviIndirizzo() {
+  try {
+    const u = new URL(location.href);
+    for (const [p, k] of Object.entries(PARAM)) {
+      if (STATO[k]) u.searchParams.set(p, STATO[k]);
+      else u.searchParams.delete(p);
+    }
+    if (u.href !== location.href) history.replaceState(null, '', u);
+  } catch {}
+}
+function leggiIndirizzo() {
+  try {
+    const sp = new URL(location.href).searchParams;
+    if (![...Object.keys(PARAM)].some((p) => sp.has(p))) return null;
+    return Object.fromEntries(Object.entries(PARAM).map(([p, k]) => [k, sp.get(p) || '']));
+  } catch {
+    return null;
+  }
 }
 
 function scegliSettore(nome) {
@@ -233,7 +256,8 @@ export function initCerca(dati, stats) {
   $('f-min').max = maxK;
   $('f-benefit').innerHTML = benefit.map((b) => `<button type="button" class="chip" data-b="${esc(b)}" aria-pressed="false">${esc(b)}</button>`).join('');
 
-  const salvato = carica('filtri', null);
+  const daLink = leggiIndirizzo();
+  const salvato = daLink || carica('filtri', null);
   if (salvato && typeof salvato === 'object') {
     STATO = { ...STATO, ...salvato, benefit: Array.isArray(salvato.benefit) ? salvato.benefit.filter((b) => benefit.includes(b)) : [] };
     if (STATO.citta && !citta.includes(STATO.citta)) STATO.citta = '';
