@@ -156,6 +156,17 @@
     {
       "nome": "Capgemini",
       "ats": "capgemini"
+    },
+    {
+      "nome": "Aeroporti di Roma",
+      "ats": "oracle",
+      "host": "iacrgs.fa.ocs.oraclecloud.com",
+      "site": "CX_1"
+    },
+    {
+      "nome": "Leroy Merlin",
+      "ats": "teamtailor",
+      "url": "https://lavoro.leroymerlin.it"
     }
   ]
 }

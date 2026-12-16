@@ -1,139 +1,53 @@
 {
- "nota": "Fonti candidate in prova (scripts/prova-fonti.mjs).",
  "candidate": [
   {
    "nome": "Intesa Sanpaolo",
-   "ats": "sitemap",
    "fonte": "successfactors",
    "sitemaps": [
     "https://jobs.intesasanpaolo.com/sitemap.xml"
    ],
    "filtro": "/job/",
-   "maxNuovi": 8
-  },
-  {
-   "nome": "Barilla",
+   "soloItalia": true,
    "ats": "sitemap",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.barillagroup.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "maxNuovi": 8,
-   "soloItalia": true
-  },
-  {
-   "nome": "Campari",
-   "ats": "sitemap",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.camparigroup.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "maxNuovi": 8,
-   "soloItalia": true
-  },
-  {
-   "nome": "Chiesi",
-   "ats": "sitemap",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.chiesi.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "maxNuovi": 8,
-   "soloItalia": true
-  },
-  {
-   "nome": "EssilorLuxottica",
-   "ats": "sitemap",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.essilorluxottica.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "maxNuovi": 8,
-   "soloItalia": true
-  },
-  {
-   "nome": "Ferrari",
-   "ats": "sitemap",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.ferrari.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "maxNuovi": 8
+   "maxNuovi": 6
   },
   {
    "nome": "ITA Airways",
-   "ats": "sitemap",
    "fonte": "successfactors",
    "sitemaps": [
     "https://career.ita-airways.com/sitemap.xml"
    ],
    "filtro": "/job/",
-   "maxNuovi": 8
+   "luogoPredefinito": "Italia",
+   "ats": "sitemap",
+   "maxNuovi": 6
   },
   {
    "nome": "Pirelli",
-   "ats": "sitemap",
    "fonte": "successfactors",
    "sitemaps": [
     "https://jobs.pirelli.com/sitemap.xml"
    ],
    "filtro": "/job/",
-   "maxNuovi": 8,
-   "soloItalia": true
-  },
-  {
-   "nome": "Prada",
+   "soloItalia": true,
    "ats": "sitemap",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.1913group.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "maxNuovi": 8,
-   "soloItalia": true
-  },
-  {
-   "nome": "Recordati",
-   "ats": "sitemap",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.recordati.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "maxNuovi": 8,
-   "soloItalia": true
+   "maxNuovi": 6
   },
   {
    "nome": "Terna",
-   "ats": "sitemap",
    "fonte": "successfactors",
    "sitemaps": [
     "https://jobs.terna.it/sitemap.xml"
    ],
    "filtro": "/job/",
-   "maxNuovi": 8
-  },
-  {
-   "nome": "Lidl Italia",
+   "luogoPredefinito": "Italia",
    "ats": "sitemap",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://lavoro.lidl.it/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "maxNuovi": 8
+   "maxNuovi": 6
   },
   {
-   "nome": "Aeroporti di Roma",
-   "ats": "oracle",
-   "host": "iacrgs.fa.ocs.oraclecloud.com",
-   "site": "CX_1",
-   "maxDettagli": 10
+   "nome": "Leroy Merlin",
+   "ats": "teamtailor",
+   "url": "https://lavoro.leroymerlin.it"
   }
  ]
 }

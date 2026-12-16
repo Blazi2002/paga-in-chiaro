@@ -141,6 +141,105 @@
    ],
    "filtro": "tabid=201&jobid=[A-Z0-9]+$",
    "titoloRe": "Titolo:\\s*(.+?)\\s+(?:La selezione|Data Scadenza|Abstract)"
+  },
+  {
+   "nome": "Intesa Sanpaolo",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.intesasanpaolo.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "Barilla",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.barillagroup.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "Campari",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.camparigroup.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "Chiesi",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.chiesi.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "EssilorLuxottica",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.essilorluxottica.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "Ferrari",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.ferrari.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "ITA Airways",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://career.ita-airways.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "luogoPredefinito": "Italia"
+  },
+  {
+   "nome": "Pirelli",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.pirelli.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "Prada",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.1913group.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "Recordati",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.recordati.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "Terna",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.terna.it/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "luogoPredefinito": "Italia"
   }
  ]
 }

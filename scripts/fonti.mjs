@@ -715,7 +715,11 @@ export function daPaginaAnnuncio(html, url, az) {
     };
   }
   const md = microdatiJobPosting(html);
-  if (md) return { fonte, idEsterno: url, azienda: az.nome, url, ...md };
+  if (md) {
+    if (!md.luogo && az.soloItalia) md.luogo = `${decodeURIComponent(url).replace(/^.*\/job\//, '').replace(/[-_/]+/g, ' ').slice(0, 80)}, Italia`;
+    if (!md.luogo && az.luogoPredefinito) md.luogo = az.luogoPredefinito;
+    return { fonte, idEsterno: url, azienda: az.nome, url, ...md };
+  }
   // niente dati strutturati: titolo e testo della pagina
   let titolo = htmlInTesto((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || html.match(/<meta property="og:title" content="([^"]+)"/i) || [])[1] || '');
   if (az.titoloRe) titolo = ((htmlInTesto(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')).replace(/\s+/g, ' ').match(new RegExp(az.titoloRe, 'i')) || [])[1] || '').trim();
@@ -766,7 +770,11 @@ export function microdatiJobPosting(html) {
   let corpo = i > 0 ? html.slice(i, i + 60000) : '';
   const fine = corpo.search(/<div class="joblayouttoken[^"]*"[^>]*>\s*<div[^>]*>\s*<a[^>]*apply|id="similar|<footer|class="applylink/i);
   if (fine > 0) corpo = corpo.slice(0, fine);
-  const luogo = [meta('addressLocality'), meta('addressRegion'), meta('streetAddress'), meta('addressCountry')].filter(Boolean).join(', ');
+  let luogo = [meta('addressLocality'), meta('addressRegion'), meta('streetAddress'), meta('addressCountry')].filter(Boolean).join(', ');
+  if (!luogo) {
+    // campi del Career Site Builder (città, sede, paese) scritti nella pagina
+    luogo = [...html.matchAll(/data-careersite-propertyid="(?:city|location|state|country|customfield\d*)"[^>]*>([^<]{2,80})</gi)].map((m) => htmlInTesto(m[1]).trim()).filter(Boolean).slice(0, 4).join(', ');
+  }
   return {
     titolo: entitaTitolo(titolo), luogo: luogo || '', testo: htmlInTesto(corpo.replace(/^[^>]*>/, '')).slice(0, 15000),
     pubblicato: isoOppure(meta('datePosted')), scade: isoOppure(meta('validThrough')),
