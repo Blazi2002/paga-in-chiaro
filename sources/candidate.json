@@ -1,0 +1,26 @@
+{
+ "nota": "Fonti candidate in prova (scripts/prova-fonti.mjs). Quelle che funzionano passano in sources/aziende.json.",
+ "candidate": [
+  { "nome": "A2A", "ats": "oracle", "host": "hdeh.fa.em3.oraclecloud.com", "site": "CX_1" },
+  { "nome": "BPER", "ats": "oracle", "host": "fa-ewnv-saasfaprod1.fa.ocs.oraclecloud.com", "site": "BPER-Lavora-Con-Noi" },
+  { "nome": "Nexi", "ats": "oracle", "host": "fa-ewwx-saasfaprod1.fa.ocs.oraclecloud.com", "site": "CX_1" },
+  { "nome": "Eni", "ats": "oracle", "host": "jobs.eni.com", "site": "CX_1004" },
+  { "nome": "Poste Italiane", "ats": "oracle", "host": "carriere.posteitaliane.it", "site": "CX_3001" },
+  { "nome": "Acea", "ats": "successfactors", "url": "https://jobs.acea.it" },
+  { "nome": "ATM Milano", "ats": "successfactors", "url": "https://carriere.atm.it" },
+  { "nome": "Avolta", "ats": "successfactors", "url": "https://careers.avoltaworld.com" },
+  { "nome": "CNH", "ats": "successfactors", "url": "https://join.cnh.com" },
+  { "nome": "Esselunga", "ats": "successfactors", "url": "https://esselungajob.it" },
+  { "nome": "EY", "ats": "successfactors", "url": "https://careers.ey.com" },
+  { "nome": "Humanitas", "ats": "successfactors", "url": "https://jobs.humanitas.it" },
+  { "nome": "Italgas", "ats": "successfactors", "url": "https://carriere.italgas.it" },
+  { "nome": "KPMG", "ats": "successfactors", "url": "https://careers.kpmg.it" },
+  { "nome": "Lavazza", "ats": "successfactors", "url": "https://jobs.lavazza.com" },
+  { "nome": "Mediaset (MFE)", "ats": "successfactors", "url": "https://careers.mfemediaforeurope.com" },
+  { "nome": "MediaWorld", "ats": "successfactors", "url": "https://careers.mediamarktsaturn.com" },
+  { "nome": "Webuild", "ats": "successfactors", "url": "https://jobs.webuildgroup.com" },
+  { "nome": "Enel", "ats": "avature", "url": "https://jobs.enel.com/it_IT/careers" },
+  { "nome": "IKEA", "ats": "avature", "url": "https://ikea.avature.net/it_IT/External" },
+  { "nome": "Conad", "ats": "inrecruiting", "slug": "conadcentronord" }
+ ]
+}
