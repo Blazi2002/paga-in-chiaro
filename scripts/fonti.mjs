@@ -599,6 +599,23 @@ export async function sitemap(az, ctx = {}) {
   const oggi = new Date().toISOString().slice(0, 10);
   const filtro = new RegExp(az.filtro || 'offert|annunci|lavoro|job', 'i');
   const voci = new Map();
+  if (az.paginaElenco) {
+    // elenco a pagine (es. Arca24: jobs.php?page=N): ci fermiamo quando una pagina non porta link nuovi
+    az = { ...az, elenchi: [...(az.elenchi || [])] };
+    for (let n = 1; n <= (az.pagineMax || 30); n++) {
+      const u = az.paginaElenco.replace('{n}', n);
+      let html = '';
+      try { html = await getTesto(u, 30000, 'text/html,application/xhtml+xml,*/*;q=0.8'); } catch { break; }
+      const prima = voci.size;
+      for (const m of html.matchAll(/href="([^"]+)"/g)) {
+        let x;
+        try { x = new URL(m[1].replace(/&amp;/g, '&'), u).href; } catch { continue; }
+        if (filtro.test(x)) voci.set(az.senzaQuery ? x.split('?')[0] : x, '');
+      }
+      if (voci.size === prima) break;
+      await pausa(800);
+    }
+  }
   const daLeggere = [...(az.sitemaps || []), ...(az.elenchi || [])];
   for (let i = 0; i < daLeggere.length && i < 40; i++) {
     let xml = '';
@@ -831,4 +848,24 @@ export async function capgemini(az) {
   return out;
 }
 
-export const LETTORI = { capgemini, sitemap, greenhouse, lever, ashby, workable, recruitee, smartrecruiters, teamtailor, personio, breezy, inrecruiting, oracle, successfactors, avature, amazon };
+// --- Siti carriere "Jibe" (iCIMS), es. careers.axa.com: API pubblica /api/jobs
+export async function jibe(az) {
+  const base = az.url.replace(/\/$/, '');
+  const out = [];
+  for (let pagina = 1; pagina <= 20; pagina++) {
+    const d = await getJson(`${base}/api/jobs?${az.filtri || 'country=Italy'}&page=${pagina}&limit=100`);
+    for (const { data: j } of d.jobs || []) {
+      out.push({
+        fonte: 'jibe', idEsterno: j.req_id || j.slug, titolo: j.title, azienda: az.nome,
+        luogo: [j.city, j.state, j.country, j.location_name, j.full_location].filter(Boolean).join(' | '),
+        testo: htmlInTesto([j.description, j.responsibilities, j.qualifications].filter(Boolean).join('\n')),
+        url: `${base}/jobs/${j.slug}`, pubblicato: j.posted_date || j.create_date || null,
+      });
+    }
+    if ((d.jobs || []).length < 100 || out.length >= (d.totalCount || 0)) break;
+    await pausa(500);
+  }
+  return out;
+}
+
+export const LETTORI = { jibe, capgemini, sitemap, greenhouse, lever, ashby, workable, recruitee, smartrecruiters, teamtailor, personio, breezy, inrecruiting, oracle, successfactors, avature, amazon };

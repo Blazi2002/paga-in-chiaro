@@ -1,53 +1,53 @@
 {
  "candidate": [
   {
-   "nome": "Intesa Sanpaolo",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.intesasanpaolo.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true,
-   "ats": "sitemap",
-   "maxNuovi": 6
+   "nome": "AXA Italia",
+   "ats": "jibe",
+   "url": "https://careers.axa.com"
   },
   {
-   "nome": "ITA Airways",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://career.ita-airways.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "luogoPredefinito": "Italia",
-   "ats": "sitemap",
-   "maxNuovi": 6
+   "nome": "UniCredit",
+   "ats": "avature",
+   "url": "https://careers.unicredit.eu/en_GB/jobsuche",
+   "maxDettagli": 10
   },
   {
-   "nome": "Pirelli",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.pirelli.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true,
-   "ats": "sitemap",
-   "maxNuovi": 6
+   "nome": "Reply",
+   "ats": "lever",
+   "slug": "reply"
   },
   {
-   "nome": "Terna",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.terna.it/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "luogoPredefinito": "Italia",
+   "nome": "Gruppo FS Italiane",
    "ats": "sitemap",
-   "maxNuovi": 6
+   "fonte": "diretto",
+   "paginaElenco": "https://fscareers.gruppofs.it/jobs.php?page={n}",
+   "filtro": "view-job\\.php\\?id=\\d+",
+   "maxNuovi": 8
   },
   {
-   "nome": "Leroy Merlin",
-   "ats": "teamtailor",
-   "url": "https://lavoro.leroymerlin.it"
+   "nome": "OVS",
+   "ats": "sitemap",
+   "fonte": "diretto",
+   "paginaElenco": "https://careers-ovsgroup.ovs.it/jobs.php?page={n}",
+   "filtro": "view-job\\.php\\?id=\\d+",
+   "maxNuovi": 8
+  },
+  {
+   "nome": "Ducati",
+   "ats": "sitemap",
+   "fonte": "diretto",
+   "paginaElenco": "https://careers.ducati.com/jobs.php?page={n}",
+   "filtro": "view-job\\.php\\?id=\\d+",
+   "maxNuovi": 8
+  },
+  {
+   "nome": "McDonald's Italia",
+   "ats": "sitemap",
+   "fonte": "diretto",
+   "paginaElenco": "https://careers.mcdonalds.it/jobs?page={n}",
+   "filtro": "/job/P\\d+-\\d+",
+   "maxNuovi": 8,
+   "pagineMax": 5
   }
  ]
 }
