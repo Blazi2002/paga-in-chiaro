@@ -1,5 +1,6 @@
 // Sezione "Cerca lavoro": elenco filtrabile di annunci, tutti con la RAL.
 import { $, esc, euro, kappa, quanto, dataLunga, salva, carica } from './ui.js';
+import { ORDINE_SETTORI } from './settori.js';
 
 const REPO = 'https://github.com/Blazi2002/paga-in-chiaro';
 const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -27,7 +28,7 @@ function cifraGrande(a) {
   return { testo, sotto };
 }
 
-function scheda(a) {
+function scheda(a, conSettore = false) {
   const c = cifraGrande(a);
   const dove = a.citta ? `${a.citta}${a.provincia ? ` (${a.provincia})` : ''}` : a.regione || (a.modalita === 'Da remoto' ? 'Italia' : null);
   const meta = [dove, a.modalita.toLowerCase(), a.contratto?.toLowerCase(), a.partTime ? 'part-time' : null].filter(Boolean).join(', ');
@@ -47,6 +48,7 @@ function scheda(a) {
   return `<article class="job${aperto ? ' open' : ''}" data-id="${esc(a.id)}">
     <p class="ral">${esc(c.testo)}</p>
     <p class="ral-sub">${esc(c.sotto)}</p>
+    ${conSettore && a.area ? `<p class="set-tag">${esc(a.area)}</p>` : ''}
     <h3>${esc(a.titolo)}</h3>
     <p class="az">${esc(a.azienda)}</p>
     <p class="meta">${esc(meta)}</p>
@@ -66,13 +68,13 @@ function scheda(a) {
   </article>`;
 }
 
-function filtra() {
+function filtra(conSettore = true) {
   const parole = norm(STATO.q).split(/\s+/).filter(Boolean);
   const lista = DATI.annunci.filter((a) => {
     if (STATO.nascondiVecchi && a.vecchio) return false;
     if (STATO.regione && a.regione !== STATO.regione) return false;
     if (STATO.citta && a.citta !== STATO.citta) return false;
-    if (STATO.area && a.area !== STATO.area) return false;
+    if (conSettore && STATO.area && a.area !== STATO.area) return false;
     if (STATO.modalita && a.modalita !== STATO.modalita) return false;
     if (STATO.min && (a.ralAnnua.da ?? 0) < STATO.min * 1000) return false;
     if (STATO.benefit.some((b) => !a.benefit.includes(b))) return false;
@@ -87,19 +89,69 @@ function filtra() {
   return lista;
 }
 
+const mediana = (l) => {
+  const v = l.map((a) => ((a.ralAnnua.da ?? a.ralAnnua.a) + (a.ralAnnua.a ?? a.ralAnnua.da)) / 2).sort((x, y) => x - y);
+  return v.length ? v[Math.floor(v.length / 2)] : 0;
+};
+const annunci = (n) => (n === 1 ? '1 annuncio' : `${n.toLocaleString('it-IT')} annunci`);
+
+// Barra dei settori: i conteggi seguono gli altri filtri (regione, città, RAL…)
+function disegnaSettori(base) {
+  const conta = {};
+  for (const a of base) conta[a.area] = (conta[a.area] || 0) + 1;
+  const voce = (val, nome, n) => `<button type="button" class="set" data-settore="${esc(val)}" aria-pressed="${STATO.area === val}"${n || STATO.area === val ? '' : ' disabled'}><span>${esc(nome)}</span><b>${n.toLocaleString('it-IT')}</b></button>`;
+  $('f-settore').innerHTML = voce('', 'Tutti i settori', base.length) + ORDINE_SETTORI.filter((s) => conta[s] || STATO.area === s).map((s) => voce(s, s, conta[s] || 0)).join('');
+}
+
+function gruppo(nome, lista) {
+  // due annunci di aziende diverse, per dare un'idea del settore
+  const anteprima = [];
+  for (const a of lista) {
+    if (!anteprima.some((x) => x.azienda === a.azienda)) anteprima.push(a);
+    if (anteprima.length === 2) break;
+  }
+  if (anteprima.length < 2 && lista.length > 1) anteprima.push(lista.find((a) => !anteprima.includes(a)));
+  return `<section class="gruppo" aria-label="${esc(nome)}">
+    <div class="g-head">
+      <div><h2>${esc(nome)}</h2><p>${annunci(lista.length)}, RAL mediana ${kappa(mediana(lista))}</p></div>
+      ${lista.length > anteprima.length ? `<button type="button" class="btn" data-settore="${esc(nome)}">Vedi tutti i ${lista.length.toLocaleString('it-IT')}</button>` : ''}
+    </div>
+    <div class="g-grid">${anteprima.map((a) => scheda(a)).join('')}</div>
+  </section>`;
+}
+
 function disegna() {
-  const lista = filtra();
-  $('conteggio').textContent = lista.length === 1 ? '1 annuncio' : `${lista.length} annunci`;
-  const visibili = lista.slice(0, mostrati);
-  $('risultati').innerHTML = lista.length
-    ? visibili.map(scheda).join('') + (lista.length > mostrati ? `<div class="altri"><button type="button" class="btn" id="mostra-altri">Mostra altri ${Math.min(PAGINA, lista.length - mostrati)} di ${lista.length - mostrati}</button></div>` : '')
-    : '<div class="vuoto"><p>Nessun annuncio con questi filtri.</p><button type="button" class="btn" id="azzera2">Azzera i filtri</button></div>';
+  const base = filtra(false);
+  disegnaSettori(base);
+  const lista = STATO.area ? base.filter((a) => a.area === STATO.area) : base;
+  const raggruppa = !STATO.area && !STATO.q.trim();
+  $('tutti-settori').hidden = !STATO.area;
+  if (!lista.length) {
+    $('conteggio').textContent = 'Nessun annuncio';
+    $('risultati').innerHTML = '<div class="vuoto"><p>Nessun annuncio con questi filtri.</p><button type="button" class="btn" id="azzera2">Azzera i filtri</button></div>';
+  } else if (raggruppa) {
+    const gruppi = ORDINE_SETTORI.map((s) => [s, lista.filter((a) => a.area === s)]).filter(([, l]) => l.length);
+    $('conteggio').textContent = `${annunci(lista.length)} in ${gruppi.length} settori`;
+    $('risultati').innerHTML = gruppi.map(([s, l]) => gruppo(s, l)).join('');
+  } else {
+    $('conteggio').textContent = STATO.area ? `${STATO.area}: ${annunci(lista.length)}` : annunci(lista.length);
+    const visibili = lista.slice(0, mostrati);
+    $('risultati').innerHTML = visibili.map((a) => scheda(a, !STATO.area)).join('')
+      + (lista.length > mostrati ? `<div class="altri"><button type="button" class="btn" id="mostra-altri">Mostra altri ${Math.min(PAGINA, lista.length - mostrati)} di ${lista.length - mostrati}</button></div>` : '');
+  }
   $('mostra-altri')?.addEventListener('click', () => { mostrati += PAGINA; disegna(); });
   $('azzera2')?.addEventListener('click', azzera);
   $('min-val').textContent = STATO.min ? `almeno ${STATO.min}K` : 'qualsiasi';
   for (const b of document.querySelectorAll('#f-benefit button')) b.setAttribute('aria-pressed', STATO.benefit.includes(b.dataset.b));
   for (const b of document.querySelectorAll('#f-modalita button')) b.setAttribute('aria-pressed', b.dataset.m === STATO.modalita);
   salva('filtri', STATO);
+}
+
+function scegliSettore(nome) {
+  STATO.area = nome;
+  nuovaRicerca();
+  const testa = document.querySelector('.res-head');
+  if (testa && testa.getBoundingClientRect().top < 0) testa.scrollIntoView({ block: 'start' });
 }
 
 function nuovaRicerca() {
@@ -127,13 +179,8 @@ function sincronizza() {
   opzioniCitta();
   $('f-citta').value = STATO.citta;
   $('f-vecchi').checked = !STATO.nascondiVecchi;
-  $('f-area').value = STATO.area;
   $('f-min').value = STATO.min;
   $('f-ordine').value = STATO.ordine;
-}
-
-function opzioni(valori, tutti) {
-  return `<option value="">${tutti}</option>` + valori.map((v) => `<option value="${esc(v)}">${esc(v)}</option>`).join('');
 }
 
 function intestazione(stats) {
@@ -157,14 +204,12 @@ export function initCerca(dati, stats) {
   for (const a of ann) if (a.regione) contaReg[a.regione] = (contaReg[a.regione] || 0) + 1;
   const regioni = Object.keys(contaReg).sort((a, b) => a.localeCompare(b, 'it'));
   const citta = [...new Set(ann.map((a) => a.citta).filter(Boolean))];
-  const aree = [...new Set(ann.map((a) => a.area))].sort((a, b) => a.localeCompare(b, 'it'));
   const freq = {};
   for (const a of ann) for (const b of a.benefit) freq[b] = (freq[b] || 0) + 1;
   const benefit = Object.entries(freq).sort((a, b) => b[1] - a[1]).slice(0, 9).map(([b]) => b);
   const maxK = Math.max(60, Math.ceil(Math.max(0, ...ann.map((a) => a.ralAnnua.da)) / 5000) * 5);
 
   $('f-regione').innerHTML = '<option value="">Tutta Italia</option>' + regioni.map((r) => `<option value="${esc(r)}">${esc(r)} (${contaReg[r]})</option>`).join('');
-  $('f-area').innerHTML = opzioni(aree, 'Tutte le aree');
   $('f-min').max = maxK;
   $('f-benefit').innerHTML = benefit.map((b) => `<button type="button" class="chip" data-b="${esc(b)}" aria-pressed="false">${esc(b)}</button>`).join('');
 
@@ -173,7 +218,7 @@ export function initCerca(dati, stats) {
     STATO = { ...STATO, ...salvato, benefit: Array.isArray(salvato.benefit) ? salvato.benefit.filter((b) => benefit.includes(b)) : [] };
     if (STATO.citta && !citta.includes(STATO.citta)) STATO.citta = '';
     if (STATO.regione && !regioni.includes(STATO.regione)) STATO.regione = '';
-    if (STATO.area && !aree.includes(STATO.area)) STATO.area = '';
+    if (STATO.area && !ORDINE_SETTORI.includes(STATO.area)) STATO.area = '';
   }
   sincronizza();
 
@@ -182,7 +227,11 @@ export function initCerca(dati, stats) {
   $('f-citta').addEventListener('change', () => { STATO.citta = $('f-citta').value; nuovaRicerca(); });
   $('f-regione').addEventListener('change', () => { STATO.regione = $('f-regione').value; STATO.citta = ''; opzioniCitta(); nuovaRicerca(); });
   $('f-vecchi').addEventListener('change', () => { STATO.nascondiVecchi = !$('f-vecchi').checked; nuovaRicerca(); });
-  $('f-area').addEventListener('change', () => { STATO.area = $('f-area').value; nuovaRicerca(); });
+  $('f-settore').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-settore]');
+    if (b && !b.disabled) scegliSettore(b.dataset.settore);
+  });
+  $('tutti-settori').addEventListener('click', () => scegliSettore(''));
   $('f-ordine').addEventListener('change', () => { STATO.ordine = $('f-ordine').value; nuovaRicerca(); });
   $('f-min').addEventListener('input', () => { STATO.min = Number($('f-min').value); nuovaRicerca(); });
   $('f-modalita').addEventListener('click', (e) => {
@@ -200,6 +249,8 @@ export function initCerca(dati, stats) {
   });
   $('azzera').addEventListener('click', azzera);
   $('risultati').addEventListener('click', (e) => {
+    const vai = e.target.closest('button[data-settore]');
+    if (vai) { scegliSettore(vai.dataset.settore); return; }
     const t = e.target.closest('button.toggle');
     if (!t) return;
     const card = t.closest('.job');

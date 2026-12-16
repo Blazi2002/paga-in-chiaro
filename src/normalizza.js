@@ -3,7 +3,8 @@
 
 import { analizza } from './analyzer.js';
 import { CCNL } from './ccnl.js';
-import { trovaBenefit, trovaModalita, trovaContratto, trovaArea, inItalia, annuo, entita } from './extract.js';
+import { trovaBenefit, trovaModalita, trovaContratto, inItalia, annuo, entita } from './extract.js';
+import { trovaSettore } from './settori.js';
 import { trovaLuogo, luogoDalTesto } from './geo.js';
 
 function hash(s) {
@@ -67,7 +68,7 @@ export function normalizza(grezzo) {
       modalita: trovaModalita(tutto, { remoto: g.remoto, ibrido: g.ibrido }),
       contratto: trovaContratto(tutto),
       partTime: /part[\s-]?time/i.test(tutto) || Boolean(a.orario?.partTime),
-      area: trovaArea(g.titolo, testo),
+      area: trovaSettore(g.titolo, testo),
       ral,
       ralAnnua: { da: Math.round(annuaDa), a: Math.round(annuaA) },
       benefit: trovaBenefit(tutto),
