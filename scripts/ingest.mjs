@@ -71,7 +71,7 @@ if (process.env.JOOBLE_API_KEY) {
     ...piano.citta.map((location, i) => ({ location, pagine: i < 10 ? 3 : 1 })),
   ];
   try {
-    const { annunci: lista, chiamate } = await jooble({ chiave: process.env.JOOBLE_API_KEY, ricerche, maxChiamate: Number(process.env.JOOBLE_MAX_CHIAMATE || 120) });
+    const { annunci: lista, chiamate } = await jooble({ chiave: process.env.JOOBLE_API_KEY, ricerche, maxChiamate: Number(process.env.JOOBLE_MAX_CHIAMATE || 80) });
     grezzi.push(...lista);
     perFonte.push({ nome: 'Jooble', ats: 'jooble', letti: lista.length, chiamate });
     console.log(`✓ Jooble: ${lista.length} annunci (${chiamate} chiamate)`);
