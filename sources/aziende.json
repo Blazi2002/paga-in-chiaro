@@ -122,6 +122,31 @@
       "nome": "MioDottore",
       "ats": "ashby",
       "slug": "miodottore"
+    },
+    {
+      "nome": "Avio",
+      "ats": "inrecruiting",
+      "slug": "avio"
+    },
+    {
+      "nome": "Unipol",
+      "ats": "oracle",
+      "host": "hdix.fa.em3.oraclecloud.com",
+      "site": "CX_1"
+    },
+    {
+      "nome": "Ferrero",
+      "ats": "successfactors",
+      "url": "https://jobs.ferrero.com"
+    },
+    {
+      "nome": "Deloitte",
+      "ats": "avature",
+      "url": "https://deloittecm.avature.net/en_US/careers"
+    },
+    {
+      "nome": "Amazon",
+      "ats": "amazon"
     }
   ]
 }

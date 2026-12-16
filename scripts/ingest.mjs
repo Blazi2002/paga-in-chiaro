@@ -128,6 +128,14 @@ if (!annunci.length) {
   process.exit(0);
 }
 mkdirSync(join(root, 'data'), { recursive: true });
+// Protezione: se gli annunci crollano di colpo (una fonte grossa che non risponde),
+// teniamo i dati di ieri e facciamo fallire il giro, così GitHub manda un avviso.
+const filePrec = join(root, 'data/jobs.json');
+const prec = existsSync(filePrec) ? JSON.parse(readFileSync(filePrec, 'utf8')) : null;
+if (prec && !prec.esempio && prec.annunci?.length >= 200 && annunci.length < prec.annunci.length * 0.5 && !process.env.FORZA) {
+  console.error(`Annunci scesi da ${prec.annunci.length} a ${annunci.length}: tengo i dati precedenti. Fonti:`, perFonte.filter((f) => f.errore || !f.letti));
+  process.exit(1);
+}
 writeFileSync(fileStorico, JSON.stringify(storico) + '\n');
 writeFileSync(join(root, 'data/jobs.json'), JSON.stringify({ aggiornato: oggi, esempio: false, annunci }, null, 1) + '\n');
 writeFileSync(join(root, 'data/stats.json'), JSON.stringify({

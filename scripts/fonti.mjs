@@ -371,4 +371,159 @@ export async function breezy(az) {
   }));
 }
 
-export const LETTORI = { greenhouse, lever, ashby, workable, recruitee, smartrecruiters, teamtailor, personio, breezy };
+// --- Dati strutturati JobPosting (schema.org) dentro una pagina annuncio
+export function jobPostingDa(html) {
+  for (const m of String(html).matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+    try {
+      const j = JSON.parse(m[1].trim());
+      const lista = [j].flat().flatMap((x) => x?.['@graph'] || [x]);
+      const jp = lista.find((x) => [x?.['@type']].flat().includes('JobPosting'));
+      if (jp) return jp;
+    } catch {
+      // JSON non valido: proviamo il prossimo blocco
+    }
+  }
+  return null;
+}
+function luogoJsonLd(jp) {
+  return [jp.jobLocation].flat().filter(Boolean).map((l) => {
+    const a = l.address || {};
+    return [a.addressLocality, a.addressRegion, a.addressCountry?.name || a.addressCountry].filter(Boolean).join(', ');
+  }).join(' | ');
+}
+function salarioJsonLd(jp) {
+  const b = jp.baseSalary;
+  if (!b) return null;
+  const v = b.value || {};
+  return retribuzione(v.minValue ?? v.value, v.maxValue ?? v.value, periodoDa(v.unitText || b.unitText || 'YEAR'), b.currency);
+}
+const unici = (xs) => [...new Set(xs)];
+
+// --- InRecruiting (Intervieweb): ATS italiano molto diffuso. Elenco dalla pagina carriere,
+// dettaglio dai dati strutturati di ogni annuncio.
+export async function inrecruiting(az, { maxDettagli = 150 } = {}) {
+  const host = az.host || 'zinrec.intervieweb.it';
+  const html = await getTesto(`https://${host}/${az.slug}/it/career`);
+  const link = unici(html.match(new RegExp(`https://${host.replace(/\./g, '\\.')}/${az.slug}/jobs/[^"'\\s<>]+`, 'g')) || []);
+  if (maxDettagli === 0) return link.map((url) => ({ fonte: 'inrecruiting', idEsterno: url, titolo: url, azienda: az.nome, luogo: 'Italia', testo: '', url }));
+  const out = [];
+  for (const url of link.slice(0, maxDettagli)) {
+    try {
+      const jp = jobPostingDa(await getTesto(url));
+      if (jp) {
+        out.push({
+          fonte: 'inrecruiting', idEsterno: url, titolo: htmlInTesto(jp.title), azienda: az.nome,
+          luogo: luogoJsonLd(jp) || 'Italia', testo: htmlInTesto(jp.description), url,
+          pubblicato: jp.datePosted, retribuzione: salarioJsonLd(jp),
+        });
+      }
+    } catch {
+      // annuncio non leggibile: lo saltiamo
+    }
+    await pausa(300);
+  }
+  return out;
+}
+
+// --- Oracle Recruiting Cloud (API pubblica del sito candidati)
+export async function oracle(az, { maxDettagli = 200 } = {}) {
+  const base = `https://${az.host}/hcmRestApi/resources/latest`;
+  const lista = [];
+  for (let offset = 0; offset < 2000; offset += 25) {
+    const d = await getJson(`${base}/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=${az.site},limit=25,offset=${offset}`);
+    const it = d.items?.[0] || {};
+    lista.push(...(it.requisitionList || []));
+    if ((it.requisitionList || []).length < 25 || lista.length >= (it.TotalJobsCount || 0)) break;
+    await pausa(300);
+  }
+  const out = [];
+  for (const [i, r] of lista.entries()) {
+    let testo = r.ShortDescriptionStr || '';
+    if (i < maxDettagli) {
+      try {
+        const d = await getJson(`${base}/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22${r.Id}%22,siteNumber=${az.site}`);
+        const x = d.items?.[0] || {};
+        testo = [x.ExternalDescriptionStr, x.ExternalResponsibilitiesStr, x.ExternalQualificationsStr, x.CorporateDescriptionStr].map(htmlInTesto).filter(Boolean).join('\n') || testo;
+      } catch {
+        // resta la descrizione breve
+      }
+      await pausa(250);
+    }
+    out.push({
+      fonte: 'oracle', idEsterno: r.Id, titolo: r.Title, azienda: az.nome,
+      luogo: [r.PrimaryLocation, r.PrimaryLocationCountry, ...(r.secondaryLocations || []).map((l) => l.Name)].filter(Boolean).join(' | '),
+      testo, url: `https://${az.host}/hcmUI/CandidateExperience/it/sites/${az.site}/job/${r.Id}`, pubblicato: r.PostedDate,
+    });
+  }
+  return out;
+}
+
+// --- SAP SuccessFactors, siti "Career Site Builder" (feed pubblico degli annunci)
+export async function successfactors(az) {
+  const base = az.url.replace(/\/$/, '');
+  let xml = await getTesto(`${base}/sitemap.xml`).catch(() => '');
+  if (!/<item>/.test(xml)) xml = await getTesto(`${base}/services/rss/job/?locale=it_IT&keywords=`);
+  return blocchi(xml, 'item').map((it) => {
+    const titolo = htmlInTesto(campo(it, 'title'));
+    const luogoTitolo = (titolo.match(/\(([^()]+)\)\s*$/) || [])[1] || '';
+    const testo = htmlInTesto(campo(it, 'description'));
+    return {
+      fonte: 'successfactors', idEsterno: campo(it, 'link'), titolo: titolo.replace(/\s*\([^()]+\)\s*$/, ''), azienda: az.nome,
+      luogo: [luogoTitolo, (testo.match(/Job Location:\s*([^\n]+)/i) || [])[1]].filter(Boolean).join(' | '),
+      testo, url: campo(it, 'link'),
+      pubblicato: campo(it, 'pubDate') ? new Date(campo(it, 'pubDate')).toISOString() : null,
+    };
+  });
+}
+
+// --- Avature (feed RSS pubblico + pagina di ogni annuncio)
+export async function avature(az, { maxDettagli = 150 } = {}) {
+  const base = az.url.replace(/\/$/, '');
+  const xml = await getTesto(`${base}/SearchJobs/feed/?jobRecordsPerPage=500`);
+  const voci = blocchi(xml, 'item').map((it) => ({ titolo: htmlInTesto(campo(it, 'title')), url: campo(it, 'link'), data: campo(it, 'pubDate') }));
+  const out = [];
+  for (const v of voci.slice(0, maxDettagli)) {
+    let testo = '';
+    let luogo = '';
+    let retr = null;
+    try {
+      const html = await getTesto(v.url);
+      const jp = jobPostingDa(html);
+      if (jp) {
+        testo = htmlInTesto(jp.description);
+        luogo = luogoJsonLd(jp);
+        retr = salarioJsonLd(jp);
+      } else {
+        const corpo = html.replace(/<(script|style|nav|header|footer)[\s\S]*?<\/\1>/gi, ' ');
+        testo = htmlInTesto(corpo).slice(0, 15000);
+        luogo = (testo.match(/(?:Location|Sede|Luogo)\s*:?\s*([^\n]{2,80})/i) || [])[1] || '';
+      }
+    } catch {
+      // saltiamo il dettaglio
+    }
+    out.push({ fonte: 'avature', idEsterno: v.url, titolo: v.titolo, azienda: az.nome, luogo, testo, url: v.url, pubblicato: v.data ? new Date(v.data).toISOString() : null, retribuzione: retr });
+    await pausa(300);
+  }
+  return out;
+}
+
+// --- Amazon (ricerca pubblica di amazon.jobs, solo Italia)
+export async function amazon(az) {
+  const out = [];
+  for (let offset = 0; offset < 1000; offset += 100) {
+    const d = await getJson(`https://www.amazon.jobs/it/search.json?country=ITA&result_limit=100&offset=${offset}`);
+    for (const j of d.jobs || []) {
+      out.push({
+        fonte: 'amazon', idEsterno: j.id_icims || j.id, titolo: j.title, azienda: az.nome || j.company_name || 'Amazon',
+        luogo: `${j.city || ''} | ${j.location || ''} | ${j.country_code === 'ITA' ? 'Italia' : j.country_code}`,
+        testo: [j.description, j.basic_qualifications, j.preferred_qualifications].map(htmlInTesto).filter(Boolean).join('\n'),
+        url: `https://www.amazon.jobs${j.job_path}`, pubblicato: j.posted_date ? new Date(j.posted_date).toISOString() : null,
+      });
+    }
+    if ((d.jobs || []).length < 100 || offset + 100 >= (d.hits || 0)) break;
+    await pausa(500);
+  }
+  return out;
+}
+
+export const LETTORI = { greenhouse, lever, ashby, workable, recruitee, smartrecruiters, teamtailor, personio, breezy, inrecruiting, oracle, successfactors, avature, amazon };

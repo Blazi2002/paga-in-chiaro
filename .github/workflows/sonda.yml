@@ -10,3 +10,6 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/sonda.mjs
+        env:
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
