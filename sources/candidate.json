@@ -2,15 +2,28 @@
  "nota": "Fonti candidate in prova (scripts/prova-fonti.mjs).",
  "candidate": [
   {
-   "nome": "Iren",
+   "nome": "Stellantis",
+   "ats": "sitemap",
+   "fonte": "talentsoft",
+   "elenchi": [
+    "https://psa-recrute.talent-soft.com/job/list-of-jobs.aspx?page=1&LCID=2057",
+    "https://psa-recrute.talent-soft.com/job/list-of-jobs.aspx?page=2&LCID=2057",
+    "https://psa-recrute.talent-soft.com/job/list-of-jobs.aspx?page=3&LCID=2057"
+   ],
+   "filtro": "/job/job-[^/]+_\\d+\\.aspx",
+   "senzaQuery": true,
+   "luogoRe": "Country\\s+(.{3,40}?)\\s+City\\s+(.{2,40}?)\\s+(?:Candidate|Minimum|Languages|Location|Position)",
+   "maxNuovi": 15
+  },
+  {
+   "nome": "Gruppo FS Italiane",
    "ats": "sitemap",
    "fonte": "diretto",
    "elenchi": [
-    "https://irenfutura.gruppoiren.it/irenlavoraconnoi/Default.aspx?tabid=188"
+    "https://fscareers.gruppofs.it/jobs.php"
    ],
-   "filtro": "tabid=201&jobid=[A-Z0-9]+$",
-   "titoloRe": "Titolo:\\s*(.+?)\\s+(?:La selezione|Data Scadenza|Abstract)",
-   "maxNuovi": 15
+   "filtro": "view-job\\.php\\?id=\\d+",
+   "maxNuovi": 12
   }
  ]
 }

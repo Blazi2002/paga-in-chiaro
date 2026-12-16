@@ -732,7 +732,12 @@ export function daPaginaAnnuncio(html, url, az) {
   if (simili >= 0) testo = testo.slice(0, dopoTitolo + 200 + simili);
   const scadeTesto = (testo.match(/(?:Data Scadenza|Scadenza|Scade il)\s*:?\s*(\d{1,2}\/\d{1,2}\/\d{4})/i) || [])[1];
   const scade = scadeTesto ? scadeTesto.split('/').reverse().map((x) => x.padStart(2, '0')).join('-') : null;
-  return { fonte, idEsterno: url, titolo, azienda: az.nome, luogo: luogoDaHtml(html), testo: testo.slice(0, 12000), url, pubblicato: pubblicatoDaTesto(testo), ...(scade ? { scade } : {}) };
+  let luogo = luogoDaHtml(html);
+  if (az.luogoRe) {
+    const m = testo.replace(/\s+/g, ' ').match(new RegExp(az.luogoRe, 'i'));
+    luogo = m ? m.slice(1).filter(Boolean).join(', ') : '';
+  }
+  return { fonte, idEsterno: url, titolo, azienda: az.nome, luogo, testo: testo.slice(0, 12000), url, pubblicato: pubblicatoDaTesto(testo), ...(scade ? { scade } : {}) };
 }
 
 // Luogo scritto nella pagina: campo "offer-location" o classi "job-offer-location-<città>".
