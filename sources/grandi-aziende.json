@@ -1,0 +1,425 @@
+{
+ "nota": "Grandi datori di lavoro in Italia e la loro pagina carriere (da verificare). Usato dal censimento: scripts/censimento.mjs.",
+ "aziende": [
+  {
+   "nome": "Eni",
+   "carriere": "https://www.eni.com/it-IT/carriere.html"
+  },
+  {
+   "nome": "Enel",
+   "carriere": "https://www.enel.com/it/careers"
+  },
+  {
+   "nome": "Snam",
+   "carriere": "https://www.snam.it/it/carriere/"
+  },
+  {
+   "nome": "Terna",
+   "carriere": "https://www.terna.it/it/carriere"
+  },
+  {
+   "nome": "Edison",
+   "carriere": "https://www.edison.it/it/lavora-con-noi"
+  },
+  {
+   "nome": "A2A",
+   "carriere": "https://www.a2a.it/careers"
+  },
+  {
+   "nome": "Hera",
+   "carriere": "https://www.gruppohera.it/lavora-con-noi"
+  },
+  {
+   "nome": "Iren",
+   "carriere": "https://www.gruppoiren.it/it/lavora-con-noi.html"
+  },
+  {
+   "nome": "Acea",
+   "carriere": "https://www.gruppo.acea.it/lavora-con-noi"
+  },
+  {
+   "nome": "Saipem",
+   "carriere": "https://www.saipem.com/it/carriere"
+  },
+  {
+   "nome": "Italgas",
+   "carriere": "https://www.italgas.it/carriere/"
+  },
+  {
+   "nome": "ERG",
+   "carriere": "https://www.erg.eu/it/lavora-con-noi"
+  },
+  {
+   "nome": "Plenitude",
+   "carriere": "https://corporate.eniplenitude.com/it/carriere"
+  },
+  {
+   "nome": "Leonardo",
+   "carriere": "https://www.leonardo.com/it/careers/work-with-us"
+  },
+  {
+   "nome": "Fincantieri",
+   "carriere": "https://www.fincantieri.com/it/carriere/"
+  },
+  {
+   "nome": "MBDA",
+   "carriere": "https://www.mbda-systems.com/careers"
+  },
+  {
+   "nome": "Thales Alenia Space",
+   "carriere": "https://www.thalesaleniaspace.com/en/talents-careers"
+  },
+  {
+   "nome": "Thales",
+   "carriere": "https://careers.thalesgroup.com/global/en"
+  },
+  {
+   "nome": "Telespazio",
+   "carriere": "https://www.telespazio.com/it/careers"
+  },
+  {
+   "nome": "Avio",
+   "carriere": "https://www.avio.com/it/lavora-con-noi"
+  },
+  {
+   "nome": "Elettronica",
+   "carriere": "https://www.elt-roma.com/careers"
+  },
+  {
+   "nome": "Enav",
+   "carriere": "https://www.enav.it/lavora-con-noi"
+  },
+  {
+   "nome": "Ferrovie dello Stato",
+   "carriere": "https://www.fsitaliane.it/content/fsitaliane/it/lavora-con-noi.html"
+  },
+  {
+   "nome": "Italo",
+   "carriere": "https://www.italotreno.com/it/lavora-con-noi"
+  },
+  {
+   "nome": "ITA Airways",
+   "carriere": "https://www.ita-airways.com/it_it/careers.html"
+  },
+  {
+   "nome": "Aeroporti di Roma",
+   "carriere": "https://www.adr.it/lavora-con-noi"
+  },
+  {
+   "nome": "Autostrade per l'Italia",
+   "carriere": "https://www.autostrade.it/it/lavora-con-noi"
+  },
+  {
+   "nome": "ATM Milano",
+   "carriere": "https://www.atm.it/it/IlGruppo/LavoraConNoi/Pagine/default.aspx"
+  },
+  {
+   "nome": "MSC",
+   "carriere": "https://www.msc.com/it/careers"
+  },
+  {
+   "nome": "Intesa Sanpaolo",
+   "carriere": "https://group.intesasanpaolo.com/it/careers/posizioni-aperte/experienced"
+  },
+  {
+   "nome": "UniCredit",
+   "carriere": "https://www.unicreditgroup.eu/it/careers.html"
+  },
+  {
+   "nome": "Banco BPM",
+   "carriere": "https://gruppo.bancobpm.it/careers/"
+  },
+  {
+   "nome": "BPER",
+   "carriere": "https://www.bper.it/lavora-con-noi"
+  },
+  {
+   "nome": "Monte dei Paschi",
+   "carriere": "https://www.gruppomps.it/lavora-con-noi.html"
+  },
+  {
+   "nome": "Mediobanca",
+   "carriere": "https://www.mediobanca.com/it/carriere"
+  },
+  {
+   "nome": "Fineco",
+   "carriere": "https://www.finecobank.com/it/online/lavora-con-noi/"
+  },
+  {
+   "nome": "Mediolanum",
+   "carriere": "https://www.bancamediolanum.it/lavora-con-noi"
+  },
+  {
+   "nome": "Generali",
+   "carriere": "https://www.generali.com/it/careers"
+  },
+  {
+   "nome": "Unipol",
+   "carriere": "https://www.unipol.com/it/careers"
+  },
+  {
+   "nome": "Poste Italiane",
+   "carriere": "https://www.posteitaliane.it/it/lavora-con-noi.html"
+  },
+  {
+   "nome": "Cassa Depositi e Prestiti",
+   "carriere": "https://www.cdp.it/sitointernet/it/lavora_con_noi.page"
+  },
+  {
+   "nome": "Nexi",
+   "carriere": "https://www.nexigroup.com/it/carriere/"
+  },
+  {
+   "nome": "Allianz Italia",
+   "carriere": "https://www.allianz.it/chi-siamo/lavora-con-noi.html"
+  },
+  {
+   "nome": "AXA Italia",
+   "carriere": "https://www.axa.it/lavora-con-noi"
+  },
+  {
+   "nome": "TIM",
+   "carriere": "https://www.gruppotim.it/it/careers.html"
+  },
+  {
+   "nome": "Vodafone Italia",
+   "carriere": "https://www.vodafone.it/portal/Vodafone-Italia/Lavora-con-noi"
+  },
+  {
+   "nome": "WindTre",
+   "carriere": "https://www.windtregroup.it/it/careers"
+  },
+  {
+   "nome": "Fastweb",
+   "carriere": "https://www.fastweb.it/corporate/careers/"
+  },
+  {
+   "nome": "Engineering",
+   "carriere": "https://www.eng.it/it/careers"
+  },
+  {
+   "nome": "Reply",
+   "carriere": "https://www.reply.com/it/careers"
+  },
+  {
+   "nome": "Almaviva",
+   "carriere": "https://www.almaviva.it/it_IT/Lavora-con-noi"
+  },
+  {
+   "nome": "Exprivia",
+   "carriere": "https://www.exprivia.it/it/careers/"
+  },
+  {
+   "nome": "NTT Data Italia",
+   "carriere": "https://it.nttdata.com/careers"
+  },
+  {
+   "nome": "Capgemini Italia",
+   "carriere": "https://www.capgemini.com/it-it/careers/"
+  },
+  {
+   "nome": "Deloitte Italia",
+   "carriere": "https://www.deloitte.com/it/it/careers.html"
+  },
+  {
+   "nome": "PwC Italia",
+   "carriere": "https://www.pwc.com/it/it/careers.html"
+  },
+  {
+   "nome": "EY Italia",
+   "carriere": "https://www.ey.com/it_it/careers"
+  },
+  {
+   "nome": "KPMG Italia",
+   "carriere": "https://kpmg.com/it/it/home/careers.html"
+  },
+  {
+   "nome": "IBM",
+   "carriere": "https://www.ibm.com/careers/search"
+  },
+  {
+   "nome": "Accenture",
+   "carriere": "https://www.accenture.com/it-it/careers/jobsearch"
+  },
+  {
+   "nome": "Amazon",
+   "carriere": "https://www.amazon.jobs/it/search?base_query=&loc_query=Italia"
+  },
+  {
+   "nome": "Stellantis",
+   "carriere": "https://www.stellantis.com/it/carriere"
+  },
+  {
+   "nome": "Ferrari",
+   "carriere": "https://www.ferrari.com/it-IT/corporate/careers"
+  },
+  {
+   "nome": "Lamborghini",
+   "carriere": "https://www.lamborghini.com/it-it/carriere"
+  },
+  {
+   "nome": "Ducati",
+   "carriere": "https://www.ducati.com/it/it/azienda/lavora-con-noi"
+  },
+  {
+   "nome": "Pirelli",
+   "carriere": "https://corporate.pirelli.com/corporate/it-it/careers"
+  },
+  {
+   "nome": "Brembo",
+   "carriere": "https://www.brembo.com/it/company/carriere"
+  },
+  {
+   "nome": "Prysmian",
+   "carriere": "https://www.prysmian.com/it/careers"
+  },
+  {
+   "nome": "Iveco",
+   "carriere": "https://www.ivecogroup.com/careers"
+  },
+  {
+   "nome": "CNH",
+   "carriere": "https://www.cnh.com/en-US/careers"
+  },
+  {
+   "nome": "Webuild",
+   "carriere": "https://www.webuildgroup.com/it/carriere"
+  },
+  {
+   "nome": "Danieli",
+   "carriere": "https://www.danieli.com/it/carriere"
+  },
+  {
+   "nome": "Marcegaglia",
+   "carriere": "https://www.marcegaglia.com/it/lavora-con-noi"
+  },
+  {
+   "nome": "STMicroelectronics",
+   "carriere": "https://www.st.com/content/st_com/en/about/careers.html"
+  },
+  {
+   "nome": "EssilorLuxottica",
+   "carriere": "https://www.essilorluxottica.com/en/careers"
+  },
+  {
+   "nome": "Barilla",
+   "carriere": "https://www.barillagroup.com/it/carriere"
+  },
+  {
+   "nome": "Ferrero",
+   "carriere": "https://www.ferrerocareers.com/it/it"
+  },
+  {
+   "nome": "Lavazza",
+   "carriere": "https://www.lavazzagroup.com/it/careers.html"
+  },
+  {
+   "nome": "Campari",
+   "carriere": "https://www.camparigroup.com/it/careers"
+  },
+  {
+   "nome": "Menarini",
+   "carriere": "https://www.menarini.com/it-it/careers"
+  },
+  {
+   "nome": "Chiesi",
+   "carriere": "https://www.chiesi.com/it/lavora-con-noi/"
+  },
+  {
+   "nome": "Angelini",
+   "carriere": "https://www.angeliniindustries.com/it/careers/"
+  },
+  {
+   "nome": "Recordati",
+   "carriere": "https://www.recordati.com/it/careers/"
+  },
+  {
+   "nome": "Prada",
+   "carriere": "https://www.pradagroup.com/it/careers.html"
+  },
+  {
+   "nome": "Armani",
+   "carriere": "https://www.armani.com/it-it/careers"
+  },
+  {
+   "nome": "Moncler",
+   "carriere": "https://www.monclergroup.com/it/careers"
+  },
+  {
+   "nome": "Calzedonia",
+   "carriere": "https://www.calzedoniagroup.com/it/lavora-con-noi"
+  },
+  {
+   "nome": "OVS",
+   "carriere": "https://www.ovscorporate.it/it/lavora-con-noi"
+  },
+  {
+   "nome": "Esselunga",
+   "carriere": "https://www.esselunga.it/it-it/lavora-con-noi.html"
+  },
+  {
+   "nome": "Coop",
+   "carriere": "https://www.e-coop.it/lavora-con-noi"
+  },
+  {
+   "nome": "Conad",
+   "carriere": "https://www.conad.it/lavora-con-noi"
+  },
+  {
+   "nome": "Carrefour Italia",
+   "carriere": "https://www.carrefour.it/lavora-con-noi"
+  },
+  {
+   "nome": "Lidl Italia",
+   "carriere": "https://lavoro.lidl.it/"
+  },
+  {
+   "nome": "Eurospin",
+   "carriere": "https://www.eurospin.it/lavora-con-noi/"
+  },
+  {
+   "nome": "IKEA Italia",
+   "carriere": "https://www.ikea.com/it/it/this-is-ikea/work-with-us/"
+  },
+  {
+   "nome": "Decathlon Italia",
+   "carriere": "https://lavoro.decathlon.it/"
+  },
+  {
+   "nome": "Leroy Merlin Italia",
+   "carriere": "https://lavoraconnoi.leroymerlin.it/"
+  },
+  {
+   "nome": "MediaWorld",
+   "carriere": "https://www.mediaworld.it/it/content/lavora-con-noi"
+  },
+  {
+   "nome": "Avolta Autogrill",
+   "carriere": "https://www.avoltaworld.com/en/careers"
+  },
+  {
+   "nome": "McDonald's Italia",
+   "carriere": "https://www.mcdonalds.it/lavora-con-noi"
+  },
+  {
+   "nome": "RAI",
+   "carriere": "https://www.rai.it/lavoraconnoi/"
+  },
+  {
+   "nome": "Mediaset MFE",
+   "carriere": "https://www.mfemediaforeurope.com/it/lavora-con-noi/"
+  },
+  {
+   "nome": "Sky Italia",
+   "carriere": "https://careers.sky.com/"
+  },
+  {
+   "nome": "Humanitas",
+   "carriere": "https://www.humanitas.it/lavora-con-noi/"
+  },
+  {
+   "nome": "Gruppo San Donato",
+   "carriere": "https://www.grupposandonato.it/lavora-con-noi"
+  }
+ ]
+}
