@@ -212,13 +212,29 @@ export async function adzuna({ appId, appKey, ricerche = [{ pagine: 5 }], maxChi
       for (const k of ['where', 'company', 'what']) if (r[k]) q.set(k, r[k]);
       chiamate++;
       let d;
+      let soloAzienda = null;
       try {
         d = await getJson(`https://api.adzuna.com/v1/api/jobs/it/search/${p}?${q}`);
       } catch (e) {
-        console.warn(`  Adzuna ${JSON.stringify(r)} p${p}: ${e.message}`);
-        break;
+        // il filtro "company" vuole il nome esatto: se non lo riconosce, cerchiamo il nome come parola
+        if (r.company && /HTTP 400/.test(e.message) && chiamate < maxChiamate) {
+          q.delete('company');
+          q.set('what', r.company);
+          chiamate++;
+          try {
+            d = await getJson(`https://api.adzuna.com/v1/api/jobs/it/search/${p}?${q}`);
+            soloAzienda = r.company.toLowerCase().split(/\s+/)[0];
+          } catch (e2) {
+            console.warn(`  Adzuna ${JSON.stringify(r)} p${p}: ${e2.message}`);
+            break;
+          }
+        } else {
+          console.warn(`  Adzuna ${JSON.stringify(r)} p${p}: ${e.message}`);
+          break;
+        }
       }
       for (const j of d.results || []) {
+        if (soloAzienda && !String(j.company?.display_name || '').toLowerCase().includes(soloAzienda)) continue;
         if (String(j.salary_is_predicted) === '1') continue; // solo cifre scritte dall'azienda
         out.push({
           fonte: 'adzuna',
