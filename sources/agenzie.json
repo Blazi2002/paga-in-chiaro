@@ -240,6 +240,36 @@
    ],
    "filtro": "/job/",
    "luogoPredefinito": "Italia"
+  },
+  {
+   "nome": "Gruppo FS Italiane",
+   "fonte": "diretto",
+   "uaBot": true,
+   "paginaElenco": "https://fscareers.gruppofs.it/jobs.php?page={n}",
+   "filtro": "view-job\\.php\\?id=\\d+",
+   "luogoPredefinito": "Italia"
+  },
+  {
+   "nome": "OVS",
+   "fonte": "diretto",
+   "paginaElenco": "https://careers-ovsgroup.ovs.it/jobs.php?page={n}",
+   "filtro": "view-job\\.php\\?id=\\d+",
+   "luogoPredefinito": "Italia"
+  },
+  {
+   "nome": "Ducati",
+   "fonte": "diretto",
+   "paginaElenco": "https://careers.ducati.com/jobs.php?page={n}",
+   "filtro": "view-job\\.php\\?id=\\d+",
+   "luogoPredefinito": "Italia"
+  },
+  {
+   "nome": "McDonald's Italia",
+   "fonte": "diretto",
+   "paginaElenco": "https://careers.mcdonalds.it/jobs?page={n}",
+   "filtro": "/job/P\\d+-\\d+",
+   "pagineMax": 5,
+   "luogoPredefinito": "Italia"
   }
  ]
 }
