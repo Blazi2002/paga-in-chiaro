@@ -1,8 +1,16 @@
+import { htmlInTesto } from '../src/extract.js';
 const UA = 'PagaInChiaroBot/0.1 (+https://github.com/Blazi2002/paga-in-chiaro)';
-const get = async (u) => { try { const r = await fetch(u, { headers: { 'User-Agent': UA, Accept: 'text/html,application/json,*/*' }, signal: AbortSignal.timeout(20000) }); return [r.status, r.url, await r.text()]; } catch (e) { return [0, u, e.message]; } };
-for (const u of ['https://careers.mcdonalds.it/jobs', 'https://careers.axa.com/api/jobs?country=Italy&page=1&limit=5', 'https://careers.axa.com/jobs?country=Italy&page=1', 'https://careers.ducati.com/sitemap.xml', 'https://careers.ducati.com/jobs.php', 'https://careers-ovsgroup.ovs.it/jobs.php?page=2', 'https://fscareers.gruppofs.it/jobs.php?page=2']) {
-  const [s, fin, t] = await get(u);
-  console.log('P', u, s, t.length, t.slice(0, 160).replace(/\s+/g, ' '), '|', [...new Set((t.match(/(?:href="|"url":")[^"]*(?:view-job|\/jobs?\/[a-z0-9-]+)[^"]*"/gi) || []))].slice(0, 5).join(' '), '| n', (t.match(/view-job\.php\?id=\d+/g) || []).length);
+for (const acc of ['text/html,application/xhtml+xml,*/*;q=0.8', 'text/html,application/json,*/*']) {
+  for (const u of ['https://fscareers.gruppofs.it/jobs.php?page=1', 'https://fscareers.gruppofs.it/jobs.php']) {
+    try { const r = await fetch(u, { headers: { 'User-Agent': UA, Accept: acc }, signal: AbortSignal.timeout(30000) }); const t = await r.text(); console.log('FS', acc.slice(0, 20), u, r.status, t.length, (t.match(/view-job\.php\?id=\d+/g) || []).length); } catch (e) { console.log('FS', u, 'ERR', e.message); }
+  }
 }
-const [s, , t] = await get('https://careers.axa.com/api/jobs?country=Italy&page=1&limit=5');
-try { const d = JSON.parse(t); console.log('AXAJSON', d.totalCount ?? d.count, JSON.stringify(d.jobs?.[0] || d).slice(0, 800)); } catch {}
+const f = await (await fetch('https://careers.unicredit.eu/en_GB/jobsuche/SearchJobs/feed/?jobRecordsPerPage=5', { headers: { 'User-Agent': UA } })).text();
+console.log('UCFEED', f.slice(0, 1500).replace(/\s+/g, ' '));
+const link = (f.match(/<link>([^<]+JobDetail[^<]+)<\/link>/) || [])[1];
+if (link) { const h = await (await fetch(link, { headers: { 'User-Agent': UA } })).text(); const t = htmlInTesto(h.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')).replace(/\s+/g, ' '); const i = t.search(/Location|Standort|Sede|Città|City/); console.log('UCPAGE', link, /JobPosting/.test(h), t.slice(Math.max(0, i - 200), i + 400)); }
+const o = await (await fetch('https://careers-ovsgroup.ovs.it/job/view-job.php?id=9085-sales-assistant-stefanel-ventimiglia-ventimiglia&language=it', { headers: { 'User-Agent': UA } })).text();
+const ld = o.match(/<script[^>]*ld\+json[^>]*>([\s\S]*?)<\/script>/i);
+console.log('OVSLD', ld ? ld[1].replace(/\s+/g, ' ').slice(0, 1200) : 'no ld', /itemtype="https?:\/\/schema\.org\/JobPosting"/.test(o));
+const m = await (await fetch('https://careers.mcdonalds.it/jobs?page=2', { headers: { 'User-Agent': UA } })).text();
+console.log('MCD', (m.match(/\/job\/P\d+-\d+/g) || []).slice(0, 3).join(' '), (m.match(/[?&](page|p|offset|start)=\d+/g) || []).slice(0, 5).join(' '), (m.match(/(\d+)\s*(?:posizioni|offerte|jobs|results|risultati)/i) || [])[0]);
