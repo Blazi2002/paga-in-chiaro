@@ -132,6 +132,15 @@
    ],
    "filtro": "/it/lavoro/",
    "soloItalia": true
+  },
+  {
+   "nome": "Iren",
+   "fonte": "diretto",
+   "elenchi": [
+    "https://irenfutura.gruppoiren.it/irenlavoraconnoi/Default.aspx?tabid=188"
+   ],
+   "filtro": "tabid=201&jobid=[A-Z0-9]+$",
+   "titoloRe": "Titolo:\\s*(.+?)\\s+(?:La selezione|Data Scadenza|Abstract)"
   }
  ]
 }
