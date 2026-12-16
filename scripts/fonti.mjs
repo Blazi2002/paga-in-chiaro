@@ -303,8 +303,8 @@ export async function workableBacheca({ pagineMax = 200 } = {}) {
 }
 
 // --- piccoli aiuti per XML/RSS, senza dipendenze
-async function getTesto(url) {
-  const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/xml, text/xml, application/rss+xml, */*' }, signal: AbortSignal.timeout(25000) });
+async function getTesto(url, ms = 25000) {
+  const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/xml, text/xml, application/rss+xml, */*' }, signal: AbortSignal.timeout(ms) });
   if (!res.ok) throw new Error(`HTTP ${res.status} su ${url}`);
   return res.text();
 }
@@ -609,21 +609,25 @@ export async function sitemap(az, ctx = {}) {
   const out = [];
   let nuovi = 0;
   let scaduti = 0;
+  let erroriDiFila = 0;
   const max = Number(process.env.AGENZIE_MAX_NUOVI || az.maxNuovi || 2500);
+  // tetto di tempo per agenzia: il resto lo leggiamo la notte dopo
+  const fine = Date.now() + Number(process.env.AGENZIE_MINUTI || az.minuti || 40) * 60000;
   for (const [url, lastmod] of voci) {
     let c = cache.get(url);
     if (!c || (lastmod && c.lastmod !== lastmod)) {
-      if (nuovi >= max) {
+      if (nuovi >= max || Date.now() > fine || erroriDiFila >= 15) {
         if (c) out.push(c.grezzo); // vecchia versione, meglio di niente: la aggiorniamo la notte dopo
         continue;
       }
       nuovi++;
       let grezzo = null;
       try {
-        const html = await getTesto(url);
+        const html = await getTesto(url, 12000);
         grezzo = daPaginaAnnuncio(html, url, az);
+        erroriDiFila = 0;
       } catch {
-        // pagina sparita o errore: l'annuncio non entra
+        erroriDiFila++; // pagina sparita, lenta o bloccata: l'annuncio non entra
       }
       c = { lastmod, grezzo };
       cache.set(url, c);
@@ -637,7 +641,7 @@ export async function sitemap(az, ctx = {}) {
     }
     out.push(c.grezzo);
   }
-  console.log(`  ${az.nome}: ${voci.size} annunci nel sitemap, ${nuovi} letti stanotte, ${scaduti} scaduti`);
+  console.log(`  ${az.nome}: ${voci.size} annunci nel sitemap, ${nuovi} letti stanotte, ${scaduti} scaduti${erroriDiFila >= 15 ? ', fermato per troppi errori di fila' : ''}${Date.now() > fine ? ', fermato per tempo' : ''}`);
   return out;
 }
 
