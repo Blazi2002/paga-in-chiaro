@@ -72,3 +72,7 @@ test('luoghi tutti esteri con sigle o vie che sembrano italiane: "Albany, OR | O
   for (const t of ['Albany, OR | Oregon', 'Athens, AL | Alabama', 'Bakersfield, CA | California', 'Paris  | 66 Rue de Rome | Paris | France', 'Casa di Peppe | 222 Rue Saint-Jacques | Paris | France', 'Nantes, Pays de la Loire, France | Nantes | France | FR']) assert.equal(inItalia(t), false, t);
   for (const t of ['Milan | Berlin, Germany', 'Barcelona, Spain | Chiavari, Genova, Italy', 'London | England | United Kingdom | GB | London United Kingdom | Milan Italy']) assert.equal(inItalia(t), true, t);
 });
+test('città USA con sigle di stato uguali a province italiane: "Fort Morgan, CO", "Bethel, ME", "Dubois, PA", "Manchester, CT" non sono in Italia', () => {
+  for (const t of ['Fort Morgan, CO | Field', 'Greeley, CO | Field', 'City of Industry, CA | Field', '602 W Bethel Rd Bethel, ME | 0613|Bethel - ME - Dispensary', '1222 S Brady St Dubois, PA', 'Middletown, PA | Londonderry Animal Hospital', '240 Buckland St Manchester, CT']) assert.equal(inItalia(t), false, t);
+  for (const t of ['Lurate Caccivio, CO', 'Emilia-Romagna, RE, IT', 'Sede (CO)', 'Cantù (CO)', 'Rho, MI']) assert.equal(inItalia(t), true, t);
+});

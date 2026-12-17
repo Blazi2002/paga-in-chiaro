@@ -134,8 +134,11 @@ export function trovaLuogo(...testi) {
     const sigla = PROV_PER_NOME.get(mp[1].trim()) || PROV_PER_NOME.get(mp[1].trim().split(' ')[0]);
     if (sigla) return { comune: null, sigla, provincia: PROVINCE[sigla][0], regione: PROVINCE[sigla][1] };
   }
-  if (sigleNelTesto.length) {
-    const s = sigleNelTesto[0];
+  // una sigla da sola dopo un nome che non è un comune italiano ("Fort Morgan, CO", "Bethel, ME", "Dubois, PA")
+  // senza nessun altro segno d'Italia è uno stato USA, non una provincia: vale solo tra parentesi
+  const sigleSicure = italiano ? sigleNelTesto : [...testo.matchAll(/\(([A-Z]{2})\)/g)].map((m) => m[1]).filter((s) => PROVINCE[s]);
+  if (sigleSicure.length) {
+    const s = sigleSicure[0];
     return { comune: null, sigla: s, provincia: PROVINCE[s][0], regione: PROVINCE[s][1] };
   }
   // 4. solo la regione
