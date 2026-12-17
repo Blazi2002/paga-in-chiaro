@@ -388,6 +388,66 @@
       "nome": "Nebuly",
       "ats": "ashby",
       "slug": "nebuly"
+    },
+    {
+      "nome": "Kong",
+      "ats": "ashby",
+      "slug": "kong"
+    },
+    {
+      "nome": "Plancraft",
+      "ats": "ashby",
+      "slug": "plancraft"
+    },
+    {
+      "nome": "Axelera AI",
+      "ats": "ashby",
+      "slug": "axelera"
+    },
+    {
+      "nome": "Ashby",
+      "ats": "ashby",
+      "slug": "ashby"
+    },
+    {
+      "nome": "LemFi",
+      "ats": "ashby",
+      "slug": "lemfi"
+    },
+    {
+      "nome": "Netgear",
+      "ats": "ashby",
+      "slug": "netgear"
+    },
+    {
+      "nome": "Méthode",
+      "ats": "breezy",
+      "slug": "methode"
+    },
+    {
+      "nome": "IMESA",
+      "ats": "teamtailor",
+      "slug": "imesaspa"
+    },
+    {
+      "nome": "Gruppo Montenegro",
+      "ats": "teamtailor",
+      "slug": "gruppomontenegro"
+    },
+    {
+      "nome": "One Express Italia",
+      "ats": "teamtailor",
+      "slug": "oneexpressitaliaspa"
+    },
+    {
+      "nome": "Everai",
+      "ats": "ashby",
+      "slug": "everai"
+    },
+    {
+      "nome": "WellD",
+      "ats": "breezy",
+      "slug": "welld-sagl"
     }
   ]
 }
