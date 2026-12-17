@@ -4,7 +4,9 @@ on:
   schedule:
     # GitHub non garantisce l'orario dei giri programmati e a volte li salta:
     # mettiamo tre orari, il primo che parte aggiorna e gli altri si fermano subito.
-    - cron: '7 2 * * *'    # 3:07 ora italiana
+    - cron: '37 1 * * *'   # 2:37 ora italiana
+    - cron: '7 2 * * *'    # 3:07, di riserva
+    - cron: '13 3 * * *'   # 4:13, di riserva
     - cron: '41 4 * * *'   # 5:41, di riserva
     - cron: '23 6 * * *'   # 7:23, di riserva
   workflow_dispatch:
@@ -16,8 +18,9 @@ permissions:
   pages: write
   id-token: write
 
+# i push (solo pubblicazione) hanno un gruppo loro: così non tengono in coda né cancellano il giro notturno
 concurrency:
-  group: aggiorna
+  group: ${{ github.event_name == 'push' && 'pubblica' || 'aggiorna' }}
   cancel-in-progress: false
 
 jobs:
