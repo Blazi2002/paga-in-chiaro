@@ -33,3 +33,22 @@ test('JobPosting: da remoto con Italia tra i paesi ammessi', () => {
   assert.ok(n.annuncio, JSON.stringify(n));
   assert.equal(n.annuncio.modalita, 'Da remoto');
 });
+
+test('link che rimanda alla home: annuncio chiuso', async () => {
+  const { rimandaAllaHome } = await import('../scripts/fonti.mjs');
+  assert.equal(rimandaAllaHome('https://x.it/lavora/123-dev', 'https://x.it/'), true);
+  assert.equal(rimandaAllaHome('https://x.it/it/job/123', 'https://x.it/it/'), true);
+  assert.equal(rimandaAllaHome('https://x.it/it/job/123', 'https://x.it/careers'), true);
+  assert.equal(rimandaAllaHome('https://x.it/it/job/123', 'https://x.it/it/job/123?x=1'), false);
+  assert.equal(rimandaAllaHome('https://x.it/job/123', 'https://x.it/job/123-sviluppatore'), false);
+});
+
+test('link generico "Lavora con noi": scartato', async () => {
+  const { linkGenerico } = await import('../src/normalizza.js');
+  assert.equal(linkGenerico('https://x.it/lavora-con-noi'), true);
+  assert.equal(linkGenerico('https://x.it/it/careers/'), true);
+  assert.equal(linkGenerico('https://x.it/'), true);
+  assert.equal(linkGenerico('https://jobs.lever.co/octoenergy/0884a692'), false);
+  assert.equal(linkGenerico('https://x.it/lavora-con-noi?id=55'), false);
+  assert.equal(linkGenerico('https://careers.agilelab.it/jobs/7212163-customer-success-manager'), false);
+});

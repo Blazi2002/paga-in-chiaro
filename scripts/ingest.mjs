@@ -84,7 +84,7 @@ await Promise.all([...Array.from({ length: 4 }, lavoratore), bacheca]);
 const fileCache = join(root, 'data-cache/agenzie.json');
 const cache = new Map(existsSync(fileCache) ? Object.entries(JSON.parse(readFileSync(fileCache, 'utf8'))) : []);
 const { agenzie } = leggi('sources/agenzie.json');
-await Promise.all(agenzie.filter((az) => az.attiva !== false).map((az) => leggiFonte(az.nome, az.fonte === 'agenzia' || !az.fonte ? 'agenzia' : az.fonte, () => LETTORI.sitemap(az, { cache }), Number(process.env.AGENZIE_MINUTI || 40) + 10)));
+await Promise.all(agenzie.filter((az) => az.attiva !== false).map((az) => leggiFonte(az.nome, az.fonte === 'agenzia' || !az.fonte ? 'agenzia' : az.fonte, async () => (await LETTORI.sitemap(az, { cache })).map((g) => ({ ...g, controllaLink: true })), Number(process.env.AGENZIE_MINUTI || 40) + 10)));
 const oggiCache = new Date().toISOString().slice(0, 10);
 for (const [url, v] of cache) if (!v.visto || (Date.parse(oggiCache) - Date.parse(v.visto)) / 86400000 > 14) cache.delete(url);
 mkdirSync(join(root, 'data-cache'), { recursive: true });
@@ -139,9 +139,13 @@ if (existsSync(join(root, 'data/annunci-manuali.json'))) {
 }
 
 const scarti = {};
-const visti = new Set();
+const visti = new Map(); // chiave -> posizione in annunci
 const annunci = [];
 let inItalia = 0;
+// Stesso annuncio da più fonti: teniamo una sola scheda.
+// Priorità: ATS ufficiale (0) > sito dell'azienda, JobPosting o sitemap (1) > agenzia (2) > aggregatore (3).
+const ATS_UFFICIALI = new Set(['greenhouse', 'lever', 'ashby', 'workable', 'recruitee', 'smartrecruiters', 'teamtailor', 'personio', 'breezy', 'inrecruiting', 'oracle', 'successfactors', 'avature', 'amazon', 'capgemini', 'jibe']);
+const priorita = (a) => (['adzuna', 'jooble'].includes(a.fonte) ? 3 : a.tramite ? 2 : ATS_UFFICIALI.has(a.fonte) ? 0 : 1);
 for (const g of grezzi) {
   let r;
   try {
@@ -155,16 +159,26 @@ for (const g of grezzi) {
     continue;
   }
   inItalia++;
-  const chiave = `${r.annuncio.azienda}|${r.annuncio.titolo}|${r.annuncio.citta}`.toLowerCase().replace(/[^a-z0-9|]+/g, '');
-  if (visti.has(chiave)) continue;
-  visti.add(chiave);
-  annunci.push({ ...r.annuncio, _verifica: g.daVerificare === true });
+  // per le agenzie conta l'azienda cliente, se dichiarata: così l'annuncio dell'agenzia e quello dell'azienda coincidono
+  const chiave = `${r.annuncio.cliente || r.annuncio.azienda}|${r.annuncio.titolo}|${r.annuncio.citta}`.toLowerCase().replace(/[^a-z0-9|]+/g, '');
+  const nuovo = { ...r.annuncio, _verifica: g.daVerificare === true ? 'aggregatore' : g.controllaLink ? 'sitemap' : false };
+  if (visti.has(chiave)) {
+    const i = visti.get(chiave);
+    if (priorita(nuovo) < priorita(annunci[i])) annunci[i] = nuovo;
+    continue;
+  }
+  visti.set(chiave, annunci.length);
+  annunci.push(nuovo);
 }
 
 // Gli annunci letti dalle pagine carriere sono aperti per definizione: se l'azienda
 // li chiude spariscono dalla lista e quindi anche da qui. Quelli presi da aggregatori
 // li controlliamo aprendo il link originale.
-const daControllare = annunci.filter((a) => a._verifica);
+// Ogni notte controlliamo anche i link degli annunci letti dai sitemap (la pagina può essere in cache):
+// prima gli aggregatori, poi a rotazione un settimo degli annunci da sitemap, così ognuno è controllato almeno una volta a settimana.
+const giornoN = Math.floor(Date.now() / 86400000);
+const turno = (a) => [...String(a.id)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 0) % 7 === giornoN % 7;
+const daControllare = [...annunci.filter((a) => a._verifica === 'aggregatore'), ...annunci.filter((a) => a._verifica === 'sitemap' && turno(a))];
 let chiusi = 0;
 // Stesso dominio una richiesta al secondo (lo fa rete.mjs); domini diversi in parallelo; tetto di 30 minuti.
 const fineControlli = Date.now() + Number(process.env.CONTROLLI_MINUTI || 30) * 60000;

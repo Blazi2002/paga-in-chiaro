@@ -56,11 +56,25 @@ export function remotoAperto(luogo, testo = '') {
   return null;
 }
 
+// "Candidati" deve portare alla pagina dell'annuncio, non alla home o a "Lavora con noi"
+export function linkGenerico(url) {
+  try {
+    const u = new URL(url);
+    const parti = u.pathname.split('/').filter(Boolean);
+    if (u.search.length > 1) return false; // ?gh_jid=…, ?id=…: indica l'annuncio
+    if (parti.length === 0) return true;
+    return parti.length <= 2 && parti.every((p) => /^([a-z]{2}(-[a-z]{2})?|careers?|carriere|jobs?|lavora-con-noi|lavora_con_noi|work-with-us|join-us|opportunita|posizioni-aperte|offerte-di-lavoro|home)(\.html?)?$/i.test(p));
+  } catch {
+    return false; // indirizzo non valido: ci pensa il controllo dei dati mancanti
+  }
+}
+
 export function normalizza(grezzo) {
   // il testo può arrivare dalla cache con entità HTML non ancora decodificate
   const g = { ...grezzo, titolo: grezzo.titolo && entita(String(grezzo.titolo)) };
   const testo = pulisciDatiPersonali(entita(String(g.testo || '')));
   if (!g.titolo || !g.url) return { scarto: 'dati mancanti' };
+  if (linkGenerico(g.url)) return { scarto: 'link generico (non porta all\u2019annuncio)' };
   const remoto = remotoAperto(String(g.luogo || ''), testo);
   if (remoto === 'escluso') return { scarto: 'remoto non aperto all\'Italia' };
   if (!inItalia(g.luogo) && !remoto) return { scarto: 'fuori Italia' };

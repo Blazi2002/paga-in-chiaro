@@ -265,10 +265,24 @@ export async function adzuna({ appId, appKey, ricerche = [{ pagine: 5 }], maxChi
 
 // Controlla che il link di un annuncio risponda ancora. Torna false solo se
 // la pagina dice chiaramente che non esiste più (404 o 410).
+// L'annuncio rimanda alla home o a una pagina generica del sito (es. /it/ o /careers): è chiuso
+export function rimandaAllaHome(originale, finale) {
+  if (!finale || finale === originale) return false;
+  try {
+    const o = new URL(originale);
+    const f = new URL(finale);
+    const prof = (u) => u.pathname.split('/').filter(Boolean).length;
+    if (prof(o) < 2) return false;
+    return prof(f) === 0 || (prof(f) === 1 && /^\/?([a-z]{2}(-[a-z]{2})?|careers?|carriere|jobs|lavora-con-noi|home)\/?$/i.test(f.pathname));
+  } catch {
+    return false;
+  }
+}
 export async function linkAperto(url) {
   try {
     const res = await richiesta(url, { ms: 12000, accetta: 'text/html,*/*' });
     if (res.status === 404 || res.status === 410) return false;
+    if (rimandaAllaHome(url, res.url)) return false;
     if (res.ok) {
       const t = (await res.text()).slice(0, 200000).toLowerCase();
       if (/(annuncio|offerta|posizione) (non è più disponibile|scadut|chius)|job (is )?no longer available|this job has expired|position (has been )?(filled|closed)/.test(t)) return false;
