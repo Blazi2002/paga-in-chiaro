@@ -1,0 +1,106 @@
+{
+ "fonti": [
+  {
+   "nome": "Exprivia | exprivia.intervieweb.it/exprivia",
+   "ats": "inrecruiting",
+   "host": "exprivia.intervieweb.it",
+   "slug": "exprivia"
+  },
+  {
+   "nome": "Exprivia | zinrec/exprivia",
+   "ats": "inrecruiting",
+   "slug": "exprivia"
+  },
+  {
+   "nome": "Lutech | lutech.intervieweb.it/lutech",
+   "ats": "inrecruiting",
+   "host": "lutech.intervieweb.it",
+   "slug": "lutech"
+  },
+  {
+   "nome": "Lutech | zinrec/lutech",
+   "ats": "inrecruiting",
+   "slug": "lutech"
+  },
+  {
+   "nome": "Mediobanca | mediobanca.intervieweb.it/mediobanca",
+   "ats": "inrecruiting",
+   "host": "mediobanca.intervieweb.it",
+   "slug": "mediobanca"
+  },
+  {
+   "nome": "Mediobanca | zinrec/mediobanca",
+   "ats": "inrecruiting",
+   "slug": "mediobanca"
+  },
+  {
+   "nome": "Banco BPM | gruppobancobpm.intervieweb.it/gruppobancobpm",
+   "ats": "inrecruiting",
+   "host": "gruppobancobpm.intervieweb.it",
+   "slug": "gruppobancobpm"
+  },
+  {
+   "nome": "Banco BPM | zinrec/gruppobancobpm",
+   "ats": "inrecruiting",
+   "slug": "gruppobancobpm"
+  },
+  {
+   "nome": "Banco BPM | gruppobancobpm.intervieweb.it/bancobpm",
+   "ats": "inrecruiting",
+   "host": "gruppobancobpm.intervieweb.it",
+   "slug": "bancobpm"
+  },
+  {
+   "nome": "Banco BPM | zinrec/bancobpm",
+   "ats": "inrecruiting",
+   "slug": "bancobpm"
+  },
+  {
+   "nome": "Ansaldo Energia | inrecruiting.intervieweb.it/ansaldoenergia",
+   "ats": "inrecruiting",
+   "host": "inrecruiting.intervieweb.it",
+   "slug": "ansaldoenergia"
+  },
+  {
+   "nome": "Ansaldo Energia | zinrec/ansaldoenergia",
+   "ats": "inrecruiting",
+   "slug": "ansaldoenergia"
+  },
+  {
+   "nome": "BPER | BPER-Lavora-Con-Noi",
+   "ats": "oracle",
+   "host": "fa-ewnv-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "BPER-Lavora-Con-Noi"
+  },
+  {
+   "nome": "Reale Mutua | Reale-Group",
+   "ats": "oracle",
+   "host": "hcqt.fa.em2.oraclecloud.com",
+   "site": "Reale-Group"
+  },
+  {
+   "nome": "Expleo | Expleo",
+   "ats": "oracle",
+   "host": "iacfgs.fa.ocs.oraclecloud.com",
+   "site": "Expleo"
+  },
+  {
+   "nome": "BPER | CX_1",
+   "ats": "oracle",
+   "host": "fa-ewnv-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX_1"
+  },
+  {
+   "nome": "Reale Mutua | CX_1",
+   "ats": "oracle",
+   "host": "hcqt.fa.em2.oraclecloud.com",
+   "site": "CX_1"
+  },
+  {
+   "nome": "Expleo | CX_1",
+   "ats": "oracle",
+   "host": "iacfgs.fa.ocs.oraclecloud.com",
+   "site": "CX_1"
+  }
+ ]
+}
