@@ -14,6 +14,9 @@ on:
       salva:
         description: Salva registro e censimento nel repository (si/no)
         default: 'si'
+      categoria:
+        description: Solo le aziende di queste sezioni di censimento.txt (espressione regolare), vuoto = tutte
+        default: ''
 permissions:
   contents: write
 concurrency:
@@ -22,7 +25,7 @@ concurrency:
 jobs:
   censimento:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -32,6 +35,7 @@ jobs:
         env:
           CENSIMENTO_MINUTI: ${{ inputs.minuti }}
           CENSIMENTO_DETTAGLI: ${{ inputs.dettagli == 'si' && '1' || '' }}
+          CENSIMENTO_CATEGORIA: ${{ inputs.categoria }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:

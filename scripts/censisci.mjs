@@ -419,7 +419,8 @@ async function controllaCollegata(az) {
 // --- Giro
 const collegate = elencoCollegate();
 const giaDentro = new Set(collegate.map((a) => chiave(a.nome)));
-const lista = [...collegate, ...elencoBloccate(), ...elencoDaTesto().filter((a) => !giaDentro.has(chiave(a.nome)))].filter((a) => !solo || solo.has(a.nome.toLowerCase()));
+const lista = [...collegate, ...elencoBloccate(), ...elencoDaTesto().filter((a) => !giaDentro.has(chiave(a.nome)))].filter((a) => !solo || solo.has(a.nome.toLowerCase()))
+  .filter((a) => !process.env.CENSIMENTO_CATEGORIA || new RegExp(process.env.CENSIMENTO_CATEGORIA, 'i').test(a.categoria || ''));
 const fileOut = 'data/censimento.json';
 // anche un giro parziale (solo alcune aziende) si unisce ai risultati precedenti: non li cancella
 const precedenti = existsSync(fileOut) ? leggi(fileOut).aziende || [] : [];
