@@ -246,6 +246,41 @@
       "nome": "Old Wild West",
       "ats": "teamtailor",
       "url": "https://lavoraconnoi.cigierre.com"
+    },
+    {
+      "nome": "Airbnb",
+      "ats": "greenhouse",
+      "slug": "airbnb"
+    },
+    {
+      "nome": "Neo4j",
+      "ats": "greenhouse",
+      "slug": "neo4j"
+    },
+    {
+      "nome": "GetYourGuide",
+      "ats": "ashby",
+      "slug": "getyourguide"
+    },
+    {
+      "nome": "Sysdig",
+      "ats": "lever",
+      "slug": "sysdig"
+    },
+    {
+      "nome": "WeRoad",
+      "ats": "teamtailor",
+      "slug": "weroad"
+    },
+    {
+      "nome": "Docker",
+      "ats": "ashby",
+      "slug": "docker"
+    },
+    {
+      "nome": "Hostinger",
+      "ats": "ashby",
+      "slug": "hostinger"
     }
   ]
 }
