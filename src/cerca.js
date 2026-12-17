@@ -47,7 +47,7 @@ const nomeFonte = (f) => ({ agenzia: 'sito dell’agenzia per il lavoro', adzuna
 
 function scheda(a, conSettore = false) {
   const c = cifraGrande(a);
-  const dove = a.citta ? `${a.citta}${a.provincia ? ` (${a.provincia})` : ''}` : a.regione || (a.modalita === 'Da remoto' ? 'Italia' : null);
+  const dove = a.citta ? `${a.citta}${a.provincia ? ` (${a.provincia})` : ''}` : a.regione || (a.modalita === 'Da remoto' ? 'Italia (remoto)' : null);
   const meta = [dove, a.modalita.toLowerCase(), a.contratto?.toLowerCase(), a.partTime ? 'part-time' : null].filter(Boolean).join(', ');
   const ben = a.benefit.slice(0, 4).map((b) => `<li>${esc(b)}</li>`).join('') + (a.benefit.length > 4 ? `<li class="piu">+${a.benefit.length - 4}</li>` : '');
   const segnali = [];

@@ -165,3 +165,20 @@ test('controlli notturni: fonti bloccate e crollate', async () => {
   assert.deepEqual(r.crollate.map((f) => f.nome), ['A', 'B']);
   assert.deepEqual(r.bloccate, [{ nome: 'B', motivo: 'x.it: HTTP 429' }]);
 });
+
+test('lavori da remoto: solo se aperti a chi vive in Italia, stipendio in euro', () => {
+  const base = { fonte: 'greenhouse', titolo: 'Backend Engineer', azienda: 'Acme', url: 'https://x.io/1' };
+  const r1 = normalizza({ ...base, idEsterno: 'r1', luogo: 'Remote - Italy', testo: 'Salary range: €50,000 – €60,000 gross per year.' }).annuncio;
+  assert.deepEqual([r1.luogo, r1.modalita, r1.citta], ['Italia (remoto)', 'Da remoto', null]);
+  const r2 = normalizza({ ...base, idEsterno: 'r2', luogo: 'Remote, EMEA', testo: 'You can work remotely from Spain, Portugal, Italy or Greece. Salary €45,000-€55,000 per year.' }).annuncio;
+  assert.equal(r2.modalita, 'Da remoto');
+  assert.equal(normalizza({ ...base, idEsterno: 'r3', luogo: 'Remote, Europe', testo: 'You must be based in Germany. Salary €50,000-€60,000.' }).scarto, "remoto non aperto all'Italia");
+  assert.equal(normalizza({ ...base, idEsterno: 'r4', luogo: 'Remote, EMEA', testo: 'Join our distributed team. Salary €50,000-€60,000.' }).scarto, 'fuori Italia');
+  assert.equal(normalizza({ ...base, idEsterno: 'r5', luogo: 'Remote - Europe (CET)', testo: 'Salary $90,000 - $110,000 per year.' }).scarto, 'senza RAL');
+  assert.equal(normalizza({ ...base, idEsterno: 'r6', luogo: 'Remote - Europe (CET)', testo: 'Salary $90,000 - $110,000 (EUR 80.000 - 95.000) per year.' }).annuncio.ral.da, 80000);
+});
+
+test('annuncio in Italia con "remote" nel luogo e "must be based in Milan" resta valido', () => {
+  const r = normalizza({ fonte: 'greenhouse', idEsterno: 'm1', titolo: 'Data Analyst', azienda: 'Acme', url: 'u', luogo: 'Milano, Remote', testo: 'You must be based in Milan. RAL 40.000 - 45.000 €' });
+  assert.ok(r.annuncio, JSON.stringify(r));
+});

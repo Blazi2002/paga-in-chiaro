@@ -34,12 +34,36 @@ export function pulisciDatiPersonali(t) {
     .replace(/\b([Rr]eferente|[Rr]ecruiter|[Rr]iferimento|[Cc]ontatt(?:are|a|o)|[Rr]ivolgersi a|[Cc]hiedere di|[Rr]ef\.)\s*:?\s*(?:il |la |dott\.?(?:ssa)? |sig\.?(?:ra)? )?[A-ZÀ-Ù][a-zà-ù]+(?:\s+[A-ZÀ-Ù][a-zà-ù]+){0,2}/g, '$1 [nome]');
 }
 
+// Lavori da remoto: li teniamo solo se il luogo dice Italia, oppure un'area che la include
+// (Europe/EU/EMEA con l'Italia tra i paesi ammessi, o il fuso CET), e se il testo non chiede di vivere altrove.
+const REMOTO = /\bremote\b|\bremoto\b|anywhere|work from home|full[- ]?remote|telelavoro/i;
+const ITALIA = /\bital(?:y|ia|ie|ien)\b/i;
+const ALTROVE = /(?:must|need to|required to|have to|should) (?:be )?(?:currently )?(?:based|located|living|resident|reside) in (?:the )?([^.;\n]{2,60})|(?:only|exclusively) (?:open to |considering )?(?:candidates|applicants|people|those) (?:who are )?(?:based|located|living|resident) in (?:the )?([^.;\n]{2,60})|(?:valid )?right to work in (?:the )?([^.;\n]{2,40})/i;
+export function remotoAperto(luogo, testo = '') {
+  if (!REMOTO.test(luogo) && !/^\s*(?:europe|emea|eu)\b/i.test(luogo)) return null;
+  const m = String(testo).match(ALTROVE);
+  const dove = m && (m[1] || m[2] || m[3]);
+  if (dove && !inItalia(luogo) && !inItalia(dove) && !/europe|\beu\b|emea|anywhere|\bcet\b/i.test(dove)) return 'escluso';
+  if (ITALIA.test(luogo) || /\bcet\b|central europe(?:an)? time/i.test(luogo)) return 'Italia (remoto)';
+  if (/\beurope|\beu\b|emea|european union/i.test(luogo) || REMOTO.test(luogo)) {
+    // l'Italia deve comparire tra i paesi ammessi
+    const t = String(testo);
+    for (const x of t.matchAll(new RegExp(ITALIA.source, 'gi'))) {
+      const intorno = t.slice(Math.max(0, x.index - 140), x.index + 80);
+      if (/remote|remoto|countr|paesi|based|locat|hire|hiring|resident|work from|eligible|time ?zone/i.test(intorno)) return 'Italia (remoto)';
+    }
+  }
+  return null;
+}
+
 export function normalizza(grezzo) {
   // il testo può arrivare dalla cache con entità HTML non ancora decodificate
   const g = { ...grezzo, titolo: grezzo.titolo && entita(String(grezzo.titolo)) };
   const testo = pulisciDatiPersonali(entita(String(g.testo || '')));
   if (!g.titolo || !g.url) return { scarto: 'dati mancanti' };
-  if (!inItalia(g.luogo)) return { scarto: 'fuori Italia' };
+  const remoto = remotoAperto(String(g.luogo || ''), testo);
+  if (remoto === 'escluso') return { scarto: 'remoto non aperto all\'Italia' };
+  if (!inItalia(g.luogo) && !remoto) return { scarto: 'fuori Italia' };
   if (ESCLUSE.test(`${g.azienda || ''} ${g.titolo || ''}`) || ESCLUSE.test(testo.slice(0, 1500))) return { scarto: 'azienda esclusa' };
   if (/\b(offerta|annuncio|posizione) (di )?(prova|test)\b|^(test|prova)$/i.test(g.titolo.trim())) return { scarto: 'annuncio di prova' };
 
@@ -81,8 +105,8 @@ export function normalizza(grezzo) {
       citta: posto?.comune ?? null,
       provincia: posto?.sigla ?? null,
       regione: posto?.regione ?? null,
-      luogo: g.luogo,
-      modalita: trovaModalita(tutto, { remoto: g.remoto, ibrido: g.ibrido }),
+      luogo: remoto && !posto?.comune ? 'Italia (remoto)' : g.luogo,
+      modalita: remoto ? 'Da remoto' : trovaModalita(tutto, { remoto: g.remoto, ibrido: g.ibrido }),
       contratto: trovaContratto(tutto),
       partTime: /part[\s-]?time/i.test(tutto) || Boolean(a.orario?.partTime),
       area: trovaSettore(g.titolo, testo),
