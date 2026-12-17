@@ -336,18 +336,23 @@ const campo = (xml, tag) => {
   return m ? m[1].replace(/^<!\[CDATA\[([\s\S]*)\]\]>$/, '$1').trim() : '';
 };
 
+// <tt:locations> contiene altri tag: se ne prendono solo i testi (prima finiva nel luogo anche "<tt:location>")
+export function luogoTeamtailor(it) {
+  const luoghi = [...it.matchAll(/<tt:(?:city|country|name|address)[^>]*>([^<]*)<\/tt:[a-z]+>/g)].map((m) => m[1]);
+  return [...new Set((luoghi.length ? luoghi : [campo(it, 'tt:location')]).map((x) => htmlInTesto(x.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim()).filter(Boolean))].join(' | ');
+}
+
 // --- Teamtailor (feed RSS pubblico della pagina carriere)
 export async function teamtailor(az) {
   const base = az.url || `https://${az.slug}.teamtailor.com`;
   const xml = await getTesto(`${base.replace(/\/$/, '')}/jobs.rss`);
   return blocchi(xml, 'item').map((it) => {
-    const luoghi = [...it.matchAll(/<tt:(?:city|country|name|address)[^>]*>([^<]*)<\/tt:[a-z]+>/g)].map((m) => m[1]);
     return {
       fonte: 'teamtailor',
       idEsterno: campo(it, 'guid') || campo(it, 'link'),
       titolo: htmlInTesto(campo(it, 'title')),
       azienda: az.nome,
-      luogo: [...luoghi, campo(it, 'tt:location')].filter(Boolean).join(' | '),
+      luogo: luogoTeamtailor(it),
       testo: htmlInTesto(campo(it, 'description')),
       url: campo(it, 'link'),
       pubblicato: campo(it, 'pubDate') ? new Date(campo(it, 'pubDate')).toISOString() : null,

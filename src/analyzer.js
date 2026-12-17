@@ -204,7 +204,7 @@ function trovaOrario(testo) {
 
 export function analizza(testoGrezzo) {
   // sostituzioni a parità di lunghezza: le posizioni restano valide sul testo originale
-  const testo = String(testoGrezzo || '').replace(/ /g, ' ').replace(/[’‘`´]/g, "'").replace(/€\./g, '€ ').replace(/\b(\d{1,2}), (\d{2}) ?(€|euro)/gi, '$1,$2 $3').replace(/\b(\d{1,3}\.\d{3})0(?=\s*(?:€|euro|eur\b|-|–|—))/gi, '$1 ').replace(/\b(\d{1,3}) mila\b/gi, (m, n) => `${n}k`.padEnd(m.length, ' '))
+  const testo = String(testoGrezzo || '').replace(/ /g, ' ').replace(/[’‘`´]/g, "'").replace(/€\./g, '€ ').replace(/\b(\d{1,2}), (\d{2}) ?(€|euro)/gi, '$1,$2 $3').replace(/\b(\d{1,3}\.\d{3})0(?=\s*(?:€|euro|eur\b|-|–|—))/gi, '$1 ').replace(/\b(\d{1,3})'(\d{3})\b/g, '$1.$2').replace(/\b(\d{1,3}) mila\b/gi, (m, n) => `${n}k`.padEnd(m.length, ' '))
     // indirizzi web ed email: i numeri dentro ("…/rs/503-FAP-074/…") non sono cifre
     .replace(/\bhttps?:\/\/\S+|\bwww\.\S+|\S+@\S+\.\w+/gi, (m) => ' '.repeat(m.length));
   const motivi = [];
