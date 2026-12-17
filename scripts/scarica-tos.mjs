@@ -23,6 +23,7 @@ const FINE = Date.now() + Number(minutiArg || 150) * 60000;
 const LEGALE = /termini|condizioni|terms|legal|note-legali|disclaimer|conditions|avvertenze|imprint|impressum|privacy|aviso|mentions/i;
 const CARRIERE = /carrier|careers?\b|lavora-con-noi|lavora con noi|work-with-us|join-us|jobs?\b|opportunit/i;
 const PERCORSI = ['/terms', '/terms-of-use', '/terms-and-conditions', '/legal', '/legal-notice', '/note-legali', '/termini-e-condizioni', '/condizioni-di-utilizzo', '/termini-di-utilizzo', '/disclaimer', '/privacy-policy', '/it/note-legali', '/it/termini-e-condizioni', '/en/terms', '/en/legal'];
+const ESTERNI_NO = /greenhouse|lever\.co|ashbyhq|teamtailor|breezy|recruitee|personio|linkedin|facebook|instagram|twitter|x\.com|youtube|tiktok|glassdoor|indeed|google|gstatic|cloudflare|cookiebot|onetrust|iubenda|apple\.com|microsoft|w3\.org|schema\.org|jsdelivr|unpkg|amazonaws|hubspot|typeform|vimeo|wistia|calendly|cookielaw|trustarc|recaptcha/i;
 const testo = (html) => htmlInTesto(String(html).replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<noscript[\s\S]*?<\/noscript>/gi, ' ')).replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
 const mescola = (l) => l.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 const slugFile = (s) => String(s).toLowerCase().replace(/[^a-z0-9._-]+/g, '-').slice(0, 80);
@@ -74,12 +75,42 @@ for (const c of elenco) {
   const store = {};
   await contesto.run(store, async () => {
     // 1) pagina ATS: identità
-    const b = paginaBacheca(c);
+    // Greenhouse: la pagina HTML delle bacheche (job-boards.greenhouse.io) ci ha già risposto 429: non la apriamo,
+    // usiamo solo l'API ufficiale (boards-api), che ha lo stesso testo degli annunci.
+    const b = c.ats === 'greenhouse' ? null : paginaBacheca(c);
+    if (/greenhouse\.(com|io)|lever\.co|ashbyhq|teamtailor|breezy|recruitee|personio/i.test(note.sito)) note.sito = '';
     if (b) {
       const p = await pagina(b, note);
-      if (p) { salva(cartella, 'ats.txt', p.url, p.html, `Link esterni: ${[...new Set(link(p.html, p.url).map((l) => new URL(l.url).host))].filter((h) => !/greenhouse|lever|ashby|teamtailor|breezy|recruitee|personio/.test(h)).slice(0, 15).join(', ')}\n`); note.ats_pagina = p.url; }
+      if (p) {
+        const esterni = [...new Set(link(p.html, p.url).map((l) => new URL(l.url).host.replace(/^www\./, '')))].filter((h) => !ESTERNI_NO.test(h));
+        salva(cartella, 'ats.txt', p.url, p.html, `Link esterni: ${esterni.slice(0, 15).join(', ')}\n`);
+        note.ats_pagina = p.url;
+        if (!note.sito) note.sito = (p.html.match(/"publicWebsite"\s*:\s*"([^"]+)"/) || [])[1] || esterni[0] || '';
+      }
     }
-    // 2) sito dell'azienda: home, pagine legali, pagina carriere
+    // 3) 10 annunci con RAL: pagina originale e controllo della cifra
+    try {
+      const lista = await LETTORI[c.ats]({ nome: c.nome, slug: c.slug, eu: c.eu, dominio: c.dominio }, { maxDettagli: 60 });
+      const conRal = [];
+      for (const g of lista) { const r = normalizza(g); if (r.annuncio) conRal.push({ ...r.annuncio, _testo: g.testo || '' }); }
+      // sito dell'azienda dagli indirizzi degli annunci (es. azienda.com/careers?gh_jid=…), se non l'abbiamo
+      if (!note.sito) note.sito = conRal.map((a) => { try { return new URL(a.url).host.replace(/^www\./, ''); } catch { return ''; } }).find((h) => h && !ESTERNI_NO.test(h)) || '';
+      note.annunciLetti = lista.length;
+      note.conRal = conRal.length;
+      let i = 0;
+      for (const a of mescola(conRal).slice(0, 10)) {
+        const suGreenhouse = /(^|\.)greenhouse\.io$/.test(new URL(a.url).host);
+        const p = suGreenhouse ? { url: a.url, html: a._testo.replace(/\n/g, '<br>'), api: true } : await pagina(a.url, note);
+        const t = p ? testo(p.html) : '';
+        const numeri = numeriNelTesto(t);
+        const ok = Boolean(t) && presente(a.ral.da, numeri) && presente(a.ral.a, numeri);
+        if (p) salva(cartella, `annuncio-${++i}.txt`, p.url, p.html, `Titolo: ${a.titolo}\nCifra letta: ${a.ral.da ?? ''}-${a.ral.a ?? ''} ${a.ral.periodo} (${a.ral.dichiarata})\nFrase: ${a.dove || ''}\nCifra trovata nella pagina: ${ok ? 'sì' : 'NO, controllare a mano'}\n${p.api ? 'Testo: API ufficiale Greenhouse (boards-api), lo stesso della pagina dell\'annuncio\n' : ''}`);
+        note.annunci.push({ titolo: a.titolo, url: a.url, citta: a.citta, area: a.area, cifra: `${a.ral.da ?? ''}-${a.ral.a ?? ''} ${a.ral.periodo}`, dove: (a.dove || '').slice(0, 200), trovata: ok, pagina: Boolean(p) });
+      }
+    } catch (e) {
+      note.erroreAnnunci = String(e.message).slice(0, 120);
+    }
+    // 3b) sito dell'azienda (dopo gli annunci: a volte il sito si ricava dai loro indirizzi): home, pagine legali, pagina carriere
     if (note.sito) {
       const dom = note.sito.replace(/^https?:\/\//, '').replace(/\/.*$/, '').replace(/^www\./, '');
       let home = await pagina(`https://www.${dom}/`, note) || await pagina(`https://${dom}/`, note);
@@ -112,25 +143,6 @@ for (const c of elenco) {
         const car = tutti.find((l) => CARRIERE.test(`${l.url} ${l.testo}`));
         if (car) { const p = await pagina(car.url, note); if (p) { salva(cartella, 'carriere.txt', p.url, p.html); note.carriere = p.url; } }
       }
-    }
-    // 3) 10 annunci con RAL: pagina originale e controllo della cifra
-    try {
-      const lista = await LETTORI[c.ats]({ nome: c.nome, slug: c.slug, eu: c.eu, dominio: c.dominio }, { maxDettagli: 60 });
-      const conRal = [];
-      for (const g of lista) { const r = normalizza(g); if (r.annuncio) conRal.push(r.annuncio); }
-      note.annunciLetti = lista.length;
-      note.conRal = conRal.length;
-      let i = 0;
-      for (const a of mescola(conRal).slice(0, 10)) {
-        const p = await pagina(a.url, note);
-        const t = p ? testo(p.html) : '';
-        const numeri = numeriNelTesto(t);
-        const ok = Boolean(t) && presente(a.ral.da, numeri) && presente(a.ral.a, numeri);
-        if (p) salva(cartella, `annuncio-${++i}.txt`, p.url, p.html, `Titolo: ${a.titolo}\nCifra letta: ${a.ral.da ?? ''}-${a.ral.a ?? ''} ${a.ral.periodo} (${a.ral.dichiarata})\nFrase: ${a.dove || ''}\nCifra trovata nella pagina: ${ok ? 'sì' : 'NO, controllare a mano'}\n`);
-        note.annunci.push({ titolo: a.titolo, url: a.url, citta: a.citta, area: a.area, cifra: `${a.ral.da ?? ''}-${a.ral.a ?? ''} ${a.ral.periodo}`, dove: (a.dove || '').slice(0, 200), trovata: ok, pagina: Boolean(p) });
-      }
-    } catch (e) {
-      note.erroreAnnunci = String(e.message).slice(0, 120);
     }
   });
   note.bloccata = store.bloccata || null;

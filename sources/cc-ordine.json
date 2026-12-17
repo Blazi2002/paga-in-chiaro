@@ -1,0 +1,727 @@
+{
+ "nota": "Aziende scoperte con Common Crawl, in ordine: prima Enpal, Objectway, Jensen Hughes (elenco di Christian; Satispay, Prima, Deliveroo e MioDottore sono già collegate, Alan e The Flex oggi non hanno annunci italiani con RAL validi), poi per annunci qualificati con RAL; in fondo le aziende con annunci poco qualificati (promoter, babysitter, ristorazione, assistenza).",
+ "fonti": [
+  {
+   "nome": "enpal",
+   "ats": "ashby",
+   "slug": "enpal",
+   "sito": "www.enpal.com",
+   "qualificati": 7,
+   "ral": 8
+  },
+  {
+   "nome": "objectway",
+   "ats": "lever",
+   "slug": "objectway",
+   "eu": true,
+   "sito": "objectway.com",
+   "qualificati": 10,
+   "ral": 10
+  },
+  {
+   "nome": "Jensen Hughes",
+   "ats": "greenhouse",
+   "slug": "jensenhughes",
+   "sito": "",
+   "qualificati": 11,
+   "ral": 12
+  },
+  {
+   "nome": "tailorfox",
+   "ats": "teamtailor",
+   "slug": "tailorfox",
+   "sito": "",
+   "qualificati": 50,
+   "ral": 68
+  },
+  {
+   "nome": "studiosantagostino-1746448557",
+   "ats": "teamtailor",
+   "slug": "studiosantagostino-1746448557",
+   "sito": "sastudiosantagostino.com",
+   "qualificati": 15,
+   "ral": 27
+  },
+  {
+   "nome": "sibill",
+   "ats": "ashby",
+   "slug": "sibill",
+   "sito": "sibill.com",
+   "qualificati": 11,
+   "ral": 12
+  },
+  {
+   "nome": "tsgitalia",
+   "ats": "teamtailor",
+   "slug": "tsgitalia",
+   "sito": "tsg-solutions.com",
+   "qualificati": 9,
+   "ral": 33
+  },
+  {
+   "nome": "Kodland",
+   "ats": "recruitee",
+   "slug": "kodland",
+   "sito": "",
+   "qualificati": 9,
+   "ral": 9
+  },
+  {
+   "nome": "unobravointernational",
+   "ats": "teamtailor",
+   "slug": "unobravointernational",
+   "sito": "unobravo.com",
+   "qualificati": 8,
+   "ral": 9
+  },
+  {
+   "nome": "kong",
+   "ats": "ashby",
+   "slug": "kong",
+   "sito": "konghq.com",
+   "qualificati": 8,
+   "ral": 8
+  },
+  {
+   "nome": "Capco",
+   "ats": "greenhouse",
+   "slug": "capco",
+   "sito": "",
+   "qualificati": 7,
+   "ral": 7
+  },
+  {
+   "nome": "Deerns Groep BV",
+   "ats": "recruitee",
+   "slug": "jobsdeerns",
+   "sito": "deerns.com",
+   "qualificati": 7,
+   "ral": 7
+  },
+  {
+   "nome": "cirrus",
+   "ats": "lever",
+   "slug": "cirrus",
+   "eu": true,
+   "sito": "cirrus.com",
+   "qualificati": 6,
+   "ral": 6
+  },
+  {
+   "nome": "Wrike",
+   "ats": "greenhouse",
+   "slug": "wrike",
+   "sito": "",
+   "qualificati": 6,
+   "ral": 6
+  },
+  {
+   "nome": "imesaspa",
+   "ats": "teamtailor",
+   "slug": "imesaspa",
+   "sito": "imesaspa.com",
+   "qualificati": 5,
+   "ral": 7
+  },
+  {
+   "nome": "Shopfully",
+   "ats": "greenhouse",
+   "slug": "shopfully",
+   "sito": "",
+   "qualificati": 4,
+   "ral": 6
+  },
+  {
+   "nome": "lipariconsulting",
+   "ats": "teamtailor",
+   "slug": "lipariconsulting",
+   "sito": "lipariconsulting.com",
+   "qualificati": 4,
+   "ral": 4
+  },
+  {
+   "nome": "InterSystems",
+   "ats": "greenhouse",
+   "slug": "intersystems",
+   "sito": "",
+   "qualificati": 4,
+   "ral": 4
+  },
+  {
+   "nome": "G-P",
+   "ats": "greenhouse",
+   "slug": "globalizationpartners",
+   "sito": "",
+   "qualificati": 4,
+   "ral": 4
+  },
+  {
+   "nome": "axelera",
+   "ats": "ashby",
+   "slug": "axelera",
+   "sito": "www.axelera.ai",
+   "qualificati": 4,
+   "ral": 4
+  },
+  {
+   "nome": "FAAC Technologies",
+   "ats": "breezy",
+   "slug": "faac-group",
+   "sito": "faactechnologies.com",
+   "qualificati": 3,
+   "ral": 3
+  },
+  {
+   "nome": "foxelligroup",
+   "ats": "ashby",
+   "slug": "foxelligroup",
+   "sito": "www.foxelligroup.com",
+   "qualificati": 3,
+   "ral": 3
+  },
+  {
+   "nome": "legora",
+   "ats": "ashby",
+   "slug": "legora",
+   "sito": "legora.com",
+   "qualificati": 3,
+   "ral": 3
+  },
+  {
+   "nome": "dandy",
+   "ats": "ashby",
+   "slug": "dandy",
+   "sito": "www.meetdandy.com",
+   "qualificati": 3,
+   "ral": 3
+  },
+  {
+   "nome": "wspitaly",
+   "ats": "teamtailor",
+   "slug": "wspitaly",
+   "sito": "beruf.wsp.com",
+   "qualificati": 3,
+   "ral": 3
+  },
+  {
+   "nome": "CentralReach",
+   "ats": "greenhouse",
+   "slug": "centralreach",
+   "sito": "",
+   "qualificati": 3,
+   "ral": 3
+  },
+  {
+   "nome": "everai",
+   "ats": "ashby",
+   "slug": "everai",
+   "sito": "www.everai.ai",
+   "qualificati": 2,
+   "ral": 3
+  },
+  {
+   "nome": "gruppomontenegro",
+   "ats": "teamtailor",
+   "slug": "gruppomontenegro",
+   "sito": "gruppomontenegro.com",
+   "qualificati": 2,
+   "ral": 3
+  },
+  {
+   "nome": "Méthode Srl",
+   "ats": "breezy",
+   "slug": "methode",
+   "sito": "methode.it",
+   "qualificati": 2,
+   "ral": 3
+  },
+  {
+   "nome": "ashby",
+   "ats": "ashby",
+   "slug": "ashby",
+   "sito": "www.ashbyhq.com",
+   "qualificati": 2,
+   "ral": 2
+  },
+  {
+   "nome": "TransPerfect",
+   "ats": "recruitee",
+   "slug": "transperfect",
+   "sito": "",
+   "qualificati": 2,
+   "ral": 2
+  },
+  {
+   "nome": "eightsleep",
+   "ats": "ashby",
+   "slug": "eightsleep",
+   "sito": "www.eightsleep.com",
+   "qualificati": 2,
+   "ral": 2
+  },
+  {
+   "nome": "winid",
+   "ats": "teamtailor",
+   "slug": "winid",
+   "sito": "",
+   "qualificati": 2,
+   "ral": 2
+  },
+  {
+   "nome": "curri",
+   "ats": "ashby",
+   "slug": "curri",
+   "sito": "www.curri.com",
+   "qualificati": 2,
+   "ral": 2
+  },
+  {
+   "nome": "reedsy",
+   "ats": "ashby",
+   "slug": "reedsy",
+   "sito": "reedsy.com",
+   "qualificati": 2,
+   "ral": 2
+  },
+  {
+   "nome": "compriai",
+   "ats": "teamtailor",
+   "slug": "compriai",
+   "sito": "compri.ai",
+   "qualificati": 2,
+   "ral": 2
+  },
+  {
+   "nome": "brumbrumspa",
+   "ats": "teamtailor",
+   "slug": "brumbrumspa",
+   "sito": "brumbrum.it",
+   "qualificati": 1,
+   "ral": 4
+  },
+  {
+   "nome": "Catawiki",
+   "ats": "greenhouse",
+   "slug": "catawiki",
+   "sito": "catawiki.com",
+   "qualificati": 1,
+   "ral": 2
+  },
+  {
+   "nome": "hawkeyeinnovations",
+   "ats": "ashby",
+   "slug": "hawkeyeinnovations",
+   "sito": "www.hawkeyeinnovations.com",
+   "qualificati": 1,
+   "ral": 2
+  },
+  {
+   "nome": "belenergiaspa-1732013934",
+   "ats": "teamtailor",
+   "slug": "belenergiaspa-1732013934",
+   "sito": "belenergia.com",
+   "qualificati": 1,
+   "ral": 2
+  },
+  {
+   "nome": "plasmidsaurus",
+   "ats": "ashby",
+   "slug": "plasmidsaurus",
+   "sito": "plasmidsaurus.com",
+   "qualificati": 1,
+   "ral": 2
+  },
+  {
+   "nome": "SumUp",
+   "ats": "greenhouse",
+   "slug": "sumup",
+   "sito": "sumup.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "camunda",
+   "ats": "ashby",
+   "slug": "camunda",
+   "sito": "camunda.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "harvey",
+   "ats": "ashby",
+   "slug": "harvey",
+   "sito": "www.harvey.ai",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "lemfi",
+   "ats": "ashby",
+   "slug": "lemfi",
+   "sito": "lemfi.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "birnpartners",
+   "ats": "teamtailor",
+   "slug": "birnpartners",
+   "sito": "birn-partners.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "easyfairsitaly",
+   "ats": "teamtailor",
+   "slug": "easyfairsitaly",
+   "sito": "jobs.easyfairs.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "chainalysis-careers",
+   "ats": "ashby",
+   "slug": "chainalysis-careers",
+   "sito": "",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "oneexpressitaliaspa",
+   "ats": "teamtailor",
+   "slug": "oneexpressitaliaspa",
+   "sito": "oneexpress.it",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "illumio",
+   "ats": "ashby",
+   "slug": "illumio",
+   "sito": "www.illumio.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "ingeteam",
+   "ats": "teamtailor",
+   "slug": "ingeteam",
+   "sito": "ingeteam.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "candidhealth",
+   "ats": "ashby",
+   "slug": "candidhealth",
+   "sito": "candidhealth.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "metaline",
+   "ats": "teamtailor",
+   "slug": "metaline",
+   "sito": "qualiparc.net",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "wetravel",
+   "ats": "ashby",
+   "slug": "wetravel",
+   "sito": "www.wetravel.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "WellD",
+   "ats": "breezy",
+   "slug": "welld-sagl",
+   "sito": "welld.ch",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "cbceuropesrl",
+   "ats": "teamtailor",
+   "slug": "cbceuropesrl",
+   "sito": "cbceurope.it",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "delinea",
+   "ats": "ashby",
+   "slug": "delinea",
+   "sito": "delinea.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "eoliann-1670252117",
+   "ats": "teamtailor",
+   "slug": "eoliann-1670252117",
+   "sito": "eoliann.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "plancraft",
+   "ats": "ashby",
+   "slug": "plancraft",
+   "sito": "plancraft.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "netgear",
+   "ats": "ashby",
+   "slug": "netgear",
+   "sito": "www.netgear.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "Sondermind",
+   "ats": "ashby",
+   "slug": "Sondermind",
+   "sito": "www.sondermind.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "zuru",
+   "ats": "ashby",
+   "slug": "zuru",
+   "sito": "zuru.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "epackpro",
+   "ats": "ashby",
+   "slug": "epackpro",
+   "sito": "epackpro.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "Institut Mines-Télécom",
+   "ats": "recruitee",
+   "slug": "institutminestelecom",
+   "sito": "imt.fr",
+   "qualificati": 0,
+   "ral": 7
+  },
+  {
+   "nome": "irfid-1748962415",
+   "ats": "teamtailor",
+   "slug": "irfid-1748962415",
+   "sito": "",
+   "qualificati": 0,
+   "ral": 6
+  },
+  {
+   "nome": "Horace Mann - Agent Opportunities",
+   "ats": "greenhouse",
+   "slug": "horacemannagents",
+   "sito": "",
+   "qualificati": 0,
+   "ral": 5
+  },
+  {
+   "nome": "epsor",
+   "ats": "teamtailor",
+   "slug": "epsor",
+   "sito": "epsor.fr",
+   "qualificati": 0,
+   "ral": 3
+  },
+  {
+   "nome": "Colnago",
+   "ats": "breezy",
+   "slug": "colnago-ernesto-e-c-srl",
+   "sito": "colnago.com",
+   "qualificati": 0,
+   "ral": 3
+  },
+  {
+   "nome": "Hudl",
+   "ats": "greenhouse",
+   "slug": "hudl",
+   "sito": "",
+   "qualificati": 0,
+   "ral": 3
+  },
+  {
+   "nome": "gruppopeppe",
+   "ats": "teamtailor",
+   "slug": "gruppopeppe",
+   "sito": "",
+   "qualificati": 0,
+   "ral": 2
+  },
+  {
+   "nome": "yepoda",
+   "ats": "ashby",
+   "slug": "yepoda",
+   "sito": "yepoda.com",
+   "qualificati": 0,
+   "ral": 2
+  },
+  {
+   "nome": "Luminovo",
+   "ats": "ashby",
+   "slug": "Luminovo",
+   "sito": "luminovo.com",
+   "qualificati": 0,
+   "ral": 1
+  },
+  {
+   "nome": "Aspria",
+   "ats": "breezy",
+   "slug": "aspria",
+   "sito": "aspria.com",
+   "qualificati": 0,
+   "ral": 1
+  },
+  {
+   "nome": "deaa6ad2-d184-436b-b69e-17f761da1d94",
+   "ats": "ashby",
+   "slug": "deaa6ad2-d184-436b-b69e-17f761da1d94",
+   "sito": "www.springhealth.com",
+   "qualificati": 0,
+   "ral": 1
+  },
+  {
+   "nome": "districom",
+   "ats": "teamtailor",
+   "slug": "districom",
+   "sito": "districomsam.fr",
+   "qualificati": 0,
+   "ral": 1
+  },
+  {
+   "nome": "pepitesemploi",
+   "ats": "teamtailor",
+   "slug": "pepitesemploi",
+   "sito": "pepitesemploi.com",
+   "qualificati": 0,
+   "ral": 1
+  },
+  {
+   "nome": "hansavest",
+   "ats": "teamtailor",
+   "slug": "hansavest",
+   "sito": "hansavest.fi",
+   "qualificati": 0,
+   "ral": 1
+  },
+  {
+   "nome": "imcholding",
+   "ats": "teamtailor",
+   "slug": "imcholding",
+   "sito": "imcholding.it",
+   "qualificati": 0,
+   "ral": 1
+  },
+  {
+   "nome": "stickermule",
+   "ats": "ashby",
+   "slug": "stickermule",
+   "sito": "www.stickermule.com",
+   "qualificati": 0,
+   "ral": 1
+  },
+  {
+   "nome": "wemolo",
+   "ats": "ashby",
+   "slug": "wemolo",
+   "sito": "www.wemolo.com",
+   "qualificati": 0,
+   "ral": 1
+  },
+  {
+   "nome": "praesidium",
+   "ats": "teamtailor",
+   "slug": "praesidium",
+   "sito": "praesidium.it",
+   "qualificati": 57,
+   "ral": 58
+  },
+  {
+   "nome": "targetitalia",
+   "ats": "teamtailor",
+   "slug": "targetitalia",
+   "sito": "targetitalia.eu",
+   "qualificati": 41,
+   "ral": 41
+  },
+  {
+   "nome": "letuelezioni",
+   "ats": "teamtailor",
+   "slug": "letuelezioni",
+   "sito": "letuelezioni.it",
+   "qualificati": 30,
+   "ral": 34
+  },
+  {
+   "nome": "clubdelsolesrl",
+   "ats": "teamtailor",
+   "slug": "clubdelsolesrl",
+   "sito": "clubdelsole.com",
+   "qualificati": 14,
+   "ral": 73
+  },
+  {
+   "nome": "obicamozzarellabar",
+   "ats": "teamtailor",
+   "slug": "obicamozzarellabar",
+   "sito": "obica.com",
+   "qualificati": 4,
+   "ral": 16
+  },
+  {
+   "nome": "Il Gabbiano, Società Cooperativa Sociale - ONLUS",
+   "ats": "breezy",
+   "slug": "il-gabbiano-societa-cooperativa-sociale-onlus",
+   "sito": "ilgabbiano.it",
+   "qualificati": 1,
+   "ral": 11
+  },
+  {
+   "nome": "equalissocietacooperativasociale",
+   "ats": "teamtailor",
+   "slug": "equalissocietacooperativasociale",
+   "sito": "coopequalis.it",
+   "qualificati": 1,
+   "ral": 5
+  },
+  {
+   "nome": "anicuraglobal",
+   "ats": "teamtailor",
+   "slug": "anicuraglobal",
+   "sito": "jobs.anicura.at",
+   "qualificati": 1,
+   "ral": 3
+  },
+  {
+   "nome": "nieddittascpasocietacooperativa-1750148704",
+   "ats": "teamtailor",
+   "slug": "nieddittascpasocietacooperativa-1750148704",
+   "sito": "nieddittas.it",
+   "qualificati": 1,
+   "ral": 2
+  },
+  {
+   "nome": "dmf",
+   "ats": "teamtailor",
+   "slug": "dmf",
+   "sito": "dmf.fr",
+   "qualificati": 1,
+   "ral": 1
+  }
+ ]
+}
