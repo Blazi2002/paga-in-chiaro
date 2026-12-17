@@ -2518,7 +2518,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "ATS inrecruiting: serve un connettore o la configurazione"
+  note: "Leva 5: InRecruiting riconosciuto ma l'indirizzo dell'elenco annunci non è quello standard: da configurare a mano. ATS inrecruiting: serve un connettore o la configurazione"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Lutech"
@@ -2536,7 +2536,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "ATS inrecruiting: serve un connettore o la configurazione"
+  note: "Leva 5: InRecruiting riconosciuto ma l'indirizzo dell'elenco annunci non è quello standard: da configurare a mano. ATS inrecruiting: serve un connettore o la configurazione"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Kyndryl"
@@ -2730,11 +2730,11 @@
   tos_url: "https://expleo.com/global/en/terms-and-conditions/"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
+  stato: "in_attesa"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "ATS oracle, icims: serve un connettore o la configurazione"
+  note: "Leva 5: Oracle leggibile, 874 annunci nel mondo, 2 in Italia, 0 con RAL: ricontrollo settimanale. ATS oracle, icims: serve un connettore o la configurazione"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Cyberoo"
@@ -3360,11 +3360,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
+  stato: "in_attesa"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "ATS oracle: serve un connettore o la configurazione"
+  note: "Leva 5: Oracle (sito BPER-Lavora-Con-Noi) leggibile, 1 annuncio, 0 con RAL: ricontrollo settimanale. ATS oracle: serve un connettore o la configurazione"
   tipo_fonte: "azienda"
   categoria: "Banche, finanza e assicurazioni"
 - azienda: "Mercer"
@@ -3526,7 +3526,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "lecita, 0 annunci in Italia, 0 con RAL: ricontrollo settimanale | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  note: "Leva 5: InRecruiting riconosciuto ma l'indirizzo dell'elenco annunci non è quello standard: da configurare a mano. lecita, 0 annunci in Italia, 0 con RAL: ricontrollo settimanale | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Banche, finanza e assicurazioni"
 - azienda: "Banco BPM"
@@ -3544,7 +3544,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "lecita, 0 annunci in Italia, 0 con RAL: ricontrollo settimanale"
+  note: "Leva 5: InRecruiting riconosciuto ma l'indirizzo dell'elenco annunci non è quello standard: da configurare a mano. lecita, 0 annunci in Italia, 0 con RAL: ricontrollo settimanale"
   tipo_fonte: "azienda"
   categoria: "Banche, finanza e assicurazioni"
 - azienda: "FinecoBank"
@@ -3804,17 +3804,17 @@
   settore: "Finanza e amministrazione"
   sito_carriere: "https://www.realegroup.eu/careers"
   ats: "oracle"
-  endpoint: ""
+  endpoint: "https://hcqt.fa.em2.oraclecloud.com (CX_1)"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "ATS oracle: serve un connettore o la configurazione"
+  stato: "collegata"
+  annunci_italia: 21
+  tasso_ral: 0.81
+  verifica_manuale: "2026-12-17, 10/10 cifre controllate sulla pagina originale"
+  note: "ACCESA (leva 5): Oracle Recruiting, sito Reale-Group."
   tipo_fonte: "azienda"
   categoria: "Banche, finanza e assicurazioni"
 - azienda: "Grant Thornton"
@@ -4786,7 +4786,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "lecita, 0 annunci in Italia, 0 con RAL: ricontrollo settimanale"
+  note: "Leva 5: InRecruiting riconosciuto ma l'indirizzo dell'elenco annunci non è quello standard: da configurare a mano. lecita, 0 annunci in Italia, 0 con RAL: ricontrollo settimanale"
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "Maire"
