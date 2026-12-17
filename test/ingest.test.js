@@ -182,3 +182,11 @@ test('annuncio in Italia con "remote" nel luogo e "must be based in Milan" resta
   const r = normalizza({ fonte: 'greenhouse', idEsterno: 'm1', titolo: 'Data Analyst', azienda: 'Acme', url: 'u', luogo: 'Milano, Remote', testo: 'You must be based in Milan. RAL 40.000 - 45.000 €' });
   assert.ok(r.annuncio, JSON.stringify(r));
 });
+
+test('filtro di qualità: agenti a provvigione e partite IVA fuori, Nicosia di Cipro fuori', () => {
+  const g = { fonte: 'greenhouse', idEsterno: 'a1', titolo: 'Agente di commercio / Procacciatore (P. IVA) – Settore pagamenti', azienda: 'X', url: 'u', luogo: 'Parma', testo: 'Secondo i risultati della rete commerciale attiva, nei primi mesi gli agenti attivi guadagnano mediamente 3.000-4.000 € al mese.' };
+  assert.equal(normalizza(g).scarto, 'provvigioni o partita IVA');
+  const ok = normalizza({ ...g, idEsterno: 'a2', titolo: 'Sales Manager', testo: 'Contratto a tempo indeterminato, RAL 40.000 € + provvigioni.' });
+  assert.ok(ok.annuncio);
+  assert.equal(normalizza({ fonte: 'greenhouse', idEsterno: 'n1', titolo: 'Shift Lead', azienda: 'Wolt', url: 'u', luogo: 'Nicosia', testo: 'Salary 1.400 € per month' }).scarto, 'fuori Italia');
+});

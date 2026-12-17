@@ -64,6 +64,8 @@ export function normalizza(grezzo) {
   const remoto = remotoAperto(String(g.luogo || ''), testo);
   if (remoto === 'escluso') return { scarto: 'remoto non aperto all\'Italia' };
   if (!inItalia(g.luogo) && !remoto) return { scarto: 'fuori Italia' };
+  // nomi di città italiane che sono anche città estere (Nicosia, Cipro): servono altri indizi d'Italia
+  if (/^\s*nicosia\s*$/i.test(String(g.luogo || '')) && !/ital|sicilia|enna/i.test(testo.slice(0, 3000))) return { scarto: 'fuori Italia' };
   if (ESCLUSE.test(`${g.azienda || ''} ${g.titolo || ''}`) || ESCLUSE.test(testo.slice(0, 1500))) return { scarto: 'azienda esclusa' };
   if (/\b(offerta|annuncio|posizione) (di )?(prova|test)\b|^(test|prova)$/i.test(g.titolo.trim())) return { scarto: 'annuncio di prova' };
 
@@ -77,6 +79,9 @@ export function normalizza(grezzo) {
     dove = estratto(`${g.titolo}\n${testo}`, a.cifra.start, a.cifra.end);
   }
   if (!ral) return { scarto: a.cifra?.tipo === 'netto' ? 'solo netto' : 'senza RAL' };
+  // Agenti a provvigione e partite IVA: la cifra è un guadagno stimato, non uno stipendio (filtro di qualità)
+  const autonomo = /p\.?\s?iva\b|partita iva|procacciator|enasarco|agent[ei] di commercio/i.test(`${g.titolo}\n${testo.slice(0, 4000)}`);
+  if (autonomo && !/\bral\b|retribuzione (?:annua )?lorda|stipendio (?:annuo|mensile) lordo|contratto (?:a tempo|di lavoro dipendente)/i.test(dove || '')) return { scarto: 'provvigioni o partita IVA' };
   ral = periodoPlausibile(ral);
   if (ral.da && ral.a && ral.a / ral.da > 4) return { scarto: 'cifra non plausibile' };
   if (ral.periodo === 'ora' && Math.max(ral.da || 0, ral.a || 0) > 50) return { scarto: 'cifra non plausibile' };
