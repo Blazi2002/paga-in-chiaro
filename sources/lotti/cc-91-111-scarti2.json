@@ -1,0 +1,8 @@
+{
+  "data": "2026-12-17",
+  "scartate": [
+    { "slug": "pubmatic", "ats": "greenhouse", "motivo": "l'unica cifra è un OTE (€110.000-120.000), non la RAL; il sito blocca il bot (403)" },
+    { "slug": "globalfishingwatch", "ats": "greenhouse", "motivo": "annuncio per più paesi da remoto: la cifra letta era in dollari (corretto il lettore), quella in euro vale per tutta l'Europa" },
+    { "slug": "elastic", "ats": "greenhouse", "motivo": "fasce per più paesi europei senza una fascia italiana; quelle per l'Italia sono OTE (fisso + variabile)" }
+  ]
+}
