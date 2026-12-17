@@ -118,3 +118,14 @@ test('cliente dichiarato: niente parole generiche, nomi puliti', async () => {
   assert.equal(clienteDichiarato('Randstad, per conto di ESSELUNGA S.p.A., ricerca addetti', 'x', 'Randstad'), 'Esselunga');
   assert.equal(clienteDichiarato('Per conto di COOP ALLEANZA 3.0 Ricerca addetti', 'x', 'Umana'), 'Coop Alleanza 3.0');
 });
+
+test('tetto agenzie per settore: 25% dentro ogni settore', async () => {
+  const { applicaTetto } = await import('../scripts/tetto.mjs');
+  const mk = (n, area, tramite) => Array.from({ length: n }, (_, i) => ({ id: `${area}${tramite || 'd'}${i}`, area, tramite, ral: { da: 30000, a: 31000 }, contratto: 'x' }));
+  const lista = [...mk(30, 'Tech e IT', null), ...mk(50, 'Tech e IT', 'Hays'), ...mk(3, 'Negozi e supermercati', null), ...mk(40, 'Negozi e supermercati', 'Randstad')];
+  applicaTetto(lista, 0.25, 'settore');
+  const n = (area, ag) => lista.filter((a) => a.area === area && Boolean(a.tramite) === ag).length;
+  assert.equal(n('Tech e IT', true), 10);
+  assert.equal(n('Negozi e supermercati', true), 1);
+  assert.equal(n('Tech e IT', false), 30);
+});

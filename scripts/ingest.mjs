@@ -185,7 +185,7 @@ for (let i = annunci.length - 1; i >= 0; i--) {
 const regole = existsSync(join(root, 'sources/regole.json')) ? leggi('sources/regole.json') : {};
 const QUOTA = Number(process.env.QUOTA_AGENZIE ?? regole.quotaAgenzie ?? 1);
 const totaleSenzaTetto = annunci.length;
-const tetto = applicaTetto(annunci, QUOTA);
+const tetto = applicaTetto(annunci, QUOTA, regole.tettoPer || 'totale');
 if (tetto.perGruppo) console.log(`Tetto agenzie ${Math.round(QUOTA * 100)}%: pubblicati ${tetto.agenziePubblicate} annunci di agenzia su ${tetto.agenzieLette} (con cliente dichiarato ${tetto.perGruppo[0]}, fascia stretta e contratto ${tetto.perGruppo[1]}, altri ${tetto.perGruppo[2]})`);
 const quote = {
   azienda: annunci.filter((a) => !a.tramite && !['adzuna', 'jooble'].includes(a.fonte)).length,
