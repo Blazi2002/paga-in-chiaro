@@ -453,8 +453,9 @@ const tutti = [...perNome.values()];
 writeFileSync(fileOut, JSON.stringify({ aggiornato: new Date().toISOString(), aziende: tutti }, null, 1) + '\n');
 
 // registro: una voce per fonte; le scelte già fatte a mano (verifica_manuale, stato collegata) restano
+// solo le aziende censite in questo giro: i risultati vecchi del file non devono sovrascrivere scelte fatte dopo
 const registro = caricaRegistro();
-for (const r of tutti) {
+for (const r of risultati.filter((x) => !(x.note || []).some((n) => n.startsWith('non censita')))) {
   let v = voceRegistro(registro, r.azienda);
   if (!v) { v = { azienda: r.azienda }; registro.push(v); }
   const tosAz = (r.tos || []).find((t) => t.di === 'azienda' && t.esito === 'vietato') || (r.tos || []).find((t) => t.di === 'azienda' && t.estratto) || (r.tos || []).find((t) => t.di === 'azienda');
