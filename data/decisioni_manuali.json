@@ -119,6 +119,111 @@
    "azione": "spenta",
    "stato": "vietata_tos",
    "motivo": "condizioni d'uso di meetdandy.com (terms-of-use, punto 2 Site Rules): vietato 'copying, distributing, or disclosing any part of the Site in any medium, including without limitation by any automated or non-automated scraping; using any automated system…'"
+  },
+  {
+   "azienda": "enpal",
+   "data": "2026-12-17",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "decisione di Christian (17/12 sera): accesa in modalità solo_fatti. La clausola (https://www.enpal.com/imprint: \"Any reproduction of information or data, in particular the use of texts, parts of texts, images or other content, requires the prior consent of the provider\") riguarda la riproduzione dei contenuti, non vieta la lettura automatica; noi non riproduciamo testo"
+  },
+  {
+   "azienda": "objectway",
+   "data": "2026-12-17",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "decisione di Christian (17/12 sera): accesa in modalità solo_fatti. La clausola (https://objectway.com/terms-of-use/: \"It is, therefore, forbidden to copy, reproduce, edit, update, mail, transmit or duplicate such Objectway Content in any way, shape or form\") riguarda la riproduzione dei contenuti, non vieta la lettura automatica; noi non riproduciamo testo"
+  },
+  {
+   "azienda": "eightsleep",
+   "data": "2026-12-17",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "decisione di Christian (17/12 sera): accesa in modalità solo_fatti. La clausola (https://www.eightsleep.com/terms (termini del servizio): \"You may not: (a) copy, modify, adapt, or create derivative works of the Services or any software\") riguarda la riproduzione dei contenuti, non vieta la lettura automatica; noi non riproduciamo testo"
+  },
+  {
+   "azienda": "ingeteam",
+   "data": "2026-12-17",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "decisione di Christian (17/12 sera): accesa in modalità solo_fatti. La clausola (https://www.ingeteam.com (aviso legal): \"Se prohíbe la reproducción total o parcial del contenido de esta web sin autorización expresa de Ingeteam\") riguarda la riproduzione dei contenuti, non vieta la lettura automatica; noi non riproduciamo testo"
+  },
+  {
+   "azienda": "camunda",
+   "data": "2026-12-17",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "decisione di Christian (17/12 sera): accesa in modalità solo_fatti. La clausola (https://camunda.com (imprint): \"…including reproduction, redistribution, modification and publication for any purpose other than that mentioned above – is prohibited\") riguarda la riproduzione dei contenuti, non vieta la lettura automatica; noi non riproduciamo testo"
+  },
+  {
+   "azienda": "tsgitalia",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian (17/12 sera): https://www.tsg-solutions.com/legal-notice/: \"…solely for your own private and non‑commercial use. Any other use of the site or its content is strictly prohibited\". Da contattare dopo il lancio"
+  },
+  {
+   "azienda": "sibill",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian (17/12 sera): https://sibill.com/note-legali/: \"tutti i contenuti presenti nelle pagine del sito internet sono coperti da diritto d’autore e ne è vietata la riproduzione, modifica od utilizzazione senza il preventivo consenso di Sibill S.r.l.\". Da contattare dopo il lancio"
+  },
+  {
+   "azienda": "unobravointernational",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian (17/12 sera): https://www.unobravo.com/terms-conditions: \"L’Utente non può… utilizzare, copiare, riprodurre, distribuire, pubblicare o in qualsivoglia modo sfruttare qualsiasi caratteristica, funzionalità, strumento o contenuto della Piattaforma\". Da contattare dopo il lancio"
+  },
+  {
+   "azienda": "cirrus",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian (17/12 sera): https://www.cirrus.com/legal/terms: \"these Materials may not be reproduced, modified, displayed or distributed in any form… Unauthorized use of any of these Materials is expressly prohibited\". Da contattare dopo il lancio"
+  },
+  {
+   "azienda": "brumbrumspa",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian (17/12 sera): https://www.brumbrum.it/condizioni-utilizzo: \"È pertanto vietata la riproduzione dei contenuti del Sito a uso commerciale o comunque al fine di trarne una qualsiasi utilità\". Da contattare dopo il lancio"
+  },
+  {
+   "azienda": "hawkeyeinnovations",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian (17/12 sera): https://www.hawkeyeinnovations.com (terms of use, punto 5): \"Access to and use of this site, including viewing, downloading, reproducing… is prohibited unless specifically permitted… permission… does not include resale or commercial use\". Da contattare dopo il lancio"
+  },
+  {
+   "azienda": "belenergiaspa-1732013934",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian (17/12 sera): https://www.belenergia.com/it/legal-notice: \"Ogni utilizzo non autorizzato è vietato ed è perseguibile civilmente e penalmente\"; \"È vietato il framing e il mirroring delle pagine del Sito\". Da contattare dopo il lancio"
+  },
+  {
+   "azienda": "illumio",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian (17/12 sera): https://www.illumio.com (terms of use): \"You agree not to use the Site for any commercial or business purposes\". Da contattare dopo il lancio"
+  },
+  {
+   "azienda": "delinea",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian (17/12 sera): https://delinea.com/terms-of-use: \"…(3) no modifications of any Material are made. Use for any other purpose is expressly prohibited by law\" (uso consentito: solo informativo e non commerciale). Da contattare dopo il lancio"
+  },
+  {
+   "azienda": "candidhealth",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian (17/12 sera): https://candidhealth.com/terms-of-use: \"You agree not to (i) use, copy, reproduce, modify, translate…\" i contenuti dei Servizi. Da contattare dopo il lancio"
   }
  ]
 }

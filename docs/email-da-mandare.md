@@ -84,6 +84,22 @@ Queste aziende pubblicano annunci con la RAL, ma le loro condizioni d'uso non pe
 | Mainstreaming | 3 | "You may not use, reproduce, distribute, or create derivative works of any content from this Website" senza consenso scritto | https://mainstreaming.com/term-of-use |
 | Indra | 1 | "Se prohíbe expresamente su utilización con fines comerciales o para su distribución" | https://careers.indragroup.com/content/Aviso-legal_ES/?locale=es_ES |
 
+
+### Aggiunte il 17/12 sera (aziende trovate con Common Crawl)
+
+| Azienda | Annunci con RAL (17/12) | Clausola | Pagina |
+|---|---:|---|---|
+| TSG Italia | 33 | "…solely for your own private and non‑commercial use. Any other use of the site or its content is strictly prohibited" | https://www.tsg-solutions.com/legal-notice/ |
+| Sibill | 12 | "tutti i contenuti presenti nelle pagine del sito internet sono coperti da diritto d’autore e ne è vietata la riproduzione, modifica od utilizzazione senza il preventivo consenso di Sibill S.r.l." | https://sibill.com/note-legali/ |
+| Unobravo | 9 | "L’Utente non può… utilizzare, copiare, riprodurre, distribuire, pubblicare o in qualsivoglia modo sfruttare qualsiasi caratteristica, funzionalità, strumento o contenuto della Piattaforma" | https://www.unobravo.com/terms-conditions |
+| Cirrus Logic | 6 | "these Materials may not be reproduced, modified, displayed or distributed in any form… Unauthorized use of any of these Materials is expressly prohibited" | https://www.cirrus.com/legal/terms |
+| brumbrum | 4 | "È pertanto vietata la riproduzione dei contenuti del Sito a uso commerciale o comunque al fine di trarne una qualsiasi utilità" | https://www.brumbrum.it/condizioni-utilizzo |
+| Hawk-Eye Innovations | 2 | "Access to and use of this site, including viewing, downloading, reproducing… is prohibited unless specifically permitted… permission… does not include resale or commercial use" | https://www.hawkeyeinnovations.com (terms of use, punto 5) |
+| Belenergia | 2 | "Ogni utilizzo non autorizzato è vietato ed è perseguibile civilmente e penalmente"; "È vietato il framing e il mirroring delle pagine del Sito" | https://www.belenergia.com/it/legal-notice |
+| Illumio | 1 | "You agree not to use the Site for any commercial or business purposes" | https://www.illumio.com (terms of use) |
+| Delinea | 1 | "…(3) no modifications of any Material are made. Use for any other purpose is expressly prohibited by law" (uso consentito: solo informativo e non commerciale) | https://delinea.com/terms-of-use |
+| Candid Health | 1 | "You agree not to (i) use, copy, reproduce, modify, translate…" i contenuti dei Servizi | https://candidhealth.com/terms-of-use |
+
 **Bozza (da adattare per ognuna):**
 
 > **Oggetto:** Richiesta di permesso: i vostri annunci di lavoro su Paga in chiaro
