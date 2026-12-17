@@ -448,6 +448,32 @@
       "nome": "WellD",
       "ats": "breezy",
       "slug": "welld-sagl"
+    },
+    {
+      "nome": "Enpal",
+      "ats": "ashby",
+      "slug": "enpal"
+    },
+    {
+      "nome": "Objectway",
+      "ats": "lever",
+      "slug": "objectway",
+      "eu": true
+    },
+    {
+      "nome": "Eight Sleep",
+      "ats": "ashby",
+      "slug": "eightsleep"
+    },
+    {
+      "nome": "Ingeteam",
+      "ats": "teamtailor",
+      "slug": "ingeteam"
+    },
+    {
+      "nome": "Camunda",
+      "ats": "ashby",
+      "slug": "camunda"
     }
   ]
 }
