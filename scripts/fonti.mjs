@@ -8,7 +8,7 @@
 // Usiamo solo pagine e API pubbliche che gli ATS mettono a disposizione
 // proprio per mostrare gli annunci altrove. Niente scraping di bacheche.
 
-import { htmlInTesto } from '../src/extract.js';
+import { htmlInTesto, inItalia } from '../src/extract.js';
 import { PROVINCE } from '../src/geo-dati.js';
 
 import { richiesta, leggiTesto, Bloccata, senzaSegreti } from './rete.mjs';
@@ -101,7 +101,11 @@ export async function ashby(az) {
 }
 
 // --- Workable ---------------------------------------------------------------
-export async function workable(az, { maxDettagli = 150 } = {}) {
+// Prima gli annunci in Italia o da remoto: i dettagli si leggono uno al secondo, meglio non sprecarli su Berlino
+const primaItalia = (lista, luogo) => [...lista].sort((x, y) => Number(prioritario(luogo(y))) - Number(prioritario(luogo(x))));
+const prioritario = (l) => inItalia(l) || /remote|remoto|europe|emea|\beu\b/i.test(l);
+
+export async function workable(az, { maxDettagli = 300 } = {}) {
   const elenco = [];
   let token;
   for (let pagina = 0; pagina < 10; pagina++) {
@@ -120,7 +124,8 @@ export async function workable(az, { maxDettagli = 150 } = {}) {
     return elenco.map((j) => ({ fonte: 'workable', idEsterno: j.shortcode, titolo: j.title, azienda: az.nome, luogo: [j.location?.city, j.location?.country, ...(j.locations || []).map((l) => `${l.city || ''} ${l.country || ''}`)].filter(Boolean).join(' | '), testo: '', url: `https://apply.workable.com/${az.slug}/j/${j.shortcode}/` }));
   }
   const out = [];
-  for (const j of elenco.slice(0, maxDettagli)) {
+  const luogoW = (j) => [j.location?.city, j.location?.country, ...(j.locations || []).map((l) => `${l.city || ''} ${l.country || ''}`), j.remote ? 'remote' : ''].join(' ');
+  for (const j of primaItalia(elenco, luogoW).filter((j) => prioritario(luogoW(j))).slice(0, maxDettagli)) {
     const loc = j.location || {};
     let testo = '';
     try {
@@ -165,8 +170,13 @@ export async function recruitee(az) {
 }
 
 // --- SmartRecruiters --------------------------------------------------------
-export async function smartrecruiters(az, { maxDettagli = 60 } = {}) {
-  const d = await getJson(`https://api.smartrecruiters.com/v1/companies/${az.slug}/postings?country=it&limit=100`);
+export async function smartrecruiters(az, { maxDettagli = 300 } = {}) {
+  const d = { content: [] };
+  for (let offset = 0; offset < 1000; offset += 100) {
+    const p = await getJson(`https://api.smartrecruiters.com/v1/companies/${az.slug}/postings?country=it&limit=100&offset=${offset}`);
+    d.content.push(...(p.content || []));
+    if ((p.content || []).length < 100 || d.content.length >= (p.totalFound || 0)) break;
+  }
   if (maxDettagli === 0) {
     return (d.content || []).map((j) => ({ fonte: 'smartrecruiters', idEsterno: j.id, titolo: j.name, azienda: az.nome, luogo: [j.location?.city, j.location?.country].filter(Boolean).join(' | '), testo: '', url: `https://jobs.smartrecruiters.com/${az.slug}/${j.id}` }));
   }
@@ -429,7 +439,7 @@ export async function inrecruiting(az, { maxDettagli = 150 } = {}) {
 }
 
 // --- Oracle Recruiting Cloud (API pubblica del sito candidati)
-export async function oracle(az, { maxDettagli = 200 } = {}) {
+export async function oracle(az, { maxDettagli = 400 } = {}) {
   const base = `https://${az.host}/hcmRestApi/resources/latest`;
   const lista = [];
   for (let offset = 0; offset < 2000; offset += 25) {
@@ -440,7 +450,8 @@ export async function oracle(az, { maxDettagli = 200 } = {}) {
     await pausa(300);
   }
   const out = [];
-  for (const [i, r] of lista.entries()) {
+  const luogoO = (r) => [r.PrimaryLocation, r.PrimaryLocationCountry, ...(r.secondaryLocations || []).map((l) => l.Name)].join(' ');
+  for (const [i, r] of primaItalia(lista, luogoO).entries()) {
     let testo = r.ShortDescriptionStr || '';
     if (i < maxDettagli) {
       try {
