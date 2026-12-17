@@ -1,0 +1,412 @@
+# Aziende da censire (sezione 7 del piano). Una riga: Nome | dominio | settore del sito | gruppo (facoltativo) | pagina carriere nota (facoltativa)
+# Le righe "## categoria" dicono a quale gruppo della lista appartengono.
+## Tech, IT e digitale
+Bending Spoons | bendingspoons.com | Tech e IT
+Satispay | satispay.com | Tech e IT
+Scalapay | scalapay.com | Tech e IT
+Prima Assicurazioni | prima.it | Finanza e amministrazione
+Docebo | docebo.com | Tech e IT
+Translated | translated.com | Tech e IT
+Musixmatch | musixmatch.com | Tech e IT
+Subito | subito.it | Tech e IT | Adevinta
+Immobiliare.it | immobiliare.it | Tech e IT
+Idealista | idealista.it | Tech e IT
+Facile.it | facile.it | Tech e IT
+MoneyFarm | moneyfarm.com | Finanza e amministrazione
+Fabrick | fabrick.com | Tech e IT | Banca Sella
+Nexi | nexi.it | Tech e IT
+Mooney | mooney.it | Tech e IT
+Revolut | revolut.com | Finanza e amministrazione
+N26 | n26.com | Finanza e amministrazione
+Qonto | qonto.com | Finanza e amministrazione
+Klarna | klarna.com | Finanza e amministrazione
+Deliveroo | deliveroo.it | Tech e IT
+Glovo | glovoapp.com | Tech e IT
+Just Eat Takeaway | justeattakeaway.com | Tech e IT
+Uber | uber.com | Tech e IT
+Treatwell | treatwell.it | Tech e IT
+Doctolib | doctolib.it | Tech e IT
+Microsoft Italia | microsoft.com | Tech e IT | Microsoft | https://careers.microsoft.com/
+Google Italia | google.com | Tech e IT | Google | https://www.google.com/about/careers/applications/jobs/results/?location=Italy
+Cisco | cisco.com | Tech e IT | | https://jobs.cisco.com/
+Oracle Italia | oracle.com | Tech e IT | Oracle | https://careers.oracle.com/
+SAP Italia | sap.com | Tech e IT | SAP | https://jobs.sap.com/
+Salesforce | salesforce.com | Tech e IT | | https://careers.salesforce.com/
+Red Hat | redhat.com | Tech e IT | IBM | https://www.redhat.com/en/jobs
+IBM Italia | ibm.com | Tech e IT | IBM | https://www.ibm.com/careers
+HP Italia | hp.com | Tech e IT | HP | https://jobs.hp.com/
+Dell Technologies | dell.com | Tech e IT | | https://jobs.dell.com/
+Lenovo | lenovo.com | Tech e IT | | https://jobs.lenovo.com/
+Datadog | datadoghq.com | Tech e IT | | https://careers.datadoghq.com/
+Elastic | elastic.co | Tech e IT | | https://jobs.elastic.co/
+MongoDB | mongodb.com | Tech e IT | | https://www.mongodb.com/careers
+Snowflake | snowflake.com | Tech e IT | | https://careers.snowflake.com/
+Databricks | databricks.com | Tech e IT | | https://www.databricks.com/company/careers
+ServiceNow | servicenow.com | Tech e IT | | https://careers.servicenow.com/
+Workday Italia | workday.com | Tech e IT | Workday | https://www.workday.com/en-us/company/careers/overview.html
+Atlassian | atlassian.com | Tech e IT | | https://www.atlassian.com/company/careers
+Cloudflare | cloudflare.com | Tech e IT | | https://www.cloudflare.com/careers/
+Stripe | stripe.com | Tech e IT | | https://stripe.com/jobs
+Adyen | adyen.com | Tech e IT | | https://careers.adyen.com/
+PayPal | paypal.com | Tech e IT | | https://careers.pypl.com/
+TeamSystem | teamsystem.com | Tech e IT
+Zucchetti | zucchetti.it | Tech e IT
+Sesa | sesa.it | Tech e IT
+Var Group | vargroup.com | Tech e IT | Sesa
+Almaviva | almaviva.it | Tech e IT
+Exprivia | exprivia.it | Tech e IT
+Dedagroup | dedagroup.it | Tech e IT
+Lutech | lutech.group | Tech e IT
+Kyndryl | kyndryl.com | Tech e IT
+Sopra Steria | soprasteria.it | Tech e IT
+Avanade | avanade.com | Tech e IT
+Alten | alten.it | Ingegneria e R&D
+Akkodis | akkodis.com | Ingegneria e R&D | Adecco
+Expleo | expleo.com | Ingegneria e R&D
+Fincons | finconsgroup.com | Tech e IT
+BIP | bipconsulting.com | Consulenza e progetti
+Reply | reply.com | Tech e IT
+Sogei | sogei.it | Tech e IT
+Indra Italia | indracompany.com | Tech e IT | Indra
+Minsait | minsait.com | Tech e IT | Indra
+Everli | everli.com | Tech e IT
+Casavo | casavo.com | Tech e IT
+Vedrai | vedrai.com | Tech e IT
+Cyberoo | cyberoo.com | Tech e IT
+Tinexta | tinexta.com | Tech e IT
+InfoCert | infocert.it | Tech e IT | Tinexta
+Aruba | aruba.it | Tech e IT
+Register.it | register.it | Tech e IT | Team.blue
+Open Fiber | openfiber.it | Tecnici ed edilizia
+INWIT | inwit.it | Tecnici ed edilizia
+Iliad Italia | iliad.it | Tech e IT | Iliad
+TIM | gruppotim.it | Tech e IT
+Vodafone Italia | vodafone.it | Tech e IT | Swisscom
+WindTre | windtre.it | Tech e IT | CK Hutchison
+Retelit | retelit.it | Tech e IT
+Cellnex Italia | cellnex.com | Tecnici ed edilizia | Cellnex
+EI Towers | eitowers.it | Tecnici ed edilizia
+Mediaset | mfemediaforeurope.com | Marketing e design | MFE
+RAI | rai.it | Marketing e design
+## Consulenza e servizi professionali
+McKinsey | mckinsey.com | Consulenza e progetti
+BCG | bcg.com | Consulenza e progetti | | https://careers.bcg.com/
+Bain | bain.com | Consulenza e progetti
+Oliver Wyman | oliverwyman.com | Consulenza e progetti | Marsh McLennan
+Roland Berger | rolandberger.com | Consulenza e progetti
+Kearney | kearney.com | Consulenza e progetti
+Protiviti | protiviti.com | Consulenza e progetti
+Grant Thornton | bernoni-grantthornton.it | Finanza e amministrazione | Grant Thornton
+BDO Italia | bdo.it | Finanza e amministrazione | BDO
+Forvis Mazars | forvismazars.com | Finanza e amministrazione
+Crowe | crowe.com | Finanza e amministrazione
+RSM | rsm.global | Finanza e amministrazione
+Baker Tilly | bakertilly.it | Finanza e amministrazione
+Value Partners | valuepartners.com | Consulenza e progetti
+The European House Ambrosetti | ambrosetti.eu | Consulenza e progetti
+Gartner | gartner.com | Consulenza e progetti | | https://jobs.gartner.com/
+Nielsen | nielsen.com | Marketing e design
+Ipsos | ipsos.com | Marketing e design
+Kantar | kantar.com | Marketing e design
+Willis Towers Watson | wtwco.com | Consulenza e progetti
+Mercer | mercer.com | Consulenza e progetti | Marsh McLennan
+Aon | aon.com | Finanza e amministrazione
+Marsh | marsh.com | Finanza e amministrazione | Marsh McLennan
+## Banche, finanza e assicurazioni
+UniCredit | unicredit.it | Finanza e amministrazione | UniCredit | https://careers.unicredit.eu/
+Banco BPM | bancobpm.it | Finanza e amministrazione
+BPER | bper.it | Finanza e amministrazione
+Mediobanca | mediobanca.com | Finanza e amministrazione
+Credem | credem.it | Finanza e amministrazione
+Banca Mediolanum | bancamediolanum.it | Finanza e amministrazione
+FinecoBank | finecobank.com | Finanza e amministrazione
+Banca Generali | bancagenerali.com | Finanza e amministrazione | Generali
+Banca Ifis | bancaifis.it | Finanza e amministrazione
+illimity | illimity.com | Finanza e amministrazione
+Crédit Agricole Italia | credit-agricole.it | Finanza e amministrazione | Crédit Agricole
+BNL BNP Paribas | bnl.it | Finanza e amministrazione | BNP Paribas
+Deutsche Bank Italia | db.com | Finanza e amministrazione | Deutsche Bank | https://careers.db.com/
+Banca Sella | sella.it | Finanza e amministrazione | Gruppo Sella
+Banca Popolare di Sondrio | popso.it | Finanza e amministrazione
+Banca MPS | gruppomps.it | Finanza e amministrazione
+Cassa Centrale Banca | cassacentrale.it | Finanza e amministrazione
+Iccrea | gruppobcciccrea.it | Finanza e amministrazione
+Borsa Italiana | borsaitaliana.it | Finanza e amministrazione | Euronext
+Amundi | amundi.it | Finanza e amministrazione | Crédit Agricole
+Eurizon | eurizoncapital.com | Finanza e amministrazione | Intesa Sanpaolo
+Anima | animasgr.it | Finanza e amministrazione | Banco BPM
+Azimut | azimut-group.com | Finanza e amministrazione
+Kairos | kairospartners.com | Finanza e amministrazione | Julius Baer
+Generali | generali.com | Finanza e amministrazione | Generali
+Reale Mutua | realegroup.eu | Finanza e amministrazione | Reale Group
+Sara Assicurazioni | sara.it | Finanza e amministrazione
+Zurich Italia | zurich.it | Finanza e amministrazione | Zurich
+HDI Italia | hdiassicurazioni.it | Finanza e amministrazione | Talanx
+Vittoria Assicurazioni | vittoriaassicurazioni.com | Finanza e amministrazione
+Helvetia Italia | helvetia.it | Finanza e amministrazione | Helvetia
+Groupama Italia | groupama.it | Finanza e amministrazione | Groupama
+Cattolica | cattolica.it | Finanza e amministrazione | Generali
+Intesa Sanpaolo Assicurazioni | intesasanpaoloassicurazioni.com | Finanza e amministrazione | Intesa Sanpaolo
+Poste Vita | postevita.it | Finanza e amministrazione | Poste Italiane
+Compass | compass.it | Finanza e amministrazione | Mediobanca
+Findomestic | findomestic.it | Finanza e amministrazione | BNP Paribas
+Agos | agos.it | Finanza e amministrazione | Crédit Agricole
+Santander Consumer Bank | santanderconsumer.it | Finanza e amministrazione | Santander
+Banca d'Italia | bancaditalia.it | Finanza e amministrazione | pubblico
+Consob | consob.it | Finanza e amministrazione | pubblico
+IVASS | ivass.it | Finanza e amministrazione | pubblico
+## Energia e utility
+Enel | enel.com | Ingegneria e R&D | Enel | https://jobs.enel.com/it_IT/careers
+Edison | edison.it | Ingegneria e R&D | EDF
+ERG | erg.eu | Ingegneria e R&D
+Saras | saras.it | Produzione e operai | Vitol
+Sorgenia | sorgenia.it | Vendite e business
+Renantis | renantis.com | Ingegneria e R&D
+Axpo Italia | axpo.com | Ingegneria e R&D | Axpo
+Engie Italia | engie.it | Ingegneria e R&D | Engie
+EDP Renewables Italia | edpr.com | Ingegneria e R&D | EDP
+Enel Green Power | enelgreenpower.com | Ingegneria e R&D | Enel
+Duferco Energia | dufercoenergia.com | Vendite e business | Duferco
+Estra | estra.it | Ingegneria e R&D
+Dolomiti Energia | gruppodolomitienergia.it | Ingegneria e R&D
+AGSM AIM | agsmaim.it | Ingegneria e R&D
+Acque Bresciane | acquebresciane.it | Tecnici ed edilizia
+MM Spa | mmspa.eu | Tecnici ed edilizia
+Publiacqua | publiacqua.it | Tecnici ed edilizia
+Gruppo CAP | gruppocap.it | Tecnici ed edilizia
+Veritas | gruppoveritas.it | Pulizie e servizi
+AMSA | amsa.it | Pulizie e servizi | A2A
+## Industria, automotive, aerospazio e meccanica
+Stellantis | stellantis.com | Produzione e operai | | https://www.stellantis.com/it/carriere
+CNH | cnh.com | Produzione e operai
+Iveco | ivecogroup.com | Produzione e operai
+Lamborghini | lamborghini.com | Produzione e operai | Volkswagen
+Maserati | maserati.com | Produzione e operai | Stellantis
+Brembo | brembo.com | Produzione e operai
+Marelli | marelli.com | Produzione e operai
+Dallara | dallara.it | Ingegneria e R&D
+Piaggio | piaggiogroup.com | Produzione e operai
+Fincantieri | fincantieri.com | Produzione e operai
+Avio Aero | avioaero.com | Ingegneria e R&D | GE Aerospace
+Danieli | danieli.com | Ingegneria e R&D
+Tenaris | tenaris.com | Produzione e operai | Techint
+Saipem | saipem.com | Ingegneria e R&D
+Maire | groupmaire.com | Ingegneria e R&D
+Ansaldo Energia | ansaldoenergia.com | Ingegneria e R&D
+Hitachi Rail | hitachirail.com | Ingegneria e R&D | Hitachi
+Alstom Italia | alstom.com | Ingegneria e R&D | Alstom
+Siemens Italia | siemens.com | Ingegneria e R&D | Siemens
+ABB Italia | abb.com | Ingegneria e R&D | ABB
+Schneider Electric Italia | se.com | Ingegneria e R&D | Schneider Electric
+Bosch Italia | bosch.it | Ingegneria e R&D | Bosch
+STMicroelectronics | st.com | Ingegneria e R&D
+Elettronica | elettronicagroup.com | Ingegneria e R&D
+Rheinmetall Italia | rheinmetall-italia.com | Ingegneria e R&D | Rheinmetall
+Comau | comau.com | Ingegneria e R&D
+Datalogic | datalogic.com | Ingegneria e R&D
+IMA | ima.it | Produzione e operai
+Coesia | coesia.com | Produzione e operai
+GD | gidi.it | Produzione e operai | Coesia
+Marchesini Group | marchesini.com | Produzione e operai
+Sacmi | sacmi.com | Produzione e operai
+Bonfiglioli | bonfiglioli.com | Produzione e operai
+Carel | carel.com | Ingegneria e R&D
+Ariston Group | aristongroup.com | Produzione e operai
+De'Longhi | delonghigroup.com | Produzione e operai
+Electrolux Italia | electroluxgroup.com | Produzione e operai | Electrolux
+Beko Europe | beko-europe.com | Produzione e operai | Arçelik
+Mapei | mapei.com | Produzione e operai
+Buzzi | buzzi.com | Produzione e operai
+Heidelberg Materials Italia | heidelbergmaterials.it | Produzione e operai | Heidelberg Materials
+Interpump | interpumpgroup.it | Produzione e operai
+Fameccanica | fameccanica.com | Produzione e operai
+Tetra Pak Italia | tetrapak.com | Produzione e operai | Tetra Laval
+SKF Italia | skf.com | Produzione e operai | SKF
+Danfoss Italia | danfoss.com | Produzione e operai | Danfoss
+Atlas Copco Italia | atlascopco.com | Produzione e operai | Atlas Copco
+Emerson Italia | emerson.com | Ingegneria e R&D | Emerson
+Honeywell Italia | honeywell.com | Ingegneria e R&D | Honeywell
+Baker Hughes | bakerhughes.com | Ingegneria e R&D | Baker Hughes
+Rina | rina.org | Ingegneria e R&D
+Technoprobe | technoprobe.com | Ingegneria e R&D
+El.En. | elengroup.com | Ingegneria e R&D
+Ferretti Group | ferrettigroup.com | Produzione e operai
+Azimut-Benetti | azimutbenettigroup.com | Produzione e operai
+Sanlorenzo | sanlorenzoyacht.com | Produzione e operai
+## Farmaceutica, sanità e biomedicale
+Zambon | zambon.com | Sanità e assistenza
+Alfasigma | alfasigma.com | Sanità e assistenza
+Dompé | dompe.com | Sanità e assistenza
+Bracco | bracco.com | Sanità e assistenza
+Diasorin | diasorin.com | Sanità e assistenza
+Kedrion | kedrion.com | Sanità e assistenza
+Italfarmaco | italfarmacogroup.com | Sanità e assistenza
+Angelini | angeliniindustries.com | Sanità e assistenza
+Sanofi Italia | sanofi.it | Sanità e assistenza | Sanofi
+Novartis Italia | novartis.com | Sanità e assistenza | Novartis
+Roche Italia | roche.it | Sanità e assistenza | Roche
+GSK Italia | gsk.com | Sanità e assistenza | GSK
+AstraZeneca Italia | astrazeneca.it | Sanità e assistenza | AstraZeneca
+Pfizer Italia | pfizer.it | Sanità e assistenza | Pfizer
+Bayer Italia | bayer.it | Sanità e assistenza | Bayer
+AbbVie Italia | abbvie.it | Sanità e assistenza | AbbVie
+Eli Lilly Italia | lilly.it | Sanità e assistenza | Eli Lilly
+MSD Italia | msd-italia.it | Sanità e assistenza | MSD
+Johnson & Johnson Italia | jnj.com | Sanità e assistenza | Johnson & Johnson
+Takeda Italia | takeda.com | Sanità e assistenza | Takeda
+Boehringer Ingelheim Italia | boehringer-ingelheim.com | Sanità e assistenza | Boehringer Ingelheim
+Novo Nordisk Italia | novonordisk.it | Sanità e assistenza | Novo Nordisk
+Medtronic Italia | medtronic.com | Sanità e assistenza | Medtronic
+Philips Italia | philips.it | Sanità e assistenza | Philips
+Siemens Healthineers Italia | siemens-healthineers.com | Sanità e assistenza | Siemens Healthineers
+GE HealthCare Italia | gehealthcare.com | Sanità e assistenza | GE HealthCare
+Fresenius | fresenius.com | Sanità e assistenza | Fresenius
+B. Braun Italia | bbraun.it | Sanità e assistenza | B. Braun
+Policlinico Gemelli | policlinicogemelli.it | Sanità e assistenza
+IEO | ieo.it | Sanità e assistenza
+Centro Cardiologico Monzino | cardiologicomonzino.it | Sanità e assistenza
+GVM Care & Research | gvmnet.it | Sanità e assistenza
+Ospedale San Raffaele | hsr.it | Sanità e assistenza | Gruppo San Donato
+Synlab Italia | synlab.it | Sanità e assistenza | Synlab
+Lifebrain | lifebrain.it | Sanità e assistenza
+Cerba HealthCare Italia | cerbahealthcare.it | Sanità e assistenza | Cerba
+## Alimentare, beni di consumo e lusso
+Illy | illy.com | Produzione e operai
+Mutti | mutti-parma.com | Produzione e operai
+Granarolo | granarolo.it | Produzione e operai
+Lactalis Italia | lactalis.it | Produzione e operai | Lactalis
+Galbani | galbani.it | Produzione e operai | Lactalis
+Mondelez Italia | mondelezinternational.com | Produzione e operai | Mondelez
+Nestlé Italia | nestle.it | Produzione e operai | Nestlé
+Sanpellegrino | sanpellegrino-corporate.it | Produzione e operai | Nestlé
+Unilever Italia | unilever.it | Produzione e operai | Unilever
+Procter & Gamble Italia | pg.com | Produzione e operai | P&G | https://www.pgcareers.com/
+L'Oréal Italia | loreal.com | Marketing e design | L'Oréal | https://careers.loreal.com/
+Coca-Cola HBC Italia | coca-colahellenic.com | Produzione e operai | Coca-Cola HBC
+Birra Peroni | birraperoni.it | Produzione e operai | Asahi
+Heineken Italia | heinekenitalia.it | Produzione e operai | Heineken
+Sammontana | sammontana.it | Produzione e operai
+Fater | fater.it | Produzione e operai
+Davines | davines.com | Produzione e operai
+Intercos | intercos.com | Produzione e operai
+Kiko | kikocosmetics.com | Negozi e supermercati
+Armani | armani.com | Negozi e supermercati
+Dolce & Gabbana | dolcegabbana.com | Negozi e supermercati
+Valentino | valentino.com | Negozi e supermercati
+Ferragamo | ferragamo.com | Negozi e supermercati
+Zegna | zegnagroup.com | Negozi e supermercati
+Tod's | todsgroup.com | Negozi e supermercati
+Max Mara | maxmarafashiongroup.com | Negozi e supermercati
+Gucci | kering.com | Negozi e supermercati | Kering
+Bulgari | bulgari.com | Negozi e supermercati | LVMH
+Loro Piana | loropiana.com | Negozi e supermercati | LVMH
+Fendi | fendi.com | Negozi e supermercati | LVMH
+Benetton | benettongroup.com | Negozi e supermercati
+OTB | otb.net | Negozi e supermercati
+Brunello Cucinelli | brunellocucinelli.com | Negozi e supermercati
+Golden Goose | goldengoose.com | Negozi e supermercati
+Safilo | safilogroup.com | Produzione e operai
+Marcolin | marcolin.com | Produzione e operai
+## Retail e grande distribuzione
+Conad | conad.it | Negozi e supermercati
+Coop Lombardia | e-coop.it | Negozi e supermercati | Coop
+Coop Alleanza 3.0 | coopalleanza3-0.it | Negozi e supermercati | Coop
+Unicoop Firenze | coopfirenze.it | Negozi e supermercati | Coop
+Nova Coop | novacoop.it | Negozi e supermercati | Coop
+Lidl Italia | lidl.it | Negozi e supermercati | Schwarz | https://lavoro.lidl.it/
+Aldi Italia | aldi.it | Negozi e supermercati | Aldi Süd
+Eurospin | eurospin.it | Negozi e supermercati
+Penny Italia | penny.it | Negozi e supermercati | REWE
+Iper La grande i | iper.it | Negozi e supermercati | Finiper
+Bennet | bennet.com | Negozi e supermercati
+Finiper | finiper.it | Negozi e supermercati | Finiper
+Despar Aspiag | despar.it | Negozi e supermercati | Aspiag
+Pam Panorama | pampanorama.it | Negozi e supermercati
+Tigros | tigros.it | Negozi e supermercati
+Il Gigante | ilgigante.net | Negozi e supermercati
+Decathlon Italia | decathlon.it | Negozi e supermercati | Decathlon
+OBI Italia | obi-italia.it | Negozi e supermercati | OBI
+Brico Center | bricocenter.it | Negozi e supermercati | Adeo
+Unieuro | unieuro.it | Negozi e supermercati | Fnac Darty
+Euronics | euronics.it | Negozi e supermercati
+Zara | inditex.com | Negozi e supermercati | Inditex
+H&M | hm.com | Negozi e supermercati | H&M | https://career.hm.com/
+Primark | primark.com | Negozi e supermercati | ABF | https://careers.primark.com/
+Uniqlo | uniqlo.com | Negozi e supermercati | Fast Retailing
+Sephora Italia | sephora.it | Negozi e supermercati | LVMH
+Douglas Italia | douglas.it | Negozi e supermercati | Douglas
+Rinascente | rinascente.it | Negozi e supermercati
+Coin | coin.it | Negozi e supermercati
+Feltrinelli | gruppofeltrinelli.it | Negozi e supermercati
+Mondadori Retail | gruppomondadori.it | Negozi e supermercati | Mondadori
+Autogrill | avolta.com | Ristorazione e turismo | Avolta
+Percassi | percassi.it | Negozi e supermercati
+Eataly | eataly.net | Ristorazione e turismo
+Old Wild West | cigierre.com | Ristorazione e turismo | Cigierre
+Burger King Italia | burgerking.it | Ristorazione e turismo
+KFC Italia | kfc.it | Ristorazione e turismo
+Starbucks Italia | starbucks.it | Ristorazione e turismo | Percassi
+## Logistica e trasporti
+BRT | brt.it | Logistica e magazzino | La Poste
+GLS Italy | gls-italy.com | Logistica e magazzino | GLS
+DHL Italia | dhl.com | Logistica e magazzino | DHL | https://careers.dhl.com/
+UPS Italia | ups.com | Logistica e magazzino | UPS | https://www.jobs-ups.com/
+FedEx Italia | fedex.com | Logistica e magazzino | FedEx | https://careers.fedex.com/
+DSV | dsv.com | Logistica e magazzino
+Kuehne+Nagel | kuehne-nagel.com | Logistica e magazzino
+Geodis | geodis.com | Logistica e magazzino
+Arcese | arcese.com | Logistica e magazzino
+Fercam | fercam.com | Logistica e magazzino
+Number1 Logistics | number1.it | Logistica e magazzino
+Trenord | trenord.it | Logistica e magazzino
+Italo | italotreno.com | Logistica e magazzino
+Autostrade per l'Italia | autostrade.it | Tecnici ed edilizia
+Mundys | mundys.com | Logistica e magazzino
+SEA Aeroporti di Milano | seamilano.eu | Logistica e magazzino
+SAVE Aeroporto di Venezia | grupposave.it | Logistica e magazzino
+Aeroporto di Bologna | bologna-airport.it | Logistica e magazzino
+Grimaldi | grimaldi.napoli.it | Logistica e magazzino
+Contship Italia | contshipitalia.com | Logistica e magazzino
+GTT Torino | gtt.to.it | Logistica e magazzino
+ATAC | atac.roma.it | Logistica e magazzino
+Anas | stradeanas.it | Tecnici ed edilizia | Gruppo FS
+Italferr | italferr.it | Ingegneria e R&D | Gruppo FS
+Mercitalia | mercitalialogistics.it | Logistica e magazzino | Gruppo FS
+## Ingegneria, costruzioni e immobiliare
+Pizzarotti | pizzarotti.it | Tecnici ed edilizia
+Rizzani de Eccher | rizzanideeccher.com | Tecnici ed edilizia
+Ghella | ghella.com | Tecnici ed edilizia
+CMC | cmcgruppo.com | Tecnici ed edilizia
+Itinera | itinera-spa.it | Tecnici ed edilizia | Gavio
+Salcef | salcef.com | Tecnici ed edilizia
+Proger | proger.it | Ingegneria e R&D
+Generali Real Estate | generalirealestate.com | Finanza e amministrazione | Generali
+CBRE Italia | cbre.it | Vendite e business | CBRE
+JLL Italia | jll.it | Vendite e business | JLL
+Cushman & Wakefield Italia | cushmanwakefield.com | Vendite e business | Cushman & Wakefield
+Coima | coima.com | Finanza e amministrazione
+Gabetti | gabettigroup.com | Vendite e business
+Tecnocasa | tecnocasa.it | Vendite e business
+## Ristorazione collettiva, servizi e facility
+Rekeep | rekeep.com | Pulizie e servizi
+Dussmann Service | dussmann.it | Pulizie e servizi | Dussmann
+Sodexo Italia | sodexo.it | Ristorazione e turismo | Sodexo
+Elior Italia | elior.it | Ristorazione e turismo | Elior
+CIR food | cirfood.com | Ristorazione e turismo
+Camst | camst.it | Ristorazione e turismo
+Serenissima Ristorazione | serenissimaristorazione.it | Ristorazione e turismo
+ISS Italia | issitalia.it | Pulizie e servizi | ISS
+Coopservice | coopservice.it | Pulizie e servizi
+Edenred Italia | edenred.it | Vendite e business | Edenred
+Pluxee Italia | pluxee.it | Vendite e business | Pluxee
+Compass Group Italia | compass-group.it | Ristorazione e turismo | Compass Group
+## Turismo e ospitalità
+Marriott Italia | marriott.com | Ristorazione e turismo | Marriott | https://careers.marriott.com/
+Hilton Italia | hilton.com | Ristorazione e turismo | Hilton | https://jobs.hilton.com/
+Accor Italia | accor.com | Ristorazione e turismo | Accor | https://careers.accor.com/
+NH Hotels Italia | nh-hotels.com | Ristorazione e turismo | Minor Hotels
+Starhotels | starhotels.com | Ristorazione e turismo
+Club Med | clubmed.it | Ristorazione e turismo | Club Med | https://www.clubmedjobs.com/
+Costa Crociere | costacrociere.it | Ristorazione e turismo | Carnival
+Alpitour | alpitourworld.com | Ristorazione e turismo
+Gardaland | gardaland.it | Ristorazione e turismo | Merlin Entertainments
