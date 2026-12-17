@@ -14,6 +14,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Cache delle pagine lette di notte (solo lettura)
+        uses: actions/cache/restore@v4
+        with:
+          path: data-cache
+          key: sonda-${{ github.run_id }}
+          restore-keys: agenzie-
       - run: ${{ inputs.comando || 'node scripts/sonda.mjs' }}
         env:
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
