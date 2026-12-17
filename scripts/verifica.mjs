@@ -47,7 +47,8 @@ for (const f of fonti) {
         testo = htmlInTesto(await res.text());
       } catch (e) { come = `pagina non leggibile (${String(e.message).slice(0, 40)})`; }
       // se la pagina è vuota (fatta in JavaScript), confrontiamo col testo dell'annuncio dato dall'ATS
-      if (testo.length < 300) { testo = `${g.testo || ''} ${JSON.stringify(g.retribuzione || '')}`; come = come === 'pagina originale' ? 'testo dell\'ATS (pagina fatta in JavaScript)' : come + ', testo dell\'ATS'; }
+      const titoloInPagina = testo.toLowerCase().includes(a.titolo.toLowerCase().slice(0, 25));
+      if (testo.length < 300 || !titoloInPagina) { testo = `${g.testo || ''} ${JSON.stringify(g.retribuzione || '')}`; come = come === 'pagina originale' ? 'testo dell\'ATS (pagina fatta in JavaScript)' : come + ', testo dell\'ATS'; }
       const numeri = numeriNelTesto(testo);
       const ok = presente(a.ral.da, numeri) && presente(a.ral.a, numeri);
       esiti.push({ ok, titolo: a.titolo.slice(0, 60), cifra: `${a.ral.da ?? ''}-${a.ral.a ?? ''} ${a.ral.periodo}`, annua: `${a.ralAnnua.da}-${a.ralAnnua.a}`, dove: (a.dove || '').slice(0, 140), come, url: a.url });

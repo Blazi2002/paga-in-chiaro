@@ -203,3 +203,12 @@ test('"14 monthly installments" vale come 14 mensilità', () => {
   const c = analizza('the starting gross monthly full-time salary (14 monthly installments) is expected, ranging approximately between € 1491 and € 1600').cifra;
   assert.equal(c.mensilita, 14);
 });
+
+test('verifica Tetra Pak e Brembo: refuso nei decimali e bonus non scambiato per stipendio', () => {
+  const t = analizza('Gross annual base salary range: Eur 34.000,200 - 48.855,00 Variable pay');
+  assert.deepEqual([Math.round(t.cifra.da), Math.round(t.cifra.a), t.cifra.periodo], [34000, 48855, 'anno']);
+  const b = analizza('Level B2 of the CCNL, depending on seniority and skills. - Performance Bonus €6,000 (average gross amount)');
+  assert.equal(b.cifra, null);
+  const c = analizza('RAL a partire da € 27.768,52 (minimo previsto dal CCNL). Premio di risultato fino a 3.000 €');
+  assert.equal(Math.round(c.cifra.da), 27769);
+});
