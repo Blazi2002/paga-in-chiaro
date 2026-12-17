@@ -114,6 +114,8 @@ export function normalizza(grezzo) {
       modalita: remoto ? 'Da remoto' : trovaModalita(tutto, { remoto: g.remoto, ibrido: g.ibrido }),
       contratto: trovaContratto(tutto),
       partTime: /part[\s-]?time/i.test(tutto) || Boolean(a.orario?.partTime),
+      // stage e tirocini: mostrati a parte, con il rimborso mensile, e fuori dalle mediane degli stipendi
+      stage: /\b(stage|stagista|stagiaire|tirocin\w*|tirocinante|internship|intern)\b/i.test(g.titolo) || (ral.periodo === 'mese' && /rimborso spese/i.test(dove || '')),
       area: trovaSettore(g.titolo, testo),
       // per il confronto con il CV: cosa chiede l'annuncio
       comp: trovaCompetenze(testo, { titolo: g.titolo }),

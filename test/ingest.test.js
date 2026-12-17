@@ -205,3 +205,11 @@ test('controlli: quota agenzie per settore e allarme sopra il 30%', async () => 
   assert.deepEqual(r.settoriQuasiTuttiAgenzie, ['Tech e IT']);
   assert.equal(r.agenziePerSettore[0].agenzieLette, 40);
 });
+
+test('stage: segnati a parte, con il rimborso mensile', () => {
+  const s = normalizza({ fonte: 'successfactors', idEsterno: 'st1', titolo: 'HR Business Partner Intern', azienda: 'Humanitas', url: 'u', luogo: 'Rozzano', testo: 'Stage di 6 mesi. Cosa offriamo: rimborso spese di 800 € lordi/mese + mensa.' }).annuncio;
+  assert.equal(s.stage, true);
+  assert.deepEqual([s.ral.da, s.ral.periodo], [800, 'mese']);
+  const l = normalizza({ fonte: 'greenhouse', idEsterno: 'st2', titolo: 'Internal Auditor', azienda: 'X', url: 'u', luogo: 'Milano', testo: 'RAL 40.000 €' }).annuncio;
+  assert.equal(l.stage, false);
+});

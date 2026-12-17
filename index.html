@@ -143,6 +143,7 @@ input[type=range]{width:100%;accent-color:var(--red);border:0;height:32px}
 .segnali{margin:0 0 10px;display:flex;gap:10px;flex-wrap:wrap;font-size:13px;font-weight:700}
 .segnali .ok{color:var(--green)}.segnali .ok::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--green);margin-right:6px}
 .segnali .warn{color:var(--amber)}
+.segnali .stage{color:var(--ink);font-weight:700}
 .det{border-top:1px solid var(--line);padding-top:10px;font-size:14px}
 .det p{margin:0 0 8px}
 .job-foot{margin-top:auto;padding-top:10px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
@@ -260,6 +261,13 @@ footer p{margin:0 0 8px}
   <section class="band cerca" style="padding-top:12px">
     <div class="wrap">
       <form class="filtri" id="form-cerca" role="search">
+        <div>
+          <span class="lbl" id="l-tipo">Cosa cerchi</span>
+          <div class="seg" id="f-tipo" role="group" aria-labelledby="l-tipo">
+            <button type="button" class="chip" data-t="lavoro">Lavoro</button>
+            <button type="button" class="chip" data-t="stage">Stage e tirocini</button>
+          </div>
+        </div>
         <div>
           <label for="q">Cerca</label>
           <input id="q" type="search" placeholder="Ruolo, azienda, benefit" autocomplete="off">

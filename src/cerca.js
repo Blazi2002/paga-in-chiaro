@@ -9,7 +9,7 @@ const REPO = 'https://github.com/Blazi2002/paga-in-chiaro';
 const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
 let DATI = { annunci: [] };
-let STATO = { q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', nascondiVecchi: true };
+let STATO = { tipo: 'lavoro', q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', nascondiVecchi: true };
 const aperti = new Set();
 let PROFILO = null;
 let INDICE = null;
@@ -18,6 +18,11 @@ let mostrati = PAGINA;
 
 function cifraGrande(a) {
   const r = a.ral;
+  // stage: rimborso mensile, mai chiamato RAL
+  if (a.stage && r.periodo === 'mese') {
+    const v = r.da == null ? `fino a ${euro(r.a)}` : r.a == null || r.a === r.da ? euro(r.da) : `${euro(r.da).replace(' €', '')}–${euro(r.a)}`;
+    return { testo: v, sotto: 'rimborso al mese (stage)' };
+  }
   const anno = r.periodo === 'anno';
   const f = (v) => (anno ? kappa(v) : euro(v));
   let testo;
@@ -52,6 +57,7 @@ function scheda(a, conSettore = false) {
   const ben = a.benefit.slice(0, 4).map((b) => `<li>${esc(b)}</li>`).join('') + (a.benefit.length > 4 ? `<li class="piu">+${a.benefit.length - 4}</li>` : '');
   const segnali = [];
   if (a.ccnl?.esito === 'ok') segnali.push('<span class="ok">Sopra il minimo del contratto</span>');
+  if (a.stage) segnali.unshift(`<span class="stage">Stage${a.ral.periodo === 'mese' ? ` – rimborso ${esc(cifraGrande(a).testo)}/mese` : ''}</span>`);
   if (a.fasciaLarga) segnali.push('<span class="warn">Fascia ampia</span>');
   if (a.vecchio) segnali.push('<span class="warn">Aperto da più di 3 mesi</span>');
   const aperto = aperti.has(a.id);
@@ -111,6 +117,8 @@ async function caricaDettagli(a) {
 function filtra(conSettore = true) {
   const parole = norm(STATO.q).split(/\s+/).filter(Boolean);
   const lista = DATI.annunci.filter((a) => {
+    // stage e lavori non si mescolano: si sceglie cosa cercare
+    if ((STATO.tipo === 'stage') !== Boolean(a.stage)) return false;
     if (STATO.nascondiVecchi && a.vecchio) return false;
     if (STATO.regione && a.regione !== STATO.regione) return false;
     if (STATO.citta && a.citta !== STATO.citta) return false;
@@ -136,8 +144,13 @@ function filtra(conSettore = true) {
   return lista;
 }
 
+// mediana: mai con gli stage dentro (abbasserebbero gli stipendi dei ruoli junior)
 const mediana = (l) => {
-  const v = l.map((a) => ((a.ralAnnua.da ?? a.ralAnnua.a) + (a.ralAnnua.a ?? a.ralAnnua.da)) / 2).sort((x, y) => x - y);
+  const v = l.filter((a) => !a.stage || STATO.tipo === 'stage').map((a) => ((a.ralAnnua.da ?? a.ralAnnua.a) + (a.ralAnnua.a ?? a.ralAnnua.da)) / 2).sort((x, y) => x - y);
+  return v.length ? v[Math.floor(v.length / 2)] : 0;
+};
+const medianaMese = (l) => {
+  const v = l.filter((a) => a.ral.periodo === 'mese').map((a) => a.ral.da ?? a.ral.a).sort((x, y) => x - y);
   return v.length ? v[Math.floor(v.length / 2)] : 0;
 };
 const annunci = (n) => (n === 1 ? '1 annuncio' : `${n.toLocaleString('it-IT')} annunci`);
@@ -160,7 +173,7 @@ function gruppo(nome, lista) {
   if (anteprima.length < 2 && lista.length > 1) anteprima.push(lista.find((a) => !anteprima.includes(a)));
   return `<section class="gruppo" aria-label="${esc(nome)}">
     <div class="g-head">
-      <div><h2>${esc(nome)}</h2><p>${annunci(lista.length)}, RAL mediana ${kappa(mediana(lista))}</p></div>
+      <div><h2>${esc(nome)}</h2><p>${annunci(lista.length)}, ${STATO.tipo === 'stage' ? `rimborso mediano ${euro(medianaMese(lista))} al mese` : `RAL mediana ${kappa(mediana(lista))}`}</p></div>
       ${lista.length > anteprima.length ? `<button type="button" class="btn" data-settore="${esc(nome)}">Vedi tutti i ${lista.length.toLocaleString('it-IT')}</button>` : ''}
     </div>
     <div class="g-grid">${anteprima.map((a) => scheda(a)).join('')}</div>
@@ -191,17 +204,18 @@ function disegna() {
   $('min-val').textContent = STATO.min ? `almeno ${STATO.min}K` : 'qualsiasi';
   for (const b of document.querySelectorAll('#f-benefit button')) b.setAttribute('aria-pressed', STATO.benefit.includes(b.dataset.b));
   for (const b of document.querySelectorAll('#f-modalita button')) b.setAttribute('aria-pressed', b.dataset.m === STATO.modalita);
+  for (const b of document.querySelectorAll('#f-tipo button')) b.setAttribute('aria-pressed', b.dataset.t === STATO.tipo);
   salva('filtri', STATO);
   scriviIndirizzo();
 }
 
 // Filtri principali nell'indirizzo, così una ricerca si può condividere (es. ?settore=Tech e IT&citta=Milano)
-const PARAM = { settore: 'area', regione: 'regione', citta: 'citta', q: 'q' };
+const PARAM = { settore: 'area', regione: 'regione', citta: 'citta', q: 'q', tipo: 'tipo' };
 function scriviIndirizzo() {
   try {
     const u = new URL(location.href);
     for (const [p, k] of Object.entries(PARAM)) {
-      if (STATO[k]) u.searchParams.set(p, STATO[k]);
+      if (STATO[k] && !(k === 'tipo' && STATO[k] === 'lavoro')) u.searchParams.set(p, STATO[k]);
       else u.searchParams.delete(p);
     }
     if (u.href !== location.href) history.replaceState(null, '', u);
@@ -211,7 +225,9 @@ function leggiIndirizzo() {
   try {
     const sp = new URL(location.href).searchParams;
     if (![...Object.keys(PARAM)].some((p) => sp.has(p))) return null;
-    return Object.fromEntries(Object.entries(PARAM).map(([p, k]) => [k, sp.get(p) || '']));
+    const o = Object.fromEntries(Object.entries(PARAM).map(([p, k]) => [k, sp.get(p) || '']));
+    o.tipo = o.tipo === 'stage' ? 'stage' : 'lavoro';
+    return o;
   } catch {
     return null;
   }
@@ -328,7 +344,7 @@ function nuovaRicerca() {
 }
 
 function azzera() {
-  STATO = { q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', nascondiVecchi: true };
+  STATO = { tipo: STATO.tipo, q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', nascondiVecchi: true };
   sincronizza();
   nuovaRicerca();
 }
@@ -403,6 +419,12 @@ export function initCerca(dati, stats) {
   $('tutti-settori').addEventListener('click', () => scegliSettore(''));
   $('f-ordine').addEventListener('change', () => { STATO.ordine = $('f-ordine').value; nuovaRicerca(); });
   $('f-min').addEventListener('input', () => { STATO.min = Number($('f-min').value); nuovaRicerca(); });
+  $('f-tipo').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-t]');
+    if (!b) return;
+    STATO.tipo = b.dataset.t;
+    nuovaRicerca();
+  });
   $('f-modalita').addEventListener('click', (e) => {
     const b = e.target.closest('button[data-m]');
     if (!b) return;
