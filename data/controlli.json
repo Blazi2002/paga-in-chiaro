@@ -1,5 +1,5 @@
 {
- "totale": 15074,
+ "totale": 4485,
  "sospetti": [
   {
    "motivo": "sotto 10K annui, non part-time né stage",
@@ -12,57 +12,12 @@
   },
   {
    "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Manpower",
-   "titolo": "TECNICO MECCATRONICO",
-   "citta": null,
-   "cifra": "619-619 mese",
-   "annua": "8047-8047",
-   "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/tecnico-meccatronico/1061915"
-  },
-  {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "INNOVATIVE GROUP",
-   "titolo": "Operatore Telefonico 4h Al Giorno Stipendio 750€/1000€",
-   "citta": "Napoli",
-   "cifra": "750-1000 mese",
-   "annua": "9750-13000",
-   "url": "https://www.adzuna.it/details/6006978338?utm_medium=api&utm_source=***ADZUNA_APP_ID_RIMOSSO***"
-  },
-  {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Backstage",
-   "titolo": "Parrucchiere con Esperienza",
-   "citta": "Napoli",
-   "cifra": "681.05-1850.32 mese",
-   "annua": "8854-24054",
-   "url": "https://www.adzuna.it/details/6006972358?utm_medium=api&utm_source=***ADZUNA_APP_ID_RIMOSSO***"
-  },
-  {
-   "motivo": "fascia molto ampia",
-   "azienda": "Backstage",
-   "titolo": "Parrucchiere con Esperienza",
-   "citta": "Napoli",
-   "cifra": "681.05-1850.32 mese",
-   "annua": "8854-24054",
-   "url": "https://www.adzuna.it/details/6006972358?utm_medium=api&utm_source=***ADZUNA_APP_ID_RIMOSSO***"
-  },
-  {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Green Class Hotel Astoria",
-   "titolo": "Receptionist Hotel / Addetti Al Ricevimento",
-   "citta": "Torino",
-   "cifra": "600- mese",
+   "azienda": "Var Group",
+   "titolo": "Service Desk Agent",
+   "citta": "Empoli",
+   "cifra": "600-600 mese",
    "annua": "7800-7800",
-   "url": "https://www.adzuna.it/details/6006983492?utm_medium=api&utm_source=***ADZUNA_APP_ID_RIMOSSO***"
-  },
-  {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Talent Cafè",
-   "titolo": "Cercasi Camerieri",
-   "citta": "Torino",
-   "cifra": "744.35-1839.19 mese",
-   "annua": "9677-23909",
-   "url": "https://www.adzuna.it/details/6006974372?utm_medium=api&utm_source=***ADZUNA_APP_ID_RIMOSSO***"
+   "url": "https://www.careers.vargroup.com/jobs/8894745-service-desk-agent"
   },
   {
    "motivo": "sotto 10K annui, non part-time né stage",
@@ -74,13 +29,13 @@
    "url": "https://jobs.workable.com/view/6em2dtDhXdbMuzZVGBDKuH/junior-guest-management-in-milan-at-sg-company-sb-spa"
   },
   {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Randstad",
-   "titolo": "Addetto presse (F/M/NB )",
-   "citta": "Acqui Terme",
-   "cifra": "6000-7000 anno",
-   "annua": "6000-7000",
-   "url": "https://www.randstad.it/offerte-lavoro/addetto-presse-fmnb_acqui-terme_afaa3d95-00aa-4891-9257-b861e15cd44b/"
+   "motivo": "sopra 120K senza ruolo di vertice",
+   "azienda": "BCG",
+   "titolo": "Principal, Tech & Digital Advantage, ERP, Italy",
+   "citta": "Milano",
+   "cifra": "145000-145000 anno",
+   "annua": "145000-145000",
+   "url": "https://careers.bcg.com/global/en/job/58991/Principal-Tech-Digital-Advantage-ERP-Italy"
   },
   {
    "motivo": "oltre 35 € l’ora",
@@ -92,51 +47,6 @@
    "url": "https://jobs.workable.com/view/gpN1N8QfopsF2jukheLe8F/senior-infrastructure-%26-devops-operations-engineer-in-ispra-at-european-dynamics"
   },
   {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Randstad",
-   "titolo": "Addetto parco auto (f/m/nb)",
-   "citta": "Roma",
-   "cifra": "8000-10000 anno",
-   "annua": "8000-10000",
-   "url": "https://www.randstad.it/offerte-lavoro/addetto-parco-auto-fmnb_roma_05d41608-cd6b-4a17-93ed-fa48854d88cf/"
-  },
-  {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Umana",
-   "titolo": "IMPIEGATO AMMINISTRATIVO CONTABILE JUNIOR",
-   "citta": "Trieste",
-   "cifra": "9000-10000 anno",
-   "annua": "9000-10000",
-   "url": "https://www.umana.it/per-le-persone/offerte-di-lavoro/impiegato-amministrativo-contabile-junior/317478/"
-  },
-  {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Synergie",
-   "titolo": "ADDETTI/E PRESIDIO E VIGILANZA ANTINCENDIO - EVENTI DI CAPODANNO",
-   "citta": "Pietra Ligure",
-   "cifra": "5-7 ora",
-   "annua": "8600-12040",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettie-presidio-e-vigilanza-antincendio-eventi-di-capodanno-368743"
-  },
-  {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Randstad",
-   "titolo": "OPERATORE DI PRODUZIONE",
-   "citta": "Ferentino",
-   "cifra": "5-10 ora",
-   "annua": "8600-17200",
-   "url": "https://www.randstad.it/offerte-lavoro/operatore-di-produzione_ferentino_193e5a77-35ff-4782-a19e-c69e4199efcc/"
-  },
-  {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Synergie",
-   "titolo": "ADDETTO/A ALLE PULIZIE",
-   "citta": "Lodi Vecchio",
-   "cifra": "600-750 mese",
-   "annua": "7800-9750",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-alle-pulizie-368288"
-  },
-  {
    "motivo": "oltre 35 € l’ora",
    "azienda": "EUROPEAN DYNAMICS",
    "titolo": "Lead System Architect",
@@ -144,33 +54,6 @@
    "cifra": "40-40 ora",
    "annua": "68800-68800",
    "url": "https://jobs.workable.com/view/8yQvgQLt2AoxdmoMopZUTr/remote-lead-system-architect-in-italy-at-european-dynamics"
-  },
-  {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Synergie",
-   "titolo": "ADDETTO/A ALLE VENDITE",
-   "citta": "Torino",
-   "cifra": "600-600 mese",
-   "annua": "7800-7800",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-alle-vendite-367806"
-  },
-  {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Randstad",
-   "titolo": "Account manager in Randstad filiale di Sondrio (M/F/NB)",
-   "citta": "Sondrio",
-   "cifra": "6000-9000 anno",
-   "annua": "6000-9000",
-   "url": "https://www.randstad.it/offerte-lavoro/account-manager-in-randstad-filiale-di-sondrio-mfnb_sondrio_da3e6124-fd5c-43f6-9126-96bd794867cf/"
-  },
-  {
-   "motivo": "oltre 35 € l’ora",
-   "azienda": "Synergie",
-   "titolo": "MEDICO RSA",
-   "citta": "Gerenzano",
-   "cifra": "35-50 ora",
-   "annua": "60200-86000",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/medico-rsa-367513"
   },
   {
    "motivo": "sopra 120K senza ruolo di vertice",
@@ -182,15 +65,6 @@
    "url": "https://jobs.workable.com/view/v5u7sTKk6NRzLKLzyBqbMJ/remote-sales-manager-in-cesena-at-ali-professional"
   },
   {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Randstad",
-   "titolo": "ADDETTO CONTROLLO QUALITÀ SALDATURE (f/m/nb)",
-   "citta": "Ortona",
-   "cifra": "8000-10000 anno",
-   "annua": "8000-10000",
-   "url": "https://www.randstad.it/offerte-lavoro/addetto-controllo-qualita-saldature-fmnb_ortona_5f9b1fde-bc78-4f6c-8671-a58ebd5a0539/"
-  },
-  {
    "motivo": "fascia molto ampia",
    "azienda": "Capgemini",
    "titolo": "Subject Matter Expert (SME) - Life Sciences",
@@ -198,6 +72,15 @@
    "cifra": "41779-111067 anno",
    "annua": "41779-111067",
    "url": "https://careers.capgemini.com/job/Roma-Subject-Matter-Expert-%28SME%29-Life-Sciences/1461152433/?feedId=388633&utm_source=CareerSite&tcsource=apply"
+  },
+  {
+   "motivo": "sotto 10K annui, non part-time né stage",
+   "azienda": "Alfasigma",
+   "titolo": "Manager, Procurement Cluster Countries",
+   "citta": "Milano",
+   "cifra": "5-5 ora",
+   "annua": "8600-8600",
+   "url": "https://jobs.alfasigma.com/job/Milano-Manager%2C-Procurement-Cluster-Countries/1460990733/"
   },
   {
    "motivo": "sopra 120K senza ruolo di vertice",
@@ -209,33 +92,6 @@
    "url": "https://jobs.webuildgroup.com/job/Milano-Supply-Chain-Planning-and-Reporting-Senior-Manager/1442023433/"
   },
   {
-   "motivo": "fascia molto ampia",
-   "azienda": "Randstad",
-   "titolo": "Educatore servizio domiciliare zona Cividale del Friuli",
-   "citta": "Cividale del Friuli",
-   "cifra": "6000-23000 anno",
-   "annua": "6000-23000",
-   "url": "https://www.randstad.it/offerte-lavoro/educatore-servizio-domiciliare-zona-cividale-del-friuli_cividale-del-friuli_8b177775-378e-4dcd-a267-218dc0c5d793/"
-  },
-  {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Randstad",
-   "titolo": "Customer service junior M/F/NB",
-   "citta": "Lugo di Vicenza",
-   "cifra": "8000-10000 anno",
-   "annua": "8000-10000",
-   "url": "https://www.randstad.it/offerte-lavoro/customer-service-junior-mfnb_lugo-di-vicenza_0aaf03c4-db04-4fbd-b8c8-8fd71f7c1813/"
-  },
-  {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Iliad",
-   "titolo": "Join Us",
-   "citta": "Milano",
-   "cifra": "9600-9600 anno",
-   "annua": "9600-9600",
-   "url": "https://iliad.teamtailor.com/jobs/8766823-join-us"
-  },
-  {
    "motivo": "oltre 35 € l’ora",
    "azienda": "Ali Professional",
    "titolo": "FARMACISTA P.IVA",
@@ -245,13 +101,22 @@
    "url": "https://jobs.workable.com/view/1qXvCmWwvRijAKVcm2tPgQ/farmacista-p.iva-in-rocchetta-cairo-at-ali-professional"
   },
   {
-   "motivo": "fascia molto ampia",
-   "azienda": "Randstad",
-   "titolo": "educatore part time strutture scolastiche (F/M/NB)",
-   "citta": "Monfalcone",
-   "cifra": "6000-20000 anno",
-   "annua": "6000-20000",
-   "url": "https://www.randstad.it/offerte-lavoro/educatore-part-time-strutture-scolastiche-fmnb_monfalcone_a8287498-1003-43a6-92d1-57a2b342b44c/"
+   "motivo": "sopra 120K senza ruolo di vertice",
+   "azienda": "Adyen",
+   "titolo": "Partnership Manager Milan",
+   "citta": "Milano",
+   "cifra": "78300-122550 anno",
+   "annua": "78300-122550",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8376508"
+  },
+  {
+   "motivo": "sopra 120K senza ruolo di vertice",
+   "azienda": "Databricks",
+   "titolo": "Solutions Architect Digital Natives & Scaleups Italy",
+   "citta": "Milano",
+   "cifra": "92300-126950 anno",
+   "annua": "92300-126950",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8921583002"
   },
   {
    "motivo": "fascia molto ampia",
@@ -261,9 +126,129 @@
    "cifra": "41779-111067 anno",
    "annua": "41779-111067",
    "url": "https://careers.capgemini.com/job/Rome-%28Roma%29-Subject-Matter-Expert-%28SME%29-Energy-&-Utilities/1422840033/?feedId=388633&utm_source=CareerSite&tcsource=apply"
+  },
+  {
+   "motivo": "sopra 120K senza ruolo di vertice",
+   "azienda": "Databricks",
+   "titolo": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
+   "citta": "Milano",
+   "cifra": "112700-140325 anno",
+   "annua": "112700-140325",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720254002"
+  },
+  {
+   "motivo": "sotto 10K annui, non part-time né stage",
+   "azienda": "Var Group",
+   "titolo": "Jr Cloud Engineer",
+   "citta": "Torino",
+   "cifra": "600-600 mese",
+   "annua": "7800-7800",
+   "url": "https://www.careers.vargroup.com/jobs/8197628-jr-cloud-engineer"
+  },
+  {
+   "motivo": "sotto 10K annui, non part-time né stage",
+   "azienda": "Var Group",
+   "titolo": "Jr Database Administrator",
+   "citta": "Bologna",
+   "cifra": "600-600 mese",
+   "annua": "7800-7800",
+   "url": "https://www.careers.vargroup.com/jobs/8197272-jr-database-administrator"
+  },
+  {
+   "motivo": "sopra 120K senza ruolo di vertice",
+   "azienda": "Datadog",
+   "titolo": "Strategic Account Executive (Italy)",
+   "citta": null,
+   "cifra": "89500-121000 anno",
+   "annua": "89500-121000",
+   "url": "https://careers.datadoghq.com/detail/5742916/?gh_jid=5742916"
   }
  ],
- "cali": [],
- "senzaCitta": 1069,
- "settoreAltro": 734
+ "cali": [
+  {
+   "azienda": "Umana",
+   "ieri": 1179,
+   "oggi": 247
+  },
+  {
+   "azienda": "Randstad",
+   "ieri": 5606,
+   "oggi": 267
+  },
+  {
+   "azienda": "Manpower",
+   "ieri": 2059,
+   "oggi": 356
+  },
+  {
+   "azienda": "Prada",
+   "ieri": 29,
+   "oggi": 0
+  },
+  {
+   "azienda": "Synergie",
+   "ieri": 3360,
+   "oggi": 251
+  },
+  {
+   "azienda": "Accenture",
+   "ieri": 46,
+   "oggi": 0
+  },
+  {
+   "azienda": "Thales",
+   "ieri": 43,
+   "oggi": 0
+  }
+ ],
+ "senzaCitta": 356,
+ "settoreAltro": 92,
+ "fonti": {
+  "bloccate": [
+   {
+    "nome": "Jooble",
+    "motivo": "it.jooble.org: HTTP 403"
+   }
+  ],
+  "robotsVieta": [
+   {
+    "nome": "Adzuna",
+    "percorso": "https://api.adzuna.com/v1/api/jobs/it/search/1?app_id=***ADZUNA_APP_ID_RIMOSSO***&app_key=***ADZUNA_APP_KEY_RIMOSSA***&results_per_page=50&salary_include_unknown=0&sort_by=date&content-type=application%2Fjson&where=Roma"
+   }
+  ],
+  "crollate": [
+   {
+    "nome": "Prada",
+    "ieri": 49,
+    "oggi": 0,
+    "errore": null
+   },
+   {
+    "nome": "Adzuna",
+    "ieri": 840,
+    "oggi": 0,
+    "errore": null
+   }
+  ],
+  "saltate": [
+   {
+    "nome": "Iliad",
+    "stato": "bloccata"
+   },
+   {
+    "nome": "Iren",
+    "stato": "bloccata"
+   },
+   {
+    "nome": "Prada",
+    "stato": "vietata_tos"
+   }
+  ]
+ },
+ "quote": {
+  "azienda": 3364,
+  "aggregatore": 0,
+  "agenzia": 1121
+ },
+ "robotsCambiati": []
 }

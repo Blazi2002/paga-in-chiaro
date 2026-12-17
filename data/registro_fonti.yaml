@@ -8693,3 +8693,12 @@
   verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
   note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). Sito carriere di gruppo (careers.indragroup.com); "
   tipo_fonte: "azienda"
+- azienda: "Adzuna"
+  ats: "adzuna"
+  robots_ok: false
+  robots_controllato_il: "2026-12-17"
+  note: "2026-12-17: robots.txt vieta il percorso letto (https://api.adzuna.com/v1/api/jobs/it/search/1?app_id=***ADZUNA_APP_ID_RIMOSSO***&app_key=***ADZUNA_APP_KEY_RIMOSSA***&results_per_page=50&salary_include_unknown=0&sort_by=date&content-type=application%2Fjson&where=Roma)."
+- azienda: "Jooble"
+  ats: "jooble"
+  stato: "bloccata"
+  note: "2026-12-17: it.jooble.org: HTTP 403 durante il giro notturno."
