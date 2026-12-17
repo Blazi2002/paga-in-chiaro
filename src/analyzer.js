@@ -53,8 +53,12 @@ function trovaToken(testo) {
   return out;
 }
 
+// Paesi esteri: "Starting salary in Spain: € 75 000" in un annuncio aperto anche all'Italia non è la paga italiana
+const ESTERO = /\b(?:in|for|per|en|para|nel|nella|negli|in the)\s+(?:spain|spagna|españa|france|francia|germany|germania|deutschland|uk|the uk|united kingdom|regno unito|portugal|portogallo|the netherlands|netherlands|paesi bassi|poland|polonia|ireland|irlanda|belgium|belgio|switzerland|svizzera|austria|sweden|svezia|denmark|danimarca|usa|the us|united states|stati uniti|greece|grecia|romania|czech republic|lithuania|lituania)\b[^.\n]{0,30}$/;
+
 function eCifraDiStipendio(t, testo) {
   const primaTutta = testo.slice(Math.max(0, t.start - 75), t.start).toLowerCase();
+  if (ESTERO.test(primaTutta)) return false;
   const prima = primaTutta.slice(-45);
   const dopo = testo.slice(t.end, t.end + 25).toLowerCase();
   const valuta = /(€|euro|eur)\s*$/.test(prima) || /^\s*(€|euro\b|eur\b)/.test(dopo);

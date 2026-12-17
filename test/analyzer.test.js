@@ -269,3 +269,10 @@ test('verifica fase B: budget di formazione e sconti viaggio non sono stipendio 
   const x = analizza('SALARY RANGE: €25.000 to €30.000 gross/year. A free trip every year with €1,200/year travel discount.').cifra;
   assert.deepEqual([x.da, x.a], [25000, 30000]);
 });
+
+test('cifra dichiarata per un altro paese: non è la RAL italiana', () => {
+  const r = analizza('Application Security Engineer, Milan or Madrid. Discover life at TheFork. Starting salary in Spain : € 75 000 gross per year (full-time).');
+  assert.equal(r.cifra, null);
+  const ok = analizza('Software Engineer a Milano. Starting salary in Italy: € 45 000 gross per year.');
+  assert.equal(ok.cifra.da, 45000);
+});

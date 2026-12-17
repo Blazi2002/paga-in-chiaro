@@ -14416,14 +14416,14 @@
   endpoint: "https://api.ashbyhq.com/posting-api/job-board/nebuly"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://developers.ashbyhq.com/docs/public-job-posting-api"
-  tos_esito: "consentito"
-  tos_estratto: "Public Job Posting API documentata: \"list all published jobs\" senza autenticazione."
+  tos_url: "https://www.nebuly.com/legal/terms-and-conditions"
+  tos_esito: "da_decidere"
+  tos_estratto: "(iv) extract, replicate or derive Nebuly's software ... (clausola sulla licenza del software, non sui contenuti del sito)"
   stato: "da_fare"
   annunci_italia: 10
   tasso_ral: 0.6
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (10 in Italia, 6 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: ashby, 6 su 10 con RAL, 5/5 verificate. Le condizioni vietano di estrarre il loro software: sembra una clausola di licenza, non un divieto di leggere gli annunci. Serve la tua decisione."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva, lotto 2: aziende viste pubblicare la RAL e scaleup tech (dicembre 2026)"
 - azienda: "Cleafy"
@@ -14459,7 +14459,7 @@
   annunci_italia: 7
   tasso_ral: 1
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (7 in Italia, 7 con RAL nel campione) | ATS trovato provando l'indirizzo \"thefork\" su greenhouse: da confermare che sia proprio questa azienda"
+  note: "PRONTA, NON ACCESA: greenhouse, 7 con cifra ma alcune sono stipendi spagnoli (corretto il lettore); sito thefork.it blocca il bot (403): condizioni non lette. Condizioni d'uso del sito da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva, lotto 2: aziende viste pubblicare la RAL e scaleup tech (dicembre 2026)"
 - azienda: "Mia-Platform"
@@ -14477,7 +14477,7 @@
   annunci_italia: 5
   tasso_ral: 1
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (5 in Italia, 5 con RAL nel campione) | ATS trovato provando l'indirizzo \"miaplatform\" su recruitee: da confermare che sia proprio questa azienda"
+  note: "PRONTA, NON ACCESA: recruitee, 5 su 5 ma 4 sono \"Total Package\" con variabile: da valutare; condizioni non trovate. Condizioni d'uso del sito da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva, lotto 2: aziende viste pubblicare la RAL e scaleup tech (dicembre 2026)"
 - azienda: "Develer"
@@ -14549,7 +14549,7 @@
   annunci_italia: 2
   tasso_ral: 0.5
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (2 in Italia, 1 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: teamtailor, 1 su 2. Condizioni d'uso del sito da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva, lotto 2: aziende viste pubblicare la RAL e scaleup tech (dicembre 2026)"
 - azienda: "Leaf Space"
@@ -14567,7 +14567,7 @@
   annunci_italia: 10
   tasso_ral: 1
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (10 in Italia, 10 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: teamtailor, 10 su 10 con RAL, cifre corrette (formato 60-80K). Condizioni d'uso del sito da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva, lotto 2: aziende viste pubblicare la RAL e scaleup tech (dicembre 2026)"
 - azienda: "Abinsula"
@@ -15277,17 +15277,17 @@
   settore: "Tech e IT"
   sito_carriere: "https://careers.retelit.it/"
   ats: "teamtailor"
-  endpoint: "https://careers.retelit.it/jobs.rss"
+  endpoint: "https://careers.retelit.it"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://support.teamtailor.com/"
-  tos_esito: "silente"
-  tos_estratto: "Feed RSS pubblico del sito carriere."
-  stato: "da_fare"
+  tos_url: "https://retelit.it/it/legal/note-legali/"
+  tos_esito: "consentito"
+  tos_estratto: "Note legali del gruppo Retelit lette il 2026-12-17: nessun divieto di lettura automatica o di estrazione."
+  stato: "collegata"
   annunci_italia: 3
   tasso_ral: 0.67
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (3 in Italia, 2 con RAL nel campione)"
+  verifica_manuale: "2026-12-17, 2/2 cifre trovate sulla pagina originale"
+  note: "Collegata il 2026-12-17 (scoperta massiva, lotto 2)."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva, lotto 2: aziende viste pubblicare la RAL e scaleup tech (dicembre 2026)"
 - azienda: "Deel"
