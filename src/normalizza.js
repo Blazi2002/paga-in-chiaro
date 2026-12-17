@@ -80,7 +80,7 @@ export function normalizza(grezzo) {
   }
   if (!ral) return { scarto: a.cifra?.tipo === 'netto' ? 'solo netto' : 'senza RAL' };
   // Agenti a provvigione e partite IVA: la cifra è un guadagno stimato, non uno stipendio (filtro di qualità)
-  const autonomo = /p\.?\s?iva\b|partita iva|procacciator|enasarco|agent[ei] di commercio/i.test(`${g.titolo}\n${testo.slice(0, 4000)}`);
+  const autonomo = /p\.?\s?iva\b|partita iva|procacciator|enasarco|agent[ei] di commercio|lavoratore autonomo|solo provvigion|potenziale (?:di )?guadagno|independent contractor/i.test(`${g.titolo}\n${testo.slice(0, 4000)}`);
   if (autonomo && !/\bral\b|retribuzione (?:annua )?lorda|stipendio (?:annuo|mensile) lordo|contratto (?:a tempo|di lavoro dipendente)/i.test(dove || '')) return { scarto: 'provvigioni o partita IVA' };
   ral = periodoPlausibile(ral);
   if (ral.da && ral.a && ral.a / ral.da > 4) return { scarto: 'cifra non plausibile' };

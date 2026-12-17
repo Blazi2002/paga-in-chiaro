@@ -262,3 +262,10 @@ test('leva 1: formati della lista già riconosciuti', () => {
   assert.deepEqual(c('Cosa offriamo:\n- contratto a tempo indeterminato\n- RAL 32.000-36.000 €'), [32000, 36000, 'anno']);
   assert.deepEqual(c('What we offer\n• Base salary €55,000 – €65,000'), [55000, 65000, 'anno']);
 });
+
+test('verifica fase B: budget di formazione e sconti viaggio non sono stipendio (Doctrine, WeRoad)', () => {
+  assert.equal(analizza('A genuine focus on individual and collective learning, with a €750 annual budget for any training you choose.').cifra, null);
+  assert.equal(analizza('A free WeRoad trip every year – Choose your dream destination with €1,200/year travel discount or more.').cifra, null);
+  const x = analizza('SALARY RANGE: €25.000 to €30.000 gross/year. A free trip every year with €1,200/year travel discount.').cifra;
+  assert.deepEqual([x.da, x.a], [25000, 30000]);
+});

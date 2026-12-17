@@ -74,6 +74,8 @@ function eCifraDiStipendio(t, testo) {
   if (!chiaveSubitoPrima && !stage && /(?:quota|iscrizion|costo|prezzo|\brata|investiment|fatturato|budget|capitale|finanziament|buon\w* pasto|ticket|voucher|rimborso|rimbroso|reimbursement|welfare|indennit\S* aggiuntiv\w*|in aggiunta|aggiuntiv\w*|una tantum|valore di|del valore|bonus|premi[oa]? (?:di |annual|produzion|risultat|performance)|incentiv\w*|commission\w*|provvigion\w*)[^.\n]{0,25}$/.test(prima)) return false;
   if (/^\s*(?:€|euro\b|eur\b)?\s*(?:ciascun|cadauno|a seduta|per seduta|a sessione|per session|a visita|per visita|a consegna|per consegna|a pezzo)/.test(dopo)) return false;
   if (/^\s*(?:€|euro|eur)?\s*(?:di |in )?(?:buon\w* pasto|ticket|voucher|di welfare|al giorno|per giorno|per ogni giorn|a pasto)/.test(dopo)) return false;
+  // "€750 annual budget for training", "€1,200/year travel discount": budget e sconti, non stipendio
+  if (/^\s*(?:€|euro|eur)?\s*(?:\/\s*(?:year|anno|month|mese)\s*|(?:annual|yearly|monthly|annu\w*|mensil\w*)\s+)?(?:\w+\s+)?(?:budget|discount|sconto|allowance for|stipend for|credit|credito|rimborso (?:per|di) (?:formazione|viaggi))/.test(testo.slice(t.end, t.end + 45).toLowerCase())) return false;
   // date tipo 15/12/2026
   if (/^\/\d{1,2}\/\d/.test(testo.slice(t.end, t.end + 6)) || /\d\/$/.test(prima) && /^\/\d/.test(dopo) || /\d{1,2}\/\d{1,2}\/$/.test(prima)) return false;
   if (/^\s*anno\b/.test(dopo) && !valuta && !parolaChiave) return false;

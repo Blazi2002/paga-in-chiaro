@@ -51,7 +51,9 @@ for (const f of fonti) {
       if (testo.length < 300 || !titoloInPagina) { testo = `${g.testo || ''} ${JSON.stringify(g.retribuzione || '')}`; come = come === 'pagina originale' ? 'testo dell\'ATS (pagina fatta in JavaScript)' : come + ', testo dell\'ATS'; }
       const numeri = numeriNelTesto(testo);
       const ok = presente(a.ral.da, numeri) && presente(a.ral.a, numeri);
-      esiti.push({ ok, titolo: a.titolo.slice(0, 60), cifra: `${a.ral.da ?? ''}-${a.ral.a ?? ''} ${a.ral.periodo}`, annua: `${a.ralAnnua.da}-${a.ralAnnua.a}`, dove: (a.dove || '').slice(0, 140), come, url: a.url });
+      // controllo di senso: la frase della cifra parla di budget, sconti, bonus? Va guardata a mano
+      const sospetto = /budget|discount|sconto|bonus|voucher|ticket|provvigion|commission|allowance for|guadagno/i.test(a.dove || '');
+      esiti.push({ ok: ok && !sospetto, sospetto, titolo: a.titolo.slice(0, 60), cifra: `${a.ral.da ?? ''}-${a.ral.a ?? ''} ${a.ral.periodo}`, annua: `${a.ralAnnua.da}-${a.ralAnnua.a}`, dove: (a.dove || '').slice(0, 140), come, url: a.url });
     }
     const errati = esiti.filter((e) => !e.ok);
     console.log(`VERIFICA ${JSON.stringify({ nome: f.nome, ats: f.ats, letti: lista.length, italia, conRal: conRal.length, controllati: esiti.length, corretti: esiti.length - errati.length, errati, esempi: esiti.filter((e) => e.ok).slice(0, 3), bloccata: store.bloccata || null, robots: store.robots || null })}`);

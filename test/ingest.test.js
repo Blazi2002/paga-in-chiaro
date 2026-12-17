@@ -190,3 +190,8 @@ test('filtro di qualità: agenti a provvigione e partite IVA fuori, Nicosia di C
   assert.ok(ok.annuncio);
   assert.equal(normalizza({ fonte: 'greenhouse', idEsterno: 'n1', titolo: 'Shift Lead', azienda: 'Wolt', url: 'u', luogo: 'Nicosia', testo: 'Salary 1.400 € per month' }).scarto, 'fuori Italia');
 });
+
+test('verifica fase B: "Lavoratore autonomo | Solo provvigioni | Potenziale guadagno" escluso (SumUp)', () => {
+  const r = normalizza({ fonte: 'greenhouse', idEsterno: 's1', titolo: 'Consulente commerciale sul campo con esperienza', azienda: 'SumUp', url: 'u', luogo: 'Milano', testo: 'Lavoratore autonomo | Solo provvigioni | Territorio di vendita locale | Potenziale guadagno fino a 100.000 € annui' });
+  assert.equal(r.scarto, 'provvigioni o partita IVA');
+});
