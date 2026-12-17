@@ -59,10 +59,12 @@ const ESTERO = /\b(?:in|for|per|en|para|nel|nella|negli|in the)\s+(?:spain|spagn
 function eCifraDiStipendio(t, testo) {
   const primaTutta = testo.slice(Math.max(0, t.start - 75), t.start).toLowerCase();
   if (ESTERO.test(primaTutta)) return false;
+  // OTE (on-target earnings) = fisso + variabile a obiettivo: non è la RAL
+  if (/\bote\b|on[- ]target[- ]earning|target earning|guadagno a target/.test(primaTutta.slice(-40))) return false;
   const prima = primaTutta.slice(-45);
   const dopo = testo.slice(t.end, t.end + 25).toLowerCase();
   const valuta = /(€|euro|eur)\s*$/.test(prima) || /^\s*(€|euro\b|eur\b)/.test(dopo);
-  const CHIAVE = /\bral\b|retribu|stipend|compens|lord|nett|salari|\bpaga\b|fascia|guadagn|salary|salaire|\bpay\b|earn|gross|\bbase\b|range|\bote\b|package|pacchetto/;
+  const CHIAVE = /\bral\b|retribu|stipend|compens|lord|nett|salari|\bpaga\b|fascia|guadagn|salary|salaire|\bpay\b|earn|gross|\bbase\b|range|package|pacchetto/;
   // la parola chiave può stare un po' più indietro se la cifra è scritta in migliaia ("retribuzione commisurata... (23-26K)")
   const parolaChiave = CHIAVE.test(prima + ' ' + dopo) || (t.k && CHIAVE.test(primaTutta)) || (t.k && /^\s*\+\s*(?:variabile|bonus|mbo|benefit|premio)/.test(dopo)) || /budget\s*(?:di\s*)?(?:ral|retributiv\w*|salarial\w*)[^.\n]{0,10}$/.test(prima);
   // "Ticket Restaurant RAL 28/30K": la parola sullo stipendio dopo "ticket" vince
@@ -202,7 +204,9 @@ function trovaOrario(testo) {
 
 export function analizza(testoGrezzo) {
   // sostituzioni a parità di lunghezza: le posizioni restano valide sul testo originale
-  const testo = String(testoGrezzo || '').replace(/ /g, ' ').replace(/[’‘`´]/g, "'").replace(/€\./g, '€ ').replace(/\b(\d{1,2}), (\d{2}) ?(€|euro)/gi, '$1,$2 $3').replace(/\b(\d{1,3}\.\d{3})0(?=\s*(?:€|euro|eur\b|-|–|—))/gi, '$1 ').replace(/\b(\d{1,3}) mila\b/gi, (m, n) => `${n}k`.padEnd(m.length, ' '));
+  const testo = String(testoGrezzo || '').replace(/ /g, ' ').replace(/[’‘`´]/g, "'").replace(/€\./g, '€ ').replace(/\b(\d{1,2}), (\d{2}) ?(€|euro)/gi, '$1,$2 $3').replace(/\b(\d{1,3}\.\d{3})0(?=\s*(?:€|euro|eur\b|-|–|—))/gi, '$1 ').replace(/\b(\d{1,3}) mila\b/gi, (m, n) => `${n}k`.padEnd(m.length, ' '))
+    // indirizzi web ed email: i numeri dentro ("…/rs/503-FAP-074/…") non sono cifre
+    .replace(/\bhttps?:\/\/\S+|\bwww\.\S+|\S+@\S+\.\w+/gi, (m) => ' '.repeat(m.length));
   const motivi = [];
   const note = [];
 
