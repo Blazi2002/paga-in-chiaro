@@ -280,6 +280,55 @@
    "azione": "spenta",
    "stato": "vietata_tos",
    "motivo": "ZURU: condizioni d'uso vietano robot e spider"
+  },
+  {
+   "azienda": "AutoScout24",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "AutoScout24: condizioni generali vietano l'accesso ai contenuti con programmi di terzi"
+  },
+  {
+   "azienda": "SentinelOne",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "SentinelOne: condizioni d'uso vietano lo scraping"
+  },
+  {
+   "azienda": "Flexport",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "Flexport: condizioni d'uso vietano accesso automatico e scraping"
+  },
+  {
+   "azienda": "Planet",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "Planet: condizioni d'uso vietano crawler, scraper e spider"
+  },
+  {
+   "azienda": "OpenTable",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "OpenTable: condizioni d'uso vietano robot, spider e scraper"
+  },
+  {
+   "azienda": "Fever",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "Fever: condizioni d'uso vietano robot, spider e scraper"
+  },
+  {
+   "azienda": "Flipp",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "Flipp: condizioni d'uso vietano lo scraping"
   }
  ]
 }

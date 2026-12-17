@@ -571,6 +571,31 @@
       "nome": "Easyfairs Italia",
       "ats": "teamtailor",
       "slug": "easyfairsitaly"
+    },
+    {
+      "nome": "Nearform",
+      "ats": "greenhouse",
+      "slug": "nearform"
+    },
+    {
+      "nome": "Zscaler",
+      "ats": "greenhouse",
+      "slug": "zscaler"
+    },
+    {
+      "nome": "OLIVER",
+      "ats": "greenhouse",
+      "slug": "oliver"
+    },
+    {
+      "nome": "RTB House",
+      "ats": "greenhouse",
+      "slug": "rtbhouse"
+    },
+    {
+      "nome": "OneStream",
+      "ats": "greenhouse",
+      "slug": "onestream"
     }
   ]
 }
