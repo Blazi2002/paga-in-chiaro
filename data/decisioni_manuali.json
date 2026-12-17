@@ -231,6 +231,13 @@
    "azione": "spenta",
    "stato": "vietata_tos",
    "motivo": "condizioni d'uso di shopfully.com (terms-and-conditions, Permitted use of the Website): vietato 'use any robot, spider, site search/retrieval application, or other automated device' e 'reproduce, duplicate, copy, sell, resell or exploit any portion of the Website'"
+  },
+  {
+   "azienda": "Capco",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian (17/12 sera): condizioni d'uso di capco.com (https://www.capco.com/Terms-of-use): 'Any reproduction, modification, or other use is expressly prohibited'; visualizzazione, download e stampa solo per 'your personal, non-commercial home use'. Da contattare dopo il lancio"
   }
  ]
 }

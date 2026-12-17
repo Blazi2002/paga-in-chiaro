@@ -99,6 +99,7 @@ Queste aziende pubblicano annunci con la RAL, ma le loro condizioni d'uso non pe
 | Illumio | 1 | "You agree not to use the Site for any commercial or business purposes" | https://www.illumio.com (terms of use) |
 | Delinea | 1 | "…(3) no modifications of any Material are made. Use for any other purpose is expressly prohibited by law" (uso consentito: solo informativo e non commerciale) | https://delinea.com/terms-of-use |
 | Candid Health | 1 | "You agree not to (i) use, copy, reproduce, modify, translate…" i contenuti dei Servizi | https://candidhealth.com/terms-of-use |
+| Capco | 7 | "Any reproduction, modification, or other use is expressly prohibited"; visualizzazione, download e stampa consentiti solo per "your personal, non-commercial home use" | https://www.capco.com/Terms-of-use |
 
 **Bozza (da adattare per ognuna):**
 
