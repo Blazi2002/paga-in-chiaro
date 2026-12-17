@@ -114,20 +114,22 @@ export function agenziaDi(g) {
 }
 // Azienda cliente dichiarata nel testo dell'agenzia: solo nomi propri chiari (con forma societaria o "per conto di").
 const FORMA = '(?:S\\.?\\s?p\\.?\\s?A\\.?|S\\.?\\s?r\\.?\\s?l\\.?|Spa|SpA|Srl|S\\.?n\\.?c\\.?|Group|Gruppo|Holding)';
-const NOME = "([A-Z][A-Za-z0-9&'’.\\-]+(?:\\s+[A-Z0-9][A-Za-z0-9&'’.\\-]+){0,4})";
+const NOME = "([A-ZÀ-Ù][A-Za-zÀ-ÿ0-9&'’.\\-]+(?:\\s+[A-ZÀ-Ù0-9][A-Za-zÀ-ÿ0-9&'’.\\-]+){0,4})";
 const CLIENTE_RE = [
-  new RegExp(`per conto (?:di|del(?:la)?|dell')\\s+(?:cliente\\s+)?${NOME}`),
-  new RegExp(`(?:nostr[oa] (?:azienda )?client[ea]|azienda client[ea]|cliente)\\s*,?\\s+${NOME}\\s+${FORMA}`),
+  new RegExp(`[Pp]er conto (?:di|del(?:la)?|dell')\\s+(?:cliente\\s+)?${NOME}`),
+  new RegExp(`(?:[Nn]ostr[oa] (?:azienda )?client[ea]|[Aa]zienda client[ea]|[Cc]liente)\\s*,?\\s+${NOME}\\s+${FORMA}`),
   new RegExp(`${NOME}\\s+${FORMA}[,]?\\s+(?:nostr[oa] client|azienda client|cliente)`),
-  new RegExp(`(?:ricerca|seleziona|cerca)\\s+per\\s+${NOME}\\s+${FORMA}`),
+  new RegExp(`(?:[Rr]icerca|[Ss]eleziona|[Cc]erca)\\s+per\\s+${NOME}\\s+${FORMA}`),
 ];
-const NON_NOMI = /^(Importante|Nota|Primaria|Prestigiosa|Azienda|Società|Societa|Realtà|Realta|Il|La|Lo|Un|Una|Nostro|Nostra|Cliente|Leader|Multinazionale|Storica|Solida|Gruppo|Group|Per|Del|Della|Settore|Ns|Spa|Srl)\b/;
+const NON_NOMI = /^(Prestigios\w*|Comune|Ente|Site|Sito|Societ\w*|Aziend\w*|Important\w*|Nota|Primaria|Prestigiosa|Azienda|Società|Societa|Realtà|Realta|Il|La|Lo|Un|Una|Nostro|Nostra|Cliente|Leader|Multinazionale|Storica|Solida|Gruppo|Group|Per|Del|Della|Settore|Ns|Spa|Srl)\b/;
 export function clienteDichiarato(testo, titolo, agenzia) {
   const t = `${titolo || ''}\n${testo || ''}`.slice(0, 4000);
   for (const re of CLIENTE_RE) {
     const m = t.match(re);
     if (!m) continue;
-    const nome = m[1].replace(new RegExp(`\\s+${FORMA}\\.?$`), '').replace(/[.,]+$/, '').trim();
+    let nome = m[1].replace(new RegExp(`\\s+${FORMA}\\.?$`), '').replace(/[.,]+$/, '').replace(/\s+(?:Ricerca|Ricerchiamo|Cerca|Seleziona|Per|Con|Che|Spa|Srl)$/i, '').trim();
+    // NOMI TUTTI MAIUSCOLI -> Nomi Con Iniziale Maiuscola (lasciando sigle corte come TSG)
+    if (nome === nome.toUpperCase() && nome.length > 4) nome = nome.toLowerCase().replace(/(^|\s)(\S)/g, (x, sp, c) => sp + c.toUpperCase());
     if (nome.length < 3 || NON_NOMI.test(nome) || AGENZIE.test(nome) || (agenzia && nome.toLowerCase().includes(agenzia.toLowerCase().split(' ')[0]))) continue;
     return nome;
   }

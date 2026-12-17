@@ -110,3 +110,11 @@ test('agenzia e cliente dichiarato', async () => {
   const a = normalizza({ fonte: 'adzuna', idEsterno: 'z', titolo: 'Magazziniere', azienda: 'Gi Group SpA', url: 'u', luogo: 'Milano', testo: 'RAL 24.000 €' }).annuncio;
   assert.equal(a.tramite, 'Gi Group SpA');
 });
+
+test('cliente dichiarato: niente parole generiche, nomi puliti', async () => {
+  const { clienteDichiarato } = await import('../src/normalizza.js');
+  assert.equal(clienteDichiarato('Per conto di Società cliente operante nel settore', 'x', 'Umana'), null);
+  assert.equal(clienteDichiarato('Per conto di Prestigioso cliente', 'x', 'Umana'), null);
+  assert.equal(clienteDichiarato('Randstad, per conto di ESSELUNGA S.p.A., ricerca addetti', 'x', 'Randstad'), 'Esselunga');
+  assert.equal(clienteDichiarato('Per conto di COOP ALLEANZA 3.0 Ricerca addetti', 'x', 'Umana'), 'Coop Alleanza 3.0');
+});
