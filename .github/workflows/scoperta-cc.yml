@@ -1,16 +1,19 @@
 name: Scoperta settimanale (Common Crawl)
-# Separata dal giro notturno: trova aziende sugli ATS dall'indice pubblico di Common Crawl
-# e conferma dalle API ufficiali degli ATS quali hanno annunci in Italia oggi.
+# Separata dal giro notturno. Common Crawl serve solo a SCOPRIRE le aziende sugli ATS:
+# 1) indice colonnare Parquet su data.commoncrawl.org (DuckDB, un thread, pause);
+# 2) API CDX solo se il Parquet fallisce, e solo finché il robots.txt contiene la frase che la permette;
+# 3) conferma dalle API ufficiali degli ATS (annunci in Italia oggi);
+# 4) le aziende confermate entrano nel registro come da_fare (poi metodologia completa, a mano).
 on:
   schedule:
     - cron: '17 9 * * 0'   # domenica, 10:17 in Italia d'inverno
   workflow_dispatch:
     inputs:
-      fase:
-        description: conta | raccogli | conferma | tutto
-        default: tutto
+      raccolte:
+        description: Quante raccolte recenti di Common Crawl
+        default: '4'
       minuti:
-        description: Tempo massimo per fase, in minuti
+        description: Tempo massimo per la scoperta e per la conferma, in minuti
         default: '150'
 permissions:
   contents: write
@@ -20,29 +23,40 @@ concurrency:
 jobs:
   scoperta:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Indice di Common Crawl
-        if: inputs.fase == 'conta' || inputs.fase == 'raccogli' || inputs.fase == 'tutto' || github.event_name == 'schedule'
-        run: node scripts/cc-scoperta.mjs ${{ inputs.fase == 'conta' && 'conta' || 'raccogli' }} ${{ inputs.minuti || '150' }}
-      - name: Salva quello che è stato raccolto
-        if: always() && inputs.fase != 'conta'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install duckdb==1.1.3
+      - name: Indice Parquet di Common Crawl
+        id: parquet
+        continue-on-error: true
+        run: python3 scripts/cc-parquet.py ${{ inputs.raccolte || '4' }} ${{ inputs.minuti || '150' }}
+      - name: API CDX (solo se il Parquet non è bastato)
+        if: steps.parquet.outcome == 'failure'
+        run: node scripts/cc-scoperta.mjs raccogli ${{ inputs.minuti || '150' }}
+      - name: Salva gli slug trovati
+        if: always()
         run: |
           git config user.name "paga-in-chiaro-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/scoperta
           git diff --cached --quiet || git commit -m "Scoperta Common Crawl $(date -u +%F)"
           git pull --rebase origin main && git push
-      - name: Conferma dalle API degli ATS
-        if: inputs.fase == 'conferma' || inputs.fase == 'tutto' || github.event_name == 'schedule'
+      - name: Conferma dalle API ufficiali degli ATS
         run: node scripts/cc-scoperta.mjs conferma ${{ inputs.minuti || '150' }}
-      - name: Salva le aziende confermate
-        if: always() && (inputs.fase == 'conferma' || inputs.fase == 'tutto' || github.event_name == 'schedule')
+      - name: Aziende confermate nel registro (da_fare)
+        run: node scripts/cc-scoperta.mjs registra
+      - name: Salva conferme e registro
+        if: always()
         run: |
-          git add data/scoperta
-          git diff --cached --quiet || git commit -m "Aziende confermate $(date -u +%F)"
-          git pull --rebase origin main && git push
+          git pull --rebase --autostash origin main || true
+          node scripts/controlla-registro.mjs
+          git add data/scoperta data/registro_fonti.yaml
+          git diff --cached --quiet || git commit -m "Aziende confermate da Common Crawl $(date -u +%F)"
+          git push

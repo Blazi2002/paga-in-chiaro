@@ -10,7 +10,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { richiesta, Bloccata, VietataRobots } from './rete.mjs';
+import { richiesta, robotsConsente, ROBOTS, Bloccata, VietataRobots } from './rete.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CARTELLA = join(root, 'data/scoperta');
@@ -55,11 +55,28 @@ export const SCHEMI = [
 // Parole che fanno pensare all'Italia (solo prefiltro: la conferma arriva dall'API dell'ATS)
 export const ITALIA = /\b(ital(y|ia|ian[oa]?|ien)|milan[oe]?|rom[ae]|turin|torino|bologna|firenze|florence|napoli|naples|padova|padua|verona|bergamo|brescia|genova|genoa|bari|catania|palermo|venezia|venice|trieste|modena|parma|pisa|cagliari|lecce|ancona|perugia|trento|bolzano|vicenza|treviso|udine|monza|como|varese|pescara|salerno|reggio|remote[-_ ]?(eu|emea|europe)|emea|europe|srl|s-r-l|spa|s-p-a|italiana|lavora-con-noi|lavoro|stage|tirocinio|sviluppatore|ingegnere|commerciale|impiegat[oa]|addett[oa]|responsabile)\b/i;
 
+// La CDX API si usa solo se l'indice Parquet non basta (decisione di Christian del 17/12).
+// robots.txt di index.commoncrawl.org vieta tutto ai crawler, ma lo stesso file dice:
+// "this file is for crawlers, and doesn't mean that you should not talk to the CDX API."
+// Controlliamo la frase a ogni esecuzione: se sparisce, ci fermiamo.
+const FRASE_CDX = "doesn't mean that you should not talk to the CDX API";
+let permessoApi = null;
+async function apiPermessa() {
+  if (permessoApi !== null) return permessoApi;
+  await robotsConsente(`${INDICE}/collinfo.json`);
+  const r = await ROBOTS.get(new URL(INDICE).host);
+  permessoApi = String(r?.testo || '').includes(FRASE_CDX);
+  console.log(permessoApi ? `robots.txt di Common Crawl: permesso esplicito per la CDX API ("${FRASE_CDX}")` : 'robots.txt di Common Crawl: la frase che permette la CDX API non c\'è più: mi fermo');
+  return permessoApi;
+}
+
 async function chiama(url, tentativi = 6) {
+  const cdx = url.startsWith(`${INDICE}/CC-MAIN-`);
+  if (cdx && !(await apiPermessa())) throw new VietataRobots(url);
   for (let t = 0; ; t++) {
     await pausa(3000);
     try {
-      const res = await richiesta(url, { ms: 120000, tentativi: 0, accetta: 'application/json,text/plain' });
+      const res = await richiesta(url, { ms: 120000, tentativi: 0, accetta: 'application/json,text/plain', rispettaRobots: !cdx });
       if (res.status === 404) return '';
       if (res.status >= 500) throw new Error(`HTTP ${res.status}`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -153,7 +170,7 @@ async function conferma(minuti = 300) {
   const fine = Date.now() + minuti * 60000;
   const supportati = new Set(Object.keys(LETTORI));
   // prima gli slug con indizi italiani, poi quelli più presenti nell'indice
-  const lista = Object.entries(stato.slug).filter(([k, v]) => supportati.has(v.ats) && !conf.provate[k])
+  const lista = Object.entries(stato.slug).filter(([k, v]) => supportati.has(v.ats) && v.ats !== 'inrecruiting' && !conf.provate[k])
     .sort((a, b) => (b[1].italia > 0) - (a[1].italia > 0) || b[1].url - a[1].url);
   console.log(`da provare: ${lista.length} (con indizi italiani: ${lista.filter(([, v]) => v.italia > 0).length})`);
   // una coda per ATS, gli ATS in parallelo (domini diversi), ogni ATS al suo ritmo
@@ -164,7 +181,7 @@ async function conferma(minuti = 300) {
     for (const [k, v] of voci) {
       if (Date.now() > fine || bloccati.has(ats)) return;
       try {
-        const annunci = await LETTORI[ats]({ nome: v.slug, slug: v.slug, eu: v.eu, dominio: v.dominio }, { maxDettagli: 0 });
+        const annunci = await LETTORI[ats]({ nome: '', slug: v.slug, eu: v.eu, dominio: v.dominio }, { maxDettagli: 0 });
         const ita = annunci.filter((g) => inItalia(g.luogo) || (g.remoto && /europe|emea|\beu\b|ital|anywhere|worldwide/i.test(g.luogo || '')));
         const conRal = ita.filter((g) => g.retribuzione || (g.testo && analizza(`${g.titolo}\n${g.testo}`).cifra));
         conf.provate[k] = { annunci: annunci.length, italia: ita.length, ral: conRal.length };
@@ -184,8 +201,28 @@ async function conferma(minuti = 300) {
   console.log(`RIEPILOGO ${JSON.stringify({ provate: Object.keys(conf.provate).length, confermate: c.length, conRal: c.filter((x) => x.ral > 0).length, annunciItalia: c.reduce((s, x) => s + x.italia, 0), annunciRal: c.reduce((s, x) => s + x.ral, 0), bloccati: [...bloccati] })}`);
 }
 
+// --- Le aziende confermate (annunci italiani oggi) entrano nel registro come da_fare -----------
+async function registra() {
+  const { caricaRegistro, salvaRegistro, voceRegistro } = await import('./registro.mjs');
+  const conf = JSON.parse(readFileSync(FILE_CONF, 'utf8'));
+  const registro = caricaRegistro();
+  const config = JSON.parse(readFileSync(join(root, 'sources/aziende.json'), 'utf8')).aziende;
+  const giaSlug = new Set([...config.map((a) => `${a.ats}:${String(a.slug || '').toLowerCase()}`), ...registro.map((v) => `${v.ats}:${String(v.endpoint || '').toLowerCase()}`)]);
+  let nuove = 0;
+  for (const c of Object.values(conf.confermate)) {
+    if (giaSlug.has(`${c.ats}:${c.slug.toLowerCase()}`)) continue;
+    const nome = c.nome && c.nome !== c.slug ? c.nome : c.slug;
+    if (voceRegistro(registro, nome)) continue;
+    registro.push({ azienda: nome, ats: c.ats, endpoint: c.slug, stato: 'da_fare', tipo_fonte: 'azienda', categoria: 'Scoperta Common Crawl', annunci_italia: c.italia, note: `Scoperta con Common Crawl il ${c.il}: ${c.italia} annunci in Italia oggi, ${c.ral} con cifra (API ufficiale ${c.ats}${c.eu ? ' eu' : ''}${c.dominio ? ' ' + c.dominio : ''}, slug "${c.slug}"). Da fare: condizioni d'uso, robots.txt, campione, verifica a mano. Esempi: ${(c.titoli || []).slice(0, 3).join(' | ')}`.slice(0, 600) });
+    nuove++;
+  }
+  salvaRegistro(registro);
+  console.log(`REGISTRA ${JSON.stringify({ nuove, confermate: Object.keys(conf.confermate).length })}`);
+}
+
 const [cmd, arg] = process.argv.slice(2);
 if (cmd === 'conta') await conta();
 else if (cmd === 'raccogli') await raccogli(Number(arg) || 300);
 else if (cmd === 'conferma') await conferma(Number(arg) || 300);
+else if (cmd === 'registra') await registra();
 else console.log('uso: conta | raccogli [minuti] | conferma [minuti]');
