@@ -77,6 +77,41 @@
    "azione": "spenta",
    "stato": "vietata_tos",
    "motivo": "condizioni d'uso di thefork.it (thefork.it/legal, punto 6.2 Azioni vietate): vietano di utilizzare, monitorare, estrarre o copiare contenuti o dati della piattaforma con robot, spider o scraper"
+  },
+  {
+   "azienda": "Amplifon",
+   "data": "2026-12-17",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "decisione di Christian: accesa in modalità solo_fatti. La clausola (amplifon.com/it/termini-d-uso: 'La riproduzione dei materiali contenuti all'interno del sito, con qualsiasi mezzo analogico o digitale, non è consentita') riguarda la riproduzione dei materiali e non vieta la lettura automatica; noi non riproduciamo testo: solo cifra, ruolo, azienda, luogo, modalità, contratto, benefit e il link all'annuncio originale"
+  },
+  {
+   "azienda": "Nebuly",
+   "data": "2026-12-17",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "decisione di Christian: accesa in modalità solo_fatti. La clausola (nebuly.com/legal/terms-and-conditions: '(iv) extract, replicate or derive Nebuly's software') riguarda la licenza del software, non gli annunci; per prudenza la scheda mostra solo dati di fatto e il link"
+  },
+  {
+   "azienda": "Primark",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian: le condizioni di primark.com vietano copie digitali dei materiali e l'uso 'for commercial purposes' ('You must not modify, amend, distribute or copy (including making digital copies of) any materials'; 'You must not use or access any part of the materials on our Site for commercial purposes'); in futuro il progetto monetizzerà. Da riconsiderare solo con un permesso scritto"
+  },
+  {
+   "azienda": "Mainstreaming",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian: le condizioni (mainstreaming.com/term-of-use) vietano qualsiasi uso dei contenuti senza consenso scritto ('You may not use, reproduce, distribute, or create derivative works of any content from this Website'). Da contattare dopo il lancio"
+  },
+  {
+   "azienda": "Indra Italia",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian: l'aviso legal del sito carriere vieta l'uso con fini commerciali ('Se prohíbe expresamente su utilización con fines comerciales o para su distribución'). Da contattare dopo il lancio"
   }
  ]
 }

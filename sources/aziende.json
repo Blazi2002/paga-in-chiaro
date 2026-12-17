@@ -377,6 +377,17 @@
       "nome": "Compri",
       "ats": "teamtailor",
       "slug": "compriai"
+    },
+    {
+      "nome": "Amplifon",
+      "ats": "oracle",
+      "host": "efuf.fa.em2.oraclecloud.com",
+      "site": "CX_1"
+    },
+    {
+      "nome": "Nebuly",
+      "ats": "ashby",
+      "slug": "nebuly"
     }
   ]
 }

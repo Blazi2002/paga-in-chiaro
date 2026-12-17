@@ -10,7 +10,7 @@ export const FILE_REGISTRO = process.env.REGISTRO_FILE ? resolve(process.env.REG
 // Registro delle decisioni manuali (solo aggiunte, mai riscritto da processi automatici): seconda difesa se il registro
 // venisse sostituito da una versione vecchia.
 export const FILE_DECISIONI = process.env.DECISIONI_FILE ? resolve(process.env.DECISIONI_FILE) : join(root, 'data/decisioni_manuali.json');
-export const CAMPI = ['azienda', 'gruppo', 'settore', 'sito_carriere', 'ats', 'endpoint', 'robots_ok', 'robots_controllato_il', 'tos_url', 'tos_esito', 'tos_estratto', 'stato', 'decisione_manuale', 'annunci_italia', 'tasso_ral', 'verifica_manuale', 'note'];
+export const CAMPI = ['azienda', 'gruppo', 'settore', 'sito_carriere', 'ats', 'endpoint', 'robots_ok', 'robots_controllato_il', 'tos_url', 'tos_esito', 'tos_estratto', 'stato', 'decisione_manuale', 'solo_fatti', 'annunci_italia', 'tasso_ral', 'verifica_manuale', 'note'];
 export const STATI = ['collegata', 'in_attesa', 'bloccata', 'vietata_tos', 'portale_non_trovato', 'da_fare', 'esclusa'];
 
 function valore(v) {
@@ -81,6 +81,13 @@ export function fonteAmmessa(registro, nome, decisioni = []) {
   if (spenta(v, decisioni)) return { ok: false, v, motivo: v.stato };
   return { ok: v.stato === 'collegata' && v.robots_ok !== false, v };
 }
+// Fonte in modalità "solo fatti": la scheda mostra solo dati di fatto e il link, nessuna frase dell'annuncio
+export const soloFatti = (registro, nome) => voceRegistro(registro, nome)?.solo_fatti === true;
+export function soloFattiAnnuncio(annuncio) {
+  const { dove, ...resto } = annuncio;
+  return { ...resto, dove: null, soloFatti: true };
+}
+
 // Contraddizioni nel registro: una fonte spenta a mano che risulta accesa
 export function violazioni(registro, decisioni = []) {
   const out = [];

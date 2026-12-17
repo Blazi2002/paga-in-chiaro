@@ -71,3 +71,30 @@ Le condizioni d'uso di pwc.com, che valgono anche per il sito carriere, vietano 
 >
 > Grazie,
 > Christian La Rosa – Paga in chiaro
+
+---
+
+## Da contattare dopo il lancio (decisione del 17/12/2026)
+
+Queste aziende pubblicano annunci con la RAL, ma le loro condizioni d'uso non permettono di usarli senza consenso. Sono **spente** nel registro con una `decisione_manuale`: si riaccendono solo con un permesso scritto, tramite `scripts/decisione.mjs`.
+
+| Azienda | Annunci con RAL (17/12) | Clausola | Pagina |
+|---|---:|---|---|
+| Primark | 39 | "You must not modify, amend, distribute or copy (including making digital copies of) any materials" e "You must not use or access any part of the materials on our Site for commercial purposes" | https://www.primark.com/en/terms-of-use (il sito carriere careers.primark.com rimanda qui) |
+| Mainstreaming | 3 | "You may not use, reproduce, distribute, or create derivative works of any content from this Website" senza consenso scritto | https://mainstreaming.com/term-of-use |
+| Indra | 1 | "Se prohíbe expresamente su utilización con fines comerciales o para su distribución" | https://careers.indragroup.com/content/Aviso-legal_ES/?locale=es_ES |
+
+**Bozza (da adattare per ognuna):**
+
+> **Oggetto:** Richiesta di permesso: i vostri annunci di lavoro su Paga in chiaro
+>
+> Buongiorno,
+>
+> sono Christian e curo **Paga in chiaro** (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca che mostra solo annunci di lavoro in Italia con la retribuzione lorda scritta.
+>
+> I vostri annunci pubblicano la RAL, come chiede la legge sulla trasparenza retributiva, e ci piacerebbe includerli. Mostreremmo solo dati di fatto (ruolo, sede, cifra, tipo di contratto) e il link all'annuncio sul vostro sito, dove le persone si candidano. Non copieremmo testi, loghi o immagini.
+>
+> Le vostre condizioni d'uso chiedono un consenso scritto, quindi vi scriviamo prima di farlo. Ci autorizzate? Se preferite, possiamo usare un vostro feed ufficiale (XML, JSON o RSS).
+>
+> Grazie,
+> Christian La Rosa, Paga in chiaro

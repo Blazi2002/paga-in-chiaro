@@ -12,7 +12,7 @@ import { normalizza } from '../src/normalizza.js';
 import { contesto, ROBOTS, senzaSegreti } from './rete.mjs';
 import { createHash } from 'node:crypto';
 import { applicaTetto } from './tetto.mjs';
-import { caricaRegistro, salvaRegistro, voceRegistro, caricaDecisioni, fonteAmmessa, spenta, violazioni } from './registro.mjs';
+import { caricaRegistro, salvaRegistro, voceRegistro, caricaDecisioni, fonteAmmessa, spenta, violazioni, soloFatti, soloFattiAnnuncio } from './registro.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const leggi = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
@@ -159,7 +159,8 @@ for (const g of grezzi) {
   inItalia++;
   // per le agenzie conta l'azienda cliente, se dichiarata: così l'annuncio dell'agenzia e quello dell'azienda coincidono
   const chiave = `${r.annuncio.cliente || r.annuncio.azienda}|${r.annuncio.titolo}|${r.annuncio.citta}`.toLowerCase().replace(/[^a-z0-9|]+/g, '');
-  const nuovo = { ...r.annuncio, _verifica: g.daVerificare === true ? 'aggregatore' : g.controllaLink ? 'sitemap' : false };
+  const base = soloFatti(registro, g._az) ? soloFattiAnnuncio(r.annuncio) : r.annuncio;
+  const nuovo = { ...base, _verifica: g.daVerificare === true ? 'aggregatore' : g.controllaLink ? 'sitemap' : false };
   if (visti.has(chiave)) {
     const i = visti.get(chiave);
     if (priorita(nuovo) < priorita(annunci[i])) annunci[i] = nuovo;

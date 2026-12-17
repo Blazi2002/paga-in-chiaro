@@ -50,7 +50,9 @@ function perche(a, m) {
 
 const nomeFonte = (f) => ({ agenzia: 'sito dell’agenzia per il lavoro', adzuna: 'Adzuna', jooble: 'Jooble', manuale: 'segnalazione verificata' })[f] || 'sito carriere dell’azienda';
 
-function scheda(a, conSettore = false) {
+export const SOLO_FATTI = 'Cifra letta dall’annuncio ufficiale, apri il link per il testo completo.';
+
+export function scheda(a, conSettore = false) {
   const c = cifraGrande(a);
   const dove = a.citta ? `${a.citta}${a.provincia ? ` (${a.provincia})` : ''}` : a.regione || (a.modalita === 'Da remoto' ? 'Italia (remoto)' : null);
   const meta = [dove, a.modalita.toLowerCase(), a.contratto?.toLowerCase(), a.partTime ? 'part-time' : null].filter(Boolean).join(', ');
@@ -83,7 +85,7 @@ function scheda(a, conSettore = false) {
     ${segnali.length ? `<p class="segnali">${segnali.join('')}</p>` : ''}
     <div class="det" ${aperto ? '' : 'hidden'}>
       ${m ? perche(a, m) : ''}
-      ${a.dettagliDa && !a.dettagliCaricati ? '<p class="small">Carico i dettagli…</p>' : a.dove ? `<p><b>Dove l’abbiamo letta:</b> “${esc(a.dove)}”</p>` : a.ral.dichiarata ? `<p><b>Cifra:</b> indicata nel ${esc(a.ral.dichiarata)}.</p>` : ''}
+      ${a.soloFatti ? `<p><b>Cifra:</b> ${esc(SOLO_FATTI)}</p>` : a.dettagliDa && !a.dettagliCaricati ? '<p class="small">Carico i dettagli…</p>' : a.dove ? `<p><b>Dove l’abbiamo letta:</b> “${esc(a.dove)}”</p>` : a.ral.dichiarata ? `<p><b>Cifra:</b> indicata nel ${esc(a.ral.dichiarata)}.</p>` : ''}
       ${ccnl}
       ${a.benefit.length > 4 ? `<p><b>Tutti i benefit:</b> ${a.benefit.map(esc).join(', ')}.</p>` : ''}
       <p class="small">Fonte: ${esc(nomeFonte(a.fonte))}${a.pubblicato ? `, pubblicato il ${dataLunga(a.pubblicato)}` : ''}.</p>
@@ -104,7 +106,7 @@ async function caricaDettagli(a) {
     pezziCaricati[k] ??= window.__DETTAGLI__ ? Promise.resolve(window.__DETTAGLI__) : fetch(`data/dettagli/${k}.json`).then((r) => r.json());
     const d = (await pezziCaricati[k])[a.id];
     if (d) {
-      a.dove = d.dove;
+      a.dove = a.soloFatti ? null : d.dove;
       a.ral.dichiarata = d.dichiarata;
       if (d.ccnl) a.ccnl = { ...d.ccnl, esito: d.ccnl.esito ?? a.ccnl?.esito };
     }

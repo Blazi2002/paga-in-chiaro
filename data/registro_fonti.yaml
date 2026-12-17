@@ -2771,7 +2771,8 @@
   tos_url: "https://careers.indragroup.com/content/Aviso-legal_ES/?locale=es_ES"
   tos_esito: "da_decidere"
   tos_estratto: "\"Se prohíbe expresamente su utilización con fines comerciales o para su distribución\" (aviso legal del sito carriere)."
-  stato: "da_fare"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-17 | spenta | decisione di Christian: l'aviso legal del sito carriere vieta l'uso con fini commerciali ('Se prohíbe expresamente su utilización con fines comerciales o para su distribución'). Da contattare dopo il lancio"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
@@ -7289,7 +7290,8 @@
   tos_url: "https://www.primark.com/en/terms-of-use"
   tos_esito: "da_decidere"
   tos_estratto: "\"You must not modify, amend, distribute or copy (including making digital copies of) any materials\"; \"You must not use or access any part of the materials on our Site for commercial purposes\". Linkate dal sito carriere."
-  stato: "da_fare"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-17 | spenta | decisione di Christian: le condizioni di primark.com vietano copie digitali dei materiali e l'uso 'for commercial purposes' ('You must not modify, amend, distribute or copy (including making digital copies of) any materials'; 'You must not use or access any part of the materials on our Site for commercial purposes'); in futuro il progetto monetizzerà. Da riconsiderare solo con un permesso scritto"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
@@ -12370,17 +12372,19 @@
   settore: "Vendite e business"
   sito_carriere: "https://careers.amplifon.com/en/sites/CX_1"
   ats: "oracle"
-  endpoint: "https://efuf.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs;siteNumber=CX_1,limit=25"
+  endpoint: "efuf.fa.em2.oraclecloud.com"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: "https://www.amplifon.com/it/termini-d-uso"
-  tos_esito: "da_decidere"
+  tos_esito: "consentito_solo_fatti"
   tos_estratto: "\"La riproduzione dei materiali contenuti all'interno del sito, con qualsiasi mezzo analogico o digitale, non è consentita\". Nessun divieto di lettura automatica; i termini non citano il sito candidati (Oracle)."
-  stato: "da_fare"
+  stato: "collegata"
+  decisione_manuale: "2026-12-17 | accesa | decisione di Christian: accesa in modalità solo_fatti. La clausola (amplifon.com/it/termini-d-uso: 'La riproduzione dei materiali contenuti all'interno del sito, con qualsiasi mezzo analogico o digitale, non è consentita') riguarda la riproduzione dei materiali e non vieta la lettura automatica; noi non riproduciamo testo: solo cifra, ruolo, azienda, luogo, modalità, contratto, benefit e il link all'annuncio originale"
+  solo_fatti: true
   annunci_italia: 80
   tasso_ral: 0.25
-  verifica_manuale: ""
-  note: "DUBBIO (2026-12-17): clausola sulla riproduzione o sull'uso dei contenuti, senza un divieto esplicito di lettura automatica. Decide Christian."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 17/12 per decisione di Christian, in modalità solo_fatti: la scheda mostra solo cifra, ruolo, azienda, luogo, modalità, contratto, benefit e il link, senza frasi dell'annuncio. Ragionamento in decisione_manuale."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva: liste pubbliche (Top Employers, Best Workplaces) e multinazionali (dicembre 2026)"
 - azienda: "adesso.it"
@@ -14423,17 +14427,19 @@
   settore: "Tech e IT"
   sito_carriere: "https://www.nebuly.com/"
   ats: "ashby"
-  endpoint: "https://api.ashbyhq.com/posting-api/job-board/nebuly"
+  endpoint: "nebuly"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: "https://www.nebuly.com/legal/terms-and-conditions"
-  tos_esito: "da_decidere"
+  tos_esito: "consentito_solo_fatti"
   tos_estratto: "\"(iv) extract, replicate or derive Nebuly's software\": clausola sulla licenza del software."
-  stato: "da_fare"
+  stato: "collegata"
+  decisione_manuale: "2026-12-17 | accesa | decisione di Christian: accesa in modalità solo_fatti. La clausola (nebuly.com/legal/terms-and-conditions: '(iv) extract, replicate or derive Nebuly's software') riguarda la licenza del software, non gli annunci; per prudenza la scheda mostra solo dati di fatto e il link"
+  solo_fatti: true
   annunci_italia: 10
   tasso_ral: 0.6
-  verifica_manuale: ""
-  note: "DUBBIO (2026-12-17): clausola sulla riproduzione o sull'uso dei contenuti, senza un divieto esplicito di lettura automatica. Decide Christian."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 17/12 per decisione di Christian, in modalità solo_fatti: la scheda mostra solo cifra, ruolo, azienda, luogo, modalità, contratto, benefit e il link, senza frasi dell'annuncio. Ragionamento in decisione_manuale."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva, lotto 2: aziende viste pubblicare la RAL e scaleup tech (dicembre 2026)"
 - azienda: "Cleafy"
@@ -17094,7 +17100,8 @@
   tos_url: "https://mainstreaming.com/term-of-use"
   tos_esito: "da_decidere"
   tos_estratto: "\"You may not use, reproduce, distribute, or create derivative works of any content from this Website\" senza consenso scritto."
-  stato: "da_fare"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-17 | spenta | decisione di Christian: le condizioni (mainstreaming.com/term-of-use) vietano qualsiasi uso dei contenuti senza consenso scritto ('You may not use, reproduce, distribute, or create derivative works of any content from this Website'). Da contattare dopo il lancio"
   annunci_italia: 5
   tasso_ral: 0.6
   verifica_manuale: ""
