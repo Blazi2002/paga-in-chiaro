@@ -476,7 +476,7 @@ for (const r of tutti) {
     note: [r.tipo === 'collegata' ? `fonte già collegata (${r.categoria}); annunci con RAL nell'ultimo giro: ${r.annunciIeri}` : '', r.proposta ? `PROPOSTA: collegare (${r.campione?.italia} in Italia, ${r.campione?.conRal} con RAL nel campione)` : '', ...(r.note || [])].filter(Boolean).join(' | ').slice(0, 600),
   });
   if (r.tipo === 'collegata') v.tipo_fonte = r.categoria === 'Agenzie' ? 'agenzia' : 'azienda';
-  else v.tipo_fonte = 'azienda';
+  else v.tipo_fonte = /Agenzie/.test(r.categoria || '') ? 'agenzia' : 'azienda';
   v.categoria = r.categoria;
 }
 salvaRegistro(registro);

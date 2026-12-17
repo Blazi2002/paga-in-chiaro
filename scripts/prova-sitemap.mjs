@@ -109,7 +109,7 @@ async function prova(c) {
       esiti.push({ ok: presente(a.ral.da, numeri) && presente(a.ral.a, numeri), titolo: a.titolo.slice(0, 60), citta: a.citta, cifra: `${a.ral.da ?? ''}-${a.ral.a ?? ''} ${a.ral.periodo}`, dove: (a.dove || '').slice(0, 150), url: a.url });
     }
     const { maxNuovi, minuti, ...config } = az;
-    return { nome: c.nome, config, urlAnnunci: annunciUrl.length, urlItaliani: italiani, campione: lista.length, italia, conRal: conRal.length, controllati: esiti.length, corretti: esiti.filter((e) => e.ok).length, errati: esiti.filter((e) => !e.ok), esempi: esiti.filter((e) => e.ok).slice(0, 2), bloccata: store.bloccata || null, robots: store.robots || null };
+    return { nome: c.nome, config, urlAnnunci: annunciUrl.length, urlItaliani: italiani, campione: lista.length, italia, conRal: conRal.length, conCliente: conRal.filter((a) => a.cliente).length, clienti: [...new Set(conRal.map((a) => a.cliente).filter(Boolean))].slice(0, 8), settoriQualificati: conRal.filter((a) => ['Tech e IT', 'Ingegneria e R&D', 'Finanza e amministrazione', 'Consulenza e progetti', 'Vendite e business', 'Marketing e design', 'HR, legale e uffici'].includes(a.area)).length, controllati: esiti.length, corretti: esiti.filter((e) => e.ok).length, errati: esiti.filter((e) => !e.ok), esempi: esiti.filter((e) => e.ok).slice(0, 2), bloccata: store.bloccata || null, robots: store.robots || null };
   });
 }
 
