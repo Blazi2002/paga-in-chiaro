@@ -8,6 +8,9 @@ on:
       minuti:
         description: Tempo massimo in minuti
         default: '110'
+      dettagli:
+        description: Scrivi nel log il dettaglio di ogni azienda (si/no)
+        default: 'no'
       salva:
         description: Salva registro e censimento nel repository (si/no)
         default: 'si'
@@ -28,6 +31,7 @@ jobs:
       - run: node scripts/censisci.mjs "${{ inputs.solo }}"
         env:
           CENSIMENTO_MINUTI: ${{ inputs.minuti }}
+          CENSIMENTO_DETTAGLI: ${{ inputs.dettagli == 'si' && '1' || '' }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:

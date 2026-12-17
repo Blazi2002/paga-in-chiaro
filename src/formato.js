@@ -3,7 +3,7 @@
 // I dettagli lunghi (dove abbiamo letto la cifra, contratto) stanno in file a parte,
 // caricati solo quando si apre la scheda.
 
-const DIZ = ['azienda', 'citta', 'provincia', 'regione', 'modalita', 'area', 'contratto', 'fonte', 'periodo', 'tipo', 'livello', 'studio'];
+const DIZ = ['azienda', 'citta', 'provincia', 'regione', 'modalita', 'area', 'contratto', 'fonte', 'periodo', 'tipo', 'livello', 'studio', 'tramite', 'cliente'];
 // colonne di ogni riga, nell'ordine
 const COL = ['id', 'titolo', ...DIZ, 'url', 'pubblicato', 'da', 'a', 'mensilita', 'annuaDa', 'annuaA', 'benefit', 'flag', 'comp', 'anniMin'];
 const F = { partTime: 1, fasciaLarga: 2, vecchio: 4, ccnlOk: 8 };
@@ -55,6 +55,8 @@ export function decodifica(dati) {
       comp: pos.comp != null ? (r[pos.comp] || []).map((i) => dati.diz.comp[i]) : [],
       livello: pos.livello != null ? d('livello', r) : null, studio: pos.studio != null ? d('studio', r) : null,
       anniMin: pos.anniMin != null ? r[pos.anniMin] : null,
+      tramite: pos.tramite != null ? d('tramite', r) : (d('fonte', r) === 'agenzia' ? d('azienda', r) : null),
+      cliente: pos.cliente != null ? d('cliente', r) : null,
       partTime: Boolean(flag & F.partTime), fasciaLarga: Boolean(flag & F.fasciaLarga), vecchio: Boolean(flag & F.vecchio),
       ccnl: flag & F.ccnlOk ? { esito: 'ok' } : null,
       dettagliDa: pezzoDi(r[pos.id]),

@@ -70,7 +70,8 @@ function scheda(a, conSettore = false) {
     <p class="ral-sub">${esc(c.sotto)}</p>
     ${conSettore && a.area ? `<p class="set-tag">${esc(a.area)}</p>` : ''}
     <h3>${esc(a.titolo)}</h3>
-    <p class="az">${esc(a.azienda)}</p>
+    <p class="az">${esc(a.tramite && a.cliente ? a.cliente : a.azienda)}</p>
+    <p class="via${a.tramite ? ' agenzia' : ''}">${a.tramite ? `Annuncio tramite agenzia: ${esc(a.tramite)}` : 'Annuncio dell’azienda'}</p>
     <p class="meta">${esc(meta)}</p>
     ${ben ? `<ul class="ben">${ben}</ul>` : ''}
     ${segnali.length ? `<p class="segnali">${segnali.join('')}</p>` : ''}
@@ -122,7 +123,7 @@ function filtra(conSettore = true) {
       if (PROFILO.soloZona && PROFILO.regione && a.regione !== PROFILO.regione && a.modalita !== 'Da remoto') return false;
     }
     if (parole.length) {
-      const t = norm(`${a.titolo} ${a.azienda} ${a.area} ${a.citta} ${a.regione} ${a.benefit.join(' ')}`);
+      const t = norm(`${a.titolo} ${a.azienda} ${a.cliente || ''} ${a.area} ${a.citta} ${a.regione} ${a.benefit.join(' ')}`);
       if (!parole.every((p) => t.includes(p))) return false;
     }
     return true;

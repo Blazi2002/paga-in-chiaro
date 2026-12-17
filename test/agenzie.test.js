@@ -83,3 +83,30 @@ test('pagine anti-bot: riconosciute e mai salvate come annunci', async () => {
     delete process.env.AGENZIE_PAUSA_MS;
   }
 });
+
+test('tetto agenzie: 25% del totale, prima chi dichiara il cliente, agenzie alternate', async () => {
+  const { applicaTetto } = await import('../scripts/tetto.mjs');
+  const dirette = Array.from({ length: 30 }, (_, i) => ({ id: 'd' + i, tramite: null }));
+  const ag = [
+    ...Array.from({ length: 20 }, (_, i) => ({ id: 'r' + i, tramite: 'Randstad', pubblicato: '2026-12-0' + (i % 9 + 1), ral: { da: 20000, a: 30000 } })),
+    ...Array.from({ length: 20 }, (_, i) => ({ id: 'u' + i, tramite: 'Umana', pubblicato: '2026-12-01', ral: { da: 25000, a: 26000 }, contratto: 'Tempo indeterminato' })),
+    { id: 'c1', tramite: 'Manpower', cliente: 'Ferrero', ral: { da: 20000, a: 40000 } },
+  ];
+  const lista = [...dirette, ...ag];
+  const e = applicaTetto(lista, 0.25);
+  const agenzie = lista.filter((a) => a.tramite);
+  assert.equal(agenzie.length, 10); // 30 dirette -> al massimo 10 di agenzia (25% di 40)
+  assert.ok(agenzie.some((a) => a.id === 'c1'));
+  assert.deepEqual(e.perGruppo, [1, 9, 0]); // poi quelli con fascia stretta e contratto
+  assert.equal(applicaTetto([...dirette], 0.25).agenziePubblicate, 0);
+});
+
+test('agenzia e cliente dichiarato', async () => {
+  const { normalizza } = await import('../src/normalizza.js');
+  const r = normalizza({ fonte: 'agenzia', idEsterno: 'x', titolo: 'Operaio', azienda: 'Randstad', url: 'u', luogo: 'Alba', testo: 'Randstad, per conto di Ferrero S.p.A., ricerca operai. RAL 26.000 €' }).annuncio;
+  assert.deepEqual([r.tramite, r.cliente], ['Randstad', 'Ferrero']);
+  const d = normalizza({ fonte: 'greenhouse', idEsterno: 'y', titolo: 'Operaio', azienda: 'Brembo', url: 'u', luogo: 'Bergamo', testo: 'RAL 26.000 €' }).annuncio;
+  assert.equal(d.tramite, null);
+  const a = normalizza({ fonte: 'adzuna', idEsterno: 'z', titolo: 'Magazziniere', azienda: 'Gi Group SpA', url: 'u', luogo: 'Milano', testo: 'RAL 24.000 €' }).annuncio;
+  assert.equal(a.tramite, 'Gi Group SpA');
+});

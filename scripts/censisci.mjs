@@ -403,7 +403,9 @@ async function controllaCollegata(az) {
 }
 
 // --- Giro
-const lista = [...elencoCollegate(), ...elencoBloccate(), ...elencoDaTesto()].filter((a) => !solo || solo.has(a.nome.toLowerCase()));
+const collegate = elencoCollegate();
+const giaDentro = new Set(collegate.map((a) => chiave(a.nome)));
+const lista = [...collegate, ...elencoBloccate(), ...elencoDaTesto().filter((a) => !giaDentro.has(chiave(a.nome)))].filter((a) => !solo || solo.has(a.nome.toLowerCase()));
 const fileOut = 'data/censimento.json';
 const precedenti = existsSync(fileOut) && !solo ? leggi(fileOut).aziende || [] : [];
 const risultati = [];
@@ -415,9 +417,12 @@ await Promise.all(Array.from({ length: paralleli }, async () => {
     const az = lista[i++];
     if (Date.now() > FINE) { risultati.push({ azienda: az.nome, categoria: az.categoria, tipo: az.tipo, stato: 'da_fare', note: ['non censita: tempo finito, riprende al prossimo giro'] }); continue; }
     try {
+      const t0 = Date.now();
       const r = az.tipo === 'collegata' ? await controllaCollegata(az) : await conTempo(censisci(az), 12 * 60000);
+      r.secondi = Math.round((Date.now() - t0) / 1000);
       risultati.push(r);
-      console.log(`CENS ${JSON.stringify({ azienda: r.azienda, stato: r.stato, ats: r.lettore?.ats || Object.keys(r.ats || {}).join('+'), italia: r.campione?.italia, ral: r.campione?.conRal, robots: r.robots_ok, tos: (r.tos || []).map((t) => t.esito).join('+'), note: r.note })}`);
+      console.log(`CENS ${JSON.stringify({ azienda: r.azienda, stato: r.stato, ats: r.lettore?.ats || Object.keys(r.ats || {}).join('+'), italia: r.campione?.italia, ral: r.campione?.conRal, robots: r.robots_ok, tos: (r.tos || []).map((t) => t.esito).join('+'), note: r.note, sec: r.secondi })}`);
+      if (process.env.CENSIMENTO_DETTAGLI) console.log(`DETT ${JSON.stringify({ azienda: r.azienda, pagine: r.pagine, ats: r.ats, provaSlug: r.provaSlug, robots: r.robots, tos: r.tos, workday: r.workday, campione: r.campione })}`);
     } catch (e) {
       risultati.push({ azienda: az.nome, categoria: az.categoria, tipo: az.tipo, stato: 'da_fare', note: [`errore del censimento: ${String(e.message).slice(0, 120)}`] });
       console.log(`CENS ${JSON.stringify({ azienda: az.nome, errore: e.message })}`);

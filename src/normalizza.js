@@ -75,6 +75,9 @@ export function normalizza(grezzo) {
       id: hash(`${g.fonte}:${g.idEsterno}:${g.url}`),
       titolo: g.titolo.trim(),
       azienda: (g.azienda || '').trim() || 'Azienda non indicata',
+      // agenzia per il lavoro che pubblica l'annuncio (null = annuncio dell'azienda) e azienda cliente, se dichiarata
+      tramite: agenziaDi(g),
+      cliente: agenziaDi(g) ? clienteDichiarato(testo, g.titolo, agenziaDi(g)) : null,
       citta: posto?.comune ?? null,
       provincia: posto?.sigla ?? null,
       regione: posto?.regione ?? null,
@@ -99,6 +102,35 @@ export function normalizza(grezzo) {
       pubblicato: dataIso(g.pubblicato),
     },
   };
+}
+
+// Agenzie per il lavoro: annunci letti dai loro siti, o arrivati da Adzuna/Jooble con il loro nome
+const AGENZIE = /\b(randstad|adecco|manpower(?:group)?|gi ?group|umana|synergie|openjobmetis|etjca|lavoro ?pi[uù]|temporary|orienta|e-work|ali (?:spa|agenzia)|maw|work ?force|hunters? group|page personnel|michael page|hays|kelly services|quanta|in ?job|articolo ?1|men at work|start people|eurointerim|sapiens|trenkwalder|tempi moderni|humangest|gempi|staff ?(?:spa|s\.p\.a)|technical ?hr|during|lavorint|job ?italia|risorse (?:spa|s\.p\.a)|generazione vincente|helpcode|halley|cooperjob|team ?work agenzia|agenzia per il lavoro|filiale di)\b/i;
+export function agenziaDi(g) {
+  if (g.fonte === 'agenzia') return (g.azienda || '').trim() || 'Agenzia per il lavoro';
+  if ((g.fonte === 'adzuna' || g.fonte === 'jooble') && AGENZIE.test(g.azienda || '')) return g.azienda.trim();
+  return null;
+}
+// Azienda cliente dichiarata nel testo dell'agenzia: solo nomi propri chiari (con forma societaria o "per conto di").
+const FORMA = '(?:S\\.?\\s?p\\.?\\s?A\\.?|S\\.?\\s?r\\.?\\s?l\\.?|Spa|SpA|Srl|S\\.?n\\.?c\\.?|Group|Gruppo|Holding)';
+const NOME = "([A-Z][A-Za-z0-9&'’.\\-]+(?:\\s+[A-Z0-9][A-Za-z0-9&'’.\\-]+){0,4})";
+const CLIENTE_RE = [
+  new RegExp(`per conto (?:di|del(?:la)?|dell')\\s+(?:cliente\\s+)?${NOME}`),
+  new RegExp(`(?:nostr[oa] (?:azienda )?client[ea]|azienda client[ea]|cliente)\\s*,?\\s+${NOME}\\s+${FORMA}`),
+  new RegExp(`${NOME}\\s+${FORMA}[,]?\\s+(?:nostr[oa] client|azienda client|cliente)`),
+  new RegExp(`(?:ricerca|seleziona|cerca)\\s+per\\s+${NOME}\\s+${FORMA}`),
+];
+const NON_NOMI = /^(Importante|Nota|Primaria|Prestigiosa|Azienda|Società|Societa|Realtà|Realta|Il|La|Lo|Un|Una|Nostro|Nostra|Cliente|Leader|Multinazionale|Storica|Solida|Gruppo|Group|Per|Del|Della|Settore|Ns|Spa|Srl)\b/;
+export function clienteDichiarato(testo, titolo, agenzia) {
+  const t = `${titolo || ''}\n${testo || ''}`.slice(0, 4000);
+  for (const re of CLIENTE_RE) {
+    const m = t.match(re);
+    if (!m) continue;
+    const nome = m[1].replace(new RegExp(`\\s+${FORMA}\\.?$`), '').replace(/[.,]+$/, '').trim();
+    if (nome.length < 3 || NON_NOMI.test(nome) || AGENZIE.test(nome) || (agenzia && nome.toLowerCase().includes(agenzia.toLowerCase().split(' ')[0]))) continue;
+    return nome;
+  }
+  return null;
 }
 
 // Data di pubblicazione in AAAA-MM-GG; null se illeggibile (mai un errore che ferma il giro).

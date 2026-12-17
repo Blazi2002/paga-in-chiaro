@@ -10,6 +10,7 @@ import { scriviDatiSito } from './dati-sito.mjs';
 import { scriviControlli } from './controlli.mjs';
 import { normalizza } from '../src/normalizza.js';
 import { contesto } from './rete.mjs';
+import { applicaTetto } from './tetto.mjs';
 import { caricaRegistro, salvaRegistro, voceRegistro } from './registro.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -177,6 +178,20 @@ for (let i = annunci.length - 1; i >= 0; i--) {
   else delete annunci[i]._verifica;
 }
 
+// Tetto alle agenzie per il lavoro: al massimo quotaAgenzie (25%) degli annunci pubblicati.
+// Priorità: 1) agenzia che dichiara l'azienda cliente; 2) fascia stretta e contratto indicato; 3) gli altri.
+// Dentro ogni gruppo alterniamo le agenzie e preferiamo gli annunci più recenti.
+const regole = existsSync(join(root, 'sources/regole.json')) ? leggi('sources/regole.json') : {};
+const QUOTA = Number(process.env.QUOTA_AGENZIE ?? regole.quotaAgenzie ?? 1);
+const totaleSenzaTetto = annunci.length;
+const tetto = applicaTetto(annunci, QUOTA);
+if (tetto.perGruppo) console.log(`Tetto agenzie ${Math.round(QUOTA * 100)}%: pubblicati ${tetto.agenziePubblicate} annunci di agenzia su ${tetto.agenzieLette} (con cliente dichiarato ${tetto.perGruppo[0]}, fascia stretta e contratto ${tetto.perGruppo[1]}, altri ${tetto.perGruppo[2]})`);
+const quote = {
+  azienda: annunci.filter((a) => !a.tramite && !['adzuna', 'jooble'].includes(a.fonte)).length,
+  aggregatore: annunci.filter((a) => !a.tramite && ['adzuna', 'jooble'].includes(a.fonte)).length,
+  agenzia: annunci.filter((a) => a.tramite).length,
+};
+
 // Storico: quando abbiamo visto ogni annuncio la prima e l'ultima volta.
 const oggiStorico = new Date().toISOString().slice(0, 10);
 const fileStorico = join(root, 'data/storico.json');
@@ -206,14 +221,16 @@ mkdirSync(join(root, 'data'), { recursive: true });
 // teniamo i dati di ieri e facciamo fallire il giro, così GitHub manda un avviso.
 const filePrec = join(root, 'data/jobs.json');
 const prec = existsSync(filePrec) ? JSON.parse(readFileSync(filePrec, 'utf8')) : null;
-if (prec && !prec.esempio && prec.annunci?.length >= 200 && annunci.length < prec.annunci.length * 0.5 && !process.env.FORZA) {
-  console.error(`Annunci scesi da ${prec.annunci.length} a ${annunci.length}: tengo i dati precedenti. Fonti:`, perFonte.filter((f) => f.errore || !f.letti));
+// (si confronta il totale prima del tetto alle agenzie: il tetto non è un crollo)
+const precTotale = prec?.totaleSenzaTetto || prec?.annunci?.length || 0;
+if (prec && !prec.esempio && precTotale >= 200 && totaleSenzaTetto < precTotale * 0.5 && !process.env.FORZA) {
+  console.error(`Annunci scesi da ${precTotale} a ${totaleSenzaTetto}: tengo i dati precedenti. Fonti:`, perFonte.filter((f) => f.errore || !f.letti));
   process.exit(1);
 }
 writeFileSync(fileStorico, JSON.stringify(storico) + '\n');
 // file compatto: un annuncio per riga, senza campi vuoti (il sito tratta assente come vuoto)
 const compatto = (o) => JSON.stringify(o, (k, v) => (v === null || v === false ? undefined : v));
-writeFileSync(join(root, 'data/jobs.json'), `{"aggiornato":${JSON.stringify(oggi)},"esempio":false,"annunci":[\n${annunci.map(compatto).join(',\n')}\n]}\n`);
+writeFileSync(join(root, 'data/jobs.json'), `{"aggiornato":${JSON.stringify(oggi)},"esempio":false,"totaleSenzaTetto":${totaleSenzaTetto},"annunci":[\n${annunci.map(compatto).join(',\n')}\n]}\n`);
 scriviDatiSito({ aggiornato: oggi, esempio: false, annunci });
 scriviControlli(annunci, prec?.esempio ? [] : prec?.annunci || []);
 writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
@@ -223,6 +240,10 @@ writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
   conRal: annunci.length,
   quotaConRal: italiaTotale ? Math.round((inItalia / italiaTotale) * 100) : null,
   chiusiAlControllo: chiusi,
+  quote,
+  quotePercento: Object.fromEntries(Object.entries(quote).map(([k, v]) => [k, Math.round((v / annunci.length) * 1000) / 10])),
+  tettoAgenzie: tetto,
+  fontiCambiate: cambiateStanotte,
   vecchi: annunci.filter((a) => a.vecchio).length,
   scarti,
   fonti: perFonte,
