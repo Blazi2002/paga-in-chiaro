@@ -49,7 +49,7 @@ const REGIONI = [...new Set(Object.values(PROVINCE).map((p) => p[1]))];
 // --- Omonimi esteri: comuni che si chiamano come città o parole straniere ("Cologne" = Colonia, "Ne" = Nebraska,
 // "Pau" in Francia, "Burgos" in Spagna, "Arona" a Tenerife). Senza un segno d'Italia nel testo non li riconosciamo.
 export const AMBIGUI = new Set(['ne', 're', 'bee', 'cis', 'uri', 'lei', 'pau', 'none', 'rio', 'paese',
-  'cologne', 'burgos', 'arona', 'nicosia', 'sale', 'rose', 'bard']);
+  'cologne', 'burgos', 'arona', 'nicosia', 'sale', 'rose', 'bard', 'augusta', 'ales', 'albi', 'chatillon', 'saint-denis', 'salo', 'salo\'']);
 // Segni che un luogo è all'estero (paesi, stati, regioni straniere)
 const FORESTIERO = new RegExp('(^|[^a-z])(' + [
   'germany', 'germania', 'deutschland', 'france', 'francia', 'spain', 'spagna', 'espana', 'españa', 'portugal', 'portogallo', 'united kingdom', 'regno unito', 'uk', 'england', 'inghilterra', 'scotland', 'wales', 'ireland', 'irlanda',
@@ -62,7 +62,7 @@ const FORESTIERO = new RegExp('(^|[^a-z])(' + [
   'ontario', 'quebec', 'british columbia', 'alberta', 'north rhine-westphalia', 'nordrhein-westfalen', 'bavaria', 'bayern', 'baden-wurttemberg', 'hesse', 'hessen', 'berlin', 'hamburg', 'koln', 'munchen', 'munich',
   'ile-de-france', 'catalonia', 'catalunya', 'andalusia', 'madrid', 'tenerife', 'canary islands', 'canarias', 'castilla', 'nouvelle-aquitaine', 'occitanie', 'auvergne', 'bretagne', 'normandie',
 ].map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?![a-z])');
-const STATI_USA = /,\s*(AK|AZ|AR|DE|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY)\b(?!\))/;
+const STATI_USA = /,\s*(AK|AZ|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|MA|MD|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|SC|SD|TX|UT|WA|WV|WI|WY)\b(?!\))/; // senza le sigle che sono anche province italiane (MI, PA, TN, VA, ME, MT, OR, AR, MO, RI, VT, CA, CO, CT, AL, MN, MS)
 // Segni d'Italia nel testo: "Italia/Italy", sigla di provincia tra parentesi, IT, nome di regione o di provincia
 function segnoItaliano(t) {
   const n = norm(t);

@@ -61,3 +61,10 @@ test('comune seguito dalla sigla: "Rho MI, IT", "Salò BS, IT"', () => {
   assert.equal(trovaLuogo('Rho MI, IT').comune, 'Rho');
   assert.equal(trovaLuogo('Salò BS, IT').comune, 'Salò');
 });
+test('omonimi esteri, secondo giro: Augusta (USA), Alès e Albi (Francia), Châtillon e Saint-Denis (Parigi), Salo (Finlandia)', () => {
+  for (const t of ['Augusta, GA', 'Augusta', 'Alès', 'Albi', 'Châtillon', 'Saint-Denis', 'Salo', 'Puntala, Finland', 'Lincoln, NE', 'Venice, FL']) assert.equal(inItalia(t), false, t);
+  for (const t of ['Augusta (SR)', 'Salò (BS)', 'Châtillon (AO)', 'Ales (OR)']) assert.equal(inItalia(t), true, t);
+});
+test('sigle di provincia che sono anche stati USA restano italiane: "Rho, MI", "Trento, TN", "Varese, VA", "Massa, MS", "Mantova, MN"', () => {
+  for (const t of ['Rho, MI', 'Trento, TN', 'Varese, VA', 'Messina, ME', 'Massa, MS', 'Mantova, MN', 'Oristano, OR']) assert.equal(inItalia(t), true, t);
+});
