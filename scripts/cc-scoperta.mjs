@@ -170,13 +170,14 @@ async function conferma(minuti = 300) {
   const fine = Date.now() + minuti * 60000;
   const supportati = new Set(Object.keys(LETTORI));
   // prima gli slug con indizi italiani, poi quelli più presenti nell'indice
-  const lista = Object.entries(stato.slug).filter(([k, v]) => supportati.has(v.ats) && v.ats !== 'inrecruiting' && !conf.provate[k])
+  const lista = Object.entries(stato.slug).filter(([k, v]) => supportati.has(v.ats) && v.ats !== 'inrecruiting' && v.ats !== 'workable' && !conf.provate[k])
     .sort((a, b) => (b[1].italia > 0) - (a[1].italia > 0) || b[1].url - a[1].url);
   console.log(`da provare: ${lista.length} (con indizi italiani: ${lista.filter(([, v]) => v.italia > 0).length})`);
   // una coda per ATS, gli ATS in parallelo (domini diversi), ogni ATS al suo ritmo
   const perAts = {};
   for (const x of lista) (perAts[x[1].ats] = perAts[x[1].ats] || []).push(x);
   const bloccati = new Set();
+  const SOTTODOMINI = new Set(['personio', 'recruitee', 'teamtailor', 'breezy']);
   await Promise.all(Object.entries(perAts).map(async ([ats, voci]) => {
     for (const [k, v] of voci) {
       if (Date.now() > fine || bloccati.has(ats)) return;
@@ -191,7 +192,10 @@ async function conferma(minuti = 300) {
         }
       } catch (e) {
         conf.provate[k] = { errore: String(e.message).slice(0, 80) };
-        if (e instanceof Bloccata) { bloccati.add(ats); console.log(`ATS ${ats} BLOCCATO (${e.message}): mi fermo su questo ATS`); }
+        // ATS con un sottodominio per azienda (Personio, Recruitee, Teamtailor, Breezy): il blocco vale solo per quell'azienda.
+        // ATS con un host unico (Workable, Greenhouse, Lever, Ashby, SmartRecruiters): ci fermiamo su tutto l'ATS.
+        if (e instanceof Bloccata && !SOTTODOMINI.has(ats)) { bloccati.add(ats); console.log(`ATS ${ats} BLOCCATO (${e.message}): mi fermo su questo ATS`); }
+        else if (e instanceof Bloccata) console.log(`  ${k}: ${e.message} (solo questa azienda)`);
       }
       if (Object.keys(conf.provate).length % 50 === 0) writeFileSync(FILE_CONF, JSON.stringify(conf) + '\n');
     }
