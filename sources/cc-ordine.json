@@ -1,5 +1,5 @@
 {
- "nota": "Aziende scoperte con Common Crawl, in ordine: prima Enpal, Objectway, Jensen Hughes (elenco di Christian; Satispay, Prima, Deliveroo e MioDottore sono già collegate, Alan e The Flex oggi non hanno annunci italiani con RAL validi), poi per annunci qualificati con RAL; in fondo le aziende con annunci poco qualificati (promoter, babysitter, ristorazione, assistenza).",
+ "nota": "Aziende scoperte con Common Crawl, in ordine: prima Enpal, Objectway, Jensen Hughes (elenco di Christian; Satispay, Prima, Deliveroo e MioDottore sono già collegate, Alan e The Flex oggi non hanno annunci italiani con RAL validi), poi per annunci qualificati con RAL; in fondo le aziende con annunci poco qualificati (promoter, babysitter, ristorazione, assistenza). Dalla 91: il resto delle aziende confermate con RAL (secondo giro di cc-candidati, 17/12 sera).",
  "fonti": [
   {
    "nome": "enpal",
@@ -722,6 +722,198 @@
    "sito": "dmf.fr",
    "qualificati": 1,
    "ral": 1
+  },
+  {
+   "nome": "Hydrite",
+   "ats": "greenhouse",
+   "slug": "hydritechemicalco",
+   "sito": "",
+   "qualificati": 3,
+   "ral": 3
+  },
+  {
+   "nome": "SentinelOne",
+   "ats": "greenhouse",
+   "slug": "sentinellabs",
+   "sito": "sentinelone.com",
+   "qualificati": 2,
+   "ral": 3
+  },
+  {
+   "nome": "Appian Corporation ",
+   "ats": "greenhouse",
+   "slug": "appian",
+   "sito": "",
+   "qualificati": 2,
+   "ral": 2
+  },
+  {
+   "nome": "AutoScout24",
+   "ats": "greenhouse",
+   "slug": "autoscout24",
+   "sito": "",
+   "qualificati": 2,
+   "ral": 2
+  },
+  {
+   "nome": "Landor",
+   "ats": "greenhouse",
+   "slug": "landor",
+   "sito": "",
+   "qualificati": 2,
+   "ral": 2
+  },
+  {
+   "nome": " Nearform",
+   "ats": "greenhouse",
+   "slug": "nearform",
+   "sito": "",
+   "qualificati": 2,
+   "ral": 2
+  },
+  {
+   "nome": "Curaleaf ",
+   "ats": "greenhouse",
+   "slug": "curaleaf",
+   "sito": "",
+   "qualificati": 1,
+   "ral": 2
+  },
+  {
+   "nome": "PubMatic",
+   "ats": "greenhouse",
+   "slug": "pubmatic",
+   "sito": "pubmatic.com",
+   "qualificati": 1,
+   "ral": 2
+  },
+  {
+   "nome": "Flexport",
+   "ats": "greenhouse",
+   "slug": "flexport",
+   "sito": "",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "Planet",
+   "ats": "greenhouse",
+   "slug": "planetlabs",
+   "sito": "",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "Zscaler",
+   "ats": "greenhouse",
+   "slug": "zscaler",
+   "sito": "",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "OpenTable",
+   "ats": "greenhouse",
+   "slug": "opentable",
+   "sito": "",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "OLIVER",
+   "ats": "greenhouse",
+   "slug": "oliver",
+   "sito": "",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "Ebury",
+   "ats": "greenhouse",
+   "slug": "ebury",
+   "sito": "",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "RTB House",
+   "ats": "greenhouse",
+   "slug": "rtbhouse",
+   "sito": "",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "OneStream",
+   "ats": "greenhouse",
+   "slug": "onestream",
+   "sito": "",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "Netskope",
+   "ats": "greenhouse",
+   "slug": "netskope",
+   "sito": "netskope.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "Hourglass Cosmetics",
+   "ats": "greenhouse",
+   "slug": "hourglasscosmetics",
+   "sito": "hourglasscosmetics.com",
+   "qualificati": 1,
+   "ral": 1
+  },
+  {
+   "nome": "Global Fishing Watch",
+   "ats": "greenhouse",
+   "slug": "globalfishingwatch",
+   "sito": "",
+   "qualificati": 0,
+   "ral": 2
+  },
+  {
+   "nome": "Veterinary Practice Partners",
+   "ats": "greenhouse",
+   "slug": "veterinarypracticepartners",
+   "sito": "",
+   "qualificati": 0,
+   "ral": 1
+  },
+  {
+   "nome": "Fever",
+   "ats": "greenhouse",
+   "slug": "feverup",
+   "sito": "",
+   "qualificati": 0,
+   "ral": 1
+  },
+  {
+   "nome": "Lovable",
+   "ats": "greenhouse",
+   "slug": "lovable",
+   "sito": "",
+   "qualificati": 0,
+   "ral": 1
+  },
+  {
+   "nome": "Flipp",
+   "ats": "greenhouse",
+   "slug": "flipp",
+   "sito": "",
+   "qualificati": 0,
+   "ral": 1
+  },
+  {
+   "nome": "Elastic",
+   "ats": "greenhouse",
+   "slug": "elastic",
+   "sito": "www.elastic.co",
+   "qualificati": 3,
+   "ral": 3
   }
  ]
 }
