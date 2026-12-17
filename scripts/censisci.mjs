@@ -161,7 +161,7 @@ const TOS_LINK = /termini|condizioni|terms|legal|note-legali|disclaimer|conditio
 
 // --- Condizioni d'uso: cerchiamo un divieto esplicito di lettura automatica o di riutilizzo
 const DIVIETO = /(vietat|proibit|non (?:è |e' )?(?:consentit|permess|ammess)|è fatto divieto|divieto|prohibit|not (?:be )?permitted|may not|must not|shall not|agree not to|you will not|forbidden|not allowed|untersagt|interdit)/i;
-const AUTOMATICO = /(scrap(?:e|ing)|crawl(?:er|ing)|spider|\brobots?\b(?!\.txt)|\bbots?\b|mezzi automati|strumenti automati|sistemi automati|software automati|procedur[ae] automatic|automated (?:means|tools?|systems?|access|queries|process|software|scripts?)|automatic (?:means|devices?|tools?)|data mining|text and data mining|estrazione (?:automatica|sistematica|massiva)|harvest)/i;
+const AUTOMATICO = /(scrap(?:e|ing)|crawl(?:er|ing)|spider|\brobots?\b(?!\.txt)|\bbots?\b|mezzi automati|strumenti automati|sistemi automati|software automati|procedur[ae] automatic|automated (?:means|tools?|systems?|access|queries|process|software|scripts?)|automatic (?:means|devices?|tools?)|data mining|text and data mining|estrazione (?:automatica|sistematica|massiva)|estrazione (?:o|e\/o|e) (?:riutilizzazione|reimpiego|riutilizzo) sistematic|riutilizzazione sistematic|reimpiego sistematic|extraction (?:and\/or|or|and) re-?utili[sz]ation|systematic (?:extraction|retrieval)|harvest)/i;
 const RIUSO = /(riproduzion|riutilizz|reproduc|re-?use|redistribu|copia(?:re)?\b|duplica)/i;
 function analizzaTos(testo) {
   const t = testo.replace(/\s+/g, ' ');
