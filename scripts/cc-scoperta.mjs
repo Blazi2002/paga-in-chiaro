@@ -161,6 +161,9 @@ async function raccogli(minuti = 300) {
 function salva(stato) { writeFileSync(FILE_SLUG, JSON.stringify(stato) + '\n'); }
 
 // --- Conferma dalle API ufficiali degli ATS -------------------------------------------------
+export const PRUDENTI = new Set(['workable', 'personio', 'recruitee']);
+export const daRiprovareCC = (ats, errore) => PRUDENTI.has(ats) && /HTTP 4(?:29|03)|bloccat|challenge|captcha/i.test(errore || '');
+
 async function conferma(minuti = 300) {
   const { LETTORI } = await import('./fonti.mjs');
   const { inItalia } = await import('../src/extract.js');
@@ -170,7 +173,12 @@ async function conferma(minuti = 300) {
   const fine = Date.now() + minuti * 60000;
   const supportati = new Set(Object.keys(LETTORI));
   // prima gli slug con indizi italiani, poi quelli più presenti nell'indice
-  const lista = Object.entries(stato.slug).filter(([k, v]) => supportati.has(v.ats) && v.ats !== 'inrecruiting' && v.ats !== 'workable' && !conf.provate[k])
+  // Workable, Personio e Recruitee ci hanno risposto 429/403 al primo giro (17/12): niente riprove in massa.
+  // Si riprovano le singole aziende, una alla volta, con una pausa lunga tra l'una e l'altra,
+  // e al primo 429/403/challenge ci si ferma su tutto l'ATS fino al giro successivo.
+  const PAUSA_PRUDENTI = Number(process.env.CC_PAUSA_PRUDENTI || 30000);
+  const daRiprovare = (k, v) => daRiprovareCC(v.ats, conf.provate[k]?.errore);
+  const lista = Object.entries(stato.slug).filter(([k, v]) => supportati.has(v.ats) && v.ats !== 'inrecruiting' && (!conf.provate[k] || daRiprovare(k, v)))
     .sort((a, b) => (b[1].italia > 0) - (a[1].italia > 0) || b[1].url - a[1].url);
   console.log(`da provare: ${lista.length} (con indizi italiani: ${lista.filter(([, v]) => v.italia > 0).length})`);
   // una coda per ATS, gli ATS in parallelo (domini diversi), ogni ATS al suo ritmo
@@ -181,6 +189,7 @@ async function conferma(minuti = 300) {
   await Promise.all(Object.entries(perAts).map(async ([ats, voci]) => {
     for (const [k, v] of voci) {
       if (Date.now() > fine || bloccati.has(ats)) return;
+      if (PRUDENTI.has(ats)) await new Promise((r) => setTimeout(r, PAUSA_PRUDENTI));
       try {
         const annunci = await LETTORI[ats]({ nome: '', slug: v.slug, eu: v.eu, dominio: v.dominio }, { maxDettagli: 0 });
         const ita = annunci.filter((g) => inItalia(g.luogo) || (g.remoto && /europe|emea|\beu\b|ital|anywhere|worldwide/i.test(g.luogo || '')));
@@ -194,7 +203,7 @@ async function conferma(minuti = 300) {
         conf.provate[k] = { errore: String(e.message).slice(0, 80) };
         // ATS con un sottodominio per azienda (Personio, Recruitee, Teamtailor, Breezy): il blocco vale solo per quell'azienda.
         // ATS con un host unico (Workable, Greenhouse, Lever, Ashby, SmartRecruiters): ci fermiamo su tutto l'ATS.
-        if (e instanceof Bloccata && !SOTTODOMINI.has(ats)) { bloccati.add(ats); console.log(`ATS ${ats} BLOCCATO (${e.message}): mi fermo su questo ATS`); }
+        if (e instanceof Bloccata && (!SOTTODOMINI.has(ats) || PRUDENTI.has(ats))) { bloccati.add(ats); console.log(`ATS ${ats} BLOCCATO (${e.message}): mi fermo su questo ATS fino al prossimo giro`); }
         else if (e instanceof Bloccata) console.log(`  ${k}: ${e.message} (solo questa azienda)`);
       }
       if (Object.keys(conf.provate).length % 50 === 0) writeFileSync(FILE_CONF, JSON.stringify(conf) + '\n');
