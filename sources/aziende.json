@@ -474,6 +474,28 @@
       "nome": "Camunda",
       "ats": "ashby",
       "slug": "camunda"
+    },
+    {
+      "nome": "Tailor&Fox",
+      "ats": "teamtailor",
+      "slug": "tailorfox",
+      "agenzia": true
+    },
+    {
+      "nome": "Studio Santagostino",
+      "ats": "teamtailor",
+      "slug": "studiosantagostino-1746448557",
+      "agenzia": true
+    },
+    {
+      "nome": "Jensen Hughes",
+      "ats": "greenhouse",
+      "slug": "jensenhughes"
+    },
+    {
+      "nome": "Deerns",
+      "ats": "recruitee",
+      "slug": "jobsdeerns"
     }
   ]
 }
