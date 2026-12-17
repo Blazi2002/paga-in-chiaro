@@ -39,3 +39,23 @@ test('sigle informatiche solo in titoli scritti normalmente', () => {
   assert.equal(trovaSettore('Senior AI Engineer'), 'Tech e IT');
   assert.equal(trovaSettore('Operatore/programmatore cnc'), 'Produzione e operai');
 });
+
+test('classificazione sul ruolo, non sull\'azienda (verifica di 100 annunci)', () => {
+  const casi = [
+    ['Impiegato/a tecnico- progettazione meccanica', '', 'Ingegneria e R&D'],
+    ['Legal Counsel – Commercial Contracts', '', 'HR, legale e uffici'],
+    ['Venditore/Venditrice - Porte e Finestre', 'Nel nostro punto vendita ti occuperai dei clienti', 'Negozi e supermercati'],
+    ['Recruiting Day Meccanici Auto', '', 'Tecnici ed edilizia'],
+    ['Functional Training Coordinator', 'Satispay finance team', 'HR, legale e uffici'],
+    ['junior impiegato ufficio tecnico', '', 'Ingegneria e R&D'],
+    ['ICQA Area Manager, Inventory Control and Quality Assurance', '', 'Logistica e magazzino'],
+    ['Software Engineer', 'Banca leader nel settore finanziario', 'Tech e IT'],
+    ['Controller', 'Azienda di produzione metalmeccanica', 'Finanza e amministrazione'],
+    ['Key Account Manager', '', 'Vendite e business'],
+    ['Addetto vendita', '', 'Negozi e supermercati'],
+    ['Venditore B2B settore ICT', 'Clienti aziende', 'Vendite e business'],
+    ['IT Sales Manager', '', 'Vendite e business'],
+    ['Agente di commercio', '', 'Vendite e business'],
+  ];
+  for (const [t, x, atteso] of casi) assert.equal(trovaSettore(t, x), atteso, t);
+});
