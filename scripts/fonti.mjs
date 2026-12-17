@@ -11,7 +11,7 @@
 import { htmlInTesto, inItalia } from '../src/extract.js';
 import { PROVINCE } from '../src/geo-dati.js';
 
-import { richiesta, leggiTesto, Bloccata, senzaSegreti } from './rete.mjs';
+import { richiesta, leggiTesto, Bloccata, senzaSegreti, robotsConsente, ROBOTS } from './rete.mjs';
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function getJson(url, opzioni = {}) {
@@ -604,6 +604,14 @@ export async function sitemap(az, ctx = {}) {
   const oggi = new Date().toISOString().slice(0, 10);
   const filtro = new RegExp(az.filtro || 'offert|annunci|lavoro|job', 'i');
   const voci = new Map();
+  if (az.sitemapDaRobots) {
+    // sitemap dichiarati nel robots.txt del sito (es. Phenom: uno per sezione, cambiano nel tempo)
+    const { sito, filtro: fs } = az.sitemapDaRobots;
+    await robotsConsente(sito);
+    const rob = await ROBOTS.get(new URL(sito).host);
+    const trovati = [...String(rob?.testo || '').matchAll(/^\s*sitemap:\s*(\S+)/gim)].map((m) => m[1]).filter((u) => new RegExp(fs).test(u));
+    az = { ...az, sitemaps: [...new Set([...(az.sitemaps || []), ...trovati])] };
+  }
   if (az.paginaElenco) {
     // elenco a pagine (es. Arca24: jobs.php?page=N): ci fermiamo quando una pagina non porta link nuovi
     az = { ...az, elenchi: [...(az.elenchi || [])] };

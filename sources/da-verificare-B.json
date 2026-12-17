@@ -1,0 +1,130 @@
+{
+ "fonti": [
+  {
+   "nome": "PwC Italia",
+   "ats": "sitemap",
+   "fonte": "phenom",
+   "sitemapDaRobots": {
+    "sito": "https://jobs-it.pwc.com/",
+    "filtro": "/it/it/"
+   },
+   "filtro": "/jobs-",
+   "soloItalia": true,
+   "maxNuovi": 60,
+   "minuti": 6
+  },
+  {
+   "nome": "Avio Aero",
+   "fonte": "phenom",
+   "sitemaps": [
+    "https://careers.geaerospace.com/ca/fr/sitemap.xml",
+    "https://careers.geaerospace.com/cz/cz/sitemap.xml",
+    "https://careers.geaerospace.com/global/en/sitemap1.xml",
+    "https://careers.geaerospace.com/global/en/sitemap2.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true,
+   "ats": "sitemap",
+   "maxNuovi": 60,
+   "minuti": 6
+  },
+  {
+   "nome": "Cisco",
+   "fonte": "phenom",
+   "sitemaps": [
+    "https://careers.cisco.com/ca/fr/sitemap1.xml",
+    "https://careers.cisco.com/ca/fr/sitemap2.xml",
+    "https://careers.cisco.com/ca/fr/sitemap3.xml",
+    "https://careers.cisco.com/global/en/sitemap1.xml",
+    "https://careers.cisco.com/global/en/sitemap2.xml",
+    "https://careers.cisco.com/global/en/sitemap3.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true,
+   "ats": "sitemap",
+   "maxNuovi": 60,
+   "minuti": 6
+  },
+  {
+   "nome": "Baker Hughes",
+   "fonte": "phenom",
+   "sitemaps": [
+    "https://careers.bakerhughes.com/it/it/sitemap1.xml",
+    "https://careers.bakerhughes.com/it/it/sitemap2.xml"
+   ],
+   "filtro": "/job/",
+   "ats": "sitemap",
+   "maxNuovi": 60,
+   "minuti": 6
+  },
+  {
+   "nome": "Kering Italia",
+   "fonte": "diretto",
+   "sitemaps": [
+    "https://www.kering.com/it/sitemap.xml"
+   ],
+   "filtro": "/offert",
+   "soloItalia": true,
+   "ats": "sitemap",
+   "maxNuovi": 60,
+   "minuti": 6
+  },
+  {
+   "nome": "Engineering",
+   "fonte": "diretto",
+   "sitemaps": [
+    "https://www.eng.it/sitemap.xml"
+   ],
+   "filtro": "/job-",
+   "soloItalia": true,
+   "ats": "sitemap",
+   "maxNuovi": 60,
+   "minuti": 6
+  },
+  {
+   "nome": "SumUp",
+   "ats": "greenhouse",
+   "slug": "sumup"
+  },
+  {
+   "nome": "WeRoad",
+   "ats": "teamtailor",
+   "slug": "weroad"
+  },
+  {
+   "nome": "Airbnb",
+   "ats": "greenhouse",
+   "slug": "airbnb"
+  },
+  {
+   "nome": "Sysdig",
+   "ats": "lever",
+   "slug": "sysdig"
+  },
+  {
+   "nome": "Neo4j",
+   "ats": "greenhouse",
+   "slug": "neo4j"
+  },
+  {
+   "nome": "Doctrine",
+   "ats": "lever",
+   "slug": "doctrine"
+  },
+  {
+   "nome": "Docker",
+   "ats": "ashby",
+   "slug": "docker"
+  },
+  {
+   "nome": "GetYourGuide",
+   "ats": "ashby",
+   "slug": "getyourguide"
+  },
+  {
+   "nome": "Hostinger",
+   "ats": "ashby",
+   "slug": "hostinger"
+  }
+ ]
+}
