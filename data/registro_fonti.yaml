@@ -1787,18 +1787,18 @@
   gruppo: ""
   settore: "Tech e IT"
   sito_carriere: "https://www.nexi.it/careers"
-  ats: ""
-  endpoint: ""
+  ats: "sitemap"
+  endpoint: "https://www.nexi.it/shop/it.sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
-  tos_esito: "silente"
-  tos_estratto: ""
-  stato: "portale_non_trovato"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: ""
+  tos_url: "https://www.nexigroup.com/it/note-legali/"
+  tos_esito: "consentito"
+  tos_estratto: "Condizioni d'uso lette il 2026-12-17: nessun divieto di lettura automatica o di estrazione."
+  stato: "collegata"
+  annunci_italia: 4
+  tasso_ral: 0.25
+  verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
+  note: "Collegata il 2026-12-17 (scoperta massiva: lettore JobPosting dal sitemap)."
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Uber"
@@ -2770,7 +2770,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "Coperta dalla fonte Indra Group. lettore successfactors: robots.txt vieta https://careers.indragroup.com/services/rss/job/?locale=it_IT&keywords="
+  note: "PRONTA, NON ACCESA: sitemap 1 su 3. Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Facile.it"
@@ -3537,14 +3537,14 @@
   endpoint: "https://gruppobancobpm.intervieweb.it/access/it/career"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://www.bancobpm.it/disclaimer-generale/"
-  tos_esito: "silente"
-  tos_estratto: ""
-  stato: "in_attesa"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "Leva 5: InRecruiting riconosciuto ma l'indirizzo dell'elenco annunci non è quello standard: da configurare a mano. lecita, 0 annunci in Italia, 0 con RAL: ricontrollo settimanale"
+  tos_url: "https://gruppo.bancobpm.it/disclaimer/"
+  tos_esito: "consentito"
+  tos_estratto: "Condizioni d'uso lette il 2026-12-17: nessun divieto di lettura automatica o di estrazione. Annunci letti dal canale pubblico dell'ATS."
+  stato: "collegata"
+  annunci_italia: 6
+  tasso_ral: 0.5
+  verifica_manuale: "2026-12-17, 3/3 cifre trovate sulla pagina originale"
+  note: "Collegata il 2026-12-17 (scoperta massiva, fase 3)."
   tipo_fonte: "azienda"
   categoria: "Banche, finanza e assicurazioni"
 - azienda: "FinecoBank"
@@ -4188,11 +4188,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "portale_non_trovato"
+  stato: "da_fare"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: ""
+  note: "PRONTA, NON ACCESA: sitemap 3 su 23. Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Energia e utility"
 - azienda: "Groupama Italia"
@@ -4602,11 +4602,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "portale_non_trovato"
+  stato: "da_fare"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: ""
+  note: "PRONTA, NON ACCESA: sitemap 1 su 9. Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Energia e utility"
 - azienda: "Iveco"
@@ -5693,18 +5693,18 @@
   gruppo: "Sanofi"
   settore: "Sanità e assistenza"
   sito_carriere: "https://jobs.sanofi.com/en/italy"
-  ats: "beamery"
-  endpoint: ""
+  ats: "sitemap"
+  endpoint: "https://jobs.sanofi.com/sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
-  tos_esito: "silente"
-  tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "ATS beamery, radancy: serve un connettore o la configurazione"
+  tos_url: "https://www.sanofi.com/en/terms-of-use"
+  tos_esito: "consentito"
+  tos_estratto: "Condizioni d'uso lette il 2026-12-17: nessun divieto di lettura automatica o di estrazione."
+  stato: "collegata"
+  annunci_italia: 11
+  tasso_ral: 0.18
+  verifica_manuale: "2026-12-17, 2/2 cifre trovate sulla pagina originale"
+  note: "Collegata il 2026-12-17 (scoperta massiva: lettore JobPosting dal sitemap)."
   tipo_fonte: "azienda"
   categoria: "Farmaceutica, sanità e biomedicale"
 - azienda: "Roche Italia"
@@ -6150,11 +6150,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "portale_non_trovato"
+  stato: "da_fare"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: ""
+  note: "PRONTA, NON ACCESA: sitemap 6 su 6. Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Farmaceutica, sanità e biomedicale"
 - azienda: "Synlab Italia"
@@ -7288,7 +7288,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "ATS radancy: serve un connettore o la configurazione"
+  note: "PRONTA, NON ACCESA: sitemap JobPosting 39 su 40, 10/10. Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Retail e grande distribuzione"
 - azienda: "Coin"
@@ -8501,18 +8501,18 @@
   gruppo: "Club Med"
   settore: "Ristorazione e turismo"
   sito_carriere: "https://www.clubmedjobs.com/en/exclusive-collection-jobs"
-  ats: "radancy"
-  endpoint: ""
+  ats: "sitemap"
+  endpoint: "https://www.clubmedjobs.com/sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://www.clubmedjobs.com/en/legal-notice"
-  tos_esito: "silente"
-  tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "ATS radancy: serve un connettore o la configurazione"
+  tos_url: "https://www.clubmed.it/l/informazioni-legali"
+  tos_esito: "consentito"
+  tos_estratto: "Condizioni d'uso lette il 2026-12-17: nessun divieto di lettura automatica o di estrazione."
+  stato: "collegata"
+  annunci_italia: 14
+  tasso_ral: 0.5
+  verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
+  note: "Collegata il 2026-12-17 (scoperta massiva: lettore JobPosting dal sitemap)."
   tipo_fonte: "azienda"
   categoria: "Turismo e ospitalità"
 - azienda: "Gardaland"
@@ -12235,17 +12235,17 @@
   settore: "Marketing e design"
   sito_carriere: "https://www.wpp.com/en/careers/search-and-apply"
   ats: "greenhouse"
-  endpoint: "https://boards-api.greenhouse.io/v1/boards/wppmedia/jobs"
+  endpoint: "wppmedia"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://developers.greenhouse.io/job-board.html ; https://www.wpp.com/en/terms-and-conditions"
-  tos_esito: "silente"
-  tos_estratto: "riting. Please note: the illustrations used in WPP’s Annual and Interim Reports and Corporate Responsibility Reports are subject to strict copyright arrangements and therefore should not be copied or reproduced in any form. You shall not use this website for any illegal purposes and in particular agree that you shall not send, use, copy, post or allow any posting which is defamatory or obscene wit"
-  stato: "da_fare"
-  annunci_italia: 12
-  tasso_ral: 0.75
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (12 in Italia, 9 con RAL nel campione) | ATS trovato provando l'indirizzo \"wppmedia\" su greenhouse: da confermare che sia proprio questa azienda | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  tos_url: "https://www.wppmedia.com/pages/terms-of-use"
+  tos_esito: "consentito"
+  tos_estratto: "Condizioni d'uso lette il 2026-12-17: nessun divieto di lettura automatica o di estrazione. Annunci letti dal canale pubblico dell'ATS."
+  stato: "collegata"
+  annunci_italia: 11
+  tasso_ral: 0.73
+  verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
+  note: "Collegata il 2026-12-17 (scoperta massiva, fase 3)."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva: liste pubbliche (Top Employers, Best Workplaces) e multinazionali (dicembre 2026)"
 - azienda: "MetLife Italia"
@@ -12299,7 +12299,7 @@
   annunci_italia: 12
   tasso_ral: 0.92
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (12 in Italia, 11 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: teamtailor 11 su 12 (cifre corrette, formato K). Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva: liste pubbliche (Top Employers, Best Workplaces) e multinazionali (dicembre 2026)"
 - azienda: "Octopus Energy Italia"
@@ -12307,17 +12307,17 @@
   settore: "Tech e IT"
   sito_carriere: "https://octopusenergy.it/lavora-con-noi"
   ats: "lever"
-  endpoint: "https://api.lever.co/v0/postings/octoenergy?mode=json"
+  endpoint: "octoenergy"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://github.com/lever/postings-api ; https://octopusenergy.it/note-legali"
-  tos_esito: "silente"
-  tos_estratto: ""
-  stato: "da_fare"
+  tos_url: "https://octopusenergy.it/note-legali"
+  tos_esito: "consentito"
+  tos_estratto: "Condizioni d'uso lette il 2026-12-17: nessun divieto di lettura automatica o di estrazione. Annunci letti dal canale pubblico dell'ATS."
+  stato: "collegata"
   annunci_italia: 39
   tasso_ral: 0.85
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (39 in Italia, 33 con RAL nel campione)"
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "Collegata il 2026-12-17 (scoperta massiva, fase 3)."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva: liste pubbliche (Top Employers, Best Workplaces) e multinazionali (dicembre 2026)"
 - azienda: "Olympus"
@@ -12371,7 +12371,7 @@
   annunci_italia: 80
   tasso_ral: 0.25
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (80 in Italia, 20 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: oracle 43 annunci con RAL su 81 (verificati a mano dal testo: corretti). Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva: liste pubbliche (Top Employers, Best Workplaces) e multinazionali (dicembre 2026)"
 - azienda: "adesso.it"
@@ -12479,7 +12479,7 @@
   annunci_italia: 2
   tasso_ral: 0.5
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (2 in Italia, 1 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: ashby 1 su 2 (lette solo condizioni del prodotto, non del sito). Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva: liste pubbliche (Top Employers, Best Workplaces) e multinazionali (dicembre 2026)"
 - azienda: "Webranking"
@@ -12569,7 +12569,7 @@
   annunci_italia: 4
   tasso_ral: 0.75
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (4 in Italia, 3 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: breezy 3 su 4, 3/3 verificate. Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva: liste pubbliche (Top Employers, Best Workplaces) e multinazionali (dicembre 2026)"
 - azienda: "Intel"
@@ -13667,7 +13667,7 @@
   annunci_italia: 5
   tasso_ral: 0.2
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (5 in Italia, 1 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: successfactors 1 su 5. Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva: liste pubbliche (Top Employers, Best Workplaces) e multinazionali (dicembre 2026)"
 - azienda: "Whirlpool"

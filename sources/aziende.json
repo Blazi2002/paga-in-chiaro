@@ -287,6 +287,21 @@
       "ats": "oracle",
       "host": "hcqt.fa.em2.oraclecloud.com",
       "site": "CX_1"
+    },
+    {
+      "nome": "Octopus Energy Italia",
+      "ats": "lever",
+      "slug": "octoenergy"
+    },
+    {
+      "nome": "WPP Media",
+      "ats": "greenhouse",
+      "slug": "wppmedia"
+    },
+    {
+      "nome": "Banco BPM",
+      "ats": "inrecruiting",
+      "elenco": "https://gruppobancobpm.intervieweb.it/access/it/career"
     }
   ]
 }

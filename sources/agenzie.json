@@ -1,583 +1,612 @@
 {
- "nota": "Siti letti dal loro sitemap pubblico (agenzie per il lavoro e siti carriere delle aziende, es. SuccessFactors). Il robots.txt di ciascuno permette la lettura degli annunci. Si leggono al massimo maxNuovi annunci nuovi o cambiati a notte, con una pausa tra una pagina e l'altra; se il sito mostra una protezione anti-bot ci fermiamo.",
- "agenzie": [
-  {
-   "nome": "Synergie",
-   "sitemaps": [
-    "https://www.synergie-italia.it/sitemap-jobs.xml"
-   ],
-   "filtro": "/offerte-di-lavoro/.+-\\d+$"
-  },
-  {
-   "nome": "Manpower",
-   "sitemaps": [
-    "https://www.manpower.it/sitemap/italy/it-manpower/sitemap_job-offer.xml"
-   ],
-   "filtro": "/annuncio-lavoro/"
-  },
-  {
-   "nome": "Randstad",
-   "sitemaps": [
-    "https://www.randstad.it/sitemaps/jobs/it/sitemap-jobdetails.xml",
-    "https://www.randstad.it/sitemaps/jobs/it/sitemap-jobdetails-2.xml"
-   ],
-   "filtro": "/offerte-lavoro/[^/]+_[^/]+_[0-9a-f-]{36}/?$"
-  },
-  {
-   "nome": "Umana",
-   "sitemaps": [
-    "https://www.umana.it/jobs-sitemap.xml"
-   ],
-   "filtro": "/offerte-di-lavoro/.+/\\d+/?$"
-  },
-  {
-   "nome": "Openjobmetis",
-   "attiva": false,
-   "motivo": "dal 16/12/2026 il sito risponde con una protezione anti-bot: non la aggiriamo; da riattivare solo con un accordo o un feed",
-   "sitemaps": [
-    "https://www.openjobmetis.it/job-offers/sitemap.xml"
-   ],
-   "filtro": "/it/candidati/offerte-di-lavoro/"
-  },
-  {
-   "nome": "Hunters Group",
-   "attiva": false,
-   "motivo": "dal 16/12/2026 il sito risponde con una protezione anti-bot: non la aggiriamo; da riattivare solo con un accordo o un feed",
-   "sitemaps": [
-    "https://huntersgroup.com/new-job-offer-sitemap.xml"
-   ],
-   "filtro": "/it/new-job-offer/"
-  },
-  {
-   "nome": "Esselunga",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://esselungajob.it/sitemap.xml"
-   ],
-   "filtro": "/job/"
-  },
-  {
-   "nome": "EY",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.ey.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Webuild",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.webuildgroup.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "MediaWorld",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.mediamarktsaturn.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "ATM Milano",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://carriere.atm.it/sitemap.xml"
-   ],
-   "filtro": "/job/"
-  },
-  {
-   "nome": "Humanitas",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.humanitas.it/sitemap.xml"
-   ],
-   "filtro": "/job/"
-  },
-  {
-   "nome": "Italgas",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://carriere.italgas.it/sitemap.xml"
-   ],
-   "filtro": "/job/"
-  },
-  {
-   "nome": "KPMG",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.kpmg.it/sitemap.xml"
-   ],
-   "filtro": "/job/"
-  },
-  {
-   "nome": "Lavazza",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.lavazza.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "IKEA",
-   "fonte": "radancy",
-   "sitemaps": [
-    "https://jobs.ikea.com/it/sitemap.xml"
-   ],
-   "filtro": "/it/lavoro/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Iren",
-   "fonte": "diretto",
-   "elenchi": [
-    "https://irenfutura.gruppoiren.it/irenlavoraconnoi/Default.aspx?tabid=188"
-   ],
-   "filtro": "tabid=201&jobid=[A-Z0-9]+$",
-   "titoloRe": "Titolo:\\s*(.+?)\\s+(?:La selezione|Data Scadenza|Abstract)"
-  },
-  {
-   "nome": "Intesa Sanpaolo",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.intesasanpaolo.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Barilla",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.barillagroup.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Campari",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.camparigroup.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Chiesi",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.chiesi.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "EssilorLuxottica",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.essilorluxottica.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Ferrari",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.ferrari.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "ITA Airways",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://career.ita-airways.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "luogoPredefinito": "Italia"
-  },
-  {
-   "nome": "Pirelli",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.pirelli.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Prada",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.1913group.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Recordati",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.recordati.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Terna",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.terna.it/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "luogoPredefinito": "Italia"
-  },
-  {
-   "nome": "Gruppo FS Italiane",
-   "fonte": "diretto",
-   "uaBot": true,
-   "paginaElenco": "https://fscareers.gruppofs.it/jobs.php?page={n}",
-   "filtro": "view-job\\.php\\?id=\\d+",
-   "luogoPredefinito": "Italia"
-  },
-  {
-   "nome": "OVS",
-   "fonte": "diretto",
-   "paginaElenco": "https://careers-ovsgroup.ovs.it/jobs.php?page={n}",
-   "filtro": "view-job\\.php\\?id=\\d+",
-   "luogoPredefinito": "Italia"
-  },
-  {
-   "nome": "Ducati",
-   "fonte": "diretto",
-   "paginaElenco": "https://careers.ducati.com/jobs.php?page={n}",
-   "filtro": "view-job\\.php\\?id=\\d+",
-   "luogoPredefinito": "Italia"
-  },
-  {
-   "nome": "McDonald's Italia",
-   "fonte": "diretto",
-   "paginaElenco": "https://careers.mcdonalds.it/jobs?page={n}",
-   "filtro": "/job/P\\d+-\\d+",
-   "pagineMax": 5,
-   "luogoPredefinito": "Italia"
-  },
-  {
-   "nome": "Aldi Italia",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://carriera.aldi.it/sitemap.xml?sitemap=jobs&cHash=f95bccf40a7c28ec92b9ed53f9555455"
-   ],
-   "filtro": "/job/"
-  },
-  {
-   "nome": "BCG",
-   "fonte": "phenom",
-   "sitemaps": [
-    "https://careers.bcg.com/global/en/sitemap1.xml",
-    "https://careers.bcg.com/global/en/sitemap2.xml",
-    "https://careers.bcg.com/ca/fr/sitemap1.xml",
-    "https://careers.bcg.com/ca/fr/sitemap2.xml",
-    "https://careers.bcg.com/jp/ja/sitemap1.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "CNH",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://join.cnh.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Technoprobe",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://career.technoprobe.com/sitemap.xml"
-   ],
-   "filtro": "/job/"
-  },
-  {
-   "nome": "Burger King Italia",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.qsrp.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Engie Italia",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.engie.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Moncler",
-   "fonte": "icims",
-   "sitemaps": [
-    "https://jobs.monclergroup.com/sitemap1.xml"
-   ],
-   "filtro": "/jobs/"
-  },
-  {
-   "nome": "Rina",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.rina.org/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Alfasigma",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.alfasigma.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Finiper",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://lavoraconnoi.finiper.it/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "OTB",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.otb.net/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Marsh McLennan",
-   "fonte": "phenom",
-   "sitemaps": [
-    "https://careers.marsh.com/ca/fr/sitemap.xml",
-    "https://careers.marsh.com/br/pt/sitemap.xml",
-    "https://careers.marsh.com/eu/en/sitemap1.xml",
-    "https://careers.marsh.com/eu/en/sitemap2.xml",
-    "https://careers.marsh.com/eu/en/sitemap3.xml",
-    "https://careers.marsh.com/eu/en/sitemap4.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Dolce & Gabbana",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.dolcegabbana.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Cassa Centrale Banca",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.cassacentrale.it/sitemap.xml"
-   ],
-   "filtro": "/job/"
-  },
-  {
-   "nome": "Siemens Healthineers Italia",
-   "fonte": "diretto",
-   "sitemaps": [
-    "https://careers.siemens-healthineers.com/varian/global/en/sitemap.xml",
-    "https://careers.siemens-healthineers.com/global/fr/sitemap1.xml",
-    "https://careers.siemens-healthineers.com/global/fr/sitemap2.xml",
-    "https://careers.siemens-healthineers.com/global/en/sitemap1.xml",
-    "https://careers.siemens-healthineers.com/global/en/sitemap2.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Anas",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.stradeanas.it/sitemap.xml"
-   ],
-   "filtro": "/job/"
-  },
-  {
-   "nome": "Accor Italia",
-   "fonte": "diretto",
-   "sitemaps": [
-    "https://careers.accor.com/vacanciessitemap.xml",
-    "https://careers.accor.com/contentsitemap.xml",
-    "https://careers.accor.com/global/en/vacanciessitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "IMA",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.imagroup.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Tod's",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.todsgroup.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Diasorin",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.diasorin.com/sitemap.xml"
-   ],
-   "filtro": "/job/"
-  },
-  {
-   "nome": "Itinera",
-   "fonte": "diretto",
-   "sitemaps": [
-    "https://careers.itinera-spa.it/page-sitemap.xml",
-    "https://careers.itinera-spa.it/posizione-sitemap.xml"
-   ],
-   "filtro": "/posizion"
-  },
-  {
-   "nome": "Gardaland",
-   "fonte": "icims",
-   "sitemaps": [
-    "https://careers-it-merlinentertainments.icims.com/sitemap.xml"
-   ],
-   "filtro": "/jobs/"
-  },
-  {
-   "nome": "Indra Group",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.indragroup.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Boehringer Ingelheim Italia",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://jobs.boehringer-ingelheim.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Ariston Group",
-   "fonte": "successfactors",
-   "sitemaps": [
-    "https://careers.aristongroup.com/sitemap.xml"
-   ],
-   "filtro": "/job/"
-  },
-  {
-   "nome": "Carrefour",
-   "fonte": "diretto",
-   "sitemaps": [
-    "https://lavoraconnoi.carrefour.it/sitemap-jobs.xml",
-    "https://lavoraconnoi.carrefour.it/sitemap-0.xml"
-   ],
-   "filtro": "/offert"
-  },
-  {
-   "nome": "L'Oréal Italia",
-   "fonte": "radancy",
-   "sitemaps": [
-    "https://careers.loreal.com/sitemap.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Avio Aero",
-   "fonte": "phenom",
-   "sitemaps": [
-    "https://careers.geaerospace.com/global/en/sitemap1.xml",
-    "https://careers.geaerospace.com/global/en/sitemap2.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Cisco",
-   "fonte": "phenom",
-   "sitemaps": [
-    "https://careers.cisco.com/global/en/sitemap1.xml",
-    "https://careers.cisco.com/global/en/sitemap2.xml",
-    "https://careers.cisco.com/global/en/sitemap3.xml"
-   ],
-   "filtro": "/job/",
-   "soloItalia": true
-  },
-  {
-   "nome": "Baker Hughes",
-   "fonte": "phenom",
-   "sitemaps": [
-    "https://careers.bakerhughes.com/it/it/sitemap1.xml",
-    "https://careers.bakerhughes.com/it/it/sitemap2.xml"
-   ],
-   "filtro": "/job/"
-  },
-  {
-   "nome": "PwC",
-   "fonte": "phenom",
-   "sitemapDaRobots": {
-    "sito": "https://jobs-it.pwc.com/",
-    "filtro": "/it/it/"
-   },
-   "filtro": "/jobs-",
-   "soloItalia": true
-  },
-  {
-   "nome": "Kering",
-   "fonte": "diretto",
-   "sitemaps": [
-    "https://www.kering.com/it/sitemap.xml"
-   ],
-   "filtro": "/offert",
-   "soloItalia": true
-  },
-  {
-   "nome": "Engineering",
-   "fonte": "diretto",
-   "sitemaps": [
-    "https://www.eng.it/sitemap.xml"
-   ],
-   "filtro": "/job-",
-   "soloItalia": true
-  }
- ]
+  "nota": "Siti letti dal loro sitemap pubblico (agenzie per il lavoro e siti carriere delle aziende, es. SuccessFactors). Il robots.txt di ciascuno permette la lettura degli annunci. Si leggono al massimo maxNuovi annunci nuovi o cambiati a notte, con una pausa tra una pagina e l'altra; se il sito mostra una protezione anti-bot ci fermiamo.",
+  "agenzie": [
+    {
+      "nome": "Synergie",
+      "sitemaps": [
+        "https://www.synergie-italia.it/sitemap-jobs.xml"
+      ],
+      "filtro": "/offerte-di-lavoro/.+-\\d+$"
+    },
+    {
+      "nome": "Manpower",
+      "sitemaps": [
+        "https://www.manpower.it/sitemap/italy/it-manpower/sitemap_job-offer.xml"
+      ],
+      "filtro": "/annuncio-lavoro/"
+    },
+    {
+      "nome": "Randstad",
+      "sitemaps": [
+        "https://www.randstad.it/sitemaps/jobs/it/sitemap-jobdetails.xml",
+        "https://www.randstad.it/sitemaps/jobs/it/sitemap-jobdetails-2.xml"
+      ],
+      "filtro": "/offerte-lavoro/[^/]+_[^/]+_[0-9a-f-]{36}/?$"
+    },
+    {
+      "nome": "Umana",
+      "sitemaps": [
+        "https://www.umana.it/jobs-sitemap.xml"
+      ],
+      "filtro": "/offerte-di-lavoro/.+/\\d+/?$"
+    },
+    {
+      "nome": "Openjobmetis",
+      "attiva": false,
+      "motivo": "dal 16/12/2026 il sito risponde con una protezione anti-bot: non la aggiriamo; da riattivare solo con un accordo o un feed",
+      "sitemaps": [
+        "https://www.openjobmetis.it/job-offers/sitemap.xml"
+      ],
+      "filtro": "/it/candidati/offerte-di-lavoro/"
+    },
+    {
+      "nome": "Hunters Group",
+      "attiva": false,
+      "motivo": "dal 16/12/2026 il sito risponde con una protezione anti-bot: non la aggiriamo; da riattivare solo con un accordo o un feed",
+      "sitemaps": [
+        "https://huntersgroup.com/new-job-offer-sitemap.xml"
+      ],
+      "filtro": "/it/new-job-offer/"
+    },
+    {
+      "nome": "Esselunga",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://esselungajob.it/sitemap.xml"
+      ],
+      "filtro": "/job/"
+    },
+    {
+      "nome": "EY",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.ey.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Webuild",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.webuildgroup.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "MediaWorld",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.mediamarktsaturn.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "ATM Milano",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://carriere.atm.it/sitemap.xml"
+      ],
+      "filtro": "/job/"
+    },
+    {
+      "nome": "Humanitas",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.humanitas.it/sitemap.xml"
+      ],
+      "filtro": "/job/"
+    },
+    {
+      "nome": "Italgas",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://carriere.italgas.it/sitemap.xml"
+      ],
+      "filtro": "/job/"
+    },
+    {
+      "nome": "KPMG",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.kpmg.it/sitemap.xml"
+      ],
+      "filtro": "/job/"
+    },
+    {
+      "nome": "Lavazza",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.lavazza.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "IKEA",
+      "fonte": "radancy",
+      "sitemaps": [
+        "https://jobs.ikea.com/it/sitemap.xml"
+      ],
+      "filtro": "/it/lavoro/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Iren",
+      "fonte": "diretto",
+      "elenchi": [
+        "https://irenfutura.gruppoiren.it/irenlavoraconnoi/Default.aspx?tabid=188"
+      ],
+      "filtro": "tabid=201&jobid=[A-Z0-9]+$",
+      "titoloRe": "Titolo:\\s*(.+?)\\s+(?:La selezione|Data Scadenza|Abstract)"
+    },
+    {
+      "nome": "Intesa Sanpaolo",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.intesasanpaolo.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Barilla",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.barillagroup.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Campari",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.camparigroup.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Chiesi",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.chiesi.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "EssilorLuxottica",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.essilorluxottica.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Ferrari",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.ferrari.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "ITA Airways",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://career.ita-airways.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "luogoPredefinito": "Italia"
+    },
+    {
+      "nome": "Pirelli",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.pirelli.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Prada",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.1913group.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Recordati",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.recordati.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Terna",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.terna.it/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "luogoPredefinito": "Italia"
+    },
+    {
+      "nome": "Gruppo FS Italiane",
+      "fonte": "diretto",
+      "uaBot": true,
+      "paginaElenco": "https://fscareers.gruppofs.it/jobs.php?page={n}",
+      "filtro": "view-job\\.php\\?id=\\d+",
+      "luogoPredefinito": "Italia"
+    },
+    {
+      "nome": "OVS",
+      "fonte": "diretto",
+      "paginaElenco": "https://careers-ovsgroup.ovs.it/jobs.php?page={n}",
+      "filtro": "view-job\\.php\\?id=\\d+",
+      "luogoPredefinito": "Italia"
+    },
+    {
+      "nome": "Ducati",
+      "fonte": "diretto",
+      "paginaElenco": "https://careers.ducati.com/jobs.php?page={n}",
+      "filtro": "view-job\\.php\\?id=\\d+",
+      "luogoPredefinito": "Italia"
+    },
+    {
+      "nome": "McDonald's Italia",
+      "fonte": "diretto",
+      "paginaElenco": "https://careers.mcdonalds.it/jobs?page={n}",
+      "filtro": "/job/P\\d+-\\d+",
+      "pagineMax": 5,
+      "luogoPredefinito": "Italia"
+    },
+    {
+      "nome": "Aldi Italia",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://carriera.aldi.it/sitemap.xml?sitemap=jobs&cHash=f95bccf40a7c28ec92b9ed53f9555455"
+      ],
+      "filtro": "/job/"
+    },
+    {
+      "nome": "BCG",
+      "fonte": "phenom",
+      "sitemaps": [
+        "https://careers.bcg.com/global/en/sitemap1.xml",
+        "https://careers.bcg.com/global/en/sitemap2.xml",
+        "https://careers.bcg.com/ca/fr/sitemap1.xml",
+        "https://careers.bcg.com/ca/fr/sitemap2.xml",
+        "https://careers.bcg.com/jp/ja/sitemap1.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "CNH",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://join.cnh.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Technoprobe",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://career.technoprobe.com/sitemap.xml"
+      ],
+      "filtro": "/job/"
+    },
+    {
+      "nome": "Burger King Italia",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.qsrp.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Engie Italia",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.engie.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Moncler",
+      "fonte": "icims",
+      "sitemaps": [
+        "https://jobs.monclergroup.com/sitemap1.xml"
+      ],
+      "filtro": "/jobs/"
+    },
+    {
+      "nome": "Rina",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.rina.org/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Alfasigma",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.alfasigma.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Finiper",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://lavoraconnoi.finiper.it/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "OTB",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.otb.net/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Marsh McLennan",
+      "fonte": "phenom",
+      "sitemaps": [
+        "https://careers.marsh.com/ca/fr/sitemap.xml",
+        "https://careers.marsh.com/br/pt/sitemap.xml",
+        "https://careers.marsh.com/eu/en/sitemap1.xml",
+        "https://careers.marsh.com/eu/en/sitemap2.xml",
+        "https://careers.marsh.com/eu/en/sitemap3.xml",
+        "https://careers.marsh.com/eu/en/sitemap4.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Dolce & Gabbana",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.dolcegabbana.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Cassa Centrale Banca",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.cassacentrale.it/sitemap.xml"
+      ],
+      "filtro": "/job/"
+    },
+    {
+      "nome": "Siemens Healthineers Italia",
+      "fonte": "diretto",
+      "sitemaps": [
+        "https://careers.siemens-healthineers.com/varian/global/en/sitemap.xml",
+        "https://careers.siemens-healthineers.com/global/fr/sitemap1.xml",
+        "https://careers.siemens-healthineers.com/global/fr/sitemap2.xml",
+        "https://careers.siemens-healthineers.com/global/en/sitemap1.xml",
+        "https://careers.siemens-healthineers.com/global/en/sitemap2.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Anas",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.stradeanas.it/sitemap.xml"
+      ],
+      "filtro": "/job/"
+    },
+    {
+      "nome": "Accor Italia",
+      "fonte": "diretto",
+      "sitemaps": [
+        "https://careers.accor.com/vacanciessitemap.xml",
+        "https://careers.accor.com/contentsitemap.xml",
+        "https://careers.accor.com/global/en/vacanciessitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "IMA",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.imagroup.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Tod's",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.todsgroup.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Diasorin",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.diasorin.com/sitemap.xml"
+      ],
+      "filtro": "/job/"
+    },
+    {
+      "nome": "Itinera",
+      "fonte": "diretto",
+      "sitemaps": [
+        "https://careers.itinera-spa.it/page-sitemap.xml",
+        "https://careers.itinera-spa.it/posizione-sitemap.xml"
+      ],
+      "filtro": "/posizion"
+    },
+    {
+      "nome": "Gardaland",
+      "fonte": "icims",
+      "sitemaps": [
+        "https://careers-it-merlinentertainments.icims.com/sitemap.xml"
+      ],
+      "filtro": "/jobs/"
+    },
+    {
+      "nome": "Indra Group",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.indragroup.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Boehringer Ingelheim Italia",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.boehringer-ingelheim.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Ariston Group",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.aristongroup.com/sitemap.xml"
+      ],
+      "filtro": "/job/"
+    },
+    {
+      "nome": "Carrefour",
+      "fonte": "diretto",
+      "sitemaps": [
+        "https://lavoraconnoi.carrefour.it/sitemap-jobs.xml",
+        "https://lavoraconnoi.carrefour.it/sitemap-0.xml"
+      ],
+      "filtro": "/offert"
+    },
+    {
+      "nome": "L'Oréal Italia",
+      "fonte": "radancy",
+      "sitemaps": [
+        "https://careers.loreal.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Avio Aero",
+      "fonte": "phenom",
+      "sitemaps": [
+        "https://careers.geaerospace.com/global/en/sitemap1.xml",
+        "https://careers.geaerospace.com/global/en/sitemap2.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Cisco",
+      "fonte": "phenom",
+      "sitemaps": [
+        "https://careers.cisco.com/global/en/sitemap1.xml",
+        "https://careers.cisco.com/global/en/sitemap2.xml",
+        "https://careers.cisco.com/global/en/sitemap3.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Baker Hughes",
+      "fonte": "phenom",
+      "sitemaps": [
+        "https://careers.bakerhughes.com/it/it/sitemap1.xml",
+        "https://careers.bakerhughes.com/it/it/sitemap2.xml"
+      ],
+      "filtro": "/job/"
+    },
+    {
+      "nome": "PwC",
+      "fonte": "phenom",
+      "sitemapDaRobots": {
+        "sito": "https://jobs-it.pwc.com/",
+        "filtro": "/it/it/"
+      },
+      "filtro": "/jobs-",
+      "soloItalia": true
+    },
+    {
+      "nome": "Kering",
+      "fonte": "diretto",
+      "sitemaps": [
+        "https://www.kering.com/it/sitemap.xml"
+      ],
+      "filtro": "/offert",
+      "soloItalia": true
+    },
+    {
+      "nome": "Engineering",
+      "fonte": "diretto",
+      "sitemaps": [
+        "https://www.eng.it/sitemap.xml"
+      ],
+      "filtro": "/job-",
+      "soloItalia": true
+    },
+    {
+      "nome": "Sanofi Italia",
+      "fonte": "diretto",
+      "sitemaps": [
+        "https://jobs.sanofi.com/sitemap.xml",
+        "https://jobs.sanofi.com/sitemap-jobs.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Club Med",
+      "fonte": "diretto",
+      "sitemaps": [
+        "https://www.clubmedjobs.com/sitemap.xml",
+        "https://www.clubmedjobs.com/sitemap-jobs.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Nexi",
+      "fonte": "diretto",
+      "sitemaps": [
+        "https://www.nexi.it/shop/it.sitemap.xml",
+        "https://www.nexi.it/new/it.sitemap.xml"
+      ],
+      "filtro": "/offert"
+    }
+  ]
 }
