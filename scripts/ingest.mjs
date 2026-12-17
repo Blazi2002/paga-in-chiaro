@@ -164,8 +164,10 @@ for (const g of grezzi) {
 // li controlliamo aprendo il link originale.
 const daControllare = annunci.filter((a) => a._verifica);
 let chiusi = 0;
-for (let i = 0; i < daControllare.length; i += 4) {
-  const gruppo = daControllare.slice(i, i + 4);
+// Stesso dominio una richiesta al secondo (lo fa rete.mjs); domini diversi in parallelo; tetto di 30 minuti.
+const fineControlli = Date.now() + Number(process.env.CONTROLLI_MINUTI || 30) * 60000;
+for (let i = 0; i < daControllare.length && Date.now() < fineControlli; i += 8) {
+  const gruppo = daControllare.slice(i, i + 8);
   const esiti = await Promise.all(gruppo.map((a) => linkAperto(a.url)));
   esiti.forEach((ok, k) => { if (!ok) { gruppo[k]._chiuso = true; chiusi++; } });
 }
