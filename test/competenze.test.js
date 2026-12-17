@@ -34,3 +34,10 @@ test('il formato compatto conserva competenze e requisiti', () => {
   assert.equal(b.anniMin, 2);
   assert.equal(b.studio, 'laurea');
 });
+
+test('falsi amici: pulizia dei dati, inventario dei dati, rettifiche contabili, firma delle agenzie', () => {
+  const c = trovaCompetenze('Ti occuperai della pulizia dei dati, dell\'inventario dei dati e delle scritture di rettifica di fine anno. Umana S.p.A. Aut. Min. ricerca e selezione del personale.');
+  for (const x of ['pulizie', 'magazzino', 'tornio', 'selezione']) assert.ok(!c.includes(x), x);
+  assert.ok(trovaCompetenze('Addetto alle pulizie uffici').includes('pulizie'));
+  assert.ok(trovaCompetenze('Esperienza su tornio CNC e rettifica cilindri').includes('tornio'));
+});

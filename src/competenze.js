@@ -5,7 +5,7 @@
 
 const VOCI = [
   // --- informatica e dati
-  ['python', 'Python', ['python']], ['java', 'Java', ['java']], ['javascript', 'JavaScript', ['javascript', 'js', 'ecmascript']],
+  ['python', 'Python', ['python']], ['java', 'Java', ['java']], ['javascript', 'JavaScript', ['javascript', 'node.js', 'nodejs', 'ecmascript']],
   ['typescript', 'TypeScript', ['typescript']], ['csharp', 'C#', ['c#', 'c sharp']], ['dotnet', '.NET', ['.net', 'dotnet', 'asp.net']],
   ['cpp', 'C++', ['c++']], ['php', 'PHP', ['php']], ['golang', 'Go', ['golang']], ['kotlin', 'Kotlin', ['kotlin']], ['swift', 'Swift', ['swift']],
   ['ruby', 'Ruby', ['ruby on rails', 'ruby']], ['rust', 'Rust', ['rust']], ['cobol', 'COBOL', ['cobol']], ['abap', 'ABAP', ['abap']],
@@ -123,8 +123,16 @@ const STRETTE = Object.fromEntries(VOCI.map(([id, , alt]) => {
 }));
 
 // Competenze di un testo. Negli annunci passa anche il titolo: le parole ambigue contano solo lì.
+// "falsi amici": frasi che contengono la parola di una competenza ma parlano d'altro
+const FALSI_AMICI = [
+  /pulizia (?:dei |del |delle )?(?:dat\w*|codice|database)|data cleaning/g, // non sono pulizie
+  /inventari\w* (?:dei |degli |delle )?(?:dati|asset|applicativ\w*|sistemi|processi)/g, // non è magazzino
+  /rettific\w* (?:contabil\w*|di bilancio|di fine anno|di valore|fiscal\w*)|scritture di rettifica/g, // non è il tornio
+  /[^.\n]*(?:aut\.?\s*min\.?|autorizzazione ministeriale|agenzia per il lavoro|iscritta all'albo)[^.\n]*/g, // firma delle agenzie
+];
 export function trovaCompetenze(testo, { titolo = '' } = {}) {
-  const t = String(testo || '').toLowerCase();
+  let t = String(testo || '').toLowerCase();
+  for (const re of FALSI_AMICI) t = t.replace(re, ' ');
   const ti = String(titolo || '').toLowerCase();
   const trovate = [];
   for (const c of COMPETENZE) {
