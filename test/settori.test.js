@@ -64,3 +64,9 @@ test('sigle IT/AI contano solo nel titolo', () => {
   assert.notEqual(trovaSettore('Style Specialist (Stage curriculare)', 'OVS cerca una persona per lo stile. Strumenti AI e IT a disposizione.'), 'Tech e IT');
   assert.equal(trovaSettore('IT Support Specialist', ''), 'Tech e IT');
 });
+
+test('promoter e merchandiser nei punti vendita sono lavoro in negozio; merchandise manager resta marketing', () => {
+  assert.equal(trovaSettore('Promoter PETFOOD CITTADELLA (PD)'), 'Negozi e supermercati');
+  assert.equal(trovaSettore('Merchandiser Elettronica di consumo'), 'Negozi e supermercati');
+  assert.equal(trovaSettore('E-Commerce Merchandise Manager'), 'Marketing e design');
+});

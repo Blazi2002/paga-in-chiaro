@@ -69,6 +69,16 @@ export function linkGenerico(url) {
   }
 }
 
+const PAESI_TITOLO = 'spain|france|germany|portugal|united kingdom|uk|ireland|netherlands|belgium|poland|austria|switzerland|sweden|denmark|norway|finland|greece|romania|czech republic|hungary|croatia|usa|united states|canada|mexico|brazil|india|dach|benelux|nordics|iberia';
+const TITOLO_ESTERO = [
+  new RegExp(`\\b(?:${PAESI_TITOLO})\\b\\s*[([\\-–]?\\s*(?:remote|remoto|based)`, 'i'),
+  new RegExp(`(?:remote|based in|located in)\\s*[-–:,]?\\s*(?:${PAESI_TITOLO})\\b`, 'i'),
+  /españa|deutschland|österreich|sverige|nederland|polska|türkiye/i,
+];
+// "Solutions Consultant - Spain (Remote)", "Visual Merchandiser Zona Suroeste España": il posto è all'estero.
+// "Export Manager Germania" resta: è un ruolo in Italia che segue un mercato estero.
+export const titoloEstero = (t) => !/\bital(?:y|ia)\b/i.test(String(t || '')) && TITOLO_ESTERO.some((re) => re.test(String(t || '')));
+
 export function normalizza(grezzo) {
   // il testo può arrivare dalla cache con entità HTML non ancora decodificate
   const g = { ...grezzo, titolo: grezzo.titolo && entita(String(grezzo.titolo)) };
@@ -78,6 +88,8 @@ export function normalizza(grezzo) {
   const remoto = remotoAperto(String(g.luogo || ''), testo);
   if (remoto === 'escluso') return { scarto: 'remoto non aperto all\'Italia' };
   if (!inItalia(g.luogo) && !remoto) return { scarto: 'fuori Italia' };
+  // il titolo dice che il posto è all'estero anche se l'ATS lo mette "in Italy": "Spain (Remote)", "Zona Suroeste España"
+  if (titoloEstero(g.titolo)) return { scarto: 'fuori Italia (lo dice il titolo)' };
   // nomi di città italiane che sono anche città estere (Nicosia, Cipro): servono altri indizi d'Italia
   if (/^\s*nicosia\s*$/i.test(String(g.luogo || '')) && !/ital|sicilia|enna/i.test(testo.slice(0, 3000))) return { scarto: 'fuori Italia' };
   if (ESCLUSE.test(`${g.azienda || ''} ${g.titolo || ''}`) || ESCLUSE.test(testo.slice(0, 1500))) return { scarto: 'azienda esclusa' };
