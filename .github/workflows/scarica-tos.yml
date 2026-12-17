@@ -1,0 +1,45 @@
+name: Scarica condizioni d'uso e pagine di verifica
+# Manuale. Per le aziende dell'elenco (in ordine) salva come testo in data/tos/<ats>-<slug>/:
+# pagina ATS e carriere (identità), pagine legali del sito, 10 annunci con RAL (controllo cifre).
+# Stesse regole del giro notturno: robots.txt, User-Agent dichiarato, 1 richiesta al secondo per dominio,
+# stop al primo 403/429/verifica anti-bot su un dominio.
+on:
+  workflow_dispatch:
+    inputs:
+      elenco:
+        description: File con l'elenco delle aziende (in ordine)
+        default: sources/cc-ordine.json
+      quante:
+        description: Quante aziende dall'inizio dell'elenco
+        default: '60'
+      minuti:
+        description: Tempo massimo in minuti
+        default: '150'
+      rifai:
+        description: Riscarica anche le aziende già scaricate (si/no)
+        default: 'no'
+permissions:
+  contents: write
+concurrency:
+  group: scarica-tos
+  cancel-in-progress: false
+jobs:
+  scarica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/scarica-tos.mjs "${{ inputs.elenco }}" ${{ inputs.quante }} ${{ inputs.minuti }}
+        env:
+          RIFAI: ${{ inputs.rifai == 'si' && '1' || '' }}
+      - name: Salva le pagine scaricate
+        if: always()
+        run: |
+          git config user.name "paga-in-chiaro-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/tos
+          git diff --cached --quiet || git commit -m "Pagine legali e di verifica scaricate $(date -u +%F)"
+          git pull --rebase origin main && git push
