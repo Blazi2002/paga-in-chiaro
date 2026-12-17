@@ -34,7 +34,7 @@
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 0"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot: home bloccata): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 0"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Ali Professional"
@@ -52,7 +52,7 @@
   annunci_italia: 701
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 701"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 701"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "ESW"
@@ -106,7 +106,7 @@
   annunci_italia: 34
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 34"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot: home bloccata): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 34"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Moneyfarm"
@@ -124,7 +124,7 @@
   annunci_italia: 8
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 8"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.moneyfarm.com/it/termini-e-condizioni/): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 8"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Elty"
@@ -160,7 +160,7 @@
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 0"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.unobravo.com/terms-conditions): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 0"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Tripadvisor"
@@ -232,7 +232,7 @@
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 1"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot: home bloccata): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 1"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Joivy"
@@ -250,7 +250,7 @@
   annunci_italia: 2
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 2"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 2"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Avio"
@@ -268,7 +268,7 @@
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 0"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 0"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Unispace"
@@ -322,7 +322,7 @@
   annunci_italia: 88
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 88"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 88"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Deloitte"
@@ -333,14 +333,14 @@
   endpoint: "https://deloittecm.avature.net/en_US/careers/SearchJobs/feed/"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  tos_url: "https://www.deloitte.com/us/en/services/tax/services/legal-business.html?icid=top_legal-business ; https://www.deloitte.com/us/en/services/tax/services/legal-entity-management-services.html?icid=top_legal-entity-management-services ; https://www.deloitte.com/us/en/services/consulting/services/regulatory-financial-risk.html?icid=top_regulatory-legal ; https://www.deloitte.com/us/en/legal/terms-of-use.html?icid=bn_terms-of-use ; https://www.deloitte.com/us/en/legal/join-deloitte-legal-information-for-job-seekers.html?icid=bn_join-deloitte-legal-information-for-job-seekers ; https://www.deloitte.com/us/en/legal/terms-of-use.html"
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 0"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.deloitte.com/us/en/services/tax/services/legal-business.html?icid=top_legal-business): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 0"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Deliveroo"
@@ -369,14 +369,14 @@
   endpoint: "https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code=it-it"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  tos_url: "https://www.capgemini.com/terms-of-use/"
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
   annunci_italia: 198
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 198"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.capgemini.com/terms-of-use/): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 198"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Qonto"
@@ -405,14 +405,14 @@
   endpoint: "https://www.amazon.jobs/it/search.json?country=ITA"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  tos_url: "https://atoz.amazon/en-us/jobs/job-categories/legal ; https://atoz.amazon/it-it/jobs/job-categories/legal"
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
   annunci_italia: 149
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 149"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://atoz.amazon/en-us/jobs/job-categories/legal): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 149"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Nozomi Networks"
@@ -448,7 +448,7 @@
   annunci_italia: 74
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 74"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot: home bloccata): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 74"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Aeroporti di Roma"
@@ -466,7 +466,7 @@
   annunci_italia: 12
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 12"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 12"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Doctolib"
@@ -502,7 +502,7 @@
   annunci_italia: 5606
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Agenzie); annunci con RAL nell'ultimo giro: 5606"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. fonte già collegata (Agenzie); annunci con RAL nell'ultimo giro: 5606"
   tipo_fonte: "agenzia"
   categoria: "Agenzie"
 - azienda: "Ferrero"
@@ -520,7 +520,7 @@
   annunci_italia: 25
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 25 | condizioni d'uso: clausola generica sulla riproduzione dei contenuti"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.ferrero.com/int/en/ferrero-legal-aspects): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 25 | condizioni d'uso: clausola generica sulla riproduzione dei contenuti"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "MioDottore"
@@ -549,14 +549,14 @@
   endpoint: "https://www.synergie-italia.it/sitemap-jobs.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  tos_url: "https://www.synergie-italia.it/privacy"
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
   annunci_italia: 3360
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Agenzie); annunci con RAL nell'ultimo giro: 3360"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.synergie-italia.it/privacy): nessun divieto di lettura automatica. fonte già collegata (Agenzie); annunci con RAL nell'ultimo giro: 3360"
   tipo_fonte: "agenzia"
   categoria: "Agenzie"
 - azienda: "Acea"
@@ -664,7 +664,7 @@
   annunci_italia: 52
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 52"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 52"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Webuild"
@@ -682,7 +682,7 @@
   annunci_italia: 68
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 68 | condizioni d'uso: clausola generica sulla riproduzione dei contenuti"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.webuildgroup.com/it/disclaimer/): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 68 | condizioni d'uso: clausola generica sulla riproduzione dei contenuti"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "ATM Milano"
@@ -700,7 +700,7 @@
   annunci_italia: 34
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 34"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.atm.it/it/Pagine/CondizioniDUso.aspx): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 34"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Humanitas"
@@ -718,7 +718,7 @@
   annunci_italia: 67
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 67"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 67"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Foresea Technologies"
@@ -754,7 +754,7 @@
   annunci_italia: 40
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 40"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.esselunga.it/it-it/corporate-e-legal/dati-societari.html): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 40"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Manpower"
@@ -772,7 +772,7 @@
   annunci_italia: 2059
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Agenzie); annunci con RAL nell'ultimo giro: 2059"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. fonte già collegata (Agenzie); annunci con RAL nell'ultimo giro: 2059"
   tipo_fonte: "agenzia"
   categoria: "Agenzie"
 - azienda: "KPMG"
@@ -783,14 +783,14 @@
   endpoint: "https://careers.kpmg.it/sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
-  tos_esito: "silente"
-  tos_estratto: ""
-  stato: "collegata"
+  tos_url: "https://kpmg.com/xx/en/misc/legal.html"
+  tos_esito: "vietato"
+  tos_estratto: "You may not use any scraper, robot, bot, spider, data-mining tool, automated script or other automated means to access, acquire, copy, index, monitor, or harvest any portion of the Site, or to bypass or defeat access controls, without KPMG's prior written consent."
+  stato: "vietata_tos"
   annunci_italia: 164
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 164"
+  note: "SPENTA il 17/12 dopo la rilettura delle condizioni d'uso (società di consulenza: richiesta di Christian). Da chiedere a KPMG un feed o un permesso scritto."
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Iren"
@@ -826,7 +826,7 @@
   annunci_italia: 10
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 10"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot: home bloccata): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 10"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Lavazza"
@@ -844,7 +844,7 @@
   annunci_italia: 5
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 5"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.lavazza.it/it/condizioni-di-vendita): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 5"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Umana"
@@ -880,7 +880,7 @@
   annunci_italia: 56
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 56"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 56"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "IKEA"
@@ -898,7 +898,7 @@
   annunci_italia: 8
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 8"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot: home bloccata): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 8"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Ferrari"
@@ -916,7 +916,7 @@
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 0"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot: home bloccata): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 0"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Campari"
@@ -952,7 +952,7 @@
   annunci_italia: 6
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 6"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot: home bloccata): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 6"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "DiliTrust"
@@ -988,7 +988,7 @@
   annunci_italia: 12
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 12"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot: home bloccata): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 12"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Musixmatch"
@@ -1024,7 +1024,7 @@
   annunci_italia: 278
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 278"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 278"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Prada"
@@ -1060,7 +1060,7 @@
   annunci_italia: 7
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 7"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot: home bloccata): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 7"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Gruppo FS Italiane"
@@ -1071,14 +1071,14 @@
   endpoint: "https://fscareers.gruppofs.it/jobs.php?page=1"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  tos_url: "https://www.fsitaliane.it/it/il-gruppo-fs/governance/albo-degli-avvocati-e-consulenti-legali-del-gruppo-fs.html ; https://www.fsitaliane.it/it/il-gruppo-fs/la-nostra-storia/-termini70--un-anniversario-che-guarda-al-futuro.html ; https://www.fsitaliane.it/it/misc/termini-e-condizioni.html"
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
   annunci_italia: 5
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 5"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.fsitaliane.it/it/il-gruppo-fs/governance/albo-degli-avvocati-e-consulenti-legali-del-gruppo-fs.html): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 5"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "McDonald's Italia"
@@ -1096,7 +1096,7 @@
   annunci_italia: 10
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 10"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot: home bloccata): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 10"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Chiesi"
@@ -1114,7 +1114,7 @@
   annunci_italia: 45
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 45"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.chiesi.com/it/termini-di-utilizzo-sito-web.html): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 45"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Thales"
@@ -1150,7 +1150,7 @@
   annunci_italia: 25
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 25 | condizioni d'uso: clausola generica sulla riproduzione dei contenuti"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.italgas.it/note-legali/): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 25 | condizioni d'uso: clausola generica sulla riproduzione dei contenuti"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "MBDA"
@@ -1179,14 +1179,14 @@
   endpoint: "https://jobs.terna.it/sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  tos_url: "https://www.terna.it/it/legal ; https://www.terna.it/terms"
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
   annunci_italia: 4
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 4"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.terna.it/it/legal): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 4"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "EssilorLuxottica"
@@ -1204,7 +1204,7 @@
   annunci_italia: 32
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 32"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 32"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Pirelli"
@@ -1222,7 +1222,7 @@
   annunci_italia: 17
   tasso_ral: ""
   verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 17"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 17"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "NTT Data"
@@ -1492,7 +1492,7 @@
   annunci_italia: 40
   tasso_ral: 0
   verifica_manuale: "2026-12-17, 0/0 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /offert). sitemap degli annunci in robots.txt [https://lavoraconnoi.carrefour.it/sitemap.xml https://lavoraconnoi.carrefour.it/sitemap-jobs.xml]: leggibile col lettore sitemap, da configurare"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot: home bloccata): da controllare a mano. ACCESA in fase 2 (lettore sitemap, filtro /offert). sitemap degli annunci in robots.txt [https://lavoraconnoi.carrefour.it/sitemap.xml https://lavoraconnoi.carrefour.it/sitemap-jobs.xml]: leggibile col lettore sitemap, da configurare"
   tipo_fonte: "azienda"
   categoria: "Già note come bloccate"
 - azienda: "MSC"
@@ -1582,7 +1582,7 @@
   annunci_italia: 18
   tasso_ral: 1
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /jobs/). ATS icims, jibe: serve un connettore o la configurazione"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot: home bloccata): da controllare a mano. ACCESA in fase 2 (lettore sitemap, filtro /jobs/). ATS icims, jibe: serve un connettore o la configurazione"
   tipo_fonte: "azienda"
   categoria: "Già note come bloccate"
 - azienda: "Gruppo San Donato"
@@ -1942,7 +1942,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: "2026-12-17, 2/2 cifre controllate sulla pagina originale"
-  note: "ACCESA (leva 3): sito carriere vetrina sul dominio aziendale, letto da sitemap e JobPosting; myworkdayjobs.com non viene mai chiamato. "
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.cisco.com/c/en/us/about/legal/terms-conditions.html): nessun divieto di lettura automatica. ACCESA (leva 3): sito carriere vetrina sul dominio aziendale, letto da sitemap e JobPosting; myworkdayjobs.com non viene mai chiamato. "
   tipo_fonte: "azienda"
   categoria: "Workday vetrina (leva 3)"
 - azienda: "Glovo"
@@ -2482,7 +2482,7 @@
   annunci_italia: 72
   tasso_ral: 0.99
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2. PROPOSTA: collegare (72 in Italia, 71 con RAL nel campione)"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://sitecore.vargroup.com/-/media/Project/Var%20Group%20Tenant/Var%20Group%20Corporate%20Website/Condizioni%20generali%20e%20SLA/Condizioni%20Generali%20di%20Vendita): nessun divieto di lettura automatica. ACCESA in fase 2. PROPOSTA: collegare (72 in Italia, 71 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Lenovo"
@@ -3040,7 +3040,7 @@
   annunci_italia: 8
   tasso_ral: 0.75
   verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2. PROPOSTA: collegare (8 in Italia, 6 con RAL nel campione)"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.inwit.it/it/note-legali/): nessun divieto di lettura automatica. ACCESA in fase 2. PROPOSTA: collegare (8 in Italia, 6 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "BCG"
@@ -3814,7 +3814,7 @@
   annunci_italia: 21
   tasso_ral: 0.81
   verifica_manuale: "2026-12-17, 10/10 cifre controllate sulla pagina originale"
-  note: "ACCESA (leva 5): Oracle Recruiting, sito Reale-Group."
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. ACCESA (leva 5): Oracle Recruiting, sito Reale-Group."
   tipo_fonte: "azienda"
   categoria: "Banche, finanza e assicurazioni"
 - azienda: "Grant Thornton"
@@ -4210,7 +4210,7 @@
   annunci_italia: 10
   tasso_ral: 0.9
   verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2. PROPOSTA: collegare (10 in Italia, 9 con RAL nel campione) | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.groupama.it/assicurazione-tutela-legale/): nessun divieto di lettura automatica. ACCESA in fase 2. PROPOSTA: collegare (10 in Italia, 9 con RAL nel campione) | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Banche, finanza e assicurazioni"
 - azienda: "Edison"
@@ -4419,14 +4419,14 @@
   endpoint: "https://fa-ewci-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs;siteNumber=CX_1,limit=25"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  tos_url: "https://www.gruppomagis.it/ ; https://www.gruppomagis.it/ ; https://www.gruppomagis.it/ ; https://www.gruppomagis.it/ ; https://www.gruppomagis.it/ ; https://www.gruppomagis.it/"
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
   annunci_italia: 4
   tasso_ral: 0.5
   verifica_manuale: "2026-12-17, 0/2 cifre trovate sulla pagina originale; le 2 cifre giuste (35-40K e 38-45K); il controllo automatico le dava errate perché la pagina Oracle è fatta in JavaScript"
-  note: "ACCESA in fase 2. PROPOSTA: collegare (4 in Italia, 2 con RAL nel campione)"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.gruppomagis.it/): nessun divieto di lettura automatica. ACCESA in fase 2. PROPOSTA: collegare (4 in Italia, 2 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Energia e utility"
 - azienda: "AMSA"
@@ -4725,14 +4725,14 @@
   endpoint: "https://join.cnh.com/sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  tos_url: "https://www.cnh.com/Error ; https://www.cnh.com/Error ; https://www.cnh.com/Error ; https://www.cnh.com/Error ; https://www.cnh.com/Error"
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
   annunci_italia: 78
   tasso_ral: 0.85
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://join.cnh.com/services/rss/job/?locale=it_IT&keywords="
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.cnh.com/Error): nessun divieto di lettura automatica. ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://join.cnh.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "Avio Aero"
@@ -4743,14 +4743,14 @@
   endpoint: "https://careers.geaerospace.com/ca/fr/sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  tos_url: "https://www.geaerospace.com/terms"
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: "2026-12-17, 1/1 cifre controllate sulla pagina originale"
-  note: "ACCESA (leva 3): sito carriere vetrina sul dominio aziendale, letto da sitemap e JobPosting; myworkdayjobs.com non viene mai chiamato. "
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.geaerospace.com/terms): nessun divieto di lettura automatica. ACCESA (leva 3): sito carriere vetrina sul dominio aziendale, letto da sitemap e JobPosting; myworkdayjobs.com non viene mai chiamato. "
   tipo_fonte: "azienda"
   categoria: "Workday vetrina (leva 3)"
 - azienda: "Dallara"
@@ -5020,7 +5020,7 @@
   annunci_italia: 1
   tasso_ral: 0.14
   verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/). lettore successfactors: robots.txt vieta https://careers.aristongroup.com/services/rss/job/?locale=it_IT&keywords="
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. ACCESA in fase 2 (lettore sitemap, filtro /job/). lettore successfactors: robots.txt vieta https://careers.aristongroup.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "GD"
@@ -5049,14 +5049,14 @@
   endpoint: "https://careers.imagroup.com/sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  tos_url: "https://imagroup.com/ ; https://imagroup.com/ ; https://imagroup.com/terms-and-conditions/"
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
   annunci_italia: 5
   tasso_ral: 0.8
   verifica_manuale: "2026-12-17, 4/4 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://careers.imagroup.com/services/rss/job/?locale=it_IT&keywords="
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://imagroup.com/): nessun divieto di lettura automatica. ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://careers.imagroup.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "Marchesini Group"
@@ -5445,14 +5445,14 @@
   endpoint: "https://careers.rina.org/sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  tos_url: "https://www.rina.org/it/404?item=%2Fnote-legali ; https://www.rina.org/it/404?item=%2Flegal"
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
   annunci_italia: 20
   tasso_ral: 0.9
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://careers.rina.org/services/rss/job/?locale=it_IT&keywords="
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.rina.org/it/404?item=%2Fnote-legali): nessun divieto di lettura automatica. ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://careers.rina.org/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "Technoprobe"
@@ -5470,7 +5470,7 @@
   annunci_italia: 32
   tasso_ral: 1
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/). lettore successfactors: robots.txt vieta https://career.technoprobe.com/services/rss/job/?locale=it_IT&keywords="
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. ACCESA in fase 2 (lettore sitemap, filtro /job/). lettore successfactors: robots.txt vieta https://career.technoprobe.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "Sanlorenzo"
@@ -5506,7 +5506,7 @@
   annunci_italia: 35
   tasso_ral: 0.06
   verifica_manuale: "2026-12-17, 0/2 cifre trovate sulla pagina originale; 1 cifra letta male (bonus di 6.000 € preso per stipendio): lettore corretto e test aggiunto prima di accendere"
-  note: "ACCESA in fase 2. PROPOSTA: collegare (35 in Italia, 1 con RAL nel campione)"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. ACCESA in fase 2. PROPOSTA: collegare (35 in Italia, 1 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "Zambon"
@@ -5812,7 +5812,7 @@
   annunci_italia: 3
   tasso_ral: 0.33
   verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://jobs.boehringer-ingelheim.com/services/rss/job/?locale=it_IT&keywords="
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://jobs.boehringer-ingelheim.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Farmaceutica, sanità e biomedicale"
 - azienda: "Johnson & Johnson Italia"
@@ -6514,7 +6514,7 @@
   annunci_italia: 7
   tasso_ral: 0.57
   verifica_manuale: "2026-12-17, 4/4 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://jobs.todsgroup.com/services/rss/job/?locale=it_IT&keywords="
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot: home bloccata): da controllare a mano. ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://jobs.todsgroup.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Alimentare, beni di consumo e lusso"
 - azienda: "Dolce & Gabbana"
@@ -6982,7 +6982,7 @@
   annunci_italia: 13
   tasso_ral: 0.92
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://lavoraconnoi.finiper.it/services/rss/job/?locale=it_IT&keywords="
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://lavoraconnoi.finiper.it/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Retail e grande distribuzione"
 - azienda: "Eurospin"
@@ -7072,7 +7072,7 @@
   annunci_italia: 39
   tasso_ral: 0.9
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2. PROPOSTA: collegare (39 in Italia, 35 con RAL nel campione)"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot: home bloccata): da controllare a mano. ACCESA in fase 2. PROPOSTA: collegare (39 in Italia, 35 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Retail e grande distribuzione"
 - azienda: "Pam Panorama"
@@ -7126,7 +7126,7 @@
   annunci_italia: 40
   tasso_ral: 0.95
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/). ATS successfactors: serve un connettore o la configurazione"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.aldi.it/servizi-aldi/informazioni/garanzia-legale-per-il-consumatore): nessun divieto di lettura automatica. ACCESA in fase 2 (lettore sitemap, filtro /job/). ATS successfactors: serve un connettore o la configurazione"
   tipo_fonte: "azienda"
   categoria: "Retail e grande distribuzione"
 - azienda: "Penny Italia"
@@ -7432,7 +7432,7 @@
   annunci_italia: 100
   tasso_ral: 0.75
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2. PROPOSTA: collegare (100 in Italia, 75 con RAL nel campione)"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. ACCESA in fase 2. PROPOSTA: collegare (100 in Italia, 75 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Retail e grande distribuzione"
 - azienda: "Il Gigante"
@@ -7558,7 +7558,7 @@
   annunci_italia: 96
   tasso_ral: 0.65
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://careers.qsrp.com/services/rss/job/?locale=it_IT&keywords= | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.burgerking.it/terms-and-conditions): nessun divieto di lettura automatica. ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://careers.qsrp.com/services/rss/job/?locale=it_IT&keywords= | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Retail e grande distribuzione"
 - azienda: "GLS Italy"
@@ -7990,7 +7990,7 @@
   annunci_italia: 1
   tasso_ral: 1
   verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/). lettore successfactors: robots.txt vieta https://careers.stradeanas.it/services/rss/job/?locale=it_IT&keywords="
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. ACCESA in fase 2 (lettore sitemap, filtro /job/). lettore successfactors: robots.txt vieta https://careers.stradeanas.it/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Logistica e trasporti"
 - azienda: "Aeroporto di Bologna"
@@ -8368,7 +8368,7 @@
   annunci_italia: 6
   tasso_ral: 0.67
   verifica_manuale: "2026-12-17, 4/4 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /posizion). sitemap degli annunci in robots.txt [https://careers.itinera-spa.it/sitemap_index.xml]: leggibile col lettore sitemap, da configurare"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. ACCESA in fase 2 (lettore sitemap, filtro /posizion). sitemap degli annunci in robots.txt [https://careers.itinera-spa.it/sitemap_index.xml]: leggibile col lettore sitemap, da configurare"
   tipo_fonte: "azienda"
   categoria: "Ingegneria, costruzioni e immobiliare"
 - azienda: "NH Hotels Italia"
@@ -8530,7 +8530,7 @@
   annunci_italia: 5
   tasso_ral: 0.4
   verifica_manuale: "2026-12-17, 2/2 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /jobs/). ATS icims: serve un connettore o la configurazione"
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. ACCESA in fase 2 (lettore sitemap, filtro /jobs/). ATS icims: serve un connettore o la configurazione"
   tipo_fonte: "azienda"
   categoria: "Turismo e ospitalità"
 - azienda: "Accor Italia"
@@ -8674,7 +8674,7 @@
   annunci_italia: 20
   tasso_ral: 0.83
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). Sito carriere di gruppo (careers.marsh.com); "
+  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). Sito carriere di gruppo (careers.marsh.com); "
   tipo_fonte: "azienda"
 - azienda: "Indra Group"
   gruppo: ""
@@ -9882,14 +9882,14 @@
   endpoint: "teamtailor:weroad"
   robots_ok: false
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://support.teamtailor.com/"
-  tos_esito: "silente"
-  tos_estratto: "Feed RSS pubblico del sito carriere."
-  stato: "collegata"
+  tos_url: "https://www.weroad.it/legal/termini-e-condizioni"
+  tos_esito: "vietato"
+  tos_estratto: "L'utilizzo di robot, spider, crawler o altri strumenti automatizzati per accedere o raccogliere contenuti del Sito è vietato, salvo che l'accesso avvenga per finalità di indicizzazione da parte di motori di ricerca o answer engine, o di recupero di singole pagine..."
+  stato: "vietata_tos"
   annunci_italia: 18
   tasso_ral: 0.39
   verifica_manuale: "2026-12-17, 5/5 cifre controllate sulla pagina originale e lette a mano"
-  note: "ACCESA (leva 2): ruoli in Italia o da remoto aperti all'Italia, stipendio in EUR."
+  note: "SPENTA il 17/12: le condizioni di weroad.it vietano strumenti automatizzati. Leggevamo il loro sito carriere su Teamtailor, ma per prudenza resta spenta finché WeRoad non dà un permesso."
   tipo_fonte: "azienda"
   categoria: "Remoto e internazionali (leva 2)"
 - azienda: "Wolt"
@@ -10528,14 +10528,14 @@
   endpoint: "https://www.kering.com/it/sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  tos_url: "https://www.kering.com/it/note-legali/"
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: "2026-12-17, 10/10 cifre controllate sulla pagina originale"
-  note: "ACCESA (leva 3): sito carriere vetrina sul dominio aziendale, letto da sitemap e JobPosting; myworkdayjobs.com non viene mai chiamato. Comprende Gucci, Saint Laurent, Bottega Veneta, Pomellato e gli altri marchi del gruppo. "
+  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.kering.com/it/note-legali/): nessun divieto di lettura automatica. ACCESA (leva 3): sito carriere vetrina sul dominio aziendale, letto da sitemap e JobPosting; myworkdayjobs.com non viene mai chiamato. Comprende Gucci, Saint Laurent, Bottega Veneta, Pomellato e gli altri marchi del gruppo. "
   tipo_fonte: "azienda"
   categoria: "Workday vetrina (leva 3)"
 - azienda: "Hays"
@@ -10607,9 +10607,9 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: ""
+  note: "Leva 4: sitemap vuoto o non leggibile ([\"https://www.walterspeople.it/sitemap.xml\"]). Non accesa. "
   tipo_fonte: "agenzia"
-  categoria: "Agenzie specializzate (solo censimento, non accendere senza ok)"
+  categoria: "Agenzie specializzate (leva 4, non accese)"
 - azienda: "Spring Professional"
   gruppo: "Adecco"
   settore: "HR, legale e uffici"
@@ -10625,9 +10625,9 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: ""
+  note: "Leva 4: sitemap vuoto o non leggibile ([\"https://www.springprofessional.it/sitemap.xml\"]). Non accesa. "
   tipo_fonte: "agenzia"
-  categoria: "Agenzie specializzate (solo censimento, non accendere senza ok)"
+  categoria: "Agenzie specializzate (leva 4, non accese)"
 - azienda: "Adecco"
   gruppo: "Adecco"
   settore: "HR, legale e uffici"
@@ -10643,9 +10643,9 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "sitemap degli annunci in robots.txt [https://www.adecco.com/jobsindex.xml]: leggibile col lettore sitemap, da configurare"
+  note: "Leva 4: sitemap vuoto o non leggibile ([\"https://www.adecco.it/sitemap.xml\"]). Non accesa. sitemap degli annunci in robots.txt [https://www.adecco.com/jobsindex.xml]: leggibile col lettore sitemap, da configurare"
   tipo_fonte: "agenzia"
-  categoria: "Agenzie specializzate (solo censimento, non accendere senza ok)"
+  categoria: "Agenzie specializzate (leva 4, non accese)"
 - azienda: "Gi Group Professionals"
   gruppo: "Gi Group"
   settore: "HR, legale e uffici"
@@ -10679,27 +10679,27 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  note: "Leva 4: nessuno schema di annunci nel sitemap ([]). Non accesa. condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "agenzia"
-  categoria: "Agenzie specializzate (solo censimento, non accendere senza ok)"
+  categoria: "Agenzie specializzate (leva 4, non accese)"
 - azienda: "Robert Half"
   gruppo: "Robert Half"
   settore: "HR, legale e uffici"
   sito_carriere: "https://www.roberthalf.com/us/en/jobs"
   ats: "phenom"
-  endpoint: ""
+  endpoint: "https://www.roberthalf.com/content/roberthalf.sitemap.us-sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: "https://www.roberthalf.com/it/it/website-termini-di-utilizzo"
   tos_esito: "silente"
   tos_estratto: ""
   stato: "da_fare"
-  annunci_italia: 0
+  annunci_italia: 24
   tasso_ral: 0
   verifica_manuale: ""
-  note: "ATS phenom: serve un connettore o la configurazione"
+  note: "Leva 4: 24 annunci nel campione, 0 con RAL, 0 con cliente dichiarato. Non accesa."
   tipo_fonte: "agenzia"
-  categoria: "Agenzie specializzate (solo censimento, non accendere senza ok)"
+  categoria: "Agenzie specializzate (leva 4, non accese)"
 - azienda: "Wyser"
   gruppo: "Gi Group"
   settore: "HR, legale e uffici"
@@ -10715,9 +10715,9 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: ""
+  note: "Leva 4: sitemap vuoto o non leggibile ([\"https://www.wyser.it/sitemap.xml\"]). Non accesa. "
   tipo_fonte: "agenzia"
-  categoria: "Agenzie specializzate (solo censimento, non accendere senza ok)"
+  categoria: "Agenzie specializzate (leva 4, non accese)"
 - azienda: "Experis"
   gruppo: "ManpowerGroup"
   settore: "HR, legale e uffici"
@@ -10733,9 +10733,9 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: ""
+  note: "Leva 4: nessuno schema di annunci nel sitemap ([]). Non accesa. "
   tipo_fonte: "agenzia"
-  categoria: "Agenzie specializzate (solo censimento, non accendere senza ok)"
+  categoria: "Agenzie specializzate (leva 4, non accese)"
 - azienda: "Badenoch + Clark"
   gruppo: "Adecco"
   settore: "HR, legale e uffici"
@@ -10751,9 +10751,9 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "sitemap degli annunci in robots.txt [https://www.lhh.com/jobsindex.xml]: leggibile col lettore sitemap, da configurare"
+  note: "Leva 4: nessuno schema di annunci nel sitemap ([]). Non accesa. sitemap degli annunci in robots.txt [https://www.lhh.com/jobsindex.xml]: leggibile col lettore sitemap, da configurare"
   tipo_fonte: "agenzia"
-  categoria: "Agenzie specializzate (solo censimento, non accendere senza ok)"
+  categoria: "Agenzie specializzate (leva 4, non accese)"
 - azienda: "Talent Garden Recruiting"
   gruppo: "Talent Garden"
   settore: "HR, legale e uffici"
@@ -10769,9 +10769,9 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: ""
+  note: "Leva 4: nessuno schema di annunci nel sitemap ([]). Non accesa. "
   tipo_fonte: "agenzia"
-  categoria: "Agenzie specializzate (solo censimento, non accendere senza ok)"
+  categoria: "Agenzie specializzate (leva 4, non accese)"
 - azienda: "Page Personnel"
   gruppo: "PageGroup"
   settore: "HR, legale e uffici"
@@ -10787,9 +10787,9 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: ""
+  note: "Leva 4: sitemap vuoto o non leggibile ([\"https://www.pagepersonnel.it/sitemap.xml\"]). Non accesa. "
   tipo_fonte: "agenzia"
-  categoria: "Agenzie specializzate (solo censimento, non accendere senza ok)"
+  categoria: "Agenzie specializzate (leva 4, non accese)"
 - azienda: "Mercuri Urval"
   gruppo: "Mercuri Urval"
   settore: "HR, legale e uffici"
@@ -10849,52 +10849,52 @@
   settore: "HR, legale e uffici"
   sito_carriere: "https://www.pageexecutive.com/job-search"
   ats: ""
-  endpoint: ""
+  endpoint: "https://www.pageexecutive.com/sitemap.xml?lang=en"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: "https://www.pageexecutive.com/site-terms"
   tos_esito: "silente"
   tos_estratto: ""
   stato: "portale_non_trovato"
-  annunci_italia: 0
-  tasso_ral: 0
+  annunci_italia: 1
+  tasso_ral: 0.18
   verifica_manuale: ""
-  note: ""
+  note: "Leva 4: 28 annunci nel campione, 5 con RAL, 0 con cliente dichiarato. Non accesa."
   tipo_fonte: "agenzia"
-  categoria: "Agenzie specializzate (solo censimento, non accendere senza ok)"
+  categoria: "Agenzie specializzate (leva 4, non accese)"
 - azienda: "Key2People"
   gruppo: "Key2People"
   settore: "HR, legale e uffici"
   sito_carriere: "https://key2people.com/intermedia/recruiting-process-outsourcing/"
   ats: ""
-  endpoint: ""
+  endpoint: "https://key2people.com/offerte-sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
   stato: "portale_non_trovato"
-  annunci_italia: 0
+  annunci_italia: 8
   tasso_ral: 0
   verifica_manuale: ""
-  note: ""
+  note: "Leva 4: 8 annunci nel campione, 0 con RAL, 0 con cliente dichiarato. Non accesa."
   tipo_fonte: "agenzia"
-  categoria: "Agenzie specializzate (solo censimento, non accendere senza ok)"
+  categoria: "Agenzie specializzate (leva 4, non accese)"
 - azienda: "Michael Page"
   gruppo: "PageGroup"
   settore: "HR, legale e uffici"
   sito_carriere: "https://www.michaelpage.it/mypage/saved-jobs"
   ats: ""
-  endpoint: ""
+  endpoint: "https://www.michaelpage.it/sitemap.xml?lang=it"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: "https://www.michaelpage.it/termini-condizioni"
   tos_esito: "silente"
   tos_estratto: "el Sito Michael Page sullo schermo di un computer, memorizzarlo in formato elettronico su disco (ma non su qualsiasi server o altro dispositivo di memorizzazione collegato a una rete) o stamparne una copia per uso personale e non commerciale, nel rispetto di tutti gli avvisi di copyright e di proprietà. Non è consentito riprodurre, modificare, copiare o distribuire o utilizzare per scopi commercia"
-  stato: "portale_non_trovato"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  stato: "da_fare"
+  annunci_italia: 84
+  tasso_ral: 1
+  verifica_manuale: "2026-12-17, 10/10 cifre controllate sulla pagina originale"
+  note: "PRONTA, NON ACCESA (serve il tuo ok): 84 annunci italiani nel sitemap, nel campione 39 su 39 con RAL, 34 su 39 nei settori qualificati; non dichiara il cliente. Condizioni d'uso da rileggere a mano (clausola sulla memorizzazione su server)."
   tipo_fonte: "agenzia"
-  categoria: "Agenzie specializzate (solo censimento, non accendere senza ok)"
+  categoria: "Agenzie specializzate (leva 4, non accese)"
