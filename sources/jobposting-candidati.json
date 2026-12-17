@@ -1,0 +1,1096 @@
+{
+ "fonti": [
+  {
+   "nome": "Snam",
+   "sito": "https://www.snam.it/it/carriere/"
+  },
+  {
+   "nome": "Accenture",
+   "sito": "https://www.accenture.com/it-it/careers/jobsearch"
+  },
+  {
+   "nome": "Telespazio",
+   "sito": "https://www.telespazio.com/it/carriere"
+  },
+  {
+   "nome": "Menarini",
+   "sito": "https://www.menarini.com/it-it/careers.html"
+  },
+  {
+   "nome": "Plenitude",
+   "sito": "https://corporate.eniplenitude.com/it/carriere"
+  },
+  {
+   "nome": "Eni",
+   "sito": "https://www.eni.com/it-IT/carriere.html"
+  },
+  {
+   "nome": "Poste",
+   "sito": "https://www.posteitaliane.it/it/carriere/lavora-con-noi"
+  },
+  {
+   "nome": "Translated",
+   "sito": "https://translated.com/lavora-con-noi"
+  },
+  {
+   "nome": "Fabrick",
+   "sito": "https://www.fabrick.com/careers"
+  },
+  {
+   "nome": "Bending Spoons",
+   "sito": "https://jobs.bendingspoons.com/?utm_source=bendingspoons&utm_medium=website&utm_campaign=home&utm_content=prefooter_CTA"
+  },
+  {
+   "nome": "Nexi",
+   "sito": "https://www.nexi.it/careers"
+  },
+  {
+   "nome": "Uber",
+   "sito": "https://jobs.uber.com/en/"
+  },
+  {
+   "nome": "Klarna",
+   "sito": "https://www.klarna.com/careers"
+  },
+  {
+   "nome": "Just Eat Takeaway",
+   "sito": "https://careers.justeattakeaway.com/global/en"
+  },
+  {
+   "nome": "Oracle Italia",
+   "sito": "https://careers.oracle.com/en/sites/jobsearch"
+  },
+  {
+   "nome": "Microsoft Italia",
+   "sito": "https://careers.microsoft.com/v2/global/en/home.html"
+  },
+  {
+   "nome": "Red Hat",
+   "sito": "https://www.redhat.com/en/jobs"
+  },
+  {
+   "nome": "Glovo",
+   "sito": "https://careers.glovoapp.com/"
+  },
+  {
+   "nome": "IBM Italia",
+   "sito": "https://www.ibm.com/careers"
+  },
+  {
+   "nome": "HP Italia",
+   "sito": "https://jobs.hp.com/"
+  },
+  {
+   "nome": "Google Italia",
+   "sito": "https://www.google.com/about/careers/applications/jobs/results/?location=Italy"
+  },
+  {
+   "nome": "Salesforce",
+   "sito": "https://www.salesforce.com/company/careers/?bc=HL"
+  },
+  {
+   "nome": "Dell Technologies",
+   "sito": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers"
+  },
+  {
+   "nome": "Atlassian",
+   "sito": "https://www.atlassian.com/company/careers"
+  },
+  {
+   "nome": "Zucchetti",
+   "sito": "https://www.zucchetti.it/careers"
+  },
+  {
+   "nome": "Almaviva",
+   "sito": "https://www.almaviva.it/"
+  },
+  {
+   "nome": "Lenovo",
+   "sito": "https://jobs.lenovo.com/en_US/careers"
+  },
+  {
+   "nome": "Exprivia",
+   "sito": "https://www.exprivia.it/people-innovation/people-career/"
+  },
+  {
+   "nome": "Lutech",
+   "sito": "https://lutech.group/it/careers/careers"
+  },
+  {
+   "nome": "BIP",
+   "sito": "https://www.bipconsulting.com/"
+  },
+  {
+   "nome": "Fincons",
+   "sito": "https://www.finconsgroup.com/culture-and-careers/open-application/open-application.kl"
+  },
+  {
+   "nome": "Vedrai",
+   "sito": "https://www.vedrai.com/en/careers"
+  },
+  {
+   "nome": "Casavo",
+   "sito": "https://casavo.com/en/careers/"
+  },
+  {
+   "nome": "InfoCert",
+   "sito": "https://www.infocert.it/careers"
+  },
+  {
+   "nome": "Tinexta",
+   "sito": "https://www.tinexta.com/"
+  },
+  {
+   "nome": "Expleo",
+   "sito": "https://careers.expleo.com/en/"
+  },
+  {
+   "nome": "Cyberoo",
+   "sito": "https://cyberoo.com/jobs/"
+  },
+  {
+   "nome": "Indra Italia",
+   "sito": "https://careers.indragroup.com/"
+  },
+  {
+   "nome": "Facile.it",
+   "sito": "https://www.facile.it/"
+  },
+  {
+   "nome": "Vodafone Italia",
+   "sito": "https://www.vodafone.it/"
+  },
+  {
+   "nome": "Minsait",
+   "sito": "https://www.minsait.com/es/talento"
+  },
+  {
+   "nome": "Everli",
+   "sito": "https://www.everli.com/company/careers"
+  },
+  {
+   "nome": "Aruba",
+   "sito": "https://www.aruba.it/magazine/hosting/icann-2026-nuovi-gtld-candidatura-dominio-primo-livello.aspx"
+  },
+  {
+   "nome": "Register.it",
+   "sito": "https://www.register.it/careers"
+  },
+  {
+   "nome": "TIM",
+   "sito": "https://www.gruppotim.it/careers"
+  },
+  {
+   "nome": "WindTre",
+   "sito": "https://www.windtre.it/windtregroup/company/persone-e-carriere"
+  },
+  {
+   "nome": "Open Fiber",
+   "sito": "https://careers.openfiber.it/"
+  },
+  {
+   "nome": "RAI",
+   "sito": "https://www.rai.it/lavoraconnoi"
+  },
+  {
+   "nome": "Mediaset",
+   "sito": "https://careers.mfemediaforeurope.com/MediasetItalia"
+  },
+  {
+   "nome": "Kearney",
+   "sito": "https://www.kearney.com/careers/interviewing"
+  },
+  {
+   "nome": "EI Towers",
+   "sito": "https://www.eitowers.it/careers"
+  },
+  {
+   "nome": "The European House Ambrosetti",
+   "sito": "https://www.ambrosetti.eu/lavora-con-noi/posizioni-aperte-candidati/"
+  },
+  {
+   "nome": "RSM",
+   "sito": "https://www.rsm.global/it/careers"
+  },
+  {
+   "nome": "Bain",
+   "sito": "https://www.bain.com/careers/find-a-role/"
+  },
+  {
+   "nome": "Ipsos",
+   "sito": "https://www.ipsos.com/en/careers"
+  },
+  {
+   "nome": "Willis Towers Watson",
+   "sito": "https://careers.wtwco.com/"
+  },
+  {
+   "nome": "Value Partners",
+   "sito": "https://www.valuepartners.com/careers"
+  },
+  {
+   "nome": "BPER",
+   "sito": "https://www.bper.it/faq/lavora-con-noi"
+  },
+  {
+   "nome": "Aon",
+   "sito": "https://jobs.aon.com/"
+  },
+  {
+   "nome": "Credem",
+   "sito": "https://www.credem.it/content/credem/it/lavora-con-noi.html"
+  },
+  {
+   "nome": "Cellnex Italia",
+   "sito": "https://www.cellnex.com/talent/"
+  },
+  {
+   "nome": "BDO Italia",
+   "sito": "https://www.bdo.it/it-it/careers"
+  },
+  {
+   "nome": "Banca Mediolanum",
+   "sito": "https://www.bancamediolanum.it/corporate/careers"
+  },
+  {
+   "nome": "Kantar",
+   "sito": "https://careers.kantar.com/"
+  },
+  {
+   "nome": "Mediobanca",
+   "sito": "https://www.mediobanca.com/en/work-with-us/open-positions.html"
+  },
+  {
+   "nome": "Banco BPM",
+   "sito": "https://gruppo.bancobpm.it/persone-e-valori/giovani-e-talenti/"
+  },
+  {
+   "nome": "FinecoBank",
+   "sito": "https://about.finecobank.com/it/careers/"
+  },
+  {
+   "nome": "BNL BNP Paribas",
+   "sito": "https://bnl.it/careers"
+  },
+  {
+   "nome": "Banca Sella",
+   "sito": "https://www.sella.it/careers"
+  },
+  {
+   "nome": "Banca Ifis",
+   "sito": "https://posizioniaperte.bancaifis.it/?cngLanguage=ITA"
+  },
+  {
+   "nome": "Crédit Agricole Italia",
+   "sito": "https://www.credit-agricole.it/carriere"
+  },
+  {
+   "nome": "Banca MPS",
+   "sito": "https://lavoraconnoi.mps.it/careersection/ex/joblist.ftl"
+  },
+  {
+   "nome": "Deutsche Bank Italia",
+   "sito": "https://careers.db.com/"
+  },
+  {
+   "nome": "Banca Popolare di Sondrio",
+   "sito": "https://www.bper.it/careers"
+  },
+  {
+   "nome": "UniCredit",
+   "sito": "https://careers.unicredit.eu/it_IT/jobsuche"
+  },
+  {
+   "nome": "Borsa Italiana",
+   "sito": "https://www.borsaitaliana.it/careers"
+  },
+  {
+   "nome": "Azimut",
+   "sito": "https://www.azimut-group.com/careers"
+  },
+  {
+   "nome": "Sara Assicurazioni",
+   "sito": "https://www.sara.it/careers"
+  },
+  {
+   "nome": "Zurich Italia",
+   "sito": "https://www.zurich.it/gruppo-zurich/lavora-con-noi/posizioni-aperte"
+  },
+  {
+   "nome": "Kairos",
+   "sito": "https://www.kairospartners.com/careers/"
+  },
+  {
+   "nome": "Intesa Sanpaolo Assicurazioni",
+   "sito": "https://www.intesasanpaoloassicurazioni.com/careers"
+  },
+  {
+   "nome": "McKinsey",
+   "sito": "https://jobs.mckinsey.com/"
+  },
+  {
+   "nome": "Generali",
+   "sito": "https://www.generali.com/people-and-careers/work-with-us"
+  },
+  {
+   "nome": "Cattolica",
+   "sito": "https://www.cattolica.it/careers"
+  },
+  {
+   "nome": "Vittoria Assicurazioni",
+   "sito": "https://www.vittoriaassicurazioni.com/nuove-disposizioni-polizza-obbligatoria-eventi-catastrofali-per-le-imprese/"
+  },
+  {
+   "nome": "Compass",
+   "sito": "https://www.compass.it/cessione-del-quinto-lavoratori-dipendenti.html"
+  },
+  {
+   "nome": "HDI Italia",
+   "sito": "https://www.hdiassicurazioni.it/it/scopri-hdi/lavora-con-noi"
+  },
+  {
+   "nome": "Poste Vita",
+   "sito": "https://postevita.poste.it/careers"
+  },
+  {
+   "nome": "Findomestic",
+   "sito": "https://www.findomestic.it/cessione-del-quinto/lavoratori-dipendenti"
+  },
+  {
+   "nome": "Helvetia Italia",
+   "sito": "https://www.helvetia.com/redirects/helvetia.it/careers"
+  },
+  {
+   "nome": "Renantis",
+   "sito": "https://nadara.com/work-with-us"
+  },
+  {
+   "nome": "Sorgenia",
+   "sito": "https://www.sorgenia.it/lavora-con-noi-installatori"
+  },
+  {
+   "nome": "Edison",
+   "sito": "https://www.edison.it/it/carriere"
+  },
+  {
+   "nome": "Consob",
+   "sito": "https://www.consob.it/web/consob/lavorare-in-consob"
+  },
+  {
+   "nome": "IVASS",
+   "sito": "https://www.ivass.it/chi-siamo/in-sintesi/lavorare-in-ivass/index.html"
+  },
+  {
+   "nome": "Amundi",
+   "sito": "https://www.amundi.it/"
+  },
+  {
+   "nome": "Banca d'Italia",
+   "sito": "https://www.bancaditalia.it/chi-siamo/lavorare-bi/index.html"
+  },
+  {
+   "nome": "Estra",
+   "sito": "https://www.estra.it/"
+  },
+  {
+   "nome": "Dolomiti Energia",
+   "sito": "https://www.gruppodolomitienergia.it/it/carriere/posizioni-aperte.html"
+  },
+  {
+   "nome": "EDP Renewables Italia",
+   "sito": "https://edp.com/404?/careers"
+  },
+  {
+   "nome": "Eurizon",
+   "sito": "https://www.eurizoncapital.com/"
+  },
+  {
+   "nome": "Veritas",
+   "sito": "https://www.gruppoveritas.it/risorse-umane/posizioni-aperte"
+  },
+  {
+   "nome": "Gruppo CAP",
+   "sito": "https://www.gruppocap.it/it/lavora-con-noi"
+  },
+  {
+   "nome": "Maserati",
+   "sito": "https://www.maserati.com/careers"
+  },
+  {
+   "nome": "Lamborghini",
+   "sito": "https://www.lamborghini.com/en-en/company/careers"
+  },
+  {
+   "nome": "Publiacqua",
+   "sito": "https://www.publiacqua.it/lavora-con-noi"
+  },
+  {
+   "nome": "Enel",
+   "sito": "https://jobs.enel.com/it_IT/careers"
+  },
+  {
+   "nome": "Acque Bresciane",
+   "sito": "https://www.acquebresciane.it/lavora-con-noi"
+  },
+  {
+   "nome": "Duferco Energia",
+   "sito": "https://dufercoenergia.com/careers"
+  },
+  {
+   "nome": "Iveco",
+   "sito": "https://www.ivecogroup.com/careers"
+  },
+  {
+   "nome": "Stellantis",
+   "sito": "https://www.stellantis.com/it/carriere"
+  },
+  {
+   "nome": "Marelli",
+   "sito": "https://www.marelli.com/en/careers/fraudulent-jobs.html"
+  },
+  {
+   "nome": "Piaggio",
+   "sito": "https://www.piaggiogroup.com/it/lavora-con-noi/perche-noi"
+  },
+  {
+   "nome": "Enel Green Power",
+   "sito": "https://jobs.enel.com/en_US/careers/JobOpenings"
+  },
+  {
+   "nome": "Tenaris",
+   "sito": "https://www.tenaris.com/en/careers/"
+  },
+  {
+   "nome": "Dallara",
+   "sito": "https://www.dallara.it/careers/"
+  },
+  {
+   "nome": "Ansaldo Energia",
+   "sito": "https://www.ansaldoenergia.com/discover-our-job-opportunities"
+  },
+  {
+   "nome": "Maire",
+   "sito": "https://www.groupmaire.com/it/careers/"
+  },
+  {
+   "nome": "Siemens Italia",
+   "sito": "https://jobs.siemens.com/en_US/externaljobs"
+  },
+  {
+   "nome": "Fincantieri",
+   "sito": "https://www.fincantieri.com/it/persone/lavora-con-noi/posizioni-aperte"
+  },
+  {
+   "nome": "Danieli",
+   "sito": "https://www.danieli.com/en/careers.htm"
+  },
+  {
+   "nome": "Schneider Electric Italia",
+   "sito": "https://www.se.com/ww/en/about-us/careers/overview/"
+  },
+  {
+   "nome": "Saipem",
+   "sito": "https://www.saipem.com/it/persone/perche-lavorare-in-saipem"
+  },
+  {
+   "nome": "Rheinmetall Italia",
+   "sito": "https://www.rheinmetall-italia.com/"
+  },
+  {
+   "nome": "Hitachi Rail",
+   "sito": "https://www.hitachirail.com/careers/vacancies/"
+  },
+  {
+   "nome": "Datalogic",
+   "sito": "https://www.datalogic.com/ita/azienda/carriere-ca-4031.html"
+  },
+  {
+   "nome": "GD",
+   "sito": "https://www.gidi.it/careers"
+  },
+  {
+   "nome": "Marchesini Group",
+   "sito": "https://www.marchesini.com/en/corporate/work-with-us"
+  },
+  {
+   "nome": "Coesia",
+   "sito": "https://www.coesia.com/en/careers"
+  },
+  {
+   "nome": "Sacmi",
+   "sito": "https://careers.sacmi.com/it-IT/"
+  },
+  {
+   "nome": "Carel",
+   "sito": "https://corporate.carel.com/careers"
+  },
+  {
+   "nome": "Beko Europe",
+   "sito": "https://www.beko-europe.com/"
+  },
+  {
+   "nome": "Comau",
+   "sito": "https://www.comau.com/en/careers/"
+  },
+  {
+   "nome": "Electrolux Italia",
+   "sito": "https://career.electroluxgroup.com/global/en"
+  },
+  {
+   "nome": "Bonfiglioli",
+   "sito": "https://www.bonfiglioli.com/usa/en/search?q=Professional+opportunities"
+  },
+  {
+   "nome": "Danfoss Italia",
+   "sito": "https://jobs.danfoss.com/"
+  },
+  {
+   "nome": "Buzzi",
+   "sito": "https://www.buzzi.com/career-opportunities"
+  },
+  {
+   "nome": "SKF Italia",
+   "sito": "https://www.skf.com/careers"
+  },
+  {
+   "nome": "De'Longhi",
+   "sito": "https://www.delonghigroup.com/en/people/careers"
+  },
+  {
+   "nome": "Interpump",
+   "sito": "https://www.interpumpgroup.it/careers"
+  },
+  {
+   "nome": "Heidelberg Materials Italia",
+   "sito": "https://www.heidelbergmaterials.it/it/lavora-con-noi"
+  },
+  {
+   "nome": "Atlas Copco Italia",
+   "sito": "http://www.atlascopcogroup.com/en/careers"
+  },
+  {
+   "nome": "Azimut-Benetti",
+   "sito": "https://www.azimutbenettigroup.com/"
+  },
+  {
+   "nome": "Sanlorenzo",
+   "sito": "https://www.sanlorenzoyacht.com/careers"
+  },
+  {
+   "nome": "Zambon",
+   "sito": "https://www.zambon.com/careers"
+  },
+  {
+   "nome": "Kedrion",
+   "sito": "https://careers.kedrion.com/"
+  },
+  {
+   "nome": "El.En.",
+   "sito": "https://elengroup.com/lavora-con-noi/"
+  },
+  {
+   "nome": "Italfarmaco",
+   "sito": "https://www.italfarmacogroup.com/"
+  },
+  {
+   "nome": "Ferretti Group",
+   "sito": "https://www.ferrettigroup.com/en-us/Careers/Working-at-ferretti-group"
+  },
+  {
+   "nome": "Angelini",
+   "sito": "https://www.angeliniindustries.com/careers/"
+  },
+  {
+   "nome": "Sanofi Italia",
+   "sito": "https://jobs.sanofi.com/en/italy"
+  },
+  {
+   "nome": "Roche Italia",
+   "sito": "https://careers.roche.com/global/en"
+  },
+  {
+   "nome": "Novartis Italia",
+   "sito": "https://www.novartis.com/careers/career-search"
+  },
+  {
+   "nome": "Johnson & Johnson Italia",
+   "sito": "https://www.careers.jnj.com/en/"
+  },
+  {
+   "nome": "GSK Italia",
+   "sito": "https://jobs.gsk.com/gb/en"
+  },
+  {
+   "nome": "Pfizer Italia",
+   "sito": "https://www.pfizer.it/careers"
+  },
+  {
+   "nome": "GE HealthCare Italia",
+   "sito": "https://careers.gehealthcare.com/global/en"
+  },
+  {
+   "nome": "ABB Italia",
+   "sito": "https://www.abb.com/"
+  },
+  {
+   "nome": "MSD Italia",
+   "sito": "https://jobs.msd.com/italia"
+  },
+  {
+   "nome": "Novo Nordisk Italia",
+   "sito": "https://www.novonordisk.it/careers/job-agent.html"
+  },
+  {
+   "nome": "STMicroelectronics",
+   "sito": "https://www.st.com/"
+  },
+  {
+   "nome": "Philips Italia",
+   "sito": "https://www.philips.it/careers"
+  },
+  {
+   "nome": "Takeda Italia",
+   "sito": "https://www.takeda.com/careers/"
+  },
+  {
+   "nome": "IEO",
+   "sito": "https://www.ieo.it/it/PER-I-PAZIENTI/I-diritti-del-paziente/disposizioni-anticipate-di-trattamento-dat/"
+  },
+  {
+   "nome": "B. Braun Italia",
+   "sito": "https://www.bbraun.it/it/lavora-con-noi/opportunita-di-lavoro.html"
+  },
+  {
+   "nome": "Fresenius",
+   "sito": "https://www.fresenius.com/Careers"
+  },
+  {
+   "nome": "Centro Cardiologico Monzino",
+   "sito": "https://www.cardiologicomonzino.it/it/page/disposizioni-anticipate-di-trattamento-dat/594/"
+  },
+  {
+   "nome": "Synlab Italia",
+   "sito": "https://fa-eugp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/career-synlab/jobs?location=Italia"
+  },
+  {
+   "nome": "Lifebrain",
+   "sito": "https://www.lifebrain.it/"
+  },
+  {
+   "nome": "Policlinico Gemelli",
+   "sito": "https://www.policlinicogemelli.it/lavora-con-noi/"
+  },
+  {
+   "nome": "Granarolo",
+   "sito": "https://www.granarolo.it/careers"
+  },
+  {
+   "nome": "Lactalis Italia",
+   "sito": "https://www.lactalis.it/"
+  },
+  {
+   "nome": "Cerba HealthCare Italia",
+   "sito": "https://www.cerbahealthcare.it/career-page/"
+  },
+  {
+   "nome": "Galbani",
+   "sito": "https://www.galbani.it/corporate/vuoldirefiducia/galbani-vuol-dire-fiducia-da-135-anni/lavora-con-noi"
+  },
+  {
+   "nome": "Mondelez Italia",
+   "sito": "https://www.mondelezinternational.com/careers/jobs/"
+  },
+  {
+   "nome": "Armani",
+   "sito": "https://www.armani.com/"
+  },
+  {
+   "nome": "Davines",
+   "sito": "https://www.davines.com/careers"
+  },
+  {
+   "nome": "Birra Peroni",
+   "sito": "https://www.birraperoni.it/"
+  },
+  {
+   "nome": "Sanpellegrino",
+   "sito": "https://www.sanpellegrino-corporate.it/ricerca?Tags%5B0%5D=tags%3Atalento"
+  },
+  {
+   "nome": "Kiko",
+   "sito": "https://www.kikocosmetics.com/careers/"
+  },
+  {
+   "nome": "Fater",
+   "sito": "https://www.fater.it/"
+  },
+  {
+   "nome": "Intercos",
+   "sito": "https://jobs.intercos.com/"
+  },
+  {
+   "nome": "Fendi",
+   "sito": "https://careers.fendi.com/"
+  },
+  {
+   "nome": "Heineken Italia",
+   "sito": "https://heinekenitalia.it/lavora-con-noi/posizioni-aperte/"
+  },
+  {
+   "nome": "Safilo",
+   "sito": "https://www.safilogroup.com/careers"
+  },
+  {
+   "nome": "Brunello Cucinelli",
+   "sito": "https://www.brunellocucinelli.com/careers"
+  },
+  {
+   "nome": "Emerson Italia",
+   "sito": "https://www.emerson.com/en/corporate/careers"
+  },
+  {
+   "nome": "Conad",
+   "sito": "https://chisiamo.conad.it/lavora-con-noi"
+  },
+  {
+   "nome": "Coop Lombardia",
+   "sito": "https://www.e-coop.it/"
+  },
+  {
+   "nome": "Zegna",
+   "sito": "https://www.zegnagroup.com/it/new-careers/"
+  },
+  {
+   "nome": "Marcolin",
+   "sito": "https://www.marcolin.com/it/persone/lavora-con-noi/"
+  },
+  {
+   "nome": "Golden Goose",
+   "sito": "https://we.goldengoose.com/talent/work-with-us/"
+  },
+  {
+   "nome": "Nova Coop",
+   "sito": "https://www.novacoop.it/lavora-con-noi"
+  },
+  {
+   "nome": "Benetton",
+   "sito": "https://www.benettongroup.com/it/lavora-con-noi/"
+  },
+  {
+   "nome": "Unicoop Firenze",
+   "sito": "https://unicoop.arca24.careers/jobs.php"
+  },
+  {
+   "nome": "Eurospin",
+   "sito": "https://www.eurospin.com/careers/"
+  },
+  {
+   "nome": "Iper La grande i",
+   "sito": "https://www.iper.it/lavora-con-noi/"
+  },
+  {
+   "nome": "Pam Panorama",
+   "sito": "https://www.pampanorama.it/careers"
+  },
+  {
+   "nome": "Tigros",
+   "sito": "https://www.tigros.it/careers"
+  },
+  {
+   "nome": "Penny Italia",
+   "sito": "https://www.penny.it/lavora-con-noi"
+  },
+  {
+   "nome": "Coop Alleanza 3.0",
+   "sito": "https://www.coopalleanza3-0.it/chiedilo-a-coop/lavoraconnoi.html"
+  },
+  {
+   "nome": "Despar Aspiag",
+   "sito": "https://www.despar.it/it/lavora-con-noi/"
+  },
+  {
+   "nome": "Euronics",
+   "sito": "https://inrecruiting.intervieweb.it/euronics/it/career/"
+  },
+  {
+   "nome": "Primark",
+   "sito": "https://careers.primark.com/en"
+  },
+  {
+   "nome": "Coin",
+   "sito": "https://www.coin.it/it-it/lavora-con-noi/lavoraconnoi.html"
+  },
+  {
+   "nome": "Unieuro",
+   "sito": "https://www.unieuro.it/online/lavora-con-noi"
+  },
+  {
+   "nome": "H&M",
+   "sito": "https://career.hm.com/"
+  },
+  {
+   "nome": "Autogrill",
+   "sito": "https://www.avolta.com/"
+  },
+  {
+   "nome": "Feltrinelli",
+   "sito": "https://www.gruppofeltrinelli.it/lavora-con-noi/"
+  },
+  {
+   "nome": "Il Gigante",
+   "sito": "https://ilgigante.net/lavoraconnoi/"
+  },
+  {
+   "nome": "UPS Italia",
+   "sito": "https://www.jobs-ups.com/us/en"
+  },
+  {
+   "nome": "KFC Italia",
+   "sito": "https://www.kfc.it/careers"
+  },
+  {
+   "nome": "Starbucks Italia",
+   "sito": "https://www.starbucks.it/careers"
+  },
+  {
+   "nome": "Eataly",
+   "sito": "https://www.eataly.net/"
+  },
+  {
+   "nome": "Loro Piana",
+   "sito": "https://www.loropiana.com/"
+  },
+  {
+   "nome": "GLS Italy",
+   "sito": "https://www.gls-italy.com/"
+  },
+  {
+   "nome": "FedEx Italia",
+   "sito": "https://careers.fedex.com/it/"
+  },
+  {
+   "nome": "BRT",
+   "sito": "https://www.brt.it/it/chi-siamo/lavora-con-noi/"
+  },
+  {
+   "nome": "Italo",
+   "sito": "https://www.italotreno.com/careers"
+  },
+  {
+   "nome": "DSV",
+   "sito": "https://www.dsv.com/en/careers/job-openings"
+  },
+  {
+   "nome": "Kuehne+Nagel",
+   "sito": "https://jobs.kuehne-nagel.com/global/en"
+  },
+  {
+   "nome": "Trenord",
+   "sito": "https://www.trenord.it/lavora-con-noi/"
+  },
+  {
+   "nome": "Number1 Logistics",
+   "sito": "https://number1.it/lavora-con-noi/"
+  },
+  {
+   "nome": "Arcese",
+   "sito": "https://arcese.com/careers"
+  },
+  {
+   "nome": "SEA Aeroporti di Milano",
+   "sito": "https://www.seamilano.eu/careers"
+  },
+  {
+   "nome": "Fercam",
+   "sito": "https://www.fercam.com/it-int/lavora-con-noi/offerte-di-lavoro-365.html"
+  },
+  {
+   "nome": "Autostrade per l'Italia",
+   "sito": "https://www.autostrade.it/it/lavora-con-noi"
+  },
+  {
+   "nome": "Grimaldi",
+   "sito": "https://www.grimaldi.napoli.it/it/lavora-con-noi.html"
+  },
+  {
+   "nome": "Italferr",
+   "sito": "https://www.italferr.it/"
+  },
+  {
+   "nome": "Mundys",
+   "sito": "https://www.mundys.com/it/lavora-con-noi/jobs"
+  },
+  {
+   "nome": "Mercitalia",
+   "sito": "https://www.mercitalialogistics.it/"
+  },
+  {
+   "nome": "Aeroporto di Bologna",
+   "sito": "https://www.bologna-airport.it/la-societa/profilo-aziendale/le-persone-al-centro/lavora-con-noi-gruppo-adb/?idC=62367"
+  },
+  {
+   "nome": "Rizzani de Eccher",
+   "sito": "https://www.rizzanideeccher.com/"
+  },
+  {
+   "nome": "GTT Torino",
+   "sito": "https://www.gtt.to.it/careers"
+  },
+  {
+   "nome": "Generali Real Estate",
+   "sito": "https://www.generalirealestate.com/careers/"
+  },
+  {
+   "nome": "Contship Italia",
+   "sito": "https://contshipitalia.com/en/careers/"
+  },
+  {
+   "nome": "Proger",
+   "sito": "https://www.proger.it/"
+  },
+  {
+   "nome": "Pizzarotti",
+   "sito": "https://www.pizzarotti.it/persone/carriere/unisciti-a-noi/"
+  },
+  {
+   "nome": "Coima",
+   "sito": "https://coima.com/it/persone/lavora-con-noi/"
+  },
+  {
+   "nome": "Elior Italia",
+   "sito": "https://www.elior.it/"
+  },
+  {
+   "nome": "Gabetti",
+   "sito": "https://www.gabettigroup.com/people-gabetti/carriere/"
+  },
+  {
+   "nome": "Uniqlo",
+   "sito": "https://www.uniqlo.com/"
+  },
+  {
+   "nome": "Dussmann Service",
+   "sito": "https://it.dussmann.it/lavora-con-noi"
+  },
+  {
+   "nome": "ISS Italia",
+   "sito": "https://www.issitalia.it/"
+  },
+  {
+   "nome": "Rekeep",
+   "sito": "https://www.rekeep.com/careers/posizioni-aperte"
+  },
+  {
+   "nome": "Salcef",
+   "sito": "https://www.salcef.com/it/lavora-con-noi/"
+  },
+  {
+   "nome": "Sodexo Italia",
+   "sito": "https://www.sodexo.it/lavora-con-noi/entra-a-far-parte-di-sodexo"
+  },
+  {
+   "nome": "Marriott Italia",
+   "sito": "https://careers.marriott.com/it/"
+  },
+  {
+   "nome": "Coopservice",
+   "sito": "https://www.coopservice.it/tutte-le-posizioni-aperte"
+  },
+  {
+   "nome": "Compass Group Italia",
+   "sito": "https://compass-group.it/careers"
+  },
+  {
+   "nome": "Alpitour",
+   "sito": "https://www.alpitourworld.com/career"
+  },
+  {
+   "nome": "Hilton Italia",
+   "sito": "https://jobs.hilton.com/"
+  },
+  {
+   "nome": "Club Med",
+   "sito": "https://www.clubmedjobs.com/en/exclusive-collection-jobs"
+  },
+  {
+   "nome": "Starhotels",
+   "sito": "https://www.starhotels.com/it/i-nostri-hotel/cristallo-palace-bergamo/posizione.html"
+  },
+  {
+   "nome": "Pluxee Italia",
+   "sito": "https://www.pluxee.it/careers"
+  },
+  {
+   "nome": "Camst",
+   "sito": "https://www.camst.it/"
+  },
+  {
+   "nome": "Serenissima Ristorazione",
+   "sito": "https://www.serenissimaristorazione.it/"
+  },
+  {
+   "nome": "Tecnocasa",
+   "sito": "https://www.tecnocasa.it/annunci+commerciali.html"
+  },
+  {
+   "nome": "Costa Crociere",
+   "sito": "https://www.costacrociere.it/"
+  },
+  {
+   "nome": "Walters People",
+   "sito": "https://www.walterspeople.it/"
+  },
+  {
+   "nome": "Spring Professional",
+   "sito": "https://www.springprofessional.it/"
+  },
+  {
+   "nome": "Adecco",
+   "sito": "https://www.adecco.com/it-it/cvmaker/recommended-jobs"
+  },
+  {
+   "nome": "Antal",
+   "sito": "https://www.antal.it/careers"
+  },
+  {
+   "nome": "Robert Half",
+   "sito": "https://www.roberthalf.com/us/en/jobs"
+  },
+  {
+   "nome": "Wyser",
+   "sito": "https://www.wyser.it/"
+  },
+  {
+   "nome": "Experis",
+   "sito": "https://www.experis.it/careers"
+  },
+  {
+   "nome": "Badenoch + Clark",
+   "sito": "https://www.badenochandclark.com/careers"
+  },
+  {
+   "nome": "Talent Garden Recruiting",
+   "sito": "https://www.talentgarden.org/"
+  },
+  {
+   "nome": "Page Personnel",
+   "sito": "https://www.michaelpage.it/carriera-in-michael-page"
+  },
+  {
+   "nome": "Randstad Professionals",
+   "sito": "https://www.randstad.it/offerte-lavoro/q-recruiting-day/"
+  },
+  {
+   "nome": "Page Executive",
+   "sito": "https://www.pageexecutive.com/job-search"
+  },
+  {
+   "nome": "Key2People",
+   "sito": "https://key2people.com/intermedia/recruiting-process-outsourcing/"
+  },
+  {
+   "nome": "Michael Page",
+   "sito": "https://www.michaelpage.it/mypage/saved-jobs"
+  }
+ ]
+}

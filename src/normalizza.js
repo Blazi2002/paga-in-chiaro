@@ -72,8 +72,20 @@ export function normalizza(grezzo) {
   const a = analizza(`${g.titolo}\n${testo}`);
   let ral = null;
   let dove = null;
+  let daGuardare = null;
   if (g.retribuzione) {
-    ral = { ...g.retribuzione, tipo: 'lordo', dichiarata: 'campo dell’annuncio' };
+    const { origine, ...r } = g.retribuzione;
+    ral = { ...r, tipo: 'lordo', dichiarata: 'campo dell’annuncio' };
+    // dati strutturati JobPosting e testo dell'annuncio in disaccordo: vince il testo, la scheda va guardata a mano
+    if (origine === 'jsonld' && a.cifra && a.cifra.tipo !== 'netto') {
+      const campo = annuo(r.da ?? r.a, r.periodo, 13);
+      const scritto = annuo(a.cifra.da ?? a.cifra.a, a.cifra.periodo, a.cifra.mensilita || 13);
+      if (campo && scritto && Math.abs(campo - scritto) / Math.max(campo, scritto) > 0.15) {
+        ral = { da: a.cifra.da, a: a.cifra.a, periodo: a.cifra.periodo, tipo: a.cifra.tipo, mensilita: a.cifra.mensilita, dichiarata: 'testo dell’annuncio' };
+        dove = estratto(`${g.titolo}\n${testo}`, a.cifra.start, a.cifra.end);
+        daGuardare = 'dati strutturati e testo diversi';
+      }
+    }
   } else if (a.cifra && a.cifra.tipo !== 'netto') {
     ral = { da: a.cifra.da, a: a.cifra.a, periodo: a.cifra.periodo, tipo: a.cifra.tipo, mensilita: a.cifra.mensilita, dichiarata: 'testo dell’annuncio' };
     dove = estratto(`${g.titolo}\n${testo}`, a.cifra.start, a.cifra.end);
@@ -106,6 +118,7 @@ export function normalizza(grezzo) {
       azienda: (g.azienda || '').trim() || 'Azienda non indicata',
       // agenzia per il lavoro che pubblica l'annuncio (null = annuncio dell'azienda) e azienda cliente, se dichiarata
       tramite: agenziaDi(g),
+      ...(daGuardare ? { daGuardare } : {}),
       cliente: agenziaDi(g) ? clienteDichiarato(testo, g.titolo, agenziaDi(g)) : null,
       citta: posto?.comune ?? null,
       provincia: posto?.sigla ?? null,

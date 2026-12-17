@@ -407,8 +407,15 @@ function luogoJsonLd(jp) {
 function salarioJsonLd(jp) {
   const b = jp.baseSalary;
   if (!b) return null;
-  const v = b.value || {};
-  return retribuzione(v.minValue ?? v.value, v.maxValue ?? v.value, periodoDa(v.unitText || b.unitText || 'YEAR'), b.currency);
+  const v = typeof b.value === 'object' && b.value ? b.value : { value: b.value };
+  const r = retribuzione(v.minValue ?? v.value, v.maxValue ?? v.value, periodoDa(v.unitText || b.unitText || 'YEAR'), b.currency || v.currency);
+  return r && { ...r, origine: 'jsonld' };
+}
+// Annunci "da remoto" nei dati strutturati: jobLocationType TELECOMMUTE + paesi ammessi
+function remotoJsonLd(jp) {
+  if (!/telecommute/i.test(String(jp.jobLocationType || ''))) return null;
+  const paesi = [jp.applicantLocationRequirements].flat().filter(Boolean).map((x) => (typeof x === 'string' ? x : x.name || x.address?.addressCountry || '')).filter(Boolean);
+  return `Remote${paesi.length ? ' | ' + paesi.join(' | ') : ''}`;
 }
 const unici = (xs) => [...new Set(xs)];
 
@@ -742,7 +749,8 @@ export function daPaginaAnnuncio(html, url, az) {
   if (jp) {
     return {
       fonte, idEsterno: url, titolo: htmlInTesto(jp.title), azienda: az.nome,
-      luogo: luogoJsonLd(jp) || luogoDaRegex(html, az) || az.luogoPredefinito || (az.paese === 'estero' ? '' : 'Italia'), testo: htmlInTesto(jp.description), url,
+      luogo: [remotoJsonLd(jp), luogoJsonLd(jp)].filter(Boolean).join(' | ') || luogoDaRegex(html, az) || az.luogoPredefinito || (az.paese === 'estero' ? '' : 'Italia'), testo: htmlInTesto(jp.description), url,
+      ...(remotoJsonLd(jp) ? { remoto: true } : {}),
       pubblicato: jp.datePosted, scade: isoOppure(jp.validThrough), retribuzione: salarioJsonLd(jp),
     };
   }

@@ -18,6 +18,7 @@ export function controlla(annunci, prec = []) {
     if (da < 10000 && !a.partTime && !STAGE.test(a.titolo)) sospetti.push(voce(a, 'sotto 10K annui, non part-time né stage'));
     if (a.ral.da && a.ral.a && a.ral.a / a.ral.da > 2.5) sospetti.push(voce(a, 'fascia molto ampia'));
     if (a.ral.periodo === 'ora' && Math.max(a.ral.da || 0, a.ral.a || 0) > 35) sospetti.push(voce(a, 'oltre 35 € l’ora'));
+    if (a.daGuardare) sospetti.push(voce(a, a.daGuardare));
   }
   const conta = (l) => l.reduce((m, a) => ((m[a.azienda] = (m[a.azienda] || 0) + 1), m), {});
   const oggi = conta(annunci);
