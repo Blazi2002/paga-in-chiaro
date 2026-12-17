@@ -296,3 +296,10 @@ test('fascia in dollari prima di quella in euro: "USD 90-105k … EUR 55-65k for
   const r = analizza('A compensation range for this position is USD 90-105k per year for US-based employees, EUR 55-65k for those based in Europe, GBP 55-65k for those in the UK.');
   assert.notEqual(r.cifra?.da, 90000);
 });
+
+test("migliaia con l'apostrofo: \"RAL EUR 35'000-45'000\"", () => {
+  const r = analizza("Per questa posizione, offriamo: - RAL EUR 35'000-45'000. - Contratto a tempo indeterminato (CCNL Commercio/Terziario)");
+  assert.equal(r.cifra.da, 35000);
+  assert.equal(r.cifra.a, 45000);
+  assert.equal(r.cifra.periodo, 'anno');
+});
