@@ -1,0 +1,15 @@
+{ "nota": "Leva 4: prova di lettura delle agenzie specializzate (solo censimento, non accese)", "fonti": [
+ { "nome": "Michael Page", "sito": "https://www.michaelpage.it/", "fonte": "agenzia" },
+ { "nome": "Page Personnel", "sito": "https://www.pagepersonnel.it/", "fonte": "agenzia" },
+ { "nome": "Page Executive", "sito": "https://www.pageexecutive.com/", "fonte": "agenzia" },
+ { "nome": "Walters People", "sito": "https://www.walterspeople.it/", "fonte": "agenzia" },
+ { "nome": "Spring Professional", "sito": "https://www.springprofessional.it/", "fonte": "agenzia" },
+ { "nome": "Experis", "sito": "https://www.experis.it/", "fonte": "agenzia" },
+ { "nome": "Adecco", "sito": "https://www.adecco.it/", "fonte": "agenzia" },
+ { "nome": "Badenoch + Clark", "sito": "https://www.badenochandclark.com/", "fonte": "agenzia" },
+ { "nome": "Robert Half", "sito": "https://www.roberthalf.com/", "fonte": "agenzia" },
+ { "nome": "Antal", "sito": "https://antal.it/", "fonte": "agenzia" },
+ { "nome": "Wyser", "sito": "https://www.wyser.it/", "fonte": "agenzia" },
+ { "nome": "Talent Garden Recruiting", "sito": "https://talentgarden.org/", "fonte": "agenzia" },
+ { "nome": "Key2People", "sito": "https://www.key2people.com/", "fonte": "agenzia" }
+] }
