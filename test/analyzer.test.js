@@ -244,3 +244,8 @@ test('leva 1: formati recuperati dagli annunci scartati', () => {
   assert.equal(c('Consulente commerciale, rimborso spese di 300 € mensili per trasferte'), null);
   assert.equal(c('Buoni pasto: ticket restaurant da 8 € al giorno'), null);
 });
+
+test('"compreso tra i 40 e i 50K" è una fascia 40-50K', () => {
+  const x = analizza("Inquadramento e retribuzione commisurati all'esperienza maturata. compreso tra i 40 e i 50K Annuncio valido").cifra;
+  assert.deepEqual([x.da, x.a], [40000, 50000]);
+});

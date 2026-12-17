@@ -59,3 +59,8 @@ test('classificazione sul ruolo, non sull\'azienda (verifica di 100 annunci)', (
   ];
   for (const [t, x, atteso] of casi) assert.equal(trovaSettore(t, x), atteso, t);
 });
+
+test('sigle IT/AI contano solo nel titolo', () => {
+  assert.notEqual(trovaSettore('Style Specialist (Stage curriculare)', 'OVS cerca una persona per lo stile. Strumenti AI e IT a disposizione.'), 'Tech e IT');
+  assert.equal(trovaSettore('IT Support Specialist', ''), 'Tech e IT');
+});

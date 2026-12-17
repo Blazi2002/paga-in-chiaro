@@ -13,7 +13,7 @@ export const SETTORI = [
   ['Logistica e magazzino', /inventory control|\bicqa\b|fulfil?l?ment (?:center|centre)|centro di distribuzione/i],
   ['Vendite e business', /\bsales\b|commercial|account (?:manager|executive|specialist)|business develop|\bagente\b|agenti\b|key account|venditor|area manager|promoter|telemarketing|teleselling|pre-?sales|inside sales|consulente (?:alla |di |delle )?vendit|consulente commerciale|tecnico commerciale|export manager|pharmaceutical representative|informatore scientifico|business partner commerciale/i],
   // sigle in maiuscolo (IT, AI, QA…): valgono solo se il titolo non è tutto maiuscolo, altrimenti "ADDETTO AI REPARTI" diventa informatica
-  ['Tech e IT', /\b(?:IT|AI|ICT|QA|SRE|ML|LLM)\b/, { soloMisto: true }],
+  ['Tech e IT', /\b(?:IT|AI|ICT|QA|SRE|ML|LLM)\b/, { soloMisto: true, soloTitolo: true }],
   ['Tech e IT', /\bdeveloper|software develop|development engineer|web develop|app develop|sviluppat|software|programmat|devops|\bdata (?:scientist|engineer|analyst|architect|governance|platform)|\bdati\b|big data|cloud|cyber|security (?:analyst|engineer|specialist|architect|consultant)|offensive security|penetration|va\/pt|dynamics 365|servicenow|\bodoo\b|windchill|\bplm\b|softwarista|\bplc\b|sistemist|\bict\b|frontend|front[- ]end|backend|back[- ]end|full[- ]?stack|tester|test automation|machine learning|\bllm|intelligenza artificiale|android|\bios\b|\bjava\b|python|\.net\b|\bsap\b|salesforce|network|\berp\b|database|\bdba\b|help ?desk|service desk|tecnico informatico|informatic|web (?:developer|master)|it support|solution architect|enterprise architect|scrum|product owner|business analyst|crm|power bi|business intelligence|technical support|tableau|digital transformation|automation engineer|rpa\b|blockchain|gaming|game designer/i],
   ['Logistica e magazzino', /magazzin|carrellist|retrattilist|disponente|ufficio traffico|pesa\b|supplier fulfillment|mulettist|picking|picker|logistic|supply chain|spedizion|autist|driver|corrier|facchin|acquist|buyer|procurement|approvvigion|\bplanner|pianificazion|trasport|doganal|warehouse|demand planning|fleet|consegne|rider\b|scaricator|carico e scarico|scarico merci|piazzalist|movimentazion|distribuzion|movimentazione merci|addett[oa] merci|rifornimento|addett[oa] (?:al )?carico/i],
   ['Ingegneria e R&D', /ingegner|engineer|progettist|progettazion|ufficio tecnico|r&d|ricerca e sviluppo|research|mechanical designer|designer (?:meccanic|elettric|industrial)|\bbim\b|\bqc\b|agronom|quality|qualit[aà]|collaudat|\bcad\b|disegnator|validation|validazione|\bhse\b|\bsafety\b|sicurezza sul lavoro|\brspp\b|chimic|laborator|scientist|regulatory|clinical|ricercator|biolog|biotecnolog|farmaceutic|tecnologo|metrolog|industrializzazion|process improvement|\blean\b|\bqhse\b|\baspp\b/i],
@@ -37,9 +37,11 @@ const IN_NEGOZIO = /punto vendita|negozio|\bstore\b|in-?store|reparto|clienti in
 
 export function trovaSettore(titolo = '', testo = '') {
   const inizio = String(testo || '').slice(0, 500);
-  for (const pezzo of [pulisciTitolo(String(titolo || '')), inizio]) {
+  for (const [n, pezzo] of [pulisciTitolo(String(titolo || '')), inizio].entries()) {
     for (const [nome, re, opz] of SETTORI) {
       if (opz?.soloMisto && tuttoMaiuscolo(pezzo)) continue;
+      // le sigle (IT, AI…) contano solo nel titolo: nel testo "IT" è spesso un'altra cosa
+      if (opz?.soloTitolo && n > 0) continue;
       if (re.test(pezzo)) {
         // "Venditore" che lavora in negozio: è vendita al pubblico, non commerciale B2B
         if (nome === 'Vendite e business' && /venditor|venditric/i.test(pezzo) && !/agente|b2b|aziende|key account|area/i.test(pezzo) && IN_NEGOZIO.test(`${pezzo} ${inizio}`)) return 'Negozi e supermercati';

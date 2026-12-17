@@ -42,7 +42,7 @@ function trovaToken(testo) {
     const a = out[i];
     const b = out[i + 1];
     const gap = testo.slice(a.end, b.start);
-    if (!a.k && a.valore < 1000 && /^\s*(?:-|–|—|\/|a|e)\s*$/i.test(gap)) {
+    if (!a.k && a.valore < 1000 && /^\s*(?:-|–|—|\/|a|e|e i|e gli|ai|agli|to|and)\s*$/i.test(gap)) {
       const comeMigliaia = a.valore * 1000;
       if (b.k || (b.valore >= 1000 && comeMigliaia <= b.valore && comeMigliaia >= b.valore * 0.3)) {
         a.valore = comeMigliaia;
