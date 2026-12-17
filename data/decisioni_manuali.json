@@ -112,6 +112,13 @@
    "azione": "spenta",
    "stato": "vietata_tos",
    "motivo": "decisione di Christian: l'aviso legal del sito carriere vieta l'uso con fini commerciali ('Se prohíbe expresamente su utilización con fines comerciales o para su distribución'). Da contattare dopo il lancio"
+  },
+  {
+   "azienda": "dandy",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "condizioni d'uso di meetdandy.com (terms-of-use, punto 2 Site Rules): vietato 'copying, distributing, or disclosing any part of the Site in any medium, including without limitation by any automated or non-automated scraping; using any automated system…'"
   }
  ]
 }
