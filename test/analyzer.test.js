@@ -276,3 +276,18 @@ test('cifra dichiarata per un altro paese: non è la RAL italiana', () => {
   const ok = analizza('Software Engineer a Milano. Starting salary in Italy: € 45 000 gross per year.');
   assert.equal(ok.cifra.da, 45000);
 });
+
+test('OTE (fisso + variabile a obiettivo) non è la RAL: si prende il fisso, o niente', () => {
+  const bari = analizza('Cosa offriamo: - Contratto CCNL del Commercio - Retribuzione fissa: €24.500 - 🎯OTE: €40.000 - €60.000 - Contributo carburante');
+  assert.equal(bari.cifra.da, 24500);
+  assert.equal(bari.cifra.a, 24500);
+  const soloOte = analizza('Competitive compensation package, with an indicative OTE (on target earning) of €80,000–€100,000, depending on experience.');
+  assert.equal(soloOte.cifra, null);
+  const ote2 = analizza('Fascia di retribuzione annua: fisso 35K+ commissioni (OTE 50K - 70K uncapped).');
+  assert.equal(ote2.cifra.da, 35000);
+});
+
+test('i numeri dentro un indirizzo web non sono cifre ("…/rs/503-FAP-074/…")', () => {
+  const r = analizza('You can learn more here https://go.chainalysis.com/rs/503-FAP-074/images/Interview%20Accommodations%20Request.pdf. We can’t wait to meet you.');
+  assert.equal(r.cifra, null);
+});

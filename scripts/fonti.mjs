@@ -82,7 +82,9 @@ export async function lever(az) {
 export async function ashby(az) {
   const dati = await getJson(`https://api.ashbyhq.com/posting-api/job-board/${az.slug}?includeCompensation=true`);
   return (dati.jobs || []).filter((j) => j.isListed !== false).map((j) => {
-    const c = (j.compensation?.summaryComponents || []).find((x) => x.compensationType === 'Salary');
+    // "€96.6K – €150K • OTE 50/50": la cifra è fisso + variabile a obiettivo, non la RAL
+    const ote = /\bOTE\b|on[- ]target/i.test(j.compensation?.compensationTierSummary || '');
+    const c = ote ? null : (j.compensation?.summaryComponents || []).find((x) => x.compensationType === 'Salary');
     const indirizzo = j.address?.postalAddress || {};
     return {
       fonte: 'ashby',
