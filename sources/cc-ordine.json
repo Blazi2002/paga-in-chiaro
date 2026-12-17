@@ -724,14 +724,6 @@
    "ral": 1
   },
   {
-   "nome": "Hydrite",
-   "ats": "greenhouse",
-   "slug": "hydritechemicalco",
-   "sito": "",
-   "qualificati": 3,
-   "ral": 3
-  },
-  {
    "nome": "SentinelOne",
    "ats": "greenhouse",
    "slug": "sentinellabs",
@@ -769,14 +761,6 @@
    "slug": "nearform",
    "sito": "",
    "qualificati": 2,
-   "ral": 2
-  },
-  {
-   "nome": "Curaleaf ",
-   "ats": "greenhouse",
-   "slug": "curaleaf",
-   "sito": "",
-   "qualificati": 1,
    "ral": 2
   },
   {
@@ -874,14 +858,6 @@
    "sito": "",
    "qualificati": 0,
    "ral": 2
-  },
-  {
-   "nome": "Veterinary Practice Partners",
-   "ats": "greenhouse",
-   "slug": "veterinarypracticepartners",
-   "sito": "",
-   "qualificati": 0,
-   "ral": 1
   },
   {
    "nome": "Fever",
