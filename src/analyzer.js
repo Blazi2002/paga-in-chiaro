@@ -88,7 +88,7 @@ function raggruppa(token, testo) {
     const b = token[i + 1];
     if (b) {
       const gap = testo.slice(a.end, b.start);
-      if (gap.length <= 16 && /^\s*(?:€|euro)?\s*(?:-|–|—|\/|a|e|ed|fino a|fino ad|e i|e gli|ai|agli|to|and)\s*(?:€|euro)?\s*$/i.test(gap)) {
+      if (gap.length <= 18 && /^\s*(?:€|euro|eur)?\s*(?:-|–|—|\/|a|e|ed|fino a|fino ad|e i|e gli|ai|agli|to|and)\s*(?:€|euro|eur)?\s*$/i.test(gap)) {
         gruppi.push({ start: a.start, end: b.end, valori: [a.valore, b.valore] });
         i++;
         continue;

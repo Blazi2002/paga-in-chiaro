@@ -212,3 +212,8 @@ test('verifica Tetra Pak e Brembo: refuso nei decimali e bonus non scambiato per
   const c = analizza('RAL a partire da € 27.768,52 (minimo previsto dal CCNL). Premio di risultato fino a 3.000 €');
   assert.equal(Math.round(c.cifra.da), 27769);
 });
+
+test('fascia scritta con EUR davanti a entrambe le cifre (BCG)', () => {
+  const t = analizza('The base salary range for this role is EUR 84.000,00 - EUR 90.000,00. Employees may');
+  assert.deepEqual([t.cifra.da, t.cifra.a], [84000, 90000]);
+});
