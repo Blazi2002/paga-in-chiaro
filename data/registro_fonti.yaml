@@ -37836,7 +37836,8 @@
   tos_url: "https://www.capco.com/Terms-of-use"
   tos_esito: "da_decidere"
   tos_estratto: "\"Any reproduction, modification, or other use is expressly prohibited\"; visualizzazione, download e stampa consentiti solo per \"your personal, non-commercial home use\""
-  stato: "da_fare"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-17 | spenta | decisione di Christian (17/12 sera): condizioni d'uso di capco.com (https://www.capco.com/Terms-of-use): 'Any reproduction, modification, or other use is expressly prohibited'; visualizzazione, download e stampa solo per 'your personal, non-commercial home use'. Da contattare dopo il lancio"
   annunci_italia: 8
   note: "DUBBIO (17/12): proposta di Claude: spegnere (uso non commerciale e divieto di ogni altro uso, come TSG). Annunci con RAL: 7."
   tipo_fonte: "azienda"
