@@ -525,8 +525,6 @@
    "nome": "Avio Aero",
    "fonte": "phenom",
    "sitemaps": [
-    "https://careers.geaerospace.com/ca/fr/sitemap.xml",
-    "https://careers.geaerospace.com/cz/cz/sitemap.xml",
     "https://careers.geaerospace.com/global/en/sitemap1.xml",
     "https://careers.geaerospace.com/global/en/sitemap2.xml"
    ],
@@ -537,9 +535,6 @@
    "nome": "Cisco",
    "fonte": "phenom",
    "sitemaps": [
-    "https://careers.cisco.com/ca/fr/sitemap1.xml",
-    "https://careers.cisco.com/ca/fr/sitemap2.xml",
-    "https://careers.cisco.com/ca/fr/sitemap3.xml",
     "https://careers.cisco.com/global/en/sitemap1.xml",
     "https://careers.cisco.com/global/en/sitemap2.xml",
     "https://careers.cisco.com/global/en/sitemap3.xml"
