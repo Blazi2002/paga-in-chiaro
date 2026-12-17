@@ -158,3 +158,10 @@ test('gruppo ENAV escluso ovunque', () => {
   assert.equal(normalizza({ fonte: 'agenzia', idEsterno: 'e', titolo: 'Tecnico', azienda: 'Randstad', url: 'u', luogo: 'Roma', testo: 'Per Techno Sky ricerchiamo tecnico. RAL 30.000 €' }).scarto, 'azienda esclusa');
   assert.equal(normalizza({ fonte: 'inrecruiting', idEsterno: 'e2', titolo: 'Controllore', azienda: 'ENAV', url: 'u', luogo: 'Roma', testo: 'RAL 40.000 €' }).scarto, 'azienda esclusa');
 });
+
+test('controlli notturni: fonti bloccate e crollate', async () => {
+  const { controllaFonti } = await import('../scripts/controlli.mjs');
+  const r = controllaFonti([{ nome: 'A', letti: 5 }, { nome: 'B', letti: 0, bloccata: 'x.it: HTTP 429' }, { nome: 'C', letti: 30 }], [{ nome: 'A', letti: 40 }, { nome: 'B', letti: 50 }, { nome: 'C', letti: 31 }]);
+  assert.deepEqual(r.crollate.map((f) => f.nome), ['A', 'B']);
+  assert.deepEqual(r.bloccate, [{ nome: 'B', motivo: 'x.it: HTTP 429' }]);
+});

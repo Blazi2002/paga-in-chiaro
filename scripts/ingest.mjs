@@ -9,7 +9,8 @@ import { LETTORI, adzuna, workableBacheca, linkAperto, jooble } from './fonti.mj
 import { scriviDatiSito } from './dati-sito.mjs';
 import { scriviControlli } from './controlli.mjs';
 import { normalizza } from '../src/normalizza.js';
-import { contesto } from './rete.mjs';
+import { contesto, ROBOTS } from './rete.mjs';
+import { createHash } from 'node:crypto';
 import { applicaTetto } from './tetto.mjs';
 import { caricaRegistro, salvaRegistro, voceRegistro } from './registro.mjs';
 
@@ -232,7 +233,22 @@ writeFileSync(fileStorico, JSON.stringify(storico) + '\n');
 const compatto = (o) => JSON.stringify(o, (k, v) => (v === null || v === false ? undefined : v));
 writeFileSync(join(root, 'data/jobs.json'), `{"aggiornato":${JSON.stringify(oggi)},"esempio":false,"totaleSenzaTetto":${totaleSenzaTetto},"annunci":[\n${annunci.map(compatto).join(',\n')}\n]}\n`);
 scriviDatiSito({ aggiornato: oggi, esempio: false, annunci });
-scriviControlli(annunci, prec?.esempio ? [] : prec?.annunci || []);
+// robots.txt: impronta di ogni dominio letto stanotte, per accorgersi se cambia da una notte all'altra
+const fileImpronte = join(root, 'data/robots-impronte.json');
+const impronteIeri = existsSync(fileImpronte) ? JSON.parse(readFileSync(fileImpronte, 'utf8')) : {};
+const impronte = { ...impronteIeri };
+const robotsCambiati = [];
+for (const [host, promessa] of ROBOTS) {
+  const r = await promessa;
+  if (r.stato !== 200) continue;
+  const h = createHash('sha1').update(r.testo).digest('hex').slice(0, 12);
+  if (impronteIeri[host] && impronteIeri[host].h !== h) robotsCambiati.push(host);
+  impronte[host] = { h, visto: oggi };
+}
+writeFileSync(fileImpronte, JSON.stringify(impronte, null, 1) + '\n');
+const fileStats = join(root, 'data/stats.json');
+const fontiPrec = existsSync(fileStats) ? JSON.parse(readFileSync(fileStats, 'utf8')).fonti || [] : [];
+scriviControlli(annunci, prec?.esempio ? [] : prec?.annunci || [], { fonti: perFonte, fontiPrec, quote, robotsCambiati });
 writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
   aggiornato: oggi,
   letti: grezzi.length,
@@ -244,6 +260,7 @@ writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
   quotePercento: Object.fromEntries(Object.entries(quote).map(([k, v]) => [k, Math.round((v / annunci.length) * 1000) / 10])),
   tettoAgenzie: tetto,
   fontiCambiate: cambiateStanotte,
+  robotsCambiati,
   vecchi: annunci.filter((a) => a.vecchio).length,
   scarti,
   fonti: perFonte,

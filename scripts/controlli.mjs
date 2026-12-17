@@ -30,8 +30,22 @@ export function controlla(annunci, prec = []) {
   return { totale: annunci.length, sospetti, cali, senzaCitta, settoreAltro: altro };
 }
 
-export function scriviControlli(annunci, prec) {
+// Fonti: bloccate stanotte, crollate rispetto alla notte prima (letti sotto la metà, almeno 20 il giorno prima)
+export function controllaFonti(fonti = [], fontiPrec = []) {
+  const ieri = new Map(fontiPrec.map((f) => [f.nome, f.letti || 0]));
+  return {
+    bloccate: fonti.filter((f) => f.bloccata).map((f) => ({ nome: f.nome, motivo: f.bloccata })),
+    robotsVieta: fonti.filter((f) => f.robots).map((f) => ({ nome: f.nome, percorso: f.robots })),
+    crollate: fonti.filter((f) => (ieri.get(f.nome) || 0) >= 20 && (f.letti || 0) < ieri.get(f.nome) * 0.5).map((f) => ({ nome: f.nome, ieri: ieri.get(f.nome), oggi: f.letti || 0, errore: f.errore || null })),
+    saltate: fonti.filter((f) => f.saltata).map((f) => ({ nome: f.nome, stato: f.saltata })),
+  };
+}
+
+export function scriviControlli(annunci, prec, extra = {}) {
   const r = controlla(annunci, prec);
+  r.fonti = controllaFonti(extra.fonti, extra.fontiPrec);
+  r.quote = extra.quote || null;
+  r.robotsCambiati = extra.robotsCambiati || [];
   writeFileSync(join(root, 'data/controlli.json'), JSON.stringify(r, null, 1) + '\n');
   const perMotivo = r.sospetti.reduce((m, s) => ((m[s.motivo] = (m[s.motivo] || 0) + 1), m), {});
   const testo = [
@@ -44,8 +58,21 @@ export function scriviControlli(annunci, prec) {
     '',
     `### Aziende che calano di colpo (${r.cali.length})`,
     ...r.cali.map((c) => `- ${c.azienda}: da ${c.ieri} a ${c.oggi}`),
+    '',
+    `### Fonti bloccate stanotte (${r.fonti.bloccate.length}): passate da sole a "bloccata" nel registro`,
+    ...r.fonti.bloccate.map((f) => `- ${f.nome}: ${f.motivo}`),
+    ...(r.fonti.robotsVieta.length ? ['', `### robots.txt vieta un percorso letto (${r.fonti.robotsVieta.length})`, ...r.fonti.robotsVieta.map((f) => `- ${f.nome}: ${f.percorso}`)] : []),
+    '',
+    `### Fonti crollate rispetto a ieri (${r.fonti.crollate.length})`,
+    ...r.fonti.crollate.map((f) => `- ${f.nome}: da ${f.ieri} a ${f.oggi}${f.errore ? ` (${f.errore})` : ''}`),
+    '',
+    `### Da dove vengono gli annunci`,
+    ...(r.quote ? Object.entries(r.quote).map(([k, v]) => `- ${k}: ${v} (${Math.round((v / Math.max(1, r.totale)) * 1000) / 10}%)`) : ['- non calcolato']),
+    '',
+    `### robots.txt cambiati da ieri (${r.robotsCambiati.length})`,
+    ...r.robotsCambiati.map((h) => `- ${h}`),
   ].join('\n');
-  console.log(`\nControlli: ${r.sospetti.length} cifre da guardare, ${r.cali.length} aziende in calo forte.`);
+  console.log(`\nControlli: ${r.sospetti.length} cifre da guardare, ${r.cali.length} aziende in calo forte, ${r.fonti.bloccate.length} fonti bloccate, ${r.fonti.crollate.length} fonti crollate, ${r.robotsCambiati.length} robots.txt cambiati.`);
   if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, testo + '\n');
   return r;
 }
