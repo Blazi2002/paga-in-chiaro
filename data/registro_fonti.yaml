@@ -2768,14 +2768,14 @@
   endpoint: "https://careers.indragroup.com/sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
-  tos_esito: "silente"
-  tos_estratto: ""
+  tos_url: "https://careers.indragroup.com/content/Aviso-legal_ES/?locale=es_ES"
+  tos_esito: "da_decidere"
+  tos_estratto: "\"Se prohíbe expresamente su utilización con fines comerciales o para su distribución\" (aviso legal del sito carriere)."
   stato: "da_fare"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: sitemap 1 su 3. Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
+  note: "DUBBIO (2026-12-17): clausola sulla riproduzione o sull'uso dei contenuti, senza un divieto esplicito di lettura automatica. Decide Christian."
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Facile.it"
@@ -4193,11 +4193,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
+  stato: "portale_non_trovato"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: sitemap 3 su 23. Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
+  note: "Scartata il 2026-12-17: le \"offerte\" del sitemap sono tariffe luce e gas, non annunci di lavoro."
   tipo_fonte: "azienda"
   categoria: "Energia e utility"
 - azienda: "Groupama Italia"
@@ -4607,11 +4607,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
+  stato: "portale_non_trovato"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: sitemap 1 su 9. Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
+  note: "Scartata il 2026-12-17: il link porta alla pagina generica \"posizioni aperte\"."
   tipo_fonte: "azienda"
   categoria: "Energia e utility"
 - azienda: "Iveco"
@@ -6148,18 +6148,18 @@
   gruppo: ""
   settore: "Sanità e assistenza"
   sito_carriere: "https://www.cardiologicomonzino.it/it/page/disposizioni-anticipate-di-trattamento-dat/594/"
-  ats: ""
+  ats: "sitemap"
   endpoint: ""
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
-  tos_esito: "silente"
-  tos_estratto: ""
-  stato: "da_fare"
+  tos_url: "https://www.cardiologicomonzino.it/it/"
+  tos_esito: "consentito"
+  tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo Privacy Policy, Policy Cookies, Privacy 5x1000). Gli annunci si leggono dal canale pubblico dell'ATS."
+  stato: "collegata"
   annunci_italia: 0
   tasso_ral: 0
-  verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: sitemap 6 su 6. Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso."
   tipo_fonte: "azienda"
   categoria: "Farmaceutica, sanità e biomedicale"
 - azienda: "Synlab Italia"
@@ -7286,14 +7286,14 @@
   endpoint: ""
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://www.primark.com/en-gb/terms-of-use"
-  tos_esito: "silente"
-  tos_estratto: ""
+  tos_url: "https://www.primark.com/en/terms-of-use"
+  tos_esito: "da_decidere"
+  tos_estratto: "\"You must not modify, amend, distribute or copy (including making digital copies of) any materials\"; \"You must not use or access any part of the materials on our Site for commercial purposes\". Linkate dal sito carriere."
   stato: "da_fare"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: sitemap JobPosting 39 su 40, 10/10. Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
+  note: "DUBBIO (2026-12-17): clausola sulla riproduzione o sull'uso dei contenuti, senza un divieto esplicito di lettura automatica. Decide Christian."
   tipo_fonte: "azienda"
   categoria: "Retail e grande distribuzione"
 - azienda: "Coin"
@@ -12301,14 +12301,14 @@
   endpoint: "https://careers.agilelab.it/jobs.rss"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://support.teamtailor.com/"
-  tos_esito: "silente"
-  tos_estratto: "Feed RSS pubblico del sito carriere."
-  stato: "da_fare"
+  tos_url: "https://www.agilelab.it/ ; https://careers.agilelab.it/"
+  tos_esito: "consentito"
+  tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (nessuna pagina di condizioni d'uso; sul sito carriere solo Data & privacy e Cookie Policy). Gli annunci si leggono dal canale pubblico dell'ATS."
+  stato: "collegata"
   annunci_italia: 12
   tasso_ral: 0.92
-  verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: teamtailor 11 su 12 (cifre corrette, formato K). Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva: liste pubbliche (Top Employers, Best Workplaces) e multinazionali (dicembre 2026)"
 - azienda: "Octopus Energy Italia"
@@ -12373,14 +12373,14 @@
   endpoint: "https://efuf.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs;siteNumber=CX_1,limit=25"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
-  tos_esito: "silente"
-  tos_estratto: ""
+  tos_url: "https://www.amplifon.com/it/termini-d-uso"
+  tos_esito: "da_decidere"
+  tos_estratto: "\"La riproduzione dei materiali contenuti all'interno del sito, con qualsiasi mezzo analogico o digitale, non è consentita\". Nessun divieto di lettura automatica; i termini non citano il sito candidati (Oracle)."
   stato: "da_fare"
   annunci_italia: 80
   tasso_ral: 0.25
   verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: oracle 43 annunci con RAL su 81 (verificati a mano dal testo: corretti). Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
+  note: "DUBBIO (2026-12-17): clausola sulla riproduzione o sull'uso dei contenuti, senza un divieto esplicito di lettura automatica. Decide Christian."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva: liste pubbliche (Top Employers, Best Workplaces) e multinazionali (dicembre 2026)"
 - azienda: "adesso.it"
@@ -12481,14 +12481,14 @@
   endpoint: "https://api.ashbyhq.com/posting-api/job-board/truelayer"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://developers.ashbyhq.com/docs/public-job-posting-api ; https://truelayer.com/legal/complaints-policy/"
-  tos_esito: "silente"
-  tos_estratto: ""
-  stato: "da_fare"
+  tos_url: "https://truelayer.com/legal/"
+  tos_esito: "consentito"
+  tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (nessuna condizione d'uso del sito (solo termini del servizio per gli utenti finali)). Gli annunci si leggono dal canale pubblico dell'ATS."
+  stato: "collegata"
   annunci_italia: 2
   tasso_ral: 0.5
-  verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: ashby 1 su 2 (lette solo condizioni del prodotto, non del sito). Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva: liste pubbliche (Top Employers, Best Workplaces) e multinazionali (dicembre 2026)"
 - azienda: "Webranking"
@@ -12578,7 +12578,7 @@
   annunci_italia: 4
   tasso_ral: 0.75
   verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: breezy 3 su 4, 3/3 verificate. Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
+  note: "Condizioni d'uso NON lette il 2026-12-17: sito methode.it non raggiungibile; il portale Breezy non ha condizioni d'uso. Resta spenta."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva: liste pubbliche (Top Employers, Best Workplaces) e multinazionali (dicembre 2026)"
 - azienda: "Intel"
@@ -13677,7 +13677,7 @@
   annunci_italia: 5
   tasso_ral: 0.2
   verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: successfactors 1 su 5. Condizioni d'uso del sito non trovate dal bot: da leggere a mano prima di accendere (2026-12-17)."
+  note: "Condizioni d'uso NON lette il 2026-12-17: pagina legale non raggiungibile. Resta spenta."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva: liste pubbliche (Top Employers, Best Workplaces) e multinazionali (dicembre 2026)"
 - azienda: "Whirlpool"
@@ -14428,12 +14428,12 @@
   robots_controllato_il: "2026-12-17"
   tos_url: "https://www.nebuly.com/legal/terms-and-conditions"
   tos_esito: "da_decidere"
-  tos_estratto: "(iv) extract, replicate or derive Nebuly's software ... (clausola sulla licenza del software, non sui contenuti del sito)"
+  tos_estratto: "\"(iv) extract, replicate or derive Nebuly's software\": clausola sulla licenza del software."
   stato: "da_fare"
   annunci_italia: 10
   tasso_ral: 0.6
   verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: ashby, 6 su 10 con RAL, 5/5 verificate. Le condizioni vietano di estrarre il loro software: sembra una clausola di licenza, non un divieto di leggere gli annunci. Serve la tua decisione."
+  note: "DUBBIO (2026-12-17): clausola sulla riproduzione o sull'uso dei contenuti, senza un divieto esplicito di lettura automatica. Decide Christian."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva, lotto 2: aziende viste pubblicare la RAL e scaleup tech (dicembre 2026)"
 - azienda: "Cleafy"
@@ -14465,7 +14465,8 @@
   tos_url: "https://developers.greenhouse.io/job-board.html"
   tos_esito: "consentito"
   tos_estratto: "Job Board API pubblica e documentata: \"pull your jobs from Greenhouse ... to display on your careers page\" (GET senza autenticazione)."
-  stato: "da_fare"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-17 | spenta | condizioni d'uso di thefork.it (thefork.it/legal, punto 6.2 Azioni vietate): vietano di utilizzare, monitorare, estrarre o copiare contenuti o dati della piattaforma con robot, spider o scraper"
   annunci_italia: 7
   tasso_ral: 1
   verifica_manuale: ""
@@ -14480,14 +14481,14 @@
   endpoint: "https://miaplatform.recruitee.com/api/offers/"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://docs.recruitee.com/reference/intro-to-careers-site-api ; https://www.mia-platform.eu/legal/fesr-2021-2027"
-  tos_esito: "silente"
-  tos_estratto: ""
-  stato: "da_fare"
+  tos_url: "https://www.mia-platform.eu/"
+  tos_esito: "consentito"
+  tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo Privacy & Cookie Policy e pagina FESR). Gli annunci si leggono dal canale pubblico dell'ATS."
+  stato: "collegata"
   annunci_italia: 5
   tasso_ral: 1
-  verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: recruitee, 5 su 5 ma 4 sono \"Total Package\" con variabile: da valutare; condizioni non trovate. Condizioni d'uso del sito da leggere a mano (2026-12-17)."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso. Attenzione: 4 annunci indicano un \"Total Package\" che comprende il variabile."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva, lotto 2: aziende viste pubblicare la RAL e scaleup tech (dicembre 2026)"
 - azienda: "Develer"
@@ -14559,7 +14560,7 @@
   annunci_italia: 2
   tasso_ral: 0.5
   verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: teamtailor, 1 su 2. Condizioni d'uso del sito da leggere a mano (2026-12-17)."
+  note: "Condizioni d'uso NON lette il 2026-12-17: il footer non è leggibile (sito in JavaScript). Resta spenta."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva, lotto 2: aziende viste pubblicare la RAL e scaleup tech (dicembre 2026)"
 - azienda: "Leaf Space"
@@ -14570,14 +14571,14 @@
   endpoint: "https://leafspace.teamtailor.com/jobs.rss"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://support.teamtailor.com/"
-  tos_esito: "silente"
-  tos_estratto: "Feed RSS pubblico del sito carriere."
-  stato: "da_fare"
+  tos_url: "https://leaf.space/"
+  tos_esito: "consentito"
+  tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo privacy, cookie, codice etico, modello 231, whistleblowing). Gli annunci si leggono dal canale pubblico dell'ATS."
+  stato: "collegata"
   annunci_italia: 10
   tasso_ral: 1
-  verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: teamtailor, 10 su 10 con RAL, cifre corrette (formato 60-80K). Condizioni d'uso del sito da leggere a mano (2026-12-17)."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso."
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva, lotto 2: aziende viste pubblicare la RAL e scaleup tech (dicembre 2026)"
 - azienda: "Abinsula"
@@ -16838,14 +16839,14 @@
   endpoint: "https://strategicmanagementpartners.teamtailor.com/jobs.rss"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://support.teamtailor.com/"
-  tos_esito: "silente"
-  tos_estratto: "Feed RSS pubblico del sito carriere."
-  stato: "da_fare"
+  tos_url: "https://www.strategicmp.it/"
+  tos_esito: "consentito"
+  tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo informativa protezione dati). Gli annunci si leggono dal canale pubblico dell'ATS."
+  stato: "collegata"
   annunci_italia: 5
   tasso_ral: 1
-  verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: 5 annunci italiani, 5 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Jointly - Il Welfare Condiviso"
@@ -17090,14 +17091,14 @@
   endpoint: "https://mainstreaming-spa.breezy.hr/json"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://breezy.hr/terms"
-  tos_esito: "silente"
-  tos_estratto: "Feed JSON pubblico del portale carriere."
+  tos_url: "https://mainstreaming.com/term-of-use"
+  tos_esito: "da_decidere"
+  tos_estratto: "\"You may not use, reproduce, distribute, or create derivative works of any content from this Website\" senza consenso scritto."
   stato: "da_fare"
   annunci_italia: 5
   tasso_ral: 0.6
   verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: 5 annunci italiani, 3 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
+  note: "DUBBIO (2026-12-17): clausola sulla riproduzione o sull'uso dei contenuti, senza un divieto esplicito di lettura automatica. Decide Christian."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Move"
@@ -18404,14 +18405,14 @@
   endpoint: "https://careers.dos.design/jobs.rss"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://support.teamtailor.com/"
-  tos_esito: "silente"
-  tos_estratto: "Feed RSS pubblico del sito carriere."
-  stato: "da_fare"
+  tos_url: "https://dos.design/"
+  tos_esito: "consentito"
+  tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo informativa privacy e cookie). Gli annunci si leggono dal canale pubblico dell'ATS."
+  stato: "collegata"
   annunci_italia: 3
   tasso_ral: 1
-  verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: 3 annunci italiani, 3 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Pc Cube"
@@ -18746,14 +18747,14 @@
   endpoint: "https://lavoro.dpway.it/jobs.rss"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://support.teamtailor.com/"
-  tos_esito: "silente"
-  tos_estratto: "Feed RSS pubblico del sito carriere."
-  stato: "da_fare"
+  tos_url: "https://www.dpway.it/"
+  tos_esito: "consentito"
+  tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo informativa privacy e cookie). Gli annunci si leggono dal canale pubblico dell'ATS."
+  stato: "collegata"
   annunci_italia: 25
   tasso_ral: 0.96
-  verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: 25 annunci italiani, 24 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Nativa"
@@ -20333,11 +20334,11 @@
   tos_url: "https://developers.ashbyhq.com/docs/public-job-posting-api"
   tos_esito: "consentito"
   tos_estratto: "Public Job Posting API documentata: \"list all published jobs\" senza autenticazione."
-  stato: "da_fare"
+  stato: "portale_non_trovato"
   annunci_italia: 3
   tasso_ral: 1
   verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: 3 annunci italiani, 3 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17). Attenzione: lo slug ashby \"alma\" è di Alma (getalma.eu), non di almasoft.it."
+  note: "Scartata il 2026-12-17: lo slug ashby \"alma\" non è sicuramente di Alma (almapay.com, che pubblica su Welcome to the Jungle): identità incerta."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Grifo Multimedia"
@@ -24207,7 +24208,7 @@
   annunci_italia: 2
   tasso_ral: 0.5
   verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: 2 annunci italiani, 1 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
+  note: "Condizioni d'uso NON lette il 2026-12-17: il sito blocca il bot (403). Resta spenta."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "A.st.i.m"
@@ -25478,14 +25479,14 @@
   endpoint: "https://recruiting.welyk.tech/jobs.rss"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://support.teamtailor.com/"
-  tos_esito: "silente"
-  tos_estratto: "Feed RSS pubblico del sito carriere."
-  stato: "da_fare"
+  tos_url: "https://www.digitalpills.it/"
+  tos_esito: "consentito"
+  tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo Privacy Policy, Cookie Policy e Quality Policy). Gli annunci si leggono dal canale pubblico dell'ATS."
+  stato: "collegata"
   annunci_italia: 18
   tasso_ral: 0.78
-  verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: 17 annunci italiani, 13 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Ithaca"
@@ -28394,14 +28395,14 @@
   endpoint: "https://digitouch.teamtailor.com/jobs.rss"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://support.teamtailor.com/"
-  tos_esito: "silente"
-  tos_estratto: "Feed RSS pubblico del sito carriere."
-  stato: "da_fare"
+  tos_url: "https://www.gruppodigitouch.it/"
+  tos_esito: "consentito"
+  tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo privacy e cookie policy). Gli annunci si leggono dal canale pubblico dell'ATS."
+  stato: "collegata"
   annunci_italia: 5
   tasso_ral: 0.4
-  verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: 5 annunci italiani, 2 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Else Nuclear"
@@ -33128,14 +33129,14 @@
   endpoint: "https://api.ashbyhq.com/posting-api/job-board/lexroom"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://developers.ashbyhq.com/docs/public-job-posting-api ; https://www.lexroom.ai/risorse/calcolatori/calcolatore-termini"
-  tos_esito: "silente"
-  tos_estratto: ""
-  stato: "da_fare"
+  tos_url: "https://www.lexroom.ai/"
+  tos_esito: "consentito"
+  tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo Privacy Policy e Cookie Policy nel footer). Gli annunci si leggono dal canale pubblico dell'ATS."
+  stato: "collegata"
   annunci_italia: 37
   tasso_ral: 0.95
-  verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: 37 annunci italiani, 35 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso."
   tipo_fonte: "azienda"
   categoria: "Registro startup innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Adi Labs"
@@ -33567,7 +33568,7 @@
   annunci_italia: 4
   tasso_ral: 1
   verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: 4 annunci italiani, 4 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
+  note: "Condizioni d'uso NON lette il 2026-12-17: condizioni su iubenda.com, che vieta la lettura automatica (robots.txt): da leggere da un browser. Resta spenta."
   tipo_fonte: "azienda"
   categoria: "Registro startup innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Thinkquantum"
@@ -33956,14 +33957,14 @@
   endpoint: "https://compriai.teamtailor.com/jobs.rss"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://support.teamtailor.com/"
-  tos_esito: "silente"
-  tos_estratto: "Feed RSS pubblico del sito carriere."
-  stato: "da_fare"
+  tos_url: "https://www.compri.it/"
+  tos_esito: "consentito"
+  tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo Privacy policy e Cookie policy). Gli annunci si leggono dal canale pubblico dell'ATS."
+  stato: "collegata"
   annunci_italia: 2
   tasso_ral: 0.5
-  verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: 2 annunci italiani, 1 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso."
   tipo_fonte: "azienda"
   categoria: "Registro startup innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Complaion"
@@ -35954,14 +35955,14 @@
   endpoint: "https://careers.revolvspace.com/jobs.rss"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://support.teamtailor.com/"
-  tos_esito: "silente"
-  tos_estratto: "Feed RSS pubblico del sito carriere."
-  stato: "da_fare"
+  tos_url: "https://www.revolvspace.com/"
+  tos_esito: "consentito"
+  tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (nessuna pagina di condizioni d'uso). Gli annunci si leggono dal canale pubblico dell'ATS."
+  stato: "collegata"
   annunci_italia: 2
   tasso_ral: 1
-  verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: 2 annunci italiani, 2 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso."
   tipo_fonte: "azienda"
   categoria: "Registro startup innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Flyon Aero"
@@ -36080,14 +36081,14 @@
   endpoint: "https://eoliann-1670252117.teamtailor.com/jobs.rss"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://support.teamtailor.com/"
-  tos_esito: "silente"
-  tos_estratto: "Feed RSS pubblico del sito carriere."
-  stato: "da_fare"
+  tos_url: "https://www.eoliann.com/"
+  tos_esito: "consentito"
+  tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo Privacy Policy e Cookie Policy). Gli annunci si leggono dal canale pubblico dell'ATS."
+  stato: "collegata"
   annunci_italia: 2
   tasso_ral: 0.5
-  verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: 2 annunci italiani, 1 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
+  verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
+  note: "Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso."
   tipo_fonte: "azienda"
   categoria: "Registro startup innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Ephos"
@@ -36213,7 +36214,7 @@
   annunci_italia: 1
   tasso_ral: 1
   verifica_manuale: ""
-  note: "PRONTA, NON ACCESA: 1 annunci italiani, 1 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
+  note: "Condizioni d'uso NON lette il 2026-12-17: sito non raggiungibile. Resta spenta."
   tipo_fonte: "azienda"
   categoria: "Registro startup innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Kurs Orbital"

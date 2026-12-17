@@ -70,6 +70,13 @@
    "azione": "spenta",
    "stato": "bloccata",
    "motivo": "robots.txt di Gi Group vieta la lettura; non accendere"
+  },
+  {
+   "azienda": "TheFork",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "condizioni d'uso di thefork.it (thefork.it/legal, punto 6.2 Azioni vietate): vietano di utilizzare, monitorare, estrarre o copiare contenuti o dati della piattaforma con robot, spider o scraper"
   }
  ]
 }

@@ -607,6 +607,14 @@
         "https://www.nexi.it/new/it.sitemap.xml"
       ],
       "filtro": "/offert"
+    },
+    {
+      "nome": "Centro Cardiologico Monzino",
+      "fonte": "diretto",
+      "sitemaps": [
+        "https://www.cardiologicomonzino.it/it/sitemap/job-adverts/"
+      ],
+      "filtro": "/annunc"
     }
   ]
 }
