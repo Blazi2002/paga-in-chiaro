@@ -589,6 +589,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "bloccata"
+  decisione_manuale: "2026-12-17 | spenta | protezione anti-bot dal 16/12; resta spenta per decisione di Christian, si riaccende solo con un feed o un accordo"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
@@ -625,6 +626,7 @@
   tos_esito: "vietato"
   tos_estratto: "a pagina del Sito se non per il vostro uso personale, e a patto che teniate intatti tutti gli avvisi di proprietà intellettuale e copyright. Nessuna copia o distribuzione per alcun motivo commerciale è ammessa. Non è ammesso alcun maneggiamento, collezione o “scraping” o altra manipolazione dei contenuti del Sito. Non tenterete di cercare di decifrare, disassemblare, ricostruire a contrario o modi"
   stato: "bloccata"
+  decisione_manuale: "2026-12-17 | spenta | protezione anti-bot dal 16/12; resta spenta per decisione di Christian, si riaccende solo con un feed o un accordo"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
@@ -787,6 +789,7 @@
   tos_esito: "vietato"
   tos_estratto: "You may not use any scraper, robot, bot, spider, data-mining tool, automated script or other automated means to access, acquire, copy, index, monitor, or harvest any portion of the Site, or to bypass or defeat access controls, without KPMG's prior written consent."
   stato: "vietata_tos"
+  decisione_manuale: "2026-12-17 | spenta | condizioni d'uso di kpmg.com: vietano scraper, robot e bot (kpmg.com/xx/en/misc/legal.html); spenta su richiesta di Christian di ricontrollare le società di consulenza"
   annunci_italia: 164
   tasso_ral: ""
   verifica_manuale: ""
@@ -1345,6 +1348,7 @@
   tos_esito: "vietato"
   tos_estratto: "I Termini si applicano a www.pwc.com (incluso www.pwc.com/it) e ogni altro sito web di PwC accessibile tramite www.pwc.com. L'utente accetta di non: [...] Scaricare e archiviare sistematicamente il contenuto dei Siti web. Utilizzare qualsiasi robot, spider, applicazione di ricerca/recupero di Siti web o altro dispositivo manuale o automatico per (a) recuperare, indicizzare, \"raschiare\", \"estrarre dati\" o raccogliere contenuti dai Siti web"
   stato: "vietata_tos"
+  decisione_manuale: "2026-12-17 | spenta | condizioni d'uso di pwc.com: vietano robot, spider e estrazione di dati (pwc.com/it/it/legal-privacy/termini-condizioni.html)"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: "2026-12-17, 10/10 cifre controllate sulla pagina originale"
@@ -1453,6 +1457,7 @@
   tos_esito: "vietato"
   tos_estratto: "È vietata qualsiasi forma di riproduzione, distribuzione, trasmissione, modifica o utilizzo, estrazione o riutilizzazione sistematica, in tutto o in parte, dei Contenuti del Sito senza preventiva autorizzazione scritta di Engineering"
   stato: "vietata_tos"
+  decisione_manuale: "2026-12-17 | spenta | condizioni d'uso di eng.it: vietano estrazione o riutilizzazione sistematica"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: "2026-12-17, 0 cifre (20 annunci italiani senza RAL) cifre controllate sulla pagina originale"
@@ -8699,6 +8704,7 @@
   robots_controllato_il: "2026-12-17"
   tos_url: ""
   stato: "bloccata"
+  decisione_manuale: "2026-12-17 | spenta | spenta per decisione di Christian (licenza commerciale dopo 14 giorni e robots.txt dell'API): si chiede licenza o partnership"
   note: "DA DECIDERE: API ufficiale con chiave (regola 6), ma il robots.txt di api.adzuna.com vieta i percorsi letti (regola 1). Spenta finché non decidi. Chiave da rigenerare: era finita in un file il 17/12. 2026-12-17: robots.txt vieta il percorso letto (https://api.adzuna.com/v1/api/jobs/it/search/1?&&results_per_page=50&salary_include_unknown=0&sort_by=date&content-type=application%2Fjson&where=Roma)."
 - azienda: "Jooble"
   ats: "jooble"
@@ -9886,6 +9892,7 @@
   tos_esito: "vietato"
   tos_estratto: "L'utilizzo di robot, spider, crawler o altri strumenti automatizzati per accedere o raccogliere contenuti del Sito è vietato, salvo che l'accesso avvenga per finalità di indicizzazione da parte di motori di ricerca o answer engine, o di recupero di singole pagine..."
   stato: "vietata_tos"
+  decisione_manuale: "2026-12-17 | spenta | condizioni d'uso di weroad.it: vietano robot, spider e crawler"
   annunci_italia: 18
   tasso_ral: 0.39
   verifica_manuale: "2026-12-17, 5/5 cifre controllate sulla pagina originale e lette a mano"
@@ -10658,6 +10665,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "bloccata"
+  decisione_manuale: "2026-12-17 | spenta | robots.txt di Gi Group vieta la lettura; non accendere"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
@@ -10802,6 +10810,7 @@
   tos_esito: "vietato"
   tos_estratto: ", reverse engineer, or create derivative works based on the Site, its Materials, or its Services or their selection and arrangement, except as expressly authorised in these Terms of Use or as otherwise stated on the Site. In addition, you agree not to use any data mining, robots, or similar data gathering and extraction methods in connection with the Site. In the event of any conflict between the "
   stato: "vietata_tos"
+  decisione_manuale: "2026-12-17 | spenta | condizioni d'uso: vietano la lettura automatica"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
@@ -13268,6 +13277,7 @@
   tos_esito: "vietato"
   tos_estratto: "comply with all applicable federal, state, local and international laws and regulations when using the Site. Additionally, you may not, without our express written, prior permission: (a) access, monitor or copy any content or information on the Site using any robot, spider, scraper or other automated means or any manual process for any purpose; (b) violate the restrictions in any robot exclusion h"
   stato: "vietata_tos"
+  decisione_manuale: "2026-12-17 | spenta | condizioni d'uso: vietano la lettura automatica"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""

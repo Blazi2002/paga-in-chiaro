@@ -1,0 +1,6 @@
+# Registro FINTO per mostrare che il test fallisce: KPMG spenta a mano ma "collegata".
+- azienda: "KPMG"
+  stato: "collegata"
+  decisione_manuale: "2026-12-17 | spenta | condizioni d'uso: vietano scraper e bot"
+- azienda: "Octopus Energy Italia"
+  stato: "collegata"

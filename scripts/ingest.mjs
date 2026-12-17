@@ -2,7 +2,7 @@
 // Uso: node scripts/ingest.mjs
 // Facoltativo: ADZUNA_APP_ID e ADZUNA_APP_KEY per aggiungere Adzuna.
 
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { appendFileSync, readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LETTORI, adzuna, workableBacheca, linkAperto, jooble } from './fonti.mjs';
@@ -12,7 +12,7 @@ import { normalizza } from '../src/normalizza.js';
 import { contesto, ROBOTS, senzaSegreti } from './rete.mjs';
 import { createHash } from 'node:crypto';
 import { applicaTetto } from './tetto.mjs';
-import { caricaRegistro, salvaRegistro, voceRegistro } from './registro.mjs';
+import { caricaRegistro, salvaRegistro, voceRegistro, caricaDecisioni, fonteAmmessa, spenta, violazioni } from './registro.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const leggi = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
@@ -30,12 +30,10 @@ const perFonte = [];
 
 // Registro delle fonti: leggiamo solo quelle "collegata" con robots.txt rispettato.
 // Una fonte non ancora nel registro si legge (e la segnaliamo) finché il censimento non la registra.
+// Le fonti spente (vietata_tos, bloccata, o spente a mano in data/decisioni_manuali.json) non si leggono mai.
 const registro = caricaRegistro();
-function ammessa(nome) {
-  const v = voceRegistro(registro, nome);
-  if (!v) return { ok: true, nuova: true };
-  return { ok: v.stato === 'collegata' && v.robots_ok !== false, v };
-}
+const decisioni = caricaDecisioni();
+const ammessa = (nome) => fonteAmmessa(registro, nome, decisioni);
 
 // Legge una fonte dentro il suo "contesto": se un dominio la blocca (403, 429, verifica anti-bot)
 // o robots.txt vieta un percorso, lo sappiamo e i suoi annunci non entrano.
@@ -232,6 +230,21 @@ if (!annunci.length) {
   process.exit(0);
 }
 mkdirSync(join(root, 'data'), { recursive: true });
+// Protezione del registro: se una fonte spenta (condizioni d'uso, blocco, decisione manuale) risulta accesa
+// o è stata letta stanotte, NON pubblichiamo: restano i dati di ieri e l'avviso va in cima al riepilogo.
+{
+  const registroOra = caricaRegistro();
+  const problemi = [
+    ...violazioni(registroOra, decisioni),
+    ...perFonte.filter((f) => f.letti > 0 && spenta(voceRegistro(registroOra, f.nome), decisioni)).map((f) => ({ azienda: f.nome, motivo: `letta stanotte (${f.letti} annunci) ma è spenta: ${voceRegistro(registroOra, f.nome)?.stato}` })),
+  ];
+  if (problemi.length) {
+    const avviso = [`## ⚠️ PUBBLICAZIONE FERMATA: fonti spente risultano accese o lette`, '', 'Restano online i dati di ieri. Da controllare a mano:', '', ...problemi.map((p) => `- **${p.azienda}**: ${p.motivo}`), ''].join('\n');
+    console.error(avviso);
+    if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, avviso + '\n');
+    process.exit(1);
+  }
+}
 // Protezione: se gli annunci crollano di colpo (una fonte grossa che non risponde),
 // teniamo i dati di ieri e facciamo fallire il giro, così GitHub manda un avviso.
 const filePrec = join(root, 'data/jobs.json');

@@ -46,6 +46,9 @@ jobs:
           path: data-cache
           key: agenzie-${{ github.run_id }}
           restore-keys: agenzie-
+      - name: Controllo del registro (nessuna fonte spenta accesa)
+        if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
+        run: node scripts/controlla-registro.mjs
       - name: Leggi gli annunci dalle fonti
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         env:

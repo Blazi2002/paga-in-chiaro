@@ -1,0 +1,75 @@
+{
+ "nota": "Decisioni manuali sulle fonti: solo aggiunte. Scritto da scripts/decisione.mjs.",
+ "decisioni": [
+  {
+   "azienda": "KPMG",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "condizioni d'uso di kpmg.com: vietano scraper, robot e bot (kpmg.com/xx/en/misc/legal.html); spenta su richiesta di Christian di ricontrollare le società di consulenza"
+  },
+  {
+   "azienda": "PwC",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "condizioni d'uso di pwc.com: vietano robot, spider e estrazione di dati (pwc.com/it/it/legal-privacy/termini-condizioni.html)"
+  },
+  {
+   "azienda": "Engineering",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "condizioni d'uso di eng.it: vietano estrazione o riutilizzazione sistematica"
+  },
+  {
+   "azienda": "WeRoad",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "condizioni d'uso di weroad.it: vietano robot, spider e crawler"
+  },
+  {
+   "azienda": "Expedia",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "condizioni d'uso: vietano la lettura automatica"
+  },
+  {
+   "azienda": "Mercuri Urval",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "condizioni d'uso: vietano la lettura automatica"
+  },
+  {
+   "azienda": "Openjobmetis",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "bloccata",
+   "motivo": "protezione anti-bot dal 16/12; resta spenta per decisione di Christian, si riaccende solo con un feed o un accordo"
+  },
+  {
+   "azienda": "Hunters Group",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "bloccata",
+   "motivo": "protezione anti-bot dal 16/12; resta spenta per decisione di Christian, si riaccende solo con un feed o un accordo"
+  },
+  {
+   "azienda": "Adzuna",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "bloccata",
+   "motivo": "spenta per decisione di Christian (licenza commerciale dopo 14 giorni e robots.txt dell'API): si chiede licenza o partnership"
+  },
+  {
+   "azienda": "Gi Group Professionals",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "bloccata",
+   "motivo": "robots.txt di Gi Group vieta la lettura; non accendere"
+  }
+ ]
+}
