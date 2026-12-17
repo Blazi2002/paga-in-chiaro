@@ -2127,7 +2127,7 @@
   annunci_italia: 3
   tasso_ral: 0.33
   verifica_manuale: ""
-  note: "ATS trovato provando l'indirizzo \"elastic\" su greenhouse: da confermare che sia proprio questa azienda"
+  note: "Scartata il 2026-12-17: fasce per più paesi europei senza una fascia italiana; quelle per l'Italia sono OTE (fisso + variabile)"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Salesforce"
@@ -42102,9 +42102,9 @@
 - azienda: "Global Fishing Watch"
   ats: "greenhouse"
   endpoint: "globalfishingwatch"
-  stato: "da_fare"
+  stato: "esclusa"
   annunci_italia: 2
-  note: "Scoperta con Common Crawl il 2026-12-17: 2 annunci in Italia oggi, 2 con cifra (API ufficiale greenhouse, slug \"globalfishingwatch\"). Da fare: condizioni d'uso, robots.txt, campione, verifica a mano. Esempi: Fundraising Manager - Marine Conservation Programs | Fundraising Manager - Science & Tech Innovation"
+  note: "Scartata il 2026-12-17: annuncio per più paesi da remoto: la cifra letta era in dollari (corretto il lettore), quella in euro vale per tutta l'Europa"
   tipo_fonte: "azienda"
   categoria: "Scoperta Common Crawl"
 - azienda: "Pulse Healthcare"
@@ -42574,9 +42574,9 @@
 - azienda: "PubMatic"
   ats: "greenhouse"
   endpoint: "pubmatic"
-  stato: "da_fare"
+  stato: "esclusa"
   annunci_italia: 3
-  note: "Scoperta con Common Crawl il 2026-12-17: 3 annunci in Italia oggi, 1 con cifra (API ufficiale greenhouse, slug \"pubmatic\"). Da fare: condizioni d'uso, robots.txt, campione, verifica a mano. Esempi: Business Development Director (Demand) | Publisher Partnerships Director - Southern Europe  | Senior Director, Advertiser Solutions "
+  note: "Scartata il 2026-12-17: l'unica cifra è un OTE (€110.000-120.000), non la RAL; il sito blocca il bot (403)"
   tipo_fonte: "azienda"
   categoria: "Scoperta Common Crawl"
 - azienda: "BAYADA Home Health Care"
