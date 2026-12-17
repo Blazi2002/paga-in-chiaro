@@ -5,7 +5,7 @@
 // Uscite: data/censimento.json (tutto il dettaglio) e data/registro_fonti.yaml (una voce per fonte).
 // Uso: node scripts/censisci.mjs [nome1,nome2]   (CENSIMENTO_MINUTI, CENSIMENTO_PARALLELI)
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { richiesta, robotsConsente, sembraProtezione, contesto, BLOCCHI } from './rete.mjs';
+import { richiesta, robotsConsente, sembraProtezione, contesto, BLOCCHI, ROBOTS } from './rete.mjs';
 import { LETTORI } from './fonti.mjs';
 import { normalizza } from '../src/normalizza.js';
 import { caricaRegistro, salvaRegistro, voceRegistro } from './registro.mjs';
@@ -16,7 +16,10 @@ const solo = process.argv[2] ? new Set(process.argv[2].split(',').map((s) => s.t
 const ESCLUSE = /\b(enav|techno ?sky|ids airnav)\b/i;
 const leggi = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
-const conTempo = (p, ms) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error(`oltre ${Math.round(ms / 1000)} s`)), ms))]);
+function conTempo(p, ms) {
+  let t;
+  return Promise.race([p, new Promise((_, no) => { t = setTimeout(() => no(new Error(`oltre ${Math.round(ms / 1000)} s`)), ms); })]).finally(() => clearTimeout(t));
+}
 
 // --- Firme degli ATS (dall'indirizzo o dal codice della pagina)
 const FIRME = [
@@ -33,7 +36,7 @@ const FIRME = [
   ['workday', /[a-z0-9-]+\.wd\d+\.myworkday(?:jobs|site)\.com[^"'\s<>]*/i],
   ['successfactors', /rmkcdn\.successfactors\.com|career\d*\.successfactors\.(?:eu|com)[^"'\s<>]*|career\d*\.sapsf\.(?:eu|com)[^"'\s<>]*|jobs2web/i],
   ['oracle', /[a-z0-9-]+\.fa\.[a-z0-9-]+\.oraclecloud\.com[^"'\s<>]*/i],
-  ['avature', /[a-z0-9-]+\.avature\.net[^"'\s<>]*/i],
+  ['avature', /[a-z0-9-]+\.avature\.net[^"'\s<>]*|https?:\/\/[a-z0-9.-]+\/(?:[a-z]{2}_[A-Z]{2}\/)?careers\/(?:JobDetail|SearchJobs)[^"'\s<>]*/i],
   ['phenom', /cdn\.phenompeople\.com|phenompeople|"phApp"/i],
   ['taleo', /[a-z0-9-]+\.taleo\.net[^"'\s<>]*/i],
   ['eightfold', /[a-z0-9-]+\.eightfold\.ai[^"'\s<>]*/i],
@@ -192,7 +195,7 @@ function configDa(ats, m, pagina) {
     case 'inrecruiting': { const x = m.match(/([a-z0-9-]+\.(?:intervieweb\.it|inrecruiting\.com))\/([a-z0-9_-]+)/i); return x && !/^(it|en|app|js|css|img)$/.test(x[2]) ? { ats, host: x[1], slug: x[2] } : null; }
     case 'successfactors': return /rmkcdn|jobs2web/i.test(m) && pagina ? { ats, url: new URL(pagina).origin } : { ats: 'successfactors-classico', url: m };
     case 'oracle': { const host = (m.match(/([a-z0-9-]+\.fa\.[a-z0-9-]+\.oraclecloud\.com)/i) || [])[1]; const site = (m.match(/sites\/(CX_?\d+)/i) || pagina?.match(/sites\/(CX_?\d+)/i) || [])[1]; return host && site ? { ats, host, site } : { ats: 'oracle-senza-sito', host }; }
-    case 'avature': { const x = m.match(/https?:\/\/([a-z0-9-]+\.avature\.net\/[a-z0-9_-]+)/i) || m.match(/([a-z0-9-]+\.avature\.net\/[a-z0-9_-]+)/i); return x ? { ats, url: `https://${x[1].replace(/^https?:\/\//, '')}` } : null; }
+    case 'avature': { const x = m.match(/https?:\/\/([a-z0-9-]+\.avature\.net\/[a-z0-9_-]+)/i) || m.match(/([a-z0-9-]+\.avature\.net\/[a-z0-9_-]+)/i); if (x) return { ats, url: `https://${x[1].replace(/^https?:\/\//, '')}` }; const y = m.match(/(https?:\/\/[a-z0-9.-]+\/(?:[a-z]{2}_[A-Z]{2}\/)?careers)\/(?:JobDetail|SearchJobs)/i); return y ? { ats, url: y[1] } : null; }
     default: return { ats, indirizzo: m.slice(0, 160) };
   }
 }
@@ -278,14 +281,16 @@ async function censisci(az) {
       const stessoDom = domini.has(dominioBase(l.url));
       const ok = CHIAVI.test(l.url) || CHIAVI.test(l.testo);
       if (suAts) coda.push({ url: l.url, peso: 9 });
-      else if (stessoDom && ok) coda.push({ url: l.url, peso: /posizioni|open|offert|jobs|search|cerca|vacanc/i.test(l.url + ' ' + l.testo) ? 6 : 3 });
+      else if (stessoDom && ok) coda.push({ url: l.url, peso: /posizioni aperte|offerte di lavoro|open positions|job openings|search jobs|all jobs|cerca (?:le )?offert|vedi (?:le |tutte le )?(?:posizioni|offerte)|annunci/i.test(l.testo) ? 8 : /posizioni|open|offert|jobs|search|cerca|vacanc/i.test(l.url + ' ' + l.testo) ? 6 : /culture|cultura|benefit|valori|values|stories|storie|diversity|inclusion|well-?being|learning/i.test(l.url) ? 1 : 3 });
       else if (ok && /^(jobs|careers?|carriere|lavora\w*|lavoro|recruiting|talent)\./i.test(new URL(l.url).hostname)) coda.push({ url: l.url, peso: 7 });
     }
   }
-  // pagine carriere su sottodominio, se dalla home non è uscito niente
+  // pagine carriere su sottodominio o percorsi comuni, se dalla home non è uscito niente
   if (!Object.keys(r.ats).length && az.dominio && Date.now() < FINE) {
-    for (const sub of ['careers', 'jobs', 'lavoraconnoi', 'carriere']) {
-      const p = await scarica(`https://${sub}.${az.dominio}/`);
+    const www = `https://www.${az.dominio}`;
+    for (const u of [`https://careers.${az.dominio}/`, `https://jobs.${az.dominio}/`, `https://lavoraconnoi.${az.dominio}/`, `${www}/careers`, `${www}/it/careers`, `${www}/lavora-con-noi`, `${www}/it/lavora-con-noi`, `${www}/carriere`, `${www}/it/carriere`]) {
+      if (visti.has(u)) continue;
+      const p = await scarica(u);
       if (!p.testo) continue;
       r.pagine.push(`${p.stato} ${p.finale.slice(0, 120)}`);
       jsonld += (p.testo.match(/"JobPosting"/g) || []).length;
@@ -297,6 +302,15 @@ async function censisci(az) {
     }
   }
   r.jsonld = jsonld;
+  // sitemap degli annunci dichiarati in robots.txt (servono al lettore sitemap)
+  r.sitemaps = [];
+  for (const host of new Set(r.pagine.map((x) => { try { return new URL(x.split(' ')[1]).origin; } catch { return null; } }).filter(Boolean))) {
+    try {
+      await robotsConsente(host + '/');
+      const rob = await ROBOTS.get(new URL(host).host);
+      for (const m of String(rob?.testo || '').matchAll(/^\s*sitemap:\s*(\S+)/gim)) if (/job|career|carrier|offert|posizion|vacanc|lavor|annunc|position/i.test(m[1])) r.sitemaps.push(m[1]);
+    } catch {}
+  }
   r.home = homeEsito;
   const carrierePagina = r.pagine.map((x) => x.split(' ')[1]).find((u) => CHIAVI.test(u || '')) || az.carriere[0] || home;
   r.sito_carriere = carrierePagina || '';
@@ -361,7 +375,7 @@ function decidi(r) {
     else { r.stato = 'in_attesa'; r.note.push(`lecita, ${c.italia} annunci in Italia, 0 con RAL: ricontrollo settimanale`); }
   } else if (c?.errore) { r.stato = 'da_fare'; r.note.push(`lettore ${r.lettore.ats}: ${c.errore}`); }
   else if (Object.keys(r.ats).length) { r.stato = 'da_fare'; r.note.push(`ATS ${Object.keys(r.ats).join(', ')}: serve un connettore o la configurazione`); }
-  else if (r.jsonld) { r.stato = 'da_fare'; r.note.push(`pagine con dati strutturati JobPosting (${r.jsonld}): leggibile col lettore sitemap, da configurare`); }
+  else if (r.jsonld || r.sitemaps?.length) { r.stato = 'da_fare'; r.note.push(`${r.jsonld ? `pagine con dati strutturati JobPosting (${r.jsonld})` : 'sitemap degli annunci in robots.txt'}${r.sitemaps?.length ? ` [${r.sitemaps.slice(0, 2).join(' ')}]` : ''}: leggibile col lettore sitemap, da configurare`); }
   else r.stato = 'portale_non_trovato';
   if (r.tos.some((t) => t.tipo === "diritto d'autore generico")) r.note.push("condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)");
   return r;
@@ -422,7 +436,7 @@ await Promise.all(Array.from({ length: paralleli }, async () => {
       r.secondi = Math.round((Date.now() - t0) / 1000);
       risultati.push(r);
       console.log(`CENS ${JSON.stringify({ azienda: r.azienda, stato: r.stato, ats: r.lettore?.ats || Object.keys(r.ats || {}).join('+'), italia: r.campione?.italia, ral: r.campione?.conRal, robots: r.robots_ok, tos: (r.tos || []).map((t) => t.esito).join('+'), note: r.note, sec: r.secondi })}`);
-      if (process.env.CENSIMENTO_DETTAGLI) console.log(`DETT ${JSON.stringify({ azienda: r.azienda, pagine: r.pagine, ats: r.ats, provaSlug: r.provaSlug, robots: r.robots, tos: r.tos, workday: r.workday, campione: r.campione })}`);
+      if (process.env.CENSIMENTO_DETTAGLI) console.log(`DETT ${JSON.stringify({ azienda: r.azienda, pagine: r.pagine, ats: r.ats, provaSlug: r.provaSlug, sitemaps: r.sitemaps, robots: r.robots, tos: r.tos, workday: r.workday, campione: r.campione })}`);
     } catch (e) {
       risultati.push({ azienda: az.nome, categoria: az.categoria, tipo: az.tipo, stato: 'da_fare', note: [`errore del censimento: ${String(e.message).slice(0, 120)}`] });
       console.log(`CENS ${JSON.stringify({ azienda: az.nome, errore: e.message })}`);
@@ -468,6 +482,7 @@ for (const r of tutti) {
 salvaRegistro(registro);
 
 // riepilogo
+process.exitCode = 0;
 const per = (f) => tutti.reduce((m, r) => { const k = f(r) || '—'; m[k] = (m[k] || 0) + 1; return m; }, {});
 console.log('\nPER STATO ' + JSON.stringify(per((r) => r.stato)));
 console.log('PER ATS ' + JSON.stringify(per((r) => r.lettore?.ats || Object.keys(r.ats || {})[0])));
@@ -477,3 +492,4 @@ if (process.env.GITHUB_STEP_SUMMARY) {
   const righe = ['## Censimento fonti', '', `Fonti censite: ${tutti.length}`, '', '| Stato | Fonti |', '|---|---|', ...Object.entries(per((r) => r.stato)).map(([k, n]) => `| ${k} | ${n} |`)];
   writeFileSync(process.env.GITHUB_STEP_SUMMARY, righe.join('\n') + '\n', { flag: 'a' });
 }
+process.exit(0);
