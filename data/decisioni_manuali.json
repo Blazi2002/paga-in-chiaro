@@ -252,6 +252,34 @@
    "azione": "spenta",
    "stato": "vietata_tos",
    "motivo": "Sticker Mule: condizioni d'uso vietano spider, crawl e scrape (stickermule.com/legal/terms)"
+  },
+  {
+   "azienda": "CentralReach",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "CentralReach: condizioni d'uso del sito vietano robot, spider e scraping"
+  },
+  {
+   "azienda": "Hudl",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "Hudl: condizioni d'uso vietano bot, scraper e crawler"
+  },
+  {
+   "azienda": "anicuraglobal",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "AniCura (gruppo Mars): note legali vietano bot, scraper e mezzi automatici"
+  },
+  {
+   "azienda": "zuru",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "ZURU: condizioni d'uso vietano robot e spider"
   }
  ]
 }

@@ -536,6 +536,41 @@
       "nome": "Wemolo",
       "ats": "ashby",
       "slug": "wemolo"
+    },
+    {
+      "nome": "Praesidium",
+      "ats": "teamtailor",
+      "slug": "praesidium"
+    },
+    {
+      "nome": "Target Italia",
+      "ats": "teamtailor",
+      "slug": "targetitalia"
+    },
+    {
+      "nome": "Lipari Consulting",
+      "ats": "teamtailor",
+      "slug": "lipariconsulting"
+    },
+    {
+      "nome": "FAAC Technologies",
+      "ats": "breezy",
+      "slug": "faac-group"
+    },
+    {
+      "nome": "Legora",
+      "ats": "ashby",
+      "slug": "legora"
+    },
+    {
+      "nome": "CBC (Europe)",
+      "ats": "teamtailor",
+      "slug": "cbceuropesrl"
+    },
+    {
+      "nome": "Easyfairs Italia",
+      "ats": "teamtailor",
+      "slug": "easyfairsitaly"
     }
   ]
 }
