@@ -1,0 +1,152 @@
+URL: https://praesidium.teamtailor.com/
+Link esterni: praesidium.it
+------------------------------------------------------------
+- 
+ Lavora con noi
+ - Praesidium
+- 
+- 
+ Passa ai contenuti principali 
+ Questo sito web utilizza cookie per garantirti la migliore esperienza possibile.
+ Praesidium e i nostri partner selezionati utilizzano cookie e tecnologie simili (congiuntamente, "cookie") necessari per presentare questo sito web e garantirti la migliore esperienza possibile durante la tua visita.
+ Se acconsenti, useremo i cookie anche per finalità analitiche e di marketing.
+ Per maggiori informazioni sui cookie che usiamo, consulta la nostra Politica sui Cookie .
+ Puoi revocare e gestire il tuo consenso in qualsiasi momento cliccando su "Gestisci cookie", in fondo a ogni pagina del sito.
+ common--cookies--alert#acceptAll">Accetta tutti i cookie 
+ common--cookies--alert#disableAll">Rifiuta tutti i cookie non necessari 
+ common--cookies--alert#openPreferences">Preferenze sui cookie 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Seleziona i cookie da accettare
+ Su questo sito, usiamo sempre cookie strettamente necessari, cioè essenziali per garantire il corretto funzionamento del sito.
+ Se acconsenti, imposteremo anche altri tipi di cookie. Fornisci o revoca il tuo consenso all'utilizzo dei diversi tipi di cookie usando i pulsanti in basso. Potrai modificare o revocare il tuo consenso in qualsiasi momento cliccando sul link "Gestisci cookie", sempre disponibile in fondo al sito.
+ Per maggiori informazioni, ad esempio sulla funzione dei diversi tipi di cookie o sul modo in cui vengono utilizzati i tuoi dati quando tali cookie sono impostati, consulta la nostra Politica sui Cookie .
+ Strettamente necessari 
+ Questi cookie sono necessari per il corretto funzionamento del sito, e sono sempre impostati quando lo visiti.
+ Fornitori 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Statistiche 
+ Questi cookie raccolgono informazioni che ci aiutano a comprendere come viene utilizzato il sito.
+ Fornitori 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Marketing 
+ Questi cookie vengono usati per rendere i messaggi pubblicitari più pertinenti per il visitatore. In alcuni casi, consentono anche funzioni aggiuntive sul sito.
+ Fornitori 
+ Linkedin, Meta 
+ common--cookies--preferences#handleAccept">Accetta questi cookie 
+ common--cookies--preferences#handleDecline">Rifiuta tutti i cookie non necessari 
+ common--header--menu#toggle"
+ data-common--header--menu-target="button"
+ >
+ Menu Carriera 
+- 
+ Home 
+- 
+ Offerte 
+ Dipendente
+ Accedi come dipendente 
+ Candidato
+ Accedi a Connect 
+ Homepage 
+ praesidium.it 
+- 
+- 
+- = 1280px)">
+ Lavora con noi
+ Connect 
+ blocks--cover--scroll#handleScrollToJobs" data-turbo="false">
+ Opportunità di lavoro 
+ blocks--cover--scroll#handleScrollDown" aria-label="Scorri il contenuto">
+ Scorri il contenuto
+ Vision e Mission
+ La nostra Vision è diventare leader a livello europeo nella trasformazione dei consumatori in clienti, aumentando la probabilità che i prodotti e servizi dei brand con cui lavoriamo vengano scelti al momento dell’acquisto.
+ La nostra Mission è creare un futuro migliore per le nostre persone, il nostro pianeta e le nostre comunità, generare valore sostenibile ed essere partner per la vita per le aziende nostre clienti.
+ Cultura e Valori
+ In Praesidium crediamo nel potere della condivisione degli stessi valori e nella costruzione di una forte cultura aziendale a cui tutti noi sentiamo di appartenere.
+ Integrity 
+ Mindset for Growth 
+ People at Heart 
+ Accountability 
+ Customer Centric 
+ Teamwork 
+ Consideriamo i nostri valori l’impegno che ci prendiamo nei confronti delle altre persone e nei confronti dei nostri clienti. 
+ Per questo motivo, mettiamo i nostri principi guida al centro di tutto ciò che facciamo e sono alla base delle decisioni che prendiamo e di tutti i nostri processi.
+ Benefits
+- 
+ Attenzione al bilanciamento lavoro/vita personale 
+- 
+ Opportunità di sviluppo e crescita 
+- 
+ Ambiente di lavoro inclusivo 
+- 
+ Tavolo da calcetto 
+- 
+ Area break con caffè gratis 
+- 
+ Smart work 
+ Processo di selezione
+ Prenderai parte ad una serie di interviste con diversi stakeholders. Questa sarà per te una occasione per conoscerci meglio e per noi di approfondire il tuo background e la tua esperienza. Il numero di interviste può variare, ma qui puoi avere un'idea di come si svolge il processo.
+ Lorem ipsum
+ Candidatura 
+ Il nostro suggerimento è di candidarti per la posizione più in linea con la tua esperienza e le tue ambizioni.
+ Colloquio HR 
+ Ti verrà fornita una panoramica dell'azienda e del ruolo da HR, che ti coinvolgerà in un'intervista comportamentale.
+ Colloquio tecnico 
+ Incontrerai il/la Line Manager. Questa sarà l'occasione per te di approfondire il progetto e di dimostrare le tue competenze tecniche.
+ Offerta 
+ Ben fatto, vorremmo averti a bordo! Ti verrà presentata un'offerta con i dettagli del tuo pacchetto salariale e la tua data di inizio.
+ blocks--jobs#includeMapMoveInSubmit:capture blocks--jobs--filters:mapAreaCleared->blocks--jobs#cancelMapCoordinatesChange" data-blocks--jobs-show-map-value="false" data-blocks--jobs-split-view-value="false" data-blocks--jobs-language-code-value="it" data-blocks--jobs-first-block-value="false" data-blocks--jobs-overflow-auto-class="@lg:overflow-auto" data-blocks--jobs-overflow-hidden-class="@lg:overflow-hidden" data-blocks--jobs-sibling-element-padding-class="@lg:[&.bg-block-preset-primary:not(.keep-block-padding)]:pt-80!" data-blocks--jobs-disabled-map-view-toggle-class="cursor-not-allowed" id="jobs">
+ Opportunità di lavoro attuali
+- 
+ Promoter settore pet food VENEZIA sponsorizzato
+ Punto vendita 
+ · 
+ Venezia 
+- 
+ Promoter settore Pet food Padova sponsorizzato
+ Punto vendita 
+ · 
+ Padova 
+- 
+ Promoter Pet Food UDINE
+ Punto vendita 
+ · 
+ Udine 
+- 
+ Promoter Pet food Firenze
+ Punto vendita 
+ · 
+ Firenze 
+- 
+ Promoter PET FOOD - ROMA
+ Punto vendita 
+ · 
+ Rome 
+ Tutte le offerte 
+ A proposito di Praesidium
+ FONDAZIONE 
+ PERSONE 
+ FATTURATO 
+ Sito carriera
+- 
+ Home 
+- 
+ Offerte 
+- 
+ Dati e privacy 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Gestisci cookie" class="company-link font-company-body text-unset py-4">Gestisci cookie 
+ praesidium.it 
+ Accesso dipendenti 
+ · 
+ SSO 
+ Accesso Connect candidati 
+ Lavori già in Praesidium?
+ Aiutaci a trovare insieme il tuo prossimo collega.
+ blocks--auto-join--form#focusEmailField" data-blocks--auto-join--form-tooltip-login-value="Inserisci il tuo indirizzo e-mail" data-blocks--auto-join--form-tooltip-login-with-value="Accedi con %{email}">
+ blocks--auto-join--form#handleBefore turbo:submit-end->blocks--auto-join--form#handleComplete" action="/it/auto_join" accept-charset="UTF-8" method="post"> 
+ @praesidium.it 
+ Accedi
+ Sito carriera 
+ di Teamtailor

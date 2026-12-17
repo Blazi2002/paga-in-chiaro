@@ -1,0 +1,191 @@
+URL: https://epsor.teamtailor.com/
+Link esterni: epsor.fr
+------------------------------------------------------------
+- 
+ Welcome to our career site - Epsor
+- 
+- 
+- 
+- 
+ Passer au contenu principal 
+ Ce site Web utilise des cookies pour vous garantir la meilleure expérience.
+ Epsor et nos partenaires sélectionnés utilisent des cookies et des technologies similaires (ensemble, les « cookies ») qui sont nécessaires pour vous présenter ce site Web, et pour vous garantir la meilleure expérience.
+ Si vous y consentez, nous utiliserons également des cookies à des fins de statistiques et de marketing.
+ Consultez notre politique relative aux cookies pour en savoir plus sur les cookies que nous utilisons.
+ Vous pouvez retirer et modifier votre consentement à tout moment en cliquant sur « Gérer les cookies » en bas de chaque page.
+ common--cookies--alert#acceptAll">Accepter tous les cookies 
+ common--cookies--alert#disableAll">Refuser les cookies facultatifs 
+ common--cookies--alert#openPreferences">Préférences relatives aux cookies 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Sélectionnez les cookies que vous acceptez
+ Sur ce site, nous utilisons toujours par défaut les cookies qui sont essentiels au bon fonctionnement du site.
+ Si vous y consentez, nous utiliserons également d'autres types de cookies. Vous pouvez donner ou retirer votre consentement vis-à-vis de ces derniers à l'aide des boutons ci-dessous. Vous pouvez modifier ou retirer votre consentement à tout moment en cliquant sur le lien « Gérer les cookies » disponible en bas du site.
+ Pour en savoir plus sur les différents types de cookies, leur fonctionnement, et comment vos données sont utilisées lors de leur paramétrage, consultez notre Politique relative aux cookies .
+ Strictement nécessaires 
+ Ces cookies sont essentiels au bon fonctionnement du site, et sont toujours activés lorsque vous visitez le site.
+ Vendeurs 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Statistiques 
+ Ces cookies collectent des informations qui nous aident à comprendre comment le site est utilisé.
+ Vendeurs 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Marketing 
+ Ces cookies sont utilisés pour vous proposer du contenu publicitaire plus pertinent. Dans certains cas, ils remplissent également d'autres fonctions sur le site.
+ Vendeurs 
+ Youtube, Linkedin 
+ common--cookies--preferences#handleAccept">Accepter ces cookies 
+ common--cookies--preferences#handleDecline">Refuser les cookies facultatifs 
+ common--header--menu#toggle"
+ data-common--header--menu-target="button"
+ >
+ Menu carrière 
+- 
+ Accueil 
+- 
+ Offres d'emploi 
+ Espace Collaborateur
+ Connexion en tant que collaborateur 
+ Espace Candidat
+ Connexion à Connect 
+ Accueil 
+ epsor.fr 
+ common--dropdown#toggle">
+ Partager la page 
+ common--share#handleClick" data-provider="Facebook">
+ Facebook 
+ common--share#handleClick" data-provider="Twitter">
+ X 
+ common--share#handleClick" data-provider="LinkedIn">
+ LinkedIn 
+- 
+- 
+- = 1280px)">
+ Welcome to Epsor 
+ Connect 
+ blocks--cover--scroll#handleScrollToJobs" data-turbo="false">
+ Offres d'emploi 
+ blocks--cover--scroll#handleScrollDown" aria-label="Faire défiler jusqu'au contenu">
+ Faire défiler jusqu'au contenu
+ Epsor est une société à mission depuis juin 2022 et labellisée BCORP depuis 2023 !
+ Donner du sens à nos actions en permettant à nos utilisateurs et utilisatrices de concrétiser leurs projets, donner à l’épargne salariale un impact positif sur le plan social et environnemental, créer un produit inclusif... Autant de leit motiv qui nous guident et nous rassemblent chez Epsor et où chacun.e à son niveau, a un impact. Pas besoin d’être un.e expert.e de l’épargne salariale & retraite pour nous rejoindre (de nombreuses formations permettent de monter rapidement en compétences sur le sujet).
+ Nous recherchons avant tout des personnes
+- 1 - Animées par le challenge de rendre claire et engageante toute une industrie considérée complexe ou ennuyeuse et qui voient dans l’épargne salariale, un formidable terrain de jeu
+- 2 - Engagées, qui ont envie d’avoir un impact à l’intérieur comme à l’extérieur de notre organisation 🌍
+ Et qui adhèrent à nos 2 valeurs 
+ Collectif ✊ Confiance 🤝
+ Epsor réinvente l’expérience de l’épargne
+ pour les salariés, à travers 3 mots clefs :
+- 
+ Impact
+ Allier rendement et responsabilité avec une offre d’épargne responsable qui progresse chaque jour : + de 20 fonds labellisés ISR (investissement socialement responsable), une grande transparence sur les placements (pour tous les salarié.e.s qui ont à coeur de savoir dans quoi ils investissent) 🌱
+- 
+ Sur mesure
+ Un conseil personnalisé pour que chaque salarié.e qui le souhaite soit accompagné.e dans le choix des placements les plus adaptés à ses projets, ses goûts et ses valeurs ☝️
+- 
+ Pédagogie
+ Une application qui parle aux salariés avec des mots simples et leur donne les clefs pour comprendre le fonctionnement et les bénéfices de l’épargne salariale et ainsi leur permettre de devenir acteurs de leur épargne 🚀
+ blocks--jobs#includeMapMoveInSubmit:capture blocks--jobs--filters:mapAreaCleared->blocks--jobs#cancelMapCoordinatesChange" data-blocks--jobs-show-map-value="false" data-blocks--jobs-split-view-value="false" data-blocks--jobs-language-code-value="fr" data-blocks--jobs-first-block-value="false" data-blocks--jobs-overflow-auto-class="@lg:overflow-auto" data-blocks--jobs-overflow-hidden-class="@lg:overflow-hidden" data-blocks--jobs-sibling-element-padding-class="@lg:[&.bg-block-preset-primary:not(.keep-block-padding)]:pt-80!" data-blocks--jobs-disabled-map-view-toggle-class="cursor-not-allowed" id="jobs">
+ Nos offres
+- 
+ Business Development Representative Grands Comptes - F / H
+ Sales 
+ · 
+ Paris 
+- 
+ Chargé(e) des opérations clients (CDD) - F / H
+ Client Services 
+ · 
+ Paris 
+ · 
+ Sur place
+- 
+ Stage Data Analyst - F / H
+ Data 
+ · 
+ Paris 
+ · 
+ Sur place
+- 
+ Customer Care Specialist (CDI) - F / H
+ Client Services 
+ · 
+ Paris , Full remote 
+ · 
+ Sur place
+- 
+ Customer Care Specialist (CDD) - F / H
+ Client Services 
+ · 
+ Paris , Full remote 
+ · 
+ Sur place
+ Toutes les offres 
+ Nos avantages
+- 
+ 🤩 Intéressement 
+ Environ 2000 euros min (avec abondement) et qui peut aller jusqu’à 9000 euros si nous dépassons nos objectifs !
+- 
+ 🐖 PEI (Plan Epargne) et PERCO (Plan Epargne Retraite) 
+ au bout de 3 mois d’ancienneté (intéressement à placer dessus, éligible aussi aux versements volontaires et donc à l’abondement de 1000€/an) 
+- 
+ 🐖 PEROB 
+ La cotisation annuelle s'élève à 1% du salaire brut dans la limite d’un plafond légal de la sécurité sociale (PASS = 46 368€)
+- 
+ 🏖 RTT 
+ 11,5 j par an
+- 
+ 📄 BSPCE 
+ Des BSPCE en fonction du niveau (junior/confirmé/senior/lead/Head of/…)
+- 
+ 💰 Rémunération 
+ Une grille de rémunération transparente en interne
+- 
+ 🏠 Hybride ou full remote 
+ Télétravail Hybride (10j/mois) ou full remote (Au moins une venue par mois au siège parisien)
+- 
+ 🥪 Tickets resto 
+ 9€ par jour pris en charge à 50% par EPSOR
+- 
+ 🩺 Mutuelle 
+ SideCare (ex-hoggo) pris en charge à 50% par EPSOR
+ Quelques chiffres
+ Collaborateurs 
+ Moyenne d’âge 
+ % des effectifs en remote 
+ Score B corp 
+ Index égalité F/H 
+ Sélectionnez une localisation
+ Paris 
+ Full remote 
+ À propos de Epsor
+ Fondée en
+ 2017
+ Collègues
+ 100
+- 
+ Accueil 
+- 
+ Offres d'emploi 
+- 
+ Données et confidentialité 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Gérer les cookies" class="company-link font-company-body py-4 my-4 @sm:my-0 @sm:py-0 px-16">Gérer les cookies 
+ LinkedIn 
+ epsor.fr/ 
+ Connexion employé 
+ Connexion candidat 
+ Vous travaillez déjà chez Epsor ?
+ Recrutons ensemble pour trouver votre prochain collègue.
+ Connexion
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Site carrière 
+ de Teamtailor

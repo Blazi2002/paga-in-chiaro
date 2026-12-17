@@ -1,0 +1,58 @@
+{
+ "nome": "epsor",
+ "ats": "teamtailor",
+ "slug": "epsor",
+ "sito": "epsor.fr",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.epsor.fr/mentions-legales"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://epsor.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "Customer Care Specialist (CDD) - F / H",
+   "url": "https://epsor.teamtailor.com/jobs/8454227-customer-care-specialist-cdd-f-h",
+   "citta": "Roma",
+   "area": "Assistenza clienti",
+   "cifra": "31000-31000 anno",
+   "dove": "…offre et les avantages Epsor - Date de début de contrat : janvier 2027 - Une rémunération fixe comprise entre 31K€ et 36K€ selon profil - Primes d'intéressement (annuelles) avec abondement : entre 2K",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Chargé(e) des opérations clients (CDD) - F / H",
+   "url": "https://epsor.teamtailor.com/jobs/8454185-charge-e-des-operations-clients-cdd-f-h",
+   "citta": "Roma",
+   "area": "Altro",
+   "cifra": "34000-34000 anno",
+   "dove": "…Ce que nous offrons - Date de début de contrat : janvier 2027 - Une rémunération fixe annuelle comprise entre 34K€ et 37K€ - Des primes d'intéressement de 2K€ à 9K€ selon l'atteinte de nos objectifs ",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Customer Care Specialist (CDI) - F / H",
+   "url": "https://epsor.teamtailor.com/jobs/8455938-customer-care-specialist-cdi-f-h",
+   "citta": "Roma",
+   "area": "Assistenza clienti",
+   "cifra": "31000-31000 anno",
+   "dove": "…e et les avantages Epsor - Date de début de contrat : dès que possible - Une rémunération fixe comprise entre 31K€ et 36K€ selon profil - Primes d'intéressement (annuelles) avec abondement : entre 2K",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Stage Data Analyst - F / H",
+   "url": "https://epsor.teamtailor.com/jobs/8811412-stage-data-analyst-f-h",
+   "citta": "Roma",
+   "area": "Tech e IT",
+   "cifra": "1500-1500 mese",
+   "dove": "…fficer) et Flora (Head of CS Ops) (1h) L’offre et les avantages Epsor - Une indemnité de stage entre 1000 et 1500€ selon le niveau d’étude - Carte Swile (9 € / jour travaillé) prise en charge à haute",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 7,
+ "conRal": 4,
+ "bloccata": null
+}

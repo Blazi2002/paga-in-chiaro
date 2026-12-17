@@ -1,0 +1,580 @@
+URL: https://institutminestelecom.recruitee.com/o/ingenieure-systeme-et-infrastructure-ia-cdd-30-mois-imt-mines-ales-1
+Titolo: Ingénieur(e) Système et Infrastructure IA - CDD 30 mois - IMT Mines Alès
+Cifra letta: 33748-68000 anno (campo dell’annuncio)
+Frase: 
+Cifra trovata nella pagina: sì
+------------------------------------------------------------
+- 
+- 
+- 
+- 
+- 
+ Institut Mines-Télécom - Ingénieur(e) Système et Infrastructure IA - CDD 30 mois - IMT Mines Alès 
+ We would like to inform you that our initial screening process for applications may, depending on the specifics of the open position, utilize an integrated artificial intelligence tool embedded in our recruitment management platform. This solution, used on an ad hoc and targeted basis, enables us to analyze profiles objectively, based on criteria strictly defined in advance by our teams, in line with the requirements of the job posting. In accordance with the GDPR and applicable privacy regulations, all personal data is processed securely and is used solely for the purpose of evaluating applications. No information is shared outside the scope of the recruitment process, and the entire process adheres to the principles of fairness, transparency, and data protection. IMT complies with the EU AI Regulation as part of its recruitment process.
+","options":[]},"fr":{"body":"Nous vous informons que notre processus de présélection des \ncandidatures peut s’appuyer, selon les spécificités du poste à pourvoir,\n sur un outil intégré d’intelligence artificielle, embarqué dans notre \nplateforme de gestion des recrutements. Cette solution, utilisée \nde manière ponctuelle et ciblée, permet d’analyser les profils de \nmanière objective, sur la base de critères strictement définis en amont \npar nos équipes, en adéquation avec les exigences de l’offre d’emploi. \nConformément au RGPD et aux règles de confidentialité en vigueur, \ntoutes les données personnelles sont traitées de manière sécurisée et ne\n sont utilisées qu’à des fins d’évaluation des candidatures. Aucune \ninformation n’est partagée en dehors du cadre du recrutement et \nl’ensemble du processus respecte les principes d’équité, de transparence\n et de protection des données.\nL'IMT respecte le RIA (règlement européen sur l'IA) dans le cadre de sa procédure de recrutement.","options":[]}}}],"salary":{"currency":"EUR","max":6.8e4,"min":33748.0,"period":"year"},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":false,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"locations":[{"countryCode":"FR","id":12361,"stateCode":"OCC","translations":{"en":{"city":"Alès","country":"France","name":"Alès","note":null,"postalCode":"30100","state":"Occitanie","street":"6 avenue de clavières"},"fr":{"city":"Alès","country":"France","name":"Alès","note":null,"postalCode":"30100","state":"Occitanie","street":"6 avenue de clavières"}}}],"primaryLangCode":"fr","slug":"ingenieure-systeme-et-infrastructure-ia-cdd-30-mois-imt-mines-ales-1","translations":{"en":{"country":"France","description":" Come join IMT Mines Alès, a prestigious “grande école” ranked among the top engineering schools both nationally and globally, located in Alès—a welcoming, livable city and the capital of the Cévennes region, where residents highly value the quality of life. 
+ Founded in 1843, IMT Mines Alès currently has 1,400 students (including 250 international students) and 380 staff members. The school has three high-level scientific and technological research and teaching centers, working in the fields of materials and civil engineering (C2MA), the environment and risk management (CREER), and artificial intelligence and industrial and digital engineering (CERIS). It has 12 technology platforms and 1,600 partner companies. For more information: https://www.imt-mines-ales.fr 
+ You will be affiliated with the Center for Teaching and Research in Computer Science and Systems (CERIS) at IMT Mines Alès and work closely with the “Digital” teaching department and the 2IA (Computer Science and Artificial Intelligence) specialization department at IMT Mines Alès. 
+ The MACMIA project: Massification of Artificial Intelligence Skills and Professions focuses on Artificial Intelligence; it aims to co-develop, with academic partners and industry stakeholders, a range of training programs for technicians, dual-skilled engineers and managers, and researchers. It includes an AI engine for recommending personalized training pathways. 
+ Your main responsibilities are: 
+- Analyzing needs in collaboration with faculty members and partners of the MACMIA project; 
+- Developing and operating the computing platform; 
+- Deploying and providing support for new and existing equipment in collaboration with CERIS research engineers, in accordance with the needs of CERIS’s research and the MACMIA project’s experiments; 
+- Evaluating and monitoring technological trends regarding equipment advancements and developments in the field of AI to make recommendations on equipment procurement in accordance with public procurement regulations; 
+- Working as part of a team by participating in various meetings and monitoring committees with research staff and MACMIA project partners. 
+ You can find more information in the job description below: 
+ https://partage.imt.fr/index.php/s/8wNfQ2xkX6ktezf 
+ Due to a technical issue, the job description is currently unavailable. To obtain it, please send your request to: 
+ recrutements@mines-ales.fr 
+","descriptionHtml":" Come join IMT Mines Alès, a prestigious “grande école” ranked among the top engineering schools both nationally and globally, located in Alès—a welcoming, livable city and the capital of the Cévennes region, where residents highly value the quality of life. 
+ Founded in 1843, IMT Mines Alès currently has 1,400 students (including 250 international students) and 380 staff members. The school has three high-level scientific and technological research and teaching centers, working in the fields of materials and civil engineering (C2MA), the environment and risk management (CREER), and artificial intelligence and industrial and digital engineering (CERIS). It has 12 technology platforms and 1,600 partner companies. For more information: https://www.imt-mines-ales.fr 
+ You will be affiliated with the Center for Teaching and Research in Computer Science and Systems (CERIS) at IMT Mines Alès and work closely with the “Digital” teaching department and the 2IA (Computer Science and Artificial Intelligence) specialization department at IMT Mines Alès. 
+ The MACMIA project: Massification of Artificial Intelligence Skills and Professions focuses on Artificial Intelligence; it aims to co-develop, with academic partners and industry stakeholders, a range of training programs for technicians, dual-skilled engineers and managers, and researchers. It includes an AI engine for recommending personalized training pathways. 
+ Your main responsibilities are: 
+- Analyzing needs in collaboration with faculty members and partners of the MACMIA project; 
+- Developing and operating the computing platform; 
+- Deploying and providing support for new and existing equipment in collaboration with CERIS research engineers, in accordance with the needs of CERIS’s research and the MACMIA project’s experiments; 
+- Evaluating and monitoring technological trends regarding equipment advancements and developments in the field of AI to make recommendations on equipment procurement in accordance with public procurement regulations; 
+- Working as part of a team by participating in various meetings and monitoring committees with research staff and MACMIA project partners. 
+ You can find more information in the job description below: 
+ https://partage.imt.fr/index.php/s/8wNfQ2xkX6ktezf 
+ Due to a technical issue, the job description is currently unavailable. To obtain it, please send your request to: 
+ recrutements@mines-ales.fr 
+","highlightHtml":null,"locationsQuestion":"À partir de quel endroit aimeriez-vous travailler ?","requirements":" Required skills, knowledge, and experience: 
+- System skills: Linux administration (Ubuntu); management of the CUDA environment, NVIDIA drivers, and GPU optimization; Jupyter Notebook; Bash; Docker, Kubernetes; virtualization; user support. 
+- Development skills: Python and libraries related to AI and data processing; knowledge of scientific computing using TensorFlow, PyTorch, and possibly MATLAB and R. 
+- Agile development methods and scientific project management; integration into existing architecture. 
+- User & service management: management of user access and permissions; monitoring of resource usage; technical support for faculty, researchers, and students; implementation of best practices for resource usage. 
+- Infrastructure and access security: system backup and monitoring; awareness of GDPR issues and data sovereignty; management of data flows and storage. 
+ Minimum required education and/or experience: 
+- Degree in Computer Engineering or equivalent 
+ Additional information: 
+ 30-month fixed-term contract under public law - Open to civil servants and contract employees 
+ Internal information for staff on the IMT Management Framework: 
+ Reference job category: II - R 
+ This position is open to all. IMT Mines Alès is committed to implementing the necessary accommodations for people with disabilities to ensure an inclusive and accessible work environment. 
+ Application deadline: January 4, 2027 
+ Estimated date of the selection committee meeting: January 21, 2027 
+ Desired start date: March 1, 2027 
+ Indicative salary range (excluding variable annual bonus): €33,748 – €68,000 gross annual salary depending on profile and experience (reduced payroll costs in the public sector). 
+ We strongly recommend contacting the individuals listed below in the “Job Description” section. 
+ Contacts: 
+ Regarding the job description: 
+ Jacky MONTMAIN , Director of CERIS 
+ Sylvie RANWEZ , MACMIA Training Coordinator and Head of the 2IA Department 
+ For administrative matters: 
+ Géraldine BRUNEL , Director of Human Resources 
+ So join us and enjoy these many benefits: 
+- Generous vacation time 
+- On-site dining 
+- 75% reimbursement for public transportation costs 
+- Sustainable mobility allowance for carpooling or cycling 
+- Stimulating innovation ecosystem (startups, students, research, companies...) 
+- Ideal environment for pursuing your passions (sea/mountains nearby) 
+","requirementsHtml":" Required skills, knowledge, and experience: 
+- System skills: Linux administration (Ubuntu); management of the CUDA environment, NVIDIA drivers, and GPU optimization; Jupyter Notebook; Bash; Docker, Kubernetes; virtualization; user support. 
+- Development skills: Python and libraries related to AI and data processing; knowledge of scientific computing using TensorFlow, PyTorch, and possibly MATLAB and R. 
+- Agile development methods and scientific project management; integration into existing architecture. 
+- User & service management: management of user access and permissions; monitoring of resource usage; technical support for faculty, researchers, and students; implementation of best practices for resource usage. 
+- Infrastructure and access security: system backup and monitoring; awareness of GDPR issues and data sovereignty; management of data flows and storage. 
+ Minimum required education and/or experience: 
+- Degree in Computer Engineering or equivalent 
+ Additional information: 
+ 30-month fixed-term contract under public law - Open to civil servants and contract employees 
+ Internal information for staff on the IMT Management Framework: 
+ Reference job category: II - R 
+ This position is open to all. IMT Mines Alès is committed to implementing the necessary accommodations for people with disabilities to ensure an inclusive and accessible work environment. 
+ Application deadline: January 4, 2027 
+ Estimated date of the selection committee meeting: January 21, 2027 
+ Desired start date: March 1, 2027 
+ Indicative salary range (excluding variable annual bonus): €33,748 – €68,000 gross annual salary depending on profile and experience (reduced payroll costs in the public sector). 
+ We strongly recommend contacting the individuals listed below in the “Job Description” section. 
+ Contacts: 
+ Regarding the job description: 
+ Jacky MONTMAIN , Director of CERIS 
+ Sylvie RANWEZ , MACMIA Training Coordinator and Head of the 2IA Department 
+ For administrative matters: 
+ Géraldine BRUNEL , Director of Human Resources 
+ So join us and enjoy these many benefits: 
+- Generous vacation time 
+- On-site dining 
+- 75% reimbursement for public transportation costs 
+- Sustainable mobility allowance for carpooling or cycling 
+- Stimulating innovation ecosystem (startups, students, research, companies...) 
+- Ideal environment for pursuing your passions (sea/mountains nearby) 
+","sharingDescription":"Come join IMT Mines Alès, a prestigious “grande école” ranked among the top engineering schools both nationally and globally, located in Alès—a welcoming, livable city and the capital of the Cévennes ","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"AI Systems and Infrastructure Engineer - 30-Month Fixed-Term Contract - IMT Mines Alès","state":"Occitanie","title":"AI Systems and Infrastructure Engineer - 30-Month Fixed-Term Contract - IMT Mines Alès"},"fr":{"country":"France","description":" Venez rejoindre l'IMT Mines Alès, grande école de prestige qui se classe parmi les meilleures écoles d’ingénieurs sur le plan national et mondial et implantée à Alès, ville à taille humaine, capitale des Cévennes où la qualité de vie est fortement appréciée par ses habitants. 
+ Créée en 1843, IMT Mines Alès compte à ce jour 1400 élèves (dont 250 étrangers) et 380 personnels. L’école dispose de 3 centres de recherche et d’enseignement de haut niveau scientifique et technologique, qui œuvrent dans les domaines des matériaux et du génie civil (C2MA), de l’environnement et des risques (CREER), de l’intelligence artificielle et du génie industriel et numérique (CERIS). Elle dispose de 12 plateformes technologiques et compte 1600 entreprises partenaires. Pour en savoir plus : https://www.imt-mines-ales.fr 
+ Vous êtes rattachée au Centre d’Enseignement et de Recherche en Informatique et Systèmes (CERIS) de l'IMT Mines Alès et en lien étroit avec le département d’enseignement “Numérique” et le département de spécialisation 2IA (Informatique et Intelligence Artificielle) d’IMT Mines Alès. 
+ Le projet MACMIA : Massification des Compétences et Métiers de l’Intelligence Artificielle porte sur l’Intelligence Artificielle, il vise à coconstruire, avec des partenaires académiques et des acteurs économiques, un panel de formations de techniciens, d’ingénieurs et managers double compétence et de chercheurs. Il prévoit un moteur IA de recommandation de parcours de formation individualisés. 
+ Vos missions principales sont: 
+- Analyse des besoins en collaboration avec les enseignants et les partenaires du projet MACMIA ; 
+- Développement et exploitation de la plateforme de calcul ; 
+- Mise en production et support des équipements nouveaux et existant en liaison avec les ingénieurs de recherche du CERIS selon les besoins des travaux du CERIS et des expérimentations du projet MACMIA ; 
+- Évaluation et veille technologique sur les évolutions des équipements et des développements dans le domaine de l’IA pour pouvoir faire des recommandations dans l’acquisition des équipements en liaison avec les contraintes des marchés publics ; 
+- Travail en équipe en participant aux différentes réunions, comités de suivi avec du personnel du domaine de la recherche et des partenaires du projet MACMIA. 
+ Vous trouvez plus d’information sur le descriptif du poste ci-dessous : 
+ https://partage.imt.fr/index.php/s/4JKBs92NFzKA6PH 
+ En raison d'un problème technique, la fiche de poste n'est actuellement pas consultable. Pour l'obtenir, veuillez adresser votre demande à : 
+ recrutements@mines-ales.fr 
+","descriptionHtml":" Venez rejoindre l'IMT Mines Alès, grande école de prestige qui se classe parmi les meilleures écoles d’ingénieurs sur le plan national et mondial et implantée à Alès, ville à taille humaine, capitale des Cévennes où la qualité de vie est fortement appréciée par ses habitants. 
+ Créée en 1843, IMT Mines Alès compte à ce jour 1400 élèves (dont 250 étrangers) et 380 personnels. L’école dispose de 3 centres de recherche et d’enseignement de haut niveau scientifique et technologique, qui œuvrent dans les domaines des matériaux et du génie civil (C2MA), de l’environnement et des risques (CREER), de l’intelligence artificielle et du génie industriel et numérique (CERIS). Elle dispose de 12 plateformes technologiques et compte 1600 entreprises partenaires. Pour en savoir plus : https://www.imt-mines-ales.fr 
+ Vous êtes rattachée au Centre d’Enseignement et de Recherche en Informatique et Systèmes (CERIS) de l'IMT Mines Alès et en lien étroit avec le département d’enseignement “Numérique” et le département de spécialisation 2IA (Informatique et Intelligence Artificielle) d’IMT Mines Alès. 
+ Le projet MACMIA : Massification des Compétences et Métiers de l’Intelligence Artificielle porte sur l’Intelligence Artificielle, il vise à coconstruire, avec des partenaires académiques et des acteurs économiques, un panel de formations de techniciens, d’ingénieurs et managers double compétence et de chercheurs. Il prévoit un moteur IA de recommandation de parcours de formation individualisés. 
+ Vos missions principales sont: 
+- Analyse des besoins en collaboration avec les enseignants et les partenaires du projet MACMIA ; 
+- Développement et exploitation de la plateforme de calcul ; 
+- Mise en production et support des équipements nouveaux et existant en liaison avec les ingénieurs de recherche du CERIS selon les besoins des travaux du CERIS et des expérimentations du projet MACMIA ; 
+- Évaluation et veille technologique sur les évolutions des équipements et des développements dans le domaine de l’IA pour pouvoir faire des recommandations dans l’acquisition des équipements en liaison avec les contraintes des marchés publics ; 
+- Travail en équipe en participant aux différentes réunions, comités de suivi avec du personnel du domaine de la recherche et des partenaires du projet MACMIA. 
+ Vous trouvez plus d’information sur le descriptif du poste ci-dessous : 
+ https://partage.imt.fr/index.php/s/4JKBs92NFzKA6PH 
+ En raison d'un problème technique, la fiche de poste n'est actuellement pas consultable. Pour l'obtenir, veuillez adresser votre demande à : 
+ recrutements@mines-ales.fr 
+","highlightHtml":null,"locationsQuestion":"À partir de quel endroit aimeriez-vous travailler ?","requirements":" Compétences, connaissances et expériences requises : 
+- Compétences système : Administration Linux (Ubuntu) ; gestion de l’environnement Cuda, drivers Nvidia et optimisation GPU ; Jupyter Notebook ; Bash ; Docker, Kubernetes ; Virtualisation ; Support aux utilisateurs. 
+- Compétence développement : Python et les bibliothèques liées à l’IA et au traitement de données, connaissance des calculs scientifiques sur les technologies Tensorflow, Pytorch voir Matlab et R. 
+- Méthodes de développement agile et gestion de projet scientifique ; intégration sur l’architecture existante. 
+- Gestion des utilisateurs & services : gestion des accès et droits utilisateurs ; suivi de la consommation des ressources ; support technique aux enseignants, chercheurs et étudiants ; mise en place de bonnes pratiques d’utilisation des ressources. 
+- Sécurisation des infrastructures et des accès : sauvegarde et supervision des systèmes ; sensibilisation aux enjeux RGPD et souveraineté des données et gestion des flux de données et du stockage. 
+ Niveau de formation et/ou expérience minimums requis : 
+- Diplôme d’ingénieur(e) en Informatique ou assimilé 
+ Informations complémentaires : 
+ CDD 30 mois de droit public - Emploi ouvert aux fonctionnaires & contractuels 
+ Informations à usage interne à destination des agents sur Cadre de gestion de l'IMT : 
+- Catégorie-métier de référence du poste : II - R 
+ Ce poste est ouvert à toutes et tous. L’IMT Mines Alès s’engage à mettre en place les aménagements nécessaires pour les personnes en situation de handicap, afin de garantir un environnement de travail inclusif et accessible. 
+ Date limite de candidatures : 04/01/2027 
+ Date pressentie indicative du jury : 21/01/2027 
+ Date de prise de fonction souhaitée : 01/03/2027 
+- Fourchette indicative de rémunération (hors bonus annuel variable) : 33 748 € - 68 000 € brut annuel selon le profil et l’expérience (charges salariales réduites en secteur public). 
+ Il est vivement conseillé de contacter les personnes mentionnées ci-dessous sur la partie « contenu du poste ». 
+ Les contacts : 
+- Sur le contenu du poste : 
+ Jacky MONTMAIN , Directeur du CERIS 
+ Sylvie RANWEZ , Coordinatrice du volet formations de MACMIA et Responsable du département 2IA 
+- Sur les aspects administratifs : 
+ Géraldine BRUNEL , Directrice des relations humaines 
+ Alors rejoignez-nous et profitez de ces nombreux avantages : 
+- Nombreux congés 
+- Restauration sur place 
+- Fais de transports en commun pris en charge à hauteur de 75% 
+- Forfait mobilité durable pour le covoiturage ou les trajets en vélo 
+- Ecosystème d'innovation stimulant (startups, étudiants, recherche, entreprises ...) 
+- Environnement idéal pour vivre ses passions (mer/montagne à proximité) 
+","requirementsHtml":" Compétences, connaissances et expériences requises : 
+- Compétences système : Administration Linux (Ubuntu) ; gestion de l’environnement Cuda, drivers Nvidia et optimisation GPU ; Jupyter Notebook ; Bash ; Docker, Kubernetes ; Virtualisation ; Support aux utilisateurs. 
+- Compétence développement : Python et les bibliothèques liées à l’IA et au traitement de données, connaissance des calculs scientifiques sur les technologies Tensorflow, Pytorch voir Matlab et R. 
+- Méthodes de développement agile et gestion de projet scientifique ; intégration sur l’architecture existante. 
+- Gestion des utilisateurs & services : gestion des accès et droits utilisateurs ; suivi de la consommation des ressources ; support technique aux enseignants, chercheurs et étudiants ; mise en place de bonnes pratiques d’utilisation des ressources. 
+- Sécurisation des infrastructures et des accès : sauvegarde et supervision des systèmes ; sensibilisation aux enjeux RGPD et souveraineté des données et gestion des flux de données et du stockage. 
+ Niveau de formation et/ou expérience minimums requis : 
+- Diplôme d’ingénieur(e) en Informatique ou assimilé 
+ Informations complémentaires : 
+ CDD 30 mois de droit public - Emploi ouvert aux fonctionnaires & contractuels 
+ Informations à usage interne à destination des agents sur Cadre de gestion de l'IMT : 
+- Catégorie-métier de référence du poste : II - R 
+ Ce poste est ouvert à toutes et tous. L’IMT Mines Alès s’engage à mettre en place les aménagements nécessaires pour les personnes en situation de handicap, afin de garantir un environnement de travail inclusif et accessible. 
+ Date limite de candidatures : 04/01/2027 
+ Date pressentie indicative du jury : 21/01/2027 
+ Date de prise de fonction souhaitée : 01/03/2027 
+- Fourchette indicative de rémunération (hors bonus annuel variable) : 33 748 € - 68 000 € brut annuel selon le profil et l’expérience (charges salariales réduites en secteur public). 
+ Il est vivement conseillé de contacter les personnes mentionnées ci-dessous sur la partie « contenu du poste ». 
+ Les contacts : 
+- Sur le contenu du poste : 
+ Jacky MONTMAIN , Directeur du CERIS 
+ Sylvie RANWEZ , Coordinatrice du volet formations de MACMIA et Responsable du département 2IA 
+- Sur les aspects administratifs : 
+ Géraldine BRUNEL , Directrice des relations humaines 
+ Alors rejoignez-nous et profitez de ces nombreux avantages : 
+- Nombreux congés 
+- Restauration sur place 
+- Fais de transports en commun pris en charge à hauteur de 75% 
+- Forfait mobilité durable pour le covoiturage ou les trajets en vélo 
+- Ecosystème d'innovation stimulant (startups, étudiants, recherche, entreprises ...) 
+- Environnement idéal pour vivre ses passions (mer/montagne à proximité) 
+","sharingDescription":"Venez rejoindre l'IMT Mines Alès, grande école de prestige qui se classe parmi les meilleures écoles d’ingénieurs sur le plan national et mondial et implantée à Alès, ville à taille humaine, capitale ","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Ingénieur(e) Système et Infrastructure IA - CDD 30 mois - IMT Mines Alès","state":"Occitanie","title":"Ingénieur(e) Système et Infrastructure IA - CDD 30 mois - IMT Mines Alès"}},"onSite":true,"hybrid":true,"offerDetailsPageId":42652,"fields":{"coverLetter":"required","cv":"required","phone":"required","photo":"off","salutation":"off","title":"off"}},"offerLetter":null,"offers":[{"langCodes":["fr"],"maxHoursPerWeek":40.0,"category":"engineering","departmentId":219527,"position":4066,"city":"Gardanne","locationIds":[12498],"guid":"ufpp1","street":"880 Route de Mimet","externalId":2829775,"locationsQuestionRequired":true,"remote":false,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":8958532,"guid":"adblm5sn"},"experience":"mid_level","minHoursPerWeek":38.0,"status":"published","id":2098170,"countryCode":"FR","employmentType":"fulltime_fixed_term","education":"master_degree","tags":["Mines Saint-Etienne"],"salary":{"currency":"EUR","max":37092.0,"min":35553.0,"period":"year"},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":false,"isApplyWithLinkedInOn":false,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":false,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"fr","slug":"engineerpost-doc-position-stretchable-wearable-platform-for-augmented-perception-system-integration-and-embedded-optical-interconnects-cdd-12-months","translations":{"fr":{"country":"France","descriptionHtml":" Joining Mines Saint-Étienne means committing to an institution where science and innovation build a more sustainable future. It is a school of excellence where everyone has the opportunity to unlock their full potential and contribute to tackling the challenges of tomorrow. 
+ Ranked among the top engineering schools in France and recognized worldwide, our school, a member of the Institut Mines-Télécom , educates the talents of tomorrow while actively addressing major industrial, digital, and environmental challenges. By joining us, you become part of a community of 528 members of staff, 2,500 students and take part in an ambitious project: combining academic excellence, cutting-edge research, and positive societal impact. 
+ The Institut Mines-Télécom brings together France’s leading Grandes Ecoles to tackle major industrial, digital, energy, and environmental challenges. With its eight public Grandes Écoles and two affiliated Graduate Schools, it is the leading public institute dedicated to engineers and managers. Together, we imagine and build a sustainable future by educating the leaders who will shape tomorrow’s transitions. 
+ 🎯 What we expect from you ? 
+ The Flexeo technology enables the development of individual electronic devices on ultraflexible substrates. Within the Flexeo3D project , the objective is to integrate these devices into stretchable matrices to develop wearable prototypes for augmented perception. 
+ The postdoctoral researcher will contribute to the development of a complete, autonomous system integrating sensors, a microcontroller, a power source and sensory-feedback actuators, in close collaboration with two PhD students working on sensing and haptic feedback technologies. The ultimate goal is to integrate the system into an ergonomic, breathable wearable sleeve. 
+ A key challenge is the development of flexible and stretchable interconnections between system modules. Particular attention will be paid to investigating optical communication channels as a potential solution for data transmission. This will involve a state-of-the-art review, the design and fabrication of dedicated test structures, and the evaluation of optical bus communication technologies. 
+ Building on the developed integration technologies, the researcher will contribute to the realization of a fully functional wearable demonstrator, in close collaboration with the researcher responsible for the electronic system design. 
+ Experimental work in the laboratory and technological development are essentialand will partly be conducted in our cleanroom and our prototyping Platform (ID-Fab) These efforts will contribute to the creation of radically new demonstrators, opening new avenues for exploration in augmented 
+","highlightHtml":null,"locationsQuestion":"À partir de quel endroit aimeriez-vous travailler ?","requirementsHtml":" 🔍 What we are looking for ? 
+ A person with a PhD or Master's degree in Engineering Sciences, physics and material science. 
+ The ideal profile we would like to recruit is the following: 
+ Knowledge 
+ · Engineering sciences, optics and optoelectronic devices. 
+ · Thin-film fabrication processes 
+ · 3D design. 
+ Experience and practical skills 
+ · Hands-on experience in guided optics and optical/optoelectronic devices. 
+ · Practical experience in experimental development, prototyping and laboratory work. 
+ · Experience with stretchable devices would be an advantage. 
+ Personal qualities 
+ · Resourceful, pragmatic and curious, with a hands-on mindset (mandatory). 
+ · Autonomous and proactive, with the ability to work in a collaborative R&D environment. 
+ · Good scientific communication skills. 
+ If you feel that your background and skills are a good fit for this position, even if you do not meet all the requirements, we encourage you to apply ! 
+ 🌍 Why join Mines Saint-Étienne ? 
+ We support each of our employees on the path to excellence, with the conviction that together, we can have a lasting and significant impact on our world. 
+ Joining Mines Saint-Etienne is the opportunity to find: 
+ • A stimulating environment: Cutting-edge experimental resources, a welcoming working environment and a solid international network (T.I.M.E., EULIST). 
+ • A real impact: Contractual research projects worth €11 million/year, mainly with industrial partners, A science culture centre, La Rotonde , which has been committed to science outreach for 25 years, welcoming over 50,000 visitors per year. 
+ • An incomparable quality of life: 49 days of paid leave, partial remote working, 75% reimbursed public transport, financial support for carpooling and cycling and a social barometer where 83% of employees praise the quality of life at work. 
+ Let's build a more sustainable future, through science, engineering, and projects that make sense. 
+ 📩 Apply now ! 
+ 🔗 Application materials (resume - maximum 2 pages- , cover letter - maximum 1 page-, letter of recommendation if applicable, proof of identity) should be submitted via the RECRUITEE platform before December 20th, 2026 : 
+ https://institutminestelecom.recruitee.com/o/engineerpost-doc-position-stretchable-wearable-platform-for-augmented-perception-system-integration-and-embedded-optical-interconnects-cdd-12-months 
+ As part of its Equality, Diversity, and Inclusion policy, the École des Mines de Saint-Étienne is committed to fair treatment of all applicants. 
+ Additional Informations : 
+ Employment Terms : 
+ o Application deadline: December 20th, 2026 
+ o 12-month fixed-term contract under public law 
+ o Full-time 
+ o Executive-level position 
+ o Desired start date: March 1, 2027 
+ • The positions offered are open to all, with accommodations available upon request for candidates with disabilities. 
+ • Position open to civil servants (Category A) and/or contract employees 
+ • Any application may be subject to an administrative investigation 
+ • Proposed salary range: €35,553 to €37,092 + annual bonus + 3% geographic location allowance— depending on profile. 
+ Compensation is determined based on the candidate’s profile (job category, age, employment track, salary guarantee period), in accordance with the rules defined by the Institut Mines Télécom management framework. 
+ For internal use only at Institut Mines Télécom 
+ Ø Category II – Job Category P or R – Postdoctoral Researcher or Research engineer, according to the Management Framework 
+ -> Contacts : 
+ · For the content of the position : 
+ Sylvain BLAYAC
+ blayac@emse.fr ,
+ · For HR and administrative aspects : 
+ Servane ARRES - Gestionnaire RH
+ Mail : servane.arres@emse.fr 
+Tel. : +33 (0)4 42 61 66 12
+ Useful links : 
+ https://www.mines-stetienne.fr/ 
+","sharingDescription":"Joining Mines Saint-Étienne means committing to an institution where science and innovation build a more sustainable future. It is a school of excellence where everyone has the opportunity to unlock t","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"ENGINEER/POST DOC POSITION : Stretchable Wearable Platform for Augmented Perception: System Integration and Embedded Optical Interconnects - 12 months","state":"Provence-Alpes-Côte d'Azur","title":"ENGINEER/POST DOC POSITION : Stretchable Wearable Platform for Augmented Perception: System Integration and Embedded Optical Interconnects - CDD 12 months"}},"onSite":true,"hybrid":false,"offerDetailsPageId":42652,"fields":{"coverLetter":"required","cv":"required","phone":"required","photo":"optional","salutation":"off","title":"off"}},{"langCodes":["fr"],"maxHoursPerWeek":null,"category":"science","departmentId":219527,"position":4033,"city":"Saint-Etienne","locationIds":[12379],"guid":"oh619","street":"158 Cours Fauriel","externalId":2805481,"locationsQuestionRequired":true,"remote":false,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":8887065,"guid":"cu4r5be1"},"experience":"student_college","minHoursPerWeek":35.0,"status":"published","id":2117793,"countryCode":"FR","employmentType":"internship","education":"master_degree","tags":["Mines Saint-Etienne"],"salary":{"currency":null,"max":null,"min":null,"period":null},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":false,"isApplyWithLinkedInOn":false,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":false,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"fr","slug":"stage-developpement-du-recrutement-de-la-formation-mastere-specialise-concepteur-de-systemes-iot-securises-ms-iot-en-alternance-6-mois","translations":{"fr":{"country":"France","descriptionHtml":" Mines Saint-Etienne est une Ecole de l’Institut Mines-Télécom (IMT), 1er groupe public d’écoles d’ingénieurs et de management en France. L’IMT est un EPSCP (grand établissement) sous la tutelle du Ministère de l’Économie, des Finances et de la Souveraineté Industrielle et Numérique. 
+ L’École Nationale Supérieure des Mines de Saint-Étienne (Mines Saint-Etienne) est chargée de missions de formation, de recherche et d’innovation, de transfert vers l’industrie et de culture scientifique, technique et industrielle. 
+ Mines Saint-Etienne représente: 2 400 élèves-ingénieurs et chercheurs en formation, 480 personnels (150 Chercheurs et Enseignants-chercheurs), un budget consolidé de 46 M€, 3 campus dédiés à l’industrie à Saint-Etienne et Lyon (région AURA), à la microélectronique et aux objets connectés à Gardanne (Métropole Aix-Marseille Provence, région SUD) et à l’ingénierie pour la santé à Saint-Etienne ; 6 unités de recherche ; 5 centres de formation et de recherche ; un centre de culture scientifique technique et industrielle leader en France « La Rotonde » (> 50 000 visiteurs / an). 
+ Contexte scientifique et objectifs du stage : 
+- Problématique :
+Renforcer l'attractivité des formations Mastère Spécialisé en alternance auprès des étudiants et des entreprises, en développant les actions de développement commercial et de recrutement. 
+- Enjeux : 
+- Accroître le nombre d'étudiants en alternance. 
+- Élargir le réseau d'entreprises partenaires. 
+- Améliorer la visibilité des formations Mastère Spécialisé. 
+ 🎯 Ce que nous attendons de vous : 
+ A. Commercialisation de la formation Mastère Spécialisé IoT en alternance 
+ Étude de marché : 
+- Analyser les besoins des entreprises et des étudiants en matière d'alternance, en lien avec les thématiques des cursus concernés 
+- Identifier les tendances du marché (secteurs porteurs, compétences recherchées). 
+ Stratégie commerciale : 
+- Participer à l'élaboration de plans d'action pour promouvoir la formations MS : salons, webinaires, campagnes digitales. 
+ Prospection et fidélisation : 
+- Contacter des entreprises pour leur présenter les avantages de l'alternance. 
+- Participer aux évènements professionnels pour promouvoir l’offre de formations MS. 
+- Suivre et analyser les retours des entreprises et étudiants. 
+ B. Recrutement d'étudiants et d'entreprises 
+- Recrutement des étudiants : 
+- Animer des sessions d'information pour les étudiants (présentation des MS, témoignages d'anciens). 
+- Collaborer avec les écoles et universités pour cibler les profils adaptés. 
+- Recrutement des entreprises : 
+- Identifier et contacter des entreprises potentielles. 
+ C. Gestion administrative et reporting 
+- Sous la responsabilité du service recrutement des formations Mastère Spécialisé, suivre l’évolution des candidatures étudiants et des propositions d’alternance. 
+ ","highlightHtml":null,"locationsQuestion":"À partir de quel endroit aimeriez-vous travailler ?","requirementsHtml":" 🔍 Ce que nous recherchons : 
+ · Master en commercialisation/marketing avec une dominante digitale 
+ · Appétence pour l’innovation, l’industrie, la technologie 
+ · Ouverture d’esprit et capacité d’écoute 
+ · Capacité à évoluer dans un environnement pluridisciplinaire scientifique 
+ · Autonome 
+ · Travail en équipe 
+ · Capacité à assurer un reporting régulier 
+ · Savoir expliquer et défendre ses choix 
+🌍 Pourquoi rejoindre les Mines de Saint-Etienne ? 
+ Nous accompagnons chacun de nos collaborateurs sur le chemin de l'excellence, avec la conviction qu'ensemble, nous pouvons avoir un impact durable et significatif sur notre monde. 
+ Rejoindre Mines Saint-Étienne, c'est l'opportunité de trouver : 
+- Un environnement stimulant : des moyens expérimentaux de pointe, un cadre de travail accueillant et un solide réseau international (T.I.M.E., EULiST). 
+- Un impact réel : des projets de recherche contractuelle représentant 11 millions d'euros par an, principalement avec des partenaires industriels, un centre de culture scientifique, La Rotonde, engagé depuis 25 ans dans la médiation scientifique et accueillant plus de 50 000 visiteurs par an. 
+- Frais de transports en commun pris en charge à hauteur de 75% (sous conditions), 
+- Foyer du personnel (activités sportives, culturelles, avantages CE sur des loisirs et temps de convivialité), 
+- 1 jour de congé par mois (à poser sous réserve de l'accord du tuteur) 
+ 📩 Postulez Maintenant ! 
+ · Date limite de candidature : 01/01/2027 
+ · Durée du stage : 6 mois 
+ · Début du stage : février ou mars 2027 
+ · Lieu du stage : Gardanne (13) - France 
+ · Gratifications : au taux horaire : 4,50 € par heure de présence effective 
+ Les dossiers de candidature sont à déposer sur la plateforme RECRUITEE avant le 01/01/2027 : 
+ https://institutminestelecom.recruitee.com/o/stage-developpement-du-recrutement-de-la-formation-mastere-specialise-concepteur-de-systemes-iot-securises-ms-iot-en-alternance-6-mois 
+ Le poste est ouvert à toutes et tous avec, sur demande, des aménagements pour les candidates et candidats en situation de handicap. 
+ Dans le cadre de sa politique Égalité, Diversité et Inclusion, l’École des Mines de Saint Etienne est un employeur soucieux de l’équité de traitement entre les candidatures. 
+ Les candidats retenus à une audition seront informés dans les meilleurs délais. Une partie des échanges s’effectuera en anglais. 
+ Pour plus d’informations: 
+ Pour plus d’informations sur le stage, veuillez contacter : 
+ Mme MALKI Zohra 
+ Tel : 0625233780 
+ Mel: Zohra.malki@emse.Fr 
+ Pour les informations administratives, veuillez contacter Servane ARRES 
+ Servane ARRES – Administratrice RH 
+ Email: servane.arres@emse.fr 
+Tel: + 33 (0)4 42 61 66 12 
+ Liens utiles : 
+ https://www.mines-stetienne.fr/ 
+ https://www.imt.fr/
+ La protection de vos données :
+ https://www.mines-stetienne.fr/wp-content/uploads/2018/12/Informations-des-candidats-sur-les-traitements-de-donn%C3%A9es-personnelles.pdf 
+","sharingDescription":"Mines Saint-Etienne est une Ecole de l’Institut Mines-Télécom (IMT), 1er groupe public d’écoles d’ingénieurs et de management en France. L’IMT est un EPSCP (grand établissement) sous la tutelle du Min","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Offre de stage : « Développement du recrutement de la formation Mastère Spécialisé concepteur de Systèmes IoT Sécurisés (MS IOT) en alternance » - 6 mois","state":"Auvergne-Rhône-Alpes","title":"Stage : « Développement du recrutement de la formation Mastère Spécialisé concepteur de Systèmes IoT Sécurisés (MS IOT) en alternance » - 6 mois"}},"onSite":true,"hybrid":false,"offerDetailsPageId":42652,"fields":{"coverLetter":"off","cv":"required","phone":"required","photo":"optional","salutation":"off","title":"off"}},{"langCodes":["fr"],"maxHoursPerWeek":35.0,"category":"engineering","departmentId":219527,"position":4031,"city":"Gardanne","locationIds":[12498],"guid":"vp6k8","street":"880 Route de Mimet","externalId":2805360,"locationsQuestionRequired":true,"remote":false,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":8885762,"guid":"gcdm8dpk"},"experience":"student_college","minHoursPerWeek":35.0,"status":"published","id":2080398,"countryCode":"FR","employmentType":"internship","education":"master_degree","tags":["Mines Saint-Etienne"],"salary":{"currency":null,"max":null,"min":null,"period":null},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":false,"isApplyWithLinkedInOn":false,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":false,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"fr","slug":"offre-de-stage-ingenierie-des-electrodes-pour-les-batteries-resorbables-a-ions-metalliques-electrode-engineering-for-resorbable-metal-ion-batteries-stage-de-4-a-6-mois","translations":{"fr":{"country":"France","descriptionHtml":" Mines Saint-Etienne est une Ecole de l’Institut Mines-Télécom (IMT), 1er groupe public d’écoles d’ingénieurs et de management en France. L’IMT est un EPSCP (grand établissement) sous la tutelle du Ministère de l’Économie, des Finances et de la Souveraineté Industrielle et Numérique.
+ L’École Nationale Supérieure des Mines de Saint-Étienne (Mines Saint-Etienne) est chargée de missions de formation, de recherche et d’innovation, de transfert vers l’industrie et de culture scientifique, technique et industrielle.
+ Mines Saint-Etienne représente: 2 400 élèves-ingénieurs et chercheurs en formation, 480 personnels (150 Chercheurs et Enseignants-chercheurs), un budget consolidé de 46 M€, 3 campus dédiés à l’industrie à Saint-Etienne et Lyon (région AURA), à la microélectronique et aux objets connectés à Gardanne (Métropole Aix-Marseille Provence, région SUD) et à l’ingénierie pour la santé à Saint-Etienne ; 6 unités de recherche ; 5 centres de formation et de recherche ; un centre de culture scientifique technique et industrielle leader en France « La Rotonde » (> 50 000 visiteurs / an).
+ Contexte scientifique et objectifs du stage : 
+ Les dispositifs électroniques biorésorbables constituent une approche prometteuse pour le développement de systèmes électroniques temporaires, notamment dans le domaine biomédical. Ces dispositifs sont conçus pour assurer une fonction spécifique avant de se dégrader progressivement, ce qui nécessite le développement de matériaux adaptés et de solutions de stockage de l’énergie compatibles avec cette approche.
+ Dans ce contexte, ce stage porte sur le développement de matériaux d’électrode pour des batteries destinées aux dispositifs électroniques biorésorbables (resorbtronics). L’objectif est de préparer et de mettre en œuvre des matériaux d’électrode, puis d’étudier leurs propriétés électrochimiques afin de mieux comprendre leur comportement et d’évaluer leur potentiel pour le stockage de l’énergie.
+ Le/la stagiaire participera à la préparation des matériaux, à la réalisation des expériences électrochimiques ainsi qu’à l’analyse et à l’interprétation des résultats. Ce travail contribuera à identifier les paramètres influençant les performances des électrodes et à orienter leur optimisation. 
+ 🎯 Ce que nous attendons de vous : 
+- Préparer et mettre en œuvre des matériaux d’électrode pour des systèmes de stockage électrochimique de l’énergie. 
+- Réaliser des mesures électrochimiques afin d’évaluer les propriétés et les performances des matériaux étudiés. 
+- Analyser et interpréter les résultats expérimentaux, puis contribuer à l’optimisation des protocoles de préparation et de caractérisation.
+- Présenter les résultats obtenus et participer aux discussions scientifiques autour du projet.
+ 🌍 Pourquoi rejoindre les Mines de Saint-Etienne ? 
+ Nous accompagnons chacun de nos collaborateurs sur le chemin de l'excellence, avec la conviction qu'ensemble, nous pouvons avoir un impact durable et significatif sur notre monde. 
+ Rejoindre Mines Saint-Étienne, c'est l'opportunité de trouver :
+- Un environnement stimulant : des moyens expérimentaux de pointe, un cadre de travail accueillant et un solide réseau international (T.I.M.E., EULiST).
+- Un impact réel : des projets de recherche contractuelle représentant 11 millions d'euros par an, principalement avec des partenaires industriels, un centre de culture scientifique, La Rotonde, engagé depuis 25 ans dans la médiation scientifique et accueillant plus de 50 000 visiteurs par an.
+- Frais de transports en commun pris en charge à hauteur de 75% (sous conditions),
+- Foyer du personnel (activités sportives, culturelles, avantages CE sur des loisirs et temps de convivialité),
+- 1 jour de congé par mois (à poser sous réserve de l'accord du tuteur)
+ ","highlightHtml":null,"locationsQuestion":"À partir de quel endroit aimeriez-vous travailler ?","requirementsHtml":" 🔍 Ce que nous recherchons 
+ Les principaux critères d’évaluation du candidat seront les suivants (liste non exhaustive) :
+ · Étudiant(e) en Master 2 ou en dernière année d’école d’ingénieurs, avec une formation en science des matériaux, électrochimie, chimie des matériaux ou dans un domaine connexe.
+ · Bonnes connaissances fondamentales en électrochimie et en propriétés des matériaux.
+ · Intérêt pour la préparation, la mise en œuvre et la caractérisation expérimentale de matériaux.
+ · Une expérience en laboratoire, notamment en synthèse de matériaux ou en caractérisation électrochimique, serait appréciée.
+ · Rigueur expérimentale, esprit d’analyse, autonomie et capacité à travailler en équipe.
+ 📩 Postulez Maintenant ! 
+ · Date limite de candidature : 05/01/2027 
+ · Durée du stage : 4 à 6 mois 
+ · Début du stage : 01/03/2027 
+ · Lieu du stage : Gardanne (13) - France
+ · Gratifications : au taux horaire : 4,50 € par heure de présence effective
+ Modalités de candidature : 
+ Les candidatures doivent être déposées sur la plateforme RECRUITEE, avant le 05/01/2027 (CV, lettre de motivation) :
+ https://institutminestelecom.recruitee.com/o/offre-de-stage-ingenierie-des-electrodes-pour-les-batteries-resorbables-a-ions-metalliques-electrode-engineering-for-resorbable-metal-ion-batteries-stage-de-4-a-6-mois 
+ Le poste est ouvert à toutes et tous avec, sur demande, des aménagements pour les candidates et candidats en situation de handicap. Dans le cadre de sa politique Égalité, 
+ Diversité et Inclusion, l’École des Mines de Saint Etienne est un employeur soucieux de l’équité de traitement entre les candidatures.
+ Les candidats retenus à une audition seront informés dans les meilleurs délais. Une partie des échanges s’effectuera en anglais. 
+ Pour plus d’informations : 
+ Sur le contenu / attentes du stage, veuillez contacter : 
+ M. Vedikuyilazhagan MUNIRAJ
+ Tel : +33 (0)4 42 61 67 77﻿
+ Mel : v.muniraj@emse.fr
+ ———————————————————
+ Pour les informations administratives, veuillez contacter : 
+ Mme Servane ARRES - Gestionnaire RH
+ Mail : servane.arres@emse.fr 
+ Liens utiles : 
+ https://www.mines-stetienne.fr/ 
+ https://www.imt.fr/ 
+","sharingDescription":"Mines Saint-Etienne est une Ecole de l’Institut Mines-Télécom (IMT), 1er groupe public d’écoles d’ingénieurs et de management en France. L’IMT est un EPSCP (grand établissement) sous la tutelle du Min","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Offre de Stage : Ingénierie des électrodes pour les batteries résorbables à ions métalliques – “Electrode Engineering for Resorbable Metal-Ion Batteries “ -Stage de 4 à 6 mois","state":"Provence-Alpes-Côte d'Azur","title":"Offre de Stage : Ingénierie des électrodes pour les batteries résorbables à ions métalliques – “Electrode Engineering for Resorbable Metal-Ion Batteries “ -Stage de 4 à 6 mois"}},"onSite":true,"hybrid":false,"offerDetailsPageId":42652,"fields":{"coverLetter":"required","cv":"required","phone":"required","photo":"optional","salutation":"off","title":"off"}},{"langCodes":["fr","en"],"maxHoursPerWeek":null,"category":"other","departmentId":219514,"position":4031,"city":"Palaiseau","locationIds":[12403],"guid":"wwm59","street":"19 place Marguerite Perey","externalId":2802883,"locationsQuestionRequired":true,"remote":false,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":8877400,"guid":"mppbstpv"},"experience":"entry_level","minHoursPerWeek":null,"status":"published","id":2078224,"countryCode":"FR","employmentType":"fulltime_fixed_term","education":"doctorate","tags":["Télécom Paris"],"salary":{"currency":"EUR","max":3.6e4,"min":3.6e4,"period":null},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":false,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"fr","slug":"post-doctorante-ou-post-doctorant-en-fondements-quantiques-et-methodes-algebriques-cdd-de-18-mois","translations":{"en":{"country":"France","descriptionHtml":" Who we are ? 
+ Télécom Paris, part of the IMT (Institut Mines-Télécom) and a founding member of the Institut Polytechnique de Paris, is one of France's top 6 general engineering schools.
+ The mainspring of Télécom Paris is to train, imagine and undertake to design digital models, technologies and solutions for a society and economy that respect people and their environment.
+ We are looking for a postdoctoral researcher specialising in quantum foundations and algebraic methods to join the INFRES department at Télécom Paris.
+ The position is hosted by Quriosity, a joint Inria and Télécom Paris team within the LTCI laboratory and the Computer Science and Networks department (INFRES). Based in Palaiseau on the Saclay plateau, the team benefits from an active research environment in quantum information and quantum foundations.
+ The position is part of the PIQ project “New algebraic tools for causal decompositions of quantum processes”, led by Augustin Vanrietvelde. This recruitment covers phase 1 of the project, for 18 months.
+ The project investigates the causal decomposition conjecture: every unitary channel should admit a decomposition whose connections faithfully reflect its causal structure. The aim is to develop algebraic and syntactic tools to investigate open cases, construct decompositions or identify obstructions. The research is exploratory; partial results and limitations of the methods will be documented.
+ Your main responsibilities will include : 
+ Conduct research on causal decompositions of quantum processes within phase 1 of the PIQ project.
+ Supervise and mentor student projects and internships.
+ Contribute to the scientific visibility of Télécom Paris, the Institut Mines-Télécom and the Institut Polytechnique de Paris.
+","highlightHtml":null,"locationsQuestion":"À partir de quel endroit aimeriez-vous travailler ?","requirementsHtml":" You must hold a PhD or equivalent in physics, mathematics, computer science or a discipline relevant to the project, obtained no later than the date you take up the post.
+ You must possess a solid understanding of quantum foundations, particularly quantum causality, or advanced algebraic methods, as well as strong mathematical reasoning, proof-writing and critical analysis skills. You must be able to conduct theoretical research independently, be capable of writing rigorous scientific papers and have a command of scientific English, both written and spoken.
+ Knowledge of operator algebras, quantum information and diagrammatic formalisms is desirable. Experience in symbolic or numerical computation applied to theoretical problems, as well as in supervising students, would be an advantage. Finally, you must demonstrate good team spirit, the ability to engage in dialogue and synthesise ideas, as well as strong writing and teaching skills.
+ Why join us? 
+You'll be working in a fast-growing, pleasant, green and accessible environment (especially for people with disabilities) just 20 km from Paris (RER B and C suburban train lines, close to major roads). You will benefit from :
+- 49 days annual leave (CA + RTT)
+- flexible working hours (depending on department activity)
+- telecommuting 1 to 3 days/week possible
+- 75% public transport pass reimbursement
+- Proximity to numerous sports facilities, concierge service, underground parking, in-house catering, etc.
+- Good to know: our social security contributions are lower than in the private sector
+ Other information : 
+Application deadline: january 1, 2027 
+Job type : 18 months fixed-term contract 
+Job description here 
+ Salary : 36 000 € brut/year
+ Our recruitment is based on skills, without distinction of origin, age, gender identity, or sexual orientation, and all our positions are open to individuals with disabilities.
+","sharingDescription":"Who we are ? Télécom Paris, part of the IMT (Institut Mines-Télécom) and a founding member of the Institut Polytechnique de Paris, is one of France's top 6 general engineering schools. The mainspring ","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Post-doctoral fellow in quantum foundations and algebraic methods - 18 months contract","state":"Île-de-France","title":"Post-doctoral fellow in quantum foundations and algebraic methods - 18 months contract"},"fr":{"country":"France","descriptionHtml":" 
+ Qui sommes-nous ? 
+ Télécom Paris, école de l’IMT (Institut Mines-Télécom) et membre fondateur de l’Institut Polytechnique de Paris, est une grande école du top 6 des écoles d’ingénieurs généralistes françaises.
+ La Raison d’Être de Télécom Paris est de former, imaginer et entreprendre pour concevoir des modèles, des technologies et des solutions numériques au service d’une société et d’une économie respectueuses de l’humain et de son environnement.
+ Nous recherchons une Post-doctorante ou un Post-doctorant en fondements quantiques et méthodes algébriques pour rejoindre le département INFRES à Télécom Paris.
+ Le poste est accueilli au sein de Quriosity, équipe commune à Inria et Télécom Paris, au laboratoire LTCI et au département Informatique et Réseaux (INFRES). Située à Palaiseau, sur le plateau de Saclay, l’équipe bénéficie d’un environnement actif en information quantique et en fondements de la théorie quantique.
+ Le recrutement relève du projet PIQ « Nouveaux outils algébriques pour les décompositions causales des processus quantiques », sous la responsabilité d’Augustin Vanrietvelde. Il porte sur la phase 1 du projet, pour une durée de 18 mois.
+ Le projet étudie la conjecture des décompositions causales : tout canal unitaire admettrait une décomposition dont les connexions reflètent fidèlement sa structure causale. L’objectif est de développer des outils algébriques et syntaxiques pour étudier des cas ouverts, construire des décompositions ou identifier des obstructions. La recherche est exploratoire ; les résultats partiels et les limites des méthodes seront documentés.
+ Vos principales missions seront de :
+ Mener des recherches sur les décompositions causales des processus quantiques dans le cadre de la phase 1 du projet PIQ.
+ Assurer des missions d’encadrement et de tutorat de projets étudiants et de stages.
+ Contribuer au rayonnement scientifique de Télécom Paris, de l’Institut Mines-Télécom et de l’Institut Polytechnique de Paris.
+","highlightHtml":null,"locationsQuestion":"À partir de quel endroit aimeriez-vous travailler ?","requirementsHtml":" Vous êtes titulaire d’un doctorat ou équivalent en physique, mathématiques, informatique ou dans une discipline pertinente pour le projet, obtenu au plus tard à la prise de fonctions. 
+ Vous devez posséder de solides connaissances en fondements quantiques, notamment en causalité quantique, ou en méthodes algébriques avancées, ainsi que de bonnes capacités de raisonnement mathématique, de démonstration et d’analyse critique. Vous devez être autonome dans la conduite de recherches théoriques, savoir rédiger des travaux scientifiques rigoureux et maîtriser l’anglais scientifique, à l’écrit comme à l’oral.
+ Des connaissances en algèbres d’opérateurs, en information quantique et en formalismes diagrammatiques sont souhaitées. Une expérience en calcul symbolique ou numérique appliqué à des problèmes théoriques, ainsi qu’en encadrement d’étudiants, constitue un atout. Enfin, vous devez faire preuve d’un bon esprit d’équipe, de capacités de dialogue et de synthèse, ainsi que de solides qualités rédactionnelles et pédagogiques.
+ Pourquoi nous rejoindre ? 
+ Vous travaillerez dans un environnement en plein développement, agréable, verdoyant et accessible (notamment pour les personnes en situation de handicap) à seulement 20 km de Paris (RER B et C, proximité des grands axes routiers). 
+ Vous bénéficierez de :
+- 49 jours de congés annuels (CA + RTT)
+- flexibilité des horaires de travail (en fonction de l'activité du service)
+- télétravail 1 à 3 jours/semaine possible
+- Remboursement abonnement transports en commun à 75%
+- Proximité de nombreuses infrastructures sportives, conciergerie, parking souterrain, restauration interne...
+- A savoir : nos cotisations sociales sont moins élevées que dans le secteur privé
+ Informations diverses : 
+Date limite de candidature : 1er janvier 2027 
+ Type d'emploi : CDD de 18 mois 
+Description de poste ici 
+Rémunération : 36 000 euros brut/an 
+ Nos recrutements sont fondés sur les compétences, sans distinction d’origine, d’âge, d'identité de genre et d’orientation sexuel et tous nos postes sont ouverts aux personnes en situation de handicap. 
+","sharingDescription":"Qui sommes-nous ? Télécom Paris, école de l’IMT (Institut Mines-Télécom) et membre fondateur de l’Institut Polytechnique de Paris, est une grande école du top 6 des écoles d’ingénieurs généralistes fr","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Post-doctorante ou Post-doctorant en fondements quantiques et méthodes algébriques - CDD de 18 mois","state":"Île-de-France","title":"Post-doctorante ou Post-doctorant en fondements quantiques et méthodes algébriques - CDD de 18 mois"}},"onSite":false,"hybrid":true,"offerDetailsPageId":42652,"fields":{"coverLetter":"optional","cv":"required","phone":"required","photo":"off","salutation":"off","title":"off"}},{"langCodes":["fr","en"],"maxHoursPerWeek":38.0,"category":"engineering","departmentId":60239,"position":3970,"city":"Palaiseau","locationIds":[12403],"guid":"883g6","street":"19 place Marguerite Perey","externalId":2749138,"locationsQuestionRequired":true,"remote":false,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":8677911,"guid":"l33p3gmd"},"experience":"entry_level","minHoursPerWeek":35.0,"status":"published","id":2027830,"countryCode":"FR","employmentType":"fulltime_fixed_term","education":"doctorate","tags":["Telecom SudParis"],"salary":{"currency":"EUR","max":3.8e4,"min":3.54e4,"period":"month"},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":false,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"fr","slug":"post-doctorante-en-unstrain-reveler-les-tensions-de-mobilite-par-apprentissage-de-representations-cdd-de-18-mois","translations":{"en":{"country":"France","descriptionHtml":" ABOUT TELECOM SUDPARIS 
+ Telecom SudParis is a public graduate school for engineering, which has been recognized on the highest level in the domain of digital technology. The quality of its courses is founded on the scientific excellence of its faculty and on teaching techniques that emphasize project management, innovation and intercultural understanding. Telecom SudParis is part of the Institut Mines-Telecom, the number one group of engineering schools in France, under the supervision of the Minister for Industry. Telecom SudParis with Ecole Polytechnique, ENSTA Paris, ENSAE Paris, ENPC and Telecom Paris are co-founders of the Institut Polytechnique de Paris, an institute of Science and Technology with an international vocation. Vidéo présentation de Télécom SudParis 
+ ABOUT INSTITUT MINES-TELECOM : 
+ The Institut Mines-Télécom (IMT) is a public institution dedicated to higher education and research for innovation in the fields of engineering and digital technology. Always attentive to the needs of the business world, the IMT combines strong academic and scientific legitimacy, close ties with companies and a unique positioning on the major transformations of the 21st century: digital, energy, industrial and educational. Its activities are carried out by the Mines and Télécom Grandes Ecoles under the authority of the Minister for Industry and Electronic Communications, two subsidiaries and associated partners or partners under agreement. ITM is a founding member of the Alliance Industrie du Futur. It has been awarded the Carnot label for the quality of its research partnerships. 
+Institut Mines-Télécom video presentation 
+ MISSIONS:
+- 
+ ACTIVITIES:
+- 
+- 
+","highlightHtml":null,"locationsQuestion":"À partir de quel endroit aimeriez-vous travailler ?","requirementsHtml":" Level of training and / or experience required: 
+- 
+- 
+ Essential skills, knowledge and experience: 
+- 
+- 
+ Advantageous skills, knowledge and experience: 
+- 
+- 
+ Abilities and skills: 
+- 
+- 
+ Salary indications: 
+ Indicative salary range (excluding variable annual bonus): XXX - XXX euros gross per year, depending on profile and experience (reduced payroll taxes in a public institution).
+APPLICATION PROCEDURE
+- Application deadline: 
+- Nature of the contract: indeterminated term contract
+- Category and profession of the position: II - R, Research and development engineer
+- To apply, please send us a CV, a cover letter
+- Location of the position : Palaiseau (France) or Evry-Courcouronnes (France)
+- The positions offered for recruitment are open to all with, on request, accommodations for candidates with disabilities
+- Working conditions: Teleworking possible, restaurant and cafeteria on site, accessibility by public transport (with employer's participation) or close to main roads, staff association and sports association on campus
+- Contact person:
+ ","sharingDescription":"ABOUT TELECOM SUDPARIS Telecom SudParis is a public graduate school for engineering, which has been recognized on the highest level in the domain of digital technology. The quality of its courses is f","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Post-doctorant·e en UnStrain : révéler les tensions de mobilité par apprentissage de représentations - CDD de 18 mois","state":"Île-de-France","title":"Post-doctorant·e en UnStrain : révéler les tensions de mobilité par apprentissage de représentations - CDD de 18 mois"},"fr":{"country":"France","descriptionHtml":" Présentation de Télécom SudParis :
+ Télécom SudParis est une grande école publique d'ingénieurs reconnue au meilleur niveau des sciences et technologies du numérique. La qualité de ses formations est basée sur l’excellence scientifique de son corps professoral et une pédagogie mettant l’accent sur les projets d’équipes, l’innovation de rupture et l’entreprenariat. Télécom SudParis compte 1 000 étudiantes et étudiants dont 700 élèves ingénieurs et environ de 150 doctorantes et doctorants. Télécom SudParis fait partie de l’Institut Mines-Télécom, premier groupe d’école d’ingénieurs en France, et partage son campus avec Institut Mines-Télécom Business School. Télécom SudParis est co- fondatrice de l'Institut Polytechnique de Paris (IP Paris), Institut de Sciences et Technologies à vocation mondiale avec l’École polytechnique, l’ENSTA Paris, l’ENSAE Paris, l'ENPC et Télécom Paris. Vidéo présentation de Télécom SudParis 
+ À propos de l'Institut Mines-Télécom :
+ L'Institut Mines-Télécom (IMT) est un établissement public dédié à l'enseignement supérieur et la recherche pour l'innovation dans les domaines de l'ingénierie et du numérique. À l’écoute permanente du monde économique, l'IMT conjugue une forte légitimité académique et scientifique, une proximité avec les entreprises et un positionnement unique sur les transformations majeures au XXIe siècle : numériques, énergétiques, industrielles et éducatives siècle. Ses activités se déploient au sein des grandes écoles Mines et Télécom sous tutelle du ministre en charge de l’Industrie et des communications électroniques, de deux filiales et de partenaires associés ou sous convention. L'IMT est membre fondateur de l’Alliance Industrie du Futur. Il est doublement labellisé Carnot pour la qualité de sa recherche partenariale. Vidéo de présentation de l'Institut Mines-Télécom 
+ Missions
+- Développer des modèles génératifs et d'apprentissage de représentations intégrant flux de mobilité, réseaux de transport, occupation des sols et données sociodémographiques dans un espace latent commun, afin d'identifier des tensions de mobilité interprétables et d'évaluer des interventions susceptibles de les réduire.
+- Vérifier la cohérence des tensions détectées avec des indicateurs établis de déséquilibres territoriaux (précarité liée à la mobilité, déserts de transport collectif, déserts alimentaires, déséquilibre emplois-logements).
+- Évaluer les apports de la méthode par rapport aux indicateurs fondés sur des définitions a priori (p. ex. seuils d'accessibilité ou de disponibilité de l'offre), en identifiant des configurations multifactorielles latentes dans plusieurs sources de données.
+ Activités
+- Acquérir, nettoyer, aligner et combiner les flux de mobilité, les réseaux de transport, les données d'occupation des sols et les données sociodémographiques.
+- Concevoir des représentations de données et des chaînes de prétraitement pour des sources de données spatiales hétérogènes.
+- Implémenter et entraîner des modèles génératifs et d'apprentissage de représentations.
+- Construire des représentations vectorielles des unités spatiales et développer des méthodes pour extraire et interpréter les tensions de mobilité latentes.
+- Analyser les relations entre la demande de mobilité, l’occupation des sols, l’offre de transport et la mobilité observée.
+- Comparer les tensions détectées à des indicateurs établis : précarité liée à la mobilité, déserts de transport collectif, déserts alimentaires et déséquilibre emplois-logements.
+- Évaluer des configurations multifactorielles complexes non captées par les indicateurs prédéfinis existants.
+- Concevoir et évaluer des scénarios d'intervention sur les transports visant à réduire les tensions de mobilité détectées.
+- Programmer les expériences, analyser les résultats et assurer la reproductibilité de la chaîne de calcul.
+- Présenter et publier les résultats, et collaborer avec les partenaires de Mobidec ainsi qu'avec les acteurs industriels et institutionnels concernés.
+ ","highlightHtml":null,"locationsQuestion":"À partir de quel endroit aimeriez-vous travailler ?","requirementsHtml":" Formation
+- Doctorat obtenu ou thèse en cours d'achèvement.
+ Compétences, connaissances et expériences indispensables 
+- Excellentes compétences en modélisation mathématique et en analyse
+- Bonnes compétences en programmation
+ Compétences, connaissances et expériences souhaitables 
+- Expérience en apprentissage profond et en apprentissage de représentations
+- Expérience en science des données spatiales.
+ Capacités et aptitudes 
+- Rigueur, méthode de gestion de projets
+- Aisance relationnelle avec des interlocuteurs de tous niveaux, esprit d’écoute et de coopération
+- Capacité à travailler en équipe
+- Respect strict des obligations de confidentialité au regard des données utilisées
+ Indications de rémunération: 
+- Fourchette indicative de rémunération (hors bonus annuel variable): 35.400 - 38.000 euros bruts annuels, selon le profil et l’expérience (charges salariales réduites en secteur public).
+ Informations complémentaires et candidature
+- Date limite de candidature : 16 octobre 2026 
+- Nature du contrat : CDD de 18 mois
+- Catégorie et métier du poste (usage interne): II - P, Post-doctorant·e ou A (fonction publique)
+- Poste ouvert aux métiers de niveau immédiatement inférieur (usage interne)
+- Localisation du poste: Palaiseau (91) 
+- Les postes offerts au recrutement sont ouverts à toutes et tous avec, sur demande, des aménagements pour les candidats en situation de handicap
+- Emploi ouvert aux titulaires de la fonction publique et/ou aux contractuels
+- Conditions de travail : 44 jours de congés, télétravail possible, restaurant et cafétéria sur site, accessibilité en transport en commun (avec participation de l'employeur) ou proche des axes routiers, association du personnel et association sportive sur le campus
+ Merci de transmettre les documents suivants. Les candidatures incomplètes ou dépassant les limites indiquées seront automatiquement écartées :
+- CV (2 pages max).
+- Un document expliquant, en 5 lignes max, pourquoi votre profil correspond le mieux au poste, à l'aide d'éléments factuels, précis et non génériques.
+- Un document présentant jusqu'à 3 de vos meilleures publications. Pour chacune : auteurs, titre, lieu de publication et année ; classement du lieu (revue : quartile ScimagoJR, indice SJR et H-index ; conférence : ERA CORE ; si le lieu n'est pas classé, expliquer pourquoi il est de haut niveau) ; votre contribution (2 lignes max) ; et pourquoi la publication est importante, démontre votre excellence et/ou est liée au sujet du postdoctorat.
+- Toutes les notes obtenues dans les enseignements de niveau licence (BSc) et master (MSc). L'envoi de votre classement est facultatif, mais constitue un atout important.
+ Personnes à contacter : Maîtres de conférences Vincent Gauthier et Andrea Araldo - vincent.gauthier@telecom-sudparis.eu ; andrea.araldo@telecom-sudparis.eu 
+","sharingDescription":"Présentation de Télécom SudParis : Télécom SudParis est une grande école publique d'ingénieurs reconnue au meilleur niveau des sciences et technologies du numérique. La qualité de ses formations est b","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Post-doctorant·e en UnStrain : révéler les tensions de mobilité par apprentissage de représentations - CDD de 18 mois","state":"Île-de-France","title":"Post-doctorant·e en UnStrain : révéler les tensions de mobilité par apprentissage de représentations - CDD de 18 mois"}},"onSite":true,"hybrid":true,"offerDetailsPageId":42652,"fields":{"coverLetter":"required","cv":"required","phone":"required","photo":"off","salutation":"off","title":"off"}},{"langCodes":["fr"],"maxHoursPerWeek":40.0,"category":"administrative","departmentId":60252,"position":4090,"city":"Saint-Etienne","locationIds":[12379],"guid":"36ywo","street":"158 Cours Fauriel","externalId":2850460,"locationsQuestionRequired":true,"remote":false,"coverImage":{"url":"https://careers.recruiteecdn.com/image/upload/ats-production/offers/2850460/offer_cover_image_cm43lumss67h.jpg"},"jobFields":[],"indeedPosting":{"externalId":9031201,"guid":"nu63efs3"},"experience":"experienced","minHoursPerWeek":38.3,"status":"published","id":2117175,"countryCode":"FR","employmentType":"fulltime_permanent","education":"master_degree","tags":["Mines Saint-Etienne"],"salary":{"currency":"EUR","max":null,"min":null,"period":"year"},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":false,"isApplyWithLinkedInOn":false,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":false,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"fr","slug":"secretaire-generale-cdi-de-droit-public-ou-emploi-de-chef-de-mission-temps-plein","translations":{"fr":{"country":"France","descriptionHtml":" Rejoindre Mines Saint-Étienne , c’est s’engager dans une institution où la science et l’innovation bâtissent un avenir plus durable . Une école d’excellence où chacun a l’opportunité de révéler son plein potentiel et de contribuer à relever les défis de demain .
+ Classée parmi les meilleures écoles d’ingénieurs en France et reconnue mondialement, notre école, membre de l’Institut Mines-Télécom, forme les talents de demain tout en contribuant activement à relever les grands défis industriels, numériques et environnementaux. Avec nous, vous intégrez une communauté de 500 collaborateurs, 2600 étudiants, et participez à un projet ambitieux : conjuguer excellence académique, recherche d’avant-garde et impact sociétal positif.
+ L’Institut Mines-Télécom fédère les grandes écoles françaises autour des défis industriels majeurs, numériques, énergétiques et écologiques. Avec ses 8 Grandes Écoles publiques et 2 écoles filiales, il est le premier institut public dédié aux ingénieurs et managers. Ensemble, nous imaginons et construisons un avenir durable, en formant les acteurs qui façonneront les transitions de demain.
+ 🎯 Ce que nous attendons de vous : 
+ 🔍 Rejoignez le cœur stratégique de Mines Saint-Étienne 
+ En tant que Secrétaire Général.e , vous serez un acteur clé de la gouvernance et de la transformation de notre École. Membre du Comité Exécutif (COMEX) et du Comité de Direction , vous contribuerez activement à définir la stratégie de Mines Saint-Etienne et à en piloter la mise en œuvre opérationnelle , en garantissant l’adéquation entre les ambitions et les moyens alloués.
+ Au sein du COMEX , vous participerez chaque semaine à des décisions structurantes pour l’École :
+ · Analyser les enjeux et les impacts des choix stratégiques,
+ · Challenger les orientations avec un regard critique et constructif,
+ · Proposer des alternatives argumentées,
+ · Porter les décisions validées et en assurer le déploiement avec agilité.
+ Un rôle central dans un écosystème complexe et innovant 
+ Dans un environnement multi-sites, partenarial et en constante évolution , vous serez le garant de : ✅ La fiabilité des processus administratifs, immobiliers, numériques et de prévention ,
+ ✅ Le pilotage et la sécurisation du budget de l’école, de l’élaboration à l’exécution,
+ ✅ La maîtrise des risques associés à ces domaines,
+ ✅ L’optimisation des ressources pour soutenir la performance globale de l’École.
+ Un leadership opérationnel et collaboratif 
+ Vous organiserez, coordonnerez et superviserez les activités des services placés sous votre responsabilité, notamment :
+ · Direction des Affaires Financières ,
+ · Direction des Systèmes d’Information ,
+ · Direction du Patrimoine Immobilier et des Moyens Généraux ,
+ · Conseiller de prévention ,
+ · Correspondante de la Déléguée à la Protection des Données de l’IMT
+ · Fonctions transversales rattachées au Secrétariat Général.
+ Vos missions clés : 
+ 🔹 Manager une équipe d’environ 50 agents et encadrer les responsables des entités,
+ 🔹 Définir les priorités et garantir la continuité des activités ,
+ 🔹 Favoriser la transversalité avec les directions (RH, formation, recherche, développement, relations internationales, communication, etc.) et avec le Délégué Général aux Relations Institutionnelles et l’officier de sécurité,
+ 🔹 Piloter les évolutions organisationnelles et développer les compétences des équipes,
+ 🔹 Instaurer une culture managériale fondée sur :
+ · La responsabilisation ,
+ · La coopération ,
+ · L’amélioration continue ,
+ · L’excellence du service aux élèves et personnels.
+ Représenter l’École et son Directeur au plus haut niveau 
+ Vous serez un acteur clé de la représentation institutionnelle de Mines Saint-Étienne, en siégeant dans des instances stratégiques et en incarnant la voix de l’École auprès de ses partenaires.
+ À ce titre, vous :
+ · Présiderez, en remplacement du Directeur, la Formation Spécialisée en matière de Santé, Sécurité et Conditions de Travail (F3SCT) du Comité Social d’Administration (CSA), 
+ · Participerez activement aux travaux du CSA et du Conseil d’École en tant que membre invité permanent, 
+ · Contribuerez aux échanges au sein du comité de domaine « Secrétaires Généraux » de l’Institut Mines-Télécom, 
+ · Développerez des relations directes avec :
+ La Direction Générale de l’Institut Mines-Télécom et la Tutelle du Conseil Général de l’Économie,
+ Les partenaires publics, institutionnels et économiques.
+","highlightHtml":null,"locationsQuestion":"À partir de quel endroit aimeriez-vous travailler ?","requirementsHtml":" 🔍 Ce que nous recherchons : 
+ Vous êtes titulaire d’un : 
+ · Diplôme Bac + 5 ou équivalent avec expérience professionnelle > 10 ans
+ · Avec une expérience réussie de 10 années dans l’Enseignement supérieur et la Recherche / la Fonction Publique
+ Compétences attendues : 
+- Très bonne maîtrise des procédures administratives, budgétaires et juridiques (marchés publics...), applicables à un établissement public,
+- Très bonne connaissance de la comptabilité publique applicable aux établissements publics,
+- Très bonne capacité à travailler en mode projet,
+- Une maîtrise convenable de la langue anglaise serait appréciée (niveau B2).
+ Qualités requises : 
+- Qualités managériales et relationnelles, goût pour le travail en équipe,
+- Rigueur dans la gestion,
+- Grande disponibilité et autonomie
+- À la fois autorité et diplomatie, avec une excellente capacité de réaction et d'anticipation face aux problèmes éventuels,
+- Aptitude à la prise de décision.
+ 🌍 Pourquoi rejoindre Mines Saint-Étienne ? 
+ Nous accompagnons chacun de nos collaborateurs sur le chemin de l’excellence, avec la conviction qu’ensemble, nous pouvons avoir un impact durable et significatif sur notre monde . 
+ Rejoindre Mines Saint-Étienne, c’est l’opportunité de trouver :
+ · Un environnement stimulant : des moyens expérimentaux de pointe, un réseau international solide (T.I.M.E., EULIST) et des campus à taille humaine avec un environnement urbain
+ · Un impact réel : des projets de recherche contractuelle à hauteur de 11 M€/an, majoritairement avec des partenaires industriels, un centre de culture scientifique la Rotonde qui s’engage depuis 25 ans dans la médiation des sciences avec plus de 50 000 visiteurs/an
+ · Une qualité de vie incomparable : 49 jours de congés et RTT, télétravail partiel, prise en charge des transports en commun à 75 %, soutien financier au covoiturage et au vélo et un baromètre social où 83 % des collaborateurs plébiscitent la qualité de vie au travail
+ Construisons 

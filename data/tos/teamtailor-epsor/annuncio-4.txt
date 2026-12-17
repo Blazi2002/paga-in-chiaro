@@ -1,0 +1,198 @@
+URL: https://epsor.teamtailor.com/jobs/8811412-stage-data-analyst-f-h
+Titolo: Stage Data Analyst - F / H
+Cifra letta: 1500-1500 mese (testo dell’annuncio)
+Frase: …fficer) et Flora (Head of CS Ops) (1h) L’offre et les avantages Epsor - Une indemnité de stage entre 1000 et 1500€ selon le niveau d’étude - Carte Swile (9 € / jour travaillé) prise en charge à hauteur d…
+Cifra trovata nella pagina: sì
+------------------------------------------------------------
+- 
+ Stage Data Analyst - F / H - Epsor
+- 
+- 
+- 
+- 
+ Passer au contenu principal 
+ Ce site Web utilise des cookies pour vous garantir la meilleure expérience.
+ Epsor et nos partenaires sélectionnés utilisent des cookies et des technologies similaires (ensemble, les « cookies ») qui sont nécessaires pour vous présenter ce site Web, et pour vous garantir la meilleure expérience.
+ Si vous y consentez, nous utiliserons également des cookies à des fins de statistiques et de marketing.
+ Consultez notre politique relative aux cookies pour en savoir plus sur les cookies que nous utilisons.
+ Vous pouvez retirer et modifier votre consentement à tout moment en cliquant sur « Gérer les cookies » en bas de chaque page.
+ common--cookies--alert#acceptAll">Accepter tous les cookies 
+ common--cookies--alert#disableAll">Refuser les cookies facultatifs 
+ common--cookies--alert#openPreferences">Préférences relatives aux cookies 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Sélectionnez les cookies que vous acceptez
+ Sur ce site, nous utilisons toujours par défaut les cookies qui sont essentiels au bon fonctionnement du site.
+ Si vous y consentez, nous utiliserons également d'autres types de cookies. Vous pouvez donner ou retirer votre consentement vis-à-vis de ces derniers à l'aide des boutons ci-dessous. Vous pouvez modifier ou retirer votre consentement à tout moment en cliquant sur le lien « Gérer les cookies » disponible en bas du site.
+ Pour en savoir plus sur les différents types de cookies, leur fonctionnement, et comment vos données sont utilisées lors de leur paramétrage, consultez notre Politique relative aux cookies .
+ Strictement nécessaires 
+ Ces cookies sont essentiels au bon fonctionnement du site, et sont toujours activés lorsque vous visitez le site.
+ Vendeurs 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Statistiques 
+ Ces cookies collectent des informations qui nous aident à comprendre comment le site est utilisé.
+ Vendeurs 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Marketing 
+ Ces cookies sont utilisés pour vous proposer du contenu publicitaire plus pertinent. Dans certains cas, ils remplissent également d'autres fonctions sur le site.
+ Vendeurs 
+ Youtube, Linkedin 
+ common--cookies--preferences#handleAccept">Accepter ces cookies 
+ common--cookies--preferences#handleDecline">Refuser les cookies facultatifs 
+ common--header--menu#toggle"
+ data-common--header--menu-target="button"
+ >
+ Menu carrière 
+- 
+ Accueil 
+- 
+ Offres d'emploi 
+ Espace Collaborateur
+ Connexion en tant que collaborateur 
+ Espace Candidat
+ Connexion à Connect 
+ Accueil 
+ epsor.fr 
+ common--dropdown#toggle">
+ Partager la page 
+ common--share#handleClick" data-provider="Facebook">
+ Facebook 
+ common--share#handleClick" data-provider="Twitter">
+ X 
+ common--share#handleClick" data-provider="LinkedIn">
+ LinkedIn 
+ Mail 
+ Data 
+ · 
+ Paris 
+ · 
+ Sur place
+ Stage Data Analyst - F / H
+ careersite--jobs--form-overlay#showFormOverlay" data-careersite--jobs--form-overlay-target="coverButton">
+ Postuler 
+ blocks--cover--scroll#handleScrollDown" title="Faire défiler jusqu'au contenu">
+ li]:list-[lower-alpha]
+ "
+ data-controller="careersite--responsive-video"
+ >
+ Chez Epsor, nous construisons le nouveau leader de l’épargne des salariés avec déjà 3 milliards d’euros d’épargne confiée et plus de 200 000 épargnants.
+ Entreprise à mission certifiée B CORP, notre raison d’être est de guider les épargnants d'aujourd'hui dans l'intérêt de demain .
+ Nous mettons notre expertise au service des entreprises pour aider leurs salariés à mieux comprendre, s’approprier et investir leur épargne salariale et retraite en nous appuyant sur 3 piliers :
+- une expérience épargnant fluide et pédagogique
+- des placements performants et engagés
+- un accompagnement complet pour dynamiser et animer le dispositif
+ Ainsi, nos clients de grandes entreprises nous choisissent pour cette démarche qui leur permet de valoriser l'épargne salariale.
+ Epsor vient de franchir une nouvelle étape avec le lancement de Tuttim , notre application de bilan social individuel qui aide les entreprises à valoriser l’ensemble de leur politique de rémunération. Un nouveau produit qui élargit l'offre Epsor et change la façon dont on parle de nous auprès des DRH et Directeurs C&B de nos clients grands comptes.
+ La Data chez Epsor
+ Chez Epsor, la data accompagne l’ensemble des équipes dans leurs décisions et contribue directement à l’amélioration de notre produit.
+ Aujourd’hui la data chez Epsor c’est une Data Analyst Senior qui intervient auprès de toutes les équipes de l’entreprise. Nous souhaitons renforcer cette équipe avec un profil capable de contribuer aux analyses du quotidien, tout en explorant des sujets plus avancés de data science ou d’IA.
+ La data se développe autour de 3 piliers :
+- Data Modeling & Engineering : structurer, fiabiliser et maintenir des modèles de données clairs et cohérents, des sources jusqu’aux équipes métier.
+- Data Automation : automatiser des traitements manuels récurrents et chronophages pour gagner en fiabilité et en efficacité opérationnelle.
+- Data Analytics : analyser nos données pour prendre des décisions éclairées, en mettant en place des dashboards et en analysant les usages de notre produit.
+ Tes missions
+ Le stage combine des missions opérationnelles de Data Analytics avec un volet d’exploration en data science. La répartition pourra évoluer en fonction de tes appétences et des priorités de l’entreprise.
+ Soutien analytique de l’ensemble des équipes 
+- Créer et améliorer les dashboards dans Metabase
+- Réaliser des analyses ponctuelles sur nos clients, notre produit et notre activité
+- Répondre aux questions data des équipes métier
+- Accompagner l’équipe Produit dans la définition et le suivi des indicateurs
+ Structuration et qualité des données 
+- Modéliser les données de production et enrichir nos outils métiers (Marketing, Care, Support …)
+- Structurer et migrer les pipelines de données vers Airflow
+- Améliorer la documentation des données
+- Mettre en place des tests de qualité de données
+ Exploration data science et IA 
+- Utilisation de LLM et d’outils IA
+- Segmenter nos utilisateurs ou nos clients
+- Aide à la conception et au suivi des AB tests
+- Améliorer les agents Data existants
+- Prototyper des usages de l’IA ou des modèles prédictifs
+ Notre stack :
+- Data warehouse : BigQuery
+- BI : Metabase
+- ETL / rETL: Fivetran, dbt, Segment
+- Web analytics : Amplitude
+- Versioning : GitLab
+- Outil IA collaboratif : Dust
+- Claude
+ Ton stage chez Epsor ✨ 
+- 1er mois : Un onboarding fait sur mesure pour te permettre de monter en compétence sur la stack et nos données, te permettre de rencontrer les équipes métiers, appréhender les bases de l’épargne salariale
+- 2eme mois : tu réponds aux demandes simples des équipes, tu réalises des premières analyses
+- à partir du 3eme mois : tu peux répondre à l’ensemble des demandes des équipes, tu explores des pistes en Data Science pour apporter de la valeur
+- Au bout de 6 mois : tu as acquis les réflexes qui te permettront de mener sereinement un projet data de A à Z
+ Nos attentes pour ce rôle
+- Tu recherches un stage de fin d’études de 6 mois à compter de mars 2027 
+- Tu maîtrises SQL
+- Tu maîtrises Excel / Google Sheets (VLOOKUP …)
+- Tu connais Python
+- Tu aimes interagir avec différents interlocuteurs, pas forcément
+familiers avec l’univers data
+- Tu es curieux et n’hésite pas à prendre des initiatives
+- Tu as un certain intérêt pour l’IA et ses applications concrètes
+ Les petits plus qui font la différence
+- Tu as une première expérience sur une Modern Data Stack
+- Tu as des notions sur Git
+- Tu as déjà réalisé un stage dans une équipe data
+ Process de recrutement
+- Premier échange avec Madeleine, Data Analyst Senior (30min)
+- Échange avec Madeleine (Data Analyst Senior) + test en live (1h)
+- Échange avec Arnaud (Chief Product Officer) et Flora (Head of CS Ops) (1h)
+ L’offre et les avantages Epsor
+- Une indemnité de stage entre 1000 et 1500€ selon le niveau d’étude
+- Carte Swile (9 € / jour travaillé) prise en charge à hauteur de 50%
+- Prise en charge du pass Navigo à hauteur de 50% ou prime mobilité durable
+- De nombreux moments de partage (séminaires, team building, afterwork...)
+ Epsor étudie toutes les candidatures sans discrimination et s’engage en faveur de l’égalité des chances. 
+ Toutes nos opportunités sont ouvertes aux personnes en situation de handicap. 
+ Department 
+ Data
+ Poste 
+ Data Analyst
+ Localisation 
+ Paris 
+ Paris 
+ À propos de Epsor
+ Fondée en
+ 2017
+ Collègues
+ 100
+ careersite--jobs--form-overlay#showFormOverlay">Postuler 
+ jobs--overlay#unobserveClickOutside
+ common--modal:closed->jobs--overlay#observeClickOutside
+ " data-jobs--overlay-overlay-value="false" data-jobs--overlay-dialog-label-value="Postuler" data-jobs--overlay-overlay-class="fixed! flex flex-col inset-0 rounded-t-24 shadow-job-form-overlay z-career-job-application-form-overlay" data-jobs--overlay-minimize-button-hidden-class="hidden" data-careersite--jobs--form-overlay-target="form">
+ Data 
+ · 
+ Paris 
+ · 
+ Sur place
+ Stage Data Analyst - F / H
+ Téléchargement du formulaire de candidature
+ jobs--overlay#closeOverlay">
+ Fermer la boîte de dialogue 
+- 
+ Accueil 
+- 
+ Offres d'emploi 
+- 
+ Données et confidentialité 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Gérer les cookies" class="company-link font-company-body py-4 my-4 @sm:my-0 @sm:py-0 px-16">Gérer les cookies 
+ LinkedIn 
+ epsor.fr/ 
+ Connexion employé 
+ Connexion candidat 
+ Vous travaillez déjà chez Epsor ?
+ Recrutons ensemble pour trouver votre prochain collègue.
+ Connexion
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Outil de recrutement 
+ de Teamtailor

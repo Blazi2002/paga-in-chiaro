@@ -1,0 +1,50 @@
+{
+ "nome": "Colnago",
+ "ats": "breezy",
+ "slug": "colnago-ernesto-e-c-srl",
+ "sito": "colnago.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.colnago.com/en-us/legal-area/faq",
+  "https://www.colnago.com/en-us/legal-area/terms-conditions",
+  "https://www.colnago.com/en-us/legal-area/privacy-policy"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://colnago-ernesto-e-c-srl.breezy.hr/",
+ "annunci": [
+  {
+   "titolo": "Logistic Engineer",
+   "url": "https://colnago-ernesto-e-c-srl.breezy.hr/p/b2c554450bc901-logistic-engineer",
+   "citta": "Cambiago",
+   "area": "Logistica e magazzino",
+   "cifra": "30000-35000 anno",
+   "dove": "Logistic Engineer Retribuzione: €30,000 – €35,000 lordi all’anno",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "MONTATORE/ASSEMBLATORE",
+   "url": "https://colnago-ernesto-e-c-srl.breezy.hr/p/36605821964e01-montatore-assemblatore",
+   "citta": "Cambiago",
+   "area": "Produzione e operai",
+   "cifra": "28000-30000 anno",
+   "dove": "MONTATORE/ASSEMBLATORE Retribuzione: €28,000 – €30,000 lordi all’anno",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Addetto/a alla Logistica",
+   "url": "https://colnago-ernesto-e-c-srl.breezy.hr/p/4a5838bf198501-addetto-a-alla-logistica",
+   "citta": "Cambiago",
+   "area": "Logistica e magazzino",
+   "cifra": "28000-30000 anno",
+   "dove": "Addetto/a alla Logistica Retribuzione: €28,000 – €30,000 lordi all’anno",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 4,
+ "conRal": 3,
+ "bloccata": null
+}

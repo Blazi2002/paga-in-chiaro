@@ -1,0 +1,29 @@
+{
+ "nome": "zuru",
+ "ats": "ashby",
+ "slug": "zuru",
+ "sito": "zuru.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://zuru.com/terms-of-use/",
+  "https://zuru.com/privacy-policy/"
+ ],
+ "carriere": "https://zuru.com/careers/",
+ "ats_pagina": "https://jobs.ashbyhq.com/zuru",
+ "annunci": [
+  {
+   "titolo": "Housing | Openings & Envelope System Lead",
+   "url": "https://jobs.ashbyhq.com/zuru/df1f63a1-82c5-424d-a110-2b5b9847c92e",
+   "citta": "Modena",
+   "area": "Ingegneria e R&D",
+   "cifra": "55000-77000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 87,
+ "conRal": 1,
+ "bloccata": null
+}

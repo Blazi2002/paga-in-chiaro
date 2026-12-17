@@ -1,0 +1,33 @@
+{
+ "nome": "Luminovo",
+ "ats": "ashby",
+ "slug": "Luminovo",
+ "sito": "luminovo.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://luminovo.com/it/legal/gtc",
+  "https://luminovo.com/it/legal/dpa",
+  "https://luminovo.com/legal/dpa/gmbh",
+  "https://luminovo.com/legal/dpa/gmbh/de",
+  "https://luminovo.com/de/legal/dpa/gmbh/de",
+  "https://luminovo.com/legal/dpa/inc"
+ ],
+ "carriere": "https://luminovo.com/it/careers",
+ "ats_pagina": "https://jobs.ashbyhq.com/Luminovo",
+ "annunci": [
+  {
+   "titolo": "Customer Success Manager | Italian-speaking (d/f/m)",
+   "url": "https://jobs.ashbyhq.com/luminovo/b519003b-580b-4ed5-9587-7f1dc4362c13",
+   "citta": null,
+   "area": "Assistenza clienti",
+   "cifra": "74940-86100 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 7,
+ "conRal": 1,
+ "bloccata": null
+}

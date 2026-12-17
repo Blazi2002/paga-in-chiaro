@@ -1,0 +1,177 @@
+URL: https://pepitesemploi.teamtailor.com/
+Link esterni: pepitesemploi.com
+------------------------------------------------------------
+- 
+ Pépites Emploi ! - PEPITES EMPLOI
+- 
+- 
+- 
+- 
+- 
+ Passer au contenu principal 
+ Ce site Web utilise des cookies pour vous garantir la meilleure expérience.
+ PEPITES EMPLOI et nos partenaires sélectionnés utilisent des cookies et des technologies similaires (ensemble, les « cookies ») qui sont nécessaires pour vous présenter ce site Web, et pour vous garantir la meilleure expérience.
+ Si vous y consentez, nous utiliserons également des cookies à des fins de statistiques.
+ Consultez notre politique relative aux cookies pour en savoir plus sur les cookies que nous utilisons.
+ Vous pouvez retirer et modifier votre consentement à tout moment en cliquant sur « Gérer les cookies » en bas de chaque page.
+ common--cookies--alert#acceptAll">Accepter tous les cookies 
+ common--cookies--alert#disableAll">Refuser les cookies facultatifs 
+ common--cookies--alert#openPreferences">Préférences relatives aux cookies 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Sélectionnez les cookies que vous acceptez
+ Sur ce site, nous utilisons toujours par défaut les cookies qui sont essentiels au bon fonctionnement du site.
+ Si vous y consentez, nous utiliserons également d'autres types de cookies. Vous pouvez donner ou retirer votre consentement vis-à-vis de ces derniers à l'aide des boutons ci-dessous. Vous pouvez modifier ou retirer votre consentement à tout moment en cliquant sur le lien « Gérer les cookies » disponible en bas du site.
+ Pour en savoir plus sur les différents types de cookies, leur fonctionnement, et comment vos données sont utilisées lors de leur paramétrage, consultez notre Politique relative aux cookies .
+ Strictement nécessaires 
+ Ces cookies sont essentiels au bon fonctionnement du site, et sont toujours activés lorsque vous visitez le site.
+ Vendeurs 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Statistiques 
+ Ces cookies collectent des informations qui nous aident à comprendre comment le site est utilisé.
+ Vendeurs 
+ Teamtailor 
+ common--cookies--preferences#handleAccept">Accepter ces cookies 
+ common--cookies--preferences#handleDecline">Refuser les cookies facultatifs 
+ common--header--menu#toggle"
+ data-common--header--menu-target="button"
+ >
+ Menu carrière 
+- 
+ Accueil 
+- 
+ Offres d'emploi 
+ Espace Collaborateur
+ Connexion en tant que collaborateur 
+ Espace Candidat
+ Connexion à Connect 
+ Accueil 
+ pepitesemploi.com 
+ common--dropdown#toggle">
+ Partager la page 
+ common--share#handleClick" data-provider="Facebook">
+ Facebook 
+ common--share#handleClick" data-provider="Twitter">
+ X 
+ common--share#handleClick" data-provider="LinkedIn">
+ LinkedIn 
+- 
+- 
+- = 1280px)">
+ Pépites Emploi !
+ Connect 
+ blocks--cover--scroll#handleScrollToJobs" data-turbo="false">
+ Offres d'emploi 
+ blocks--cover--scroll#handleScrollDown" aria-label="Faire défiler jusqu'au contenu">
+ Faire défiler jusqu'au contenu
+ Pépites Emploi : Le programme court de valorisation professionnelle dédié à l’emploi & au handicap !
+ Pépites Emploi est un cabinet de recrutement spécialiste du handicap et de l’inclusion . 
+Ne passez à côté d’aucune compétence grâce à notre approche unique des candidats en situation de handicap .
+ PE ! est une entreprise de l’économie sociale et solidaire fondée par deux spécialistes de l’inclusion et du handicap . 
+L’un, issu du domaine du travail temporaire, l’autre issue du monde la communication. 
+Ensemble, ils développent une méthodologie qui s’appuie sur les principes du storytelling au service de l’emploi et du handicap .
+Après 2 ans d’expérimentations réussies, l’entreprise Pépites Emploi voit le jour en 2020.
+ Nous mettons en relation des employeurs et des candidats BOETH qui répondent à leur besoin.
+ Nous offrons aux candidats un accompagnement personnalisé par l’art oratoire pour booster leur chance d’être embauché. 
+ Notre rôle d’intermédiaire vise également à rendre la question du handicap plus fluide . 
+Nous levons les tabous et éclairons la question de la RQTH et des besoins d’aménagements de poste lorsque c’est nécessaire
+ Pépites Emploi c’est aussi le Grand Pitch : le premier concours d’art oratoire pour sensibiliser au handicap. 
+ Pépites Emploi a imaginé le premier concours d’art oratoire qui s’inspire de notre travail sur l’oralité et invite les personnes en situation de handicap à pitcher.
+ Le Grand Pitch regroupe une diversité de candidats en situation de handicap de tout horizon , des employeurs privés comme publics , des institutions , des écoles et on en passe. Tous ont commun de vouloir libérer la parole sur le handicap.
+ On y vient pour sensibiliser au handicap , pour booster sa recherche d’emploi , pour vivre un défi hors du commun ou encore par curiosité pour l’art oratoire …et on y trouve encore plus. Le Grand Pitch est une communauté d’acteurs du handicap et de l’inclusion qui agissent largement pour l’emploi des personnes handicapées.
+- 
+ Et maintenant, Pépites Emploi ! c'est également les rendez-vous de Dating !
+ NOUS ORGANISONS DES RENCONTRES AVEC LES EMPLOYEURS INCLUSIFS DANS TOUTE LA FRANCE.
+- 
+ Prochain Pépites Dating le 9 octobre 2026. 
+- 
+ Et maintenant, Pépites Emploi ! c'est également les rendez-vous de Dating !
+ NOUS ORGANISONS DES RENCONTRES AVEC LES EMPLOYEURS INCLUSIFS DANS TOUTE LA FRANCE.
+- 
+ Prochain Pépites Dating le 9 octobre 2026. 
+ blocks--jobs#includeMapMoveInSubmit:capture blocks--jobs--filters:mapAreaCleared->blocks--jobs#cancelMapCoordinatesChange" data-blocks--jobs-show-map-value="false" data-blocks--jobs-split-view-value="false" data-blocks--jobs-language-code-value="fr" data-blocks--jobs-first-block-value="false" data-blocks--jobs-overflow-auto-class="@lg:overflow-auto" data-blocks--jobs-overflow-hidden-class="@lg:overflow-hidden" data-blocks--jobs-sibling-element-padding-class="@lg:[&.bg-block-preset-primary:not(.keep-block-padding)]:pt-80!" data-blocks--jobs-disabled-map-view-toggle-class="cursor-not-allowed" id="jobs">
+ Offres d'emploi disponibles
+- 
+ Inscriptions – Le Grand Pitch 2027
+ France entière 
+- 
+ Vous avez une question ?
+ Contact Candidat 
+ · 
+ Paris 
+- 
+ Candidature spontanée
+ Paris 
+- 
+ Expert Paie/SIRH
+ Finance & Comptabilité 
+ · 
+ Paris 
+ · 
+ Hybride
+- 
+ 1er Vendeur(euse)
+ Commerce & Distribution 
+ · 
+ Miramas 
+ Toutes les offres 
+ Sélectionnez une localisation
+ 77
+ 77
+ 78
+ 91
+ 92
+ 93
+ 94
+ 95
+ Angers
+ Bordeaux
+ Caen
+ Falaise
+ France entière
+ Grenoble
+ La Ferté Macé
+ Lille
+ Lyon
+ Marseille
+ Miramas
+ Montauban
+ Orléans
+ Perpignan
+ Rennes
+ Rouen
+ Saintes
+ Strasbourg
+ Toulouse
+ Tours
+ À propos de PEPITES EMPLOI
+ Pépites Emploi ! est une entreprise de l'économie sociale et solidaire, spécialisée en formation et recrutement inclusif.
+ Nous déclenchons et renforçons les carrières des personnes en situation de handicap grâce au storytelling et aux campagnes évènementielles
+ Fondée en
+ 2020
+ Collègues
+ 6
+ Site carrière
+- 
+ Accueil 
+- 
+ Offres d'emploi 
+- 
+ Données et confidentialité 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Gérer les cookies" class="company-link font-company-body text-unset py-4">Gérer les cookies 
+ pepitesemploi.com/ 
+ LinkedIn 
+ Instagram 
+ Connexion employé 
+ · 
+ SSO 
+ Connexion candidat 
+ Vous travaillez déjà chez PEPITES EMPLOI ?
+ Recrutons ensemble pour trouver votre prochain collègue.
+ blocks--auto-join--form#focusEmailField" data-blocks--auto-join--form-tooltip-login-value="Saisissez votre adresse e-mail" data-blocks--auto-join--form-tooltip-login-with-value="Se connecter avec %{email}">
+ blocks--auto-join--form#handleBefore turbo:submit-end->blocks--auto-join--form#handleComplete" action="/fr/auto_join" accept-charset="UTF-8" method="post"> 
+ @pepitesemploi.com 
+ Connexion
+ Site carrière 
+ de Teamtailor

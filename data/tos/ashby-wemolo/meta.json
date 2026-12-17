@@ -1,0 +1,33 @@
+{
+ "nome": "wemolo",
+ "ats": "ashby",
+ "slug": "wemolo",
+ "sito": "www.wemolo.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.wemolo.com/impressum",
+  "https://www.wemolo.com/en-de/impressum",
+  "https://www.wemolo.com/de-at/impressum",
+  "https://www.wemolo.com/fr-ch/impressum",
+  "https://www.wemolo.com/de-ch/impressum",
+  "https://www.wemolo.com/it-ch/impressum"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://jobs.ashbyhq.com/wemolo",
+ "annunci": [
+  {
+   "titolo": "Customer Success Manager - Italy (all genders)",
+   "url": "https://jobs.ashbyhq.com/wemolo/545103a2-fcf9-4685-9c87-88432ba42046",
+   "citta": "Milano",
+   "area": "Assistenza clienti",
+   "cifra": "33950-37000 anno",
+   "dove": "…ou feel your best - Salary: Fair pay, no guesswork – For this role, we offer a gross annual salary between €33,950 and €37,000. Where you land in this range depends on your experience and how closely",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 18,
+ "conRal": 1,
+ "bloccata": null
+}

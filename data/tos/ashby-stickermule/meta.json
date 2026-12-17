@@ -1,0 +1,33 @@
+{
+ "nome": "stickermule",
+ "ats": "ashby",
+ "slug": "stickermule",
+ "sito": "www.stickermule.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.stickermule.com/legal/terms",
+  "https://www.stickermule.com/legal",
+  "https://www.stickermule.com/faqs/stickermule/adding-legal-links-for-notify-sms",
+  "https://www.stickermule.com/ar/legal/terms",
+  "https://www.stickermule.com/ar/faqs/stickermule/adding-legal-links-for-notify-sms",
+  "https://www.stickermule.com/legal/privacy"
+ ],
+ "carriere": "https://www.stickermule.com/careers",
+ "ats_pagina": "https://jobs.ashbyhq.com/stickermule",
+ "annunci": [
+  {
+   "titolo": "Addetto produzione/magazzino - categoria protetta legge 68/99",
+   "url": "https://jobs.ashbyhq.com/stickermule/e1daa604-b14c-4d3c-8230-dfe5b177e53a",
+   "citta": "Pisa",
+   "area": "Logistica e magazzino",
+   "cifra": "15435-15435 anno",
+   "dove": "…movimentazione dei materiali Contratto Orario di lavoro: part-time 20h Luogo di lavoro: Buti (PI) RAL: 15.435€ incluso TFR Il presente annuncio è rivolto a persone di entrambi i sessi, ai sensi de…",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 3,
+ "conRal": 1,
+ "bloccata": null
+}

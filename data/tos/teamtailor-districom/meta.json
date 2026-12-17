@@ -1,0 +1,28 @@
+{
+ "nome": "districom",
+ "ats": "teamtailor",
+ "slug": "districom",
+ "sito": "districomsam.fr",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://districomsam.fr/mentions-legales"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://districom.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "ANIMATEUR RESEAU IDF GSS H/F",
+   "url": "https://districom.teamtailor.com/jobs/8771008-animateur-reseau-idf-gss-h-f",
+   "citta": "Châtillon",
+   "area": "Assistenza clienti",
+   "cifra": "2200-2200 mese",
+   "dove": "…relationnel et aimez les challenges. Alors pourquoi pas vous ? Contrat : CDI 35H00 Salaire fixe Brut : 2200 euros Prime mensuelle : 200 euros Indemnités repas forfaitaire Package : véhicule d…",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 100,
+ "conRal": 1,
+ "bloccata": null
+}

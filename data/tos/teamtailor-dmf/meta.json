@@ -1,0 +1,28 @@
+{
+ "nome": "dmf",
+ "ats": "teamtailor",
+ "slug": "dmf",
+ "sito": "dmf.fr",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://dmf.fr/mentions-legales"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://dmf.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "Vendeur Terrain BtoC - Fibre & Mobile H/F - département 93",
+   "url": "https://dmf.teamtailor.com/jobs/8077293-vendeur-terrain-btoc-fibre-mobile-h-f-departement-93",
+   "citta": "Saint-Denis",
+   "area": "Vendite e business",
+   "cifra": "2500-2500 mese",
+   "dove": "…de : - une rémunération attractive, directement liée à vos performances ; - un potentiel de revenus moyen de 2 500 € à 3 500 € par mois, et davantage selon vos résultats ; - des bonus complémentaires",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 100,
+ "conRal": 1,
+ "bloccata": null
+}

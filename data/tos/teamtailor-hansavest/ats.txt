@@ -1,0 +1,144 @@
+URL: https://hansavest.teamtailor.com/
+Link esterni: hansavest.fi
+------------------------------------------------------------
+- 
+ Build Your Career with Hansavest - Hansavest
+- 
+- 
+ Skip to main content 
+ This website uses cookies to ensure you get the best experience.
+ Hansavest and our selected partners use cookies and similar technologies (together “cookies”) that are necessary to present this website, and to ensure you get the best experience of it.
+ If you consent to it, we will also use cookies for analytics purposes.
+ See our Cookie Policy to read more about the cookies we set.
+ You can withdraw and manage your consent at any time, by clicking “Manage cookies” at the bottom of each website page.
+ common--cookies--alert#acceptAll">Accept all cookies 
+ common--cookies--alert#disableAll">Decline all non-necessary cookies 
+ common--cookies--alert#openPreferences">Cookie preferences 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Select which cookies you accept
+ On this site, we always set cookies that are strictly necessary, meaning they are necessary for the site to function properly.
+ If you consent to it, we will also set other types of cookies. You can provide or withdraw your consent to the different types of cookies using the toggles below. You can change or withdraw your consent at any time, by clicking the link “Manage Cookies”, which is always available at the bottom of the site.
+ To learn more about what the different types of cookies do, how your data is used when they are set etc, see our Cookie Policy .
+ Strictly necessary 
+ These cookies are necessary to make the site work properly, and are always set when you visit the site.
+ Vendors 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Analytics 
+ These cookies collect information to help us understand how the site is being used.
+ Vendors 
+ Teamtailor 
+ common--cookies--preferences#handleAccept">Accept these cookies 
+ common--cookies--preferences#handleDecline">Decline all non-necessary cookies 
+ common--header--menu#toggle"
+ data-common--header--menu-target="button"
+ >
+ Career menu 
+- 
+ Start 
+- 
+ Jobs 
+ Employee
+ Log in as employee 
+ Candidate
+ Log in to Connect 
+ Homepage 
+ hansavest.fi 
+ common--dropdown#toggle">
+ Share page 
+ common--share#handleClick" data-provider="Facebook">
+ Facebook 
+ common--share#handleClick" data-provider="Twitter">
+ X 
+ common--share#handleClick" data-provider="LinkedIn">
+ LinkedIn 
+ Build Your Career with Hansavest
+ Connect 
+ blocks--cover--scroll#handleScrollToJobs" data-turbo="false">
+ Job openings 
+ common--video-player-modal#toggleModal">
+ Watch the film 
+ Close modal 
+ common--video-player#stopVideo">
+ Accept marketing cookies to play this video 
+ cookie-preferences#openCookiePreferences">Manage cookies 
+ 00:00
+ % buffered
+ blocks--cover--scroll#handleScrollDown" aria-label="Scroll to content">
+ Scroll to content
+ We’re With You Every Step of the Way
+ A new job is more than just a new workplace. It is a new chapter, new people and new possibilities. 
+ From the first conversation to your first day and beyond, our team is here to guide you, support you and make the journey feel easier. 
+ How does the recruiting process work?
+ Step 1. 
+ Apply
+ Send us your application, you can find the open jobs at the next section. 
+ Step 2. 
+ AI Pre-Screening
+ Our AI assistant contacts you to learn more about you. 
+ Step 3. 
+ Test or Training
+ Some roles may require testing or training at our Training Center. 
+ blocks--jobs#includeMapMoveInSubmit:capture blocks--jobs--filters:mapAreaCleared->blocks--jobs#cancelMapCoordinatesChange" data-blocks--jobs-show-map-value="false" data-blocks--jobs-split-view-value="false" data-blocks--jobs-language-code-value="en-GB" data-blocks--jobs-first-block-value="false" data-blocks--jobs-overflow-auto-class="@lg:overflow-auto" data-blocks--jobs-overflow-hidden-class="@lg:overflow-hidden" data-blocks--jobs-sibling-element-padding-class="@lg:[&.bg-block-preset-primary:not(.keep-block-padding)]:pt-80!" data-blocks--jobs-disabled-map-view-toggle-class="cursor-not-allowed" id="jobs">
+ Find Your Next Job
+- 
+ Section Assembly Supervisor – Turku, Finland
+ Turku, Finland 
+ · 
+ On-site
+- 
+ Scaffolder - Uimaharju, Finland
+ Uimaharju, Finland 
+ · 
+ On-site
+- 
+ Hull Fitter – Turku, Finland
+ Turku, Finland 
+ · 
+ On-site
+- 
+ CNC Operator (Okuma MULTUS) - Puntala, Finland
+ Puntala, Finland, Salo, Finland, Närpes, Finland 
+ · 
+ On-site
+- 
+ Industrial Insulator - Uimaharju, Finland
+ Uimaharju, Finland 
+ · 
+ On-site
+- 
+ Industrial Painters - Dalarna, Sweden
+ Dalarna, Sweden 
+ · 
+ On-site
+ All jobs 
+ About Hansavest
+ Hansavest has been connecting skilled people with opportunities in industry. Today, we operate across Estonia, Finland and Sweden, helping professionals find new challenges and build their careers. 
+- 
+ Start 
+- 
+ Jobs 
+- 
+ Data & privacy 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Manage cookies" class="company-link font-company-body py-4 my-4 @sm:my-0 @sm:py-0 px-16">Manage cookies 
+ Facebook 
+ LinkedIn 
+ hansavest.fi/ 
+ Employee login 
+ · 
+ SSO 
+ Candidate Connect login 
+ · 
+ common--dropdown#toggle">
+ Change language 
+ English (United Kingdom)
+ Russian
+ Already working at Hansavest?
+ Let’s recruit together and find your next colleague.
+ blocks--auto-join--form#focusEmailField" data-blocks--auto-join--form-tooltip-login-value="Enter your email address" data-blocks--auto-join--form-tooltip-login-with-value="Log in to %{email}">
+ blocks--auto-join--form#handleBefore turbo:submit-end->blocks--auto-join--form#handleComplete" action="/en-GB/auto_join" accept-charset="UTF-8" method="post"> 
+ @hansavest.com 
+ Log in
+ Career site 
+ by Teamtailor

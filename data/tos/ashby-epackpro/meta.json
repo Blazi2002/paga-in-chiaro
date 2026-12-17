@@ -1,0 +1,29 @@
+{
+ "nome": "epackpro",
+ "ats": "ashby",
+ "slug": "epackpro",
+ "sito": "epackpro.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://epackpro.com/legal-notices/",
+  "https://epackpro.com/privacy-policy/"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://jobs.ashbyhq.com/epackpro",
+ "annunci": [
+  {
+   "titolo": "SDR ITALY",
+   "url": "https://jobs.ashbyhq.com/epackpro/d45dde84-abf1-4b9c-b7d7-0ee2051bf17b",
+   "citta": "Milano",
+   "area": "Marketing e design",
+   "cifra": "27000-27000 anno",
+   "dove": "…del ruolo - Location: Milano - Contratto: Tempo indeterminato - Remote policy: Hybrid - Compensation: 27K€ + commissioni uncapped mensili",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 8,
+ "conRal": 1,
+ "bloccata": null
+}

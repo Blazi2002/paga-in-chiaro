@@ -1,0 +1,26 @@
+{
+ "nome": "pepitesemploi",
+ "ats": "teamtailor",
+ "slug": "pepitesemploi",
+ "sito": "pepitesemploi.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "https://pepitesemploi.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "Employé de libre-service",
+   "url": "https://pepitesemploi.teamtailor.com/jobs/6793039-employe-de-libre-service",
+   "citta": "Saint-Denis",
+   "area": "Altro",
+   "cifra": "1198-1198 mese",
+   "dove": "…e - Mettre en place et suivre la promotion hebdomadaire Nous rejoindre, c’est : - Un salaire brut mensuel de 1198 € à 1781 € (selon contrat horaire) au statut employé - Des avantages salariaux tels q",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 13,
+ "conRal": 1,
+ "bloccata": null
+}

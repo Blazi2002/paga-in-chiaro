@@ -1,0 +1,26 @@
+{
+ "nome": "Aspria",
+ "ats": "breezy",
+ "slug": "aspria",
+ "sito": "aspria.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "https://aspria.breezy.hr/",
+ "annunci": [
+  {
+   "titolo": "Family Supervisor",
+   "url": "https://aspria.breezy.hr/p/1dc6b612618e01-family-supervisor",
+   "citta": "Roma",
+   "area": "Altro",
+   "cifra": "25-30 ora",
+   "dove": "Family Supervisor Retribuzione: €25 – €30 / Annuale",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 5,
+ "conRal": 1,
+ "bloccata": null
+}

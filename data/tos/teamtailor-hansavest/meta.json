@@ -1,0 +1,28 @@
+{
+ "nome": "hansavest",
+ "ats": "teamtailor",
+ "slug": "hansavest",
+ "sito": "hansavest.fi",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://hansavest.fi/en/privacy-policy/"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://hansavest.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "CNC Operator (Okuma MULTUS) - Puntala, Finland",
+   "url": "https://hansavest.teamtailor.com/jobs/8773868-cnc-operator-okuma-multus-puntala-finland",
+   "citta": "Salò",
+   "area": "Produzione e operai",
+   "cifra": "15-15 ora",
+   "dove": "…s mandatory. What We Offer - Work in Finland with a stable and professional employer - Competitive salary 15€/hour + shift allowance - Shift work with a minimum of 40 hours per week - Possibility…",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 15,
+ "conRal": 1,
+ "bloccata": null
+}

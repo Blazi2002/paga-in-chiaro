@@ -1,0 +1,140 @@
+URL: https://hansavest.teamtailor.com/jobs/8773868-cnc-operator-okuma-multus-puntala-finland
+Titolo: CNC Operator (Okuma MULTUS) - Puntala, Finland
+Cifra letta: 15-15 ora (testo dell’annuncio)
+Frase: …s mandatory. What We Offer - Work in Finland with a stable and professional employer - Competitive salary 15€/hour + shift allowance - Shift work with a minimum of 40 hours per week - Possibility…
+Cifra trovata nella pagina: sì
+------------------------------------------------------------
+- 
+ CNC Operator (Okuma MULTUS) - Puntala, Finland - Hansavest
+- 
+- 
+ Skip to main content 
+ This website uses cookies to ensure you get the best experience.
+ Hansavest and our selected partners use cookies and similar technologies (together “cookies”) that are necessary to present this website, and to ensure you get the best experience of it.
+ If you consent to it, we will also use cookies for analytics purposes.
+ See our Cookie Policy to read more about the cookies we set.
+ You can withdraw and manage your consent at any time, by clicking “Manage cookies” at the bottom of each website page.
+ common--cookies--alert#acceptAll">Accept all cookies 
+ common--cookies--alert#disableAll">Decline all non-necessary cookies 
+ common--cookies--alert#openPreferences">Cookie preferences 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Select which cookies you accept
+ On this site, we always set cookies that are strictly necessary, meaning they are necessary for the site to function properly.
+ If you consent to it, we will also set other types of cookies. You can provide or withdraw your consent to the different types of cookies using the toggles below. You can change or withdraw your consent at any time, by clicking the link “Manage Cookies”, which is always available at the bottom of the site.
+ To learn more about what the different types of cookies do, how your data is used when they are set etc, see our Cookie Policy .
+ Strictly necessary 
+ These cookies are necessary to make the site work properly, and are always set when you visit the site.
+ Vendors 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Analytics 
+ These cookies collect information to help us understand how the site is being used.
+ Vendors 
+ Teamtailor 
+ common--cookies--preferences#handleAccept">Accept these cookies 
+ common--cookies--preferences#handleDecline">Decline all non-necessary cookies 
+ common--header--menu#toggle"
+ data-common--header--menu-target="button"
+ >
+ Career menu 
+- 
+ Start 
+- 
+ Jobs 
+ Employee
+ Log in as employee 
+ Candidate
+ Log in to Connect 
+ Homepage 
+ hansavest.fi 
+ common--dropdown#toggle">
+ Share page 
+ common--share#handleClick" data-provider="Facebook">
+ Facebook 
+ common--share#handleClick" data-provider="Twitter">
+ X 
+ common--share#handleClick" data-provider="LinkedIn">
+ LinkedIn 
+ Mail 
+ Puntala, Finland, Salo, Finland, Närpes, Finland 
+ · 
+ On-site
+ CNC Operator (Okuma MULTUS) - Puntala, Finland
+ Join Hansavest Finland as a CNC operator and work with an Okuma MULTUS mill-turn machine.
+ careersite--jobs--form-overlay#showFormOverlay" data-careersite--jobs--form-overlay-target="coverButton">
+ Apply for this job 
+ blocks--cover--scroll#handleScrollDown" title="Scroll to content">
+ li]:list-[lower-alpha]
+ "
+ data-controller="careersite--responsive-video"
+ >
+ We are looking for an experienced CNC operator to join our team in Puntala, Finland. You will operate an Okuma MULTUS machine for turning and milling. 
+ Main Responsibilities 
+- ⁠Operate the Okuma MULTUS mill-turn machine using existing CNC programs. 
+- ⁠Set up tools and workpieces according to technical drawings. 
+- Measure finished parts and check that they meet quality requirements. 
+ Requirements 
+- At least 8 years of CNC machining experience. 
+- ⁠Ability to read and understand existing CNC programs. Writing new programs is not required. 
+- Ability to read and understand existing CNC programs. 
+- Ability to read technical drawings and follow work instructions. 
+ A category B driving license and personal car are considered an advantage, but they are not always mandatory. 
+ What We Offer 
+- Work in Finland with a stable and professional employer 
+- Competitive salary 15€/hour + shift allowance 
+- Shift work with a minimum of 40 hours per week 
+- Possibility to develop your skills in an international work environment 
+- Professional and supportive team 
+- Clear onboarding and support when starting work 
+- Work clothes and necessary tools provided 
+- Residence permit support and relocation assistance to Finland 
+- Help with finding accommodation 
+- Support with practical matters when starting work in Finland 
+- Housing and travel support depending on the project and location 
+ Locations 
+ Puntala, Finland, Salo, Finland, Närpes, Finland
+ Contact
+ Alesja Marhele 
+ Recruitment Specialist
+ About Hansavest
+ Hansavest has been connecting skilled people with opportunities in industry. Today, we operate across Estonia, Finland and Sweden, helping professionals find new challenges and build their careers. 
+ careersite--jobs--form-overlay#showFormOverlay">Apply for this job 
+ jobs--overlay#unobserveClickOutside
+ common--modal:closed->jobs--overlay#observeClickOutside
+ " data-jobs--overlay-overlay-value="false" data-jobs--overlay-dialog-label-value="Apply for this job" data-jobs--overlay-overlay-class="fixed! flex flex-col inset-0 rounded-t-24 shadow-job-form-overlay z-career-job-application-form-overlay" data-jobs--overlay-minimize-button-hidden-class="hidden" data-careersite--jobs--form-overlay-target="form">
+ Puntala, Finland, Salo, Finland, Närpes, Finland 
+ · 
+ On-site
+ CNC Operator (Okuma MULTUS) - Puntala, Finland
+ Join Hansavest Finland as a CNC operator and work with an Okuma MULTUS mill-turn machine.
+ Loading application form
+ jobs--overlay#closeOverlay">
+ Close modal 
+- 
+ Start 
+- 
+ Jobs 
+- 
+ Data & privacy 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Manage cookies" class="company-link font-company-body py-4 my-4 @sm:my-0 @sm:py-0 px-16">Manage cookies 
+ Facebook 
+ LinkedIn 
+ hansavest.fi/ 
+ Employee login 
+ · 
+ SSO 
+ Candidate Connect login 
+ · 
+ common--dropdown#toggle">
+ Change language 
+ English (United Kingdom)
+ Russian
+ Already working at Hansavest?
+ Let’s recruit together and find your next colleague.
+ blocks--auto-join--form#focusEmailField" data-blocks--auto-join--form-tooltip-login-value="Enter your email address" data-blocks--auto-join--form-tooltip-login-with-value="Log in to %{email}">
+ blocks--auto-join--form#handleBefore turbo:submit-end->blocks--auto-join--form#handleComplete" action="/en-GB/auto_join" accept-charset="UTF-8" method="post"> 
+ @hansavest.com 
+ Log in
+ Applicant tracking system 
+ by Teamtailor

@@ -1,0 +1,40 @@
+{
+ "nome": "yepoda",
+ "ats": "ashby",
+ "slug": "yepoda",
+ "sito": "yepoda.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://yepoda.com/pages/imprint-legal-disclosure",
+  "https://yepoda.com/pages/terms-conditions",
+  "https://yepoda.com/pages/privacy-policy"
+ ],
+ "carriere": "https://yepoda.com/pages/career-page",
+ "ats_pagina": "https://jobs.ashbyhq.com/yepoda",
+ "annunci": [
+  {
+   "titolo": "Assistente Vendite Part-Time – 6 mesi (m/f/x)",
+   "url": "https://jobs.ashbyhq.com/yepoda/646bc979-fb62-4863-8976-64c991e95572",
+   "citta": "Milano",
+   "area": "Negozi e supermercati",
+   "cifra": "25500-25500 anno",
+   "dove": "…ne: inquadramento CCNL Terziario, Distribuzione e Servizi (Confcommercio), IV livello. Retribuzione di circa €25.500 lordi annui per contratto full-time (40 ore settimanali), riproporzionata per 20 o",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Assistente Vendite Full-Time – 2 mesi (m/f/x)",
+   "url": "https://jobs.ashbyhq.com/yepoda/757a3d54-ec3f-4e4b-b4f2-6cc481a3af3a",
+   "citta": "Milano",
+   "area": "Negozi e supermercati",
+   "cifra": "25500-25500 anno",
+   "dove": "…ne: inquadramento CCNL Terziario, Distribuzione e Servizi (Confcommercio), IV livello. Retribuzione di circa €25.500 lordi annui per contratto full-time (40 ore settimanali), riproporzionata per la d",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 6,
+ "conRal": 2,
+ "bloccata": null
+}

@@ -1,0 +1,98 @@
+{
+ "nome": "Institut Mines-Télécom",
+ "ats": "recruitee",
+ "slug": "institutminestelecom",
+ "sito": "imt.fr",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.imt.fr/mentions-legales/"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://institutminestelecom.recruitee.com/",
+ "annunci": [
+  {
+   "titolo": "Technicien(ne) d’exploitation Immobilière - CDI - IMT Mines Alès",
+   "url": "https://institutminestelecom.recruitee.com/o/technicienne-dexploitation-immobiliere-cdi-imt-mines-ales",
+   "citta": "Ales",
+   "area": "Produzione e operai",
+   "cifra": "26000-45000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Stage « Vidéaste / Production de contenus vidéos »",
+   "url": "https://institutminestelecom.recruitee.com/o/stage-videaste-production-de-contenus-videos",
+   "citta": "Ales",
+   "area": "Produzione e operai",
+   "cifra": "1400-1400 mese",
+   "dove": "…la qualité de vie est fortement appréciée par ses habitants. Créée en 1843, IMT Mines Alès compte à ce jour 1400 élèves (dont 250 étrangers) et 380 personnels. L’école dispose de 3 centres de recherc",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Ingénieur(e) Système et Infrastructure IA - CDD 30 mois - IMT Mines Alès",
+   "url": "https://institutminestelecom.recruitee.com/o/ingenieure-systeme-et-infrastructure-ia-cdd-30-mois-imt-mines-ales-1",
+   "citta": "Ales",
+   "area": "Produzione e operai",
+   "cifra": "33748-68000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "TECHNICIEN(NE) EN CHARGE DE LA GESTION ET DE L’EXPOITATION DE LA LOGISTIQUE - CDI - IMT Mines Alès",
+   "url": "https://institutminestelecom.recruitee.com/o/technicienne-en-charge-de-la-gestion-et-de-lexpoitation-de-la-logistique-cdi-imt-mines-ales",
+   "citta": "Ales",
+   "area": "Produzione e operai",
+   "cifra": "26000-45000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "RESPONSABLE DE LA VALORISATION & ACCOMPAGNEMENT DEEPTECH – CDI",
+   "url": "https://institutminestelecom.recruitee.com/o/responsable-de-la-valorisation-accompagnement-deeptech-cdi",
+   "citta": "Albi",
+   "area": "Altro",
+   "cifra": "31700-31700 anno",
+   "dove": "…x titulaires de la fonction publique et aux personnes contractuelles - Fourchette de rémunération proposée de 31 700 € brut annuel à 37 600 € brut annuel, selon le profil. La rémunération est fixée s",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Technicien(ne) de gestion des outils du patrimoine immobilier - CDD 24 mois - IMT Mines Alès",
+   "url": "https://institutminestelecom.recruitee.com/o/technicienne-de-gestion-des-outils-du-patrimoine-immobilier-cdd-24-mois-imt-mines-ales",
+   "citta": "Ales",
+   "area": "Produzione e operai",
+   "cifra": "26000-45000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Chef·fe de projet et gestionnaire d’applications H/F - CDD 12 mois - IMT Mines Alès",
+   "url": "https://institutminestelecom.recruitee.com/o/cheffe-de-projet-et-gestionnaire-dapplications-hf-cdd-12-mois-imt-mines-ales",
+   "citta": "Ales",
+   "area": "Ristorazione e turismo",
+   "cifra": "34000-70000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Post-doctorant(e) en génie civil – Valorisation des sédiments fins dans des aménagements liés à la gestion de l’eau - CDD 14 mois - IMT Mines Alès",
+   "url": "https://institutminestelecom.recruitee.com/o/post-doctorante-en-genie-civil-valorisation-des-sediments-fins-dans-des-amenagements-lies-a-la-gestion-de-leau-cdd-14-mois-imt-mines-ales",
+   "citta": "Ales",
+   "area": "Produzione e operai",
+   "cifra": "35542-35542 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 78,
+ "conRal": 8,
+ "bloccata": null
+}

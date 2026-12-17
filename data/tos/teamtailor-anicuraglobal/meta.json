@@ -1,0 +1,49 @@
+{
+ "nome": "anicuraglobal",
+ "ats": "teamtailor",
+ "slug": "anicuraglobal",
+ "sito": "jobs.anicura.at",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://jobs.anicura.at/data-privacy",
+  "https://jobs.anicura.at/privacy-policy"
+ ],
+ "carriere": "https://jobs.anicura.at/cookie-policy",
+ "ats_pagina": "https://anicuraglobal.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "Area Medical Business Partner (Center-South Italy)",
+   "url": "https://jobs.anicura.it/jobs/8818990-area-medical-business-partner-center-south-italy",
+   "citta": "Milano",
+   "area": "Sanità e assistenza",
+   "cifra": "50350-50350 anno",
+   "dove": "…ssigned region/Operating Unit. What we offer - Permanent employment contract - Initial Remuneration: From € 50.350 gross per annum at commencement of employment. Base pay offered may vary depending o",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Tecnico Veterinario (VA)",
+   "url": "https://jobs.anicura.it/jobs/8841584-tecnico-veterinario-va",
+   "citta": "Samarate",
+   "area": "Sanità e assistenza",
+   "cifra": "23437.4- anno",
+   "dove": "…amo - Contratto iniziale a tempo determinato di 6 mesi, prorogabile. - Retribuzione iniziale: a partire da €23,437.40 lordi annui all’inizio del rapporto di lavoro. La retribuzione base offerta potrà",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Tecnico di Laboratorio (VA)",
+   "url": "https://jobs.anicura.it/jobs/8861133-tecnico-di-laboratorio-va",
+   "citta": "Samarate",
+   "area": "Ingegneria e R&D",
+   "cifra": "24392.2- anno",
+   "dove": "…amo - Contratto iniziale a tempo determinato di 6 mesi, prorogabile. - Retribuzione iniziale: a partire da €24,392.20 lordi annui all’inizio del rapporto di lavoro. La retribuzione base offerta potrà",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 100,
+ "conRal": 3,
+ "bloccata": null
+}
