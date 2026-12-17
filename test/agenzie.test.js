@@ -129,3 +129,11 @@ test('tetto agenzie per settore: 25% dentro ogni settore', async () => {
   assert.equal(n('Negozi e supermercati', true), 1);
   assert.equal(n('Tech e IT', false), 30);
 });
+
+test('società di ricerca e selezione su un ATS: annuncio "tramite agenzia"', async () => {
+  const { normalizza } = await import('../src/normalizza.js');
+  const g = { fonte: 'teamtailor', agenzia: true, titolo: 'Progettista elettrico', azienda: 'Tailor&Fox', luogo: 'Milano', url: 'https://tailorfox.teamtailor.com/jobs/1-progettista', testo: 'Per importante azienda cliente cerchiamo un progettista. RAL 35.000 - 40.000 € lordi annui.' };
+  const r = normalizza(g);
+  assert.equal(r.annuncio.tramite, 'Tailor&Fox');
+  assert.equal(normalizza({ ...g, agenzia: undefined }).annuncio.tramite, null);
+});
