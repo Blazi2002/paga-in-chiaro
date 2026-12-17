@@ -5,6 +5,7 @@ import { analizza } from './analyzer.js';
 import { CCNL } from './ccnl.js';
 import { trovaBenefit, trovaModalita, trovaContratto, inItalia, annuo, entita } from './extract.js';
 import { trovaSettore } from './settori.js';
+import { trovaCompetenze, trovaLivello, anniRichiesti, studioRichiesto } from './competenze.js';
 import { trovaLuogo, luogoDalTesto } from './geo.js';
 
 function hash(s) {
@@ -70,6 +71,11 @@ export function normalizza(grezzo) {
       contratto: trovaContratto(tutto),
       partTime: /part[\s-]?time/i.test(tutto) || Boolean(a.orario?.partTime),
       area: trovaSettore(g.titolo, testo),
+      // per il confronto con il CV: cosa chiede l'annuncio
+      comp: trovaCompetenze(testo, { titolo: g.titolo }),
+      livello: trovaLivello(g.titolo, testo),
+      anniMin: anniRichiesti(testo),
+      studio: studioRichiesto(testo),
       ral,
       ralAnnua: { da: Math.round(annuaDa), a: Math.round(annuaA) },
       benefit: trovaBenefit(tutto),

@@ -3,9 +3,9 @@
 // I dettagli lunghi (dove abbiamo letto la cifra, contratto) stanno in file a parte,
 // caricati solo quando si apre la scheda.
 
-const DIZ = ['azienda', 'citta', 'provincia', 'regione', 'modalita', 'area', 'contratto', 'fonte', 'periodo', 'tipo'];
+const DIZ = ['azienda', 'citta', 'provincia', 'regione', 'modalita', 'area', 'contratto', 'fonte', 'periodo', 'tipo', 'livello', 'studio'];
 // colonne di ogni riga, nell'ordine
-const COL = ['id', 'titolo', ...DIZ, 'url', 'pubblicato', 'da', 'a', 'mensilita', 'annuaDa', 'annuaA', 'benefit', 'flag'];
+const COL = ['id', 'titolo', ...DIZ, 'url', 'pubblicato', 'da', 'a', 'mensilita', 'annuaDa', 'annuaA', 'benefit', 'flag', 'comp', 'anniMin'];
 const F = { partTime: 1, fasciaLarga: 2, vecchio: 4, ccnlOk: 8 };
 export const PEZZI_DETTAGLI = 64;
 
@@ -16,8 +16,8 @@ export function pezzoDi(id) {
 }
 
 export function codifica(annunci, extra = {}) {
-  const diz = Object.fromEntries([...DIZ, 'benefit'].map((k) => [k, []]));
-  const idx = Object.fromEntries([...DIZ, 'benefit'].map((k) => [k, new Map()]));
+  const diz = Object.fromEntries([...DIZ, 'benefit', 'comp'].map((k) => [k, []]));
+  const idx = Object.fromEntries([...DIZ, 'benefit', 'comp'].map((k) => [k, new Map()]));
   const voce = (k, v) => {
     if (v == null || v === '') return -1;
     if (!idx[k].has(v)) { idx[k].set(v, diz[k].length); diz[k].push(v); }
@@ -32,6 +32,7 @@ export function codifica(annunci, extra = {}) {
     return COL.map((c) => {
       if (DIZ.includes(c)) return voce(c, val[c]);
       if (c === 'benefit') return (a.benefit || []).map((b) => voce('benefit', b));
+      if (c === 'comp') return (a.comp || []).map((b) => voce('comp', b));
       if (c === 'flag') return flag;
       return val[c] ?? null;
     });
@@ -51,6 +52,9 @@ export function decodifica(dati) {
       ral: { da: r[pos.da], a: r[pos.a], periodo: d('periodo', r), tipo: d('tipo', r), mensilita: r[pos.mensilita] },
       ralAnnua: { da: r[pos.annuaDa], a: r[pos.annuaA] },
       benefit: (r[pos.benefit] || []).map((i) => dati.diz.benefit[i]),
+      comp: pos.comp != null ? (r[pos.comp] || []).map((i) => dati.diz.comp[i]) : [],
+      livello: pos.livello != null ? d('livello', r) : null, studio: pos.studio != null ? d('studio', r) : null,
+      anniMin: pos.anniMin != null ? r[pos.anniMin] : null,
       partTime: Boolean(flag & F.partTime), fasciaLarga: Boolean(flag & F.fasciaLarga), vecchio: Boolean(flag & F.vecchio),
       ccnl: flag & F.ccnlOk ? { esito: 'ok' } : null,
       dettagliDa: pezzoDi(r[pos.id]),

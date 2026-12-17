@@ -1,0 +1,36 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { trovaCompetenze, trovaLivello, anniRichiesti, studioRichiesto } from '../src/competenze.js';
+import { codifica, decodifica } from '../src/formato.js';
+
+test('competenze di un annuncio, senza farsi ingannare da privacy, banca ore, CCNL', () => {
+  const ad = 'Ricerchiamo Data Analyst. Ottima conoscenza di SQL e Python, Power BI, inglese. Offriamo formazione, buoni pasto, banca ore. CCNL Commercio. Informativa privacy GDPR.';
+  assert.deepEqual(trovaCompetenze(ad, { titolo: 'Data Analyst' }).sort(), ['inglese', 'powerbi', 'python', 'sql'].sort());
+  assert.deepEqual(trovaCompetenze('Magazziniere con patentino del muletto, picking e carico e scarico merci, patente B').sort(), ['magazzino', 'muletto', 'patente-b', 'picking'].sort());
+  assert.ok(!trovaCompetenze('Il lavoro si svolge in sala riunioni e al bar aziendale').includes('sala'));
+  assert.ok(trovaCompetenze('', { titolo: 'Cameriere di sala' }).includes('sala'));
+  assert.ok(trovaCompetenze('Sviluppatore C# e .NET, esperienza con C++').includes('csharp'));
+  assert.ok(trovaCompetenze('Sviluppatore C# e .NET, esperienza con C++').includes('cpp'));
+});
+
+test('livello, anni e studio richiesti', () => {
+  assert.equal(trovaLivello('Stage Marketing'), 'stage');
+  assert.equal(trovaLivello('Senior Backend Engineer'), 'senior');
+  assert.equal(trovaLivello('Junior Accountant'), 'junior');
+  assert.equal(trovaLivello('Head of Sales'), 'dirigente');
+  assert.equal(anniRichiesti('Richiesta esperienza di almeno 3 anni nel ruolo'), 3);
+  assert.equal(anniRichiesti('Minimum 5 years of experience in a similar role'), 5);
+  assert.equal(anniRichiesti('Hai maturato 2-3 anni di esperienza'), 2);
+  assert.equal(anniRichiesti('Contratto di 12 mesi'), null);
+  assert.equal(studioRichiesto('Laurea in Ingegneria Meccanica'), 'laurea');
+  assert.equal(studioRichiesto('Diploma di perito elettrotecnico'), 'diploma');
+});
+
+test('il formato compatto conserva competenze e requisiti', () => {
+  const a = { id: 'x', titolo: 'T', azienda: 'A', modalita: 'In sede', area: 'Tech e IT', ral: { da: 30000, a: 40000, periodo: 'anno', tipo: 'lordo' }, ralAnnua: { da: 30000, a: 40000 }, benefit: [], comp: ['python', 'sql'], livello: 'junior', anniMin: 2, studio: 'laurea', url: 'u', fonte: 'f' };
+  const [b] = decodifica(JSON.parse(JSON.stringify(codifica([a])))).annunci;
+  assert.deepEqual(b.comp, ['python', 'sql']);
+  assert.equal(b.livello, 'junior');
+  assert.equal(b.anniMin, 2);
+  assert.equal(b.studio, 'laurea');
+});
