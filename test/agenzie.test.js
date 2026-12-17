@@ -14,6 +14,7 @@ test('agenzia da sitemap: nuovi letti, scaduti esclusi, cache riusata', async ()
   const pagina = (id, scade, euro) => `<script type="application/ld+json">{"@type":"JobPosting","title":"Addetto ${id}","description":"<p>Turni</p>","datePosted":"2026-12-16","validThrough":"${scade}","jobLocation":{"address":{"addressLocality":"Biella","addressRegion":"Piemonte","addressCountry":"IT"}},"baseSalary":{"currency":"EUR","value":{"unitText":"MONTH","value":${euro}}}}</script>`;
   globalThis.fetch = async (url) => {
     const u = String(url);
+    if (u.endsWith('robots.txt')) return { ok: false, status: 404, text: async () => '' };
     if (u.endsWith('sitemap-jobs.xml')) return { ok: true, status: 200, text: async () => '<urlset><url><loc>https://x.it/offerte-di-lavoro/a-1</loc><lastmod>2026-12-16</lastmod></url><url><loc>https://x.it/offerte-di-lavoro/b-2</loc><lastmod>2026-12-16</lastmod></url><url><loc>https://x.it/chi-siamo</loc></url></urlset>' };
     pagineLette++;
     if (u.endsWith('a-1')) return { ok: true, status: 200, text: async () => pagina(1, '2099-01-01', 1760) };
@@ -69,13 +70,13 @@ test('pagine anti-bot: riconosciute e mai salvate come annunci', async () => {
   assert.ok(!paginaDiProtezione('<html><body><h1>Magazziniere</h1>' + 'x'.repeat(3000) + '</body></html>'));
   const cache = new Map();
   const vecchioFetch = globalThis.fetch;
-  globalThis.fetch = async (u) => new Response(String(u).endsWith('.xml')
-    ? '<urlset>' + [1, 2, 3, 4, 5].map((n) => `<url><loc>https://ag.example/annuncio-lavoro/${n}</loc></url>`).join('') + '</urlset>'
+  globalThis.fetch = async (u) => String(u).endsWith('robots.txt') ? new Response('', { status: 404 }) : new Response(String(u).endsWith('.xml')
+    ? '<urlset>' + [1, 2, 3, 4, 5].map((n) => `<url><loc>https://ag2.example/annuncio-lavoro/${n}</loc></url>`).join('') + '</urlset>'
     : '<html><head><script src="/_Incapsula_Resource?x=1"></script></head><body></body></html>', { status: 200 });
   process.env.AGENZIE_PAUSA_MS = '0';
   try {
-    const lista = await sitemap({ nome: 'Ag', sitemaps: ['https://ag.example/sitemap.xml'], filtro: '/annuncio-lavoro/' }, { cache });
-    assert.equal(lista.length, 0);
+    // la prima pagina di verifica ferma la fonte: niente annunci, niente cache, nessun nuovo tentativo
+    await assert.rejects(sitemap({ nome: 'Ag2', sitemaps: ['https://ag2.example/sitemap.xml'], filtro: '/annuncio-lavoro/' }, { cache }), (e) => e.bloccata);
     assert.equal(cache.size, 0);
   } finally {
     globalThis.fetch = vecchioFetch;

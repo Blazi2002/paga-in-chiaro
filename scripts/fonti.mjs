@@ -11,17 +11,11 @@
 import { htmlInTesto } from '../src/extract.js';
 import { PROVINCE } from '../src/geo-dati.js';
 
-const UA = 'PagaInChiaro/0.1 (+https://github.com/Blazi2002/paga-in-chiaro)';
-// alcuni siti mostrano l'elenco annunci in HTML solo ai crawler dichiarati (es. FS)
-const UA_BOT = 'PagaInChiaroBot/0.1 (+https://github.com/Blazi2002/paga-in-chiaro)';
+import { richiesta, leggiTesto, Bloccata } from './rete.mjs';
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function getJson(url, opzioni = {}) {
-  const res = await fetch(url, {
-    ...opzioni,
-    headers: { 'User-Agent': UA, Accept: 'application/json', ...(opzioni.headers || {}) },
-    signal: AbortSignal.timeout(25000),
-  });
+  const res = await richiesta(url, { metodo: opzioni.method, corpo: opzioni.body, intestazioni: opzioni.headers, accetta: 'application/json' });
   if (!res.ok) throw new Error(`HTTP ${res.status} su ${url}`);
   return res.json();
 }
@@ -263,7 +257,7 @@ export async function adzuna({ appId, appKey, ricerche = [{ pagine: 5 }], maxChi
 // la pagina dice chiaramente che non esiste più (404 o 410).
 export async function linkAperto(url) {
   try {
-    const res = await fetch(url, { redirect: 'follow', headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(12000) });
+    const res = await richiesta(url, { ms: 12000, accetta: 'text/html,*/*' });
     if (res.status === 404 || res.status === 410) return false;
     if (res.ok) {
       const t = (await res.text()).slice(0, 200000).toLowerCase();
@@ -306,10 +300,8 @@ export async function workableBacheca({ pagineMax = 200 } = {}) {
 }
 
 // --- piccoli aiuti per XML/RSS, senza dipendenze
-async function getTesto(url, ms = 25000, accept = 'application/xml, text/xml, application/rss+xml, */*', ua = UA) {
-  const res = await fetch(url, { headers: { 'User-Agent': ua, Accept: accept }, signal: AbortSignal.timeout(ms) });
-  if (!res.ok) throw new Error(`HTTP ${res.status} su ${url}`);
-  return res.text();
+async function getTesto(url, ms = 25000, accept = 'application/xml, text/xml, application/rss+xml, */*') {
+  return leggiTesto(url, { ms, accetta: accept });
 }
 const blocchi = (xml, tag) => [...xml.matchAll(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`, 'g'))].map((m) => m[1]);
 const campo = (xml, tag) => {
@@ -607,7 +599,7 @@ export async function sitemap(az, ctx = {}) {
     for (let n = 1; n <= (az.pagineMax || 30); n++) {
       const u = az.paginaElenco.replace('{n}', n);
       let html = '';
-      try { html = await getTesto(u, 30000, 'text/html,application/xhtml+xml,*/*;q=0.8', az.uaBot ? UA_BOT : UA); } catch { break; }
+      try { html = await getTesto(u, 30000, 'text/html,application/xhtml+xml,*/*;q=0.8'); } catch { break; }
       const prima = voci.size;
       for (const m of html.matchAll(/href="([^"]+)"/g)) {
         let x;
@@ -624,7 +616,7 @@ export async function sitemap(az, ctx = {}) {
     // i sitemap grandi a volte si interrompono: fino a 3 tentativi, con più tempo
     for (let tentativo = 1; tentativo <= 3 && !xml; tentativo++) {
       try {
-        xml = await getTesto(daLeggere[i], 90000, az.elenchi?.includes(daLeggere[i]) ? 'text/html,application/xhtml+xml,*/*;q=0.8' : undefined, az.uaBot ? UA_BOT : UA);
+        xml = await getTesto(daLeggere[i], 90000, az.elenchi?.includes(daLeggere[i]) ? 'text/html,application/xhtml+xml,*/*;q=0.8' : undefined);
         if (!az.elenchi?.includes(daLeggere[i]) && !/<(urlset|sitemapindex|rss)/i.test(xml)) { console.warn(`  ${az.nome}: il sitemap non è XML (protezione anti-bot?)`); xml = ''; break; }
       } catch (e) {
         console.warn(`  ${az.nome}: sitemap ${daLeggere[i]} tentativo ${tentativo}: ${e.message}`);
@@ -693,23 +685,25 @@ export async function sitemap(az, ctx = {}) {
       let grezzo = null;
       let html = '';
       try {
-        html = await getTesto(url, 12000, 'text/html,application/xhtml+xml,*/*;q=0.8', az.uaBot ? UA_BOT : UA);
+        html = await getTesto(url, 12000, 'text/html,application/xhtml+xml,*/*;q=0.8');
         erroriDiFila = 0;
-      } catch {
-        erroriDiFila++; // pagina sparita, lenta o bloccata: l'annuncio non entra
+      } catch (e) {
+        if (e.bloccata) throw e; // 403, 429 o verifica anti-bot: la fonte si ferma e non insistiamo
+        if (e.robots) continue; // percorso vietato da robots.txt: non lo leggiamo
+        erroriDiFila++; // pagina sparita o lenta: l'annuncio non entra
       }
       if (html && paginaDiProtezione(html)) {
         // il sito ci chiede di fermarci: non insistiamo e non aggiriamo la protezione
         if (++protezioniDiFila >= 3) bloccato = true;
         if (c?.grezzo) out.push(c.grezzo);
-        await pausa(Number(process.env.AGENZIE_PAUSA_MS || 1500));
+        await pausa(Number(process.env.AGENZIE_PAUSA_MS || 0));
         continue;
       }
       protezioniDiFila = 0;
       if (html) grezzo = daPaginaAnnuncio(html, url, az);
       c = { lastmod, grezzo, v: VERSIONE_LETTORE };
       cache.set(url, c);
-      await pausa(Number(process.env.AGENZIE_PAUSA_MS || 1500));
+      await pausa(Number(process.env.AGENZIE_PAUSA_MS || 0));
     }
     c.visto = oggi;
     if (!c.grezzo) continue;

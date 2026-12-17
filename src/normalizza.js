@@ -23,12 +23,24 @@ function estratto(testo, start, end) {
 
 export const RUOLO_DI_VERTICE = /\b(chief|ceo|cto|cfo|coo|cio|ciso|vp|vice president|director|direttore|direttrice|head of|general manager|managing director|country manager|partner)\b/i;
 
+// Gruppo ENAV escluso da tutte le fonti e da tutti gli elenchi pubblici (scelta del progetto)
+const ESCLUSE = /\b(enav|techno ?sky|ids airnav)\b/i;
+
+// GDPR: dagli annunci togliamo email, telefoni e nomi dei referenti. Restano i contatti generici.
+export function pulisciDatiPersonali(t) {
+  return String(t || '')
+    .replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g, '[email]')
+    .replace(/(?:\+|00)?(?:39)?(?:3\d{2}|0\d{1,3})(?:[\s.-]?\d){6,8}\b/g, (m) => (m.replace(/\D/g, '').length >= 9 ? '[telefono]' : m))
+    .replace(/\b([Rr]eferente|[Rr]ecruiter|[Rr]iferimento|[Cc]ontatt(?:are|a|o)|[Rr]ivolgersi a|[Cc]hiedere di|[Rr]ef\.)\s*:?\s*(?:il |la |dott\.?(?:ssa)? |sig\.?(?:ra)? )?[A-ZÀ-Ù][a-zà-ù]+(?:\s+[A-ZÀ-Ù][a-zà-ù]+){0,2}/g, '$1 [nome]');
+}
+
 export function normalizza(grezzo) {
   // il testo può arrivare dalla cache con entità HTML non ancora decodificate
   const g = { ...grezzo, titolo: grezzo.titolo && entita(String(grezzo.titolo)) };
-  const testo = entita(String(g.testo || ''));
+  const testo = pulisciDatiPersonali(entita(String(g.testo || '')));
   if (!g.titolo || !g.url) return { scarto: 'dati mancanti' };
   if (!inItalia(g.luogo)) return { scarto: 'fuori Italia' };
+  if (ESCLUSE.test(`${g.azienda || ''} ${g.titolo || ''}`) || ESCLUSE.test(testo.slice(0, 1500))) return { scarto: 'azienda esclusa' };
   if (/\b(offerta|annuncio|posizione) (di )?(prova|test)\b|^(test|prova)$/i.test(g.titolo.trim())) return { scarto: 'annuncio di prova' };
 
   const a = analizza(`${g.titolo}\n${testo}`);

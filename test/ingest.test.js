@@ -146,3 +146,15 @@ test('uno zero di troppo sul sito di un\'agenzia non passa', () => {
   const r = normalizza({ fonte: 'agenzia', idEsterno: 'z', titolo: 'Car Park Agent', url: 'u', luogo: 'Gallarate', retribuzione: { da: 270000, a: 290000, periodo: 'anno' } });
   assert.equal(r.scarto, 'cifra non plausibile');
 });
+
+test('GDPR: via email, telefoni e nomi dei referenti; restano le cifre', async () => {
+  const { pulisciDatiPersonali } = await import('../src/normalizza.js');
+  const t = pulisciDatiPersonali('RAL 30.000-35.000 €. Inviare CV a mario.rossi@azienda.it o chiamare il 333 123 4567 (fisso 02 1234 5678). Referente: Giulia Bianchi.');
+  assert.ok(!/mario|333|1234|Giulia/.test(t), t);
+  assert.ok(t.includes('30.000-35.000'));
+});
+
+test('gruppo ENAV escluso ovunque', () => {
+  assert.equal(normalizza({ fonte: 'agenzia', idEsterno: 'e', titolo: 'Tecnico', azienda: 'Randstad', url: 'u', luogo: 'Roma', testo: 'Per Techno Sky ricerchiamo tecnico. RAL 30.000 €' }).scarto, 'azienda esclusa');
+  assert.equal(normalizza({ fonte: 'inrecruiting', idEsterno: 'e2', titolo: 'Controllore', azienda: 'ENAV', url: 'u', luogo: 'Roma', testo: 'RAL 40.000 €' }).scarto, 'azienda esclusa');
+});

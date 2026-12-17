@@ -9,6 +9,8 @@ import { LETTORI, adzuna, workableBacheca, linkAperto, jooble } from './fonti.mj
 import { scriviDatiSito } from './dati-sito.mjs';
 import { scriviControlli } from './controlli.mjs';
 import { normalizza } from '../src/normalizza.js';
+import { contesto } from './rete.mjs';
+import { caricaRegistro, salvaRegistro, voceRegistro } from './registro.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const leggi = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
@@ -24,6 +26,41 @@ function conTempo(promessa, minuti, nome) {
 const grezzi = [];
 const perFonte = [];
 
+// Registro delle fonti: leggiamo solo quelle "collegata" con robots.txt rispettato.
+// Una fonte non ancora nel registro si legge (e la segnaliamo) finché il censimento non la registra.
+const registro = caricaRegistro();
+function ammessa(nome) {
+  const v = voceRegistro(registro, nome);
+  if (!v) return { ok: true, nuova: true };
+  return { ok: v.stato === 'collegata' && v.robots_ok !== false, v };
+}
+
+// Legge una fonte dentro il suo "contesto": se un dominio la blocca (403, 429, verifica anti-bot)
+// o robots.txt vieta un percorso, lo sappiamo e i suoi annunci non entrano.
+async function leggiFonte(nome, ats, fn, minuti = Number(process.env.MINUTI_PER_AZIENDA || 10)) {
+  const amm = ammessa(nome);
+  if (!amm.ok) {
+    perFonte.push({ nome, ats, letti: 0, saltata: amm.v.stato });
+    return;
+  }
+  const store = {};
+  try {
+    const lista = await contesto.run(store, () => conTempo(fn(), minuti, nome));
+    if (store.bloccata) {
+      perFonte.push({ nome, ats, letti: 0, bloccata: store.bloccata });
+      console.warn(`⛔ ${nome}: ${store.bloccata}. Fonte bloccata: i suoi annunci non entrano e non insistiamo.`);
+      return;
+    }
+    grezzi.push(...lista.map((g) => ({ ...g, _az: nome })));
+    perFonte.push({ nome, ats, letti: lista.length, ...(store.robots ? { robots: store.robots } : {}), ...(amm.nuova ? { nonRegistrata: true } : {}) });
+    console.log(`✓ ${nome} (${ats}): ${lista.length} annunci${store.robots ? ' (alcuni percorsi vietati da robots.txt saltati)' : ''}`);
+  } catch (e) {
+    const blocco = store.bloccata || (e.bloccata ? e.message : null);
+    perFonte.push({ nome, ats, letti: 0, errore: e.message, ...(blocco ? { bloccata: blocco } : {}), ...(store.robots ? { robots: store.robots } : {}) });
+    console.warn(`${blocco ? '⛔' : '✗'} ${nome} (${ats}): ${e.message}`);
+  }
+}
+
 let prossima = 0;
 async function lavoratore() {
   while (prossima < aziende.length) {
@@ -33,47 +70,19 @@ async function lavoratore() {
       console.warn(`! ${az.nome}: ATS "${az.ats}" non supportato`);
       continue;
     }
-    try {
-      const lista = await conTempo(lettore(az), Number(process.env.MINUTI_PER_AZIENDA || 10), az.nome);
-      grezzi.push(...lista.map((g) => ({ ...g, _az: az.nome })));
-      perFonte.push({ nome: az.nome, ats: az.ats, letti: lista.length });
-      console.log(`✓ ${az.nome} (${az.ats}): ${lista.length} annunci`);
-    } catch (e) {
-      perFonte.push({ nome: az.nome, ats: az.ats, letti: 0, errore: e.message });
-      console.warn(`✗ ${az.nome} (${az.ats}): ${e.message}`);
-    }
+    await leggiFonte(az.nome, az.ats, () => lettore(az));
   }
 }
-// Bacheca Workable in parallelo con le aziende, con il suo tempo massimo
-const bacheca = (async () => {
-  try {
-    const lista = await conTempo(workableBacheca({ pagineMax: Number(process.env.WORKABLE_PAGINE || 200) }), 20, 'Bacheca Workable');
-    grezzi.push(...lista);
-    perFonte.push({ nome: 'Bacheca Workable (Italia)', ats: 'workable', letti: lista.length });
-    console.log(`✓ Bacheca Workable, Italia: ${lista.length} annunci`);
-  } catch (e) {
-    perFonte.push({ nome: 'Bacheca Workable (Italia)', ats: 'workable', letti: 0, errore: e.message });
-    console.warn(`✗ Bacheca Workable: ${e.message}`);
-  }
-})();
+// Bacheca pubblica dell'ATS Workable (annunci pubblicati dalle aziende stesse): decide il registro
+const bacheca = leggiFonte('Bacheca Workable (Italia)', 'workable', () => workableBacheca({ pagineMax: Number(process.env.WORKABLE_PAGINE || 200) }), 20);
 await Promise.all([...Array.from({ length: 4 }, lavoratore), bacheca]);
 
-// Agenzie per il lavoro: sitemap + pagina annuncio, con una cache tra una notte e l'altra
+// Agenzie per il lavoro e siti carriere letti dal sitemap, con una cache tra una notte e l'altra
 // (data-cache/agenzie.json, salvata da actions/cache, non nel repository).
 const fileCache = join(root, 'data-cache/agenzie.json');
 const cache = new Map(existsSync(fileCache) ? Object.entries(JSON.parse(readFileSync(fileCache, 'utf8'))) : []);
 const { agenzie } = leggi('sources/agenzie.json');
-await Promise.all(agenzie.filter((az) => az.attiva !== false).map(async (az) => {
-  try {
-    const lista = await conTempo(LETTORI.sitemap(az, { cache }), Number(process.env.AGENZIE_MINUTI || 40) + 10, az.nome);
-    grezzi.push(...lista);
-    perFonte.push({ nome: az.nome, ats: 'sitemap', letti: lista.length });
-    console.log(`✓ ${az.nome} (agenzia): ${lista.length} annunci aperti`);
-  } catch (e) {
-    perFonte.push({ nome: az.nome, ats: 'sitemap', letti: 0, errore: e.message });
-    console.warn(`✗ ${az.nome}: ${e.message}`);
-  }
-}));
+await Promise.all(agenzie.filter((az) => az.attiva !== false).map((az) => leggiFonte(az.nome, az.fonte === 'agenzia' || !az.fonte ? 'agenzia' : az.fonte, () => LETTORI.sitemap(az, { cache }), Number(process.env.AGENZIE_MINUTI || 40) + 10)));
 const oggiCache = new Date().toISOString().slice(0, 10);
 for (const [url, v] of cache) if (!v.visto || (Date.parse(oggiCache) - Date.parse(v.visto)) / 86400000 > 14) cache.delete(url);
 mkdirSync(join(root, 'data-cache'), { recursive: true });
@@ -82,23 +91,15 @@ writeFileSync(fileCache, JSON.stringify(Object.fromEntries(cache)));
 if (process.env.ADZUNA_APP_ID && process.env.ADZUNA_APP_KEY) {
   const piano = leggi('sources/adzuna.json');
   // alterna aziende e città, così anche con poche chiamate copriamo entrambe
-  const aziende = piano.aziende.map((company) => ({ company, pagine: 1 }));
+  const aziendeAdz = piano.aziende.map((company) => ({ company, pagine: 1 }));
   const citta = piano.citta.map((where, i) => ({ where, pagine: i < 6 ? 3 : i < 20 ? 2 : 1 }));
   const ricerche = [];
-  for (let i = 0; i < Math.max(aziende.length, citta.length); i++) {
+  for (let i = 0; i < Math.max(aziendeAdz.length, citta.length); i++) {
     if (citta[i]) ricerche.push(citta[i]);
-    if (aziende[i]) ricerche.push(aziende[i]);
+    if (aziendeAdz[i]) ricerche.push(aziendeAdz[i]);
   }
   ricerche.push({ pagine: 3 });
-  try {
-    const { annunci: lista, chiamate } = await adzuna({ appId: process.env.ADZUNA_APP_ID, appKey: process.env.ADZUNA_APP_KEY, ricerche, maxChiamate: Number(process.env.ADZUNA_MAX_CHIAMATE || piano.maxChiamate || 75) });
-    grezzi.push(...lista);
-    perFonte.push({ nome: 'Adzuna', ats: 'adzuna', letti: lista.length, chiamate });
-    console.log(`✓ Adzuna: ${lista.length} annunci con stipendio dichiarato (${chiamate} chiamate)`);
-  } catch (e) {
-    perFonte.push({ nome: 'Adzuna', ats: 'adzuna', letti: 0, errore: e.message });
-    console.warn(`✗ Adzuna: ${e.message}`);
-  }
+  await leggiFonte('Adzuna', 'adzuna', async () => (await adzuna({ appId: process.env.ADZUNA_APP_ID, appKey: process.env.ADZUNA_APP_KEY, ricerche, maxChiamate: Number(process.env.ADZUNA_MAX_CHIAMATE || piano.maxChiamate || 75) })).annunci, 30);
 }
 
 if (process.env.JOOBLE_API_KEY) {
@@ -107,16 +108,27 @@ if (process.env.JOOBLE_API_KEY) {
     ...piano.aziende.map((a) => ({ keywords: a, azienda: a, location: 'Italia', pagine: 1 })),
     ...piano.citta.map((location, i) => ({ location, pagine: i < 10 ? 3 : 1 })),
   ];
-  try {
-    const { annunci: lista, chiamate } = await jooble({ chiave: process.env.JOOBLE_API_KEY, ricerche, maxChiamate: Number(process.env.JOOBLE_MAX_CHIAMATE || 80) });
-    grezzi.push(...lista);
-    perFonte.push({ nome: 'Jooble', ats: 'jooble', letti: lista.length, chiamate });
-    console.log(`✓ Jooble: ${lista.length} annunci (${chiamate} chiamate)`);
-  } catch (e) {
-    perFonte.push({ nome: 'Jooble', ats: 'jooble', letti: 0, errore: e.message });
-    console.warn(`✗ Jooble: ${e.message}`);
-  }
+  await leggiFonte('Jooble', 'jooble', async () => (await jooble({ chiave: process.env.JOOBLE_API_KEY, ricerche, maxChiamate: Number(process.env.JOOBLE_MAX_CHIAMATE || 80) })).annunci, 30);
 }
+
+// Aggiorna il registro: le fonti che ci hanno bloccato stanotte passano a "bloccata" e non si riprovano.
+const oggiReg = new Date().toISOString().slice(0, 10);
+const cambiateStanotte = [];
+for (const f of perFonte) {
+  if (!f.bloccata && !(f.robots && !f.letti)) continue;
+  let v = voceRegistro(registro, f.nome);
+  if (!v) { v = { azienda: f.nome, ats: f.ats }; registro.push(v); }
+  if (f.bloccata) {
+    v.stato = 'bloccata';
+    v.note = `${oggiReg}: ${f.bloccata} durante il giro notturno.${v.note ? ' ' + v.note : ''}`.slice(0, 400);
+  } else {
+    v.robots_ok = false;
+    v.robots_controllato_il = oggiReg;
+    v.note = `${oggiReg}: robots.txt vieta il percorso letto (${f.robots}).${v.note ? ' ' + v.note : ''}`.slice(0, 400);
+  }
+  cambiateStanotte.push({ nome: f.nome, motivo: f.bloccata || `robots: ${f.robots}` });
+}
+if (cambiateStanotte.length) salvaRegistro(registro);
 
 if (existsSync(join(root, 'data/annunci-manuali.json'))) {
   const manuali = leggi('data/annunci-manuali.json').annunci || [];
