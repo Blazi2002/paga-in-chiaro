@@ -422,9 +422,12 @@ const unici = (xs) => [...new Set(xs)];
 // --- InRecruiting (Intervieweb): ATS italiano molto diffuso. Elenco dalla pagina carriere,
 // dettaglio dai dati strutturati di ogni annuncio.
 export async function inrecruiting(az, { maxDettagli = 150 } = {}) {
-  const host = az.host || 'zinrec.intervieweb.it';
-  const html = await getTesto(`https://${host}/${az.slug}/it/career`);
-  const link = unici(html.match(new RegExp(`https://${host.replace(/\./g, '\\.')}/${az.slug}/jobs/[^"'\\s<>]+`, 'g')) || []);
+  // due forme: zinrec.intervieweb.it/<slug>/it/career oppure <azienda>.intervieweb.it/<qualcosa>/it/career (az.elenco)
+  const elenco = az.elenco || `https://${az.host || 'zinrec.intervieweb.it'}/${az.slug}/it/career`;
+  const host = new URL(elenco).host;
+  const html = await getTesto(elenco);
+  const prefisso = az.elenco ? '' : `${az.slug}/`;
+  const link = unici((html.match(new RegExp(`https://${host.replace(/\./g, '\\.')}/${prefisso}jobs/[^"'\\s<>]+`, 'g')) || []).map((u) => u.replace(/&amp;/g, '&')));
   if (maxDettagli === 0) return link.map((url) => ({ fonte: 'inrecruiting', idEsterno: url, titolo: url, azienda: az.nome, luogo: 'Italia', testo: '', url }));
   const out = [];
   for (const url of link.slice(0, maxDettagli)) {
