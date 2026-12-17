@@ -8697,8 +8697,10 @@
   ats: "adzuna"
   robots_ok: false
   robots_controllato_il: "2026-12-17"
-  note: "2026-12-17: robots.txt vieta il percorso letto (https://api.adzuna.com/v1/api/jobs/it/search/1?app_id=***&app_key=***&results_per_page=50&salary_include_unknown=0&sort_by=date&content-type=application%2Fjson&where=Roma)."
+  tos_url: "https://developer.adzuna.com/docs/terms_of_service"
+  stato: "bloccata"
+  note: "DA DECIDERE: API ufficiale con chiave (regola 6), ma il robots.txt di api.adzuna.com vieta i percorsi letti (regola 1). Spenta finché non decidi. Chiave da rigenerare: era finita in un file il 17/12. 2026-12-17: robots.txt vieta il percorso letto (https://api.adzuna.com/v1/api/jobs/it/search/1?&&results_per_page=50&salary_include_unknown=0&sort_by=date&content-type=application%2Fjson&where=Roma)."
 - azienda: "Jooble"
   ats: "jooble"
   stato: "bloccata"
-  note: "2026-12-17: it.jooble.org: HTTP 403 durante il giro notturno."
+  note: "403 dalla API: la chiave non risulta abilitata per l'Italia (come prima). Spenta. 2026-12-17: it.jooble.org: HTTP 403 durante il giro notturno."
