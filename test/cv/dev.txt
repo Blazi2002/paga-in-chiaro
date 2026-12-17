@@ -1,0 +1,16 @@
+Giulia Bianchi
+Via Torino 12, 20123 Milano - giulia.bianchi@email.it
+Data Analyst / BI Developer
+
+ESPERIENZA PROFESSIONALE
+03/2021 - oggi  Data Analyst - Fintech Srl, Milano
+Analisi dei dati di vendita con SQL e Python (pandas), dashboard in Power BI, automazione report, collaborazione con il team marketing.
+09/2019 - 02/2021  Junior BI Developer - Consulting Spa, Milano
+Sviluppo report su Tableau, modellazione dati su SQL Server, ETL.
+
+ISTRUZIONE
+2014 - 2019 Laurea magistrale in Statistica, Università di Milano-Bicocca
+
+COMPETENZE
+SQL, Python, Power BI, Tableau, Excel avanzato, Git, metodologia Agile/Scrum
+Lingue: Inglese C1, Francese B1

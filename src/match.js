@@ -11,7 +11,9 @@ import { trovaCompetenze } from './competenze.js';
 const SINONIMI = {
   developer: 'sviluppatore', programmer: 'sviluppatore', programmatore: 'sviluppatore', engineer: 'ingegnere', engineering: 'ingegnere',
   accountant: 'contabile', accounting: 'contabile', contabilita: 'contabile', bookkeeper: 'contabile', sales: 'vendite', seller: 'vendite', venditore: 'vendite', commerciale: 'vendite',
-  warehouse: 'magazzino', magazziniere: 'magazzino', storekeeper: 'magazzino', driver: 'autista', nurse: 'infermiere', nursing: 'infermiere',
+  warehouse: 'magazzino', magazziniere: 'magazzino', magazzinieri: 'magazzino', storekeeper: 'magazzino', driver: 'autista', autisti: 'autista',
+  mulettista: 'carrellista', mulettisti: 'carrellista', carrellisti: 'carrellista', forklift: 'carrellista', muletto: 'carrellista',
+  infermieri: 'infermiere', infermiera: 'infermiere', camerieri: 'cameriere', cameriera: 'cameriere', cuochi: 'cuoco', operai: 'operaio', impiegata: 'impiegato', impiegati: 'impiegato', nurse: 'infermiere', nursing: 'infermiere',
   waiter: 'cameriere', waitress: 'cameriere', cook: 'cuoco', chef: 'cuoco', analyst: 'analista', analysis: 'analista', assistant: 'assistente',
   consultant: 'consulente', consulting: 'consulente', technician: 'tecnico', technical: 'tecnico', welder: 'saldatore', electrician: 'elettricista',
   maintenance: 'manutentore', manutenzione: 'manutentore', designer: 'designer', buyer: 'acquisti', procurement: 'acquisti', purchasing: 'acquisti',
