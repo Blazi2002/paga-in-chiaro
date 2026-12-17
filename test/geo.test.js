@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { trovaLuogo, luogoDalTesto } from '../src/geo.js';
+import { inItalia } from '../src/extract.js';
 
 const c = (t) => trovaLuogo(t)?.comune ?? null;
 
@@ -25,4 +26,38 @@ test('luoghi stranieri o generici', () => {
 test('sede scritta nel testo', () => {
   assert.equal(luogoDalTesto('Luogo di Lavoro: Cornedo Vicentino RAL di Riferimento').comune, 'Cornedo Vicentino');
   assert.equal(luogoDalTesto('Sede di lavoro: Arco, Trento - POSIZIONE').comune, 'Arco');
+});
+
+// Omonimi esteri: un annuncio all'estero non deve mai sembrare italiano
+test('omonimi esteri: "Ne" (Nebraska o abbreviazione) non è Ne (GE) senza un segno d’Italia', () => {
+  assert.equal(trovaLuogo('Ne'), null);
+  assert.equal(inItalia('Ne'), false);
+  assert.equal(trovaLuogo('Ne (GE)')?.comune, 'Ne');
+  assert.equal(inItalia('Omaha, NE'), false);
+});
+test('omonimi esteri: Colonia (Köln/Cologne) non è Cologne (BS)', () => {
+  assert.equal(inItalia('Köln/Cologne'), false);
+  assert.equal(inItalia('Cologne, North Rhine-Westphalia, Germany'), false);
+  assert.equal(trovaLuogo('Cologne (BS)')?.comune, 'Cologne');
+});
+test('omonimi esteri: Burgos, Pau, Arona di Tenerife, Nicosia di Cipro, Florence negli USA', () => {
+  assert.equal(inItalia('Burgos, Spain'), false);
+  assert.equal(inItalia('Pau, France'), false);
+  assert.equal(inItalia('Arona, Tenerife'), false);
+  assert.equal(inItalia('Nicosia, Cyprus'), false);
+  assert.equal(inItalia('Florence, SC, United States'), false);
+  assert.equal(trovaLuogo('Arona (NO)')?.comune, 'Arona');
+});
+test('omonimi esteri: le città italiane vere restano italiane', () => {
+  for (const t of ['Rho', 'Bra', 'Lodi', 'Cento', 'Mira', 'Milano', 'Rome, Italy', 'Catania, CT', 'Sale (AL)', 'Milan | Berlin, Germany']) assert.equal(inItalia(t), true, t);
+});
+test('sigla di provincia da sola: "Emilia-Romagna, RE, IT" è Reggio Emilia, non il comune di Re (VB)', () => {
+  const l = trovaLuogo('Emilia-Romagna, RE, IT');
+  assert.equal(l.sigla, 'RE');
+  assert.notEqual(l.comune, 'Re');
+  assert.equal(trovaLuogo('Piemonte, AT, IT').sigla, 'AT');
+});
+test('comune seguito dalla sigla: "Rho MI, IT", "Salò BS, IT"', () => {
+  assert.equal(trovaLuogo('Rho MI, IT').comune, 'Rho');
+  assert.equal(trovaLuogo('Salò BS, IT').comune, 'Salò');
 });

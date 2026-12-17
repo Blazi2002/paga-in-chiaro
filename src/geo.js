@@ -46,23 +46,66 @@ const CAPO_RE = CAPOLUOGHI
   .sort((a, b) => b[1].length - a[1].length);
 const REGIONI = [...new Set(Object.values(PROVINCE).map((p) => p[1]))];
 
+// --- Omonimi esteri: comuni che si chiamano come città o parole straniere ("Cologne" = Colonia, "Ne" = Nebraska,
+// "Pau" in Francia, "Burgos" in Spagna, "Arona" a Tenerife). Senza un segno d'Italia nel testo non li riconosciamo.
+export const AMBIGUI = new Set(['ne', 're', 'bee', 'cis', 'uri', 'lei', 'pau', 'none', 'rio', 'paese',
+  'cologne', 'burgos', 'arona', 'nicosia', 'sale', 'rose', 'bard']);
+// Segni che un luogo è all'estero (paesi, stati, regioni straniere)
+const FORESTIERO = new RegExp('(^|[^a-z])(' + [
+  'germany', 'germania', 'deutschland', 'france', 'francia', 'spain', 'spagna', 'espana', 'españa', 'portugal', 'portogallo', 'united kingdom', 'regno unito', 'uk', 'england', 'inghilterra', 'scotland', 'wales', 'ireland', 'irlanda',
+  'netherlands', 'paesi bassi', 'olanda', 'belgium', 'belgio', 'luxembourg', 'switzerland', 'svizzera', 'schweiz', 'suisse', 'austria', 'osterreich', 'poland', 'polonia', 'czech', 'czechia', 'slovakia', 'hungary', 'ungheria',
+  'romania', 'bulgaria', 'greece', 'grecia', 'cyprus', 'cipro', 'turkey', 'turchia', 'turkiye', 'sweden', 'svezia', 'norway', 'norvegia', 'denmark', 'danimarca', 'finland', 'finlandia', 'estonia', 'latvia', 'lithuania', 'lituania',
+  'croatia', 'croazia', 'slovenia', 'serbia', 'albania', 'malta', 'ukraine', 'ucraina', 'russia', 'israel', 'egypt', 'morocco', 'tunisia', 'south africa', 'nigeria', 'kenya',
+  'united states', 'stati uniti', 'usa', 'canada', 'mexico', 'messico', 'brazil', 'brasile', 'argentina', 'chile', 'colombia', 'peru', 'australia', 'new zealand', 'japan', 'giappone', 'china', 'cina', 'india', 'singapore',
+  'philippines', 'indonesia', 'malaysia', 'thailand', 'vietnam', 'korea', 'united arab emirates', 'uae', 'saudi arabia', 'qatar', 'dominican republic',
+  'nebraska', 'california', 'texas', 'new york', 'florida', 'ohio', 'oregon', 'washington', 'massachusetts', 'illinois', 'colorado', 'georgia', 'virginia', 'north carolina', 'south carolina', 'kentucky', 'utah', 'arizona', 'nevada',
+  'ontario', 'quebec', 'british columbia', 'alberta', 'north rhine-westphalia', 'nordrhein-westfalen', 'bavaria', 'bayern', 'baden-wurttemberg', 'hesse', 'hessen', 'berlin', 'hamburg', 'koln', 'munchen', 'munich',
+  'ile-de-france', 'catalonia', 'catalunya', 'andalusia', 'madrid', 'tenerife', 'canary islands', 'canarias', 'castilla', 'nouvelle-aquitaine', 'occitanie', 'auvergne', 'bretagne', 'normandie',
+].map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?![a-z])');
+const STATI_USA = /,\s*(AK|AZ|AR|DE|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY)\b(?!\))/;
+// Segni d'Italia nel testo: "Italia/Italy", sigla di provincia tra parentesi, IT, nome di regione o di provincia
+function segnoItaliano(t) {
+  const n = norm(t);
+  if (/(^|[^a-z])(ital(?:y|ia|ie|ien|ian|iano|iana))(?![a-z])/.test(n) || /(^|[^A-Za-z])IT([^A-Za-z]|$)/.test(t)) return true;
+  if ([...String(t).matchAll(/\(([A-Z]{2})\)/g)].some((m) => PROVINCE[m[1]])) return true;
+  if (REGIONI.some((r) => n.includes(norm(r))) || Object.keys(REGIONI_EN).some((r) => n.includes(r))) return true;
+  return /(provincia di|province of|metropolitan city of|citta metropolitana di)/.test(n);
+}
+export function estero(t) {
+  const s = String(t || '');
+  return (FORESTIERO.test(norm(s)) || (STATI_USA.test(s) && !/\((?:[A-Z]{2})\)/.test(s))) && !segnoItaliano(s);
+}
+
 function luogo(nome, sigla) {
   const [provincia, regione] = PROVINCE[sigla] || [null, null];
   return { comune: nome, sigla, provincia, regione };
 }
 
 export function trovaLuogo(...testi) {
-  const testo = testi.filter(Boolean).join(' | ');
+  // più sedi separate da "|": quelle chiaramente all'estero non contano
+  const tutte = testi.filter(Boolean).join(' | ');
+  const testo = tutte.split('|').filter((p) => !estero(p)).join(' | ');
   if (!testo.trim()) return null;
+  const italiano = segnoItaliano(testo);
   const n = norm(testo);
-  const sigleNelTesto = [...testo.matchAll(/\(([A-Z]{2})\)/g)].map((m) => m[1]).filter((s) => PROVINCE[s]);
+  // sigle di provincia: "(RE)", oppure "RE" da solo tra virgole ("Emilia-Romagna, RE, IT")
+  const sigleNelTesto = [...testo.matchAll(/\(([A-Z]{2})\)|(?:^|[,|]\s*)([A-Z]{2})(?=\s*(?:[,|]|$))/g)].map((m) => m[1] || m[2]).filter((s) => s !== 'IT' && PROVINCE[s]);
 
   // 1. un pezzo del testo è esattamente un comune
   for (const parte of testo.split(/[|,;/()]| - | – /)) {
+    // "RE", "AT", "CO" scritti in maiuscolo da soli sono sigle di provincia, non i comuni Re, ...
+    if (/^\s*[A-Z]{2}\s*$/.test(parte) && PROVINCE[parte.trim()]) continue;
+    // "Rho MI", "Salò BS": comune seguito dalla sigla della sua provincia
+    const conSigla = parte.trim().match(/^(.+?)\s+([A-Z]{2})$/);
+    if (conSigla && PROVINCE[conSigla[2]]) {
+      const c = PER_NOME.get(norm(conSigla[1]))?.find((x) => x[1] === conSigla[2]);
+      if (c) return luogo(...c);
+    }
     let k = norm(parte).replace(/^(?:sede di |comune di |citta di )/, '');
     k = ALIAS[k] || k;
     const trovati = PER_NOME.get(k);
     if (!trovati) continue;
+    if (AMBIGUI.has(k) && !italiano) continue; // "Ne", "Cologne", "Pau" da soli: non bastano
     const scelto = trovati.find((c) => sigleNelTesto.includes(c[1]))
       || trovati.find((c) => n.includes(norm(PROVINCE[c[1]][0])))
       || trovati.find((c) => CAPOLUOGHI.includes(c))
