@@ -42,7 +42,9 @@ function sitoDa(html, base) {
   return [...conteggi].sort((a, b) => b[1] - a[1])[0]?.[0] || '';
 }
 
-const lista = Object.values(conf).filter((c) => c.ral > 0 && c.ats !== 'workable').sort((a, b) => b.ral - a.ral);
+// CC_SALTA=1: salta le aziende già nell'elenco sources/cc-ordine.json (per aggiungerne altre in coda)
+const giaInElenco = process.env.CC_SALTA ? new Set(JSON.parse(readFileSync('sources/cc-ordine.json', 'utf8')).fonti.map((f) => `${f.ats}:${f.slug}`)) : new Set();
+const lista = Object.values(conf).filter((c) => c.ral > 0 && c.ats !== 'workable' && !giaInElenco.has(`${c.ats}:${c.slug}`)).sort((a, b) => b.ral - a.ral);
 const risultati = [];
 for (const c of lista) {
   if (Date.now() > FINE) break;
@@ -65,7 +67,9 @@ for (const c of lista) {
         if (QUALIFICATI.has(n.annuncio.area)) qual++;
       }
       Object.assign(r, { letti: annunci.length, ral, qualificati: qual, perSettore, titoli: annunci.slice(0, 4).map((g) => g.titolo) });
-      const pagina = paginaBacheca(c);
+      // Greenhouse: niente pagine HTML delle bacheche (ci hanno risposto 429): il sito si ricava dagli indirizzi degli annunci
+      if (c.ats === 'greenhouse') r.sito = annunci.map((g) => { try { return new URL(g.url).host.replace(/^www\./, ''); } catch { return ''; } }).find((h) => h && !/greenhouse/.test(h)) || '';
+      const pagina = c.ats === 'greenhouse' ? null : paginaBacheca(c);
       if (pagina) {
         try { r.sito = sitoDa(await leggiTesto(pagina, { ms: 20000, accetta: 'text/html,*/*' }), pagina); } catch (e) { r.sitoErrore = String(e.message).slice(0, 80); }
       }
