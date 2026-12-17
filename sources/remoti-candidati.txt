@@ -1,0 +1,183 @@
+# Leva 2: aziende tech, fintech e SaaS europee e americane che pubblicano la fascia e assumono anche da remoto.
+# Una riga: Nome | slug da provare (separati da virgola). Gli ATS provati: Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee, Personio, Teamtailor.
+GitLab | gitlab
+Stripe | stripe
+Twilio | twilio
+Airbnb | airbnb
+Dropbox | dropbox
+Figma | figma
+Notion | notion
+Confluent | confluent
+Grafana Labs | grafanalabs
+Canonical | canonical
+Wikimedia Foundation | wikimedia
+Mozilla | mozilla
+Remote.com | remotecom,remote
+Deel | deel
+Oyster HR | oyster,oysterhr
+Hotjar | hotjar
+Doist | doist
+Zapier | zapier
+PostHog | posthog
+Supabase | supabase
+Vercel | vercel
+Netlify | netlify
+Sentry | sentry,getsentry
+Linear | linear
+ClickHouse | clickhouse
+Cockroach Labs | cockroachlabs
+Redis | redis,redislabs
+Couchbase | couchbase
+Neo4j | neo4j
+Celonis | celonis
+Personio | personio
+n8n | n8n
+Mistral AI | mistral,mistralai
+Hugging Face | huggingface
+Contentful | contentful
+Pleo | pleo
+Spendesk | spendesk
+PayFit | payfit
+Alan | alan
+Back Market | backmarket
+BlaBlaCar | blablacar
+GetYourGuide | getyourguide
+HelloFresh | hellofresh
+Delivery Hero | deliveryhero
+N26 | n26
+Trade Republic | traderepublicbank,traderepublic
+Scalable Capital | scalablecapital
+Solaris | solarisbank,solaris
+Wise | wise,transferwise
+Monzo | monzo
+bunq | bunq
+Mollie | mollie
+Checkout.com | checkoutcom,checkout
+SumUp | sumup
+Payhawk | payhawk
+Pennylane | pennylane
+Swile | swile
+Tink | tink
+Plaid | plaid
+GoCardless | gocardless
+Paddle | paddle
+Typeform | typeform
+Factorial | factorial,factorialhr
+TravelPerk | travelperk
+Cabify | cabify
+Wallapop | wallapop
+Jobandtalent | jobandtalent
+Seedtag | seedtag
+Lodgify | lodgify
+Red Points | redpoints
+Miro | realtimeboardglobal,miro
+Canva | canva
+Shopify | shopify
+Okta | okta
+Snyk | snyk
+Wiz | wizinc,wiz
+Sysdig | sysdig
+Aiven | aiven
+Algolia | algolia
+Mirakl | mirakl
+Dataiku | dataiku
+Contentsquare | contentsquare
+Ledger | ledger
+Doctrine | doctrine
+Soldo | soldo
+Exein | exein
+Indigo.ai | indigoai,indigo
+Aindo | aindo
+Jet HR | jethr
+Treedom | treedom
+WeRoad | weroad
+Tannico | tannico
+Cortilia | cortilia
+Yolo | yolo,yologroup
+Credimi | credimi
+Casavo | casavo
+Everli | everli
+Translated | translated
+Jakala | jakala
+Bending Spoons | bendingspoons
+Scalapay | scalapay
+Satispay | satispay
+Hype | hype
+Fiscozen | fiscozen
+Wallife | wallife
+Joivy | joivy
+Cleafy | cleafy
+Vedrai | vedrai
+Nana Bianca | nanabianca
+Tot | tot,totfintech
+Qonto | qonto
+Revolut | revolut
+Klarna | klarna
+Adyen | adyen
+Spotify | spotify
+Booking.com | booking,bookingcom
+Uber | uber
+Bolt | bolt,boltv2
+Wolt | wolt
+Vinted | vinted
+Zalando | zalando
+Babbel | babbel
+Blinkist | blinkist
+Gorillas | gorillas
+Celonis | celonis
+SAP Signavio | signavio
+Pipedrive | pipedrive
+Bolt Food | boltfood
+Veriff | veriff
+Glovo | glovo,glovoapp
+Taxfix | taxfix
+Raisin | raisin
+Smava | smava
+Lilium | lilium
+Helsing | helsing
+Isar Aerospace | isaraerospace
+Aleph Alpha | alephalpha
+DeepL | deepl
+Synthesia | synthesia
+ElevenLabs | elevenlabs
+Cohere | cohere
+Anyscale | anyscale
+Weaviate | weaviate
+Qdrant | qdrant
+Pinecone | pinecone
+Temporal | temporal,temporaltechnologies
+HashiCorp | hashicorp
+DigitalOcean | digitalocean
+Fastly | fastly
+Akamai | akamai
+Okta Auth0 | auth0
+1Password | 1password,agilebits
+Bitwarden | bitwarden
+Proton | proton,protonag
+Nord Security | nordsecurity
+Tailscale | tailscale
+Docker | docker
+JetBrains | jetbrains
+Unity | unity,unity3d
+Toptal | toptal
+Automattic | automattic
+Buffer | buffer
+Ghost | ghost
+Help Scout | helpscout
+Intercom | intercom
+Zendesk | zendesk
+HubSpot | hubspot
+Mailchimp | mailchimp
+Brevo | brevo,sendinblue
+Hostinger | hostinger
+Productboard | productboard
+Pitch | pitch
+Mews | mews
+Make | makecom,integromat
+Kiwi.com | kiwicom
+Rohlik | rohlik
+Sky Italia digital | skyitalia
+Docplanner | docplanner
+Preply | preply
+Grammarly | grammarly
+Miro EU | miro
