@@ -9,6 +9,8 @@ import { normalizza } from '../src/normalizza.js';
 import { trovaSettore } from '../src/settori.js';
 import { LETTORI, workableBacheca } from './fonti.mjs';
 import { caricaRegistro, voceRegistro } from './registro.mjs';
+import { analizza as analizzaPrima } from './analyzer-prima.mjs';
+import { entita } from '../src/extract.js';
 
 const QUANTI = Number(process.argv[2] || 300);
 const SOLO_CACHE = process.argv[3] === 'soloCache';
@@ -71,6 +73,7 @@ const caso = () => ((seme = (seme * 1103515245 + 12345) % 2147483648) / 21474836
 const visti = new Set();
 const perSettore = {};
 const scartati = [];
+const recuperati = [];
 for (const g of grezzi) {
   const k = g.url || `${g.fonte}:${g.idEsterno}`;
   if (visti.has(k)) continue;
@@ -80,9 +83,11 @@ for (const g of grezzi) {
   if (r.scarto === 'fuori Italia' || r.scarto === 'dati mancanti') continue;
   const settore = r.annuncio?.area || trovaSettore(g.titolo, g.testo || '');
   if (!QUALIFICATI.includes(settore)) continue;
-  const s = (perSettore[settore] ??= { letti: 0, conRal: 0, senzaRal: 0, soloNetto: 0, conFrammento: 0, altri: 0 });
+  const s = (perSettore[settore] ??= { letti: 0, conRal: 0, recuperati: 0, senzaRal: 0, soloNetto: 0, conFrammento: 0, altri: 0 });
   s.letti++;
   if (r.annuncio) s.conRal++;
+  // recuperati dal lettore nuovo: prima il testo non dava nessuna cifra
+  if (r.annuncio && !g.retribuzione && !analizzaPrima(`${g.titolo}\n${entita(String(g.testo || ''))}`).cifra) { s.recuperati++; recuperati.push({ settore, a: r.annuncio, fonte: g.fonte }); }
   else if (r.scarto === 'senza RAL') {
     s.senzaRal++;
     const fr = frammenti(`${g.titolo}\n${g.testo || ''}`);
@@ -96,4 +101,6 @@ const campione = scartati.map((x) => [caso(), x]).sort((a, b) => a[0] - b[0]).sl
 campione.forEach(({ g, settore, fr }, n) => {
   console.log(`SCART ${JSON.stringify({ n: n + 1, settore, fonte: g.fonte, azienda: g.azienda, titolo: String(g.titolo).slice(0, 80), url: g.url, lung: (g.testo || '').length, fr })}`);
 });
+const daVedere = recuperati.map((x) => [caso(), x]).sort((a, b) => a[0] - b[0]).slice(0, 60).map((x) => x[1]);
+for (const { settore, a, fonte } of daVedere) console.log(`RECUP ${JSON.stringify({ settore, fonte, titolo: a.titolo.slice(0, 60), cifra: `${a.ral.da}-${a.ral.a} ${a.ral.periodo} ${a.ral.tipo}`, dove: (a.dove || '').slice(0, 170) })}`);
 process.exit(0);

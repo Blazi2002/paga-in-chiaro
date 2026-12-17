@@ -3,7 +3,7 @@
 
 import { CCNL, CCNL_SENZA_TABELLA } from './ccnl.js';
 
-const AMT = String.raw`\d{1,3}(?:\.\d{3})+(?:,\d{1,3})?(?!\d)|\d{1,3}(?:,\d{3})+(?:\.\d{1,2})?(?!\d)|\d+(?:,\d{1,2})?`;
+const AMT = String.raw`\d{1,3}(?:[ \u00a0\u202f]\d{3})+(?:,\d{1,2})?(?![\d.,])|\d{1,3}\.\d(?=\s?[kK](?![a-zA-Z]))|\d{1,3}(?:\.\d{3})+(?:,\d{1,3})?(?!\d)|\d{1,3}(?:,\d{3})+(?:\.\d{1,2})?(?!\d)|\d+(?:,\d{1,2})?`;
 const TOKEN_RE = new RegExp(String.raw`(?<![\d.,])(${AMT})(\s?[kK](?![a-zA-Z]))?`, 'g');
 
 const VAGHE = [
@@ -23,7 +23,7 @@ const VAGHE = [
 const ROMANI = { I: 'I', II: 'II', III: 'III', IV: 'IV', V: 'V', VI: 'VI', VII: 'VII', 1: 'I', 2: 'II', 3: 'III', 4: 'IV', 5: 'V', 6: 'VI', 7: 'VII' };
 
 export function parseNumero(raw, k) {
-  let s = raw.trim();
+  let s = raw.trim().replace(/[ \u00a0\u202f](?=\d{3})/g, '');
   if (/^\d{1,3}(,\d{3})+(\.\d{1,2})?$/.test(s)) s = s.replace(/,/g, ''); // formato inglese 53,000
   else if (s.includes(',')) s = s.replace(/\./g, '').replace(',', '.');
   else if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, '');
@@ -54,21 +54,30 @@ function trovaToken(testo) {
 }
 
 function eCifraDiStipendio(t, testo) {
-  const prima = testo.slice(Math.max(0, t.start - 45), t.start).toLowerCase();
+  const primaTutta = testo.slice(Math.max(0, t.start - 75), t.start).toLowerCase();
+  const prima = primaTutta.slice(-45);
   const dopo = testo.slice(t.end, t.end + 25).toLowerCase();
   const valuta = /(€|euro|eur)\s*$/.test(prima) || /^\s*(€|euro\b|eur\b)/.test(dopo);
-  const parolaChiave = /\bral\b|retribu|stipend|compens|lord|nett|salari|\bpaga\b|fascia|guadagn|salary|\bpay\b|earn|gross|\bbase\b|range|\bote\b/.test(prima + ' ' + dopo);
+  const CHIAVE = /\bral\b|retribu|stipend|compens|lord|nett|salari|\bpaga\b|fascia|guadagn|salary|salaire|\bpay\b|earn|gross|\bbase\b|range|\bote\b|package|pacchetto/;
+  // la parola chiave può stare un po' più indietro se la cifra è scritta in migliaia ("retribuzione commisurata... (23-26K)")
+  const parolaChiave = CHIAVE.test(prima + ' ' + dopo) || (t.k && CHIAVE.test(primaTutta)) || (t.k && /^\s*\+\s*(?:variabile|bonus|mbo|benefit|premio)/.test(dopo)) || /budget\s*(?:di\s*)?(?:ral|retributiv\w*|salarial\w*)[^.\n]{0,10}$/.test(prima);
+  // "Ticket Restaurant RAL 28/30K": la parola sullo stipendio dopo "ticket" vince
+  const chiaveSubitoPrima = /(?:\bral\b|retribu\w*|stipend\w*|salar\w*|compens\w*)[^.\n]{0,15}$/.test(prima);
+  // "budget RAL 40k": il budget è lo stipendio; "budget 40k" da solo resta un budget di progetto
+  // stage e tirocini: il "rimborso spese" mensile è il compenso del tirocinante
+  const stage = /\bstage\b|tirocin|internship|stagista|\bintern\b/i.test(testo) && /rimborso spese(?! chilometric| km| trasfert| di viaggio| viaggi)[^.\n]{0,25}$/.test(prima) && !/trasfert|chilometr|\bkm\b/.test(dopo);
 
   // altre valute: non le confrontiamo
   if (/(?:\$|£|usd|gbp|chf)\s*$/.test(prima) || /^\s*(?:\$|£|usd\b|gbp\b|chf\b|dollar|pound)/.test(dopo)) return false;
   if (/[$£]\s*[\d.,]+\s*[kK]?\s*(?:-|–|—|to)\s*$/.test(prima)) return false;
   // importi che non sono stipendio: quote, costi, buoni pasto, fatturato...
-  if (/(?:quota|iscrizion|costo|prezzo|\brata|investiment|fatturato|budget|capitale|finanziament|buon\w* pasto|ticket|voucher|rimborso|rimbroso|reimbursement|welfare|indennit\S* aggiuntiv\w*|in aggiunta|aggiuntiv\w*|una tantum|valore di|del valore|bonus|premi[oa]? (?:di |annual|produzion|risultat|performance)|incentiv\w*|commission\w*|provvigion\w*)[^.\n]{0,25}$/.test(prima)) return false;
+  if (!chiaveSubitoPrima && !stage && /(?:quota|iscrizion|costo|prezzo|\brata|investiment|fatturato|budget|capitale|finanziament|buon\w* pasto|ticket|voucher|rimborso|rimbroso|reimbursement|welfare|indennit\S* aggiuntiv\w*|in aggiunta|aggiuntiv\w*|una tantum|valore di|del valore|bonus|premi[oa]? (?:di |annual|produzion|risultat|performance)|incentiv\w*|commission\w*|provvigion\w*)[^.\n]{0,25}$/.test(prima)) return false;
   if (/^\s*(?:€|euro\b|eur\b)?\s*(?:ciascun|cadauno|a seduta|per seduta|a sessione|per session|a visita|per visita|a consegna|per consegna|a pezzo)/.test(dopo)) return false;
   if (/^\s*(?:€|euro|eur)?\s*(?:di |in )?(?:buon\w* pasto|ticket|voucher|di welfare|al giorno|per giorno|per ogni giorn|a pasto)/.test(dopo)) return false;
   // date tipo 15/12/2026
   if (/^\/\d{1,2}\/\d/.test(testo.slice(t.end, t.end + 6)) || /\d\/$/.test(prima) && /^\/\d/.test(dopo) || /\d{1,2}\/\d{1,2}\/$/.test(prima)) return false;
-  if (/^\s*(?:ore\b|h\b|anni\b|anno\b|mesi\b|giorni\b|dipendent|persone|km\b|%|mq\b|posti|mensilit|livell|°|º|settiman)/.test(dopo)) return false;
+  if (/^\s*anno\b/.test(dopo) && !valuta && !parolaChiave) return false;
+  if (/^\s*(?:ore\b|h\b|anni\b|mesi\b|giorni\b|dipendent|persone|km\b|%|mq\b|posti|mensilit|livell|°|º|settiman)/.test(dopo)) return false;
   if (/(?:d\.?\s?lgs\.?\s*(?:n\.?\s*)?|\bn\.\s*|\bart\.\s*|livello\s*|\bcap\s*|per\s*|\bx\s*)$/.test(prima) && !valuta) return false;
   if (!t.k && !valuta && Number.isInteger(t.valore) && t.valore >= 1900 && t.valore <= 2100) return false;
   // piccole cifre in euro senza parole sullo stipendio e senza "all'ora": non sono paghe
@@ -187,7 +196,7 @@ function trovaOrario(testo) {
 
 export function analizza(testoGrezzo) {
   // sostituzioni a parità di lunghezza: le posizioni restano valide sul testo originale
-  const testo = String(testoGrezzo || '').replace(/ /g, ' ').replace(/[’‘`´]/g, "'").replace(/€\./g, '€ ').replace(/\b(\d{1,2}), (\d{2}) ?(€|euro)/gi, '$1,$2 $3');
+  const testo = String(testoGrezzo || '').replace(/ /g, ' ').replace(/[’‘`´]/g, "'").replace(/€\./g, '€ ').replace(/\b(\d{1,2}), (\d{2}) ?(€|euro)/gi, '$1,$2 $3').replace(/\b(\d{1,3}\.\d{3})0(?=\s*(?:€|euro|eur\b|-|–|—))/gi, '$1 ').replace(/\b(\d{1,3}) mila\b/gi, (m, n) => `${n}k`.padEnd(m.length, ' '));
   const motivi = [];
   const note = [];
 

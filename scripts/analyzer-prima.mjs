@@ -1,0 +1,347 @@
+// Analizza il testo di un annuncio di lavoro italiano.
+// Gira tutto in locale: nessuna chiamata di rete, nessun dato salvato.
+
+import { CCNL, CCNL_SENZA_TABELLA } from '../src/ccnl.js';
+
+const AMT = String.raw`\d{1,3}(?:\.\d{3})+(?:,\d{1,3})?(?!\d)|\d{1,3}(?:,\d{3})+(?:\.\d{1,2})?(?!\d)|\d+(?:,\d{1,2})?`;
+const TOKEN_RE = new RegExp(String.raw`(?<![\d.,])(${AMT})(\s?[kK](?![a-zA-Z]))?`, 'g');
+
+const VAGHE = [
+  /commisurat\w* (?:all'|alla |alle |al )?(?:esperienz|competenz|capacit|seniority|profilo)\w*/i,
+  /in base (?:all'|alla |al )?(?:esperienz|competenz|profilo|seniority)\w*/i,
+  /retribuzione (?:di sicuro interesse|interessante|competitiva|adeguata|da definire|da concordare)/i,
+  /(?:pacchetto|trattamento) (?:retributivo|economico) (?:interessante|competitivo|di sicuro interesse|adeguato|commisurato|da definire)/i,
+  /stipendio (?:competitivo|interessante|adeguato|da definire)/i,
+  /in linea con il mercato/i,
+  /(?:allineat\w*|in linea|come da|secondo(?: il)?) (?:al |con il |il )?ccnl/i,
+  /ottim\w* prospettive economiche/i,
+  /\bral da (?:definire|stabilire|concordare)/i,
+  /da definire in sede di colloquio/i,
+  /retribuzione (?:commisurata|proporzionata)/i,
+];
+
+const ROMANI = { I: 'I', II: 'II', III: 'III', IV: 'IV', V: 'V', VI: 'VI', VII: 'VII', 1: 'I', 2: 'II', 3: 'III', 4: 'IV', 5: 'V', 6: 'VI', 7: 'VII' };
+
+export function parseNumero(raw, k) {
+  let s = raw.trim();
+  if (/^\d{1,3}(,\d{3})+(\.\d{1,2})?$/.test(s)) s = s.replace(/,/g, ''); // formato inglese 53,000
+  else if (s.includes(',')) s = s.replace(/\./g, '').replace(',', '.');
+  else if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, '');
+  const n = Number(s);
+  return k ? n * 1000 : n;
+}
+
+function trovaToken(testo) {
+  const out = [];
+  for (const m of testo.matchAll(TOKEN_RE)) {
+    const k = Boolean(m[2]);
+    out.push({ start: m.index, end: m.index + m[0].length, raw: m[0], valore: parseNumero(m[1], k), k });
+  }
+  // "30/35k", "30-35 K": la k vale per entrambi i numeri
+  for (let i = 0; i < out.length - 1; i++) {
+    const a = out[i];
+    const b = out[i + 1];
+    const gap = testo.slice(a.end, b.start);
+    if (!a.k && a.valore < 1000 && /^\s*(?:-|–|—|\/|a|e)\s*$/i.test(gap)) {
+      const comeMigliaia = a.valore * 1000;
+      if (b.k || (b.valore >= 1000 && comeMigliaia <= b.valore && comeMigliaia >= b.valore * 0.3)) {
+        a.valore = comeMigliaia;
+        a.k = true;
+      }
+    }
+  }
+  return out;
+}
+
+function eCifraDiStipendio(t, testo) {
+  const prima = testo.slice(Math.max(0, t.start - 45), t.start).toLowerCase();
+  const dopo = testo.slice(t.end, t.end + 25).toLowerCase();
+  const valuta = /(€|euro|eur)\s*$/.test(prima) || /^\s*(€|euro\b|eur\b)/.test(dopo);
+  const parolaChiave = /\bral\b|retribu|stipend|compens|lord|nett|salari|\bpaga\b|fascia|guadagn|salary|\bpay\b|earn|gross|\bbase\b|range|\bote\b/.test(prima + ' ' + dopo);
+
+  // altre valute: non le confrontiamo
+  if (/(?:\$|£|usd|gbp|chf)\s*$/.test(prima) || /^\s*(?:\$|£|usd\b|gbp\b|chf\b|dollar|pound)/.test(dopo)) return false;
+  if (/[$£]\s*[\d.,]+\s*[kK]?\s*(?:-|–|—|to)\s*$/.test(prima)) return false;
+  // importi che non sono stipendio: quote, costi, buoni pasto, fatturato...
+  if (/(?:quota|iscrizion|costo|prezzo|\brata|investiment|fatturato|budget|capitale|finanziament|buon\w* pasto|ticket|voucher|rimborso|rimbroso|reimbursement|welfare|indennit\S* aggiuntiv\w*|in aggiunta|aggiuntiv\w*|una tantum|valore di|del valore|bonus|premi[oa]? (?:di |annual|produzion|risultat|performance)|incentiv\w*|commission\w*|provvigion\w*)[^.\n]{0,25}$/.test(prima)) return false;
+  if (/^\s*(?:€|euro\b|eur\b)?\s*(?:ciascun|cadauno|a seduta|per seduta|a sessione|per session|a visita|per visita|a consegna|per consegna|a pezzo)/.test(dopo)) return false;
+  if (/^\s*(?:€|euro|eur)?\s*(?:di |in )?(?:buon\w* pasto|ticket|voucher|di welfare|al giorno|per giorno|per ogni giorn|a pasto)/.test(dopo)) return false;
+  // date tipo 15/12/2026
+  if (/^\/\d{1,2}\/\d/.test(testo.slice(t.end, t.end + 6)) || /\d\/$/.test(prima) && /^\/\d/.test(dopo) || /\d{1,2}\/\d{1,2}\/$/.test(prima)) return false;
+  if (/^\s*(?:ore\b|h\b|anni\b|anno\b|mesi\b|giorni\b|dipendent|persone|km\b|%|mq\b|posti|mensilit|livell|°|º|settiman)/.test(dopo)) return false;
+  if (/(?:d\.?\s?lgs\.?\s*(?:n\.?\s*)?|\bn\.\s*|\bart\.\s*|livello\s*|\bcap\s*|per\s*|\bx\s*)$/.test(prima) && !valuta) return false;
+  if (!t.k && !valuta && Number.isInteger(t.valore) && t.valore >= 1900 && t.valore <= 2100) return false;
+  // piccole cifre in euro senza parole sullo stipendio e senza "all'ora": non sono paghe
+  if (!t.k && !parolaChiave && t.valore < 100 && !/^\s*(?:€|euro\b|eur\b)?\s*(?:lord\w*|nett\w*|gross)?\s*(?:\/\s*h\b|\/\s*ora|l'ora|all'ora|per ora|orari|per hour|an hour|hourly)/.test(dopo)) return false;
+  // "401K" / "401(k)": piano pensione americano, non uno stipendio
+  if (/^401(?:\s?k|\(k\))?$/i.test(t.raw.trim()) || (t.valore === 401000 && t.k) || /^\s*\(k\)/i.test(dopo)) return false;
+  // una cifra con la "k" ma senza € deve avere vicino una parola sullo stipendio
+  if (t.k && !valuta) return parolaChiave && t.valore > 0;
+  if (t.k || valuta) return t.valore > 0;
+  return parolaChiave && t.valore >= 300;
+}
+
+function raggruppa(token, testo) {
+  const gruppi = [];
+  for (let i = 0; i < token.length; i++) {
+    const a = token[i];
+    const b = token[i + 1];
+    if (b) {
+      const gap = testo.slice(a.end, b.start);
+      if (gap.length <= 18 && /^\s*(?:€|euro|eur)?\s*(?:-|–|—|\/|a|e|ed|fino a|fino ad|e i|e gli|ai|agli|to|and)\s*(?:€|euro|eur)?\s*$/i.test(gap)) {
+        gruppi.push({ start: a.start, end: b.end, valori: [a.valore, b.valore] });
+        i++;
+        continue;
+      }
+    }
+    gruppi.push({ start: a.start, end: a.end, valori: [a.valore] });
+  }
+  return gruppi;
+}
+
+function descriviGruppo(g, testo) {
+  const prima = testo.slice(Math.max(0, g.start - 90), g.start).toLowerCase();
+  const vicinoPrima = prima.slice(-32);
+  const dopo = testo.slice(g.end, g.end + 40).toLowerCase();
+  const finestra = vicinoPrima + ' ' + dopo.slice(0, 30);
+
+  let periodo = null;
+  if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/|al|a|x|per)?\s*(?:mese|mensil|mensilmente|month|monthly)/.test(dopo)) periodo = 'mese';
+  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*h\b|\/\s*ora|l'ora|all'ora|per ora|orari|ora\b|per hour|an hour|hourly)/.test(dopo)) periodo = 'ora';
+  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:al giorno|a giornata|giornalier|\/\s*giorno|per giorno|per day|a day|daily)/.test(dopo)) periodo = 'giorno';
+  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*anno|all'anno|annu|l'anno|per anno|per annum|per year|a year|\/\s*year|yearly)/.test(dopo)) periodo = 'anno';
+  else if (/mensil|al mese/.test(vicinoPrima)) periodo = 'mese';
+  else if (/orari|all'ora/.test(vicinoPrima)) periodo = 'ora';
+  else if (/\bral\b|annu/.test(vicinoPrima)) periodo = 'anno';
+
+  const max = Math.max(...g.valori);
+  const min = Math.min(...g.valori);
+  if (!periodo) periodo = max >= 10000 ? 'anno' : max >= 250 ? 'mese' : 'ora';
+  if (periodo === 'anno' && max < 5000) periodo = max < 100 ? 'ora' : 'mese';
+  if (periodo === 'mese' && min >= 10000) periodo = 'anno';
+
+  let tipo = 'non indicato';
+  const lontano = prima.slice(-90) + ' ' + dopo.slice(0, 30);
+  if (/nett/.test(finestra) || (/nett/.test(lontano) && !/lord|\bral\b/.test(finestra))) tipo = 'netto';
+  else if (/lord|\bral\b|gross/.test(lontano)) tipo = 'lordo';
+
+  let da = min;
+  let a = g.valori.length > 1 ? max : min;
+  if (g.valori.length === 1) {
+    if (/(?:fino a|fino ad|up to|massim\w*(?: di)?|max\.?|tetto di)\s*(?:€|euro)?\s*$/.test(prima)) da = null;
+    else if (/(?:a partire da|starting (?:at|from)|minim\w*(?: garantit\w*)?(?: di)?|\bda|almeno|oltre|non inferiore a)\s*(?:€|euro)?\s*$/.test(prima)) a = null;
+  }
+
+  let mensilita = null;
+  const mm = (dopo + ' ' + prima).match(/(?:per|x)\s*(13|14|15)\b|\b(13|14|15)\s*(?:mensilit|monthly (?:installments|payments|salaries)|salaries|payments)/i);
+  if (mm) mensilita = Number(mm[1] || mm[2]);
+  else if (/quattordicesima/.test(dopo + prima)) mensilita = 14;
+
+  const chiave = /\bral\b|retribu|stipend|compens|salari/.test(prima.slice(-45) + dopo.slice(0, 20));
+  const punteggio = (chiave ? 3 : 0) + (tipo === 'lordo' ? 1 : 0) + (g.valori.length > 1 ? 1 : 0);
+
+  return {
+    da, a, periodo, tipo, mensilita,
+    testo: testo.slice(g.start, g.end + (dopo.match(/^\s*(?:€|euro\b)/)?.[0].length ?? 0)).trim(),
+    start: g.start, end: g.end,
+    punteggio,
+  };
+}
+
+function trovaCcnl(testo) {
+  const specifici = CCNL_SENZA_TABELLA.slice(0, 3);
+  for (const c of specifici) if (c.re.test(testo)) return { id: null, nome: c.nome, conTabella: false };
+
+  if (/(?:ccnl|contratto)[^.\n]{0,40}(?:commercio|terziario|confcommercio)|confcommercio|ccnl\s+(?:del\s+)?commercio/i.test(testo)) {
+    return { id: 'commercio', nome: CCNL.commercio.nome, conTabella: true };
+  }
+  if (/metalmeccanic/i.test(testo)) {
+    return { id: 'metalmeccanico', nome: CCNL.metalmeccanico.nome, conTabella: true };
+  }
+  for (const c of CCNL_SENZA_TABELLA.slice(3)) if (c.re.test(testo)) return { id: null, nome: c.nome, conTabella: false };
+  if (/\bccnl\b|contratto collettivo/i.test(testo)) return { id: null, nome: null, conTabella: false };
+  return null;
+}
+
+function trovaLivello(testo, idCcnl) {
+  if (idCcnl === 'metalmeccanico') {
+    const m = testo.match(/\b(D1|D2|C1|C2|C3|B1|B2|B3|A1)\b/);
+    return m ? m[1] : null;
+  }
+  if (idCcnl === 'commercio') {
+    if (/\bquadr[oi]\b/i.test(testo)) return 'Q';
+    const a = testo.match(/\b(VII|VI|IV|V|III|II|I|[1-7])\s*(?:°|º|\^)?\s*(?:[Ll]ivell|LIVELL)/);
+    if (a) return ROMANI[a[1]];
+    const b = testo.match(/(?:[Ll]ivell|LIVELL)[oiOI]\s*(?:n\.?\s*)?(VII|VI|IV|V|III|II|I|[1-7])\b/);
+    if (b) return ROMANI[b[1]];
+  }
+  return null;
+}
+
+function trovaOrario(testo) {
+  const partTime = /part[\s-]?time/i.test(testo);
+  const m = testo.match(/(\d{1,2})\s*(?:ore|h)\s*(?:settimanali|a settimana|\/\s*sett\w*|settimana|alla settimana)/i);
+  const ore = m ? Number(m[1]) : null;
+  return { partTime: partTime || (ore !== null && ore < 40), ore };
+}
+
+export function analizza(testoGrezzo) {
+  // sostituzioni a parità di lunghezza: le posizioni restano valide sul testo originale
+  const testo = String(testoGrezzo || '').replace(/ /g, ' ').replace(/[’‘`´]/g, "'").replace(/€\./g, '€ ').replace(/\b(\d{1,2}), (\d{2}) ?(€|euro)/gi, '$1,$2 $3');
+  const motivi = [];
+  const note = [];
+
+  if (testo.trim().length < 20) {
+    return { bollino: null, motivi: ['Incolla il testo completo dell’annuncio.'], note, cifra: null, altreCifre: [], ccnl: null, confronto: null, vaghe: [] };
+  }
+
+  const tutti = trovaToken(testo);
+  const ok = tutti.map((t) => eCifraDiStipendio(t, testo));
+  // "3000-3500 € al mese": se un estremo della fascia è una cifra, lo è anche l'altro
+  for (let i = 0; i < tutti.length - 1; i++) {
+    const gap = testo.slice(tutti[i].end, tutti[i + 1].start);
+    const valutaEstera = (t) => /[$£]\s*$/.test(testo.slice(Math.max(0, t.start - 3), t.start)) || /^\s*(?:usd|gbp|chf|\$)/i.test(testo.slice(t.end, t.end + 6));
+    if (ok[i] !== ok[i + 1] && !valutaEstera(tutti[i]) && !valutaEstera(tutti[i + 1]) && /^\s*(?:€|euro)?\s*(?:-|–|—|\/|a|e)\s*(?:€|euro)?\s*$/i.test(gap)) {
+      const [x, y] = [tutti[i].valore, tutti[i + 1].valore];
+      if (Math.max(x, y) / Math.min(x, y) < 3) ok[i] = ok[i + 1] = true;
+    }
+  }
+  const token = tutti.filter((_, i) => ok[i]);
+  const gruppi = raggruppa(token, testo).map((g) => descriviGruppo(g, testo));
+  const ordinati = [...gruppi].sort((x, y) => y.punteggio - x.punteggio || x.start - y.start);
+  const cifra = ordinati[0] || null;
+
+  const vaghe = [];
+  for (const re of VAGHE) {
+    const m = testo.match(re);
+    if (m) vaghe.push(m[0]);
+  }
+
+  const ccnlTrovato = trovaCcnl(testo);
+  const livello = ccnlTrovato?.id ? trovaLivello(testo, ccnlTrovato.id) : null;
+  const orario = trovaOrario(testo);
+  const apprendistato = /apprendist/i.test(testo);
+  const tirocinio = /tirocin|\bstage\b|stagista/i.test(testo);
+  const partitaIva = /partita iva|p\.\s?iva\b/i.test(testo);
+  const soloProvvigioni = /(?:solo|esclusivamente|unicamente)\s+(?:a\s+)?provvigion|compenso\s+(?:a|su)\s+provvigion|a provvigione/i.test(testo);
+
+  // --- Bollino ---
+  let bollino;
+  if (cifra) {
+    const larghezza = cifra.da && cifra.a ? cifra.a / cifra.da : 1;
+    if (cifra.tipo === 'netto') {
+      bollino = 'giallo';
+      motivi.push('C’è una cifra, ma è netta: dipende dalle tasse di chi lavora e non si può confrontare con i minimi del contratto.');
+    } else if (cifra.da === null) {
+      bollino = 'giallo';
+      motivi.push('C’è solo un tetto massimo (“fino a…”): non sai da quanto si parte.');
+    } else if (larghezza > 1.5) {
+      bollino = 'giallo';
+      motivi.push(`La fascia è molto larga: il massimo è ${Math.round((larghezza - 1) * 100)}% sopra il minimo.`);
+    } else {
+      bollino = 'verde';
+      motivi.push(cifra.da !== cifra.a && cifra.a ? 'L’annuncio indica una fascia di stipendio.' : cifra.a === null ? 'L’annuncio indica da quanto si parte.' : 'L’annuncio indica lo stipendio.');
+    }
+    if (ccnlTrovato?.conTabella && livello) motivi.push('Indica anche contratto collettivo e livello.');
+    else if (ccnlTrovato && !livello) motivi.push('Cita il contratto collettivo ma non il livello.');
+  } else if (ccnlTrovato && livello) {
+    bollino = 'giallo';
+    motivi.push('Nessuna cifra, ma contratto e livello ci sono: il minimo si può ricavare.');
+  } else {
+    bollino = 'rosso';
+    motivi.push('L’annuncio non dice quanto paga.');
+    if (vaghe.length) motivi.push('Usa formule generiche al posto della cifra.');
+    if (ccnlTrovato && !livello) motivi.push('Cita il contratto collettivo, ma senza livello non si ricava il minimo.');
+  }
+
+  // --- Confronto con il minimo del CCNL ---
+  let confronto = null;
+  if (ccnlTrovato?.conTabella && livello && !tirocinio) {
+    const tab = CCNL[ccnlTrovato.id];
+    const fattore = orario.ore && orario.ore < tab.oreSettimanali ? orario.ore / tab.oreSettimanali : 1;
+    const mensile = tab.livelli[livello] * fattore;
+    const minimi = {
+      mese: mensile,
+      anno: mensile * tab.mensilita,
+      ora: tab.livelli[livello] / tab.divisoreOrario,
+      giorno: tab.livelli[livello] / 26,
+    };
+    confronto = {
+      ccnl: tab.nomeBreve,
+      livello: livello === 'Q' ? 'Quadro' : livello,
+      validoDal: tab.validoDal,
+      mensilita: tab.mensilita,
+      minimi,
+      partTime: fattore < 1 ? orario.ore : null,
+      esito: 'stima',
+      fonti: tab.fonti,
+      noteTabella: tab.note,
+    };
+    const offerta = cifra ? (cifra.da ?? cifra.a) : null;
+    if (cifra && cifra.tipo !== 'netto' && !(orario.partTime && !orario.ore && cifra.periodo !== 'ora')) {
+      const minimo = minimi[cifra.periodo];
+      confronto.periodo = cifra.periodo;
+      confronto.offerta = offerta;
+      confronto.minimo = minimo;
+      confronto.differenza = offerta - minimo;
+      if (cifra.da === null) confronto.esito = cifra.a < minimo * 0.995 ? 'sotto' : 'non-verificabile';
+      else confronto.esito = offerta < minimo * 0.995 ? 'sotto' : 'ok';
+    } else if (cifra?.tipo === 'netto') {
+      confronto.esito = 'netto';
+    } else if (cifra && orario.partTime && !orario.ore) {
+      confronto.esito = 'part-time';
+    }
+  }
+
+  // Una cifra sotto il minimo vale più della trasparenza: il bollino diventa rosso.
+  const sottoMinimo = confronto?.esito === 'sotto';
+  if (sottoMinimo) {
+    bollino = 'rosso';
+    motivi.unshift('La cifra è sotto il minimo del contratto collettivo indicato.');
+  }
+
+  // --- Note ---
+  if (ccnlTrovato && !ccnlTrovato.conTabella && ccnlTrovato.nome) note.push(`Contratto indicato: ${ccnlTrovato.nome}. Le sue tabelle non sono ancora nel nostro archivio.`);
+  if (apprendistato) note.push('È un apprendistato: per legge la paga può partire più bassa del livello finale, quindi il confronto col minimo pieno è solo indicativo.');
+  if (tirocinio) note.push('È un tirocinio o uno stage: non è lavoro dipendente, quindi i minimi del contratto non si applicano. Si applica l’indennità minima della tua Regione.');
+  if (partitaIva) note.push('Cercano qualcuno con partita IVA: niente contratto collettivo né minimi da lavoro dipendente.');
+  if (soloProvvigioni) note.push('Il compenso è a provvigione: lo stipendio non è garantito.');
+  if (orario.partTime && !orario.ore) note.push('È un part-time ma non dice quante ore: il confronto col minimo non è possibile.');
+  if (/candidatur\w* spontane|sempre apert|futur\w* (?:esigenz|opportunit|inseriment)|banca dati|nostro database|autocandidatur/i.test(testo)) {
+    note.push('Sembra una raccolta di curriculum per il futuro: potrebbe non esserci un posto aperto adesso.');
+  }
+  if (bollino === 'rosso' && !cifra) note.push('La legge (D.Lgs. 96/2026) permette di comunicare la cifra anche prima del primo colloquio: puoi chiederla.');
+
+  const altreCifre = gruppi.filter((g) => g !== cifra);
+  return {
+    bollino,
+    sottoMinimo,
+    motivi,
+    note,
+    cifra,
+    altreCifre,
+    ccnl: ccnlTrovato ? { ...ccnlTrovato, livello } : null,
+    confronto,
+    vaghe,
+    orario,
+  };
+}
+
+export function titoloProbabile(testo) {
+  const prima = String(testo || '').split('\n').map((r) => r.trim()).find((r) => r.length > 2);
+  return prima && prima.length <= 80 ? prima.replace(/[.:;]$/, '') : null;
+}
+
+export function emailRichiestaRal(testo) {
+  const titolo = titoloProbabile(testo);
+  return [
+    'Gentile responsabile della selezione,',
+    '',
+    `ho letto il vostro annuncio${titolo ? ` per la posizione “${titolo}”` : ''} e vorrei candidarmi.`,
+    'Nell’annuncio non trovo la retribuzione: potreste indicarmi la retribuzione iniziale o la fascia prevista, insieme al contratto collettivo e al livello applicati?',
+    '',
+    'Come previsto dal D.Lgs. 96/2026 sulla trasparenza retributiva, questa informazione va data ai candidati nell’annuncio o comunque prima del primo colloquio.',
+    '',
+    'Grazie e buona giornata,',
+  ].join('\n');
+}

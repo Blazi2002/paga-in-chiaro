@@ -217,3 +217,30 @@ test('fascia scritta con EUR davanti a entrambe le cifre (BCG)', () => {
   const t = analizza('The base salary range for this role is EUR 84.000,00 - EUR 90.000,00. Employees may');
   assert.deepEqual([t.cifra.da, t.cifra.a], [84000, 90000]);
 });
+
+test('leva 1: formati recuperati dagli annunci scartati', () => {
+  const c = (t) => { const x = analizza('Cerchiamo una persona per il nostro team. ' + t).cifra; return x ? [x.da, x.a, x.periodo] : null; };
+  assert.deepEqual(c('Ticket Restaurant RAL 28/30K Annuncio valido'), [28000, 30000, 'anno']);
+  assert.deepEqual(c('RAL: da 22 000 a 50 000 in base alla seniority'), [22000, 50000, 'anno']);
+  assert.deepEqual(c('RAL base Full-Time 20 - 23.5K + bonus'), [20000, 23500, 'anno']);
+  assert.deepEqual(c('RAL 28.0000 - 32.0000 € - Ticket € 8,00'), [28000, 32000, 'anno']);
+  assert.deepEqual(c('Salary range : 25 000€ - 35 000€ Who we are'), [25000, 35000, 'anno']);
+  assert.deepEqual(c("Inquadramento e retribuzione commisurati all'esperienza maturata (23-26K); Ambiente"), [23000, 26000, 'anno']);
+  assert.deepEqual(c('Contratto a tempo indeterminato RAL di € 40.000 anno - Provvigioni (fino a € 20.000,00)'), [40000, 40000, 'anno']);
+  assert.deepEqual(c('Offriamo 45K + variabile'), [45000, 45000, 'anno']);
+  assert.deepEqual(c('package 50K'), [50000, 50000, 'anno']);
+  assert.deepEqual(c('budget RAL 40k più welfare'), [40000, 40000, 'anno']);
+  assert.deepEqual(c('Retribuzione annua lorda tra 30 e 35 mila euro'), [30000, 35000, 'anno']);
+  assert.deepEqual(c('RAL 35-45k'), [35000, 45000, 'anno']);
+  assert.deepEqual(c('Salary: €45k–55k'), [45000, 55000, 'anno']);
+  assert.deepEqual(c('salary 40,000–50,000 EUR'), [40000, 50000, 'anno']);
+  assert.deepEqual(c('retribuzione: 2.800 € lordi mensili x 14'), [2800, 2800, 'mese']);
+  // stage: il rimborso spese mensile è il compenso
+  assert.deepEqual(c('Stage di 6 mesi. Cosa offriamo: rimborso spese di 800 € lordi/mese + mensa'), [800, 800, 'mese']);
+  // restano fuori: netto, budget di progetto, dollari, rimborsi per trasferte, ticket
+  assert.equal(analizza('Cerchiamo una persona. Stage di 6 mesi. Rimborso spese di 800 € netti/mese.').cifra.tipo, 'netto');
+  assert.equal(c('Gestirai un budget 40k per il progetto annuale'), null);
+  assert.equal(c('salary up to $120,000'), null);
+  assert.equal(c('Consulente commerciale, rimborso spese di 300 € mensili per trasferte'), null);
+  assert.equal(c('Buoni pasto: ticket restaurant da 8 € al giorno'), null);
+});
