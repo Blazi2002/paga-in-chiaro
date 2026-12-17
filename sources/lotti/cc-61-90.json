@@ -1,0 +1,30 @@
+{
+  "data": "2026-12-17",
+  "accese": [
+    { "slug": "clubdelsolesrl", "ats": "teamtailor", "nome": "Club del Sole", "annunci": 73, "tos_url": "https://www.clubdelsole.com/it (home e footer; condizioni generali di vendita lette)", "estratto": "nessun divieto trovato: sul sito solo condizioni di vendita, regolamento gift card e privacy. Letto dai file di scarica-tos (data/tos/teamtailor-clubdelsolesrl).", "verifica": "10/10 cifre trovate sulla pagina originale", "identita": "Club del Sole S.r.l., P.IVA 04205530407, Forlì, campeggi e villaggi; annunci stagionali in Italia." },
+    { "slug": "obicamozzarellabar", "ats": "teamtailor", "nome": "Obicà Mozzarella Bar", "annunci": 17, "tos_url": "https://www.obica.com (footer: Legal = Privacy Policy, Whistleblowing, Accessibility)", "estratto": "nessun divieto trovato: nessuna pagina di condizioni d'uso, solo privacy. Letto dai file di scarica-tos (data/tos/teamtailor-obicamozzarellabar).", "verifica": "10/10 cifre trovate sulla pagina originale", "identita": "Obicà, P.IVA 04878770967, obica.com, ristoranti a Milano, Roma, Firenze, Palermo, Cagliari." },
+    { "slug": "il-gabbiano-societa-cooperativa-sociale-onlus", "ats": "breezy", "nome": "Il Gabbiano Cooperativa Sociale", "annunci": 11, "tos_url": "https://ilgabbiano.it/privacy-e-termini-duso/", "estratto": "nessun divieto trovato: la pagina 'Privacy e termini d'uso' contiene solo l'informativa privacy.", "verifica": "10/10 cifre trovate sulla pagina originale", "identita": "Il Gabbiano Società Cooperativa Sociale ONLUS, P.IVA 00722770989, provincia di Brescia." },
+    { "slug": "equalissocietacooperativasociale", "ats": "teamtailor", "nome": "Equalis Cooperativa Sociale", "annunci": 5, "tos_url": "https://www.coopequalis.it (home e footer)", "estratto": "nessun divieto trovato: nessuna pagina di condizioni d'uso, solo privacy e whistleblowing.", "verifica": "5/5 cifre trovate sulla pagina originale", "identita": "Equalis Società Cooperativa Sociale, P.I. 10526040968, Milano." },
+    { "slug": "colnago-ernesto-e-c-srl", "ats": "breezy", "nome": "Colnago", "annunci": 3, "tos_url": "https://www.colnago.com/en-us/legal-area/terms-conditions", "estratto": "nessun divieto trovato: termini e condizioni letti (vendita e uso del sito), nessuna clausola su lettura automatica o riproduzione.", "verifica": "3/3 cifre trovate sulla pagina originale", "identita": "Colnago Ernesto & C. S.r.l., colnago.com, Cambiago (MI)." },
+    { "slug": "nieddittascpasocietacooperativa-1750148704", "ats": "teamtailor", "nome": "Nieddittas", "annunci": 2, "tos_url": "https://www.nieddittas.it/analisi_qualita/note-legali/", "estratto": "nessun divieto trovato: \"Sono consentite citazioni a titolo di cronaca o recensione se accompagnate dall'indicazione della fonte\"; nessun divieto di lettura.", "verifica": "2/2 cifre trovate sulla pagina originale", "identita": "Nieddittas, CPA Cooperativa Pescatori Arborea, P.IVA 00043460955, Arborea (OR)." },
+    { "slug": "imcholding", "ats": "teamtailor", "nome": "I.M.C. Interactive Marketing Company", "annunci": 1, "tos_url": "https://www.imcholding.it (home e footer)", "estratto": "nessun divieto trovato: nessuna pagina di condizioni d'uso, solo privacy.", "verifica": "1/1 cifra trovata sulla pagina originale", "identita": "Interactive Marketing Company Srl, sede legale Roma, sede operativa Latina." },
+    { "slug": "wemolo", "ats": "ashby", "nome": "Wemolo", "annunci": 1, "tos_url": "https://www.wemolo.com/impressum (e versioni it-ch, en-de)", "estratto": "nessun divieto trovato: impressum letto, nessuna clausola su lettura automatica o riproduzione.", "verifica": "1/1 cifra controllata (testo ufficiale: \"between €33,950 and €37,000\")", "identita": "Wemolo GmbH, Monaco di Baviera; annuncio Customer Success Manager Italy a Milano." }
+  ],
+  "spente": [
+    { "slug": "deaa6ad2-d184-436b-b69e-17f761da1d94", "ats": "ashby", "tos_url": "https://www.springhealth.com/terms-of-service", "estratto": "\"Systematically download and store Services content; use any robot, spider, search/retrieval application or other manual or automatic device to retrieve, index, 'scrape,' 'data mine' or otherwise gather Services content\"", "motivo": "Spring Health: condizioni d'uso vietano robot, spider e scraping (springhealth.com/terms-of-service)" },
+    { "slug": "stickermule", "ats": "ashby", "tos_url": "https://www.stickermule.com/legal/terms", "estratto": "\"Frame, mirror, in-line link to, harvest, spider, crawl, scrape, or index, all or any part of the Services\"", "motivo": "Sticker Mule: condizioni d'uso vietano spider, crawl e scrape (stickermule.com/legal/terms)" }
+  ],
+  "scartate": [
+    { "slug": "Sondermind", "ats": "ashby", "motivo": "annunci negli Stati Uniti (Augusta, GA scambiata per Augusta SR)" },
+    { "slug": "institutminestelecom", "ats": "recruitee", "motivo": "annunci in Francia (Alès, Albi, Nantes)" },
+    { "slug": "horacemannagents", "ats": "greenhouse", "motivo": "annunci negli Stati Uniti (sigle di stati scambiate per province)" },
+    { "slug": "epsor", "ats": "teamtailor", "motivo": "annunci a Parigi (\"Rue de Rome\" scambiata per Roma)" },
+    { "slug": "gruppopeppe", "ats": "teamtailor", "motivo": "annunci a Parigi" },
+    { "slug": "districom", "ats": "teamtailor", "motivo": "annunci in Francia (Châtillon)" },
+    { "slug": "pepitesemploi", "ats": "teamtailor", "motivo": "annunci in Francia (Saint-Denis)" },
+    { "slug": "hansavest", "ats": "teamtailor", "motivo": "annunci in Finlandia (Salo)" },
+    { "slug": "dmf", "ats": "teamtailor", "motivo": "annunci in Francia (Saint-Denis)" },
+    { "slug": "Luminovo", "ats": "ashby", "motivo": "annuncio da remoto in Germania, non in Italia" },
+    { "slug": "letuelezioni", "ats": "teamtailor", "motivo": "insegnanti e coach freelance con tariffa oraria scelta da loro, non lavoro dipendente (come Kodland)" }
+  ]
+}

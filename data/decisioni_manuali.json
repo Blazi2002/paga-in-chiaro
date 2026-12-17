@@ -238,6 +238,20 @@
    "azione": "spenta",
    "stato": "vietata_tos",
    "motivo": "decisione di Christian (17/12 sera): condizioni d'uso di capco.com (https://www.capco.com/Terms-of-use): 'Any reproduction, modification, or other use is expressly prohibited'; visualizzazione, download e stampa solo per 'your personal, non-commercial home use'. Da contattare dopo il lancio"
+  },
+  {
+   "azienda": "deaa6ad2-d184-436b-b69e-17f761da1d94",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "Spring Health: condizioni d'uso vietano robot, spider e scraping (springhealth.com/terms-of-service)"
+  },
+  {
+   "azienda": "stickermule",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "Sticker Mule: condizioni d'uso vietano spider, crawl e scrape (stickermule.com/legal/terms)"
   }
  ]
 }
