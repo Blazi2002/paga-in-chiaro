@@ -76,3 +76,12 @@ test('città USA con sigle di stato uguali a province italiane: "Fort Morgan, CO
   for (const t of ['Fort Morgan, CO | Field', 'Greeley, CO | Field', 'City of Industry, CA | Field', '602 W Bethel Rd Bethel, ME | 0613|Bethel - ME - Dispensary', '1222 S Brady St Dubois, PA', 'Middletown, PA | Londonderry Animal Hospital', '240 Buckland St Manchester, CT']) assert.equal(inItalia(t), false, t);
   for (const t of ['Lurate Caccivio, CO', 'Emilia-Romagna, RE, IT', 'Sede (CO)', 'Cantù (CO)', 'Rho, MI']) assert.equal(inItalia(t), true, t);
 });
+test('titolo che dice estero anche se l\'ATS dice Italia: "Spain (Remote)", "Zona Suroeste España"', async () => {
+  const { normalizza } = await import('../src/normalizza.js');
+  for (const titolo of ['District Manager / Regional Visual Merchandiser Zona Suroeste España', 'Solutions Consultant (Sales-Focused) - Spain (Remote)']) {
+    const r = normalizza({ fonte: 'workable', titolo, azienda: 'X', luogo: 'Italy | TELECOMMUTE | Italy', url: 'https://example.com/j/1', testo: 'RAL 40.000 €' });
+    assert.ok(!r.annuncio, titolo);
+  }
+  const ok = normalizza({ fonte: 'workable', titolo: 'Export Manager Germania', azienda: 'X', luogo: 'Bologna', url: 'https://example.com/j/2', testo: 'RAL 40.000 € lordi annui' });
+  assert.ok(ok.annuncio);
+});
