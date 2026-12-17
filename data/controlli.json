@@ -213,7 +213,7 @@
   "robotsVieta": [
    {
     "nome": "Adzuna",
-    "percorso": "https://api.adzuna.com/v1/api/jobs/it/search/1?app_id=***ADZUNA_APP_ID_RIMOSSO***&app_key=***ADZUNA_APP_KEY_RIMOSSA***&results_per_page=50&salary_include_unknown=0&sort_by=date&content-type=application%2Fjson&where=Roma"
+    "percorso": "https://api.adzuna.com/v1/api/jobs/it/search/1?app_id=***&app_key=***&results_per_page=50&salary_include_unknown=0&sort_by=date&content-type=application%2Fjson&where=Roma"
    }
   ],
   "crollate": [

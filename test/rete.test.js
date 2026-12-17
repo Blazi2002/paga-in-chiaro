@@ -41,3 +41,10 @@ test('una richiesta al secondo per dominio, UA dichiarato, 429 = bloccata', asyn
     globalThis.fetch = vecchio;
   }
 });
+
+test('mai chiavi nei messaggi e nei file', async () => {
+  const { senzaSegreti } = await import('../scripts/rete.mjs');
+  const s = senzaSegreti('https://api.adzuna.com/v1/api/jobs/it/search/1?app_id=abc123&app_key=SEGRETO&where=Roma e https://it.jooble.org/api/CHIAVE');
+  assert.ok(!/abc123|SEGRETO|CHIAVE/.test(s), s);
+  assert.ok(s.includes('where=Roma'));
+});

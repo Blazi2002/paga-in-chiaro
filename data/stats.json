@@ -29,7 +29,7 @@
  "fontiCambiate": [
   {
    "nome": "Adzuna",
-   "motivo": "robots: https://api.adzuna.com/v1/api/jobs/it/search/1?app_id=***ADZUNA_APP_ID_RIMOSSO***&app_key=***ADZUNA_APP_KEY_RIMOSSA***&results_per_page=50&salary_include_unknown=0&sort_by=date&content-type=application%2Fjson&where=Roma"
+   "motivo": "robots: https://api.adzuna.com/v1/api/jobs/it/search/1?app_id=***&app_key=***&results_per_page=50&salary_include_unknown=0&sort_by=date&content-type=application%2Fjson&where=Roma"
   },
   {
    "nome": "Jooble",
@@ -585,7 +585,7 @@
    "nome": "Adzuna",
    "ats": "adzuna",
    "letti": 0,
-   "robots": "https://api.adzuna.com/v1/api/jobs/it/search/1?app_id=***ADZUNA_APP_ID_RIMOSSO***&app_key=***ADZUNA_APP_KEY_RIMOSSA***&results_per_page=50&salary_include_unknown=0&sort_by=date&content-type=application%2Fjson&where=Roma",
+   "robots": "https://api.adzuna.com/v1/api/jobs/it/search/1?app_id=***&app_key=***&results_per_page=50&salary_include_unknown=0&sort_by=date&content-type=application%2Fjson&where=Roma",
    "nonRegistrata": true
   },
   {

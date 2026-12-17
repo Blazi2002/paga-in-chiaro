@@ -11,12 +11,12 @@
 import { htmlInTesto } from '../src/extract.js';
 import { PROVINCE } from '../src/geo-dati.js';
 
-import { richiesta, leggiTesto, Bloccata } from './rete.mjs';
+import { richiesta, leggiTesto, Bloccata, senzaSegreti } from './rete.mjs';
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function getJson(url, opzioni = {}) {
   const res = await richiesta(url, { metodo: opzioni.method, corpo: opzioni.body, intestazioni: opzioni.headers, accetta: 'application/json' });
-  if (!res.ok) throw new Error(`HTTP ${res.status} su ${url}`);
+  if (!res.ok) throw new Error(`HTTP ${res.status} su ${senzaSegreti(url)}`);
   return res.json();
 }
 

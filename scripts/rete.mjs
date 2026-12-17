@@ -9,17 +9,21 @@ import { AsyncLocalStorage } from 'node:async_hooks';
 
 // Quale fonte sta leggendo: serve a sapere chi è stato bloccato o fermato da robots.txt
 export const contesto = new AsyncLocalStorage();
-const segna = (chiave, valore) => { const c = contesto.getStore(); if (c && !c[chiave]) c[chiave] = valore; };
+// Mai chiavi nei file o nei messaggi: dagli indirizzi togliamo i parametri che possono contenere segreti
+export function senzaSegreti(testo) {
+  return String(testo).replace(/([?&](?:app_id|app_key|api_key|apikey|key|token|access_token|secret|password)=)[^&\s"']*/gi, '$1***').replace(/(jooble\.org\/api\/)[^/?\s"']+/gi, '$1***');
+}
+const segna = (chiave, valore) => { const c = contesto.getStore(); if (c && !c[chiave]) c[chiave] = senzaSegreti(valore); };
 
 export const UA = 'PagaInChiaroBot/1.0 (+https://blazi2002.github.io/paga-in-chiaro/; contatto: https://github.com/Blazi2002/paga-in-chiaro/issues)';
 const INTERVALLO = Number(process.env.RETE_INTERVALLO_MS || 1000);
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
 
 export class Bloccata extends Error {
-  constructor(host, motivo) { super(`bloccata: ${host} (${motivo})`); this.host = host; this.motivo = motivo; this.bloccata = true; }
+  constructor(host, motivo) { super(`bloccata: ${host} (${senzaSegreti(motivo)})`); this.host = host; this.motivo = motivo; this.bloccata = true; }
 }
 export class VietataRobots extends Error {
-  constructor(url) { super(`robots.txt vieta ${url}`); this.url = url; this.robots = true; }
+  constructor(url) { super(`robots.txt vieta ${senzaSegreti(url)}`); this.url = senzaSegreti(url); this.robots = true; }
 }
 
 export const BLOCCHI = new Map(); // host -> motivo
@@ -157,6 +161,6 @@ export async function leggiTesto(url, opzioni = {}) {
     segna('bloccata', `${new URL(url).host}: verifica anti-bot`);
     throw new Bloccata(new URL(url).host, 'verifica anti-bot');
   }
-  if (!res.ok) throw new Error(`HTTP ${res.status} su ${url}`);
+  if (!res.ok) throw new Error(`HTTP ${res.status} su ${senzaSegreti(url)}`);
   return testo;
 }

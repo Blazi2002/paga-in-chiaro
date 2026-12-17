@@ -9,7 +9,7 @@ import { LETTORI, adzuna, workableBacheca, linkAperto, jooble } from './fonti.mj
 import { scriviDatiSito } from './dati-sito.mjs';
 import { scriviControlli } from './controlli.mjs';
 import { normalizza } from '../src/normalizza.js';
-import { contesto, ROBOTS } from './rete.mjs';
+import { contesto, ROBOTS, senzaSegreti } from './rete.mjs';
 import { createHash } from 'node:crypto';
 import { applicaTetto } from './tetto.mjs';
 import { caricaRegistro, salvaRegistro, voceRegistro } from './registro.mjs';
@@ -58,7 +58,7 @@ async function leggiFonte(nome, ats, fn, minuti = Number(process.env.MINUTI_PER_
     console.log(`✓ ${nome} (${ats}): ${lista.length} annunci${store.robots ? ' (alcuni percorsi vietati da robots.txt saltati)' : ''}`);
   } catch (e) {
     const blocco = store.bloccata || (e.bloccata ? e.message : null);
-    perFonte.push({ nome, ats, letti: 0, errore: e.message, ...(blocco ? { bloccata: blocco } : {}), ...(store.robots ? { robots: store.robots } : {}) });
+    perFonte.push({ nome, ats, letti: 0, errore: senzaSegreti(e.message), ...(blocco ? { bloccata: blocco } : {}), ...(store.robots ? { robots: store.robots } : {}) });
     console.warn(`${blocco ? '⛔' : '✗'} ${nome} (${ats}): ${e.message}`);
   }
 }
