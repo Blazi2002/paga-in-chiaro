@@ -40,7 +40,8 @@ export async function greenhouse(az) {
   const base = az.eu ? 'https://boards-api.eu.greenhouse.io' : 'https://boards-api.greenhouse.io';
   const dati = await getJson(`${base}/v1/boards/${az.slug}/jobs?content=true&pay_transparency=true`);
   return (dati.jobs || []).map((j) => {
-    const r = (j.pay_input_ranges || []).find((p) => p.currency_type === 'EUR');
+    // le fasce "OTE" (fisso + variabile a obiettivo) non sono la RAL
+    const r = (j.pay_input_ranges || []).find((p) => p.currency_type === 'EUR' && !/\bOTE\b|on[- ]target/i.test(`${p.title || ''} ${p.blurb || ''}`));
     return {
       fonte: 'greenhouse',
       idEsterno: String(j.id),

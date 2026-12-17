@@ -291,3 +291,8 @@ test('i numeri dentro un indirizzo web non sono cifre ("…/rs/503-FAP-074/…")
   const r = analizza('You can learn more here https://go.chainalysis.com/rs/503-FAP-074/images/Interview%20Accommodations%20Request.pdf. We can’t wait to meet you.');
   assert.equal(r.cifra, null);
 });
+
+test('fascia in dollari prima di quella in euro: "USD 90-105k … EUR 55-65k for those based in Europe"', () => {
+  const r = analizza('A compensation range for this position is USD 90-105k per year for US-based employees, EUR 55-65k for those based in Europe, GBP 55-65k for those in the UK.');
+  assert.notEqual(r.cifra?.da, 90000);
+});
