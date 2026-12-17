@@ -1,0 +1,71 @@
+URL: https://www.ashbyhq.com/resources/terms-ai-features
+------------------------------------------------------------
+Ashby Terms for AI Features | Ashby 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- Products
+- Platform
+- Resources
+- Customers 
+- Pricing 
+- We're Hiring
+ Log in 
+ Get in Touch 
+ Ashby Terms for AI Features
+ Last updated December 2, 2026
+ These Ashby Terms for AI Features (these “Terms”) supplement, are subject to and are governed by the Ashby Customer Terms of Service or, if Customer has executed a Master Services Agreement with Ashby, such Master Services Agreement (each as applicable, the “Agreement”). These Terms apply specifically to Customer’s use of certain artificial intelligence tools and functionality that Ashby makes available to Customer in connection with the Ashby Service and that Customer specifically opts into using (“AI Tools”). Certain AI Tools may be subject to additional product-specific terms that Ashby makes available on the Ashby Product Terms page (“Product-Specific Terms”). The Product-Specific Terms are incorporated herein by reference, supplement these Terms with respect to the applicable AI Tool and control in the event of any conflict with these Terms. Any terms used in these Terms that are not otherwise defined have the same meaning as in the Agreement.
+ 1. Acceptance of Terms. 
+ By accessing or using the AI Tools, Customer agrees to comply with and be bound by these Terms as well as the Agreement. If Customer does not agree to these Terms, please do not use the AI Tools.
+ 2. Use of Third-Party AI Services. 
+ The AI Tools incorporate artificial intelligence services from third-party providers (each, a “Third-Party AI Service” and collectively, “Third-Party AI Services”). The Third-Party AI Services currently used by Ashby in providing the AI Tools are:
+ a. OpenAI . Use of OpenAI services is subject to the OpenAI Business Terms .
+ b. AWS . Use of Amazon Bedrock services is subject to the Amazon Bedrock Service Terms .
+ c. Google Gemini . Use of Google Gemini services is subject to the Google Gemini API Additional Terms of Service .
+ By opting into the AI Tools, Customer acknowledges that Customer Data will be shared with and processed by the Third-Party AI Services solely to enable the AI Tools.
+ A description of specific functionality, data use, and AI models employed by the AI Tools is provided in Ashby's AI Model Cards, available in the Ashby Trust Center .
+ 3. No Training on Customer Data. 
+ Neither Ashby nor any of the Third-Party AI Services will use Customer Data to train machine learning models. Your use of Ashby’s AI Tools does not grant Ashby or such third parties any right or license to use Customer Data for such training purposes.
+ 4. Rights Granted to Ashby. 
+ a. Use of Customer Data. Customer grants to Ashby a worldwide, non-exclusive, royalty-free license to use, reproduce, process, and transmit Customer Data solely for the purpose of facilitating Customer’s use of the AI Tools and as otherwise set forth in these Terms and the Agreement.
+ b. Feedback. If Customer provides Ashby with any feedback or suggestions regarding Customer’s use of the AI Tools, Customer grants Ashby permission to use such feedback or suggestions for any purpose, without attribution or compensation to Customer.
+ 5. Reservation of Rights. 
+ Customer agrees that, except for the right to use the AI Tools in accordance with these Terms, Ashby and the Third-Party AI Services reserve all rights to the AI Tools.
+ 6. Customer Data and Privacy. 
+ a. Protection of Customer Data. In order to use the AI Tools, it will be necessary for Customer to input certain Customer Data into the AI Tools. The privacy and security of Customer Data submitted via OpenAI’s API, Amazon Bedrock’s API, and Google Gemini’s API will be protected in accordance with OpenAI’s enterprise privacy terms , Amazon Bedrock’s data protection terms , and Google’s Gemini API Additional Terms of Service respectively, and by Ashby in accordance with the Agreement. Customer Data will only be processed by Third-Party AI Services for the purpose of fulfilling Customer’s AI Tool requests or responding to requests under Section 9(e). Such processing is subject to the principle of data minimization; only data necessary for each specific AI request will be transmitted. Customer Data is not used for any other purpose and is not retained beyond the processing session.
+ b. Subprocessors. For purposes of compliance with Article 28 of the General Data Protection Regulation (to the extent applicable), Customer authorizes Ashby to engage the Third-Party AI Services identified above as subprocessors of Customer Data in accordance with these Terms and any data processing agreement entered into with Customer.
+ 7. Ownership. 
+ Between Customer and Ashby, (a) Customer retains all rights to any Customer Data that Customer inputs to the AI Tools (“AI Input”) and (b) owns all output from the AI Tools based on the AI Input (“AI Output”).
+ 8. Disclaimers. 
+ a. No Responsibility for AI Output. Ashby is not responsible or liable for the AI Output, nor the accuracy, usefulness, safety, or intellectual property rights relating to the AI Output.
+ b. As-is Basis. The AI Tools are provided "as is." Neither Ashby nor any Third-Party AI Service makes any representation or warranty of any kind, express or implied, regarding the completeness, accuracy, reliability, validity, or availability of any information accessed through or any AI Output.
+ 9. Customer Responsibilities. 
+ a. Responsibility for AI Input. Customer is solely responsible for all AI Input. Customer must ensure that its AI Input complies with all applicable laws and does not infringe the rights of any third party.
+ b. Responsibility for Use of AI Outputs. Customer is solely responsible for its use of the AI Output. Customer must verify the appropriateness and accuracy of the AI Output for Customer’s intended purposes.
+ c. Restrictions. Customer must not use the AI Tools to generate content that is illegal, obscene, threatening, defamatory, invasive of privacy, infringing of intellectual property rights, or otherwise injurious to third parties.
+ d. AI Content Markings. Ashby or its service providers may apply machine-readable markings, watermarks, metadata or other provenance information to AI Output to identify it as AI-generated (“ AI Content Markings ”). Customer will not, and will not permit any User or third party to, remove, alter, disable or circumvent any AI Content Marking. Ordinary editing of AI Output in the course of Customer’s business does not breach this section, provided it is not intended to remove or defeat an AI Content Marking.
+ e. Requests to Check AI Output. Customer authorizes Ashby to process the relevant AI Output and Customer Data, including through the Third-Party AI Services, as reasonably necessary to respond to a request from a candidate or other third party to check whether content was generated by the AI Tools, whether the request is made to Ashby directly or through Customer, and to tell the requester the result of the check. If Customer receives such a request, Customer will promptly forward it to Ashby and provide the information Ashby reasonably requests, such as the original content, the AI Tool used and the date the content was generated.
+ 10. AI Notetaker. 
+ a. “AI Notetaker” means a specific AI Tool that records interviews, generates transcripts, and produces AI-generated summaries and suggested feedback.
+ b. Recording Notices and Lawful Use. In connection with AI Notetaker, Customer is solely responsible for (a) providing all legally required disclosures to, and obtaining any required consent from, interview participants for recording and transcription; (b) honoring participants’ opt-out requests by disabling AI Notetaker or offering a non-recorded process; and (c) configuring retention settings appropriate to Customer’s legal obligations. Customer will not use AI Notetaker to intentionally solicit special category or other sensitive data unrelated to job requirements and will redact such content where feasible.
+ c. No Biometric Identifiers. AI Notetaker does not derive or store voiceprints for the purpose of identifying individuals. If Customer enables any third-party functionality that performs speaker recognition or other biometric processing, Customer is responsible for complying with applicable biometric laws.
+ 11. Termination. 
+ Ashby reserves the right to suspend or terminate Customer’s access to the AI Tools at any time, upon notice, for conduct that Ashby reasonably believes violates these Terms or the Agreement or is harmful to other users of the Service, Ashby, or third parties.
+ 12. Amendments. 
+ Ashby may introduce new AI features or products that form part of Ashby’s AI Tools. Ashby may amend these Terms from time to time, such as to reflect such new features or products, implement new functionality, or respond to legal or regulatory changes. Continued use of the AI Tools following any such amendment constitutes acceptance of the updated Terms. Customer can stay informed regarding changes to these Terms by periodically reviewing them on this website. Customer can also subscribe to receive updates through the Ashby Trust Center .
+ © 2026 Ashby, Inc.
+ Product
+ Ashby All-in-one • Startups Ashby All-in-one • Growth Ashby All-in-one • Enterprise Ashby Analytics Product Updates Integrations Customers Pricing Security 
+ Resources
+ Migrating to Ashby Ashby vs. Greenhouse Ashby vs. Lever Ashby vs. SmartRecruiters Support Blog Offer Accepted Podcast Trends Report Terms and Policies Privacy Policy Report Email Abuse Status Partners 
+ Company
+ Our Story Careers Team 
+ Developers
+ API Vulnerability Disclosure

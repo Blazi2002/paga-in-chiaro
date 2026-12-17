@@ -1,0 +1,32 @@
+{
+ "nome": "ingeteam",
+ "ats": "teamtailor",
+ "slug": "ingeteam",
+ "sito": "ingeteam.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.ingeteam.com/es/legal",
+  "https://www.ingeteam.com/es/aviso-legal",
+  "https://www.ingeteam.com/en/legal",
+  "https://www.ingeteam.com/en/legal-notice",
+  "https://www.ingeteam.com/en/privacy-policy"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://ingeteam.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "Drives & Automation - Sales Area Manager",
+   "url": "https://ingeteam.teamtailor.com/jobs/8380517-drives-automation-sales-area-manager",
+   "citta": "Castel Bolognese",
+   "area": "Vendite e business",
+   "cifra": "65000-80000 anno",
+   "dove": "…cato: Confapi Metalmeccanica Piccola e Media Industria – CNEL C018 Range retributivo annuo lordo previsto: € 65.000 – € 80.000, con sistema premiante variabile e bonus annuale legato al raggiungiment",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 60,
+ "conRal": 1,
+ "bloccata": null
+}

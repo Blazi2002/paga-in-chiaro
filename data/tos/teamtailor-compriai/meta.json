@@ -1,0 +1,52 @@
+{
+ "nome": "compriai",
+ "ats": "teamtailor",
+ "slug": "compriai",
+ "sito": "compri.ai",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.compri.ai/en/compliance",
+  "https://www.compri.ai/en/podcast/saverio-busto-head-of-legal-procurement-adr-infrastrutture",
+  "https://www.compri.ai/it/podcast/saverio-busto-head-of-legal-procurement-adr-infrastrutture",
+  "https://www.compri.ai/en/privacy",
+  "https://www.compri.ai/it/privacy"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://compriai.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "Business Development Representative Intern",
+   "url": "https://compriai.teamtailor.com/jobs/8906664-business-development-representative-intern",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "750-750 mese",
+   "dove": "…tion: 6 months - Start date: as soon as possible, ideally mid-January or February 2027 - Internship stipend: €750 per month - Meal vouchers: 10€ per work-day (roughly 200€ net per month) - Flexible w",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "GTM Engineer",
+   "url": "https://compriai.teamtailor.com/jobs/8566110-gtm-engineer",
+   "citta": "Milano",
+   "area": "Ingegneria e R&D",
+   "cifra": "35000-45000 anno",
+   "dove": "…mfortable saying \"I tried it, it didn't work, here's what's next.\" Compensation and Benefits - Base Salary: €35,000 to €45,000 RAL, based on experience - Equity package in a fast-growing, VC-backed s",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Business Developer Representative",
+   "url": "https://compriai.teamtailor.com/jobs/8906815-business-developer-representative",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "30000-30000 anno",
+   "dove": "…ke feedback well, apply it fast, and measure yourself by outcomes. Compensation and Benefits - Base Salary: €30,000 - Variable Bonus: €10,000 target, uncapped for over-performance - Meaningful equity",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 4,
+ "conRal": 3,
+ "bloccata": null
+}

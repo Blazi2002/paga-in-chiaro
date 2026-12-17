@@ -1,0 +1,248 @@
+URL: https://www.unobravo.com/post/clomipramina-usi-effetti-collaterali-e-avvertenze
+------------------------------------------------------------
+- Clomipramina: usi, effetti collaterali e avvertenze 
+- 
+- 
+- 
+- 
+- 
+- 
+- — http://www.unobravo.com
+ ACTION: replace the ENTIRE current Head Code with this block.
+ Iubenda Consent Mode V2 loads first (deny-default before GTM). A synchronous
+ cookie read fires the Consent Mode UPDATE before the GTM loader runs, so that for
+ already-consented visitors consent is granted before gtm.init — letting the
+ server-side (Stape) page_view tag fire, matching production.
+ KEEP THE ORDER: the Iubenda snippet must stay first. Do not put any script
+ above it, and do not re-add a consent default anywhere else in the head.
+-->
+ , before any other script -->
+ Unobravo
+ Come funziona Recensioni Blog App Chi siamo 
+ Servizi
+ Terapia individuale Terapia di coppia Psicologo italiano all'estero Aree di intervento Test Gift card Reciprocamente 
+ Psicologi
+ I nostri psicologi Orientamenti terapeutici Psicologi in Italia Lavora con noi ECM 
+ Aziende 
+ Lingua
+ Italiano 
+ Français 
+ Español 
+ Accedi 
+ Inizia il questionario 
+ Accedi 
+ Cerchi supporto per prenderti cura di te?
+ Inizia il questionario 
+ Valutato Eccellente su Trustpilot 
+ Blog /
+ Salute mentale
+ 5
+ minuti di lettura
+ Clomipramina: a cosa serve nel DOC, effetti collaterali e avvertenze
+ Redazione
+ Unobravo
+ Articolo revisionato dalla nostra redazione clinica
+ Ultimo aggiornamento il
+ 3.9.2026
+ Indice
+ Iscriviti alla newsletter
+ Letta l' informativa acconsento alla ricezione di comunicazioni informative e promozionali di cui al punto 4.C della stessa 
+ Grazie!🧡 Abbiamo ricevuto la tua richiesta, da oggi riceverai Aurora ogni mese. Se vuoi già leggerci, scopri il nostro blog !
+ Ops, c'è un errore! Riprova a compilare i campi correttamente
+ Ti è piaciuto questo articolo
+ Aggiungi Unobravo
+ alle tue fonti preferite su Google
+ Condividi
+ Link copiato correttamente
+ Punti chiave da ricordare
+- La clomipramina è stata il primo farmaco a dimostrare efficacia clinica nel disturbo ossessivo-compulsivo, dove agisce sul sistema serotoninergico con un meccanismo specifico e distinto dalla sua azione antidepressiva.
+- Gli effetti terapeutici richiedono in genere 2-3 settimane per i primi risultati e fino a 2-3 mesi per l'effetto pieno, quindi l'assenza di miglioramenti immediati non indica che il farmaco non funzioni.
+- Non crea dipendenza nel senso delle sostanze d'abuso, ma non va mai interrotta bruscamente, perché la sospensione deve essere graduale e concordata con il medico per evitare sintomi da discontinuazione.
+- Farmaco e psicoterapia, in particolare la terapia cognitivo-comportamentale con esposizione e prevenzione della risposta, sono strumenti complementari nel DOC e insieme risultano più efficaci di ciascun approccio da solo.
+- Nelle prime fasi del trattamento, soprattutto sotto i 25 anni, serve un monitoraggio ravvicinato per il rischio aumentato di pensieri suicidari, e qualsiasi cambiamento dell'umore va segnalato subito al medico.
+ Aggiungi Unobravo
+ alle tue fonti preferite su Google
+ La clomipramina è il principio attivo di un antidepressivo triciclico, una delle famiglie di molecole più studiate della psicofarmacologia. È nota soprattutto per il suo ruolo nel disturbo ossessivo-compulsivo (DOC) , dove è stata la prima molecola a dimostrare un'efficacia clinica documentata, ma è indicata anche per depressione, attacchi di panico e fobie.
+ Questa guida può essere utile a chi ha ricevuto una prescrizione, ma anche a familiari, caregiver o a chi cerca informazioni affidabili . Nelle prossime righe vediamo come agisce, quando viene utilizzata, quali effetti può comportare e perché spesso ha senso affiancarla a un percorso psicologico.
+ Di che classe fa parte e con quali nomi è in commercio
+ La clomipramina appartiene alla classe degli antidepressivi triciclici , un gruppo di molecole tra le più consolidate all'interno della più ampia famiglia degli antidepressivi . Più precisamente, rientra tra gli inibitori non selettivi della ricaptazione delle monoamine , cioè sostanze che agiscono su più neurotrasmettitori contemporaneamente, senza limitarsi a uno solo.
+ Dal punto di vista farmaceutico, il principio attivo è la clomipramina cloridrato . In Italia il nome commerciale con cui puoi trovarla in farmacia è Anafranil , disponibile in compresse e in soluzione iniettabile. Si tratta di un medicinale soggetto a ricetta medica (RR), quindi non è acquistabile liberamente ma solo su indicazione di un medico, che valuterà se e come sia appropriato per la singola situazione e ne seguirà l'andamento nel tempo.
+ Come funziona e per cosa si usa la clomipramina
+ Nel cervello i neurotrasmettitori trasportano i messaggi da un neurone all'altro attraverso la sinapsi, lo spazio che separa una cellula dall'altra. Una volta trasmesso il segnale, questi messaggeri vengono normalmente riassorbiti dalla cellula che li ha rilasciati, in un processo chiamato ricaptazione.
+ La clomipramina agisce proprio qui, perché inibisce la ricaptazione della serotonina e della noradrenalina e fa sì che restino disponibili più a lungo nello spazio sinaptico, prolungando il segnale tra i neuroni . La molecola ha anche proprietà anticolinergiche e antistaminiche, che contribuiscono sia agli effetti terapeutici sia ad alcuni effetti collaterali. Le indicazioni approvate da AIFA ed EMA comprendono:
+- disturbo ossessivo-compulsivo , indicazione principale e storicamente più significativa,
+- depressione nelle sue diverse forme cliniche,
+- attacchi di panico e il disturbo di panico,
+- fobie ,
+- sindromi dolorose croniche .
+ Vale la pena ricordare che la clomipramina è stata il primo farmaco a dimostrare evidenze cliniche nel trattamento del DOC, dove è risultata generalmente più efficace di altri triciclici nel ridurre i sintomi ossessivo-compulsivi (McTavish & Benfield, 1990). Nei più giovani, invece, non è indicata sotto i 18 anni , e qualsiasi valutazione in questa fascia d'età va affidata a uno specialista.
+ Per osservare i primi miglioramenti possono essere necessarie alcune settimane . Un rapporto dell'Istituto Superiore di Sanità indica che uno dei limiti dei triciclici è proprio questa attesa, in genere di due o tre settimane, con una risposta stimata tra il 45% e il 70% (Drago et al., 2004). Non vedere risultati subito non significa che il farmaco non funzioni.
+ Cottonbro - Pexels Controindicazioni, avvertenze e precauzioni
+ La clomipramina è un farmaco efficace, ma non è adatto a tutti , e conoscere le situazioni in cui il suo utilizzo può essere rischioso aiuta ad affrontare il percorso in modo consapevole. Esistono condizioni in cui è controindicata in modo assoluto e non può essere assunta:
+- ipersensibilità alla clomipramina o ad altri triciclici della stessa famiglia (dibenzazepine),
+- uso contemporaneo di inibitori delle monoaminossidasi (IMAO), o assunzione nelle due settimane precedenti,
+- glaucoma ad angolo stretto ,
+- ipertrofia prostatica o altre condizioni che ostruiscono le vie urinarie,
+- compromissione epatica grave ,
+- insufficienza cardiaca , disturbi del ritmo o della conduzione, periodo successivo a un infarto,
+- sindrome del QT lungo congenita ,
+- episodio maniacale in corso ,
+- gravidanza e allattamento .
+ Alcune situazioni, pur non essendo controindicazioni assolute, richiedono precauzioni particolari e vanno sempre valutate con il medico:
+- gravidanza e allattamento: la clomipramina è controindicata in entrambi, perché può attraversare la placenta e passare nel latte materno. Se stai pianificando una gravidanza o pensi di essere incinta, parlane subito con il medico, con cui valutare le alternative,
+- anziani: la risposta al farmaco può essere più intensa e la sua eliminazione più lenta, per cui si parte in genere da dosi più basse aumentate gradualmente, con un controllo dell'attività cardiaca tramite elettrocardiogramma (Kunik et al., 1994),
+- compromissione renale: richiede un monitoraggio più attento durante il trattamento,
+- guida e uso di macchinari: sonnolenza, visione offuscata e vertigini rendono opportuna cautela, soprattutto nelle prime fasi,
+- alcol: è raccomandato evitarne il consumo durante il trattamento, perché può potenziare gli effetti sul sistema nervoso.
+ Ci sono poi alcune avvertenze da tenere a mente nelle fasi iniziali. Nelle prime settimane di terapia, o dopo una modifica della dose, l' ansia può aumentare temporaneamente invece di diminuire. Di solito è una reazione transitoria che si risolve nell'arco di circa due settimane, ma è sempre bene segnalarla al medico.
+ Un'attenzione particolare riguarda i pensieri suicidari , perché nelle prime fasi del trattamento, soprattutto sotto i 25 anni, il rischio può aumentare. Serve quindi un monitoraggio ravvicinato, e ogni cambiamento nell'umore o nel comportamento va comunicato subito a chi segue la persona.
+ Chi convive con un disturbo bipolare dovrebbe inoltre sapere che il farmaco può favorire un viraggio verso la mania.
+ Un principio vale sempre. Non interrompere mai la clomipramina bruscamente e non modificare la dose da soli , perché qualsiasi cambiamento alla terapia va concordato con il medico, che potrà guidarti in modo graduale e sicuro.
+ Effetti indesiderati della clomipramina
+ Come tutti i farmaci, la clomipramina può causare effetti indesiderati, sebbene non tutte le persone li manifestino. Gli effetti più frequenti sono di tipo anticolinergico, legati all'azione del farmaco su alcuni recettori:
+- secchezza delle fauci,
+- sudorazione,
+- stipsi,
+- visione offuscata,
+- sonnolenza o difficoltà ad addormentarsi,
+- aumento dell'appetito,
+- stati ansiosi e irrequietezza.
+ Negli anziani può comparire confusione mentale, per cui il monitoraggio è più attento.
+ Sul versante neurologico alcune persone possono sperimentare vertigini, tremori, cefalea o, più raramente, piccoli movimenti muscolari involontari (il cosiddetto mioclono).
+ Sono possibili anche nausea e vomito, soprattutto nelle prime settimane, così come un aumento del peso corporeo nel tempo.
+ Un capitolo a parte merita la sfera sessuale , perché è uno degli aspetti che più preoccupa chi inizia questa terapia. Calo del desiderio, difficoltà nell'eiaculazione e disfunzione erettile possono verificarsi, e sappiamo che parlarne non è sempre semplice. Se noti questi cambiamenti, segnalali al medico senza esitare, perché esistono strategie per gestirli e non devi affrontarli in silenzio.
+ Tra gli effetti meno comuni rientrano quelli cardiovascolari, come un calo della pressione quando ci si alza di scatto (ipotensione posturale), tachicardia e palpitazioni. Ancora più rari sono quelli dermatologici, come rash, orticaria e maggiore sensibilità al sole, e, in casi isolati, alterazioni ematologiche che richiedono attenzione medica.
+ Molti di questi effetti tendono ad attenuarsi nelle prime settimane , man mano che l'organismo si adatta. Se invece persistono o peggiorano, è importante contattare il medico per valutare un aggiustamento della dose o un'alternativa, perché non è necessario tollerare un disagio prolungato.
+ Un ultimo punto, spesso fonte di dubbi, riguarda la dipendenza. La clomipramina non crea dipendenza nel senso delle sostanze d'abuso. Interromperla di colpo può però provocare sintomi da discontinuazione , come malessere, irritabilità o disturbi del sonno, che non sono astinenza in senso stretto. Per questo la sospensione va sempre fatta gradualmente, seguendo le indicazioni del medico.
+ Vale la pena ricordare, infine, che il farmaco agisce sui sintomi e non sulla personalità. Se dovessi sentirti emotivamente più piatto o distante da te stesso, è un segnale da riferire subito al medico.
+ Attenzione
+ Le informazioni contenute in questo articolo hanno finalità divulgative e non sostituiscono il parere del medico. Ogni persona risponde ai farmaci in modo individuale, inclusa la comparsa di eventuali effetti indesiderati. In caso di dubbi o incertezze sul trattamento, è necessario confrontarsi con il proprio medico e consultare il foglietto illustrativo del farmaco.
+ Interazioni con altri farmaci e sovradosaggio
+ La clomipramina, come molti farmaci attivi sul sistema nervoso, può interagire in modo significativo con altre sostanze. Conoscere queste interazioni non è un dettaglio tecnico secondario, ma una parte essenziale della sicurezza del trattamento. Le interazioni più rilevanti da tenere a mente riguardano:
+- IMAO: l'associazione può scatenare la sindrome serotoninergica, una condizione potenzialmente grave, e crisi ipertensive, per cui tra IMAO e clomipramina devono trascorrere almeno due settimane di intervallo, prima e dopo,
+- altri farmaci serotoninergici (alcuni antidepressivi SSRI , i triptani per l'emicrania, il tramadolo e il litio): l'uso combinato può aumentare il rischio di tossicità da serotonina,
+- farmaci che prolungano l'intervallo QT (un parametro dell'attività elettrica del cuore): la combinazione può aumentare il rischio di aritmie,
+- clonidina: l'associazione può favorire crisi ipertensive,
+- farmaci che competono per il legame con l'albumina (come fenitoina, aspirina e alcune fenotiazine): possono aumentare la concentrazione libera di clomipramina nel sangue,
+- anticoagulanti, antidiabetici orali e altri depressori del sistema nervoso centrale: possono vedere modificata la propria efficacia o amplificati i propri effetti.
+ Un principio vale sempre, senza eccezioni. Comunica al medico l'elenco completo di tutto ciò che stai assumendo, inclusi integratori, rimedi fitoterapici e farmaci da banco, perché anche sostanze apparentemente naturali possono interferire con la terapia in modi inaspettati.
+ Sovradosaggio
+ Il sovradosaggio da clomipramina richiede un intervento medico immediato e non deve mai essere gestito autonomamente, nemmeno se i sintomi sembrano inizialmente lievi. I segnali che possono comparire includono:
+- confusione mentale e disorientamento,
+- agitazione intensa ,
+- convulsioni ,
+- aritmie e alterazioni del ritmo cardiaco,
+- calo della pressione arteriosa (ipotensione),
+- depressione respiratoria , cioè una riduzione della capacità di respirare normalmente,
+- nei casi più gravi, perdita di coscienza fino al coma.
+ Questi sintomi possono comparire e aggravarsi in fretta, per cui è fondamentale non aspettare di vedere come evolve la situazione. Se tu o qualcuno vicino a te avete assunto una dose eccessiva, chiama subito il 112 o recati al pronto soccorso più vicino, portando con te la confezione. Sapere quante compresse sono state assunte e in quanto tempo può fare la differenza nella gestione dell'emergenza.
+ RDNE Stock project – Pexels Clomipramina e psicoterapia: due strumenti nel percorso di cura
+ Vivere con il disturbo ossessivo-compulsivo può essere estenuante, e già cercare informazioni o iniziare un percorso di cura richiede un coraggio che vale la pena riconoscere. Quando si parla di trattamento, farmaci e psicoterapia non sono in competizione, ma strumenti complementari che possono lavorare insieme meglio di quanto ciascuno farebbe da solo.
+ Uno degli approcci con le maggiori evidenze è la terapia cognitivo-comportamentale con esposizione e prevenzione della risposta (ERP), che aiuta ad affrontare le situazioni temute senza ricorrere alle compulsioni, indebolendo il ciclo ossessivo. L'integrazione di un trattamento farmacologico (come la clomipramina o i farmaci SSRI come il Fevarin ) può rendere questo lavoro più accessibile: riducendo l'intensità dei sintomi, il farmaco abbassa quella soglia di angoscia che spesso rende difficile iniziare la terapia.
+ D'altra parte, il solo farmaco nella maggior parte dei casi non basta per un cambiamento duraturo. È la psicoterapia a permettere di sviluppare strategie concrete per gestire i pensieri ossessivi e le compulsioni, lavorando sui meccanismi che li mantengono vivi.
+ Se stai già assumendo la clomipramina, affiancare un percorso psicoterapeutico può consolidare i benefici del farmaco e aiutarti a costruire risorse che restano nel tempo . Se invece stai già facendo terapia ma i sintomi sono molto intensi, il farmaco può rendere il lavoro terapeutico più sostenibile. In ogni caso, su Unobravo puoi trovare un professionista in linea con le tue esigenze .
+ Condividi
+ Come possiamo aiutarti?
+ Come possiamo aiutarti?
+ Trovare supporto per la tua salute mentale dovrebbe essere semplice
+ Valutato Eccellente su Trustpilot 
+ Vorrei...
+ Iniziare un percorso Esplorare la terapia online Fare un test 
+ Leggere di più sul tema 
+ FAQ
+ Quali sono le principali controindicazioni della clomipramina?
+ La clomipramina può essere controindicata in presenza di alcune condizioni, tra cui problemi cardiaci significativi, glaucoma ad angolo stretto e compromissione grave della funzionalità epatica. L'assunzione contemporanea di inibitori delle monoaminossidasi (IMAO) rappresenta una controindicazione assoluta, per il rischio di reazioni potenzialmente pericolose. È inoltre controindicata in gravidanza e allattamento.
+ La clomipramina si può assumere in gravidanza o durante l'allattamento?
+ In generale la clomipramina non è raccomandata né in gravidanza né durante l'allattamento, perché il principio attivo può attraversare la placenta e passare nel latte materno. Se stai pianificando una gravidanza o stai allattando, è fondamentale discuterne con il medico prima di apportare qualsiasi modifica alla terapia.
+ Come agisce la clomipramina nel disturbo ossessivo-compulsivo?
+ La clomipramina sembra ridurre l'intensità dei pensieri ossessivi e l'urgenza delle compulsioni agendo soprattutto sul sistema serotoninergico, che nei disturbi ossessivi risulta spesso alterato. Non elimina il disturbo, ma può abbassare la pressione dei sintomi, rendendo più gestibile la quotidianità.
+ Quali sono gli effetti collaterali più frequenti della clomipramina?
+ Gli effetti più comuni sono secchezza delle fauci, stipsi, sudorazione, visione offuscata, sonnolenza, aumento dell'appetito e del peso. Possono verificarsi anche disturbi sessuali, come calo del desiderio e disfunzione erettile. Molti effetti tendono ad attenuarsi nelle prime settimane, ma se persistono è bene parlarne con il medico.
+ La clomipramina crea dipendenza?
+ La clomipramina non crea dipendenza nel senso delle sostanze d'abuso. Interromperla bruscamente può però causare sintomi da discontinuazione, come malessere, irritabilità e disturbi del sonno. Per questo la sospensione va sempre effettuata in modo graduale, seguendo le indicazioni del medico.
+ Quanto tempo ci vuole perché la clomipramina faccia effetto?
+ I benefici tendono a manifestarsi gradualmente, spesso nell'arco di alcune settimane, e l'effetto pieno può richiedere anche due o tre mesi, soprattutto sul DOC. È naturale non notare cambiamenti immediati, perché il farmaco lavora in modo progressivo e non istantaneo.
+ Come si sospende la clomipramina in modo sicuro?
+ La sospensione non dovrebbe mai essere improvvisa, perché potrebbe causare sintomi da discontinuazione come vertigini, irritabilità o disturbi del sonno. Il medico può guidarti in una riduzione graduale e personalizzata del dosaggio, che rende il processo molto più tollerabile.
+ Hai altre domande?
+ Parlare con un professionista potrebbe aiutarti a risolvere ulteriori dubbi.
+ Trova il tuo psicologo 
+ Bibliografia
+- Agenzia Italiana del Farmaco (AIFA). Riassunto delle caratteristiche del prodotto (RCP) di Anafranil® (clomipramina cloridrato).
+- Drago, F., Massotti, M., & Racagni, G. (A cura di). (2004). Gli antidepressivi (Rapporti ISTISAN 04/38). Istituto Superiore di Sanità. https://www.iss.it/documents/20126/955767/04-38.1111580273.pdf/e1e4ddaa-0885-2d1f-261e-e16f097df6e4?t=1575575059011 
+- Kunik, M. E., Pollock, B. G., Perel, J. M., & Altieri, L. (1994). Clomipramine in the elderly: Tolerance and plasma levels. https://pubmed.ncbi.nlm.nih.gov/7916936/ 
+- McTavish, D., & Benfield, P. (1990). Clomipramine: An overview of its pharmacological properties and a review of its therapeutic use in obsessive compulsive disorder and panic disorder. https://pubmed.ncbi.nlm.nih.gov/2178909/ 
+- Home 
+ /
+- Blog 
+ /
+- Salute mentale 
+ /
+- Clomipramina: a cosa serve nel DOC, effetti collaterali e avvertenze
+ Collaboratori
+ Professionista selezionato dal nostro team clinico
+ Redazione
+ Unobravo
+ Nessun risultato trovato.
+ Condividi
+ Iscriviti alla newsletter
+ Letta l' informativa acconsento alla ricezione di comunicazioni informative e promozionali di cui al punto 4.C della stessa 
+ Grazie!🧡 Abbiamo ricevuto la tua richiesta, da oggi riceverai Aurora ogni mese. Se vuoi già leggerci, scopri il nostro blog !
+ Ops, c'è un errore! Riprova a compilare i campi correttamente
+ Vuoi saperne di più sul tuo benessere psicologico?
+ Fare un test psicologico può aiutare ad avere maggiore consapevolezza del proprio benessere.
+ TEST PSICOLOGICI 
+ Il nostro blog
+ Articoli correlati
+ Articoli scritti dal nostro team clinico per aiutarti a orientarti tra i temi che riguardano la salute mentale.
+ Articolo
+ Anafranil per il DOC: effetti, rischi e ruolo della psicoterapia
+ leggi l'articolo 
+ Articolo
+ Fluoxetina: cos'è, a cosa serve, effetti collaterali e controindicazioni
+ leggi l'articolo 
+ Articolo
+ Trittico: cos'è, a cosa serve ed effetti collaterali
+ leggi l'articolo 
+ Articolo
+ Paroxetina: cos'è, a cosa serve, effetti collaterali e controindicazioni
+ leggi l'articolo 
+ Articolo
+ Duloxetina: cos'è, a cosa serve, effetti collaterali e controindicazioni
+ leggi l'articolo 
+ Articolo
+ Escitalopram: a cosa serve, come funziona e controindicazioni
+ leggi l'articolo 
+ No items found.
+ Come possiamo aiutarti?
+ Trovare supporto per la tua salute mentale dovrebbe essere semplice
+ Valutato Eccellente su Trustpilot 
+ Come possiamo aiutarti?
+ Iniziare un percorso Esplorare la terapia online Fare un test 
+ Leggere di più sul tema 
+ Iscriviti alla newsletter 
+ Con Aurora ricevi nella tua email tanti spunti per coltivare il tuo benessere psicologico. Iscriviti subito!
+ Letta l' informativa acconsento alla ricezione di comunicazioni informative e promozionali di cui al punto 4.C della stessa 
+ Grazie!🧡 Abbiamo ricevuto la tua richiesta. Se vuoi già leggerci, scopri il nostro blog!
+ Ops, c'è un errore! Riprova a compilare i campi correttamente
+ UNOBRAVO s.r.l. Società Benefit
+ via Giovanni Porzio, 4 Isola B2 - Napoli 80143
+Partita IVA 09516691210 Iscrizione al REA N°1037793. Capitale sociale euro 14.125,04 sottoscritto e versato. PEC: unobravo@pec.it
+‍ Centro sanitario sito in Corso Vercelli 55, Milano CAP 20144. Autorizzazione sanitaria ATS Milano n. I-762/2022. Direttore Sanitario Dott.ssa Barbara Mantellini iscritta all'albo dei. Medici Chirurghi della provincia di Milano, n° 37532
+©Unobravo 2026 / All Rights Reserved
+ Scarica l'app di Unobravo
+ Unobravo
+ Chi siamo Colloquio conoscitivo gratuito Psicologo in chat Psicologi per aree di intervento Aiuto urgente FAQ Blog Test psicologici Podcast di psicologia Corporate Psicologo italiano all'estero Approfondimenti sulla salute mentale Sala stampa Bandi e premi Posizioni aperte Contattaci 
+ Legale
+ Informativa privacy calendario Informativa privacy paziente Termini e condizioni Informativa Privacy Dichiarazione di Accessibilità Cookie policy Gestisci cookie 
+ Scarica l'app di unobravo
+ UNOBRAVO s.r.l. Società Benefit
+ via Giovanni Porzio, 4 Isola B2 - Napoli 80143
+Partita IVA 09516691210 Iscrizione al REA N°1037793
+Capitale sociale euro 14.125,04 sottoscritto e versato
+PEC:unobravo@pec.it
+Centro sanitario sito in Corso Vercelli 55, Milano CAP 20144
+Autorizzazione sanitaria ATS Milano n. I-762/2022. Direttore
+Sanitario Dott.ssa Barbara Mantellini iscritta all'albo dei
+Medici Chirurghi della provincia di Milano, n° 37532
+©Unobravo 2026 / All Rights Reserved

@@ -1,0 +1,89 @@
+{
+ "nome": "Deerns Groep BV",
+ "ats": "recruitee",
+ "slug": "jobsdeerns",
+ "sito": "deerns.com",
+ "blocchi": {
+  "www.deerns.com": "bloccata: www.deerns.com (HTTP 403)",
+  "deerns.com": "bloccata: deerns.com (HTTP 403)"
+ },
+ "robots": [],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "https://jobs.deerns.com/",
+ "annunci": [
+  {
+   "titolo": "Electrical Engineer",
+   "url": "https://jobs.deerns.com/o/electrical-engineer-10",
+   "citta": "Roma",
+   "area": "Ingegneria e R&D",
+   "cifra": "33000-42000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Site Electrical Engineer",
+   "url": "https://jobs.deerns.com/o/senior-site-electrical-engineer",
+   "citta": "Milano",
+   "area": "Ingegneria e R&D",
+   "cifra": "40000-65000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "BIM Coordinator",
+   "url": "https://jobs.deerns.com/o/bim-coordinator",
+   "citta": "Milano",
+   "area": "Ingegneria e R&D",
+   "cifra": "36000-42000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Mechanical Engineer (HVAC)",
+   "url": "https://jobs.deerns.com/o/mechanical-engineer-hvac-3",
+   "citta": "Milano",
+   "area": "Ingegneria e R&D",
+   "cifra": "33000-42000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Progettista di impianti elettrici e speciali",
+   "url": "https://jobs.deerns.com/o/progettista-di-impianti-elettrici-e-speciali",
+   "citta": "Milano",
+   "area": "Ingegneria e R&D",
+   "cifra": "32000-42000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Electrical Engineer",
+   "url": "https://jobs.deerns.com/o/senior-electrical-engineer-7",
+   "citta": "Milano",
+   "area": "Ingegneria e R&D",
+   "cifra": "40000-65000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Electrical Engineer",
+   "url": "https://jobs.deerns.com/o/electrical-engineer-5",
+   "citta": "Milano",
+   "area": "Ingegneria e R&D",
+   "cifra": "33000-42000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 62,
+ "conRal": 7,
+ "bloccata": "www.deerns.com: HTTP 403"
+}

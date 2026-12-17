@@ -1,0 +1,61 @@
+{
+ "nome": "brumbrumspa",
+ "ats": "teamtailor",
+ "slug": "brumbrumspa",
+ "sito": "brumbrum.it",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.brumbrum.it/condizioni-contratto",
+  "https://www.brumbrum.it/condizioni-utilizzo",
+  "https://www.brumbrum.it/privacy-policy",
+  "https://www.brumbrum.it/privacy-newsletter"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://brumbrumspa.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "Head of Logistics",
+   "url": "https://brumbrumspa.teamtailor.com/jobs/8477106-head-of-logistics",
+   "citta": "Reggio nell'Emilia",
+   "area": "Logistica e magazzino",
+   "cifra": "-60000 anno",
+   "dove": "…indeterminato · Inquadramento : Quadro del CCNL Metalmeccanico ANPIT · Retribuzione annua lorda : fino a 60.000€ · Benefit : bonus annuale variabile pari al 10% della RAL; buoni pasto da 7€ al giorno",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Facility Manager",
+   "url": "https://brumbrumspa.teamtailor.com/jobs/8394706-facility-manager",
+   "citta": "Reggio nell'Emilia",
+   "area": "HR, legale e uffici",
+   "cifra": "-40000 anno",
+   "dove": "…a: Head of Production ⏱ Contratto di lavoro: contratto a tempo indeterminato 💶 Retribuzione: RAL fino a 40.000€ + benefit 🚀 Il ruolo Il Facility Manager garantisce efficienza e continuità degli s…",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Customer Support Specialist - Cat. Protette (L.68/99)",
+   "url": "https://brumbrumspa.teamtailor.com/jobs/8429678-customer-support-specialist-cat-protette-l-68-99",
+   "citta": "Milano",
+   "area": "Assistenza clienti",
+   "cifra": "25000-25000 anno",
+   "dove": "…care ⏱ Contratto di lavoro: contratto a tempo determinato, IV livello CCNL Commercio 💶 Retribuzione: RAL 25.000€ + benefit 🚀 Il ruolo Come Customer Support Specialist, sarai il punto di riferimento",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Production Manager",
+   "url": "https://brumbrumspa.teamtailor.com/jobs/8465585-production-manager",
+   "citta": "Reggio nell'Emilia",
+   "area": "Produzione e operai",
+   "cifra": "-50000 anno",
+   "dove": "…· Inquadramento : impiegato/a livello A1 del CCNL Metalmeccanico ANPIT · Retribuzione annua lorda : fino a 50.000€ · Benefit : bonus annuale variabile pari al 10% della RAL; buoni pasto da 7€ al gior",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 4,
+ "conRal": 4,
+ "bloccata": null
+}

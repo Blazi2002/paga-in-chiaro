@@ -1,0 +1,38 @@
+{
+ "nome": "reedsy",
+ "ats": "ashby",
+ "slug": "reedsy",
+ "sito": "reedsy.com",
+ "blocchi": {
+  "reedsy.com": "bloccata: reedsy.com (HTTP 403)"
+ },
+ "robots": [],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "https://jobs.ashbyhq.com/reedsy",
+ "annunci": [
+  {
+   "titolo": "Senior SEO/GEO Specialist - Remote",
+   "url": "https://jobs.ashbyhq.com/reedsy/d05ed43f-5776-4ef7-9b94-219ec9bb3993",
+   "citta": null,
+   "area": "Marketing e design",
+   "cifra": "60000-80000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Product Designer - Remote Europe",
+   "url": "https://jobs.ashbyhq.com/reedsy/5b054faf-e032-44d2-90f4-60a6b1241937",
+   "citta": null,
+   "area": "Marketing e design",
+   "cifra": "60000-100000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 18,
+ "conRal": 2,
+ "bloccata": "reedsy.com: HTTP 403"
+}

@@ -1,0 +1,29 @@
+{
+ "nome": "candidhealth",
+ "ats": "ashby",
+ "slug": "candidhealth",
+ "sito": "candidhealth.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://candidhealth.com/terms-of-use",
+  "https://candidhealth.com/privacy-policy"
+ ],
+ "carriere": "https://candidhealth.com/careers",
+ "ats_pagina": "https://jobs.ashbyhq.com/candidhealth",
+ "annunci": [
+  {
+   "titolo": "Application Security Engineer",
+   "url": "https://jobs.ashbyhq.com/candidhealth/f111d46b-4efb-4b41-9cc2-a6bd49b71cfa",
+   "citta": null,
+   "area": "Tech e IT",
+   "cifra": "27001-27001 anno",
+   "dove": "…ows (e.g., OAuth, OIDC, JWT). - Knowledge of compliance frameworks relevant to our industry (e.g., SOC2, ISO27001, HIPAA). PAY TRANSPARENCY The estimated starting annual salary range for this positi…",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 28,
+ "conRal": 1,
+ "bloccata": null
+}

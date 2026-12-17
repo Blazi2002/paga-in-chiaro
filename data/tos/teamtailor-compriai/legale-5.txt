@@ -1,0 +1,115 @@
+URL: https://www.compri.ai/it/privacy
+------------------------------------------------------------
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- Informativa Privacy | Compri 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Vai al contenuto 
+- Clienti 
+- Agenti AI 
+- Come funziona 
+- Sicurezza 
+- FAQ 
+- Risorse 
+ Fissa una demo 
+ EN 
+- 
+- 
+- 
+ Clienti Agenti AI Come funziona Sicurezza FAQ Risorse Fissa una demo EN 
+ ← Torna alla home 
+ Legale 
+ Informativa sul Trattamento dei Dati Personali
+ Ai sensi degli articoli 13 e 14 del Regolamento UE 2016/679 ("GDPR"), questa informativa descrive come trattiamo i dati personali dei dipendenti e dei collaboratori dei nostri clienti che accedono alla piattaforma Compri e utilizzano i servizi di assistenza.
+ Cosa copre questa informativa?
+ Questa informativa si rivolge a te se utilizzi la piattaforma Compri per conto della società o dell'ente per cui lavori. Riguarda i trattamenti di cui Compri determina autonomamente finalità e mezzi per la gestione del rapporto con gli utenti, la tutela della propria infrastruttura, il miglioramento del servizio e gli adempimenti descritti di seguito.
+ Quando trattiamo dati per conto del cliente e secondo le sue istruzioni, operiamo invece come responsabile del trattamento ai sensi dell'art. 28 GDPR. Per questi trattamenti, inclusi quelli relativi ai contenuti e alle operazioni aziendali gestiti nella piattaforma, il titolare è il cliente: puoi fare riferimento all'informativa che ti ha fornito il tuo datore di lavoro. Questa informativa non modifica i ruoli e le istruzioni previsti dall'accordo sul trattamento dei dati stipulato con il cliente.
+ Chi tratta i dati personali e come posso contattarlo?
+ Il titolare dei trattamenti descritti in questa informativa è Compri s.r.l., con sede legale in Via Alserio 10, 20159 Milano ("Compri"), contattabile all'indirizzo privacy@compri.ai. Puoi contattare il Responsabile della protezione dei dati (DPO) all'indirizzo dpo@compri.ai.
+ Quali dati trattiamo?
+ Trattiamo i dati identificativi e professionali necessari a riconoscerti e ad associare il tuo account al cliente, quali nome, cognome, azienda, ruolo e ID utente; i dati di contatto, in particolare l'indirizzo e-mail professionale; i dati associati all'account e all'autenticazione, incluse le credenziali di accesso; i numeri dei ticket, le richieste di supporto e le relative interlocuzioni.
+ Trattiamo inoltre dati tecnici e di navigazione, quali indirizzo IP, data e ora degli accessi, registrazioni degli eventi e delle attività tecniche, informazioni sul dispositivo e sul browser e dati sull'utilizzo delle funzionalità della piattaforma, raccolti tramite i protocolli Internet e gli strumenti di tracciamento descritti di seguito.
+ Da dove provengono i dati?
+ Raccogliamo i dati direttamente da te quando attivi o utilizzi l'account e quando ci contatti per assistenza. Possiamo ricevere i dati necessari all'abilitazione dell'account e alla definizione delle autorizzazioni dal cliente per cui lavori o dai suoi amministratori. I dati tecnici e di navigazione sono raccolti automaticamente durante la connessione e l'utilizzo della piattaforma.
+ Per quali scopi trattiamo i dati?
+ La tabella indica, per ciascuna finalità perseguita da Compri come titolare, la base giuridica e il periodo di conservazione. Il contratto di fornitura è stipulato con il cliente per cui lavori: per le attività necessarie alla gestione degli utenti non facciamo quindi riferimento all'esecuzione di un contratto di cui tu sia parte.
+ Finalità Base giuridica Periodo di conservazione *:last-child]:mb-0"> Gestire gli account utente e l'infrastruttura informatica: abilitare l'accesso, gestire le credenziali e le autorizzazioni e assicurare il funzionamento tecnico del servizio.
+ *:last-child]:mb-0"> Legittimo interesse di Compri e del cliente a consentire agli utenti autorizzati l'accesso e l'utilizzo della piattaforma (art. 6, par. 1, lett. f, GDPR).
+ *:last-child]:mb-0"> Per la durata dell'account e per 10 anni dalla sua cancellazione. Dopo la cessazione, l'accesso è limitato ai dati necessari alle finalità residue.
+ *:last-child]:mb-0"> Garantire la sicurezza dell'infrastruttura e della piattaforma, monitorare gli eventi di sicurezza e prevenire abusi e comportamenti illeciti.
+ *:last-child]:mb-0"> Legittimo interesse di Compri alla sicurezza della propria infrastruttura e alla prevenzione degli illeciti (art. 6, par. 1, lett. f, GDPR).
+ *:last-child]:mb-0"> 10 anni dalla raccolta, con accesso limitato ai soggetti che ne hanno necessità.
+ *:last-child]:mb-0"> Gestire il servizio di HelpDesk e le richieste di assistenza degli utenti.
+ *:last-child]:mb-0"> Legittimo interesse di Compri e del cliente a fornire assistenza agli utenti e risolvere le anomalie del servizio (art. 6, par. 1, lett. f, GDPR).
+ *:last-child]:mb-0"> 1 anno dalla raccolta.
+ *:last-child]:mb-0"> Svolgere analisi statistiche sull'esperienza degli utenti e sul funzionamento della piattaforma per migliorare il servizio.
+ *:last-child]:mb-0"> Legittimo interesse di Compri al miglioramento del proprio prodotto (art. 6, par. 1, lett. f, GDPR), per analisi con dati strettamente necessari e strumenti tecnici o equiparati.
+ *:last-child]:mb-0"> 1 anno dalla raccolta; successivamente i dati sono cancellati o resi anonimi.
+ *:last-child]:mb-0"> Adempiere agli obblighi di legge connessi alla gestione della piattaforma, inclusi quelli in materia di protezione dei dati personali.
+ *:last-child]:mb-0"> Adempimento di un obbligo di legge (art. 6, par. 1, lett. c, GDPR).
+ *:last-child]:mb-0"> Per il tempo richiesto dallo specifico obbligo previsto dalla normativa applicabile.
+ *:last-child]:mb-0"> Accertare, esercitare o difendere i diritti e gli interessi legittimi di Compri in sede giudiziale, amministrativa e stragiudiziale.
+ *:last-child]:mb-0"> Legittimo interesse di Compri alla tutela dei propri diritti (art. 6, par. 1, lett. f, GDPR).
+ *:last-child]:mb-0"> Per i termini di prescrizione applicabili e, in caso di procedimento, per la sua durata e fino alla scadenza dei termini di impugnazione.
+ Decorsi i periodi indicati, cancelliamo o rendiamo anonimi i dati. Eventuali conservazioni ulteriori riguardano soltanto i dati necessari all'adempimento di specifici obblighi di legge o alla tutela dei diritti, per il tempo richiesto dalla relativa finalità. Per i dati trattati per conto del cliente, cancellazione e restituzione seguono invece le sue istruzioni e l'accordo sul trattamento dei dati.
+ Il conferimento dei dati è obbligatorio? Il consenso è obbligatorio?
+ Il conferimento dei dati per l'account e l'assistenza è facoltativo; senza i dati necessari non possiamo però creare o gestire il tuo account, consentirti l'accesso o dare seguito alla richiesta di supporto. I dati tecnici necessari al funzionamento e alla sicurezza sono raccolti automaticamente con la connessione: senza il loro trattamento non possiamo assicurare l'accesso e l'utilizzo sicuro della piattaforma.
+ Per le analisi statistiche, la mancata disponibilità dei dati impedisce le relative analisi e il miglioramento dell'esperienza d'uso. Se eserciti il diritto di opposizione, valuteremo la richiesta secondo le condizioni previste dal GDPR. I dati necessari a un obbligo di legge devono essere forniti nei limiti richiesti da tale obbligo. Per la tutela dei diritti utilizziamo, quando necessario, i dati già legittimamente raccolti.
+ Per i trattamenti descritti in questa informativa non ti chiediamo il consenso. L'accesso alla piattaforma non comporta l'iscrizione alle comunicazioni promozionali di Compri.
+ La piattaforma utilizza cookie e strumenti di tracciamento?
+ Per il funzionamento, la sicurezza e le analisi statistiche della piattaforma utilizziamo cookie e strumenti di tracciamento tecnici o equiparati ai tecnici. Gli strumenti di analisi possono essere utilizzati senza consenso soltanto quando rispettano le condizioni previste dalla normativa applicabile; per eventuali strumenti diversi è richiesto preventivamente il tuo consenso. Gli strumenti qui descritti non sono utilizzati per finalità commerciali o di marketing. I dettagli sui singoli strumenti, sulle durate e sulle modalità di gestione sono riportati nella cookie policy resa disponibile nella piattaforma.
+ Come vengono trattati i dati? Sono comunicati a terzi?
+ Trattiamo i dati con strumenti informatici, telematici e, ove necessario, cartacei, nel rispetto dei principi di liceità, correttezza, trasparenza, esattezza, minimizzazione e limitazione delle finalità e della conservazione. Il personale autorizzato è istruito sul trattamento e opera con misure fisiche, logiche e organizzative adeguate al rischio, per proteggere i dati da distruzione, perdita, modifica, divulgazione o accesso non autorizzati.
+ Nei limiti necessari alle finalità descritte, i dati possono essere comunicati ai fornitori di servizi informatici e cloud, ai fornitori di servizi esterni integrati nella piattaforma e di assistenza, ai professionisti di cui ci avvaliamo, quali avvocati, commercialisti e revisori, nonché alle autorità competenti e alle forze dell'ordine nei casi previsti dalla legge. Secondo l'attività svolta, questi soggetti operano come responsabili del trattamento ai sensi dell'art. 28 GDPR o come titolari autonomi. Puoi chiedere maggiori informazioni sui destinatari scrivendo a privacy@compri.ai. I dati non sono diffusi.
+ Per le attività descritte in questa informativa non adottiamo decisioni basate unicamente sul trattamento automatizzato, compresa la profilazione, che producano effetti giuridici che ti riguardano o incidano in modo analogo significativamente sulla tua persona.
+ I dati sono trasferiti all'estero?
+ I dati possono essere trattati in Paesi al di fuori dello Spazio economico europeo. In tal caso, assicuriamo il rispetto degli articoli 44-50 GDPR, utilizzando decisioni di adeguatezza della Commissione europea oppure garanzie appropriate, quali le clausole contrattuali standard approvate dalla Commissione, e le misure supplementari eventualmente necessarie. Puoi ottenere informazioni sui Paesi di destinazione e una copia delle garanzie applicabili scrivendo a privacy@compri.ai.
+ Quali sono i miei diritti?
+ Nei casi previsti dal GDPR puoi ottenere conferma del trattamento e accedere ai tuoi dati, riceverne copia, chiedere la rettifica dei dati inesatti o incompleti e ottenere la cancellazione quando i dati non sono più necessari o ricorrono le altre condizioni previste dall'art. 17 GDPR.
+ Puoi chiedere la limitazione del trattamento quando contesti l'esattezza dei dati, il trattamento è illecito ma preferisci limitarne l'utilizzo, hai bisogno dei dati per tutelare un diritto oppure è in corso la verifica di una tua opposizione (art. 18 GDPR). Se il trattamento si basa sul consenso o su un contratto di cui sei parte ed è effettuato con strumenti automatizzati, puoi inoltre ricevere i dati che hai fornito in un formato strutturato, di uso comune e leggibile da dispositivo automatico e chiederne la trasmissione a un altro titolare, ove tecnicamente possibile (art. 20 GDPR).
+ Per motivi connessi alla tua situazione particolare puoi opporti in qualsiasi momento ai trattamenti basati sul legittimo interesse, anche quando effettuati con strumenti automatizzati. In tal caso, interrompiamo il trattamento salvo motivi legittimi cogenti che prevalgano sui tuoi interessi, diritti e libertà oppure esigenze di accertamento, esercizio o difesa di un diritto in sede giudiziaria (art. 21 GDPR). Per gli eventuali trattamenti fondati sul consenso puoi revocarlo in qualsiasi momento, senza pregiudicare la liceità del trattamento precedente alla revoca.
+ Per esercitare i diritti o chiedere chiarimenti puoi scrivere a privacy@compri.ai oppure al DPO all'indirizzo dpo@compri.ai. Per i trattamenti effettuati per conto del tuo datore di lavoro puoi rivolgerti a quest'ultimo: se riceviamo la richiesta, gli prestiamo assistenza secondo l'accordo sul trattamento dei dati.
+ Puoi inoltre proporre reclamo al Garante per la protezione dei dati personali, secondo le modalità disponibili su www.garanteprivacy.it, o all'altra autorità di controllo competente ai sensi dell'art. 77 GDPR, e ricorrere all'autorità giudiziaria. Ti invitiamo comunque a contattarci per cercare insieme una soluzione.
+ Aggiornamenti dell'informativa
+ Questa informativa è soggetta a periodico aggiornamento. Le modifiche che incidono sostanzialmente sul trattamento dei tuoi dati personali ti saranno comunicate attraverso gli appositi canali. Ultimo aggiornamento: 1 dicembre 2026.
+ La AI Workforce per la Supply Chain
+- 
+- 
+ Info
+- Clienti 
+- Workforce 
+- Come funziona 
+- Sicurezza 
+- FAQ 
+ Azienda
+- Chi siamo 
+- Lavora con noi 
+- Referral program 
+- Contattaci 
+- Net Zero Lombardy 
+ Risorse utili
+- News 
+- Blog 
+- Podcast 
+- Formazione 
+- Glossario 
+ © COMPRI.AI · P. IVA: 13568830965 
+ Privacy & Compliance 
+ AI Workforce per la Supply Chain

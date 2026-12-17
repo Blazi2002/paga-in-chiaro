@@ -1,0 +1,169 @@
+URL: https://www.cirrus.com/
+------------------------------------------------------------
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- Cirrus Logic Home | Cirrus Logic 
+- 
+- 
+- 
+- 
+- 
+- 
+ Skip to main content 
+ svg]:pe-3 p-0 min-h-0 h-auto items-center gap-1 text-sm font-sans font-light text-white hover:text-brand-gold-200 !py-1 !px-0">Investors svg]:pe-3 p-0 min-h-0 h-auto items-center gap-1 text-sm font-sans font-light text-white hover:text-brand-gold-200 !py-1 !px-0" href="/company/contacts">Contact Us 
+ Loading page content... 
+- 
+- 
+- 
+ Company
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/company">About Us 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/company/leadership-team">Leadership Team 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/esg">ESG 
+ Careers
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/careers">Careers 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/careers/opportunities">Career Opportunities 
+ News & Events
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/company/newsroom">Newsroom 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/news">Press Releases 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/company/events">Events 
+ Product Support
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/resource-library">Resource Library 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">Sample Center 
+ Investors
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">Annual Reports & Proxies 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">Board of Directors 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">Corporate Governance 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">Quarterly Results 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">SEC Filings 
+ svg]:rotate-180" data-radix-collection-item=""> Company 
+ svg]:rotate-180" data-radix-collection-item=""> Careers 
+ svg]:rotate-180" data-radix-collection-item=""> News & Events 
+ svg]:rotate-180" data-radix-collection-item=""> Product Support 
+ svg]:rotate-180" data-radix-collection-item=""> Investors 
+- 
+- 
+- 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" href="/legal">Legal 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" href="/legal/terms">Terms of Use 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" href="/legal/privacy">Privacy Policy 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" href="/legal/cookies">Cookie Policy 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" target="_blank" href="/docs/quality/anti-slavery-statement.pdf">Anti Slavery Statement 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" href="/company/contacts">Contact Us 
+ © 2026 Cirrus Logic, Inc.
+- Products 
+- Solutions 
+- Resources 
+- Company 
+- Careers 
+ Engineering What's Next
+ Engineering the precision, performance, and power efficiency that enable the world’s leading brands to build exceptional products.
+ svg]:pe-3 font-display font-medium w-full md:w-auto" href="/company">Discover how svg]:pe-3 font-display font-medium w-full md:w-auto" href="/careers/opportunities">Join our team 
+ Slide 1 of 1
+ Who we are
+ Driving innovation in low-power, mixed-signal technology
+ :first-child]:mt-0 [&>:last-child]:mb-0 [&_:is(h1,h2,h3,h4,h5,h6)+:is(h1,h2,h3,h4,h5,h6)]:mt-3 [div[data-component-wrapper=true]:has(&_table)]:w-full"> &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">Cirrus Logic is the trusted expert solving the most demanding mixed-signal challenges. Cirrus Logic develops high-performance, low-power audio and mixed-signal processing solutions for a broad range of consumer, automotive, and industrial applications. With global headquarters in the US, we invest in talent, research and development, and innovation with locations throughout the US, Europe, and Asia.
+ svg]:pe-3 h-11 gap-1.5 rounded-sm px-5 border-[color:var(--body-button-default)] text-[color:var(--body-button-default)] hover:bg-[color:var(--body-button-default)]/5" href="/company"> About Cirrus Logic 
+ Industry Solutions
+ Innovation Across Markets
+ Cirrus Logic delivers advanced hardware, software, and algorithms to help customers create differentiated user experiences and industry-defining products.
+- Automotive 
+- Consumer 
+- Industrial 
+- PC 
+- Pro Audio 
+ Product Portfolio
+ Engineering Precision and Driving Innovation
+ [data-state=active]+*]:border-t-0 pr-6" tabindex="-1" data-orientation="vertical" style="outline:none"> Audio Data Converters Haptics 
+ svg]:pe-3 p-0 min-h-0 h-auto inline text-xl underline decoration-2 underline-offset-8 decoration-border-active dark:decoration-brand-gold-500 justify-start text-left outline-none hover:text-primary dark:hover:text-white after:absolute after:inset-0 after:z-10" href="/product-category/a-d-converters">A/D Converters 
+ High-precision A/D converters for low-noise, low-latency audio and industrial use.
+ svg]:pe-3 p-0 min-h-0 h-auto inline text-xl underline decoration-2 underline-offset-8 decoration-border-active dark:decoration-brand-gold-500 justify-start text-left outline-none hover:text-primary dark:hover:text-white after:absolute after:inset-0 after:z-10" href="/product-category/amplifiers">Amplifiers 
+ Smart amplifiers that maximize loudness and audio quality while protecting your speakers.
+ svg]:pe-3 p-0 min-h-0 h-auto inline text-xl underline decoration-2 underline-offset-8 decoration-border-active dark:decoration-brand-gold-500 justify-start text-left outline-none hover:text-primary dark:hover:text-white after:absolute after:inset-0 after:z-10" href="/product-category/codecs">Codecs 
+ Highly integrated audio codecs combining ADCs and DACs for capture and playback.
+ svg]:pe-3 p-0 min-h-0 h-auto inline text-xl underline decoration-2 underline-offset-8 decoration-border-active dark:decoration-brand-gold-500 justify-start text-left outline-none hover:text-primary dark:hover:text-white after:absolute after:inset-0 after:z-10" href="/product-category/d-a-converters">D/A Converters 
+ High-fidelity D/A converters turning digital audio into pristine analog sound.
+ svg]:pe-3 p-0 min-h-0 h-auto inline text-xl underline decoration-2 underline-offset-8 decoration-border-active dark:decoration-brand-gold-500 justify-start text-left outline-none hover:text-primary dark:hover:text-white after:absolute after:inset-0 after:z-10" href="/product-category/timing">Timing 
+ Low-jitter clock generation ICs that keep audio systems perfectly synchronized.
+ Join Our Team
+- svg]:pe-3 p-0 min-h-0 h-auto text-xl md:text-2xl font-medium hover:no-underline hover:!text-white text-left after:absolute after:inset-0 after:z-10" href="/careers">Award-Winning Culture 
+ Learn why Cirrus Logic has been named a Top Workplace for over a decade.
+- svg]:pe-3 p-0 min-h-0 h-auto text-xl md:text-2xl font-medium hover:no-underline hover:!text-white text-left after:absolute after:inset-0 after:z-10" href="/careers/benefits">Benefits that Power You 
+ When you feel your best, you do your best work. Our benefits are designed to keep your mind, body, and wallet covered.
+- svg]:pe-3 p-0 min-h-0 h-auto text-xl md:text-2xl font-medium hover:no-underline hover:!text-white text-left after:absolute after:inset-0 after:z-10" href="/careers/locations">Love Where You Live 
+ From Austin to Edinburgh, our teams are based in some of the world’s most desirable tech hubs.
+ Newsroom
+ Latest News & Updates
+- 
+ Press Release
+ xMEMS and Cirrus Logic Deliver Integrated Semiconductor Audio Platform Optimized for AI-Enabled Smart Glasses and Wearables with INVENTVM Drive IC and xMEMS PulseAir Speakers 
+ December 15 , 2026 
+ xMEMS and Cirrus Logic pair PulseAir speakers with the IVM6320 drive IC for full-range audio in smaller, lighter AI glasses and wearables.
+- 
+ Investor News
+ Cirrus Logic Reports Fiscal Second Quarter Revenue of $559.5 Million 
+ November 4 , 2026 
+- 
+ Investor News
+ Cirrus Logic Announces Acquisition of INVENTVM Semiconductor 
+ October 6 , 2026 
+- 
+ Investor News
+ Cirrus Logic Reports Record Fiscal First Quarter Revenue of $460 Million 
+ August 5 , 2026 
+ Social Media
+ Highlights from Cirrus Logic
+ Cirrus Logic 1 hour ago 
+ A little holiday cheer, a great meal, and even better company. We loved celebrating the season with our Greensboro team, sharing laughs, and making memories together. Happy holidays from all of us at Cirrus Logic! 🎄
+🔗 Get to know the people and culture behind Cirrus Logic: https://lnkd.in/em6xDaP2...
+ Cirrus Logic 1 day ago 
+ At CES 2027, meet the Cirrus Logic consumer team and explore audio and haptics designed for more engaging everyday experiences. We’re meeting at the Venetian January 5–8. Schedule a time to meet below and discover our consumer solutions. 
+💡Consumer solutions: https://lnkd.in/gxBtAeiQ
+💡Schedule...
+ Cirrus Logic 2 days ago 
+ We placed #64 on the 2026 Chandler 100 list! 🎉
+Our Chandler team took the stage to accept the recognition, and we couldn't be prouder of them. The site keeps growing because of the people who show up every day to innovate the future. 
+💡Want to build the future with us? Explore open roles:...
+ Cirrus Logic 3 days ago 
+ Attending CES this January? Connect with the Cirrus Logic PC team. We’ll be talking about audio, display, and haptics for more seamless PC experiences. DM us to schedule a time to meet, or at the link below. 
+🗓️: Schedule a time to meet: https://lnkd.in/e3vJkWtv
+💻: Discover our PC solutions:...
+ Cirrus Logic 5 days ago 
+ Our annual Kids Christmas Party is one of our favorite holiday traditions at Cirrus Logic! 🎄 Thanks to our Cirrus Logic families for making it such a fun celebration. We’ve got more Christmas cheer to share, so stay tuned. ✨
+#CirrusLogic #Christmas #Holiday #Culture
+ Cirrus Logic 6 days ago 
+ Are you heading to CES 2027? Schedule time at the link below to meet the Cirrus Logic automotive team at the Venetian January 5–8. We look forward to sharing the experiences and technologies shaping tomorrow’s vehicle cabin. 🚙
+🔗 https://lnkd.in/e3vJkWtv
+#CirrusLogic #Event #Tradeshow #CES...
+ Cirrus Logic 7 days ago 
+ Members of our Austin team spent time giving back at the Habitat for Humanity ReStore, sorting clothes and hunting for vintage treasures that could be collectables. After an afternoon of hard work, the crew headed to Cosmic to hang out and unwind together. Thanks to everyone who showed up to...
+ Cirrus Logic 9 days ago 
+ 💡 From responsive touch to rich audio, small details can make a device feel more natural to use. Meet with Cirrus Logic at CES 2027 to explore what’s next across consumer experiences. Head to the following link to schedule a time to meet.
+🔗 https://lnkd.in/e3vJkWtv
+#CirrusLogic #CES #CES2027...
+ Cirrus Logic 9 days ago 
+ Last month, a treasure hunt in Taihu Ancient Town and a boat ride through Tuying Wetland made for a memorable outing for the Cirrus Logic Shanghai team and their families!
+#cirruslogic #culture
+ Cirrus Logic 12 days ago 
+ Cirrus Logic sponsored five doubles teams at the Cystic Fibrosis Foundation's "Smash CF Y'all" pickleball tournament in Austin. Congrats to Muni and Michael on their first-place finish, and to all our teams for showing up, playing hard, and supporting a meaningful cause! 
+🥒 🏓 
+#CirrusLogic...

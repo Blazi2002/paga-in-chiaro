@@ -1,0 +1,183 @@
+URL: https://www.ingeteam.com/en/legal-notice
+------------------------------------------------------------
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Legal notice | Ingeteam 
+ Navegación principal 
+- 
+ Businesses 
+- 
+ Energy Generation 
+- 
+ Grids 
+- 
+ Efficient consumption 
+- 
+ Products 
+- 
+ Automation, Protection & Control 
+- 
+ Pumps 
+- 
+ Electric Vehicle Chargers 
+- 
+ Power Converters, Inverters & Rectifiers 
+- 
+ FACTS - Flexible AC Transmission System 
+- 
+ Generators 
+- 
+ Motors 
+- 
+ OPS Onshore Power Supply 
+- 
+ SCADA 
+- 
+ Condition Monitoring Systems 
+- 
+ Services 
+- 
+ Careers 
+- 
+ Join Ingeteam 
+ Link i18n
+ https://ingeteam.teamtailor.com/en 
+- 
+ We want you on our team: 
+- 
+ News & Events 
+- 
+ News 
+- 
+ Events 
+- 
+ About Ingeteam 
+- 
+ Who we are 
+- 
+ Our Team 
+- 
+ Technology and Innovation 
+- 
+ Health & Safety 
+- 
+ Sustainability 
+- 
+ Ethics & Compliance 
+- 
+ Contact us 
+ Businesses 
+ Enlace
+ Find out more 
+ Imagen
+ Image
+ Menú Vinculado
+ menu-businesses
+ Careers 
+ Titulo
+ Join our team
+ Enlace
+ Find out more 
+ Mensaje
+ Discover exciting career opportunities and contribute to a sustainable future with Ingeteam. Explore our current job openings.
+ Imagen
+ Image
+ Menú Vinculado
+ menu-careers
+ News 
+ Titulo
+ In this space, we bring together all the latest news about Ingeteam.
+ Enlace
+ Find out more 
+ Mensaje
+ From our participation in trade fairs, job forums, and other professional events, to press releases and featured news. We want to make information more accessible, give visibility to our activities, and promote an open dialogue with those who share our interests.
+ Imagen
+ Image
+ Menú Vinculado
+ menu-news
+ About 
+ Titulo
+ Innovative technologies for a more sustainable future
+ Enlace
+ Find out more 
+ Mensaje
+ We leverage technology and innovation to drive transformation in the energy, mobility, and industrial sectors. We are committed to reshaping these sectors for a sustainable future.
+ Imagen
+ Image
+ Menú Vinculado
+ menu-about
+ Legal notice
+ Blocks
+ Title
+ Legal List
+ View
+- title: Legal notice
+- field_intro: This Legal Warning contains the General Terms and Conditions of use of the Ingeteam Corporación S.A. website, available for public use at this URL.
+- view_node: /en/legal-notice
+- title: Privacy policy
+- field_intro: This Privacy Policy (hereinafter referred to as the "privacy policy") establishes the general regulations governing the way Ingeteam, S.A.
+- view_node: /en/privacy-policy
+- title: Cookie policy
+- field_intro: The website uses both first-party and third-party cookies.
+- view_node: /en/cookie-policy
+- title: Non financial report
+- field_intro: This statement of non-financial information forms part of Ingeteam S.A.'s consolidated management report for the 2024 financial year.
+- view_node: /en/non-financial-report
+- title: R&D Projects
+- field_intro: Innovation and continuous technological development have been key aspects of our strategy throughout our history.
+- view_node: /en/rd-projects
+- title: Shareholders
+- field_intro: Notification of calls for General Shareholders' Meetings and other resolutions of Ingeteam, S.A.
+- view_node: /en/shareholders
+ Lateral menu?
+ Activado
+ Have own URL?
+ Enabled
+ Weight
+ 1
+ Intro
+ This Legal Warning contains the General Terms and Conditions of use of the Ingeteam Corporación S.A. website, available for public use at this URL.
+ Text
+ You agree that by accessing and using this website, you will be expressly bound by the following General Terms and Conditions for use and our Data Protection and Privacy Policy.
+ Terms and Conditions of use of this website 
+ Ingeteam reserves the right to make changes to any part of this Web site, and changes to its configuration and presentation without previous notice.
+ Hypertext links within the web site may cause you to leave our site and access other websites not under our control. We make no representation and provide no warranty or liability as to the content or any other aspects of such third party websites.
+ To install or use any software made available to download from this website, you must first accept the terms of the Licence Contract, if any, accompanying or included in the software.
+ Ingeteam is not responsible for any damage caused by using outdated versions of browsers, the consequences of browser errors, incorrect configuration, computer viruses or any other causes beyond the control of Ingeteam.
+ Ingeteam. Any copying of this site (in whole or in part) is prohibited without the express, previous and written, content of Ingeteam.
+ Applicable law and jurisdiction 
+ This Legal Warning is subject in its entirety to Spanish Law, and any conflicts arising from or related to the use of this website will be definitely resolved by the Courts and Tribunals of Bilbao.
+ Pie de página 
+- 
+ Legal 
+- 
+ Shareholders 
+- 
+ Compliance & ethics helpline 
+- 
+ Certificates 
+ Footer Legales 
+- 
+ Legal notice 
+- 
+ Privacy policy 
+- 
+ Cookies 
+ SM Black 
+ Instagram 
+ https://www.instagram.com/ingeteam
+ X 
+ https://x.com/ingeteam
+ YouTube 
+ https://www.youtube.com/user/IngeteamGroup
+ LinkedIn 
+ https://www.linkedin.com/company/ingeteam-s-a
+ Copyright 
+ Copyright © Ingeteam 2026. All rights reserved.

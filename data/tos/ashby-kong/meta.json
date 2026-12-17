@@ -1,0 +1,99 @@
+{
+ "nome": "kong",
+ "ats": "ashby",
+ "slug": "kong",
+ "sito": "konghq.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.konghq.com/legal/terms-of-use",
+  "https://www.konghq.com/legal/privacy-policy"
+ ],
+ "carriere": "https://careers.konghq.com/",
+ "ats_pagina": "https://jobs.ashbyhq.com/kong",
+ "annunci": [
+  {
+   "titolo": "Senior Software Engineer, AI Gateway",
+   "url": "https://jobs.ashbyhq.com/kong/5e66a1eb-2709-4cb5-b446-f8e5a33d5544",
+   "citta": "Milano",
+   "area": "Tech e IT",
+   "cifra": "77180-95340 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Software Engineer, AI Gateway",
+   "url": "https://jobs.ashbyhq.com/kong/89265243-4f58-42bb-9488-9713c0eb108e",
+   "citta": "Milano",
+   "area": "Tech e IT",
+   "cifra": "63750-78750 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Software Engineer, Control Plane",
+   "url": "https://jobs.ashbyhq.com/kong/185f8e98-b9b5-4196-bf2c-d7c5cc84ec09",
+   "citta": "Milano",
+   "area": "Tech e IT",
+   "cifra": "77180-95340 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Enterprise Account Executive Italy",
+   "url": "https://jobs.ashbyhq.com/kong/66429990-999a-416f-9765-12be0bc15768",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "107567.5-132877.5 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Software Engineer AI Gateway",
+   "url": "https://jobs.ashbyhq.com/kong/ebffb0f9-dbdd-4e65-a1ea-efe5add8a1cb",
+   "citta": "Milano",
+   "area": "Tech e IT",
+   "cifra": "63750-78750 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Software Engineer - Kubernetes",
+   "url": "https://jobs.ashbyhq.com/kong/5b396e19-e312-401b-97f3-018ea6d15980",
+   "citta": "Milano",
+   "area": "Tech e IT",
+   "cifra": "80000-90000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Software Engineer (Security Champion), Runtimes",
+   "url": "https://jobs.ashbyhq.com/kong/8fb34850-c2c7-48fe-9f95-b8e114977ddc",
+   "citta": "Milano",
+   "area": "Tech e IT",
+   "cifra": "77180-95340 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Software Engineer, AI Gateway (Machine Learning)",
+   "url": "https://jobs.ashbyhq.com/kong/6f71176e-70cb-4091-af05-67f876dc8292",
+   "citta": "Milano",
+   "area": "Tech e IT",
+   "cifra": "77180-95340 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 131,
+ "conRal": 8,
+ "bloccata": null
+}

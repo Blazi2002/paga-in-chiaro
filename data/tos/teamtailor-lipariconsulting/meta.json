@@ -1,0 +1,63 @@
+{
+ "nome": "lipariconsulting",
+ "ats": "teamtailor",
+ "slug": "lipariconsulting",
+ "sito": "lipariconsulting.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://lipariconsulting.com/",
+  "https://lipariconsulting.com/",
+  "https://lipariconsulting.com/",
+  "https://lipariconsulting.com/",
+  "https://lipariconsulting.com/",
+  "https://lipariconsulting.com/"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://lipariconsulting.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "Junior Business Consultant",
+   "url": "https://lipariconsulting.teamtailor.com/jobs/7124015-junior-business-consultant",
+   "citta": "Milano",
+   "area": "Consulenza e progetti",
+   "cifra": "22000-25000 anno",
+   "dove": "…iniziale generalmente tramite stage, finalizzato all'assunzione a tempo indeterminato, con RAL indicativa tra 22.000 € e 25.000 €. • Un percorso di crescita strutturato , con valutazioni annuali, evo",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Business Consultant",
+   "url": "https://lipariconsulting.teamtailor.com/jobs/7152566-business-consultant",
+   "citta": "Milano",
+   "area": "Consulenza e progetti",
+   "cifra": "25000-29000 anno",
+   "dove": "…ezione snello, con inserimento diretto in Azienda con contratto a tempo indeterminato (con RAL indicativa tra 25.000 € e 29.000 €) per un percorso di onboarding , in cui acquisire in maniera smart nu",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Software Developer - Riservato cat. protette L.68/99 (Art. 1 e Art. 18)",
+   "url": "https://lipariconsulting.teamtailor.com/jobs/8556765-software-developer-riservato-cat-protette-l-68-99-art-1-e-art-18",
+   "citta": "Milano",
+   "area": "Tech e IT",
+   "cifra": "22000-29000 anno",
+   "dove": "…iniziale generalmente tramite stage, finalizzato all'assunzione a tempo indeterminato, con RAL indicativa tra 22.000 € e 29.000 €. - Percorsi personalizzati di formazione tecnica e trasversale - Cors",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Business Consultant - Riservavo cat. protette L.68/99 (Art. 1 e Art. 18)",
+   "url": "https://lipariconsulting.teamtailor.com/jobs/8436410-business-consultant-riservavo-cat-protette-l-68-99-art-1-e-art-18",
+   "citta": "Milano",
+   "area": "Consulenza e progetti",
+   "cifra": "22000-29000 anno",
+   "dove": "…iniziale generalmente tramite stage, finalizzato all'assunzione a tempo indeterminato, con RAL indicativa tra 22.000 € e 29.000 €. • Un percorso di crescita strutturato , con valutazioni annuali, evo",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 4,
+ "conRal": 4,
+ "bloccata": null
+}

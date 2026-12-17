@@ -1,0 +1,468 @@
+URL: https://delinea.com/careers
+------------------------------------------------------------
+Work at Delinea | A Career in the Identity Security Space 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Skip to content 
+- 
+ English 
+- 
+ Deutsch 
+- 
+ Español 
+- 
+ Français 
+- 
+ Português 
+ English 
+ Blog 
+ Contact 
+ Get Started
+- 
+ Solutions
+ Challenges
+ Industries we serve
+ Capabilities
+ Identities
+ Services we provide
+ Accelerate AI Securely
+ Enable secure AI adoption with visibility, governance, and control across identities, agents, and access
+ Defend Against AI Attacks
+ Protect your organization from AI-driven threats by securing identities, controlling access, and reducing attack paths.
+ Cyber Insurance
+ Improve your cyber insurance readiness with stronger identity security, governance, and privileged access controls.
+ Ransomware
+ Defend against ransomware by securing privileged identities, limiting access, and reducing attack paths.
+ Vendor Consolidation
+ Reduce complexity, strengthen security and improve IT ROI through platform consolidation.
+ Secure Remote Workforce
+ Secure access for employees, contractors, and third parties from anywhere.
+ Reduce Identity Risk
+ Gain visibility, control, and continuous authorization across every identity.
+ Operational Technology
+ Secure privileged access across operational technology (OT) environments
+ Financial Services
+ Reduce identity risk and strengthen governance across financial institutions.
+ Healthcare
+ Secure access to critical systems, patient data, and clinical environments.
+ Federal & Public
+ Support secure access, compliance, and operational resilience across public sector enterprises.
+ Energies & Critical Infrastructure
+ Protect critical systems and privileged access across essential infrastructure.
+ Education
+ Protect your educational institution from ransomware and data misuse. 
+ Visibility
+ Discover every human, machine, and AI identity across your environment.
+ Posture
+ Identify excessive privileges, policy gaps, and emerging identity risks.
+ Control
+ Apply authorization and access policies to every identity, session, and action.
+ Human Identities
+ Secure workforce, privileged, and third-party identities.
+ Machine Identities
+ Protect secrets, credentials, certificates, and non-human identities.
+ Agentic Identities
+ Govern and control access for AI agents and autonomous systems.
+ Cloud Status
+ Check availability and service health across Delinea cloud services.
+ Customer Support
+ Get product support, technical guidance, and help from Delinea experts.
+ Identity Security Maturity Model
+ Assess your identity security maturity and identify priorities for improvement.
+ Professional Services
+ Accelerate deployment, adoption, and value with expert implementation and advisory services.
+ Trust Center
+ Access Delinea security, privacy, compliance, and assurance information.
+ User Training
+ Build product knowledge and skills with Delinea training and learning resources.
+ 2026 Gartner Magic Quadrant for Privileged Access Management 
+ View the Report
+- 
+ Platform
+ Platform Overview
+ Explore The Products
+ Platform Ecosystem
+ Delinea Fastpath
+ Compare Delinea
+ The Delinea Platform
+ A unified identity security platform that protects human, machine and AI identities across your enterprise.
+ Delinea Iris AI
+ AI-powered intelligence that delivers real-time insights, automation and continuous authorization.
+ Secret Server
+ Secure privileged credentials with enterprise password vaulting and session management.
+ Continuous Identity Discovery
+ Continuously discover and inventory every identity across your enterprise.
+ Credential Manager
+ Manage, rotate and protect privileged credentials across hybrid and cloud environments.
+ Fastpath Access Governance
+ Automate access governance, segregation of duties and compliance reporting.
+ Privilege Control for Servers
+ Enforce least privilege and application control across Windows and Linux servers.
+ Privileged Remote Access
+ Provide secure remote access for employees and third parties without exposing privileged credentials
+ Full Product Listing
+ Browse the complete Delinea product portfolio and find the right solution for your enterprise.
+ Integration Marketplace
+ Connect Delinea with your existing security, identity and IT ecosystem through a growing library of certified integrations.
+ Why Delinea Fastpath
+ Discover how Delinea Fastpath helps enterprises govern access, reduce risk and strengthen compliance across critical business applications.
+ Delinea Fastpath Access Control
+ Identify Segregation of Duties conflicts and sensitive access risk within and across business applications.
+ Delinea Fastpath Access Review
+ Automate user access reviews and generate clear, consistent audit evidence with less manual effort.
+ Delinea Fastpath Change Tracking
+ Monitor critical permission, configuration and data changes across business applications.
+ Delinea Fastpath Access Provisioning
+ Automate compliant access requests, approvals, provisioning and deprovisioning.
+ Delinea vs CyberArk
+ Compare Delinea and CyberArk to see how the platforms differ in identity security, deployment and ease of use.
+ Delinea vs BeyondTrust
+ Explore the key differences between Delinea and BeyondTrust across privileged access and identity security.
+ Delinea vs Microsoft
+ See how Delinea extends beyond native Microsoft capabilities to deliver comprehensive identity security.
+ Delinea vs One Identity
+ See how Delinea authorizes every action at runtime, keeps credentials off users and AI agents and supports your identity provider.
+ Delinea vs Saviynt
+ Explore how Delinea and Saviynt compare across identity security, governance and privileged access.
+ All Comparisons
+ See a complete listing of available Delinea comparisons.
+ Delinea Platform powered by Iris AI
+ Seamlessly build and apply context across all identities with intelligent authorization. 
+ Try an interactive demo
+- 
+ Resources
+ Learning Resources
+ Product Resources
+ Customer Stories
+ Analyst Reports
+ Get Started
+ All Resources
+ Browse Delinea’s complete library of educational content and resources.
+ Blogs
+ Stay up to date with the latest identity security insights and industry trends.
+ Videos
+ Watch product demonstrations, customer stories and educational content.
+ Webinars
+ Join expert-led webinars covering identity security and best practices.
+ Events
+ Discover upcoming conferences, webinars and Delinea events.
+ Ebooks
+ Download in-depth guides, research and educational resources.
+ Glossary
+ Understand key identity security, cybersecurity, and privileged access terms with Delinea’s comprehensive glossary.
+ Podcast
+ Enjoy freshly brewed hot takes with our Grounds for Access podcast.
+ Product Documentation
+ Access technical guides, product documentation, and implementation resources.
+ Solution Briefs
+ Learn how Delinea solutions address specific business and security challenges.
+ Trust Center
+ Review security, compliance, privacy, and trust-related information.
+ Case Studies
+ See how organizations strengthen identity security with Delinea.
+ Customer Reviews
+ Read customer experiences and independent reviews of Delinea.
+ All Analyst Reports
+ Browse all available research and analysis from leading firms.
+ Start Demo
+ Explore Delinea solutions through a self-guided interactive experience.
+ Live Demo
+ See Delinea in action with a personalized demonstration from our team.
+ Free Trial
+ Evaluate Delinea solutions in your own environment with a free trial.
+ The High Stakes of Securing AI
+ View the Guide
+- 
+ Customers
+ Customer Experience
+ Customer Resources
+ Customer Success
+ Maximize the value of your Delinea investment with expert guidance and ongoing success planning.
+ Professional Services
+ Accelerate deployment and optimize your identity security strategy with Delinea experts.
+ User Training
+ Build product knowledge and develop expertise through Delinea training and certification programs.
+ Cloud Status
+ View the real-time status and availability of Delinea cloud services.
+ Customer Community
+ Connect with peers, share knowledge and discover best practices from the Delinea community.
+ Integrations Marketplace
+ Explore integrations that extend and enhance the Delinea Platform across your technology ecosystem.
+ Product Documentation
+ Access technical documentation, product guides, APIs and implementation resources.
+ Technical Support
+ Get expert assistance, troubleshoot issues and manage support requests.
+ Trust Center
+ Review Delinea’s security, compliance, privacy and trust information.
+ What we like most about Delinea's product is its intuitive, user-friendly interface that simplifies complex privileged access management tasks.
+ Senior IAM Manager - Services (non-Government) 
+- 
+ Partners
+ Partner Program
+ Technology partners
+ Partner resources
+ Partner Advantage Program
+ Learn about the benefits, training, and support available to partners.
+ Technology Ecosystem Partners
+ Integrated solutions for identity, cloud, and enterprise security.
+ Integration Marketplace
+ Explore Delinea’s full ecosystem of technology integrations.
+ Partner Portal
+ Access partner tools, resources, and enablement materials.
+ Training & Certifications
+ Build expertise and validate your knowledge across Delinea solutions.
+ Delinea Partner Program
+- 
+ Company
+ About Delinea
+ News & Media
+ Careers
+ About Delinea
+ Learn about Delinea’s mission, vision, and approach to identity security.
+ The Delinea Difference
+ Discover what sets Delinea apart in securing human, machine, and AI identities.
+ Leadership Team
+ Meet the leaders driving Delinea’s strategy and innovation.
+ Contact Us
+ Connect with our teams around the world.
+ Company News
+ Stay up to date with the latest Delinea announcements and business updates
+ Press Room
+ Access media resources, press releases, and company information.
+ Life at Delinea
+ Discover our culture, values, and what it’s like to work at Delinea.
+ Join the Team
+ Help shape the future of identity security with Delinea.
+ Learn the Delinea Difference
+ What makes Delinea different
+ Join our passionate, global team at Delinea and help us make the world more secure. Our success is driven by world-class leadership, outstanding engineering skill, and strategic investment from TPG.
+ We value diversity, innovation, and a culture of respect and fairness. If you're ready to push boundaries and challenge the status quo in security, we want to hear from you.
+ Apply Today (EN)
+ Delinea Core Values
+ We live by these values in every interaction with customers, partners, and each other.
+They’re at the heart of how we approach every product, every idea, and every individual.
+ S pirited
+What we do is serious work, but we have a great time doing it. We’re passionate about responding to our customers and making an impact. We strive to bring out the best in each other.
+ T rust
+Our customers trust us to protect their most critical resources and we take that responsibility seriously. We do the things we say we’re going to, and we don’t promise what we can’t deliver. We count on each other, and we have each other’s backs.
+ R espect
+We treat everyone with dignity, respect and professionalism. We value diverse viewpoints and backgrounds as the foundation for collaboration and innovation.
+ O wnership
+We’re driven to solve problems and we’re accountable for delivering results with the highest level of integrity. We all share responsibility for the success of the company and our customers.
+ N imble
+ We challenge the status quo, and we innovate fast to stay ahead of cyberthreats, setting the pace for a fast-moving industry. We make decisions with the best information available and learn from our actions. 
+ G lobal
+ Employees across almost 40 countries and customers all over the world bring a global perspective to our business. We don’t base decisions on the assumptions of a single country or culture. 
+ Our Employee Experience
+ We offer flexibility to work where you're most productive and create connections in a hybrid world.
+ Feed your curiosity and develop skills and competencies through robust career paths and the Delinea commitment to employee and leadership development.
+ Our work matters, because we solve hard problems every organization faces.
+ Our customers and employees are global. We value global perspectives and operate with sensitivity and inclusivity to local culture.
+ There are a couple reasons why I love working at Delinea, with the first being the teamwork that we have throughout the organization. No matter your title, no matter where you’re located, everyone is willing to help each other. We’re all striving for the same goal. The second is our product. I love working with the Delinea Platform. The company is always innovating, always looking for new things to add to improve customer experience. 
+ Erik Scoralick, Sales Engineering
+Working at Delinea has been an incredibly rewarding experience. The company truly prioritizes work–life balance, allowing me to excel professionally while maintaining a healthy personal life. I feel empowered every day to make meaningful decisions, collaborate across multiple departments, and take ownership of my work. 
+ Adam Dobrow, Product Management
+ The team I get to work with at Delinea makes coming to work both fun and intellectually challenging, pushing me to do my best work every day. Delinea’s innovative culture creates space to experiment, collaborate, and continuously evolve how we grow and strengthen our brand. I also deeply value the flexible, remote-first mindset that enables employees to deliver great work while maintaining a healthy balance between their professional and personal lives. 
+ Janna Prowell, Marketing 
+I've worked remotely everywhere from Hawaii to Oklahoma City, and what stands out at Delinea is how much impact you can have, no matter your location. The combination of trust, autonomy, and innovative culture has allowed me to do my best work. 
+ Cody Goodin, Marketing 
+ Working as a Talent Acquisition Professional at Delinea has been a fantastic experience. The culture is collaborative and people-first, and Talent Acquisition is treated as a true strategic partner. I’ve been empowered to shape hiring strategies, build meaningful relationships across the business, and deliver a great candidate experience. It’s a company that values transparency, growth, and doing the right thing. Delinea is truly a place where your voice is heard and your impact is visible. 
+ Michele Eaton, People Operations 
+ During one of the hardest moments of my life, when my mother became seriously ill and I needed to step away to be with her, Delinea showed me what genuine support truly means. My director and VP led with empathy, encouraged me to put my family first, and ensured my work was covered so I could be fully present during that time. Knowing I was trusted, supported, and never made to feel like a burden meant more to me than I can easily put into words. 
+ Cristy Farah, Customer Success 
+ Delinea is an Identity Security Leader
+ Leader: 2026 Magic Quadrant for Privileged Access Management 
+ Learn More 
+ Leader: Forrester Wave™ Privileged Identity Management (PIM), Q3 2025
+ Learn More 
+ Leader: 2026 Leadership Compass for PAM 
+ Learn More 
+ Global benefits for all employees 
+- Meaningful equity and bonus program We provide a long-term equity program for certain roles and a bonus opportunity for all full-time employees.
+- Delinea paid family leave As part of our family, we support our employees’ families.
+- Flexible discretionary time off We take time to relax and recharge when needed.
+- Paid company holidays & health and wellness Specific to individual country plans.
+- Praise We believe in recognizing the contribution you make at Delinea and the unique talents you bring to the organization. 
+ Benefits specific to employees in the United States
+- US paid family leave We offer 12 weeks of paid leave for new birth, adoption, surrogacy, or foster-to-adopt primary caregivers. Secondary caregivers are offered six weeks of paid leave.
+- 12 paid company holidays
+- Health and wellness We provide medical, dental, vision, pre-tax savings (Health Saving Accounts & Flexible Spending Accounts), life insurance and short-term / long-term disability.
+- 401K match We invest in your future. We’ll match 100% on the first 1% of an employee’s contribution and 50% on the next 5%.
+ We’re hiring! 
+ Don't meet every single requirement? At Delinea, we celebrate our different backgrounds and are committed to creating an environment for all employees to thrive. If your experience aligns but doesn't exactly match every qualification, please apply anyway. You may be exactly what we're looking for! 
+ We're Hiring
+- 
+ Blog
+- 
+ Login
+- 
+ Contact Us
+ On LinkedIn 
+ On X (Twitter) 
+ On Facebook 
+ On YouTube 
+ On Podcast 
+- 
+- 
+ About Delinea
+- 
+ The Delinea Difference
+- 
+ Delinea News
+- 
+ Press Room
+- 
+ Join the Team
+- 
+ Trust Center
+- 
+ Legal
+- 
+ Platform
+- 
+ The Delinea Platform 
+- 
+ Delinea Iris AI 
+- 
+ Discovery & Inventory 
+- 
+ Identity Posture & Threat Analysis 
+- 
+ Protected Credentials & Vaulting 
+- 
+ Privileged Secure Access 
+- 
+ Just in Time & Zero Standing Privilege 
+- 
+ Segregation of Duties & GRC 
+ Partners
+- 
+ Delinea Partner Program 
+- 
+ Partner Portal 
+- 
+ Integration Partners 
+- 
+ Technology Partners 
+- 
+ Products
+- 
+ Account Lifecycle Manager 
+- 
+ Connection Manager 
+- 
+ Delinea Platform 
+- 
+ Fastpath Access Control 
+- 
+ Fastpath Access Provisioning 
+- 
+ Fastpath Access Review 
+- 
+ Fastpath Change Tracking 
+- 
+ Identity Threat Protection 
+- 
+ Privilege Control for Cloud Entitlements 
+- 
+ Privilege Control for Servers 
+- 
+ Privilege Manager 
+- 
+ Privileged Remote Access 
+- 
+ Secret Server 
+- 
+ Server PAM 
+- 
+ Solutions
+- 
+ IT Admin 
+- 
+ Workforce 
+- 
+ Machine 
+- 
+ AI 
+- 
+ Developer 
+- 
+ Identity Security Maturity Model 
+- 
+ Secure AI 
+- 
+ Audit and Compliance 
+- 
+ Cyber Insurance 
+- 
+ Secure Remote Workforce 
+- 
+ Zero Trust 
+- 
+ Customers
+- 
+ Customer Success 
+- 
+ Professional Services 
+- 
+ User Training 
+- 
+ Cloud Status 
+- 
+ Customer Community 
+- 
+ Product Documentation 
+- 
+ Technical Support 
+- 
+ Trust Center 
+ Resources
+- 
+ Analyst Reports 
+- 
+ Case Studies 
+- 
+ Datasheets 
+- 
+ Demos 
+- 
+ eBooks 
+- 
+ Free Tools 
+- 
+ Infographics 
+- 
+ Solutions Briefs 
+- 
+ Trials 
+- 
+ Videos 
+- 
+ Webinars 
+- 
+ White Papers 
+ © 2026 Copyright Delinea 
+ Privacy Policy 
+ Terms of Use 
+ MSLA 
+ Sitemap 
+ Your Privacy Choices

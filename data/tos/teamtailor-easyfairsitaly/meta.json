@@ -1,0 +1,29 @@
+{
+ "nome": "easyfairsitaly",
+ "ats": "teamtailor",
+ "slug": "easyfairsitaly",
+ "sito": "jobs.easyfairs.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://jobs.easyfairs.com/data-privacy",
+  "https://jobs.easyfairs.com/privacy-policy"
+ ],
+ "carriere": "https://jobs.easyfairs.com/cookie-policy",
+ "ats_pagina": "https://easyfairsitaly.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "HR Generalist (m/f/d) – German, English, Italian",
+   "url": "https://easyfairsitaly.teamtailor.com/jobs/8813400-hr-generalist-m-f-d-german-english-italian",
+   "citta": "Milano",
+   "area": "HR, legale e uffici",
+   "cifra": "38000-45000 anno",
+   "dove": "…SG principles both internally and externally The gross annual salary (RAL) for a full-time role ranges from €38,000 to €45,000, paid in 14 monthly salaries, depending on professional experience and s",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 2,
+ "conRal": 1,
+ "bloccata": null
+}

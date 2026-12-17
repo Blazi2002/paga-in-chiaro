@@ -1,0 +1,106 @@
+{
+ "nome": "Kodland",
+ "ats": "recruitee",
+ "slug": "kodland",
+ "sito": "",
+ "blocchi": {},
+ "robots": [],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "https://kodland.recruitee.com/",
+ "annunci": [
+  {
+   "titolo": "Italy Tutor | Digital Creativity Video",
+   "url": "https://kodland.recruitee.com/o/italy-tutor-digital-creativity-video",
+   "citta": "Torino",
+   "area": "Marketing e design",
+   "cifra": "800-1400 mese",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Italy Tutor | Python PRO",
+   "url": "https://kodland.recruitee.com/o/italy-tutor-python-pro",
+   "citta": "Torino",
+   "area": "Tech e IT",
+   "cifra": "800-1400 mese",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Italy Tutor | Roblox",
+   "url": "https://kodland.recruitee.com/o/italy-tutor-roblox",
+   "citta": "Torino",
+   "area": "HR, legale e uffici",
+   "cifra": "800-1400 mese",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Italy Tutor | Online Coding/Design",
+   "url": "https://kodland.recruitee.com/o/italy-tutor-online-codingdesign",
+   "citta": "Torino",
+   "area": "HR, legale e uffici",
+   "cifra": "800-1400 mese",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Italy Tutor | 3D Modelling in Blender",
+   "url": "https://kodland.recruitee.com/o/italy-tutor-3d-modelling-in-blender",
+   "citta": "Torino",
+   "area": "HR, legale e uffici",
+   "cifra": "800-1400 mese",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Italy Tutor | Roblox Video",
+   "url": "https://kodland.recruitee.com/o/italy-tutor-roblox-video",
+   "citta": "Torino",
+   "area": "Marketing e design",
+   "cifra": "800-1400 mese",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Italy | Trial class Manager self-study",
+   "url": "https://kodland.recruitee.com/o/italy-trial-class-manager-self-study",
+   "citta": "Roma",
+   "area": "Marketing e design",
+   "cifra": "1000-1400 mese",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Italy | Trial class Manager",
+   "url": "https://kodland.recruitee.com/o/italy-trial-class-manager",
+   "citta": "Roma",
+   "area": "Marketing e design",
+   "cifra": "1000-1400 mese",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Italy Tutor | UNITY",
+   "url": "https://kodland.recruitee.com/o/italy-tutor-unity",
+   "citta": "Torino",
+   "area": "HR, legale e uffici",
+   "cifra": "800-1400 mese",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 83,
+ "conRal": 9,
+ "bloccata": null
+}

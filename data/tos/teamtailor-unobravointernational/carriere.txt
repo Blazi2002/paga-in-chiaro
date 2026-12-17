@@ -1,0 +1,139 @@
+URL: https://www.unobravo.com/lavora-con-noi
+------------------------------------------------------------
+- Sei uno psicologo? Collabora con noi - Unobravo 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- — http://www.unobravo.com
+ ACTION: replace the ENTIRE current Head Code with this block.
+ Iubenda Consent Mode V2 loads first (deny-default before GTM). A synchronous
+ cookie read fires the Consent Mode UPDATE before the GTM loader runs, so that for
+ already-consented visitors consent is granted before gtm.init — letting the
+ server-side (Stape) page_view tag fire, matching production.
+ KEEP THE ORDER: the Iubenda snippet must stay first. Do not put any script
+ above it, and do not re-add a consent default anywhere else in the head.
+-->
+ , before any other script -->
+ Unobravo
+ Come funziona Recensioni Blog App Chi siamo 
+ Servizi
+ Terapia individuale Terapia di coppia Psicologo italiano all'estero Aree di intervento Test Gift card Reciprocamente 
+ Psicologi
+ I nostri psicologi Orientamenti terapeutici Psicologi in Italia Lavora con noi ECM 
+ Aziende 
+ Lingua
+ Italiano 
+ Français 
+ Español 
+ Accedi 
+ Inizia il questionario 
+ Accedi 
+ Collabora con noi
+ Costruiamo insieme la psicologia del futuro
+ Fare clinica oggi significa tenere insieme molte cose. La relazione terapeutica, prima di tutto. Ma anche la gestione del tempo, l’organizzazione, la burocrazia.
+ Unobravo alleggerisce il carico lavorativo dove non dovrebbe esserci. Ti offriamo il supporto necessario affinché la tua energia possa rimanere nella stanza di terapia.
+ Entra a far parte del Centro Clinico che sostiene la tua professione. 
+ Collabora con noi 
+ +9.500
+ Psicologi e psicoterapeuti. Il più grande centro di psicologia in Europa
+ +435.000
+ Pazienti supportati nel loro percorso
+ 98%
+ Psicologi che continuano a lavorare con noi a distanza di un anno
+ +25.000
+ Crediti ECM gratuiti, erogati nel 2025 da Unobravo per i nostri psicologi
+ La voce dei nostri clinici
+ Unobravo, visto dai nostri psicologi
+ Non era scontato per me sentirmi così supportata in un contesto lavorativo, ed è stata una vera svolta, sia sul piano professionale che umano
+ Deborah Oliano
+ Unobravo mi ha cambiato la vita. Mi sento valorizzata in ogni aspetto, proprio perché ascoltata. Mi ha regalato dei bellissimi successi professionali e sono grata di farne parte.
+ Alberta Castellini
+ Grazie a Unobravo seguo pazienti con persone con bisogni e vissuti diversi, ottenendo insieme a loro risultati importanti e costruendo percorsi significativi. Questo, sicuramente, ha contributo a rafforzare la mia identità professionale
+ Enrico Reatini
+ Unobravo lavorando da casa è stato un supporto per la maternità, mi ha permesso di gestire al meglio i primi mesi e anni di vita dei miei figli
+ Elisa Canossa
+ I nostri valori
+ Perché collaborare con Unobravo
+ Entrare nella nostra comunità clinica significa lavorare in un'organizzazione che non lascia soli.
+ Fondata da una psicologa e fondata sulla clinica.
+ Unobravo nasce dall’esperienza diretta di un professionista come te, prima ancora che da un’idea imprenditoriale estranea al lavoro terapeutico. La complessità emotiva e l’etica professionale sono alla base del nostro modello e ogni processo è pensato in funzione del lavoro clinico nel rispetto dei suoi vincoli deontologici.
+ Migliora la tua stabilità economica.
+ Otto professionisti su dieci dichiarano che collaborare con Unobravo ha migliorato la loro stabilità economica e la continuità del lavoro clinico, riducendo situazioni di precarietà e migliorando il loro equilibrio vita-lavoro.
+ Un Centro Clinico che sostiene il tuo lavoro.
+ In Unobravo la qualità della cura si fonda su una responsabilità clinica condivisa. Il supporto che offriamo è, prima di tutto, clinico e formativo: ogni mese eroghiamo a oltre 500 ore di confronto clinico a beneficio dei colleghi, a cui si aggiungono sessioni di intervisione di gruppo.
+ Come Centro Clinico, definiamo, aggiorniamo e presidiamo standard e linee guida comuni, per creare le condizioni affinché le sedute possano svolgersi in modo sicuro e sostenibile, tanto per i pazienti quanto per i professionisti.
+ Un sistema che riconosce il valore che porti (per davvero).
+ Ogni psicologo che collabora con Unobravo contribuisce in modo decisivo, sul piano clinico e umano, alla realizzazione della nostra visione. In Unobravo abbiamo scelto di valorizzare chi investe più degli altri le proprie energie, tempo e competenze a beneficio dei nostri pazienti, introducendo un modello di extra-compensi : sulla base di standard condivisi , viene riconosciuto un contributo economico aggiuntivo agli psicologi che vi aderiscono in modo più consistente.
+ Il tuo benessere è importante per noi
+ Prendersi cura di chi si prende cura
+ In Unobravo ci teniamo al benessere di chi collabora con noi. Mettiamo a disposizione di collaboratori e dipendenti iniziative e agevolazioni e partnership pensate per semplificare la quotidianità, sostenere la gestione della libera professione e coltivare l’equilibrio psicofisico:
+ Supporto Fiscale: agevolazioni per la gestione della tua Partita IVA.
+ Protezione Professionale: convenzioni per la tua assicurazione e tutela legale.
+ Equilibrio e Benessere: accesso a servizi esclusivi per il tuo tempo libero, la salute e la tecnologia.
+ Scopri le posizioni aperte 
+ Il modello Unobravo
+ Rigore Deontologico e Competenza.
+ Essere uno psicologo di Unobravo significa abbracciare un modello che mette al centro l’etica professionale. In quanto Centro Clinico promuoviamo un esercizio della professione basato su competenze solide e sul costante aggiornamento.
+ La formazione come pilastro
+ Ti mettiamo a disposizione un ampio sistema formativo gratuito: dai crediti ECM a webinar specialistici e percorsi di approfondimento. È un impegno costante per sostenere la tua crescita professionale in ogni fase della carriera.
+ Standard condivisi
+ Definiamo insieme al dipartimento clinico buone pratiche e linee guida che garantiscano ai pazienti un'esperienza solida, tutelando al contempo la tua autonomia professionale.
+ Competenza e Comunità
+ Riceverai supporto da clinici esperti: sessioni di empowerment professionale, confronti clinici, intervisioni e spazi di incontro con i colleghi ti permettono di affrontare le sfide più complesse.
+ Collabora con noi
+ Entra a far parte dell’azienda che sta rivoluzionando il mondo della psicologia online: consulta le posizioni aperte come psicologo, psicoterapeuta e psichiatra.
+ FAQ
+ Domande frequenti
+ Che tipo di collaborazione propone Unobravo? 
+ È un contratto di collaborazione libero-professionale. Ciascun professionista che sceglie di collaborare con noi, deve essere in possesso dell’ abilitazione alla professione e almeno iscritto al terzo anno della scuola di specializzazione . È necessaria la Partita IVA? Sì, stipuliamo con ogni professionista un contratto di collaborazione libero-professionale.
+ Cosa significa collaborare con un Centro Clinico online? 
+ Significa operare in autonomia professionale all'interno di una struttura organizzata che ti offre supporto clinico e operativo costante e mette a tua disposizione strumenti tecnologici all’avanguardia. Come Centro Clinico, Unobravo definisce, aggiorna e presidia standard, linee guida e processi comuni a tutela della qualità del servizio e della sicurezza dei pazienti. La responsabilità dell’attività clinica , delle decisioni cliniche e della relazione con il paziente resta interamente in capo al singolo professionista , che opera in piena autonomia nel rispetto del proprio profilo di competenza e del Codice Deontologico. Questa ripartizione dei ruoli permette di tutelare la cura e di creare le condizioni affinché la clinica possa svolgersi in modo solido e sostenibile, tanto per i pazienti quanto per i professionisti.
+ Sono psicologo ma non psicoterapeuta. Posso candidarmi comunque? 
+ Lavoriamo solo con psicologi psicoterapeuti, o psicologi iscritti almeno al terzo anno di scuola di specializzazione in psicoterapia.
+ Mi sono appena abilitato come psicologo. Posso candidarmi? 
+ Richiediamo almeno tre anni di esperienza clinica con adulti. Potrai candidarti appena avrai tutti i requisiti.
+ Per quali professionisti funziona questo modello di collaborazione? 
+ Il modello è adatto a psicologi e psicoterapeuti che investono nell’aggiornamento continuo, curano con rigore il setting terapeutico e vedono l’essere parte di un team coeso come un valore aggiunto nel proprio percorso professionale. La collaborazione è pensata per professionisti che vedono l’invio di pazienti come parte di un percorso clinico strutturato e aderiscono attivamente agli standard clinici e deontologici del Centro.
+ Qual è l’impegno richiesto? 
+ Richiediamo una disponibilità minima di 10 ore settimanali.
+ Quali linee guida devo seguire? 
+ Collaborare con noi significa aderire a linee guida e pratiche condivise, pensate per garantire ai pazienti un’esperienza solida e sicura.
+ Come viene garantita la privacy? 
+ Utilizziamo una tecnologia di ultima generazione criptata conforme al GDPR e in linea con i principi del codice deontologico, affinché ogni tua interazione sia protetta e sicura.
+ Come vengono valutate le candidature? 
+ Il processo è svolto da un team dedicato di colleghi psicologi che valuteranno competenze, orientamento e aderenza ai valori del Centro dei candidati. Garantiamo un feedback a tutti nel più breve tempo possibile.
+ A chi posso rivolgermi se ho dei dubbi di natura clinica? 
+ In ogni bravo ogni psicologo ha come punto di riferimento fin dal primo giorno un riferimento clinico per essere supportato rispetto alle linee guida al supporto psicologico, alla gestione del setting ed eventuali situazioni cliniche con i pazienti assegnati dal Centro.
+ C’è un servizio tecnico a cui posso rivolgermi in caso di difficoltà? 
+ Un'area del nostro Custumer support è dedicata esclusivamente all'assistenza operativa e tecnica degli psicologi collaboratori.
+ Iscriviti alla newsletter 
+ Con Aurora ricevi nella tua email tanti spunti per coltivare il tuo benessere psicologico. Iscriviti subito!
+ Letta l' informativa acconsento alla ricezione di comunicazioni informative e promozionali di cui al punto 4.C della stessa 
+ Grazie!🧡 Abbiamo ricevuto la tua richiesta. Se vuoi già leggerci, scopri il nostro blog!
+ Ops, c'è un errore! Riprova a compilare i campi correttamente
+ UNOBRAVO s.r.l. Società Benefit
+ via Giovanni Porzio, 4 Isola B2 - Napoli 80143
+Partita IVA 09516691210 Iscrizione al REA N°1037793. Capitale sociale euro 14.125,04 sottoscritto e versato. PEC: unobravo@pec.it
+‍ Centro sanitario sito in Corso Vercelli 55, Milano CAP 20144. Autorizzazione sanitaria ATS Milano n. I-762/2022. Direttore Sanitario Dott.ssa Barbara Mantellini iscritta all'albo dei. Medici Chirurghi della provincia di Milano, n° 37532
+©Unobravo 2026 / All Rights Reserved
+ Scarica l'app di Unobravo
+ Unobravo
+ Chi siamo Colloquio conoscitivo gratuito Psicologo in chat Psicologi per aree di intervento Aiuto urgente FAQ Blog Test psicologici Podcast di psicologia Corporate Psicologo italiano all'estero Approfondimenti sulla salute mentale Sala stampa Bandi e premi Posizioni aperte Contattaci 
+ Legale
+ Informativa privacy calendario Informativa privacy paziente Termini e condizioni Informativa Privacy Dichiarazione di Accessibilità Cookie policy Gestisci cookie 
+ Scarica l'app di unobravo
+ UNOBRAVO s.r.l. Società Benefit
+ via Giovanni Porzio, 4 Isola B2 - Napoli 80143
+Partita IVA 09516691210 Iscrizione al REA N°1037793
+Capitale sociale euro 14.125,04 sottoscritto e versato
+PEC:unobravo@pec.it
+Centro sanitario sito in Corso Vercelli 55, Milano CAP 20144
+Autorizzazione sanitaria ATS Milano n. I-762/2022. Direttore
+Sanitario Dott.ssa Barbara Mantellini iscritta all'albo dei
+Medici Chirurghi della provincia di Milano, n° 37532
+©Unobravo 2026 / All Rights Reserved

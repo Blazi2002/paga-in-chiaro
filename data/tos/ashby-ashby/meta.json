@@ -1,0 +1,43 @@
+{
+ "nome": "ashby",
+ "ats": "ashby",
+ "slug": "ashby",
+ "sito": "https://www.ashbyhq.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.ashbyhq.com/resources/terms-and-policies",
+  "https://www.ashbyhq.com/resources/terms-texting",
+  "https://www.ashbyhq.com/resources/product-specific-terms",
+  "https://www.ashbyhq.com/resources/terms-ai-features",
+  "https://www.ashbyhq.com/resources/terms-design-partner",
+  "https://www.ashbyhq.com/resources/terms"
+ ],
+ "carriere": "https://www.ashbyhq.com/careers",
+ "ats_pagina": "https://jobs.ashbyhq.com/ashby",
+ "annunci": [
+  {
+   "titolo": "Senior Software Engineer, Product Engineering - EU",
+   "url": "https://jobs.ashbyhq.com/Ashby/3b9b0141-86e7-46b2-b6b4-ed039b84cdc4",
+   "citta": null,
+   "area": "Tech e IT",
+   "cifra": "108000-145000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Design Engineer - EU",
+   "url": "https://jobs.ashbyhq.com/Ashby/188cc71b-a625-4022-94dc-7c43fa1a8b06",
+   "citta": null,
+   "area": "Ingegneria e R&D",
+   "cifra": "60000-145000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 63,
+ "conRal": 2,
+ "bloccata": null
+}

@@ -1,0 +1,427 @@
+URL: https://tailorfox.teamtailor.com/jobs
+Link esterni: 
+------------------------------------------------------------
+- 
+ Opportunità di lavoro attuali - Tailor&Fox Srl
+- 
+- 
+- 
+ Passa ai contenuti principali 
+ Questo sito web utilizza cookie per garantirti la migliore esperienza possibile.
+ Tailor&Fox Srl e i nostri partner selezionati utilizzano cookie e tecnologie simili (congiuntamente, "cookie") necessari per presentare questo sito web e garantirti la migliore esperienza possibile durante la tua visita.
+ Se acconsenti, useremo i cookie anche per finalità analitiche.
+ Per maggiori informazioni sui cookie che usiamo, consulta la nostra Politica sui Cookie .
+ Puoi revocare e gestire il tuo consenso in qualsiasi momento cliccando su "Gestisci cookie", in fondo a ogni pagina del sito.
+ common--cookies--alert#acceptAll">Accetta tutti i cookie 
+ common--cookies--alert#disableAll">Rifiuta tutti i cookie non necessari 
+ common--cookies--alert#openPreferences">Preferenze sui cookie 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Seleziona i cookie da accettare
+ Su questo sito, usiamo sempre cookie strettamente necessari, cioè essenziali per garantire il corretto funzionamento del sito.
+ Se acconsenti, imposteremo anche altri tipi di cookie. Fornisci o revoca il tuo consenso all'utilizzo dei diversi tipi di cookie usando i pulsanti in basso. Potrai modificare o revocare il tuo consenso in qualsiasi momento cliccando sul link "Gestisci cookie", sempre disponibile in fondo al sito.
+ Per maggiori informazioni, ad esempio sulla funzione dei diversi tipi di cookie o sul modo in cui vengono utilizzati i tuoi dati quando tali cookie sono impostati, consulta la nostra Politica sui Cookie .
+ Strettamente necessari 
+ Questi cookie sono necessari per il corretto funzionamento del sito, e sono sempre impostati quando lo visiti.
+ Fornitori 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Statistiche 
+ Questi cookie raccolgono informazioni che ci aiutano a comprendere come viene utilizzato il sito.
+ Fornitori 
+ Teamtailor 
+ common--cookies--preferences#handleAccept">Accetta questi cookie 
+ common--cookies--preferences#handleDecline">Rifiuta tutti i cookie non necessari 
+ tailorfox.com 
+ common--dropdown#toggle">
+ Condividi la pagina 
+ common--share#handleClick" data-provider="Facebook">
+ Facebook 
+ common--share#handleClick" data-provider="Twitter">
+ X 
+ common--share#handleClick" data-provider="LinkedIn">
+ LinkedIn 
+ blocks--jobs#includeMapMoveInSubmit:capture blocks--jobs--filters:mapAreaCleared->blocks--jobs#cancelMapCoordinatesChange" data-blocks--jobs-show-map-value="true" data-blocks--jobs-split-view-value="true" data-blocks--jobs-language-code-value="it" data-blocks--jobs-first-block-value="true" data-blocks--jobs-overflow-auto-class="@lg:overflow-auto" data-blocks--jobs-overflow-hidden-class="@lg:overflow-hidden" data-blocks--jobs-sibling-element-padding-class="@lg:[&.bg-block-preset-primary:not(.keep-block-padding)]:pt-80!" data-blocks--jobs-disabled-map-view-toggle-class="cursor-not-allowed" data-blocks--jobs-headquarter-value="{"lat":"41.87194","long":"12.56738"}" data-blocks--jobs-locations-value="[{"id":4764322,"lat":"45.6117563","long":"8.8516777","count":3},{"id":4775474,"lat":"45.4105029","long":"11.8782071","count":3},{"id":5052255,"lat":"45.496818","long":"9.2939537","count":2},{"id":5043557,"lat":"45.6623632","long":"8.7921269","count":1},{"id":1338465,"lat":"41.8967068","long":"12.4822025","count":2},{"id":1338464,"lat":"45.6941966","long":"9.6707462","count":4},{"id":1338534,"lat":"44.494887","long":"11.3426163","count":2},{"id":1381200,"lat":"45.0522366","long":"7.5153885","count":1},{"id":1330993,"lat":"41.87194","long":"12.56738","count":1},{"id":1338462,"lat":"45.5415526","long":"10.2118019","count":4},{"id":1338460,"lat":"45.468503","long":"9.182402699999999","count":20},{"id":1338591,"lat":"45.4467749","long":"8.6168696","count":3},{"id":1338593,"lat":"44.70309659999999","long":"10.6346153","count":3},{"id":1382756,"lat":"44.5967607","long":"11.2186396","count":3},{"id":1382758,"lat":"40.6430766","long":"15.9699878","count":1},{"id":1382787,"lat":"44.419658","long":"8.528161299999999","count":1},{"id":1382788,"lat":"43.462735","long":"13.3587288","count":1},{"id":1382790,"lat":"40.7928393","long":"17.1011931","count":1},{"id":1382792,"lat":"37.3979297","long":"14.6587821","count":1},{"id":1382794,"lat":"46.4336662","long":"11.1693296","count":1},{"id":1382796,"lat":"45.7388878","long":"7.426186599999999","count":1},{"id":1382797,"lat":"45.76233329999999","long":"11.690976","count":2},{"id":1360366,"lat":"45.47906709999999","long":"9.8452433","count":6},{"id":1386476,"lat":"45.8182892","long":"8.8252083","count":1},{"id":1386601,"lat":"45.30969899999999","long":"9.5035435","count":2},{"id":1386602,"lat":"45.5845001","long":"9.2744485","count":6},{"id":1386603,"lat":"45.8524098","long":"9.3951697","count":4},{"id":4674190,"lat":"44.647128","long":"10.9252269","count":2}]" id="jobs">
+ blocks--jobs--filters#handleBefore turbo:submit-end->blocks--jobs--filters#handleSubmitEnd jobs-map-changed@window->blocks--jobs--filters#handleMapChange jobs-filters-mobile-submit@window->blocks--jobs--filters#handleExternalSubmit pointerenter->blocks--jobs--filters#loadFacetedSearchData focusin->blocks--jobs--filters#loadFacetedSearchData" data-blocks--jobs--filters-common--options-widget-outlet=".options-widget" data-blocks--jobs--filters-using-map-value="true" data-blocks--jobs--filters-has-search-value="true" data-blocks--jobs--filters-visible-mobile-filters-value="{"department":"Aree Funzionali","location":"Sedi"}" data-blocks--jobs--filters-default-mobile-filters-value="{"department":"Aree Funzionali","location":"Sedi"}" data-blocks--jobs--filters-more-count-text-value="+nbr" data-blocks--jobs--filters-desktop-dropdown-options-divider-class="w-full bg-stone-100 pb-px mb-4" data-blocks--jobs-target="filtersForm" action="/jobs" accept-charset="UTF-8" method="get">
+ Cerca
+ blocks--jobs--filters#handleSearchInputChange" data-blocks--jobs--filters-target="searchInput" data-turbo-permanent="true" type="text" name="query" id="query" />
+ Filtri offerta
+ Aree Funzionali
+ common--select#handleChange change->blocks--jobs--filters#handleChange">
+ Tutto
+ Amministrazione, Finanza e Controllo
+ Communication & Marketing
+ Corporate
+ CSR & Sustainability
+ Customer Service
+ Data Science & AI
+ Design, UX & Creativity
+ Engineering
+ GDO
+ HR
+ IT & Technology
+ Legal & Compliance
+ Production, Operations & Manutenzione
+ Quality
+ R&D, Technical Department
+ Sales & Business Development
+ Salute Sicurezza Ambiente
+ Strategy & General Management
+ Supply Chain, Logistics & Purchasing
+ Trading
+ Aree Funzionali
+ Sedi
+ common--select#handleChange change->blocks--jobs--filters#handleChange">
+ Tutto
+ Abruzzo
+ Alessandria
+ Badalona
+ Barcelona
+ Bari
+ Basilicata
+ Bergamo
+ Bologna
+ Brescia
+ Busto Arsizio
+ Calabria
+ Campania
+ Como
+ Crema
+ Cremona
+ Emilia-Romagna
+ Firenze
+ Friuli-Venezia Giulia
+ Gallarate
+ Genoa
+ Italia
+ Ivrea
+ Lazio
+ Lecco
+ Liguria
+ Lodi
+ Lombardia
+ Mantova
+ Marche
+ Milano
+ Modena
+ Molise
+ Monza
+ Napoli
+ Novara
+ Padova
+ Paris
+ Parma
+ Pavia
+ Piemonte
+ Pisa
+ Pistoia
+ Pordenone
+ Puglia
+ Reggio Emilia
+ Roma
+ Sardegna
+ Segrate
+ Sicilia
+ Sondrio
+ Torino
+ Toscana
+ Trentino - Alto Adige
+ Treviso
+ Umbria
+ Valle d'Aosta
+ Varese
+ Veneto
+ Venezia
+ Verona
+ Sedi
+ Ricerca: 
+ blocks--jobs--filters-mobile#resetAllWidgets"
+ >
+ Elimina tutto
+ Chiudi modale 
+ blocks--jobs--filters-mobile#handleSearchInputChange jobs-filters-mobile-reset-all@window->blocks--jobs--filters-mobile#resetSearchField" type="text" name="query[]" id="query_" />
+ common--options-widget#toggleWidget keydown.enter->common--options-widget#toggleWidget keydown.space->common--options-widget#toggleWidget jobs-filters-mobile-reset-all@window->common--options-widget#reset options-widget-open@window->common--options-widget#handleToggleOpenedEvent" data-common--options-widget-default-label-value="Qualsiasi" data-common--options-widget-is-geobound-filter-present-value="false" data-common--options-widget-map-area-translation-value="(Area della mappa)">
+ Aree Funzionali
+ common--options-widget#toggleOption" data-label-value="Amministrazione, Finanza e Controllo" data-common--options-widget-value-param="Amministrazione, Finanza e Controllo">
+ Amministrazione, Finanza e Controllo
+ common--options-widget#toggleOption" data-label-value="Communication & Marketing" data-common--options-widget-value-param="Communication & Marketing">
+ Communication & Marketing
+ common--options-widget#toggleOption" data-label-value="Corporate" data-common--options-widget-value-param="Corporate">
+ Corporate
+ common--options-widget#toggleOption" data-label-value="CSR & Sustainability" data-common--options-widget-value-param="CSR & Sustainability">
+ CSR & Sustainability
+ common--options-widget#toggleOption" data-label-value="Customer Service" data-common--options-widget-value-param="Customer Service">
+ Customer Service
+ common--options-widget#toggleOption" data-label-value="Data Science & AI" data-common--options-widget-value-param="Data Science & AI">
+ Data Science & AI
+ common--options-widget#toggleOption" data-label-value="Design, UX & Creativity" data-common--options-widget-value-param="Design, UX & Creativity">
+ Design, UX & Creativity
+ common--options-widget#toggleOption" data-label-value="Engineering" data-common--options-widget-value-param="Engineering">
+ Engineering
+ common--options-widget#toggleOption" data-label-value="GDO" data-common--options-widget-value-param="GDO">
+ GDO
+ common--options-widget#toggleOption" data-label-value="HR" data-common--options-widget-value-param="HR">
+ HR
+ common--options-widget#toggleOption" data-label-value="IT & Technology" data-common--options-widget-value-param="IT & Technology">
+ IT & Technology
+ common--options-widget#toggleOption" data-label-value="Legal & Compliance" data-common--options-widget-value-param="Legal & Compliance">
+ Legal & Compliance
+ common--options-widget#toggleOption" data-label-value="Production, Operations & Manutenzione" data-common--options-widget-value-param="Production, Operations & Manutenzione">
+ Production, Operations & Manutenzione
+ common--options-widget#toggleOption" data-label-value="Quality" data-common--options-widget-value-param="Quality">
+ Quality
+ common--options-widget#toggleOption" data-label-value="R&D, Technical Department" data-common--options-widget-value-param="R&D, Technical Department">
+ R&D, Technical Department
+ common--options-widget#toggleOption" data-label-value="Sales & Business Development" data-common--options-widget-value-param="Sales & Business Development">
+ Sales & Business Development
+ common--options-widget#toggleOption" data-label-value="Salute Sicurezza Ambiente" data-common--options-widget-value-param="Salute Sicurezza Ambiente">
+ Salute Sicurezza Ambiente
+ common--options-widget#toggleOption" data-label-value="Strategy & General Management" data-common--options-widget-value-param="Strategy & General Management">
+ Strategy & General Management
+ common--options-widget#toggleOption" data-label-value="Supply Chain, Logistics & Purchasing" data-common--options-widget-value-param="Supply Chain, Logistics & Purchasing">
+ Supply Chain, Logistics & Purchasing
+ common--options-widget#toggleOption" data-label-value="Trading" data-common--options-widget-value-param="Trading">
+ Trading
+ Aree Funzionali
+ common--options-widget#toggleWidget keydown.enter->common--options-widget#toggleWidget keydown.space->common--options-widget#toggleWidget jobs-filters-mobile-reset-all@window->common--options-widget#reset options-widget-open@window->common--options-widget#handleToggleOpenedEvent" data-common--options-widget-default-label-value="Qualsiasi" data-common--options-widget-is-geobound-filter-present-value="false" data-common--options-widget-map-area-translation-value="(Area della mappa)">
+ Sedi
+ common--options-widget#toggleOption" data-label-value="Abruzzo" data-common--options-widget-value-param="Abruzzo">
+ Abruzzo
+ common--options-widget#toggleOption" data-label-value="Alessandria" data-common--options-widget-value-param="Alessandria">
+ Alessandria
+ common--options-widget#toggleOption" data-label-value="Badalona" data-common--options-widget-value-param="Badalona">
+ Badalona
+ common--options-widget#toggleOption" data-label-value="Barcelona" data-common--options-widget-value-param="Barcelona">
+ Barcelona
+ common--options-widget#toggleOption" data-label-value="Bari" data-common--options-widget-value-param="Bari">
+ Bari
+ common--options-widget#toggleOption" data-label-value="Basilicata" data-common--options-widget-value-param="Basilicata">
+ Basilicata
+ common--options-widget#toggleOption" data-label-value="Bergamo" data-common--options-widget-value-param="Bergamo">
+ Bergamo
+ common--options-widget#toggleOption" data-label-value="Bologna" data-common--options-widget-value-param="Bologna">
+ Bologna
+ common--options-widget#toggleOption" data-label-value="Brescia" data-common--options-widget-value-param="Brescia">
+ Brescia
+ common--options-widget#toggleOption" data-label-value="Busto Arsizio" data-common--options-widget-value-param="Busto Arsizio">
+ Busto Arsizio
+ common--options-widget#toggleOption" data-label-value="Calabria" data-common--options-widget-value-param="Calabria">
+ Calabria
+ common--options-widget#toggleOption" data-label-value="Campania" data-common--options-widget-value-param="Campania">
+ Campania
+ common--options-widget#toggleOption" data-label-value="Como" data-common--options-widget-value-param="Como">
+ Como
+ common--options-widget#toggleOption" data-label-value="Crema" data-common--options-widget-value-param="Crema">
+ Crema
+ common--options-widget#toggleOption" data-label-value="Cremona" data-common--options-widget-value-param="Cremona">
+ Cremona
+ common--options-widget#toggleOption" data-label-value="Emilia-Romagna" data-common--options-widget-value-param="Emilia-Romagna">
+ Emilia-Romagna
+ common--options-widget#toggleOption" data-label-value="Firenze" data-common--options-widget-value-param="Firenze">
+ Firenze
+ common--options-widget#toggleOption" data-label-value="Friuli-Venezia Giulia" data-common--options-widget-value-param="Friuli-Venezia Giulia">
+ Friuli-Venezia Giulia
+ common--options-widget#toggleOption" data-label-value="Gallarate" data-common--options-widget-value-param="Gallarate">
+ Gallarate
+ common--options-widget#toggleOption" data-label-value="Genoa" data-common--options-widget-value-param="Genoa">
+ Genoa
+ common--options-widget#toggleOption" data-label-value="Italia" data-common--options-widget-value-param="Italia">
+ Italia
+ common--options-widget#toggleOption" data-label-value="Ivrea" data-common--options-widget-value-param="Ivrea">
+ Ivrea
+ common--options-widget#toggleOption" data-label-value="Lazio" data-common--options-widget-value-param="Lazio">
+ Lazio
+ common--options-widget#toggleOption" data-label-value="Lecco" data-common--options-widget-value-param="Lecco">
+ Lecco
+ common--options-widget#toggleOption" data-label-value="Liguria" data-common--options-widget-value-param="Liguria">
+ Liguria
+ common--options-widget#toggleOption" data-label-value="Lodi" data-common--options-widget-value-param="Lodi">
+ Lodi
+ common--options-widget#toggleOption" data-label-value="Lombardia" data-common--options-widget-value-param="Lombardia">
+ Lombardia
+ common--options-widget#toggleOption" data-label-value="Mantova" data-common--options-widget-value-param="Mantova">
+ Mantova
+ common--options-widget#toggleOption" data-label-value="Marche" data-common--options-widget-value-param="Marche">
+ Marche
+ common--options-widget#toggleOption" data-label-value="Milano" data-common--options-widget-value-param="Milano">
+ Milano
+ common--options-widget#toggleOption" data-label-value="Modena" data-common--options-widget-value-param="Modena">
+ Modena
+ common--options-widget#toggleOption" data-label-value="Molise" data-common--options-widget-value-param="Molise">
+ Molise
+ common--options-widget#toggleOption" data-label-value="Monza" data-common--options-widget-value-param="Monza">
+ Monza
+ common--options-widget#toggleOption" data-label-value="Napoli" data-common--options-widget-value-param="Napoli">
+ Napoli
+ common--options-widget#toggleOption" data-label-value="Novara" data-common--options-widget-value-param="Novara">
+ Novara
+ common--options-widget#toggleOption" data-label-value="Padova" data-common--options-widget-value-param="Padova">
+ Padova
+ common--options-widget#toggleOption" data-label-value="Paris" data-common--options-widget-value-param="Paris">
+ Paris
+ common--options-widget#toggleOption" data-label-value="Parma" data-common--options-widget-value-param="Parma">
+ Parma
+ common--options-widget#toggleOption" data-label-value="Pavia" data-common--options-widget-value-param="Pavia">
+ Pavia
+ common--options-widget#toggleOption" data-label-value="Piemonte" data-common--options-widget-value-param="Piemonte">
+ Piemonte
+ common--options-widget#toggleOption" data-label-value="Pisa" data-common--options-widget-value-param="Pisa">
+ Pisa
+ common--options-widget#toggleOption" data-label-value="Pistoia" data-common--options-widget-value-param="Pistoia">
+ Pistoia
+ common--options-widget#toggleOption" data-label-value="Pordenone" data-common--options-widget-value-param="Pordenone">
+ Pordenone
+ common--options-widget#toggleOption" data-label-value="Puglia" data-common--options-widget-value-param="Puglia">
+ Puglia
+ common--options-widget#toggleOption" data-label-value="Reggio Emilia" data-common--options-widget-value-param="Reggio Emilia">
+ Reggio Emilia
+ common--options-widget#toggleOption" data-label-value="Roma" data-common--options-widget-value-param="Roma">
+ Roma
+ common--options-widget#toggleOption" data-label-value="Sardegna" data-common--options-widget-value-param="Sardegna">
+ Sardegna
+ common--options-widget#toggleOption" data-label-value="Segrate" data-common--options-widget-value-param="Segrate">
+ Segrate
+ common--options-widget#toggleOption" data-label-value="Sicilia" data-common--options-widget-value-param="Sicilia">
+ Sicilia
+ common--options-widget#toggleOption" data-label-value="Sondrio" data-common--options-widget-value-param="Sondrio">
+ Sondrio
+ common--options-widget#toggleOption" data-label-value="Torino" data-common--options-widget-value-param="Torino">
+ Torino
+ common--options-widget#toggleOption" data-label-value="Toscana" data-common--options-widget-value-param="Toscana">
+ Toscana
+ common--options-widget#toggleOption" data-label-value="Trentino - Alto Adige" data-common--options-widget-value-param="Trentino - Alto Adige">
+ Trentino - Alto Adige
+ common--options-widget#toggleOption" data-label-value="Treviso" data-common--options-widget-value-param="Treviso">
+ Treviso
+ common--options-widget#toggleOption" data-label-value="Umbria" data-common--options-widget-value-param="Umbria">
+ Umbria
+ common--options-widget#toggleOption" data-label-value="Valle d'Aosta" data-common--options-widget-value-param="Valle d'Aosta">
+ Valle d'Aosta
+ common--options-widget#toggleOption" data-label-value="Varese" data-common--options-widget-value-param="Varese">
+ Varese
+ common--options-widget#toggleOption" data-label-value="Veneto" data-common--options-widget-value-param="Veneto">
+ Veneto
+ common--options-widget#toggleOption" data-label-value="Venezia" data-common--options-widget-value-param="Venezia">
+ Venezia
+ common--options-widget#toggleOption" data-label-value="Verona" data-common--options-widget-value-param="Verona">
+ Verona
+ Sedi
+ blocks--jobs--filters-mobile#handleSubmit">Mostra offerte 
+ blocks--jobs#handleCurrentLocation" data-blocks--jobs-target="currentLocation">
+ Usa la mia posizione 
+ blocks--jobs#handleViewChange">
+ Mostra la mappa sopra le offerte 
+ 71 offerte
+- 
+ PROGETTISTA ELETTRICO / MECCATRONICO
+ Engineering 
+ · 
+ Milano 
+- 
+ MANUTENTORE STAMPI - SETTORE GOMMA PLASTICA
+ Production, Operations & Manutenzione 
+ · 
+ Lodi 
+- 
+ COMMUNICATION SPECIALIST
+ Communication & Marketing 
+ · 
+ Reggio Emilia 
+- 
+ Key Account Manager UK
+ Sales & Business Development 
+ · 
+ Italia 
+- 
+ Programmatore CMM - Controllo Qualità
+ Engineering 
+ · 
+ Novara 
+- 
+ Programmatore CMM - Controllo Qualità
+ Engineering 
+ · 
+ Novara 
+- 
+ JUNIOR CONSULTANT – Accounting & Compliance
+ Amministrazione, Finanza e Controllo 
+ · 
+ Milano 
+- 
+ PROGETTISTA MECCANICO / TECHNICAL DESIGNER
+ Engineering 
+ · 
+ Milano 
+- 
+ ESA - Ingegnere Meccanico - Responsabile Ufficio Tecnico
+ Engineering 
+ · 
+ Reggio Emilia 
+- 
+ INDUSTRIAL PRODUCT MANAGER
+ Communication & Marketing 
+ · 
+ Varese 
+- 
+ INDIRECT PROCUREMENT & FACILITY MANAGEMENT
+ Supply Chain, Logistics & Purchasing 
+ · 
+ Gallarate 
+- 
+ MANUTENTORE ELETTROMECCANICO Settore Alimentare
+ Production, Operations & Manutenzione 
+ · 
+ Lecco 
+- 
+ MANUTENTORE ELETTROMECCANICO Settore Alimentare
+ Production, Operations & Manutenzione 
+ · 
+ Lecco 
+- 
+ Associate - Fiscalità Internazionale / TP
+ Amministrazione, Finanza e Controllo 
+ · 
+ Milano 
+- 
+ Account Manager Lighting Nord Italia
+ Sales & Business Development 
+ · 
+ Milano 
+- 
+ PUK-LIGHTING EXPORT MANAGER EUROPE
+ Sales & Business Development 
+ · 
+ Lombardia 
+- 
+ MAGAZZINIERE ESPERTO
+ Supply Chain, Logistics & Purchasing 
+ · 
+ Padova 
+- 
+ M&A TAX CONSULTANT
+ Amministrazione, Finanza e Controllo 
+ · 
+ Milano 
+- 
+ KEY ACCOUNT MANAGER ONCOLOGIA - EMILIA-ROMAGNA E VENETO
+ Sales & Business Development 
+ · 
+ Bologna, Padova 
+- 
+ QUALITY CONTROL SPECIALIST
+ Quality 
+ · 
+ Bergamo 
+ Mostra ancora 20 
+- 
+ Home 
+- 
+ Dati e privacy 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Gestisci cookie" class="company-link font-company-body py-4 my-4 @sm:my-0 @sm:py-0 px-16">Gestisci cookie 
+ tailorfox.com 
+ Accesso dipendenti 
+ · 
+ SSO 
+ Accesso Connect candidati 
+ Sistema di tracking del candidato 
+ di Teamtailor

@@ -1,0 +1,57 @@
+URL: https://jobs.eu.lever.co/cirrus/be0fa74a-c1df-4cbb-aae1-7f8d54d3cd83
+Titolo: Physical Design Engineer
+Cifra letta: 55000-85000 anno (campo dell’annuncio)
+Frase: 
+Cifra trovata nella pagina: sì
+------------------------------------------------------------
+Cirrus Logic - Physical Design Engineer 
+ Physical Design Engineer
+ Pavia
+ Hardware & Software – Hardware /
+ Full Time /
+ Hybrid
+ Apply for this job 
+ The Cirrus Logic Group has recently expanded with the acquisition in Italy of INVENTVM Semiconductor, based in Pavia. Together, we are driven by innovation, engineering excellence and a passion for solving complex challenges.
+ As part of a Global leader with over forty years of experience in mixed-signal processing, we combine INVENTVM's agility and specialist expertise with Cirrus Logic's strength, resources and opportunities. Our talented team is constantly committed to pushing the boundaries of technology, developing innovative solutions for some of the world's leading consumer brands. People are at the heart of everything we do. Cirrus Logic and INVENTVM are committed to fostering an inclusive, collaborative and supportive work environment where people are empowered to grow, make a meaningful impact and love what they do.
+ Join our team and help us continue to make Cirrus Logic and INVENTVM an exceptional place to grow your career.
+ We have an exciting opportunity for a talented Physical Design Engineer to join our growing team in Pavia. In this role, you will have the opportunity to implement industry leading mixed-signal SOCs for consumer markets and become part of an organisation operating at the forefront of cutting-edge technology. This role would suit a candidate with an ability to work independently and as part of a wider design team.
+ Responsibilities
+- All aspects of RTL to GDS2 physical implementation for complex ASIC projects.
+- Working with Digital Design, Analogue Layout and DFT teams to ensure on time and high-quality results.
+- Participating in project scoping and planning activities.
+- Developing P&R methodologies for continuous improvement.
+ Required Skills and Qualifications:
+- Bachelor's, Master’s or PhD degree in Electronic Engineering or related discipline and proven industry experience in a Physical Design position.
+- Wide experience with industry standard EDA tools for digital implementation and signoff, and the ideal candidate should be familiar with:
+- Synopsys Fusion Design Platform: fusion compiler, IC Compiler II, StarRC, Primetime, Primepower, RedHawk-RC, Formality, Tetramax
+- Cadence: Genus, Innovus, Quantus, Tempus, Voltus, Conformal, Modus
+- Hands-on working knowledge of deep sub-micron ASIC implementation and expertise in areas such as:
+- RTL synthesis
+- Timing constraint debug and development
+- Floorplanning and power planning
+- Clock tree synthesis
+- P&R optimisation, timing closure and ECO implementation
+- Final sign-off, physical verification (DRC, LVS, ANT, etc)
+- Static timing analysis
+- Logical Equivalence Checks
+- Power and EMIR analysis
+- DFT insertion and ATPG
+- Tcl/tk scripting
+- Proven responsibility for full design flow to design closure and tapeout.
+- Knowledge of automating and advancing flows with proficiency in scripting.
+- Ability to perform debug and analysis of designs, libraries, and technology files.
+- Good communication and excellent collaboration skills.
+ Salary Range: 
+ For this role, we offer an annual gross salary (RAL) between €55,000 to €85,000 based on relevant experience, technical skills and the responsibilities of the role. The applicable National Collective Labour Agreement (CCNL Tertiary, Distribution and Services Sector) will equally apply, including its classification and minimum-pay provisions, depending on the duties and level of responsibility.
+ Location: 
+ This position is based in our Pavia office, Italy.
+ This is a hybrid position, with in-office days based on business needs and team preference. You must be based within commutable distance of the work location listed on the job posting, or willing to relocate prior to beginning employment with us. 
+ €55,000 - €85,000 a year
+ For this role, we offer an annual gross salary (RAL) between €55,000 to €85,000 based on relevant experience, technical skills and the responsibilities of the role. The applicable National Collective Labour Agreement (CCNL Tertiary, Distribution and Services Sector) will equally apply, including its classification and minimum-pay provisions, depending on the duties and level of responsibility.
+ #LI-CA1
+#LI-Hybrid
+ Export control restrictions based upon applicable laws and regulations would prohibit candidates who are nationals of certain embargoed countries from working in this position without INVENTVM/Cirrus Logic first obtaining an export license. Candidates for this role must be able to access technical data without a requirement for an export license. We are unable to sponsor or obtain export licenses for this role.
+ We believe that diversity drives innovation, and we are committed to promoting an open and collaborative culture in which different approaches, ideas and perspectives are respected and valued. Our goal is to create a workplace where everyone can contribute, regardless of race, colour, national origin, religion or belief, gender or gender identity, sexual orientation, age, marital status, pregnancy or disability.
+ Apply for this job 
+ Cirrus Logic Home Page 
+ Jobs powered by

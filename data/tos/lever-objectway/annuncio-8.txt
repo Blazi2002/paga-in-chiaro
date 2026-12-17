@@ -1,0 +1,75 @@
+URL: https://jobs.eu.lever.co/objectway/d588e956-03a5-45e0-84b1-c08c4fccf6bf
+Titolo: Senior Network Engineer
+Cifra letta: 55000-70000 anno (testo dell’annuncio)
+Frase: …e; - Premio di Risultato; - Per la selezione è prevista una retribuzione annua lorda indicativa compresa tra €55.000 e €70.000. L’effettivo inquadramento contrattuale e il relativo pacchetto retributivo saranno defin…
+Cifra trovata nella pagina: sì
+------------------------------------------------------------
+Objectway - Senior Network Engineer 
+ Senior Network Engineer
+ MILANO
+ ICT – Network Administration /
+ Full Time Permanent Employee /
+ Hybrid
+ Apply for this job 
+ Con oltre 30 anni di esperienza nel settore, Objectway offre soluzioni software e servizi per Wealth, Banking e Asset Management, consentendo ai clienti di affrontare le sfide future e fornendo al contempo soluzioni immediatamente performanti. Il Gruppo è un Player Tecnologico con un track record consolidato nel settore dei Servizi Finanziari e oltre 100 milioni di euro di ricavi consolidati. Objectway è uno dei primi 100 Fintech Player a livello mondiale (classifica IDC), con oltre 200 clienti tra i più importanti Wealth Manager, Banche, Asset Manager, Fund Manager, Banche Depositarie, assicurazioni e outsourcer bancari in più di 15 paesi. Con oltre 800 professionisti che operano da Italia, Regno Unito, Belgio, Germania, Svizzera e Irlanda, il Gruppo serve clienti in 4 continenti, supportando circa 100.000 professionisti nella gestione di più di 1.000 miliardi di Euro di asset.
+ Per supportare il suo piano di crescita, Objectway cerca per la sede di Milano nel Team IT Network :
+ Senior Network Engineer. 
+ La risorsa sarà responsabile della progettazione, implementazione, gestione e ottimizzazione di infrastrutture di rete enterprise complesse, comprendenti ambienti LAN, WAN, Wireless, Data Center e Cloud.
+ La figura garantirà affidabilità, disponibilità, sicurezza, performance e scalabilità dell'infrastruttura, occupandosi della gestione operativa dei dispositivi di rete, del troubleshooting di problematiche complesse, dell'implementazione di soluzioni di sicurezza e dell'evoluzione tecnologica dell'architettura di rete.
+ Collaborerà con i team IT, Security, Systems e Cloud per assicurare la continuità dei servizi, il rispetto delle best practice architetturali e la corretta gestione delle modifiche infrastrutturali
+ Requisiti tecnici obbligatori:
+- + 5 anni di esperienza in ruoli di Network Engineering, con autonomia nella gestione di infrastrutture enterprise complesse.
+- Esperienza nella progettazione, configurazione, gestione e troubleshooting di apparati e servizi di rete in ambienti di produzione
+ Routing e switching 
+- Ottima conoscenza dei protocolli Layer 3: OSPF, BGP, EIGRP e MPLS, con capacità di troubleshooting avanzato.
+- Ottima conoscenza delle tecnologie Layer 2: VLAN, STP/RSTP/MSTP, VTP, LACP/EtherChannel e trunking.
+- Conoscenza dei meccanismi di ridondanza e alta disponibilità, quali HSRP e VRRP.
+- Esperienza con IPv4 e conoscenza di IPv6.
+- Capacità di analizzare problematiche di routing, switching, connettività e performance.
+ Network hardware 
+- Ottima conoscenza degli apparati Cisco delle famiglie Nexus, Catalyst 9000 e ISR/ASR.
+- Esperienza nella configurazione e gestione di switch Dell.
+- Esperienza nella gestione di infrastrutture LAN/WAN e nella risoluzione di problematiche di connettività.
+ Network Security 
+- Esperienza nella configurazione, gestione e troubleshooting di firewall Cisco ASA/Firepower/FTD e Fortinet FortiGate.
+- Conoscenza avanzata di firewalling, VPN IPsec/SSL, IPS, NGFW, policy di sicurezza, NAT e segmentazione di rete.
+- Esperienza nella gestione dell'alta disponibilità dei firewall, nell'analisi dei log e nella risoluzione di incidenti di sicurezza di rete.
+ Wireless networking 
+- Esperienza nella configurazione e gestione di reti wireless enterprise.
+- Capacità di troubleshooting di connettività, autenticazione, copertura e prestazioni Wi-Fi.
+ Competenze specialistiche preferenziali:
+ Data Center Networking 
+- Conoscenza intermedia/avanzata di architetture VXLAN/EVPN, VTEP e BGP EVPN.
+- Conoscenza delle architetture underlay/overlay e delle tecnologie di segmentazione e interconnessione dei fabric.
+- Esperienza con infrastrutture datacenter ridondate e ad alta disponibilità.
+ Virtualizzazione e Software-Defined Networking 
+- Conoscenza di VMware NSX e delle funzionalità di virtual networking.
+- Dimestichezza con VMware vSphere, vSphere Distributed Switch (vDS), gestione delle reti virtuali e provisioning delle macchine virtuali.
+- Conoscenza di ambienti cloud privati e piattaforme di virtualizzazione, quali Apache CloudStack, ove presenti.
+ Automazione e monitoraggio 
+- Conoscenza di strumenti di monitoraggio e analisi delle prestazioni di rete.
+- Familiarità con syslog, SNMP, NetFlow/IPFIX e strumenti di network monitoring.
+- Conoscenze di base di Python, Ansible, API REST e Git applicate all'automazione delle attività di networking.
+ Competenze trasversali:
+- Capacità di troubleshooting strutturato e analisi delle cause profonde (Root Cause Analysis).
+- Capacità di redigere documentazione tecnica, diagrammi di rete e procedure operative.
+- Esperienza nella gestione delle modifiche infrastrutturali e degli incidenti.
+- Buone capacità comunicative, collaborazione interfunzionale e autonomia nella gestione delle attività tecniche
+- Ottima conoscenza della lingua inglese (minimo livello B2).
+ Certificazioni:
+ Saranno considerate un plus:
+- Cisco CCNP Enterprise o certificazioni Cisco equivalenti e pertinenti.
+- Certificazioni Fortinet in ambito Secure Networking.
+Certificazioni specialistiche in Data Center Networking, virtualizzazione o Network Security
+ Contract & Compensation:
+- Le condizioni contrattuali saranno discusse valutando la reale esperienza e l’aderenza alla posizione;
+- Ticket Restaurant;
+- Assicurazione Sanitaria;
+- Welfare Aziendale;
+- Premio di Risultato;
+- Per la selezione è prevista una retribuzione annua lorda indicativa compresa tra €55.000 e €70.000. L’effettivo inquadramento contrattuale e il relativo pacchetto retributivo saranno definiti in funzione di diversi elementi, tra cui le qualifiche professionali, il livello di seniority, le competenze maturate ed il percorso formativo.
+ Equality Policy: 
+ Siamo una realtà che promuove le pari opportunità e accoglie le domande di tutti i candidati adeguatamente qualificati o qualificati, indipendentemente dalla loro razza, sesso, disabilità, religione/ convinzioni, orientamento sessuale o età.
+ We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.
+ Apply for this job 
+ Jobs powered by

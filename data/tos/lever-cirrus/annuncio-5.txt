@@ -1,0 +1,55 @@
+URL: https://jobs.eu.lever.co/cirrus/7dd4ba4e-97c6-4ad9-add0-d843bc2926cf
+Titolo: Mixed Signal IC Layout Designer
+Cifra letta: 50000-70000 anno (campo dell’annuncio)
+Frase: 
+Cifra trovata nella pagina: sì
+------------------------------------------------------------
+Cirrus Logic - Mixed Signal IC Layout Designer 
+ Mixed Signal IC Layout Designer
+ Pavia
+ Hardware & Software – Hardware /
+ Full Time /
+ Hybrid
+ Apply for this job 
+ The Cirrus Logic Group has recently expanded with the acquisition in Italy of INVENTVM Semiconductor, based in Pavia. Together, we are driven by innovation, engineering excellence and a passion for solving complex challenges.
+ As part of a Global leader with over forty years of experience in mixed-signal processing, we combine INVENTVM's agility and specialist expertise with Cirrus Logic's strength, resources and opportunities. Our talented team is constantly committed to pushing the boundaries of technology, developing innovative solutions for some of the world's leading consumer brands. People are at the heart of everything we do. Cirrus Logic and INVENTVM are committed to fostering an inclusive, collaborative and supportive work environment where people are empowered to grow, make a meaningful impact and love what they do.
+ Join our team and help us continue to make Cirrus Logic and INVENTVM an exceptional place to grow your career.
+ An exciting opportunity has arisen in our Pavia Layout team for a Layout Design Engineer to complete the layout and physical verification of analog and mixed-signal designs using industry standard CAD tools. To be successful in this role you will use your first level layout experience to support design engineers and physical design engineers. You will also be confident in identifying areas for possible improvements and providing input into block/chip level project schedules. In return, you will work in a dynamic, global organisation with a fantastic and innovative work culture!
+ Responsibilities
+- Solving layout design issues and applying proactive intervention
+- Proactively work with design engineers to achieve efficient circuit performance
+- Design analog & mixed-signal layouts
+- Understand device matching techniques
+- Understand signal conditioning/protection techniques
+- Excellent collaboration skills, including written and verbal communication
+- Outstanding layout planning and integration skills
+- Experience in routing at the block level and chip top-level using assisted/automated tools
+ Required Skills and Qualifications
+- Associate’s degree in electronic / IC layout CAD specialisation or related program and proven experience of IC layout design.
+- Ability to layout analog circuitry in a size/time constrained environment
+- Understand layout techniques such as common centroid, matching, isolation, shielding, and the use of dummy devices
+- Solid understanding of ESD, Latch-up, STI, WPE, electro-migration, IR drop, cross-coupling capacitance, DFM, and Antenna effect
+- Ability to solve design problems while using a combination of technical skills, intuition, and creativity
+- Proficiency in floor planning activities with block assembly, and block-level routing
+- LVS trouble shooting and debug skills
+- Proven track record of working in a fast-paced team-oriented environment
+- Great teammate and works well with others
+ Preferred Skills and Qualifications
+- BS Degree in Electronics Engineering or related program
+- Comfortable with multiple IC design CAD tools and foundry PDKs
+- Demonstrated ability to contribute ideas for improved efficiency and automation of layout tasks
+- Knowledge of analog, digital, and mixed-signal fundamentals
+ Salary Range: 
+ For this role, we offer an annual gross salary (RAL) between €50,000 to €70,000 based on relevant experience, technical skills and the responsibilities of the role. The applicable National Collective Labour Agreement (CCNL Tertiary, Distribution and Services Sector) will apply, including its classification and minimum-pay provisions, depending on the duties and level of responsibility.
+ Location: 
+ This position is based in our Pavia office, Italy
+ This is a hybrid remote position, with in-office days based on business needs and team preference. You must be based within commutable distance of the work location listed on the job posting, or willing to relocate prior to beginning employment with us.
+ €50,000 - €70,000 a year
+ For this role, we offer an annual gross salary (RAL) between €50,000 to €70,000 based on relevant experience, technical skills and the responsibilities of the role. The applicable National Collective Labour Agreement (CCNL Tertiary, Distribution and Services Sector) will apply, including its classification and minimum-pay provisions, depending on the duties and level of responsibility.
+ #LI-CA1
+#LI-Hybrid
+ Export control restrictions based upon applicable laws and regulations would prohibit candidates who are nationals of certain embargoed countries from working in this position without INVENTVM/Cirrus Logic first obtaining an export license. Candidates for this role must be able to access technical data without a requirement for an export license. We are unable to sponsor or obtain export licenses for this role.
+ We believe that diversity drives innovation, and we are committed to promoting an open and collaborative culture in which different approaches, ideas and perspectives are respected and valued. Our goal is to create a workplace where everyone can contribute, regardless of race, colour, national origin, religion or belief, gender or gender identity, sexual orientation, age, marital status, pregnancy or disability.
+ Apply for this job 
+ Cirrus Logic Home Page 
+ Jobs powered by

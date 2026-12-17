@@ -1,0 +1,30 @@
+{
+ "nome": "camunda",
+ "ats": "ashby",
+ "slug": "camunda",
+ "sito": "camunda.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://camunda.com/legal-center/",
+  "https://camunda.com/legal/imprint/",
+  "https://legal.camunda.com/privacy-and-data-protection"
+ ],
+ "carriere": "https://camunda.com/careers/",
+ "ats_pagina": "https://jobs.ashbyhq.com/camunda",
+ "annunci": [
+  {
+   "titolo": "Senior Sales Engineer - Italy",
+   "url": "https://jobs.ashbyhq.com/camunda/5fb90857-bd85-49c6-8685-b6894b18bc0b",
+   "citta": null,
+   "area": "Vendite e business",
+   "cifra": "1000-1000 mese",
+   "dove": "…experiences, and investing in your financial wellbeing. The Live Well program launches in 2026 and scales to €1,000 annually from 2027. - Financial Security: Retirement and pension plans (often with ",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 51,
+ "conRal": 1,
+ "bloccata": null
+}

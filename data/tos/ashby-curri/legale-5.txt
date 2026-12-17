@@ -1,0 +1,166 @@
+URL: https://www.curri.com/privacy
+------------------------------------------------------------
+- 
+- 
+- 
+- 
+- 
+- Privacy Policy | Curri 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Products Solutions Resources Drivers 
+ Log in Get a demo 
+- 
+ Privacy Policy
+ Last updated: October 15, 2026
+ Curri, Inc. (“Curri,” “we,” “our,” and/or “us”) provides a technology service that seeks to connect senders with drivers, motor carriers, couriers and other delivery service providers, to provide or receive (as applicable) delivery services. In order to do this, we need to collect information about such senders and delivery service providers, and about the shipments. 
+ This policy tells you what information we collect through our website located at curri.com (the “Site”) and/or our Curri software applications (the “Apps”) and how we use it. We do not store information that we don’t have to.
+ This policy applies to information we collect:
+- On or through the Site and Apps (including any images, photos, videos or other content you upload through the Site and Apps).
+- In email, text, and other electronic messages between you and the Site and Apps.
+- When you use any of the services or platforms available on or through the Site and Apps.
+- When you interact with our advertising and applications on third-party websites and services if those applications or advertising include links to this policy.
+ This policy does not apply to information collected by any third party (including our affiliates and subsidiaries), including through any application or content (including advertising) that may link to or be accessible from or on the Site and Apps.
+ Curri provides the Site and Apps, along with other applications, websites, and related services (collectively, the “Curri Platform”) to individuals (“Users”) as shipment senders (“Senders”) and/or drivers, motor carriers, couriers and other deliverers (“Deliverers”). In addition to this Privacy Policy, your use of the Curri Platform is also subject to our Terms of Service .
+ We encourage you to read this Privacy Policy periodically to stay informed. We will make changes as needed, and updates will be reflected here. As long as you use the Curri Platform, you are agreeing to this Privacy Policy.
+ Types of Information We Collect
+ We collect two basic types of information: 
+- “Personal Information”: Information that identifies (whether directly or indirectly) a particular individual, such as your name, postal address, email address, age, and telephone number; and 
+- “Anonymous Information”: Information that does not directly or indirectly identify, and cannot reasonably be used to identify, an individual. When Anonymous Information is directly or indirectly associated with Personal Information, the resulting information is also treated as Personal Information.
+ In particular, we collect the following categories of data:
+- Contact Information. When you sign up to be a Sender or Deliverer, request information, apply for a job with Curri, or otherwise contact us, we may collect contact information to include your name, phone number, home or work address, and email address. 
+- Shipment Information. We may collect the name, address, and phone number of the person (the “Receiver”) whom you want to receive the delivery (the “Shipment”). This is to help us communicate with you and the Receiver about the Shipment to ensure fast, effective delivery. We also need to know what the Shipment is (for safety and accuracy) and how big it is (weight and dimensions).
+- Payment Information . Payment information is collected to facilitate payment on the Curri Platform. Payment is handled by our secure third party service provider, Stripe. To keep your information secure, we do not directly store complete banking, credit card or other financial information on Curri’s servers. Payouts to Deliverers, including any expedited payout option a Deliverer elects, are also processed by Stripe. Information you provide to Stripe is subject to Stripe’s privacy policy (available at https://stripe.com/privacy ).
+- Driver and Vehicle Information. If you apply to become a Deliverer, you will need to provide detailed information about you and/or your motor carrier or courier company that we may share securely with third parties, including vehicle information, vehicle and business insurance information (including proof of any occupational accident or workers’ compensation coverage you maintain), and possibly other information including any motor carrier or Department of Transportation registration numbers you operate under, information about your business’s personnel, affiliates (if any) and assets. If you are a motor carrier or courier company, we may enter into a separate agreement with you pursuant to which we may collect and maintain the driver’s license, social security number, department of transportation medical card, and other relevant information about your delivery personnel to facilitate the provision of compliance, safety management and/or other services we may agree to provide, in which case the collection and retention of any such information by us will be governed by our separate agreement with you (and not this Privacy Policy). In addition, you may be directed to share driver’s license, social security number and other personal information with an unaffiliated partner background checking vendor, who will help us complete background checks on Deliverer applicants and, for as long as a Deliverer remains active on the Curri Platform, conduct ongoing or continuous monitoring of motor vehicle records and, where permitted by law, criminal records. Information provided to any background check vendor is subject to such vendor’s privacy policy. We do this to keep the Curri community and Platform safe for Users, employees, and the general public. 
+- Banking and Tax Information. Deliverers are asked to provide bank account and tax information via our third party service provider, Stripe, and Curri employees are asked to provide bank account and tax information so that we can pay you and can comply with applicable tax laws.
+- Still or Video Images. Deliverers provide images via the App during the performance of delivery services. Curri retains the photos you provide through the App as part of your performance of delivery services.
+- Location Information . Information about your location is used for tracking deliveries and determining Deliverer eligibility for receiving Delivery Opportunities, and your approximate location is associated with your IP address or other online or device identifier when accessing the Curri Platform or our social media pages.
+- Activity, Usage, Viewing, Technical, and Device Data. When you visit the Curri Platform or open emails we send, we may collect information about the content you view, how often you use the Curri Platform, your browser or device type, unique device identifier, IP address, and your activity across other websites. We may obtain this information from a third party, such as a site or platform provider, and they may also provide us with an inferred identity, contact information, company information, or related profile information about you.
+ How We Collect Your Information
+ We may collect information from you in the following ways:
+- Directly From You . We collect information you provide to us when you become a Sender or Deliverer, are the Receiver of a Shipment, or otherwise request services or information from us, enter information into our Platform, contact our customer support via text or online chat, call our customer service phone number(s), apply for a job with Curri, or otherwise interact with us using one or more devices. You may provide information in a variety of ways, including by typing or using voice commands.
+- Through Automatic Technologies . When you visit the Curri Platform, we collect information through a variety of technologies, such as cookies, click tracking, and analytics tools. Please see the section below called “Your Options” for information about how we respond to browser opt-out preference signals such as Global Privacy Control, and how to disable cookies or otherwise make choices with respect to such data collection. 
+- Cookies. We collect information through the use of “cookies,” tracking pixels, and similar technologies to understand how you navigate through the Curri Platform and interact with it. A cookie is a small file placed on the hard drive of your computer. We may use both session cookies and persistent cookies. You can consult your web browser(s) to modify your cookie settings. Please note that if you delete or choose not to accept cookies from us, you may be missing out on certain features of the Curri Platform.
+- Analytics. We use Google Analytics, a web analytics service provided by Google LLC (“Google”). Google Analytics uses cookies to help us analyze how users use the Site and App and enhance your experience when you use the Site and App. For more information on how Google uses this data, go to www.google.com/policies/privacy/partners/ .
+- From Third-Party Service Providers . We may acquire information from other third parties to update or supplement the information that either you provided to us or we collected automatically. Applicable law may require that you authorize the third party to share your information with us before we can acquire it. We use a third-party service to receive job applications from those interested in employment with Curri. Curri also works with unaffiliated partner vendors to complete background (criminal and driving) checks on Deliverers. If you apply to become a Deliverer, you may be prompted to provide certain personal information to these partners, in which case these partners will provide us with information about you, such as your driving record or criminal history. If you are an active Deliverer, these partners may also monitor such records on an ongoing basis and notify us of new information, such as new traffic violations, license suspensions, or criminal charges or convictions, subject to your authorization and applicable law. If you register for Curri using your account with a third-party service (such as Facebook), we may receive information similar to what we collect from you as listed above. We may receive information about you from other parties and partners as may be helpful for payment, fraud prevention, or service. When you visit our Site, our third-party website visitor-identification providers, GetVector, Inc. (“Vector”) and Clay Labs Inc. (“Clay”), may use cookies, pixels, device fingerprints, IP addresses, and similar technologies to connect your activity on our Site with information that they or others maintain about you, including your name, contact information, online profiles, professional or company information, and activity across other websites. These providers may use this information to infer your identity and provide us with information about you. Vector may also incorporate information about your activity on our Site into its identity graph for use in identifying you when you visit other websites.
+- From Social Media. When you engage with our content on social media platforms, we may collect information such as your social media handle and public profile information, including your friend list if your profile is public. Interactions on our posts do not provide us access to your email address, real name, browsing history, or preferences.
+ How We Use Your Information
+ In addition to the uses described above, we may use the information we collect for the following purposes:
+- To provide the Curri Platform and connect Senders and Deliverers in order to help Receivers get Shipments;
+- To provide Senders with proof of delivery and to resolve issues that may arise with respect to any specific deliveries, including through the use of any images or documents received by Deliverers in connection with the completion of their deliveries;
+- To determine and monitor Deliverer eligibility and account standing, including by evaluating background check and continuous monitoring results, delivery quality metrics and ratings, and compliance with our Terms of Service, Deactivation Policy, Community Guidelines, and other policies;
+- To process payments and payouts (including any expedited payouts Deliverers elect) and to administer insurance programs made available to Deliverers, such as occupational accident insurance;
+- To respond to your inquiries, comments, feedback, or questions;
+- To consider your application when applying for employment with Curri;
+- To send administrative information to you, for example, information regarding the Curri Platform and changes to our terms, conditions, and policies;
+- To analyze how you interact with the Curri Platform;
+- To develop sales leads and deliver targeted advertising;
+- To maintain and improve the content and functionality of the Curri Platform;
+- To develop new products and services;
+- To prevent fraud, criminal activity, or misuses of the Curri Platform, and to ensure the security of our IT systems, architecture, and networks; and
+- To comply with legal obligations and legal process and to protect our rights, privacy, safety, or property, and/or that of our affiliates, you, or other third parties.
+ Aggregated Information. We may aggregate the information we collect and use the aggregated information to analyze the effectiveness of the Curri Platform, to improve and add features to the Curri Platform, and for other similar purposes. In addition, from time to time, we may analyze the general behavior and characteristics of users of the Curri Platform and share aggregated information like general user statistics with prospective business partners. We may collect aggregated information through the Curri Platform, through cookies, and through other means described in this Privacy Policy.
+ Marketing. We may use your personal or business data to contact you to tell you about products or services we believe may be of interest to you. For instance, if you elect to provide your email or telephone number, we may use that information to send you special offers. You may opt out of receiving emails by following the instructions contained in each promotional email we send you. You can also control the emails and/or text messages you automatically receive by updating your settings through your account. In addition, if at any time you do not wish to receive future marketing communications, you may contact us using one of the methods provided in the Contact Us section at the end of this Privacy Policy. If you unsubscribe from our marketing lists, you will no longer receive marketing communications but we will continue to contact you regarding management of your account, other administrative matters, and to respond to your requests. 
+ How We Share Your Information
+ We may rent, sell, use for targeted advertising, or disclose to Vector and Clay for direct marketing purposes, the personal information we collect. In certain circumstances we may share the information we collect with third parties without further notice to you, unless required by the law, as set forth below:
+ Facilitating Delivery Services. Information provided by Senders and Receivers on the Curri Platform will be shared with Deliverers to facilitate the provision of services by them. Such Deliverers may include individuals, sole proprietors, independently owned and operated motor carrier and courier companies, freight brokers, and other delivery service technology platforms. Information provided by Deliverers will also be shared with Senders and Receivers to facilitate the provision of services to them. Such information may include name, contact details, vehicle and DOT registration information, geolocation and tracking information, and other information relevant to tracking and confirming the completion of delivery services or to resolve issues related thereto.
+ Third Party Service Providers. The Curri Platform may allow you to connect with other websites, products, or services that we do not have control over (for example, we may give you the ability to order packaging materials from a third-party supplier). If you use these services, we will provide the third party with information about you to allow them to provide the service to you. We do not know the privacy practices of these third parties, and we encourage you to read their privacy policies before deciding whether to use their services. We work with third party service providers to perform services on our behalf, including financial and security services, and we may share your information with such service providers to help us provide the Curri Platform, including all of the purposes described above. We also work with third-party website visitor-identification providers, Vector and Clay. When you access our Site, these providers may collect information from your browser and compare that information with identity graphs or information derived from your activity across other websites. They may provide us with an inferred identity, contact information, company information, or related profile information. Vector may also incorporate information about your activity on our Site into its broader identity graph for use in identifying you when you visit other websites. We take commercially reasonable steps to ensure our service providers adhere to the security standards we apply to your information. We will not sell or share your SMS opt-in data or consent status with any third party for any purpose, except with the service providers that help us deliver our text messages.
+ Integration and API. If you access the Curri Platform through an integration with a third-party service, we may share information about your use of the Curri Platform with that third party. We may share your information with our third-party partners in order to get more information about you or create offers for you.
+ Curri may also share your information with third parties in the following circumstances: 
+- With our insurance partners and brokers to help determine relevant coverage and to administer coverage and claims, including occupational accident insurance made available to Deliverers;
+- To provide information about the use of the Curri Platform to potential business partners, including while negotiating or in relation to a change of corporate control such as a restructuring, merger, or sale of our assets; or
+- If required to do so by law or in the good faith belief that such action is necessary to (i) comply with a legal obligation, including to meet national security or law enforcement requirements, (ii) protect and defend our rights or property, (iii) prevent fraud, (iv) act in urgent circumstances to protect the personal safety of users of the Curri Platform, or the public, or (v) protect against legal liability.
+ You consent to Curri’s sharing of your information with third parties as described in this section.
+ Data Security, Integrity, and Retention
+ The security, integrity, and confidentiality of your information are very important to us. We have implemented technical, administrative, physical, and encryption security measures that are designed to protect your information from unauthorized access, disclosure, use, and modification. We regularly review our security procedures to consider appropriate new technology and methods. Please be aware that, despite our best efforts, no security measures are perfect or impenetrable. We keep information for as long as reasonably necessary for the purposes described in this Privacy Policy, while we have a business need to do so, or as required by law (e.g. for tax, legal, accounting, or other purposes), whichever is longer.
+ Your Options
+ In accordance with applicable law, you may control your information through the following methods:
+- You may generally choose not to receive or share some kinds of information with Curri, though doing so may result in a decrease in the services provided to you through the Curri Platform.
+- You may unsubscribe from emails that are not directly related to your transactions or User account by clicking on the link in a Curri email.
+- You may opt out of promotional texts by following the instructions you receive from Curri.
+- You may prevent us from accessing your location information from your device. (Doing so may limit our ability to serve you and/or the delivery service opportunities made available to you.)
+- You may opt out of notifications from your device. (You may miss important information.)
+- You can delete information from your account profile if you do not want such information shared with other Users.
+- You may terminate your account at any time. (We will deactivate it for you but may retain information from your account for a certain period of time and disclose it in a manner consistent with our practices under this Privacy Policy for accounts that are not closed. We also may retain information from your account to collect any fees owed, resolve disputes, assist investigations, prevent fraud, enforce our Terms of Service, analyze usage of the Curri Platform, or take other actions as required or permitted by law.)
+- You may set your browser to refuse all or some browser cookies, or to alert you when cookies are being sent. If you disable or refuse cookies, please note that some parts of our Curri Platform may then be inaccessible or not function properly.
+- Global Privacy Control. You may set your browser, or install a browser extension, to transmit an opt-out preference signal called Global Privacy Control (“GPC”). We honor GPC. When we receive a GPC signal from your browser, we treat it as a valid request to opt out of the sale or sharing of the personal information associated with that browser, and to opt out of targeted advertising. We do not ask you to confirm the request or to identify yourself, and we do not load advertising or analytics technologies for a browser that sends the signal. Because the signal is tied to the browser sending it, you will need to enable it on each browser and device you use; instructions for doing so are at globalprivacycontrol.org . We publish our support for the signal in machine-readable form at /.well-known/gpc.json .
+- You can opt out of the sale or sharing of your personal information, and of its use for targeted advertising, directly on our Do Not Sell or Share My Personal Information page.
+- “Do Not Track.” Separately from GPC, some browsers offer an older setting called “Do Not Track” (“DNT”). No common industry standard for interpreting DNT signals was ever adopted, and our Site does not respond to them. GPC is the opt-out preference signal we honor, and it is the one to use.
+ Feel free to contact us at any time with any questions or comments about this Privacy Policy using one of the methods provided in the Contact Us section at the end of this Privacy Policy.
+ Text Messages
+ We may send communications via SMS text messages or similar technology (including through an automatic telephone dialing system, where permitted by applicable law), either directly or through our service providers. For example, we may send text messages to confirm, process, or update Senders on the status and delivery of a Shipment; to share delivery opportunities and other Platform alerts with Deliverers; or for customer service, account-related, or other non-marketing purposes. When you provide your phone number through the signup flow on the Curri Platform, you opt in to receive non-marketing text messages, which may come from different phone numbers that may change from time to time without prior notice. Message and data rates may apply. Message frequency varies. Text HELP at any time for help.
+ Depending on your relationship with us and how you use the Curri Platform, we may also send you marketing or promotional messages about our new or existing services that may interest you, including marketing text messages if you have opted in to receive them. Consent to receive marketing messages or calls is not a condition of using the Curri Platform.
+ To stop receiving text messages from a Curri phone number, reply STOP to any message from that number. We may send you one final message confirming your request. Opting out of non-marketing text messages may affect your use of the Curri Platform. You can also opt out of Curri marketing texts by emailing your request and mobile phone number to legal@curri.com .
+ No mobile information will be shared with third parties or affiliates for their own marketing or promotional purposes. We will not sell or share text messaging originator opt-in data and consent with any third party, except with the service providers that help us deliver our text messages.
+ State Consumer Privacy Rights
+ The states listed below have laws that provide their residents with additional rights regarding our use of your personal information. If you are a resident of one of these states, please see the Curri, Inc. State Privacy Notice for important details about your additional rights.
+- California
+- Colorado
+- Connecticut
+- Delaware
+- Indiana
+- Iowa
+- Kentucky
+- Maryland
+- Minnesota
+- Montana
+- Nebraska
+- Nevada
+- New Hampshire
+- New Jersey
+- Oregon
+- Rhode Island
+- Tennessee
+- Texas
+- Utah
+- Virginia
+ Children
+ The Curri Platform is not directed to children who are under the age of 18. Curri does not knowingly collect information from children under the age of 18. If you have reason to believe that a child under the age of 18 has provided information to Curri, please contact us and we will delete that information from our databases.
+ Changes to Our Privacy Policy
+ We may make changes to this Privacy Policy from time to time. If we make any significant changes, we will inform you through the Curri platform homepage or by email. Please read this Privacy Policy periodically to stay informed. As long as you use Curri, you are agreeing to this Privacy Policy and any updates we make to it.
+ Contact Us
+ Feel free to contact us at any time with any questions or comments about this Privacy Policy through one of the methods listed below:
+ Phone: 877-772-8774
+ Email: legal@curri.com 
+ Postal Address: 
+Curri, Inc.
+PO Box 788
+Ventura, California 93002
+Attn: Legal Department
+ You can also opt out of the sale or sharing of your personal information, and of its use for targeted advertising, directly on our Do Not Sell or Share My Personal Information page.
+ Platform
+- Hotshots 
+- Dedicated 
+- Carrier Management 
+- Fleet 
+- API for Shippers 
+- Middle Mile Delivery 
+- Last Mile Delivery 
+ Drivers
+- Gig Drivers 
+- Carrier Owners 
+- Non-CMV Deliverer Agreement 
+- Non-CMV Deliverer Arbitration Agreement 
+- Broker Carrier Agreement 
+- Broker Carrier Arbitration Agreement 
+ Company
+- About Curri 
+- Contact 
+- Careers 
+- Blog 
+- Events 
+- Help Center 
+ Follow
+- Linkedin 
+- YouTube 
+ Download
+- Apple Store 
+- Google Play 
+ Software Product Terms Terms of Service Privacy Policy State Privacy Notice Do Not Sell or Share My Personal Information ©2026 Curri

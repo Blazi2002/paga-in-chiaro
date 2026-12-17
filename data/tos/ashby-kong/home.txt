@@ -1,0 +1,348 @@
+URL: https://www.konghq.com/
+------------------------------------------------------------
+- Kong, The AI Connectivity Company | Kong Inc. 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- KONG IS POST-QUANTUM READY. KONG JOINS SERVICENOW CONTROL TOWER ALLIANCE SAVE THE DATE KONG SUMMIT 2027 NEW MEET AI MANAGEMENT 2.4 
+- [ Why Kong ] ( /company/why-kong ) Why Kong 
+- + Products & Agents Products & Agents _ API & AI CONNECTIVITY TECHNOLOGIES _ The AI Connectivity Platform 
+ [ ] API Management AI Management Event Management Monetization 
+ Migration Services 
+ API Professional Services + Forward Deployed Engineers NEW 
+- RUNTIMES 
+- [ API Gateway ] ( /products/kong-gateway ) API Gateway 
+- [ AI Gateway HOT ] ( /products/kong-ai-gateway ) AI Gateway HOT 
+- [ Event Gateway ] ( /products/event-gateway ) Event Gateway 
+- [ Service Mesh ] ( /products/kong-mesh ) Service Mesh 
+- [ Context Mesh ] ( /products/kong-konnect/features/context-mesh ) Context Mesh 
+- [ Kong Operator ] ( /products/kong-operator ) Kong Operator 
+- [ Webhook Engine ] ( /products/kong-webhook-engine ) Webhook Engine 
+- CORE SERVICES 
+- [ AI Registry NEW ] ( /products/mcp-registry ) AI Registry NEW 
+- [ Catalog ] ( /products/kong-konnect/features/api-service-catalog ) Catalog 
+- [ APIOps & Automation ] ( /products/apiops-automation ) APIOps & Automation 
+- APPS & AI AGENTS 
+- [ Developer Portal ] ( /products/kong-konnect/features/developer-portal ) Developer Portal 
+- [ Usage Billing & Metering ] ( /products/kong-konnect/features/usage-based-metering-and-billing ) Usage Billing & Metering 
+- [ Observability ] ( /products/kong-konnect/features/api-observability ) Observability 
+- [ KAi Agent ] ( /products/kong-konnect/features/kai-ai-agent ) KAi Agent 
+- [ Identity & Access ] ( /products/governance-and-identity ) Identity & Access 
+- [ AI Cost Management ] ( /products/ai-cost-management ) AI Cost Management 
+ DEVELOPER TOOLS 
+ [ Insomnia ] ( https://insomnia.rest/ ) Insomnia [ Plugins ] ( https://developer.konghq.com/plugins/ ) Plugins [ Volcano ] ( https://volcano.dev/ ) Volcano [ Kong MCP ] ( https://developer.konghq.com/konnect-platform/konnect-mcp/ ) Kong MCP [ Documentation ] ( https://docs.konghq.com/ ) Documentation [ Open Source ] ( /community ) Open Source 
+- + Solutions Solutions 
+- 
+- FOR PLATFORM TEAMS 
+- [ Developer Platform ] ( /solutions/building-developer-platform ) Developer Platform 
+- [ Kubernetes and Microservices ] ( /solutions/build-on-kubernetes ) Kubernetes and Microservices 
+- [ Observability ] ( /solutions/observability ) Observability 
+- [ Service Mesh Connectivity ] ( /solutions/service-mesh-connectivity ) Service Mesh Connectivity 
+- [ Kafka Event Streaming ] ( /solutions/kafka-stream-api-management ) Kafka Event Streaming 
+- 
+- FOR EXECUTIVES 
+- [ Open Banking ] ( /solutions/open-banking ) Open Banking 
+- [ Legacy Migration ] ( /solutions/legacy-api-management-migration ) Legacy Migration 
+- [ Platform Cost Reduction ] ( /solutions/api-platform-consolidation ) Platform Cost Reduction 
+- [ Kafka Cost Optimization ] ( /solutions/reduce-kafka-cost ) Kafka Cost Optimization 
+- [ API Monetization ] ( /solutions/api-monetization ) API Monetization 
+- [ AI Monetization ] ( /solutions/ai-monetization ) AI Monetization 
+- 
+- FOR AI TEAMS 
+- [ AI-Native API Management ] ( /solutions/ai-native ) AI-Native API Management 
+- [ Agent Gateway ] ( /agent-gateway ) Agent Gateway 
+- [ Trigger Agents from Events ] ( /solutions/event-driven-ai-agents ) Trigger Agents from Events 
+- [ AI Governance ] ( /solutions/ai-governance ) AI Governance 
+- [ AI Security ] ( /solutions/ai-security ) AI Security 
+- [ Token Cost Management ] ( /solutions/ai-cost-optimization-management ) Token Cost Management 
+- [ Intelligent Model Routing ] ( /solutions/intelligent-model-routing ) Intelligent Model Routing 
+- [ Agentic Infrastructure ] ( /solutions/agentic-ai-workflows ) Agentic Infrastructure 
+- [ MCP Production ] ( /solutions/mcp-production-and-consumption ) MCP Production 
+- [ MCP Traffic Gateway ] ( /solutions/mcp-governance ) MCP Traffic Gateway 
+- 
+- FOR DEVELOPERS 
+- [ Mobile App API Development ] ( /solutions/mobile-application-api-development ) Mobile App API Development 
+- [ GenAI App Development ] ( /solutions/power-openai-applications ) GenAI App Development 
+- [ API Gateway for Istio ] ( /solutions/istio-gateway ) API Gateway for Istio 
+- [ Decentralized Load Balancing ] ( /solutions/decentralized-load-balancing ) Decentralized Load Balancing 
+- 
+- BY INDUSTRY 
+- [ Financial Services ] ( /solutions/financial-services-industry ) Financial Services 
+- [ Healthcare ] ( /solutions/healthcare ) Healthcare 
+- [ Higher Education ] ( /solutions/api-platform-for-education-services ) Higher Education 
+- [ Insurance ] ( /solutions/insurance ) Insurance 
+- [ Manufacturing ] ( /solutions/manufacturing ) Manufacturing 
+- [ Retail ] ( /solutions/retail ) Retail 
+- [ Software & Technology ] ( /solutions/software-and-technology ) Software & Technology 
+- [ Transportation ] ( /solutions/transportation-and-logistics ) Transportation 
+ NEW 
+ Kong for Startups 
+ Apply for $100k credits & 50% off AI Gateway 
+- [ Pricing ] ( /pricing ) Pricing 
+- + Resources Resources 
+- 
+- DOCUMENTATION 
+- [ Kong Konnect ] ( https://developer.konghq.com/konnect/ ) Kong Konnect 
+- [ Kong Gateway ] ( https://developer.konghq.com/gateway/ ) Kong Gateway 
+- [ Kong Mesh ] ( https://developer.konghq.com/mesh/ ) Kong Mesh 
+- [ Kong AI Gateway ] ( https://developer.konghq.com/ai-gateway/ ) Kong AI Gateway 
+- [ Kong Event Gateway ] ( https://developer.konghq.com/event-gateway/ ) Kong Event Gateway 
+- [ Kong Insomnia ] ( https://developer.konghq.com/insomnia/ ) Kong Insomnia 
+- [ Plugin Hub ] ( https://developer.konghq.com/plugins/ ) Plugin Hub 
+- 
+- EXPLORE 
+- [ Blog ] ( /blog ) Blog 
+- [ Customer Stories ] ( /customer-stories ) Customer Stories 
+- [ Learning Center ] ( /blog/learning-center ) Learning Center 
+- [ eBooks ] ( /resources/e-book ) eBooks 
+- [ Reports ] ( /resources/reports ) Reports 
+- [ Demos ] ( /resources/demos ) Demos 
+- [ Videos ] ( /resources/videos ) Videos 
+- 
+- EVENTS 
+- [ Kong Summit ] ( /events/conferences/api-ai-summit ) Kong Summit 
+- [ Webinars ] ( /events/webinars ) Webinars 
+- [ User Calls ] ( /events/user-calls ) User Calls 
+- [ Workshops ] ( /events/workshops ) Workshops 
+- [ Meetups ] ( /events/meetups ) Meetups 
+- [ See All Events ] ( /events ) See All Events 
+- 
+- FOR DEVELOPERS 
+- [ Engineering Blog ] ( /blog/engineering ) Engineering Blog 
+- [ Get Started ] ( https://developer.konghq.com/ ) Get Started 
+- [ Community ] ( /community ) Community 
+- [ Certification ] ( /academy/certification ) Certification 
+- [ Training ] ( https://education.konghq.com ) Training 
+- 
+- COMPANY 
+- [ About Us ] ( /company ) About Us 
+- [ We're Hiring! ] ( /company/careers ) We're Hiring! 
+- [ Press Room ] ( /company/press-room ) Press Room 
+- [ Contact Us ] ( /company/contact-us ) Contact Us 
+- [ Kong Partner Program ] ( /partners ) Kong Partner Program 
+- [ Enterprise Support Portal ] ( https://support.konghq.com/s/ ) Enterprise Support Portal 
+- [ Documentation ] ( https://developer.konghq.com ) Documentation 
+- [ ] ( /search ) 
+- [ Login ] ( https://cloud.konghq.com/login ) Login 
+- [ Book Demo ] ( /contact-sales ) Book Demo 
+- [ Get Started ] ( /products/kong-konnect/register ) Get Started 
+ We're Entering the Age of AI Connectivity 
+ [ Read more ] ( /blog/news/the-age-of-ai-connectivity ) Read more Products & Agents: 
+- 
+- [ Kong AI Gateway ] ( /products/kong-ai-gateway ) Kong AI Gateway 
+- [ Kong API Gateway ] ( /products/kong-gateway ) Kong API Gateway 
+- [ Kong Event Gateway ] ( /products/event-gateway ) Kong Event Gateway 
+- [ Kong Metering & Billing ] ( /products/kong-konnect/features/usage-based-metering-and-billing ) Kong Metering & Billing 
+- [ Kong Insomnia ] ( /products/kong-insomnia ) Kong Insomnia 
+- [ Kong Konnect ] ( /products/kong-konnect ) Kong Konnect 
+- [ Documentation ] ( https://developer.konghq.com ) Documentation 
+- [ Book Demo ] ( /contact-sales ) Book Demo 
+ # AI Connectivity 
+ - for the agentic era
+ - for platform engineering
+ - for multi-modal traffic
+ - for the most daring
+ - for hypervolumes
+ - for the context economy
+ - for those playing to win
+ Secure, manage, speed up, monetize, and cost-control every LLM, MCP, event, and API request.
+ [ Book Demo ] Book Demo Secure and accelerate API and AI traffic. [ Try Konnect free ] ( /products/kong-konnect/register ) Try Konnect free 
+ _ TRUSTED BY THE LARGEST API AND AI COMPANIES _ 
+ ## Cloud Native 
+ ### Moving from an API call economy… 
+ The API call dominated the cloud-native era. We helped you become an API-first company.
+ * API GATEWAY API GATEWAY * PAYLOADS PAYLOADS * API CALLS API CALLS * ENDPOINTS ENDPOINTS * RATE LIMITING RATE LIMITING * DYNAMIC CACHING DYNAMIC CACHING 
+ ## Agentic AI 
+ ### …to a token economy 
+ Now the token is king. We'll help you build, run, and govern agents to win this new landscape.
+ * AI GATEWAY AI GATEWAY * TOKENS TOKENS * AGENTS & MODELS AGENTS & MODELS * TOKEN BUDGETS TOKEN BUDGETS * SEMANTIC CACHING SEMANTIC CACHING * CONTEXT WINDOWS CONTEXT WINDOWS 
+ _ THE CHALLENGE _ ## Fragmentation drives AI failure 
+ Get un-fragmented. Unify your AI cost, security, and risk posture with Kong. 
+ WITHOUT KONG 
+ WITH KONG 
+ ## WITHOUT KONG 
+ ## WITH KONG 
+ ### Ship fast
+ Build, deploy, and run agentic infrastructure in a single developer workspace.
+ ### Ship safe
+ Eliminate critical security and resilience risks across the entire AI data path. 
+ ### Ship profitable
+ Monetize agent context, and do what it takes to win the new context economy.
+ ## Gartner® names Kong a Leader for 7th year. 
+ Once again, furthest right for Completeness of Vision.
+ [ Read the Report ] ( /resources/reports/gartner-magic-quadrant-full-lifecycle-api-management ) Read the Report 
+ _ THE PLATFORM _ ## The AI connectivity platform 
+ Build agents. Orchestrate context. Govern APIs, events, and data access. All in one unified API, AI, and event management platform. 
+ _ 01/ BUILD & SHIP AGENTS _ 
+ ## Agentic AI Management 
+ ** Build fast, safe, cost-effective agents ** 
+ Build and test agents. Connect them with intelligence and enterprise context. 
+ [ Book Demo ] ( /contact-sales ) Book Demo [ Learn More ] ( /products/kong-ai-gateway ) Learn More 
+- * ** Speed: ** Use pre-built policies to connect agents with intelligence and context
+- * ** Cost: ** Optimize context handling and token consumption
+- * ** Risk: ** Standardize your approach to agent resilience and access control
+ _ 02/ MANAGE APIS AS CONTEXT _ 
+ ## API Management 
+ ** Manage the entire API lifecycle ** 
+ Everything from API design and testing to publishing and monetization. All in one platform. 
+ [ Book Demo ] ( /contact-sales ) Book Demo [ Learn More ] ( /products/kong-gateway ) Learn More 
+- * ** Speed ** : Reduce time to API onboarding and drive API reuse
+- * ** Cost ** : Stand up internal API chargeback and drive max cost efficiency
+- * ** Risk ** : Enforce access control and threat protection for every API, everywhere
+ _ 03/ GOVERN REAL-TIME DATA _ 
+ ## Event Management 
+ ** Open up real-time data for real-time agents ** 
+ Standardize how you integrate agents and applications with real-time data streams.
+ [ Book Demo ] ( /contact-sales ) Book Demo [ Learn More ] ( /products/event-gateway ) Learn More 
+- * ** Speed ** : Speed up dev cycles through self-serve access to real-time data
+- * ** Cost ** : Eliminate redundant broker infrastructure, and lower overall infra costs
+- * ** Risk ** : Offload auth, encryption, failover, and more to the Gateway
+ _ 04/ IMPROVE BUSINESS MARGINS _ 
+ ## API + AI Monetization 
+ ** Govern costs & monetize digital assets ** 
+ Optimize token consumption, and monetize consumption of intelligence and context.
+ [ Book Demo ] ( /contact-sales ) Book Demo [ Learn More ] ( /products/kong-konnect/features/usage-based-metering-and-billing ) Learn More 
+- * ** Speed: ** Make and launch pricing changes in minutes — not weeks
+- * ** Cost ** : Set up entitlements, and enforce limits at runtime
+- * ** Risk ** : Don’t let runway AI costs get in the way of continued AI innovation
+ _ 05/ EMPOWER THE AI BUILDERS _ 
+ ## Developer Productivity 
+ ** Design, test, and produce agentic workflows ** 
+ Package high-quality, high-trust digital assets for agent and developer consumption.
+ [ Book Demo ] ( /contact-sales ) Book Demo [ Learn More ] ( /products/kong-insomnia ) Learn More 
+- * ** Speed ** : Speed up agentic development with self-serve API and MCP discovery
+- * ** Cost ** : Publish monetized API and AI products in the self-serve Developer Portal
+- * ** Risk ** : Test for critical quality, security, and resilience risks
+ _ CUSTOMER STORIES _ ## The best startups and enterprises unleashing AI through APIs 
+ Discover how innovative teams like yours are changing the game with their API and AI strategies.
+ > We needed a way to move fast while staying compliant and secure . . . With Kong, we can scale innovation responsibly.
+ Ninos Gabriel
+ Managing Director, United Airlines
+ _ _ 15%
+ faster development
+ > The partnership with Kong has definitely gone beyond technology. We launched an operational resiliency program, and the outcomes from that have become a model for vendor management across other areas of the bank.
+ Easwaran Neelakandan
+ Global Head of Engineering and Infrastructure Platforms, HSBC
+ _ _ 50%
+ faster time-to-market
+ > We can scale without limits. Our infrastructure is faster, more secure, and ready for whatever comes next.
+ Oliver Heinze
+ Product Owner, BMW
+ _ _ 7 week
+ migration timeline
+ > We were striving to decrease our development costs. And we succeeded and became approximately sixty percent less costly. Kong delivered for us the perfect solution.
+ Ben van Leliveld
+ Program Manager IT, DELTA Fiber
+ _ _ 60%
+ reduction in development costs
+ > This project demonstrates how Kong Konnect can be a platform for AI-era innovation, not just API management. By securing and enabling trusted AI traffic at scale, we’ve set a precedent for how organizations can embrace AI responsibly while continuing to innovate quickly.
+ Anderson Parra de Paula
+ Staff Software Engineer, SeatGeek
+ _ _ 2.4 billion
+ requests per month
+ ## Unleash the beast 
+ Move fast from fragmented experiments to a profitable, agentic future.
+ [ Explore the Platform ] ( /products/kong-konnect ) Explore the Platform 
+ _ SECURITY _ 10M
+ API Keys generated
+ _ LATENCY _ 
+ _ PERFORMANCE _ +1T
+ API & AI requests/day
+ _ THROUGHPUT _ 
+ Tokens and Calls per second
+ _ IMPROVE MARGINS _ Reduce operational costs by 57% 
+ _ RELIABILITY _ 99.99%
+ availability SLA
+ _ SHIP FASTER _ +182K
+ community users around the world
+ ## Frequently Asked Questions 
+ Questions teams ask before scaling AI past the demo
+ What is Kong’s AI connectivity platform? + Kong’s AI connectivity platform unifies API, AI, and event management so organizations can connect AI to enterprise systems and context, govern how users and agents access and interact with those resources, and operate AI reliably at scale. It provides a unified platform to secure, manage, observe, and optimize interactions across agents, models, MCP servers, APIs, data, applications, and events.
+ What is an AI Gateway? + An AI gateway provides a centralized control layer for AI traffic, connecting applications and agents to LLMs, AI services, and enterprise data. Kong AI Gateway helps teams secure, govern, route, observe, and optimize AI traffic across models and providers.
+ How does Kong AI Gateway apply API management principles to AI workloads? + Kong brings proven API management principles such as security, traffic management, governance, and observability to AI workloads. Kong AI Gateway is purpose-built for AI traffic, with capabilities for model access and routing, AI-specific security and governance, token usage and cost management, observability, and resilience across models and providers.
+ What is AI governance, and how does Kong support it? + AI governance establishes controls over how AI is accessed and used across an organization. Kong helps organizations govern interactions across users, agents, models, MCP servers, tools, APIs, data, and applications by establishing who or what is acting, controlling what they can access, and enforcing consistent security, usage, token, and resilience policies at runtime.
+ How does Kong help teams secure AI and API traffic? + Kong helps unify security and risk policy enforcement across API, AI, and real-time event traffic through access controls, API threat protection, and standardized agent resilience policies. 
+ How does Kong help organizations deploy and operate AI agents? + Kong provides the infrastructure organizations need to connect, govern, and operate AI agents in the enterprise, regardless of the frameworks or models used to build them. Kong enables agents to discover and access approved models, APIs, tools, data, and events, while applying identity, access, security, traffic management, observability, and cost controls to agent interactions at runtime.
+ Can AI agents access real-time enterprise data through Kong? + Yes. Kong Event Gateway standardizes how agents and applications connect to real-time data streams. It provides self-service access to that data while handling authentication, encryption, and failover at the gateway.
+ How can Kong help control and optimize AI costs? + Kong helps organizations understand, attribute, control, and optimize AI spend. Teams can track costs across models and providers, attribute spend to users, teams, applications, agents, projects, or customers, and establish budgets and usage controls. Kong also helps reduce costs through capabilities such as semantic and prompt caching, prompt compression, intelligent model routing, and reasoning controls, while measuring savings and identifying additional optimization opportunities.
+ How does Kong support MCP and AI agent connectivity? + Kong helps teams securely discover, connect, and govern connectivity to MCP servers and AI agents. Teams can apply consistent policies to MCP traffic, control access to tools and context, and manage MCP alongside their existing APIs and AI infrastructure.
+ Can I monetize APIs and AI services with Kong? + Yes. Kong supports monetizing consumption of APIs, intelligence, and context through usage-based metering and billing. Teams can launch pricing changes in minutes, configure entitlements, and enforce consumption limits at runtime.
+ How does Kong support developer productivity? + Kong supports API design and testing, agentic workflow development, and self-service API and MCP discovery. Teams can publish monetized API and AI products in the Developer Portal and test digital assets for quality, security, and resilience risks.
+ How can I evaluate Kong’s AI connectivity platform? + You can try Kong Konnect free or book a demo to explore the platform with Kong’s team. Product documentation is also available to help technical evaluators review the platform’s capabilities.
+ ## No AI without APIs. 
+ [ Book Demo ] ( /contact-sales ) Book Demo 
+ Stay connected 
+ ## step-0 
+ Your email 
+ [ Subscribe ] Subscribe 
+- 
+- Company 
+- [ About Kong ] ( /company ) About Kong 
+- [ Customers ] ( /customer-stories ) Customers 
+- [ Careers ] ( /company/careers ) Careers 
+- [ Press ] ( /company/press-room ) Press 
+- [ Events ] ( /events ) Events 
+- [ Contact ] ( /company/contact-us ) Contact 
+- [ Pricing ] ( /pricing ) Pricing 
+- + _ Legal _ 
+- * [ Terms ]( /legal/terms-of-use ) 
+- * [ Privacy ]( /legal/privacy-policy ) 
+- * [ Trust and Compliance ]( https://trust.konghq.com/ ) 
+- [ Privacy Choices ] 
+- 
+- Platform 
+- [ Kong AI Gateway ] ( /products/kong-ai-gateway ) Kong AI Gateway 
+- [ Kong Konnect ] ( /products/kong-konnect ) Kong Konnect 
+- [ Kong Gateway ] ( /products/kong-gateway ) Kong Gateway 
+- [ Kong Event Gateway ] ( /products/event-gateway ) Kong Event Gateway 
+- [ Kong Insomnia ] ( /products/kong-insomnia ) Kong Insomnia 
+- [ Documentation ] ( https://developer.konghq.com ) Documentation 
+- [ Book Demo ] ( /contact-sales ) Book Demo 
+- 
+- Compare 
+- [ AI Gateway Alternatives ] ( /performance-comparison/ai-gateway-alternatives ) AI Gateway Alternatives 
+- [ Kong vs Apigee ] ( /performance-comparison/kong-vs-apigee ) Kong vs Apigee 
+- [ Kong vs AWS ] ( /performance-comparison/kong-vsaws ) Kong vs AWS 
+- [ Kong vs IBM ] ( /performance-comparison/ibm-api-connect-vs-kong ) Kong vs IBM 
+- [ Kong vs Mulesoft ] ( /performance-comparison/kong-vs-mulesoft ) Kong vs Mulesoft 
+- [ Kong vs Postman ] ( /performance-comparison/kong-vs-postman ) Kong vs Postman 
+- [ Kong vs LiteLLM ] ( /performance-comparison/kong-vs-litellm ) Kong vs LiteLLM 
+- 
+- Explore More 
+- [ Kong for Startups ] ( /solutions/startup-program ) Kong for Startups 
+- [ Open Banking API Solutions ] ( /solutions/open-banking ) Open Banking API Solutions 
+- [ API Governance Solutions ] ( /solutions/api-governance ) API Governance Solutions 
+- [ Istio API Gateway Integration ] ( /solutions/istio-gateway ) Istio API Gateway Integration 
+- [ Kubernetes API Management ] ( /solutions/build-on-kubernetes ) Kubernetes API Management 
+- [ API Gateway: Build vs Buy ] ( /campaign/secure-api-scalability ) API Gateway: Build vs Buy 
+- 
+- Open Source 
+- [ Kong Gateway ] ( https://developer.konghq.com/gateway/install/ ) Kong Gateway 
+- [ Kuma ] ( https://kuma.io/ ) Kuma 
+- [ Insomnia ] ( https://insomnia.rest/ ) Insomnia 
+- [ Kong Community ] ( /community ) Kong Community 
+ Kong enables the connectivity layer for the agentic era – securely connecting, governing, and monetizing APIs and AI tokens across any model or cloud.
+- 
+- 
+- 
+- 
+- 
+ + English 
+- English 
+- Japanese 
+- French coming soon 
+- Spanish coming soon 
+- German coming soon 
+ [ Everything is 200 OK ](https://status.konghq.com/) 
+ © Kong Inc. 2026
+ Interaction mode human 
+ agent

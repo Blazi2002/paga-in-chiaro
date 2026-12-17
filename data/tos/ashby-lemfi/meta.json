@@ -1,0 +1,31 @@
+{
+ "nome": "lemfi",
+ "ats": "ashby",
+ "slug": "lemfi",
+ "sito": "lemfi.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.lemfi.com/en-gb/legal",
+  "https://www.lemfi.com/en-gb/legal/terms",
+  "https://www.lemfi.com/en-gb/legal/complaints-policy",
+  "https://www.lemfi.com/en-gb/legal/mobile-privacy"
+ ],
+ "carriere": "https://www.lemfi.com/en-gb/careers",
+ "ats_pagina": "https://jobs.ashbyhq.com/lemfi",
+ "annunci": [
+  {
+   "titolo": "Senior Growth Manager - Italy to Nigeria",
+   "url": "https://jobs.ashbyhq.com/lemfi/797d67d8-43f6-49d2-9064-af221527d458",
+   "citta": null,
+   "area": "Finanza e amministrazione",
+   "cifra": "55000-62000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 29,
+ "conRal": 1,
+ "bloccata": null
+}

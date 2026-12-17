@@ -1,0 +1,173 @@
+URL: https://wspitaly.teamtailor.com/
+Link esterni: beruf.wsp.com, vacatures.wsp.com, ch-karriere.wsp.com
+------------------------------------------------------------
+- 
+ Benvenuti nel nostro sito delle carriere - WSP Italy
+- 
+- 
+- 
+ Skip to main content 
+ This website uses cookies to ensure you get the best experience.
+ WSP Italy and our selected partners use cookies and similar technologies (together “cookies”) that are necessary to present this website, and to ensure you get the best experience of it.
+ If you consent to it, we will also use cookies for analytics purposes.
+ See our Cookie Policy to read more about the cookies we set.
+ You can withdraw and manage your consent at any time, by clicking “Manage cookies” at the bottom of each website page.
+ common--cookies--alert#acceptAll">Accept all cookies 
+ common--cookies--alert#disableAll">Decline all non-necessary cookies 
+ common--cookies--alert#openPreferences">Cookie preferences 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Select which cookies you accept
+ On this site, we always set cookies that are strictly necessary, meaning they are necessary for the site to function properly.
+ If you consent to it, we will also set other types of cookies. You can provide or withdraw your consent to the different types of cookies using the toggles below. You can change or withdraw your consent at any time, by clicking the link “Manage Cookies”, that is always available at the bottom of the site.
+ To learn more about what the different types of cookies do, how your data is used when they are set etc, see our Cookie Policy .
+ Strictly necessary 
+ These cookies are necessary to make the site work properly, and are always set when you visit the site.
+ Vendors 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Analytics 
+ These cookies collect information to help us understand how the site is being used.
+ Vendors 
+ Teamtailor 
+ common--cookies--preferences#handleAccept">Accept these cookies 
+ common--cookies--preferences#handleDecline">Decline all non-necessary cookies 
+ common--header--menu#toggle"
+ data-common--header--menu-target="button"
+ >
+ Career menu 
+- 
+ Start 
+- 
+ Locations 
+- 
+ People 
+- 
+ Jobs 
+- 
+ Team stories 
+ Employee
+ Log in as employee 
+ WSP Central Europe
+ WSP Central Europe 
+ WSP Germany 
+ WSP Polska 
+ WSP Nederland 
+ WSP Italy 
+ WSP Switzerland 
+ All group companies 
+ Candidate
+ Log in to Connect 
+ common--dropdown#toggle">
+ Share page 
+ common--share#handleClick" data-provider="Facebook">
+ Facebook 
+ common--share#handleClick" data-provider="Twitter">
+ X 
+ common--share#handleClick" data-provider="LinkedIn">
+ LinkedIn 
+- 
+- 
+- = 1280px)">
+ Benvenuti nel nostro sito delle carriere
+ Connect 
+ blocks--cover--scroll#handleScrollToJobs" data-turbo="false">
+ Job openings 
+ blocks--cover--scroll#handleScrollDown" aria-label="Scroll to content">
+ Scroll to content
+ Una carriera unica
+ WSP Italia opera da oltre 20 anni nel settore dell’ingegneria, con un team di oltre 380 professionisti distribuiti su 7 sedi: Torino, Roma, Milano, Padova, Pisa, Priolo Gargallo e Rende.
+ L’attività della società si sviluppa attraverso interventi mirati o soluzioni “chiavi in mano” e comprende:
+- servizi di consulenza e progettazione nell’ambito dell’ingegneria ambientale e geotecnica
+- opere e impianti per la bonifica e la protezione ambientale
+- indagini geognostiche ed esplorazioni del sottosuolo con mezzi specializzati
+- trattamento delle acque reflue
+- interventi di demolizione
+- studi di impatto ambientale e sociale
+ Grazie a una crescita costante, WSP Italia è oggi una delle principali realtà del settore a livello nazionale, con un portafoglio clienti che include i maggiori operatori nei settori: oil & gas, industria manifatturiera, trasporti e infrastrutture, energia, gestione dei rifiuti, edilizia e riqualificazione territoriale.
+ POSTO DI LAVORO E CULTURA
+ Siamo un team di ingegneri, progettisti, manager, tecnici, esperti ambientali e altri specialisti che formano una potente rete di ingegneria - e questa è la nostra forza
+ blocks--jobs#includeMapMoveInSubmit:capture blocks--jobs--filters:mapAreaCleared->blocks--jobs#cancelMapCoordinatesChange" data-blocks--jobs-show-map-value="false" data-blocks--jobs-split-view-value="false" data-blocks--jobs-language-code-value="en" data-blocks--jobs-first-block-value="false" data-blocks--jobs-overflow-auto-class="@lg:overflow-auto" data-blocks--jobs-overflow-hidden-class="@lg:overflow-hidden" data-blocks--jobs-sibling-element-padding-class="@lg:[&.bg-block-preset-primary:not(.keep-block-padding)]:pt-80!" data-blocks--jobs-disabled-map-view-toggle-class="cursor-not-allowed" id="jobs">
+ Offerte di lavoro attuali
+- 
+ Civil & Hydraulic Engineer
+ Remediation Energy 
+ · 
+ Multiple locations 
+ · 
+ Hybrid
+- 
+ Electrical Engineer
+ Engineering Services 
+ · 
+ Multiple locations 
+ · 
+ Hybrid
+- 
+ Health & Safety Worksite Specialist – FULL TIME | Varese
+ Engineering Services 
+ · 
+ Varese 
+ All jobs 
+ Select location
+ Torino
+ Ankara
+ Budapest
+ Milano
+ Padova
+ Pisa
+ Priolo Gargallo
+ Ravenna
+ Rende
+ Roma
+ Varese
+ About WSP Italy
+ Hai l’opportunità di unirti ad una delle società di progettazione internazionale più importanti e riconosciute a livello internazionale, lavorando su progetti che possono orientare il futuro.
+ WSP Italia opera da oltre 20 anni nel settore dell’ingegneria, con un team di oltre 380 professionisti distribuiti su 7 sedi: Torino, Roma, Milano, Padova, Pisa, Priolo Gargallo e Rende.
+ L’attività della società si sviluppa attraverso interventi mirati o soluzioni “chiavi in mano” e comprende:
+- servizi di consulenza e progettazione nell’ambito dell’ingegneria ambientale e geotecnica
+- opere e impianti per la bonifica e la protezione ambientale
+- indagini geognostiche ed esplorazioni del sottosuolo con mezzi specializzati
+- trattamento delle acque reflue
+- interventi di demolizione
+- studi di impatto ambientale e sociale
+ Grazie a una crescita costante, WSP Italia è oggi una delle principali realtà del settore a livello nazionale, con un portafoglio clienti che include i maggiori operatori nei settori: oil & gas, industria manifatturiera, trasporti e infrastrutture, energia, gestione dei rifiuti, edilizia e riqualificazione territoriale.
+ Career site
+- 
+ Start 
+- 
+ Locations 
+- 
+ People 
+- 
+ Jobs 
+- 
+ Team stories 
+- 
+ Data & privacy 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Manage cookies" class="company-link font-company-body text-unset py-4">Manage cookies 
+ Locations
+- 
+ Milano 
+ WSP Central Europe
+- 
+ WSP Central Europe 
+- 
+ WSP Germany 
+- 
+ WSP Polska 
+- 
+ WSP Nederland 
+- 
+ WSP Italy 
+- 
+ WSP Switzerland 
+- 
+ All group companies 
+ LinkedIn 
+ Employee login 
+ · 
+ SSO 
+ Candidate Connect login 
+ Career site 
+ by Teamtailor

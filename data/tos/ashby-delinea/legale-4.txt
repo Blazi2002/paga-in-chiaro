@@ -1,0 +1,439 @@
+URL: https://delinea.com/blog/balancing-legal-and-business-risk-suzanne-tom
+------------------------------------------------------------
+Balancing legal and business risk: Q&A with Suzanne Tom 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Skip to content 
+ Blog 
+ Contact 
+ Get Started
+- 
+ Solutions
+ Challenges
+ Industries we serve
+ Capabilities
+ Identities
+ Services we provide
+ Accelerate AI Securely
+ Enable secure AI adoption with visibility, governance, and control across identities, agents, and access
+ Defend Against AI Attacks
+ Protect your organization from AI-driven threats by securing identities, controlling access, and reducing attack paths.
+ Cyber Insurance
+ Improve your cyber insurance readiness with stronger identity security, governance, and privileged access controls.
+ Ransomware
+ Defend against ransomware by securing privileged identities, limiting access, and reducing attack paths.
+ Vendor Consolidation
+ Reduce complexity, strengthen security and improve IT ROI through platform consolidation.
+ Secure Remote Workforce
+ Secure access for employees, contractors, and third parties from anywhere.
+ Reduce Identity Risk
+ Gain visibility, control, and continuous authorization across every identity.
+ Operational Technology
+ Secure privileged access across operational technology (OT) environments
+ Financial Services
+ Reduce identity risk and strengthen governance across financial institutions.
+ Healthcare
+ Secure access to critical systems, patient data, and clinical environments.
+ Federal & Public
+ Support secure access, compliance, and operational resilience across public sector enterprises.
+ Energies & Critical Infrastructure
+ Protect critical systems and privileged access across essential infrastructure.
+ Education
+ Protect your educational institution from ransomware and data misuse. 
+ Visibility
+ Discover every human, machine, and AI identity across your environment.
+ Posture
+ Identify excessive privileges, policy gaps, and emerging identity risks.
+ Control
+ Apply authorization and access policies to every identity, session, and action.
+ Human Identities
+ Secure workforce, privileged, and third-party identities.
+ Machine Identities
+ Protect secrets, credentials, certificates, and non-human identities.
+ Agentic Identities
+ Govern and control access for AI agents and autonomous systems.
+ Cloud Status
+ Check availability and service health across Delinea cloud services.
+ Customer Support
+ Get product support, technical guidance, and help from Delinea experts.
+ Identity Security Maturity Model
+ Assess your identity security maturity and identify priorities for improvement.
+ Professional Services
+ Accelerate deployment, adoption, and value with expert implementation and advisory services.
+ Trust Center
+ Access Delinea security, privacy, compliance, and assurance information.
+ User Training
+ Build product knowledge and skills with Delinea training and learning resources.
+ 2026 Gartner Magic Quadrant for Privileged Access Management 
+ View the Report
+- 
+ Platform
+ Platform Overview
+ Explore The Products
+ Platform Ecosystem
+ Delinea Fastpath
+ Compare Delinea
+ The Delinea Platform
+ A unified identity security platform that protects human, machine and AI identities across your enterprise.
+ Delinea Iris AI
+ AI-powered intelligence that delivers real-time insights, automation and continuous authorization.
+ Secret Server
+ Secure privileged credentials with enterprise password vaulting and session management.
+ Continuous Identity Discovery
+ Continuously discover and inventory every identity across your enterprise.
+ Credential Manager
+ Manage, rotate and protect privileged credentials across hybrid and cloud environments.
+ Fastpath Access Governance
+ Automate access governance, segregation of duties and compliance reporting.
+ Privilege Control for Servers
+ Enforce least privilege and application control across Windows and Linux servers.
+ Privileged Remote Access
+ Provide secure remote access for employees and third parties without exposing privileged credentials
+ Full Product Listing
+ Browse the complete Delinea product portfolio and find the right solution for your enterprise.
+ Integration Marketplace
+ Connect Delinea with your existing security, identity and IT ecosystem through a growing library of certified integrations.
+ Why Delinea Fastpath
+ Discover how Delinea Fastpath helps enterprises govern access, reduce risk and strengthen compliance across critical business applications.
+ Delinea Fastpath Access Control
+ Identify Segregation of Duties conflicts and sensitive access risk within and across business applications.
+ Delinea Fastpath Access Review
+ Automate user access reviews and generate clear, consistent audit evidence with less manual effort.
+ Delinea Fastpath Change Tracking
+ Monitor critical permission, configuration and data changes across business applications.
+ Delinea Fastpath Access Provisioning
+ Automate compliant access requests, approvals, provisioning and deprovisioning.
+ Delinea vs CyberArk
+ Compare Delinea and CyberArk to see how the platforms differ in identity security, deployment and ease of use.
+ Delinea vs BeyondTrust
+ Explore the key differences between Delinea and BeyondTrust across privileged access and identity security.
+ Delinea vs Microsoft
+ See how Delinea extends beyond native Microsoft capabilities to deliver comprehensive identity security.
+ Delinea vs One Identity
+ See how Delinea authorizes every action at runtime, keeps credentials off users and AI agents and supports your identity provider.
+ Delinea vs Saviynt
+ Explore how Delinea and Saviynt compare across identity security, governance and privileged access.
+ All Comparisons
+ See a complete listing of available Delinea comparisons.
+ Delinea Platform powered by Iris AI
+ Seamlessly build and apply context across all identities with intelligent authorization. 
+ Try an interactive demo
+- 
+ Resources
+ Learning Resources
+ Product Resources
+ Customer Stories
+ Analyst Reports
+ Get Started
+ All Resources
+ Browse Delinea’s complete library of educational content and resources.
+ Blogs
+ Stay up to date with the latest identity security insights and industry trends.
+ Videos
+ Watch product demonstrations, customer stories and educational content.
+ Webinars
+ Join expert-led webinars covering identity security and best practices.
+ Events
+ Discover upcoming conferences, webinars and Delinea events.
+ Ebooks
+ Download in-depth guides, research and educational resources.
+ Glossary
+ Understand key identity security, cybersecurity, and privileged access terms with Delinea’s comprehensive glossary.
+ Podcast
+ Enjoy freshly brewed hot takes with our Grounds for Access podcast.
+ Product Documentation
+ Access technical guides, product documentation, and implementation resources.
+ Solution Briefs
+ Learn how Delinea solutions address specific business and security challenges.
+ Trust Center
+ Review security, compliance, privacy, and trust-related information.
+ Case Studies
+ See how organizations strengthen identity security with Delinea.
+ Customer Reviews
+ Read customer experiences and independent reviews of Delinea.
+ All Analyst Reports
+ Browse all available research and analysis from leading firms.
+ Start Demo
+ Explore Delinea solutions through a self-guided interactive experience.
+ Live Demo
+ See Delinea in action with a personalized demonstration from our team.
+ Free Trial
+ Evaluate Delinea solutions in your own environment with a free trial.
+ The High Stakes of Securing AI
+ View the Guide
+- 
+ Customers
+ Customer Experience
+ Customer Resources
+ Customer Success
+ Maximize the value of your Delinea investment with expert guidance and ongoing success planning.
+ Professional Services
+ Accelerate deployment and optimize your identity security strategy with Delinea experts.
+ User Training
+ Build product knowledge and develop expertise through Delinea training and certification programs.
+ Cloud Status
+ View the real-time status and availability of Delinea cloud services.
+ Customer Community
+ Connect with peers, share knowledge and discover best practices from the Delinea community.
+ Integrations Marketplace
+ Explore integrations that extend and enhance the Delinea Platform across your technology ecosystem.
+ Product Documentation
+ Access technical documentation, product guides, APIs and implementation resources.
+ Technical Support
+ Get expert assistance, troubleshoot issues and manage support requests.
+ Trust Center
+ Review Delinea’s security, compliance, privacy and trust information.
+ What we like most about Delinea's product is its intuitive, user-friendly interface that simplifies complex privileged access management tasks.
+ Senior IAM Manager - Services (non-Government) 
+- 
+ Partners
+ Partner Program
+ Technology partners
+ Partner resources
+ Partner Advantage Program
+ Learn about the benefits, training, and support available to partners.
+ Technology Ecosystem Partners
+ Integrated solutions for identity, cloud, and enterprise security.
+ Integration Marketplace
+ Explore Delinea’s full ecosystem of technology integrations.
+ Partner Portal
+ Access partner tools, resources, and enablement materials.
+ Training & Certifications
+ Build expertise and validate your knowledge across Delinea solutions.
+ Delinea Partner Program
+- 
+ Company
+ About Delinea
+ News & Media
+ Careers
+ About Delinea
+ Learn about Delinea’s mission, vision, and approach to identity security.
+ The Delinea Difference
+ Discover what sets Delinea apart in securing human, machine, and AI identities.
+ Leadership Team
+ Meet the leaders driving Delinea’s strategy and innovation.
+ Contact Us
+ Connect with our teams around the world.
+ Company News
+ Stay up to date with the latest Delinea announcements and business updates
+ Press Room
+ Access media resources, press releases, and company information.
+ Life at Delinea
+ Discover our culture, values, and what it’s like to work at Delinea.
+ Join the Team
+ Help shape the future of identity security with Delinea.
+ Learn the Delinea Difference
+ Delinea Blog > Balancing legal and business risk: Q&A with Suzanne Tom, Delinea’s Chief Legal Officer 
+ Balancing legal and business risk: Q&A with Suzanne Tom, Delinea’s Chief Legal Officer 
+ Published December 2023
+ Read time
+ 6
+ minutes
+ Written by
+ Delinea Team 
+ Share This Article
+ What you will learn
+ The legal team plays a key role in cybersecurity. Delinea’s GC, Suzanne Tom, discusses her approach to meeting legal and regulatory requirements.
+ The legal team plays a key role in cybersecurity compliance, risk management, and governance. In the latest interview with Delinea’s leadership team, we sat down with Delinea’s General Counsel, Suzanne Tom , to discuss her approach to meeting legal and regulatory requirements. She shares her perspective on balancing legal, security, and business priorities, and the importance of collaboration across functions to measure and mitigate risk.
+ Q: How did your career journey bring you to Delinea? 
+ I have a background as a public company General Counsel, which is very relevant to a company of our size and growth – a company that's trying to move forward pretty quickly but also thoughtful about navigating applicable law and regulation, risk management, and operational discipline.
+ I became enamored with the cybersecurity space based on my having worked with and advised technology companies my whole career. Unsurprisingly, cyber risk is one of the top concerns in the world of enterprise risk management, including in the boardroom. In my role, it’s important to always be mindful of threat actors, and cyber issues and, importantly, collaborate with leadership to manage cyber risk. In partnering to protect our company and stakeholders on the cyber front, I’ve been fortunate to work with and learn from amazingly intelligent and savvy cybersecurity professionals, whether in product security, information security, or technology compliance.
+ Coming to Delinea, a company that does this for a living, makes me feel I’m part of the fight, helping companies stay one step ahead. The solutions Delinea brings to customers are not only purpose-built to help arm customers in protecting their important assets and data, but also stand out with their ease of adoption and use. That’s a game changer when you consider the best way to protect your company assets and data is to make it easier for all your teams to use and embrace your cybersecurity tools. It’s also been very fulfilling being part of the Delinea team where the caliber of cyber expertise is truly world-class. Culturally, it’s one of the most close-knit and values-oriented companies I’ve had the pleasure to be a part of.
+ Q: What are you and your legal team responsible for? 
+ Our team is small but mighty. When you have a small legal team, everyone kind of wears a few different hats. But we also hire strategically to support our key business needs. For example, our commercial team is focused on and prioritize supporting customer transactions in close partnership with the go-to-market team.
+ We have a subject matter expert leading all areas of privacy and data protection which we take quite seriously as a SaaS company. We want to make sure we’re proactive and thoughtful in how we respond to changing regulations. Our corporate attorneys oversee our governance and corporate programs and partners closely with our corporate teams.
+ Q: With so much going on, how do you determine priorities? 
+ The role of the General Counsel isn’t one size fits all. Different companies implicate different areas of legal considerations, regulations, compliance, and enterprise risk. So, the way I built the team here at Delinea is very much dependent on business needs and risk considerations. Maintaining close relationships and transparent conversations with the executive team are key to prioritizing.
+ Legal advice, as you can imagine, has to do with the law, but it also has to do with risk management because there's a lot of judgment involved. My team places a premium on partnering and listening to our internal clients throughout the organization and having conversations to shape better advice for their business colleagues. As a company, Delinea has a customer-first mindset, which we naturally align with when partnering with our teams.
+ Q: How do you partner with the security team to understand and manage risk? 
+ If you don’t really understand the risk, then you don’t know how to move forward, or you might offer a solution that is not helpful. I meet at least once a week with our CISO to talk about these issues. He sees them from a security perspective and I weigh in from a regulatory perspective. When we're having open conversations and collaborating closely, we become more attuned to the kind of risks we face, so we can shape it to be much more manageable.
+ I think that cross-functional collaboration is super important. The legal function is very much cross-functional with every other function in the company because to give the best legal advice, you must have your finger on the pulse of the organization. If I just sat in my office and thought, “Oh my God, the sky is falling,” we’d not get anywhere, but when I collaborate closely with my colleagues, I get the context that's important to size the risk. I understand and can prioritize what's important to us.
+ Q: Why is this type of collaboration so important for meeting compliance requirements? 
+ I think it's important to always be thoughtful of how to best navigate within the law and regulations, but compliance also means you take reasonable steps and focus on continuous improvement. By collaborating closely across the company, you can tailor continuous improvement and ensure you have a reasonable fit between compliance steps and the risks you’re trying to address Even if you try to lock everything down, I don't think you can be 100% perfect, because the threat landscape and the legal landscape are constantly changing.
+ For example, by working closely with the CISO and the security team we can demonstrate that we’re taking reasonable steps that are taking into consideration their expert view of the threat landscape.
+ Q: What emerging legal issues are top of mind for you right now? 
+ At the very top or very close to the top would be data protection and security. GDPR was a significant piece of regulation but that only applies to one part of the world. Many other countries and states are still evolving their own laws and they are all different. These regulations have a way to reach across borders and so the risk becomes fairly significant.
+ The other emerging area we’re closely managing is Artificial Intelligence (AI). We’re continuing to educate ourselves on the opportunities and the risks from a legal and a security perspective. This is so we can leverage AI in a smart way. AI is an area that’s constantly changing, and so many people are interested in leveraging AI for different reasons. The more viewpoints we learn, the more relevant guidelines we can put in place.
+ Q: How do you measure success? 
+ The practice of law is both art and science, so not all of it is measurable. But, at the end of the day, attorneys are service providers, so one measure has to be client satisfaction—not necessarily whether the client got what they wanted, but whether they felt that the attorney was engaged, thinking and listening to the issues, and providing good advice as well as collaborating on solutions. I think it’s super important that attorneys be responsive.
+ Efficiency is also important for me. The legal profession started with lots of paper and a very manual approach. I’m a big proponent of automation and learning from our findings for more forward-thinking practices, policies, and templates, as well as leveraging technology.
+ And, of course, we measure the impact we have on risk reduction in terms of compliance issues, disputes and litigation, investigations, and other legal issues that come up. If we effectively support and provide sound advice to our colleagues and put policies and training in place, we should see that noise level come down.
+ Q: What advice do you have for someone who may be interested in a role like yours someday? 
+ I think the biggest thing is to think about issues broadly, in business terms, not just legal terms. It drives how we grow the function and where we put our time and resources. You must always be learning new legal areas and expanding your knowledge of the business so you can give good advice.
+ If you understand the business, you can provide much more tailored and useful legal advice. Typically, there isn’t just one answer to a problem. As a legal advisor you can offer options and explain what the related risks are for different approaches. Then the business can be informed and make the best decision to meet their goals.
+ Related Topics
+- 
+ Company 
+- 
+ Q&A 
+ Related Posts
+ CISO Q&A with Delinea’s Stan Black
+ What to expect when working with Delinea Professional Services
+ 2026 Verizon DBIR: Why cybersecurity fundamentals still matter
+- 
+ Blog
+- 
+ Login
+- 
+ Contact Us
+ On LinkedIn 
+ On X (Twitter) 
+ On Facebook 
+ On YouTube 
+ On Podcast 
+- 
+- 
+ About Delinea
+- 
+ The Delinea Difference
+- 
+ Delinea News
+- 
+ Press Room
+- 
+ Join the Team
+- 
+ Trust Center
+- 
+ Legal
+- 
+ Platform
+- 
+ The Delinea Platform 
+- 
+ Delinea Iris AI 
+- 
+ Discovery & Inventory 
+- 
+ Identity Posture & Threat Analysis 
+- 
+ Protected Credentials & Vaulting 
+- 
+ Privileged Secure Access 
+- 
+ Just in Time & Zero Standing Privilege 
+- 
+ Segregation of Duties & GRC 
+ Partners
+- 
+ Delinea Partner Program 
+- 
+ Partner Portal 
+- 
+ Integration Partners 
+- 
+ Technology Partners 
+- 
+ Products
+- 
+ Account Lifecycle Manager 
+- 
+ Connection Manager 
+- 
+ Delinea Platform 
+- 
+ Fastpath Access Control 
+- 
+ Fastpath Access Provisioning 
+- 
+ Fastpath Access Review 
+- 
+ Fastpath Change Tracking 
+- 
+ Identity Threat Protection 
+- 
+ Privilege Control for Cloud Entitlements 
+- 
+ Privilege Control for Servers 
+- 
+ Privilege Manager 
+- 
+ Privileged Remote Access 
+- 
+ Secret Server 
+- 
+ Server PAM 
+- 
+ Solutions
+- 
+ IT Admin 
+- 
+ Workforce 
+- 
+ Machine 
+- 
+ AI 
+- 
+ Developer 
+- 
+ Identity Security Maturity Model 
+- 
+ Secure AI 
+- 
+ Audit and Compliance 
+- 
+ Cyber Insurance 
+- 
+ Secure Remote Workforce 
+- 
+ Zero Trust 
+- 
+ Customers
+- 
+ Customer Success 
+- 
+ Professional Services 
+- 
+ User Training 
+- 
+ Cloud Status 
+- 
+ Customer Community 
+- 
+ Product Documentation 
+- 
+ Technical Support 
+- 
+ Trust Center 
+ Resources
+- 
+ Analyst Reports 
+- 
+ Case Studies 
+- 
+ Datasheets 
+- 
+ Demos 
+- 
+ eBooks 
+- 
+ Free Tools 
+- 
+ Infographics 
+- 
+ Solutions Briefs 
+- 
+ Trials 
+- 
+ Videos 
+- 
+ Webinars 
+- 
+ White Papers 
+ © 2026 Copyright Delinea 
+ Privacy Policy 
+ Terms of Use 
+ MSLA 
+ Sitemap 
+ Your Privacy Choices 
+- 
+-

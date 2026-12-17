@@ -1,0 +1,33 @@
+{
+ "nome": "harvey",
+ "ats": "ashby",
+ "slug": "harvey",
+ "sito": "www.harvey.ai",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.harvey.ai/platform",
+  "https://www.harvey.ai/platform/agents",
+  "https://www.harvey.ai/platform/vault",
+  "https://www.harvey.ai/platform/knowledge",
+  "https://www.harvey.ai/platform/spaces",
+  "https://www.harvey.ai/platform/legal-work-orchestration"
+ ],
+ "carriere": "https://www.harvey.ai/careers",
+ "ats_pagina": "https://jobs.ashbyhq.com/harvey",
+ "annunci": [
+  {
+   "titolo": "Account Executive, Mid Market",
+   "url": "https://jobs.ashbyhq.com/harvey/77d6a3d7-8704-4cd6-8d00-cdb269575c34",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "96600-150000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 318,
+ "conRal": 1,
+ "bloccata": null
+}

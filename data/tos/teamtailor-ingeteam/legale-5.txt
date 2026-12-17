@@ -1,0 +1,265 @@
+URL: https://www.ingeteam.com/en/privacy-policy
+------------------------------------------------------------
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Privacy policy | Ingeteam 
+ Navegación principal 
+- 
+ Businesses 
+- 
+ Energy Generation 
+- 
+ Grids 
+- 
+ Efficient consumption 
+- 
+ Products 
+- 
+ Automation, Protection & Control 
+- 
+ Pumps 
+- 
+ Electric Vehicle Chargers 
+- 
+ Power Converters, Inverters & Rectifiers 
+- 
+ FACTS - Flexible AC Transmission System 
+- 
+ Generators 
+- 
+ Motors 
+- 
+ OPS Onshore Power Supply 
+- 
+ SCADA 
+- 
+ Condition Monitoring Systems 
+- 
+ Services 
+- 
+ Careers 
+- 
+ Join Ingeteam 
+ Link i18n
+ https://ingeteam.teamtailor.com/en 
+- 
+ We want you on our team: 
+- 
+ News & Events 
+- 
+ News 
+- 
+ Events 
+- 
+ About Ingeteam 
+- 
+ Who we are 
+- 
+ Our Team 
+- 
+ Technology and Innovation 
+- 
+ Health & Safety 
+- 
+ Sustainability 
+- 
+ Ethics & Compliance 
+- 
+ Contact us 
+ Businesses 
+ Enlace
+ Find out more 
+ Imagen
+ Image
+ Menú Vinculado
+ menu-businesses
+ Careers 
+ Titulo
+ Join our team
+ Enlace
+ Find out more 
+ Mensaje
+ Discover exciting career opportunities and contribute to a sustainable future with Ingeteam. Explore our current job openings.
+ Imagen
+ Image
+ Menú Vinculado
+ menu-careers
+ News 
+ Titulo
+ In this space, we bring together all the latest news about Ingeteam.
+ Enlace
+ Find out more 
+ Mensaje
+ From our participation in trade fairs, job forums, and other professional events, to press releases and featured news. We want to make information more accessible, give visibility to our activities, and promote an open dialogue with those who share our interests.
+ Imagen
+ Image
+ Menú Vinculado
+ menu-news
+ About 
+ Titulo
+ Innovative technologies for a more sustainable future
+ Enlace
+ Find out more 
+ Mensaje
+ We leverage technology and innovation to drive transformation in the energy, mobility, and industrial sectors. We are committed to reshaping these sectors for a sustainable future.
+ Imagen
+ Image
+ Menú Vinculado
+ menu-about
+ Privacy policy
+ Blocks
+ Title
+ Legal List
+ View
+- title: Legal notice
+- field_intro: This Legal Warning contains the General Terms and Conditions of use of the Ingeteam Corporación S.A. website, available for public use at this URL.
+- view_node: /en/legal-notice
+- title: Privacy policy
+- field_intro: This Privacy Policy (hereinafter referred to as the "privacy policy") establishes the general regulations governing the way Ingeteam, S.A.
+- view_node: /en/privacy-policy
+- title: Cookie policy
+- field_intro: The website uses both first-party and third-party cookies.
+- view_node: /en/cookie-policy
+- title: Non financial report
+- field_intro: This statement of non-financial information forms part of Ingeteam S.A.'s consolidated management report for the 2024 financial year.
+- view_node: /en/non-financial-report
+- title: R&D Projects
+- field_intro: Innovation and continuous technological development have been key aspects of our strategy throughout our history.
+- view_node: /en/rd-projects
+- title: Shareholders
+- field_intro: Notification of calls for General Shareholders' Meetings and other resolutions of Ingeteam, S.A.
+- view_node: /en/shareholders
+ Lateral menu?
+ Activado
+ Have own URL?
+ Enabled
+ Weight
+ 2
+ Intro
+ This Privacy Policy (hereinafter referred to as the "privacy policy") establishes the general regulations governing the way Ingeteam, S.A.
+ Text
+ Hereinafter "Ingeteam" collects and processes (i) any personal data you provide as a user of the Ingeteam website (i.e. the site that can be accessed at the URL https://www.ingeteam.com/ , hereinafter, the "website"). The services it extends to include the blog, social media, newsletter and any other functions that may be made available via the website; and (ii) and other data collected using the other collection systems specified below. All of the above applies without prejudice to the specific provisions established in certain sections, online forms or other services made available on the website to furnish you with the relevant information and, where applicable, to gain your consent.
+ Ingeteam reserves the right to amend its privacy policy in order to adapt it to changes in the law or jurisprudence and/or administrative changes, and to any practices that may be developed at any time via the website, taking into account your rights and interests at all times.
+ In all cases, Ingeteam will provide you with appropriate technical resources to enable you to access the privacy policy, in compliance with the information-related obligations we are required to observe under applicable data protection regulations.
+ 1. Who is the Data Controller? 
+ The controller of your data is Ingeteam, S.A. (hereinafter, "Ingeteam"), with registered office at: Parque Tecnológico de Bizkaia, Edificio 106, Zamudio (Bizkaia). Ingeteamis registered in the Mercantile Register of Bizkaia in Volume 5.764, Folio 8, Page BI-2.505.A, with tax identification number A-48420020.
+ For any queries related to the privacy policy and/or the processing of your personal data, please contact us at the above postal address and/or by e-mail at gdpr.ingeteam@ingeteam.com 
+ 2. How do we obtain your data? 
+ All data processed at Ingeteam have been obtained in one of several ways: (i) via one of the forms you have filled in while browsing the website and/or through other channels (e.g. when registering as a user of the website (where available), contact forms, forms related to job offers and/or selection processes, etc.); (ii) when you send us a query via e-mail; or (iii) through other duly identified data-gathering systems, such as the video surveillance system in operation at our facilities.
+ Where specified, the provision of data via the forms on the website is mandatory. If you fail to provide such data, it will not be possible to process your request (whether it refers to your registration as a user, obtaining information or any other service available on the website).
+ Should the personal data be owned by a third party, you confirm that you have informed them of the privacy policy and have obtained their authorization to furnish their data to Ingeteam for the purposes indicated below.
+ We further inform that your social media-related details may be processed via Ingeteam's corporate accounts on the different social media on which it has a presence, pursuant to the terms and conditions of each one.
+ 3. What type of data is processed? 
+ The data we process at Ingeteam are those you have provided while browsing the website, the forms we use to establish and maintain contact with you and/or via e-mail, and any other data we may obtain via Ingeteam's corporate accounts on social media and/or through other duly identified data-harvesting systems.
+ Specifically, depending on your use of the website, Ingeteam processes the following categories of data:
+- Personal identification and contact information (e.g. name, surname, ID card number, etc., postal and e-mail address, telephone number, etc.).
+- Any work-related information (company in which you work, position and functions, workplace postal and e-mail address and workplace telephone number) insofar as (i) you have furnished the details via the corresponding channels; and (ii) they are necessary to locate your company and/or to maintain our business relationship with you or your organization.
+- Usernames and passwords as a registered user of the website, when such registration is enabled.
+- Details of Internet browsing (e.g. IP address, visits to web pages, connections to Wi-Fi networks, etc.).
+- Data on personal aspects: education, employment, etc. (in the case of job applications/offers and/or Ingeteam selection processes in which you voluntarily participate.
+- Images captured by the video surveillance system installed inside our facilities and at the entrances thereto.
+- Pictures of interested parties who participate in activities and events organized by Ingeteam, provided their consent has been received.
+ 4. For what purpose and under what legal basis do we process your data? 
+ Your personal data are processed for the following purposes:
+- To manage and process your registration as a user of the website, where possible, on the legal basis either of your request prior to entering into a contract or the contractual relationship established with you in this regard.
+- To manage your access to and use of the contents and services that Ingeteam provides via the website, including blog services, social media or any other functions that may be made accessible from the website, on the legal basis either of your request prior to entering into a contract or the contractual relationship established with you in this regard.
+- To attend to and manage the information you have provided via the internal information channel which can be accessed via the website and, if applicable, to investigate any matters you have reported, all on the legal basis of Ingeteam's compliance with its legal obligations (under Spanish Act 2/2023 of 20 February 2023, regulating the protection of persons reporting on legal offenses and combating corruption).
+- To process and manage requests for information, suggestions, complaints or claims made via the website or e-mail, all on the legal basis of your consent.
+- To process and manage the contracting and provision of any services executed with Ingeteam via the website.
+- To send you by various means (including electronic means), commercial and advertising communications from Ingeteam and other companies in its business group, regarding products, services, offers, promotions and any other relevant information related to those organizations, provided you have given your consent and on the legal basis of that consent.
+- To manage your subscription to our newsletter service and the sending of the corresponding electronic communications, provided you have given your consent and on the basis of such consent.
+- To manage and disseminate activities and events organized by Ingeteam using its image and identification data, provided you have given your consent and on the basis of such consent.
+- To handle any job application or registration for a job offer you may have made and your participation in the corresponding selection process, all on the legal basis of your request prior to entering into a contract.
+ You are reminded that, when the legal basis for processing your data is your consent, you may withdraw that consent at any time, freely and without charge, under the terms set out in Section 7 below.
+ 5. To whom do we disclose your data? 
+ Your personal data may be disclosed to the following third parties:
+- Any Bodies and Public Authorities to which Ingeteam may have a legal obligation to disclose your data.
+- Other organizations in the same business group as Ingeteam, pursuant to Art. 42 of the Code of Commerce, for the purpose of dealing with requests and queries and/or to send you commercial communications referring to these other organizations and their respective activities or products.
+- Other organizations in the same business group as Ingeteam, pursuant to Art. 42 of the Code of Commerce, for the purpose of dealing with job application and/or managing your participation in the corresponding selection processes.
+ We further inform you that your personal data could be provided to third-party entities that provide services to Ingeteam, such as data processors, some of which have data processing centers located outside the European Economic Area, so your data might be subject to international data transfer, subject to the applicable legal guarantees. In particular, Ingeteam uses the technological services of third parties located in the United States to manage the sending of communications included its newsletter service and other electronic commercial communications; therefore the contact data of the recipients of such communications will be subject to international data transfer under the protection of a European Commission adequacy decision.
+ Other than the above, no further international transfers of your data are foreseen.
+ 6. How long do we store your data? 
+ In general, your personal data are held for as long as they continue to be required for the purpose for which they were obtained, provided you do not withdraw your consent to processing or request erasure of your data before that time, and for any additional period of time required to meet any legal obligations by which Ingeteam may be bound.
+ In any event, Ingeteam has in-house data cleaning policies in place to monitor the times it holds personal data, so that data can be deleted when they are no longer necessary and/or suitable for the purpose for which they were obtained.
+ In particular, please note:
+- With regard to the video surveillance system in place in our facilities, all images captured will be deleted within a maximum period of one month.
+- For management and processing of your user registration, the data will be kept for such time as the relationship between the parties is maintained and, in the event of termination of that relationship, for an additional maximum period of 5 years.
+- For processing and management of the contracting and provision of services via the website, the data will be kept for such time as the relationship between the parties is maintained and, in the event of termination of said relationship, for an additional maximum period of 5 years.
+- For management of job applications, the data will be kept for a maximum period of 2 years.
+- For handling and managing the information provided through internal information channel accessible via the website, your data will be kept for a maximum period of 3 months, without prejudice to the possibility that it may be kept for any investigation that may require to be initiated, in which case the provisions set out in this regard in the specific privacy policy, shall apply. The specific privacy policy is available on the internal information channel.
+ 7. What rights do you have? 
+ Under applicable data protection regulations, you have certain rights relating to your personal data that you may exercise during their processing. These rights are as follows:
+- To access your data: you have the right to access your data to learn what personal data on you we are processing.
+- To request rectification or erasure of your data: Under certain circumstances, you are entitled to rectify any inaccurate personal details concerning you that are being processed by us or to request the erasure of these data when, among other reasons, the data are no longer necessary for the purposes for which they were gathered.
+- To request a limitation on the processing of your data: Under certain circumstances, you are entitled to request a limitation on processing of your data, in which case we shall only keep your data it for the purpose of exercising and defending legal claims as provided for by the applicable legislation on data protection.
+- To data portability: Under certain circumstances, you are entitled to receive the personal data concerning you, which you have provided to use, in a structured, commonly used and machine-readable format and to transmit those data to another controller.
+- To object to processing of your data: Under certain circumstances you have the right to object, on grounds relating to your particular situation, to processing of personal data concerning you. In such cases, we shall no longer process your personal data unless they have to be kept for compelling legitimate grounds or for the exercise or defense of legal claims.
+ Likewise, when the legal basis for processing your data is your consent, you have the right to withdraw your consent at any time, without affecting the lawfulness of any consent-based processing previously performed.
+ You may exercise these rights by sending a written request to the following address: gdpr.ingeteam@ingeteam.com .
+ Finally, please note that you may submit a complaint to the competent Supervisory Authority (in the case of Ingeteam, the Spanish Data Protection Agency/ Agencia Española de Protección de Datos ), especially when you have not obtained satisfaction in the exercise of your rights. You can contact the Authority via its website: www.aepd.es 
+ PRIVACY POLICY REGARDING INGETEAM NEO APP 
+ Version in force as from […]/[…]/2024.
+ The following privacy policy applies to user registration and use of the mobile application "Ingeteam NEO" (hereinafter, the "APP"), made available to Internet users by Ingeteam Power Technology Y, S.A. as a service associated with the management of private electric charging points for vehicles purchased by each user (hereinafter, the "charging points”).
+ 1. Who is the Data Controller? 
+ Ingeteam Power Technology, S.A., with registered address at Parque Tecnológico, Edificio 106, Pl 2ª, Zamudio (Bizkaia), registered in the Mercantile Register of Bizkaia, Volume 5.925, Folio 31, Page BI-59.310, bearing tax identification number A-95663852 (hereinafter referred to as "Ingeteam Power Technology”)
+ 2. How do we obtain your personal data? 
+ We only process the data you provide during registration as a user of the APP and/or during its use. The APP does not use cookies or similar information storage and retrieval technologies during usage.
+ 3. What types of personal data do we process? 
+ Arising out of use of the APP, we process the following category of data:
+- Identification and contact data obtained during your registration (e.g. name, surname, e-mail address and telephone number).
+- Identification codes and passwords as a registered user of the APP.
+- Data related to charge configuration, control and planning.
+- Charge history.
+ The APP uses the Bluetooth communication functions of the mobile terminal on which it is installed to communicate with the charging points associated with the user, and to enable them to be operated. The APP only makes use of the location and Bluetooth services if the user gives the corresponding authorization during the login process. Ingeteam Power Technology does not have access to that data, nor does it process it in any way whatsoever. If that authorization is not given, the APP will not make use of such data. However, some functions of the APP may not be available. 
+ The APP also requests authorization to access the camera of the mobile terminal, solely for the purpose of scanning the QR code identifying a given charging point and associating it with the user.
+ 4. For what purpose and with what legal basis do we process your personal data? 
+ We process your personal data for the sole purpose of processing and managing your registration as a user of the APP and the subsequent use of the APP as a service. The legal basis for is the contractual relationship established with you in this regard.
+ 5. How long will we hold your personal data? 
+ The personal data will be held for such time as you continue to hold the status of APP user and your data continue to be necessary for managing the contractual relationship between the parties, or until you request that they be deleted, whichever be the sooner.
+ 6. Will we transfer your personal data to other parties? 
+ Your data will not be disclosed to third parties.
+ Ingeteam uses the IT services of third-party entities (e.g. Veltium Smart Chargers, S.L.) who may handle your data, as the Processors, for the sole purpose of providing their services to Ingeteam.
+ We further inform you that Veltium Smart Chargers, S.L. uses the services of third-party entities (Sub-Processors) located in the United States of America in relation to the processing of your data (e.g. data storage and processing). Your data will therefore be subject to international transfer, as covered by the use of Standard Contractual Clauses for the transfer of personal data to processors located in third countries approved by the European Commission.
+ 7. What rights do you have when you provide us with your personal data? 
+ You have the following rights with regard to the protection of personal data:
+- To access your data: you have the right to access your data to learn what personal data on you we are processing.
+- To request rectification or erasure of your data: Under certain circumstances, you are entitled to rectify any inaccurate personal details concerning you that are being processed by us or to request the erasure of these data when, among other reasons, the data are no longer necessary for the purposes for which they were gathered.
+- To request a limitation on the processing of your data: Under certain circumstances, you are entitled to request a limitation on processing of your data, in which case we shall only keep your data it for the purpose of exercising and defending legal claims.
+- To data portability: Under certain circumstances, you are entitled to receive the personal data concerning you, which you have provided to use, in a structured, commonly used and machine-readable format and to transmit those data to another controller.
+- To object to processing of your data: Under certain circumstances you have the right to object, on grounds relating to your particular situation, to processing of personal data concerning you. In such cases, we shall no longer process your personal data other than for compelling legitimate grounds or for the exercise or defense of legal claims.
+ You may exercise these rights by sending an e-mail to gdpr.ingeteam@ingeteam.com .
+ Finally, please note that you may submit a claim with the competent Supervisory Authority (in the case of Ingeteam Power Technology, the Spanish Data Protection Agency/Agencia Española de Protección de Datos), especially when you have not obtained satisfaction in the exercise of your rights. You can contact the Authority via its website at www.aepd.es .
+ Pie de página 
+- 
+ Legal 
+- 
+ Shareholders 
+- 
+ Compliance & ethics helpline 
+- 
+ Certificates 
+ Footer Legales 
+- 
+ Legal notice 
+- 
+ Privacy policy 
+- 
+ Cookies 
+ SM Black 
+ Instagram 
+ https://www.instagram.com/ingeteam
+ X 
+ https://x.com/ingeteam
+ YouTube 
+ https://www.youtube.com/user/IngeteamGroup
+ LinkedIn 
+ https://www.linkedin.com/company/ingeteam-s-a
+ Copyright 
+ Copyright © Ingeteam 2026. All rights reserved.

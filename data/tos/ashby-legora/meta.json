@@ -1,0 +1,53 @@
+{
+ "nome": "legora",
+ "ats": "ashby",
+ "slug": "legora",
+ "sito": "legora.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://legora.com/product/legal-research",
+  "https://legora.com/legal",
+  "https://legora.com/legal/security",
+  "https://legora.com/legal/eu-pre-approved-sub-processors",
+  "https://legora.com/legal/eu-data-processing-agreement",
+  "https://legora.com/legal/in-data-processing-agreement"
+ ],
+ "carriere": "https://legora.com/careers",
+ "ats_pagina": "https://jobs.ashbyhq.com/legora",
+ "annunci": [
+  {
+   "titolo": "Account Executive - Mid Market",
+   "url": "https://jobs.ashbyhq.com/legora/5cd1c1b1-be0d-4170-9e09-ba0f1cf4a2d6",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "47500-76000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Solutions Engineer - Milan",
+   "url": "https://jobs.ashbyhq.com/legora/5a51ffc6-f780-4c55-b130-5fc9ad51c31f",
+   "citta": "Milano",
+   "area": "Ingegneria e R&D",
+   "cifra": "72000-105000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Account Executive - Enterprise",
+   "url": "https://jobs.ashbyhq.com/legora/e6c3eb13-5830-48b7-a633-b056adad8003",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "55000-110000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 325,
+ "conRal": 3,
+ "bloccata": null
+}

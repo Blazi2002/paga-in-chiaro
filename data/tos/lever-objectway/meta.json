@@ -1,0 +1,119 @@
+{
+ "nome": "objectway",
+ "ats": "lever",
+ "slug": "objectway",
+ "sito": "objectway.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://objectway.com/terms-of-use/",
+  "https://objectway.com/privacy/"
+ ],
+ "carriere": "https://objectway.com/careers/",
+ "ats_pagina": "https://jobs.eu.lever.co/objectway",
+ "annunci": [
+  {
+   "titolo": "ICT Project Manager",
+   "url": "https://jobs.eu.lever.co/objectway/f3f6f666-b858-4c3e-a306-861b51c4efb7",
+   "citta": "Milano",
+   "area": "Tech e IT",
+   "cifra": "50000-65000 anno",
+   "dove": "…company performance bonus. - Health insurance. - The indicative gross annual salary for this role is between €50000 and €65000. The actual contractual classification and the associated remuneration p",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Contabile Middle Fondi Alternative",
+   "url": "https://jobs.eu.lever.co/objectway/bc3ffe2a-8ca9-4567-9488-c5670eb43929",
+   "citta": "Milano",
+   "area": "Finanza e amministrazione",
+   "cifra": "28000-35000 anno",
+   "dove": "…ale - Premio di Risultato - Per la selezione è prevista una retribuzione annua lorda indicativa compresa tra €28.000 e €35.000. L’effettivo inquadramento contrattuale e il relativo pacchetto retribut",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Value Creation Manager",
+   "url": "https://jobs.eu.lever.co/objectway/de9d45db-cac9-4c30-bf09-7f19c3298acb",
+   "citta": "Milano",
+   "area": "Tech e IT",
+   "cifra": "70000-70000 anno",
+   "dove": "…nsation: - Permanent employment with remuneration commensurate with seniority and experience. Salary range: €70.000 - up to €90.000 gross annual salary (RAL). The actual final compensation package an",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Microsoft System Engineer",
+   "url": "https://jobs.eu.lever.co/objectway/ff7d6e8e-0ade-4d19-a270-49177b3b2854",
+   "citta": "Milano",
+   "area": "Ingegneria e R&D",
+   "cifra": "50000-55000 anno",
+   "dove": "…e; - Premio di Risultato; - Per la selezione è prevista una retribuzione annua lorda indicativa compresa tra €50.000 e €55.000. L’effettivo inquadramento contrattuale e il relativo pacchetto retribut",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Esperto in contabilità e fiscalità societaria e fiscalità titoli",
+   "url": "https://jobs.eu.lever.co/objectway/4520afd0-1895-4f8c-a10f-35e071abac23",
+   "citta": "Milano",
+   "area": "Finanza e amministrazione",
+   "cifra": "35000-40000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Talent Acquisition Specialist",
+   "url": "https://jobs.eu.lever.co/objectway/64e5ce4f-c06e-4350-b978-2dadbf6f8030",
+   "citta": "Milano",
+   "area": "HR, legale e uffici",
+   "cifra": "30000-30000 anno",
+   "dove": "…nsation: - Permanent employment with remuneration commensurate with seniority and experience. Salary range: €30.000 - up to €35.000 gross annual salary (RAL). The actual final compensation package an",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "IT Buyer",
+   "url": "https://jobs.eu.lever.co/objectway/cd26b888-b57e-43dc-9b5d-97842a71bfc8",
+   "citta": "Milano",
+   "area": "Tech e IT",
+   "cifra": "45000-45000 anno",
+   "dove": "…Milan. - Permanent employment with remuneration commensurate with seniority and experience. - Salary range: €45.000 - up to €55.000 gross annual salary (RAL). The actual final compensation package an",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Network Engineer",
+   "url": "https://jobs.eu.lever.co/objectway/d588e956-03a5-45e0-84b1-c08c4fccf6bf",
+   "citta": "Milano",
+   "area": "Tech e IT",
+   "cifra": "55000-70000 anno",
+   "dove": "…e; - Premio di Risultato; - Per la selezione è prevista una retribuzione annua lorda indicativa compresa tra €55.000 e €70.000. L’effettivo inquadramento contrattuale e il relativo pacchetto retribut",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Analista Organizzativo",
+   "url": "https://jobs.eu.lever.co/objectway/963e04db-aff3-4be1-a6ad-971052ae90de",
+   "citta": "Milano",
+   "area": "Tech e IT",
+   "cifra": "30000-35000 anno",
+   "dove": "…e; - Premio di Risultato; - Per la selezione è prevista una retribuzione annua lorda indicativa compresa tra €30.000 e €35.000. L’effettivo inquadramento contrattuale e il relativo pacchetto retribut",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Contabile Specialista Fondi",
+   "url": "https://jobs.eu.lever.co/objectway/14e0ccfd-de6e-4ff3-b64c-918b4432aec0",
+   "citta": "Milano",
+   "area": "Finanza e amministrazione",
+   "cifra": "28000-35000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 31,
+ "conRal": 10,
+ "bloccata": null
+}

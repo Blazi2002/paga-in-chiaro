@@ -1,0 +1,28 @@
+{
+ "nome": "metaline",
+ "ats": "teamtailor",
+ "slug": "metaline",
+ "sito": "qualiparc.net",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://qualiparc.net/mentions-legales"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://metaline.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "Développeur.se Back-end Java / Kafka – Expert (F/H/X)",
+   "url": "https://metaline.teamtailor.com/jobs/8824889-developpeur-se-back-end-java-kafka-expert-f-h-x",
+   "citta": "Châtillon",
+   "area": "Tech e IT",
+   "cifra": "66000-66000 anno",
+   "dove": "…Île-de-France. - Mode de travail : hybride. - Contrat : CDI de chantier (CDIC) ou CDD. - Rémunération : entre 66 000 € et 80 000 € brut annuel packagé, selon profil. Process de recrutement - Premier ",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 100,
+ "conRal": 1,
+ "bloccata": null
+}

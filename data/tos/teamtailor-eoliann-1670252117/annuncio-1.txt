@@ -1,0 +1,148 @@
+URL: https://eoliann-1670252117.teamtailor.com/jobs/8387668-software-engineer
+Titolo: Software Engineer
+Cifra letta: 45000-55000 anno (testo dell’annuncio)
+Frase: …ed by contract. - Dedicated budget for continuous learning (books, courses, events). - Competitive salary: €45,000–€55,000, negotiable for candidates with more experience. This announcement is addressed to both…
+Cifra trovata nella pagina: sì
+------------------------------------------------------------
+- 
+ Software Engineer - EOLIANN
+- 
+- 
+ Skip to main content 
+ This website uses cookies to ensure you get the best experience.
+ EOLIANN and our selected partners use cookies and similar technologies (together “cookies”) that are necessary to present this website, and to ensure you get the best experience of it.
+ If you consent to it, we will also use cookies for analytics purposes.
+ See our Cookie Policy to read more about the cookies we set.
+ You can withdraw and manage your consent at any time, by clicking “Manage cookies” at the bottom of each website page.
+ common--cookies--alert#acceptAll">Accept all cookies 
+ common--cookies--alert#disableAll">Decline all non-necessary cookies 
+ common--cookies--alert#openPreferences">Cookie preferences 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Select which cookies you accept
+ On this site, we always set cookies that are strictly necessary, meaning they are necessary for the site to function properly.
+ If you consent to it, we will also set other types of cookies. You can provide or withdraw your consent to the different types of cookies using the toggles below. You can change or withdraw your consent at any time, by clicking the link “Manage Cookies”, which is always available at the bottom of the site.
+ To learn more about what the different types of cookies do, how your data is used when they are set etc, see our Cookie Policy .
+ Strictly necessary 
+ These cookies are necessary to make the site work properly, and are always set when you visit the site.
+ Vendors 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Analytics 
+ These cookies collect information to help us understand how the site is being used.
+ Vendors 
+ Teamtailor 
+ common--cookies--preferences#handleAccept">Accept these cookies 
+ common--cookies--preferences#handleDecline">Decline all non-necessary cookies 
+ common--header--menu#toggle"
+ data-common--header--menu-target="button"
+ >
+ Career menu 
+- 
+ Home 
+- 
+ Jobs 
+ Employee
+ Log in as employee 
+ Candidate
+ Log in to Connect 
+ Homepage 
+ eoliann.com 
+ EOLIANN
+ EOLIANN
+ common--dropdown#toggle">
+ Share page 
+ common--share#handleClick" data-provider="Facebook">
+ Facebook 
+ common--share#handleClick" data-provider="Twitter">
+ X 
+ common--share#handleClick" data-provider="LinkedIn">
+ LinkedIn 
+ Mail 
+ Tech 
+ · 
+ Torino 
+ · 
+ Fully Remote
+ Software Engineer
+ careersite--jobs--form-overlay#showFormOverlay" data-careersite--jobs--form-overlay-target="coverButton">
+ Apply for this job 
+ blocks--cover--scroll#handleScrollDown" title="Scroll to content">
+ li]:list-[lower-alpha]
+ "
+ data-controller="careersite--responsive-video"
+ >
+ Your responsibilities as a Software Engineer 
+As a Software Engineer at Eoliann, you will contribute to Airis, the company's climate risk management platform, working in particular on the new module dedicated to electricity providers and distributors, while growing across the stack from code to cloud.
+ About Eoliann 
+Eoliann is a climate tech company working to reduce the economic impact of extreme weather events, which have grown by 345% over the past 50 years due to urbanization and climate change, with aggregate losses estimated at $5.2 trillion. The team builds Airis, the risk management platform that combines technology and scientific research to predict the impact and probability of these events better than anyone else. The company works fully remote, with its main office in Turin at OGR.
+ What you wil do 
+ Product development 
+- Contribute to Airis, the company's web-based risk management platform, in particular the new module for electricity providers and distributors. 
+- Work on APIs, data flows, DevOps, and gradually MLOps. 
+- Write production-grade Python code, with a focus on testability, maintainability, and performance (TDD). 
+- Take part in code reviews and help define coding standards and best practices. 
+ Cloud & DevOps 
+- Work in a cloud environment, deploying via Terraform and maintaining CI/CD pipelines (GitHub Actions, AWS). 
+ Collaboration & AI-assisted development 
+- Pair-program with the team, including with the support of AI coding agents (which the team uses actively and critically), sharing insights on architecture and DevOps practices. 
+ Cross-functional contributions 
+- Contribute to features that require a frontend touch (React). 
+- Over time, support the Data Science team on climate data models and pipelines. 
+ Must Have 
+- 4+ years of professional software development experience. 
+- Strong proficiency in Python (standard libraries, data structures, API development). 
+- Experience with cloud native applications on AWS, with familiarity with Infrastructure as Code (Terraform): you don't need to be an expert, but a Terraform file shouldn't scare you. 
+- Practical knowledge of CI/CD (GitHub Actions, AWS) and containerized development. 
+- Comfortable using AI coding agents as a development aid, critically and consciously. 
+ Nice to Have 
+- Frontend experience (React and Tailwind). 
+- Experience with ML technologies (frameworks like PyTorch, TensorFlow, scikit-learn, or serving tools like MLflow, ONNX). 
+- Experience with geospatial data (Zarr, xarray, GDAL, rasterio, NetCDF). 
+- Prior involvement in setting up SRE/DevSecOps processes.
+ You're the right fit if 
+You enjoy building scalable systems and want to grow across the stack, from code to cloud. You're curious, a fast learner, and like experimenting with new tools, including AI agents.
+You take full ownership of what you write and the real-world impact it has.
+Even if your profile is slightly more senior than what we're looking for, we still consider the fit, if you know this stack well and the mission speaks to you, don't let the listed salary hold you back. 
+ 🎁 What Eoliann offers 
+- Fully remote team, with an office in Turin for anyone who wants to drop by. 
+- CCNL Metalmeccanico, 13 monthly salary payments. 
+- Daily meal vouchers: €8 Ticket Restaurant for every workday (minimum 6 hours worked). 
+- Welfare plan worth €800/year on Coverflex, in addition to the standard €250 provided by contract. 
+- Dedicated budget for continuous learning (books, courses, events). 
+- Competitive salary: €45,000–€55,000, negotiable for candidates with more experience. 
+ This announcement is addressed to both sexes, in accordance with laws 903/77 and 125/91, and to people of all ages and nationalities, in accordance with legislative decrees 215/03 and 216/03. 
+ Department 
+ Tech
+ Location 
+ Torino
+ Remote status 
+ Fully Remote
+ Apply for this job 
+ Torino
+ About EOLIANN
+ We are a team of dreamers with an ambitious project: to leverage cutting-edge technology and research to forecast impact and probability of those events better than anyone else. 
+ Founded in
+ 2022
+ Career site
+- 
+ Home 
+- 
+ Jobs 
+- 
+ Data & privacy 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Manage cookies" class="company-link font-company-body text-unset py-4">Manage cookies 
+ eoliann.com/ 
+ LinkedIn 
+ Employee login 
+ · 
+ SSO 
+ Candidate Connect login 
+ Already working at EOLIANN?
+ Let’s recruit together and find your next colleague.
+ blocks--auto-join--form#focusEmailField" data-blocks--auto-join--form-tooltip-login-value="Enter your email address" data-blocks--auto-join--form-tooltip-login-with-value="Log in to %{email}">
+ blocks--auto-join--form#handleBefore turbo:submit-end->blocks--auto-join--form#handleComplete" action="/en-GB/auto_join" accept-charset="UTF-8" method="post"> 
+ @eoliann.com 
+ Log in
+ Applicant tracking system 
+ by Teamtailor

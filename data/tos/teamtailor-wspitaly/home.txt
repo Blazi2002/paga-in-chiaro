@@ -1,0 +1,273 @@
+URL: https://beruf.wsp.com/
+------------------------------------------------------------
+- 
+ Karriere - WSP Germany
+- 
+- 
+- 
+ Zum Hauptinhalt 
+ Diese Website verwendet Cookies, um Ihnen das beste Erlebnis bieten zu können.
+ WSP Germany und unsere ausgewählten Partner verwenden Cookies und ähnliche Technologien (zusammen „Cookies“), die notwendig sind, um diese Website darzustellen und sicherzustellen, dass Sie die beste Erfahrung damit machen.
+ Wenn Sie einwilligen, werden wir Cookies auch für Statistiken und Marketingzwecke verwenden.
+ Lesen Sie unsere Cookie-Richtlinie , um mehr über die von uns eingestellten Cookies zu erfahren.
+ Sie können Ihre Einwilligung jederzeit widerrufen und verwalten, indem Sie unten auf jeder Seite der Website auf „Cookies verwalten“ klicken.
+ common--cookies--alert#acceptAll">Alle Cookies akzeptieren 
+ common--cookies--alert#disableAll">Nicht benötigte Cookies ablehnen 
+ common--cookies--alert#openPreferences">Cookie-Einstellungen 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Wählen Sie aus, welche Cookies Sie akzeptieren
+ Auf dieser Website werden immer Cookies verwendet, die unbedingt erforderlich sind, d. h. sie sind notwendig, damit die Website ordnungsgemäß funktioniert.
+ Wenn Sie einwilligen, werden wir auch andere Arten von Cookies setzen. Sie können Ihre Einwilligung zu den verschiedenen Arten von Cookies mit Hilfe der nachstehenden Schalter erteilen oder widerrufen. Sie können Ihre Einwilligung jederzeit ändern oder widerrufen, indem Sie auf den Link „Cookies verwalten“ klicken, der immer unten auf der Website verfügbar ist.
+ Um mehr darüber zu erfahren, was die verschiedenen Arten von Cookies bewirken und wie Ihre Daten verwendet werden, wenn diese gesetzt werden, lesen Sie bitte unsere Cookie-Richtlinie .
+ Unbedingt erforderlich 
+ Diese Cookies sind notwendig, damit die Website ordnungsgemäß funktioniert, und werden immer gesetzt, wenn Sie die Website besuchen.
+ Anbieter 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Statistiken 
+ Diese Cookies sammeln Informationen, die uns helfen zu verstehen, wie die Website genutzt wird.
+ Anbieter 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Marketing 
+ Diese Cookies werden verwendet, um Werbebotschaften für Sie relevanter zu machen. In einigen Fällen bieten sie auch zusätzliche Funktionen auf der Website.
+ Anbieter 
+ Linkedin, Meta 
+ common--cookies--preferences#handleAccept">Diese Cookies akzeptieren 
+ common--cookies--preferences#handleDecline">Nicht benötigte Cookies ablehnen 
+ common--header--menu#toggle"
+ data-common--header--menu-target="button"
+ >
+ Karrieremenü 
+- 
+ Start 
+- 
+ Abteilungen 
+- 
+ Standorte 
+- 
+ Mitarbeitende 
+- 
+ Offene Stellen 
+ Mitarbeitende
+ Als Mitarbeiter anmelden 
+ WSP Central Europe
+ WSP Central Europe 
+ WSP Germany 
+ WSP Polska 
+ WSP Nederland 
+ WSP Italy 
+ WSP Switzerland 
+ Alle Gruppenunternehmen 
+ Kandidaten
+ Bei Connect anmelden 
+ Homepage 
+ wsp.com 
+ common--dropdown#toggle">
+ Seite teilen 
+ common--share#handleClick" data-provider="Facebook">
+ Facebook 
+ common--share#handleClick" data-provider="Twitter">
+ X 
+ common--share#handleClick" data-provider="LinkedIn">
+ LinkedIn 
+- 
+- 
+- = 1280px)">
+ Connect 
+ blocks--cover--scroll#handleScrollToJobs" data-turbo="false">
+ Offene Stellen 
+ blocks--cover--scroll#handleScrollDown" aria-label="Zum Inhalt scrollen">
+ Zum Inhalt scrollen
+ Herzlich willkommen auf der Karriereseite der WSP in Deutschland
+ Die WSP Deutschland GmbH und die WSP E&IS GmbH bilden zusammen die WSP in Deutschland
+- 
+ WSP Deutschland GmbH
+ Die WSP Deutschland GmbH ist ein Ingenieurbüro mit Fokus auf Projektmanagement – kompetent, vorausschauend und lösungsorientiert.
+ Unsere Stärke liegt in der ganzheitlichen Projektsteuerung: Von der ersten Machbarkeits-analyse über Planung und Ausschreibung bis hin zur Umsetzung und Übergabe sorgen wir für Termin-, Kosten- und Qualitätssicherheit. Dabei verbinden wir fundiertes technisches Know-how mit einem tiefen Verständnis für lokale Anforderungen und globale Standards. Unsere Experten beraten die Kunden zu allen Aspekten eines Bauvorhabens und über alle Phasen des Lebenszyklus hinweg.
+- 
+ WSP E&IS GmbH
+ Die WSP E&IS GmbH ist seit über 25 Jahren durch unseren Hauptsitz in Frankfurt und unsere Niederlassungen in Kaiserslautern und Nürnberg im Umweltberatungs- und Umweltdienstleistungssektor in Deutschland vertreten. 
+Wir bedienen lokale, regionale und internationale Kunden in der klassischen Altlastenerkundung und -sanierung, der Umweltplanung und dem Naturschutz, der technischen Umweltberatung und -auditierung sowie dem Umweltgenehmigungsmanagement.
+ Wir sind WSP!
+ Wir sind ein Team aus Ingenieuren, Planern, Managern, Technikern, Umweltexperten und anderen Spezialisten, die ein leistungsfähiges Engineering Network bilden - und das ist unsere Stärke!
+ blocks--jobs#includeMapMoveInSubmit:capture blocks--jobs--filters:mapAreaCleared->blocks--jobs#cancelMapCoordinatesChange" data-blocks--jobs-show-map-value="false" data-blocks--jobs-split-view-value="false" data-blocks--jobs-language-code-value="de" data-blocks--jobs-first-block-value="false" data-blocks--jobs-overflow-auto-class="@lg:overflow-auto" data-blocks--jobs-overflow-hidden-class="@lg:overflow-hidden" data-blocks--jobs-sibling-element-padding-class="@lg:[&.bg-block-preset-primary:not(.keep-block-padding)]:pt-80!" data-blocks--jobs-disabled-map-view-toggle-class="cursor-not-allowed" id="jobs">
+ Werde Teil der WSP!
+- 
+ Bereichsleitung Altlasten, Boden und Grundwasser (all gender) im Bereich Earth & Environment (E&E)
+ E&IS 
+ · 
+ Mehrere Standorte 
+ · 
+ Hybrid
+- 
+ Bereichsleitung Umwelt-Compliance, Umweltplanung, Genehmigungsmanagement und Modellierung (all gender) im Bereich Earth & Environment (E&E)
+ E&IS 
+ · 
+ Mehrere Standorte 
+ · 
+ Hybrid
+- 
+ Experienced Projektleiter/in (all gender) Logistik- und Industriebau
+ Projektmanagement 
+ · 
+ Stuttgart 
+ · 
+ Vor Ort
+- 
+ Senior Projektleiter/in (all gender) Logistik- und Industriebau
+ Projektmanagement 
+ · 
+ Stuttgart 
+ · 
+ Vor Ort
+- 
+ Senior Consultant für GIS & Digital Solutions (all gender)
+ E&IS 
+ · 
+ Mehrere Standorte 
+ · 
+ Hybrid
+ Alle Stellen 
+ Lerne uns kennen!
+ Miriam Reiser
+ Abteilungsleiterin Projektmanagement Hamburg
+ Marion Schulz-Bastian
+ Head of HR
+ Ralf Brahm
+ Abteilungsleiter Projektmanagement Düsseldorf
+ Stephan Scheppach
+ Abteilungsleitung Projektmanagement Würzburg
+ Danny Arlett
+ Head of Talent Acquisition & Mobility, Central Europe 
+ Tobias Hövermann
+ stv. Abteilungsleiter Hamburg
+ Melanie Schreyer
+ stv. Abteilungsleitung Projektmanagement Düsseldorf
+ David Radermacher
+ Abteilungsleitung Buchhaltung
+ Mehr Mitarbeitende 
+ Unsere Projekte
+- 
+ Für dieses ambitionierte Bauvorhaben wurde WSP mit der Unterstützung der Bauherrenschaft im Rahmen der AHO Projektstufen 1 - 4, Handlungsbereiche A-E sowie der AHO Projektstufe 5, Handlungsbereiche A und C beauftragt.
+ Max-Planck-Instituts für Dynamik und Struktur der Materie in Hamburg
+- 
+ Unser Team Green Building Services hat bei diesem Projekt die Beratungsleistungen für die Bestandszertifizierung nach dem LEED Rating System Operations and Maintenance für das Headquarter der Baader Bank AG in Unterschleißheim bei München übernommen. 
+ LEED Bestandszertifizierung für die Baader Bank AG
+- 
+ Nach einer umfassenden Revitalisierung wurde das Areal der Rheinhöfe (ursprüngl. 1906) in Düsseldorf im Jahr 2008 als Gewerbepark durch den Bauherrn Beos AG neu positioniert. Wir haben den Bauherrn bei der Herbeiführung des Leistungs- und Werkerfolgs im Rahmen der Projektsteuerung und Objektüberwachung unterstützt. 
+ Werkhalle Rheinhöfe in Düsseldorf
+- 
+ Im laufenden Betrieb wird der Neubau des
+Hallensportbades, die Sanierung des
+Freibades und der Freianlagen sowie
+als letzte Maßnahme der Abbruch des
+bestehenden Hallenbades realisiert. Wir unterstützten den Bauherrn mit fachlicher Kompetenz im Projektmanagement
+und Beratung im Bäderbau.
+ Lachebad Rüsselsheim
+ © kplan | Wankerl Architekturfotografie
+ Standort auswählen
+ Frankfurt
+ Düsseldorf
+ Frankfurt am Main (WSP E&IS)
+ Hamburg
+ Isernhagen
+ Munich
+ Nordhorn
+ Nürnberg
+ Stuttgart
+ Würzburg
+ Bleiben Sie mit uns in Kontakt
+ Connect 
+ Wofür wir stehen
+- 
+ Wir schätzen unsere Mitarbeiterinnen und Mitarbeiter, genauso wie unseren Ruf.
+- 
+ Wir sind zukunftsorientiert und fordern den Status Quo heraus.
+- 
+ Wir engagieren uns lokal, mit internationaler Expertise.
+- 
+ Wir fördern Zusammenarbeit bei allem, was wir tun.
+- 
+ Wir pflegen eine starke Unternehmenskultur und tragen für unser Handeln Verantwortung.
+- 
+ Zusammen teilen wir unsere Leidenschaft, Vision und Kompetenz.
+ Unser Kununu-Profil 
+ Über WSP Germany
+ Die WSP in Deutschland ist ein Unternehmen für Ingenieurwesen und professionelle Dienstleistungen. Mit rund 200 Mitarbeitenden an 8 Standorten planen, entwerfen, managen und konstruieren wir nachhaltige und effektive Lösungen für komplexe Bauprojekte. Unsere Expertise liegt insbesondere in den Bereichen Projektmanagement und Nachhaltigkeit. Wir begleiten unsere Kunden über alle Phasen des Lebenszyklus hinweg – von der ersten Idee bis zum erfolgreichen Betrieb. Als Teil von WSP Global mit über 84.000 Mitarbeitenden in mehr als 40 Ländern sind wir lokal verwurzelt und global bestens vernetzt.
+ Gegründet
+ 1955
+ Mitarbeitende
+ 200
+ Karriereseite
+- 
+ Start 
+- 
+ Abteilungen 
+- 
+ Standorte 
+- 
+ Mitarbeitende 
+- 
+ Offene Stellen 
+- 
+ Datenschutz und Privatsphäre 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Cookies verwalten" class="company-link font-company-body text-unset py-4">Cookies verwalten 
+ Standorte
+- 
+ Frankfurt 
+- 
+ Munich 
+- 
+ Isernhagen 
+- 
+ Würzburg 
+- 
+ Düsseldorf 
+- 
+ Hamburg 
+- 
+ Alle Standorte 
+ Abteilungen
+- 
+ Finanzen & Controlling 
+- 
+ E&IS 
+- 
+ Human Resources 
+- 
+ Umwelt & Nachhaltigkeit 
+- 
+ Baumanagement & Technische Ausrüstung 
+- 
+ Projektmanagement 
+ WSP Central Europe
+- 
+ WSP Central Europe 
+- 
+ WSP Germany 
+- 
+ WSP Polska 
+- 
+ WSP Nederland 
+- 
+ WSP Italy 
+- 
+ WSP Switzerland 
+- 
+ Alle Gruppenunternehmen 
+ wsp.com/de-de 
+ Facebook 
+ LinkedIn 
+ Anmeldung für Mitarbeitende 
+ · 
+ SSO 
+ Connect-Anmeldung für Kandidaten 
+ · 
+ common--dropdown#toggle">
+ Sprache ändern 
+ Deutsch
+ Englisch (USA)
+ Karriereseite 
+ von Teamtailor

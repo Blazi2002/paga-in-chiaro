@@ -1,0 +1,347 @@
+URL: https://objectway.com/
+------------------------------------------------------------
+Objectway, your trusted partner for business growth | Objectway 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+var cssId = 'OWTopMenu'; 
+if (!document.getElementById(cssId))
+{
+var head = document.getElementsByTagName("head")[0];
+var link = document.createElement('link');
+link.setAttribute("id", cssId);
+link.setAttribute("rel", "stylesheet");
+link.setAttribute("type", "text/css");
+link.setAttribute("href", "/wp-content/themes/salient-child/global/x-top-menu.css");
+link.setAttribute("media", "all");
+head.appendChild(link);
+} 
+- 
+- 
+- 
+ Skip to main content 
+- BLOG 
+- OWINTALK 
+- PODCAST 
+- INTERVIEWS 
+- OWIN CUSTOMER CONFERENCE 
+- OWIN26 
+- OWIN23 
+- OWIN18 
+- OWIN16 
+- OWIN15 
+- COMMUNITY 
+ Hit enter to search or ESC to close 
+ Search 
+ Close Search 
+ search 
+ Menu 
+- Our Platform 
+- Our Platform Objectway provides banks, wealth and asset managers with a state-of-the-art software and service platform delivering key benefits across their entire value chain. 
+- – 
+- Objectway Platform 
+- Digital Wealth Solution 
+- Wealth, Asset & Banking Operations Solutions 
+- Swiss Private Banking Solution 
+- – 
+- Objectway On-Cloud 
+- Objectway Technology 
+- Leading Partners 
+- Who We Serve 
+- Who We Serve Find out how we can help you to catch new opportunities, experiencing every benefit for your business. 
+- – 
+- All Client Segments 
+- Private & Investment Banks 
+- Retail & Neo Banks 
+- Wealth Managers 
+- Investment Managers 
+- – 
+- Asset Managers 
+- Depositary Banks 
+- Life & Pension Insurance 
+- Investment Platform 
+- Why OW 
+- Why Objectway We have a strong 30 year heritage in Wealth and Asset Management technology. Discover how we constantly evolve to stay relevant for your future. 
+- – 
+- About Us 
+- Success Stories 
+- Insights 
+- – 
+- News 
+- Blog Owintalk 
+- Webinar & Events 
+- Career 
+- Objectway Career In OW we believe in dreams and growth together. If you have the same beliefs, join us. 
+- – 
+- Work with Us 
+- Open Job Positions 
+- Our Culture 
+- – 
+- Hr Events & Career Day 
+- Contacts 
+- search 
+- Objectway Platform 
+- OWIN26: Relive the Event 
+- Analyst Research: Built to Scale: The Italian Perspective 
+- Analyst Research: 2026 PAM AI & Technology Report 
+ OBJECTWAY GROWTH PLATFORM FOR 
+ WEALTH MANAGEMENT ASSET MANAGEMENT BANKING 
+ Objectway platform provides superior scalability for greater performance, allowing customers to be serviced consistently within both a local and international setting with a flexible solution design.
+ DISCOVER MORE 
+ INNOVATION BUILT TO SCALE 
+ Sorrento, April 2026
+ The OWIN26 three-days immersive experience, set against the breathtaking horizon of Sorrento, has represented a unique moment to connect, network and exchange ideas with leading European financial services players.
+ Watch the Highlights 
+ Built to Scale: The Italian Perspective
+ Quali leve possono trasformare l’efficienza operativa in valore per il cliente? Esplora subito i risultati della ricerca e le priorità che stanno ridefinendo il futuro del Wealth Management in Italia.
+ Scarica la Ricerca 
+ 2026 PAM AI & Technology Report: The Pursuit of Scale
+ Turning AI into scalable business value. Download now the latest PAM Report to discover how UK wealth managers are balancing automation with human expertise and building the foundations for the next phase of AI-enabled growth.
+ Access The Research 
+ OBJECTWAY GROWTH PLATFORM FOR 
+ WEALTH ASSET BANKING 
+ MANAGEMENT MANAGEMENT ­ 
+ Objectway platform provides superior scalability for greater performance, allowing customers to be serviced consistently within both a local and international setting with a flexible solution design.
+ DISCOVER MORE 
+ INNOVATION BUILT TO SCALE 
+ Sorrento, April 2026
+ The OWIN26 three-days immersive experience, set against the breathtaking horizon of Sorrento, has represented a unique moment to connect, network and exchange ideas with leading European financial services players.
+ Watch the Highlights 
+ Analyst Research: Built to Scale: The Italian Perspective
+ Built to Scale: The Italian Perspective
+ Quali leve possono trasformare l’efficienza operativa in valore per il cliente? Esplora subito i risultati della ricerca e le priorità che stanno ridefinendo il futuro del Wealth Management in Italia.
+ SCARICA LA RICERCA 
+ Analyst Research: 2026 PAM AI & Technology Report
+ 2026 PAM AI & Technology Report: The Pursuit of Scale
+ Turning AI into scalable business value. Download now the latest PAM Report to discover how UK wealth managers are balancing automation with human expertise and building the foundations for the next phase of AI-enabled growth.
+ ACCESS THE RESEARCH 
+ Objectway completes the acquisition of SLIB, expanding its presence in capital markets and strengthening its pan-European position 
+ Objectway has successfully completed the acquisition of SLIB (Services Logiciels d’Intégration Boursière), welcoming more than 140 professionals into the Group, strengthening its operational footprint in France and extending presence into the Iberian Peninsula through SLIB’s hub in Lisbon. 
+ READ MORE 
+ Objectway acquires Swiss private banking technology business from FNZ to strengthen its pan-European positioning 
+ The acquisition consolidates its pan-European footprint, by expanding in Switzerland and Liechtenstein, as well as creating opportunities to expand in other international wealth centres. The investment enhances Objectway’s core-to-digital banking capabilities and strengthens its end-to-end offering for private banks and their cross-border wealth business. 
+ READ MORE 
+ Unlock your Potential with Objectway
+ View our Mission 
+ Wealth growth is limitless. We built partnerships with our clients to empower and scale their business with a broader societal objective: preserve capital and improve financial wellbeing of their customers . Objectway is a unique combination of human, organizational and technological capabilities that enable long-term growth.
+ Play Video Play Video 
+- Private &
+Investment Banks 
+- Retail &
+Neo Banks 
+- Wealth
+Managers 
+- Investment
+Managers 
+- Asset
+Managers 
+- Depositary
+Banks 
+- Life &
+Pension Insurance 
+- Investment
+Platform 
+ Leverage digital technology and deliver tailored investment solutions to manage and grow your private clients wealth
+ VIEW MORE 
+ Increase productivity and efficiency by supporting your network to increase your customer base
+ VIEW MORE 
+ Grow your business with a digital front-to-back platform to manage your clients wealth while increasing firm’s ROI
+ VIEW MORE 
+ Enhance your investment strategy with a digital front-to-back platform which empowers human expertise, maximing clients wealth and increasing operational efficiency
+ VIEW MORE 
+ Take advantage of technology to outperform markets, enhance your investment strategy and deserve trust
+ VIEW MORE 
+ Ensure control of fund manager operations and manage participants with enhanced process automation
+ VIEW MORE 
+ Respond to protection and retirement advisory needs, managing customized and sophisticated investment policies
+ VIEW MORE 
+ Deliver a powerful set of digital front-office capabilities seamless integrated with your legacy system
+ VIEW MORE 
+ Private & Investment Banks 
+ Leverage digital technology and deliver tailored investment solutions to manage and grow your private clients wealth
+ VIEW MORE 
+ Retail & Neo Banks 
+ Increase productivity and efficiency by supporting your network to increase your customer base
+ VIEW MORE 
+ Wealth Managers 
+ Grow your business with a digital front-to-back platform to manage your clients wealth while increasing firm’s ROI
+ VIEW MORE 
+ Investment Managers 
+ Enhance your investment strategy with a digital front-to-back platform which empowers human expertise, maximing clients wealth and increasing operational efficiency
+ VIEW MORE 
+ Asset Managers 
+ Take advantage of technology to outperform markets, enhance your investment strategy and deserve trust
+ VIEW MORE 
+ Depositary Banks 
+ Ensure control of fund manager operations and manage participants with enhanced process automation
+ VIEW MORE 
+ Life & Pension Insurance 
+ Respond to protection and retirement advisory needs, managing customized and sophisticated investment policies
+ VIEW MORE 
+ Investment Platform 
+ Deliver a powerful set of digital front-office capabilities seamless integrated with your legacy system
+ VIEW MORE 
+ Objectway is a Top 100 global FinTech provider in the Wealth & Investment Management Software Industry 
+ Visit About Us 
+ Objectway is a Top 100 Global FinTech provider in the Wealth & Investment Management Software Industry 
+ 200 
+ + 
+ Clients in +16
+countries
+ 1 
+ +€T 
+ Asset Under
+Management
+ 800 
+ + 
+ Employees representing
+30 nationalities
+ 30 
+ + 
+ Years of Business
+Experience
+ “Family offices and wealth advisors face challenging investment markets and need more sophisticated tools to optimize their role in the investment management lifecycle. Client management has always been key and now a new level of portfolio modelling, risk/reward and performance analytics is critical to investing. Objectway’s platform merges wealth management tools with state-of-the-art investment and portfolio analytics necessary for navigating current ‒ and future ‒ markets.” 
+ READ MORE 
+ “Family offices and wealth advisors face challenging investment markets and need more sophisticated tools to optimize their role in the investment management lifecycle. Client management has always been key and now a new level of portfolio modeling, risk/reward and performance analytics is critical to investing. Objectway’s platform merges wealth management tools with state-of-the-art investment and portfolio analytics necessary for navigating current ‒ and future ‒ markets.” 
+ READ MORE 
+ Objectway selected references
+ Discover our Success Stories 
+ Objectway provides critical solution to its 200+ Clients in +16 countries
+ Build for the future, perform today!
+ Based on 30 years of experience and product innovation we empower you to master today’s challenges and seize tomorrow’s opportunities as we cast a vision for your future growth.
+ For more info enter your corporate e-mail By ticking the box, I consent to the processing of my personal data for the purpose of subscribing to Objectway newsletter (please send me a notification). 
+ Your brand company 
+ Contacts 
+ Milan London Brussels Zurich Munich Rome Bari Brindisi Birmingham Dublin Dubai Paris Toronto 
+ ©2026 OBJECTWAY - IT 07114250967 - All rights reserved
+ rss term of use security ethics ESG company data accessibility cookies privacy 
+ Close Menu 
+- Our Platform 
+- Our Platform Objectway provides banks, wealth and asset managers with a state-of-the-art software and service platform delivering key benefits across their entire value chain. 
+- – 
+- Objectway Platform 
+- Digital Wealth Solution 
+- Wealth, Asset & Banking Operations Solutions 
+- Swiss Private Banking Solution 
+- – 
+- Objectway On-Cloud 
+- Objectway Technology 
+- Leading Partners 
+- Who We Serve 
+- Who We Serve Find out how we can help you to catch new opportunities, experiencing every benefit for your business. 
+- – 
+- All Client Segments 
+- Private & Investment Banks 
+- Retail & Neo Banks 
+- Wealth Managers 
+- Investment Managers 
+- – 
+- Asset Managers 
+- Depositary Banks 
+- Life & Pension Insurance 
+- Investment Platform 
+- Why OW 
+- Why Objectway We have a strong 30 year heritage in Wealth and Asset Management technology. Discover how we constantly evolve to stay relevant for your future. 
+- – 
+- About Us 
+- Success Stories 
+- Insights 
+- – 
+- News 
+- Blog Owintalk 
+- Webinar & Events 
+- Career 
+- Objectway Career In OW we believe in dreams and growth together. If you have the same beliefs, join us. 
+- – 
+- Work with Us 
+- Open Job Positions 
+- Our Culture 
+- – 
+- Hr Events & Career Day 
+- Contacts 
+- BLOG 
+- OWINTALK 
+- PODCAST 
+- INTERVIEWS 
+- OWIN CUSTOMER CONFERENCE 
+- OWIN26 
+- OWIN23 
+- OWIN18 
+- OWIN16 
+- OWIN15 
+- COMMUNITY 
+ Manage Consent
+ We use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions.
+ Functional 
+ Functional 
+ Always active 
+ The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network. 
+ Preferences 
+ Preferences 
+ The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. 
+ Statistics 
+ Statistics 
+ The technical storage or access that is used exclusively for statistical purposes. 
+ The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. 
+ Marketing 
+ Marketing 
+ The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes. 
+- Manage options 
+- Manage services 
+- Manage {vendor_count} vendors 
+- Read more about these purposes 
+ Accept 
+ Deny 
+ Set preferences 
+ Save preferences 
+ Set preferences 
+- {title} 
+- {title} 
+- {title} 
+ Manage consent 
+- 
+- 
+- 
+-

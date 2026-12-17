@@ -1,0 +1,139 @@
+URL: https://compriai.teamtailor.com/
+Link esterni: compri.ai
+------------------------------------------------------------
+- 
+ Build the future of Procurement. With Us. - Compri AI
+- 
+- 
+- 
+- 
+ Skip to main content 
+ This website uses cookies to ensure you get the best experience.
+ Compri AI and our selected partners use cookies and similar technologies (together “cookies”) that are necessary to present this website, and to ensure you get the best experience of it.
+ If you consent to it, we will also use cookies for analytics purposes.
+ See our Cookie Policy to read more about the cookies we set.
+ You can withdraw and manage your consent at any time, by clicking “Manage cookies” at the bottom of each website page.
+ common--cookies--alert#acceptAll">Accept all cookies 
+ common--cookies--alert#disableAll">Decline all non-necessary cookies 
+ common--cookies--alert#openPreferences">Cookie preferences 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Select which cookies you accept
+ On this site, we always set cookies that are strictly necessary, meaning they are necessary for the site to function properly.
+ If you consent to it, we will also set other types of cookies. You can provide or withdraw your consent to the different types of cookies using the toggles below. You can change or withdraw your consent at any time, by clicking the link “Manage Cookies”, that is always available at the bottom of the site.
+ To learn more about what the different types of cookies do, how your data is used when they are set etc, see our Cookie Policy .
+ Strictly necessary 
+ These cookies are necessary to make the site work properly, and are always set when you visit the site.
+ Vendors 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Analytics 
+ These cookies collect information to help us understand how the site is being used.
+ Vendors 
+ Teamtailor 
+ common--cookies--preferences#handleAccept">Accept these cookies 
+ common--cookies--preferences#handleDecline">Decline all non-necessary cookies 
+ common--header--menu#toggle"
+ data-common--header--menu-target="button"
+ >
+ Career menu 
+- 
+ Jobs 
+ Employee
+ Log in as employee 
+ Candidate
+ Log in to Connect 
+ Homepage 
+ compri.ai 
+ common--dropdown#toggle">
+ Share page 
+ common--share#handleClick" data-provider="Facebook">
+ Facebook 
+ common--share#handleClick" data-provider="Twitter">
+ X 
+ common--share#handleClick" data-provider="LinkedIn">
+ LinkedIn 
+- 
+- 
+- = 1280px)">
+ Build the future of Procurement. With Us.
+ Connect 
+ blocks--cover--scroll#handleScrollToJobs" data-turbo="false">
+ Job openings 
+ blocks--cover--scroll#handleScrollDown" aria-label="Scroll to content">
+ Scroll to content
+ A career that actually matters
+ At compri, we're not building another enterprise tool. We're changing how manufacturing companies handle one of their most critical operations using AI that genuinely works. Every line of code, every product decision, every customer conversation moves that mission forward.
+ We're a growing, ambitious team based in Milan, moving fast and playing at the top. If you want to do the best work of your career surrounded by people who care deeply about craft and impact, this is where you belong.
+ Where high ownership meets real impact
+ Working at compri means being trusted from day one. We believe great people don't need micromanagement. They need context, autonomy, and a problem worth solving. Our team is small enough that your work is visible and meaningful, and ambitious enough that there's always a new challenge ahead.
+ We care about results, not face time. We move quickly, learn from our customers, and iterate relentlessly. You won't just execute tasks here, you'll help shape the product, the culture, and the company itself.
+- 
+ Grow fast, learn constantly
+ We're building at the frontier of AI and procurement so there's no shortage of new things to learn. We support continuous growth through mentorship, conferences, and the chance to take on challenges that will stretch you.
+- 
+ A team that actually enjoys working together
+ From shared lunches (and lots of beers) in our Milan HQ to company off-sites, we invest in moments that build real connections. We're a team, not just colleagues.
+- 
+ Smart Working, for real.
+ We trust you to do your best work wherever you're most effective. Our Milan office is a great place to collaborate and connect, but we offer the flexibility to work remotely too
+ blocks--jobs#includeMapMoveInSubmit:capture blocks--jobs--filters:mapAreaCleared->blocks--jobs#cancelMapCoordinatesChange" data-blocks--jobs-show-map-value="false" data-blocks--jobs-split-view-value="false" data-blocks--jobs-language-code-value="en" data-blocks--jobs-first-block-value="false" data-blocks--jobs-overflow-auto-class="@lg:overflow-auto" data-blocks--jobs-overflow-hidden-class="@lg:overflow-hidden" data-blocks--jobs-sibling-element-padding-class="@lg:[&.bg-block-preset-primary:not(.keep-block-padding)]:pt-80!" data-blocks--jobs-disabled-map-view-toggle-class="cursor-not-allowed" id="jobs">
+ Open positions
+- 
+ Business Developer Representative
+ Sales 
+ · 
+ compri 
+ · 
+ Hybrid
+- 
+ Business Development Representative Intern
+ Sales 
+ · 
+ compri 
+ · 
+ Hybrid
+- 
+ GTM Engineer
+ Marketing & Growth 
+ · 
+ compri 
+ · 
+ Hybrid
+- 
+ Spontaneous Application
+ compri 
+ · 
+ Hybrid
+ All jobs 
+ Come as you are. Grow with us.
+ We hire for curiosity, ownership, and the desire to build something that matters. We don't care much about pedigree. We care about how you think, what you've built, and whether you're excited to work on hard problems with a great team.
+ compri
+ About Compri AI
+ Compri is an AI-powered procurement platform built for manufacturing companies. We help purchasing teams manage suppliers, orders, negotiations, and compliance all in one place, 10x faster than traditional tools.
+ Founded in Milan, we work with some of Italy's leading manufacturers and are growing quickly across Europe. We're a product-driven, customer-obsessed team with a clear mission: make procurement a competitive advantage, not a bottleneck.
+ Founded in
+ 2024
+ Coworkers
+ 40 and counting
+ Career site
+- 
+ Jobs 
+- 
+ Data & privacy 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Manage cookies" class="company-link font-company-body text-unset py-4">Manage cookies 
+ compri.ai 
+ LinkedIn 
+ Instagram 
+ Employee login 
+ · 
+ SSO 
+ Candidate Connect login 
+ Already working at Compri AI?
+ Let’s recruit together and find your next colleague.
+ blocks--auto-join--form#focusEmailField" data-blocks--auto-join--form-tooltip-login-value="Enter your email address" data-blocks--auto-join--form-tooltip-login-with-value="Login with %{email}">
+ blocks--auto-join--form#handleBefore turbo:submit-end->blocks--auto-join--form#handleComplete" action="/en/auto_join" accept-charset="UTF-8" method="post"> 
+ @compriai-demo.com 
+ Log in
+ Career site 
+ by Teamtailor

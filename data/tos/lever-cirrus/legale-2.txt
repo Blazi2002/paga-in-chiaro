@@ -1,0 +1,123 @@
+URL: https://www.cirrus.com/legal/terms
+------------------------------------------------------------
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- Terms of Use | Cirrus Logic 
+- 
+- 
+- 
+- 
+- 
+- 
+ Skip to main content 
+ svg]:pe-3 p-0 min-h-0 h-auto items-center gap-1 text-sm font-sans font-light text-white hover:text-brand-gold-200 !py-1 !px-0">Investors svg]:pe-3 p-0 min-h-0 h-auto items-center gap-1 text-sm font-sans font-light text-white hover:text-brand-gold-200 !py-1 !px-0" href="/company/contacts">Contact Us 
+ Header"> 
+ Content"> 
+- / 
+- svg]:pe-3 font-sans h-auto min-h-0 rounded-sm border-0 bg-transparent p-0 text-sm font-light text-body-secondary shadow-none transition-colors hover:bg-transparent hover:text-body-active active:text-button-secondary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-border-active focus-visible:ring-offset-2 dark:text-body-secondary dark:hover:text-body-active" href="/legal">Legal Notices / 
+- Terms of Use 
+- 
+- 
+- 
+ Company
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/company">About Us 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/company/leadership-team">Leadership Team 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/esg">ESG 
+ Careers
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/careers">Careers 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/careers/opportunities">Career Opportunities 
+ News & Events
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/company/newsroom">Newsroom 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/news">Press Releases 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/company/events">Events 
+ Product Support
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/resource-library">Resource Library 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">Sample Center 
+ Investors
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">Annual Reports & Proxies 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">Board of Directors 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">Corporate Governance 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">Quarterly Results 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">SEC Filings 
+ svg]:rotate-180" data-radix-collection-item=""> Company 
+ svg]:rotate-180" data-radix-collection-item=""> Careers 
+ svg]:rotate-180" data-radix-collection-item=""> News & Events 
+ svg]:rotate-180" data-radix-collection-item=""> Product Support 
+ svg]:rotate-180" data-radix-collection-item=""> Investors 
+- 
+- 
+- 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" href="/legal">Legal 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" href="/legal/terms">Terms of Use 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" href="/legal/privacy">Privacy Policy 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" href="/legal/cookies">Cookie Policy 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" target="_blank" href="/docs/quality/anti-slavery-statement.pdf">Anti Slavery Statement 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" href="/company/contacts">Contact Us 
+ © 2026 Cirrus Logic, Inc.
+- Products 
+- Solutions 
+- Resources 
+- Company 
+- Careers 
+ cirrus.com
+ Website Terms of Use
+ :first-child]:mt-0 [&>:last-child]:mb-0 [&_:is(h1,h2,h3,h4,h5,h6)+:is(h1,h2,h3,h4,h5,h6)]:mt-3 [div[data-component-wrapper=true]:has(&_table)]:w-full whitespace-pre-line"> &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">The information, material and related graphics available on this site ("Materials") are provided by Cirrus Logic, Inc. and its subsidiaries (referred to herein as "Cirrus Logic" or "we"). The following terms govern use of this site. By using this site you agree that you have read and understood these terms and agree to be bound by them, and to comply with all applicable laws and regulations regarding use of this site. If you do not agree to these terms, you should not use this site.
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">We operate this site from our offices within the United States. We make no representations that the Materials referenced or included on this site are appropriate or available for use in other areas of the world. If you access this site from locations outside the United States, you are responsible for compliance with applicable local laws. Any claim relating to this site or use of this site will be governed by and interpreted in accordance with the laws of the State of Texas, without reference to its conflict-of-laws principles. Any dispute arising out of or related to your use of this site will be brought in, and you hereby consent to exclusive jurisdiction and venue in, the state and federal courts sitting in Travis County, Texas.
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">We reserve the right to make changes to this site and to these terms at any time. Any change in these terms will only apply to periods of time after such changes are posted to the site, unless retroactive effect is legally required. Your continued use of this site after these changes are posted here will constitute your acceptance of any new or amended terms.
+ :first-child]:mt-0 [&>:last-child]:mb-0 [&_:is(h1,h2,h3,h4,h5,h6)+:is(h1,h2,h3,h4,h5,h6)]:mt-3 [div[data-component-wrapper=true]:has(&_table)]:w-full whitespace-pre-line"> Warranties and Disclaimers
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">We believe the Materials contained on this site to be accurate and reliable. These Materials may, however, contain technical inaccuracies, typographical errors or other mistakes. We may make corrections or other changes to these Materials at any time. We and our suppliers also reserve the right to make modifications, enhancements, improvements and other changes to the products, programs and services that may be described on this site at any time or to discontinue any products, programs, or services without notice.
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">THE MATERIALS ON THIS SITE ARE PROVIDED "AS IS." WE AND OUR SUPPLIERS MAKE NO REPRESENTATIONS ABOUT THE SUITABILITY OF THESE MATERIALS FOR ANY PURPOSE AND DISCLAIM ALL WARRANTIES AND CONDITIONS WITH REGARD TO THESE MATERIALS, INCLUDING BUT NOT LIMITED TO, ALL IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT OF ANY THIRD-PARTY INTELLECTUAL PROPERTY RIGHT.
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">YOU ACKNOWLEDGE AND AGREE THAT ANY DATA SHEETS, APPLICATION NOTES, REFERENCE DESIGNS AND OTHER SUCH DESIGN MATERIALS INCLUDED HEREIN ARE PROVIDED AS AN EXAMPLE ONLY AND THAT YOU WILL EXERCISE YOUR OWN INDEPENDENT ANALYSIS AND JUDGMENT IN YOUR USE OF THESE MATERIALS. WE ASSUME NO LIABILITY FOR YOUR USE OF THESE MATERIALS OR YOUR PRODUCT DESIGNS OR ANY APPLICATIONS ASSISTANCE PROVIDED BY US.
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">NO LICENSE, EITHER EXPRESS OR IMPLIED, IS GRANTED UNDER ANY PATENT RIGHT, COPYRIGHT, MASK WORK RIGHT, OR OTHER INTELLECTUAL PROPERTY RIGHT OF CIRRUS LOGIC COVERING OR RELATING TO THESE MATERIALS OR ANY COMBINATION, MACHINE, OR PROCESS TO WHICH THESE MATERIALS RELATE OR WITH WHICH THESE MATERIALS MAY BE USED.
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">USE OF THE INFORMATION ON THIS SITE MAY REQUIRE A LICENSE FROM A THIRD PARTY UNDER THE PATENTS OR OTHER INTELLECTUAL PROPERTY OF THAT THIRD PARTY, OR A LICENSE FROM CIRRUS LOGIC UNDER THE PATENTS OR OTHER INTELLECTUAL PROPERTY OF CIRRUS LOGIC.
+ Use Restrictions
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">The Materials contained on this site are protected by copyright laws, international copyright treaties, and other intellectual property laws and treaties. Except as stated herein, these Materials may not be reproduced, modified, displayed or distributed in any form or by any means without our prior written consent.
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">We grant permission to download, reproduce, display and distribute the Materials posted on this site solely for informational and non-commercial or personal use, provided that you do not modify such Materials and provided further that you retain all copyright and proprietary notices as they appear in such Materials. Unauthorized use of any of these Materials is expressly prohibited.
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">Cirrus Logic makes no representation that the site and the products, documentation, content or services accessed or described on the site (collectively "the Site and Cirrus Logic Materials") are appropriate or available for use in other locations, and access to them from other countries where their contents are illegal or penalized is prohibited. Access to or use of the Site and Cirrus Logic Materials by persons or from countries who are sanctioned by the United States is specifically prohibited.
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">Those who access the Site and Cirrus Logic Materials do so on their own and are responsible for compliance with all applicable US and local laws. You may not export or re-export the Site and Cirrus Logic Materials except in full compliance with all United States laws and regulations. In particular, you may not export or re-export into (or to a national or resident of) any country to which the United States embargoes or sanctions goods, services or technology, to any person or entity on the U.S. Treasury Department's List of Specially Designated Nationals, the U.S. Bureau of Export Administration Entity List, the U.S. Bureau of Export Administration Denied Persons List or the U.S. Commerce Department's Table of Denial Orders. In addition, you are responsible for complying with any local laws in your country which may impact your right to import, export or use the Site and Cirrus Logic Materials.
+ Limitation of Liability
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">IN NO EVENT SHALL WE OR OUR SUPPLIERS BE LIABLE FOR ANY INDIRECT, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER, INCLUDING BUT NOT LIMITED TO, DAMAGES RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION RESULTING FROM USE OF THIS SITE OR ARISING OUT OF THE USE OR PERFORMANCE OF THE MATERIALS AVAILABLE ON THIS SITE, REGARDLESS OF WHETHER WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+ Specific Notice Regarding Software Available on This Site
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">Any software that is made available to download from this site ("Software") may include a copyright notice. Use of such Software is governed by the terms of the license agreement that accompanies or is included with this Software ("License Agreement"). A user is not authorized to install or use any Software before first agreeing to the License Agreement terms. Any reproduction or redistribution of the Software not in accordance with the License Agreement is expressly prohibited.
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">WITHOUT LIMITING THE FOREGOING, COPYING OR REPRODUCTION OF THE SOFTWARE TO ANY OTHER LOCATION FOR FURTHER REPRODUCTION OR REDISTRIBUTION IS PROHIBITED, UNLESS SUCH REPRODUCTION OR REDISTRIBUTION IS EXPRESSLY PERMITTED BY A LICENSE AGREEMENT ACCOMPANYING SUCH SOFTWARE. FOR YOUR CONVENIENCE, WE MAY MAKE AVAILABLE ON THIS SITE SOFTWARE PRODUCTS, TOOLS AND UTILITIES FOR USE OR DOWNLOAD. WE DO NOT MAKE ANY ASSURANCES WITH REGARD TO THE ACCURACY OF THE RESULTS OR OUTPUT FROM THE USE OF ANY SUCH SOFTWARE PRODUCTS, TOOLS AND UTILITIES.
+ Specific Notice Regarding Links to Third-Party Sites
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">Certain links may be provided herein that permit you to leave this site and enter non-Cirrus Logic sites. These linked sites are not under our control. We are not responsible for the contents of any such site that may be linked-to, or for any changes or updates to such sites. Any such links are provided only as a convenience, and the inclusion of any link does not imply endorsement, adoption, or approval of any information, products or services on any linked site.
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">PUBLICATION ON THIS SITE OF INFORMATION REGARDING THIRD-PARTY PRODUCTS OR SERVICES DOES NOT CONSTITUTE AN ENDORSEMENT REGARDING THE SUITABILITY OF SUCH PRODUCTS OR SERVICES OR A REPRESENTATION, WARRANTY OR ENDORSEMENT OF SUCH PRODUCTS OR SERVICES, EITHER ALONE OR IN COMBINATION WITH ANY CIRRUS LOGIC PRODUCT OR SERVICE.
+ Sale of Products; Critical Applications
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">Our products are sold subject to the terms and conditions of sale, which are typically supplied at the time of order acknowledgement. These terms and conditions include, but are not limited to, provisions dealing with warranty, patent infringement, and limitation of liability.
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">Certain applications using semiconductor products may involve potential risks of death, personal injury or severe property or environmental damage ("Critical Applications"). Cirrus Logic products are not designed, authorized or warranted to be suitable for use in aircraft systems, nuclear systems, military applications, products surgically implanted into the body, life support products or other Critical Applications (including medical devices, aircraft systems or components and personal or automotive safety or security devices). Inclusion of Cirrus Logic products in such applications is understood to be fully at the customer's risk and Cirrus Logic disclaims and makes no warranty, express, statutory or implied, including the implied warranties of merchantability and fitness for particular purpose, with regard to any Cirrus Logic product that is used in such a manner. If the customer (or a customer of Cirrus' customer) uses or permits the use of Cirrus Logic products in Critical Applications, customer agrees, by such use, to fully indemnify Cirrus, its officers, directors, employees, distributors and other agents from any and all liability, including attorneys' fees and costs, that may result from or arise in connection with these uses.
+ Use of This Site
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">We grant you permission to use the site as follows:
+ &]:mt-1.5 [li>&]:mb-0 [li>&]:ps-4 font-sans font-light text-body-primary text-base">
+- &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">With the exception of images of people, places or products that are located outside of the "Press Room" section of the Site, you may download content, but only for noncommercial, personal use and provided that you also retain all copyright and other proprietary notices contained on the content.
+- &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">You may not use images of people, places or products that are located outside of the "Press Room" section of the site without our written permission.
+- &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">Content within the "Press Room" section of the site may be reproduced solely for editorial purposes in daily newspapers, general circulation news magazines, trade publications and broadcast media.
+- &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">You may not distribute, modify, copy (except as set forth above), transmit, display, reuse, reproduce, publish, license, create derivative works from, transfer, sell or otherwise use content without our written permission.
+ Subscription Updates Terms and Disclaimer
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">We make no representations or warranties as to the completeness or accuracy of any of the information contained in any subscription email messages. We will not be liable for any damages of any kind arising out of or relating to the omission or improper inclusion of any information in email messages, including, but not limited to, special, incidental, or consequential damages.
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">Subscription email messages may contain forward-looking statements. Forward-looking statements are statements based on our current expectations, are not historical facts, and may be subject to a number of risks and uncertainties. There can be no assurance that these expectations will prove to be correct. Because forward-looking statements involve risks and uncertainties, our actual results could differ materially. For more information on risk factors that could cause actual results to differ, please refer to our press releases and our current Form 10-K. We undertake no obligation to update or revise any forward-looking statements that you may receive, except as required by law.
+ Privacy Policy
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">Use of this site is subject to our Privacy Policy .
+ Trademarks; Copyright Notice
+ &]:mb-0 [[data-slot=wysiwyg]>&:has(+ul)]:mb-2 [[data-slot=wysiwyg]>&:has(+ol)]:mb-2 text-base">Cirrus Logic, Cirrus, Cirrus Rocks, the Cirrus Logic logo design, Wolfson, the Wolfson logo design, and SoundClear are among the trademarks of Cirrus Logic, Inc. and its subsidiaries. Other brand and product names on this site may be trademarks or service marks of their respective owners.
+ Last Updated:
+ December 4, 2014

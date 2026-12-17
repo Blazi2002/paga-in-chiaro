@@ -1,0 +1,333 @@
+URL: https://www.harvey.ai/platform/vault
+------------------------------------------------------------
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- Harvey Vault | Secure Document Storage for Legal Teams 
+- 
+- 
+- 
+- 
+ :Harvey:
+ *]:px-[16px]">
+- Products 
+ Platform
+ Overview → 
+ One platform for all legal AI work
+ Agents → 
+ AI agents designed for legal work
+ Vault → 
+ Store and analyze legal documents
+ Knowledge → 
+ Legal, regulatory, and tax research
+ Spaces → 
+ Secure, shared legal workspaces
+ Command Center → 
+ Analytics to lead AI transformation
+ Memory → 
+ AI that remembers your preferences
+ Review Tables → 
+ Connected, cited tables your team builds on
+ Legal Work Orchestration → 
+ Orchestrate legal work with agents
+ Apps
+ Contract Intelligence → 
+ AI contract review and negotiation
+ Horizon Scanning → 
+ Track and act on regulatory changes
+ Intake → 
+ Capture and resolve legal requests
+ Facts & Chronologies New → 
+ Connect facts, strengthen your case
+ Connect
+ Connector Library New → 
+ Connect your tools to Harvey via MCP
+ Ecosystem → 
+ Use Harvey wherever you work
+- Solutions 
+ Overview
+ For In-House Teams → 
+ For Law Firms → 
+ For Mid-Size Firms → 
+ Industries
+ Healthcare & Life Sciences → 
+ Energy & Utilities → 
+ Technology → 
+ Media, Entertainment & Telecom → 
+ Public Sector → 
+ Aviation and Aerospace → 
+ Financial Services → 
+ Practice Area & Teams
+ Litigation → 
+ Transactional → 
+ Innovation → 
+ Compliance → 
+ Featured
+ A New Era of Collaboration for Legal and Professional Services → 
+ Law firms and professional service networks have been using Harvey to build new service models and add value collaboratively.
+- Customers 
+- Security 
+- Resources 
+ Blog → 
+ Product updates, insights, and behind-the-scenes from the Harvey team
+ Resources Hub → 
+ The latest videos, webinars, guides, and reports from Harvey
+ Research → 
+ Research on the frontier of legal AI
+ FORUM → 
+ Harvey’s signature event
+ Press Kit → 
+ Official logos and brand guidelines
+ Support Hub → 
+ Product documentation and trainings
+ Services → 
+ Harvey’s experts, working alongside your team
+ Featured
+ Four Legal AI Workflows to Help Mid-Sized Firms Take on More → 
+ Explore four practical legal AI workflows that help mid-sized law firms expand capacity, improve matter economics, and take on more complex work.
+- Company 
+ About → 
+ Who we are and what we're building.
+ Careers → 
+ Join our team and help Harvey shape the future of professional services.
+ Newsroom → 
+ Press releases and partnership announcements.
+ Featured
+ Harvey Raises $550M at a $15.5B Valuation to Help Legal Teams Own Their Intelligence → 
+ Login 
+ Request a Demo
+ Products 
+- Platform
+- Overview
+ One platform for all legal AI work
+- Agents
+ AI agents designed for legal work
+- Vault
+ Store and analyze legal documents
+- Knowledge
+ Legal, regulatory, and tax research
+- Spaces
+ Secure, shared legal workspaces
+- Command Center
+ Analytics to lead AI transformation
+- Memory
+ AI that remembers your preferences
+- Review Tables
+ Connected, cited tables your team builds on
+- Legal Work Orchestration
+ Orchestrate legal work with agents
+- Apps
+- Contract Intelligence
+ AI contract review and negotiation
+- Horizon Scanning
+ Track and act on regulatory changes
+- Intake
+ Capture and resolve legal requests
+- Facts & Chronologies New 
+ Connect facts, strengthen your case
+- Connect
+- Connector Library New 
+ Connect your tools to Harvey via MCP
+- Ecosystem
+ Use Harvey wherever you work
+ Solutions 
+- Overview
+- For In-House Teams
+- For Law Firms
+- For Mid-Size Firms
+- Industries
+- Healthcare & Life Sciences
+- Energy & Utilities
+- Technology
+- Media, Entertainment & Telecom
+- Public Sector
+- Aviation and Aerospace
+- Financial Services
+- Practice Area & Teams
+- Litigation
+- Transactional
+- Innovation
+- Compliance
+- Featured
+ A New Era of Collaboration for Legal and Professional Services
+ Law firms and professional service networks have been using Harvey to build new service models and add value collaboratively.
+- Customers 
+- Security 
+ Resources 
+- 
+- Blog
+ Product updates, insights, and behind-the-scenes from the Harvey team
+- Resources Hub
+ The latest videos, webinars, guides, and reports from Harvey
+- Research
+ Research on the frontier of legal AI
+- FORUM
+ Harvey’s signature event
+- 
+- Press Kit
+ Official logos and brand guidelines
+- Support Hub
+ Product documentation and trainings
+- Services
+ Harvey’s experts, working alongside your team
+- Featured
+ Four Legal AI Workflows to Help Mid-Sized Firms Take on More
+ Explore four practical legal AI workflows that help mid-sized law firms expand capacity, improve matter economics, and take on more complex work.
+ Company 
+- 
+- About
+ Who we are and what we're building.
+- Careers
+ Join our team and help Harvey shape the future of professional services.
+- 
+- Newsroom
+ Press releases and partnership announcements.
+- Featured
+ Harvey Raises $550M at a $15.5B Valuation to Help Legal Teams Own Their Intelligence
+ Request a Demo
+ Login 
+- US 
+- EU 
+- AU 
+- Platform / 
+- Vault 
+ Secure Storage Built for Review 
+ Organize thousands of documents in one secure place, then extract the insights that matter with a single query.
+ Request a Demo 
+ Find the signal in the noise. Streamline large-scale document organization, review, and analysis with Vault.
+ Accelerate reviews in shared vaults
+ Unify content across files, emails, queries, and Document Management System integrations in secure vaults.
+ Vaults
+ Securely store and organize up to 100,000 documents including files, email correspondence, and queries in vaults that are accessible across Harvey’s platform.
+ DMS integrations
+ Sync materials from document management systems like iManage, SharePoint, and Google Drive to centralize content.
+ Sharing
+ Collaborate in vaults and review tables with colleagues and external partners – with full control over who can access, view, and edit.
+ Drive consistency across workstreams
+ Leverage your organization’s institutional knowledge to draft, review, and deliver consistent legal work at scale.
+ Knowledge bases
+ Drive consistency across your organization with curated repositories of internal knowledge like precedents, templates, and playbooks.
+ Permissions & governance controls
+ Control who can access, edit, and view vaults and knowledge bases.
+ Cross-platform connection
+ Leverage vaults across Harvey’s platform, including Assistant, Workflows, Mobile, and Harvey’s Word and Outlook Add-Ins.
+ Review Tables
+ Extract and compare key data points from thousands of documents at once in a structured, tabular format.
+ Learn More 
+ Vault by the numbers
+ 96%
+ key-term extraction accuracy
+ 100,000
+ files stored per vault
+ 95%
+ reduction in time needed to review a large batch of trading agreements at Bridgewater
+ “ In a recent M&A transaction, a team of associates used Vault to flag risks, benchmark findings, and deliver structured summaries, reducing review time by more than 80%. ” Idan Sivan
+ Chief Technology Officer
+ Fischer
+ How teams use Vault
+ Transactional due diligence
+ Run a query over a vault to isolate contracts that contain change-of-control provisions and termination rights.
+ Litigation prep
+ Build a review table during document discovery to analyze procedural history and flag court opinions.
+ Internal knowledge management
+ Create and share a knowledge base with all internal compliance documents across your organization.
+ Precedent extraction
+ Surface precedents to quickly identify the strongest, market-ready language for current deals.
+ Discovery organization and dispute tracking
+ Reduce discovery friction and accelerate motion practice by turning sprawling requests, responses, and emails into structured, auditable review tables.
+ Collaborative reviews and discovery
+ Conduct joint due diligence or discovery with shared vaults and review tables.
+ Transactional due diligence
+ Run a query over a vault to isolate contracts that contain change-of-control provisions and termination rights.
+ Litigation prep
+ Build a review table during document discovery to analyze procedural history and flag court opinions.
+ Internal knowledge management
+ Create and share a knowledge base with all internal compliance documents across your organization.
+ Precedent extraction
+ Surface precedents to quickly identify the strongest, market-ready language for current deals.
+ Discovery organization and dispute tracking
+ Reduce discovery friction and accelerate motion practice by turning sprawling requests, responses, and emails into structured, auditable review tables.
+ Collaborative reviews and discovery
+ Conduct joint due diligence or discovery with shared vaults and review tables.
+ FAQs
+ What is Harvey Vault? 
+ Harvey Vault is a secure place to store, organize, and analyze large sets of legal documents. You can ask questions across thousands of files, extract and compare key terms in review tables, and draft from your vault materials, with every answer cited to its source.
+ How does AI document review work in Vault? 
+ Upload or sync documents into Harvey Vault, then ask questions across the whole set or build a review table where each column extracts one data point from every document. Each cell links to the source language, and reviewers can verify, flag, comment on, and assign rows.
+ Can Vault sync documents from iManage, SharePoint, and Google Drive? 
+ Yes. Harvey Vault can sync folders daily from iManage, SharePoint, Google Drive, Box, and Ansarada, so documents stay current without manual uploads. Two-way sync with iManage is coming soon.
+ Who can access a vault, and can we share one with outside parties? 
+ Harvey vaults are private by default. Owners can share a vault with colleagues at view, edit, or full access and limit downloads, and can share it outside the organization through Spaces with admin approval.
+ What's the difference between a vault and a knowledge base in Harvey? 
+ In Harvey, a vault is a working document set for a matter or project, while a knowledge base is a vault of approved precedents, templates, and policies published across your organization. Queries on a knowledge base stay in each user's own history.
+ Can we use Vault for M&A due diligence? 
+ Yes. Harvey Vault is built for due diligence review at scale. See Harvey for transactional teams.
+ Unlock Professional Class AI for Your Organization
+ Request a Demo
+ Copyright © 2026 Harvey AI Corporation. All rights reserved.
+ Products
+- Overview → 
+- Agents → 
+- Vault → 
+- Review Tables → 
+- Knowledge → 
+- Spaces → 
+- Command Center → 
+- Contract Intelligence → 
+- Horizon Scanning → 
+- Ecosystem → 
+- Intake → 
+- Partnerships → 
+- Memory → 
+- Legal Work Orchestration → 
+- Facts & Chronologies → 
+ Solutions
+- Innovation → 
+- Transactional → 
+- Litigation → 
+- In-House → 
+- Law Firms → 
+- Mid-Sized Firms → 
+- Healthcare & Life Sciences → 
+- Energy & Utilities → 
+- Technology → 
+- Media, Entertainment & Telecom → 
+- Aviation and Aerospace → 
+- Financial Services → 
+- Compliance → 
+ Company
+- Customers → 
+- Security → 
+- About → 
+- Careers → 
+- Newsroom → 
+- Law Schools → 
+ Resources
+- Blog → 
+- Resources Hub → 
+- FORUM → 
+- Harvey Academy → 
+- Help Center → 
+- Legal → 
+- Privacy Policy → 
+- Press Kit → 
+- Your Privacy Choices → 
+ Follow
+- X → 
+- LinkedIn → 
+- YouTube → 
+- Instagram → 
+ Copyright © 2026 Harvey AI Corporation. All rights reserved.

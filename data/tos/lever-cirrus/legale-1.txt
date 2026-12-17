@@ -1,0 +1,112 @@
+URL: https://www.cirrus.com/legal
+------------------------------------------------------------
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- Legal Notices | Cirrus Logic 
+- 
+- 
+- 
+- 
+- 
+- 
+ Skip to main content 
+ svg]:pe-3 p-0 min-h-0 h-auto items-center gap-1 text-sm font-sans font-light text-white hover:text-brand-gold-200 !py-1 !px-0">Investors svg]:pe-3 p-0 min-h-0 h-auto items-center gap-1 text-sm font-sans font-light text-white hover:text-brand-gold-200 !py-1 !px-0" href="/company/contacts">Contact Us 
+ Header"> 
+ Content"> 
+- / 
+- Legal Notices 
+- 
+- 
+- 
+ Company
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/company">About Us 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/company/leadership-team">Leadership Team 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/esg">ESG 
+ Careers
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/careers">Careers 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/careers/opportunities">Career Opportunities 
+ News & Events
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/company/newsroom">Newsroom 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/news">Press Releases 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/company/events">Events 
+ Product Support
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white" href="/resource-library">Resource Library 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">Sample Center 
+ Investors
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">Annual Reports & Proxies 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">Board of Directors 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">Corporate Governance 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">Quarterly Results 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-left text-white hover:text-white">SEC Filings 
+ svg]:rotate-180" data-radix-collection-item=""> Company 
+ svg]:rotate-180" data-radix-collection-item=""> Careers 
+ svg]:rotate-180" data-radix-collection-item=""> News & Events 
+ svg]:rotate-180" data-radix-collection-item=""> Product Support 
+ svg]:rotate-180" data-radix-collection-item=""> Investors 
+- 
+- 
+- 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" href="/legal">Legal 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" href="/legal/terms">Terms of Use 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" href="/legal/privacy">Privacy Policy 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" href="/legal/cookies">Cookie Policy 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" target="_blank" href="/docs/quality/anti-slavery-statement.pdf">Anti Slavery Statement 
+- svg]:pe-3 p-0 min-h-0 h-auto font-sans font-light text-base text-brand-gray-200 hover:text-white" href="/company/contacts">Contact Us 
+ © 2026 Cirrus Logic, Inc.
+- Products 
+- Solutions 
+- Resources 
+- Company 
+- Careers 
+ Legal Notices
+ Agreements, policies and notices that govern the purchase and use of Cirrus Logic products, software and websites.
+ Sales & Purchases
+ Product Terms
+ Cirrus Logic, Inc. Terms and Conditions of Sale
+ svg]:pe-3 p-0 min-h-0 h-auto text-base" href="/legal/product-terms">View terms 
+ Cirrus Logic International (UK) Ltd Terms and Conditions of Sale
+ svg]:pe-3 p-0 min-h-0 h-auto text-base" href="/legal/product-terms-uk">View terms 
+ Software & Products
+ Licenses & Agreements
+ Software License Agreement - Evaluation and Production Use
+ The terms of this agreement apply to multiple deliveries of software (and documentation) made to Licensee over time, including updates and upgrades which may be made available by Cirrus Logic.
+ svg]:pe-3 p-0 min-h-0 h-auto text-base" href="/legal/software">View agreement 
+ Software License Agreement - Evaluation Only
+ The installation and use of Cirrus Logic software is governed by license terms. 
+ svg]:pe-3 p-0 min-h-0 h-auto text-base" href="/legal/software-eval-only">View agreement 
+ Software Tools License Agreement
+ Governs use of Cirrus Logic evaluation and development packages including: software tools, programs, libraries, example/reference code, and related materials provided to you.
+ svg]:pe-3 p-0 min-h-0 h-auto text-base" href="/legal/software-tools">View agreement 
+ Website & Privacy
+ Using cirrus.com
+ Cookie Policy
+ Read about browser cookies and how they are used by cirrus.com.
+ svg]:pe-3 p-0 min-h-0 h-auto text-base" href="/legal/cookies">View policy 
+ Privacy Policy
+ Read about your privacy and security on cirrus.com.
+ svg]:pe-3 p-0 min-h-0 h-auto text-base" href="/legal/privacy">View policy 
+ Recruitment Privacy Notice
+ Read about how we will use your personal data in connection with our recruitment and onboarding processes.
+ svg]:pe-3 p-0 min-h-0 h-auto text-base" href="/legal/gdpr-privacy-notice">View notice 
+ Website Terms of Use
+ Use of information and materials on cirrus.com assumes that you have read our Terms of Use.
+ svg]:pe-3 p-0 min-h-0 h-auto text-base" href="/legal/terms">View terms

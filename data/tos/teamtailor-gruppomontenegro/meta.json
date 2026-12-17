@@ -1,0 +1,49 @@
+{
+ "nome": "gruppomontenegro",
+ "ats": "teamtailor",
+ "slug": "gruppomontenegro",
+ "sito": "gruppomontenegro.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://gruppomontenegro.com/privacy-policy/",
+  "https://gruppomontenegro.com/privacy-policy/"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://gruppomontenegro.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "Treasury & Insurance Risk Expert",
+   "url": "https://gruppomontenegro.teamtailor.com/jobs/8866907-treasury-insurance-risk-expert",
+   "citta": "Zola Predosa",
+   "area": "Finanza e amministrazione",
+   "cifra": "43000-50000 anno",
+   "dove": "…I o altri strumenti di Business Intelligence e reporting. Cosa ti offriamo - range retributivo compreso tra 43.000€ e 50.000€ di RAL. La proposta economica sarà definita valorizzando il percorso prof",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "HSE Specialist",
+   "url": "https://gruppomontenegro.teamtailor.com/jobs/8843282-hse-specialist",
+   "citta": "Dolzago",
+   "area": "Ingegneria e R&D",
+   "cifra": "34000-37000 anno",
+   "dove": "…oducts - Free access to the company canteen - Smart working up to 32 hours per month The salary starts from €34.000 to 37.000 gross per year and will be commensurate with skills, experience, and alig",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Manutentore elettromeccanico",
+   "url": "https://gruppomontenegro.teamtailor.com/jobs/8393228-manutentore-elettromeccanico",
+   "citta": "Zola Predosa",
+   "area": "Tecnici ed edilizia",
+   "cifra": "38000-42000 anno",
+   "dove": "…à di anticipare 15 min) Cosa ti offriamo Per questa posizione è previsto un range retributivo compreso tra 38.000€ e 42.000€ di RAL. La proposta economica sarà definita valorizzando il percorso profe",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 3,
+ "conRal": 3,
+ "bloccata": null
+}

@@ -1,0 +1,170 @@
+URL: https://www.belenergia.com/it
+------------------------------------------------------------
+Belenergia 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Chi siamo
+ Il Gruppo Belenergia
+ Il team
+ Compliance e sostenibilità
+ Le nostre soluzioni
+ Energia Solare
+ Energia Eolica
+ Bioenergie
+ Suolo e Ammendanti Compostati Misti (ACM)
+ Le nostre attività
+ I nostri progetti
+ News & Media
+ Lavora con noi
+ Contatti
+ IT 
+- 
+ EN
+- 
+ FR
+- 
+ ES
+- 
+ IT
+- 
+- 
+ Chi siamo
+ Il Gruppo Belenergia 
+ Il team
+ Compliance e sostenibilità
+ Le nostre soluzioni
+ Energia Solare
+ Energia Eolica
+ Bioenergie
+ Suolo e Ammendanti Compostati Misti (ACM)
+ Le nostre attività
+ I nostri progetti
+ News & Media
+ Lavora con noi
+ Contatti
+ IT 
+- 
+ EN
+- 
+ FR
+- 
+ ES
+- 
+ IT
+ -->
+ Energia rinnovabile
+ oggi e per 
+ le generazioni future
+ Energia rinnovabile
+ oggi e per 
+ le generazioni future
+ Energia rinnovabile
+ oggi e per 
+ le generazioni future
+- 
+ A proposito di Belenergia 
+ Fondata nel 2011 dagli imprenditori francesi Vincent Bartin e Jacques Edouard-Lévy, Belenergia è un gruppo europeo attivo nel settore delle energie rinnovabili decarbonizzate e pioniere nell'economia circolare.
+Belenergia sviluppa, costruisce e gestisce impianti fotovoltaici ed eolici, nonché unità di produzione di energia che utilizzano biomasse di alta qualità.
+ Scopri Belenergia 
+ 0 GWh 
+ Prodotti nel 2025
+ 0 M€ 
+ EBITDA nel 2025
+ 0 M€ 
+ RICAVI nel 2025
+ Contribuiamo alla transizione energetica
+in 4 aree principali
+ { if (!e.target.closest('.item').classList.contains('on')) { e.preventDefault(); } toggleHomeSolution('1'); }">
+ ENERGIA SOLARE e AgriPV
+ Attiva dal 2011, l'azienda conta oggi oltre 30 impianti in funzione. 
+Belenergia opera nel settore fotovoltaico con un approccio integrato e orientato al valore, offrendo soluzioni altamente redditizie in condizioni climatiche favorevoli.
+- 
+ { if (!e.target.closest('.item').classList.contains('on')) { e.preventDefault(); } toggleHomeSolution('2'); }">
+ ENERGIA EOLICA
+ Con 60 MW in esercizio, Belenergia investe in impianti eolici ad alto rendimento in mercati regolatori favorevoli. 
+La gestione interna dell’intero ciclo di progetto garantisce efficienza operativa, controllo sui costi e ritorni stabili nel tempo.
+- 
+ { if (!e.target.closest('.item').classList.contains('on')) { e.preventDefault(); } toggleHomeSolution('3'); }">
+ BIOENERGIA
+ Belenergia è attiva nel settore delle bioenergi, con più di 12 siti industriali in Europa.
+Grazie al suo approccio integrato che copre ogni parte della sua catena del valore, ogni anno vengono trattate 500.000 tonnellate di rifiuti organici, che portano alla produzione di biometano, bioetanolo e fertilizzanti di alta qualità.
+- 
+ { if (!e.target.closest('.item').classList.contains('on')) { e.preventDefault(); } toggleHomeSolution('4'); }">
+ Suolo e Ammendanti Compostati Misti (ACM)
+ Belenergia sviluppa soluzioni avanzate per il mondo agricolo, integrando sistemi agrivoltaici e ammendanti compostati misti di alta qualità in un modello circolare a basso impatto. 
+Un approccio sinergico che combina innovazione, sostenibilità e valore condiviso con le comunità locali.
+- 
+ Linee di business e 
+attività integrate 
+nella catena del valore
+ Scopri le nostre attività 
+ Belenergia adotta una strategia di integrazione circolare che copre l'intera catena del valore nel campo delle energie rinnovabili e dell'economia circolare attraverso un approccio imprenditoriale e pratico.
+ Questo approccio ci consente di controllare direttamente ogni fase del processo: dalla progettazione alla gestione operativa degli impianti, garantendo efficienza e qualità.
+ Sviluppo 
+ Finanziamento 
+ Ingegneria e Procurement 
+ Costruzione 
+ Operazioni e Manutenzione 
+ BIOENERGIA
+ Enterra
+ Enterra è un impianto di produzione di energia elettrica a biomassa all’avanguardia, di proprietà di Belenergia. Con una capacità installata di 13 MW, l’impianto trasforma residui in elettricità pulita, bioetanolo e biometano.
+ Messa in servizio
+ 2016
+ Localizzazione
+ Foggia, Puglia
+ Unità
+ -->
+ Tutte le nostre realizzazioni 
+ Le nostre ultime novità
+ 10.12.2026
+ Un confronto positivo sui progressi ESG
+ Continuiamo così a sviluppare il nostro percorso ESG attraverso un approccio strutturato, fondato sulla responsabilità, sulla trasparenza e sul miglioramento continuo.
+ News 
+ Commitment 
+ -->
+ Leggi di più 
+- 
+ 09.12.2026
+ Belenergia riceve l'Alta Onorificenza di Bilancio nel settore Energia & Utilities del Premio Industria Felix.
+ Con oltre 230 professionisti, 474 milioni di euro di immobilizzazioni materiali nette e 306 milioni di CAPEX nel 2025, il Gruppo consolida 15 anni di crescita e investimenti nelle energie rinnovabili.
+ News 
+ Achievement 
+ -->
+ Leggi di più 
+- 
+ 02.12.2026
+ Belenergia: quindici anni di un'avventura imprenditoriale
+ Scopri i 15 anni di storia di Belenergia attraverso il libro del CEO Jacques Edouard Lévy, ora disponibile su Amazon Kindle.
+ News 
+ -->
+ Leggi di più 
+- 
+ Tutte le news 
+ Vuoi unirti a Belenergia? 
+ Vuoi investire in un'azienda in rapida crescita,
+ un attore riconosciuto nel suo settore? Siamo interessati al tuo talento!
+ Discover our offers 
+ Chi siamo
+ Le nostre soluzioni
+ Le nostre attività
+ I nostri progetti
+ News & Media
+ Lavora con noi
+ Contatti
+ Segnalazione illeciti
+ Mappa Web
+ Legal Notice
+ Informativa sulla privacy
+ Cookie Management
+ Seguici

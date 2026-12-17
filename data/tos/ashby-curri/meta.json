@@ -1,0 +1,43 @@
+{
+ "nome": "curri",
+ "ats": "ashby",
+ "slug": "curri",
+ "sito": "www.curri.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.curri.com/terms/platform",
+  "https://www.curri.com/terms",
+  "https://www.curri.com/blog/why-driving-for-and-partnering-with-curri-helps-you-scale-your-business-on-your-own-terms",
+  "https://www.curri.com/careers/paralegal-corporate-compliance-825f8f6b",
+  "https://www.curri.com/privacy",
+  "https://www.curri.com/state-privacy"
+ ],
+ "carriere": "https://www.curri.com/careers",
+ "ats_pagina": "https://jobs.ashbyhq.com/curri",
+ "annunci": [
+  {
+   "titolo": "Outside Sales Representative (Midwest)",
+   "url": "https://jobs.ashbyhq.com/curri/5a3bd744-3da9-4b00-b2df-b74cfe9a2c26",
+   "citta": "Ne",
+   "area": "Vendite e business",
+   "cifra": "80000-80000 anno",
+   "dove": "…care about family and your own personal development and don't expect you to be always engaged with work. - 80k base - 120K OTE, and benefits including, but not limited to, health, dental, vision, 401",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Outside Sales Representative (Omaha, NE)",
+   "url": "https://jobs.ashbyhq.com/curri/339238de-676a-4e79-b060-f2e57d0d40ce",
+   "citta": "Ne",
+   "area": "Vendite e business",
+   "cifra": "80000-80000 anno",
+   "dove": "…care about family and your own personal development and don't expect you to be always engaged with work. - 80k base - 120K OTE, and benefits including, but not limited to, health, dental, vision, 401",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 33,
+ "conRal": 2,
+ "bloccata": null
+}

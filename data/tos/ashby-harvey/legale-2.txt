@@ -1,0 +1,362 @@
+URL: https://www.harvey.ai/platform/agents
+------------------------------------------------------------
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- Harvey Agents | Legal AI for Workflow Automation 
+- 
+- 
+- 
+- 
+ :Harvey:
+ *]:px-[16px]">
+- Products 
+ Platform
+ Overview → 
+ One platform for all legal AI work
+ Agents → 
+ AI agents designed for legal work
+ Vault → 
+ Store and analyze legal documents
+ Knowledge → 
+ Legal, regulatory, and tax research
+ Spaces → 
+ Secure, shared legal workspaces
+ Command Center → 
+ Analytics to lead AI transformation
+ Memory → 
+ AI that remembers your preferences
+ Review Tables → 
+ Connected, cited tables your team builds on
+ Legal Work Orchestration → 
+ Orchestrate legal work with agents
+ Apps
+ Contract Intelligence → 
+ AI contract review and negotiation
+ Horizon Scanning → 
+ Track and act on regulatory changes
+ Intake → 
+ Capture and resolve legal requests
+ Facts & Chronologies New → 
+ Connect facts, strengthen your case
+ Connect
+ Connector Library New → 
+ Connect your tools to Harvey via MCP
+ Ecosystem → 
+ Use Harvey wherever you work
+- Solutions 
+ Overview
+ For In-House Teams → 
+ For Law Firms → 
+ For Mid-Size Firms → 
+ Industries
+ Healthcare & Life Sciences → 
+ Energy & Utilities → 
+ Technology → 
+ Media, Entertainment & Telecom → 
+ Public Sector → 
+ Aviation and Aerospace → 
+ Financial Services → 
+ Practice Area & Teams
+ Litigation → 
+ Transactional → 
+ Innovation → 
+ Compliance → 
+ Featured
+ A New Era of Collaboration for Legal and Professional Services → 
+ Law firms and professional service networks have been using Harvey to build new service models and add value collaboratively.
+- Customers 
+- Security 
+- Resources 
+ Blog → 
+ Product updates, insights, and behind-the-scenes from the Harvey team
+ Resources Hub → 
+ The latest videos, webinars, guides, and reports from Harvey
+ Research → 
+ Research on the frontier of legal AI
+ FORUM → 
+ Harvey’s signature event
+ Press Kit → 
+ Official logos and brand guidelines
+ Support Hub → 
+ Product documentation and trainings
+ Services → 
+ Harvey’s experts, working alongside your team
+ Featured
+ Four Legal AI Workflows to Help Mid-Sized Firms Take on More → 
+ Explore four practical legal AI workflows that help mid-sized law firms expand capacity, improve matter economics, and take on more complex work.
+- Company 
+ About → 
+ Who we are and what we're building.
+ Careers → 
+ Join our team and help Harvey shape the future of professional services.
+ Newsroom → 
+ Press releases and partnership announcements.
+ Featured
+ Harvey Raises $550M at a $15.5B Valuation to Help Legal Teams Own Their Intelligence → 
+ Login 
+ Request a Demo
+ Products 
+- Platform
+- Overview
+ One platform for all legal AI work
+- Agents
+ AI agents designed for legal work
+- Vault
+ Store and analyze legal documents
+- Knowledge
+ Legal, regulatory, and tax research
+- Spaces
+ Secure, shared legal workspaces
+- Command Center
+ Analytics to lead AI transformation
+- Memory
+ AI that remembers your preferences
+- Review Tables
+ Connected, cited tables your team builds on
+- Legal Work Orchestration
+ Orchestrate legal work with agents
+- Apps
+- Contract Intelligence
+ AI contract review and negotiation
+- Horizon Scanning
+ Track and act on regulatory changes
+- Intake
+ Capture and resolve legal requests
+- Facts & Chronologies New 
+ Connect facts, strengthen your case
+- Connect
+- Connector Library New 
+ Connect your tools to Harvey via MCP
+- Ecosystem
+ Use Harvey wherever you work
+ Solutions 
+- Overview
+- For In-House Teams
+- For Law Firms
+- For Mid-Size Firms
+- Industries
+- Healthcare & Life Sciences
+- Energy & Utilities
+- Technology
+- Media, Entertainment & Telecom
+- Public Sector
+- Aviation and Aerospace
+- Financial Services
+- Practice Area & Teams
+- Litigation
+- Transactional
+- Innovation
+- Compliance
+- Featured
+ A New Era of Collaboration for Legal and Professional Services
+ Law firms and professional service networks have been using Harvey to build new service models and add value collaboratively.
+- Customers 
+- Security 
+ Resources 
+- 
+- Blog
+ Product updates, insights, and behind-the-scenes from the Harvey team
+- Resources Hub
+ The latest videos, webinars, guides, and reports from Harvey
+- Research
+ Research on the frontier of legal AI
+- FORUM
+ Harvey’s signature event
+- 
+- Press Kit
+ Official logos and brand guidelines
+- Support Hub
+ Product documentation and trainings
+- Services
+ Harvey’s experts, working alongside your team
+- Featured
+ Four Legal AI Workflows to Help Mid-Sized Firms Take on More
+ Explore four practical legal AI workflows that help mid-sized law firms expand capacity, improve matter economics, and take on more complex work.
+ Company 
+- 
+- About
+ Who we are and what we're building.
+- Careers
+ Join our team and help Harvey shape the future of professional services.
+- 
+- Newsroom
+ Press releases and partnership announcements.
+- Featured
+ Harvey Raises $550M at a $15.5B Valuation to Help Legal Teams Own Their Intelligence
+ Request a Demo
+ Login 
+- US 
+- EU 
+- AU 
+- Platform / 
+- Agents 
+ Delegate the Work. Own the Judgment. 
+ Harvey handles the work end to end and returns cited, review-ready output. 
+ Request a Demo 
+ Take on more at once. Deploy a team of agents that split large tasks, work in parallel, and return review-ready outputs.
+ Get More Done with Agents
+ Your team's hours go to clients, negotiations, and strategy while agents run work in the background.
+ Parallel Execution
+ Hand off one task or ten. Harvey coordinates multiple agents to complete work in parallel and deliver review-ready outputs.
+ Scheduled Agents
+ Keep work moving behind the scenes by automatically running reports, updates, and reviews on the schedule you choose.
+ Multi-Format Support
+ Give agents documents, images, video, or audio, and get work product back as reports, presentations, interactive pages, or whatever the task requires.
+ Stay in Control of the Work
+ Set the pace, shape the plan, and step in when your judgment matters.
+ Review and Approve the Plan
+ Let Harvey run the task end to end, or preview the plan, adjust the scope, and approve it before Harvey begins.
+ Choose Your Speed and Your Model
+ Use Fast Mode for quick questions or Standard Mode for deeper work. Let Harvey select the best model for the task, or choose from the latest frontier models yourself.
+ Nudges Only When It Matters
+ Harvey finds and uses the right sources on its own, and checks in only when it needs your judgment.
+ Auditability
+ Every claim is backed by a citation and every step is logged, so you can check the work before it’s shared.
+ Built to Your Standard
+ Embed your IP into agents that work the way you do, drawing from your knowledge, playbooks, and preferences.
+ Agent Builder
+ Build custom agents that capture your expertise, delivering consistent work without repeated instructions.
+ Connectors
+ Give agents secure access to Microsoft, DMS systems, and the other tools your team already uses, so they can find information and complete work across systems.
+ Introducing Memory
+ Harvey remembers how you work and applies it automatically across every session and surface.
+ Agents by the Numbers
+ 700k+
+ daily tasks run using agents
+ 50M
+ terms extracted weekly on the platform
+ 5.8M+
+ documents analyzed daily
+ John Elbasan
+ Chief Digital and Information Officer
+ “ At Willkie we’re applying agentic capabilities, including the use of agents, to meaningful legal work across complex litigation, corporate and financial services matters, and adjacent practice areas. As more clients adopt platforms like :Harvey:, we are able to meet them in those same environments and work more seamlessly together. ” 
+ Al Hounsell
+ National Director of AI, Innovation & Knowledge
+ “ Agents are poised to significantly enhance how our lawyers work and create value. :Harvey:’s platform gives our team a robust way to put that capability into practice, so we can continue to innovate and deliver more for our clients. ” 
+ Simon Newcomb
+ Partner and Head of AI
+ “ :Harvey: agents enable us to complete new use cases that AI tools couldn’t handle previously. It’s genuinely a different kind of tool that asks something different of our lawyers. It puts more emphasis on our lawyers making strategy and judgment calls, accepting accountability for outcomes, and the uniquely human elements that build trusted client relationships. ” 
+ Michelle Mahoney
+ Chief Innovation Officer
+ “ As one of the earliest adopters of :Harvey:’s Agent Builder, we’ve been focused on increasing the impact we deliver to our clients by moving beyond individual AI interactions and towards something that actually scales across high volume, complex work. The ability to customise more powerful agents gives our people a way to do more, with the same level of precision and consistency we always hold ourselves to. ” 
+ Pierre Zickert
+ Counsel and Head of Legal Tech and AI Governance
+ “ As agents become more capable of handling sophisticated legal work, they open the door for lawyers to focus less on manual output and more on delivering better solutions. Our team is already investing deeply in building custom agents, and we’re excited to continue innovating by using new agentic capabilities to stay ahead. ” 
+ How teams use agents
+ Regulatory briefings
+ Synthesize internal policies and trusted sources into a cited action memo for leadership on fast-moving regulations.
+ Deposition preparation
+ Turn transcripts and exhibits into key admissions grouped by case theme, with citations linked directly to source material.
+ Deal point analysis
+ Distill multiple emails and drafts into a list of deal points and recommended negotiating positions.
+ Contract drafting from precedent
+ Update precedent contract language for a new deal based on term sheet requirements while maintaining firm standards.
+ Case strategy development
+ Synthesize case materials into a strategy memo, pressure-test your arguments, and refine the narrative before advising your client on next steps.
+ Regulatory briefings
+ Synthesize internal policies and trusted sources into a cited action memo for leadership on fast-moving regulations.
+ Deposition preparation
+ Turn transcripts and exhibits into key admissions grouped by case theme, with citations linked directly to source material.
+ Deal point analysis
+ Distill multiple emails and drafts into a list of deal points and recommended negotiating positions.
+ Contract drafting from precedent
+ Update precedent contract language for a new deal based on term sheet requirements while maintaining firm standards.
+ Case strategy development
+ Synthesize case materials into a strategy memo, pressure-test your arguments, and refine the narrative before advising your client on next steps.
+ Enterprise-grade security and controls
+ Harvey meets the highest industry standards for security and compliance. We include all default controls that enterprise teams expect: SAML SSO, audit logs, IP allow-listing, data lifecycle management, and more.
+ More About Security 
+- SOC2 II Details → 
+- CCPA Details → 
+- GDPR Details → 
+- AIUC-1 Details → 
+- ISO 27001 Details → 
+- ISO 27701 Details → 
+- ISO 42001 Details → 
+ FAQs
+ What is a Harvey agent? 
+ A Harvey agent turns your team's recurring work into reusable instructions anyone with access can run. These custom AI agents plan and complete legal work toward an outcome you describe. Harvey picks the right context and tools for the task, such as vaults, review tables, knowledge sources, and connectors, and checks with you before it proceeds with building.
+ How can AI agents help legal teams? 
+ AI agents help legal teams by taking on multi-step work end to end, such as due diligence review, contract review against a template, responses to regulators, and benchmarking from SEC filings. A Harvey agent asks for the inputs it needs at the start, then works through the task and returns cited, review-ready output. Teams can schedule agents to run on a recurring cadence and use them on the web, in Word and Outlook, and on mobile.
+ How are Harvey agents different from general-purpose AI agents? 
+ Harvey agents are built and benchmarked for legal work, with features and model results tested against everyday legal workflows by Harvey's in-house lawyers. They work from your own context, including vaults, playbooks, legal knowledge sources, and connected systems, and run under enterprise controls such as permissions, sharing approvals, and ethical walls. By default, customer data is never used to train models.
+ How do lawyers check an agent's work before it goes to a client? 
+ Lawyers review a Harvey agent's plan before work starts and its output before anything goes out. For complex tasks, Harvey proposes a step-by-step plan you can edit or approve, shows its progress as it works, and lists every source it used alongside the results, with citations back to the documents. Edits to Word documents arrive as tracked changes you accept or reject.
+ Can we build agents that follow our own playbooks and precedents? 
+ Yes. In Harvey's Agent Builder, you describe the result you want and Harvey drafts the agent's instructions with you. You then attach the playbooks, files, knowledge sources, and connectors the agent should use on every run, so it delivers consistent work without repeated instructions.
+ What's the difference between Harvey Agents, Workflows, and Agent Builder? 
+ Harvey Agents work from text instructions and context and adapt as the work requires, while Workflows run a fixed, step-by-step sequence built in a visual editor. Agent Builder is where you create custom agents. Harvey recommends agents for new builds because capabilities such as scheduling are built for agents.
+ Can agents work with our DMS and Microsoft 365? 
+ Yes. Harvey agents can use connectors to systems such as iManage, NetDocuments, SharePoint, and Outlook, and they run inside the Harvey for Word and Outlook add-ins. See the Connector Library for the full list.
+ How do law firms deploy AI agents? 
+ Law firms typically deploy Harvey agents by starting with one high-value agent per practice area, then expanding. Admins choose who can build agents, builders create and test them, and agents are shared with individuals, groups, Spaces, or the whole firm, with sharing approved by an admin. Admins manage every agent in the workspace from Command Center.
+ Unlock Professional Class AI for Your Organization
+ Request a Demo
+ Copyright © 2026 Harvey AI Corporation. All rights reserved.
+ Products
+- Overview → 
+- Agents → 
+- Vault → 
+- Review Tables → 
+- Knowledge → 
+- Spaces → 
+- Command Center → 
+- Contract Intelligence → 
+- Horizon Scanning → 
+- Ecosystem → 
+- Intake → 
+- Partnerships → 
+- Memory → 
+- Legal Work Orchestration → 
+- Facts & Chronologies → 
+ Solutions
+- Innovation → 
+- Transactional → 
+- Litigation → 
+- In-House → 
+- Law Firms → 
+- Mid-Sized Firms → 
+- Healthcare & Life Sciences → 
+- Energy & Utilities → 
+- Technology → 
+- Media, Entertainment & Telecom → 
+- Aviation and Aerospace → 
+- Financial Services → 
+- Compliance → 
+ Company
+- Customers → 
+- Security → 
+- About → 
+- Careers → 
+- Newsroom → 
+- Law Schools → 
+ Resources
+- Blog → 
+- Resources Hub → 
+- FORUM → 
+- Harvey Academy → 
+- Help Center → 
+- Legal → 
+- Privacy Policy → 
+- Press Kit → 
+- Your Privacy Choices → 
+ Follow
+- X → 
+- LinkedIn → 
+- YouTube → 
+- Instagram → 
+ Copyright © 2026 Harvey AI Corporation. All rights reserved.

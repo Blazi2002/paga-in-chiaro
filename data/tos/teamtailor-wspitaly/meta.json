@@ -1,0 +1,49 @@
+{
+ "nome": "wspitaly",
+ "ats": "teamtailor",
+ "slug": "wspitaly",
+ "sito": "beruf.wsp.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://beruf.wsp.com/data-privacy",
+  "https://beruf.wsp.com/privacy-policy"
+ ],
+ "carriere": "https://beruf.wsp.com/jobs",
+ "ats_pagina": "https://wspitaly.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "Health & Safety Worksite Specialist – FULL TIME | Varese",
+   "url": "https://wspitaly.teamtailor.com/jobs/8055206-health-safety-worksite-specialist-full-time-varese",
+   "citta": "Varese",
+   "area": "Ingegneria e R&D",
+   "cifra": "25000-35000 anno",
+   "dove": "…NSATION & BENEFITS WSP is committed to pay transparency. The annual gross salary range for this position is €25,000 - €35,000 . The final offer will be determined based on the successful candidate's ",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Civil & Hydraulic Engineer",
+   "url": "https://wspitaly.teamtailor.com/jobs/8879712-civil-hydraulic-engineer",
+   "citta": "Padova",
+   "area": "Ingegneria e R&D",
+   "cifra": "37000-43000 anno",
+   "dove": "…tion and benefits WSP is committed to pay transparency. The annual gross salary range for this position is €37,000 - €43,000. The final offer will be determined based on the successful candidate’s ex",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Electrical Engineer",
+   "url": "https://wspitaly.teamtailor.com/jobs/8535954-electrical-engineer",
+   "citta": "Milano",
+   "area": "Ingegneria e R&D",
+   "cifra": "39000-55000 anno",
+   "dove": "…tion and benefits WSP is committed to pay transparency. The annual gross salary range for this position is €39,000 - €55,000. The final offer will be determined based on the successful candidate’s ex",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 3,
+ "conRal": 3,
+ "bloccata": null
+}

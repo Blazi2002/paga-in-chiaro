@@ -1,0 +1,29 @@
+{
+ "nome": "birnpartners",
+ "ats": "teamtailor",
+ "slug": "birnpartners",
+ "sito": "birn-partners.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.birn-partners.com/privacy-policy",
+  "https://www.birn-partners.com/da/privacy-policy"
+ ],
+ "carriere": "https://www.birn-partners.com/service/career-advisory",
+ "ats_pagina": "https://birnpartners.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "Business Development & Technical Sales Manager Fine Chemicals",
+   "url": "https://birnpartners.teamtailor.com/jobs/8491592-business-development-technical-sales-manager-fine-chemicals",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "60000-75000 anno",
+   "dove": "…nder the Italian Chemical Industry Collective Labour Agreement (CCNL Chimico). Base salary in a range between 60.000€ and 75.000€ + 15% MBO",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 75,
+ "conRal": 1,
+ "bloccata": null
+}

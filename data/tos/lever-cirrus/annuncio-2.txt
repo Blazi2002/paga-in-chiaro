@@ -1,0 +1,57 @@
+URL: https://jobs.eu.lever.co/cirrus/cf9b77e4-dcbb-428c-abc9-315814b32588
+Titolo: Mixed Signal Modeling and Verification Engineer
+Cifra letta: 55000-85000 anno (campo dell’annuncio)
+Frase: 
+Cifra trovata nella pagina: sì
+------------------------------------------------------------
+Cirrus Logic - Mixed Signal Modeling and Verification Engineer 
+ Mixed Signal Modeling and Verification Engineer
+ Pavia
+ Hardware & Software – Hardware /
+ Full Time /
+ Hybrid
+ Apply for this job 
+ The Cirrus Logic Group has recently expanded with the acquisition in Italy of INVENTVM Semiconductor, based in Pavia. Together, we are driven by innovation, engineering excellence and a passion for solving complex challenges.
+ As part of a Global leader with over forty years of experience in mixed-signal processing, we combine INVENTVM's agility and specialist expertise with Cirrus Logic's strength, resources and opportunities. Our talented team is constantly committed to pushing the boundaries of technology, developing innovative solutions for some of the world's leading consumer brands. People are at the heart of everything we do. Cirrus Logic and INVENTVM are committed to fostering an inclusive, collaborative and supportive work environment where people are empowered to grow, make a meaningful impact and love what they do.
+ Join our team and help us continue to make Cirrus Logic and INVENTVM an exceptional place to grow your career.
+ We have an exciting opportunity for a talented Mixed signal, modelling and verification engineer to join our Pavia office. You will participate in all aspects of the verification process for complex mixed signal IC developments and contribute towards improvements in the mixed signal verification methodology. This is a real chance for you to get heavily involved in cutting-edge projects working in a global organisation. In return, we offer you a great range of benefits including personal and professional development, a uniquely flat culture and much, much more!
+ Responsibilities: 
+- Leadership of mixed signal verification activities, including resource planning, task assignment and reporting through to the delivery of thoroughly verified ICs.
+- Definition of IC verification strategy for complex mixed signal systems. Including modelling and selection of appropriate simulation techniques and environments.
+- Development of reliable and reusable mixed signal testbenches, compliant with industry standard verification techniques, for complex subsystems and mixed signal ICs. · Develop behavioural models using advanced modelling techniques including real number modelling, user-defined types and Verilog AMS.
+- Tool and methodology support for other Engineers working on mixed signal verification activities.
+- Hands-on project verification involvement, including testbench development, modelling of analog systems, netlisting and simulation.
+- Mentorship and support of other engineers to develop their skills and improve the verification practices within the team.
+- Collaboration with other Engineering disciplines to maximize efficiency of development activities
+ Required Skills and Qualification: 
+- BEng / BSc / MEng / MSc Degree or equivalent in Electronics/Computer Science or other related discipline.
+- Proven track record in delivering 1st time success with complex mixed signal IC’s.
+- Experience of mixed signal simulation techniques and tools, including Spectre, AMS and Digital simulation.
+- Knowledge of SystemVerilog
+- Experience of analog and digital design.
+- Modelling of Analog subsystems using System Verilog and VerilogA/AMS.
+- Strong ability to interpret results and resolve problems.
+- Highly developed communication skills.
+- An innovative, creative, lateral thinking problem solver.
+ Preferred Skills and Qualifications: 
+- Scripting experience with Python, sh/csh, TCL, Make
+- Object orientated programming (OOP) - Use of OOP design patterns
+- Knowledge of SVA (SystemVerilog Assertions)
+- Metric driven verification - verification planning, requirements extraction - Directed and constrained random verification
+- Functional and code coverage analysis
+- Power aware verification (using CPF/UPF)
+- Testbench design with verification frameworks like UVM
+ Salary Range: 
+ For this role, we offer an annual gross salary (RAL) between €55,000 to €85,000 based on relevant experience, technical skills and the responsibilities of the role. The applicable National Collective Labour Agreement (CCNL Tertiary, Distribution and Services Sector) will apply, including its classification and minimum-pay provisions, depending on the duties and level of responsibility.
+ Location: 
+ This position is based in our Pavia office, Italy.
+ This is a hybrid remote position, with in-office days based on business needs and team preference. You must be based within commutable distance of the work location listed on the job posting, or willing to relocate prior to beginning employment with us.
+ €55,000 - €85,000 a year
+ For this role, we offer an annual gross salary (RAL) between €55,000 to €85,000 based on relevant experience, technical skills and the responsibilities of the role. The applicable National Collective Labour Agreement (CCNL Tertiary, Distribution and Services Sector) will apply, including its classification and minimum-pay provisions, depending on the duties and level of responsibility.
+ #LI-CA1
+#LI-Hybrid
+ Export control restrictions based upon applicable laws and regulations would prohibit candidates who are nationals of certain embargoed countries from working in this position without INVENTVM/Cirrus Logic first obtaining an export license. Candidates for this role must be able to access technical data without a requirement for an export license. We are unable to sponsor or obtain export licenses for this role.
+ We believe that diversity drives innovation, and we are committed to promoting an open and collaborative culture in which different approaches, ideas and perspectives are respected and valued. Our goal is to create a workplace where everyone can contribute, regardless of race, colour, national origin, religion or belief, gender or gender identity, sexual orientation, age, marital status, pregnancy or disability.
+ Apply for this job 
+ Cirrus Logic Home Page 
+ Jobs powered by

@@ -1,0 +1,28 @@
+{
+ "nome": "WellD",
+ "ats": "breezy",
+ "slug": "welld-sagl",
+ "sito": "welld.ch",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://welld.ch/privacy-policy"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://welld-sagl.breezy.hr/",
+ "annunci": [
+  {
+   "titolo": "[IT] Senior Backend Developer (Java)",
+   "url": "https://welld-sagl.breezy.hr/p/9b570f895c7e-it-senior-backend-developer-java",
+   "citta": "Milano",
+   "area": "Tech e IT",
+   "cifra": "36000-40000 anno",
+   "dove": "[IT] Senior Backend Developer (Java) Retribuzione: €36,000 – €40,000 lordi all’anno",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 1,
+ "conRal": 1,
+ "bloccata": null
+}

@@ -1,0 +1,33 @@
+{
+ "nome": "plancraft",
+ "ats": "ashby",
+ "slug": "plancraft",
+ "sito": "plancraft.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://plancraft.com/de-de/impressum",
+  "https://plancraft.com/en-gb/imprint",
+  "https://plancraft.com/de-at/impressum",
+  "https://plancraft.com/it-it/note-legali",
+  "https://plancraft.com/es-es/aviso-legal",
+  "https://plancraft.com/en-gb/terms-and-conditions"
+ ],
+ "carriere": "https://plancraft.com/de-de/jobs",
+ "ats_pagina": "https://jobs.ashbyhq.com/plancraft",
+ "annunci": [
+  {
+   "titolo": "Full Cycle Account Executive Italy",
+   "url": "https://jobs.ashbyhq.com/plancraft/980ae300-5198-4cd0-ae63-16f7a585bf15",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "51000-74000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 10,
+ "conRal": 1,
+ "bloccata": null
+}

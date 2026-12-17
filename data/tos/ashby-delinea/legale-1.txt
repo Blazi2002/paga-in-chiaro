@@ -1,0 +1,175 @@
+URL: https://trust.delinea.com/
+------------------------------------------------------------
+- Delinea Trust Center | Powered by SafeBase 
+- 
+- 
+- 
+- Update on the critical vulnerability affecting the mod_http2 module in Apache HTTP Server CVE-2026-137827 
+ Trust Center
+ ​ 
+ ​ 
+ Overview 
+ Delinea's cloud-native identity security platform serves as the central control plane for managing access across human, machine, third-party, and AI identities. By continuously discovering identities, assessing risk, and enforcing least-privilege access in real time, Delinea transforms identity from an organization's greatest vulnerability into its strongest line of defense.
+ Security is built into everything we do. Delinea maintains a comprehensive Information Security Program aligned to industry-recognized frameworks and designed to protect the confidentiality, integrity, and availability of our systems and customer data. Delinea implements a robust security program that embeds security controls and continuous quality assurance at every stage of the development lifecycle. The safeguards encompass intrusion detection, DDoS prevention, vulnerability management, behavioral analytics, continuous monitoring, cryptographic protections, network security, and configuration management, ensuring our platform remains resilient against evolving threats.
+ Compliance 
+- 
+ EU-US DPF 
+- 
+ SOC 1 Type 2 
+- 
+ CCPA 
+- 
+ DESC Cloud Service Provider 
+- 
+ GDPR 
+- 
+ ISO/IEC 27001:2022 
+- 
+ PCI DSS v4.0.1 
+- 
+ SOC 2 Type 2 
+ Documents 
+ All Public Private 
+ Get access
+ Bulk download
+ DOCUMENTS 2026 CAIQ 
+ DOCUMENTS 2026 SIG LITE 
+ DOCUMENTS BC/DR Attestation Letters 
+ DOCUMENTS Penetration Tests 
+ DOCUMENTS Process for requesting a Penetration Test or Performance/Load Test on Customer Tenant 
+ COMPLIANCE DESC Cloud Service Provider 
+ COMPLIANCE ISO/IEC 27001:2022 
+ COMPLIANCE PCI DSS v4.0.1 
+ COMPLIANCE SOC 1 Type 2 
+ COMPLIANCE SOC 2 Type 2 
+ FEDRAMP 20X Delinea FedRAMP 20x Marketplace (MD) 
+ FEDRAMP 20X Delinea FedRAMP 20x Marketplace (PDF) 
+ View all documents
+ FedRAMP 20x 
+- 
+ Delinea FedRAMP Class C Timeline 
+- 
+ Delinea FedRAMP 20x Marketplace (MD) 
+- 
+ Delinea FedRAMP 20x Marketplace (PDF) 
+- View more 
+ Privacy 
+- 
+ Data Processing Addendum (DPA) 
+- 
+ EU – US Data Privacy Framework (DPF) 
+- 
+ Privacy Policy 
+- View more 
+ Data Security 
+- 
+ Encryption at Rest 
+- 
+ Encryption in Motion 
+- 
+ Key Management 
+- View more 
+ Technology Development and Acquisition 
+- 
+ A Shared Responsibility Model for SaaS 
+- 
+ Cloud Service Provider Responsibilities 
+- 
+ Customer’s Responsibilities 
+- View more 
+ Artificial Intelligence 
+- 
+ Responsible AI Statement 
+ Legal 
+- 
+ Sub-Processors 
+- 
+ Code of Conduct 
+- 
+ Master Subscription and License Agreement 
+- View more 
+ Identity and Authentication 
+- 
+ Statement on Access Control and Monitoring 
+ Infrastructure 
+- 
+ Infrastructure Security 
+- 
+ Network Defenses 
+- 
+ Statement on Backups 
+- View more 
+ Asset Management 
+- 
+ Cloud Hosting 
+- 
+ Endpoint Security 
+- 
+ Infrastructure Architecture 
+ Security Operations 
+- 
+ Application Logs 
+- 
+ Audit trails 
+- 
+ Log integrity 
+- View more 
+ Cyber Security 
+- 
+ Access Monitoring 
+- 
+ Access Reviews 
+- 
+ Cyber Risk Management 
+- View more 
+ Policies 
+- 
+ Responsible Disclosure 
+ Security Advisories 
+- 
+ CVE disclosures 
+ Trust Center Updates
+ Subscribe
+ Update on the critical vulnerability affecting the mod_http2 module in Apache HTTP Server CVE-2026-137827
+ Vulnerabilities 
+ Delinea has reviewed its products and services for exposure to the critical vulnerability affecting the mod_http2 module in Apache HTTP Server CVE-2026-137827 and concluded that its products and services are not impacted. No action is required from customers.
+ If you have questions or need assistance, please open a case with Delinea Support at https://support.delinea.com . Please subscribe to the Delinea Trust Center for future security and other important announcements.
+ Update on the critical remote code execution (RCE) vulnerability in Microsoft Internet Information Services (IIS) CVE-2026-105519
+ Vulnerabilities 
+ Delinea has reviewed its products and services for exposure to the remote code execution vulnerability in Microsoft Internet Information Services (IIS) CVE-2026-105519 and has patched all impacted products and services. Delinea has assessed impacted products and services and did not detect any indicators of compromise. No action is required from customers.
+ Customers that use Secret Server on-prem and the Resilient Secrets feature of Secret Server must patch the host system by applying the "December 10 out-of-band Windows update" on every web node.
+ If you have questions or need assistance, please open a case with Delinea Support at https://support.delinea.com . Please subscribe to the Delinea Trust Center for future security and other important announcements.
+ [12/10/2026 update] Update on the critical .NET RCE vulnerability CVE-2026-142748 (NemesIIS) and Windows out-of-bounds read vulnerability CVE-2026-145705 (IIS2Bleed)
+ Vulnerabilities 
+ Delinea has reviewed its products and environments for exposure to the Critical .NET Framework RCE vulnerability CVE-2026-142748 (NemesIIS) and Windows out-of-bounds read vulnerability CVE-2026-145705 (IIS2Bleed) and have addressed them as follows:
+ All Delinea SaaS offerings are not impacted, have been patched, and/or have active mitigations in place. No action is required from customers.
+ Customers that use Secret Server on-prem , the Resilient Secrets feature of Secret Server , Privilege Manager on-prem , or Hyper-Scalable Privileged Access Service on-prem must patch the host system by applying the "December 2026 .NET Framework update" and the "December 2026 Windows security update".
+ If you have questions or need assistance, please open a case with Delinea Support at https://support.delinea.com . Please subscribe to the Delinea Trust Center for future security and other important announcements.
+ Our Approach to Post-Quantum Cryptography
+ General 
+ The timeline for moving to quantum-safe cryptography just got shorter. Recent research into the math behind the NIST post-quantum standards, followed by an NSA advisory to accelerate migration, has moved this up the agenda for everyone. The NSA does not consider this an immediate or widespread threat, however we want customers to have clear answers now.
+ Our products 
+ Some Delinea protections are already post-quantum: Delinea Platform and Secret Server Cloud QuantumLock uses ML-KEM-1024. To address the rest, we are:
+- Building a cryptographic bill of materials (CBOM) of public-key cryptography across our products, to be generated automatically alongside our SBOM over time
+- Assessing each product against CNSA 2.0
+- Following the NSA’s interim guidance, including hybrid TLS 1.3, post-quantum-capable certificates, and isolating and monitoring what can’t move yet
+ Our enterprise 
+ Across our own environment, we are inventorying where encryption is used, moving to stronger keys or vetted quantum-safe ciphers in the near term, planning to allow only quantum-safe ciphers long term, and asking our vendors for their post-quantum plans.
+ We’ll publish additional updates and a readiness statement as we progress further. In the meantime, please contact your Customer Success Manager, Engagement Manager, or Partner Manager for assistance. Please subscribe to the Delinea Trust Center for future updates.
+ Update on NGINX HTTP/2 remote code execution vulnerability CVE-2026-123633 / CVE-2026-123007
+ Vulnerabilities 
+ Delinea has reviewed its products and environments for exposure to the NGINX HTTP/2 remote code execution vulnerabilities. Any customer-facing environments have either been updated to a patched version or have HTTP/2 disabled, which removes the vulnerable code path. No action is required from customers.
+- 
+- 1 
+- 2 
+- 3 
+- 4 
+- 5 
+- …
+- 10 
+- 
+ If you need help using this Trust Center, please contact us. 
+ Contact support
+ If you think you may have discovered a vulnerability, please send us a note. 
+ Report issue
+ Built on

@@ -1,0 +1,49 @@
+{
+ "nome": "Méthode Srl",
+ "ats": "breezy",
+ "slug": "methode",
+ "sito": "methode.it",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.methode.it/wp-content/uploads/2024/09/Allegato-37-Informativa-segnalazioni.pdf",
+  "https://www.methode.it/privacy-policy/"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://methode.breezy.hr/",
+ "annunci": [
+  {
+   "titolo": "Microsoft BI & Analytics Specialist",
+   "url": "https://methode.breezy.hr/p/1e1f5c9f982e01-microsoft-bi-analytics-specialist",
+   "citta": "San Vendemiano",
+   "area": "Altro",
+   "cifra": "29000-39000 anno",
+   "dove": "Microsoft BI & Analytics Specialist Retribuzione: €29,000 – €39,000 lordi all’anno",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Board Developer",
+   "url": "https://methode.breezy.hr/p/e37c3c72da8701-board-developer",
+   "citta": "San Vendemiano",
+   "area": "Tech e IT",
+   "cifra": "34000-40000 anno",
+   "dove": "Board Developer Retribuzione: €34,000 – €40,000 lordi all’anno",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Business Intelligence Consultant (Categorie Protette L. 68/99)",
+   "url": "https://methode.breezy.hr/p/b0d8f75c6e1301-business-intelligence-consultant-categorie-protette-l-68-99",
+   "citta": "San Vendemiano",
+   "area": "Tech e IT",
+   "cifra": "26000-35000 anno",
+   "dove": "Business Intelligence Consultant (Categorie Protette L. 68/99) Retribuzione: €26,000 – €35,000 lordi all’anno",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 4,
+ "conRal": 3,
+ "bloccata": null
+}

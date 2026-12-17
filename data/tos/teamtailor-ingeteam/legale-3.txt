@@ -1,0 +1,186 @@
+URL: https://www.ingeteam.com/en/legal
+------------------------------------------------------------
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Legal | Ingeteam 
+ Navegación principal 
+- 
+ Businesses 
+- 
+ Energy Generation 
+- 
+ Grids 
+- 
+ Efficient consumption 
+- 
+ Products 
+- 
+ Automation, Protection & Control 
+- 
+ Pumps 
+- 
+ Electric Vehicle Chargers 
+- 
+ Power Converters, Inverters & Rectifiers 
+- 
+ FACTS - Flexible AC Transmission System 
+- 
+ Generators 
+- 
+ Motors 
+- 
+ OPS Onshore Power Supply 
+- 
+ SCADA 
+- 
+ Condition Monitoring Systems 
+- 
+ Services 
+- 
+ Careers 
+- 
+ Join Ingeteam 
+ Link i18n
+ https://ingeteam.teamtailor.com/en 
+- 
+ We want you on our team: 
+- 
+ News & Events 
+- 
+ News 
+- 
+ Events 
+- 
+ About Ingeteam 
+- 
+ Who we are 
+- 
+ Our Team 
+- 
+ Technology and Innovation 
+- 
+ Health & Safety 
+- 
+ Sustainability 
+- 
+ Ethics & Compliance 
+- 
+ Contact us 
+ Businesses 
+ Enlace
+ Find out more 
+ Imagen
+ Image
+ Menú Vinculado
+ menu-businesses
+ Careers 
+ Titulo
+ Join our team
+ Enlace
+ Find out more 
+ Mensaje
+ Discover exciting career opportunities and contribute to a sustainable future with Ingeteam. Explore our current job openings.
+ Imagen
+ Image
+ Menú Vinculado
+ menu-careers
+ News 
+ Titulo
+ In this space, we bring together all the latest news about Ingeteam.
+ Enlace
+ Find out more 
+ Mensaje
+ From our participation in trade fairs, job forums, and other professional events, to press releases and featured news. We want to make information more accessible, give visibility to our activities, and promote an open dialogue with those who share our interests.
+ Imagen
+ Image
+ Menú Vinculado
+ menu-news
+ About 
+ Titulo
+ Innovative technologies for a more sustainable future
+ Enlace
+ Find out more 
+ Mensaje
+ We leverage technology and innovation to drive transformation in the energy, mobility, and industrial sectors. We are committed to reshaping these sectors for a sustainable future.
+ Imagen
+ Image
+ Menú Vinculado
+ menu-about
+ Legal Ingeteam
+ Header
+ Blocks
+ Title
+ Legal list
+ View
+- title: Legal notice
+- field_intro: This Legal Warning contains the General Terms and Conditions of use of the Ingeteam Corporación S.A. website, available for public use at this URL.
+- view_node: /en/legal-notice
+- title: Privacy policy
+- field_intro: This Privacy Policy (hereinafter referred to as the "privacy policy") establishes the general regulations governing the way Ingeteam, S.A.
+- view_node: /en/privacy-policy
+- title: Cookie policy
+- field_intro: The website uses both first-party and third-party cookies.
+- view_node: /en/cookie-policy
+- title: Non financial report
+- field_intro: This statement of non-financial information forms part of Ingeteam S.A.'s consolidated management report for the 2024 financial year.
+- view_node: /en/non-financial-report
+- title: R&D Projects
+- field_intro: Innovation and continuous technological development have been key aspects of our strategy throughout our history.
+- view_node: /en/rd-projects
+- title: Shareholders
+- field_intro: Notification of calls for General Shareholders' Meetings and other resolutions of Ingeteam, S.A.
+- view_node: /en/shareholders
+ Title
+ Browse our ISO Certificates
+ Button
+ View ISO Certificates 
+ Intro
+ Find all ISO certificates from our companies in one single space, organized and always up to date for your reference.
+ Has Form?
+ Desactivado
+ Have own URL?
+ Enabled
+ Weight
+ 0
+ H1
+ Legal Ingeteam
+ Intro
+ On this page, you will find clear and detailed information on relevant legal aspects related to our services and products. Our commitment is to provide you with transparency and to keep you informed about the conditions, policies and regulations that guide our operations. We invite you to review this section to resolve doubts, guarantee your peace of mind and strengthen the trust in our relationship.
+ Front Template
+ Legal
+ Has Sticky?
+ Desactivado
+ Pie de página 
+- 
+ Legal 
+- 
+ Shareholders 
+- 
+ Compliance & ethics helpline 
+- 
+ Certificates 
+ Footer Legales 
+- 
+ Legal notice 
+- 
+ Privacy policy 
+- 
+ Cookies 
+ SM Black 
+ Instagram 
+ https://www.instagram.com/ingeteam
+ X 
+ https://x.com/ingeteam
+ YouTube 
+ https://www.youtube.com/user/IngeteamGroup
+ LinkedIn 
+ https://www.linkedin.com/company/ingeteam-s-a
+ Copyright 
+ Copyright © Ingeteam 2026. All rights reserved.

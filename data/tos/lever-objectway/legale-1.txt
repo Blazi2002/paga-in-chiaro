@@ -1,0 +1,298 @@
+URL: https://objectway.com/terms-of-use/
+------------------------------------------------------------
+Terms of Use | Objectway 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+var cssId = 'OWTopMenu'; 
+if (!document.getElementById(cssId))
+{
+var head = document.getElementsByTagName("head")[0];
+var link = document.createElement('link');
+link.setAttribute("id", cssId);
+link.setAttribute("rel", "stylesheet");
+link.setAttribute("type", "text/css");
+link.setAttribute("href", "/wp-content/themes/salient-child/global/x-top-menu.css");
+link.setAttribute("media", "all");
+head.appendChild(link);
+} 
+- 
+- 
+- 
+ Skip to main content 
+- BLOG 
+- OWINTALK 
+- PODCAST 
+- INTERVIEWS 
+- OWIN CUSTOMER CONFERENCE 
+- OWIN26 
+- OWIN23 
+- OWIN18 
+- OWIN16 
+- OWIN15 
+- COMMUNITY 
+ Hit enter to search or ESC to close 
+ Search 
+ Close Search 
+ search 
+ Menu 
+- Our Platform 
+- Our Platform Objectway provides banks, wealth and asset managers with a state-of-the-art software and service platform delivering key benefits across their entire value chain. 
+- – 
+- Objectway Platform 
+- Digital Wealth Solution 
+- Wealth, Asset & Banking Operations Solutions 
+- Swiss Private Banking Solution 
+- – 
+- Objectway On-Cloud 
+- Objectway Technology 
+- Leading Partners 
+- Who We Serve 
+- Who We Serve Find out how we can help you to catch new opportunities, experiencing every benefit for your business. 
+- – 
+- All Client Segments 
+- Private & Investment Banks 
+- Retail & Neo Banks 
+- Wealth Managers 
+- Investment Managers 
+- – 
+- Asset Managers 
+- Depositary Banks 
+- Life & Pension Insurance 
+- Investment Platform 
+- Why OW 
+- Why Objectway We have a strong 30 year heritage in Wealth and Asset Management technology. Discover how we constantly evolve to stay relevant for your future. 
+- – 
+- About Us 
+- Success Stories 
+- Insights 
+- – 
+- News 
+- Blog Owintalk 
+- Webinar & Events 
+- Career 
+- Objectway Career In OW we believe in dreams and growth together. If you have the same beliefs, join us. 
+- – 
+- Work with Us 
+- Open Job Positions 
+- Our Culture 
+- – 
+- Hr Events & Career Day 
+- Contacts 
+- search 
+ Terms of Use
+- Terms of Use 
+ Terms of Use
+ General Terms & Conditions
+ Please visit the specific Terms & Conditions page.
+ Usage of the Blog and of the User Community
+ Data collected from the User community are disclosed by data subjects themselves on the platform.
+Data are processed by Objectway with the purpose of product and service analysis. No user profiling is performed.
+In case that personal data are not provided or there is a request to block the processing, the data subject’s complete or partial use of the platform is impeded.
+Data are processed on the legal basis of fulfilling the data subject’s request (i.e. its participation to the community).
+Data will be maintained as long as the data subject will not request their deletion.
+These Terms and Conditions of Use (hereinafter, “Conditions of Use”), along with the “Privacy Policy and Terms of Use” and the “Copyright Policy”, regulate the terms and conditions of use of the Community Services and of the Blog (hereinafter, “The Site”) of Objectway S.p.A., based in Milan, Via Giovanni da Procida, 24 (hereinafter, “Objectway”). Some Community Services and Blog Features are only available to users who have previously signed up to the Site and who have not been temporarily or permanently banned from using the services (hereinafter “User” or “Users”).
+Potential regulations and/or special conditions can be published on the Site by Objectway as necessary. These may refer to specific Community Services and to the Blog (regulations and special conditions are hereinafter referred to as “Regulations”, both when considered individually and/or collectively). The Regulations are an integral and substantial part of the Conditions of Use. In the event of discrepancies between the provisions set by the Regulations and those by the Conditions of Use, the provisions from the Regulations shall prevail.
+Users are advised to print or save a local copy of the Conditions of Use and of the Regulations for future reference.
+ REGISTRATION
+ Only users over 18 are permitted to register on the Site. These registered users shall then be able to access the Community Services, , and some Blog features. In order to complete the registration, the User must read the “Privacy Policies and Terms of Use” and “Copyright Policy” available at: https://objectway.com/privacy/?lang=en.
+The User must also insert his or her personal details in the relevant registration form, along with a username and a password.
+The personal details entered by the User in the Site’s registration form must be true and complete.
+The username and the password entered upon registration are personal and should not be disclosed under any circumstance. The User is responsible for keeping this information strictly private. The User must, therefore, respect the confidentiality of these data in order to prevent unauthorised third parties from using the Site, the Community Services and some Blog features.
+The User is directly responsible for any use of the above-mentioned data by authorized or unauthorized third parties which occurs as a result of the violation of the normal diligence required for their safe-keeping. Notwithstanding that which is stated above, in the event of any unauthorised third-party use of the username and/or password, the User to which they pertain must inform Objectway immediately, by sending an email to community@objecway.com. Users can request the cancellation of their registration at any time by sending an email to community@objecway.com
+ COMMUNITY SERVICES
+ Subject to the so-called “point & click” acceptance of the Conditions of Use and any Regulations which may be applicable (hereinafter, referred to, jointly, as the “Conditions”), Objectway offers registered Users of the Site, the possibility to use some Blog features and Community Services available on the Site itself such as comment and idea-sharing spaces, upload initiatives, the “Ambassador Programme” and the “Support” (hereinafter, individually and collectively referred to as “Community Services”). These features and services allow Users, among other things, to freely insert, save, publish, spread and communicate, on the relevant virtual spaces that Objectway provides Users to enable interaction on the Site, their contributions in the form of text, images, photos, videos, diagrams, audio recordings, data and any other general content of which the User is the author or the holder of the rights, or the entity who has the rights of their full disposal (hereinafter “User Content”).
+The Community Services and the Blog are at the User’s disposal solely for direct, personal, private/individual and professional use. Furthermore, the purpose of such use must be non-profit and/or not directly or indirectly commercial. The use must also fully comply with the Conditions.
+ COPYRIGHT LICENCE FOR PUBLICATION OF USER CONTENT ON THE SITE
+ By accepting the Conditions, the User authorises Objectway to publish User Content as and when he or she uploads it to the Site, Blog and/or the relevant section dedicated to the chosen Community Services.
+In addition, the User gives Objectway a non-exclusive, unlimited and transferable licence to reproduce, publish, process, carry out, represent, transmit, transfer to other formats (so-called “format shifting”), communicate and make available to the public, process and/or edit, re-edit, translate, distribute, rent and/or lend and, in general, use User Content in any way, way or form with reference to the profile of the personality (name and image), examples of which may include, although are not limited to, his or her related copyrights and intellectual property. The User acknowledges and agrees that when exercising the licensing rights, Objectway is entitled to, but in no way obligated to, mention the name of the User who owns the User Content. The latter will simply have the right to claim the authorship of his or her work within the limits established by current copyright legislation. This possibility shall not force Objectway or its assignees to mention the User concerned nor does it necessitate any responsibility, expenses or duties from Objectway. By accepting these conditions, the User acknowledges and agrees that no other compensation will be given for the licence foreseen by this paragraph.
+ INTELLECTUAL PROPERTY RIGHTS
+ Users acknowledge Objectway’s current and future ownership of all intellectual property rights related to the contributions published on the Site such as text, images, photos, videos, diagrams, audio recordings, data and content of which Objectway is the author or the holder of the rights, or the entity who has the rights of their full disposal (hereinafter “Objectway Content”). The unauthorised use, copying, reproduction, editing, republication, updating, downloading, mailing, transmission, distribution and/or duplication or any other unlawful use of the aforementioned Objectway Content is, therefore, forbidden.
+Equally, Users acknowledge Objectway’s ownership of all intellectual property rights related to products and/or services which could be potentially developed by the latter based on User Content published on the Site.
+ GUARANTEES
+ The User states and guarantees Objectway and its assignees that the User Content that he or she publishes on the Site is original and that he or she is the holder of the related copyright, personality and any other related rights. He or she also guarantees that the content is not obscene, violent, slanderous, blasphemous, horrifying, disturbing for minors and that it does not in any way infringe the rights of third parties (including, but not limited to, moral rights, image rights, honour, decorum, reputation, confidentiality, copyrights, rights to privacy and data protection, publication rights and others) or legal provisions. The User also states that he or she has obtained all the necessary permission and releases from all eligible subjects and/or the responsibility to provide those permits as far as the User Content and its use by Objectway. He or she declares that neither the User Content nor its use constitute the infringement of third parties’ personal or proprietary rights and/or legal provisions, taking into consideration also possible authorisations or permits granted by public authorities, self-regulation entities or similar.
+If the User is not the sole owner of the User Content copyrights, he or she must acquire all the documents certifying that eligible parties have provided the User with all the necessary authorizations and provide Objectway with these documents upon its request. In particular, with regards to the publication of photos or videos of minors, the User declares that he or she is the owner or that he or she has already acquired the necessary written authorization (which the aforementioned User is obligated to provide Objectway with upon request) from the parent or guardian.
+If Objectway or its assignees become the object of legal or disruptive actions, reprimands or claims by third parties regarding the management or use of the Community Services and/or Blog by a User and/or regarding User Content, the same User explicitly agrees to indemnify and hold Objectway and its assignees harmless from and against any liability, loss, damages, cost, legal or professional cost and any other costs which may arise or be suffered as a consequence of the use of the web space made available, without prejudice to the compensation for damages.
+ SUSPENSION AND ELIMINATION OF USER CONTENT AND/OR USER-GENERATED CONTENT AND/OR USER REGISTRATION
+ Objectway does not check nor monitor User Content published on the Site, nor are they obligated to approve the aforementioned content prior to publication, and, therefore, cannot be held liable for User Content, nor for potential mistakes and/or omissions in it or for potential direct and/or indirect damages caused by its publication on the Site by Users and/or third parties. Having said that, if Objectway becomes aware of the presence of User Content which breaches, even if the breach is simply suspected, these Conditions of Use and/or if User Content on the Site is believed to be illegal or inappropriate, at the sole discretion of Objectway, the relevant User Content, Community Services, Blog features, and/or the User registration shall be suspended and/or deleted, completely or partially, or the User may even be banned indefinitely from using Community Services and/or the Blog.
+In the event that Objectway is notified by third parties that one or more items of the User Content allegedly infringe individual rights (including, but not limited to, copyrights, trademark rights and/or personality rights), Objectway reserves the right to immediately suspend and/or delete the User Content and/or Community Services and/or Blog features and/or User registration in question. Alternatively, Objectway may, at their own sole discretion, send the User concerned an email informing them of the third-party notification and requesting that he or she removes the User Content of their accord within 3 (three) days from the sending of the notification or that he or she provides appropriate evidence of the legitimacy of his or her use of the aforementioned User Content and of the related rights. If the User fails to do so within that period, Objectway shall immediately suspend and/or delete the User Content and/or Community Services and/or Blog and/or User registration, and possibly ban the User indefinitely from using Community Services and/or the Blog.
+ CODE OF CONDUCT FOR THE USE OF COMMUNITY SERVICES
+ When using Community Services and/or the Blog, the User agrees to respect general principles of good behaviour, commonly known as “Netiquette Rules” and to respect the following general rules of conduct:
+a) Avoid posting identical messages in more than one comment (so-called “cross posting”);
+b) Do not fuel “opinion wars” or arguments: if there are personal debates, it is better for those concerned to resolve them privately;
+c) Give comments titles which are pertinent to the topic in question;
+d) When replying to the message of another user, simply quote the part which is strictly necessary for the reply to be comprehensible.
+In addition, the User is expressly forbidden to publish: (The publication of material of this kind can cause the automatic termination of the Conditions by Objectway as well as the consequent removal of the User Content published on the Site and possibly also of the User registration)
+a) Emails, without the explicit consent of the sender and the recipient;
+b) Pornographic, obscene or sexually explicit content;
+c) Content that involves evident and/or gratuitous violence (physical or moral);
+d) Other content that involves evident and/or gratuitous abhorrent or immoral scenes or content that may offend in any way the common sensibility;
+e) Content that is not appropriate for minors under 18 years of age;
+f) Content that may constitute an infringement of copyright or other intellectual property rights (for example, famous brands – that is to say trademarks and/or high-reputation brands – or symbols of other types), or a violation of personality rights;
+g) Content that may be considered blasphemous, slanderous or insulting by anyone, including, but not exclusively, expressions of fanaticism, racism, hatred, irreverence or threat;
+h) Content that includes information which is known to be false or deceiving, or that may jeopardize in any way other Users’ behaviour;
+i) Content that refers to initiatives involving gambling, competitions or games in which participation is subject to payment;
+j) Content that may be considered advertising or sponsorship of any type, that is to say content which refers to deals and to the sale of any product or service or that is connected in any way to commercial initiatives;
+k) Content that violates or leads to the violation of any legal or regulatory provisions intended for the protection of private entities or an order which is lawfully issued by Public Authorities.
+It is also expressly forbidden to: (Actions of this kind may cause the automatic termination of the Conditions by Objectway as well as the consequent removal of the User Content published on the Site and possibly also of the User registration.)
+a) Disclose personal information including mobile telephone numbers, email addresses, home addresses, names and surnames, etc.;
+b) Use software tools or other devices that interfere or risk interfering with one of the operating features of the Site, for example those which contain viruses or harmful components;
+c) Send unnecessary emails or threats via email or other media to other Users;
+d) Use the Objectway Content available on the Site for commercial purposes, in any way, shape or form, even partially, including User Content inserted by other Users;
+e) Violate in any way third parties’ personal data and/or personality rights;
+f) Promote or provide information that could favour, make possible or contribute to the execution of any illegal activity or that could jeopardise third parties.
+ LIABILITY LIMITATIONS
+ The User acknowledges and agrees that his or her use of Community Services and/or the Blog is entirely at his or her own risk and exclusive responsibility.
+The User acknowledges and agrees that Community Services and the Blog are provided “as they are” and “as available” and that they could be temporarily inaccessible or contain flaws or be subject to delays.
+Objectway shall not be held liable for any loss or damage caused by or in any way linked to the Users’ use of the Community Services and/or the Blog, including – but in no way limited to – damages for loss of business, loss of profits, business interruption, loss of commercial information and/or any other type of pecuniary loss, except in cases of Objectway’s willful misconduct or gross negligence.
+ REPORTING MISUSE
+ The use of Community Services and/or the Blog is based on freedom of expression, trust, mutual respect, respect for the law, Conditions, Privacy Policies, Terms of Use and Copyright Policy.
+In the event that a User detects any User Content which he or she deems to be illegal, inappropriate, offensive or vulgar, he or she is asked to promptly notify Objectway, sending an email to the following email address: community@objectway.com.
+Such aforementioned notifications must be verifiable and must come from an identifiable subject. In the absence of those requirements, Objectway will not be able to remove the notified content from the Site.
+The User is asked to use notifications responsibly. The User will be held responsible for notifications that she or he makes that turn out to be unfounded and/or illegitimate.
+ CHANGES TO THE CONDITIONS OF USE AND/OR COMMUNITY SERVICES
+ Objectway reserves the right to modify terms and conditions of the Conditions of Use at any time and to communicate such changes to Users through a general notice on the Site or through a link to that notice. After the changes have come into force, the use of Community Services and/or the Blog entails the User’s complete acceptance of the changes. Any User that disagrees with the new terms and conditions of the Conditions of Use is asked not to use the Community Services and/or the Blog or to cancel his or her User registration.
+Objectway also reserves the right to send an email to Users to communicate possible technical variations, updates or news concerning the Site’s Community Services and/or the Blog.
+ CORRESPONDENCE
+ Unless a previous agreement states otherwise, any message to Objectway must be sent to the following email address: community@objectway.com
+ INVALIDITY
+ The invalidity or inefficacy of any provision of the Conditions of Use shall never imply the invalidity or inefficacy of other provisions.
+ APPLICABLE LEGISLATION
+ These Conditions of Use are regulated by Italian law.
+ COPYRIGHT POLICY
+ The content, which is disclosed and/or published on the Community Services (as defined in Article 2 of Terms and Conditions for the Use of the Community Services and the Blog) and on the Blog available on the site http://in.objectway.com, and of which Objectway S.p.A (hereinafter, Objectway) is the author, or the holder of the rights, or the entity which has the rights at their full disposal, (hereinafter, Objectway Content), cannot be anyway used in breach of the regulations concerning copyright since it belongs to the author. It is, therefore, forbidden to copy, reproduce, edit, update, mail, transmit or duplicate such Objectway Content in any way, shape or form. In addition, unless explicitly authorized by the author, the publication and the redistribution of the abovementioned Content is forbidden.
+ BLOG DISCLAIMER
+ The blog is not updated cyclically, the frequency of the posts is not established in advance and, therefore, it cannot be considered an editorial product or a newspaper pursuant to Law nr. 62 of 7th March 2001.
+ v.2022/01 
+ Build for the future, perform today!
+ Based on 30 years of experience and product innovation we empower you to master today’s challenges and seize tomorrow’s opportunities as we cast a vision for your future growth.
+ For more info enter your corporate e-mail By ticking the box, I consent to the processing of my personal data for the purpose of subscribing to Objectway newsletter (please send me a notification). 
+ Your brand company 
+ Contacts 
+ Milan London Brussels Zurich Munich Rome Bari Brindisi Birmingham Dublin Dubai Paris Toronto 
+ ©2026 OBJECTWAY - IT 07114250967 - All rights reserved
+ rss term of use security ethics ESG company data accessibility cookies privacy 
+ Close Menu 
+- Our Platform 
+- Our Platform Objectway provides banks, wealth and asset managers with a state-of-the-art software and service platform delivering key benefits across their entire value chain. 
+- – 
+- Objectway Platform 
+- Digital Wealth Solution 
+- Wealth, Asset & Banking Operations Solutions 
+- Swiss Private Banking Solution 
+- – 
+- Objectway On-Cloud 
+- Objectway Technology 
+- Leading Partners 
+- Who We Serve 
+- Who We Serve Find out how we can help you to catch new opportunities, experiencing every benefit for your business. 
+- – 
+- All Client Segments 
+- Private & Investment Banks 
+- Retail & Neo Banks 
+- Wealth Managers 
+- Investment Managers 
+- – 
+- Asset Managers 
+- Depositary Banks 
+- Life & Pension Insurance 
+- Investment Platform 
+- Why OW 
+- Why Objectway We have a strong 30 year heritage in Wealth and Asset Management technology. Discover how we constantly evolve to stay relevant for your future. 
+- – 
+- About Us 
+- Success Stories 
+- Insights 
+- – 
+- News 
+- Blog Owintalk 
+- Webinar & Events 
+- Career 
+- Objectway Career In OW we believe in dreams and growth together. If you have the same beliefs, join us. 
+- – 
+- Work with Us 
+- Open Job Positions 
+- Our Culture 
+- – 
+- Hr Events & Career Day 
+- Contacts 
+- BLOG 
+- OWINTALK 
+- PODCAST 
+- INTERVIEWS 
+- OWIN CUSTOMER CONFERENCE 
+- OWIN26 
+- OWIN23 
+- OWIN18 
+- OWIN16 
+- OWIN15 
+- COMMUNITY 
+ Manage Consent
+ We use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions.
+ Functional 
+ Functional 
+ Always active 
+ The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network. 
+ Preferences 
+ Preferences 
+ The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. 
+ Statistics 
+ Statistics 
+ The technical storage or access that is used exclusively for statistical purposes. 
+ The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. 
+ Marketing 
+ Marketing 
+ The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes. 
+- Manage options 
+- Manage services 
+- Manage {vendor_count} vendors 
+- Read more about these purposes 
+ Accept 
+ Deny 
+ Set preferences 
+ Save preferences 
+ Set preferences 
+- {title} 
+- {title} 
+- {title} 
+ Manage consent 
+- 
+- 
+- 
+-

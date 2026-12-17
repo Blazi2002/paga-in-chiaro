@@ -1,0 +1,152 @@
+URL: https://imesaspa.teamtailor.com/jobs/8850340-automation-application-engineer
+Titolo: Automation Application Engineer
+Cifra letta: 28000-35000 anno (testo dell’annuncio)
+Frase: …come quella di divertirsi; - Inquadramento: CCNL Metalmeccanica Industria; - Retribuzione: RAL compresa tra € 28.000 e € 35.000, definita in base alle competenze e all'esperienza della persona selezionata, con una pre…
+Cifra trovata nella pagina: sì
+------------------------------------------------------------
+- 
+ Automation Application Engineer - Imesa SpA
+- 
+- 
+- 
+- 
+- 
+ Passa ai contenuti principali 
+ Questo sito web utilizza cookie per garantirti la migliore esperienza possibile.
+ Imesa SpA e i nostri partner selezionati utilizzano cookie e tecnologie simili (congiuntamente, "cookie") necessari per presentare questo sito web e garantirti la migliore esperienza possibile durante la tua visita.
+ Se acconsenti, useremo i cookie anche per finalità analitiche.
+ Per maggiori informazioni sui cookie che usiamo, consulta la nostra Politica sui Cookie .
+ Puoi revocare e gestire il tuo consenso in qualsiasi momento cliccando su "Gestisci cookie", in fondo a ogni pagina del sito.
+ common--cookies--alert#acceptAll">Accetta tutti i cookie 
+ common--cookies--alert#disableAll">Rifiuta tutti i cookie non necessari 
+ common--cookies--alert#openPreferences">Preferenze sui cookie 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Seleziona i cookie da accettare
+ Su questo sito, usiamo sempre cookie strettamente necessari, cioè essenziali per garantire il corretto funzionamento del sito.
+ Se acconsenti, imposteremo anche altri tipi di cookie. Fornisci o revoca il tuo consenso all'utilizzo dei diversi tipi di cookie usando i pulsanti in basso. Potrai modificare o revocare il tuo consenso in qualsiasi momento cliccando sul link "Gestisci cookie", sempre disponibile in fondo al sito.
+ Per maggiori informazioni, ad esempio sulla funzione dei diversi tipi di cookie o sul modo in cui vengono utilizzati i tuoi dati quando tali cookie sono impostati, consulta la nostra Politica sui Cookie .
+ Strettamente necessari 
+ Questi cookie sono necessari per il corretto funzionamento del sito, e sono sempre impostati quando lo visiti.
+ Fornitori 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Statistiche 
+ Questi cookie raccolgono informazioni che ci aiutano a comprendere come viene utilizzato il sito.
+ Fornitori 
+ Teamtailor 
+ common--cookies--preferences#handleAccept">Accetta questi cookie 
+ common--cookies--preferences#handleDecline">Rifiuta tutti i cookie non necessari 
+ common--header--menu#toggle"
+ data-common--header--menu-target="button"
+ >
+ Menu Carriera 
+- 
+ Home 
+- 
+ Offerte 
+- 
+ Persone 
+ Dipendente
+ Accedi come dipendente 
+ Candidato
+ Accedi a Connect 
+ Homepage 
+ imesaspa.com 
+ Service, Automazione e Ricambi 
+ · 
+ Jesi 
+ Automation Application Engineer
+ careersite--jobs--form-overlay#showFormOverlay" data-careersite--jobs--form-overlay-target="coverButton">
+ Candidati per questo ruolo 
+ Solitamente rispondiamo nel giro di due settimane 
+ blocks--cover--scroll#handleScrollDown" title="Scorri il contenuto">
+ li]:list-[lower-alpha]
+ "
+ data-controller="careersite--responsive-video"
+ >
+ Siamo leader nella progettazione e produzione di quadri elettrici di media e bassa tensione, di sistemi di supervisione e controllo e di impianti elettrici customizzati ready to use.
+ La nostra esperienza consolidata nel settore elettromeccanico unita ai continui investimenti in ricerca e sviluppo e alla costante attenzione alle esigenze dei clienti, ci consente di offrire una gamma completa di prodotti per la distribuzione di energia elettrica con soluzioni flessibili e di essere presenti nelle vendor list delle più importanti aziende italiane ed estere.
+ Fin dalla nascita, la nostra azienda si è sviluppata credendo fortemente che la crescita del business dovesse andare di pari passo con lo sviluppo e il benessere di tutte le persone che ne fanno parte. Ci impegniamo ogni giorno per far si che il nostro ambiente di lavoro ci consenta di realizzarci e divertirci nel rispetto di noi stessi e degli altri.
+ Abbiamo obiettivi di crescita stimolanti e ambiziosi. Per raggiungerli desideriamo incontrare persone che condividano innanzitutto i nostri valori e abbiano voglia di dare il proprio contributo a costruire progetti comuni all’interno della nostra azienda.
+ In IMESA realizziamo sistemi di automazione, supervisione e controllo per quadri elettrici di media e bassa tensione, cabine di trasformazione ed impianti industriali. Le nostre soluzioni integrano architetture PLC, HMI e SCADA con dispositivi di campo e reti di comunicazione, per il controllo degli impianti, l’acquisizione dei segnali ed il monitoraggio delle apparecchiature elettriche.
+ Per il potenziamento del nostro team Automazione, siamo alla ricerca di un/una Automation Application Engineer.
+ Descrizione del ruolo: 
+ L'Automation Application Engineer si occupa della definizione delle soluzioni tecniche e dello sviluppo delle offerte, seguendo inoltre la gestione delle commesse assegnate.
+ A partire dai requisiti funzionali e dalle specifiche del cliente, la persona definirà la configurazione hardware e software della soluzione, ne valuterà la fattibilità tecnico e stimerà la parte economica, sviluppando l’offerta, delineando il perimetro della fornitura, i costi ed i tempi di realizzazione.
+ Lavorerà all'interno del team Automazione, collaborerà con altri team tra cui Sales, Electrical & Mechanical Engineering, Purchasing e curerà il confronto tecnico con il cliente dalla fase di offerta all’esecuzione delle commesse assegnate, con il supporto del PM per i progetti più strutturati.
+ Responsabilità principali: 
+- analizzare le esigenze del cliente, i capitolati e le specifiche tecniche, identificando i requisiti di automazione, supervisione e controllo dei quadri e degli impianti elettrici;
+- definire la soluzione tecnica e l’architettura del sistema, individuando i componenti hardware e le attività software necessarie, valutandone la fattibilità tecnico-economica;
+- elaborare la distinta base, stimare i costi ed i tempi di realizzazione;
+- predisporre le offerte tecniche ed economiche, assicurando coerenza con i requisiti del cliente e collaborando con il Key Account Manager nella definizione del prezzo;
+- supportare il team commerciale nel confronto tecnico con il cliente, presentando le soluzioni proposte e fornendo chiarimenti durante la fase di gestione dell'offerta;
+- collaborare con l’Ufficio Acquisti nella richiesta e nella valutazione delle offerte dei fornitori, monitorando gli approvvigionamenti e contribuendo alla risoluzione di eventuali criticità;
+- gestire le commesse assegnate, coordinando le attività, monitorando tempi, costi ed avanzamento, mantenendo la relazione con il cliente, con il supporto del PM Office per i progetti più strutturati;
+- monitorare la rendicontazione e la fatturazione delle commesse, in collaborazione con le funzioni coinvolte.
+ Requisiti: 
+- esperienza di almeno 2–3 anni in ruoli tecnici, di preventivazione e/o gestione commesse presso aziende di automazione industriale, system integrator e/o società di consulenza tecnica;
+- conoscenza delle architetture PLC, HMI e SCADA, dei componenti hardware e dei principi di progettazione e di sviluppo software per l’automazione;
+- capacità di interpretare capitolati e specifiche tecniche;
+- conoscenza dei criteri di stima dei costi e di preparazione delle offerte tecnico-economiche (nice to have);
+- conoscenza di base dei quadri elettrici di automazione; la conoscenza dei quadri di Media e Bassa Tensione costituisce un plus;
+- Inglese almeno B2, requisito indispensabile;
+- capacità analitiche ed organizzative, autonomia ed attitudine alla collaborazione con clienti, fornitori e team interni.
+ Cosa offriamo: 
+- equilibrio tra vita privata e professionale: garantiamo alle nostre persone il giusto bilanciamento tra lavoro e tempo libero;
+- crescita professionale:  Investiamo nella formazione continua e nello sviluppo delle competenze, creando opportunità di carriera e di crescita personale all'interno di un'azienda leader nel settore. Possibilità di lavorare in un ambiente di lavoro strutturato ma dinamico e di seguire progetti stimolanti e sfidanti su scala nazionale e internazionale;
+- benessere e welfare:  l’azienda mette al centro il benessere delle persone, offrendo un sistema di welfare completo e un ambiente di lavoro positivo in cui è importante la possibilità di realizzarsi cosi come quella di divertirsi;
+- Inquadramento: CCNL Metalmeccanica Industria;
+- Retribuzione: RAL compresa tra € 28.000 e € 35.000, definita in base alle competenze e all'esperienza della persona selezionata, con una pregressa esperienza di almeno 3 anni nel ruolo.
+ Benefit: welfare aziendale e buoni pasto.
+ 📍  Sede di lavoro: Jesi 
+💼  Settore: Impiantistica elettrica / Quadri elettrici di distribuzione BT e MT 
+ La ricerca è rivolta ai candidati ambosessi (L.903/77). Ti preghiamo di leggere l'informativa sulla privacy ai sensi dell'art. 13 del Regolamento (UE) 2016/679 sulla protezione dei dati (GDPR) sul sito   https://imesaspa.teamtailor.com/data-privacy 
+ Dipartimento 
+ Service, Automazione e Ricambi
+ Sede 
+ Jesi
+ Contatto
+ Carolina Moretti 
+ Training & Recruiting
+ – 
+ People
+ A proposito di Imesa SpA
+ Siamo un’azienda produttrice di Quadri elettrici di Potenza e di soluzioni digitali di alta qualità e il nostro obiettivo è creare un’energia sicura, affidabile e sostenibile.
+ IMESA SPA è una Società che opera sin dal 1972 nel campo delle
+ costruzioni elettromeccaniche. Con un fatturato consolidato di circa 40 milioni di Euro, 140 dipendenti, e una capacità produttiva di circa 4000 scomparti all’anno, opera nel suo stabilimento produttivo in Italia.
+ Fondata nel
+ 1972
+ Colleghi
+ 155
+ Fatturato
+ 40M
+ careersite--jobs--form-overlay#showFormOverlay">Candidati per questo ruolo 
+ jobs--overlay#unobserveClickOutside
+ common--modal:closed->jobs--overlay#observeClickOutside
+ " data-jobs--overlay-overlay-value="false" data-jobs--overlay-dialog-label-value="Candidati per questo ruolo" data-jobs--overlay-overlay-class="fixed! flex flex-col inset-0 rounded-t-24 shadow-job-form-overlay z-career-job-application-form-overlay" data-jobs--overlay-minimize-button-hidden-class="hidden" data-careersite--jobs--form-overlay-target="form">
+ Service, Automazione e Ricambi 
+ · 
+ Jesi 
+ Automation Application Engineer
+ Caricamento del modulo di candidatura
+ jobs--overlay#closeOverlay">
+ Chiudi modale 
+ Sito carriera
+- 
+ Home 
+- 
+ Offerte 
+- 
+ Persone 
+- 
+ Dati e privacy 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Gestisci cookie" class="company-link font-company-body text-unset py-4">Gestisci cookie 
+ imesaspa.com 
+ LinkedIn 
+ Accesso dipendenti 
+ · 
+ SSO 
+ Accesso Connect candidati 
+ Sistema di tracking del candidato 
+ di Teamtailor

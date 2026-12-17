@@ -1,0 +1,39 @@
+{
+ "nome": "plasmidsaurus",
+ "ats": "ashby",
+ "slug": "plasmidsaurus",
+ "sito": "plasmidsaurus.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://plasmidsaurus.com/terms",
+  "https://plasmidsaurus.com/privacy"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://jobs.ashbyhq.com/plasmidsaurus",
+ "annunci": [
+  {
+   "titolo": "Lab Technician | Köln/Cologne",
+   "url": "https://jobs.ashbyhq.com/plasmidsaurus/66b7d93f-da9e-4dfa-b10e-c736734c8c20",
+   "citta": "Cologne",
+   "area": "Tecnici ed edilizia",
+   "cifra": "45000-50000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Technical Support Specialist | Germany",
+   "url": "https://jobs.ashbyhq.com/plasmidsaurus/56c6a925-ceee-483f-8425-2b63072c112d",
+   "citta": "Cologne",
+   "area": "Tech e IT",
+   "cifra": "48000-60000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 22,
+ "conRal": 2,
+ "bloccata": null
+}

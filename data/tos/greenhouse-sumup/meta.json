@@ -1,0 +1,30 @@
+{
+ "nome": "SumUp",
+ "ats": "greenhouse",
+ "slug": "sumup",
+ "sito": "sumup.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.sumup.com/en-us/terms/",
+  "https://www.sumup.com/en-us/legal/",
+  "https://www.sumup.com/en-us/disclaimer/"
+ ],
+ "carriere": "",
+ "ats_pagina": "",
+ "annunci": [
+  {
+   "titolo": "Field Sales Associate - Lombardia",
+   "url": "https://sumup.com/careers/positions/8925682002?gh_jid=8925682002",
+   "citta": "Como",
+   "area": "Vendite e business",
+   "cifra": "28000-28000 anno",
+   "dove": "…L Terziario. - 📅 Data di inizio prevista: inizio gennaio 2027. - 💶 Stipendio base lordo competitivo di €28.000, con bonus fino a €34.000 al raggiungimento del 100% del target annuale uncapped - 🚗 ",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 322,
+ "conRal": 1,
+ "bloccata": null
+}

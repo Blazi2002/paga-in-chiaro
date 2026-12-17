@@ -1,0 +1,51 @@
+{
+ "nome": "dandy",
+ "ats": "ashby",
+ "slug": "dandy",
+ "sito": "www.meetdandy.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.meetdandy.com/terms-of-use/",
+  "https://www.meetdandy.com/impressum/",
+  "https://www.meetdandy.com/privacy-policy/",
+  "https://www.meetdandy.com/privacy-requests/"
+ ],
+ "carriere": "https://www.meetdandy.com/careers/",
+ "ats_pagina": "https://jobs.ashbyhq.com/dandy",
+ "annunci": [
+  {
+   "titolo": "Commercial Account Executive SMB",
+   "url": "https://jobs.ashbyhq.com/dandy/15f2a24c-05d8-4aa2-afb4-2ea9ba06b0d3",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "40000-50000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Business Development Representative - Italy",
+   "url": "https://jobs.ashbyhq.com/dandy/dbddb67f-6471-48dc-9a9a-974c10da2b60",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "39600-44000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Account Executive (ENT) - Italy",
+   "url": "https://jobs.ashbyhq.com/dandy/e9dd2f1d-da14-455e-8b7a-12120cbf53ab",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "52000-65000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 67,
+ "conRal": 3,
+ "bloccata": null
+}

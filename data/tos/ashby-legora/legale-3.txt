@@ -1,0 +1,350 @@
+URL: https://legora.com/legal/security
+------------------------------------------------------------
+Security Policy | Legora 
+- 
+- 
+- 
+- 
+- 
+ Product
+ Solutions
+ Security
+ Customers
+ Company
+ Resources
+ Log in
+ Book a demo
+ Menu
+ Log in
+ ← Back to overview 
+ Security Policy
+ ← Back to overview 
+ Security Policy
+ ← Back to overview 
+ Security Policy
+ ← Back to overview 
+ Security Policy
+ Last updated September 1, 2025
+ This Security Policy describes how Legora AB (also referred to as “Legora”, “we” or “us”) will make sure your data and your client's data are secure when you interact with us, use the services on our platform, or our affiliates, including our application programming interface, software, tools, developer services, data, documentation and websites (“Services'').
+ This Security Addendum is part of your Agreement with Legora. Any capitalized terms used but not defined in this Security Addendum have the meaning set forth in the Terms. The computing services utilized to offer the Legora Platform are cloud-based and provided to Legora via one or more cloud service providers and represent our “ Cloud Environment .”
+ 1
+ Audits and certifications
+ 1
+ Audits and certifications
+ 1.1
+ The information security management system used to provide the Service shall be assessed by independent third-party auditors as described in the following audits and certifications (“ Third-Party Audits ”) on not less than an annual basis. - ISO 27001 - Legora has been audited by an independent firm who has confirmed that Legora meets the ISO 27001:2022 requirements.
+ 1.1
+ The information security management system used to provide the Service shall be assessed by independent third-party auditors as described in the following audits and certifications (“ Third-Party Audits ”) on not less than an annual basis. - ISO 27001 - Legora has been audited by an independent firm who has confirmed that Legora meets the ISO 27001:2022 requirements.
+ 1.2
+ Third-Party Audits are made available to You as described in Section 8.1.
+ 1.2
+ Third-Party Audits are made available to You as described in Section 8.1.
+ 1.3
+ To the extent that Legora decides to discontinue a Third-Party Audit, Legora will adopt an equivalent, industry-recognized framework. 
+ 1.3
+ To the extent that Legora decides to discontinue a Third-Party Audit, Legora will adopt an equivalent, industry-recognized framework. 
+ 2
+ Hosting location of customer data
+ 2
+ Hosting location of customer data
+ 2.1
+ Customer Data will be hosted by Legora in data centers located within the region(s) specified in the applicable Agreement between Legora and the Subscriber.
+ 2.1
+ Customer Data will be hosted by Legora in data centers located within the region(s) specified in the applicable Agreement between Legora and the Subscriber.
+ 2.2
+ Any Customer Data that is processed by Legora’s vendors will similarly be restricted to being located in the EU or be fully compliant with GDPR.
+ 2.2
+ Any Customer Data that is processed by Legora’s vendors will similarly be restricted to being located in the EU or be fully compliant with GDPR.
+ 3
+ Hosting location of customer data
+ 3
+ Hosting location of customer data
+ 3.1
+ Legora encrypts Customer Data at-rest using AES 256-bit (or better) encryption. Legora uses Transport Layer Security 1.2 (or better) for Customer Data in-transit over untrusted networks.
+ 3.1
+ Legora encrypts Customer Data at-rest using AES 256-bit (or better) encryption. Legora uses Transport Layer Security 1.2 (or better) for Customer Data in-transit over untrusted networks.
+ 3.2
+ With respect to encryption keys, we regularly rotate encryption keys and utilize hardware security modules to safeguard critical security keys. Legora logically separates encryption keys from Customer Data.
+ 3.2
+ With respect to encryption keys, we regularly rotate encryption keys and utilize hardware security modules to safeguard critical security keys. Legora logically separates encryption keys from Customer Data.
+ 4
+ System and network security
+ 4
+ System and network security
+ 4.1
+ Legora personnel access to our Cloud Environment is with a unique user ID and is consistent with the principle of least privilege. Access requires a secure connection, multi-factor authentication, and passwords meeting or exceeding reasonable length and complexity requirements.
+ 4.1
+ Legora personnel access to our Cloud Environment is with a unique user ID and is consistent with the principle of least privilege. Access requires a secure connection, multi-factor authentication, and passwords meeting or exceeding reasonable length and complexity requirements.
+ 4.2
+ Legora personnel will not access Customer Data except (i) to provide or support the Service or (ii) to comply with the law or a binding order of a governmental body.
+ 4.2
+ Legora personnel will not access Customer Data except (i) to provide or support the Service or (ii) to comply with the law or a binding order of a governmental body.
+ 4.3
+ In accessing our Cloud Environment, our personnel will use laptops that utilize security controls that include encryption and that also include endpoint detection and response tools to monitor and alert for suspicious activities and malicious code and vulnerability management as described in Section 4.7.
+ 4.3
+ In accessing our Cloud Environment, our personnel will use laptops that utilize security controls that include encryption and that also include endpoint detection and response tools to monitor and alert for suspicious activities and malicious code and vulnerability management as described in Section 4.7.
+ 4.4
+ Legora shall protect its Cloud Environment using at least industry standard firewall and security practices.
+ 4.4
+ Legora shall protect its Cloud Environment using at least industry standard firewall and security practices.
+ 4.5
+ Our Cloud Environment leverages industry-standard threat detection tools with daily signature updates, which are used to monitor and alert for suspicious activities, potential malware, viruses and/or malicious computer code (collectively, “ Malicious Code ”). Legora does not monitor Customer Data or Input for Malicious Code.
+ 4.5
+ Our Cloud Environment leverages industry-standard threat detection tools with daily signature updates, which are used to monitor and alert for suspicious activities, potential malware, viruses and/or malicious computer code (collectively, “ Malicious Code ”). Legora does not monitor Customer Data or Input for Malicious Code.
+ 4.6
+ Legora engages an independent third party to conduct penetration tests of the Service at least annually. Summary results of such penetration tests can be made available to You as described in Section 8.1 at your request.
+ 4.6
+ Legora engages an independent third party to conduct penetration tests of the Service at least annually. Summary results of such penetration tests can be made available to You as described in Section 8.1 at your request.
+ 4.7
+ Vulnerabilities that meet defined risk criteria are promptly flagged and prioritized for remediation based on their potential impact on the Service. Upon discovery, Legora will use commercially reasonable efforts to remediate: 
+- Critical vulnerabilities within 48 hours ,
+- High-severity vulnerabilities within 7 days , and
+- Medium- and low-severity vulnerabilities within 90 days .
+ 4.7
+ Vulnerabilities that meet defined risk criteria are promptly flagged and prioritized for remediation based on their potential impact on the Service. Upon discovery, Legora will use commercially reasonable efforts to remediate: 
+- Critical vulnerabilities within 48 hours ,
+- High-severity vulnerabilities within 7 days , and
+- Medium- and low-severity vulnerabilities within 90 days .
+ 5
+ Administrative controls
+ 5
+ Administrative controls
+ 5.1
+ Legora maintains security awareness and training programs for its personnel including at time of on-boarding.
+ 5.1
+ Legora maintains security awareness and training programs for its personnel including at time of on-boarding.
+ 5.2
+ Legora personnel are required to sign confidentiality agreements and are required to acknowledge responsibility for reporting security incidents involving Customer Data.
+ 5.2
+ Legora personnel are required to sign confidentiality agreements and are required to acknowledge responsibility for reporting security incidents involving Customer Data.
+ 5.3
+ Legora reviews the access privileges of its personnel to Legora cloud environment at least annually, and removes access on a timely basis for all separated personnel..
+ 5.3
+ Legora reviews the access privileges of its personnel to Legora cloud environment at least annually, and removes access on a timely basis for all separated personnel..
+ 5.4
+ Legora ensures that any of its vendors that process Input or Customer Data maintain security measures consistent with our obligations under this Security Addendum.
+ 5.4
+ Legora ensures that any of its vendors that process Input or Customer Data maintain security measures consistent with our obligations under this Security Addendum.
+ 6
+ Physical data center controls
+ 6
+ Physical data center controls
+ 6.1
+ Our Cloud Environment (Azure) is maintained by one or more cloud service providers. We ensure that our cloud service providers data centers have appropriate controls as audited under their third-party audits and certifications. Each cloud service provider shall have SOC 2 Type II annual audit and ISO 27001 certification, or industry recognized equivalent frameworks. Such controls include: 
+- Physical access to facilities are controlled at building ingress points;
+- Visitors are required to present ID and must be signed in;
+- Physical access to servers is managed by access control devices;
+- Physical access privileges are reviewed regularly;
+- Facilities utilize monitor and alarm response procedures;
+- Facilities utilize CCTV;
+- Facilities have adequate fire detection and protection systems;
+- Facilities have adequate back-up and redundancy systems; and
+- Facilities have appropriate climate control systems.
+ 6.1
+ Our Cloud Environment (Azure) is maintained by one or more cloud service providers. We ensure that our cloud service providers data centers have appropriate controls as audited under their third-party audits and certifications. Each cloud service provider shall have SOC 2 Type II annual audit and ISO 27001 certification, or industry recognized equivalent frameworks. Such controls include: 
+- Physical access to facilities are controlled at building ingress points;
+- Visitors are required to present ID and must be signed in;
+- Physical access to servers is managed by access control devices;
+- Physical access privileges are reviewed regularly;
+- Facilities utilize monitor and alarm response procedures;
+- Facilities utilize CCTV;
+- Facilities have adequate fire detection and protection systems;
+- Facilities have adequate back-up and redundancy systems; and
+- Facilities have appropriate climate control systems.
+ 6.2
+ Legora does not maintain physical offices other than for than for limited corporate and executive purposes. Under no circumstances is Customer Data stored or hosted at such offices.
+ 6.2
+ Legora does not maintain physical offices other than for than for limited corporate and executive purposes. Under no circumstances is Customer Data stored or hosted at such offices.
+ 7
+ Incident detection and response
+ 7
+ Incident detection and response
+ 7.1
+ If Legora becomes aware of a breach of security leading to the destruction, loss, alteration, unauthorized disclosure of, or access to Customer Data (a “ Security Incident “), Legora shall notify You without undue delay, and in any case, within 72 hours after becoming aware. You will be notified at the security notice email address indicated on your currently operative order form or as otherwise determined appropriate by Legora.
+ 7.1
+ If Legora becomes aware of a breach of security leading to the destruction, loss, alteration, unauthorized disclosure of, or access to Customer Data (a “ Security Incident “), Legora shall notify You without undue delay, and in any case, within 72 hours after becoming aware. You will be notified at the security notice email address indicated on your currently operative order form or as otherwise determined appropriate by Legora.
+ 7.2
+ In the event of a Security Incident as described above, Legora shall promptly take reasonable steps to contain, investigate, and mitigate any Security Incident. Any security relevant logs that record changes to the system, shall be preserved for at least one year.
+ 7.2
+ In the event of a Security Incident as described above, Legora shall promptly take reasonable steps to contain, investigate, and mitigate any Security Incident. Any security relevant logs that record changes to the system, shall be preserved for at least one year.
+ 7.3
+ Legora shall provide You with timely information about the Security Incident, including the nature and consequences of the Security Incident, the measures taken and/or proposed by Legora to mitigate or contain the Security Incident, the status of our investigation, and a contact point from which additional information may be obtained. Notwithstanding the foregoing, Customer acknowledges that because Legora personnel may not have visibility to the content of Customer Data, it may be the case that we are unable to provide detailed analysis of the type of Customer Data impacted by the Security Incident. Communications in connection with a Security Incident shall not be construed as an acknowledgment by Legora of any fault or liability with respect to the Security Incident.
+ 7.3
+ Legora shall provide You with timely information about the Security Incident, including the nature and consequences of the Security Incident, the measures taken and/or proposed by Legora to mitigate or contain the Security Incident, the status of our investigation, and a contact point from which additional information may be obtained. Notwithstanding the foregoing, Customer acknowledges that because Legora personnel may not have visibility to the content of Customer Data, it may be the case that we are unable to provide detailed analysis of the type of Customer Data impacted by the Security Incident. Communications in connection with a Security Incident shall not be construed as an acknowledgment by Legora of any fault or liability with respect to the Security Incident.
+ 8
+ Customer rights and shared responsibility
+ 8
+ Customer rights and shared responsibility
+ 8.1
+ Upon request, and at no additional cost to Customer, Legora shall provide Customer, and/or its appropriately qualified third-party representative (collectively, the “ Auditor “), access to reasonably requested documentation evidencing our compliance with our obligations under this Security Addendum in the form of, as applicable a copy of our (i) ISO 27001 certificate (ii) a summary of the results of our most recently completed penetration test, and (iii) data flow diagrams for the Service (collectively with Third-Party Audits, “ Audit Reports ”). Where an Auditor is a third-party, such third party will be required to execute a separate confidentiality agreement with Legora prior to any audit, Pen Test, or review of Audit Reports, and Legora may object in writing to such third party if in Legora’s reasonable opinion, the third party is not suitably qualified. Any such objection will require You to appoint another third party or conduct such audit, Pen Test, or review. Legora is not responsible for any expenses incurred by an Auditor in connection with any review of Audit Reports, or an audit or Pen Test.
+ 8.1
+ Upon request, and at no additional cost to Customer, Legora shall provide Customer, and/or its appropriately qualified third-party representative (collectively, the “ Auditor “), access to reasonably requested documentation evidencing our compliance with our obligations under this Security Addendum in the form of, as applicable a copy of our (i) ISO 27001 certificate (ii) a summary of the results of our most recently completed penetration test, and (iii) data flow diagrams for the Service (collectively with Third-Party Audits, “ Audit Reports ”). Where an Auditor is a third-party, such third party will be required to execute a separate confidentiality agreement with Legora prior to any audit, Pen Test, or review of Audit Reports, and Legora may object in writing to such third party if in Legora’s reasonable opinion, the third party is not suitably qualified. Any such objection will require You to appoint another third party or conduct such audit, Pen Test, or review. Legora is not responsible for any expenses incurred by an Auditor in connection with any review of Audit Reports, or an audit or Pen Test.
+ 8.2
+ It is the Customer’s responsibility to ensure that it is authorized to use any Input or Customer Data with the Service and that Your usage complies with relevant legal and regulatory obligations.
+ 8.2
+ It is the Customer’s responsibility to ensure that it is authorized to use any Input or Customer Data with the Service and that Your usage complies with relevant legal and regulatory obligations.
+ 8.3
+ You are responsible for managing and protecting Your credentials to access the Service. User credentials must be kept confidential and may not be shared with unauthorized parties. You must promptly report any suspicious activities related to Your account(s) (such as when You reasonably believe that credentials have been compromised).
+ 8.3
+ You are responsible for managing and protecting Your credentials to access the Service. User credentials must be kept confidential and may not be shared with unauthorized parties. You must promptly report any suspicious activities related to Your account(s) (such as when You reasonably believe that credentials have been compromised).
+ 8.4
+ You are responsible for keeping Your relevant IT systems (such as the browser You use to access the Service) up-to-date and appropriately patched.
+ 8.4
+ You are responsible for keeping Your relevant IT systems (such as the browser You use to access the Service) up-to-date and appropriately patched.
+ 9
+ Contact
+ 9
+ Contact
+ If you have any questions about our Security Policy or security-related issues, please contact us at:
+ security@legora.com 
+ If you have any questions about our Security Policy or security-related issues, please contact us at:
+ security@legora.com 
+ Product 
+ Legora aOS 
+ Word Add-in 
+ Outlook Add-in 
+ Excel Add-in 
+ Editor 
+ Mobile app 
+ Tabular Review 
+ Workflows 
+ Legal Research 
+ Monitors 
+ Agent 
+ Lists 
+ Skills 
+ Intake 
+ Integrations 
+ Fact Intelligence 
+ Atlas 
+ Solutions 
+ M&A 
+ Litigation 
+ Banking 
+ Tax 
+ Insurance 
+ Law firms 
+ Mid-sized firms 
+ In-house 
+ In-house SMB 
+ Public sector 
+ Private equity 
+ Company 
+ Careers 
+ Blog 
+ Engineering 
+ Legora for Good 
+ Press 
+ About 
+ Contact 
+ Certified 
+ GDPR 
+ AICPA SOC 
+ ISO 27001 
+ ISO 42001 
+ Trust Center 
+ Resources 
+ Introducing Legora BAR 
+ December 2026 
+ November 2026 
+ October 2026 
+ September 2026 
+ Legal
+ Terms of use 
+ Privacy Policy 
+ Cookie Policy 
+ Security Policy 
+ Cookie Settings
+ X 
+ LinkedIn 
+ Instagram 
+ Youtube 
+ © 2026 Legora. All rights reserved.
+ Product 
+ Solutions 
+ Company 
+ Certified 
+ Resources 
+ Legal 
+ Social 
+ Cookie Settings
+ © 2026 Legora. All rights reserved.
+ Product 
+ Legora aOS 
+ Word Add-in 
+ Outlook Add-in 
+ Excel Add-in 
+ Editor 
+ Mobile app 
+ Tabular Review 
+ Workflows 
+ Legal Research 
+ Monitors 
+ Agent 
+ Lists 
+ Skills 
+ Intake 
+ Integrations 
+ Fact Intelligence 
+ Atlas 
+ Solutions 
+ M&A 
+ Litigation 
+ Banking 
+ Tax 
+ Insurance 
+ Law firms 
+ Mid-sized firms 
+ In-house 
+ In-house SMB 
+ Public sector 
+ Private equity 
+ Company 
+ Careers 
+ Blog 
+ Engineering 
+ Legora for Good 
+ Press 
+ About 
+ Contact 
+ Certified 
+ GDPR 
+ AICPA SOC 
+ ISO 27001 
+ ISO 42001 
+ Trust Center 
+ Resources 
+ Introducing Legora BAR 
+ December 2026 
+ November 2026 
+ October 2026 
+ September 2026 
+ Legal
+ Terms of use 
+ Privacy Policy 
+ Cookie Policy 
+ Security Policy 
+ Cookie Settings
+ X 
+ LinkedIn 
+ Instagram 
+ Youtube 
+ © 2026 Legora. All rights reserved.
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+-

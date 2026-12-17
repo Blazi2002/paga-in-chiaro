@@ -1,0 +1,126 @@
+URL: https://cbceuropesrl.teamtailor.com/
+Link esterni: cbceurope.it
+------------------------------------------------------------
+- 
+ Ti diamo il benvenuto in CBC (Europe) S.r.l - CBC (Europe)
+- 
+- 
+- 
+ Passa ai contenuti principali 
+ Questo sito web utilizza cookie per garantirti la migliore esperienza possibile.
+ CBC (Europe) e i nostri partner selezionati utilizzano cookie e tecnologie simili (congiuntamente, "cookie") necessari per presentare questo sito web e garantirti la migliore esperienza possibile durante la tua visita.
+ Se acconsenti, useremo i cookie anche per finalità analitiche.
+ Per maggiori informazioni sui cookie che usiamo, consulta la nostra Politica sui Cookie .
+ Puoi revocare e gestire il tuo consenso in qualsiasi momento cliccando su "Gestisci cookie", in fondo a ogni pagina del sito.
+ common--cookies--alert#acceptAll">Accetta tutti i cookie 
+ common--cookies--alert#disableAll">Rifiuta tutti i cookie non necessari 
+ common--cookies--alert#openPreferences">Preferenze sui cookie 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Seleziona i cookie da accettare
+ Su questo sito, usiamo sempre cookie strettamente necessari, cioè essenziali per garantire il corretto funzionamento del sito.
+ Se acconsenti, imposteremo anche altri tipi di cookie. Fornisci o revoca il tuo consenso all'utilizzo dei diversi tipi di cookie usando i pulsanti in basso. Potrai modificare o revocare il tuo consenso in qualsiasi momento cliccando sul link "Gestisci cookie", sempre disponibile in fondo al sito.
+ Per maggiori informazioni, ad esempio sulla funzione dei diversi tipi di cookie o sul modo in cui vengono utilizzati i tuoi dati quando tali cookie sono impostati, consulta la nostra Politica sui Cookie .
+ Strettamente necessari 
+ Questi cookie sono necessari per il corretto funzionamento del sito, e sono sempre impostati quando lo visiti.
+ Fornitori 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Statistiche 
+ Questi cookie raccolgono informazioni che ci aiutano a comprendere come viene utilizzato il sito.
+ Fornitori 
+ Teamtailor 
+ common--cookies--preferences#handleAccept">Accetta questi cookie 
+ common--cookies--preferences#handleDecline">Rifiuta tutti i cookie non necessari 
+ common--header--menu#toggle"
+ data-common--header--menu-target="button"
+ >
+ Menu Carriera 
+- 
+ Home 
+- 
+ Offerte 
+ Dipendente
+ Accedi come dipendente 
+ Candidato
+ Accedi a Connect 
+ Homepage 
+ cbceurope.it 
+ common--dropdown#toggle">
+ Condividi la pagina 
+ common--share#handleClick" data-provider="Facebook">
+ Facebook 
+ common--share#handleClick" data-provider="Twitter">
+ X 
+ common--share#handleClick" data-provider="LinkedIn">
+ LinkedIn 
+- 
+- 
+- = 1280px)">
+ Ti diamo il benvenuto in CBC (Europe) S.r.l
+ Connect 
+ blocks--cover--scroll#handleScrollToJobs" data-turbo="false">
+ Opportunità di lavoro 
+ common--video-player-modal#toggleModal">
+ Guarda il film 
+ Chiudi modale 
+ common--video-player#stopVideo">
+ Accetta i cookie di marketing per riprodurre questo video 
+ cookie-preferences#openCookiePreferences">Gestisci cookie 
+ 00:00
+ % nel buffer
+ blocks--cover--scroll#handleScrollDown" aria-label="Scorri il contenuto">
+ Scorri il contenuto
+ CHI SIAMO
+ CBC (Europe) S.r.l. è parte del Gruppo CBC di Tokyo, fondato in Giappone nel 1925 e oggi presente a livello globale con 40 sedi commerciali e produttive. Con l’apertura di CBC Europe nel 1988, il Gruppo ha rafforzato la propria presenza internazionale, sviluppando attività nei settori chimico-farmaceutico, biocontrollo agricolo, dispositivi elettromedicali e soluzioni ottiche ed elettroniche per la sicurezza e l’industria. Le sedi italiane, insieme alle principali filiali europee, rappresentano uno dei poli operativi più importanti del Gruppo per i mercati di Europa, CSI, Africa e Medio Oriente.
+ I NOSTRI BUSINESS
+- 
+ COMPUTAR | GANZ
+ Specializzati in progettazione, produzione e distribuzione di ottiche, apparati per sistemi e soluzioni di videosorveglianza e analisi video industriale.
+- 
+ BIOGARD
+ Produzione, distribuzione e posizionamento di mezzi biologici di difesa fitosanitaria come Semiochimici e Agrobiofarmaci per l’agricoltura biologica e integrata.
+- 
+ AGRO ELECTRONICS
+ Unisce le competenze elettroniche (Computar GANZ) all’esperienza in agricoltura (Biogard) per la realizzazione di prodotti e servizi innovativi.
+- 
+ MIND
+ Prodotti medicali che si caratterizzano per l’elevato grado di innovazione ed il basso impatto ambientale.
+- 
+ PCS Pharmaceutical Chemical Solutions
+ Formiamo principi attivi farmaceutici (API), intermedi ed eccipienti, garantendo prodotti di alta qualità e soluzioni di approvvigionamento sostenibili.
+ VALUES JOURNEY
+ Persone, Passione, Innovazione, Condivisione e Sostenibilità non sono parole scelte a caso, ma i principi che rappresentano il cuore pulsante di CBC Europe. Sono i pilastri che guidano le scelte aziendali. Combinati insieme, definiscono la nostra identità.
+ blocks--jobs#includeMapMoveInSubmit:capture blocks--jobs--filters:mapAreaCleared->blocks--jobs#cancelMapCoordinatesChange" data-blocks--jobs-show-map-value="false" data-blocks--jobs-split-view-value="false" data-blocks--jobs-language-code-value="it" data-blocks--jobs-first-block-value="false" data-blocks--jobs-overflow-auto-class="@lg:overflow-auto" data-blocks--jobs-overflow-hidden-class="@lg:overflow-hidden" data-blocks--jobs-sibling-element-padding-class="@lg:[&.bg-block-preset-primary:not(.keep-block-padding)]:pt-80!" data-blocks--jobs-disabled-map-view-toggle-class="cursor-not-allowed" id="jobs">
+ Opportunità di lavoro attuali
+- 
+ IT Business Applications Specialist
+ Information Technology 
+ · 
+ Grassobbio 
+ · 
+ Ibrido
+ Tutte le offerte 
+ Seleziona sede
+ Varedo
+ Cesena
+ Grassobbio
+ Ispica
+ Sito carriera
+- 
+ Home 
+- 
+ Offerte 
+- 
+ Dati e privacy 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Gestisci cookie" class="company-link font-company-body text-unset py-4">Gestisci cookie 
+ cbceurope.it/ 
+ Facebook 
+ LinkedIn 
+ Instagram 
+ Accesso dipendenti 
+ · 
+ SSO 
+ Accesso Connect candidati 
+ Sito carriera 
+ di Teamtailor

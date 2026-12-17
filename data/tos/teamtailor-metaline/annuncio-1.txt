@@ -1,0 +1,155 @@
+URL: https://metaline.teamtailor.com/jobs/8824889-developpeur-se-back-end-java-kafka-expert-f-h-x
+Titolo: Développeur.se Back-end Java / Kafka – Expert (F/H/X)
+Cifra letta: 66000-66000 anno (testo dell’annuncio)
+Frase: …Île-de-France. - Mode de travail : hybride. - Contrat : CDI de chantier (CDIC) ou CDD. - Rémunération : entre 66 000 € et 80 000 € brut annuel packagé, selon profil. Process de recrutement - Premier échang…
+Cifra trovata nella pagina: sì
+------------------------------------------------------------
+- 
+ Développeur.se Back-end Java / Kafka – Expert (F/H/X) - Metaline
+- 
+- 
+- 
+ Passer au contenu principal 
+ Ce site Web utilise des cookies pour vous garantir la meilleure expérience.
+ Metaline et nos partenaires sélectionnés utilisent des cookies et des technologies similaires (ensemble, les « cookies ») qui sont nécessaires pour vous présenter ce site Web, et pour vous garantir la meilleure expérience.
+ Si vous y consentez, nous utiliserons également des cookies à des fins de statistiques.
+ Consultez notre politique relative aux cookies pour en savoir plus sur les cookies que nous utilisons.
+ Vous pouvez retirer et modifier votre consentement à tout moment en cliquant sur « Gérer les cookies » en bas de chaque page.
+ common--cookies--alert#acceptAll">Accepter tous les cookies 
+ common--cookies--alert#disableAll">Refuser les cookies facultatifs 
+ common--cookies--alert#openPreferences">Préférences relatives aux cookies 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Sélectionnez les cookies que vous acceptez
+ Sur ce site, nous utilisons toujours par défaut les cookies qui sont essentiels au bon fonctionnement du site.
+ Si vous y consentez, nous utiliserons également d'autres types de cookies. Vous pouvez donner ou retirer votre consentement vis-à-vis de ces derniers à l'aide des boutons ci-dessous. Vous pouvez modifier ou retirer votre consentement à tout moment en cliquant sur le lien « Gérer les cookies » disponible en bas du site.
+ Pour en savoir plus sur les différents types de cookies, leur fonctionnement, et comment vos données sont utilisées lors de leur paramétrage, consultez notre Politique relative aux cookies .
+ Strictement nécessaires 
+ Ces cookies sont essentiels au bon fonctionnement du site, et sont toujours activés lorsque vous visitez le site.
+ Vendeurs 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Statistiques 
+ Ces cookies collectent des informations qui nous aident à comprendre comment le site est utilisé.
+ Vendeurs 
+ Teamtailor 
+ common--cookies--preferences#handleAccept">Accepter ces cookies 
+ common--cookies--preferences#handleDecline">Refuser les cookies facultatifs 
+ common--header--menu#toggle"
+ data-common--header--menu-target="button"
+ >
+ Menu carrière 
+- 
+ Accueil 
+- 
+ Offres d'emploi 
+- 
+ Equipes 
+ Espace Collaborateur
+ Connexion en tant que collaborateur 
+ Espace Candidat
+ Connexion à Connect 
+ common--dropdown#toggle">
+ Partager la page 
+ common--share#handleClick" data-provider="Facebook">
+ Facebook 
+ common--share#handleClick" data-provider="Twitter">
+ X 
+ common--share#handleClick" data-provider="LinkedIn">
+ LinkedIn 
+ Mail 
+ Châtillon 
+ · 
+ Hybride
+ Développeur.se Back-end Java / Kafka – Expert (F/H/X)
+ Expert Java / Spring Boot ? Rejoignez un projet e-commerce stratégique en architecture microservices et Kafka, à Châtillon (92), en mode hybride.
+ careersite--jobs--form-overlay#showFormOverlay" data-careersite--jobs--form-overlay-target="coverButton">
+ POSTULER 
+ Nous répondons généralement sous 3 jours 
+ blocks--cover--scroll#handleScrollDown" title="Faire défiler jusqu'au contenu">
+ li]:list-[lower-alpha]
+ "
+ data-controller="careersite--responsive-video"
+ >
+ METALINE est une ESN spécialisée dans l’infogérance, les services managés, le Data Center et le Digital Work Place. 
+ Fondée avec l’ambition d’accompagner les entreprises dans la gestion et l’optimisation de leurs infrastructures IT, METALINE a su évoluer pour répondre aux enjeux technologiques d’aujourd’hui et de demain. Dans le cadre de notre croissance et pour répondre aux besoins spécifiques de l’un de nos clients, nous recherchons un.e Développeur.se Back-end Java Expert pour une mission stratégique au sein d’un projet e-commerce.
+ Si vous souhaitez évoluer dans un environnement dynamique et relever des défis stimulants au sein d’une équipe engagée, cette mission est faite pour vous !
+ Contexte de la mission
+ Vous intégrez une équipe de développement intervenant sur une plateforme e-commerce reposant sur une architecture microservices et des échanges événementiels via Kafka.
+ Missions principales
+- Participer à la conception technique des nouvelles fonctionnalités et des évolutions de la plateforme.
+- Développer des microservices back-end en Java et Spring Boot.
+- Concevoir et mettre en œuvre des échanges asynchrones entre services avec Kafka (producers, consumers, topics).
+- Écrire et maintenir les tests unitaires afin de garantir la qualité et la robustesse du code.
+- Contribuer aux choix d’architecture et aux bonnes pratiques de développement de l’équipe.
+- Participer aux revues de code et accompagner les développeur.se.s moins expérimenté.e.s.
+ Profil recherché
+ Compétences techniques
+- Maîtrise experte de Java 11+ .
+- Maîtrise experte de Spring Boot 2+ .
+- Solide expérience des architectures microservices .
+- Bonne maîtrise de Kafka et des architectures orientées événements.
+- Pratique des tests unitaires et des bonnes pratiques de conception logicielle.
+ Une expérience dans le secteur du e-commerce serait un vrai plus.
+ Aptitudes et Compétences Relationnelles
+- Rigueur et sens de la qualité du code.
+- Autonomie et capacité à être force de proposition sur les sujets techniques.
+- Esprit d’équipe et aisance dans les échanges avec les interlocuteur.rice.s techniques et fonctionnel.le.s.
+- Français courant impératif.
+ Expérience et formation
+- Plus de 10 ans d’expérience en développement back-end Java (profil Expert uniquement).
+- Formation supérieure en informatique ou expérience équivalente.
+ Informations complémentaires
+- Localisation : Châtillon (92), Île-de-France.
+- Mode de travail : hybride.
+- Contrat : CDI de chantier (CDIC) ou CDD.
+- Rémunération : entre 66 000 € et 80 000 € brut annuel packagé, selon profil.
+ Process de recrutement
+- Premier échange téléphonique avec un Responsable recrutement Metaline
+- Un Entretien avec un Responsable commercial Metaline
+- Rencontre avec le client
+ Localisation 
+ Châtillon
+ Statut à distance 
+ Hybride
+ Salaire 
+ 66 000–80 000 €/an
+ Type de contrat 
+ CDIC
+ careersite--jobs--form-overlay#showFormOverlay">POSTULER 
+ jobs--overlay#unobserveClickOutside
+ common--modal:closed->jobs--overlay#observeClickOutside
+ " data-jobs--overlay-overlay-value="false" data-jobs--overlay-dialog-label-value="Postuler" data-jobs--overlay-overlay-class="fixed! flex flex-col inset-0 rounded-t-24 shadow-job-form-overlay z-career-job-application-form-overlay" data-jobs--overlay-minimize-button-hidden-class="hidden" data-careersite--jobs--form-overlay-target="form">
+ Châtillon 
+ · 
+ Hybride
+ Développeur.se Back-end Java / Kafka – Expert (F/H/X)
+ Expert Java / Spring Boot ? Rejoignez un projet e-commerce stratégique en architecture microservices et Kafka, à Châtillon (92), en mode hybride.
+ Téléchargement du formulaire de candidature
+ jobs--overlay#closeOverlay">
+ Fermer la boîte de dialogue 
+- 
+ Accueil 
+- 
+ Offres d'emploi 
+- 
+ Equipes 
+- 
+ Données et confidentialité 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Gérer les cookies" class="company-link font-company-body py-4 my-4 @sm:my-0 @sm:py-0 px-16">Gérer les cookies 
+ Connexion employé 
+ · 
+ SSO 
+ Connexion candidat 
+ Vous travaillez déjà chez Metaline ?
+ Recrutons ensemble pour trouver votre prochain collègue.
+ blocks--auto-join--form#focusEmailField" data-blocks--auto-join--form-tooltip-login-value="Saisissez votre adresse e-mail" data-blocks--auto-join--form-tooltip-login-with-value="Se connecter avec %{email}">
+ blocks--auto-join--form#handleBefore turbo:submit-end->blocks--auto-join--form#handleComplete" action="/fr/auto_join" accept-charset="UTF-8" method="post"> 
+ @metaline.fr 
+ Connexion
+- 
+- 
+- 
+- 
+ Outil de recrutement 
+ de Teamtailor

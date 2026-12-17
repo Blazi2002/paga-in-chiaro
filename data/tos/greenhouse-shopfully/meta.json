@@ -1,0 +1,76 @@
+{
+ "nome": "Shopfully",
+ "ats": "greenhouse",
+ "slug": "shopfully",
+ "sito": "",
+ "blocchi": {},
+ "robots": [],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "",
+ "annunci": [
+  {
+   "titolo": "Senior Accountant, Reporting & Consolidation",
+   "url": "https://job-boards.greenhouse.io/shopfully/jobs/8353453",
+   "citta": null,
+   "area": "Pulizie e servizi",
+   "cifra": "30000-33000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Application Security Engineer",
+   "url": "https://job-boards.greenhouse.io/shopfully/jobs/8287123",
+   "citta": null,
+   "area": "Tech e IT",
+   "cifra": "65000-70000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Performance Marketing Specialist (12-month Contract)",
+   "url": "https://job-boards.greenhouse.io/shopfully/jobs/8464655",
+   "citta": null,
+   "area": "Marketing e design",
+   "cifra": "28000-30000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Data Analyst",
+   "url": "https://job-boards.greenhouse.io/shopfully/jobs/8161948",
+   "citta": null,
+   "area": "Tech e IT",
+   "cifra": "38000-50000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Software Engineer",
+   "url": "https://job-boards.greenhouse.io/shopfully/jobs/8197953",
+   "citta": null,
+   "area": "Tech e IT",
+   "cifra": "45000-55000 anno",
+   "dove": "…cript. - Familiarity with LLM-powered product features or content/catalog data pipelines. SALARY RANGE ⚖️ : €45,000 – €55,000 fixed gross salary per year. LOCATION 🌐 While we have offices in Milan a",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Product Builder",
+   "url": "https://job-boards.greenhouse.io/shopfully/jobs/7838117",
+   "citta": null,
+   "area": "Negozi e supermercati",
+   "cifra": "100000-120000 anno",
+   "dove": "…even if you don’t tick every single box in the requirements — we’d love to hear from you! SALARY RANGE ⚖️ : €100,000 - €120,000 LOCATION 🌐 While we have offices all around the world, you can benefit",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 10,
+ "conRal": 6,
+ "bloccata": null
+}

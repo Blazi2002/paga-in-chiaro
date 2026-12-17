@@ -1,0 +1,325 @@
+URL: https://welld.ch/privacy-policy
+------------------------------------------------------------
+Privacy Policy | WellD 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ ')">
+ SERVICES
+ PROJECTS
+ SOLUTIONS
+ AI
+ PEOPLE&CULTURE
+ Select Language EN 
+ EN
+ Contact us
+ SERVICES
+ PROJECTS
+ SOLUTIONS
+ AI
+ PEOPLE&CULTURE
+ Select Language EN 
+ EN
+ Contact us
+ Privacy Policy
+ Privacy Policy
+ Dear Sir or Madam,
+ Pursuant to Article 19 of the Data Protection Act (hereinafter also referred to as “nLPD”), Article 13 of the Ordinance on the Federal Data Protection Act (hereinafter also referred to as “OLPD”), and Articles 13 and 14 of EU Regulation 679/2016 (hereinafter also referred to as “GDPR”), where applicable, WellD Sagl, as further identified below, in its capacity as the “Data Controller,” provides you with certain information regarding the use of personal data collected in connection with your access to and interaction with the web services accessible online via the address: www.welld.ch, which corresponds to the homepage of the official WellD Sagl website (hereinafter also referred to as the “Website”). This privacy notice applies solely to the Site in question and not to other websites that may be accessed by the user via links; it is intended for users of this Site. The Site may contain links to third-party websites, services, and other Internet resources. In such cases, the Data Controller is in no way responsible for the content, security, or usability of such websites and resources; in particular, the Data Controller does not verify the policies of, nor does it provide any guarantees regarding, the protection of privacy and personal data by such third parties. In compliance with the obligations governing the protection of personal data, this website respects and protects the privacy of its users.
+ Dear Sir or Madam,
+ Pursuant to Article 19 of the Data Protection Act (hereinafter also referred to as “nLPD”), Article 13 of the Ordinance on the Federal Data Protection Act (hereinafter also referred to as “OLPD”), and Articles 13 and 14 of EU Regulation 679/2016 (hereinafter also referred to as “GDPR”), where applicable, WellD Sagl, as further identified below, in its capacity as the “Data Controller,” provides you with certain information regarding the use of personal data collected in connection with your access to and interaction with the web services accessible online via the address: www.welld.ch, which corresponds to the homepage of the official WellD Sagl website (hereinafter also referred to as the “Website”). This privacy notice applies solely to the Site in question and not to other websites that may be accessed by the user via links; it is intended for users of this Site. The Site may contain links to third-party websites, services, and other Internet resources. In such cases, the Data Controller is in no way responsible for the content, security, or usability of such websites and resources; in particular, the Data Controller does not verify the policies of, nor does it provide any guarantees regarding, the protection of privacy and personal data by such third parties. In compliance with the obligations governing the protection of personal data, this website respects and protects the privacy of its users.
+ Index
+ Index
+- INTRODUCTION 
+- INTRODUCTION 
+- DATA SUBJECT 
+- DATA SUBJECT 
+- PERSONAL DATA SUBJECT TO PROCESSING 
+- PERSONAL DATA SUBJECT TO PROCESSING 
+- PURPOSE OF THE PROCESSING 
+- PURPOSE OF THE PROCESSING 
+- LEGAL BASIS AND JUSTIFIABLE REASON 
+- LEGAL BASIS AND JUSTIFIABLE REASON 
+- METHODS OF PROCESSING PERSONAL DATA 
+- METHODS OF PROCESSING PERSONAL DATA 
+- RETENTION PERIOD FOR PERSONAL DATA 
+- RETENTION PERIOD FOR PERSONAL DATA 
+- SAFETY MEASURES 
+- SAFETY MEASURES 
+- RECIPIENTS 
+- RECIPIENTS 
+- TRANSFER OF DATA ABROAD 
+- TRANSFER OF DATA ABROAD 
+- RIGHTS OF THE DATA SUBJECT 
+- RIGHTS OF THE DATA SUBJECT 
+- DATA PROTECTION OFFICER 
+- DATA PROTECTION OFFICER 
+- ADDITIONAL INFORMATION FOR USERS IN THE EUROPEAN UNION 
+- ADDITIONAL INFORMATION FOR USERS IN THE EUROPEAN UNION 
+- UPDATE TO THIS PRIVACY POLICY 
+- UPDATE TO THIS PRIVACY POLICY 
+ 1. INTRODUCTION
+ 1. INTRODUCTION
+ What is personal data?
+ What is personal data?
+ Personal data: any information relating to a data subject that identifies or makes the data subject identifiable. WellD Sagl collects various types of personal data through its website, including, but not limited to: first name, last name, email address, and IP address.
+ What is meant by “treatment”?
+ What is meant by “treatment”?
+ Processing means any operation or set of operations, performed with or without the aid of automated processes, and applied to personal data or a set of personal data, such as collection, recording, organization, structuring, storage, adaptation or alteration, retrieval, consultation, use, disclosure by transmission, dissemination, or any other form of making available, comparison or interconnection, restriction, erasure, or destruction.
+ Who is the data subject?
+ Who is the data subject?
+ A “data subject” is an identified or identifiable natural person. By way of example (but not limited to), a data subject is a user who browses the Website and submits a request for information through it.
+ 2. DATA SUBJECT
+ 2. DATA SUBJECT
+ The data subject is:
+ WellD Sagl, 
+ Via Pessina n. 9 6900 Lugano
+ represented by the persons authorized to sign in accordance with the entries in the Cantonal Commercial Register (CHE-114.591.536), hereinafter also referred to simply as “WellD,” the “Company,” or the “Owner.”
+ To contact the data controller, you can:
+- Send an email to privacy@welld.ch;
+- Send a written notice to WellD Sagl, Via Pessina No. 9, P.O. Box 1920, CH Lugano (Switzerland).
+ The list of data processors and any authorized persons is kept at the data controller’s headquarters and made available upon request by the data subject.
+- PERSONAL DATA SUBJECT TO PROCESSING
+- PERSONAL DATA SUBJECT TO PROCESSING
+ Personal data refers to any information that directly or indirectly allows for the identification of a person, whether a natural or legal person.
+ Given the purely informational nature of the Site, it does not request, collect, or process personal data requiring special protection. Users are therefore advised not to transmit unsolicited information of this kind through the Site or related resources. 
+ In this regard, it should be noted that personal data requiring special protection specifically includes information regarding religious, philosophical, or political opinions or activities; private life; psychological, mental, or physical condition; as well as information regarding crimes committed, the corresponding penalties imposed, and the measures taken.
+ The Data Controller may collect the following categories of common personal data for the purposes described in this privacy policy:
+- the IP address of the user’s device, the user’s location, unique identifiers of the user’s mobile device, the duration of the user’s visit to the Site, services used, links and messages accessed, and browser characteristics (type, language, installed plug-ins, etc., cookies, etc.);
+- the user’s identifying, personal, and contact information, such as, for example, first name, last name, and email address;
+- any other information transmitted through the Site;
+- information contained in resumes sent to the email address listed on the Website to submit an unsolicited application or to apply for an open position, such as, for example: personal and contact information (e.g., first name, last name, address, tax ID number, educational qualifications, professional skills, email and phone numbers), personal information (e.g., profession, job title, position, employer’s company name), and application documents (e.g., cover letter, certificates, diplomas, resume).
+- PURPOSE OF THE PROCESSING
+- PURPOSE OF THE PROCESSING
+ Your personal data will be processed for the following purposes:
+- Navigating This Website Activities necessary for the operation of the Website. During normal operation, the system collects certain personal data whose transmission is implicit in the use of Internet communication. This category of data includes the IP addresses or domain names of the computers and devices used by users, the URI/URL (Uniform Resource Identifier/Locator) addresses of the requested resources, the time of the request, the method used to submit the request to the server, the size of the file received in response, the numerical code indicating the status of the response provided by the server (successful, error, etc.), and other parameters related to the user’s operating system and computing environment.
+- Contact the user in response to the request submitted via email, specifically:
+- To send the requested informational materials or any other communications;
+ To notify you of changes to this website or updates to our services;
+- To take the necessary steps to enter into or fulfill a contract for the services or products requested by the user, and in particular to:
+- fulfillment of the obligations arising from the contract;
+- compliance with administrative and tax obligations.
+- Manage applications received either as unsolicited applications (sent via email to the address listed on the Website) or in response to a job opening, specifically for:
+- recruitment, analysis, evaluation, and selection of personnel;
+ archiving of resumes for future personnel recruitment needs.
+- To determine liability in the event of hypothetical cybercrimes committed against the website.
+- For legal, administrative, and audit purposes, and in particular for:
+- to comply with legal or regulatory obligations;
+ to conduct legal and regulatory compliance reviews;
+ to make disclosures to authorities, regulators, and government agencies.
+- To assert or defend a right in court, out of court, or through administrative proceedings.
+- LEGAL BASIS AND JUSTIFIABLE REASON
+- LEGAL BASIS AND JUSTIFIABLE REASON
+ In accordance with Article 6 of the nLPD, the Data Controller processes your personal data within the applicable legal framework. Where required, and depending on the purpose of the processing, the processing of your personal data may be based on one of the following grounds:
+- for processing related to the performance of the contract: overriding legitimate interest of the data controller, specifically the performance of the contract (Art. 31, para. 2, of the nLPD);
+- For the processing of personal data contained in resumes: the Data Controller’s overriding interest, specifically the performance of activities necessary for the implementation of precontractual measures taken at the request of the data subject (Art. 31, para. 2, of the nLPD);
+- With regard to browsing data on this website, to establish liability in the event of hypothetical cybercrimes against the site, for administrative or audit purposes, or to assert or defend a right in court, out of court, or through administrative proceedings: overriding interest of the Data Controller – legitimate interest of the Data Controller (Art. 31, para. 2 of the nLPD) without unduly prejudicing the interests or fundamental rights and freedoms of the user and to the extent that such personal data are necessary for the intended purpose;
+- With regard to processing carried out for legal purposes: legal obligation (Art. 31, No. 1, nLPD);
+- In some cases, this is necessary for the performance of a task carried out in the public interest.
+ 6. METHODS OF PROCESSING PERSONAL DATA
+ 6. METHODS OF PROCESSING PERSONAL DATA
+ In connection with the purposes indicated, your data is processed both electronically and on paper. Processing operations are carried out in a manner that ensures the logical and physical security and confidentiality of your personal data. The following operations are permitted: collection, recording, storage, organization, processing, and profiling for organizational purposes; selection, extraction, comparison, interconnection, communication, blocking, erasure, and destruction. In particular, with regard to the candidate selection process, the Data Controller uses the Breezy HR recruitment platform.
+ 7. RETENTION PERIOD FOR PERSONAL DATA
+ 7. RETENTION PERIOD FOR PERSONAL DATA
+ Your Personal Data will be retained in accordance with the provisions of Article 6(4) of the nLPD and Article 5 of the GDPR, based on the principle of necessity of processing, for the period necessary to fulfill the purposes indicated above. 
+ Specifically:
+- with regard to personal and contact information related to the management of the contract: for the period strictly necessary to fulfill the contract and, in any case, no longer than 10 years from the expiration of the contractual obligations, unless acts are taken to interrupt the statute of limitations or the conditions for suspending the statute of limitations exist; or, in any case, for the period specified by law to prove compliance with legal or tax obligations, or for the period necessary to enable the Company to protect its rights, if necessary, in court, before an administrative body, or before any other public authority;
+- As for browsing data: for the duration of the browsing session;
+- With regard to the personal and contact information provided when submitting a contact request: for the period of time necessary to fulfill the request submitted and, in any case, no longer than 24 months from the date of the contact request or, if earlier, until the data subject revokes their consent;
+- With regard to the personal data contained in resumes: for a period not exceeding 24 months from the date of collection, unless the user is contacted again and consents to the data being retained for a longer period;
+ In any case, we will retain the processed data for the entire duration of any out-of-court and/or judicial proceedings, until the time limits for seeking judicial remedies and/or filing appeals have expired. We may use any aggregated data derived from or incorporated into your Personal Information after you have updated or deleted it, but not in a way that personally identifies you. Once the retention period has expired, the Personal Information will be deleted. Therefore, the right of access, the right to erasure, the right to rectification, and the right to data portability cannot be exercised after the retention period has expired.
+ 8. SAFETY MEASURES
+ 8. SAFETY MEASURES
+ All Company personnel who have access to personal data are required to comply with internal policies and procedures regarding the processing of personal data in order to protect such data and ensure its confidentiality. The data controller has also implemented appropriate technical and organizational measures to protect personal data from destruction, loss, alteration, misuse, disclosure, or unauthorized, accidental, or unlawful access, as well as from all other unlawful forms of processing.
+ 9. RECIPIENTS
+ 9. RECIPIENTS
+ Your personal data may be disclosed, where necessary, to:
+- managers;
+- individuals acting under the authority of the Data Controller and the Data Processor for the purposes set forth above;
+- firms or companies in the context of assistance and consulting relationships (e.g., legal);
+- entities that are authorized to access your data pursuant to law, secondary legislation, or EU regulations;
+- Competent authorities for compliance with legal obligations and/or requirements issued by public bodies upon request.
+ If the Data Controller transfers your data to third-party service providers, it ensures that they meet the same security standards.
+ Third-party service providers are therefore required to comply with a series of technical and organizational security measures, regardless of their location, including measures related to: (i) information security management; (ii) information security risk assessment; and (iii) information security measures (e.g., physical access controls, logical access controls; protection against malware and hacking; data encryption measures; backup and recovery management measures). The third parties described above must process the personal data shared pursuant to this provision in accordance with the purpose for which such data was originally collected and at least in accordance with the same level of protection in effect in Switzerland.
+ The list of data processors is constantly updated and available at the data controller’s office.
+ 10. TRANSFER OF DATA ABROAD
+ 10. TRANSFER OF DATA ABROAD
+ Your personal data will be stored in Switzerland and will not be transferred to third countries that do not have the same data protection laws as the country where the information was originally provided.
+ Your personal data will also not be disclosed or subject to any fully automated decision-making processes.
+ 11. RIGHTS OF THE DATA SUBJECT
+ 11. RIGHTS OF THE DATA SUBJECT
+ In accordance with the provisions of the LPD, the Data Controller grants the user the following rights (non-exhaustive list):
+- To be subject to transparent processing (Articles 19–21 of the LPD);
+- withdraw your consent if you have previously consented to the processing of your Personal Information. Withdrawal does not affect the lawfulness of processing carried out prior to the withdrawal;
+- to obtain confirmation as to whether or not personal data is being processed and, if so, to obtain access to the personal data—including a copy thereof—and to be provided with, among other things, the following information: the purposes of the processing, the categories of personal data being processed, the recipients to whom the data has been or will be disclosed, and the data retention period (right of access—Article 25 of the LPD); • to obtain, without undue delay, the rectification of inaccurate personal data and/or the completion of incomplete personal data (right to rectification—Article 32, paragraphs 1 and 3, of the LPD);
+- to have personal data erased without undue delay (right to erasure—Article 32, paragraph 2, subparagraph c of the LPD);
+- to receive personal data in a structured, commonly used, and machine-readable format, provided that the processing is based on consent and is carried out by automated means (right to data portability—Article 28 of the LPD);
+- object to the processing at any time, for reasons related to your specific situation (right to object—Article 30(2)(B) and (3) of the LPD). If you exercise this right, the Company will refrain from further processing your personal data, provided there are no compelling legitimate grounds for continuing the processing;
+- to obtain restriction of processing (right to restriction of processing) if the accuracy of the personal data is contested (for the period necessary for the data controller to verify the accuracy of the personal data) or if the data subject has objected to the processing (pending verification of whether the data controller’s legitimate grounds override those of the data subject);
+- to assert one’s position regarding automated decisions and, in particular, to request that a human review the decision (right not to be subject to an automated individual decision—Art. 21 of the Data Protection Act); • to file a complaint with the Federal Data Protection and Information Commissioner (FDPIC).
+ To exercise these rights, the data subject may submit a request by contacting the Company via email at the following email address: privacy@welld.ch. 
+ When contacting the Data Controller, you must be sure to include your name, email address, mailing address, and/or phone number(s) to ensure that the Data Controller can properly handle your request.
+ The Company will comply with such requests, revocations, or objections as required by applicable data protection laws.
+ 12. DATA PROTECTION OFFICER
+ 12. DATA PROTECTION OFFICER
+ The Company has appointed a data protection officer, who can be contacted at the Data Controller’s address listed above or by sending an email to privacy@welld.ch 
+ 13. ADDITIONAL INFORMATION FOR USERS IN THE EUROPEAN UNION
+ 13. ADDITIONAL INFORMATION FOR USERS IN THE EUROPEAN UNION
+ This section applies to Users residing in the European Union and, for such Users, supersedes any other information contained in this privacy policy that may differ from or conflict with it.
+ Further details regarding the categories of data processed, the purposes of processing, the categories of recipients of personal data (if any), the retention period, and other information about personal data can be found in the sections above.
+ Legal Basis
+ Depending on the purpose of the processing activity, the processing of your personal data may be based on one of the following grounds:
+- for processing related to the performance of the contract: performance of the contract (Article 6(b) of the GDPR);
+- for the processing of personal data contained in resumes: performance of activities necessary for the implementation of precontractual measures taken at the request of the data subject (Art. 6(b) of the GDPR);
+- With regard to browsing data on this website, to establish liability in the event of hypothetical cybercrimes against the site, for administrative or audit purposes, or to assert or defend a right in court, out of court, or through administrative proceedings: overriding interest of the Data Controller – legitimate interest of the Data Controller (Art. 6(f) of the GDPR) without unduly prejudicing the interests or fundamental rights and freedoms of the user and to the extent that such personal data are necessary for the intended purpose;
+- With regard to processing carried out for legal purposes: legal obligation (Art. 6(c) of the GDPR);
+- In some cases, this is necessary for the performance of a task carried out in the public interest (Art. 6(e) of the GDPR).
+ Rights of the Data Subject
+ Under the GDPR, you may exercise certain rights regarding your data within the limits of the law, specifically the following:
+- withdraw consent if consent to the processing of Personal Information has been obtained. Such withdrawal does not affect the lawfulness of processing carried out prior to the withdrawal;
+- to be subject to lawful, fair, and transparent processing (Art. 6 of the GDPR);
+- to obtain confirmation as to whether or not personal data is being processed and, if so, to obtain access to the personal data—including a copy thereof—and to be provided with, among other things, the following information: the purposes of the processing, the categories of personal data being processed, the recipients to whom the data has been or will be disclosed, and the data retention period (right of access—Article 15 of the GDPR);
+- to obtain, without undue delay, the rectification of inaccurate personal data and/or the completion of incomplete personal data (right to rectification—Article 16 of the GDPR);
+- to have personal data erased without undue delay (right to erasure—Art. 17 of the GDPR);
+- to receive personal data in a structured, commonly used, and machine-readable format, where the processing is based on consent and is carried out by automated means (right to data portability—Article 20 of the GDPR);
+- object to the processing at any time, for reasons related to your particular situation (right to object—Art. 21 of the GDPR). If you exercise this right, the Company will cease further processing of your personal data, provided there are no compelling legitimate grounds for continuing the processing;
+- to obtain restriction of processing (right to restriction of processing—Art. 18 of the GDPR);
+- to assert one’s position regarding automated decisions and, in particular, to request that a human review the decision (the right not to be subject to an automated individual decision—Article 22 of the GDPR);
+- file a complaint with the competent local regulatory authority
+ Any request to exercise your rights may be directed to us using the contact information provided in this document.
+ 14. UPDATE TO THIS PRIVACY POLICY
+ 14. UPDATE TO THIS PRIVACY POLICY
+ The Data Controller reserves the right to modify, update, add, or remove portions of this privacy policy at its discretion and at any time.
+ Effective Date: January 1, 2026
+ Via Campagna 13, CH-6982 Agno 
+ Via Pastrengo 14, I-20159 Milano 
+ ')">
+ ')">
+ COMPANY 
+ Services 
+ Projects 
+ Solutions 
+ Life at WellD 
+ Tech Lunch 
+ Contact us 
+ FIND US ON 
+ Swiss Digital Services 
+ SAP Ariba Network 
+ MEMBER OF 
+ ated ICT Ticino 
+ GitLab Open Partner 
+ Swiss Medtech 
+ Assosoftware 
+ Confindustria Genova 
+ CERTIFICATIONS 
+ ISO 9001 
+ Transparent Company Award 
+ © 2026 WellD Sagl. All rights reserved. 
+ PRIVACY POLICY 
+ QUALITY POLICY 
+ COOKIE POLICY 
+ DATA PROTECTION RIGHTS 
+ MEDIA PACK 
+ Via Campagna 13, CH-6982 Agno 
+ Via Pastrengo 14, I-20159 Milano 
+ ')">
+ ')">
+ COMPANY 
+ Services 
+ Projects 
+ Solutions 
+ Life at WellD 
+ Tech Lunch 
+ Contact us 
+ FIND US ON 
+ Swiss Digital Services 
+ SAP Ariba Network 
+ MEMBER OF 
+ ated ICT Ticino 
+ GitLab Open Partner 
+ Swiss Medtech 
+ Assosoftware 
+ Confindustria Genova 
+ CERTIFICATIONS 
+ ISO 9001 
+ Transparent Company Award 
+ © 2026 WellD Sagl. All rights reserved. 
+ PRIVACY POLICY 
+ QUALITY POLICY 
+ COOKIE POLICY 
+ DATA PROTECTION RIGHTS 
+ MEDIA PACK 
+ Via Campagna 13, CH-6982 Agno 
+ Via Pastrengo 14, I-20159 Milano 
+ ')">
+ ')">
+ COMPANY 
+ Services 
+ Projects 
+ Solutions 
+ Life at WellD 
+ Tech Lunch 
+ Contact us 
+ FIND US ON 
+ Swiss Digital Services 
+ SAP Ariba Network 
+ MEMBER OF 
+ ated ICT Ticino 
+ GitLab Open Partner 
+ Swiss Medtech 
+ Assosoftware 
+ Confindustria Genova 
+ CERTIFICATIONS 
+ ISO 9001 
+ Transparent Company Award 
+ © 2026 WellD Sagl. All rights reserved. 
+ PRIVACY POLICY 
+ QUALITY POLICY 
+ COOKIE POLICY 
+ DATA PROTECTION RIGHTS 
+ MEDIA PACK 
+ Via Campagna 13, CH-6982 Agno 
+ Via Pastrengo 14, I-20159 Milano 
+ ')">
+ ')">
+ COMPANY 
+ Services 
+ Projects 
+ Solutions 
+ Life at WellD 
+ Tech Lunch 
+ Contact us 
+ FIND US ON 
+ Swiss Digital Services 
+ SAP Ariba Network 
+ MEMBER OF 
+ ated ICT Ticino 
+ GitLab Open Partner 
+ Swiss Medtech 
+ Assosoftware 
+ Confindustria Genova 
+ CERTIFICATIONS 
+ ISO 9001 
+ Transparent Company Award 
+ © 2026 WellD Sagl. All rights reserved. 
+ PRIVACY POLICY 
+ QUALITY POLICY 
+ COOKIE POLICY 
+ DATA PROTECTION RIGHTS 
+ MEDIA PACK 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+-

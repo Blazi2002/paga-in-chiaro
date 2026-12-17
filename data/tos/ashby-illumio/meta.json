@@ -1,0 +1,33 @@
+{
+ "nome": "illumio",
+ "ats": "ashby",
+ "slug": "illumio",
+ "sito": "www.illumio.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.illumio.com/legal-information",
+  "https://www.illumio.com/legal/terms-of-use",
+  "https://www.illumio.com/legal/responsible-disclosure-policy",
+  "https://www.illumio.com/legal/trust",
+  "https://www.illumio.com/legal/msa",
+  "https://www.illumio.com/legal/privacy-policy"
+ ],
+ "carriere": "https://www.illumio.com/company/careers",
+ "ats_pagina": "https://jobs.ashbyhq.com/illumio",
+ "annunci": [
+  {
+   "titolo": "Partner Account Director, South EMEA",
+   "url": "https://jobs.ashbyhq.com/illumio/6a00beee-6e99-49b7-a2cb-bf78ca827257",
+   "citta": "Milano",
+   "area": "Tech e IT",
+   "cifra": "90000-115000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 93,
+ "conRal": 1,
+ "bloccata": null
+}

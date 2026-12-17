@@ -1,0 +1,35 @@
+{
+ "nome": "netgear",
+ "ats": "ashby",
+ "slug": "netgear",
+ "sito": "www.netgear.com",
+ "blocchi": {},
+ "robots": [
+  "https://preferences.netgear.com/form/opt_out?locationCode=US-CA"
+ ],
+ "legali": [
+  "https://www.netgear.com/about/legal/",
+  "https://www.netgear.com/about/terms-and-conditions/",
+  "https://www.netgear.com/about/terms-and-conditions-product-data/",
+  "https://www.netgear.com/about/legal/candidate-ai-notice/",
+  "https://www.netgear.com/about/legal/text-messaging-terms/",
+  "https://www.netgear.com/about/legal-guarantee-conformity/"
+ ],
+ "carriere": "https://www.netgear.com/about/careers/sanjose-usa/",
+ "ats_pagina": "https://jobs.ashbyhq.com/netgear",
+ "annunci": [
+  {
+   "titolo": "Sr. Territory Account Manager, Enterprise Sales - Italy",
+   "url": "https://jobs.ashbyhq.com/netgear/2938590e-f9d5-434e-9e35-b74640a8d2df",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "115000-130000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 51,
+ "conRal": 1,
+ "bloccata": null
+}

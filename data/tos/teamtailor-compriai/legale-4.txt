@@ -1,0 +1,115 @@
+URL: https://www.compri.ai/en/privacy
+------------------------------------------------------------
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- Privacy Policy | Compri 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Skip to content 
+- Customers 
+- Agents 
+- How it works 
+- Security 
+- FAQ 
+- Resources 
+ Book a demo → 
+ IT 
+- 
+- 
+- 
+ Customers Agents How it works Security FAQ Resources Book a demo → IT 
+ ← Back to home 
+ Legal 
+ Privacy Policy
+ Pursuant to Articles 13 and 14 of Regulation (EU) 2016/679 ("GDPR"), this notice describes how we process the personal data of our customers' employees and collaborators who access the Compri platform and use our support services.
+ What does this notice cover?
+ This notice is addressed to you if you use the Compri platform on behalf of the company or organisation you work for. It covers the processing activities for which Compri independently determines the purposes and means, in order to manage its relationship with users, protect its infrastructure, improve the service and fulfil the obligations described below.
+ When we process data on behalf of the customer and in accordance with its instructions, we act instead as a processor within the meaning of Art. 28 GDPR. For that processing, including processing relating to the content and business operations managed on the platform, the controller is the customer: you can refer to the privacy notice provided to you by your employer. This notice does not alter the roles and instructions set out in the data processing agreement entered into with the customer.
+ Who processes the personal data and how can I contact them?
+ The controller of the processing described in this notice is Compri s.r.l., with registered office at Via Alserio 10, 20159 Milan, Italy ("Compri"), which can be contacted at privacy@compri.ai. You can contact the Data Protection Officer (DPO) at dpo@compri.ai.
+ What data do we process?
+ We process the identification and professional data needed to recognise you and link your account to the customer, such as first name, last name, company, role and user ID; contact data, in particular your work email address; data associated with your account and authentication, including login credentials; ticket numbers, support requests and the related correspondence.
+ We also process technical and browsing data, such as IP address, date and time of access, logs of events and technical activities, device and browser information and data on the use of the platform's features, collected through Internet protocols and the tracking tools described below.
+ Where do the data come from?
+ We collect data directly from you when you activate or use your account and when you contact us for support. We may receive the data needed to enable your account and define your permissions from the customer you work for or from its administrators. Technical and browsing data are collected automatically while you are connected to and using the platform.
+ For what purposes do we process the data?
+ The table shows, for each purpose pursued by Compri as controller, the legal basis and the retention period. The supply contract is entered into with the customer you work for: for the activities needed to manage users, we therefore do not rely on the performance of a contract to which you are a party.
+ Purpose Legal basis Retention period *:last-child]:mb-0"> Managing user accounts and the IT infrastructure: enabling access, managing credentials and permissions and ensuring the technical operation of the service.
+ *:last-child]:mb-0"> Legitimate interest of Compri and of the customer in allowing authorised users to access and use the platform (Art. 6(1)(f) GDPR).
+ *:last-child]:mb-0"> For the lifetime of the account and for 10 years after its deletion. After termination, access is restricted to the data needed for the remaining purposes.
+ *:last-child]:mb-0"> Ensuring the security of the infrastructure and the platform, monitoring security events and preventing abuse and unlawful conduct.
+ *:last-child]:mb-0"> Legitimate interest of Compri in the security of its infrastructure and in the prevention of unlawful acts (Art. 6(1)(f) GDPR).
+ *:last-child]:mb-0"> 10 years from collection, with access restricted to those who need it.
+ *:last-child]:mb-0"> Managing the HelpDesk service and users' support requests.
+ *:last-child]:mb-0"> Legitimate interest of Compri and of the customer in providing support to users and resolving service issues (Art. 6(1)(f) GDPR).
+ *:last-child]:mb-0"> 1 year from collection.
+ *:last-child]:mb-0"> Carrying out statistical analyses of the user experience and of the operation of the platform in order to improve the service.
+ *:last-child]:mb-0"> Legitimate interest of Compri in improving its product (Art. 6(1)(f) GDPR), for analyses carried out with strictly necessary data and with technical tools or tools treated as equivalent to technical ones.
+ *:last-child]:mb-0"> 1 year from collection; the data are then deleted or anonymised.
+ *:last-child]:mb-0"> Complying with legal obligations connected with the management of the platform, including those relating to personal data protection.
+ *:last-child]:mb-0"> Compliance with a legal obligation (Art. 6(1)(c) GDPR).
+ *:last-child]:mb-0"> For the time required by the specific obligation laid down by the applicable legislation.
+ *:last-child]:mb-0"> Establishing, exercising or defending the rights and legitimate interests of Compri in judicial, administrative and out-of-court proceedings.
+ *:last-child]:mb-0"> Legitimate interest of Compri in protecting its rights (Art. 6(1)(f) GDPR).
+ *:last-child]:mb-0"> For the applicable limitation periods and, in the event of proceedings, for their duration and until the time limits for appeal have expired.
+ Once the periods indicated have elapsed, we delete or anonymise the data. Any further retention concerns only the data needed to comply with specific legal obligations or to protect rights, for the time required by the relevant purpose. For data processed on behalf of the customer, deletion and return instead follow the customer's instructions and the data processing agreement.
+ Is providing the data mandatory? Is consent mandatory?
+ Providing data for the account and for support is optional; without the necessary data, however, we cannot create or manage your account, give you access or follow up on your support request. The technical data needed for operation and security are collected automatically when you connect: without processing them we cannot ensure secure access to and use of the platform.
+ For statistical analyses, if the data are not available we cannot carry out those analyses or improve the user experience. If you exercise your right to object, we will assess your request in accordance with the conditions laid down in the GDPR. Data needed to comply with a legal obligation must be provided to the extent required by that obligation. To protect our rights we use, where necessary, data that have already been lawfully collected.
+ We do not ask for your consent for the processing described in this notice. Accessing the platform does not sign you up to Compri's promotional communications.
+ Does the platform use cookies and tracking tools?
+ For the operation, security and statistical analysis of the platform, we use cookies and tracking tools that are technical or treated as equivalent to technical ones. Analytics tools may be used without consent only when they meet the conditions laid down by the applicable legislation; for any other tools, your prior consent is required. The tools described here are not used for commercial or marketing purposes. Details of the individual tools, their duration and how to manage them are set out in the cookie policy made available on the platform.
+ How are the data processed? Are they disclosed to third parties?
+ We process data using IT and electronic communication tools and, where necessary, on paper, in compliance with the principles of lawfulness, fairness, transparency, accuracy, data minimisation, purpose limitation and storage limitation. Authorised personnel are trained in data processing and work with physical, logical and organisational measures appropriate to the risk, in order to protect the data against unauthorised destruction, loss, alteration, disclosure or access.
+ To the extent necessary for the purposes described, the data may be disclosed to IT and cloud service providers, to providers of external services integrated into the platform and of support services, to the professionals we engage, such as lawyers, accountants and auditors, and to the competent authorities and law enforcement agencies in the cases provided for by law. Depending on the activity carried out, these parties act as processors within the meaning of Art. 28 GDPR or as independent controllers. You can request more information about the recipients by writing to privacy@compri.ai. The data are not made public.
+ For the activities described in this notice, we do not take decisions based solely on automated processing, including profiling, which produce legal effects concerning you or similarly significantly affect you.
+ Are the data transferred abroad?
+ The data may be processed in countries outside the European Economic Area. In that case, we ensure compliance with Articles 44 to 50 GDPR, relying on adequacy decisions of the European Commission or on appropriate safeguards, such as the standard contractual clauses approved by the Commission, together with any supplementary measures that may be necessary. You can obtain information about the destination countries and a copy of the applicable safeguards by writing to privacy@compri.ai.
+ What are my rights?
+ In the cases provided for by the GDPR, you can obtain confirmation that processing is taking place and access your data, receive a copy of them, request the rectification of inaccurate or incomplete data and obtain erasure when the data are no longer necessary or the other conditions laid down in Art. 17 GDPR are met.
+ You can request the restriction of processing when you contest the accuracy of the data, when the processing is unlawful but you prefer to restrict its use, when you need the data to protect a right, or while an objection you have raised is being verified (Art. 18 GDPR). If the processing is based on consent or on a contract to which you are a party and is carried out by automated means, you can also receive the data you have provided in a structured, commonly used and machine-readable format and request that they be transmitted to another controller, where technically feasible (Art. 20 GDPR).
+ On grounds relating to your particular situation, you can object at any time to processing based on legitimate interest, including when it is carried out by automated means. In that case, we stop the processing unless there are compelling legitimate grounds that override your interests, rights and freedoms, or the processing is needed for the establishment, exercise or defence of legal claims (Art. 21 GDPR). For any processing based on consent, you can withdraw it at any time, without affecting the lawfulness of processing carried out before the withdrawal.
+ To exercise your rights or ask for clarification, you can write to privacy@compri.ai or to the DPO at dpo@compri.ai. For processing carried out on behalf of your employer, you can contact your employer: if we receive the request, we will assist your employer in accordance with the data processing agreement.
+ You can also lodge a complaint with the Italian Data Protection Authority (Garante per la protezione dei dati personali), following the procedures available at www.garanteprivacy.it, or with another competent supervisory authority under Art. 77 GDPR, and you can bring proceedings before the courts. In any case, we invite you to contact us so that we can find a solution together.
+ Updates to this notice
+ This notice is updated periodically. Changes that substantially affect the processing of your personal data will be communicated to you through the appropriate channels. Last updated: 1 December 2026.
+ The AI Workforce for Supply Chain
+- 
+- 
+ Info
+- Customers 
+- Workforce 
+- Architecture 
+- Security 
+- Try it 
+ Company
+- About us 
+- Careers 
+- Referral program 
+- Contacts 
+- Net Zero Lombardy 
+ Resources
+- News 
+- Blog 
+- Podcast 
+- Learning 
+- Glossary 
+ © COMPRI.AI · VAT: IT13568830965 
+ Privacy & Compliance 
+ AI Workforce for Supply Chain

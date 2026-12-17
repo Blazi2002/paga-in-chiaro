@@ -1,0 +1,36 @@
+{
+ "nome": "TransPerfect",
+ "ats": "recruitee",
+ "slug": "transperfect",
+ "sito": "transperfect.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "https://transperfect.recruitee.com/",
+ "annunci": [
+  {
+   "titolo": "Account Executive - Life Sciences",
+   "url": "https://transperfect.com/o/account-executive-life-sciences-3",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "33000-34000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Sales Account Executive",
+   "url": "https://transperfect.com/o/sales-account-executive-3",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "32092.48-35000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 759,
+ "conRal": 2,
+ "bloccata": null
+}

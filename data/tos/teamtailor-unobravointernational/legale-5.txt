@@ -1,0 +1,124 @@
+URL: https://www.unobravo.com/terms-conditions-giftcards
+------------------------------------------------------------
+- Termini e condizioni Gift Cards 
+- 
+- 
+- 
+- 
+- 
+- 
+- — http://www.unobravo.com
+ ACTION: replace the ENTIRE current Head Code with this block.
+ Iubenda Consent Mode V2 loads first (deny-default before GTM). A synchronous
+ cookie read fires the Consent Mode UPDATE before the GTM loader runs, so that for
+ already-consented visitors consent is granted before gtm.init — letting the
+ server-side (Stape) page_view tag fire, matching production.
+ KEEP THE ORDER: the Iubenda snippet must stay first. Do not put any script
+ above it, and do not re-add a consent default anywhere else in the head.
+-->
+ , before any other script -->
+ Unobravo
+ Come funziona Recensioni Blog App Chi siamo 
+ Servizi
+ Terapia individuale Terapia di coppia Psicologo italiano all'estero Aree di intervento Test Gift card Reciprocamente 
+ Psicologi
+ I nostri psicologi Orientamenti terapeutici Psicologi in Italia Lavora con noi ECM 
+ Aziende 
+ Lingua
+ Italiano 
+ Français 
+ Español 
+ Accedi 
+ Inizia il questionario 
+ Accedi 
+ Termini e condizioni Gift Card Unobravo 
+ 1. PREMESSE
+ ‍
+‍ 1.1. Unobravo S.r.l. Società Benefit, con sede legale e amministrativa in via Giovanni Porzio 4/Isola B2, 80143 Napoli (NA), P. IVA 09516691210 (“ Unobravo ”), è una struttura sanitaria, nonché centro di erogazione di servizi di sostegno psicologico e di servizi a essi connessi, erogati sia online sia in presenza (“ Servizi ”). Unobravo è, altresì, proprietaria della piattaforma digitale, comprensiva di un sito web (https://www.unobravo.com) e di una mobile app proprietaria “Unobravo” (complessivamente “ Piattaforma ”).
+‍
+1.2. I presenti Termini e Condizioni (“ T&C ”), disponibili in favore dell’Acquirente per la riproduzione e conservazione ai sensi dell’art. 12, D.Lgs. n. 70/2003 e dell’art. 51, c. 7, del D.Lgs. 206/2005 (“ Codice del Consumo ”), hanno per oggetto le Gift Card Unobravo e contengono i termini e le condizioni di acquisto e fruizione delle medesime.
+‍ 2. DEFINIZIONI 
+‍
+‍ 2.1. In aggiunta ad ogni altra definizione altrove contenuta nei T&C, i seguenti termini ed espressioni assumeranno il significato di seguito indicato (rimanendo inteso che il plurale include il singolare e viceversa):
+- Acquirente : significa la persona fisica che acquista la Gift Card;
+- Beneficiario : significa il paziente maggiorenne, diverso dall’Acquirente, ossia la persona fisica che usufruisce della Gift Card per le Sedute;
+- Gift Card : significa il voucher digitale emesso da Unobravo e caratterizzato da un codice univoco che consente di fruire di un pacchetto di Sedute;
+- Sedute : significa sedute di supporto psicologico individuali che si svolgono online tramite la Piattaforma, con esclusione delle sedute di coppia, di gruppo, in presenza e di quelle erogate in favore di soggetti minorenni;
+- Professionisti : significa gli iscritti all’Albo degli Psicologi, che in quanto tali sono abilitati e dispongono delle competenze professionali idonee per lo svolgimento in via autonoma delle attività di supporto psicologico.
+ ‍ 3. ACCETTAZIONE DELLE T&C 
+‍
+‍ 3.1. I T&C potranno essere aggiornati, integrati o modificati in qualsiasi momento da Unobravo, e avranno efficacia per il futuro. Unobravo comunicherà tramite la Piattaforma e/o tramite altri mezzi idonei l’avvenuto aggiornamento, integrazione o modifica dei T&C.
+3.2. I T&C devono essere esaminati ed accettati prima dell’acquisto della Gift Card da parte dell’Acquirente, mediante spunta della relativa checkbox. In ogni caso, l’Acquirente, con il pagamento della Gift Card, accetta e si obbliga ad osservare i presenti T&C. ‍ ‍
+ 4. GIFT CARD - OGGETTO, VALIDITÀ E INEFFICACIA 
+ ‍ 4.1. La Gift Card non può essere utilizzata dall’Acquirente, non è nominativa e può essere utilizzata da chiunque sino all’identificazione del Beneficiario che avviene nel momento di prenotazione della prima Seduta. Il possessore della Gift Card è l’unico responsabile per l’utilizzo e la custodia della Gift Card stessa.
+4.2. La Gift Card potrà essere utilizzata sulla Piattaforma sia da utenti già registrati a quest’ultima che da utenti non ancora registrati, purchè non coincidenti con l’Acquirente.
+4.3. La Gift Card consente all’Acquirente di acquistare pacchetti di Sedute da tenersi sulla Piattaforma. In particolare, possono essere acquistati pacchetti da 1 (una) a 10 (dieci) Sedute.
+ 4.4. A seguito del pagamento del corrispettivo nei termini indicati all’art. 6 che segue, l’Acquirente riceverà una e-mail contenente il codice univoco della Gift Card. Tale codice dovrà essere utilizzato dal Beneficiario in sede di prenotazione e pagamento delle Sedute.
+4.5. La Gift Card ha validità di 12 (dodici) mesi dalla data di acquisto ed è utilizzabile esclusivamente per prenotare Sedute entro tale termine. Alla scadenza della validità, la Gift Card: i) non potrà essere rinnovata e/o utilizzata per l’acquisto di Sedute; e ii) il valore residuo non potrà essere rimborsato né convertito in denaro.
+4.6. Ogni Gift Card può essere utilizzata da un solo Beneficiario identificato nei termini di cui al punto 4.1 che precede.
+ 4.7. La Gift Card non può essere convertita in denaro né utilizzata totalmente e/o parzialmente per altri servizi offerti da Unobravo.
+ 4.8. La Gift Card ottenuta con qualsiasi mezzo fraudolento o illegale sarà considerata nulla ed inefficace, non potrà essere utilizzata per l’acquisto di Sedute e il relativo prezzo di acquisto non potrà essere rimborsato.
+ 5. MODALITÀ DI EROGAZIONE DEL SERVIZIO E DI PRENOTAZIONE DELLE SEDUTE
+‍ 5.1. L’erogazione dei Servizi e, in particolare, la partecipazione alle Sedute da parte del Beneficiario della Gift Card sarà soggetta ai Termini e Condizioni generali Unobravo disponibili al seguente link: https://www.unobravo.com/terms-conditions . 
+5.2. L’Acquirente prende atto che, al fine di usufruire dei Servizi, il Beneficiario dovrà prendere visione e accettare i Termini e Condizioni generali Unobravo di cui al punto 5.1 che precede.
+5.3. Il percorso potrà iniziare solo dopo un incontro online gratuito conoscitivo e non clinico volto a stabilire una iniziale reciproca conoscenza, durante il quale il Professionista valuterà insieme al Beneficiario se intraprendere il percorso terapeutico. Il colloquio conoscitivo è gratuito per tutti e non rientra tra le Sedute pagate con la Gift Card.
+5.4. Sia l’inizio sia la prosecuzione del percorso sono subordinati alla valutazione del Professionista, il quale potrà: (i) ritenere il percorso tramite Piattaforma non idoneo per il Beneficiario, nel qual caso il rapporto professionale non si costituirà o non proseguirà; oppure (ii) ritenere, per ragioni cliniche, concluso il percorso prima che il Beneficiario abbia fruito di tutte le Sedute incluse nella Gift Card. In entrambe le ipotesi la Gift Card non potrà essere ulteriormente utilizzata, fermo il diritto al rimborso di cui al punto 7.2.
+5.5. Il Beneficiario della Gift Card può utilizzare quest’ultima in fase di prenotazione delle Sedute. In particolare, in fase di check-out andrà inserito il codice univoco associato alla Gift Card nella sezione dedicata.
+5.6. Per le modalità di prenotazione, modifica e cancellazione delle Sedute si rinvia ai Termini e Condizioni generali Unobravo, disponibili al seguente link: https://www.unobravo.com/terms-conditions . In particolare, qualora il Beneficiario cancelli o modifichi una Seduta prenotata tramite la Gift Card con almeno 24 (ventiquattro) ore di preavviso, la Seduta sarà riaccreditata sulla Gift Card e potrà essere utilizzata per prenotazioni future entro il periodo di validità di cui al punto 4.5. In caso di cancellazione o modifica con un preavviso inferiore, la Seduta si intenderà fruita e non sarà riaccreditata.
+​
+ 6. CORRISPETTIVO E MODALITÀ DI ACQUISTO DELLA GIFT CARD 
+ ‍ 6.1. La Gift Card è acquistabile da qualsiasi Acquirente, senza necessità che lo stesso sia registrato alla Piattaforma. In ogni caso, al fine di procedere con l’acquisto della Gift Card l’Acquirente dovrà obbligatoriamente fornire i propri dati personali e le informazioni necessarie per l’emissione della fattura relativa alla Gift Card.
+6.2. Il corrispettivo previsto per l’acquisto della Gift Card è quello indicato al seguente link https://www.unobravo.com/regala-una-seduta e comprende eventuali imposte e tasse, ove applicabili. 
+6.3. Una volta versato il corrispettivo da parte dell’Acquirente, il Beneficiario non dovrà sostenere alcun costo ulteriore in fase di prenotazione delle Sedute.
+6.4. Conformemente alle normative vigenti, compilando l’apposito spazio presente sulla Piattaforma, l’Acquirente - tramite connessione protetta direttamente collegata all’istituto bancario titolare o gestore del servizio di pagamento “on line” - autorizza ad utilizzare la propria carta di credito. Il pagamento del corrispettivo e la conservazione dei dati delle carte avvengono tramite il servizio Stripe ( https://stripe.com/it ). Unobravo, essendo estranea a tale procedura, non potrà essere ritenuta responsabile dei danni che dovessero essere patiti dall’Acquirente in ragione dell’improprio utilizzo o malfunzionamento dei sistemi di pagamento.
+6.5. Unobravo si riserva di mettere a disposizione dell’Acquirente metodi di pagamento diversi da quelli indicati al punto 6.5 che precede.
+6.6. A seguito del pagamento del corrispettivo l’Acquirente riceverà la fattura di acquisto della Gift Card all’indirizzo e-mail indicato.
+6.7. Il corrispettivo previsto per la Gift Card potrebbe cambiare nel tempo, ma le modifiche non influiranno sugli acquisti già effettuati.
+‍
+ 7. RECESSO E RIMBORSO
+ ‍ 
+7.1. L’Acquirente ha il diritto di recedere entro 30 (trenta) giorni dall’acquisto, senza necessità di specificarne il motivo. Dopo aver esercitato il diritto di recesso l’Acquirente otterrà il rimborso del corrispettivo.
+7.2. Nelle ipotesi di cui al punto 5.4, l’Acquirente avrà diritto al rimborso del corrispettivo corrispondente alle Sedute non ancora fruite.
+7.3. Al di fuori delle ipotesi di cui ai punti 7.1 e 7.2 che precedono, il corrispettivo versato in fase di acquisto della Gift Card non verrà rimborsato. In ogni caso, l’esercizio del diritto di recesso comporterà la disattivazione del codice univoco associato alla Gift Card che, dunque, non potrà più essere utilizzato per la prenotazione delle Sedute.
+7.4. Qualora nei 30 (trenta) giorni successivi all’acquisto della Gift Card - e dunque in pendenza del termine per esercitare il diritto di recesso - il Beneficiario dovesse usufruire di una o più Sedute incluse nella Gift Card, l’Acquirente non potrà più esercitare il diritto di recesso di cui al punto 7.1.
+ 7.5. In caso di perdita della Gift Card non sono ammessi rimborsi.
+‍ 8. PRIVACY
+ ‍
+ 8.1. La protezione dei dati personali trattati è sottoposta alla disciplina del D.Lgs. 30/06/2003 n. 196 ss.mm.ii. e del Regolamento (UE) 2016/679. Per maggiori informazioni, si rimanda all’ Informativa Privacy . 
+‍ 
+ 9. DICHIARAZIONE DI NULLITÀ 
+ ‍ 9.1. Nel caso in cui una o più clausole dei T&C dovessero venire dichiarate dall’autorità giudiziaria nulle, illecite o illegittime, ciò non intaccherà le restanti previsioni dei T&C e la loro validità ed efficacia.
+‍
+‍ 10. LEGGE APPLICABILE E FORO COMPETENTE
+ ‍ 
+10.1. Ogni controversia relativa all'applicazione, esecuzione, interpretazione e violazione dei T&C è sottoposta alla legge italiana.
+ 10.2. Ogni controversia relativa ai presenti T&C sarà devoluta al Giudice competente, determinato sulla base del foro del consumatore, come previsto dal Codice del Consumo.
+ 10.3. Per quanto non disciplinato dai T&C si rinvia, ove applicabile, a quanto disposto dal Codice del Consumo.
+ ‍
+ Ultimo aggiornamento: 19 novembre 2026
+ Iscriviti alla newsletter 
+ Con Aurora ricevi nella tua email tanti spunti per coltivare il tuo benessere psicologico. Iscriviti subito!
+ Letta l' informativa acconsento alla ricezione di comunicazioni informative e promozionali di cui al punto 4.C della stessa 
+ Grazie!🧡 Abbiamo ricevuto la tua richiesta. Se vuoi già leggerci, scopri il nostro blog!
+ Ops, c'è un errore! Riprova a compilare i campi correttamente
+ UNOBRAVO s.r.l. Società Benefit
+ via Giovanni Porzio, 4 Isola B2 - Napoli 80143
+Partita IVA 09516691210 Iscrizione al REA N°1037793. Capitale sociale euro 14.125,04 sottoscritto e versato. PEC: unobravo@pec.it
+‍ Centro sanitario sito in Corso Vercelli 55, Milano CAP 20144. Autorizzazione sanitaria ATS Milano n. I-762/2022. Direttore Sanitario Dott.ssa Barbara Mantellini iscritta all'albo dei. Medici Chirurghi della provincia di Milano, n° 37532
+©Unobravo 2026 / All Rights Reserved
+ Scarica l'app di Unobravo
+ Unobravo
+ Chi siamo Colloquio conoscitivo gratuito Psicologo in chat Psicologi per aree di intervento Aiuto urgente FAQ Blog Test psicologici Podcast di psicologia Corporate Psicologo italiano all'estero Approfondimenti sulla salute mentale Sala stampa Bandi e premi Posizioni aperte Contattaci 
+ Legale
+ Informativa privacy calendario Informativa privacy paziente Termini e condizioni Informativa Privacy Dichiarazione di Accessibilità Cookie policy Gestisci cookie 
+ Scarica l'app di unobravo
+ UNOBRAVO s.r.l. Società Benefit
+ via Giovanni Porzio, 4 Isola B2 - Napoli 80143
+Partita IVA 09516691210 Iscrizione al REA N°1037793
+Capitale sociale euro 14.125,04 sottoscritto e versato
+PEC:unobravo@pec.it
+Centro sanitario sito in Corso Vercelli 55, Milano CAP 20144
+Autorizzazione sanitaria ATS Milano n. I-762/2022. Direttore
+Sanitario Dott.ssa Barbara Mantellini iscritta all'albo dei
+Medici Chirurghi della provincia di Milano, n° 37532
+©Unobravo 2026 / All Rights Reserved

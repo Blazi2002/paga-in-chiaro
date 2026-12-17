@@ -1,0 +1,33 @@
+{
+ "nome": "delinea",
+ "ats": "ashby",
+ "slug": "delinea",
+ "sito": "delinea.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://trust.delinea.com/",
+  "https://delinea.com/legal",
+  "https://delinea.com/terms-of-use",
+  "https://delinea.com/blog/balancing-legal-and-business-risk-suzanne-tom",
+  "https://delinea.com/privacy-policy",
+  "https://delinea.com/blog/nist-800-53-security-privacy-privileged-access"
+ ],
+ "carriere": "https://delinea.com/careers",
+ "ats_pagina": "https://jobs.ashbyhq.com/delinea",
+ "annunci": [
+  {
+   "titolo": "Enterprise Account Manager",
+   "url": "https://jobs.ashbyhq.com/delinea/ce0a7a67-91c3-4692-9220-a114c915ae54",
+   "citta": "Roma",
+   "area": "Vendite e business",
+   "cifra": "79750-79750 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 78,
+ "conRal": 1,
+ "bloccata": null
+}

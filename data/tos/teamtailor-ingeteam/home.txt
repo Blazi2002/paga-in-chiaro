@@ -1,0 +1,395 @@
+URL: https://www.ingeteam.com/
+------------------------------------------------------------
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Home | Ingeteam 
+ Navegación principal 
+- 
+ Negocios 
+- 
+ Generación de energía 
+- 
+ Redes 
+- 
+ Consumo eficiente 
+- 
+ Productos 
+- 
+ Automatización, protección y control 
+- 
+ Bombas 
+- 
+ Cargadores de Vehículo Eléctrico 
+- 
+ Convertidores de potencia, inversores y rectificadores 
+- 
+ FACTS - Sistemas flexibles de transmisión en CA 
+- 
+ Generadores 
+- 
+ Motores 
+- 
+ OPS Sistemas de conexión 
+- 
+ SCADA 
+- 
+ Sistemas de monitorización de estado 
+- 
+ Servicios 
+- 
+ Talento 
+- 
+ Únete a Ingeteam 
+ Link i18n
+ https://ingeteam.teamtailor.com/es 
+- 
+ Te queremos en nuestro equipo: 
+- 
+ Noticias y Eventos 
+- 
+ Noticias 
+- 
+ Eventos 
+- 
+ Sobre Ingeteam 
+- 
+ ¿Quiénes somos? 
+- 
+ Nuestro equipo 
+- 
+ Tecnología e innovación 
+- 
+ Seguridad y salud 
+- 
+ Sostenibilidad 
+- 
+ Ética y Cumplimiento 
+- 
+ Contacto 
+ Businesses 
+ Enlace
+ Descubre más 
+ Imagen
+ Image
+ Menú Vinculado
+ menu-businesses
+ Careers 
+ Titulo
+ Únete a nuestro equipo
+ Enlace
+ Descubre más 
+ Mensaje
+ Descubre interesantes oportunidades profesionales y contribuye a un futuro sostenible con Ingeteam. Descubre nuestras ofertas de empleo actuales.
+ Imagen
+ Image
+ Menú Vinculado
+ menu-careers
+ News 
+ Titulo
+ En este espacio reunimos las últimas noticias sobre Ingeteam
+ Enlace
+ Descubre más 
+ Mensaje
+ También incluimos nuestra participación en ferias sectoriales y foros de empleo.
+ Imagen
+ Image
+ Menú Vinculado
+ menu-news
+ About 
+ Titulo
+ Tecnologías innovadoras para un futuro más sostenible
+ Enlace
+ Descubre más 
+ Mensaje
+ Aprovechamos la tecnología y la innovación para impulsar la transformación de los sectores de la energía, la movilidad y la industria. Nuestro compromiso es remodelar estos sectores para un futuro sostenible.
+ Imagen
+ Image
+ Menú Vinculado
+ menu-about
+ Ingeteam
+ Header
+ List
+ Title
+ Electrifying a Sustainable Future
+ Subtitle
+ con tecnología en conversión de energía eléctrica
+ Button
+ Descubre más 
+ Media
+ Video file
+ Title
+ Somos Ingeteam
+ Button
+ Descubre más 
+ Media
+ Video file
+ Title
+ I+D, nuestra seña de identidad
+ Button
+ Descubre más 
+ Media
+ Video file
+ Blocks
+ Title
+ Somos un equipo de más de 4.000 personas en 15 países y más de 85 años de experiencia impulsando la electrificación de la sociedad a través de la innovación. Diseñamos, construimos y mejoramos sistemas que garantizan una energía limpia, fiable y segura
+ Intro
+ En un entorno en constante cambio, mantenemos el mismo enfoque, invirtiendo en una amplia experiencia y ofreciendo tecnología avanzada que contribuye al desarrollo y la integración de la energía limpia, al tiempo que refuerza la seguridad energética. Trabajamos estrechamente con nuestros clientes, suministrándoles máquinas eléctricas rotativas, electrónica de potencia, control y automatización, e inteligencia digital para mejorar la eficiencia, la estabilidad y la fiabilidad a lo largo de todo el ciclo de vida de la electricidad: generación, almacenamiento, transmisión y distribución, y uso final eficiente. De este modo, contribuimos a la autonomía de suministro y a la independencia energética estratégica de cada país mediante sistemas de energía resilientes y preparados para el futuro. Nos esforzamos por convertir los retos de nuestros clientes en soluciones eficaces.
+ ¡Ingeteam, tu socio tecnológico! 
+ View
+- title: Fotovoltaica
+- field_icon: 
+- view_node: /es/fotovoltaica
+- field_business_group: Generación de Energía
+- field_list_image: 
+- title: Hidroeléctrica
+- field_icon: 
+- view_node: /es/hidroelectrica
+- field_business_group: Generación de Energía
+- field_list_image: 
+- title: Eólica
+- field_icon: 
+- view_node: /es/eolica
+- field_business_group: Generación de Energía
+- field_list_image: 
+- title: Generación flexible
+- field_icon: 
+- view_node: /es/generacion-flexible-0
+- field_business_group: Generación de Energía
+- field_list_image: 
+- title: eMobility
+- field_icon: 
+- view_node: /es/emobility
+- field_business_group: Consumo Eficiente
+- field_list_image: 
+- title: Smart Grids
+- field_icon: 
+- view_node: /es/smart-grids
+- field_business_group: Redes
+- field_list_image: 
+- title: Naval
+- field_icon: 
+- view_node: /es/naval
+- field_business_group: Consumo Eficiente
+- field_list_image: 
+- title: Almacenamiento en baterías
+- field_icon: 
+- view_node: /es/almacenamiento-en-baterias
+- field_business_group: Redes
+- field_list_image: 
+- title: Ferroviario
+- field_icon: 
+- view_node: /es/ferroviario
+- field_business_group: Consumo Eficiente
+- field_list_image: 
+- title: Aeronáutica
+- field_icon: 
+- view_node: /es/aeronautica
+- field_business_group: Consumo Eficiente
+- field_list_image: 
+- title: Agua
+- field_icon: 
+- view_node: /es/agua
+- field_business_group: Consumo Eficiente
+- field_list_image: 
+- title: Puertos
+- field_icon: 
+- view_node: /es/puertos
+- field_business_group: Consumo Eficiente
+- field_list_image: 
+- title: Hidrógeno
+- field_icon: 
+- view_node: /es/hidrogeno
+- field_business_group: Consumo Eficiente
+- field_list_image: 
+- title: Minería
+- field_icon: 
+- view_node: /es/mineria
+- field_business_group: Consumo Eficiente
+- field_list_image: 
+- title: Centros de Datos​
+- field_icon: 
+- view_node: /es/centros-de-datos
+- field_business_group: Consumo Eficiente
+- field_list_image: 
+- title: Siderurgia
+- field_icon: 
+- view_node: /es/siderurgia
+- field_business_group: Consumo Eficiente
+- field_list_image: 
+- title: Otras industrias
+- field_icon: 
+- view_node: /es/otras-industrias
+- field_business_group: Consumo Eficiente
+- field_list_image: 
+ Title
+ Personas excepcionales, seguridad como prioridad y compromiso con una energía asequible, limpia, sostenible y autónoma
+ Button
+ Saber más 
+ Media
+ Image
+ Intro
+ En Ingeteam, nuestro equipo humano es el motor de todo lo que hacemos, y su seguridad y bienestar son fundamentales en todas nuestras instalaciones de fabricación, laboratorios, emplazamientos de puesta en marcha y a lo largo de todo el ciclo de vida de cada proyecto.
+ Conservamos el espíritu de una empresa familiar, con una cultura impulsada por la ingeniería y la tecnología, en la que la innovación se convierte en soluciones robustas y validadas en laboratorio, listas para su funcionamiento en el mundo real. Respaldados por un compromiso a largo plazo con la I+D, desarrollamos tecnologías propias que abarcan la conversión de potencia de alto rendimiento (tanto estática como rotativa), el control y la automatización, y las capacidades digitales, fundamentales para proporcionar sistemas energéticos fiables, seguros y eficientes.
+ Electrifying a Sustainable Future! 
+ Adolfo Rebollo Gómez 
+ CEO
+ Media Size
+ 1/2
+ Is Scaled Down
+ Desactivado
+ Title
+ Siguientes eventos
+ Button
+ Ver todos los eventos 
+ View
+- title: KeY Rimini
+- field_list_image: 
+- field_date_from: 2027-03-10
+- field_date_text: 10/03/2027-12/03/2027
+- field_date_to: 2027-03-12
+- view_node: /es/key-rimini
+- field_intro: La feria KeY Rimini es uno de los principales eventos internacionales dedicados a la industria solar y de energías renovables. Reúne a fabricantes, proveedores, distribuidores y expertos de todo el mundo para presentar innovaciones en energía fotovoltaica, almacenamiento, tecnología solar térmica y soluciones para redes inteligentes.
+ Celebrada anualmente en Rimini, destaca por su enfoque en el avance tecnológico, la sostenibilidad y la integración de energías limpias en el sistema energético global. Asimismo, ofrece conferencias, foros y encuentros empresariales que fomentan el intercambio de conocimiento y oportunidades de colaboración dentro del sector.
+- field_google_maps_location: View on Google Maps 
+- title: Intersolar
+- field_list_image: 
+- field_date_from: 2027-06-08
+- field_date_text: 08/06/2027-10/06/2027
+- field_date_to: 2027-06-10
+- view_node: /es/intersolar
+- field_intro: La feria Intersolar es uno de los principales eventos internacionales dedicados a la industria solar y de energías renovables. Reúne a fabricantes, proveedores, distribuidores y expertos de todo el mundo para presentar innovaciones en energía fotovoltaica, almacenamiento, tecnología solar térmica y soluciones para redes inteligentes.
+ Celebrada anualmente en Múnich, Intersolar Europe destaca por su enfoque en el avance tecnológico, la sostenibilidad y la integración de energías limpias en el sistema energético global. Asimismo, ofrece conferencias, foros y encuentros empresariales que fomentan el intercambio de conocimiento y oportunidades de colaboración dentro del sector.
+- field_google_maps_location: View on Google Maps 
+- title: Power2Drive
+- field_list_image: 
+- field_date_from: 2027-06-08
+- field_date_text: 08/06/2027-10/06/2027
+- field_date_to: 2027-06-10
+- view_node: /es/power2drive
+- field_intro: Power2Drive Europe es la feria internacional dedicada a la movilidad eléctrica y las soluciones de carga inteligente. Se celebra en Múnich junto a otros eventos del sector energético y reúne a fabricantes, proveedores y profesionales para presentar innovaciones en infraestructura de carga, baterías y vehículos eléctricos.
+ Es un punto de encuentro clave que impulsa la transición hacia una movilidad sostenible y conectada.
+- field_google_maps_location: View on Google Maps 
+- title: Intersolar South America
+- field_list_image: 
+- field_date_from: 2027-08-24
+- field_date_text: 24/08/2027-26/08/2027
+- field_date_to: 2027-08-26
+- view_node: /es/intersolar-south-america
+- field_intro: La feria Intersolar South America es uno de los principales eventos internacionales dedicados a la industria solar y de energías renovables. Reúne a fabricantes, proveedores, distribuidores y expertos de todo el mundo para presentar innovaciones en energía fotovoltaica, almacenamiento, tecnología solar térmica y soluciones para redes inteligentes.
+ Celebrada anualmente en Sao Paulo, Intersolar South America destaca por su enfoque en el avance tecnológico, la sostenibilidad y la integración de energías limpias en el sistema energético global. Asimismo, ofrece conferencias, foros y encuentros empresariales que fomentan el intercambio de conocimiento y oportunidades de colaboración dentro del sector.
+- field_google_maps_location: View on Google Maps 
+- title: CIGRE Thailand
+- field_list_image: 
+- field_date_from: 2027-11-08
+- field_date_text: 08/11/2027 - 12/11/2027
+- field_date_to: 2027-11-12
+- view_node: /es/cigre-thailand
+- field_intro: El Simposio CIGRE 2027 en Bangkok reúne a expertos, operadores, reguladores e innovadores para replantear las redes de transmisión, haciéndolas resilientes, inteligentes e impulsadas por la innovación.
+- field_google_maps_location: View on Google Maps 
+ Title
+ Únete a este gran equipo
+ Button
+ Descubre más 
+ Background
+ Image
+ Intro
+ Te ofrecemos una carrera en la vanguardia tecnológica, en un entorno dinámico, retador y en constante evolución, donde impulsamos el desarrollo del talento y el crecimiento de cada persona.
+ Text Position
+ Over
+ Is Scaled Down
+ Desactivado
+ Title
+ Impulsamos un futuro sostenible
+ Button
+ Descubre más 
+ Media
+ Image
+ Intro
+ En Ingeteam trabajamos para construir un futuro más sostenible, alineando nuestra estrategia con los principios de la transición energética y el desarrollo responsable. Así lo refleja nuestro propósito de marca: “Ingeteam, electrifying a sustainable future”, que sintetiza nuestro compromiso con un mundo más limpio, eficiente y electrificado. 
+ Nuestra contribución a la descarbonización y a la transformación del modelo energético es el eje central de nuestra actividad. A través de soluciones tecnológicas avanzadas, impulsamos una sociedad cada vez más electrificada, reduciendo la dependencia de fuentes contaminantes y fomentando un uso más eficiente de la energía. 
+ Este compromiso con la sostenibilidad se concreta en cinco pilares clave: el impulso de la transición energética, la reducción de la huella de carbono, la economía circular, la gestión eficiente de los recursos, y un firme compromiso social y ambiental basado en la innovación sostenible. 
+ Media Right/Left
+ Left
+ Is Scaled Down
+ Desactivado
+ Title
+ Últimas noticias
+ Button
+ Ver todas las noticias 
+ View
+- title: Ingeteam pone en servicio un STATCOM de 8 MVAr en el parque eólico Winnifred, en Canadá
+- field_date: 2026-12-10
+- field_list_image: 
+- view_node: /es/ingeteam-pone-en-servicio-un-statcom-de-8-mvar-en-el-parque-eolico-winnifred-en-canada
+- field_thematic: Smart grids 
+- title: Ingeteam obtiene la autorización de la FCC para sus modelos de inversor INGECON 3POWER en Estados Unidos
+- field_date: 2026-11-13
+- field_list_image: 
+- view_node: /es/ingeteam-obtiene-la-autorizacion-de-la-fcc-para-sus-modelos-de-inversor-ingecon-3power-en-estados
+- field_thematic: Centro de datos , Almacenamiento de energía , Energía solar fotovoltaica 
+- title: Ingeteam refuerza la ciberseguridad de las redes y subestaciones eléctricas con la certificación IEC 62443 de sus productos de automatización, protección y control
+- field_date: 2026-11-09
+- field_list_image: 
+- view_node: /es/ingeteam-refuerza-la-ciberseguridad-de-las-redes-y-subestaciones-electricas-con-la-certificacion
+- field_thematic: Smart grids 
+- title: Paradores completa su red de recarga: 332 puntos en 80 establecimientos con Tohmo y tecnología de Ingeteam
+- field_date: 2026-11-05
+- field_list_image: 
+- view_node: /es/paradores-completa-su-red-de-recarga-332-puntos-en-80-establecimientos-con-tohmo-y-tecnologia-de
+- field_thematic: EV chargers 
+ Title
+ ¿Quieres hablar con alguien del equipo?
+ Button
+ Contáctanos 
+ Background
+ Image
+ Intro
+ Estamos aquí para ayudarte
+ Has Form?
+ Desactivado
+ Have own URL?
+ Enabled
+ Weight
+ 0
+ H1
+ Ingeteam
+ Intro
+ Descubra las soluciones de conversión y control de energía de Ingeteam para aplicaciones renovables, industriales y de redes eléctricas.
+ Front Template
+ Home
+ Has Sticky?
+ Desactivado
+ Pie de página 
+- 
+ Legal 
+- 
+ Accionistas 
+- 
+ Buzón ético y de compliance 
+- 
+ Certificados 
+ Footer Legales 
+- 
+ Aviso legal 
+- 
+ Política de privacidad 
+- 
+ Política de cookies 
+ SM Black 
+ Instagram 
+ https://www.instagram.com/ingeteam
+ X 
+ https://x.com/ingeteam
+ YouTube 
+ https://www.youtube.com/user/IngeteamGroup
+ LinkedIn 
+ https://www.linkedin.com/company/ingeteam-s-a
+ Copyright 
+ Copyright © Ingeteam 2026. Todos los derechos reservados.

@@ -1,0 +1,56 @@
+URL: https://job-boards.greenhouse.io/centralreach/jobs/4530485009
+Titolo: Product Manager (Messaging)
+Cifra letta: 80000-100000 anno (campo dell’annuncio)
+Frase: 
+Cifra trovata nella pagina: sì
+Testo: API ufficiale Greenhouse (boards-api), lo stesso della pagina dell'annuncio
+------------------------------------------------------------
+CentralReach is a leading provider of autism and IDD care software for Applied Behavior Analysis (ABA), multidisciplinary therapy, and special education. Trusted by more than 200,000 users, we enable therapy providers, educators, and employers to scale the way they deliver ABA and related therapies with innovative technology, market-leading industry expertise, and world-class customer satisfaction. 
+ CentralReach is seeking a Product Manager to join our User Management team, with an initial focus on owning our messaging initiative from the ground up. You will define and deliver how clinicians, caregivers, and staff communicate through CentralReach , working with Engineering, Design, Compliance, and Customer Success to build a secure, reliable, and widely adopted capability. 
+ Although messaging is a platform capability, it reaches nearly every user persona we serve. The look, feel, and flow of the experience matter as much as the underlying technology, and we are looking for someone with a thoughtful, user-centered approach to design. 
+ Messaging is also a usage-driven capability with real operating costs. You will own the financial picture of messaging , including what it costs to run, how those costs scale, and how we report on them. 
+ The User Management team manages many of the foundational capabilities that every CentralReach product depends on, including SSO, identity and access management, MFA, user management, and other functional areas . Messaging will be your primary focus at the start, and you will work alongside fellow Platform PMs and grow into broader ownership across these areas over time. 
+ What You'll Do 
+ Own messaging end to end 
+- Define the vision, roadmap, and priorities for messaging across channels, and own the initiative from discovery through launch, adoption, and iteration. 
+- Translate user and customer needs into clear requirements, acceptance criteria, and success metrics. 
+- Run the day-to-day rhythm with your scrum team and align stakeholders across Product, Engineering, Customer Success, Support, Finance, and Compliance. 
+- Contribute to User Management team planning and priorities from day one, building the context you need to broaden your scope. 
+ Champion the end user experience 
+- Build a deep understanding of the workflows and pain points of each persona, including clinicians, caregivers, administrators, and staff, through customer engagement, research, and usage data. 
+- Partner closely with Design to shape the interaction model, look, and feel of the experience, and validate it with real users before and after launch. 
+ Build on a modern communications stack 
+- Work with Engineering on our messaging architecture, which pairs messaging functionality we build ourselves with a third-party CPaaS solution, covering channel behavior and delivery reliability. 
+- Make product decisions on consent and opt-in, message content and PHI handling, and delivery failures, balancing speed to market with the security and privacy expectations of healthcare customers. 
+ Manage the economics of messaging 
+- Understand and forecast messaging costs, including per-message vendor charges, infrastructure, and the cost of supporting the product, and flag risks early as usage scales. 
+- Build reporting on usage, cost, and performance for Product, Finance, and executive stakeholders, and use it to inform decisions such as channel defaults, limits, and packaging or pricing recommendations. 
+ Grow with the Platform 
+- As messaging matures, co-own the functional areas of the User Management team, including SSO, IAM, MFA, user management, and file management, partnering with fellow PMs on a coherent roadmap across them. 
+- Help shape how communications connects with identity, access, and the end user experience across the platform. 
+ Required Qualifications 
+- 3+ years of product management experience in SaaS or enterprise software. 
+- Experience owning a product or major capability from concept through launch. 
+- Demonstrated experience designing for end users, with a strong grasp of UI and interaction design and an ability to balance the needs of multiple user personas. 
+- Strong financial and analytical acumen, with experience managing or forecasting product costs, usage, or unit economics, and building reporting for stakeholders. 
+- Comfort working with engineers on API-based products, with enough technical fluency to discuss tradeoffs credibly. 
+- Ability to work with sensitive or regulated data, with an understanding of privacy and security fundamentals. 
+- Strong written and verbal communication, and the ability to influence without authority. 
+ Preferred Qualifications 
+- Experience in healthcare technology, behavioral health, or another regulated industry. 
+- Experience with messaging or communications products (SMS, email, in-app notifications, secure messaging), including consent and deliverability concerns. 
+- Experience with usage-based or consumption-based products, including cost modeling and margin analysis. 
+- Familiarity with identity and access concepts such as SSO, MFA, and role-based access control. 
+- Hands-on experience with user research, wireframing, or prototyping. 
+- Familiarity with CPaaS platforms and the integration patterns used to build on them. 
+- Familiarity with HIPAA and healthcare privacy requirements. 
+- Exposure to identity and access concepts such as SSO, MFA, and role-based access. 
+- Bachelor's degree in a related field, or equivalent experience. 
+ #LI-Hybrid 
+ Base Salary Range
+ €80.000 — €100.000 EUR 
+ Backed by Roper Technologies, Inc. (Nasdaq: ROP), CentralReach is entering an exciting phase of growth, innovation, and scale. 
+ Recognized as one of the best places to work over 10 times by organizations such as Inc, Built In, and NJBIZ, our culture is centered around impact, inclusion, and flexibility. As a hybrid company with collaborative offices in Ft. Lauderdale, FL; Holmdel, NJ; and Verona, Italy, we foster a workplace where top talent can thrive and make a real difference in the lives of those we serve.
+We offer competitive compensation, comprehensive health benefits, generous PTO, 401(k) matching, and paid parental leave to our full-time employees. Our team members also enjoy hybrid work schedules, career development support, wellness programs, and opportunities to give back through CR Cares™, our community engagement initiative.
+ Be part of a market leader driving the future of care. Explore opportunities at centralreach.com/careers . 
+ Protecting your information is important to us. Please take a moment to review our Notice of Privacy Practices for Job Applicants. Applicant-Privacy-Notice-110725 to understand how we collect, use, store, and protect your personal information during the recruitment process.

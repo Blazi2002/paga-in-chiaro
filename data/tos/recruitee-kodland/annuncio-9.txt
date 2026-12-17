@@ -1,0 +1,516 @@
+URL: https://kodland.recruitee.com/o/italy-tutor-unity
+Titolo: Italy Tutor | UNITY
+Cifra letta: 800-1400 mese (campo dell’annuncio)
+Frase: 
+Cifra trovata nella pagina: sì
+------------------------------------------------------------
+- 
+- 
+- 
+ Kodland - Italy Tutor | UNITY 
+ By this, we kindly ask you to review the Personal Data Processing Policy via the link below. The provision of your personal data for participation in the recruitment process, training, and further employment constitutes your consent to their processing.
+\n Link 
+","options":[]},"it":{"body":" Con la presente, ti chiediamo gentilmente di prendere visione dell'Informativa sul trattamento dei dati personali al link sottostante. La trasmissione dei tuoi dati personali per la partecipazione al processo di selezione, alla formazione e al successivo impiego costituisce il tuo consenso al loro trattamento
+\n Link 
+","options":[]}}},{"id":7175245,"kind":"multi_choice","options":{},"position":8,"required":true,"translations":{"en":{"body":"Do you have experience in programming?","options":["Yes","No","Python","Scratch","UNITY","Roblox","Java Script","C#","C++","HTML","Lua","Tinkercad","Blender 3D","Minecraft","CSS","Math","Other"]},"it":{"body":"Hai esperienza nella programmazione?","options":["Si","No","Python","Scratch","UNITY","Roblox","Java Script","C#","C++","HTML","Lua","Tinkercad","Blender 3D","Minecraft","CSS","Math","Other"]}}}],"salary":{"currency":"EUR","max":1.4e3,"min":800.0,"period":"month"},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"locations":[{"countryCode":"IT","id":266024,"stateCode":"21","translations":{"en":{"city":"Torino","country":"Italy","name":"Italy","note":null,"postalCode":null,"state":"Piemonte","street":null},"es":{"city":"Torino","country":"Italia","name":"Italy","note":null,"postalCode":null,"state":"Piamonte","street":null},"it":{"city":"Torino","country":"Italia","name":"Italy","note":null,"postalCode":null,"state":"Piemonte","street":null},"pl":{"city":"Torino","country":"Włochy","name":"Italy","note":null,"postalCode":null,"state":"Piemont","street":null},"pt":{"city":"Torino","country":"Itália","name":"Italy","note":null,"postalCode":null,"state":"Piemonte","street":null},"tr":{"city":"Torino","country":"İtalya","name":"Italy","note":null,"postalCode":null,"state":"Piemonte","street":null}}},{"countryCode":"IT","id":276758,"stateCode":"62","translations":{"en":{"city":"Roma","country":"Italy","name":"Italy","note":null,"postalCode":null,"state":"Lazio","street":null},"es":{"city":"Roma","country":"Italia","name":"Italy","note":null,"postalCode":null,"state":"Lacio","street":null},"it":{"city":"Roma","country":"Italia","name":"Italy","note":null,"postalCode":null,"state":"Lazio","street":null},"pl":{"city":"Roma","country":"Włochy","name":"Italy","note":null,"postalCode":null,"state":"Lacjum","street":null},"pt":{"city":"Roma","country":"Itália","name":"Italy","note":null,"postalCode":null,"state":"Lazio","street":null},"tr":{"city":"Roma","country":"İtalya","name":"Italy","note":null,"postalCode":null,"state":"Lazio","street":null}}},{"countryCode":"IT","id":278614,"stateCode":"72","translations":{"en":{"city":"Napoli","country":"Italy","name":"Italy","note":null,"postalCode":null,"state":"Campania","street":null},"es":{"city":"Napoli","country":"Italia","name":"Italy","note":null,"postalCode":null,"state":"Campania","street":null},"it":{"city":"Napoli","country":"Italia","name":"Italy","note":null,"postalCode":null,"state":"Campania","street":null},"pl":{"city":"Napoli","country":"Włochy","name":"Italy","note":null,"postalCode":null,"state":"Kampania","street":null},"pt":{"city":"Napoli","country":"Itália","name":"Italy","note":null,"postalCode":null,"state":"Campania","street":null},"tr":{"city":"Napoli","country":"İtalya","name":"Italy","note":null,"postalCode":null,"state":"Campania","street":null}}},{"countryCode":"IT","id":278615,"stateCode":"34","translations":{"en":{"city":"Venezia","country":"Italy","name":"Italy","note":null,"postalCode":null,"state":"Veneto","street":null},"es":{"city":"Venezia","country":"Italia","name":"Italy","note":null,"postalCode":null,"state":"Véneto","street":null},"it":{"city":"Venezia","country":"Italia","name":"Italy","note":null,"postalCode":null,"state":"Veneto","street":null},"pl":{"city":"Venezia","country":"Włochy","name":"Italy","note":null,"postalCode":null,"state":"Wenecja Euganejska","street":null},"pt":{"city":"Venezia","country":"Itália","name":"Italy","note":null,"postalCode":null,"state":"Veneto","street":null},"tr":{"city":"Venezia","country":"İtalya","name":"Italy","note":null,"postalCode":null,"state":"Veneto","street":null}}},{"countryCode":"IT","id":278617,"stateCode":"45","translations":{"en":{"city":"Bologna","country":"Italy","name":"Italy","note":null,"postalCode":null,"state":"Emilia-Romagna","street":null},"es":{"city":"Bologna","country":"Italia","name":"Italy","note":null,"postalCode":null,"state":"Emilia-Romaña","street":null},"it":{"city":"Bologna","country":"Italia","name":"Italy","note":null,"postalCode":null,"state":"Emilia Romagna","street":null},"pl":{"city":"Bologna","country":"Włochy","name":"Italy","note":null,"postalCode":null,"state":"Emilia-Romania","street":null},"pt":{"city":"Bologna","country":"Itália","name":"Italy","note":null,"postalCode":null,"state":"Emilia-Romagna","street":null},"tr":{"city":"Bologna","country":"İtalya","name":"Italy","note":null,"postalCode":null,"state":"Emilia-Romagna","street":null}}},{"countryCode":"IT","id":278618,"stateCode":"82","translations":{"en":{"city":"Palermo","country":"Italy","name":"Italy","note":null,"postalCode":null,"state":"Sicilia","street":null},"es":{"city":"Palermo","country":"Italia","name":"Italy","note":null,"postalCode":null,"state":"Sicilia","street":null},"it":{"city":"Palermo","country":"Italia","name":"Italy","note":null,"postalCode":null,"state":"Sicilia","street":null},"pl":{"city":"Palermo","country":"Włochy","name":"Italy","note":null,"postalCode":null,"state":"Sycylia","street":null},"pt":{"city":"Palermo","country":"Itália","name":"Italy","note":null,"postalCode":null,"state":"Sicilia","street":null},"tr":{"city":"Palermo","country":"İtalya","name":"Italy","note":null,"postalCode":null,"state":"Sicilya","street":null}}},{"countryCode":"IT","id":278613,"stateCode":"25","translations":{"en":{"city":"Milan","country":"Italy","name":"Italy ","note":null,"postalCode":null,"state":"Lombardia","street":null},"es":{"city":"Milan","country":"Italia","name":"Italy ","note":null,"postalCode":null,"state":"Lombardía","street":null},"it":{"city":"Milan","country":"Italia","name":"Italy ","note":null,"postalCode":null,"state":"Lombardia","street":null},"pl":{"city":"Milan","country":"Włochy","name":"Italy ","note":null,"postalCode":null,"state":"Lombardia","street":null},"pt":{"city":"Milan","country":"Itália","name":"Italy ","note":null,"postalCode":null,"state":"Lombardia","street":null},"tr":{"city":"Milan","country":"İtalya","name":"Italy ","note":null,"postalCode":null,"state":"Lombardia","street":null}}}],"primaryLangCode":"en","slug":"italy-tutor-unity","translations":{"en":{"country":"Italy","description":" Kodland is a digital platform that connects tutors and kids from all over the world. Are you good at Python and love sharing your knowledge with children? We are currently looking for Python Tutors to join our rapidly growing team! 
+ Job description: 
+- You will deliver fun and engaging lessons based on a provided curriculum and materials. 
+- You will work with children aged 10 to 14 in individual or group online lessons (9–12 students). 
+- You will improve your teaching skills with experienced Kodland mentors. 
+- You will provide feedback on lessons and materials to the team. 
+- You will provide detailed and regular reports on student progress. 
+- You will enhance the learning experience and student engagement in the classroom. 
+- You will become a positive, influential, and friendly figure of Kodland. 
+- You will implement creative ideas to support students. 
+ Benefits: 
+- Supportive and fun young team 
+- Scripts and materials for all lessons 
+- Commitment to personal and professional development with regular training courses 
+- Discounted courses for friends and family 
+- No teaching experience required – you will still be invited for an interview and will complete a digital skills test upon request. 
+- You will demonstrate your programming skills using Python 
+","descriptionHtml":" Kodland is a digital platform that connects tutors and kids from all over the world. Are you good at Python and love sharing your knowledge with children? We are currently looking for Python Tutors to join our rapidly growing team! 
+ Job description: 
+- You will deliver fun and engaging lessons based on a provided curriculum and materials. 
+- You will work with children aged 10 to 14 in individual or group online lessons (9–12 students). 
+- You will improve your teaching skills with experienced Kodland mentors. 
+- You will provide feedback on lessons and materials to the team. 
+- You will provide detailed and regular reports on student progress. 
+- You will enhance the learning experience and student engagement in the classroom. 
+- You will become a positive, influential, and friendly figure of Kodland. 
+- You will implement creative ideas to support students. 
+ Benefits: 
+- Supportive and fun young team 
+- Scripts and materials for all lessons 
+- Commitment to personal and professional development with regular training courses 
+- Discounted courses for friends and family 
+- No teaching experience required – you will still be invited for an interview and will complete a digital skills test upon request. 
+- You will demonstrate your programming skills using Python 
+","highlightHtml":" Don't forget to submit your application and click \"Send\"!
+","locationsQuestion":"What is your preferred work location?","requirements":" Skills: 
+- Proficient in Python at least at an intermediate level. 
+- Willingness to acquire new skills and improve existing ones. 
+- Available to teach children and help them achieve great results. 
+- Availability to work on weekends and/or weekdays and evenings. 
+- Able to work independently. 
+- You have no criminal record and are not prohibited from working with children. 
+ Note: This is a remote job, so you will need a personal laptop with a camera, microphone, a stable internet connection, and a quiet place to work. 
+ To learn more about us and the position, click here: https://www.kodland.org/it/tutors26 
+","requirementsHtml":" Skills: 
+- Proficient in Python at least at an intermediate level. 
+- Willingness to acquire new skills and improve existing ones. 
+- Available to teach children and help them achieve great results. 
+- Availability to work on weekends and/or weekdays and evenings. 
+- Able to work independently. 
+- You have no criminal record and are not prohibited from working with children. 
+ Note: This is a remote job, so you will need a personal laptop with a camera, microphone, a stable internet connection, and a quiet place to work. 
+ To learn more about us and the position, click here: https://www.kodland.org/it/tutors26 
+","sharingDescription":"Kodland is a digital platform that connects tutors and kids from all over the world. Are you good at Python and love sharing your knowledge with children? We are currently looking for Python Tutors to","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Italy Tutor | UNITY","state":"Piemonte","title":"Italy Tutor | UNITY"},"it":{"country":"Italia","description":" Kodland è una piattaforma digitale che mette in contatto tutor e bambini dai 5 ai 17 anni che insegna lo sviluppo di giochi (Unity/Roblox), la programmazione (Scratch/Python), di programmazione web (Javascript, HTML, CSS) e il design digitale (Blender/Photoshop) di tutto il mondo. 
+ L'obiettivo di Kodland è preparare i bambini al futuro. Li aiutiamo ad apprendere competenze che li preparino a eccellere nelle loro carriere e a sviluppare i loro interessi. 
+ E' presente in 40 Paesi con più di 30.000 studenti.
+ Descrizione della posizione:
+ Il Tutor online sarà responsabile della preparazione e della conduzione delle lezioni online per gli studenti nello sviluppo di videogiochi in 3D su Unity, fornendo feedback e supporto per i loro progressi e adattandosi agli stili e alle esigenze di apprendimento individuali degli studenti.
+Potrai insegnare fino a 10-15 ore a settimana e condividere la tua esperienza con i ragazzi! 
+ Chi stiamo cercando: 
+ Un insegnante online che sarà responsabile dell'insegnamento in base agli scenari e ai materiali forniti. 
+ Potrai insegnare fino a 10-15 ore a settimana e condividere la tua esperienza con i ragazzi! Si tratta di qualcosa di interessante. 
+ Durata delle lezioni: 60 minuti; 
+ Formato: lezioni di gruppo, lezioni 1-1 in Zoom. 
+ Benefit: 
+- Squadra giovane solidale e divertente 
+- Script e materiali per tutte le lezioni 
+- Impegno per lo sviluppo personale e professionale con corsi di formazione regolari 
+- Corsi scontati per amici e parenti 
+- Non è richiesta esperienza di insegnamento, sarai comunque invitato per un colloquio e completerai un test delle competenze digitali su richiesta. 
+- Dimostrerai le tue abilità di programmazione usando Unity. 
+","descriptionHtml":" Kodland è una piattaforma digitale che mette in contatto tutor e bambini dai 5 ai 17 anni che insegna lo sviluppo di giochi (Unity/Roblox), la programmazione (Scratch/Python), di programmazione web (Javascript, HTML, CSS) e il design digitale (Blender/Photoshop) di tutto il mondo. 
+ L'obiettivo di Kodland è preparare i bambini al futuro. Li aiutiamo ad apprendere competenze che li preparino a eccellere nelle loro carriere e a sviluppare i loro interessi. 
+ E' presente in 40 Paesi con più di 30.000 studenti.
+ Descrizione della posizione:
+ Il Tutor online sarà responsabile della preparazione e della conduzione delle lezioni online per gli studenti nello sviluppo di videogiochi in 3D su Unity, fornendo feedback e supporto per i loro progressi e adattandosi agli stili e alle esigenze di apprendimento individuali degli studenti.
+Potrai insegnare fino a 10-15 ore a settimana e condividere la tua esperienza con i ragazzi! 
+ Chi stiamo cercando: 
+ Un insegnante online che sarà responsabile dell'insegnamento in base agli scenari e ai materiali forniti. 
+ Potrai insegnare fino a 10-15 ore a settimana e condividere la tua esperienza con i ragazzi! Si tratta di qualcosa di interessante. 
+ Durata delle lezioni: 60 minuti; 
+ Formato: lezioni di gruppo, lezioni 1-1 in Zoom. 
+ Benefit: 
+- Squadra giovane solidale e divertente 
+- Script e materiali per tutte le lezioni 
+- Impegno per lo sviluppo personale e professionale con corsi di formazione regolari 
+- Corsi scontati per amici e parenti 
+- Non è richiesta esperienza di insegnamento, sarai comunque invitato per un colloquio e completerai un test delle competenze digitali su richiesta. 
+- Dimostrerai le tue abilità di programmazione usando Unity. 
+","highlightHtml":" Non dimenticare di inviare la candidatura e cliccare su \"Invia\"!
+","locationsQuestion":"What is your preferred work location?","requirements":" Competenze: 
+- Competente in Unity almeno a livello intermedio. 
+- Volontà di acquisire nuove competenze e migliorare quelle esistenti 
+- Disponibile ad insegnare ai bambini e ad aiutarli a raggiungere grandi risultati 
+- Disponibilità a lavorare nei fine settimana e/o nei giorni feriali e serali 
+- Non hai precedenti penali e non ti è proibito lavorare con i bambini 
+ Note: Questo è un lavoro da remoto, quindi avrai bisogno di un laptop personale con fotocamera, microfono, connessione Internet stabile e un posto tranquillo dove lavorare. Se la tua candidatura sarà considerata idonea, nei prossimi giorni riceverai un'email da parte nostra con l'invito a un colloquio. Ti invitiamo quindi a controllare la tua casella di posta elettronica, inclusa la cartella dello spam. 
+ Per saperne di più su di noi e sulla posizione, clicca qui: https://www.kodland.org/it/tutors26 
+","requirementsHtml":" Competenze: 
+- Competente in Unity almeno a livello intermedio. 
+- Volontà di acquisire nuove competenze e migliorare quelle esistenti 
+- Disponibile ad insegnare ai bambini e ad aiutarli a raggiungere grandi risultati 
+- Disponibilità a lavorare nei fine settimana e/o nei giorni feriali e serali 
+- Non hai precedenti penali e non ti è proibito lavorare con i bambini 
+ Note: Questo è un lavoro da remoto, quindi avrai bisogno di un laptop personale con fotocamera, microfono, connessione Internet stabile e un posto tranquillo dove lavorare. Se la tua candidatura sarà considerata idonea, nei prossimi giorni riceverai un'email da parte nostra con l'invito a un colloquio. Ti invitiamo quindi a controllare la tua casella di posta elettronica, inclusa la cartella dello spam. 
+ Per saperne di più su di noi e sulla posizione, clicca qui: https://www.kodland.org/it/tutors26 
+","sharingDescription":"Kodland è una piattaforma digitale che mette in contatto tutor e bambini dai 5 ai 17 anni che insegna lo sviluppo di giochi (Unity/Roblox), la programmazione (Scratch/Python), di programmazione web (J","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Italy Tutor di UNITY","state":"Piemonte","title":"Italy Tutor di UNITY"}},"onSite":false,"hybrid":false,"offerDetailsPageId":396978,"fields":{"coverLetter":"optional","cv":"optional","phone":"required","photo":"off","salutation":"off","title":"off"}},"offerLetter":null,"offers":[{"langCodes":["en","pl"],"maxHoursPerWeek":25.0,"category":"sales","departmentId":472322,"position":3,"city":"Warsaw","locationIds":[278315,284339,284340,284342,284343,284344,284345,284346,284347,284348],"guid":"2od74","street":null,"externalId":2559496,"locationsQuestionRequired":true,"remote":true,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":7966795,"guid":"lcw7vwgw"},"experience":"entry_level","minHoursPerWeek":20.0,"status":"published","id":2117735,"countryCode":"PL","employmentType":"freelance","education":"high_school","tags":["TCM"],"salary":{"currency":null,"max":null,"min":null,"period":null},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":true,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"en","slug":"poland-trial-class-manager","translations":{"en":{"country":"Poland","descriptionHtml":" We are Kodland, an international online programming school for children and young people. We teach children in over 40 countries, with a student count exceeding 15,000 and over 700 professional teachers. Our course programmes are developed by teachers with extensive professional experience in the field of computer science and delivered by qualified instructors. Our goal is to provide students with knowledge about sought-after IT professions and to prove that a computer can become a powerful tool for personal development. Kodland is growing rapidly and expanding its operations worldwide. We are currently working on new markets and are looking for professionals who are ready to join our team. 
+ What are we looking for? 
+- Sales Representatives who are responsible for presenting trial programming lessons through Zoom calls with parents and their children. 
+- These lessons last between 40 minutes and 1 hour and involve guiding a child (accompanied by a parent) through short, fun, and hands-on programming exercises that will help the child develop the skills needed to thrive in today's world. 
+- Don't know how to code? Don't worry — we provide all the necessary training! 
+","highlightHtml":" Ready to use your sales skills in a socially meaningful project and grow with us? Fill out the form — let's get to know each other!
+","locationsQuestion":"What is your preferred work location?","requirementsHtml":" What makes you the best candidate? 
+- Ability to build a good rapport with children and parents. 
+- Strong presentation skills — you must be an excellent communicator. 
+- A friendly, patient, and professional disposition. 
+- If you have experience in sales, customer service, teaching, presenting, training, or coaching, we would love to get in touch with you. 
+- You must have a Windows or Mac computer/laptop and a good internet connection to qualify for this role. 
+- Intermediate English proficiency, enabling communication with the Kodland International team. 
+ What will you get in return? 
+- The work is fully remote — as long as you have a computer/laptop with a camera, microphone, and stable internet connection, you can work from anywhere in the world. 
+- Unlimited opportunities for growth and promotion. 
+- The opportunity to work with young professionals across various fields around the world. 
+- Employee discounts on all our amazing products for your family and friends. 
+ Important: We offer a B2B contract with the possibility of working as an unregistered sole trader; other available options also include cooperation with the TwójStartup incubator (commission contract/contract for specific work). We invite you to discuss the details during a conversation with our recruiter. 
+ Note: this is a remote working position, so you will need your own laptop, a stable internet connection and a quiet place to work. If your application is considered suitable, you will receive an email from us in the coming days inviting you to an interview. We therefore encourage you to check your inbox, including your spam folder. 
+ To learn more about us and the position, click here: https://www.kodland.org/pl/sales-manager 
+","sharingDescription":"Prowadź próbne lekcje online i pomagaj rodzicom wybrać kurs dla dziecka. Praca zdalna w Kodland, elastyczny grafik, dobre zarobki. Aplikuj teraz!","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Manager Zajęć Próbnych Poland | Praca zdalna – Kodland","state":"Mazowieckie","title":"Poland | Trial Class Manager"},"pl":{"country":"Polska","descriptionHtml":" Jesteśmy Kodland, międzynarodową szkołą programowania online dla dzieci i młodzieży. Uczymy dzieci w ponad 40 krajach, liczba uczniów przekroczyła 15 000, a liczba profesjonalnych nauczycieli to ponad 700. Programy naszych kursów są opracowywane przez nauczycieli z dużym doświadczeniem zawodowym w dziedzinie informatyki i prowadzone przez wykwalifikowanych instruktorów. 
+ Naszym celem jest przekazanie studentom wiedzy na temat poszukiwanych zawodów informatycznych oraz udowodnienie, że komputer może stać się potężnym narzędziem rozwoju osobistego. Kodland szybko się rozwija i poszerza swoją działalność na całym świecie. Obecnie pracujemy na nowych rynkach i poszukujemy profesjonalistów, którzy są gotowi dołączyć się do naszego zespołu. 
+ Czego szukamy? 
+- Przedstawicieli Handlowych, którzy są odpowiedzialni za prezentację lekcji próbnych o programowaniu poprzez rozmowy telefoniczne Zoom z rodzicami i ich dziećmi. 
+- Lekcje te trwają od 40 minut do 1 godziny i polegają na przeprowadzeniu dziecka (w towarzystwie rodzica) przez krótkie, zabawne i praktyczne ćwiczenia programistyczne, które pomogą dziecku rozwinąć umiejętności niezbędne do funkcjonowania we współczesnym świecie. 
+- Nie wiesz jak programować? Nie martw się, zapewniamy niezbędne szkolenie! 
+","highlightHtml":" Gotowy/a wykorzystać swoje umiejętności sprzedażowe w społecznie ważnym projekcie i rozwijać się razem z nami? Wypełnij formularz — poznajmy się!
+","locationsQuestion":"What is your preferred work location?","requirementsHtml":" Co sprawia, że jesteś najlepszym kandydatem? 
+- Umiejętność budowania dobrego kontaktu z dziećmi i rodzicami. 
+- Solidne umiejętności prezentacji. - Musisz być doskonałym komunikatorem. 
+- Przyjazne, cierpliwe i profesjonalne usposobienie. 
+- Jeśli masz doświadczenie w sprzedaży, obsłudze klienta, nauczaniu, prezentowaniu, szkoleniu lub coachingu, chętnie się z Tobą skontaktujemy. 
+- Musisz posiadać komputer/laptop z systemem Windows lub Mac i dobre połączenie z Internetem, aby kwalifikować się do tej roli. 
+- Znajomość języka angielskiego na poziomie średniozaawansowanym, umożliwiająca komunikację z zespołem Kodland International. 
+ Co otrzymasz w zamian? 
+- Praca jest całkowicie zdalna - jeśli tylko posiadasz komputer/laptop z kamerką, mikrofonem i stabilnym połączeniem internetowym, możesz pracować z dowolnego miejsca na świecie. 
+- Nieograniczoną możliwość rozwoju i promocji. 
+- Możliwość pracy z młodymi profesjonalistami w różnych dziedzinach na całym świecie. 
+- Zniżki dla pracowników na wszystkie nasze niesamowite produkty dla Twojej rodziny i przyjaciół. 
+ Ważne: Oferujemy umowę B2B z możliwością pracy na działalności nierejestrowanej, inne dostępne opcje zawierają również współpracę z inkubatorem TwójStartup (umowa na zlecenie/umowa o dzieło). Zapraszamy do omówienia szczegółów na rozmowie z rekruterem.
+ Uwagi: jest to praca zdalna, dlatego będziesz potrzebować własnego laptopa, stabilnego łącza internetowego oraz spokojnego miejsca do pracy. Jeśli Twoja aplikacja zostanie uznana za odpowiednią, w nadchodzących dniach otrzymasz od nas e-mail z zaproszeniem na rozmowę kwalifikacyjną. Zachęcamy więc do sprawdzenia swojej skrzynki odbiorczej, w tym folderu ze spamem. 
+ Aby dowiedzieć się więcej o nas i o tym stanowisku, kliknij tutaj: https://www.kodland.org/pl/sales-manager 
+","sharingDescription":"Prowadź próbne lekcje online i pomagaj rodzicom wybrać kurs dla dziecka. Praca zdalna w Kodland, elastyczny grafik, dobre zarobki. Aplikuj teraz!","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Manager Zajęć Próbnych Poland | Praca zdalna – Kodland","state":"mazowieckie","title":"Poland | Trial Class Manager"}},"onSite":false,"hybrid":false,"offerDetailsPageId":396978,"fields":{"coverLetter":"optional","cv":"optional","phone":"required","photo":"off","salutation":"off","title":"off"}},{"langCodes":["en","pt"],"maxHoursPerWeek":20.0,"category":"education","departmentId":470171,"position":445,"city":"La plata","locationIds":[262803],"guid":"bob1w","street":null,"externalId":2806082,"locationsQuestionRequired":true,"remote":true,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":8888481,"guid":"pf1pf47d"},"experience":"entry_level","minHoursPerWeek":8.0,"status":"published","id":2081102,"countryCode":"EC","employmentType":"freelance","education":"high_school","tags":["Tutor"],"salary":{"currency":null,"max":null,"min":null,"period":null},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"en","slug":"latam-code-game-tutor","translations":{"en":{"country":"Ecuador","descriptionHtml":" 
+ 🚀 Kodland es una plataforma digital que conecta a tutores y niños de todo el mundo. Nuestro objetivo es preparar a los niños para el futuro, ayudándoles a aprender habilidades que los impulsen a sobresalir en sus carreras mientras desarrollan sus pasiones. Gracias a los esfuerzos de nuestro equipo global, miles de niños de diferentes países ya han creado sus primeros programas, sitios web y aplicaciones móviles.
+ ¿Te apasiona enseñar a los niños y te gustaría compartir tus conocimientos de c ódigo como herramienta educativa ?
+ ¿Buscas una carrera donde puedas inspirar a jóvenes mentes a explorar su creatividad y aprender programación de forma divertida?
+ Descripción del puesto 
+- Impartirás clases dinámicas y entretenidas de codigo basadas en los programas y materiales que proporcionamos.
+- Desarrollarás tus habilidades de enseñanza con el apoyo de mentores experimentados de Kodland.
+- Compartirás con el equipo tus comentarios sobre las lecciones y el contenido.
+- Proporcionarás informes periódicos y detallados sobre el progreso de los alumnos, contribuyendo a mejorar su experiencia de aprendizaje y su compromiso en clase.
+- Representarás a Kodland de forma positiva, cercana e influyente.
+- Pondrás en práctica ideas creativas para apoyar y motivar a los estudiantes.
+ Lo que obtendrás 
+- Un equipo joven, solidario y amigable.
+- Scripts y contenido completo para todas las lecciones.
+- Un compromiso real con tu desarrollo profesional mediante formaciones regulares.
+- Descuentos para amigos y familiares en todos nuestros cursos.
+ No se requiere experiencia previa en enseñanza. Sin embargo, para ser invitado a la entrevista deberás completar una prueba de habilidades digitales (que recibirás por correo tras tu aplicación), donde demostrarás tus conocimientos de Minecraft como herramienta educativa.
+ Nota 
+ Este es un puesto remoto: necesitarás tu propio portátil, una conexión estable a Internet y un ambiente tranquilo para trabajar.
+ Después de la entrevista, se te pedirá que completes una prueba adicional.
+","highlightHtml":null,"locationsQuestion":null,"requirementsHtml":" Requisitos técnicos 
+- Entiendes principios básicos de programación. Conoces programación por bloques y/o Python.
+- Puedes diagnosticar y resolver rápidamente problemas típicos: sonido, controles, ventanas, lag, errores o cierres.
+- Comprendes conceptos básicos de lógica y algoritmos.
+- Computadora, cámara y micrófono
+","sharingDescription":"🚀 Kodland es una plataforma digital que conecta a tutores y niños de todo el mundo. Nuestro objetivo es preparar a los niños para el futuro, ayudándoles a aprender habilidades que los impulsen a sobre","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Latam | Code & Game Tutor","state":"Esmeraldas","title":"Latam | Code & Game Tutor"},"pt":{"country":"Equador","descriptionHtml":" Vaga para Tutor de Python e Roblox Home Office! 🚀 
+ Ei, você aí! 👋 Gosta de ensinar crianças, conhece Python e Roblox e quer compartilhar seu conhecimento? Está procurando um trabalho que inspire mentes jovens a criar? Então essa vaga é para você! Estamos buscando pessoas receptivas e criativas para se juntarem à nossa comunidade de tutores on-line! 
+ 💡 Sobre a Kodland: 
+ A Kodland é uma plataforma digital que conecta tutores e crianças de todo o mundo. Nosso objetivo é preparar as novas gerações para o futuro, ajudando-as a desenvolver habilidades essenciais para suas carreiras enquanto exploram suas paixões. Graças ao esforço da nossa equipe global, milhares de crianças já deram os primeiros passos na criação de programas, sites e aplicativos móveis! 
+ ✨ Descrição da vaga: 
+- Ministrar aulas dinâmicas e envolventes com base nos programas e materiais fornecidos. 
+- Aprimorar suas habilidades de ensino com o apoio de tutores experientes da Kodland. 
+- Fornecer feedback contínuo sobre as aulas e o conteúdo. 
+- Elaborar relatórios regulares sobre o progresso dos alunos, contribuindo para aprimorar o ensino e o engajamento. 
+- Representar a Kodland de maneira positiva, influente e amigável. 
+- Implementar ideias criativas para apoiar o aprendizado dos alunos. 
+ ✨ O que oferecemos: 
+ ✅ Uma equipe jovem, amigável e colaborativa. 
+ ✅ Roteiros e materiais prontos para todas as aulas. 
+ ✅ Oportunidade de desenvolvimento pessoal por meio de treinamentos regulares. 
+ ✅ Descontos para amigos e familiares em todos os nossos cursos. 
+ 🔹 Não é necessário ter experiência em ensino! Você apenas precisará demonstrar seu conhecimento em Python . Caso ainda não domine Roblox Studio , oferecemos capacitação para que você possa aprender ou aprimorar seus conhecimentos! 
+ 📌 Importante: 
+- Esta é uma posição remota , então você precisará de um laptop próprio, conexão estável com a internet e um ambiente tranquilo para trabalhar . 
+- Após a entrevista, será necessário realizar um teste técnico. 
+ 💙 Não perca essa chance de ser um Herói da Educação! Candidate-se agora e venha fazer parte da Kodland! 
+ 🔹 Estamos ansiosos para te conhecer! 😉 
+","highlightHtml":null,"locationsQuestion":"What is your preferred work location?","requirementsHtml":" Requisitos técnicos 
+- Entiendes principios básicos de programación. Conoces programación por bloques y/o Python.
+- Puedes diagnosticar y resolver rápidamente problemas típicos: sonido, controles, ventanas, lag, errores o cierres.
+- Comprendes conceptos básicos de lógica y algoritmos.
+- Computadora, cámara y micrófono
+","sharingDescription":"Vaga para Tutor de Python e Roblox Home Office! 🚀 Ei, você aí! 👋 Gosta de ensinar crianças, conhece Python e Roblox e quer compartilhar seu conhecimento? Está procurando um trabalho que inspire mentes","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Tutor de Roblox (26)","state":"Esmeraldas","title":"Tutor de Roblox (26)"}},"onSite":false,"hybrid":false,"offerDetailsPageId":391262,"fields":{"coverLetter":"optional","cv":"required","phone":"required","photo":"off","salutation":"off","title":"off"}},{"langCodes":["en","it"],"maxHoursPerWeek":12.0,"category":"education","departmentId":470691,"position":98,"city":"Torino","locationIds":[266024,276758,278614,278615,278617,278618,278613],"guid":"o6hlh","street":null,"externalId":2725866,"locationsQuestionRequired":true,"remote":true,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":8591073,"guid":"aysadc8a"},"experience":"entry_level","minHoursPerWeek":10.0,"status":"published","id":2004886,"countryCode":"IT","employmentType":"freelance","education":"high_school","tags":["Tutor"],"salary":{"currency":"EUR","max":1.4e3,"min":800.0,"period":"month"},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"en","slug":"italy-tutor-roblox-video","translations":{"en":{"country":"Italy","descriptionHtml":" Kodland is a digital platform that connects tutors and children aged 5 to 17, teaching game development (Unity/Roblox/Minecraft), programming (Scratch/Python), web development (Javascript, HTML, CSS) and digital design (Blender/Photoshop) worldwide. Kodland's goal is to prepare children for the future. We help them learn skills that will set them up to excel in their careers and develop their interests. It operates in 40 countries with more than 30,000 students. 
+ Position description: 
+- You will deliver fun and engaging lessons based on the programmes and materials provided by us 
+- You will improve your teaching skills with the help of expert Kodland mentors 
+- You will communicate any feedback regarding lessons and content with the team 
+- You will provide regular and detailed reports on student progress and enhance the learning experience and children's engagement in class 
+- You will represent Kodland in a positive, influential, and friendly manner 
+- You will implement creative ideas to support students. You have experience in Roblox Studio, Lua, Scratch, Python or Unity; 
+- You are ready to learn Roblox or Scratch with us. 
+","highlightHtml":" Don't forget to submit your application and click \"Send\"!
+","locationsQuestion":"What is your preferred work location?","requirementsHtml":" What you will get: 
+- A young, supportive, and friendly team 
+- Scripts and content for all lessons 
+- Commitment to your personal development through regular training 
+- Discounts for friends and family on all our courses 
+- No teaching experience is required, however to be invited for an interview you will need to complete a digital skills test (which will be sent to you by email after your application). 
+- You will need to demonstrate an understanding of ROBLOX. 
+ Note: this is a remote working position, so you will need your own laptop, a stable internet connection and a quiet place to work. After the interview, you will be asked to complete a test. If your application is considered suitable, you will receive an email from us in the coming days inviting you to an interview. We therefore encourage you to check your inbox, including your spam folder. 
+","sharingDescription":"Kodland is a digital platform that connects tutors and children aged 5 to 17, teaching game development (Unity/Roblox/Minecraft), programming (Scratch/Python), web development (Javascript, HTML, CSS) ","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Italy Tutor | Roblox Video","state":"Piemonte","title":"Italy Tutor | Roblox Video"},"it":{"country":"Italia","descriptionHtml":" Kodland è una piattaforma digitale che mette in contatto tutor e bambini dai 5 ai 17 anni che insegna lo sviluppo di giochi (Unity/Roblox/Minecraft), la programmazione (Scratch/Python), di programmazione web (Javascript, HTML, CSS) e il design digitale (Blender/Photoshop) di tutto il mondo. 
+ L'obiettivo di Kodland è preparare i bambini al futuro. Li aiutiamo ad apprendere competenze che li preparino a eccellere nelle loro carriere e a sviluppare i loro interessi. 
+ E' presente in 40 Paesi con più di 30.000 studenti.
+ Descrizione della posizione: 
+- Fornirai lezioni divertenti ed interessanti basate sui programmi e materiali da noi forniti 
+- Migliorerai le tue capacità di insegnamento con l'aiuto di esperti mentori Kodland 
+- Comunicherai eventuali feedback relativi a lezioni e contenuti con il team 
+- Fornirai report regolari e dettagliati sui progressi degli studenti e migliorerai l'esperienza di apprendimento ed il coinvolgimento dei bambini in classe 
+- Rappresenterai Kodland in modo positivo, influente ed amichevole 
+- Implementerai idee creative per supportare gli studenti
+Hai esperienza in Roblox Studio, Lua, Scratch, Python o Unity; 
+- Sei pronto/a ad imparare Roblox o Scratch con noi. 
+","highlightHtml":" Non dimenticare di inviare la candidatura e cliccare su \"Invia\"!
+","locationsQuestion":"What is your preferred work location?","requirementsHtml":" Cosa otterrai: 
+- Team giovane, solidale ed amichevole 
+- Script e contenuti per tutte le lezioni 
+- Impegno per il tuo sviluppo personale attraverso una formazione regolare 
+- Sconti per amici e familiari su tutti i nostri corsi 
+- Non è richiesta alcuna esperienza di insegnamento, tuttavia per essere invitato ad un colloquio dovrai completare un test delle competenze digitali (ti verrà inviato per posta dopo la tua richiesta). 
+- Dovrai dimostrare una comprensione di ROBLOX. 
+ Nota: questa è una posizione di lavoro da remoto, quindi avrai bisogno del tuo laptop, di una connessione Internet stabile e di un posto tranquillo dove lavorare. Dopo il colloquio, ti verrà chiesto di completare un test.
+Se la tua candidatura sarà considerata idonea, nei prossimi giorni riceverai un'email da parte nostra con l'invito a un colloquio. Ti invitiamo quindi a controllare la tua casella di posta elettronica, inclusa la cartella dello spam. 
+","sharingDescription":"Kodland è una piattaforma digitale che mette in contatto tutor e bambini dai 5 ai 17 anni che insegna lo sviluppo di giochi (Unity/Roblox/Minecraft), la programmazione (Scratch/Python), di programmazi","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Italy Tutor di Roblox Video","state":"Piemonte","title":"Italy Tutor di Roblox Video"}},"onSite":false,"hybrid":false,"offerDetailsPageId":396978,"fields":{"coverLetter":"optional","cv":"optional","phone":"required","photo":"off","salutation":"off","title":"off"}},{"langCodes":["en","it"],"maxHoursPerWeek":12.0,"category":"education","departmentId":470691,"position":99,"city":"Torino","locationIds":[266024,276758,278614,278615,278617,278618,278613],"guid":"96m8e","street":null,"externalId":2725871,"locationsQuestionRequired":true,"remote":true,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":8591076,"guid":"o6fkv551"},"experience":"entry_level","minHoursPerWeek":10.0,"status":"published","id":2004888,"countryCode":"IT","employmentType":"freelance","education":"high_school","tags":["Tutor"],"salary":{"currency":"EUR","max":1.4e3,"min":800.0,"period":"month"},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"en","slug":"italy-tutor-digital-creativity-video","translations":{"en":{"country":"Italy","descriptionHtml":" Kodland is a digital platform that connects tutors and children aged 5 to 17 from all over the world, teaching game development (Unity/Roblox), programming (Scratch/Python), web programming (JavaScript, HTML, CSS), and digital design (Blender/Photoshop). Kodland's goal is to prepare children for the future. We help them learn skills that prepare them to excel in their careers and develop their interests. It is present in 40 countries with more than 30,000 students. 
+ Who we are looking for: 
+ An online teacher who will be responsible for teaching based on the provided scenarios and materials. 
+ You can teach up to 10-15 hours per week and share your experience with the kids! It's something interesting. 
+ Lesson duration: 60 minutes; 
+ Format: group lessons, 1-1 lessons. 
+ You are the ideal candidate for this position if: 
+- Knowledge of graphic editors: Adobe Photoshop, Figma, Canva 
+- No teaching experience is required, but to be invited for an interview you must complete a digital skills test (which will be sent after applying). 
+- You must demonstrate knowledge of digital design such as animation, illustration, 3D/2D objects, Scratch. 
+- You can improve your skills and we would like to invite you to learn Scratch or Roblox with us. 
+- You are available to work in the afternoon and evening, both on weekdays and weekends. 
+- You are able to work independently. 
+- You want to become a positive, influential, and straightforward ambassador for Kodland. 
+ Please note: You will be working with the Kodland International team, so make sure your English is at least B2 and that you are a native speaker of your region. 
+","highlightHtml":" Don't forget to submit your application and click \"Send\"!
+","locationsQuestion":"What is your preferred work location?","requirementsHtml":" What we offer: 
+- Supportive, fun, young team 
+- Scripts and materials for all lessons 
+- Commitment to personal and professional development with regular training courses 
+- Discounted lessons for friends and family 
+- You have the opportunity to learn Roblox with us 
+- This is a remote job, so you will need a personal laptop with a camera, microphone, a stable internet connection, and a quiet place to work. 
+ Note: If your application is considered suitable, you will receive an email from us in the coming days inviting you for an interview. So please check your email inbox, including your spam folder. 
+","sharingDescription":"Kodland is a digital platform that connects tutors and children aged 5 to 17 from all over the world, teaching game development (Unity/Roblox), programming (Scratch/Python), web programming (JavaScrip","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Italy Tutor | Digital Creativity Video","state":"Piemonte","title":"Italy Tutor | Digital Creativity Video"},"it":{"country":"Italia","descriptionHtml":" Descrizione della posizione:
+ Il Tutor online sarà responsabile della preparazione e della conduzione delle lezioni online per gli studenti nel linguaggio di programmazione Scratch, fornendo feedback e supporto per i loro progressi e adattandosi agli stili e alle esigenze di apprendimento individuali degli studenti.
+Potrai insegnare fino a 10-15 ore a settimana e condividere la tua esperienza con i ragazzi! Si tratta di qualcosa di molto interessante. 
+ Durata delle lezioni: 60 minuti; 
+ Formato: lezioni di gruppo, lezioni 1-1 in Zoom. 
+ Orari di lavoro: 
+ Orari di lavoro flessibili 
+ Chiediamo disponibilità a lavorare nel fine settimana 
+","highlightHtml":" Non dimenticare di inviare la candidatura e cliccare su \"Invia\"!
+","locationsQuestion":"What is your preferred work location?","requirementsHtml":" Qualifiche: 
+ Esperienza nel linguaggio di programmazione Scratch e nella sua applicazione in progetti di programmazione 
+ Eccellenti capacità comunicative e didattiche 
+ Esperienza di lavoro con bambini e adolescenti 
+ Capacità di adattarsi agli stili e ai bisogni di apprendimento individuali 
+ Esperienza nell'insegnamento o nel tutoraggio online è un valore preferenziale 
+ Costituisce titolo preferenziale la laurea in Informatica, Scienze della Formazione o ambiti affini
+ Cosa offriamo: 
+- Squadra giovane solidale e divertente 
+- Script e materiali per tutte le lezioni 
+- Impegno per lo sviluppo personale e professionale con corsi di formazione regolari 
+- Lezioni scontate per amici e parenti 
+- Hai l'opportunità di imparare Roblox con noi 
+ Si tratta di un lavoro da remoto, quindi avrai bisogno di un laptop personale con fotocamera, microfono, connessione Internet stabile e un posto tranquillo dove lavorare. 
+ Note: Se la tua candidatura sarà considerata idonea, nei prossimi giorni riceverai un'email da parte nostra con l'invito a un colloquio. Ti invitiamo quindi a controllare la tua casella di posta elettronica, inclusa la cartella dello spam. 
+","sharingDescription":"Descrizione della posizione: Il Tutor online sarà responsabile della preparazione e della conduzione delle lezioni online per gli studenti nel linguaggio di programmazione Scratch, fornendo feedback e","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Italy Tutor | Digital Creativity Video","state":"Piemonte","title":"Italy Tutor | Digital Creativity Video"}},"onSite":false,"hybrid":false,"offerDetailsPageId":396978,"fields":{"coverLetter":"optional","cv":"optional","phone":"required","photo":"off","salutation":"off","title":"off"}},{"langCodes":["en","pl"],"maxHoursPerWeek":15.0,"category":"education","departmentId":472322,"position":17,"city":"Warsaw","locationIds":[278315,284339,284340,284342,284343,284344,284345,284346,284347,284348],"guid":"o9s4s","street":null,"externalId":2563537,"locationsQuestionRequired":true,"remote":true,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":7968555,"guid":"ytp27f6g"},"experience":"entry_level","minHoursPerWeek":10.0,"status":"published","id":1847681,"countryCode":"PL","employmentType":"freelance","education":"high_school","tags":["Tutor"],"salary":{"currency":"PLN","max":6.0e3,"min":3.0e3,"period":"month"},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"en","slug":"poland-tutor-funtech","translations":{"en":{"country":"Poland","descriptionHtml":" Welcome to Kodland! We are a venture-backed digital skills school for children aged 5 to 17. We are an experienced and modern start-up operating in over 40 countries, educating more than 30,000 children worldwide. As a dynamic, global tech company/school, we provide tremendous opportunities for growth and career development. 
+ Who we are looking for: an online teacher who will be responsible for conducting lessons based on provided scripts and materials. You will be able to teach up to 10–15 hours per week and share your experience with children! Lesson duration: 40 minutes; Format: Group classes, 1-1 on Zoom. 
+","highlightHtml":" Ready to use your sales skills in a socially meaningful project and grow with us? Fill out the form — let's get to know each other!
+","locationsQuestion":"What is your preferred work location?","requirementsHtml":" You are the ideal candidate for this position if: You are available to work in the afternoon and evening hours both on weekdays and weekends; You are able to work on a self-employment basis; You are a positive, influential, and open ambassador for Kodland. 
+ The ideal Tutor is a passionate person who can engage children, is patient and empathetic. The ability to explain complex topics in an accessible way and motivate students to actively participate in lessons is key. Although we do not require passing tests, every Tutor should familiarise themselves with the course materials in order to conduct lessons effectively. 
+ What do we offer in return? 
+- Scripts and content for all lessons; 
+- Fully remote work; 
+- Commitment to personal and professional development with regular training; 
+- Employee discounts on all our great products for your family and friends. 
+ To learn more about us and the position, click here: https://www.kodland.org/pl/tutors26 
+ Notes: We offer a B2B contract with the possibility of working as an unregistered sole trader; other available options also include cooperation with the TwójStartup incubator or the Useme platform (commission contract/contract for specific work). We invite you to discuss the details during a conversation with our recruiter. This is a remote position, therefore you will need a personal laptop with a camera and microphone, a stable internet connection, and a quiet place to work. Candidates have the opportunity to learn Scratch and Roblox with us. 
+ If your application is considered suitable, you will receive an email from us in the coming days inviting you to an interview. We therefore encourage you to check your inbox, including your spam folder. 
+","sharingDescription":"Welcome to Kodland! We are a venture-backed digital skills school for children aged 5 to 17. We are an experienced and modern start-up operating in over 40 countries, educating more than 30,000 childr","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Poland Tutor | FunTech","state":"Mazowieckie","title":"Poland Tutor | FunTech"},"pl":{"country":"Polska","descriptionHtml":" Witamy w Kodland! Jesteśmy venture-backed szkołą umiejętności cyfrowych dla dzieci w wieku od 5 do 17 lat. Jesteśmy doświadczonym i nowoczesnym start-upem, działającym w ponad 40 krajach, kształcąc ponad 30 000 dzieci na całym świecie. Jako dynamiczna, globalna firma/szkoła technologiczna, zapewniamy ogromne możliwości wzrostu i rozwoju kariery. 
+ Kogo szukamy : nauczyciela online, który będzie odpowiedzialny za prowadzenie zajęć w oparciu o dostarczone skrypty i materiały. 
+ Będziesz mógł/mogła uczyć do 10-15 godzin tygodniowo i dzielić się swoim doświadczeniem z dziećmi! 
+ Czas trwania lekcji : 40 minut; 
+ Format : Zajęcia w grupie, 1-1 w Zoom. 
+","highlightHtml":" Gotowy/a wykorzystać swoje umiejętności sprzedażowe w społecznie ważnym projekcie i rozwijać się razem z nami? Wypełnij formularz — poznajmy się!
+","locationsQuestion":"What is your preferred work location?","requirementsHtml":" Jesteś idealnym kandydatem na to stanowisko, jeśli: 
+ Jesteś dostępny do pracy w godzinach popołudniowych i wieczornych zarówno w dni powszednie jak i w weekendy; 
+ Jesteś w stanie pracować na zasadzie samozatrudnienia; 
+ Bycie pozytywnym, wpływowym i otwartym ambasadorem Kodland. 
+ Idealny Tutor to osoba z pasją, która potrafi angażować dzieci, jest cierpliwa i empatyczna. Umiejętność tłumaczenia skomplikowanych zagadnień w przystępny sposób oraz motywowanie uczniów do aktywnego udziału w zajęciach są kluczowe. Choć nie wymagamy zdawania testów, każdy Tutor powinien zapoznać się z materiałami kursu, aby móc skutecznie prowadzić zajęcia.
+ Co oferujemy w zamian? 
+- Scenariusze i treści do wszystkich lekcji; 
+- Praca całkowicie zdalna; 
+- Zaangażowanie w rozwój osobisty i zawodowy z regularnymi szkoleniami; 
+- Zniżki pracownicze na wszystkie nasze wspaniałe produkty dla Twojej rodziny i przyjaciół. 
+ Aby dowiedzieć się więcej o nas i o stanowisku, kliknij tutaj: https://www.kodland.org/pl/tutors26 
+ Uwagi: 
+ Oferujemy umowę B2B z możliwością pracy na działalności nierejestrowanej, inne dostępne opcje zawierają również współpracę z inkubatorem TwójStartup (umowa na zlecenie/umowa o dzieło). Zapraszamy do omówienia szczegółów na rozmowie z rekruterem. 
+ Jest to praca zdalna, dlatego będziesz potrzebować osobistego laptopa z kamerą, mikrofonem, stabilnego łącza internetowego i spokojnego miejsca do pracy. Kandydaci mają okazję nauczyć się z nami Scratch i Roblox. 
+ Jeśli Twoja aplikacja zostanie uznana za odpowiednią, w nadchodzących dniach otrzymasz od nas e-mail z zaproszeniem na rozmowę kwalifikacyjną. Zachęcamy więc do sprawdzenia swojej skrzynki odbiorczej, w tym folderu ze spamem. 
+","sharingDescription":"Witamy w Kodland! Jesteśmy venture-backed szkołą umiejętności cyfrowych dla dzieci w wieku od 5 do 17 lat. Jesteśmy doświadczonym i nowoczesnym start-upem, działającym w ponad 40 krajach, kształcąc po","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Poland Korepetytor online | FunTech","state":"mazowieckie","title":"Poland Korepetytor online | FunTech"}},"onSite":false,"hybrid":false,"offerDetailsPageId":396978,"fields":{"coverLetter":"optional","cv":"optional","phone":"required","photo":"off","salutation":"off","title":"off"}},{"langCodes":["en"],"maxHoursPerWeek":null,"category":"education","departmentId":472326,"position":49,"city":"İstanbul","locationIds":[280975,286028],"guid":"hplhn","street":null,"externalId":2644885,"locationsQuestionRequired":true,"remote":true,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":8277321,"guid":"ot86n4ar"},"experience":"entry_level","minHoursPerWeek":10.0,"status":"published","id":1926267,"countryCode":"TR","employmentType":"freelance","education":"bachelor_degree","tags":["Tutor"],"salary":{"currency":"USD","max":null,"min":null,"period":null},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":true,"isSocialMediaShareOn":true},"primaryLangCode":"en","slug":"uk-python","translations":{"en":{"country":"Türkiye","descriptionHtml":" About the Company: 
+ Kodland is an international online coding and digital skills school that helps children aged 5 to 17 take their first steps into the world of programming and technology.
+ About the Role: 
+ Are you a passionate programmer who loves coding and computer games? Would you like to help children create their first projects and take their first steps into the programming world by teaching them Python? If so, this opportunity is perfect for you!
+ Responsibilities: 
+- Deliver fun and interactive Python Programming lessons using provided materials.
+- Develop your own skills under the guidance of experienced Kodland teachers.
+- Share feedback about lessons with the Kodland team.
+- Regularly report on student progress and help improve the learning experience.
+- Be a positive representative of Kodland and contribute creative ideas to support students.
+- Attend all training and support sessions provided throughout the hiring process.
+ Join our team today and experience the joy of teaching with Kodland! 💙 
+ Please note: This is a part-time freelance position. There is no fixed or guaranteed income. 
+","highlightHtml":null,"locationsQuestion":"What is your preferred work location?","requirementsHtml":" Requirements: 
+- Intermediate level Python experience.
+- Availability of at least 10 hours per week.
+- You love teaching and connecting with children and young people.
+- You speak English fluently (C1)
+- Willing to work flexible hours: 
+- weekday: 3 - 9 pm GMT , 
+- weekend: 9 am - 9 pm GMT .
+- You'll have to successfully pass a digital skills test to demonstrate your coding abilities
+- Fully remote working arrangement.
+- Flexible working hours that you can completely arrange yourself.
+- Tech setup: stable internet (min 20 Mbps), webcam, headset, and quiet workspace.
+ ","sharingDescription":"About the Company: Kodland is an international online coding and digital skills school that helps children aged 5 to 17 take their first steps into the world of programming and technology. About the R","sharingImage":"https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2644885/normal_sharing_mluv9cfg5a6c.png","sharingImageHeight":630,"sharingImageWidth":1200,"sharingTitle":"Python Tutors For Kids","state":"İstanbul","title":"UK | Python"}},"onSite":false,"hybrid":false,"offerDetailsPageId":396978,"fields":{"coverLetter":"optional","cv":"required","phone":"required","photo":"off","salutation":"off","title":"off"}},{"langCodes":["en","pl"],"maxHoursPerWeek":15.0,"category":"education","departmentId":472322,"position":447,"city":"Warsaw","locationIds":[278315,284339,284340,284342,284343,284344,284345,284346,284347,284348],"guid":"89ut7","street":null,"externalId":2810910,"locationsQuestionRequired":true,"remote":true,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":8890977,"guid":"8htdy345"},"experience":"entry_level","minHoursPerWeek":10.0,"status":"published","id":2081668,"countryCode":"PL","employmentType":"freelance","education":"high_school","tags":["Tutor"],"salary":{"currency":"PLN","max":6.0e3,"min":3.0e3,"period":"month"},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"en","slug":"poland-tutor-math","translations":{"en":{"country":"Poland","descriptionHtml":" Welcome to Kodland! We are a venture-backed digital skills school for children aged 5 to 17. We are an experienced and modern start-up operating in over 40 countries, educating more than 30,000 children worldwide. As a dynamic, global tech company/school, we provide tremendous opportunities for growth and career development. 
+ Who we are looking for: an online teacher who will be responsible for conducting lessons based on provided scripts and materials. You will be able to teach up to 10–15 hours per week and share your experience with children! 
+ Lesson duration: 60 minutes; 
+ Format: 1-1 on our platform. 
+","highlightHtml":" Ready to use your sales skills in a socially meaningful project and grow with us? Fill out the form — let's get to know each other!
+","locationsQuestion":"What is your preferred work location?","requirementsHtml":" You are the ideal candidate for this position if: You are available to work in the afternoon and evening hours both on weekdays and weekends; You are able to work on a self-employment basis; You are a positive, influential, and open ambassador for Kodland. 
+ The ideal Tutor is a passionate person who can engage children, is patient and empathetic. The ability to explain complex topics in an accessible way and motivate students to actively participate in lessons is key. Although we do not require passing tests, every Tutor should familiarise themselves with the course materials in order to conduct lessons effectively. 
+ What do we offer in return? 
+- Scripts and content for all lessons; 
+- Fully remote work; 
+- Commitment to personal and professional development with regular training; 
+- Employee discounts on all our great products for your family and friends. 
+ To learn more about us and the position, click here: https://www.kodland.org/pl/tutors26 
+ Notes: We offer a B2B contract with the possibility of working as an unregistered sole trader; other available options also include cooperation with the TwójStartup incubator (commission contract/contract for specific work). We invite you to discuss the details during a conversation with our recruiter. This is a remote position, therefore you will need a personal laptop with a camera and microphone, a stable internet connection, and a quiet place to work. Candidates have the opportunity to learn Scratch and Roblox with us. 
+ If your application is considered suitable, you will receive an email from us in the coming days inviting you to an interview. We therefore encourage you to check your inbox, including your spam folder. 
+","sharingDescription":"Welcome to Kodland! We are a venture-backed digital skills school for children aged 5 to 17. We are an experienced and modern start-up operating in over 40 countries, educating more than 30,000 childr","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Poland Tutor | Math","state":"Mazowieckie","title":"Poland Tutor | Math"},"pl":{"country":"Polska","descriptionHtml":" Witamy w Kodland! Jesteśmy venture-backed szkołą umiejętności cyfrowych dla dzieci w wieku od 5 do 17 lat. Jesteśmy doświadczonym i nowoczesnym start-upem, działającym w ponad 40 krajach, kształcąc ponad 30 000 dzieci na całym świecie. Jako dynamiczna, globalna firma/szkoła technologiczna, zapewniamy ogromne możliwości wzrostu i rozwoju kariery. 
+ Kogo szukamy : nauczyciela online, który będzie odpowiedzialny za prowadzenie zajęć w oparciu o dostarczone skrypty i materiały. 
+ Będziesz mógł/mogła uczyć do 10-15 godzin tygodniowo i dzielić się swoim doświadczeniem z dziećmi! 
+ Czas trwania lekcji : 60 minut; 
+ Format : 1-na-1 na naszej platformie 
+","highlightHtml":" Gotowy/a wykorzystać swoje umiejętności sprzedażowe w społecznie ważnym projekcie i rozwijać się razem z nami? Wypełnij formularz — poznajmy się!
+","locationsQuestion":"What is your preferred work location?","requirementsHtml":" Jesteś idealnym kandydatem na to stanowisko, jeśli: 
+ Jesteś dostępny do pracy w godzinach popołudniowych i wieczornych zarówno w dni powszednie jak i w weekendy; 
+ Jesteś w stanie pracować na zasadzie samozatrudnienia; 
+ Bycie pozytywnym, wpływowym i otwartym ambasadorem Kodland. 
+ Idealny Tutor to osoba z pasją, która potrafi angażować dzieci, jest cierpliwa i empatyczna. Umiejętność tłumaczenia skomplikowanych zagadnień w przystępny sposób oraz motywowanie uczniów do aktywnego udziału w zajęciach są kluczowe. Choć nie wymagamy zdawania testów, każdy Tutor powinien zapoznać się z materiałami kursu, aby móc skutecznie prowadzić zajęcia. 
+ Co oferujemy w zamian? 
+- Scenariusze i treści do wszystkich lekcji; 
+- Praca całkowicie zdalna; 
+- Zaangażowanie w rozwój osobisty i zawodowy z regularnymi szkoleniami; 
+- Zniżki pracownicze na wszystkie nasze wspaniałe produkty dla Twojej rodziny i przyjaciół. 
+ Aby dowiedzieć się więcej o nas i o stanowisku, kliknij tutaj: https://www.kodland.org/pl/tutors26 
+ Uwagi: 
+ Oferujemy umowę B2B z możliwością pracy na działalności nierejestrowanej, inne dostępne opcje zawierają również współpracę z inkubatorem TwójStartup (umowa na zlecenie/umowa o dzieło). Zapraszamy do omówienia szczegółów na rozmowie z rekruterem. 
+ Jest to praca zdalna, dlatego będziesz potrzebować osobistego laptopa z kamerą, mikrofonem, stabilnego łącza internetowego i spokojnego miejsca do pracy. Kandydaci mają okazję nauczyć się z nami Scratch i Roblox. 
+ Jeśli Twoja aplikacja zostanie uznana za odpowiednią, w nadchodzących dniach otrzymasz od nas e-mail z zaproszeniem na rozmowę kwalifikacyjną. Zachęcamy więc do sprawdzenia swojej skrzynki odbiorczej, w tym folderu ze spamem. 
+","sharingDescription":"Witamy w Kodland! Jesteśmy venture-backed szkołą umiejętności cyfrowych dla dzieci w wieku od 5 do 17 lat. Jesteśmy doświadczonym i nowoczesnym start-upem, działającym w ponad 40 krajach, kształcąc po","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Poland Korepetytor online | Math","state":"mazowieckie","title":"Poland Korepetytor online | Math"}},"onSite":false,"hybrid":false,"offerDetailsPageId":396978,"fields":{"coverLetter":"optional","cv":"optional","phone":"required","photo":"off","salutation":"off","title":"off"}},{"langCodes":["en","it"],"maxHoursPerWeek":12.0,"category":"education","departmentId":470691,"position":39,"city":"Torino","locationIds":[266024,276758,278614,278615,278617,278618,278613],"guid":"enwmh","street":null,"externalId":2628073,"locationsQuestionRequired":true,"remote":true,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":8211765,"guid":"hsmkuhr6"},"experience":"entry_level","minHoursPerWeek":10.0,"status":"published","id":1910206,"countryCode":"IT","employmentType":"freelance","education":"high_school","tags":["Tutor"],"salary":{"currency":"EUR","max":1.4e3,"min":800.0,"period":"month"},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"en","slug":"italy-tutor-3d-modelling-in-blender","translations":{"en":{"country":"Italy","descriptionHtml":" Kodland is a digital platform that connects tutors and children aged 5 to 17 from all over the world, teaching game development (Unity/Roblox), programming (Scratch/Python), web programming (JavaScript, HTML, CSS), and digital design (Blender/Photoshop), Minecraft. Kodland's goal is to prepare children for the future. We help them learn skills that prepare them to excel in their careers and develop their interests. It is present in 40 countries with more than 30,000 students. 
+ Who we are looking for: 
+ An online teacher who will be responsible for teaching based on the provided scenarios and materials. 
+ You can teach up to 10-15 hours per week and share your experience with the kids! It's something interesting. 
+ Lesson duration: 60 minutes; 
+ Format: group lessons, 1-1 lessons on Zoom. 
+ You are the ideal candidate for this position if: 
+- Knowledge of the principles of 3D modelling, texturing, lighting, and animation. 
+- You must demonstrate knowledge of digital design such as animation, illustration, 3D/2D objects, Scratch. 
+- No teaching experience is required, but to be invited for an interview you must complete a digital skills test (which will be sent after applying). 
+- You can improve your skills and we would like to invite you to learn Scratch or Roblox with us. 
+- You are available to work in the afternoon and evening, both on weekdays and weekends. 
+- You are able to work independently. 
+- You want to become a positive, influential, and straightforward ambassador for Kodland. 
+ Please note: You will be working with the Kodland International team, so make sure your English is at least B2 and that you are a native speaker of your region. 
+","highlightHtml":" Don't forget to submit your application and click \"Send\"!
+","locationsQuestion":"What is your preferred work location?","requirementsHtml":" What we offer: 
+- Supportive, fun, young team 
+- Scripts and materials for all lessons 
+- Commitment to personal and professional development with regular training courses 
+- Discounted lessons for friends and family 
+- You have the opportunity to learn Roblox with us 
+- This is a remote job, so you will need a personal laptop with a camera, microphone, a stable internet connection, and a quiet place to work. 
+ Note: If your application is considered suitable, you will receive an email from us in the coming days inviting you for an interview. So please check your email inbox, including your spam folder.
+ To learn more about us and the position, click here https://www.kodland.org/it/tutors26 
+","sharingDescription":"Kodland is a digital platform that connects tutors and children aged 5 to 17 from all over the world, teaching game development (Unity/Roblox), programming (Scratch/Python), web programming (JavaScrip","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Italy Tutor | 3D Modelling in Blender","state":"Piemonte","title":"Italy Tutor | 3D Modelling in Blender"},"it":{"country":"Italia","descriptionHtml":" Descrizione della posizione:
+ Il Tutor online sarà responsabile della preparazione e della conduzione delle lezioni online per gli studenti nel linguaggio di programmazione Scratch, fornendo feedback e supporto per i loro progressi e adattandosi agli stili e alle esigenze di apprendimento individuali degli studenti.
+Potrai insegnare fino a 10-15 ore a settimana e condividere la tua esperienza con i ragazzi! Si tratta di qualcosa di molto interessante. 
+ Durata delle lezioni: 60 minuti; 
+ Formato: lezioni di gruppo, lezioni 1-1 in Zoom. 
+ Orari di lavoro: 
+ Orari di lavoro flessibili 
+ Chiediamo disponibilità a lavorare nel fine settimana 
+","highlightHtml":" Non dimenticare di inviare la candidatura e cliccare su \"Invia\"!
+","locationsQuestion":"What is your preferred work location?","requirementsHtml":" Qualifiche: 
+ Esperienza nel linguaggio di programmazione Scratch e nella sua applicazione in progetti di programmazione 
+ Eccellenti capacità comunicative e didattiche 
+ Esperienza di lavoro con bambini e adolescenti 
+ Capacità di adattarsi agli stili e ai bisogni di apprendimento individuali 
+ Esperienza nell'insegnamento o nel tutoraggio online è un valore preferenziale 
+ Costituisce titolo preferenziale la laurea in Informatica, Scienze della Formazione o ambiti affini
+ Sei il candidato ideale per questa posizione se: 
+- Conosci i principi della modellazione 3D, della texturizzazione, dell'illuminazione e dell'animazione. 
+- Sai dimostrare competenze nel design digitale come animazione, illustrazione, oggetti 3D/2D e Scratch. 
+- Non è richiesta esperienza di insegnamento, ma per essere invitato a un colloquio dovrai completare un test di competenze digitali (che verrà inviato dopo la candidatura). 
+- Puoi migliorare le tue competenze e ti invitiamo a imparare Scratch o Roblox insieme a noi. 
+- Sei disponibile a lavorare nel pomeriggio e in serata, sia nei giorni feriali che nei fine settimana. 
+- Sei in grado di lavorare in modo autonomo. 
+- Vuoi diventare un ambasciatore positivo, influente e diretto di Kodland.
+ Si tratta di un lavoro da remoto, quindi avrai bisogno di un laptop personale con fotocamera, microfono, connessione Internet stabile e un posto tranquillo dove lavorare. 
+ Note: Se la tua candidatura sarà considerata idonea, nei prossimi giorni riceverai un'email da parte nostra con l'invito a un colloquio. Ti invitiamo quindi a controllare la tua casella di posta elettronica, inclusa la cartella dello spam. 
+ Per saperne di più su di noi e sulla posizione, clicca qui: https://www.kodland.org/it/tutors26 
+","sharingDescription":"Descrizione della posizione: Il Tutor online sarà responsabile della preparazione e della conduzione delle lezioni online per gli studenti nel linguaggio di programmazione Scratch, fornendo feedback e","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Italy Tutor di 3D Modelling in Blender","state":"Piemonte","title":"Italy Tutor di 3D Modelling in Blender"}},"onSite":false,"hybrid":false,"offerDetailsPageId":396978,"fields":{"coverLetter":"optional","cv":"optional","phone":"required","photo":"off","salutation":"off","title":"off"}},{"langCodes":["en"],"maxHoursPerWeek":20.0,"category":"education","departmentId":493225,"position":462,"city":"Kuala Lumpur","locationIds":[298646,282969,288952],"guid":"1bu8b","street":null,"externalId":2871057,"locationsQuestionRequired":true,"remote":true,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":9086440,"guid":"6mb119ap"},"experience":"entry_level","minHoursPerWeek":10.0,"status":"published","id":2132565,"countryCode":"MY","employmentType":"freelance","education":"bachelor_degree","tags":["Tutor"],"salary":{"currency":"USD","max":null,"min":null,"period":null},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":true,"isSocialMediaShareOn":true},"primaryLangCode":"en","slug":"apac-minecraft-philippinesindonesiamalaysia","translations":{"en":{"country":"Malaysia","descriptionHtml":" Position Description: 
+ Do you enjoy playing Minecraft and also find coding and teaching fun? At Kodland, you can contribute to children’s creativity, strengthen their problem-solving skills, and help them become creators in the digital world by teaching block-based coding and basic programming concepts through Minecraft: Craft Edition . If you are energetic, patient, and enjoy communicating with children, this role is perfect for you!
+ Responsibilities: 
+ Deliver fun and interactive Minecraft coding lessons using the provided materials.
+- Help students understand the fundamentals of coding through Microsoft MakeCode .
+- Encourage active participation and keep students motivated throughout the lessons.
+- Collaborate with the Kodland instructor team by sharing feedback and improving lesson quality.
+- Regularly report on student progress.
+- Represent Kodland in a positive manner and creatively contribute to the learning experience.
+ ","highlightHtml":null,"locationsQuestion":"What is your preferred work location?","requirementsHtml":" 
+- Basic knowledge of coding (experience with block-based platforms such as Scratch is a plus).
+- Prior experience playing Minecraft 
+- An English proficiency of at least C1 
+- Availability to teach at least 10 hours per week .
+- Willingness to work with children; patient, energetic, and enthusiastic.
+- Successful completion of a digital skills test to demonstrate your coding abilities is required.
+- This is a fully remote position.
+- Willing to work flexible hours: 
+- Weekdays: 4 pm - 10 pm ( Sydney or Singapore time ) 
+- Weekends: 10 am– 8 pm (Sydney or Singapore time ) 
+ ","sharingDescription":"Deliver fun and interactive Minecraft coding lessons using the provided materials.","sharingImage":"https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2871057/normal_sharing_nbufcbrf4154.png","sharingImageHeight":630,"sharingImageWidth":1200,"sharingTitle":" Programming Tutors - Arabic Speaking","state":"Wilayah Persekutuan Kuala Lumpur","title":"APAC | Minecraft ( Philippines,Indonesia,Malaysia )"}},"onSite":false,"hybrid":false,"offerDetailsPageId":396978,"fields":{"coverLetter":"off","cv":"optional","phone":"off","photo":"off","salutation":"off","title":"off"}},{"langCodes":["en"],"maxHoursPerWeek":25.0,"category":"sales","departmentId":493225,"position":423,"city":"-","locationIds":[282969,298646,298647,288952,288957,288958,288959,288950,288956,288953,288955,288954,288951,288960],"guid":"d95he","street":null,"externalId":2775743,"locationsQuestionRequired":true,"remote":true,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":8776105,"guid":"9vep4ybc"},"experience":"entry_level","minHoursPerWeek":20.0,"status":"published","id":2052293,"countryCode":"PH","employmentType":"fulltime_permanent","education":"high_school","tags":["TCM"],"salary":{"currency":"USD","max":2.5e3,"min":1.5e3,"period":null},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":true,"isSocialMediaShareOn":true},"primaryLangCode":"en","slug":"apac-sales-manager-for-childrens-online-courses-remote-self-study","translations":{"en":{"country":"Philippines","descriptionHtml":" What you'll do: Deliver 1:1 online trial lessons, understand each child's needs, recommend the right Kodland program, and help families make a confident enrollment decision.
+ Schedule: 20–25 hrs/week on average, mostly weekday afternoons/evenings + daytime weekends (UK hours) 
+ Pay: Fixed rate per completed trial + performance bonuses — clear, transparent structure 
+ Support: Live onboarding, guided practice, and a short assessment before you start with real families
+ If this sounds like your kind of role, here's the full picture 👇
+ 1. About Kodland 👨‍💻👩‍💻
+ Kodland is an international online school helping kids aged 8–17 build real digital skills — Python, Roblox, Minecraft, Digital Creativity, and more. We work with students and families across the US, Europe, the UK, CIS, Latin America, MENA, and beyond, all through live 1:1 or small-group Zoom classes with a project-based approach.
+ Our mission: help kids become confident, curious thinkers who are comfortable with technology and problem-solving.
+ 🔗 Learn more about Kodland 
+ 2. A Day in the Life of a TCM 🎬
+ Curious what this actually looks like day to day? This short video shows a typical TCM schedule, how a real trial lesson unfolds, and what the conversation with parents feels like. 
+👉 Watch it before applying — it's the fastest way to know if this role fits your lifestyle.
+ 3. What You'll Actually Be Doing 🎧
+ Each trial lesson, you'll:
+- Meet the child and at least one parent on Zoom
+- Build rapport and ask the right questions to understand the child's background, interests, and goals
+- Lead a short hands-on activity (simple coding, game logic, or digital task) using ready-made materials
+- Recommend the best-fit program based on what you observe
+- Answer questions, address concerns, and guide the family to a clear decision
+ This role blends three skill sets: 
+🎓 Teaching — explaining clearly and keeping kids engaged 
+🗣 Communication — listening well and adapting to each family
+💼 Sales — showing value and confidently closing when it's a good fit
+ This isn't a scripted call-center job. You'll get structure and materials, but you're expected to think on your feet and lead the conversation.
+ 4. Schedule & Availability 🕒
+- from 7 AM CET to 2 PM CET 
+- 5 days/week , with 1 weekday off + 1 weekend day off
+ Exact hours are negotiable, but we need consistent weekly availability so we can plan ahead and keep families from waiting.
+ 5. Pay & Earning Potential 💶
+ Independent contractor role, paid twice a month. 
+- Average monthly earnings: $1,500–2,500 
+ You'll get regular feedback, coaching, and webinars to help you grow — income increases with skill, consistency, and effort, but it's a real, achievable path even part-time.
+","highlightHtml":" Run engaging 1:1 online trial lessons with kids, help parents choose the right program, and earn fixed + bonuses — up to 
+ $2500/mo, part-time, fully remote.
+","locationsQuestion":"What is your preferred work location?","requirementsHtml":" Must-Haves
+- Clear, confident spoken English that English-speaking parents can easily follow
+- A laptop/PC with a working webcam and mic
+- Stable internet for smooth video calls
+- A quiet space to work with your camera on
+- 20–25 hrs/week available during peak hours 
+- You genuinely enjoy talking with both kids and parents
+ Nice-to-Haves
+- Experience in sales, customer service, customer success, tutoring, or coaching
+- Experience working with kids and/or parents
+- Comfortable managing your own schedule remotely
+","sharingDescription":"What you'll do: Deliver 1:1 online trial lessons, understand each child's needs, recommend the right Kodland program, and help families make a confident enrollment decision. Schedule: 20–25 hrs/week o","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"APAC Sales Manager for Children's Online Courses (Remote) Self-study","state":"National Capital Region","title":"APAC Sales Manager for Children's Online Courses (Remote) Self-study"}},"onSite":false,"hybrid":false,"offerDetailsPageId":396978,"fields":{"coverLetter":"off","cv":"off","phone":"required","photo":"off","salutation":"off","title":"off"}},

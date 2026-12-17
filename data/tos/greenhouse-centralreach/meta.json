@@ -1,0 +1,46 @@
+{
+ "nome": "CentralReach",
+ "ats": "greenhouse",
+ "slug": "centralreach",
+ "sito": "",
+ "blocchi": {},
+ "robots": [],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "",
+ "annunci": [
+  {
+   "titolo": "Senior Software Engineer (Messaging)",
+   "url": "https://job-boards.greenhouse.io/centralreach/jobs/4530565009",
+   "citta": "Verona",
+   "area": "Tech e IT",
+   "cifra": "60000-80000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Product Manager (Messaging)",
+   "url": "https://job-boards.greenhouse.io/centralreach/jobs/4530485009",
+   "citta": "Verona",
+   "area": "Marketing e design",
+   "cifra": "80000-100000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Software Engineer (Clinical)",
+   "url": "https://job-boards.greenhouse.io/centralreach/jobs/4530599009",
+   "citta": "Verona",
+   "area": "Tech e IT",
+   "cifra": "60000-80000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 18,
+ "conRal": 3,
+ "bloccata": null
+}

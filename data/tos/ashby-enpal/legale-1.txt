@@ -1,0 +1,243 @@
+URL: https://www.enpal.com/it/termini-e-condizioni-enpal-italia
+------------------------------------------------------------
+- Termini e Condizioni | Enpal – Regole e politiche dei nostri servizi 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ +++ Trasforma la tua casa con Ecobonus 50% e Conto Termico 3.0 › Scopri se hai diritto agli incentivi! +++
+ Prodotti
+ >
+ >
+ Indietro
+ $el.href = $el.childNodes[0].dataset.url, 200);" class="tab_link-outer w-inline-block w-tab-link w--current"> Pacchetto completo
+ $el.href = $el.childNodes[0].dataset.url, 200);" x-ref="button2" class="tab_link-outer w-inline-block w-tab-link"> Fotovoltaico
+ $el.href = $el.childNodes[0].dataset.url, 200);" x-ref="button3" class="tab_link-outer w-inline-block w-tab-link"> Pompa di calore
+ $el.href = $el.childNodes[0].dataset.url, 200);" x-ref="button4" class="tab_link-outer w-inline-block w-tab-link"> Batteria
+ $el.href = $el.childNodes[0].dataset.url, 200);" x-ref="button5" class="tab_link-outer w-inline-block w-tab-link"> Wallbox
+ $el.href = $el.childNodes[0].dataset.url, 200);" x-ref="button6" class="tab_link-outer w-inline-block w-tab-link"> Enpal One
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ PV-Anlage
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/691192760a3ff908d25522c7/691192760a3ff908d255438a_Exit.svg" class="navbar-2_close"/>
+ Prodotto
+ Pacchetto completo
+ Fotovoltaico, batteria, pompa di calore e wallbox. Tutto in un'unica soluzione chiavi in mano, da 55€ al mese.
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ PV-Anlage
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/691192760a3ff908d25522c7/691192760a3ff908d255438a_Exit.svg" class="navbar-2_close"/>
+ Prodotto
+ Impianto fotovoltaico
+ Produci energia pulita, riduci le bollette. 0€ anticipo, installazione completa da 98€/mese.
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ Wärmepumpe
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/691192760a3ff908d25522c7/691192760a3ff908d255438a_Exit.svg" class="navbar-2_close"/>
+ Prodotto
+ Pompa di calore
+ Riduci i costi di riscaldamento fino al 45% e dì addio al gas. Incentivi statali fino al 50%, installazione chiavi in mano.
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ Stromtarif
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/691192760a3ff908d25522c7/691192760a3ff908d255438a_Exit.svg" class="navbar-2_close"/>
+ Prodotto
+ Batteria
+ Usa la tua energia solare anche di notte. Massima indipendenza dalla rete, zero sprechi.
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ Finanzierung
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/691192760a3ff908d25522c7/691192760a3ff908d255438a_Exit.svg" class="navbar-2_close"/>
+ Prodotto
+ Wallbox
+ Addio benzinai: ricarica a casa con energia solare. Risparmio fino al 75% sul carburante.
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ Finanzierung
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/691192760a3ff908d25522c7/691192760a3ff908d255438a_Exit.svg" class="navbar-2_close"/>
+ Prodotto
+ Enpal One
+ Enpal.One+ è il sistema operativo energetico che rende l'energia davvero conveniente: elettricità a partire da 16 centesimi/kWh e fino a 2.000 euro di indennizzo Enpal all'anno.
+ Quanto puoi risparmiare con gli incentivi?
+ Ecobonus, Conto Termico e altri bonus nel tuo CAP
+ Calcola i bonus
+ Servizi
+ >
+ >
+ Indietro
+ $el.href = $el.childNodes[0].dataset.url, 200);" x-bind:class="{ 'w--current': isCurrent }" x-ref="button1" class="tab_link-outer w-inline-block w-tab-link w--current"> Domande frequenti
+ $el.href = $el.childNodes[0].dataset.url, 200);" x-ref="button4" class="tab_link-outer w-inline-block w-tab-link"> 
+ Panoramica del servizio
+ $el.href = $el.childNodes[0].dataset.url, 200);" x-ref="button5" class="tab_link-outer w-inline-block w-tab-link"> Programma Referral
+ $el.href = $el.childNodes[0].dataset.url, 200);" x-ref="button3" class="tab_link-outer w-inline-block w-tab-link"> Contatti
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ FAQ
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/65ba6cff483340071a459f9a/689c66b8d870c2243720f9e6_Exit.svg" class="navbar-2_close"/>
+ Servizio
+ Domande frequenti
+ Tutte le risposte su Enpal, prodotti e incentivi. Non trovi quello che cerchi? Chiedi a Emma!
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ Alle Services
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/65ba6cff483340071a459f9a/689c66b8d870c2243720f9e6_Exit.svg" class="navbar-2_close"/>
+ Servizio
+ Panoramica del servizio
+ Dalla consulenza all'installazione, pensiamo a tutto noi. 0€ anticipo, soluzione chiavi in mano in 45 giorni.
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ Alle Services
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/65ba6cff483340071a459f9a/689c66b8d870c2243720f9e6_Exit.svg" class="navbar-2_close"/>
+ Servizio
+ Programma Referral
+ Consiglia Enpal ad amici e famiglia e ricevi 650 euro per ogni installazione completata. Puoi partecipare indipendentemente dal fatto che tu sia già cliente o meno.
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ Kontakt
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/65ba6cff483340071a459f9a/689c66b8d870c2243720f9e6_Exit.svg" class="navbar-2_close"/>
+ Servizio
+ Contatti
+ Consulenza gratuita e senza impegno. Parliamo del tuo progetto per telefono, email o chat.
+ Quanto puoi risparmiare con gli incentivi?
+ Ecobonus, Conto Termico e altri bonus nel tuo CAP
+ Calcola i bonus
+ Rivista
+ >
+ >
+ Indietro
+ $el.href = $el.childNodes[0].dataset.url, 200);" class="tab_link-outer w-inline-block w-tab-link w--current"> Fotovoltaico
+ $el.href = $el.childNodes[0].dataset.url, 200);" x-ref="button2" class="tab_link-outer w-inline-block w-tab-link"> Pompa di calore
+ $el.href = $el.childNodes[0].dataset.url, 200);" class="tab_link-outer w-inline-block w-tab-link"> Stoccaggio della batteria
+ $el.href = $el.childNodes[0].dataset.url, 200);" x-ref="button4" class="tab_link-outer w-inline-block w-tab-link"> Tutti gli articoli
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ Photovoltaik
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/65ba6cff483340071a459f9a/689c66b8d870c2243720f9e6_Exit.svg" class="navbar-2_close"/>
+ Blog
+ Informazioni sui sistemi fotovoltaici
+ Impianto fotovoltaico
+ Bonus fotovoltaico 2026 (Aggiornato)
+ Guida ai costi 2026
+ Efficaciamento energetico
+ Finanziamento
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ Wärmepumpe
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/65ba6cff483340071a459f9a/689c66b8d870c2243720f9e6_Exit.svg" class="navbar-2_close"/>
+ Magazine
+ Informazioni sulla pompa di calore
+ Pompa di calore
+ Incentivi e agevolazioni fiscali 2026
+ Conto Termico 3.0
+ Costo pompa di calore
+ Sostituire caldaia
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ Strom
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/65ba6cff483340071a459f9a/689c66b8d870c2243720f9e6_Exit.svg" class="navbar-2_close"/>
+ Blog
+ Informazioni sulla batteria di accumulo
+ Stoccaggio della batteria
+ Come funzionano le batterie di accumulo?
+ Come rendere più efficiente il tuo impianto?
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ Alle Artikel
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/65ba6cff483340071a459f9a/689c66b8d870c2243720f9e6_Exit.svg" class="navbar-2_close"/>
+ Magazine
+ Diventa un esperto di energia
+ Fotovoltaico, pompe di calore, incentivi 2026: guide complete, consigli pratici e risposte ai tuoi dubbi.
+ Scopri tutti gli articoli
+ Quanto puoi risparmiare con gli incentivi?
+ Ecobonus, Conto Termico e altri bonus nel tuo CAP
+ Calcola i bonus
+ Informazioni su Enpal
+ >
+ >
+ Indietro
+ $el.href = $el.childNodes[0].dataset.url, 200);" x-bind:class="{ 'w--current': isCurrent }" x-ref="button1" class="tab_link-outer w-inline-block w-tab-link w--current"> Recensioni Enpal
+ $el.href = $el.childNodes[0].dataset.url, 200);" x-ref="button3" class="tab_link-outer w-inline-block w-tab-link"> Offerte di lavoro
+ $el.href = $el.childNodes[0].dataset.url, 200);" x-ref="button5" class="tab_link-outer w-inline-block w-tab-link"> Standard di qualità
+ $el.href = $el.childNodes[0].dataset.url, 200);" class="tab_link-outer w-inline-block w-tab-link"> Missione e squadra
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ Erfahrungen
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/65ba6cff483340071a459f9a/689c66b8d870c2243720f9e6_Exit.svg" class="navbar-2_close"/>
+ Informazioni su Enpal
+ Recensioni Enpal
+ Recensioni, valutazioni e opinioni dei clienti Enpal.
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ Jobs
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/65ba6cff483340071a459f9a/689c66b8d870c2243720f9e6_Exit.svg" class="navbar-2_close"/>
+ Informazioni su Enpal
+ Entra a far parte del team
+ Promuovere la transizione energetica
+ Tutte le offerte di lavoro
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ Qualitätsstandard
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/65ba6cff483340071a459f9a/689c66b8d870c2243720f9e6_Exit.svg" class="navbar-2_close"/>
+ Informazioni su Enpal
+ Standard di qualità
+ Scopri come Enpal lavora quotidianamente per stabilire nuovi standard di qualità prima, durante e dopo l'installazione.
+ >
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));">Zurück
+ >
+ Mission & Team
+ link.classList.remove('w--current'));document.querySelectorAll('.navbar-2_tabs-content').forEach(tab => tab.classList.remove('w--tab-active'));" loading="lazy" alt="" src="https://cdn.prod.website-files.com/65ba6cff483340071a459f9a/689c66b8d870c2243720f9e6_Exit.svg" class="navbar-2_close"/>
+ Informazioni su Enpal
+ Missione e squadra
+ Scopri di più su Enpal come azienda e sul team dietro di essa.
+ Quanto puoi risparmiare con gli incentivi?
+ Ecobonus, Conto Termico e altri bonus nel tuo CAP
+ Calcola i bonus
+ Sei un industria?
+ Termini e condizioni
+ Programma di Referral Enpal - 500&Segnala un amico 
+ Programma di Referral Enpal - 500 
+ Programma di Referral Enpal - 1000 
+ Programma Voucher Enpal per aziende 
+ left
+ Il nostro prodotto Offerte di lavoro Enpal
+ 30+
+ More
+ Conformità 
+ Press highlights
+ Enpal in GlobalCapital Enpal in Bloomberg Enpal in EU-Startups Enpal in Sifted 
+ awards
+ Learn more
+ Enpal
+ Chi siamo Prodotto Servizi Esperienze dei clienti Domande Frequenti Lavora con noi Programma Referral 
+ Articoli
+ Impianto fotovoltaico Pompa di calore Costo fotovoltaico Bonus fotovoltaico 2026 Bonus pompa di calore 2026 Sostituzione caldaia Conto Termico 3.0 
+ Informazioni
+ Contatti Piattaforma installatori Diventa partner - Fotovoltaico Diventa partner - Pompe di calore Fotovoltaico per industrie Termini e Condizioni Programma Referral 
+ Awards
+ Ulteriori informazioni
+ Impronta Privacy dei dati Impostazioni dei cookie Conformità Scegli la lingua
+ German 
+ Enpal LinkedIn 
+ Enpal Instagram 
+ Enpal Facebook 
+ Enpal Youtube

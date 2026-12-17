@@ -1,0 +1,85 @@
+URL: https://job-boards.greenhouse.io/wrike/jobs/4747937005
+Titolo: Senior Product Manager, AI Platform & Ecosystem
+Cifra letta: -600 mese (testo dell’annuncio)
+Frase: …+ Dependents) - Life Insurance (Employees) - Provident Fund - Hybrid Working Model - School Allowance (Up to €600/month for school aged kids) - Simcard w/ Unlimited Internet Access for active employees -…
+Cifra trovata nella pagina: sì
+Testo: API ufficiale Greenhouse (boards-api), lo stesso della pagina dell'annuncio
+------------------------------------------------------------
+Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work.
+ Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You'll have real ownership over meaningful work, a global team that has your back, and the flexibility to do your best work your way. If that sounds like you, we'd love to hear from you.
+ Our vision: A world where everyone is free to focus on their most purposeful work, together. 
+ About the Role: 
+ You'll help build the very AI-powered platform you use every day, with real autonomy over the features you ship. Wrike’s Work Intelligence Unit is building the foundation for a work delivery platform for humans and agents. MCP gives AI assistants secure, permission-aware access to Wrike, Skills help them use that access effectively and GraphQL provides a structured foundation for retrieving and acting on work data.
+ We are looking for a Senior Product Manager to lead the product direction for Wrike’s AI Platform & Ecosystem, including MCP, Skills and GraphQL. You will make Wrike easier for AI assistants and agents to understand, use and extend.
+ This is a platform role with broad leverage. You will lead the core MCP team, help other Wrike teams create their own MCP tools and Skills where they hold domain expertise and give the GraphQL engineering team clear product direction on how its capabilities and tools should evolve. You will also own the publishing and ongoing quality of the Wrike MCP plugin across relevant AI marketplaces, including OpenAI, Anthropic and Microsoft. 
+ Role Scope: 
+ You will own the strategy and roadmap for Wrike’s agent-facing platform, working closely with the core MCP and GraphQL engineering teams complemented by Architecture, Security, customer-facing and product teams across Wrike.
+ MCP, Skills and GraphQL Strategy: 
+- Lead the core MCP team and define the roadmap for how external AI assistants and agents securely interact with Wrike.
+- Define MCP standards and enable other Wrike teams to create high-quality tools for the domains where they have expertise.
+- Lead the discovery and creation of Skills that help agents and AI assistants use Wrike effectively, while establishing standards that other teams can follow.
+- Set the product direction for GraphQL and the tools built on top of it, ensuring its evolution improves the coverage and usefulness of Wrike Core.
+ Ecosystem, Quality and Distribution: 
+- Own the publishing, maintenance and evolution of the Wrike MCP plugin across relevant marketplaces, including OpenAI, Anthropic and Microsoft.
+- Create a clear approach to MCP quality, reliability, governance, documentation and developer experience.
+- Work with customers, partners and internal teams to identify the highest-value agent workflows and improve them through feedback and usage data.
+- Translate technical trade-offs into clear product decisions; hands-on coding is not required.
+ What You Will Help Shape: 
+- A scalable MCP and Skills ecosystem that lets AI assistants and agents securely understand and act on work in Wrike, while enabling Wrike teams to contribute their domain expertise.
+- GraphQL capabilities and tools that broaden the coverage and usefulness of Wrike Core for MCP, Skills, and future agent experiences.
+- A strong marketplace presence and high-quality plugin experience across the AI assistants where customers want to use Wrike.
+ Your Impact: 
+- Make Wrike a trusted, useful system of action for AI assistants and agents working across customers’ existing ecosystems.
+- Give customers reliable, permission-aware ways to let AI assistants retrieve context and take action in Wrike.
+- Turn customer needs, ecosystem signals and technical constraints into a focused roadmap for MCP, Skills and GraphQL.
+- Enable other teams across Wrike to contribute agent-ready tools and Skills while maintaining shared standards for quality and governance.
+ Your Qualifications: 
+- 5+ years of PM experience in technical, platform, AI, developer, or enterprise software.
+- Experience with MCP and Skills, including how agents use tools and guidance to act effectively.
+- Technical fluency in AI agents, MCP, Skills, permissions, reliability, and developer experience; hands-on engineering is not required. GraphQL experience and an understanding of structured product data is a major advantage.
+- Use customer research, adoption data, experiments, and feedback to set priorities and improve outcomes.
+- Explain complex technical concepts clearly to engineers, customers, partners, and senior stakeholders.
+- Proactive and can-do: take ownership, solve problems, and adapt as you learn.
+ Why This Role Is Unique: 
+- You will help define how Wrike becomes a trusted platform for AI assistants and agents, not just a destination where work is stored.
+- You will work at the intersection of agentic AI, developer experience, enterprise permissions, platform strategy and customer value.
+- The role is remote across the European Union, with a preference for Prague, Czech Republic and Cyprus.
+ What’s Next? 
+- Introduction Call with a Recruiter 
+- Conversation with the AI Product Director
+- Interview with Product and Engineering, Architecture representatives
+- Final interview with CPO and HRBP
+ Benefits & Perks: 
+- 25 working days of paid vacation
+- Sick Leave Compensation (5 Uncertified + 10 Certified Days)
+- Parental Leave: Fully Paid Maternity / 4 Weeks Paid Paternity
+- 2 Volunteer Days
+- Medical Insurance (Employees + Dependents)
+- Life Insurance (Employees)
+- Provident Fund
+- Hybrid Working Model
+- School Allowance (Up to €600/month for school aged kids)
+- Simcard w/ Unlimited Internet Access for active employees
+- Office Lunch Allowance (via Wolt) on Wednesdays / Thursdays
+- Work Permit, Blue Card & Naturalization Support
+ Your recruitment buddy will be Alexandra Vorobyova , Lead Recruiter.
+#LI-AV1
+ Who Is Wrike and Our Culture 
+ We’re a team of innovators and creators who solve the complex work problems of today and tomorrow.
+ Hybrid work mode 
+ Wrike is our people, not a place. With 1,000+ employees collaborating across nearly every time zone, we support talent through 10 global hubs — Australia, Costa Rica, Cyprus, Czechia, Estonia, France, India, Ireland, Japan, and the United States — offering flexible ways of working that include remote work, hybrid environments, and co-working spaces across many locations.
+ While flexibility looks different across teams and regions, employees located near certain hubs — particularly in Prague (CZ), Nicosia (CY), Bangalore (IN), and Rennes (FR) — are generally expected to collaborate in person around 2–3 days per week, balancing the flexibility of distributed work with opportunities for in-person collaboration and connection.
+ Our persona 
+ 💡 Smart: We love what we do, and we’re great at it because this is our domain. Our combined knowledge in this space is unmatched.
+ 💚 Dedicated: We get up every day focused on helping our customers win. We’re committed to helping our teammates win, too!
+ 🤗 Approachable: We're friendly, easy to get along with, considerate, and helpful. 
+ Our culture and Values 
+ 🤩 Customer-Focused 
+ We care about our customers. We understand the customer journey, experience, and value derived from Wrike. Decision-making and action-taking are done with the customer in mind.
+ 🤝 Collaborative 
+ We work as one and win together, each bringing unique strengths that contribute to diversity of thought for better outcomes. Leveraging our own work management platform, we foster an environment of creative collaboration and shared achievement.
+ 🎨 Creative 
+ We strive to succeed through continuous innovation. It’s our pursuit of novel concepts that helped us create a market category. We continue to cultivate a workplace that fosters creative thinking as a means of transcending conventional boundaries and empowers us to break new ground to deliver extraordinary work management solutions. 
+ 💪 Committed 
+ We believe in ownership at all levels of the organization, by owning workflows from start to finish. Each member of our team is an integral part of this commitment, establishing work as a platform for personal growth and transformation, as well as collective success and growth.
+ Check out our LinkedIn Life Page , Company culture page , Instagram , Wrike Engineering Team , Medium , Meetup.com , Youtube for a feel for what life is like at Wrike.

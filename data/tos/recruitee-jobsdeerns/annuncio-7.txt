@@ -1,0 +1,434 @@
+URL: https://jobs.deerns.com/o/electrical-engineer-5
+Titolo: Electrical Engineer
+Cifra letta: 33000-42000 anno (campo dell’annuncio)
+Frase: 
+Cifra trovata nella pagina: sì
+------------------------------------------------------------
+- 
+- 
+ Deerns Groep BV - Electrical Engineer 
+ Per poter proseguire con la sua candidatura, la invitiamo a leggere con attenzione l’informativa privacy disponibile al seguente link: https://www.deerns.com/privacy-policy/ 
+\n Qualora desideri procedere con l’invio della candidatura, sarà necessario prestare il proprio consenso ai termini indicati selezionando la relativa spunta.
+","options":[]}}}],"salary":{"currency":"EUR","max":4.2e4,"min":3.3e4,"period":"year"},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"locations":[{"countryCode":"IT","id":169781,"stateCode":"25","translations":{"de":{"city":"Milano","country":"Italien","name":"Milano","note":null,"postalCode":"20149","state":"Lombardei","street":"Via Monte Rosa 91"},"en":{"city":"Milano","country":"Italy","name":"Milano","note":null,"postalCode":"20149","state":"Lombardia","street":"Via Monte Rosa 91"},"es":{"city":"Milano","country":"Italia","name":"Milano","note":null,"postalCode":"20149","state":"Lombardía","street":"Via Monte Rosa 91"},"fr":{"city":"Milano","country":"Italie","name":"Milano","note":null,"postalCode":"20149","state":"Lombardie","street":"Via Monte Rosa 91"},"it":{"city":"Milano","country":"Italia","name":"Milano","note":null,"postalCode":"20149","state":"Lombardia","street":"Via Monte Rosa 91"},"nl":{"city":"Milano","country":"Italië","name":"Milano","note":null,"postalCode":"20149","state":"Lombardije","street":"Via Monte Rosa 91"},"pt":{"city":"Milano","country":"Itália","name":"Milano","note":null,"postalCode":"20149","state":"Lombardia","street":"Via Monte Rosa 91"}}}],"primaryLangCode":"it","slug":"electrical-engineer-5","translations":{"it":{"country":"Italia","description":" Vuoi rivoluzionare l’ingegneria dei processi? Sogni di ottimizzare sistemi complessi, migliorare l’efficienza produttiva e lavorare in un contesto internazionale stimolante? Entra a far parte di [Nome Azienda] e unisciti ai nostri team di esperti provenienti da tutto il mondo.
+ Chi siamo 
+ Deerns è una realtà leader nel settore dell’ingegneria e della consulenza industriale, con un focus sull’innovazione e la sostenibilità. Con un team di professionisti altamente qualificati e una presenza globale, sviluppiamo soluzioni avanzate per l’industria manifatturiera, chimica, farmaceutica e altri settori strategici.
+ Il Ruolo 
+ Per la nostra sede di Milano stiamo cercando un* Electrical Engineer . Avrai l'opportunità di lavorare in diversi settori come real estate, aeroporti, ospedali, data center e life science, seguendo le indicazioni del Senior di disciplina. La risorsa scelta si occuperà principalmente della progettazione degli impianti elettrici e speciali delle commesse assegnate.
+ Compiti e responsabilità: 
+- sviluppo dei progetti assegnati;
+- controllo dell’emissione dei documenti di progetto e sviluppo delle competenze tecnico/normative d'interesse del dipartimento di riferimento;
+- coordinamento tecnico e della progettazione degli impianti elettrici e speciali delle diverse commesse;
+- s’interfaccia con i fornitori per la selezione delle soluzioni tecniche e di dimensionamento delle apparecchiature e la raccolta e/o stesura delle specifiche tecniche.
+ ","descriptionHtml":" Vuoi rivoluzionare l’ingegneria dei processi? Sogni di ottimizzare sistemi complessi, migliorare l’efficienza produttiva e lavorare in un contesto internazionale stimolante? Entra a far parte di [Nome Azienda] e unisciti ai nostri team di esperti provenienti da tutto il mondo.
+ Chi siamo 
+ Deerns è una realtà leader nel settore dell’ingegneria e della consulenza industriale, con un focus sull’innovazione e la sostenibilità. Con un team di professionisti altamente qualificati e una presenza globale, sviluppiamo soluzioni avanzate per l’industria manifatturiera, chimica, farmaceutica e altri settori strategici.
+ Il Ruolo 
+ Per la nostra sede di Milano stiamo cercando un* Electrical Engineer . Avrai l'opportunità di lavorare in diversi settori come real estate, aeroporti, ospedali, data center e life science, seguendo le indicazioni del Senior di disciplina. La risorsa scelta si occuperà principalmente della progettazione degli impianti elettrici e speciali delle commesse assegnate.
+ Compiti e responsabilità: 
+- sviluppo dei progetti assegnati;
+- controllo dell’emissione dei documenti di progetto e sviluppo delle competenze tecnico/normative d'interesse del dipartimento di riferimento;
+- coordinamento tecnico e della progettazione degli impianti elettrici e speciali delle diverse commesse;
+- s’interfaccia con i fornitori per la selezione delle soluzioni tecniche e di dimensionamento delle apparecchiature e la raccolta e/o stesura delle specifiche tecniche.
+ ","highlightHtml":null,"locationsQuestion":"What is your preferred work location?","requirements":" Requisiti per il ruolo 
+- Esperienza pregressa nel campo della progettazione di impianti speciali.
+- Esperienza pregressa in Impianti Elettrici FM BT e MT.
+- Laurea in ambito ingegneria elettrica costituiscono titolo preferenziale.
+- Conoscenza della metodologia BIM costituisce titolo preferenziale.
+- Capacità di coordinamento e lavoro in team.
+- Buona conoscenza lingua inglese scritta e parlata. 
+ L’iscrizione alle liste di collocamento mirato costituisce titolo preferenziale
+ Cosa offriamo 
+- Compenso di sicuro interesse.
+- Un network di convenzioni in continuo sviluppo.
+- Potrai lavorare da remoto 2 giorni a settimana, coordinandoti con il tuo manager. Siamo sicuri però che ti innamorerai del nostro “nuovo” ufficio di via Monte Rosa 91 a Milano: è dove ci piace incontrarci e trovare sempre l’ispirazione giusta (oltre che tutto il caffè di cui hai bisogno).
+- Ambiente di lavoro positivo e divertimento assicurato. Il nostro motto è che prendiamo solo “belle persone”!
+- Learning&Evaluation Planning: definiremo insieme il tuo percorso di crescita e con il processo di appraisal avrai la possibilità di porti degli obiettivi annuali e di impegnarti per raggiungerli.
+- Impatto concreto. Lavorerai su progetti ambiziosi e il tuo contributo avrà un impatto significativo sul benessere delle persone e il successo dell’azienda in generale.
+- Come parte del nostro pacchetto retributivo, offriamo Wellhub, la piattaforma globale per il benessere che dà accesso a palestre, corsi fitness, servizi digitali e app per la salute e il wellbeing
+ CCNL Applicato : Terziario H011
+ Deerns Italia S.p.A. sostiene le pari opportunità lavorative garantendo un ambiente inclusivo e si impegna a combattere tutte le forme di discriminazione. Pertanto, l’integrazione nel nostro team è volta a tutte le persone senza alcuna distinzione di genere, nazionalità, orientamento sessuale, disabilità o età.
+ I nostri valori comprendono il rispetto, l’integrità, l’innovazione e l’inclusione. 
+ I dati personali saranno trattati in conformità alle disposizioni contenute nel regolamento UE 2016/679. 
+ ","requirementsHtml":" Requisiti per il ruolo 
+- Esperienza pregressa nel campo della progettazione di impianti speciali.
+- Esperienza pregressa in Impianti Elettrici FM BT e MT.
+- Laurea in ambito ingegneria elettrica costituiscono titolo preferenziale.
+- Conoscenza della metodologia BIM costituisce titolo preferenziale.
+- Capacità di coordinamento e lavoro in team.
+- Buona conoscenza lingua inglese scritta e parlata. 
+ L’iscrizione alle liste di collocamento mirato costituisce titolo preferenziale
+ Cosa offriamo 
+- Compenso di sicuro interesse.
+- Un network di convenzioni in continuo sviluppo.
+- Potrai lavorare da remoto 2 giorni a settimana, coordinandoti con il tuo manager. Siamo sicuri però che ti innamorerai del nostro “nuovo” ufficio di via Monte Rosa 91 a Milano: è dove ci piace incontrarci e trovare sempre l’ispirazione giusta (oltre che tutto il caffè di cui hai bisogno).
+- Ambiente di lavoro positivo e divertimento assicurato. Il nostro motto è che prendiamo solo “belle persone”!
+- Learning&Evaluation Planning: definiremo insieme il tuo percorso di crescita e con il processo di appraisal avrai la possibilità di porti degli obiettivi annuali e di impegnarti per raggiungerli.
+- Impatto concreto. Lavorerai su progetti ambiziosi e il tuo contributo avrà un impatto significativo sul benessere delle persone e il successo dell’azienda in generale.
+- Come parte del nostro pacchetto retributivo, offriamo Wellhub, la piattaforma globale per il benessere che dà accesso a palestre, corsi fitness, servizi digitali e app per la salute e il wellbeing
+ CCNL Applicato : Terziario H011
+ Deerns Italia S.p.A. sostiene le pari opportunità lavorative garantendo un ambiente inclusivo e si impegna a combattere tutte le forme di discriminazione. Pertanto, l’integrazione nel nostro team è volta a tutte le persone senza alcuna distinzione di genere, nazionalità, orientamento sessuale, disabilità o età.
+ I nostri valori comprendono il rispetto, l’integrità, l’innovazione e l’inclusione. 
+ I dati personali saranno trattati in conformità alle disposizioni contenute nel regolamento UE 2016/679. 
+ ","sharingDescription":"Vuoi rivoluzionare l’ingegneria dei processi? Sogni di ottimizzare sistemi complessi, migliorare l’efficienza produttiva e lavorare in un contesto internazionale stimolante? Entra a far parte di [Nome","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Electrical Engineer","state":"Lombardia","title":"Electrical Engineer"}},"onSite":false,"hybrid":true,"offerDetailsPageId":null,"fields":{"coverLetter":"optional","cv":"required","phone":"required","photo":"off","salutation":"off","title":"off"}},"offerLetter":null,"offers":[{"langCodes":["fr"],"maxHoursPerWeek":null,"category":"engineering","departmentId":null,"position":404,"city":"Paris","locationIds":[84110],"guid":"dk6wc","street":"226 Boulevard Voltaire","externalId":2250084,"locationsQuestionRequired":true,"remote":false,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":6905488,"guid":"yyduo73l"},"experience":"experienced","minHoursPerWeek":null,"status":"published","id":1588327,"countryCode":"FR","employmentType":"fulltime_permanent","education":"master_degree","tags":[],"salary":{"currency":"EUR","max":null,"min":4.5e4,"period":null},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"fr","slug":"ingenieur-environnement-senior-confirmee-4","translations":{"fr":{"country":"France","descriptionHtml":" Souhaitez-vous faire l’ingénierie autrement ? Promouvoir l’innovation sur les projets, sortir des sentiers battus et travailler dans un contexte international ? Rejoignez le groupe Deerns, société d’ingénierie internationale spécialisée dans les bâtiments techniques ainsi que ses équipes expertes et pluriculturelles. Un exemple de nos derniers projets menés : La Tour Hekla à La Défense, Stream building, Le Palace Shangri-la, Le Ritz Paris, Hyperscales Project…
+ Spécification du rôle 
+ En plein développement, l’équipe DEERNS cherche son futur talent. En tant que Ingénieur Environnement sénior - confirmé.e. Vous êtes rattaché(e) au Directeur de département/Team Leader et êtes référent(e) sur l’ensemble des projets sujets d'éco construction, de re-emploi, d'économie circulaire, de réversibilité et d'approche environnementale et vous offrez un appui tant interne qu’externe durant les différences phases de projets.
+ Vous assurez notamment tout ou partie des missions suivantes :
+- Conseiller les équipes (Assistance à Maîtrise d’Ouvrage environnementale ou Maîtrise d’œuvre) dans l’intégration des sujets environnementaux, énergie, santé, confort
+- Réaliser des audits énergétiques et techniques
+- Suivre la mise en œuvre de certifications environnementales (HQE, LEED, BREEAM, WELL, ILFI Zero Carbon, BBCA)
+- Assurer une veille technique et réglementaire pour étudier avec l'équipe les dernières innovations et réglementations en vigueur
+- Echanger avec nos équipes internationales sur les expertises environnementales pour partager les meilleurs pratiques de chaque pays
+ Qu'offrons-nous? 
+ Plus qu'un simple travail, nous offrons une carrière dans un environnement de travail stimulant et axé sur les connaissances, parmi des professionnels hautement qualiﬁés dans nos différentes ﬁliales internationales. Des parcours de formation dans nos différentes filiales autant pour le perfectionnement sur des sujets techniques que de l’anglais à l’aide de nos experts internationaux. Un haut degré d'autonomie, de ﬂexibilité, de responsabilité et surtout la capacité d'utiliser vos connaissances et votre expérience en France et à l’international. Un environnement interne très soudé où la proximité avec la direction vous permet de vivre pleinement l'esprit d'entreprise qui fait partie de nos valeurs.
+La transition écologique et numérique est une véritable conviction pour DEERNS, qui s’est engagée :
+ - dans une démarche « net zero carbon » à échéance de 2025,
+- dans une transition digitale pour ses activités et celles de ses clients
+","highlightHtml":null,"locationsQuestion":"À partir de quel endroit aimeriez-vous travailler ?","requirementsHtml":" Profil recherché 
+ Profil de formation Bac+5 / Ingénieur ou Architecte spécialisée dans le bâtiment, l'immobilier, la thermique et/ou l’environnement :
+ Vous avez d’excellentes capacités de communication , le goût du travail en équipe, le tout dans un environnement international . Vous êtes capable de vulgariser un sujet technique complexe . Vous avez des convictions fortes pour participer à la transition environnementale et êtes capable de comprendre les enjeux des certifications environnementales quel que soit le secteur d'activité. Vous avez une connaissance générale et poussée sur les enjeux de l’éco-conception et des thématiques environnementales associées (bas carbone, réemploi / économie circulaire, performance énergétique, commissioning, bioclimatique, réduction des effets d’ilot de chaleur…)
+- Une qualification de type BREEAM Assessor, BREEAM AP, référent HQE, WELL AP, LEED AP, etc. serait un plus
+ Qualités recherchées : Autonome, curieux, goût de la recherche et innovation, valeurs humaines,
+","sharingDescription":"Souhaitez-vous faire l’ingénierie autrement ? Promouvoir l’innovation sur les projets, sortir des sentiers battus et travailler dans un contexte international ? Rejoignez le groupe Deerns, société d’i","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"Ingénieur Environnement sénior - confirmé.e","state":"Île-de-France","title":"Ingénieur Environnement sénior - confirmé.e"}},"onSite":false,"hybrid":true,"offerDetailsPageId":null,"fields":{"coverLetter":"optional","cv":"required","phone":"required","photo":"off","salutation":"off","title":"off"}},{"langCodes":["en","nl"],"maxHoursPerWeek":40.0,"category":"engineering","departmentId":310311,"position":699,"city":"Den Haag","locationIds":[84119],"guid":"pauge","street":null,"externalId":2850897,"locationsQuestionRequired":true,"remote":false,"coverImage":{"url":"https://careers.recruiteecdn.com/image/upload/ats-production/offers/2850897/offer_cover_image_kbok3rsf9bb6.jpg"},"jobFields":[],"indeedPosting":{"externalId":9033496,"guid":"tkkaphfc"},"experience":"manager","minHoursPerWeek":32.0,"status":"published","id":2117848,"countryCode":"NL","employmentType":"fulltime_permanent","education":"bachelor_degree","tags":[],"salary":{"currency":null,"max":null,"min":null,"period":null},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"en","slug":"digital-infrastructure-manager","translations":{"en":{"country":"Netherlands","descriptionHtml":" Ben jij een ervaren ICT-professional die richting wil geven aan de digitale infrastructuur van een internationale organisatie? Wil jij zorgen dat collega’s in verschillende landen kunnen rekenen op betrouwbare, veilige en toekomstbestendige ICT? Dan zijn wij op zoek naar jou! 
+ De uitdaging 
+ Een betrouwbare digitale infrastructuur is essentieel voor de dagelijkse dienstverlening en verdere ontwikkeling van Deerns. Als Digital Infrastructure Manager geef je vanuit Deerns Group richting aan de digitale basis van onze internationale organisatie. Je verbindt strategie, technologie en dienstverlening en zorgt dat onze ICT-omgeving veilig, schaalbaar en toekomstbestendig is.
+ Je vertaalt de Digital & Transformation-strategie en de behoeften van de organisatie naar een heldere roadmap, standaarden en concrete verbeterinitiatieven. Daarbij werk je op het snijvlak van dagelijkse continuïteit, verdere professionalisering en digitale transformatie. Je zorgt dat de infrastructuur klaar is voor de ontwikkeling van Deerns op het gebied van Digital, Data en AI.
+ Samen met het internationale Digital Infrastructure-team en externe ICT-partners zorg je voor betrouwbare dienstverlening op het gebied van cloud, workplace, netwerk, storage, identity, endpoints en user services. Je stimuleert internationale standaardisatie en een One Way of Working, waarbij ruimte blijft voor goed onderbouwde lokale behoeften. Daarnaast draag je bij aan de informatiebeveiliging van Deerns en onze ambitie op het gebied van ISO 27001.
+ Als Digital Infrastructure Manager ben jij verantwoordelijk voor:
+- Het ontwikkelen en beheren van de meerjarige roadmap voor de digitale infrastructuur, inclusief architectuurprincipes, standaarden en lifecycle management.
+- Het vertalen van de Digital & Transformation-strategie en behoeften vanuit de organisatie naar concrete ICT-prioriteiten, projecten en investeringsvoorstellen.
+- Het borgen van betrouwbare, veilige en schaalbare dienstverlening op het gebied van cloud, workplace, netwerk, storage, identity, endpoints en user services.
+- Het voorbereiden van de technologische omgeving op toekomstige toepassingen op het gebied van Digital, Data en AI.
+- Het verder professionaliseren van service management met duidelijke processen, verantwoordelijkheden, KPI’s en service levels.
+- Het aansturen van strategische leveranciers en managed service providers op contracten, prestaties, risico’s, escalaties en verbeteringen.
+- Het stimuleren van internationale standaardisatie en samenwerking binnen de ICT-organisatie.
+- Het leidinggeven, coachen en verder ontwikkelen van het internationale Digital Infrastructure-team.
+- Het begeleiden van technologische en organisatorische veranderingen en het bevorderen van de adoptie van nieuwe oplossingen. 
+ We zoeken een manager die techniek en organisatie met elkaar verbindt. Je hoeft niet op ieder technisch terrein de diepste specialist te zijn. Je overziet de verschillende ICT-disciplines, stelt duidelijke prioriteiten en zorgt dat interne professionals en externe partners gezamenlijk de gewenste resultaten realiseren. Je communiceert gemakkelijk met zowel technisch specialisten als management en andere stakeholders.
+ Het team en de internationale organisatie 
+ Je maakt onderdeel uit van de Digital & Transformation-organisatie van Deerns Groep en rapporteert aan de Digital & Transformation Manager. Vanuit deze functie werk je nauw samen met collega’s in de verschillende landen, lokale ICT-contactpersonen, interne stakeholders en externe technologiepartners.
+ Het Digital Infrastructure-team zorgt ervoor dat de digitale basis van Deerns betrouwbaar en veilig functioneert. Tegelijkertijd kijkt het team vooruit naar de technologie, standaarden en werkwijzen die nodig zijn om de internationale organisatie verder te laten groeien. Het internationale karakter maakt de functie afwisselend: je brengt verschillende behoeften en perspectieven samen en creëert draagvlak voor gezamenlijke keuzes.
+ Jouw profiel 
+ Je bent een ervaren en verbindende manager die overzicht houdt in een internationale omgeving. Je combineert strategisch inzicht met een praktische instelling en weet plannen om te zetten in zichtbare verbeteringen.
+ Daarnaast breng je mee:
+- Een afgeronde hbo- of wo-opleiding in bijvoorbeeld Information Technology, Engineering, Business Information Management of een vergelijkbare richting.
+- Circa 5 jaar relevante ervaring binnen een soortgelijke functie binnen digitale infrastructuur, technology operations of ICT-leiderschap, bij voorkeur binnen een internationale en projectgedreven organisatie.
+- Brede kennis van IT-infrastructuur, cloud, digital workplace en service management.
+- Ervaring met het aansturen en ontwikkelen van professionals in een internationale context.
+- Ervaring met leveranciersmanagement, contractmanagement en managed service providers.
+- Affiniteit met informatiebeveiliging en data management.
+- Bij voorkeur kennis van ITIL en ISO 27001.
+- De vaardigheid om technische onderwerpen en keuzes begrijpelijk te maken voor management en andere stakeholders.
+- Een uitstekende beheersing van de Engelse taal; kennis van het Nederlands is een pré.
+ Dit bieden wij 
+- Een bruto maandsalaris tussen € 5.623 en € 8.033 (op basis van 40 uur per week), afhankelijk van jouw ervaring, kennis en expertise.
+- Een functie van 32-40 uur per week met een bijpassend salaris.
+- Een internationale functie met directe invloed op de digitale koers en verdere ontwikkeling van Deerns.
+- Een sleutelrol waarin je strategische ontwikkeling combineert met het verbeteren van de dagelijkse ICT-dienstverlening.
+- Veel ruimte voor eigen initiatief, professionele ontwikkeling en samenwerking met collega’s en technologiepartners in verschillende landen.
+- Een werkomgeving waarin digitalisering, innovatie en duurzaamheid dagelijks in de praktijk worden gebracht.
+- Aandacht voor jouw eigen ontwikkeling en vitaliteit met ruime opleidings- en ontwikkelingsmogelijkheden, fiets- en sportregelingen, flexibele werkuren, 33 vakantiedagen en mogelijkheid tot aankopen van extra dagen.
+- Hybride werken, waarbij je de mogelijkheid hebt om afwisselend thuis en op kantoor te werken.
+- Een team waar samenwerking en collegialiteit voorop staan en waar we informeel met elkaar omgaan.
+- Duurzaamheid zit in onze genen. Dit uit zich bijvoorbeeld in een mobiliteitsbeleid waar gezondheid en duurzaamheid voorop staan. Veel van onze kantoren liggen bij OV-knooppunten, fietsen wordt aangemoedigd en je reiskosten worden 100% vergoed op basis van OV.
+ Jouw loopbaanpad 
+ Loopbaanontwikkeling stimuleren we binnen Deerns. We zoeken mensen die zich willen blijven ontwikkelen en verantwoordelijkheid nemen voor hun eigen groei. In deze functie kun je je verder ontwikkelen in internationaal ICT-leiderschap, digitale transformatie, enterprise technology en bredere managementverantwoordelijkheid. Opleidingen, trainingen en coaching ondersteunen je daarbij. Jij geeft richting aan je loopbaan; wij helpen je graag om de volgende stap te zetten.
+ Over Deerns 
+Deerns is als onafhankelijk ingenieursbureau gespecialiseerd in advies, ontwerp en uitvoeringsbegeleiding op het vlak van installatietechniek, bouwfysica, energievoorziening en duurzaamheid. Onze expertises dragen bij aan duurzame, intelligente en toekomstbestendige gebouwen die de processen van onze opdrachtgevers optimaal ondersteunen. We zijn verantwoordelijk voor het ontwerp van de installaties en het realiseren van een goed comfort en een prettig klimaat in de meest uiteenlopende gebouwen; van kantoren, tot luchthavens en van ziekenhuizen tot datacenters. 
+ Daarnaast is Deerns benoemd tot Great Place to Work 
+ Kennis maken? 
+Wil je meer weten over werken bij Deerns of over de inhoud van deze internationale functie? Neem dan contact op met onze Corporate Recruiter (Maarten) via 06 11 66 75 44 of met de Digital & Transformation Manager (Rogier) via rogier.dejong@deerns.com . 
+ Ben je enthousiast geworden? Reageer met jouw cv via de sollicitatiebutton. Je ontvangt binnen drie werkdagen een reactie. Acquisitie naar aanleiding van vacatures op onze website wordt niet op prijs gesteld. Cv’s en/of voorstellen die ongevraagd aan ons worden gemaild, worden niet in behandeling genomen.
+","highlightHtml":null,"locationsQuestion":"What is your preferred work location?","requirementsHtml":null,"sharingDescription":"Ben jij een ervaren ICT-professional die richting wil geven aan de digitale infrastructuur van een internationale organisatie? Wil jij zorgen dat collega’s in verschillende landen kunnen rekenen op be","sharingImage":"https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2850897/normal_sharing_s6auds82oco7.png","sharingImageHeight":630,"sharingImageWidth":1200,"sharingTitle":"Digital Infrastructure Manager","state":"Zuid-Holland","title":"Digital Infrastructure Manager"},"nl":{"country":"Nederland","descriptionHtml":" Ben jij een ervaren ICT-professional die richting wil geven aan de digitale infrastructuur van een internationale organisatie? Wil jij zorgen dat collega’s in verschillende landen kunnen rekenen op betrouwbare, veilige en toekomstbestendige ICT? Dan zijn wij op zoek naar jou! 
+ De uitdaging 
+ Een betrouwbare digitale infrastructuur is essentieel voor de dagelijkse dienstverlening en verdere ontwikkeling van Deerns. Als Digital Infrastructure Manager geef je vanuit Deerns Group richting aan de digitale basis van onze internationale organisatie. Je verbindt strategie, technologie en dienstverlening en zorgt dat onze ICT-omgeving veilig, schaalbaar en toekomstbestendig is.
+ Je vertaalt de Digital & Transformation-strategie en de behoeften van de organisatie naar een heldere roadmap, standaarden en concrete verbeterinitiatieven. Daarbij werk je op het snijvlak van dagelijkse continuïteit, verdere professionalisering en digitale transformatie. Je zorgt dat de infrastructuur klaar is voor de ontwikkeling van Deerns op het gebied van Digital, Data en AI.
+ Samen met het internationale Digital Infrastructure-team en externe ICT-partners zorg je voor betrouwbare dienstverlening op het gebied van cloud, workplace, netwerk, storage, identity, endpoints en user services. Je stimuleert internationale standaardisatie en een One Way of Working, waarbij ruimte blijft voor goed onderbouwde lokale behoeften. Daarnaast draag je bij aan de informatiebeveiliging van Deerns en onze ambitie op het gebied van ISO 27001.
+ Als Digital Infrastructure Manager ben jij verantwoordelijk voor:
+- Het ontwikkelen en beheren van de meerjarige roadmap voor de digitale infrastructuur, inclusief architectuurprincipes, standaarden en lifecycle management.
+- Het vertalen van de Digital & Transformation-strategie en behoeften vanuit de organisatie naar concrete ICT-prioriteiten, projecten en investeringsvoorstellen.
+- Het borgen van betrouwbare, veilige en schaalbare dienstverlening op het gebied van cloud, workplace, netwerk, storage, identity, endpoints en user services.
+- Het voorbereiden van de technologische omgeving op toekomstige toepassingen op het gebied van Digital, Data en AI.
+- Het verder professionaliseren van service management met duidelijke processen, verantwoordelijkheden, KPI’s en service levels.
+- Het aansturen van strategische leveranciers en managed service providers op contracten, prestaties, risico’s, escalaties en verbeteringen.
+- Het stimuleren van internationale standaardisatie en samenwerking binnen de ICT-organisatie.
+- Het leidinggeven, coachen en verder ontwikkelen van het internationale Digital Infrastructure-team.
+- Het begeleiden van technologische en organisatorische veranderingen en het bevorderen van de adoptie van nieuwe oplossingen. 
+ We zoeken een manager die techniek en organisatie met elkaar verbindt. Je hoeft niet op ieder technisch terrein de diepste specialist te zijn. Je overziet de verschillende ICT-disciplines, stelt duidelijke prioriteiten en zorgt dat interne professionals en externe partners gezamenlijk de gewenste resultaten realiseren. Je communiceert gemakkelijk met zowel technisch specialisten als management en andere stakeholders.
+ Het team en de internationale organisatie 
+ Je maakt onderdeel uit van de Digital & Transformation-organisatie van Deerns Groep en rapporteert aan de Digital & Transformation Manager. Vanuit deze functie werk je nauw samen met collega’s in de verschillende landen, lokale ICT-contactpersonen, interne stakeholders en externe technologiepartners.
+ Het Digital Infrastructure-team zorgt ervoor dat de digitale basis van Deerns betrouwbaar en veilig functioneert. Tegelijkertijd kijkt het team vooruit naar de technologie, standaarden en werkwijzen die nodig zijn om de internationale organisatie verder te laten groeien. Het internationale karakter maakt de functie afwisselend: je brengt verschillende behoeften en perspectieven samen en creëert draagvlak voor gezamenlijke keuzes.
+ Jouw profiel 
+ Je bent een ervaren en verbindende manager die overzicht houdt in een internationale omgeving. Je combineert strategisch inzicht met een praktische instelling en weet plannen om te zetten in zichtbare verbeteringen.
+ Daarnaast breng je mee:
+- Een afgeronde hbo- of wo-opleiding in bijvoorbeeld Information Technology, Engineering, Business Information Management of een vergelijkbare richting.
+- Circa 5 jaar relevante ervaring binnen een soortgelijke functie binnen digitale infrastructuur, technology operations of ICT-leiderschap, bij voorkeur binnen een internationale en projectgedreven organisatie.
+- Brede kennis van IT-infrastructuur, cloud, digital workplace en service management.
+- Ervaring met het aansturen en ontwikkelen van professionals in een internationale context.
+- Ervaring met leveranciersmanagement, contractmanagement en managed service providers.
+- Affiniteit met informatiebeveiliging en data management.
+- Bij voorkeur kennis van ITIL en ISO 27001.
+- De vaardigheid om technische onderwerpen en keuzes begrijpelijk te maken voor management en andere stakeholders.
+- Een uitstekende beheersing van de Engelse taal; kennis van het Nederlands is een pré.
+ Dit bieden wij 
+- Een bruto maandsalaris tussen € 5.623 en € 8.033 (op basis van 40 uur per week), afhankelijk van jouw ervaring, kennis en expertise.
+- Een functie van 32-40 uur per week met een bijpassend salaris.
+- Een internationale functie met directe invloed op de digitale koers en verdere ontwikkeling van Deerns.
+- Een sleutelrol waarin je strategische ontwikkeling combineert met het verbeteren van de dagelijkse ICT-dienstverlening.
+- Veel ruimte voor eigen initiatief, professionele ontwikkeling en samenwerking met collega’s en technologiepartners in verschillende landen.
+- Een werkomgeving waarin digitalisering, innovatie en duurzaamheid dagelijks in de praktijk worden gebracht.
+- Aandacht voor jouw eigen ontwikkeling en vitaliteit met ruime opleidings- en ontwikkelingsmogelijkheden, fiets- en sportregelingen, flexibele werkuren, 33 vakantiedagen en mogelijkheid tot aankopen van extra dagen.
+- Hybride werken, waarbij je de mogelijkheid hebt om afwisselend thuis en op kantoor te werken.
+- Een team waar samenwerking en collegialiteit voorop staan en waar we informeel met elkaar omgaan.
+- Duurzaamheid zit in onze genen. Dit uit zich bijvoorbeeld in een mobiliteitsbeleid waar gezondheid en duurzaamheid voorop staan. Veel van onze kantoren liggen bij OV-knooppunten, fietsen wordt aangemoedigd en je reiskosten worden 100% vergoed op basis van OV.
+ Jouw loopbaanpad 
+ Loopbaanontwikkeling stimuleren we binnen Deerns. We zoeken mensen die zich willen blijven ontwikkelen en verantwoordelijkheid nemen voor hun eigen groei. In deze functie kun je je verder ontwikkelen in internationaal ICT-leiderschap, digitale transformatie, enterprise technology en bredere managementverantwoordelijkheid. Opleidingen, trainingen en coaching ondersteunen je daarbij. Jij geeft richting aan je loopbaan; wij helpen je graag om de volgende stap te zetten.
+ Over Deerns 
+Deerns is als onafhankelijk ingenieursbureau gespecialiseerd in advies, ontwerp en uitvoeringsbegeleiding op het vlak van installatietechniek, bouwfysica, energievoorziening en duurzaamheid. Onze expertises dragen bij aan duurzame, intelligente en toekomstbestendige gebouwen die de processen van onze opdrachtgevers optimaal ondersteunen. We zijn verantwoordelijk voor het ontwerp van de installaties en het realiseren van een goed comfort en een prettig klimaat in de meest uiteenlopende gebouwen; van kantoren, tot luchthavens en van ziekenhuizen tot datacenters. 
+ Daarnaast is Deerns benoemd tot Great Place to Work 
+ Kennis maken? 
+Wil je meer weten over werken bij Deerns of over de inhoud van deze internationale functie? Neem dan contact op met onze Corporate Recruiter (Maarten) via 06 11 66 75 44 of met de Digital & Transformation Manager (Rogier) via rogier.dejong@deerns.com . 
+ Ben je enthousiast geworden? Reageer met jouw cv via de sollicitatiebutton. Je ontvangt binnen drie werkdagen een reactie. Acquisitie naar aanleiding van vacatures op onze website wordt niet op prijs gesteld. Cv’s en/of voorstellen die ongevraagd aan ons worden gemaild, worden niet in behandeling genomen.
+","highlightHtml":null,"locationsQuestion":"What is your preferred work location?","requirementsHtml":null,"sharingDescription":"Ben jij een ervaren ICT-professional die richting wil geven aan de digitale infrastructuur van een internationale organisatie? Wil jij zorgen dat collega’s in verschillende landen kunnen rekenen op be","sharingImage":"https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2850897/normal_sharing_s6auds82oco7.png","sharingImageHeight":630,"sharingImageWidth":1200,"sharingTitle":"Digital Infrastructure Manager","state":"Zuid-Holland","title":"Digital Infrastructure Manager"}},"onSite":true,"hybrid":true,"offerDetailsPageId":80666,"fields":{"coverLetter":"optional","cv":"required","phone":"required","photo":"off","salutation":"off","title":"off"}},{"langCodes":["en"],"maxHoursPerWeek":40.0,"category":"design","departmentId":111933,"position":556,"city":"Thane","locationIds":[172930],"guid":"vgkyy","street":"Rd #22","externalId":2640963,"locationsQuestionRequired":true,"remote":false,"coverImage":null,"jobFields":[],"indeedPosting":{"externalId":8262250,"guid":"ptftyy6k"},"experience":"senior_manager","minHoursPerWeek":30.0,"status":"published","id":1922441,"countryCode":"IN","employmentType":"fulltime_permanent","education":"bachelor_degree","tags":[],"salary":{"currency":null,"max":null,"min":null,"period":null},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"en","slug":"bim-modeler-electrical-elv-4","translations":{"en":{"country":"India","descriptionHtml":" Job Title: BIM Modeler– Electrical & ELV
+ Location: Mumbai, India (Thane Office)
+ Job Type: Permanent
+ Sector: Data Centres (Life Sciences & High-Tech Unit)
+ Salary: As per company norms
+ About Deerns Spectrum Pvt Ltd 
+ Deerns Spectrum Private Limited is a joint venture between Deerns Groep B.V. (Netherlands) and Spectrum PharmaTECH Consultants Pvt. Ltd. (India). As part of the global Deerns Group, we provide high-end Mechanical, Electrical & Piping (MEP) advisory, design, and engineering solutions for mission-critical facilities such as data centres, hospitals, laboratories, clean rooms, and high-tech industrial environments.
+ With a legacy of 96+ years, Deerns delivers world-class solutions across sectors such as data centers, healthcare, life sciences, microelectronics, and airports.
+ With approximately 750 experts across 17 offices in 10 countries, Deerns provides services ranging from strategic consulting and master planning to specialist engineering, sustainability consulting, and digital roadmaps. We are driven by our core values: entrepreneurship, design reputation, integrity, cooperation, and competence.
+ Deerns Spectrum Private Limited, our joint venture in India with Spectrum PharmaTECH Consultants, is expanding operations across India, South Asia, and East Africa.
+ We are currently in an exciting growth phase and are seeking skilled professionals from the Data Center sector to join our team.
+ Role Overview 
+ We are looking for an experienced BIM Modeler specializing in Electrical and ELV (Extra Low Voltage) systems .
+ The selected candidate will be responsible for creating, updating, and coordinating BIM models for MEP services while ensuring compliance with project standards, BIM workflows, Level of Development (LOD), and client requirements.
+ Key Responsibilities 
+- Develop and maintain BIM models for electrical and ELV systems including:
+- Lighting
+- Power distribution
+- Cable trays
+- Fire alarm systems
+- CCTV
+- Access control
+- Data systems
+- Utilize Autodesk Revit to create accurate and detailed 3D models
+- Interpret design inputs, drawings, and project documentation
+- Coordinate with multidisciplinary teams including:
+- HVAC
+- Plumbing and Firefighting
+- Architectural
+- Structural
+- Generate Combined Services Drawings (CSDs) 
+- Perform clash detection and resolution using Navisworks Manage or similar tools
+- Extract drawings, schedules, and quantity take-offs from BIM models
+- Ensure all drawings and documentation are updated and controlled throughout the project lifecycle
+- Support BIM Coordinator/Manager in:
+- Model audits
+- Quality checks
+- Documentation
+- Collaborate with project teams to ensure timely delivery of BIM outputs
+- Provide regular progress updates to reporting managers/superiors
+","highlightHtml":" Work on cutting-edge data center projects with industry experts. Drive innovation & technical excellence while leading mission-critical digital infrastructure for regional & global hyperscale clients.
+","locationsQuestion":"What is your preferred work location?","requirementsHtml":" Software Proficiency 
+- Autodesk Revit ( Mandatory )
+- Navisworks Manage (Clash Detection)
+- AutoCAD (Basic)
+- ACC and other cloud collaboration platforms
+ Skills & Competencies Required 
+- ITI / Diploma / Degree in Electrical Engineering or a related field
+- 1-2 years of experience in BIM modelling for Electrical & ELV systems
+- Knowledge of relevant codes and standards such as:
+- IEC
+- NFPA
+- Local electrical codes
+- Design experience will be an added advantage
+- Ability to work independently as well as in a team environment
+- Experience working on international projects
+- Self-driven, disciplined, punctual, and hardworking
+- Basic knowledge of Revit plugins for automation
+- Strong written and verbal communication skills in English
+- Ability to manage multiple tasks and meet deadlines
+ Why Join Us 
+ As a BIM Modeler at Deerns, you will:
+- Play a key role in shaping next-generation digital infrastructure
+- Work on impactful and technically advanced projects
+- Collaborate with multidisciplinary teams across global offices
+- Grow in an environment driven by innovation and technical excellence 
+ If you are motivated by technical excellence, innovation, and the opportunity to contribute to impactful projects, we invite you to apply and grow your career with us.
+ Interested candidates are invited to apply by clicking Apply and submitting an updated CV along with your cover letter outlining your suitability for the role.
+","sharingDescription":"We are looking for a BIM Modeler -HVAC with strong Revit expertise to develop coordinated MEP models for Data Center and Healthcare projects.","sharingImage":null,"sharingImageHeight":null,"sharingImageWidth":null,"sharingTitle":"BIM Modeler - HVAC","state":"Mahārāshtra","title":"BIM Modeler - Electrical & ELV"}},"onSite":true,"hybrid":false,"offerDetailsPageId":80666,"fields":{"coverLetter":"optional","cv":"required","phone":"required","photo":"optional","salutation":"off","title":"off"}},{"langCodes":["nl"],"maxHoursPerWeek":40.0,"category":"engineering","departmentId":111963,"position":241,"city":"Den Haag","locationIds":[84109,84128],"guid":"d7p85","street":null,"externalId":1895286,"locationsQuestionRequired":true,"remote":false,"coverImage":{"url":"https://careers.recruiteecdn.com/image/upload/ats-production/offers/1895286/offer_cover_image_k4f2ct99rsns.jpg"},"jobFields":[],"indeedPosting":{"externalId":5688651,"guid":"8oeugv19"},"experience":"entry_level","minHoursPerWeek":32.0,"status":"published","id":1269343,"countryCode":"NL","employmentType":"fulltime_fixed_term","education":"bachelor_degree","tags":["Design","Engineering","Junior","Medior","Senior"],"salary":{"currency":null,"max":null,"min":null,"period":null},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":true,"isSocialMediaShareOn":true},"primaryLangCode":"nl","slug":"engineer-elektrotechniek-engineer-elektrotechniek-healthcare","translations":{"nl":{"country":"Nederland","descriptionHtml":" Krijg jij energie van het ontwerpen van duurzame, intelligente en toekomstbestendige gebouwen? Heb jij ervaring met elektrotechnische ontwerpen en vind je het leuk om aan de slag te gaan met complexe projecten binnen de Healthcare divisie? Ga dan bij ons aan de slag als Engineer Elektrotechniek! 
+ De uitdaging
+ Als Engineer Elektrotechniek ben je onderdeel van het tot stand komen van het ontwerp binnen diverse projecten. Jij bent inzetbaar voor verschillende marktsegmenten en vaak complexe projecten. We zijn op zoek naar engineers voor onze unit health care. In overleg met jou kijken we dan ook in welk team en op welke locatie jij het beste past. Deerns Nederland heeft naast de hoofdvestiging in Den Haag ook vestigingen in Groningen, Eindhoven, Nijmegen en Maastricht.
+ Je werkzaamheden op een rijtje:
+- Je denkt mee in de conceptfase van projecten, bijv. voor ziekenhuizen. 
+- Je werkt delen van het installatieontwerp uit conform richtlijnen en werkt deze uit (zoals energievoorziening, brandveiligheid, luchtbehandeling, zwakstroominstallaties, verlichting, telematica en communicatie- en beveiligingsvoorzieningen).
+- Je maakt veel voorkomende berekeningen op het gebied van kabel- of verlichting berekeningen.
+- Je coördineert en stemt de werkzaamheden af met de ontwerpleider.
+- Als medior/ senior engineer ondersteun je de ontwerpleider en projectmanager in de communicatie naar de klant en het ontwerpteam.
+- Als Lead Engineer Elektrotechniek ben je volledig verantwoordelijk voor het tot stand komen van het ontwerp.
+ Dit ben jij 
+- Jij hebt minimaal een afgeronde bachelor (Hbo/ Wo) in Electrical engineering of een andere technische opleiding.
+- Jij hebt al enige ervaring opgedaan als Engineer Elektrotechniek en bent klaar voor de volgende stap in je carrière. (Let op: voor deze functie hebben wij verschillende rollen open staan, van medior tot senior en lead engineers. Samen met jou bepalen we in welke rol jij terecht komt.)
+- Jij hebt ervaring met werken in projecten en bent een uitstekende teamspeler.
+- Je hebt uitstekende kennis van de Nederlandse en Engelse taal (zowel geschreven als gesproken).
+- MS Office, Revit, BIM360 en andere berekeningsprogramma’s hebben geen geheimen voor jou.
+ Dit bieden wij
+- Een functie van 32-40 uur per week met een bijpassend salaris.
+- Uitdagende projecten voor toonaangevende opdrachtgevers in Nederland en internationaal.
+- Een werkomgeving waarin innovatie en duurzaamheid dagelijks in de praktijk worden gebracht.
+- Aandacht voor jouw eigen ontwikkeling en vitaliteit met ruime opleidings- en ontwikkelingsmogelijkheden, fiets- en sportregelingen, flexibele werkuren, 33 vakantiedagen en mogelijkheid tot aankopen van extra dagen.
+- Hybride werken, waarbij je de mogelijkheid hebt om afwisselend thuis en op kantoor te werken.
+- Een team waar samenwerking en collegialiteit voorop staan en waar we informeel met elkaar omgaan.
+- Duurzaamheid zit in onze genen. Dit uit zich bijvoorbeeld in een mobiliteitsbeleid waar gezondheid en duurzaamheid voorop staan. Veel van onze kantoren liggen bij OV-knooppunten, fietsen wordt aangemoedigd en je reiskosten worden 100% vergoed op basis van OV.
+ Over Deerns
+ Deerns is als onafhankelijk ingenieursbureau gespecialiseerd in advies, ontwerp en uitvoeringsbegeleiding op het vlak van installatietechniek, bouwfysica, energievoorziening en duurzaamheid. Onze expertises dragen bij aan duurzame, intelligente en toekomstbestendige gebouwen die de processen van onze opdrachtgevers optimaal ondersteunen. We zijn verantwoordelijk voor het ontwerp van de installaties en het realiseren van een goed comfort en een prettig klimaat in de meest uiteenlopende gebouwen; van kantoren, tot luchthavens en van ziekenhuizen tot datacenters.
+ Daarnaast is Deerns benoemd als Great Place to Work! 
+ Kennis maken? 
+ Wil je meer weten over werken bij Deerns over de rol zelf? Neem dan contact op met Maarten Borgmeijer (Corporate Recruiter) via +31 6 11 66 75 44. Ben je enthousiast geworden? Reageer met jouw cv via de sollicitatie button. Je ontvangt binnen drie werkdagen een reactie. Acquisitie naar aanleiding van de vacatures op onze website wordt niet op prijs gesteld. Cv's en/of voorstellen die ongevraagd aan ons worden gemaild worden niet in behandeling genomen!
+","highlightHtml":null,"locationsQuestion":"Op welke locatie zou je willen werken?","requirementsHtml":null,"sharingDescription":"Krijg jij energie van het ontwerpen van duurzame, intelligente en toekomstbestendige gebouwen? Heb jij ervaring met elektrotechnische ontwerpen en vind je het leuk om aan de slag te gaan met complexe ","sharingImage":"https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/1895286/normal_sharing_gpfvdcoo53r2.png","sharingImageHeight":630,"sharingImageWidth":1200,"sharingTitle":"Engineer Elektrotechniek Health Care","state":"Zuid-Holland","title":"Engineer Elektrotechniek Health Care"}},"onSite":false,"hybrid":true,"offerDetailsPageId":null,"fields":{"coverLetter":"optional","cv":"required","phone":"required","photo":"optional","salutation":"off","title":"off"}},{"langCodes":["en","nl"],"maxHoursPerWeek":40.0,"category":"engineering","departmentId":111929,"position":516,"city":"Den Haag","locationIds":[84119],"guid":"uvhtk","street":null,"externalId":2545220,"locationsQuestionRequired":true,"remote":false,"coverImage":{"url":"https://careers.recruiteecdn.com/image/upload/ats-production/offers/2545220/offer_cover_image_5o55o533hbtk.jpeg"},"jobFields":[],"indeedPosting":{"externalId":7899171,"guid":"bw3e64u1"},"experience":"entry_level","minHoursPerWeek":32.0,"status":"published","id":1830101,"countryCode":"NL","employmentType":"fulltime_permanent","education":"bachelor_degree","tags":[],"salary":{"currency":null,"max":null,"min":null,"period":null},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"en","slug":"junior-electrical-engineer-nl","translations":{"en":{"country":"Netherlands","descriptionHtml":" Wil jij als Junior Electrical Engineer bouwen aan de technologie achter de luchthavens van morgen? Bij ons duik je direct in uitdagende projecten, werk je samen met experts uit meerdere disciplines en draag je bij aan installaties die elke dag het verschil maken. Groeien, leren en impact maken, dat is wat je hier kunt verwachten! 
+ De uitdaging 
+ Projecten in een 24‑uurs operationele omgeving, zoals op luchthavens, maken dit werk bijzonder dynamisch en uitdagend. De complexiteit van onze projecten en de hoge ambitie van onze klanten vraagt om flexibiliteit, snel schakelen en creatief denken. Juist die afwisseling maakt het werk nooit saai. Als Engineer Elektrotechniek draag je bij aan het tot stand komen van het elektrotechnisch ontwerp binnen uitdagende projecten op luchthavens. Dit varieert van verbouwingen in en nieuwbouw van terminals en pieren tot het ontwerpen van de specifieke voorzieningen voor vliegtuigopstelplaatsen en de vliegveldlichtinstallatie.
+ Je maakt deel uit van een of meerdere projectteams en werkt samen met de collega’s uit andere disciplines zoals werktuigbouwkunde, meet- en regeltechniek en bouwfysica.
+Voor de unit Airports zijn we op zoek naar een junior en medior ontwerper/engineer elektrotechniek. Jij bent inzetbaar voor verschillende complexe projecten.
+Tot je verantwoordelijkheden behoren: 
+- Je denkt mee in de conceptfase van projecten.
+- Je werkt delen uit van het installatieontwerp zoals de energievoorziening, zwakstroominstallaties, verlichting, telematica en communicatie- en beveiligingsvoorzieningen. Je maakt hierbij gebruik van o.a. Revit (BIM) en AutoCAD.
+- Je maakt veel voorkomende berekeningen zoals kabel- of verlichtingsberekeningen.
+- Je stemt de werkzaamheden af met de ontwerpleider en projectmanager.
+- Als junior of medior engineer ondersteun je de ontwerpleider en projectmanager in de communicatie naar de klant en het ontwerpteam.
+ Het team 
+ Je werkt in een team van ongeveer 24 collega’s binnen een organisatie van ruim 750 medewerkers in verschillende sectoren. Het hechte airports team bestaat uit projectmanagers, adviseurs, mechanical- en electrical engineers en specialisten in airportsystemen. Er is veel kennis aanwezig over luchthavenoperaties, gebouwgebonden installaties en specifieke luchthavensystemen. De cultuur is open en gericht op het delen van kennis en werkplezier. Je maakt deel uit van een integraal projectteam waarin ieders expertise optimaal wordt benut, wat zorgt voor sterke samenwerking en persoonlijke groei.
+ De unit Airports werkt voor luchthavens in binnen- en buitenland, waardoor je aan diverse projecten werkt en geen dag hetzelfde is.
+ Projecten waarmee je bijdraagt aan duurzame, slimme luchthavens: 
+- Schiphol Lounge 2: Deerns aangesteld voor grootschalige renovatie - Deerns verzorgt het installatietechnisch ontwerp voor de renovatie van Lounge 2 op Schiphol, onderdeel van het Commercial Initiative Programme. Deze opdracht bouwt voort op eerdere werkzaamheden in hetzelfde gebied en de renovatie van Lounge 1. De vernieuwing draagt bij aan Schiphol’s ambitie om tot de beste luchthavens ter wereld te behoren, met een duidelijke focus op passagiersbeleving en een vernieuwde retail- en F&B-strategie. 
+- Schiphol Airport (projecten) – continue bijdrage aan verschillende vormen van renovatie, vernieuwingsprojecten en verduurzamingsopgaven zowel in de terminal als daarbuiten. Bijvoorbeeld de herinrichting van Vertrekhal 1, verduurzaming van Terminal 1 en 2, de ontwikkeling van een nieuwe pier, herinrichting van een commercieel gebied of airline lounge;
+- Ontwerp van nieuwe luchthaven gerelateerde faciliteiten in binnen- en buitenland (OPS-facility), bijvoorbeeld voor DC-ANSP (Dutch Caribbean Air Navigation Service Provider) in Curaçao;
+- Projecten voor diverse luchthaven gebouwen internationaal, zoals de nieuwbouw van de terminal van Costa ‘d’Amalfi luchthaven, Italië.
+ Dit ben jij 
+ Je hebt een passie voor techniek, de gebouwde omgeving en luchthavens. Als junior of medior engineer duik je graag de inhoud in maar hebt ook oog voor het proces. Je bent in staat om goed te luisteren naar je omgeving. Met jouw creatieve blik draag je bij aan praktische en slimme oplossingen voor onze opdrachtgevers. Je werkt samen in multidisciplinaire projectteams en bent in staat om van grof naar fijn te werken. Je bent nieuw of hebt al wat ervaring opgedaan als engineer elektrotechniek en klaar voor de volgende stap in je carrière.
+Ook ben je de persoon met:
+- Je hebt HBO werk- en denkniveau, of een MBO-achtergrond met aantoonbare praktijkervaring in de uitvoering en de ambitie om de stap te maken naar advieswerk.
+- En afgeronde opleiding in de elektrotechniek of aanverwant.
+- Als medior, enkele jaren ervaring in het ontwerpen van elektrotechnische installaties in utiliteitsgebouwen. Ervaring met werken in AutoCAD en Revit is een pre.
+- Uitstekende kennis van de Nederlandse taal (zowel geschreven als gesproken). Engels is zeer gewenst.
+- Een positieve en pro-actieve houding.
+ Dit bieden wij 
+- Een functie van 32-40 uur per week met een bijpassend salaris.
+- Uitdagende projecten voor toonaangevende opdrachtgevers in Nederland en internationaal.
+- Een werkomgeving waarin innovatie en duurzaamheid dagelijks in de praktijk worden gebracht.
+- Aandacht voor jouw eigen ontwikkeling en vitaliteit met ruime opleidings- en ontwikkelingsmogelijkheden, fiets- en sportregelingen, flexibele werkuren, 33 vakantiedagen en mogelijkheid tot aankopen van extra dagen. 
+- Hybride werken, waarbij je de mogelijkheid hebt om afwisselend thuis en op kantoor in Den Haag te werken. 
+- Een team waar samenwerking en collegialiteit voorop staan en waar we informeel met elkaar omgaan. 
+- Duurzaamheid zit in onze genen. Dit uit zich bijvoorbeeld in een mobiliteitsbeleid waar gezondheid en duurzaamheid voorop staan. Veel van onze kantoren liggen bij OV-knooppunten, fietsen wordt aangemoedigd en je reiskosten worden 100% vergoed op basis van OV. 
+ Over Deerns 
+Deerns is als onafhankelijk ingenieursbureau gespecialiseerd in advies, ontwerp en uitvoeringsbegeleiding op het vlak van installatietechniek, bouwfysica, energievoorziening en duurzaamheid. Onze expertises dragen bij aan duurzame, intelligente en toekomstbestendige gebouwen die de processen van onze opdrachtgevers optimaal ondersteunen. We zijn verantwoordelijk voor het ontwerp van de installaties en het realiseren van een goed comfort en een prettig klimaat in de meest uiteenlopende gebouwen; van kantoren, tot luchthavens en van ziekenhuizen tot datacenters. 
+ Daarnaast is Deerns benoemd als World Class Workplace 
+ Kennis maken? 
+ Wil je meer weten over werken bij Deerns? Neem dan contact op met Maarten Borgmeijer (Corporate Recruiter) via +31 6 11 66 75 44. Wil je meer weten over de inhoud van de functie? Neem dan contact op met Michael Assal (Unit Director Airports) via +31 6 51 10 23 12
+ Ben je enthousiast geworden? Reageer met jouw cv via de sollicitatie button. Je ontvangt binnen drie werkdagen een reactie. Acquisitie naar aanleiding van de vacatures op onze website wordt niet op prijs gesteld. Cv's en/of voorstellen die ongevraagd aan ons worden gemaild worden niet in behandeling genomen! 
+","highlightHtml":null,"locationsQuestion":"What is your preferred work location?","requirementsHtml":null,"sharingDescription":"Wil jij als Junior Electrical Engineer bouwen aan de technologie achter de luchthavens van morgen? Bij ons duik je direct in uitdagende projecten, werk je samen met experts uit meerdere disciplines en","sharingImage":"https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2545220/normal_sharing_vy5ahw9cls3v.png","sharingImageHeight":630,"sharingImageWidth":1200,"sharingTitle":"Junior Electrical Engineer ","state":"Zuid-Holland","title":"Junior/Medior Electrical Engineer"},"nl":{"country":"Nederland","descriptionHtml":" Wil jij als Junior Electrical Engineer bouwen aan de technologie achter de luchthavens van morgen? Bij ons duik je direct in uitdagende projecten, werk je samen met experts uit meerdere disciplines en draag je bij aan installaties die elke dag het verschil maken. Groeien, leren en impact maken, dat is wat je hier kunt verwachten! 
+ De uitdaging 
+ Projecten in een 24‑uurs operationele omgeving, zoals op luchthavens, maken dit werk bijzonder dynamisch en uitdagend. De complexiteit van onze projecten en de hoge ambitie van onze klanten vraagt om flexibiliteit, snel schakelen en creatief denken. Juist die afwisseling maakt het werk nooit saai. Als Engineer Elektrotechniek draag je bij aan het tot stand komen van het elektrotechnisch ontwerp binnen uitdagende projecten op luchthavens. Dit varieert van verbouwingen in en nieuwbouw van terminals en pieren tot het ontwerpen van de specifieke voorzieningen voor vliegtuigopstelplaatsen en de vliegveldlichtinstallatie.
+ Je maakt deel uit van een of meerdere projectteams en werkt samen met de collega’s uit andere disciplines zoals werktuigbouwkunde, meet- en regeltechniek en bouwfysica.
+Voor de unit Airports zijn we op zoek naar een junior en medior ontwerper/engineer elektrotechniek. Jij bent inzetbaar voor verschillende complexe projecten.
+Tot je verantwoordelijkheden behoren: 
+- Je denkt mee in de conceptfase van projecten.
+- Je werkt delen uit van het installatieontwerp zoals de energievoorziening, zwakstroominstallaties, verlichting, telematica en communicatie- en beveiligingsvoorzieningen. Je maakt hierbij gebruik van o.a. Revit (BIM) en AutoCAD.
+- Je maakt veel voorkomende berekeningen zoals kabel- of verlichtingsberekeningen.
+- Je stemt de werkzaamheden af met de ontwerpleider en projectmanager.
+- Als junior of medior engineer ondersteun je de ontwerpleider en projectmanager in de communicatie naar de klant en het ontwerpteam.
+ Het team 
+ Je werkt in een team van ongeveer 24 collega’s binnen een organisatie van ruim 750 medewerkers in verschillende sectoren. Het hechte airports team bestaat uit projectmanagers, adviseurs, mechanical- en electrical engineers en specialisten in airportsystemen. Er is veel kennis aanwezig over luchthavenoperaties, gebouwgebonden installaties en specifieke luchthavensystemen. De cultuur is open en gericht op het delen van kennis en werkplezier. Je maakt deel uit van een integraal projectteam waarin ieders expertise optimaal wordt benut, wat zorgt voor sterke samenwerking en persoonlijke groei.
+ De unit Airports werkt voor luchthavens in binnen- en buitenland, waardoor je aan diverse projecten werkt en geen dag hetzelfde is.
+ Projecten waarmee je bijdraagt aan duurzame, slimme luchthavens: 
+- Schiphol Lounge 2: Deerns aangesteld voor grootschalige renovatie - Deerns verzorgt het installatietechnisch ontwerp voor de renovatie van Lounge 2 op Schiphol, onderdeel van het Commercial Initiative Programme. Deze opdracht bouwt voort op eerdere werkzaamheden in hetzelfde gebied en de renovatie van Lounge 1. De vernieuwing draagt bij aan Schiphol’s ambitie om tot de beste luchthavens ter wereld te behoren, met een duidelijke focus op passagiersbeleving en een vernieuwde retail- en F&B-strategie. 
+- Schiphol Airport (projecten) – continue bijdrage aan verschillende vormen van renovatie, vernieuwingsprojecten en verduurzamingsopgaven zowel in de terminal als daarbuiten. Bijvoorbeeld de herinrichting van Vertrekhal 1, verduurzaming van Terminal 1 en 2, de ontwikkeling van een nieuwe pier, herinrichting van een commercieel gebied of airline lounge;
+- Ontwerp van nieuwe luchthaven gerelateerde faciliteiten in binnen- en buitenland (OPS-facility), bijvoorbeeld voor DC-ANSP (Dutch Caribbean Air Navigation Service Provider) in Curaçao;
+- Projecten voor diverse luchthaven gebouwen internationaal, zoals de nieuwbouw van de terminal van Costa ‘d’Amalfi luchthaven, Italië.
+ Dit ben jij 
+ Je hebt een passie voor techniek, de gebouwde omgeving en luchthavens. Als junior of medior engineer duik je graag de inhoud in maar hebt ook oog voor het proces. Je bent in staat om goed te luisteren naar je omgeving. Met jouw creatieve blik draag je bij aan praktische en slimme oplossingen voor onze opdrachtgevers. Je werkt samen in multidisciplinaire projectteams en bent in staat om van grof naar fijn te werken. Je bent nieuw of hebt al wat ervaring opgedaan als engineer elektrotechniek en klaar voor de volgende stap in je carrière.
+Ook ben je de persoon met:
+- Je hebt HBO werk- en denkniveau, of een MBO-achtergrond met aantoonbare praktijkervaring in de uitvoering en de ambitie om de stap te maken naar advieswerk.
+- En afgeronde opleiding in de elektrotechniek of aanverwant.
+- Als medior, enkele jaren ervaring in het ontwerpen van elektrotechnische installaties in utiliteitsgebouwen. Ervaring met werken in AutoCAD en Revit is een pre.
+- Uitstekende kennis van de Nederlandse taal (zowel geschreven als gesproken). Engels is zeer gewenst.
+- Een positieve en pro-actieve houding.
+ Dit bieden wij 
+- Een functie van 32-40 uur per week met een bijpassend salaris.
+- Uitdagende projecten voor toonaangevende opdrachtgevers in Nederland en internationaal.
+- Een werkomgeving waarin innovatie en duurzaamheid dagelijks in de praktijk worden gebracht.
+- Aandacht voor jouw eigen ontwikkeling en vitaliteit met ruime opleidings- en ontwikkelingsmogelijkheden, fiets- en sportregelingen, flexibele werkuren, 33 vakantiedagen en mogelijkheid tot aankopen van extra dagen. 
+- Hybride werken, waarbij je de mogelijkheid hebt om afwisselend thuis en op kantoor in Den Haag te werken. 
+- Een team waar samenwerking en collegialiteit voorop staan en waar we informeel met elkaar omgaan. 
+- Duurzaamheid zit in onze genen. Dit uit zich bijvoorbeeld in een mobiliteitsbeleid waar gezondheid en duurzaamheid voorop staan. Veel van onze kantoren liggen bij OV-knooppunten, fietsen wordt aangemoedigd en je reiskosten worden 100% vergoed op basis van OV. 
+ Over Deerns 
+Deerns is als onafhankelijk ingenieursbureau gespecialiseerd in advies, ontwerp en uitvoeringsbegeleiding op het vlak van installatietechniek, bouwfysica, energievoorziening en duurzaamheid. Onze expertises dragen bij aan duurzame, intelligente en toekomstbestendige gebouwen die de processen van onze opdrachtgevers optimaal ondersteunen. We zijn verantwoordelijk voor het ontwerp van de installaties en het realiseren van een goed comfort en een prettig klimaat in de meest uiteenlopende gebouwen; van kantoren, tot luchthavens en van ziekenhuizen tot datacenters. 
+ Daarnaast is Deerns benoemd als World Class Workplace 
+ Kennis maken? 
+ Wil je meer weten over werken bij Deerns? Neem dan contact op met Maarten Borgmeijer (Corporate Recruiter) via +31 6 11 66 75 44. Wil je meer weten over de inhoud van de functie? Neem dan contact op met Michael Assal (Unit Director Airports) via +31 6 51 10 23 12
+ Ben je enthousiast geworden? Reageer met jouw cv via de sollicitatie button. Je ontvangt binnen drie werkdagen een reactie. Acquisitie naar aanleiding van de vacatures op onze website wordt niet op prijs gesteld. Cv's en/of voorstellen die ongevraagd aan ons worden gemaild worden niet in behandeling genomen! 
+","highlightHtml":null,"locationsQuestion":"What is your preferred work location?","requirementsHtml":null,"sharingDescription":"Wil jij als Junior Electrical Engineer bouwen aan de technologie achter de luchthavens van morgen? Bij ons duik je direct in uitdagende projecten, werk je samen met experts uit meerdere disciplines en","sharingImage":"https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2545220/normal_sharing_vy5ahw9cls3v.png","sharingImageHeight":630,"sharingImageWidth":1200,"sharingTitle":"Junior Electrical Engineer ","state":"Zuid-Holland","title":"Junior/Medior Electrical Engineer"}},"onSite":true,"hybrid":true,"offerDetailsPageId":80666,"fields":{"coverLetter":"optional","cv":"required","phone":"required","photo":"off","salutation":"off","title":"off"}},{"langCodes":["en","nl"],"maxHoursPerWeek":40.0,"category":"engineering","departmentId":111929,"position":696,"city":"Den Haag","locationIds":[84119],"guid":"d68ee","street":null,"externalId":2829890,"locationsQuestionRequired":true,"remote":false,"coverImage":{"url":"https://careers.recruiteecdn.com/image/upload/ats-production/offers/2829890/offer_cover_image_of364aa3pu66.jpeg"},"jobFields":[],"indeedPosting":{"externalId":8959205,"guid":"m44m4k6m"},"experience":"entry_level","minHoursPerWeek":32.0,"status":"published","id":2098343,"countryCode":"NL","employmentType":"fulltime_permanent","education":"bachelor_degree","tags":[],"salary":{"currency":null,"max":null,"min":null,"period":null},"locationsQuestionType":"multiple_choice","wysiwygEditor":"prosemirror","eeoEnabled":false,"options":{"isApplyWithIndeedOn":true,"isApplyWithLinkedInOn":true,"isApplyWithWhatsAppOn":false,"isApplyWithXingOn":true,"isLocationOnOfferPageOn":true,"isLocationsQuestionOn":false,"isSocialMediaShareOn":true},"primaryLangCode":"en","slug":"junior-engineer-werktuigbouwkunde","translations":{"en":{"country":"Netherlands","descriptionHtml":" Wil jij je ontwikkelen tot werktuigbouwkundig engineer en meewerken aan de technische installaties van luchthavens? Binnen onze unit Airports draag je als Junior Engineer Werktuigbouwkunde bij aan veilige, betrouwbare en duurzame luchthaveninfrastructuur. Onder begeleiding van ervaren collega’s leer je delen van installaties ontwerpen, berekenen en modelleren. Zo breng je jouw technische kennis in de praktijk en bouw je stap voor stap aan je vakmanschap. 
+ De uitdaging 
+ In deze rol werk je mee aan het ontwerpen en berekenen van werktuigbouwkundige installaties voor luchthavenprojecten, zowel nationaal als internationaal. Je maakt kennis met een omgeving waarin veiligheid, continuïteit en kwaliteit leidend zijn. Onder begeleiding van een ervaren of senior engineer pak je afgebakende deeltaken op. Je maakt eenvoudige berekeningen en ontwerpen, werkt tekeningen en modellen uit en bespreekt je uitwerking met collega’s.
+Werken aan een luchthaven die 24 uur per dag in bedrijf is, maakt deze rol bijzonder dynamisch en leerzaam. Je ontdekt hoe technische keuzes samenhangen met de dagelijkse luchthavenoperatie en leert rekening houden met de eisen die deze omgeving stelt. Je staat er niet alleen voor: bij vragen of knelpunten kun je terugvallen op ervaren collega’s.
+Samen met multidisciplinaire projectteams werk je aan ontwerpen die bijdragen aan de dagelijkse operatie én de toekomstbestendigheid van luchthavens. Je verdiept je in onder meer klimaatinstallaties, koeling, verwarming en waterinstallaties en leert hoe deze aansluiten op andere disciplines. Je plant je eigen afgebakende werkzaamheden, bewaakt de voortgang en kwaliteit en bespreekt tijdig waar je hulp bij nodig hebt
+ Tot je verantwoordelijkheden behoren: 
+- Het onder begeleiding uitwerken van eenvoudige werktuigbouwkundige installatieontwerpen en het maken van tekeningen, schema’s en modellen in bijvoorbeeld Revit.
+- Het maken van eenvoudige berekeningen met bijvoorbeeld VABI of Excel en het leren interpreteren en toepassen van de uitkomsten in je ontwerp.
+- Het uitwerken van delen van technische rapportages en het verzamelen van de benodigde informatie.
+- Het bespreken van je technische uitwerkingen met de engineer die je begeleidt en het afstemmen van je werkzaamheden met collega’s in het projectteam.
+- Het plannen en prioriteren van je eigen afgebakende werkzaamheden en het tijdig bespreken van afwijkingen in uren, planning of kwaliteit met je begeleider of projectleider.
+- Het verbreden van je kennis van werktuigbouwkundige installaties en het leren herkennen van de samenhang met andere technische disciplines.
+- Het actief werken aan je vakontwikkeling door vragen te stellen, interne presentaties bij te wonen en samen met je manager passende cursussen en leerzame opdrachten te kiezen.
+- Het meedenken over verbeteringen in werkwijzen en werkprocessen binnen de afdeling Airports.
+ De projecten waar je trots op kunt zijn 
+- We werken aan het verduurzamen van Terminal 1 & 2 van Schiphol, zo’n 40% van de gehele terminal: De huidige installaties die zorgen voor een aangenaam binnenklimaat, maken gebruik van fossiele brandstoffen. Wij werken aan het ontwerp van de nieuwe installatie, die warmte en koude opslag combineert met warmtepompen zodat Schiphol energieneutraal de toekomst tegemoet kan. De uitdaging van dit project zit met name in het toepassen van nieuwe techniek in een bestaand gebouw waar ruimte moet worden gecreëerd om alle apparatuur en leidingen goed onder te brengen en te zorgen dat elke ruimte wordt voorzien van voldoende verwarming en koeling. Dit moet zorgen voor een aangename passagiersbeleving maar ook voor het aanbieden van een prettig werkklimaat voor de medewerkers op Schiphol, rekening houdend met hun dagelijkse activiteiten.
+- We werken aan het nieuwe operationele gebouw van DC ANSP, de luchtverkeersleiding van het Nederlandse luchtruim in de Cariben. Dit is een faciliteit voor de luchtverkeersleiders die verantwoordelijk zijn voor area control, waarbij de operations room en de ruimte waar de apparatuur staat opgesteld aan strenge bouwfysische en klimaateisen moeten voldoen met een hoge mate van redundantie. De omgeving vraagt daarnaast om een robuust ontwerp dat bestand is tegen orkanen en aardbevingen.
+- We werken op Schiphol aan diverse grote en kleine projecten waarin klimaatbeheersing een grote rol speelt door intensiever gebruik van diverse ruimtes en toename van de apparatuur. Schiphol is een unieke klant om voor te werken, vanwege de omvang van de luchthaven, de continue operationele eisen en de aanwezigheid van verschillende beveiligingszones. Wij worden veel ingezet om de oorzaak van klachten te achterhalen en de juiste oplossing te bieden, of om de juiste oplossing te vinden voor nieuwe apparatuur die hogere eisen stelt aan de installaties. Vrijwel altijd gaat het hier om locaties waar zich passagiers bevinden en Schiphol deze een comfortabele omgeving wil bieden, of waar medewerkers taken uitvoeren die essentieel zijn voor het primaire proces van de luchthaven, waarbij een prettig klimaat een belangrijke voorwaarde is
+ Het team 
+ Je werkt in een team van collega’s binnen een organisatie met ruim 750 medewerkers, actief in verschillende sectoren. Het hechte airports team bestaat uit projectmanagers, adviseurs, mechanical- en electrical engineers en specialisten in airportsystemen. Er is veel kennis aanwezig over luchthavenoperaties, gebouwgebonden installaties en specifieke luchthavensystemen. De cultuur is open en gericht op het delen van kennis en werkplezier. Je maakt deel uit van een integraal projectteam waarin ieders expertise optimaal wordt benut, wat zorgt voor sterke samenwerking en persoonlijke groei. De unit Airports werkt voor luchthavens in binnen- en buitenland, waardoor je aan diverse projecten werkt en geen dag hetzelfde is. 
+ Dit ben jij 
+- Een afgeronde hbo-opleiding in Werktuigbouwkunde, Installatietechniek of een vergelijkbare technische richting. Ook met een mbo-achtergrond, hbo-werk- en -denkniveau en circa twee jaar relevante ervaring aan de ontwerpkant ben je welkom. 
+- Je staat aan het begin van je loopbaan als engineer. Als hbo-starter hoef je nog geen werkervaring als engineer te hebben; je wilt je technische kennis graag in de praktijk toepassen.
+- Basiskennis van ten minste één werktuigbouwkundige installatiediscipline, zoals klimaat, koeling of verwarming, en interesse om je kennis verder te verbreden.
+- Je wilt je vakinhoudelijk verdiepen. Aanvullende kennis vanuit bijvoorbeeld HIT-W of TVVL-modules, of vergelijkbare vakkennis, helpt je daarbij.
+- Je communiceert duidelijk, stelt vragen en vraagt om uitleg of feedback wanneer je iets nog niet weet.
+- Je werkt nauwkeurig en gestructureerd, hebt oog voor details en kunt je eigen afgebakende werkzaamheden plannen en organiseren.
+- Je werkt graag samen, bent nieuwsgierig naar technische vraagstukken en neemt initiatief om te leren en jezelf te ontwikkelen.
+- Basisvaardigheid in ontwerp- en rekenprogramma’s, zoals Revit en VABI, en vaardigheid met MS 365. Je wilt deze vaardigheden onder begeleiding verder ontwikkelen.
+- Uitstekende beheersing van de Nederlandse taal op C2-niveau en beheersing van het Engels op minimaal B1-niveau.
+ Dit bieden wij 
+- Een bruto maandsalaris tussen € 2.729 en € 3.899 (op basis van 40 uur per week), afhankelijk van jouw ervaring, kennis en expertise
+- Een functie van 32-40 uur per week met een bijpassend salaris. 
+- Uitdagende projecten voor toonaangevende opdrachtgevers in Nederland en internationaal. 
+- Een werkomgeving waarin innovatie en duurzaamheid dagelijks in de praktijk worden gebracht. 
+- Aandacht voor jouw eigen ontwikkeling en vitaliteit met ruime opleidings- en ontwikkelingsmogelijkheden, fiets- en sportregelingen, flexibele werkuren, 33 vakantiedagen en mogelijkheid tot aankopen van extra dagen. 
+- Hybride werken, waarbij je de mogelijkheid hebt om afwisselend thuis en op kantoor in Den Haag te werken. 
+- Een team waar samenwerking en collegialiteit voorop staan en waar we informeel met elkaar omgaan. 
+- Duurzaamheid zit in onze genen. Dit uit zich bijvoorbeeld in een mobiliteitsbeleid waar gezondheid en duurzaamheid voorop staan. Veel van onze kantoren liggen bij OV-knooppunten, fietsen wordt aangemoedigd en je reiskosten worden 100% vergoed op basis van OV. 
+ Over Deerns 
+Deerns is als onafhankelijk ingenieursbureau gespecialiseerd in advies, ontwerp en uitvoeringsbegeleiding op het vlak van installatietechniek, bouwfysica, energievoorziening en duurzaamheid. Onze expertises dragen bij aan duurzame, intelligente en toekomstbestendige gebouwen die de processen van onze opdrachtgevers optimaal ondersteunen. We zijn verantwoordelijk voor het ontwerp van de installaties en het realiseren van een goed comfort en een prettig klimaat in de meest uiteenlopende gebouwen; van kantoren, tot luchthavens en van ziekenhuizen tot datacenters. 
+ Daarnaast is Deerns benoemd als World Class Workplace voor 2024! 
+ Kennis maken? 
+ Wil je meer weten over werken bij Deerns? Neem dan contact op met Maarten Borgmeijer (Corporate Recruiter) via +31 6 11 66 75 44. Wil je meer weten over de inhoud van de functie? Neem dan contact op met Michael Assal (Unit Director) via +31 6 51 10 23 12.
+ Ben je enthousiast geworden? Reageer met jouw cv via de sollicitatie button. Je ontvangt binnen drie werkdagen een reactie. Acquisitie naar aanleiding van de vacatures op onze website wordt niet op prijs gesteld. Cv's en/of voorstellen die ongevraagd aan ons worden gemaild worden niet in behandeling genomen!
+","highlightHtml":null,"locationsQuestion":"What is your preferred work location?","requirementsHtml":null,"sharingDescription":"Wil jij je ontwikkelen tot werktuigbouwkundig engineer en meewerken aan de technische installaties van luchthavens? Binnen onze unit Airports draag je als Junior Engineer Werktuigbouwkunde bij aan vei","sharingImage":"https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2829890/normal_sharing_s2yrwscyv3v8.png","sharingImageHeight":630,"sharingImageWidth":1200,"sharingTitle":"Junior Engineer Werktuigbouwkunde","state":"Zuid-Holland","title":"Junior Engineer Werktuigbouwkunde"},"nl":{"country":"Nederland","descriptionHtml":" Wil jij je ontwikkelen tot werktuigbouwkundig engineer en meewerken aan de technische installaties van luchthavens? Binnen onze unit Airports draag je als Junior Engineer Werktuigbouwkunde bij aan veilige, betrouwbare en duurzame luchthaveninfrastructuur. Onder begeleiding van ervaren collega’s leer je delen van installaties ontwerpen, berekenen en modelleren. Zo breng je jouw technische kennis in de praktijk en bouw je stap voor stap aan je vakmanschap. 
+ De uitdaging 
+ In deze rol werk je mee aan het ontwerpen en berekenen van werktuigbouwkundige installaties voor luchthavenprojecten, zowel nationaal als internationaal. Je maakt kennis met een omgeving waarin veiligheid, continuïteit en kwaliteit leidend zijn. Onder begeleiding van een ervaren of senior engineer pak je afgebakende deeltaken op. Je maakt eenvoudige berekeningen en ontwerpen, werkt tekeningen en modellen uit en bespreekt je uitwerking met collega’s.
+Werken aan een luchthaven die 24 uur per dag in bedrijf is, maakt deze rol bijzonder dynamisch en leerzaam. Je ontdekt hoe technische keuzes samenhangen met de dagelijkse luchthavenoperatie en leert rekening houden met de eisen die deze omgeving stelt. Je staat er niet alleen voor: bij vragen of knelpunten kun je terugvallen op ervaren collega’s.
+Samen met multidisciplinaire projectteams werk je aan ontwerpen die bijdragen aan de dagelijkse operatie én de toekomstbestendigheid van luchthavens. Je verdiept je in onder meer klimaatinstallaties, koeling, verwarming en waterinstallaties en leert hoe deze aansluiten op andere disciplines. Je plant je eigen afgebakende werkzaamheden, bewaakt de voortgang en kwaliteit en bespreekt tijdig waar je hulp bij nodig hebt
+ Tot je verantwoordelijkheden behoren: 
+- Het onder begeleiding uitwerken van eenvoudige werktuigbouwkundige installatieontwerpen en het maken van tekeningen, schema’s en modellen in bijvoorbeeld Revit.
+- Het maken van eenvoudige berekeningen met bijvoorbeeld VABI of Excel en het leren interpreteren en toepassen van de uitkomsten in je ontwerp.
+- Het uitwerken van delen van technische rapportages en het verzamelen van de benodigde informatie.
+- Het bespreken van je technische uitwerkingen met de engineer die je begeleidt en het afstemmen van je werkzaamheden met collega’s in het projectteam.
+- Het plannen en prioriteren van je eigen afgebakende werkzaamheden en het tijdig bespreken van afwijkingen in uren, planning of kwaliteit met je begeleider of projectleider.
+- Het verbreden van je kennis van werktuigbouwkundige installaties en het leren herkennen van de samenhang met andere technische disciplines.
+- Het actief werken aan je vakontwikkeling door vragen te stellen, interne presentaties bij te wonen en samen met je manager passende cursussen en leerzame opdrachten te kiezen.
+- Het meedenken over verbeteringen in werkwijzen en werkprocessen binnen de afdeling Airports.
+ De projecten waar je trots op kunt zijn 
+- We werken aan het verduurzamen van Terminal 1 & 2 van Schiphol, zo’n 40% van de gehele terminal: De huidige installaties die zorgen voor een aangenaam binnenklimaat, maken gebruik van fossiele brandstoffen. Wij werken aan het ontwerp van de nieuwe installatie, die warmte en koude opslag combineert met warmtepompen zodat Schiphol energieneutraal de toekomst tegemoet kan. De uitdaging van dit project zit met name in het toepassen van nieuwe techniek in een bestaand gebouw waar ruimte moet worden gecreëerd om alle apparatuur en leidingen goed onder te brengen en te zorgen dat elke ruimte wordt voorzien van voldoende verwarming en koeling. Dit moet zorgen voor een aangename passagiersbeleving maar ook voor het aanbieden van een prettig werkklimaat voor de medewerkers op Schiphol, rekening houdend met hun dagelijkse activiteiten.
+- We werken aan het nieuwe operationele gebouw van DC ANSP, de luchtverkeersleiding van het Nederlandse luchtruim in de Cariben. Dit is een faciliteit voor de luchtverkeersleiders die verantwoordelijk zijn voor area control, waarbij de operations room en de ruimte waar de apparatuur staat opgesteld aan strenge bouwfysische en klimaateisen moeten voldoen met een hoge mate van redundantie. De omgeving vraagt daarnaast om een robuust ontwerp dat bestand is tegen orkanen en aardbevingen.
+- We werken op Schiphol aan diverse grote en kleine projecten waarin klimaatbeheersing een grote rol speelt door intensiever gebruik van diverse ruimtes en toename van de apparatuur. Schiphol is een unieke klant om voor te werken, vanwege de omvang van de luchthaven, de continue operationele eisen en de aanwezigheid van verschillende beveiligingszones. Wij worden veel ingezet om de oorzaak van klachten te achterhalen en de juiste oplossing te bieden, of om de juiste oplossing te vinden voor nieuwe apparatuur die hogere eisen stelt aan de installaties. Vrijwel altijd gaat het hier om locaties waar zich passagiers bevinden en Schiphol deze een comfortabele omgeving wil bieden, of waar medewerkers taken uitvoeren die essentieel zijn voor het primaire proces van de luchthaven, waarbij een prettig klimaat een belangrijke voorwaarde is
+ Het team 
+ Je werkt in een team van c

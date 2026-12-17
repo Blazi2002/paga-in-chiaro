@@ -1,0 +1,366 @@
+URL: https://beruf.wsp.com/jobs
+------------------------------------------------------------
+- 
+ Current job openings - WSP Germany
+- 
+- 
+- 
+ Zum Hauptinhalt 
+ Diese Website verwendet Cookies, um Ihnen das beste Erlebnis bieten zu können.
+ WSP Germany und unsere ausgewählten Partner verwenden Cookies und ähnliche Technologien (zusammen „Cookies“), die notwendig sind, um diese Website darzustellen und sicherzustellen, dass Sie die beste Erfahrung damit machen.
+ Wenn Sie einwilligen, werden wir Cookies auch für Statistiken und Marketingzwecke verwenden.
+ Lesen Sie unsere Cookie-Richtlinie , um mehr über die von uns eingestellten Cookies zu erfahren.
+ Sie können Ihre Einwilligung jederzeit widerrufen und verwalten, indem Sie unten auf jeder Seite der Website auf „Cookies verwalten“ klicken.
+ common--cookies--alert#acceptAll">Alle Cookies akzeptieren 
+ common--cookies--alert#disableAll">Nicht benötigte Cookies ablehnen 
+ common--cookies--alert#openPreferences">Cookie-Einstellungen 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Wählen Sie aus, welche Cookies Sie akzeptieren
+ Auf dieser Website werden immer Cookies verwendet, die unbedingt erforderlich sind, d. h. sie sind notwendig, damit die Website ordnungsgemäß funktioniert.
+ Wenn Sie einwilligen, werden wir auch andere Arten von Cookies setzen. Sie können Ihre Einwilligung zu den verschiedenen Arten von Cookies mit Hilfe der nachstehenden Schalter erteilen oder widerrufen. Sie können Ihre Einwilligung jederzeit ändern oder widerrufen, indem Sie auf den Link „Cookies verwalten“ klicken, der immer unten auf der Website verfügbar ist.
+ Um mehr darüber zu erfahren, was die verschiedenen Arten von Cookies bewirken und wie Ihre Daten verwendet werden, wenn diese gesetzt werden, lesen Sie bitte unsere Cookie-Richtlinie .
+ Unbedingt erforderlich 
+ Diese Cookies sind notwendig, damit die Website ordnungsgemäß funktioniert, und werden immer gesetzt, wenn Sie die Website besuchen.
+ Anbieter 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Statistiken 
+ Diese Cookies sammeln Informationen, die uns helfen zu verstehen, wie die Website genutzt wird.
+ Anbieter 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Marketing 
+ Diese Cookies werden verwendet, um Werbebotschaften für Sie relevanter zu machen. In einigen Fällen bieten sie auch zusätzliche Funktionen auf der Website.
+ Anbieter 
+ Linkedin, Meta 
+ common--cookies--preferences#handleAccept">Diese Cookies akzeptieren 
+ common--cookies--preferences#handleDecline">Nicht benötigte Cookies ablehnen 
+ common--header--menu#toggle"
+ data-common--header--menu-target="button"
+ >
+ Karrieremenü 
+- 
+ Start 
+- 
+ Abteilungen 
+- 
+ Standorte 
+- 
+ Mitarbeitende 
+- 
+ Offene Stellen 
+ Mitarbeitende
+ Als Mitarbeiter anmelden 
+ WSP Central Europe
+ WSP Central Europe 
+ WSP Germany 
+ WSP Polska 
+ WSP Nederland 
+ WSP Italy 
+ WSP Switzerland 
+ Alle Gruppenunternehmen 
+ Kandidaten
+ Bei Connect anmelden 
+ Homepage 
+ wsp.com 
+ common--dropdown#toggle">
+ Seite teilen 
+ common--share#handleClick" data-provider="Facebook">
+ Facebook 
+ common--share#handleClick" data-provider="Twitter">
+ X 
+ common--share#handleClick" data-provider="LinkedIn">
+ LinkedIn 
+ blocks--jobs#includeMapMoveInSubmit:capture blocks--jobs--filters:mapAreaCleared->blocks--jobs#cancelMapCoordinatesChange" data-blocks--jobs-show-map-value="true" data-blocks--jobs-split-view-value="true" data-blocks--jobs-language-code-value="de" data-blocks--jobs-first-block-value="false" data-blocks--jobs-overflow-auto-class="@lg:overflow-auto" data-blocks--jobs-overflow-hidden-class="@lg:overflow-hidden" data-blocks--jobs-sibling-element-padding-class="@lg:[&.bg-block-preset-primary:not(.keep-block-padding)]:pt-80!" data-blocks--jobs-disabled-map-view-toggle-class="cursor-not-allowed" data-blocks--jobs-headquarter-value="{"lat":"50.1164256","long":"8.7254451"}" data-blocks--jobs-locations-value="[{"id":5063452,"lat":"48.7758459","long":"9.1829321","count":2},{"id":244385,"lat":"48.1437962","long":"11.5380086","count":3},{"id":273688,"lat":"52.4043322","long":"7.0638254","count":7},{"id":244373,"lat":"49.7940487","long":"9.8940925","count":1},{"id":244370,"lat":"51.25402949999999","long":"6.7637524","count":4},{"id":244366,"lat":"53.5578223","long":"10.0062971","count":2},{"id":576670,"lat":"50.1076552","long":"8.6707547","count":4},{"id":576668,"lat":"49.4574116","long":"11.1223241","count":4},{"id":248603,"lat":"52.4286885","long":"9.8417769","count":7},{"id":244371,"lat":"50.1164256","long":"8.7254451","count":2}]" id="jobs">
+ blocks--jobs--filters#handleBefore turbo:submit-end->blocks--jobs--filters#handleSubmitEnd jobs-map-changed@window->blocks--jobs--filters#handleMapChange jobs-filters-mobile-submit@window->blocks--jobs--filters#handleExternalSubmit pointerenter->blocks--jobs--filters#loadFacetedSearchData focusin->blocks--jobs--filters#loadFacetedSearchData" data-blocks--jobs--filters-common--options-widget-outlet=".options-widget" data-blocks--jobs--filters-using-map-value="true" data-blocks--jobs--filters-has-search-value="true" data-blocks--jobs--filters-visible-mobile-filters-value="{"department":"Abteilungen","location":"Standorte","remote_status_id":"Arbeitsorte (Präsenz, Homeoffice)"}" data-blocks--jobs--filters-default-mobile-filters-value="{"department":"Abteilungen","location":"Standorte","remote_status_id":"Arbeitsorte (Präsenz, Homeoffice)"}" data-blocks--jobs--filters-more-count-text-value="nbr weitere" data-blocks--jobs--filters-desktop-dropdown-options-divider-class="w-full bg-stone-100 pb-px mb-4" data-blocks--jobs-target="filtersForm" action="/jobs" accept-charset="UTF-8" method="get">
+ Suche
+ blocks--jobs--filters#handleSearchInputChange" data-blocks--jobs--filters-target="searchInput" data-turbo-permanent="true" type="text" name="query" id="query" />
+ Stellenfilter
+ Abteilungen
+ common--select#handleChange change->blocks--jobs--filters#handleChange">
+ Alle
+ Baumanagement & Technische Ausrüstung
+ E&IS
+ Finanzen & Controlling
+ Human Resources
+ Information Technology
+ Marketing
+ Projektmanagement
+ Umwelt & Nachhaltigkeit
+ Abteilungen
+ Standorte
+ common--select#handleChange change->blocks--jobs--filters#handleChange">
+ Alle
+ Düsseldorf
+ Frankfurt
+ Frankfurt am Main (WSP E&IS)
+ Hamburg
+ Isernhagen
+ Munich
+ Nordhorn
+ Nürnberg
+ Stuttgart
+ Würzburg
+ Standorte
+ Arbeitsorte (Präsenz, Homeoffice)
+ common--select#handleChange change->blocks--jobs--filters#handleChange">
+ Alle
+ Vor Ort
+ Hybrid
+ Vollständig im Homeoffice
+ Arbeitsorte (Präsenz, Homeoffice)
+ Suchen nach 
+ blocks--jobs--filters-mobile#resetAllWidgets"
+ >
+ Alles löschen
+ Dialog schließen 
+ blocks--jobs--filters-mobile#handleSearchInputChange jobs-filters-mobile-reset-all@window->blocks--jobs--filters-mobile#resetSearchField" type="text" name="query[]" id="query_" />
+ common--options-widget#toggleWidget keydown.enter->common--options-widget#toggleWidget keydown.space->common--options-widget#toggleWidget jobs-filters-mobile-reset-all@window->common--options-widget#reset options-widget-open@window->common--options-widget#handleToggleOpenedEvent" data-common--options-widget-default-label-value="Alle" data-common--options-widget-is-geobound-filter-present-value="false" data-common--options-widget-map-area-translation-value="(Kartenbereich)">
+ Abteilungen
+ common--options-widget#toggleOption" data-label-value="Baumanagement & Technische Ausrüstung" data-common--options-widget-value-param="Baumanagement & Technische Ausrüstung">
+ Baumanagement & Technische Ausrüstung
+ common--options-widget#toggleOption" data-label-value="E&IS" data-common--options-widget-value-param="E&IS">
+ E&IS
+ common--options-widget#toggleOption" data-label-value="Finanzen & Controlling" data-common--options-widget-value-param="Finanzen & Controlling">
+ Finanzen & Controlling
+ common--options-widget#toggleOption" data-label-value="Human Resources" data-common--options-widget-value-param="Human Resources">
+ Human Resources
+ common--options-widget#toggleOption" data-label-value="Information Technology" data-common--options-widget-value-param="Information Technology">
+ Information Technology
+ common--options-widget#toggleOption" data-label-value="Marketing" data-common--options-widget-value-param="Marketing">
+ Marketing
+ common--options-widget#toggleOption" data-label-value="Projektmanagement" data-common--options-widget-value-param="Projektmanagement">
+ Projektmanagement
+ common--options-widget#toggleOption" data-label-value="Umwelt & Nachhaltigkeit" data-common--options-widget-value-param="Umwelt & Nachhaltigkeit">
+ Umwelt & Nachhaltigkeit
+ Abteilungen
+ common--options-widget#toggleWidget keydown.enter->common--options-widget#toggleWidget keydown.space->common--options-widget#toggleWidget jobs-filters-mobile-reset-all@window->common--options-widget#reset options-widget-open@window->common--options-widget#handleToggleOpenedEvent" data-common--options-widget-default-label-value="Alle" data-common--options-widget-is-geobound-filter-present-value="false" data-common--options-widget-map-area-translation-value="(Kartenbereich)">
+ Standorte
+ common--options-widget#toggleOption" data-label-value="Düsseldorf" data-common--options-widget-value-param="Düsseldorf">
+ Düsseldorf
+ common--options-widget#toggleOption" data-label-value="Frankfurt" data-common--options-widget-value-param="Frankfurt">
+ Frankfurt
+ common--options-widget#toggleOption" data-label-value="Frankfurt am Main (WSP E&IS)" data-common--options-widget-value-param="Frankfurt am Main (WSP E&IS)">
+ Frankfurt am Main (WSP E&IS)
+ common--options-widget#toggleOption" data-label-value="Hamburg" data-common--options-widget-value-param="Hamburg">
+ Hamburg
+ common--options-widget#toggleOption" data-label-value="Isernhagen" data-common--options-widget-value-param="Isernhagen">
+ Isernhagen
+ common--options-widget#toggleOption" data-label-value="Munich" data-common--options-widget-value-param="Munich">
+ Munich
+ common--options-widget#toggleOption" data-label-value="Nordhorn" data-common--options-widget-value-param="Nordhorn">
+ Nordhorn
+ common--options-widget#toggleOption" data-label-value="Nürnberg" data-common--options-widget-value-param="Nürnberg">
+ Nürnberg
+ common--options-widget#toggleOption" data-label-value="Stuttgart" data-common--options-widget-value-param="Stuttgart">
+ Stuttgart
+ common--options-widget#toggleOption" data-label-value="Würzburg" data-common--options-widget-value-param="Würzburg">
+ Würzburg
+ Standorte
+ common--options-widget#toggleWidget keydown.enter->common--options-widget#toggleWidget keydown.space->common--options-widget#toggleWidget jobs-filters-mobile-reset-all@window->common--options-widget#reset options-widget-open@window->common--options-widget#handleToggleOpenedEvent" data-common--options-widget-default-label-value="Alle" data-common--options-widget-is-geobound-filter-present-value="false" data-common--options-widget-map-area-translation-value="(Kartenbereich)">
+ Arbeitsorte (Präsenz, Homeoffice)
+ common--options-widget#toggleOption" data-label-value="Vor Ort" data-common--options-widget-value-param="onsite">
+ Vor Ort
+ common--options-widget#toggleOption" data-label-value="Hybrid" data-common--options-widget-value-param="hybrid">
+ Hybrid
+ common--options-widget#toggleOption" data-label-value="Vollständig im Homeoffice" data-common--options-widget-value-param="fully">
+ Vollständig im Homeoffice
+ Arbeitsorte (Präsenz, Homeoffice)
+ blocks--jobs--filters-mobile#handleSubmit">Stellen anzeigen 
+ blocks--jobs#handleCurrentLocation" data-blocks--jobs-target="currentLocation">
+ Meinen Standort verwenden 
+ blocks--jobs#handleViewChange">
+ Karte über Stellen anzeigen 
+ 16 Stellen
+- 
+ Bereichsleitung Altlasten, Boden und Grundwasser (all gender) im Bereich Earth & Environment (E&E)
+ E&IS 
+ · 
+ Mehrere Standorte 
+ · 
+ Hybrid
+- 
+ Bereichsleitung Umwelt-Compliance, Umweltplanung, Genehmigungsmanagement und Modellierung (all gender) im Bereich Earth & Environment (E&E)
+ E&IS 
+ · 
+ Mehrere Standorte 
+ · 
+ Hybrid
+- 
+ Experienced Projektleiter/in (all gender) Logistik- und Industriebau
+ Projektmanagement 
+ · 
+ Stuttgart 
+ · 
+ Vor Ort
+- 
+ Senior Projektleiter/in (all gender) Logistik- und Industriebau
+ Projektmanagement 
+ · 
+ Stuttgart 
+ · 
+ Vor Ort
+- 
+ Senior Consultant für GIS & Digital Solutions (all gender)
+ E&IS 
+ · 
+ Mehrere Standorte 
+ · 
+ Hybrid
+- 
+ GIS Specialist (all gender) Schwerpunkt Umweltmanagement und Geodaten
+ E&IS 
+ · 
+ Mehrere Standorte 
+ · 
+ Hybrid
+- 
+ Environmental Consultant für Boden, Wasser und Altlasten (all genders)
+ E&IS 
+ · 
+ Nordhorn, Isernhagen 
+ · 
+ Hybrid
+- 
+ Environmental Consultant Boden, Altlasten und Ökologie (all genders)
+ E&IS 
+ · 
+ Isernhagen, Nordhorn 
+ · 
+ Hybrid
+- 
+ Projektleiter (m/w/d) – Logistik- und Industriebau
+ Projektmanagement 
+ · 
+ Frankfurt 
+ · 
+ Hybrid
+- 
+ Projektleiter (m/w/d) – Logistik- und Industriebau
+ Projektmanagement 
+ · 
+ Hamburg 
+ · 
+ Hybrid
+- 
+ Projektleiter (m/w/d) – Logistik- und Industriebau
+ Projektmanagement 
+ · 
+ Munich 
+ · 
+ Hybrid
+- 
+ Projektleiter (m/w/d) – Logistik- und Industriebau
+ Projektmanagement 
+ · 
+ Düsseldorf 
+ · 
+ Hybrid
+- 
+ Project Manager (m/f/d) – Logistics and Industrial Construction
+ Projektmanagement 
+ · 
+ Düsseldorf 
+ · 
+ Hybrid
+- 
+ Experienced Environmental Consultant für Boden und Altlasten (all genders)
+ Umwelt & Nachhaltigkeit 
+ · 
+ Isernhagen, Nordhorn 
+ · 
+ Hybrid
+- 
+ Projekt Manager/in Hochbau (all gender)
+ Projektmanagement 
+ · 
+ Düsseldorf, Munich 
+ · 
+ Hybrid
+- 
+ Mitarbeiter*in im Projekt- & Inbetriebnahme Management mit TGA (all gender)
+ Baumanagement & Technische Ausrüstung 
+ · 
+ Mehrere Standorte 
+ · 
+ Hybrid
+ Wir sind WSP!
+ Wir sind ein Team aus Ingenieuren, Planern, Managern, Technikern, Umweltexperten und anderen Spezialisten, die ein leistungsfähiges Engineering Network bilden - und das ist unsere Stärke!
+ Über WSP Germany
+ Die WSP in Deutschland ist ein Unternehmen für Ingenieurwesen und professionelle Dienstleistungen. Mit rund 200 Mitarbeitenden an 8 Standorten planen, entwerfen, managen und konstruieren wir nachhaltige und effektive Lösungen für komplexe Bauprojekte. Unsere Expertise liegt insbesondere in den Bereichen Projektmanagement und Nachhaltigkeit. Wir begleiten unsere Kunden über alle Phasen des Lebenszyklus hinweg – von der ersten Idee bis zum erfolgreichen Betrieb. Als Teil von WSP Global mit über 84.000 Mitarbeitenden in mehr als 40 Ländern sind wir lokal verwurzelt und global bestens vernetzt.
+ Gegründet
+ 1955
+ Mitarbeitende
+ 200
+ Karriereseite
+- 
+ Start 
+- 
+ Abteilungen 
+- 
+ Standorte 
+- 
+ Mitarbeitende 
+- 
+ Offene Stellen 
+- 
+ Datenschutz und Privatsphäre 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Cookies verwalten" class="company-link font-company-body text-unset py-4">Cookies verwalten 
+ Standorte
+- 
+ Frankfurt 
+- 
+ Munich 
+- 
+ Isernhagen 
+- 
+ Würzburg 
+- 
+ Düsseldorf 
+- 
+ Hamburg 
+- 
+ Alle Standorte 
+ Abteilungen
+- 
+ Finanzen & Controlling 
+- 
+ E&IS 
+- 
+ Human Resources 
+- 
+ Umwelt & Nachhaltigkeit 
+- 
+ Baumanagement & Technische Ausrüstung 
+- 
+ Projektmanagement 
+ WSP Central Europe
+- 
+ WSP Central Europe 
+- 
+ WSP Germany 
+- 
+ WSP Polska 
+- 
+ WSP Nederland 
+- 
+ WSP Italy 
+- 
+ WSP Switzerland 
+- 
+ Alle Gruppenunternehmen 
+ wsp.com/de-de 
+ Facebook 
+ LinkedIn 
+ Anmeldung für Mitarbeitende 
+ · 
+ SSO 
+ Connect-Anmeldung für Kandidaten 
+ · 
+ common--dropdown#toggle">
+ Sprache ändern 
+ Deutsch
+ Englisch (USA)
+ Bewerbermanagementsystem 
+ von Teamtailor

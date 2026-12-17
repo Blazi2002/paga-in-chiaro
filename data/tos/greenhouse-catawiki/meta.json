@@ -1,0 +1,39 @@
+{
+ "nome": "Catawiki",
+ "ats": "greenhouse",
+ "slug": "catawiki",
+ "sito": "catawiki.com",
+ "blocchi": {
+  "www.catawiki.com": "bloccata: www.catawiki.com (HTTP 403)",
+  "catawiki.com": "bloccata: catawiki.com (HTTP 403)"
+ },
+ "robots": [],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "",
+ "annunci": [
+  {
+   "titolo": "Key Business Developer, Jewellery & Precious Stones",
+   "url": "https://job-boards.greenhouse.io/catawiki/jobs/8248778",
+   "citta": null,
+   "area": "Vendite e business",
+   "cifra": "33177- anno",
+   "dove": "…ther European markets. Occasional travel within Italy and Europe is expected. Starting salary from minimum € 33,177 gross per year in fixed compensation, inclusive of 13th and 14th monthly payments. ",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Expert Jewellery (6 month contract)",
+   "url": "https://job-boards.greenhouse.io/catawiki/jobs/8093969",
+   "citta": null,
+   "area": "Altro",
+   "cifra": "27203- anno",
+   "dove": "…alian is a plus. Where You’ll Be This is a 100% remote role based in Italy. Starting salary from minimum €27,203 gross per year in fixed compensation, inclusive of 13th and 14th monthly payments. Fin",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 22,
+ "conRal": 2,
+ "bloccata": "www.catawiki.com: HTTP 403"
+}

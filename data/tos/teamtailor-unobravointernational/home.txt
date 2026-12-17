@@ -1,0 +1,481 @@
+URL: https://www.unobravo.com/
+------------------------------------------------------------
+- Unobravo - Lo psicologo online per prenderti cura di te 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- — http://www.unobravo.com
+ ACTION: replace the ENTIRE current Head Code with this block.
+ Iubenda Consent Mode V2 loads first (deny-default before GTM). A synchronous
+ cookie read fires the Consent Mode UPDATE before the GTM loader runs, so that for
+ already-consented visitors consent is granted before gtm.init — letting the
+ server-side (Stape) page_view tag fire, matching production.
+ KEEP THE ORDER: the Iubenda snippet must stay first. Do not put any script
+ above it, and do not re-add a consent default anywhere else in the head.
+-->
+ , before any other script -->
+ Unobravo
+ Come funziona Recensioni Blog App Chi siamo 
+ Servizi
+ Terapia individuale Terapia di coppia Psicologo italiano all'estero Aree di intervento Test Gift card Reciprocamente 
+ Psicologi
+ I nostri psicologi Orientamenti terapeutici Psicologi in Italia Lavora con noi ECM 
+ Aziende 
+ Lingua
+ Italiano 
+ Français 
+ Español 
+ Accedi 
+ Inizia il questionario 
+ Accedi 
+ Trova il tuo psicologo online
+ Unobravo è il servizio di psicologia online più grande d'Europa. Uno spazio per lavorare su quello che stai vivendo, con psicologi e psicoterapeuti scelti uno a uno da altri psicologi.
+ Valutato Eccellente su Trustpilot 
+- 
+ +9.500 Psicologi selezionati
+- 
+ +500.000 Persone supportate
+- 
+ +10 milioni di sedute svolte online
+ Trova il tuo Unobravo Primo incontro gratuito
+ Più di 9.500 psicologi e psicoterapeuti selezionati
+ Sceglierli è complicato. 
+Per questo ci pensiamo noi.
+ Lavoriamo con psicologi e psicoterapeuti che condividono il nostro modo di intendere la terapia: rigore clinico, empatia, e la relazione umana come motore del cambiamento.
+ Ogni professionista è uno psicologo abilitato
+ Relazioni
+ Autostima
+ Claudia Tagliaferri
+ Psicoterapeuta Psicoanalitica
+ Trauma
+ Terapia di coppia
+ Daniela Selvaggi
+ Psicoterapeuta Sistemico-Relazionale
+ Depressione
+ Crescita
+ Fabrizia Gentile
+ Psicoterapeuta ad orientamento Psicoanalitico Relazionale
+ Genitorialità
+ Alimentazione
+ Francesca Giannelli
+ Psicoterapeuta ad orientamento Sistemico-Relazionale
+ Stress
+ Ansia
+ Francesco Papalini
+ Psicoterapeuta ad orientamento Psicodinamico
+ Ansia
+ Panico
+ Martina Pandetta
+ Psicologa ad orientamento Psicoanalitico
+ Salute
+ Panico
+ Riccardo Todaro
+ Psicologo Psicoterapeuta Cognitivo–Comportamentale
+ Ansia
+ Crescita
+ Sofia Coppola
+ Psicoterapeuta ad orientamento Sistemico-Relazionale
+ Depressione
+ Dipendenze
+ Stefania Pacca
+ Psicologa Cognitivo-Comportamentale
+ Relazioni
+ LGBTQIA+
+ Valerio Grassia
+ Psicoterapeuta ad orientamento Sistemico-Relazionale
+ Relazioni
+ Autostima
+ Claudia Tagliaferri
+ Psicoterapeuta Psicoanalitica
+ Trauma
+ Terapia di coppia
+ Daniela Selvaggi
+ Psicoterapeuta Sistemico-Relazionale
+ Depressione
+ Crescita
+ Fabrizia Gentile
+ Psicoterapeuta ad orientamento Psicoanalitico Relazionale
+ Genitorialità
+ Alimentazione
+ Francesca Giannelli
+ Psicoterapeuta ad orientamento Sistemico-Relazionale
+ Stress
+ Ansia
+ Francesco Papalini
+ Psicoterapeuta ad orientamento Psicodinamico
+ Ansia
+ Panico
+ Martina Pandetta
+ Psicologa ad orientamento Psicoanalitico
+ Salute
+ Panico
+ Riccardo Todaro
+ Psicologo Psicoterapeuta Cognitivo–Comportamentale
+ Ansia
+ Crescita
+ Sofia Coppola
+ Psicoterapeuta ad orientamento Sistemico-Relazionale
+ Depressione
+ Dipendenze
+ Stefania Pacca
+ Psicologa Cognitivo-Comportamentale
+ Relazioni
+ LGBTQIA+
+ Valerio Grassia
+ Psicoterapeuta ad orientamento Sistemico-Relazionale
+ Trova il tuo Unobravo 
+ Allora, come funziona?
+ Ogni persona è unica. 
+Il suo psicologo, pure. 
+ Non esistono percorsi standard, per questo partiamo da te.
+ Inizia dal questionario 
+ Parlaci di te
+ Compila un breve questionario riservato: ci aiuterà a comprendere i tuoi bisogni.
+ 1
+ Scegli il tuo Unobravo
+ Ti proporremo tre psicologi Unobravo in linea con le esigenze che hai espresso: sarai tu a decidere chi senti più in sintonia con te.
+ 2
+ Conoscetevi, e decidete insieme
+ Incontratevi, senza alcun costo, in un primo colloquio conoscitivo. Così potete valutare insieme se iniziare il percorso.
+ 3
+ Qualunque sia la tua storia, ti sosteniamo
+ Ansia, stress, difficoltà familiari, problemi di coppia, sessualità: costruiamo insieme il percorso adatto a ciò che stai vivendo.
+ Scopri le aree di intervento 
+ Ansia
+ Depressione
+ Relazioni
+ ADHD
+ Alimentazione
+ Trauma e psicotraumatologia
+ Salute mentale
+ Sessualità
+ Dipendenze
+ Crescita personale
+ Lavoro
+ Psicologia della salute
+ Espatrio e vita all’estero
+ Famiglia
+ Fobie
+ Disturbi di personalità
+ Gravidanza e maternità
+ Psicologia infantile
+ Psicologia dell’adolescenza
+ Disturbi psichici
+ Neurodivergenze
+ Psicologia dello sport
+ Psiconcologia
+ Mente e media
+ Psicologia dell’invecchiamento
+ Ansia
+ Depressione
+ Relazioni
+ ADHD
+ Alimentazione
+ Trauma e psicotraumatologia
+ Salute mentale
+ Sessualità
+ Dipendenze
+ Crescita personale
+ Lavoro
+ Psicologia della salute
+ Espatrio e vita all’estero
+ Famiglia
+ Fobie
+ Disturbi di personalità
+ Gravidanza e maternità
+ Psicologia infantile
+ Psicologia dell’adolescenza
+ Disturbi psichici
+ Neurodivergenze
+ Psicologia dello sport
+ Psiconcologia
+ Mente e media
+ Psicologia dell’invecchiamento
+ Il servizio di salute mentale più grande d'Europa
+ Perché così tante persone scelgono Unobravo
+ Il nostro metodo
+ Se in soli cinque anni siamo diventati il punto di riferimento per il sostegno psicologico in Europa, è grazie a un approccio che viene dall’empatia e dalla pratica clinica, prima ancora che dall’innovazione. Perché Unobravo è nato dall’intuizione di una psicologa che ha scelto di portare la sua professione oltre lo studio, per renderla accessibile a chiunque, ovunque. È così che, per molti, è cominciato il cambiamento. E se fosse così anche per te?
+ Un momento che si adatta a te
+ La terapia funziona meglio quando trova spazio nella tua vita, non quando la complica. Puoi scegliere giorni e orari che rispettano i tuoi ritmi, senza dover incastrare tutto il resto. Così puoi concentrarti su quello che conta: il percorso che stai facendo.
+ Efficace quanto dal vivo
+ Numerosi studi confermano che la terapia psicologica online è efficace quanto quella in presenza. Con Unobravo lavori con gli stessi professionisti qualificati che incontreresti in studio. Quello che cambia è il contesto: flessibile e più accessibile. Perché quando il percorso si inserisce meglio nella vita quotidiana, diventa anche più semplice mantenere la continuità, che è uno degli elementi chiave dell’efficacia terapeutica. Per molte persone, è proprio questo a fare la differenza.
+ Meno timori, meno stigma
+ Offrendo uno spazio sicuro, riservato e facile da raggiungere, aiutiamo sempre più persone a scegliere di iniziare un percorso. È con una migliore accessibilità che contribuiamo a normalizzare la terapia e a riscrivere il modo in cui il mondo vede la salute mentale, una seduta alla volta.
+ Uno spazio dove sentirsi liberi
+ Parlare è più facile quando ti senti a tuo agio. Che sia da casa o da un luogo per te familiare, la terapia online ti permette di prenderti uno spazio riservato, protetto, solo tuo, dove poter portare quello che senti, senza filtri.
+ Meno barriere, più possibilità
+ A volte decidere di chiedere aiuto non basta: bisogna anche poterlo fare. Distanze, difficoltà negli spostamenti o costi elevati possono rendere la terapia meno accessibile di quanto dovrebbe. Unobravo nasce per superare queste barriere, sia economiche che legate alla disponibilità di psicologi e psicoterapeuti vicino a te.
+ Inizia il tuo percorso 
+ Conoscervi non costa nulla
+ Gratis
+ Il primo incontro conoscitivo è sempre gratuito
+ Prezzi chiari, zero vincoli
+ Quanto costa iniziare un percorso online ?
+ Il tuo percorso con gli psicologi online Unobravo inizia con un primo colloquio conoscitivo gratuito in videochiamata. Se scegli di continuare, il supporto psicologico ha un costo di 49 € per le sedute individuali e 59 € per quelle di coppia . I pagamenti sono sicuri e flessibili: sei tu a decidere quando e come proseguire.
+ Seduta individuale
+ €49
+ Un momento solo per te, insieme al tuo psicologo.
+ Seduta di coppia
+ €59
+ Uno spazio per confrontarsi, insieme al professionista.
+ Sai che puoi pagare le tue sedute anche tramite le principali piattaforme di welfare ? E se la tua azienda è nostra partner, potrebbe coprire lei i costi. Verifica subito!
+ Oltre 10 milioni di sedute di terapia psicologica online
+ Se Unobravo funziona, lo lasciamo dire a loro
+ Il modo migliore per capire cosa significa iniziare un percorso con Unobravo? Attraverso lo sguardo delle persone che l’hanno già vissuto, e che continuano a sceglierci. Mettiti comodo: sono davvero tante.
+ Trustpilot 
+ Ero piuttosto scettico
+ Ero piuttosto scettico su il fatto di affrontare argomenti personali online dietro una video chiamata, ma in realtà poi mi sono reso conto che non è il mezzo che fa la differenza, ma la persona con cui ti rapporti. Ho trovato un professionista che mi sopporta nelle mie evoluzioni, affrontiamo problemi assieme, parlandone in modo amichevole e sentendomi a mio agio ad andare avanti e a volte risolvere anche velocemente, per cui per me è un’esperienza estremamente positiva
+ — lorenzo
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ Flessibilità
+ Punto forte: comodità e flessibilità! Il fatto di poter pianificare i colloqui a distanza comodamente da casa è un plus. Per me alla prima esperienza da uno psicologo mi sono sentita subito a mio agio, probabilmente anche per il fatto di essere a casa, nel mio luogo sicuro!
+ — Francesca L
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ Massima adattabilità alla propria routine
+ Utilissima questa modalità online in quanto sembra di fare una chiacchierata al telefono, a livello di tempo che prende un incontro. Più facile da organizzare tra le proprie attività e si mantiene comunque quella relazione umana ed empatica che si potrebbe pensare si crei soltanto in presenza.
+ — R
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ Il mio spazio sicuro
+ Da quando ho iniziato il mio percorso mi sento più sicuro e forte. Le difficoltà ci sono ma poterle raccontare a qualcuno che non ti giudica ma ti ascolta è veramente bello. Inoltre la comodità di farlo da casa è impagabile
+ — Matteo M
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ Ottima scelta di psicologi
+ Mi piace molto la psicologa che mi segue, ha una vera empatia e mi sta aiutando ad averne anche io.Quindi apprezzo di Unobravo la selezione che fa degli psicologi . Mi è molto comodo poi fare la seduta online, così ovunque io sia, non perdo mai l'opportunità di parlare con la mia psicologa
+ — Gabriella
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ Terapia a portata di tutti
+ Ho iniziato il percorso con Unobravo da un paio di mesi e devo dire che è un ottimo servizio che ti consente di svolgere terapia comodamente da casa e a prezzi accessibili. Poter usufruire di un servizio di questo tipo è d’aiuto a tantissime persone che, diversamente, non avrebbe magari mai intrapreso un percorso di terapia. La mia terapeuta inoltre è molto disponibile e flessibile nel venirmi incontro con gli orari o eventuali cambi.
+ — C
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ La scelta migliore!
+ Sapevo di voler cominciare un percorso di terapia, ma non sapevo da che parte cominciare, così ho provato Unobravo. Questa piattaforma mi ha permesso di incontrare una professionista davvero brava e perfettamente in linea con le mie esigenze. Ad oggi, dopo due mesi, è la scelta migliore che potessi fare per me stessa!
+ — Alice
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ Cura, attenzione e sensibilità...
+ Ho iniziato questo percorso senza troppe aspettative, anzi, con un certo scetticismo verso la terapia online. Oggi, invece, riconosco che non avrei potuto fare scelta migliore. Ogni seduta è un’occasione per scoprire e comprendere aspetti nuovi di me e della mia storia. La mia psicoterapeuta è attenta a ogni parola, a ogni espressione e sfumatura della voce. Inoltre, posso organizzare gli incontri con grande libertà e semplicità. Sono davvero soddisfatta!
+ — Carola
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ Ero piuttosto scettico
+ Ero piuttosto scettico su il fatto di affrontare argomenti personali online dietro una video chiamata, ma in realtà poi mi sono reso conto che non è il mezzo che fa la differenza, ma la persona con cui ti rapporti. Ho trovato un professionista che mi sopporta nelle mie evoluzioni, affrontiamo problemi assieme, parlandone in modo amichevole e sentendomi a mio agio ad andare avanti e a volte risolvere anche velocemente, per cui per me è un’esperienza estremamente positiva
+ — lorenzo
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ Flessibilità
+ Punto forte: comodità e flessibilità! Il fatto di poter pianificare i colloqui a distanza comodamente da casa è un plus. Per me alla prima esperienza da uno psicologo mi sono sentita subito a mio agio, probabilmente anche per il fatto di essere a casa, nel mio luogo sicuro!
+ — Francesca L
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ Massima adattabilità alla propria routine
+ Utilissima questa modalità online in quanto sembra di fare una chiacchierata al telefono, a livello di tempo che prende un incontro. Più facile da organizzare tra le proprie attività e si mantiene comunque quella relazione umana ed empatica che si potrebbe pensare si crei soltanto in presenza.
+ — R
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ Il mio spazio sicuro
+ Da quando ho iniziato il mio percorso mi sento più sicuro e forte. Le difficoltà ci sono ma poterle raccontare a qualcuno che non ti giudica ma ti ascolta è veramente bello. Inoltre la comodità di farlo da casa è impagabile
+ — Matteo M
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ Ottima scelta di psicologi
+ Mi piace molto la psicologa che mi segue, ha una vera empatia e mi sta aiutando ad averne anche io.Quindi apprezzo di Unobravo la selezione che fa degli psicologi . Mi è molto comodo poi fare la seduta online, così ovunque io sia, non perdo mai l'opportunità di parlare con la mia psicologa
+ — Gabriella
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ Terapia a portata di tutti
+ Ho iniziato il percorso con Unobravo da un paio di mesi e devo dire che è un ottimo servizio che ti consente di svolgere terapia comodamente da casa e a prezzi accessibili. Poter usufruire di un servizio di questo tipo è d’aiuto a tantissime persone che, diversamente, non avrebbe magari mai intrapreso un percorso di terapia. La mia terapeuta inoltre è molto disponibile e flessibile nel venirmi incontro con gli orari o eventuali cambi.
+ — C
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ La scelta migliore!
+ Sapevo di voler cominciare un percorso di terapia, ma non sapevo da che parte cominciare, così ho provato Unobravo. Questa piattaforma mi ha permesso di incontrare una professionista davvero brava e perfettamente in linea con le mie esigenze. Ad oggi, dopo due mesi, è la scelta migliore che potessi fare per me stessa!
+ — Alice
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ Cura, attenzione e sensibilità...
+ Ho iniziato questo percorso senza troppe aspettative, anzi, con un certo scetticismo verso la terapia online. Oggi, invece, riconosco che non avrei potuto fare scelta migliore. Ogni seduta è un’occasione per scoprire e comprendere aspetti nuovi di me e della mia storia. La mia psicoterapeuta è attenta a ogni parola, a ogni espressione e sfumatura della voce. Inoltre, posso organizzare gli incontri con grande libertà e semplicità. Sono davvero soddisfatta!
+ — Carola
+ Valutazione di 4.6 / 5 | 9.168 recensioni
+ Leggi cosa dicono di noi 
+ Preferisci incontrare il tuo psicologo di persona?
+ Unobravo ti mette in contatto con professionisti qualificati che ricevono in presenza, nei loro studi o in spazi dedicati, in diverse città italiane. Il primo colloquio conoscitivo è sempre gratuito. 
+ Inizia dal questionario 
+ L’app per gestire il tuo percorso psicologico
+ Tutto a portata 
+di mano
+ Semplice, flessibile e accessibile : con l’app di Unobravo puoi parlare con il tuo psicologo online ovunque ti trovi, gestire le sedute con facilità e riflettere sui tuoi progressi. Tutto nel modo che funziona meglio per te.
+ Sedute online
+ Chat
+ Agenda
+ Diario
+ Meditazione
+ Riepilogo
+ Partecipa facilmente agli incontri via videochiamata, in totale riservatezza.
+ Scarica l'app di Unobravo
+ Conversazioni sicure e 100% riservate con psicologhe e psicologi abilitati.
+ Scarica l'app di Unobravo
+ Prenota e gestisci facilmente i tuoi appuntamenti.
+ Scarica l'app di Unobravo
+ Scrivi o parla per annotare pensieri, emozioni e attività.
+ Scarica l'app di Unobravo
+ Meditazioni e suoni per rallentare, inclusi nel tuo account.
+ Scarica l'app di Unobravo
+ La tua settimana in un colpo d’occhio: mood, note e ascolti
+ Scarica l'app di Unobravo
+ Cosa vogliamo creare, insieme
+ Un mondo in cui prendersi cura della salute mentale sia considerato, finalmente, normale.
+ Ogni persona che inizia un percorso psicologico fa qualcosa anche per gli altri: contribuisce a trasformare la cultura e il modo in cui si guarda alla salute mentale. ‍ 
+ Noi di Unobravo ci impegniamo a renderlo possibile, con ogni scelta che prendiamo e ogni professionista che selezioniamo. Sempre fedeli alla missione che ci guida dal primo giorno. 
+ Scopri la nostra storia 
+ La salute mentale, spiegata bene.
+ Il nostro blog
+ Articoli scritti dal nostro team clinico per aiutarti a orientarti tra i temi che riguardano la salute mentale e la psicologia online.
+ I più letti
+ Ultimi articoli
+ Psicologo online: prezzi e tariffe
+ leggi l'articolo 
+ Andare dallo psicologo: quante sedute svolgere per una terapia efficace?
+ leggi l'articolo 
+ Come scegliere uno psicologo: guida per trovare il professionista adatto a te
+ leggi l'articolo 
+ Quando e perché andare dallo psicologo: segnali e guida pratica
+ leggi l'articolo 
+ Paura di andare dallo psicologo? Cosa succede nella prima seduta
+ leggi l'articolo 
+ Come calmare l’ansia: tecniche rapide e strategie reali
+ leggi l'articolo 
+ Growth mindset: cos'è e cosa dice davvero la ricerca
+ leggi l'articolo 
+ Livelli di autismo: cosa indicano e cosa non dicono della persona
+ leggi l'articolo 
+ Jamais vu: quando ciò che è familiare sembra nuovo.
+ leggi l'articolo 
+ Intersoggettività: come si costruisce un'esperienza condivisa.
+ leggi l'articolo 
+ Focusing: la tecnica di Gendlin per ascoltare le sensazioni
+ leggi l'articolo 
+ Allucinazioni ipnopompiche: cosa sono e perché compaiono
+ leggi l'articolo 
+ Vuoi capire meglio cosa stai vivendo?
+ I test psicologici ti aiutano a fare chiarezza su come ti senti e a capire se può essere utile iniziare un percorso.
+ Test psicologici 
+ Stai pensando di iniziare un percorso psicologico?
+ Domande comuni, risposte chiare.
+ Quando si è all’inizio, è normale avere dubbi. Qui trovi alcune delle domande che riceviamo più spesso, per aiutarti a capire meglio. 
+ Trova il tuo Unobravo 
+ La terapia online è veramente efficace? 
+ Sì, la terapia online è efficace . Numerosi studi scientifici hanno dimostrato che può essere utile nel trattamento di diverse difficoltà psicologiche, come ansia, depressione, disturbi ossessivi o alimentari . Molte persone la scelgono perché permette di lavorare in modo profondo su di sé, con la stessa qualità e attenzione della terapia in presenza, ma con maggiore comodità e continuità. Chi fa la differenza è lo psicologo, non la modalità: in Unobravo investiamo nel selezionarli accuratamente, uno ad uno.
+ Allo stesso tempo, ogni percorso è unico : in alcuni casi, il terapeuta può valutare che sia più adatto un supporto in presenza o un altro tipo di intervento. In quel caso, ti aiuteremo a trovare la soluzione più sicura e adatta a te, attraverso professionisti che lavorano nella tua zona.
+ Come funziona una terapia psicologica online?
+ Svolgere un percorso di terapia psicologica con Unobravo è molto semplice. Compila il questionario per trovare lo psicologo più adatto alle tue esigenze tra i nostri professionisti, scegli quando fare il primo incontro conoscitivo gratuito e, se ti piace, puoi proseguire e scegliere il metodo di pagamento che preferisci.
+ Quanto costa una seduta con Unobravo?
+ Il nostro servizio di psicologia online ha un costo chiaro e senza sorprese: il primo incontro conoscitivo è gratuito
+- 49 euro per seduta di terapia individuale 
+- 59 euro per seduta di terapia di coppia 
+ Se vuoi saperne di più sui costi medi delle terapie in Italia puoi approfondire qui .
+ Posso scegliere il mio psicologo o psicoterapeuta?
+ Siamo sicuri che attraverso il questionario potremo affidarti a uno degli psicologi online Unobravo che risponde alle tue esigenze. Se riterrai che lo psicologo Unobravo assegnato non sia il più adatto, contattaci qui e raccontaci cosa non ha funzionato: ci attiveremo per indirizzarti verso un nuovo professionista.
+ In che modo la terapia online è diversa da quella di persona?
+ Numerosi studi hanno dimostrato che la terapia online è altrettanto efficace di quella in presenza. Ti mettiamo in contatto con gli stessi psicologi o psicologhe qualificati che incontreresti offline, ma con maggiore flessibilità e una migliore possibilità di trovare il professionista giusto per te.
+ Quanto dura ogni seduta e con quale frequenza vanno fatte?
+ Ogni seduta con Unobravo ha la durata di 50 minuti . Il numero totale di sedute varia a seconda del percorso terapeutico concordato con il professionista.
+ Posso riprogrammare una seduta se non posso partecipare?
+ Sì: se non puoi partecipare, puoi cancellare l’appuntamento in autonomia, oppure richiedere una modifica. Ti chiediamo solo di farlo con almeno 24 ore di preavviso.
+ Come faccio a sapere se la terapia è adatta a me?
+ Se stai leggendo questo, probabilmente hai il desiderio di esplorare meglio alcuni aspetti della tua vita. Un primo incontro conoscitivo gratuito ti aiuterà a sentirti a tuo agio e a capire come il professionista può supportarti: sarà l’occasione per scoprire se questo percorso fa al caso tuo. ‍ 
+ Posso iniziare la terapia oggi stesso?
+ Il nostro obiettivo è metterti in contatto con la psicologa o lo psicologo online più adatto alle tue esigenze, anche se potrebbe non essere disponibile nella stessa giornata. Ricorda: Unobravo non è adatto a te se stai vivendo una situazione di emergenza. In questo caso, consulta le risorse di aiuto urgente .
+ E se non mi sentissi ancora pronto?
+ È normale avere incertezze all'inizio. Unobravo è pensato per accompagnarti passo dopo passo, rispettando i tuoi tempi. Puoi iniziare con un incontro conoscitivo gratuito, senza impegno, per capire meglio cosa ti aspetta ed esplorare eventuali dubbi. Ricorda, non c'è fretta: ogni passo che fai è un progresso verso il tuo benessere.
+ Cerchi uno psicologo nelle vicinanze?
+ Trova lo psicologo che cerchi in città e online
+ Vorresti trovare uno psicologo nella tua zona e non sai da dove iniziare? Scopri come trovare un bravo psicologo nella tua città e i vantaggi della terapia online.
+ Agrigento
+ Ancona
+ Andria
+ Arezzo
+ Avellino
+ Bari
+ Barletta
+ Bergamo
+ Bisceglie
+ Bologna
+ Brescia
+ Brindisi
+ Cagliari
+ Caltanissetta
+ Caserta
+ Catania
+ Cesena
+ Chieti
+ Como
+ Cosenza
+ Cremona
+ Enna
+ Firenze
+ Forlì
+ Genova
+ Grosseto
+ L'Aquila
+ Latina
+ Lecce
+ Lecco
+ Livorno
+ Lodi
+ Lucca
+ Messina
+ Milano
+ Modena
+ Monza
+ Napoli
+ Novara
+ Padova
+ Palermo
+ Parma
+ Pavia
+ Perugia
+ Pesaro
+ Pescara
+ Pisa
+ Pistoia
+ Prato
+ Ragusa
+ Reggio Calabria
+ Reggio Emilia
+ Rimini
+ Roma
+ Salerno
+ Teramo
+ Torino
+ Trani
+ Treviso
+ Trieste
+ Urbino
+ Varese
+ Venezia
+ Verona
+ Vicenza
+ Viterbo
+ Trova il tuo Unobravo Il colloquio conoscitivo è gratuito
+ Iscriviti alla newsletter 
+ Con Aurora ricevi nella tua email tanti spunti per coltivare il tuo benessere psicologico. Iscriviti subito!
+ Letta l' informativa acconsento alla ricezione di comunicazioni informative e promozionali di cui al punto 4.C della stessa 
+ Grazie!🧡 Abbiamo ricevuto la tua richiesta. Se vuoi già leggerci, scopri il nostro blog!
+ Ops, c'è un errore! Riprova a compilare i campi correttamente
+ UNOBRAVO s.r.l. Società Benefit
+ via Giovanni Porzio, 4 Isola B2 - Napoli 80143
+Partita IVA 09516691210 Iscrizione al REA N°1037793. Capitale sociale euro 14.125,04 sottoscritto e versato. PEC: unobravo@pec.it
+‍ Centro sanitario sito in Corso Vercelli 55, Milano CAP 20144. Autorizzazione sanitaria ATS Milano n. I-762/2022. Direttore Sanitario Dott.ssa Barbara Mantellini iscritta all'albo dei. Medici Chirurghi della provincia di Milano, n° 37532
+©Unobravo 2026 / All Rights Reserved
+ Scarica l'app di Unobravo
+ Unobravo
+ Chi siamo Colloquio conoscitivo gratuito Psicologo in chat Psicologi per aree di intervento Aiuto urgente FAQ Blog Test psicologici Podcast di psicologia Corporate Psicologo italiano all'estero Approfondimenti sulla salute mentale Sala stampa Bandi e premi Posizioni aperte Contattaci 
+ Legale
+ Informativa privacy calendario Informativa privacy paziente Termini e condizioni Informativa Privacy Dichiarazione di Accessibilità Cookie policy Gestisci cookie 
+ Scarica l'app di unobravo
+ UNOBRAVO s.r.l. Società Benefit
+ via Giovanni Porzio, 4 Isola B2 - Napoli 80143
+Partita IVA 09516691210 Iscrizione al REA N°1037793
+Capitale sociale euro 14.125,04 sottoscritto e versato
+PEC:unobravo@pec.it
+Centro sanitario sito in Corso Vercelli 55, Milano CAP 20144
+Autorizzazione sanitaria ATS Milano n. I-762/2022. Direttore
+Sanitario Dott.ssa Barbara Mantellini iscritta all'albo dei
+Medici Chirurghi della provincia di Milano, n° 37532
+©Unobravo 2026 / All Rights Reserved

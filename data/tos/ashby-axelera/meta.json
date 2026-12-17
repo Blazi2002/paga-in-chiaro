@@ -1,0 +1,59 @@
+{
+ "nome": "axelera",
+ "ats": "ashby",
+ "slug": "axelera",
+ "sito": "www.axelera.ai",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://axelera.ai/sales-terms-and-conditions",
+  "https://axelera.ai/privacy-policy"
+ ],
+ "carriere": "https://axelera.ai/careers",
+ "ats_pagina": "https://jobs.ashbyhq.com/axelera",
+ "annunci": [
+  {
+   "titolo": "Public Funding Finance Manager",
+   "url": "https://jobs.ashbyhq.com/axelera/277e7aed-8dc8-4135-af68-c0e309346d92",
+   "citta": "Firenze",
+   "area": "Finanza e amministrazione",
+   "cifra": "70000-85000 anno",
+   "dove": "…• Structured thinking: builds repeatable processes, controls and documentation. The salary range shown (€70–85k gross/year) is a general guideline. The final offer will reflect your profile, experien",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Electrical Engineer - AI Accelerator Boards",
+   "url": "https://jobs.ashbyhq.com/axelera/bfe152b3-9086-4e39-b229-e04d0fadad7c",
+   "citta": "Firenze",
+   "area": "Tech e IT",
+   "cifra": "65000-75000 anno",
+   "dove": "…ritten English. Location Work from our Axelera AI Office in Florence (Italy). The salary range shown (€65–75k gross/year) is a general guideline. The final offer will reflect your profile, experience",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior/Staff Software Engineer - Heterogeneous Computing",
+   "url": "https://jobs.ashbyhq.com/axelera/30ac7ecf-c645-445c-8706-8242f704f806",
+   "citta": "Firenze",
+   "area": "Tech e IT",
+   "cifra": "65000-75000 anno",
+   "dove": "…ill be given to candidates who are [interested in being] based in Belgium or Italy. The salary range shown (€65–75k gross/year) is a general guideline. The final offer will reflect your profile, expe",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior CPU Design Engineer",
+   "url": "https://jobs.ashbyhq.com/axelera/14e5eef8-375c-49dc-b46a-33d60b1ce2ae",
+   "citta": "Firenze",
+   "area": "Ingegneria e R&D",
+   "cifra": "75000-85000 anno",
+   "dove": "…work from Italy (Florence or Milan) or the Netherlands (Amsterdam or Eindhoven). Compensation Salary: €75,000 – €85,000 gross per year, this is a rough outline, dependant on experience and skillset r",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 26,
+ "conRal": 4,
+ "bloccata": null
+}

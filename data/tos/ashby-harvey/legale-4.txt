@@ -1,0 +1,308 @@
+URL: https://www.harvey.ai/platform/knowledge
+------------------------------------------------------------
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- Harvey Knowledge | Legal Research & Knowledge Management 
+- 
+- 
+- 
+- 
+ :Harvey:
+ *]:px-[16px]">
+- Products 
+ Platform
+ Overview → 
+ One platform for all legal AI work
+ Agents → 
+ AI agents designed for legal work
+ Vault → 
+ Store and analyze legal documents
+ Knowledge → 
+ Legal, regulatory, and tax research
+ Spaces → 
+ Secure, shared legal workspaces
+ Command Center → 
+ Analytics to lead AI transformation
+ Memory → 
+ AI that remembers your preferences
+ Review Tables → 
+ Connected, cited tables your team builds on
+ Legal Work Orchestration → 
+ Orchestrate legal work with agents
+ Apps
+ Contract Intelligence → 
+ AI contract review and negotiation
+ Horizon Scanning → 
+ Track and act on regulatory changes
+ Intake → 
+ Capture and resolve legal requests
+ Facts & Chronologies New → 
+ Connect facts, strengthen your case
+ Connect
+ Connector Library New → 
+ Connect your tools to Harvey via MCP
+ Ecosystem → 
+ Use Harvey wherever you work
+- Solutions 
+ Overview
+ For In-House Teams → 
+ For Law Firms → 
+ For Mid-Size Firms → 
+ Industries
+ Healthcare & Life Sciences → 
+ Energy & Utilities → 
+ Technology → 
+ Media, Entertainment & Telecom → 
+ Public Sector → 
+ Aviation and Aerospace → 
+ Financial Services → 
+ Practice Area & Teams
+ Litigation → 
+ Transactional → 
+ Innovation → 
+ Compliance → 
+ Featured
+ A New Era of Collaboration for Legal and Professional Services → 
+ Law firms and professional service networks have been using Harvey to build new service models and add value collaboratively.
+- Customers 
+- Security 
+- Resources 
+ Blog → 
+ Product updates, insights, and behind-the-scenes from the Harvey team
+ Resources Hub → 
+ The latest videos, webinars, guides, and reports from Harvey
+ Research → 
+ Research on the frontier of legal AI
+ FORUM → 
+ Harvey’s signature event
+ Press Kit → 
+ Official logos and brand guidelines
+ Support Hub → 
+ Product documentation and trainings
+ Services → 
+ Harvey’s experts, working alongside your team
+ Featured
+ Four Legal AI Workflows to Help Mid-Sized Firms Take on More → 
+ Explore four practical legal AI workflows that help mid-sized law firms expand capacity, improve matter economics, and take on more complex work.
+- Company 
+ About → 
+ Who we are and what we're building.
+ Careers → 
+ Join our team and help Harvey shape the future of professional services.
+ Newsroom → 
+ Press releases and partnership announcements.
+ Featured
+ Harvey Raises $550M at a $15.5B Valuation to Help Legal Teams Own Their Intelligence → 
+ Login 
+ Request a Demo
+ Products 
+- Platform
+- Overview
+ One platform for all legal AI work
+- Agents
+ AI agents designed for legal work
+- Vault
+ Store and analyze legal documents
+- Knowledge
+ Legal, regulatory, and tax research
+- Spaces
+ Secure, shared legal workspaces
+- Command Center
+ Analytics to lead AI transformation
+- Memory
+ AI that remembers your preferences
+- Review Tables
+ Connected, cited tables your team builds on
+- Legal Work Orchestration
+ Orchestrate legal work with agents
+- Apps
+- Contract Intelligence
+ AI contract review and negotiation
+- Horizon Scanning
+ Track and act on regulatory changes
+- Intake
+ Capture and resolve legal requests
+- Facts & Chronologies New 
+ Connect facts, strengthen your case
+- Connect
+- Connector Library New 
+ Connect your tools to Harvey via MCP
+- Ecosystem
+ Use Harvey wherever you work
+ Solutions 
+- Overview
+- For In-House Teams
+- For Law Firms
+- For Mid-Size Firms
+- Industries
+- Healthcare & Life Sciences
+- Energy & Utilities
+- Technology
+- Media, Entertainment & Telecom
+- Public Sector
+- Aviation and Aerospace
+- Financial Services
+- Practice Area & Teams
+- Litigation
+- Transactional
+- Innovation
+- Compliance
+- Featured
+ A New Era of Collaboration for Legal and Professional Services
+ Law firms and professional service networks have been using Harvey to build new service models and add value collaboratively.
+- Customers 
+- Security 
+ Resources 
+- 
+- Blog
+ Product updates, insights, and behind-the-scenes from the Harvey team
+- Resources Hub
+ The latest videos, webinars, guides, and reports from Harvey
+- Research
+ Research on the frontier of legal AI
+- FORUM
+ Harvey’s signature event
+- 
+- Press Kit
+ Official logos and brand guidelines
+- Support Hub
+ Product documentation and trainings
+- Services
+ Harvey’s experts, working alongside your team
+- Featured
+ Four Legal AI Workflows to Help Mid-Sized Firms Take on More
+ Explore four practical legal AI workflows that help mid-sized law firms expand capacity, improve matter economics, and take on more complex work.
+ Company 
+- 
+- About
+ Who we are and what we're building.
+- Careers
+ Join our team and help Harvey shape the future of professional services.
+- 
+- Newsroom
+ Press releases and partnership announcements.
+- Featured
+ Harvey Raises $550M at a $15.5B Valuation to Help Legal Teams Own Their Intelligence
+ Request a Demo
+ Login 
+- US 
+- EU 
+- AU 
+- Platform / 
+- Knowledge 
+ Ground Answers in Trusted Data 
+ Connect every query to legal databases, curated public sources, and the institutional knowledge only your firm has.
+ Request a Demo 
+ Leverage Harvey’s data partners to unlock curated and proprietary knowledge.
+ Access Powerful Legal Databases. 
+- Ask LexisNexis®
+- Gyldendal Rettsdata
+- FromCounsel
+- SCC Online
+- Wolters Kluwer
+- Otto Schmidt
+- Lefebvre
+- Tirant lo Blanch
+ Perform cross-jurisdictional research
+ Unlock localized insights with a powerful data pipeline into 500+ legal sources across the globe.
+ Web
+ Surface real-time, credible information from trusted sources across the internet.
+ EDGAR
+ Analyze SEC filings and public company disclosures at scale.
+ EUR-Lex
+ Research EU law, regulations, and Court of Justice decisions.
+ Global Coverage
+ Access localized legal content across jurisdictions worldwide, all in one place.
+ Build on your best work
+ Democratize institutional knowledge that typically stays hidden in silos.
+ Vault Knowledge Bases
+ Reference your organization’s proprietary knowledge using curated knowledge bases.
+ DMS Integrations
+ Directly integrate with iManage, NetDocuments, Google Drive, SharePoint, and other leading DMS providers.
+ “ Many people talk about generative AI as giving users superpowers, but we prefer to think of it in line with Arthur C. Clarke’s third law that ‘Any sufficiently advanced technology is indistinguishable from magic.’ ” Nicholas Cook
+ Partner and AI Tech Driver
+ Tiang & Partners
+ Customer Story → 
+ FAQs
+ What are Harvey Knowledge sources? 
+ Harvey grounds its legal research answers in trusted legal and regulatory sources, including legal databases like LexisNexis® and Wolters Kluwer, US case law, SEC filings, regional sources for 100+ jurisdictions, and the web. It also searches your organization's own knowledge in Vault and connected document systems, and answers cite the underlying materials. Harvey's US Case Law Citator also tells you whether a case is still good law.
+ Which legal research databases does Harvey connect to? 
+ Harvey connects to legal databases including Ask LexisNexis®, Wolters Kluwer, FromCounsel, Otto Schmidt, SCC Online, and Tirant lo Blanch. It also includes US case law, SEC EDGAR filings, 1,600+ knowledge sources, and regional legal sources for 90+ jurisdictions.
+ How is Harvey different from general-purpose AI for legal research? 
+ Harvey is built for legal research: it grounds answers in the sources you select, such as primary law, regulators, case law, and your own documents, and cites them in every answer. When you choose a regional source, Harvey limits its search and citations to that jurisdiction's official sources. Harvey built a US Case Law Citator and Brief Cite Check to support verification of legal research.
+ Does Harvey cite primary sources in its research answers? 
+ Yes. When you select a knowledge source, Harvey cites the legislation, case law, or regulatory material behind its answer, and you can preview or open each source from the citation. Answers from Ask LexisNexis® also show Shepard's® Signals.
+ Can Harvey search our firm's own precedents and internal knowledge? 
+ Yes. Harvey searches your own precedents and policies through Vault knowledge bases, which can sync from SharePoint, and through connected document systems such as iManage, SharePoint, and Google Drive, using each user's existing permissions.
+ Can Harvey analyze SEC filings? 
+ Yes. Harvey's EDGAR knowledge source covers all SEC filing types. You can filter by filing type and ask about specific sections, such as risk factors or MD&A, with answers cited to the filings.
+ Unlock Professional Class AI for Your Organization
+ Request a Demo
+ Copyright © 2026 Harvey AI Corporation. All rights reserved.
+ Products
+- Overview → 
+- Agents → 
+- Vault → 
+- Review Tables → 
+- Knowledge → 
+- Spaces → 
+- Command Center → 
+- Contract Intelligence → 
+- Horizon Scanning → 
+- Ecosystem → 
+- Intake → 
+- Partnerships → 
+- Memory → 
+- Legal Work Orchestration → 
+- Facts & Chronologies → 
+ Solutions
+- Innovation → 
+- Transactional → 
+- Litigation → 
+- In-House → 
+- Law Firms → 
+- Mid-Sized Firms → 
+- Healthcare & Life Sciences → 
+- Energy & Utilities → 
+- Technology → 
+- Media, Entertainment & Telecom → 
+- Aviation and Aerospace → 
+- Financial Services → 
+- Compliance → 
+ Company
+- Customers → 
+- Security → 
+- About → 
+- Careers → 
+- Newsroom → 
+- Law Schools → 
+ Resources
+- Blog → 
+- Resources Hub → 
+- FORUM → 
+- Harvey Academy → 
+- Help Center → 
+- Legal → 
+- Privacy Policy → 
+- Press Kit → 
+- Your Privacy Choices → 
+ Follow
+- X → 
+- LinkedIn → 
+- YouTube → 
+- Instagram → 
+ Copyright © 2026 Harvey AI Corporation. All rights reserved.

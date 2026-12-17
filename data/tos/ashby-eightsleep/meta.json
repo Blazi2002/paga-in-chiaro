@@ -1,0 +1,45 @@
+{
+ "nome": "eightsleep",
+ "ats": "ashby",
+ "slug": "eightsleep",
+ "sito": "www.eightsleep.com",
+ "blocchi": {},
+ "robots": [
+  "https://www.eightsleep.com/members-blackfriday-terms2025/"
+ ],
+ "legali": [
+  "https://www.eightsleep.com/terms-of-service",
+  "https://www.eightsleep.com/holiday-terms2025/",
+  "https://www.eightsleep.com/referral-terms-conditions/",
+  "https://www.eightsleep.com/sms-terms/",
+  "https://www.eightsleep.com/terms-and-conditions/",
+  "https://www.eightsleep.com/terms-of-service/"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://jobs.ashbyhq.com/eightsleep",
+ "annunci": [
+  {
+   "titolo": "Senior Creative Producer (Milan)",
+   "url": "https://jobs.ashbyhq.com/eightsleep/b2b63e84-eff9-43b3-b5f9-1c20b2b8a4cf",
+   "citta": "Milano",
+   "area": "Marketing e design",
+   "cifra": "70000-75000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Growth Engineer (Milan)",
+   "url": "https://jobs.ashbyhq.com/eightsleep/da0f9483-e9a5-4fb9-8867-1da6d03bf90c",
+   "citta": "Milano",
+   "area": "Ingegneria e R&D",
+   "cifra": "75000-100000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 31,
+ "conRal": 2,
+ "bloccata": null
+}

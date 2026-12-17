@@ -1,0 +1,29 @@
+{
+ "nome": "wetravel",
+ "ats": "ashby",
+ "slug": "wetravel",
+ "sito": "www.wetravel.com",
+ "blocchi": {
+  "www.wetravel.com": "bloccata: www.wetravel.com (HTTP 403)",
+  "wetravel.com": "bloccata: wetravel.com (HTTP 403)"
+ },
+ "robots": [],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "https://jobs.ashbyhq.com/wetravel",
+ "annunci": [
+  {
+   "titolo": "Senior Product Engineer - Payments Team",
+   "url": "https://jobs.ashbyhq.com/wetravel/04630e36-f769-48d7-81ae-4899f92167c7",
+   "citta": null,
+   "area": "Ingegneria e R&D",
+   "cifra": "150000-150000 anno",
+   "dove": "…ganizers can collect payments, manage installment plans, and pay suppliers seamlessly every month. We process 150K+ payments each month! As we expand our payment capabilities with localized payment m",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 14,
+ "conRal": 1,
+ "bloccata": "www.wetravel.com: HTTP 403"
+}

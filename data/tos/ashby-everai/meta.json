@@ -1,0 +1,49 @@
+{
+ "nome": "everai",
+ "ats": "ashby",
+ "slug": "everai",
+ "sito": "www.everai.ai",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.everai.ai/privacy-policy-everi-ai",
+  "https://www.everai.ai/privacy-policy"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://jobs.ashbyhq.com/everai",
+ "annunci": [
+  {
+   "titolo": "Affiliate Manager (Remote - Italy)",
+   "url": "https://jobs.ashbyhq.com/everai/a0d09969-556e-4c3b-97ab-e272f78ad41f",
+   "citta": null,
+   "area": "Altro",
+   "cifra": "30000-70000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Mid/Senior Talent Acquisition Specialist (Remote - Italy)",
+   "url": "https://jobs.ashbyhq.com/everai/35f3962d-8ed1-4ddd-ab56-c976376aa085",
+   "citta": null,
+   "area": "HR, legale e uffici",
+   "cifra": "50000-85000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "LLM Engineer — Post-Training (Remote - Italy)",
+   "url": "https://jobs.ashbyhq.com/everai/ca50c750-55c2-465f-8057-270cb8d9f08f",
+   "citta": null,
+   "area": "Tech e IT",
+   "cifra": "75000-125000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 57,
+ "conRal": 3,
+ "bloccata": null
+}

@@ -1,0 +1,336 @@
+URL: https://qualiparc.net/
+------------------------------------------------------------
+- 
+ Solution ITSM et ITAM pour piloter votre parc IT | Qualiparc.net 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Aller au contenu 
+ ","library":"fa-solid"},"toggle":"burger"}" data-widget_type="nav-menu.default">
+- Editions 
+- Edition Standard 
+- Edition Premium 
+- Edition Ultimate 
+- Fonctionnalités 
+- ITSM 
+- ITAM 
+- Mobility – Application d’inventaire 
+- Catalogue de services 
+- CMDB 
+- QualiDrive 
+- Extensions 
+- A propos 
+- Actus 
+- Infos 
+- Actualités 
+- Event 
+- Contact 
+- Editions 
+- Edition Standard 
+- Edition Premium 
+- Edition Ultimate 
+- Fonctionnalités 
+- ITSM 
+- ITAM 
+- Mobility – Application d’inventaire 
+- Catalogue de services 
+- CMDB 
+- QualiDrive 
+- Extensions 
+- A propos 
+- Actus 
+- Infos 
+- Actualités 
+- Event 
+- Contact 
+ Demandez une démo 
+ Qualiparc.net
+ Prenez les bonnes décisions pour votre infrastructure IT
+ La solution française ITSM/ITAM pour piloter vos services et actifs en temps réel efficacement. 
+ Demandez une démo 
+ Une solution pour chaque expertise métier
+ DAF/Direction
+ Prenez le contrôle de vos budgets IT avec Qualiparc.net dès les négociations fournisseurs :
+- Documentez précisément votre parc
+- Challengez les renouvellements de contrats
+- Négociez en position de force sur vos usages réels
+ DSI
+ Centralisez vos données IT dès le schéma directeur pour défendre vos arbitrages COMEX :
+- Présentez des reportings exécutifs crédibles
+- Prouvez la valeur IT chiffrée
+- Obtenez l’adhésion de la DG sur les transformations
+ Responsable informatique
+ Professionnalisez votre support informatique dès la définition de vos processus de service :
+- Fluidifiez le travail quotidien de vos équipes
+- Automatisez votre support IT
+- Accélérez les décisions via des dashboards simplifiés
+ Les fonctions principales pour piloter vos services et actifs IT
+ ITSM : Service Desk et workflows 
+ Gérez vos incidents, demandes, problèmes et changements depuis une plateforme unique et boostez la productivité de vos équipes grâce à :
+- Des workflows ITIL configurables
+- Un portail self-service pour utilisateurs
+- Une automatisation intelligente des tickets
+ ITAM : Gestion des actifs et licences 
+ Pilotez le cycle de vie complet de vos assets, des acquisitions au rebut, et optimisez vos coûts grâce à :
+- Un traçage automatique des affectations, mouvements et usages réels
+- Des tableaux d’amortissement et alertes de renouvellement
+- L’élimination des dépenses inutiles sur licences et matériels
+ Mobility : Inventaire IT sur mobile 
+ Réalisez vos inventaires terrain depuis un smartphone ou une tablette iOS/Android et gagnez du temps précieux avec :
+- Le scan des codes-barres et QR codes
+- La géolocalisation des actifs et capture photo
+- Une synchronisation en temps réel avec la plateforme centrale
+ Catalogue de services : Référentiel centralisé 
+ Structurez et publiez vos services IT dans un catalogue unifié accessible à tous et maîtrisez vos coûts avec :
+- Des descriptions, conditions d’accès, tarifs et engagements clairs
+- Une sélection ou commande autonome via panier
+- Des workflows de validation automatisés standardisant les processus
+ Toutes nos fonctionnalités 
+ Qualiparc.net en quelques chiffres
+ d'existence
+ 0 
+ tickets créés par jour
+ 0 
+ k 
+ utilisateurs
+ 0 
+ k 
+ Choisissez l'édition qui correspond à votre gestion IT
+ * Hors coût de consulting
+ Edition Standard 
+ Pour démarrer sereinement 
+ 29 
+  
+ par mois et par opérateur 
+- 
+ Gestion des tickets 
+- 
+ Création par mail 
+- 
+ Gestion des assets 
+- 
+ Gestion des stocks 
+- 
+ Gestion des prêts 
+- 
+ Business Intelligence 
+- 
+ Portail opérateur et utilisateur 
+- 
+ Personnalisation ITSM-ITAM 
+- 
+ Base de connaissances 
+- 
+ Gestion des changes 
+- 
+ Gestion des achats 
+- 
+ QualiGenius (IA) 
+- 
+ Catalogue de services 
+- 
+ Mobility standard 
+- 
+ Mobility Editor 
+- 
+ CMDB 
+ En savoir plus 
+ Edition Premium 
+ Pour des fonctionnalités avancées 
+ 59 
+  
+ par mois et par opérateur* 
+- 
+ Gestion des tickets 
+- 
+ Création par mail 
+- 
+ Gestion des assets 
+- 
+ Gestion des stocks 
+- 
+ Gestion des prêts 
+- 
+ Business Intelligence 
+- 
+ Portail opérateur et utilisateur 
+- 
+ Personnalisation ITSM-ITAM 
+- 
+ Base de connaissances 
+- 
+ Gestion des changes 
+- 
+ Gestion des achats 
+- 
+ QualiGenius (IA) 
+- 
+ Catalogue de services 
+- 
+ Mobility standard 
+- 
+ Mobility Editor 
+- 
+ CMDB 
+ En savoir plus 
+ Edition Ultimate 
+ Pour les projets sur-mesure 
+ 79 
+  
+ par mois et par opérateur* 
+- 
+ Gestion des tickets 
+- 
+ Création par mail 
+- 
+ Gestion des assets 
+- 
+ Gestion des stocks 
+- 
+ Gestion des prêts 
+- 
+ Business Intelligence 
+- 
+ Portail opérateur et utilisateur 
+- 
+ Personnalisation ITSM-ITAM 
+- 
+ Base de connaissances 
+- 
+ Gestion des changes 
+- 
+ Gestion des achats 
+- 
+ QualiGenius (IA) 
+- 
+ Catalogue de services 
+- 
+ Mobility standard 
+- 
+ Mobility Editor 
+- 
+ CMDB 
+ En savoir plus 
+ Ce que nos clients pensent de Qualiparc.net
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+ Olivier Gradt
+ Responsable adjoint Support - HUS
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+ Jean Dupont
+ Concepteur
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+ Jean Dupont
+ Concepteur
+ Prenez le contrôle de votre IT dès aujourd'hui
+ Demandez une démo personnalisée de Qualiparc.net pour simplifier vos services IT, piloter vos actifs et accélérer vos décisions.
+ Nom et prénom 
+ tel 
+ E-mail 
+ Entreprise 
+ nb collaborateurs 
+ Nombre de collaborateurs dans votre entreprise 
+ 1 à 99 collaborateurs 
+ 100 à 499 collaborateurs 
+ 500 à 999 collaborateurs 
+ Plus de 999 collaborateurs 
+ Message 
+ En cochant cette case, j'accepte la politique de confidentialité 
+ Envoyer 
+ Nos derniers articles
+ Infos
+ La norme M57 et l’inventaire physique des actifs dans les collectivités territoriales 
+ Infos
+ 5 stratégies clés pour gérer efficacement votre parc informatique 
+ Actualités
+ METALINE Division Logiciels est certifiée Qualiopi 
+ Qualiparc.net, solution française et ITIL-friendly, est disponible en SaaS ou On Premise, qui simplifie la gestion de vos services, de vos actifs IT et non IT, tout en offrant une mobilité terrain innovante.
+ Linkedin 
+ Youtube 
+ Envelope 
+ La certification qualité a été délivrée au titre des catégories d’actions suivantes :
+- Actions de formation
+ Navigation
+- 
+ Accueil 
+- 
+ Éditions 
+- 
+ Fonctionnalités 
+- 
+ Extensions 
+- 
+ A propos 
+- 
+ Blog 
+- 
+ Contact 
+ Mentions légales
+- 
+ Mentions légales 
+- 
+ Politique de confidentialité 
+ Tous droits réservés : Metaline 
+ Gérer le consentement
+ Pour offrir les meilleures expériences, nous utilisons des technologies telles que les cookies pour stocker et/ou accéder aux informations des appareils. Le fait de consentir à ces technologies nous permettra de traiter des données telles que le comportement de navigation ou les ID uniques sur ce site. Le fait de ne pas consentir ou de retirer son consentement peut avoir un effet négatif sur certaines caractéristiques et fonctions.
+ Fonctionnel 
+ Fonctionnel 
+ Toujours activé 
+ L’accès ou le stockage technique est strictement nécessaire dans la finalité d’intérêt légitime de permettre l’utilisation d’un service spécifique explicitement demandé par l’abonné ou l’utilisateur, ou dans le seul but d’effectuer la transmission d’une communication sur un réseau de communications électroniques. 
+ Préférences 
+ Préférences 
+ L’accès ou le stockage technique est nécessaire dans la finalité d’intérêt légitime de stocker des préférences qui ne sont pas demandées par l’abonné ou l’internaute. 
+ Statistiques 
+ Statistiques 
+ Le stockage ou l’accès technique qui est utilisé exclusivement à des fins statistiques. 
+ Le stockage ou l’accès technique qui est utilisé exclusivement dans des finalités statistiques anonymes. En l’absence d’une assignation à comparaître, d’une conformité volontaire de la part de votre fournisseur d’accès à internet ou d’enregistrements supplémentaires provenant d’une tierce partie, les informations stockées ou extraites à cette seule fin ne peuvent généralement pas être utilisées pour vous identifier. 
+ Marketing 
+ Marketing 
+ L’accès ou le stockage technique est nécessaire pour créer des profils d’internautes afin d’envoyer des publicités, ou pour suivre l’utilisateur sur un site web ou sur plusieurs sites web ayant des finalités marketing similaires. 
+- Gérer les options 
+- Gérer les services 
+- Gérer {vendor_count} fournisseurs 
+- En savoir plus sur ces finalités 
+ Accepter 
+ Refuser 
+ Voir les préférences 
+ Enregistrer les préférences 
+ Voir les préférences 
+- {title} 
+- {title} 
+- {title} 
+ Gérer le consentement

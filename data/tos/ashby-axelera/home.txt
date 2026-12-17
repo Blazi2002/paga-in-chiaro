@@ -1,0 +1,747 @@
+URL: https://axelera.ai/
+------------------------------------------------------------
+Axelera AI | Datacenter Performance, Edge Efficiency 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Skip to main content 
+- 
+ Products
+- 
+ AI Accelerators
+- 
+ Systems
+- 
+ Software & Tools
+ AI Accelerators
+ AIPU Technology
+ Metis®
+ Our flagship AI accelerator
+ Europa™
+ Next-gen AIPU architecture
+ Titania™
+ Datacenter-scale AIPU architecture
+ Axelera Products
+ Embedded
+ Compact AI for embedded systems
+ Edge
+ AI inference at the edge
+ Server
+ AI acceleration for server deployments
+ Systems
+ Axelera Systems
+ Axelera Embedded 111c
+ Ready-to-deploy embedded system
+ Axelera AI Mini PC
+ Compact, out-of-the-box AI system
+ Host Systems
+ x86
+ Compatible with x86 hardware
+ ARM
+ Compatible with ARM hardware
+ Partner Systems
+ Advantech
+ Aetina
+ Arduino
+ Dell
+ Lenovo
+ SECO
+ 2CRSi Edge
+ Software & Tools
+ Voyager® SDK
+ Build, optimize, deploy
+ Axelera® Wingman
+ AI-assisted development support
+ Model Zoo
+ Pre-optimized, ready-to-run models
+ Benchmarks
+ Real-world performance data
+- 
+ Solutions
+- 
+ By Industry
+- 
+ By Application
+ By Industry
+ Industrial Manufacturing
+ Quality control, automation
+ Retail
+ In-store insights
+ Security
+ Real-time video monitoring
+ Healthcare
+ AI for diagnostics
+ Smart Cities
+ Traffic, safety, infrastructure
+ Agriculture
+ Monitoring, sustainability
+ Space
+ AI for spaceborne systems
+ Logistics
+ Warehouse and supply chain automation
+ By Application
+ Computer Vision
+ Detect, classify, track
+ Robotics
+ Autonomous systems
+ High Performance Compute
+ Power for demanding workloads
+ Drones
+ Onboard AI for autonomous flight
+ Language Models
+ Efficient inference for LLMs
+ Video Management Software
+ AI-powered video analytics
+ Sovereign AI
+ AI that stays under your control
+- 
+ Partners
+- 
+ Partner Accelerator Network
+- 
+ Already a Partner?
+ Partner Accelerator Network
+ Become a Partner
+ Join our network
+ View All Partners
+ See our full partner list
+ Already a Partner?
+ Partner Portal
+ Sign in to your portal
+ Request Access
+ Get portal access
+- 
+ Resources
+- 
+ Technical
+- 
+ Learn
+- 
+ Company
+- 
+ Latest Updates
+ Technical
+ Technology
+ How our AIPU works
+ Axelera® Wingman
+ AI-assisted development support
+ Model Zoo
+ Pre-optimized, ready-to-run models 
+ Documentation
+ Guides, references, and specs
+ Community
+ Connect with developers
+ Expert Review Program
+ Apply to test and review our hardware
+ Customer Portal
+ Access hardware and software support
+ Learn
+ Blog
+ Insights and updates
+ News
+ Latest company news
+ Events
+ Where to find us
+ Video Library
+ Demos and walkthroughs
+ Product Brochures
+ Downloadable product overviews
+ Media Kit
+ Logos, assets, press materials
+ Company
+ Our Story
+ How we started
+ Our Team
+ Meet the people behind Axelera
+ Board & Advisors
+ Our leadership and advisors
+ Careers
+ Join our team
+ Investors
+ Our backers and funding partners
+ Contact Us
+ Get in touch
+ Latest Updates
+ Axelera AI Unveils Titania Architecture: HPC-Class AI Responsiveness Without Liquid Cooled Racks Targeting $110B Underserved Market
+ Learn More
+ : Axelera AI Unveils Titania Architecture: HPC-Class AI Responsiveness Without Liquid Cooled Racks Targeting $110B Underserved Market 
+ From detection to decision: Axelera AI analytics inside Milestone XProtect
+ Learn More
+ : From detection to decision: Axelera AI analytics inside Milestone XProtect 
+ Axelera AI Strengthens Its Presence in Mexico to Accelerate AI Adoption Across Strategic Industries
+ Learn More
+ : Axelera AI Strengthens Its Presence in Mexico to Accelerate AI Adoption Across Strategic Industries 
+- 
+ Contact
+ Shop
+- 
+ Products
+- 
+ AI Accelerators
+ AIPU Technology
+ Metis®
+ Our flagship AI accelerator
+ Europa™
+ Next-gen AIPU architecture
+ Titania™
+ Datacenter-scale AIPU architecture
+ Axelera Products
+ Embedded
+ Compact AI for embedded systems
+ Edge
+ AI inference at the edge
+ Server
+ AI acceleration for server deployments
+- 
+ Systems
+ Axelera Systems
+ Axelera Embedded 111c
+ Ready-to-deploy embedded system
+ Axelera AI Mini PC
+ Compact, out-of-the-box AI system
+ Host Systems
+ x86
+ Compatible with x86 hardware
+ ARM
+ Compatible with ARM hardware
+ Partner Systems
+ Advantech
+ Aetina
+ Arduino
+ Dell
+ Lenovo
+ SECO
+ 2CRSi Edge
+- 
+ Software & Tools
+ Voyager® SDK
+ Build, optimize, deploy
+ Axelera® Wingman
+ AI-assisted development support
+ Model Zoo
+ Pre-optimized, ready-to-run models
+ Benchmarks
+ Real-world performance data
+- 
+ Solutions
+- 
+ By Industry
+ Industrial Manufacturing
+ Quality control, automation
+ Retail
+ In-store insights
+ Security
+ Real-time video monitoring
+ Healthcare
+ AI for diagnostics
+ Smart Cities
+ Traffic, safety, infrastructure
+ Agriculture
+ Monitoring, sustainability
+ Space
+ AI for spaceborne systems
+ Logistics
+ Warehouse and supply chain automation
+- 
+ By Application
+ Computer Vision
+ Detect, classify, track
+ Robotics
+ Autonomous systems
+ High Performance Compute
+ Power for demanding workloads
+ Drones
+ Onboard AI for autonomous flight
+ Language Models
+ Efficient inference for LLMs
+ Video Management Software
+ AI-powered video analytics
+ Sovereign AI
+ AI that stays under your control
+- 
+ Partners
+- 
+ Partner Accelerator Network
+ Become a Partner
+ Join our network
+ View All Partners
+ See our full partner list
+- 
+ Already a Partner?
+ Partner Portal
+ Sign in to your portal
+ Request Access
+ Get portal access
+- 
+ Resources
+- 
+ Technical
+ Technology
+ How our AIPU works
+ Axelera® Wingman
+ AI-assisted development support
+ Model Zoo
+ Pre-optimized, ready-to-run models 
+ Documentation
+ Guides, references, and specs
+ Community
+ Connect with developers
+ Expert Review Program
+ Apply to test and review our hardware
+ Customer Portal
+ Access hardware and software support
+- 
+ Learn
+ Blog
+ Insights and updates
+ News
+ Latest company news
+ Events
+ Where to find us
+ Video Library
+ Demos and walkthroughs
+ Product Brochures
+ Downloadable product overviews
+ Media Kit
+ Logos, assets, press materials
+- 
+ Company
+ Our Story
+ How we started
+ Our Team
+ Meet the people behind Axelera
+ Board & Advisors
+ Our leadership and advisors
+ Careers
+ Join our team
+ Investors
+ Our backers and funding partners
+ Contact Us
+ Get in touch
+- 
+ Latest Updates
+ Axelera AI Unveils Titania Architecture: HPC-Class AI Responsiveness Without Liquid Cooled Racks Targeting $110B Underserved Market
+ Learn More
+ : Axelera AI Unveils Titania Architecture: HPC-Class AI Responsiveness Without Liquid Cooled Racks Targeting $110B Underserved Market 
+ From detection to decision: Axelera AI analytics inside Milestone XProtect
+ Learn More
+ : From detection to decision: Axelera AI analytics inside Milestone XProtect 
+ Axelera AI Strengthens Its Presence in Mexico to Accelerate AI Adoption Across Strategic Industries
+ Learn More
+ : Axelera AI Strengthens Its Presence in Mexico to Accelerate AI Adoption Across Strategic Industries 
+- 
+ Contact
+ Shop
+ NEW Introducing Titania : Upgrade your data center, don't rebuild it.
+ 1.6T-parameter models fit in a single 5–6 kW server. Titania overview → 
+ Data Center
+Performance.
+Edge Efficiency.
+ Vision, Agentic and Gen AI running on the world's most efficient silicon, from embedded to edge to server.
+ Start building
+ See the products 
+ Your browser does not support the video tag.
+ Worker Safety and Identification
+ Your browser does not support the video tag.
+ Gen AI, illustration open models running locally on Axelera silicon
+ Data Center
+Performance.
+Edge Efficiency.
+ Vision, Agentic and Gen AI running on the world's most efficient silicon, from embedded to edge to server.
+ Start building
+ See the products 
+ Your browser does not support the video tag.
+ Robot guided by real-time vision
+ Your browser does not support the video tag.
+ Gen AI, illustration open models running locally on Axelera silicon
+ Data Center
+Performance.
+Edge Efficiency.
+ Vision, Agentic and Gen AI running on the world's most efficient silicon, from embedded to edge to server.
+ Start building
+ See the products 
+ Your browser does not support the video tag.
+ Imaging tumour and brain region segmentation
+ Your browser does not support the video tag.
+ Gen AI, illustration open models running locally on Axelera silicon
+ Data Center
+Performance.
+Edge Efficiency.
+ Vision, Agentic and Gen AI running on the world's most efficient silicon, from embedded to edge to server.
+ Start building
+ See the products 
+ Your browser does not support the video tag.
+ Person and vehicle detection
+ Your browser does not support the video tag.
+ Gen AI, illustration open models running locally on Axelera silicon
+ Data Center
+Performance.
+Edge Efficiency. 
+ Data Center
+Performance.
+Edge Efficiency. 
+ Data Center
+Performance.
+Edge Efficiency. 
+ Data Center
+Performance.
+Edge Efficiency. 
+ Designed in Europe, Trusted Worldwide
+ Purpose-built AI accelerators that keep your data, your compute, and your analytics under your control. 
+High performance. Low Power. No Compromise.
+ Our Technology 
+ Digital in‑memory computing.
+ Compute inside SRAM. It means faster performance with less energy consumption.
+- 
+ UP TO
+ 5x
+ performance per dollar
+ Cost efficiency with no performance compromise
+- 
+ 15
+ TOPS per watt
+ Demanding workloads without the power, the cost or the heat.
+- 
+ 99.9%
+ relative accuracy
+ Post-training quantization preserves FP32-equivalent accuracy with no retraining
+ Digital in-memory computing 
+ The array becomes the chip
+ Inside our cores 
+ Multi-core architecture, with all the compute you need
+ No compromise 
+ 99.9% accuracy on the most demanding AI workloads
+ Scaling 
+ Chips that work together
+ A card for every use-case 
+ Embedded to edge to server
+ Software Development Kit 
+ One platform for any model
+ Scale 
+ Deploy from robot to rack
+ From silicon to data center 
+ One chip becomes the whole stack.
+ Chip, card, server, rack, data center: one architecture at every scale.
+ OUR PRODUCT Line 
+ Three ways to deploy.
+- 
+ Embedded
+ AI in the machine: M.2 modules and single-board computers
+ Explore Embedded 
+- 
+ Edge
+ AI next to your data: PCIe cards for edge servers and industrial PCs
+ Explore Edge
+- 
+ Server
+ AI at data center scale: multi-AIPU cards that bring inference density to racks and supercomputers.
+ Explore Server
+ Benchmarks 
+ Ahead on every benchmark
+ Detection
+ YOLOv8l, 640 × 640, frames per second
+ Axelera Metis
+ 181 
+ FPS 
+ Competitor
+ 64 
+ FPS 
+ 2.8 x 
+ Throughput
+ Ultralytics YOLOv7, 640 × 640, frames per second
+ Axelera Metis
+ 212 
+ FPS 
+ Competitor
+ 100 
+ FPS 
+ 2.1 x 
+ Cost efficiency
+ YOLOv11l, frames per second per dollar
+ Axelera Metis
+ 0.5 
+ FPS per $ 
+ Competitor
+ 0.2 
+ FPS per $ 
+ 2.0 x 
+ Energy efficiency
+ YOLOv11l, frames per second per watt
+ Axelera Metis
+ 16.8 
+ FPS/W 
+ Competitor
+ 2.6 
+ FPS/W 
+ 6.4 x 
+ Video
+ Europa, YOLOv8l 640 × 640, frames per second
+ Axelera Europa
+ 975 
+ FPS 
+ Competitor
+ 219 
+ FPS 
+ 4.5 x 
+ Reasoning
+ Qwen3-30B-A3B, tokens per second, batch 1
+ Axelera Europa
+ 83.4 
+ tokens/s 
+ Competitor
+ 61 
+ tokens/s 
+ 1.4 x 
+ Examples 
+ Axelera in action
+ Real-use cases running on Axelera silicon
+- 
+ TILED INFERENCE high-resolution scenes sliced into sections, so small objects stay detectable
+- 
+ SEGMENTATION AND DETECTION self-checkout: shopper, basket, bags and products masked and labelled, 18.6 to 22.6 fps end to end
+- 
+ PPE DETECTION hard-hat compliance across a wall of 24 live streams, with the host CPU at 4%
+- 
+ LLM, illustration an on-device language model answering across twelve camera streams
+ Embedded · Edge · Server 
+ From Chip to Complete System
+ Choose how you deploy.
+- 
+ Edge
+ Edge 232p
+ PCIe card · next-generation AIPU
+ Contact Sales
+ Learn More
+- 
+ Edge
+ Edge 130p
+ Half-height, half-length PCIe card
+ Order 
+ Learn More
+- 
+ Server
+ Server 150p
+ Full-length, full height PCIe card · four Metis AIPUs
+ Order
+ Learn More
+- 
+ Embedded
+ Embedded 110m
+ M.2 2280 M-key accelerator card
+ Order 
+ Learn More
+- 
+ Embedded
+ Embedded 113m
+ M.2 2280 M-key accelerator card
+ Order
+ Learn More
+- 
+ Embedded
+ Embedded 111c
+ Single-board computer · mini-ITX · RK3588 host with 16 GB LPDDR4
+ Order 
+ Learn More
+ Solutions 
+ One platform, multiple end-users
+- 
+ Industrial Manufacturing
+ Edge AI for machine vision and Industry 4.0 equipment, raising productivity in production lines and warehouses.
+ Learn more
+- 
+ Retail
+ Real-time analytics across every customer touchpoint, so inventory control is easier and shrinkage reduces.
+ Learn more
+- 
+ Security
+ Video analytics that turns a camera from a video source into a smart sensor for investigation and risk prevention.
+ Learn more
+- 
+ Healthcare
+ High-performance AI at the edge keeps patient data safer while filling critical gaps in healthcare systems.
+ Learn more
+- 
+ Smart Cities
+ Technology and data-driven solutions that make cities more efficient, sustainable and responsive to residents.
+ Learn more
+- 
+ Agriculture
+ Better crop yields, optimized nutrients in the soil, and the right amount of water reaching the roots.
+ Learn more
+- 
+ Space
+ Autonomous rovers navigating distant planets, and AI-powered satellites monitoring Earth and deep space.
+ Learn more
+- 
+ Computer Vision
+ Vision moved to where the data is created: real-time processing, less data movement, scale into remote sites.
+ Learn more
+- 
+ Robotics
+ Robots that enter non-permissive environments and make real-time decisions with no internet connection.
+ Learn more
+- 
+ High Performance Compute
+ Digital In-Memory Compute scales up: the Titania chiplet serves the high performance compute market directly.
+ Learn more
+ Silicon 
+ Three generations, one architecture
+ One architecture that spans embedded to rack-scale deployments
+ Shipping 
+ Metis ® 
+ Quad-core AIPU
+ 0 
+ TOPS per chip 
+- 
+ Typical application power 
+ 3.5-9 W 
+- 
+ Memory 
+ up to 16 GB per chip 
+- 
+ LLM capacity 
+ up to 8B parameters 
+- 
+ YOLOv8l 
+ 181 FPS 
+- 
+ ResNet-50 
+ up to 3,200 FPS 
+ Learn More about Home Page | Axelera AI 
+ Next generation 
+ Europa ™ 
+ Double the cores, sixteen vector units, pre/post-processing on die.
+ 0 
+ TOPS per chip 
+- 
+ TDP 
+ 45 W per card 
+- 
+ Typical power 
+ 30-40 W 
+- 
+ Memory 
+ up to 64 GB per chip 
+- 
+ LLM capacity 
+ up to 32B parameters 
+- 
+ Qwen3-30B-A3B 
+ 53.5 tokens/s 
+ Learn More about Home Page | Axelera AI 
+ Announced 
+ Titania ™ 
+ Two chiplets in one SiP, built for datacenter inference.
+ 0 
+ TOPS (FP8) per SiP 
+- 
+ TDP 
+ 400 W per SiP 
+- 
+ AI-Cores 
+ 64 across 2 chiplets 
+- 
+ Memory 
+ 128 GB 
+- 
+ Memory bandwidth 
+ 2,458 GB/s 
+- 
+ LLM capacity 
+ up to 1.6T parameters per server 
+ Learn More about Home Page | Axelera AI 
+ From model to production, powered by the Voyager® Toolchain
+ Everything you need to build, faster.
+ One toolchain, every deployment: describe your pipeline in YAML and the Voyager SDK compiles, quantizes and runs it on any Axelera product line, with no retraining required.
+ Voyager SDK: the end-to-end software stack
+ Purpose-built for AI inference: a declarative YAML pipeline language, 100+ supported models through one toolchain, and API compatibility with industry standards. From idea to deployment quickly, with deep customization when you need it.
+ Voyager SDK 
+ Documentation
+ Model Zoo
+ Axelera Wingman: the agentic AI platform
+ Purpose-built for Axelera hardware with deep, curated knowledge of the SDK and documentation: Axelera Wingman builds, debugs and optimizes inference pipelines from natural language, at 20 to 30% higher accuracy than general-purpose AI coding tools.
+ Open Axelera Wingman
+ 01 · the prompt · build on Metis
+ Describe the workflow in plain language; Axelera Wingman creates and deploys it on device.
+ 02 · the result · pipeline running live
+ The running pipeline, inspected on real Metis silicon without leaving the desk.
+ Partner Accelerator Network 
+ Partner Accelerator Network
+ From hardware to software to distribution, Axelera partners with leading companies to deliver complete AI solutions.
+ Latest News
+ Announcement 
+ Nov 17, 2026 
+ BCD and Axelera AI Collaborate to Simplify and Scale AI Video Analytics at the Edge
+ Press Release 
+ Nov 12, 2026 
+ Axelera AI Unveils Titania Architecture: HPC-Class AI Responsiveness Without Liquid Cooled Racks Targeting $110B Underserved Market
+ Edge 
+ Nov 3, 2026 
+ From detection to decision: Axelera AI analytics inside Milestone XProtect
+ Press Release 
+ Oct 21, 2026 
+ Axelera AI Strengthens Its Presence in Mexico to Accelerate AI Adoption Across Strategic Industries
+ Embedded 
+ Oct 13, 2026 
+ Porting and optimizing a 3B VLA to Axelera AI chips in a week with AI agents
+ Press Release 
+ Oct 8, 2026 
+ Axelera AI Appoints Osman Kent and Catherine Lewis La Torre CBE as Non-Executive Directors
+ What do you need?
+- 
+ Not sure which card?
+ Find the right card with Voyager Wingman.
+ Describe the workload, the box and the power constraints. Voyager Wingman knows the line-up.
+ Open the chat
+- 
+ Ready to test
+ Go straight to the shop.
+ Embedded M.2 modules, compute boards, and Edge and Server PCIe cards, ready to order today.
+ Order hardware
+- 
+ Talk to us
+ Rather talk to a human?
+ Contact sales and a person comes back to you.
+ Contact sales
+ Address 
+ HTC5, High Tech Campus 
+ 5656 AE Eindhoven 
+ The Netherlands 
+ Email: info@axelera.ai 
+ Follow us: 
+ Follow us on linkedin 
+ Follow us on youtube 
+ Axelera® AI is co-funded by the European Union's Horizon research and innovation programme. 
+ Menu 
+- AI Accelerators 
+- AI Software 
+- Axelera Wingman 
+- Systems 
+- Partners 
+- Expert Review Program 
+ Company 
+- Our Story 
+- Our Team 
+- Careers 
+- News 
+- Blog 
+- Events 
+ Sign up for our newsletter 
+ Privacy Policy | Cookie Policy | Sales Terms & Conditions | Vulnerability Disclosure Policy | End-User License Agreement 
+ Copyright © 2026, Axelera AI B.V.

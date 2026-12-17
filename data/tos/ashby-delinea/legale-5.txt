@@ -1,0 +1,542 @@
+URL: https://delinea.com/privacy-policy
+------------------------------------------------------------
+Delinea Privacy Policy 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Skip to content 
+ Blog 
+ Contact 
+ Get Started
+- 
+ Solutions
+ Challenges
+ Industries we serve
+ Capabilities
+ Identities
+ Services we provide
+ Accelerate AI Securely
+ Enable secure AI adoption with visibility, governance, and control across identities, agents, and access
+ Defend Against AI Attacks
+ Protect your organization from AI-driven threats by securing identities, controlling access, and reducing attack paths.
+ Cyber Insurance
+ Improve your cyber insurance readiness with stronger identity security, governance, and privileged access controls.
+ Ransomware
+ Defend against ransomware by securing privileged identities, limiting access, and reducing attack paths.
+ Vendor Consolidation
+ Reduce complexity, strengthen security and improve IT ROI through platform consolidation.
+ Secure Remote Workforce
+ Secure access for employees, contractors, and third parties from anywhere.
+ Reduce Identity Risk
+ Gain visibility, control, and continuous authorization across every identity.
+ Operational Technology
+ Secure privileged access across operational technology (OT) environments
+ Financial Services
+ Reduce identity risk and strengthen governance across financial institutions.
+ Healthcare
+ Secure access to critical systems, patient data, and clinical environments.
+ Federal & Public
+ Support secure access, compliance, and operational resilience across public sector enterprises.
+ Energies & Critical Infrastructure
+ Protect critical systems and privileged access across essential infrastructure.
+ Education
+ Protect your educational institution from ransomware and data misuse. 
+ Visibility
+ Discover every human, machine, and AI identity across your environment.
+ Posture
+ Identify excessive privileges, policy gaps, and emerging identity risks.
+ Control
+ Apply authorization and access policies to every identity, session, and action.
+ Human Identities
+ Secure workforce, privileged, and third-party identities.
+ Machine Identities
+ Protect secrets, credentials, certificates, and non-human identities.
+ Agentic Identities
+ Govern and control access for AI agents and autonomous systems.
+ Cloud Status
+ Check availability and service health across Delinea cloud services.
+ Customer Support
+ Get product support, technical guidance, and help from Delinea experts.
+ Identity Security Maturity Model
+ Assess your identity security maturity and identify priorities for improvement.
+ Professional Services
+ Accelerate deployment, adoption, and value with expert implementation and advisory services.
+ Trust Center
+ Access Delinea security, privacy, compliance, and assurance information.
+ User Training
+ Build product knowledge and skills with Delinea training and learning resources.
+ 2026 Gartner Magic Quadrant for Privileged Access Management 
+ View the Report
+- 
+ Platform
+ Platform Overview
+ Explore The Products
+ Platform Ecosystem
+ Delinea Fastpath
+ Compare Delinea
+ The Delinea Platform
+ A unified identity security platform that protects human, machine and AI identities across your enterprise.
+ Delinea Iris AI
+ AI-powered intelligence that delivers real-time insights, automation and continuous authorization.
+ Secret Server
+ Secure privileged credentials with enterprise password vaulting and session management.
+ Continuous Identity Discovery
+ Continuously discover and inventory every identity across your enterprise.
+ Credential Manager
+ Manage, rotate and protect privileged credentials across hybrid and cloud environments.
+ Fastpath Access Governance
+ Automate access governance, segregation of duties and compliance reporting.
+ Privilege Control for Servers
+ Enforce least privilege and application control across Windows and Linux servers.
+ Privileged Remote Access
+ Provide secure remote access for employees and third parties without exposing privileged credentials
+ Full Product Listing
+ Browse the complete Delinea product portfolio and find the right solution for your enterprise.
+ Integration Marketplace
+ Connect Delinea with your existing security, identity and IT ecosystem through a growing library of certified integrations.
+ Why Delinea Fastpath
+ Discover how Delinea Fastpath helps enterprises govern access, reduce risk and strengthen compliance across critical business applications.
+ Delinea Fastpath Access Control
+ Identify Segregation of Duties conflicts and sensitive access risk within and across business applications.
+ Delinea Fastpath Access Review
+ Automate user access reviews and generate clear, consistent audit evidence with less manual effort.
+ Delinea Fastpath Change Tracking
+ Monitor critical permission, configuration and data changes across business applications.
+ Delinea Fastpath Access Provisioning
+ Automate compliant access requests, approvals, provisioning and deprovisioning.
+ Delinea vs CyberArk
+ Compare Delinea and CyberArk to see how the platforms differ in identity security, deployment and ease of use.
+ Delinea vs BeyondTrust
+ Explore the key differences between Delinea and BeyondTrust across privileged access and identity security.
+ Delinea vs Microsoft
+ See how Delinea extends beyond native Microsoft capabilities to deliver comprehensive identity security.
+ Delinea vs One Identity
+ See how Delinea authorizes every action at runtime, keeps credentials off users and AI agents and supports your identity provider.
+ Delinea vs Saviynt
+ Explore how Delinea and Saviynt compare across identity security, governance and privileged access.
+ All Comparisons
+ See a complete listing of available Delinea comparisons.
+ Delinea Platform powered by Iris AI
+ Seamlessly build and apply context across all identities with intelligent authorization. 
+ Try an interactive demo
+- 
+ Resources
+ Learning Resources
+ Product Resources
+ Customer Stories
+ Analyst Reports
+ Get Started
+ All Resources
+ Browse Delinea’s complete library of educational content and resources.
+ Blogs
+ Stay up to date with the latest identity security insights and industry trends.
+ Videos
+ Watch product demonstrations, customer stories and educational content.
+ Webinars
+ Join expert-led webinars covering identity security and best practices.
+ Events
+ Discover upcoming conferences, webinars and Delinea events.
+ Ebooks
+ Download in-depth guides, research and educational resources.
+ Glossary
+ Understand key identity security, cybersecurity, and privileged access terms with Delinea’s comprehensive glossary.
+ Podcast
+ Enjoy freshly brewed hot takes with our Grounds for Access podcast.
+ Product Documentation
+ Access technical guides, product documentation, and implementation resources.
+ Solution Briefs
+ Learn how Delinea solutions address specific business and security challenges.
+ Trust Center
+ Review security, compliance, privacy, and trust-related information.
+ Case Studies
+ See how organizations strengthen identity security with Delinea.
+ Customer Reviews
+ Read customer experiences and independent reviews of Delinea.
+ All Analyst Reports
+ Browse all available research and analysis from leading firms.
+ Start Demo
+ Explore Delinea solutions through a self-guided interactive experience.
+ Live Demo
+ See Delinea in action with a personalized demonstration from our team.
+ Free Trial
+ Evaluate Delinea solutions in your own environment with a free trial.
+ The High Stakes of Securing AI
+ View the Guide
+- 
+ Customers
+ Customer Experience
+ Customer Resources
+ Customer Success
+ Maximize the value of your Delinea investment with expert guidance and ongoing success planning.
+ Professional Services
+ Accelerate deployment and optimize your identity security strategy with Delinea experts.
+ User Training
+ Build product knowledge and develop expertise through Delinea training and certification programs.
+ Cloud Status
+ View the real-time status and availability of Delinea cloud services.
+ Customer Community
+ Connect with peers, share knowledge and discover best practices from the Delinea community.
+ Integrations Marketplace
+ Explore integrations that extend and enhance the Delinea Platform across your technology ecosystem.
+ Product Documentation
+ Access technical documentation, product guides, APIs and implementation resources.
+ Technical Support
+ Get expert assistance, troubleshoot issues and manage support requests.
+ Trust Center
+ Review Delinea’s security, compliance, privacy and trust information.
+ What we like most about Delinea's product is its intuitive, user-friendly interface that simplifies complex privileged access management tasks.
+ Senior IAM Manager - Services (non-Government) 
+- 
+ Partners
+ Partner Program
+ Technology partners
+ Partner resources
+ Partner Advantage Program
+ Learn about the benefits, training, and support available to partners.
+ Technology Ecosystem Partners
+ Integrated solutions for identity, cloud, and enterprise security.
+ Integration Marketplace
+ Explore Delinea’s full ecosystem of technology integrations.
+ Partner Portal
+ Access partner tools, resources, and enablement materials.
+ Training & Certifications
+ Build expertise and validate your knowledge across Delinea solutions.
+ Delinea Partner Program
+- 
+ Company
+ About Delinea
+ News & Media
+ Careers
+ About Delinea
+ Learn about Delinea’s mission, vision, and approach to identity security.
+ The Delinea Difference
+ Discover what sets Delinea apart in securing human, machine, and AI identities.
+ Leadership Team
+ Meet the leaders driving Delinea’s strategy and innovation.
+ Contact Us
+ Connect with our teams around the world.
+ Company News
+ Stay up to date with the latest Delinea announcements and business updates
+ Press Room
+ Access media resources, press releases, and company information.
+ Life at Delinea
+ Discover our culture, values, and what it’s like to work at Delinea.
+ Join the Team
+ Help shape the future of identity security with Delinea.
+ Learn the Delinea Difference
+ Privacy Policy 
+ Delinea Inc. and its affiliates ( “Delinea” , “we” or “us” ) respect your privacy. This policy explains what personal information we collect when you visit our websites, buy or use our software and services, attend our events, work with us or apply for a job, what we do with it, and the choices you have. Contact details are at the end. Last modified: 2 December 2026.
+ This policy covers all of those groups of people. Find the heading that matches how you deal with us. Sections on sharing, transfers, your rights and cookies apply to everyone.
+ Page Contents: 
+- When you visit our website 
+- Business contacts, sales and support 
+- Job candidates 
+- Marketing 
+- Our software and services 
+- How we share personal information 
+- International transfers 
+- Keeping information safe, retention and children 
+- Cookies and similar technologies 
+- Your privacy rights 
+- Additional information for California residents 
+- Changes and how to contact us 
+ 1. When you visit our websites 
+ This section covers the websites we operate and that link to this policy, including delinea.com, cloud.centrify.com, authomize.com, gofastpath.com, strongdm.com, and portal.thycotic.com. Our websites link to third-party sites and social media features (such as “Share” buttons). Those third parties have their own privacy policies, and we encourage you to read them.
+ What we collect 
+ Why we use it 
+ Lawful basis (UK/EU) 
+ Information you give us through forms, registrations, orders and chat: name, title, company, email, phone, address, account details, and payment details where needed. We may also receive your contact details from partners where you have asked about our products.
+ To send what you ask for (whitepapers, webinars, events, training), answer your enquiries, set up and run your account, give you access to community forums and support, and send related marketing.
+ Contract; legitimate interests (running our business and responding to you); consent where required, for example for marketing in some countries
+ Information collected automatically by our web servers and analytics providers: IP address, browser, device and operating system, referring page, time stamps, pages viewed and links clicked. Cookies and similar technologies are covered in section 9.
+ To understand how visitors use our sites, improve them, keep them secure, and measure our marketing, including advertising on other sites.
+ Legitimate interests (security and improving our sites); consent for non-essential cookies where required
+ Testimonials and endorsements: name, title, company, and photo, audio or video where you provide them.
+ To promote our software and services.
+ Consent. You can ask us to remove a testimonial at any time
+ Community forum content you choose to post: username, contact details, posts and images.
+ To run the forums and let users share ideas.
+ Consent; legitimate interests (sharing experience between Delinea users)
+ Anything you post in a forum or blog can be read, collected and used by others, so please be careful what you share. To ask us to remove something you posted, contact privacy@delinea.com .
+ 2. Business contacts, sales and support 
+ This section covers people at our customers, prospects, partners, resellers and suppliers, and anyone who contacts our sales, support or professional services teams.
+ What we collect 
+ Why we use it 
+ Lawful basis (UK/EU) 
+ Contact and relationship data: name, company, title, email, phone, address, and records of our communications (emails, tickets, meeting notes).
+ To prepare quotes and respond to RFPs, manage our relationship with you, give support, training and professional services, and ask for feedback.
+ Contract (including steps before a contract); legitimate interests (supporting our customers and improving our products)
+ Billing and financial data: billing name and address, payment card details, and the number of users or systems covered by an order.
+ To invoice, take payment and meet tax and accounting rules.
+ Contract; legal obligation; legitimate interests (administering our business)
+ Account and security data: user names, credentials, two-factor authentication details, and identity documents where needed to verify an account.
+ To set up and protect accounts, prevent fraud and meet security requirements.
+ Contract; legitimate interests (security); legal obligation where applicable
+ Recordings: audio and video of calls, meetings and training sessions.
+ For training of sales and support teams, quality assurance, and verifying accounts or identity. We tell you at the start of a recording, and where the law requires your consent we ask for it.
+ Consent; legitimate interests (supporting customers and quality)
+ We may use service providers to help us find and contact business customers (for example ZoomInfo, Cognism, Lusha and LinkedIn). If we obtain your business contact details from one of them, we tell you when we first contact you and you can opt out at any time (see section 4).
+ 3. Job candidates 
+ If you apply for a job with us, we process your application to manage recruitment. A separate privacy notice is given when you apply and explains what we collect and why. We may also receive candidate details from recruitment agencies, which have their own privacy policies.
+ 4. Marketing 
+ If you buy or subscribe to our products, download a trial, attend an event or request materials, we may send you marketing as the law allows. In some countries we ask for your consent first. You can opt out at any time by:
+- using the unsubscribe or Manage Preferences link in any message;
+- visiting our subscription center ;
+- emailing privacy@delinea.com ; or
+- using our Privacy Rights tool .
+ Exercise Your Rights
+ Powered by OneTrust 
+ If you opt out, we keep your email address on a suppression list so that we do not contact you again. If you are an active customer, you will still receive service, support, security and billing messages.
+ 5. Our software and services 
+ When a customer uses our software and services, we handle the information the customer puts into them (“Customer Data”) on the customer’s behalf, under the customer’s agreement and our Data Processing Addendum (DPA) . We do not share Customer Data with third parties for their marketing. Customers can access, correct, download and delete it themselves using the self-service features. The DPA also sets out our security measures and sub-processors.
+ If you use Delinea software through your employer or another Delinea customer and your request is about the content they put into the service, please contact them first. We help them respond as the DPA describes. For the usage data described below, you can contact us directly.
+ Platform Usage Data
+ When customers and their users use our software and services, we collect usage, telemetry and log data generated by that use (“Platform Usage Data”). Delinea is responsible for this data as controller.
+ What we collect 
+ Why we use it 
+ Lawful basis (UK/EU) 
+ IP address and approximate location (country), device and browser details, user and account identifiers, login and authentication events, time stamps, feature and configuration use, performance and error logs, and security events.
+ To run, maintain and secure the service; detect and prevent security incidents, fraud and misuse; fix problems and monitor performance; administer subscriptions, licences and billing; and understand use so we can improve our products.
+ Legitimate interests (providing, securing and improving our software and services). You have the right to object
+ We share Platform Usage Data with our affiliates and with service providers that host, log and monitor the service for us. We only share it with anyone else in aggregated form that does not identify you, your employer or your device. We keep it only for as long as we need it for these purposes, including to investigate a security incident, meet a legal obligation or deal with legal claims. You can exercise your rights over Platform Usage Data directly with us (see section 10).
+ 6. How we share personal information 
+ We do not sell personal information for money, and we do not sell the personal information of end users of our software and services. We share personal information with these groups, depending on the purpose:
+- Delinea group companies. 
+- Service providers that process data for us under a written agreement, such as hosting, payment, CRM, marketing, analytics, customer support, learning and scheduling providers.
+- Partners: distributors and resellers that offer, promote or sell our products, and sponsors or co-marketing partners where you ask us to share your details or give your consent, for example at an event.
+- Advertising and analytics partners (such as LinkedIn, Google and Meta) that collect cookie IDs, IP address and pages viewed through cookies and pixels on our websites to show Delinea advertising on other sites and to measure it. See section 9.
+- Authorities and advisers where we believe disclosure is needed to comply with law, a court order or legal process, to protect rights, safety, our systems or other people, or to investigate fraud. We have a process for reviewing government requests, and we challenge those we believe are too broad or invalid. Unless the law prevents it, we will try to tell the customer or individual concerned.
+- Buyers and their advisers in a merger, acquisition, reorganisation or sale of any part of our business. If another company acquires Delinea or substantially all of its assets, the personal information we hold will transfer to it, and we will tell you by email or a prominent notice on our website.
+ Apart from the advertising partners described above, we do not allow third parties to use the information we share for their own marketing, unless you ask us to share it or you consent.
+ Selling and sharing under US state laws. Under some US state privacy laws, including the California Consumer Privacy Act (CCPA), the use of advertising cookies and pixels described above may count as “sharing” for cross-context behavioural advertising, or as a “sale”. You can opt out at any time by clicking “Your Privacy Choices” in the footer of our website, by rejecting targeting cookies in our cookie tool, or by turning on a Global Privacy Control signal in your browser, which we honour as an opt-out request. See also section 11.
+ 7. International transfers 
+ Delinea operates globally, so personal information may be processed in countries other than where you live, some of which may have lower data protection standards. When we transfer personal information we put appropriate safeguards in place. For personal information from the EEA, the UK or Switzerland, these include:
+- adequacy decisions, where the country is recognised as providing equivalent protection;
+- the European Commission’s 2021 Standard Contractual Clauses;
+- for transfers from the UK, the UK International Data Transfer Agreement or the UK Addendum to the EU Standard Contractual Clauses, or the UK-U.S. data bridge; and
+- the EU-U.S. Data Privacy Framework (below).
+ Customers and end users should read the DPA for transfers and sub-processors for Customer Data. Platform Usage Data is processed in the United States and other countries where we and our service providers operate, under the safeguards in this section. More details are available on request.
+ Data Privacy Framework
+ Delinea complies with the EU-U.S. Data Privacy Framework, the UK Extension to it, and the Swiss-U.S. Data Privacy Framework (together, the DPF), as set out by the U.S. Department of Commerce. We have certified to the Department of Commerce that we adhere to the DPF Principles for personal data received from the EU, the UK (and Gibraltar) and Switzerland in reliance on the DPF. If this policy conflicts with the DPF Principles, the Principles govern. To learn more about the DPF and see our certification, visit https://www.dataprivacyframework.gov/ .
+ If you have a complaint about our handling of personal data received under the DPF, contact us first at privacy@delinea.com . If we do not acknowledge your complaint in good time or do not resolve it to your satisfaction, you can use TRUSTe , our US-based independent dispute resolution provider, free of charge at https://feedback-form.trustarc.com/watchdog/request. Where a complaint is still not resolved, you may in some circumstances invoke binding arbitration (see Annex I of the DPF Principles at https://www.dataprivacyframework.gov /). The U.S. Federal Trade Commission has jurisdiction over our compliance with the DPF. We may be required to disclose personal data to public authorities, including to meet national security or law enforcement requirements. We remain responsible under the DPF Principles for personal data we pass to a third-party agent acting for us, if that agent handles it in a way that is inconsistent with the Principles, unless we prove we are not responsible for the event giving rise to the damage.
+ 8. Keeping information safe, retention and children 
+ Security. We use organisational, technical and physical measures designed to protect personal information against accidental or unlawful loss, alteration, access or disclosure. The measures depend on the data and the risk. No system is completely secure. More information is in the DPA and on our Trust Center .
+ Retention. We keep each type of personal information for as long as we have a lawful reason to, for example to provide the service, meet legal, tax or accounting rules, or run our business. When we no longer have a reason, we delete or anonymise it. Information in backups is stored securely and kept from further use until it is overwritten. Customer Data is kept and deleted as the customer’s agreement and the DPA provide. If you gave consent, you can withdraw it at any time.
+ Children. We are a business-to-business company. Our websites and services are not for children, and we do not knowingly collect personal information from them.
+ 9. Cookies and similar technologies 
+ We use cookies, web beacons (also called tracking pixels or clear gifs), tags and scripts on our websites. Cookies are small files stored on your device. Web beacons are tiny images that help us see which content works, whether you arrived from one of our adverts, and whether you opened our emails.
+ What we collect 
+ Why we use it 
+ Lawful basis (UK/EU) 
+ Strictly necessary 
+ Needed for the site to work and be secure. They cannot be switched off in our tool.
+ Legitimate interests; exempt from consent
+ Performance and analytics 
+ Show how visitors use the site so we can improve it.
+ Consent where required
+ Functional 
+ Remember your choices (such as region and language) and support features such as chat and meeting booking. Some features will not work without them.
+ Consent where required
+ Targeting and advertising 
+ Set by us or our advertising partners (including Google, Meta, Microsoft Bing, X and LinkedIn) to build a profile of your interests and show you relevant adverts on other sites. They do not tell us your name or contact details unless you give them to us.
+ Consent where required
+ You can see the individual cookies we use, with their purpose, provider and duration, in our cookie preference tool. Open it using the cookie icon or the “Your Preferences” link at the bottom of any page, and accept or reject each category.
+ You can also use a Global Privacy Control signal or your browser settings to block or delete cookies (see your browser’s help pages). Your choices apply to the device and browser you used, and are lost if you clear your cache. If you block cookies, some features, such as chat, may not work. You can opt out of interest-based advertising at https://optout.aboutads.info/ (and for mobile apps, https://youradchoices.com/appchoices ), or, in Europe, at https://youronlinechoices.eu /. This will not stop you seeing generic adverts.
+ 10. Your privacy rights 
+ Depending on where you live, you may have some or all of these rights:
+- Access: to know what personal information we hold about you, where it came from, how we use it, who we share it with and how long we keep it, and to get a copy.
+- Correction, deletion and restriction. 
+- Portability: to receive the information you gave us in a structured, commonly used format and move it to another provider.
+- Objection: to object to processing based on our legitimate interests, and at any time to direct marketing.
+- Opt out of marketing and of sharing for cross-context behavioural advertising (see section 6).
+- Limit the use of sensitive personal information, where the law gives you that right.
+- Withdraw consent at any time, where we rely on it.
+- Non-discrimination: we will not treat you less favourably for using your rights.
+ How to make a request. Email privacy@delinea.com , use our Privacy Rights tool , write to us at the address below, or use the cookie tool and subscription center for cookie and marketing choices. Customers and end users can update account details in their profile or account settings, or by contacting their sales or support representative. For Customer Data, end users should contact the customer first (see section 5).
+ Verifying your identity. We take reasonable steps to confirm who you are before we act on a request, to prevent unauthorised access. What we ask for depends on the sensitivity of the information and whether you have an account. You can use an authorised agent to make a request for you. We will ask for proof that the agent is authorised and may need to confirm your identity with you directly.
+ How we respond. We respond to every request within one month of receiving it, or any longer period the law allows, in which case we will tell you why. Some rights do not apply in every country, and we may only be able to meet a request in part, for example where we must keep information for legal, tax or record-keeping reasons, or keep your email on an opt-out list.
+ Appeals. If you live in a US state that gives you the right to appeal and we decline your request, email privacy@delinea.com with “Appeal” in the subject line. We will respond within 45 days and, if we deny the appeal, tell you how to contact your state attorney general.
+ Complaints. If you are unhappy with how we have handled your personal information or a request, email privacy@delinea.com with “Privacy complaint” in the subject line. We will acknowledge it promptly and respond within one month. Someone who was not involved in the original decision will review it, and unresolved complaints go to a senior member of our Legal team. We keep a record of each complaint and its outcome. You do not have to complain to us first, and you can complain at any time to your local data protection authority or other competent regulator.
+ 11. Additional information for California residents 
+ This section supplements the rest of this policy for California residents under the CCPA. It describes our practices over the past 12 months.
+- Categories collected and disclosed. We collect identifiers (such as name, email, IP address and cookie IDs), commercial information (orders and billing), internet activity (pages viewed and links clicked), audio and video recordings, professional or employment-related information, and, for job applicants, the categories described in the notice given at application. We disclose these to the recipients listed in section 6 for the business purposes described in this policy.
+- Sale and sharing. We do not sell personal information for money. As section 6 explains, advertising partners collect identifiers and internet activity on our websites through cookies and pixels for cross-context behavioural advertising, which may be a “sale” or “sharing” under the CCPA. You can opt out as described in section 6. We honour Global Privacy Control signals as opt-out requests. We do not knowingly sell or share the personal information of anyone under 16.
+- Sensitive personal information. We do not use or disclose sensitive personal information except for purposes the CCPA permits, such as security and providing the service. We collect identity documents only where needed to verify an account.
+- Retention. We keep each category of personal information only for as long as we need it for the purposes in this policy, for example to provide the service, meet legal, tax and accounting requirements, resolve disputes and enforce our agreements. How long that is depends on the category and purpose.
+- Your rights. You can ask to know, access, correct and delete personal information, and to opt out of sale and sharing, as described in section 10. We will not discriminate against you for using these rights. We will confirm receipt of your request within 10 business days and respond within 45 days, which we may extend once by a further 45 days with notice to you.
+- Shine the Light. California residents can ask once a year, free of charge, which categories of personal information we disclosed to third parties for their direct marketing in the previous calendar year, and the names and addresses of those third parties.
+ Residents of other US states with privacy laws can make requests in the same ways, and can appeal a refusal as described in section 10.
+ 12. Changes and how to contact us 
+ We update this policy as the law and our practices change, and we review it at least once every 12 months. Check this page for the latest version, or subscribe to updates at https://delinea.com/privacy-notifications .
+ Questions about this policy: privacy@delinea.com , or write to: 
+ Delinea Inc. , 
+Attn: Privacy, 
+221 Main Street, Suite 1300
+San Francisco, CA 94105
+United States
+Telephone: +1 (669) 444 5200.
+ Delinea Europe Ltd , 
+5 New Street Square
+London EC4A 3TW
+United Kingdom 
+- 
+ Blog
+- 
+ Login
+- 
+ Contact Us
+ On LinkedIn 
+ On X (Twitter) 
+ On Facebook 
+ On YouTube 
+ On Podcast 
+- 
+- 
+ About Delinea
+- 
+ The Delinea Difference
+- 
+ Delinea News
+- 
+ Press Room
+- 
+ Join the Team
+- 
+ Trust Center
+- 
+ Legal
+- 
+ Platform
+- 
+ The Delinea Platform 
+- 
+ Delinea Iris AI 
+- 
+ Discovery & Inventory 
+- 
+ Identity Posture & Threat Analysis 
+- 
+ Protected Credentials & Vaulting 
+- 
+ Privileged Secure Access 
+- 
+ Just in Time & Zero Standing Privilege 
+- 
+ Segregation of Duties & GRC 
+ Partners
+- 
+ Delinea Partner Program 
+- 
+ Partner Portal 
+- 
+ Integration Partners 
+- 
+ Technology Partners 
+- 
+ Products
+- 
+ Account Lifecycle Manager 
+- 
+ Connection Manager 
+- 
+ Delinea Platform 
+- 
+ Fastpath Access Control 
+- 
+ Fastpath Access Provisioning 
+- 
+ Fastpath Access Review 
+- 
+ Fastpath Change Tracking 
+- 
+ Identity Threat Protection 
+- 
+ Privilege Control for Cloud Entitlements 
+- 
+ Privilege Control for Servers 
+- 
+ Privilege Manager 
+- 
+ Privileged Remote Access 
+- 
+ Secret Server 
+- 
+ Server PAM 
+- 
+ Solutions
+- 
+ IT Admin 
+- 
+ Workforce 
+- 
+ Machine 
+- 
+ AI 
+- 
+ Developer 
+- 
+ Identity Security Maturity Model 
+- 
+ Secure AI 
+- 
+ Audit and Compliance 
+- 
+ Cyber Insurance 
+- 
+ Secure Remote Workforce 
+- 
+ Zero Trust 
+- 
+ Customers
+- 
+ Customer Success 
+- 
+ Professional Services 
+- 
+ User Training 
+- 
+ Cloud Status 
+- 
+ Customer Community 
+- 
+ Product Documentation 
+- 
+ Technical Support 
+- 
+ Trust Center 
+ Resources
+- 
+ Analyst Reports 
+- 
+ Case Studies 
+- 
+ Datasheets 
+- 
+ Demos 
+- 
+ eBooks 
+- 
+ Free Tools 
+- 
+ Infographics 
+- 
+ Solutions Briefs 
+- 
+ Trials 
+- 
+ Videos 
+- 
+ Webinars 
+- 
+ White Papers 
+ © 2026 Copyright Delinea 
+ Privacy Policy 
+ Terms of Use 
+ MSLA 
+ Sitemap 
+ Your Privacy Choices

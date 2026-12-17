@@ -1,0 +1,29 @@
+{
+ "nome": "oneexpressitaliaspa",
+ "ats": "teamtailor",
+ "slug": "oneexpressitaliaspa",
+ "sito": "oneexpress.it",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.oneexpress.it/it/privacy-policy/",
+  "https://www.oneexpress.it/it/privacy-policy/"
+ ],
+ "carriere": "",
+ "ats_pagina": "https://oneexpressitaliaspa.teamtailor.com/",
+ "annunci": [
+  {
+   "titolo": "HSE & Facility Coordinator",
+   "url": "https://oneexpressitaliaspa.teamtailor.com/jobs/8436758-hse-facility-coordinator",
+   "citta": "Bentivoglio",
+   "area": "Ingegneria e R&D",
+   "cifra": "33000-38000 anno",
+   "dove": "…lavorare in team, Proposta economica Disponibilità alle trasferte sulle sedi. Tempo indeterminato Ral 33.000€ - 38.000€ Full time 39 ore/settimanali NO SMART WORKING",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 1,
+ "conRal": 1,
+ "bloccata": null
+}

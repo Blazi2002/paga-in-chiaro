@@ -1,0 +1,42 @@
+{
+ "nome": "hawkeyeinnovations",
+ "ats": "ashby",
+ "slug": "hawkeyeinnovations",
+ "sito": "www.hawkeyeinnovations.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.hawkeyeinnovations.com/terms-of-service",
+  "https://www.hawkeyeinnovations.com/privacy-policy",
+  "https://www.hawkeyeinnovations.com/employee-privacy-notice",
+  "https://www.hawkeyeinnovations.com/recruitment-privacy-policy",
+  "https://www.hawkeyeinnovations.com/privacy-notice-for-sports-data"
+ ],
+ "carriere": "https://careers.hawkeyeinnovations.com/",
+ "ats_pagina": "https://jobs.ashbyhq.com/hawkeyeinnovations",
+ "annunci": [
+  {
+   "titolo": "Football Tracking Systems Technician - Firenze",
+   "url": "https://jobs.ashbyhq.com/hawkeyeinnovations/dca0e834-c1a6-4290-91ad-7e7081e6615f",
+   "citta": "Firenze",
+   "area": "Tecnici ed edilizia",
+   "cifra": "130- giorno",
+   "dove": "…er opportunities for travel across Italy and Europe. 📝 Contract: Freelance, Casual 💰 Salary: Starting from €130 daily rate, based on experience 📆 Start Date: Immediate 🌟What the Job is All About ",
+   "trovata": false,
+   "pagina": true
+  },
+  {
+   "titolo": "Football Video Systems Technician - Bolzano",
+   "url": "https://jobs.ashbyhq.com/hawkeyeinnovations/476a5dbb-0ad8-4c5c-97e5-4835f9fd2c9d",
+   "citta": null,
+   "area": "Marketing e design",
+   "cifra": "130- giorno",
+   "dove": "…th further opportunities for travel across Italy and Europe. 📝 Contract: Freelance 💰 Salary: Starting from €130 daily rate, based on experience 📆 Start Date: Immediate 🌟What the Job is All About ",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 14,
+ "conRal": 2,
+ "bloccata": null
+}

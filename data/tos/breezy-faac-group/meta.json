@@ -1,0 +1,46 @@
+{
+ "nome": "FAAC Technologies",
+ "ats": "breezy",
+ "slug": "faac-group",
+ "sito": "faactechnologies.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [],
+ "carriere": "https://faactechnologies.com/lavora-con-noi/",
+ "ats_pagina": "https://faac-group.breezy.hr/",
+ "annunci": [
+  {
+   "titolo": "Tenders & Project Specialist",
+   "url": "https://faac-group.breezy.hr/p/2c06f4cda68d01-tenders-project-specialist",
+   "citta": "Bologna",
+   "area": "HR, legale e uffici",
+   "cifra": "32000-38000 anno",
+   "dove": "Tenders & Project Specialist Retribuzione: €32,000 – €38,000 / Annuale",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "SAP Functional Analyst (SD Module)",
+   "url": "https://faac-group.breezy.hr/p/ec34b01282c601-sap-functional-analyst-sd-module",
+   "citta": "Bologna",
+   "area": "Tech e IT",
+   "cifra": "35000-42000 anno",
+   "dove": "SAP Functional Analyst (SD Module) Retribuzione: €35,000 – €42,000 / Annuale",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Supplier Development Engineer",
+   "url": "https://faac-group.breezy.hr/p/a86ed565505501-supplier-development-engineer",
+   "citta": "Bologna",
+   "area": "Tech e IT",
+   "cifra": "35000-40000 anno",
+   "dove": "Supplier Development Engineer Retribuzione: €35,000 – €40,000 / Annuale",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 31,
+ "conRal": 3,
+ "bloccata": null
+}

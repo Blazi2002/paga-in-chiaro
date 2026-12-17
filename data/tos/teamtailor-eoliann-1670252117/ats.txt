@@ -1,0 +1,128 @@
+URL: https://eoliann-1670252117.teamtailor.com/
+Link esterni: eoliann.com
+------------------------------------------------------------
+- 
+ "Join our journey to a data-driven resilient future." - EOLIANN
+- 
+- 
+ Skip to main content 
+ This website uses cookies to ensure you get the best experience.
+ EOLIANN and our selected partners use cookies and similar technologies (together “cookies”) that are necessary to present this website, and to ensure you get the best experience of it.
+ If you consent to it, we will also use cookies for analytics purposes.
+ See our Cookie Policy to read more about the cookies we set.
+ You can withdraw and manage your consent at any time, by clicking “Manage cookies” at the bottom of each website page.
+ common--cookies--alert#acceptAll">Accept all cookies 
+ common--cookies--alert#disableAll">Decline all non-necessary cookies 
+ common--cookies--alert#openPreferences">Cookie preferences 
+ common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+ Select which cookies you accept
+ On this site, we always set cookies that are strictly necessary, meaning they are necessary for the site to function properly.
+ If you consent to it, we will also set other types of cookies. You can provide or withdraw your consent to the different types of cookies using the toggles below. You can change or withdraw your consent at any time, by clicking the link “Manage Cookies”, which is always available at the bottom of the site.
+ To learn more about what the different types of cookies do, how your data is used when they are set etc, see our Cookie Policy .
+ Strictly necessary 
+ These cookies are necessary to make the site work properly, and are always set when you visit the site.
+ Vendors 
+ Teamtailor 
+ common--cookies--preferences#handleCategoryToggle">
+ Analytics 
+ These cookies collect information to help us understand how the site is being used.
+ Vendors 
+ Teamtailor 
+ common--cookies--preferences#handleAccept">Accept these cookies 
+ common--cookies--preferences#handleDecline">Decline all non-necessary cookies 
+ common--header--menu#toggle"
+ data-common--header--menu-target="button"
+ >
+ Career menu 
+- 
+ Home 
+- 
+ Jobs 
+ Employee
+ Log in as employee 
+ Candidate
+ Log in to Connect 
+ Homepage 
+ eoliann.com 
+ EOLIANN
+ EOLIANN
+ common--dropdown#toggle">
+ Share page 
+ common--share#handleClick" data-provider="Facebook">
+ Facebook 
+ common--share#handleClick" data-provider="Twitter">
+ X 
+ common--share#handleClick" data-provider="LinkedIn">
+ LinkedIn 
+- 
+- 
+- = 1280px)">
+ Join us and let's make the unpredictable predictable.
+ Connect 
+ blocks--cover--scroll#handleScrollToJobs" data-turbo="false">
+ Job openings 
+ blocks--cover--scroll#handleScrollDown" aria-label="Scroll to content">
+ Scroll to content
+ Eoliann's Facts
+ Founded 
+ Eolianners 
+ € in Funding 
+ Average gr. of coffee/day 
+ E/D ratio in Overwatch 2 
+ Certainties 
+ blocks--jobs#includeMapMoveInSubmit:capture blocks--jobs--filters:mapAreaCleared->blocks--jobs#cancelMapCoordinatesChange" data-blocks--jobs-show-map-value="false" data-blocks--jobs-split-view-value="false" data-blocks--jobs-language-code-value="en-GB" data-blocks--jobs-first-block-value="false" data-blocks--jobs-overflow-auto-class="@lg:overflow-auto" data-blocks--jobs-overflow-hidden-class="@lg:overflow-hidden" data-blocks--jobs-sibling-element-padding-class="@lg:[&.bg-block-preset-primary:not(.keep-block-padding)]:pt-80!" data-blocks--jobs-disabled-map-view-toggle-class="cursor-not-allowed" id="jobs">
+ Open Positions
+- 
+ Software Engineer
+ Tech 
+ · 
+ Torino 
+ · 
+ Fully Remote
+- 
+ Open Call for Adventure!
+ Torino 
+ · 
+ Hybrid
+ All jobs 
+ Our journey so far..
+ 14 June 2022 
+ Company founded
+ 1 September 2022 
+ First Employee hired
+ 23 November 2022 
+ Pre-seed round secured
+ 30 September 2025 
+ Seed round secured
+ 25 March 2026 
+ Airis launched
+ Today 
+ You apply to Eoliann?
+ Torino
+ About EOLIANN
+ We are a team of dreamers with an ambitious project: to leverage cutting-edge technology and research to forecast impact and probability of those events better than anyone else. 
+ Founded in
+ 2022
+ Career site
+- 
+ Home 
+- 
+ Jobs 
+- 
+ Data & privacy 
+- 
+ cookie-preferences#openCookiePreferences" aria-label="Manage cookies" class="company-link font-company-body text-unset py-4">Manage cookies 
+ eoliann.com/ 
+ LinkedIn 
+ Employee login 
+ · 
+ SSO 
+ Candidate Connect login 
+ Already working at EOLIANN?
+ Let’s recruit together and find your next colleague.
+ blocks--auto-join--form#focusEmailField" data-blocks--auto-join--form-tooltip-login-value="Enter your email address" data-blocks--auto-join--form-tooltip-login-with-value="Log in to %{email}">
+ blocks--auto-join--form#handleBefore turbo:submit-end->blocks--auto-join--form#handleComplete" action="/en-GB/auto_join" accept-charset="UTF-8" method="post"> 
+ @eoliann.com 
+ Log in
+ Career site 
+ by Teamtailor
