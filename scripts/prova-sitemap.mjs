@@ -6,19 +6,41 @@
 import { readFileSync } from 'node:fs';
 import { sitemap, urlItaliano } from './fonti.mjs';
 import { normalizza } from '../src/normalizza.js';
-import { leggiTesto, richiesta, contesto } from './rete.mjs';
+import { leggiTesto, richiesta, contesto, robotsConsente, ROBOTS } from './rete.mjs';
 import { htmlInTesto } from '../src/extract.js';
 import { numeriNelTesto, presente } from './numeri.mjs';
 
-const solo = process.argv[2] ? new Set(process.argv[2].split(',').map((s) => s.trim().toLowerCase())) : null;
+// argomenti: [file .json con { fonti: [{ nome, sito | sitemaps, fonte }] }] [nome1,nome2]
+const fileLista = process.argv[2]?.endsWith('.json') ? process.argv[2] : null;
+const argSolo = fileLista ? process.argv[3] : process.argv[2];
+const solo = argSolo ? new Set(argSolo.split(',').map((s) => s.trim().toLowerCase())) : null;
 const FINE = Date.now() + Number(process.env.PROVA_MINUTI || 100) * 60000;
 const PARALLELI = Number(process.env.PROVA_PARALLELI || 8);
 function conTempo(p, ms) {
   let t;
   return Promise.race([p, new Promise((_, no) => { t = setTimeout(() => no(new Error('tempo scaduto')), ms); })]).finally(() => clearTimeout(t));
 }
-const cens = JSON.parse(readFileSync('data/censimento.json', 'utf8')).aziende;
+const cens = fileLista ? [] : JSON.parse(readFileSync('data/censimento.json', 'utf8')).aziende;
 const candidati = [];
+if (fileLista) {
+  for (const f of JSON.parse(readFileSync(fileLista, 'utf8')).fonti) {
+    if (solo && !solo.has(f.nome.toLowerCase())) continue;
+    let sitemaps = f.sitemaps || [];
+    if (!sitemaps.length && f.sito) {
+      // sitemap dichiarati nel robots.txt del sito vetrina
+      try {
+        await robotsConsente(f.sito);
+        const rob = await ROBOTS.get(new URL(f.sito).host);
+        const tutti = [...String(rob?.testo || '').matchAll(/^\s*sitemap:\s*(\S+)/gim)].map((m) => m[1]);
+        const it = tutti.filter((u) => /\/it\/it\/|\/it[/_-]|it_IT|ital/i.test(u));
+        const glob = tutti.filter((u) => /\/global\/en\/|\/en\/sitemap|sitemap_index|sitemap\.xml$/i.test(u));
+        sitemaps = (it.length ? it : glob.length ? glob : tutti).slice(0, 3);
+      } catch {}
+      if (!sitemaps.length) sitemaps = [new URL('/sitemap.xml', f.sito).href];
+    }
+    candidati.push({ nome: f.nome, fonte: f.fonte || 'diretto', sitemaps, ats: f.ats });
+  }
+}
 for (const r of cens) {
   if (['bloccata', 'vietata_tos', 'collegata', 'esclusa'].includes(r.stato) || r.proposta) continue;
   if (solo && !solo.has(r.azienda.toLowerCase())) continue;
