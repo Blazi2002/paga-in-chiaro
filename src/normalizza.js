@@ -165,7 +165,7 @@ export function normalizza(grezzo) {
 // Agenzie per il lavoro: annunci letti dai loro siti, o arrivati da Adzuna/Jooble con il loro nome
 const AGENZIE = /\b(randstad|adecco|manpower(?:group)?|gi ?group|umana|synergie|openjobmetis|etjca|lavoro ?pi[uù]|temporary|orienta|e-work|ali (?:spa|agenzia)|maw|work ?force|hunters? group|page personnel|michael page|hays|kelly services|quanta|in ?job|articolo ?1|men at work|start people|eurointerim|sapiens|trenkwalder|tempi moderni|humangest|gempi|staff ?(?:spa|s\.p\.a)|technical ?hr|during|lavorint|job ?italia|risorse (?:spa|s\.p\.a)|generazione vincente|helpcode|halley|cooperjob|team ?work agenzia|agenzia per il lavoro|filiale di)\b/i;
 export function agenziaDi(g) {
-  if (g.fonte === 'agenzia') return (g.azienda || '').trim() || 'Agenzia per il lavoro';
+  if (g.fonte === 'agenzia' || g.agenzia === true) return (g.azienda || '').trim() || 'Agenzia per il lavoro';
   // aggregatori e bacheca Workable: l'azienda che pubblica può essere un'agenzia
   if (['adzuna', 'jooble', 'workable'].includes(g.fonte) && AGENZIE.test(g.azienda || '')) return g.azienda.trim();
   return null;

@@ -70,7 +70,8 @@ async function lavoratore() {
       console.warn(`! ${az.nome}: ATS "${az.ats}" non supportato`);
       continue;
     }
-    await leggiFonte(az.nome, az.ats, () => lettore(az));
+    // società di ricerca e selezione su un ATS (es. Teamtailor): i loro annunci sono "tramite agenzia" e contano nel tetto
+    await leggiFonte(az.nome, az.ats, async () => (az.agenzia ? (await lettore(az)).map((g) => ({ ...g, agenzia: true })) : lettore(az)));
   }
 }
 // Bacheca pubblica dell'ATS Workable (annunci pubblicati dalle aziende stesse): decide il registro
