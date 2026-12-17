@@ -68,3 +68,7 @@ test('omonimi esteri, secondo giro: Augusta (USA), Alès e Albi (Francia), Chât
 test('sigle di provincia che sono anche stati USA restano italiane: "Rho, MI", "Trento, TN", "Varese, VA", "Massa, MS", "Mantova, MN"', () => {
   for (const t of ['Rho, MI', 'Trento, TN', 'Varese, VA', 'Messina, ME', 'Massa, MS', 'Mantova, MN', 'Oristano, OR']) assert.equal(inItalia(t), true, t);
 });
+test('luoghi tutti esteri con sigle o vie che sembrano italiane: "Albany, OR | Oregon", "Paris | 66 Rue de Rome | France", "Nantes … France | FR"', () => {
+  for (const t of ['Albany, OR | Oregon', 'Athens, AL | Alabama', 'Bakersfield, CA | California', 'Paris  | 66 Rue de Rome | Paris | France', 'Casa di Peppe | 222 Rue Saint-Jacques | Paris | France', 'Nantes, Pays de la Loire, France | Nantes | France | FR']) assert.equal(inItalia(t), false, t);
+  for (const t of ['Milan | Berlin, Germany', 'Barcelona, Spain | Chiavari, Genova, Italy', 'London | England | United Kingdom | GB | London United Kingdom | Milan Italy']) assert.equal(inItalia(t), true, t);
+});

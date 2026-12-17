@@ -59,6 +59,8 @@ const FORESTIERO = new RegExp('(^|[^a-z])(' + [
   'united states', 'stati uniti', 'usa', 'canada', 'mexico', 'messico', 'brazil', 'brasile', 'argentina', 'chile', 'colombia', 'peru', 'australia', 'new zealand', 'japan', 'giappone', 'china', 'cina', 'india', 'singapore',
   'philippines', 'indonesia', 'malaysia', 'thailand', 'vietnam', 'korea', 'united arab emirates', 'uae', 'saudi arabia', 'qatar', 'dominican republic',
   'nebraska', 'california', 'texas', 'new york', 'florida', 'ohio', 'oregon', 'washington', 'massachusetts', 'illinois', 'colorado', 'georgia', 'virginia', 'north carolina', 'south carolina', 'kentucky', 'utah', 'arizona', 'nevada',
+  'alabama', 'alaska', 'arkansas', 'connecticut', 'delaware', 'hawaii', 'idaho', 'indiana', 'iowa', 'kansas', 'louisiana', 'maine', 'maryland', 'michigan', 'minnesota', 'mississippi', 'missouri', 'montana', 'new hampshire', 'new jersey', 'new mexico', 'north dakota', 'south dakota', 'oklahoma', 'pennsylvania', 'rhode island', 'tennessee', 'vermont', 'west virginia', 'wisconsin', 'wyoming',
+  'pays de la loire', 'provence', 'grand est', 'hauts-de-france',
   'ontario', 'quebec', 'british columbia', 'alberta', 'north rhine-westphalia', 'nordrhein-westfalen', 'bavaria', 'bayern', 'baden-wurttemberg', 'hesse', 'hessen', 'berlin', 'hamburg', 'koln', 'munchen', 'munich',
   'ile-de-france', 'catalonia', 'catalunya', 'andalusia', 'madrid', 'tenerife', 'canary islands', 'canarias', 'castilla', 'nouvelle-aquitaine', 'occitanie', 'auvergne', 'bretagne', 'normandie',
 ].map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?![a-z])');
@@ -87,9 +89,12 @@ export function trovaLuogo(...testi) {
   const testo = tutte.split('|').filter((p) => !estero(p)).join(' | ');
   if (!testo.trim()) return null;
   const italiano = segnoItaliano(testo);
+  // tutto il luogo parla di un paese straniero e non c'è nessun segno d'Italia ("Albany, OR | Oregon",
+  // "Paris | 66 Rue de Rome | France"): valgono solo i capoluoghi scritti come sede a sé ("Milan | Berlin, Germany")
+  const soloCapoluoghi = !italiano && (FORESTIERO.test(norm(tutte)) || STATI_USA.test(tutte));
   const n = norm(testo);
   // sigle di provincia: "(RE)", oppure "RE" da solo tra virgole ("Emilia-Romagna, RE, IT")
-  const sigleNelTesto = [...testo.matchAll(/\(([A-Z]{2})\)|(?:^|[,|]\s*)([A-Z]{2})(?=\s*(?:[,|]|$))/g)].map((m) => m[1] || m[2]).filter((s) => s !== 'IT' && PROVINCE[s]);
+  const sigleNelTesto = [...testo.matchAll(/\(([A-Z]{2})\)|(?:^|[,|]\s*)([A-Z]{2})(?=\s*(?:[,|]|$))/g)].filter((m) => m[1] || !soloCapoluoghi).map((m) => m[1] || m[2]).filter((s) => s !== 'IT' && PROVINCE[s]);
 
   // 1. un pezzo del testo è esattamente un comune
   for (const parte of testo.split(/[|,;/()]| - | – /)) {
@@ -106,12 +111,14 @@ export function trovaLuogo(...testi) {
     const trovati = PER_NOME.get(k);
     if (!trovati) continue;
     if (AMBIGUI.has(k) && !italiano) continue; // "Ne", "Cologne", "Pau" da soli: non bastano
+    if (soloCapoluoghi && !trovati.some((c) => CAPOLUOGHI.includes(c))) continue;
     const scelto = trovati.find((c) => sigleNelTesto.includes(c[1]))
       || trovati.find((c) => n.includes(norm(PROVINCE[c[1]][0])))
       || trovati.find((c) => CAPOLUOGHI.includes(c))
       || trovati[0];
     return luogo(...scelto);
   }
+  if (soloCapoluoghi) return null;
   // 2. un capoluogo citato dentro il testo (anche con nome inglese)
   let k2 = n;
   for (const [en, it] of Object.entries(ALIAS)) k2 = k2.replace(new RegExp(`(^|[^a-z])${esc(en)}(?![a-z])`, 'g'), `$1${it}`);
