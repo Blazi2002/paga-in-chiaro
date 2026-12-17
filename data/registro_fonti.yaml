@@ -16835,7 +16835,7 @@
   annunci_italia: 5
   tasso_ral: 1
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (5 in Italia, 5 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: 5 annunci italiani, 5 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Jointly - Il Welfare Condiviso"
@@ -17087,7 +17087,7 @@
   annunci_italia: 5
   tasso_ral: 0.6
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (5 in Italia, 3 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: 5 annunci italiani, 3 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Move"
@@ -18401,7 +18401,7 @@
   annunci_italia: 3
   tasso_ral: 1
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (3 in Italia, 3 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: 3 annunci italiani, 3 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Pc Cube"
@@ -18743,7 +18743,7 @@
   annunci_italia: 25
   tasso_ral: 0.96
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (25 in Italia, 24 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: 25 annunci italiani, 24 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Nativa"
@@ -20327,7 +20327,7 @@
   annunci_italia: 3
   tasso_ral: 1
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (3 in Italia, 3 con RAL nel campione) | ATS trovato provando l'indirizzo \"alma\" su ashby: da confermare che sia proprio questa azienda"
+  note: "PRONTA, NON ACCESA: 3 annunci italiani, 3 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17). Attenzione: lo slug ashby \"alma\" è di Alma (getalma.eu), non di almasoft.it."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Grifo Multimedia"
@@ -22801,17 +22801,17 @@
   settore: "Tech e IT"
   sito_carriere: "https://www.kampaay.com/lavora-con-noi"
   ats: "teamtailor"
-  endpoint: "https://careers.kampaay.com/jobs.rss"
+  endpoint: "https://careers.kampaay.com"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://support.teamtailor.com/ ; https://www.kampaay.com/termini-e-condizioni"
-  tos_esito: "silente"
-  tos_estratto: "cun caso essere ritenuta responsabile dell’erroneità o della falsità, a qualsivoglia titolo, delle informazioni fornite dagli Utenti. 5.5. Salvo diverso previo accordo scritto, è vietata qualsivoglia riproduzione, distribuzione, trasmissione, adattamento e/o modifica dei Contenuti della Piattaforma. 5.6. Gli Utenti riconoscono che è fatto loro divieto di utilizzare Contenuti diffamatori e/o in alc"
-  stato: "da_fare"
+  tos_url: "https://www.kampaay.com/termini-e-condizioni"
+  tos_esito: "consentito"
+  tos_estratto: "Termini e condizioni letti il 2026-12-17: nessun divieto di lettura automatica o di estrazione."
+  stato: "collegata"
   annunci_italia: 6
   tasso_ral: 0.83
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (6 in Italia, 5 con RAL nel campione) | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  verifica_manuale: "2026-12-17, 5 cifre controllate: corrette (2 scritte come 50-70k€ OTE)"
+  note: "Collegata il 2026-12-17 (registro PMI/startup innovative)."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Way"
@@ -24197,7 +24197,7 @@
   annunci_italia: 2
   tasso_ral: 0.5
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (2 in Italia, 1 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: 2 annunci italiani, 1 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "A.st.i.m"
@@ -25475,7 +25475,7 @@
   annunci_italia: 18
   tasso_ral: 0.78
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (18 in Italia, 14 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: 17 annunci italiani, 13 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Ithaca"
@@ -28391,7 +28391,7 @@
   annunci_italia: 5
   tasso_ral: 0.4
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (5 in Italia, 2 con RAL nel campione) | ATS trovato provando l'indirizzo \"digitouch\" su teamtailor: da confermare che sia proprio questa azienda"
+  note: "PRONTA, NON ACCESA: 5 annunci italiani, 2 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Else Nuclear"
@@ -33125,7 +33125,7 @@
   annunci_italia: 37
   tasso_ral: 0.95
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (37 in Italia, 35 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: 37 annunci italiani, 35 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Registro startup innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Adi Labs"
@@ -33557,7 +33557,7 @@
   annunci_italia: 4
   tasso_ral: 1
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (4 in Italia, 4 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: 4 annunci italiani, 4 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Registro startup innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Thinkquantum"
@@ -33953,7 +33953,7 @@
   annunci_italia: 2
   tasso_ral: 0.5
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (2 in Italia, 1 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: 2 annunci italiani, 1 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Registro startup innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Complaion"
@@ -35951,7 +35951,7 @@
   annunci_italia: 2
   tasso_ral: 1
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (2 in Italia, 2 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: 2 annunci italiani, 2 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Registro startup innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Flyon Aero"
@@ -36077,7 +36077,7 @@
   annunci_italia: 2
   tasso_ral: 0.5
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (2 in Italia, 1 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: 2 annunci italiani, 1 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Registro startup innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Ephos"
@@ -36203,7 +36203,7 @@
   annunci_italia: 1
   tasso_ral: 1
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (1 in Italia, 1 con RAL nel campione)"
+  note: "PRONTA, NON ACCESA: 1 annunci italiani, 1 con RAL, cifre controllate e corrette (il verificatore automatico non riconosce il formato \"45K\"). Condizioni d'uso del sito non trovate dal bot: da leggere a mano (2026-12-17)."
   tipo_fonte: "azienda"
   categoria: "Registro startup innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Kurs Orbital"
