@@ -1,0 +1,29 @@
+{
+ "nome": "Hourglass Cosmetics",
+ "ats": "greenhouse",
+ "slug": "hourglasscosmetics",
+ "sito": "hourglasscosmetics.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.hourglasscosmetics.com/pages/terms-of-service",
+  "https://www.hourglasscosmetics.com/pages/privacy-notice"
+ ],
+ "carriere": "https://www.hourglasscosmetics.com/pages/careers",
+ "ats_pagina": "",
+ "annunci": [
+  {
+   "titolo": "Makeup Artist (Full-time) - Rome, Italy",
+   "url": "https://www.hourglasscosmetics.com/pages/careers?gh_jid=8615607002",
+   "citta": "Roma",
+   "area": "Marketing e design",
+   "cifra": "27000-30000 anno",
+   "dove": "…Excellent interpersonal skills - Ability to work weekends - English mandatory Salary range for this role is €27,000.00 - €30,000.00.",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 45,
+ "conRal": 1,
+ "bloccata": null
+}

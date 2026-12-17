@@ -1,0 +1,302 @@
+URL: https://www.elastic.co/
+------------------------------------------------------------
+Elastic: The search database for AI | Search, AI agents, Observability, and Security | Elastic 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Skip to main content 
+ The Forrester Wave™: XDR Platforms, Q2 2026
+ Access report 
+ About us Partners Support | Log in 
+ Elastic logo 
+- Elasticsearch Elasticsearch for...
+- Context engineering
+ Get the most relevant context to agents so that they deliver accurate and trusted outcomes
+- Vector database
+ Efficiently create, store, and search vector embeddings
+- Search powered applications
+ The speed, scale, and flexibility to power modern application experience
+- Logs
+ Collect, search, explore, and act on large volumes
+- Threat protection
+ Detect, investigate, and remediate cyber threats at scale on real-time data
+- Workflows
+ Combine scripted automation with AI reasoning natively in Elasticsearch
+ Elasticsearch components
+- Elasticsearch
+ A distributed, RESTful search and analytics engine
+- Kibana (Discover, Dashboards)
+ Explore, visualize, and build dashboards using data stored in Elasticsearch
+- Elastic Agent Builder
+ Build context-aware agents faster that incorporate all your data and deliver best-in-class relevance.
+- AutoOps
+ Easy cluster management with performance recommendations, resource utilization, and cost insights
+- Piped query language
+ Simplify workflows and accelerate query response for efficient data processing
+- Jina AI search models
+ Jina AI is part of Elastic, bringing best-in-class models for embeddings, rerankers, and URL and doc extraction
+ Deployment options
+- Elastic Cloud Serverless
+ Zero operational load so that you can build faster
+ Start free trial 
+- Elastic Cloud Hosted
+ Deploy and scale on any cloud in minutes with ultimate control
+ Start free trial 
+- Self-managed Elasticsearch
+ Run locally, via Kubernetes, or your own orchestration
+ Download 
+- Solutions Search
+- Ecommerce search
+ Improve customers' search experience and drive conversion
+- Customer support search
+ Help customers find support information quickly and easily
+- Search-driven apps
+ Create engaging apps quickly and easily with Elasticsearch
+ Overview 
+ Observability
+- Log analytics
+ Centralize and analyze logs using Search AI to detect, investigate, and remediate incidents
+- Infrastructure monitoring
+ Monitor, visualize, and analyze the health of your on-premises and cloud infrastructure
+- Digital experience monitoring
+ Improve users' experience with real user monitoring (RUM), synthetic testing, and uptime monitoring
+- App performance monitoring
+ Monitor, visualize, and analyze the performance and availability of your applications
+- AI SRE
+ Elastic nightshift AI SRE agents detect and investigate across your entire stack, with full context
+- LLM observability
+ Monitor and optimize LLM performance, cost, safety, and reliability
+ Overview 
+ Security
+- SIEM
+ Detect, investigate, and respond to evolving threats with Al-driven security analytics
+- Agentic SOAR
+ Automate alert triage, enrichment, and response natively with Elastic Workflows, no separate SOAR required
+- XDR and endpoint security
+ Secure your endpoints, clouds, and containers with AI-driven insights
+- AI for security
+ Automate your triage, investigation, and response workflows with Search AI
+ Overview 
+- Enterprise Why Elastic?
+- 10x your data's value
+ Learn how you can tap into your underutilized data with Search AI
+ Knowledge Hub 
+ Industry
+ Financial services Manufacturing Public sector Retail Telecommunications View all industries 
+ Better together
+- Cloud providers
+ Deploy with your favorite cloud marketplace: AWS, Azure, or Google Cloud
+- Elastic AI Ecosystem
+ Use Elastic with built-in integrations with leading Al technology providers
+- Search AI Partner Program
+ Partner with Elastic so we can find the answers, together
+ Accolades
+- AV-Comparatives
+ Top result in 2026 Endpoint, Pevention, and Response Test with 100% protection scores and zero false alarms
+- Forrester Wave™ XDR
+ Strong Performer in The Forrester Wave™: XDR Platforms, Q2 2026
+- 2026 Gartner® Magic Quadrant™
+ A Leader in 2026 Gartner® Magic Quadrant™ for Enterprise AI Search
+- IDC MarketScape
+ Leader in the 2026 SIEM Assessment
+ Customers
+ View all customers stories 
+ Search
+ Docusign powers millions of e-signature searches daily with Elasticsearch
+ Security
+ UOL slashes incident resolution time by 80% with Elastic Security
+ Observability
+ Pepsi boosts efficiency and reduces MTTR by 30% with Elastic Observability
+- Resources Launch
+- Get started
+ Follow along with beginner guides for each solution
+- Demo gallery
+ Play in our hands-on sandbox and watch how-to videos
+- Downloads
+ Download Elasticsearch now to get started for free
+- Integrations
+ Easily connect Elasticsearch to all the systems that matter
+ Learn
+- Docs
+ Learn how to use all of Elastic's products and features
+- Elasticsearch Labs
+ Learn how to build with the latest features and abilities
+- Elastic Security Labs
+ Understand the threat horizon and see the latest research
+- Elastic Observability Labs
+ Explore what's next in monitoring and metric trends
+- Blog
+ Read all of the latest company news from Elastic's blog
+- 
+ Connect
+- Community
+ Join our community of developers on Slack, GitHub, and more
+- Events
+ Attend your local meetups, workshops, and Elastic{ON}
+- Webinars
+ Check out Elastic webinars and learn directly from our experts
+- Discuss
+ Share tips, ask questions, and learn from other developers
+ Get help
+- Training
+ Learn Elastic for free and expand your skills with our courses
+- Support
+ Get expert advice on your Elasticsearch deployments for fast resolution
+- Consulting
+ Drive success with custom support and consulting services
+ Pricing Docs 
+ Search 
+ Start free trial Contact sales 
+ Elasticsearch: The search database for AI 
+ Elasticsearch powers Elastic Security, Elastic Observability, and whatever you build next.
+ Start free trial Explore the platform 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Solutions Security, Observability, Search, and AI 
+ A SIEM ingests and stores your data to detect threats. Observability does the same to identify the root cause. Vector search retrieves the relevant passage. Agents search across your data to find the right answer. One efficient and performant search database powers each job.
+ Search and AI Vector and hybrid search, reranking, and GPU inference in one API. Build fast, relevant AI apps and agents on context you can trust. Discover Search 
+ Observability Full-signal agentic observability at half the cost. Best-in-class efficiency for logs, metrics, and traces. Discover Observability 
+ Security The agentic security operations platform for SIEM, endpoint protection, and native automation. Discover Security 
+ Search and AI Search and AI Vector and hybrid search, reranking, and GPU inference in one API. Build fast, relevant AI apps and agents on context you can trust. Discover Search 
+ Observability Observability Full-signal agentic observability at half the cost. Best-in-class efficiency for logs, metrics, and traces. Discover Observability 
+ Security Security The agentic security operations platform for SIEM, endpoint protection, and native automation. Discover Security 
+ Platform The unified data platform for AI, context engineering, and so much more 
+ From ingestion and storage to retrieval, visualization, and agentic orchestration, Elastic provides a unified data platform for development teams to ship at-scale context-driven AI applications, faster. Access best-in-class capabilities across the AI data stack — chunking, embedding models, hybrid retrieval, and reranking — all out of the box, instead of assembling and maintaining a pipeline of separate tools. Run the Elastic platform in any environment your organization requires: in the cloud, on-premises, or serverless.
+ Explore the platform 
+- Queries up to 30x faster than Prometheus, Mimir
+- #1 search engine per DB-Engines
+- Vector memory cut ~95% with BBQ
+- Filtered vector search up to 8x faster than OpenSearch
+- Full-fidelity telemetry retention at half the cost
+- Proficio found 34% faster investigations, $1 million in projected savings with automated triage
+ Queries up to 30x faster than Prometheus, Mimir └[∵]┐ #1 search engine per DB-Engines (⊙_⊙) Vector memory cut ~95% with BBQ ( ._.) Filtered vector search up to 8x faster than OpenSearch ★·.·´¯ Full-fidelity telemetry retention at half the cost └[∵]┐ Proficio found 34% faster investigations, $1 million in projected savings with automated triage (⊙_⊙) 
+ Queries up to 30x faster than Prometheus, Mimir └[∵]┐ #1 search engine per DB-Engines (⊙_⊙) Vector memory cut ~95% with BBQ ( ._.) Filtered vector search up to 8x faster than OpenSearch ★·.·´¯ Full-fidelity telemetry retention at half the cost └[∵]┐ Proficio found 34% faster investigations, $1 million in projected savings with automated triage (⊙_⊙) 
+ Queries up to 30x faster than Prometheus, Mimir └[∵]┐ #1 search engine per DB-Engines (⊙_⊙) Vector memory cut ~95% with BBQ ( ._.) Filtered vector search up to 8x faster than OpenSearch ★·.·´¯ Full-fidelity telemetry retention at half the cost └[∵]┐ Proficio found 34% faster investigations, $1 million in projected savings with automated triage (⊙_⊙) 
+ News 
+ Blog Your always-on AI SRE coworker 
+ Detect and investigate across your entire stack, with full context — anywhere your data lives.
+ News Elastic 9.6 is here! 
+ The latest version of Elastic introduces new capabilities across Elastic's platform for Search & AI, Observability, and Security.
+ Blog AlertZero: Every alert answered. Every decision yours. 
+ Agents cover triage, detection engineering, investigation, and hunting, built into Elastic Security.
+ "Better, cheaper, faster"
+Why 75% of the Fortune 100 choose Elastic 
+ "Elastic supports our goal to have observability in a single pane of glass, including metrics, events, logs, the ability to capture 100% of application traces, and extensions to the Elastic Common Schema, which minimizes the log fields ingested by 60%."
+ Joe Korchmar, Distinguished Engineer
+ Read the full story 
+ 60% 
+ Reduces ingested log fields by 60%
+ 100% 
+ Captures 100% of application traces
+ Read the full story 
+ See all customer stories 
+ Getting started with Elastic is simple. Start a free trial now, no credit card required.
+ Start free trial Read docs 
+ Frequently asked questions Learn more about Elastic 
+ What is Elastic? 
+ Elastic is a technology company. Elastic builds the Elastic Stack — a suite of products that includes Elasticsearch (a distributed search and analytics engine), Kibana (a visualization and management UI), Logstash (a server-side data ingestion pipeline), Beats (lightweight data shippers), and Elastic Agent (a unified agent for logs, metrics, and security data). Elastic offers three solutions — Elasticsearch , Elastic Observability , and Elastic Security — all available via Elastic Cloud Serverless, Elastic Cloud Hosted, or self-managed deployment.
+ What is Elasticsearch? 
+ Elasticsearch is the search database for AI, a distributed, RESTful search and analytics engine that can store every shape of data efficiently. Elasticsearch is the core component of the Elastic Stack and is built on Apache Lucene , an open source search library. Elasticsearch stores, indexes, and queries large volumes of structured and unstructured data over a RESTful HTTP API with support for full-text search, vector search, hybrid search, and real-time analytics at scale.
+ What is the difference between Elastic and Elasticsearch? 
+ Elastic is the company and Elasticsearch is the search and analytics engine that Elastic builds. The Elastic Stack is the collective name for all Elastic products — Elasticsearch, Elastic Security, Elastic Observability, Jina AI, Kibana , Streams, Elastic Context Engine, Elastic Workflows, Logstash , Beats , and Elastic Agent — and Elastic the company is more than any single product in that stack. All Elastic Stack products are deployable via Elastic Cloud Serverless, Elastic Cloud Hosted, or self-managed on your own infrastructure.
+ What is a search database for AI? 
+ Elasticsearch is the search database for AI. It can store every shape of data economically, including documents, vectors, logs, metrics, traces, images, geospatial, and more, in one engine. It can search data anywhere. It supports vector search over dense embeddings, semantic search using natural language processing, and retrieval augmented generation (RAG) pipelines that ground large language model (LLM) outputs in documents retrieved at inference time. Where a traditional database returns rows or keyword matches, a search database delivers ranked, preassembled context with relevance, reranking, and token budgets handled by the engine.
+ What solutions does Elastic offer? 
+ Elastic offers three solutions: Elasticsearch for enterprise search, vector search, vector database, and RAG; Elastic Observability for logs, metrics, traces, and APM; and Elastic Security for SIEM, endpoint protection, and native automation. Kibana is the shared visualization and management UI across all solutions, and data is ingested via Elastic Agent , Beats , or Logstash . All solutions are available on Elastic Cloud Serverless, Elastic Cloud Hosted, and self-managed.
+ How does Elastic use AI? 
+ Elasticsearch supports vector search over dense vector embeddings and semantic search , which uses natural language processing to retrieve results by meaning rather than exact keyword match. Elasticsearch supports hybrid search by combining BM25 keyword retrieval and vector retrieval with reranking. Elasticsearch also supports native machine learning model inference and retrieval augmented generation (RAG) pipelines that supply grounded context to LLMs at inference time. Overall, Elasticsearch serves as the retrieval and context layer for AI agents, handling knowledge base queries, memory retrieval, and tool calls with continuously updated data.
+ What makes Elastic different from other platforms? 
+ The Elastic Stack unifies Elasticsearch , Elastic Observability , and Elastic Security in a single platform. Data indexed once powers search, monitoring, and threat detection without duplicating infrastructure. Elasticsearch is the search database for AI: it stores every data shape — structured, unstructured, vectors, and telemetry — in one engine; queries data in place across lakes, warehouses, and blob stores via ES|QL federation; and retrieves ranked, token-efficient context for models and agents. Elasticsearch ranks #1 among search engines and vector databases on DB-Engines and delivers filtered vector search up to 8x faster than OpenSearch.
+ Is Elasticsearch open source? 
+ Elasticsearch is dual-licensed: the source code is released under both the AGPL v3 — an OSI-approved open source license — and the Elastic License 2.0 , a source-available license that restricts specific commercial uses. Elasticsearch is built on Apache Lucene , which is Apache 2.0-licensed open source software. Most developers can use Elasticsearch under the AGPL at no cost; the Elastic License 2.0 applies to deployments that fall outside the AGPL's permitted use cases.
+ Is there a free trial? 
+ Elastic Cloud offers a 14-day free trial with no credit card required. The trial includes access to both Elastic Cloud Serverless and Elastic Cloud Hosted, so you can evaluate both managed deployment models. Start your free trial .
+ How do I download Elastic? 
+ Elastic Cloud is available as Elastic Cloud Serverless or Elastic Cloud Hosted and requires no local installation. Developers provision a managed cluster at elastic.co/cloud without downloading anything. For self-managed and on-premises deployments, Elasticsearch , Kibana , Elastic Agent , Logstash, and Beats are each available as packages, Docker images, and Kubernetes Helm charts from the Elastic downloads page . All self-managed products support Linux, macOS, Windows, Docker, and Kubernetes.
+ Ready to deploy your data? 
+ Start free trial 
+ Follow us
+- 
+- 
+- 
+- 
+- 
+- About us
+ About Elastic Leadership Blog Newsroom 
+- Join us
+ Careers Career portal How we hire 
+- Partners
+ Find a partner Partner login Request access Become a partner 
+- Trust & Security
+ Legal Trust center Privacy at Elastic Trade Compliance Ethics & Compliance 
+- Investor relations
+ Investor resources Governance Financials Stock 
+- Excellence Awards
+ Previous winners Elastic{ON} Tour Become a sponsor All events 
+ About us 
+- About Elastic 
+- Leadership 
+- Blog 
+- Newsroom 
+ Join us 
+- Careers 
+- Career portal 
+- How we hire 
+ Partners 
+- Find a partner 
+- Partner login 
+- Request access 
+- Become a partner 
+ Trust & Security 
+- Legal 
+- Trust center 
+- Privacy at Elastic 
+- Trade Compliance 
+- Ethics & Compliance 
+ Investor relations 
+- Investor resources 
+- Governance 
+- Financials 
+- Stock 
+ Excellence Awards 
+- Previous winners 
+- Elastic{ON} Tour 
+- Become a sponsor 
+- All events 
+- Trademarks 
+- Terms of Use 
+- Privacy Statement 
+- Sitemap 
+ © . elasticsearch B.V. All Rights Reserved
+ This website and all associated content, software, discussion forums, products, and services are intended for professional use only. No consumer use of this website or its content is intended or directed.
+ Elastic, Elasticsearch, and other related marks are trademarks, logos, or registered trademarks of elasticsearch B.V. in the United States and other countries.
+ Apache, Apache Lucene, Apache Hadoop, Hadoop, HDFS and the yellow elephant logo are trademarks of the Apache Software Foundation in the United States and/or other countries. All other brand names, product names, or trademarks belong to their respective owners.
+ Notice at Collection | Your Privacy Choices

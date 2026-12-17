@@ -1,0 +1,29 @@
+{
+ "nome": "PubMatic",
+ "ats": "greenhouse",
+ "slug": "pubmatic",
+ "sito": "pubmatic.com",
+ "blocchi": {
+  "pubmatic.com": "bloccata: pubmatic.com (HTTP 403)",
+  "www.pubmatic.com": "bloccata: www.pubmatic.com (HTTP 403)"
+ },
+ "robots": [],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "",
+ "annunci": [
+  {
+   "titolo": "Business Development Director (Demand)",
+   "url": "https://pubmatic.com/job/?gh_jid=5475295008",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "110000-120000 anno",
+   "dove": "…ge, with opportunity to progress over time based on performance and impact. Total Compensation Range - OTE €110,000 - €120,000 Hybrid Working: Employees operate on a hybrid schedule of three days in ",
+   "trovata": false,
+   "pagina": false
+  }
+ ],
+ "annunciLetti": 79,
+ "conRal": 1,
+ "bloccata": "pubmatic.com: HTTP 403"
+}

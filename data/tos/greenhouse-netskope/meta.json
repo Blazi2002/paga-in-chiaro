@@ -1,0 +1,31 @@
+{
+ "nome": "Netskope",
+ "ats": "greenhouse",
+ "slug": "netskope",
+ "sito": "netskope.com",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.netskope.com/solutions/legal",
+  "https://www.netskope.com/terms-of-use",
+  "https://www.netskope.com/privacy-policy",
+  "https://www.netskope.com/privacy"
+ ],
+ "carriere": "https://www.netskope.com/company/careers",
+ "ats_pagina": "",
+ "annunci": [
+  {
+   "titolo": "Technical Account Manager",
+   "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8345712",
+   "citta": null,
+   "area": "Vendite e business",
+   "cifra": "48000-81600 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 135,
+ "conRal": 1,
+ "bloccata": null
+}

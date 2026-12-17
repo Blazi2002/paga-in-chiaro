@@ -1,0 +1,958 @@
+URL: https://www.netskope.com/terms-of-use
+------------------------------------------------------------
+- 
+- 
+- 
+ Terms of Use - Netskope 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ &times; -->
+ Netskope is recognized as a Leader again in the Gartner® Magic Quadrant™ for SASE Platforms and Security Service Edge
+ Get the report 
+- Platform 
+- Products 
+- Solutions 
+- Resources 
+- Company 
+ Get
+ Started 
+- 
+ English 
+- 
+ Français 
+- 
+ 日本語 
+- 
+ Español 
+- 
+ Português 
+- 
+ Deutsch 
+- 
+ Italiano 
+- 
+ 繁體中文 
+- 
+ Back
+- 
+ English 
+- 
+ Français 
+- 
+ 日本語 
+- 
+ Español 
+- 
+ Português 
+- 
+ Deutsch 
+- 
+ Italiano 
+- 
+ 繁體中文 
+- 
+ Platform 
+- 
+ Platform 
+- 
+ Netskope One Platform 
+- 
+ Zero Trust Engine 
+- 
+ NewEdge Network 
+- 
+ AgentSkope 
+- 
+ AI Security 
+- 
+ Security and Network Convergence (SASE) 
+- 
+ Security Convergence (SSE) 
+- 
+ Products 
+- 
+ Converged Products 
+- 
+ SASE 
+- 
+ SSE 
+- 
+ Converged Access 
+- 
+ Converged Gateway 
+- 
+ Unified Data Security 
+- 
+ AI Security 
+- 
+ AI Security 
+- 
+ Netskope Skylight 
+- 
+ AI Command Center 
+- 
+ GenAI App Security 
+- 
+ Agentic Broker 
+- 
+ AI Gateway 
+- 
+ AI Guardrails 
+- 
+ Agent Action Control 
+- 
+ AI Red Teaming 
+- 
+ Web and Cloud Security 
+- 
+ Next Gen Secure Web Gateway 
+- 
+ Cloud Inline Security 
+- 
+ Zero Trust Network Access 
+- 
+ Firewall as a Service 
+- 
+ Enterprise Browser 
+- 
+ Remote Browser Isolation 
+- 
+ GenAI App Security 
+- 
+ Threat Protection 
+- 
+ Data Security 
+- 
+ Data Loss Prevention 
+- 
+ DataSec Command Center 
+- 
+ Data Security Posture Management 
+- 
+ Cloud Access Security Broker 
+- 
+ SaaS Security Posture Management 
+- 
+ Security for AI 
+- 
+ Networking 
+- 
+ Secure SD-WAN 
+- 
+ Firewall as a Service 
+- 
+ Endpoint SD-WAN 
+- 
+ Micro Branch 
+- 
+ Device Intelligence 
+- 
+ Analytics 
+- 
+ Advanced Analytics 
+- 
+ Digital Experience Management 
+- 
+ Experience Netskope 
+- 
+ Experience Netskope 
+- 
+ Hands-on Labs 
+- 
+ Product Demos 
+- 
+ Workshops 
+- 
+ Solutions 
+- 
+ By Use Cases 
+- 
+ Insider Risk 
+- 
+ Maintain Compliance 
+- 
+ Modernize Access with Universal ZTNA 
+- 
+ Replace VPNs 
+- 
+ Secure Managed Cloud Apps 
+- 
+ Secure Unmanaged Cloud Services 
+- 
+ Secure AI User, Apps, and Agents 
+- 
+ Simplify & Consolidate Infrastructure 
+- 
+ IoT Intelligence Access 
+- 
+ Wireless WAN 
+- 
+ Multi-Cloud Networking 
+- 
+ By Industries 
+- 
+ Financial Services & Insurance 
+- 
+ Healthcare and Life Sciences 
+- 
+ High Technology 
+- 
+ Legal 
+- 
+ Manufacturing 
+- 
+ Retail and Hospitality 
+- 
+ Service Companies 
+- 
+ Utilities 
+- 
+ Public Sector and Education 
+- 
+ US Public Sector 
+- 
+ US Federal Government 
+- 
+ US State & Local Government 
+- 
+ Higher Education 
+- 
+ K12 
+- 
+ Australian Government 
+- 
+ UK Public Sector 
+- 
+ Resources 
+- 
+ Resource Library 
+- 
+ Resource Library 
+- 
+ Analyst Reports 
+- 
+ Case Studies 
+- 
+ Compliance Guides 
+- 
+ Data sheets 
+- 
+ Demos & Videos 
+- 
+ eBooks 
+- 
+ Infographics 
+- 
+ Netskope Resources 
+- 
+- 
+- 
+ Points of View 
+- 
+ Podcasts 
+- 
+ Product Documentation 
+- 
+ Reference Architectures 
+- 
+ Reports & Guides 
+- 
+ Solution Briefs 
+- 
+ Webinars 
+- 
+ White Papers 
+- 
+ Netskope Threat Labs 
+- 
+ Cloud and Threat Report 
+- 
+ Threat Labs Reports 
+- 
+ The Lens (Blog) 
+- 
+ The Lens 
+- 
+ Observations 
+- 
+ Updates from Netskope 
+- 
+ Threat Research 
+- 
+ Security Visionaries Podcast 
+- 
+ Services and Support 
+- 
+ Customer Solutions 
+- 
+ Professional Services 
+- 
+ Customer Success 
+- 
+ Technical Support 
+- 
+ Service Delivery Partners 
+- 
+ Customer Community 
+- 
+ Product Documentation 
+- 
+ Support Portal 
+- 
+ Trust Portal 
+- 
+ URL Lookup 
+- 
+ Connect 
+- 
+ Events 
+- 
+ Executive Briefing Program 
+- 
+ Experience Netskope 
+- 
+ Hands-on Labs 
+- 
+ Product Demos 
+- 
+ Test Drive 
+- 
+ Workshops 
+- 
+ Data Security Council 
+- 
+ Training and Accreditations 
+- 
+ Netskope Academy Training 
+- 
+ The SASE Accreditation 
+- 
+ Security Defined 
+- 
+ Security Defined Overview 
+- 
+ What is SASE? 
+- 
+ What is Security Service Edge? 
+- 
+ What is SD-WAN? 
+- 
+ What is AI Security? 
+- 
+ What is AI Security Posture Management (AI-SPM)? 
+- 
+ What is a Cloud Access Security Broker (CASB)? 
+- 
+ What is Data Loss Prevention (DLP)? 
+- 
+ What is Data Security Posture Management (DSPM)? 
+- 
+- 
+ What is Zero Trust Network Access (ZTNA)? 
+- 
+ What is a Next Generation Secure Web Gateway (SWG)? 
+- 
+ What is Digital Experience Monitoring? 
+- 
+ What is Firewall-as-a-Service? 
+- 
+ What is Remote Browser Isolation (RBI)? 
+- 
+ What is SaaS Security Posture Management? 
+- 
+ What is Data Lineage? 
+- 
+- 
+ What is Generative AI? 
+- 
+ What is Zero Trust Security? 
+- 
+ What is FedRAMP? 
+- 
+ What is Microsegmentation? 
+- 
+ What is a Proxy Server? 
+- 
+ What is MCP? 
+- 
+ What is Coffee Shop Networking? 
+- 
+ Company 
+- 
+ Why Netskope 
+- 
+ Why Netskope 
+- 
+ A Leader in Security Service Edge (SSE) 
+- 
+ A Leader in Secure Access Service Edge (SASE) 
+- 
+ A Forrester Wave™ SSE Solutions Leader 
+- 
+ A Forrester Wave™ SASE Solutions Leader 
+- 
+ Achieve Business Value with Netskope One SSE 
+- 
+ Customers 
+- 
+ Business Value Services 
+- 
+ AI Labs 
+- 
+ About 
+- 
+ Corporate Overview 
+- 
+ Leadership Team 
+- 
+ Our Values 
+- 
+ Corporate Social Responsibility 
+- 
+ Security, Compliance & Assurance 
+- 
+ Investor Relations 
+- 
+ Newsroom 
+- 
+ Press Releases 
+- 
+ Events 
+- 
+ Careers 
+- 
+ Job Openings 
+- 
+ Partners 
+- 
+ Partner Portal 
+- 
+ Partners Overview 
+- 
+ Service Delivery Specialization 
+- 
+ Service Providers 
+- 
+ Managed Solution Providers 
+- 
+ System Integrators 
+- 
+ Technology Partners & Integrations 
+- 
+ Our Technology Partners 
+- 
+ Cloud Exchange 
+ Support 
+ Language 
+- 
+ Platform 
+- 
+ Netskope One Platform 
+- 
+ Zero Trust Engine 
+- 
+ NewEdge Network 
+- 
+ AgentSkope 
+- 
+ AI Security 
+- 
+ Security and Network Convergence (SASE) 
+- 
+ Security Convergence (SSE) 
+ The AI Security Playbook 
+ This playbook explores six core security challenges organizations face when adopting AI, along with proven, real-world strategies to address them. 
+ Get the eBook 
+- 
+ Converged Products 
+- 
+ AI Security 
+- 
+ Web and Cloud Security 
+- 
+ Data Security 
+- 
+ Networking 
+- 
+ Analytics 
+- 
+ Experience Netskope 
+- 
+ SASE 
+- 
+ SSE 
+- 
+ Converged Access 
+- 
+ Converged Gateway 
+- 
+ Unified Data Security 
+- 
+ AI Security 
+- 
+ Netskope Skylight 
+- 
+ AI Command Center 
+- 
+ GenAI App Security 
+- 
+ Agentic Broker 
+- 
+ AI Gateway 
+- 
+ AI Guardrails 
+- 
+ Agent Action Control 
+- 
+ AI Red Teaming 
+- 
+ Next Gen Secure Web Gateway 
+- 
+ Cloud Inline Security 
+- 
+ Zero Trust Network Access 
+- 
+ Firewall as a Service 
+- 
+ Enterprise Browser 
+- 
+ Data Loss Prevention 
+- 
+ DataSec Command Center 
+- 
+ Data Security Posture Management 
+- 
+ Cloud Access Security Broker 
+- 
+ SaaS Security Posture Management 
+- 
+ Secure SD-WAN 
+- 
+ Firewall as a Service 
+- 
+ Endpoint SD-WAN 
+- 
+ Micro Branch 
+- 
+ Device Intelligence 
+- 
+ Advanced Analytics 
+- 
+ Digital Experience Management 
+- 
+ Experience Netskope 
+- 
+ Hands-on Labs 
+- 
+ Product Demos 
+- 
+ Workshops 
+- 
+ Remote Browser Isolation 
+- 
+ GenAI App Security 
+- 
+ Threat Protection 
+- 
+ Security for AI 
+ Get Hands-on With the Netskope Platform 
+ Here's your chance to experience the Netskope One single-cloud platform first-hand. Sign up for self-paced, hands-on labs, join us for monthly live product demos, take a free test drive of Netskope Private Access, or join us for a live, instructor-led workshops. 
+ Experience Netskope 
+ Netskope is recognized as a Leader again in the Gartner® Magic Quadrant™ for SASE Platforms and Security Service Edge 
+ See Why Gartner® Named Netskope a 2026 Magic Quadrant™ Leader for Secure Access Service Edge Platforms and Security Service Edge
+ Get the report 
+ AI Risk and Readiness Report 
+ Benchmark your organization using research into AI security challenges and strategies, conducted by Cybersecurity Insiders. 
+ Read the report 
+ AI Risk and Readiness Report 
+ Benchmark your organization using research into AI security challenges and strategies, conducted by Cybersecurity Insiders. 
+ Read the report 
+ Modern Data Loss Prevention (DLP) for Dummies 
+ Get tips and tricks for transitioning to a cloud-delivered DLP. 
+ Get the eBook 
+ Modern SD-WAN for SASE Dummies 
+ Stop playing catch up with your networking architecture 
+ Get the eBook 
+ Understanding where the risk lies 
+ Advanced Analytics transforms the way security operations teams apply data-driven insights to implement better policies. With Advanced Analytics, you can identify trends, zero in on areas of concern and use the data to take action. 
+ Get the brochure 
+- 
+ By Use Cases 
+- 
+ By Industries 
+- 
+ Public Sector and Education 
+- 
+ Insider Risk 
+- 
+ Maintain Compliance 
+- 
+ Modernize Access with Universal ZTNA 
+- 
+ Replace VPNs 
+- 
+ Secure Managed Cloud Apps 
+- 
+ Secure Unmanaged Cloud Services 
+- 
+ Financial Services & Insurance 
+- 
+ Healthcare and Life Sciences 
+- 
+ High Technology 
+- 
+ Legal 
+- 
+ US Public Sector 
+- 
+ US Federal Government 
+- 
+ US State & Local Government 
+- 
+ Higher Education 
+- 
+ K12 
+- 
+ Secure AI User, Apps, and Agents 
+- 
+ Simplify & Consolidate Infrastructure 
+- 
+ IoT Intelligence Access 
+- 
+ Wireless WAN 
+- 
+ Multi-Cloud Networking 
+- 
+ Manufacturing 
+- 
+ Retail and Hospitality 
+- 
+ Service Companies 
+- 
+ Utilities 
+- 
+ Australian Government 
+- 
+ UK Public Sector 
+ 6 Reasons Universal ZTNA is a Smart Escape from VPN and NAC Chaos 
+ Ditch the complexity of VPNs and NAC. Learn how Universal ZTNA secures every user and device with one consistent framework. 
+ Get the eBook 
+ BDO Brings Together Networking and Security to Protect a Cloud-First, AI-Friendly Infrastructure 
+ Read the case study 
+ Netskope achieves FedRAMP High Authorization 
+ Choose Netskope GovCloud to accelerate your agency’s transformation. 
+ Learn about Netskope GovCloud 
+- 
+ Resource Library 
+- 
+ The Lens (Blog) 
+- 
+ Services and Support 
+- 
+ Connect 
+- 
+ Training and Accreditations 
+- 
+ Security Defined 
+- 
+ Resource Library 
+- 
+ Analyst Reports 
+- 
+ Case Studies 
+- 
+ Compliance Guides 
+- 
+ Data sheets 
+- 
+ Demos & Videos 
+- 
+ eBooks 
+- 
+ Infographics 
+- 
+ Netskope Resources 
+- 
+- 
+ The Lens 
+- 
+ Observations 
+- 
+ Updates from Netskope 
+- 
+ Threat Research 
+- 
+ Security Visionaries Podcast 
+- 
+ Customer Solutions 
+- 
+ Professional Services 
+- 
+ Customer Success 
+- 
+ Technical Support 
+- 
+ Service Delivery Partners 
+- 
+ Events 
+- 
+ Executive Briefing Program 
+- 
+ Experience Netskope 
+- 
+ Hands-on Labs 
+- 
+ Product Demos 
+- 
+ Test Drive 
+- 
+ Workshops 
+- 
+ Netskope Academy Training 
+- 
+ The SASE Accreditation 
+- 
+ Security Defined Overview 
+- 
+ What is SASE? 
+- 
+ What is Security Service Edge? 
+- 
+ What is SD-WAN? 
+- 
+ What is AI Security? 
+- 
+ What is AI Security Posture Management (AI-SPM)? 
+- 
+ What is a Cloud Access Security Broker (CASB)? 
+- 
+ What is Data Loss Prevention (DLP)? 
+- 
+ What is Data Security Posture Management (DSPM)? 
+- 
+- 
+ Points of View 
+- 
+ Podcasts 
+- 
+ Product Documentation 
+- 
+ Reference Architectures 
+- 
+ Reports & Guides 
+- 
+ Solution Briefs 
+- 
+ Webinars 
+- 
+ White Papers 
+- 
+ Customer Community 
+- 
+ Product Documentation 
+- 
+ Support Portal 
+- 
+ Trust Portal 
+- 
+ URL Lookup 
+- 
+ Data Security Council 
+- 
+- 
+ What is Zero Trust Network Access (ZTNA)? 
+- 
+ What is a Next Generation Secure Web Gateway (SWG)? 
+- 
+ What is Digital Experience Monitoring? 
+- 
+ What is Firewall-as-a-Service? 
+- 
+ What is Remote Browser Isolation (RBI)? 
+- 
+ What is SaaS Security Posture Management? 
+- 
+ What is Data Lineage? 
+- 
+ Netskope Threat Labs 
+ The Lens 
+ Read about the latest news and opinions from the team at Netskope. The Lens combines our blogs, our podcasts and case studies, with new content added every week. 
+ Subscribe to The Lens 
+ Netskope Technical Support 
+ Our qualified support engineers are located worldwide and have diverse backgrounds in cloud security, networking, virtualization, content delivery, and software development, ensuring timely and quality technical assistance 
+ Technical Support 
+ AI in the Fast Lane 
+ Netskope’s AI in the Fast Lane roadshow brings together security professionals to discuss how organizations are using AI today, and how a comprehensive security strategy can create a smarter, safer, and future-proof model. 
+ Find an event near you 
+ Netskope Training 
+ Netskope training will help you become a cloud security expert. We are here to help you secure your digital transformation journey and make the most of your cloud, web, and private applications. 
+ Explore Netskope Training 
+- 
+- 
+ Why Netskope 
+- 
+ About 
+- 
+ Partners 
+- 
+ Why Netskope 
+- 
+ A Leader in Security Service Edge (SSE) 
+- 
+ A Leader in Secure Access Service Edge (SASE) 
+- 
+ A Forrester Wave™ SSE Solutions Leader 
+- 
+ A Forrester Wave™ SASE Solutions Leader 
+- 
+ Achieve Business Value with Netskope One SSE 
+- 
+ Corporate Overview 
+- 
+ Leadership Team 
+- 
+ Our Values 
+- 
+ Corporate Social Responsibility 
+- 
+ Security, Compliance & Assurance 
+- 
+ Partner Portal 
+- 
+ Partners Overview 
+- 
+ Service Delivery Specialization 
+- 
+ Service Providers 
+- 
+ Managed Solution Providers 
+- 
+ System Integrators 
+- 
+ Customers 
+- 
+ Business Value Services 
+- 
+ AI Labs 
+- 
+ Investor Relations 
+- 
+ Newsroom 
+- 
+ Press Releases 
+- 
+ Events 
+- 
+ Technology Partners & Integrations 
+- 
+ Our Technology Partners 
+- 
+ Cloud Exchange 
+ Maximize your SASE ROI with Netskope Business Value Services 
+ Start proving ROI. Netskope BVS is a complimentary consulting service that quantifies the financial and strategic impact of your SASE transformation. 
+ Request a consultation 
+- 
+ Careers 
+- 
+ Job Openings 
+ Let's do great things together 
+ Netskope’s partner-centric go-to-market strategy enables our partners to maximize their growth and profitability while transforming enterprise security. 
+ Netskope Partners 
+ Legal Notices and 
+Terms of Use
+ Welcome to the Netskope, Inc. (”Netskope”) Web site (the “Web Site”). Please review the following notices, terms and conditions concerning your use of the Web Site. By accessing, using or downloading any materials from the Web Site, you agree to follow and be bound by these notices, terms and conditions (the “Terms”). If you do not agree with these Terms, please do not use this Web Site. 
+ Looking for our Netskope Subscription Services Agreement? Click here .
+ General Use Provisions 
+ All materials provided on this Web Site, including but not limited to information, documents, products, logos, graphics, sounds, images, software, and services (”Materials”), are provided either by Netskope or by third party manufacturers, authors, developers and vendors (”Third Party Providers”) and are the copyrighted work of Netskope and/or its Third Party Providers. Except as stated herein, none of the Materials may be copied, reproduced, distributed, republished, downloaded, displayed, posted or transmitted in any form or by any means, including but not limited to electronic, mechanical, photocopying, recording, or other means, without the prior express written permission of Netskope. Also, you may not “mirror” any Materials contained on this Web Site on any other server without Netskope’s prior express written permission.
+ Except where expressly provided otherwise by Netskope, nothing on this Web Site shall be construed to confer any license offer for license or sale under any of Netskope’s or any Third Party Provider’s intellectual property rights, whether by estoppel, implication, or otherwise. You acknowledge sole responsibility for obtaining any such licenses. See the “Legal Contact Information” below if you have any questions about obtaining such licenses. Materials provided by Third Party Providers have not been independently reviewed, tested, certified, or authenticated in whole or in part by Netskope and as such, Netskope makes no warranty with respect to the contents of such Materials, including non-infringement of intellectual property rights. Netskope does not provide, sell, license, or lease any of the Materials other than those specifically identified as being provided by Netskope.
+ Netskope hereby grants you permission to display, copy, distribute and download Netskope’s Materials on this Web Site provided that: (1) both the copyright notice identified below and this permission notice appear in the Materials; (2) the use of such Materials is solely for personal, non-commercial and informational use and will not be copied or posted on any networked computer, broadcast in any media, or used for commercial gain; and (3) the Materials are not modified in any way. This permission terminates automatically without notice if you breach any of these terms or conditions. Upon termination, you will immediately destroy any downloaded or printed Materials.
+ Links to Third Party Sites 
+ This Web site may contain links to web sites controlled by parties other than Netskope. Netskope is not responsible for and does not endorse or accept any responsibility for the contents or use of these third party web sites. Netskope is providing these links to you only as a convenience, and the inclusion of any link does not imply endorsement by Netskope of the linked web site. It is your responsibility to take precautions to ensure that whatever you select for your use is free of viruses or other items of a destructive nature.
+ Software Use Restrictions 
+ Any software that may be made available to access or download from this Web Site (”Software”) is the copyrighted work of Netskope. Use of the Software is governed by the terms of the end user license agreement that accompanies or is included with the Software (”License Agreement”). An end user agrees to the License Agreement terms by installing, copying, or using the Software. The Software is made available for downloading solely for use by end users according to the License Agreement. Without limiting the foregoing, the copying or reproduction of the Software to any other server or location for further reproduction or redistribution is expressly prohibited. Any reproduction or redistribution of the Software not in accordance with the License Agreement is expressly prohibited by law, and may result in severe liability and penalties. THE SOFTWARE IS WARRANTED, IF AT ALL, ONLY ACCORDING TO THE TERMS OF THE LICENSE AGREEMENT. EXCEPT AS MAY BE EXPRESSLY WARRANTED IN THE LICENSE AGREEMENT, NETSKOPE HEREBY DISCLAIMS ALL EXPRESS OR IMPLIED REPRESENTATIONS, WARRANTIES, GUARANTIES, AND CONDITIONS WITH REGARD TO THE SOFTWARE, INCLUDING BUT NOT LIMITED TO ANY IMPLIED REPRESENTATIONS, WARRANTIES, GUARANTIES, AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT, EXCEPT TO THE EXTENT THAT SUCH DISCLAIMERS ARE HELD TO BE LEGALLY INVALID.
+ Restricted Rights Legend 
+ Any Software which is downloaded or accessed from this Server for or on behalf of the United States of America, its agencies and/or instrumentalities (”U.S. Government”), is provided with Restricted Rights. Use, duplication, or disclosure by the U.S. Government is subject to restrictions as set forth in subparagraph (c)(1)(ii) of the Rights in Technical Data and Computer Software clause at DFARS 252.227-7013 or subparagraphs (c)(1) and (2) of the Commercial Computer Software — Restricted Rights at 48 CFR 52.227-19, as applicable. Manufacturer is Netskope, Inc., 2445 Augustine Dr, 3rd floor, Santa Clara, CA 95054.
+ Submissions 
+ Except where expressly provided otherwise by Netskope, all comments, feedback, information or materials submitted to Netskope through or in association with this Web Site (”Submissions”) shall be considered non-confidential and Netskope’s property. By providing such Submissions to Netskope, you agree to assign to Netskope, at no charge, all worldwide rights, title and interest in copyrights and other intellectual property rights to the Submissions. Netskope shall be free to use and/or disseminate such Submissions on an unrestricted basis for any purpose. You acknowledge that you are responsible for the Submissions that you provide, and that you, not Netskope, have full responsibility for the Submissions, including their legality, reliability, appropriateness, originality and copyright.
+ Disclaimer 
+ EXCEPT WHERE EXPRESSLY PROVIDED OTHERWISE BY NETSKOPE, THE MATERIALS ON THE WEB SITE ARE PROVIDED “AS IS” AND NETSKOPE HEREBY DISCLAIMS ALL EXPRESS OR IMPLIED REPRESENTATIONS, WARRANTIES, GUARANTIES, AND CONDITIONS, INCLUDING BUT NOT LIMITED TO ANY IMPLIED WARRANTIES OR CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT, EXCEPT TO THE EXTENT THAT SUCH DISCLAIMERS ARE HELD TO BE LEGALLY INVALID. NETSKOPE MAKES NO REPRESENTATIONS, WARRANTIES, GUARANTIES, OR CONDITIONS AS TO THE QUALITY, SUITABILITY, TRUTH, ACCURACY, OR COMPLETENESS OF ANY OF THE MATERIALS CONTAINED ON THE WEB SITE.
+ Limitation of Liability 
+ NETSKOPE SHALL NOT BE LIABLE FOR ANY DAMAGES SUFFERED AS A RESULT OF USING, MODIFYING, CONTRIBUTING, COPYING, DISTRIBUTING, OR DOWNLOADING THE MATERIALS. IN NO EVENT SHALL NETSKOPE BE LIABLE FOR ANY INDIRECT, PUNITIVE, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGE (INCLUDING BUT NOT LIMITED TO LOSS OF BUSINESS, REVENUE, PROFITS, USE, DATA OR OTHER ECONOMIC ADVANTAGE), HOWEVER IT ARISES, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF INFORMATION AVAILABLE FROM THIS WEB SITE, EVEN IF NETSKOPE HAS BEEN PREVIOUSLY ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. YOU HAVE SOLE RESPONSIBILITY FOR THE ADEQUATE PROTECTION AND BACKUP OF DATA AND/OR EQUIPMENT USED IN CONNECTION WITH THE WEB SITE AND YOU WILL NOT MAKE A CLAIM AGAINST NETSKOPE FOR LOST DATA, RE-RUN TIME, INACCURATE OUTPUT, WORK DELAYS, OR LOST PROFITS RESULTING FROM THE USE OF THE MATERIALS. YOU AGREE TO HOLD NETSKOPE HARMLESS FROM, AND YOU COVENANT NOT TO SUE NETSKOPE FOR, ANY CLAIMS BASED ON OR RELATED TO THE USE OF THE WEB SITE.
+ Local Laws; Export Control 
+ Netskope controls and operates this Web Site from its headquarters in the United States of America and makes no representation that these Materials are appropriate or available for use in other locations. If you use this Web Site from other locations, you are responsible for compliance with applicable local laws including but not limited to the export and import regulations of other countries. Unless otherwise explicitly stated, all marketing or promotional materials found on this Web Site are solely directed to individuals, companies or other entities located in the United States of America. You acknowledge and agree that Materials are subject to the U.S. Export Administration Laws and Regulations. Diversion of such Materials contrary to U.S. law is prohibited. You agree that none of the Materials, nor any direct product therefrom, is being or will be acquired for, shipped, transferred, or re-exported, directly or indirectly, to proscribed or embargoed countries or their nationals, nor be used for nuclear activities, chemical biological weapons, or missile projects unless authorized by the U.S. Government. Proscribed countries are set forth in the U.S. Export Administration Regulations. Countries subject to U.S. embargo are: Cuba, Iran, Iraq, North Korea, Syria, and Sudan. This list is subject to change without further notice from Netskope, and you must comply with the list as it exists in fact. You certify that you are not on the U.S. Department of Commerce’s Denied Persons List or affiliated lists or on the U.S. Department of Treasury’s Specially Designated Nationals List. You agree to comply strictly with all U.S. export laws and assume sole responsibility for obtaining licenses to export or re-export as may be required.
+ General 
+ This Web Site may include inaccuracies or typographical errors. Netskope and the Third Party Providers may make improvements and/or changes in the products, services, programs, and prices described in this Web Site at any time without notice. Netskope may periodically make changes to the Web Site. These Terms will be interpreted and governed in accordance with California law and controlling U.S. federal law. No choice of law rules of any jurisdiction will apply. These Terms represent the entire understanding relating to the use of the Web Site and prevail over any prior or contemporaneous, conflicting or additional, communications. Netskope has the right to revise these Terms at any time without notice by updating this posting. Any rights not expressly granted herein are reserved by Netskope.
+ Intellectual Property Notices 
+ Elements of the Web Site are protected by trade dress and other laws and may not be copied or imitated in whole or in part. No logo, graphic, sound or image from the Web Site may be copied or retransmitted unless expressly permitted by Netskope.
+ Netskope, the Netskope logo, and other Netskope product names referenced herein are trademarks of Netskope, Inc. and/or one of its subsidiaries, and may be registered in the United States Patent and Trademark Office and in other countries. All other product names, company names, marks, logos, and symbols are trademarks of their respective owners.
+ Digital Millenium Copyright Act Notice 
+ Netskope respects the intellectual property rights of others. Netskope may, in appropriate circumstances and at its sole discretion, terminate the access of users who infringe the copyrights or intellectual property rights of others.
+ If you believe your work has been copied and is accessible at our web site in a way that constitutes copyright infringement, or that our web site contains links or other references to another online location that contains material or activity that infringes your copyright, you may notify us by providing our copyright agent the information required by the U.S. Online Copyright Infringement Liability Limitation Act of the U.S. Digital Millenium Copyright Act, 17 U.S.C. §512.
+ Our agent for notice of claims of copyright infringement related to our products or our web site can be reached as follows:
+ By Mail:   Copyright Agent , Legal Department , 2445 Augustine Dr, 3rd floor, Santa Clara, CA 95054
+ By Email:   [email protected] 
+ Privacy 
+ Personal information submitted to the Web Site is subject to the Netskope Privacy Policy . 
+ Legal Contact Information 
+ If you have any questions about these Terms, or if you would like to request permission to use any Materials, please contact the Netskope Legal Department at [email protected] .
+ © 2024 Netskope, Inc., 2445 Augustine Dr, 3rd floor, Santa Clara, CA 95054 U.S.A.
+All rights reserved.
+- Explore 
+- Why Netskope 
+- Products 
+- Solutions 
+- What is SASE? 
+- What is SSE? 
+- What is Zero Trust? 
+- What is ZTNA? 
+- What is a CASB? 
+- Resources 
+- Blog 
+- Netskope Community 
+- Resource Library 
+- Security Defined 
+- Technical Support 
+- Threat Labs 
+- Trust Portal 
+- URL Lookup 
+- Company 
+- About Netskope 
+- Careers 
+- Events 
+- Investor Relations 
+- Newsroom 
+- Our Customers 
+- Partners 
+- Partner portal 
+- Contact 
+- Contact Us 
+- 1-800-979-6988 
+- 2445 Augustine Dr. 3rd floor, 
+Santa Clara, CA 95054 
+- 
+ Subscribe to Netskope
+- Privacy 
+- Vulnerability Disclosure Policy 
+- Terms of Use 
+- CCPA/CPRA Compliance Statement 
+- AI Content Policy 
+ &copy; 2026, All rights reserved.
+ -->

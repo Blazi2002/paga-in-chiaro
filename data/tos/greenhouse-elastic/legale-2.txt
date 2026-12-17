@@ -1,0 +1,241 @@
+URL: https://www.elastic.co/legal/trade-compliance
+------------------------------------------------------------
+Trade compliance | Elastic 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ Skip to main content 
+ The Forrester Wave™: XDR Platforms, Q2 2026
+ Access report 
+ About us Partners Support | Log in 
+ Elastic logo 
+- Elasticsearch Elasticsearch for...
+- Context engineering
+ Get the most relevant context to agents so that they deliver accurate and trusted outcomes
+- Vector database
+ Efficiently create, store, and search vector embeddings
+- Search powered applications
+ The speed, scale, and flexibility to power modern application experience
+- Logs
+ Collect, search, explore, and act on large volumes
+- Threat protection
+ Detect, investigate, and remediate cyber threats at scale on real-time data
+- Workflows
+ Combine scripted automation with AI reasoning natively in Elasticsearch
+ Elasticsearch components
+- Elasticsearch
+ A distributed, RESTful search and analytics engine
+- Kibana (Discover, Dashboards)
+ Explore, visualize, and build dashboards using data stored in Elasticsearch
+- Elastic Agent Builder
+ Build context-aware agents faster that incorporate all your data and deliver best-in-class relevance.
+- AutoOps
+ Easy cluster management with performance recommendations, resource utilization, and cost insights
+- Piped query language
+ Simplify workflows and accelerate query response for efficient data processing
+- Jina AI search models
+ Jina AI is part of Elastic, bringing best-in-class models for embeddings, rerankers, and URL and doc extraction
+ Deployment options
+- Elastic Cloud Serverless
+ Zero operational load so that you can build faster
+ Start free trial 
+- Elastic Cloud Hosted
+ Deploy and scale on any cloud in minutes with ultimate control
+ Start free trial 
+- Self-managed Elasticsearch
+ Run locally, via Kubernetes, or your own orchestration
+ Download 
+- Solutions Search
+- Ecommerce search
+ Improve customers' search experience and drive conversion
+- Customer support search
+ Help customers find support information quickly and easily
+- Search-driven apps
+ Create engaging apps quickly and easily with Elasticsearch
+ Overview 
+ Observability
+- Log analytics
+ Centralize and analyze logs using Search AI to detect, investigate, and remediate incidents
+- Infrastructure monitoring
+ Monitor, visualize, and analyze the health of your on-premises and cloud infrastructure
+- Digital experience monitoring
+ Improve users' experience with real user monitoring (RUM), synthetic testing, and uptime monitoring
+- App performance monitoring
+ Monitor, visualize, and analyze the performance and availability of your applications
+- AI SRE
+ Elastic nightshift AI SRE agents detect and investigate across your entire stack, with full context
+- LLM observability
+ Monitor and optimize LLM performance, cost, safety, and reliability
+ Overview 
+ Security
+- SIEM
+ Detect, investigate, and respond to evolving threats with Al-driven security analytics
+- Agentic SOAR
+ Automate alert triage, enrichment, and response natively with Elastic Workflows, no separate SOAR required
+- XDR and endpoint security
+ Secure your endpoints, clouds, and containers with AI-driven insights
+- AI for security
+ Automate your triage, investigation, and response workflows with Search AI
+ Overview 
+- Enterprise Why Elastic?
+- 10x your data's value
+ Learn how you can tap into your underutilized data with Search AI
+ Knowledge Hub 
+ Industry
+ Financial services Manufacturing Public sector Retail Telecommunications View all industries 
+ Better together
+- Cloud providers
+ Deploy with your favorite cloud marketplace: AWS, Azure, or Google Cloud
+- Elastic AI Ecosystem
+ Use Elastic with built-in integrations with leading Al technology providers
+- Search AI Partner Program
+ Partner with Elastic so we can find the answers, together
+ Accolades
+- AV-Comparatives
+ Top result in 2026 Endpoint, Pevention, and Response Test with 100% protection scores and zero false alarms
+- Forrester Wave™ XDR
+ Strong Performer in The Forrester Wave™: XDR Platforms, Q2 2026
+- 2026 Gartner® Magic Quadrant™
+ A Leader in 2026 Gartner® Magic Quadrant™ for Enterprise AI Search
+- IDC MarketScape
+ Leader in the 2026 SIEM Assessment
+ Customers
+ View all customers stories 
+ Search
+ Docusign powers millions of e-signature searches daily with Elasticsearch
+ Security
+ UOL slashes incident resolution time by 80% with Elastic Security
+ Observability
+ Pepsi boosts efficiency and reduces MTTR by 30% with Elastic Observability
+- Resources Launch
+- Get started
+ Follow along with beginner guides for each solution
+- Demo gallery
+ Play in our hands-on sandbox and watch how-to videos
+- Downloads
+ Download Elasticsearch now to get started for free
+- Integrations
+ Easily connect Elasticsearch to all the systems that matter
+ Learn
+- Docs
+ Learn how to use all of Elastic's products and features
+- Elasticsearch Labs
+ Learn how to build with the latest features and abilities
+- Elastic Security Labs
+ Understand the threat horizon and see the latest research
+- Elastic Observability Labs
+ Explore what's next in monitoring and metric trends
+- Blog
+ Read all of the latest company news from Elastic's blog
+- 
+ Connect
+- Community
+ Join our community of developers on Slack, GitHub, and more
+- Events
+ Attend your local meetups, workshops, and Elastic{ON}
+- Webinars
+ Check out Elastic webinars and learn directly from our experts
+- Discuss
+ Share tips, ask questions, and learn from other developers
+ Get help
+- Training
+ Learn Elastic for free and expand your skills with our courses
+- Support
+ Get expert advice on your Elasticsearch deployments for fast resolution
+- Consulting
+ Drive success with custom support and consulting services
+ Pricing Docs 
+ Search 
+ Start free trial Contact sales 
+ Trade compliance
+ International trade compliance — ECCN information
+ RSS 
+ Elastic is a technology company, and we are committed to conducting its business with honesty and integrity and in full compliance with US and other countries' laws and regulations that govern exports and international business activities, including trade sanctions, export controls, and boycott laws and regulations.
+ Our clients and prospects often ask for the Export Control Classification Number (ECCN) assigned to our products.
+ We maintain a current, detailed list of product ECCNs . This information may change as we develop new products or add new features. The ECCN information provided on this website may not reflect the most current legal or regulatory developments, and Elastic does not represent, warrant, or guarantee that it is complete, accurate, or up to date. We encourage you to consult your export counsel to determine how this information affects your export transactions or use of Elastic products.
+- International Trade Policy 
+ Last Updated: January 05, 2026
+ Follow us
+- 
+- 
+- 
+- 
+- 
+- About us
+ About Elastic Leadership Blog Newsroom 
+- Join us
+ Careers Career portal How we hire 
+- Partners
+ Find a partner Partner login Request access Become a partner 
+- Trust & Security
+ Legal Trust center Privacy at Elastic Trade Compliance Ethics & Compliance 
+- Investor relations
+ Investor resources Governance Financials Stock 
+- Excellence Awards
+ Previous winners Elastic{ON} Tour Become a sponsor All events 
+ About us 
+- About Elastic 
+- Leadership 
+- Blog 
+- Newsroom 
+ Join us 
+- Careers 
+- Career portal 
+- How we hire 
+ Partners 
+- Find a partner 
+- Partner login 
+- Request access 
+- Become a partner 
+ Trust & Security 
+- Legal 
+- Trust center 
+- Privacy at Elastic 
+- Trade Compliance 
+- Ethics & Compliance 
+ Investor relations 
+- Investor resources 
+- Governance 
+- Financials 
+- Stock 
+ Excellence Awards 
+- Previous winners 
+- Elastic{ON} Tour 
+- Become a sponsor 
+- All events 
+- Trademarks 
+- Terms of Use 
+- Privacy Statement 
+- Sitemap 
+ © . elasticsearch B.V. All Rights Reserved
+ This website and all associated content, software, discussion forums, products, and services are intended for professional use only. No consumer use of this website or its content is intended or directed.
+ Elastic, Elasticsearch, and other related marks are trademarks, logos, or registered trademarks of elasticsearch B.V. in the United States and other countries.
+ Apache, Apache Lucene, Apache Hadoop, Hadoop, HDFS and the yellow elephant logo are trademarks of the Apache Software Foundation in the United States and/or other countries. All other brand names, product names, or trademarks belong to their respective owners.
+ Notice at Collection | Your Privacy Choices

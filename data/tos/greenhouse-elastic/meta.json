@@ -1,0 +1,33 @@
+{
+ "nome": "Elastic",
+ "ats": "greenhouse",
+ "slug": "elastic",
+ "sito": "www.elastic.co",
+ "blocchi": {},
+ "robots": [],
+ "legali": [
+  "https://www.elastic.co/legal",
+  "https://www.elastic.co/legal/trade-compliance",
+  "https://www.elastic.co/legal/ethics-and-compliance",
+  "https://www.elastic.co/legal/trademarks",
+  "https://www.elastic.co/legal/terms-of-use",
+  "https://www.elastic.co/trust/privacy"
+ ],
+ "carriere": "https://www.elastic.co/careers",
+ "ats_pagina": "",
+ "annunci": [
+  {
+   "titolo": "Principal Infrastructure Architect, Curriculum (Platform Engineering)",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8469190&gh_jid=8469190",
+   "citta": null,
+   "area": "Ingegneria e R&D",
+   "cifra": "78100-123500 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 310,
+ "conRal": 1,
+ "bloccata": null
+}

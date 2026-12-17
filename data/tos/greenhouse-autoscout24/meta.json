@@ -1,0 +1,36 @@
+{
+ "nome": "AutoScout24",
+ "ats": "greenhouse",
+ "slug": "autoscout24",
+ "sito": "",
+ "blocchi": {},
+ "robots": [],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "",
+ "annunci": [
+  {
+   "titolo": "Hybrid Sales Consultant (m/f/d)",
+   "url": "https://job-boards.greenhouse.io/autoscout24/jobs/8206794003",
+   "citta": "Milano",
+   "area": "Vendite e business",
+   "cifra": "28000-32000 anno",
+   "dove": "…d performance-driven environment. - Use of company poll car for customer visit Compensation Salary range: €28,000–€32,000 gross annual salary (RAL) + variable compensation , depending on experience, ",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior B2B Customer Retention Specialist  (m/f/d)",
+   "url": "https://job-boards.greenhouse.io/autoscout24/jobs/7805784003",
+   "citta": "Padova",
+   "area": "Vendite e business",
+   "cifra": "28000-32000 anno",
+   "dove": "…ali. - Un ambiente internazionale, innovativo e orientato alla performance. Retribuzione Range salariale: €28.000 – €32.000 RAL annua + componente variabile in funzione dell’esperienza, delle compete",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 39,
+ "conRal": 2,
+ "bloccata": null
+}

@@ -1,0 +1,36 @@
+{
+ "nome": "Appian Corporation ",
+ "ats": "greenhouse",
+ "slug": "appian",
+ "sito": "",
+ "blocchi": {},
+ "robots": [],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "",
+ "annunci": [
+  {
+   "titolo": "Account Executive - Local Government & Healthcare",
+   "url": "https://job-boards.greenhouse.io/appian/jobs/8402169",
+   "citta": "Roma",
+   "area": "Vendite e business",
+   "cifra": "76000-125000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Solutions Consultant",
+   "url": "https://job-boards.greenhouse.io/appian/jobs/8190989",
+   "citta": "Roma",
+   "area": "Consulenza e progetti",
+   "cifra": "50000-110000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 154,
+ "conRal": 2,
+ "bloccata": null
+}

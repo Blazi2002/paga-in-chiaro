@@ -1,0 +1,36 @@
+{
+ "nome": "Landor",
+ "ats": "greenhouse",
+ "slug": "landor",
+ "sito": "",
+ "blocchi": {},
+ "robots": [],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "",
+ "annunci": [
+  {
+   "titolo": "Senior Manager - Brand Performance | Brand-Business Case Modelling & Valuation",
+   "url": "https://job-boards.greenhouse.io/landor/jobs/8420952",
+   "citta": "Milano",
+   "area": "Marketing e design",
+   "cifra": "58000-70000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Manager - Brand Performance | Brand Insights & Analytics",
+   "url": "https://job-boards.greenhouse.io/landor/jobs/8420940",
+   "citta": "Milano",
+   "area": "Marketing e design",
+   "cifra": "52000-60000 anno",
+   "dove": "",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 65,
+ "conRal": 2,
+ "bloccata": null
+}

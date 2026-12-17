@@ -1,0 +1,36 @@
+{
+ "nome": " Nearform",
+ "ats": "greenhouse",
+ "slug": "nearform",
+ "sito": "",
+ "blocchi": {},
+ "robots": [],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "",
+ "annunci": [
+  {
+   "titolo": "Forward Deployed Engineer",
+   "url": "https://job-boards.greenhouse.io/nearform/jobs/7795871003",
+   "citta": null,
+   "area": "Ingegneria e R&D",
+   "cifra": "60000-60000 anno",
+   "dove": "…application, please let someone from our Talent Team know so they can help. O ur salary range starts from €60,000 + bonus & benefits and will be discussed during the initial interview based on your e",
+   "trovata": true,
+   "pagina": true
+  },
+  {
+   "titolo": "Senior Data Engineer",
+   "url": "https://job-boards.greenhouse.io/nearform/jobs/6536162003",
+   "citta": null,
+   "area": "Tech e IT",
+   "cifra": "60000-60000 anno",
+   "dove": "…r application, please let someone from our Talent Team know so they can help. O ur salary range starts from €60,000 + bonus & benefits and will be discussed during the initial interview based on your",
+   "trovata": true,
+   "pagina": true
+  }
+ ],
+ "annunciLetti": 19,
+ "conRal": 2,
+ "bloccata": null
+}

@@ -1,0 +1,53 @@
+{
+ "nome": "SentinelOne",
+ "ats": "greenhouse",
+ "slug": "sentinellabs",
+ "sito": "sentinelone.com",
+ "blocchi": {
+  "www.sentinelone.com": "bloccata: www.sentinelone.com (HTTP 429)",
+  "sentinelone.com": "bloccata: sentinelone.com (HTTP 429)"
+ },
+ "robots": [
+  "https://www.sentinelone.com/jobs/?gh_jid=8009614003",
+  "https://www.sentinelone.com/jobs/?gh_jid=6647498003",
+  "https://www.sentinelone.com/jobs/?gh_jid=7992653003"
+ ],
+ "legali": [],
+ "carriere": "",
+ "ats_pagina": "",
+ "annunci": [
+  {
+   "titolo": "MSSP Partner Development Manager",
+   "url": "https://www.sentinelone.com/jobs/?gh_jid=8009614003",
+   "citta": null,
+   "area": "Altro",
+   "cifra": "104000-143000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": false
+  },
+  {
+   "titolo": "Staff Windows Low Level C++ Engineer - Endpoint security",
+   "url": "https://www.sentinelone.com/jobs/?gh_jid=6647498003",
+   "citta": null,
+   "area": "Ingegneria e R&D",
+   "cifra": "72000-99000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": false
+  },
+  {
+   "titolo": "Commercial Sales Representative (Northern Italy)",
+   "url": "https://www.sentinelone.com/jobs/?gh_jid=7992653003",
+   "citta": null,
+   "area": "Vendite e business",
+   "cifra": "68000-94000 anno",
+   "dove": "",
+   "trovata": false,
+   "pagina": false
+  }
+ ],
+ "annunciLetti": 167,
+ "conRal": 3,
+ "bloccata": "www.sentinelone.com: HTTP 429"
+}
