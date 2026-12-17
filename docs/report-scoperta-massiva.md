@@ -169,3 +169,36 @@ Verificata solo **Android Developers Italia**: il regolamento pubblico chiede la
 3. **La lettura a mano delle condizioni d'uso delle 15 aziende pronte**: circa 140 annunci con RAL subito.
 4. **Michael Page**, se dai l'ok: circa 34 annunci qualificati.
 5. Il resto lo fa il tempo: la legge c'è da sei mesi e la quota di annunci con RAL cresce.
+
+## Aggiornamento: registro delle startup e PMI innovative (pomeriggio del 17/12)
+
+Gli elenchi InfoCamere al 16/12/2026 sono quelli che mi hai mandato: 11.646 startup e 3.321 PMI innovative.
+
+**Filtro applicato:**
+- almeno 10 addetti, cioè classe C o superiore (le aziende da 0–9 addetti sono escluse, come chiedevi);
+- settori qualificati per codice ATECO: 62, 63, 58, 61 (software e IT); 72, 71, 26–30, 20, 21 (ricerca, ingegneria, industria tecnologica); 64–66 (finanza); 70 e 74 (consulenza); 73 (marketing).
+
+Restano **1.357** aziende: 1.120 PMI e 237 startup. Senza un sito utilizzabile, o perché già nel registro, ne escono altre 192: ne ho censite **1.165**, partendo dalle più grandi.
+
+| Esito del censimento | Aziende |
+|---|---:|
+| Nessun portale carriere trovato | 1.014 |
+| Bloccate (robots.txt, 403, anti-bot) | 47 |
+| Leggibili ma senza annunci con RAL (`in_attesa`) | 47 |
+| Da collegare (`da_fare`) | 42 |
+| Condizioni d'uso che vietano | 15 |
+| **Con annunci italiani con RAL** | **16 vere** (3 erano omonime su Teamtailor: Air, Next, Orisha) |
+
+Le PMI con 10–250 addetti quasi sempre non hanno un portale carriere: cercano personale su LinkedIn o Indeed, che non leggiamo.
+
+- **Accesa:** Kampaay (condizioni d'uso lette, 5 annunci con RAL).
+- **Pronte, in attesa di leggere a mano le condizioni d'uso** (circa 98 annunci con RAL, cifre corrette): Lexroom 35, Dpway 24, Digital Pills 13, Strategic Management Partners 5, Tuidi 4, Mainstreaming 3, Dos Design 3, Alma 3, Digitouch 2, Revolv Space 2, Exelab 1, Compri 1, Eoliann 1, Reportaid 1.
+
+**Due difetti trovati e corretti:**
+1. Un censimento parziale cancellava i risultati dei giri precedenti in `data/censimento.json`. Ho ripristinato tutti i 771 risultati.
+2. Dopo la prima correzione, i risultati vecchi riscrivevano il registro. KPMG era tornata "collegata"; Nexi, Banco BPM, Cisco, Avio Aero e Baker Hughes erano state spente. Il giro notturno non è ancora partito, quindi nessun effetto sul sito. Ora il registro si aggiorna solo con le aziende censite in quel giro, e le decisioni sono ripristinate.
+
+**Numeri aggiornati:**
+- registro: 2.041 voci (1.435 aggiunte oggi), di cui 191 `da_fare`;
+- fonti collegate: 120, di cui 8 accese oggi;
+- aziende pronte in attesa delle condizioni d'uso: 29, con circa 240 annunci con RAL.
