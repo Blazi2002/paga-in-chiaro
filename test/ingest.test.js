@@ -195,3 +195,13 @@ test('verifica fase B: "Lavoratore autonomo | Solo provvigioni | Potenziale guad
   const r = normalizza({ fonte: 'greenhouse', idEsterno: 's1', titolo: 'Consulente commerciale sul campo con esperienza', azienda: 'SumUp', url: 'u', luogo: 'Milano', testo: 'Lavoratore autonomo | Solo provvigioni | Territorio di vendita locale | Potenziale guadagno fino a 100.000 € annui' });
   assert.equal(r.scarto, 'provvigioni o partita IVA');
 });
+
+test('controlli: quota agenzie per settore e allarme sopra il 30%', async () => {
+  const { agenziePerSettore } = await import('../scripts/controlli.mjs');
+  const ann = [...Array(10)].map((_, i) => ({ id: 'a' + i, area: 'Tech e IT', tramite: i < 5 ? 'Hays' : null, titolo: 'Dev', azienda: 'X', ral: { da: 30000, a: 32000, periodo: 'anno' }, ralAnnua: { da: 30000, a: 32000 } }));
+  const many = [...ann, ...[...Array(15)].map((_, i) => ({ ...ann[0], id: 'b' + i, tramite: 'Hays' }))];
+  const r = agenziePerSettore(many, { perSettorePrima: { 'Tech e IT': { aziende: 5, agenzie: 40 } } });
+  assert.equal(r.agenziePerSettore[0].settore, 'Tech e IT');
+  assert.deepEqual(r.settoriQuasiTuttiAgenzie, ['Tech e IT']);
+  assert.equal(r.agenziePerSettore[0].agenzieLette, 40);
+});

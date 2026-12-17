@@ -41,10 +41,26 @@ export function controllaFonti(fonti = [], fontiPrec = []) {
   };
 }
 
+export function agenziePerSettore(annunci, tetto) {
+  const r = {};
+  // agenzie per settore: pubblicati ora, e letti prima del tetto (per vedere quanto il tetto taglia)
+  const prima = tetto?.perSettorePrima || {};
+  const perSettore = {};
+  for (const a of annunci) {
+    const x = (perSettore[a.area || 'Altro'] ??= { aziende: 0, agenzie: 0 });
+    if (a.tramite) x.agenzie++;
+    else x.aziende++;
+  }
+  r.agenziePerSettore = Object.entries(perSettore).map(([settore, x]) => ({ settore, ...x, quota: Math.round((x.agenzie / Math.max(1, x.aziende + x.agenzie)) * 1000) / 10, agenzieLette: prima[settore]?.agenzie ?? null })).sort((a, b) => b.quota - a.quota);
+  r.settoriQuasiTuttiAgenzie = r.agenziePerSettore.filter((x) => x.quota > 30 && x.aziende + x.agenzie >= 20).map((x) => x.settore);
+  return r;
+}
+
 export function scriviControlli(annunci, prec, extra = {}) {
   const r = controlla(annunci, prec);
   r.fonti = controllaFonti(extra.fonti, extra.fontiPrec);
   r.quote = extra.quote || null;
+  Object.assign(r, agenziePerSettore(annunci, extra.tetto));
   r.robotsCambiati = extra.robotsCambiati || [];
   writeFileSync(join(root, 'data/controlli.json'), JSON.stringify(r, null, 1) + '\n');
   const perMotivo = r.sospetti.reduce((m, s) => ((m[s.motivo] = (m[s.motivo] || 0) + 1), m), {});
@@ -68,6 +84,12 @@ export function scriviControlli(annunci, prec, extra = {}) {
     '',
     `### Da dove vengono gli annunci`,
     ...(r.quote ? Object.entries(r.quote).map(([k, v]) => `- ${k}: ${v} (${Math.round((v / Math.max(1, r.totale)) * 1000) / 10}%)`) : ['- non calcolato']),
+    '',
+    '### Agenzie per settore (tetto: 25% dentro ogni settore)',
+    '| Settore | Aziende | Agenzie | Quota agenzie | Agenzie lette prima del tetto |',
+    '|---|---|---|---|---|',
+    ...r.agenziePerSettore.map((x) => `| ${x.settore} | ${x.aziende} | ${x.agenzie} | ${x.quota}%${x.quota > 30 ? ' ⚠️' : ''} | ${x.agenzieLette ?? '—'} |`),
+    ...(r.settoriQuasiTuttiAgenzie.length ? ['', `⚠️ Settori sopra il 30% di agenzie: ${r.settoriQuasiTuttiAgenzie.join(', ')}`] : []),
     '',
     `### robots.txt cambiati da ieri (${r.robotsCambiati.length})`,
     ...r.robotsCambiati.map((h) => `- ${h}`),

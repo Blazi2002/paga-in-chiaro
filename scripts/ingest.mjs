@@ -248,7 +248,7 @@ for (const [host, promessa] of ROBOTS) {
 writeFileSync(fileImpronte, JSON.stringify(impronte, null, 1) + '\n');
 const fileStats = join(root, 'data/stats.json');
 const fontiPrec = existsSync(fileStats) ? JSON.parse(readFileSync(fileStats, 'utf8')).fonti || [] : [];
-scriviControlli(annunci, prec?.esempio ? [] : prec?.annunci || [], { fonti: perFonte, fontiPrec, quote, robotsCambiati });
+scriviControlli(annunci, prec?.esempio ? [] : prec?.annunci || [], { fonti: perFonte, fontiPrec, quote, robotsCambiati, tetto });
 writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
   aggiornato: oggi,
   letti: grezzi.length,
