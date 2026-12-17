@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { trovaCompetenze, trovaLivello, anniRichiesti, studioRichiesto } from '../src/competenze.js';
+import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from '../src/competenze.js';
 import { codifica, decodifica } from '../src/formato.js';
 
 test('competenze di un annuncio, senza farsi ingannare da privacy, banca ore, CCNL', () => {
@@ -14,10 +14,10 @@ test('competenze di un annuncio, senza farsi ingannare da privacy, banca ore, CC
 });
 
 test('livello, anni e studio richiesti', () => {
-  assert.equal(trovaLivello('Stage Marketing'), 'stage');
-  assert.equal(trovaLivello('Senior Backend Engineer'), 'senior');
-  assert.equal(trovaLivello('Junior Accountant'), 'junior');
-  assert.equal(trovaLivello('Head of Sales'), 'dirigente');
+  assert.equal(livelloRichiesto('Stage Marketing'), 'stage');
+  assert.equal(livelloRichiesto('Senior Backend Engineer'), 'senior');
+  assert.equal(livelloRichiesto('Junior Accountant'), 'junior');
+  assert.equal(livelloRichiesto('Head of Sales'), 'dirigente');
   assert.equal(anniRichiesti('Richiesta esperienza di almeno 3 anni nel ruolo'), 3);
   assert.equal(anniRichiesti('Minimum 5 years of experience in a similar role'), 5);
   assert.equal(anniRichiesti('Hai maturato 2-3 anni di esperienza'), 2);

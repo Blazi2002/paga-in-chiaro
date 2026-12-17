@@ -35,7 +35,7 @@ const VOCI = [
   ['qualita', 'Qualità e ISO 9001', ['iso 9001', 'controllo qualit*', 'quality control', 'quality assurance', 'non conformit*', 'iatf', '8d', 'fmea', 'spc', 'ppap']],
   ['lean', 'Lean e miglioramento continuo', ['lean', 'kaizen', '5s', 'six sigma', 'miglioramento continuo', 'continuous improvement', 'tpm']],
   ['hse', 'Sicurezza sul lavoro', ['hse', 'rspp', 'aspp', 'd.lgs 81', 'dlgs 81', '81/08', 'sicurezza sul lavoro', 'health and safety', 'health & safety', 'iso 45001', 'iso 14001']],
-  ['elettronica', 'Elettronica', ['elettronica', 'electronics', 'schede elettroniche', 'pcb']], ['elettrotecnica', 'Impianti elettrici', ['impianti elettrici', 'quadri elettrici', 'cablaggio', 'schemi elettrici', 'elettrotecnic*', 'pes pav', 'pes/pav', 'cei 11-27']],
+  ['elettronica', 'Elettronica', ['progettazione elettronica', 'elettronica analogica', 'elettronica digitale', 'electronics', 'schede elettroniche', 'pcb', 'perito elettronico']], ['elettrotecnica', 'Impianti elettrici', ['impianti elettrici', 'quadri elettrici', 'cablaggio', 'schemi elettrici', 'elettrotecnic*', 'pes pav', 'pes/pav', 'cei 11-27']],
   ['termoidraulica', 'Impianti termoidraulici', ['termoidraulic*', 'idraulic*', 'impianti termici', 'climatizzazione', 'hvac', 'caldaie', 'frigorist*', 'f-gas', 'fgas']],
   ['meccanica', 'Meccanica', ['meccanica', 'mechanical', 'oleodinamic*', 'pneumatic*']], ['chimica', 'Chimica e laboratorio', ['chimica', 'laboratorio', 'hplc', 'gmp', 'gc-ms', 'analisi chimiche']],
   ['regolatorio', 'Affari regolatori', ['regulatory affairs', 'affari regolatori', 'gxp', 'farmacovigilanza', 'pharmacovigilance']],
@@ -101,12 +101,12 @@ const VOCI = [
   // --- lingue
   ['inglese', 'Inglese', ['inglese', 'english', 'lingua inglese', 'toefl', 'ielts', 'cambridge', 'fce', 'cae']], ['francese', 'Francese', ['francese', 'french', 'delf', 'dalf']],
   ['tedesco', 'Tedesco', ['tedesco', 'german', 'deutsch', 'goethe']], ['spagnolo', 'Spagnolo', ['spagnolo', 'spanish', 'español', 'dele']], ['cinese', 'Cinese', ['cinese', 'chinese', 'mandarino', 'mandarin']],
-  ['arabo', 'Arabo', ['arabo', 'arabic']], ['russo', 'Russo', ['russo', 'russian']], ['portoghese', 'Portoghese', ['portoghese', 'portuguese']],
+  ['arabo', 'Arabo', ['lingua araba', 'arabo', 'arabic']], ['russo', 'Russo', ['lingua russa', 'russian']], ['portoghese', 'Portoghese', ['portoghese', 'portuguese']],
 ];
 
-const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function regola(alt) {
-  const parti = alt.map((a) => (a.endsWith('*') ? `${esc(a.slice(0, -1))}[a-zà-ù]*` : esc(a)));
+  const parti = alt.map((a) => (a.endsWith("*") ? `${escRe(a.slice(0, -1))}[a-zà-ù]*` : escRe(a)));
   // confini "morbidi": niente lettera o cifra prima e dopo (funziona anche con c++, .net, c#)
   return new RegExp(`(?<![a-z0-9à-ù])(?:${parti.join('|')})(?![a-z0-9à-ù+#])`, 'i');
 }
@@ -135,7 +135,7 @@ export function trovaCompetenze(testo, { titolo = '' } = {}) {
 }
 
 // Livello richiesto dall'annuncio, dal titolo prima di tutto
-export function trovaLivello(titolo = '', testo = '') {
+export function livelloRichiesto(titolo = '', testo = '') {
   const t = String(titolo);
   if (/\b(stage|stagista|tirocin|internship|intern|curricular|apprendist)/i.test(t)) return 'stage';
   if (/\b(chief|ceo|cto|cfo|coo|direttor|director|head of|general manager|vp\b|vice president)/i.test(t)) return 'dirigente';

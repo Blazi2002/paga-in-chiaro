@@ -5,7 +5,7 @@ import { analizza } from './analyzer.js';
 import { CCNL } from './ccnl.js';
 import { trovaBenefit, trovaModalita, trovaContratto, inItalia, annuo, entita } from './extract.js';
 import { trovaSettore } from './settori.js';
-import { trovaCompetenze, trovaLivello, anniRichiesti, studioRichiesto } from './competenze.js';
+import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from './competenze.js';
 import { trovaLuogo, luogoDalTesto } from './geo.js';
 
 function hash(s) {
@@ -73,7 +73,7 @@ export function normalizza(grezzo) {
       area: trovaSettore(g.titolo, testo),
       // per il confronto con il CV: cosa chiede l'annuncio
       comp: trovaCompetenze(testo, { titolo: g.titolo }),
-      livello: trovaLivello(g.titolo, testo),
+      livello: livelloRichiesto(g.titolo, testo),
       anniMin: anniRichiesti(testo),
       studio: studioRichiesto(testo),
       ral,

@@ -1,6 +1,9 @@
 // Sezione "Cerca lavoro": elenco filtrabile di annunci, tutti con la RAL.
 import { $, esc, euro, kappa, quanto, dataLunga, salva, carica } from './ui.js';
 import { ORDINE_SETTORI } from './settori.js';
+import { preparaIndice, leggiProfilo, calcolaMatch, parole } from './match.js';
+import { nomeCompetenza } from './competenze.js';
+import { leggiFileCv, disegnaPannello, ricordaProfilo, profiloRicordato, profiloDaSalvato, idDaNome } from './cv.js';
 
 const REPO = 'https://github.com/Blazi2002/paga-in-chiaro';
 const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -8,6 +11,8 @@ const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-
 let DATI = { annunci: [] };
 let STATO = { q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', nascondiVecchi: true };
 const aperti = new Set();
+let PROFILO = null;
+let INDICE = null;
 const PAGINA = 24;
 let mostrati = PAGINA;
 
@@ -26,6 +31,16 @@ function cifraGrande(a) {
   else if (r.periodo === 'giorno') sotto = r.tipo === 'non indicato' ? 'al giorno' : 'lordi al giorno';
   else sotto = r.tipo === 'non indicato' ? 'all’ora' : 'lordi all’ora';
   return { testo, sotto };
+}
+
+function perche(a, m) {
+  const righe = [];
+  righe.push(m.T >= 0.75 ? 'il ruolo corrisponde al tuo' : m.T >= 0.4 ? 'il ruolo somiglia al tuo' : 'il ruolo è diverso dal tuo');
+  if (m.hai.length || m.mancano.length) {
+    righe.push(`competenze chieste: ${m.hai.length ? `hai ${m.hai.map(nomeCompetenza).join(', ')}` : 'nessuna di quelle che abbiamo trovato nel tuo CV'}${m.mancano.length ? `; ${m.hai.length ? 'mancano' : 'chiede'} ${m.mancano.slice(0, 5).map(nomeCompetenza).join(', ')}` : ''}`);
+  }
+  for (const n of m.note) righe.push(n);
+  return `<p class="perche"><b>Perché ${m.p}%:</b> ${esc(righe.join('; '))}.</p>`;
 }
 
 const nomeFonte = (f) => ({ agenzia: 'sito dell’agenzia per il lavoro', adzuna: 'Adzuna', jooble: 'Jooble', manuale: 'segnalazione verificata' })[f] || 'sito carriere dell’azienda';
@@ -47,7 +62,10 @@ function scheda(a, conSettore = false) {
   const ccnl = a.ccnl?.minimoAnnuo
     ? `<p><b>Contratto:</b> ${esc(a.ccnl.nome)}, livello ${esc(a.ccnl.livello)}. Minimo annuo ${euro(a.ccnl.minimoAnnuo)}.</p>`
     : a.ccnl?.nome ? `<p><b>Contratto:</b> ${esc(a.ccnl.nome)}.</p>` : '';
-  return `<article class="job${aperto ? ' open' : ''}" data-id="${esc(a.id)}">
+  const m = PROFILO && a._match;
+  const badge = m ? `<p class="match ${m.p >= 75 ? 'alto' : m.p >= 50 ? 'medio' : 'basso'}" title="Quanto l’annuncio fa per te"><b>${m.p}%</b><span>match</span></p>` : '';
+  return `<article class="job${aperto ? ' open' : ''}${m ? ' con-match' : ''}" data-id="${esc(a.id)}">
+    ${badge}
     <p class="ral">${esc(c.testo)}</p>
     <p class="ral-sub">${esc(c.sotto)}</p>
     ${conSettore && a.area ? `<p class="set-tag">${esc(a.area)}</p>` : ''}
@@ -57,6 +75,7 @@ function scheda(a, conSettore = false) {
     ${ben ? `<ul class="ben">${ben}</ul>` : ''}
     ${segnali.length ? `<p class="segnali">${segnali.join('')}</p>` : ''}
     <div class="det" ${aperto ? '' : 'hidden'}>
+      ${m ? perche(a, m) : ''}
       ${a.dettagliDa && !a.dettagliCaricati ? '<p class="small">Carico i dettagli…</p>' : a.dove ? `<p><b>Dove l’abbiamo letta:</b> “${esc(a.dove)}”</p>` : a.ral.dichiarata ? `<p><b>Cifra:</b> indicata nel ${esc(a.ral.dichiarata)}.</p>` : ''}
       ${ccnl}
       ${a.benefit.length > 4 ? `<p><b>Tutti i benefit:</b> ${a.benefit.map(esc).join(', ')}.</p>` : ''}
@@ -98,13 +117,20 @@ function filtra(conSettore = true) {
     if (STATO.modalita && a.modalita !== STATO.modalita) return false;
     if (STATO.min && (a.ralAnnua.da ?? 0) < STATO.min * 1000) return false;
     if (STATO.benefit.some((b) => !a.benefit.includes(b))) return false;
+    if (PROFILO) {
+      if (PROFILO.minimo && (a._match?.p ?? 0) < PROFILO.minimo) return false;
+      if (PROFILO.soloZona && PROFILO.regione && a.regione !== PROFILO.regione && a.modalita !== 'Da remoto') return false;
+    }
     if (parole.length) {
       const t = norm(`${a.titolo} ${a.azienda} ${a.area} ${a.citta} ${a.regione} ${a.benefit.join(' ')}`);
       if (!parole.every((p) => t.includes(p))) return false;
     }
     return true;
   });
-  if (STATO.ordine === 'ral') lista.sort((x, y) => (y.ralAnnua.da + y.ralAnnua.a) - (x.ralAnnua.da + x.ralAnnua.a));
+  if (STATO.ordine === 'match' && PROFILO) {
+    const vicino = (a) => (a.citta && a.citta === PROFILO.citta ? 2 : a.regione && a.regione === PROFILO.regione ? 1 : 0);
+    lista.sort((x, y) => y._match.p - x._match.p || vicino(y) - vicino(x) || (y.ralAnnua.da + y.ralAnnua.a) - (x.ralAnnua.da + x.ralAnnua.a));
+  } else if (STATO.ordine === 'ral') lista.sort((x, y) => (y.ralAnnua.da + y.ralAnnua.a) - (x.ralAnnua.da + x.ralAnnua.a));
   else lista.sort((x, y) => String(y.pubblicato).localeCompare(String(x.pubblicato)));
   return lista;
 }
@@ -144,7 +170,7 @@ function disegna() {
   const base = filtra(false);
   disegnaSettori(base);
   const lista = STATO.area ? base.filter((a) => a.area === STATO.area) : base;
-  const raggruppa = !STATO.area && !STATO.q.trim();
+  const raggruppa = !STATO.area && !STATO.q.trim() && !(PROFILO && STATO.ordine === 'match');
   $('tutti-settori').hidden = !STATO.area;
   if (!lista.length) {
     $('conteggio').textContent = 'Nessun annuncio';
@@ -154,7 +180,7 @@ function disegna() {
     $('conteggio').textContent = `${annunci(lista.length)} in ${gruppi.length} settori`;
     $('risultati').innerHTML = gruppi.map(([s, l]) => gruppo(s, l)).join('');
   } else {
-    $('conteggio').textContent = STATO.area ? `${STATO.area}: ${annunci(lista.length)}` : annunci(lista.length);
+    $('conteggio').textContent = (STATO.area ? `${STATO.area}: ${annunci(lista.length)}` : annunci(lista.length)) + (PROFILO && STATO.ordine === 'match' ? ', dal più adatto a te' : '');
     const visibili = lista.slice(0, mostrati);
     $('risultati').innerHTML = visibili.map((a) => scheda(a, !STATO.area)).join('')
       + (lista.length > mostrati ? `<div class="altri"><button type="button" class="btn" id="mostra-altri">Mostra altri ${Math.min(PAGINA, lista.length - mostrati)} di ${lista.length - mostrati}</button></div>` : '');
@@ -188,6 +214,104 @@ function leggiIndirizzo() {
   } catch {
     return null;
   }
+}
+
+// --- CV e match
+function regioneDi(citta) {
+  return DATI.annunci.find((a) => a.citta === citta)?.regione || null;
+}
+function attivaProfilo(p, nuovo = false) {
+  INDICE ??= preparaIndice(DATI.annunci);
+  if (nuovo) {
+    p.regione = p.citta ? regioneDi(p.citta) : null;
+    p.soloZona = Boolean(p.regione);
+    p.minimo = 50;
+  }
+  PROFILO = p;
+  calcolaMatch(DATI.annunci, p, INDICE);
+  const attivi = DATI.annunci.filter((a) => !a.vecchio && (!p.soloZona || !p.regione || a.regione === p.regione || a.modalita === 'Da remoto'));
+  const stat = { dove: p.soloZona ? p.regione : null, sopra70: attivi.filter((a) => a._match.p >= 70).length, sopra50: attivi.filter((a) => a._match.p >= 50).length };
+  try { ricordaProfilo(p); } catch {}
+  disegnaPannello(p, stat);
+  $('o-match').hidden = false;
+  if (nuovo) { STATO.ordine = 'match'; $('f-ordine').value = 'match'; }
+  nuovaRicerca();
+}
+function togliProfilo() {
+  PROFILO = null;
+  ricordaProfilo(null);
+  for (const a of DATI.annunci) delete a._match;
+  disegnaPannello(null);
+  $('o-match').hidden = true;
+  if (STATO.ordine === 'match') { STATO.ordine = 'recenti'; $('f-ordine').value = 'recenti'; }
+  $('cv-stato').textContent = 'Profilo cancellato da questo dispositivo.';
+  nuovaRicerca();
+}
+async function daTesto(testo) {
+  const citta = [...new Set(DATI.annunci.map((a) => a.citta).filter(Boolean))].sort((x, y) => y.length - x.length);
+  const p = leggiProfilo(testo, { cittaNote: citta });
+  attivaProfilo(p, true);
+  $('cv-band').scrollIntoView({ block: 'start' });
+}
+async function daFile(file) {
+  if (!file) return;
+  $('cv-stato').textContent = `Leggo ${file.name}…`;
+  try {
+    const testo = await leggiFileCv(file);
+    $('cv-stato').textContent = '';
+    await daTesto(testo);
+  } catch (e) {
+    disegnaPannello(null);
+    $('cv-stato').textContent = e.message || 'Non riesco a leggere il file.';
+  }
+}
+let attesa;
+function initCv() {
+  $('cv-file').addEventListener('change', (e) => daFile(e.target.files[0]));
+  $('cv-incolla-apri').addEventListener('click', () => { $('cv-incolla').hidden = false; $('cv-testo').focus(); });
+  $('cv-analizza').addEventListener('click', () => {
+    const t = $('cv-testo').value;
+    if (t.replace(/\s/g, '').length < 150) { $('cv-stato').textContent = 'Incolla tutto il testo del CV: così è troppo corto per capire il tuo profilo.'; return; }
+    $('cv-stato').textContent = '';
+    daTesto(t);
+  });
+  const pannello = $('cv-profilo');
+  pannello.addEventListener('change', (e) => {
+    const t = e.target;
+    if (!PROFILO) return;
+    if (t.id === 'cv-file2') return daFile(t.files[0]);
+    if (t.id === 'cv-anni') PROFILO.anni = t.value === '' ? null : Number(t.value);
+    else if (t.id === 'cv-studio') PROFILO.studio = t.value || null;
+    else if (t.id === 'cv-minimo') PROFILO.minimo = Number(t.value);
+    else if (t.id === 'cv-zona') PROFILO.soloZona = t.checked;
+    else if (t.id === 'cv-nuova') {
+      const id = idDaNome(t.value);
+      if (!id) return;
+      PROFILO.comp.add(id);
+    } else return;
+    attivaProfilo(PROFILO);
+    if (t.id === 'cv-nuova') $('cv-nuova')?.focus();
+  });
+  pannello.addEventListener('input', (e) => {
+    if (e.target.id !== 'cv-ruolo' || !PROFILO) return;
+    clearTimeout(attesa);
+    attesa = setTimeout(() => {
+      PROFILO.ruolo = e.target.value;
+      PROFILO.ruoloTok = parole(PROFILO.ruolo);
+      const pos = e.target.selectionStart;
+      attivaProfilo(PROFILO);
+      const campo = $('cv-ruolo');
+      campo.focus();
+      campo.setSelectionRange(pos, pos);
+    }, 350);
+  });
+  pannello.addEventListener('click', (e) => {
+    const x = e.target.closest('button[data-togli]');
+    if (x && PROFILO) { PROFILO.comp.delete(x.dataset.togli); attivaProfilo(PROFILO); return; }
+    if (e.target.id === 'cv-dimentica') togliProfilo();
+  });
+  const salvato = profiloDaSalvato(profiloRicordato(), parole);
+  if (salvato) attivaProfilo(salvato);
 }
 
 function scegliSettore(nome) {
@@ -310,7 +434,7 @@ export function initCerca(dati, stats) {
     if (ora && a?.dettagliDa && !a.dettagliCaricati) {
       await caricaDettagli(a);
       const nuova = document.createElement('div');
-      nuova.innerHTML = scheda(a, !STATO.area && Boolean(STATO.q.trim()));
+      nuova.innerHTML = scheda(a, !STATO.area);
       if (card.isConnected) card.replaceWith(nuova.firstElementChild);
     }
   });
@@ -318,5 +442,8 @@ export function initCerca(dati, stats) {
 
   if (window.matchMedia?.('(max-width: 900px)').matches) $('altri').open = false;
   intestazione(stats);
+  initCv();
+  if (!PROFILO && STATO.ordine === 'match') STATO.ordine = 'recenti';
+  $('f-ordine').value = STATO.ordine;
   disegna();
 }

@@ -85,6 +85,45 @@ input[type=range]{width:100%;accent-color:var(--red);border:0;height:32px}
 .g-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
 .job .set-tag{font-size:13px;color:var(--grey);margin:0 0 4px;font-weight:600}
 @media(max-width:600px){.set-grid{display:flex;overflow-x:auto;scroll-snap-type:x proximity;border-left:0}.set{flex:0 0 150px;scroll-snap-align:start;border-left:1px solid var(--line)}}
+[hidden]{display:none!important}
+.cv{padding-block:8px 4px}
+.cv-campi input,.cv-aggiungi input{min-height:44px;padding:0 10px;font:inherit;font-size:16px;border:2px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:0}
+.cv-campi input:focus-visible,.cv-aggiungi input:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+.cv-vuoto{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:12px 32px;align-items:center;border:2px solid var(--rule);padding:18px 20px;background:var(--soft)}
+.cv-vuoto h2,.cv-testa h2{font-family:'Archivo',system-ui,sans-serif;font-stretch:112%;font-weight:800;font-size:clamp(24px,2.6vw,32px);line-height:1.05;margin:0 0 6px}
+.cv-vuoto p{margin:0;max-width:62ch}
+.cv-azioni{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cv-azioni .small{flex-basis:100%;color:var(--grey)}
+.cv-incolla{grid-column:1/-1;display:grid;gap:8px}
+.cv-incolla textarea{width:100%;font:inherit;font-size:16px;padding:10px;border:2px solid var(--rule);background:var(--bg);color:var(--ink)}
+.cv-incolla .btn{justify-self:start}
+.cv-stato{margin:8px 0 0;color:var(--red);font-weight:600}
+.cv-stato:empty{display:none}
+.cv-profilo{border:2px solid var(--rule);border-top:6px solid var(--red);padding:16px 20px;display:grid;gap:14px}
+.cv-testa{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:start}
+.cv-testa p{margin:0;grid-column:1;max-width:70ch}
+.cv-bottoni{grid-column:2;grid-row:1/3;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.cv-campi{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:12px}
+.cv-campi input,.cv-campi select{width:100%}
+.cv-comp .tags{list-style:none;padding:0;margin:6px 0 8px;display:flex;flex-wrap:wrap;gap:6px}
+.cv-comp .tags li{display:inline-flex;align-items:center;background:var(--soft);font-size:14px;font-weight:600;padding-left:10px}
+.cv-comp .tags li.vuota{padding:6px 10px;color:var(--grey);font-weight:400}
+.cv-comp .x{min-height:34px;min-width:34px;padding:0;border:0;background:transparent;font-size:18px}
+.cv-aggiungi input{max-width:340px;width:100%}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.job{position:relative}
+.job.con-match .ral{padding-right:86px}
+.match{position:absolute;top:14px;right:14px;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;width:72px;height:72px;border:2px solid var(--rule);background:var(--bg);line-height:1}
+.match b{font-family:'Archivo',system-ui,sans-serif;font-stretch:112%;font-weight:800;font-size:24px}
+.match span{font-size:12px;color:var(--grey);margin-top:3px}
+.match.alto{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.match.alto b{color:#fff}
+.match.alto span{color:light-dark(#d0d0d0,#555)}
+.match.medio{border-color:var(--red)}
+.match.medio b{color:var(--red)}
+.match.basso b{color:var(--grey)}
+.perche{background:var(--soft);padding:8px 10px;margin:0 0 8px}
+@media(max-width:900px){.cv-vuoto{grid-template-columns:minmax(0,1fr)}.cv-campi{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cv-campi>div:first-child{grid-column:1/-1}.cv-testa{grid-template-columns:minmax(0,1fr)}.cv-bottoni{grid-column:1;grid-row:auto;justify-content:flex-start}}
 .res-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:4px solid var(--rule);padding-top:14px;margin-bottom:16px}
 #conteggio{font-weight:800;font-size:22px;font-variation-settings:"wdth" 112}
 .res-head select{width:auto}
@@ -185,6 +224,30 @@ footer p{margin:0 0 8px}
     <div class="wrap"><b>Annunci di esempio.</b><span>Le aziende qui sotto sono inventate: servono a mostrare il sito. Gli annunci veri arrivano con il primo aggiornamento automatico.</span></div>
   </div>
 
+  <section class="band cv" id="cv-band" aria-labelledby="cv-tit">
+    <div class="wrap">
+      <div id="cv-vuoto" class="cv-vuoto">
+        <div>
+          <h2 id="cv-tit">Quanto fa per te?</h2>
+          <p>Carica il CV: ogni annuncio ti mostra una percentuale di match, calcolata su ruolo, competenze, settore ed esperienza, e ti spiega perché. Il CV resta sul tuo dispositivo: lo leggiamo nel browser e non lo inviamo a nessuno.</p>
+        </div>
+        <div class="cv-azioni">
+          <label class="btn primary" for="cv-file">Carica il CV</label>
+          <input type="file" id="cv-file" accept=".pdf,.docx,.txt,.md,application/pdf" hidden>
+          <button type="button" class="btn" id="cv-incolla-apri">Incolla il testo</button>
+          <p class="small m0">PDF, Word (.docx) o testo.</p>
+        </div>
+        <div id="cv-incolla" class="cv-incolla" hidden>
+          <label for="cv-testo">Testo del CV</label>
+          <textarea id="cv-testo" rows="8" placeholder="Incolla qui tutto il testo del tuo CV"></textarea>
+          <button type="button" class="btn primary" id="cv-analizza">Calcola il match</button>
+        </div>
+      </div>
+      <p class="cv-stato" id="cv-stato" role="status"></p>
+      <div id="cv-profilo" class="cv-profilo" hidden></div>
+    </div>
+  </section>
+
   <section class="band settori" aria-label="Settori">
     <div class="wrap">
       <h2 class="set-tit">Settori</h2>
@@ -238,7 +301,7 @@ footer p{margin:0 0 8px}
           <span id="conteggio" role="status">Caricamento</span>
           <button type="button" class="btn ghost" id="tutti-settori" hidden>Tutti i settori</button>
           <label class="small" for="f-ordine" style="display:flex;align-items:center;gap:8px">Ordina
-            <select id="f-ordine"><option value="recenti">Più recenti</option><option value="ral">RAL più alta</option></select>
+            <select id="f-ordine"><option value="match" id="o-match" hidden>Più adatti a te</option><option value="recenti">Più recenti</option><option value="ral">RAL più alta</option></select>
           </label>
         </div>
         <div id="risultati"></div>

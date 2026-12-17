@@ -26,6 +26,10 @@ sources/aziende.json  ──>  scripts/ingest.mjs  ──>  data/jobs.json  ─�
 - **Annunci chiusi**: quelli presi dalle pagine carriere spariscono da soli quando l'azienda li toglie, perché la lista si rifà da zero ogni notte. Quelli presi da aggregatori vengono controllati aprendo il link originale.
 - **Storico**: `data/storico.json` ricorda quando abbiamo visto ogni annuncio la prima volta. Gli annunci aperti da più di 90 giorni sono segnalati e nascosti per default.
 - **Aggiornamento**: una GitHub Action gira ogni notte alle 3, aggiorna `data/` e ripubblica il sito. Un'altra, ogni lunedì, prova i nomi in `sources/candidati.json` e aggiunge da sola le aziende che trova.
+- **Settori**: ogni annuncio finisce in uno di 15 settori (`src/settori.js`), deciso dal titolo e, se non basta, dall'inizio del testo.
+- **Match col CV**: chi visita può caricare il CV (PDF, Word o testo). Il CV si legge nel browser (pdf.js per i PDF) e non viene mai inviato: resta sul dispositivo solo il profilo ricavato, cancellabile con "Dimentica il CV". Il punteggio (`src/match.js`) unisce somiglianza del ruolo (40%), competenze chieste dall'annuncio presenti nel CV (35%, dizionario in `src/competenze.js`), settore (13%) ed esperienza (12%), e spiega sempre il perché.
+- **File del sito**: il sito carica `data/elenco.json` (formato compatto, `src/formato.js`) e i dettagli lunghi da `data/dettagli/` solo quando si apre una scheda. `data/jobs.json` resta il file completo per gli script.
+- **Controlli**: a fine giro `scripts/controlli.mjs` elenca le cifre da guardare a mano e le aziende che calano di colpo (`data/controlli.json` e riepilogo su GitHub).
 - **Statistiche**: `data/stats.json` conta quanti annunci in Italia abbiamo letto e quanti dicevano la RAL. Non è un campione del mercato, perché seguiamo apposta aziende trasparenti: per un dato da mostrare alla stampa serve un campione più largo.
 
 `npm run esempio` crea annunci di esempio con aziende inventate, segnalati da una banda rossa sul sito, utili per lavorare all'interfaccia senza rete.
