@@ -1481,18 +1481,18 @@
   gruppo: ""
   settore: ""
   sito_carriere: "https://www.carrefour.it/lavora-con-noi"
-  ats: ""
-  endpoint: ""
+  ats: "diretto"
+  endpoint: "https://lavoraconnoi.carrefour.it/sitemap-jobs.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
+  stato: "collegata"
+  annunci_italia: 40
   tasso_ral: 0
-  verifica_manuale: ""
-  note: "sitemap degli annunci in robots.txt [https://lavoraconnoi.carrefour.it/sitemap.xml https://lavoraconnoi.carrefour.it/sitemap-jobs.xml]: leggibile col lettore sitemap, da configurare"
+  verifica_manuale: "2026-12-17, 0/0 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /offert). sitemap degli annunci in robots.txt [https://lavoraconnoi.carrefour.it/sitemap.xml https://lavoraconnoi.carrefour.it/sitemap-jobs.xml]: leggibile col lettore sitemap, da configurare"
   tipo_fonte: "azienda"
   categoria: "Già note come bloccate"
 - azienda: "MSC"
@@ -1572,17 +1572,17 @@
   settore: ""
   sito_carriere: "https://www.monclergroup.com/it/careers"
   ats: "icims"
-  endpoint: ""
+  endpoint: "https://jobs.monclergroup.com/sitemap1.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "ATS icims, jibe: serve un connettore o la configurazione"
+  stato: "collegata"
+  annunci_italia: 18
+  tasso_ral: 1
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /jobs/). ATS icims, jibe: serve un connettore o la configurazione"
   tipo_fonte: "azienda"
   categoria: "Già note come bloccate"
 - azienda: "Gruppo San Donato"
@@ -1960,7 +1960,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "sitemap degli annunci in robots.txt [https://careers.glovoapp.com/sitemap_index.xml]: leggibile col lettore sitemap, da configurare"
+  note: "sitemap letto ma nessun annuncio estratto dalle pagine. sitemap degli annunci in robots.txt [https://careers.glovoapp.com/sitemap_index.xml]: leggibile col lettore sitemap, da configurare"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "IBM Italia"
@@ -2190,11 +2190,11 @@
   tos_url: "https://developers.greenhouse.io/job-board.html ; https://www.databricks.com/legal/terms-of-use"
   tos_esito: "silente"
   tos_estratto: "yright, patent and trademark laws, and various other intellectual property rights and unfair competition laws, and Databricks reserves and retains all rights in and to such Content. Any reproduction, redistribution or other use or exploitation of Software in violation of any applicable Software License or in violation of any license granted under these Terms or, if applicable, under a Services Agr"
-  stato: "da_fare"
+  stato: "collegata"
   annunci_italia: 6
   tasso_ral: 0.33
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (6 in Italia, 2 con RAL nel campione) | ATS trovato provando l'indirizzo \"databricks\" su greenhouse: da confermare che sia proprio questa azienda | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  verifica_manuale: "2026-12-17, 2/2 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2. PROPOSTA: collegare (6 in Italia, 2 con RAL nel campione) | ATS trovato provando l'indirizzo \"databricks\" su greenhouse: da confermare che sia proprio questa azienda | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Dell Technologies"
@@ -2280,11 +2280,11 @@
   tos_url: "https://developers.greenhouse.io/job-board.html ; https://www.datadoghq.com/legal/candidate-legal-notices/"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
+  stato: "collegata"
   annunci_italia: 6
   tasso_ral: 0.17
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (6 in Italia, 1 con RAL nel campione) | ATS trovato provando l'indirizzo \"datadog\" su greenhouse: da confermare che sia proprio questa azienda"
+  verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2. PROPOSTA: collegare (6 in Italia, 1 con RAL nel campione) | ATS trovato provando l'indirizzo \"datadog\" su greenhouse: da confermare che sia proprio questa azienda"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Sesa"
@@ -2388,11 +2388,11 @@
   tos_url: "https://developers.greenhouse.io/job-board.html ; https://www.adyen.com/legal/adyen-terms-and-conditions"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
+  stato: "collegata"
   annunci_italia: 2
   tasso_ral: 0.5
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (2 in Italia, 1 con RAL nel campione) | ATS trovato provando l'indirizzo \"adyen\" su greenhouse: da confermare che sia proprio questa azienda"
+  verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2. PROPOSTA: collegare (2 in Italia, 1 con RAL nel campione) | ATS trovato provando l'indirizzo \"adyen\" su greenhouse: da confermare che sia proprio questa azienda"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "MongoDB"
@@ -2406,11 +2406,11 @@
   tos_url: "https://developers.greenhouse.io/job-board.html ; https://www.mongodb.com/legal?locale_fallback=it-it"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
+  stato: "collegata"
   annunci_italia: 3
   tasso_ral: 0.33
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (3 in Italia, 1 con RAL nel campione) | ATS trovato provando l'indirizzo \"mongodb\" su greenhouse: da confermare che sia proprio questa azienda"
+  verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2. PROPOSTA: collegare (3 in Italia, 1 con RAL nel campione) | ATS trovato provando l'indirizzo \"mongodb\" su greenhouse: da confermare che sia proprio questa azienda"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Almaviva"
@@ -2478,11 +2478,11 @@
   tos_url: "https://support.teamtailor.com/ ; https://sitecore.vargroup.com/-/media/Project/Var%20Group%20Tenant/Var%20Group%20Corporate%20Website/Condizioni%20generali%20e%20SLA/Condizioni%20Generali%20di%20Vendita"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
+  stato: "collegata"
   annunci_italia: 72
   tasso_ral: 0.99
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (72 in Italia, 71 con RAL nel campione)"
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2. PROPOSTA: collegare (72 in Italia, 71 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Lenovo"
@@ -2770,7 +2770,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://careers.indragroup.com/services/rss/job/?locale=it_IT&keywords="
+  note: "Coperta dalla fonte Indra Group. lettore successfactors: robots.txt vieta https://careers.indragroup.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Facile.it"
@@ -2824,7 +2824,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://careers.indragroup.com/services/rss/job/?locale=it_IT&keywords="
+  note: "Coperta dalla fonte Indra Group. lettore successfactors: robots.txt vieta https://careers.indragroup.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Everli"
@@ -2964,11 +2964,11 @@
   tos_url: "https://openfiber.it/note-legali/"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
+  stato: "in_attesa"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://careers.openfiber.it/services/rss/job/?locale=it_IT&keywords="
+  note: "6 annunci italiani, 0 con RAL. lettore successfactors: robots.txt vieta https://careers.openfiber.it/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "RAI"
@@ -3036,11 +3036,11 @@
   tos_url: "https://www.inwit.it/it/note-legali/"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
+  stato: "collegata"
   annunci_italia: 8
   tasso_ral: 0.75
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (8 in Italia, 6 con RAL nel campione)"
+  verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2. PROPOSTA: collegare (8 in Italia, 6 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "BCG"
@@ -3048,17 +3048,17 @@
   settore: "Consulenza e progetti"
   sito_carriere: "https://careers.bcg.com/global/en/"
   ats: "phenom"
-  endpoint: ""
+  endpoint: "https://careers.bcg.com/global/en/sitemap1.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: "https://www.bcg.com/about/terms-of-use"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "ATS phenom, eightfold: serve un connettore o la configurazione"
+  stato: "collegata"
+  annunci_italia: 66
+  tasso_ral: 0.95
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). ATS phenom, eightfold: serve un connettore o la configurazione"
   tipo_fonte: "azienda"
   categoria: "Consulenza e servizi professionali"
 - azienda: "Retelit"
@@ -3072,11 +3072,11 @@
   tos_url: "https://support.teamtailor.com/ ; https://retelit.it/it/legal/note-legali/"
   tos_esito: "silente"
   tos_estratto: "riale. Allo stesso modo, il layout grafico e HTML, i singoli elementi grafici, i testi, la struttura e l’architettura del sito e dei suoi servizi sono proprietà esclusiva di Retelit e ne è vietato il riutilizzo salva autorizzazione scritta della nostra Società. All&#8217;Utente non è concessa alcuna licenza né diritto d&#8217;uso e pertanto non è consentito registrare tali contenuti &#8211; in tut"
-  stato: "da_fare"
+  stato: "collegata"
   annunci_italia: 3
   tasso_ral: 0.67
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (3 in Italia, 2 con RAL nel campione) | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  verifica_manuale: "2026-12-17, 2/2 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2. PROPOSTA: collegare (3 in Italia, 2 con RAL nel campione) | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Kearney"
@@ -3112,7 +3112,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "ATS trovato provando l'indirizzo \"oliverwyman\" su lever: da confermare che sia proprio questa azienda | lecita, 0 annunci in Italia, 0 con RAL: ricontrollo settimanale | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  note: "Coperta dalla fonte Marsh McLennan. ATS trovato provando l'indirizzo \"oliverwyman\" su lever: da confermare che sia proprio questa azienda | lecita, 0 annunci in Italia, 0 con RAL: ricontrollo settimanale | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Consulenza e servizi professionali"
 - azienda: "Crowe"
@@ -3256,7 +3256,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "sitemap degli annunci in robots.txt [https://careers.wtwco.com/sitemap.xml]: leggibile col lettore sitemap, da configurare"
+  note: "1 cifra su 3 non ritrovata sulla pagina: da ricontrollare a mano prima di accendere. sitemap degli annunci in robots.txt [https://careers.wtwco.com/sitemap.xml]: leggibile col lettore sitemap, da configurare"
   tipo_fonte: "azienda"
   categoria: "Consulenza e servizi professionali"
 - azienda: "Value Partners"
@@ -3328,7 +3328,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "Workday: bloccata"
+  note: "Coperta dalla fonte Marsh McLennan. Workday: bloccata"
   tipo_fonte: "azienda"
   categoria: "Consulenza e servizi professionali"
 - azienda: "Forvis Mazars"
@@ -3382,7 +3382,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "Workday: bloccata | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  note: "Coperta dalla fonte Marsh McLennan. Workday: bloccata | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Consulenza e servizi professionali"
 - azienda: "Aon"
@@ -3774,11 +3774,11 @@
   tos_url: "https://www.cassacentrale.it/it/note-legali"
   tos_esito: "silente"
   tos_estratto: "o Bancario o di Società con cui sono stati stipulati specifici accordi ed è, pertanto, protetto dalle norme sul diritto d'autore e sui segni distintivi. È, quindi, vietato ogni utilizzo, estrazione o riproduzione di tale materiale, anche parziale, su qualsiasi supporto digitale o cartaceo in assenza di previa autorizzazione. &nbsp; Link di servizio Trasparenza Dati societari Privacy Cookies Note l"
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://jobs.cassacentrale.it/services/rss/job/?locale=it_IT&keywords= | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  stato: "collegata"
+  annunci_italia: 10
+  tasso_ral: 0.8
+  verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/). lettore successfactors: robots.txt vieta https://jobs.cassacentrale.it/services/rss/job/?locale=it_IT&keywords= | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Banche, finanza e assicurazioni"
 - azienda: "Azimut"
@@ -4152,11 +4152,11 @@
   tos_url: "https://support.teamtailor.com/ ; https://www.axpo.com/us/en/legal-information.html"
   tos_esito: "silente"
   tos_estratto: "G website, downloading, and copying data from this website or its parts do not give the user any rights to content, the software, the registered trademark or other website elements. Any modification, reproduction or use of the website, the Axpo Holding AG logo or its parts for public or commercial purposes without the prior consent of Axpo Holding AG is strictly prohibited. Liability Although Axpo"
-  stato: "da_fare"
+  stato: "collegata"
   annunci_italia: 1
   tasso_ral: 1
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (1 in Italia, 1 con RAL nel campione) | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2. PROPOSTA: collegare (1 in Italia, 1 con RAL nel campione) | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Energia e utility"
 - azienda: "Renantis"
@@ -4206,11 +4206,11 @@
   tos_url: "https://www.groupama.it/termini-e-condizioni/"
   tos_esito: "silente"
   tos_estratto: "diligenza nell’implementare le informazioni presenti nel sito, potrebbero tuttavia non essere garantite l’esattezza, la completezza e l’aggiornamento tempestivo delle informazioni fornite. Divieto di riproduzione e distribuzione dei contenuti del sito La riproduzione&nbsp;e&nbsp;la distribuzione&nbsp;dei contenuti del sito, in qualsiasi forma attuate anche tramite&nbsp;collegamento informatico (li"
-  stato: "da_fare"
+  stato: "collegata"
   annunci_italia: 10
   tasso_ral: 0.9
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (10 in Italia, 9 con RAL nel campione) | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2. PROPOSTA: collegare (10 in Italia, 9 con RAL nel campione) | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Banche, finanza e assicurazioni"
 - azienda: "Edison"
@@ -4296,11 +4296,11 @@
   tos_url: "https://www.engie.it/casa/magazine/condizioni-mercato-libero/"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://jobs.engie.com/services/rss/job/?locale=it_IT&keywords="
+  stato: "collegata"
+  annunci_italia: 20
+  tasso_ral: 0.95
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://jobs.engie.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Energia e utility"
 - azienda: "Amundi"
@@ -4422,11 +4422,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
+  stato: "collegata"
   annunci_italia: 4
   tasso_ral: 0.5
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (4 in Italia, 2 con RAL nel campione)"
+  verifica_manuale: "2026-12-17, 0/2 cifre trovate sulla pagina originale; le 2 cifre giuste (35-40K e 38-45K); il controllo automatico le dava errate perché la pagina Oracle è fatta in JavaScript"
+  note: "ACCESA in fase 2. PROPOSTA: collegare (4 in Italia, 2 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Energia e utility"
 - azienda: "AMSA"
@@ -4552,7 +4552,7 @@
   annunci_italia: 3
   tasso_ral: 1
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (3 in Italia, 3 con RAL nel campione)"
+  note: "Coperta dalla fonte Acea (stesso sito carriere jobs.acea.it). PROPOSTA: collegare (3 in Italia, 3 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Energia e utility"
 - azienda: "Enel"
@@ -4728,11 +4728,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://join.cnh.com/services/rss/job/?locale=it_IT&keywords="
+  stato: "collegata"
+  annunci_italia: 78
+  tasso_ral: 0.85
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://join.cnh.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "Avio Aero"
@@ -5016,11 +5016,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://careers.aristongroup.com/services/rss/job/?locale=it_IT&keywords="
+  stato: "collegata"
+  annunci_italia: 1
+  tasso_ral: 0.14
+  verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/). lettore successfactors: robots.txt vieta https://careers.aristongroup.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "GD"
@@ -5052,11 +5052,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://careers.imagroup.com/services/rss/job/?locale=it_IT&keywords="
+  stato: "collegata"
+  annunci_italia: 5
+  tasso_ral: 0.8
+  verifica_manuale: "2026-12-17, 4/4 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://careers.imagroup.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "Marchesini Group"
@@ -5322,11 +5322,11 @@
   tos_url: "https://www.tetrapak.com/about-tetra-pak/legal-information/code-of-business-conduct"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
+  stato: "collegata"
   annunci_italia: 7
   tasso_ral: 1
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (7 in Italia, 7 con RAL nel campione)"
+  verifica_manuale: "2026-12-17, 4/5 cifre trovate sulla pagina originale; 1 cifra letta male (refuso 34.000,200 nella fonte): lettore corretto e test aggiunto prima di accendere"
+  note: "ACCESA in fase 2. PROPOSTA: collegare (7 in Italia, 7 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "Interpump"
@@ -5448,11 +5448,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://careers.rina.org/services/rss/job/?locale=it_IT&keywords="
+  stato: "collegata"
+  annunci_italia: 20
+  tasso_ral: 0.9
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://careers.rina.org/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "Technoprobe"
@@ -5466,11 +5466,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://career.technoprobe.com/services/rss/job/?locale=it_IT&keywords="
+  stato: "collegata"
+  annunci_italia: 32
+  tasso_ral: 1
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/). lettore successfactors: robots.txt vieta https://career.technoprobe.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "Sanlorenzo"
@@ -5502,11 +5502,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
+  stato: "collegata"
   annunci_italia: 35
-  tasso_ral: 0.03
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (35 in Italia, 1 con RAL nel campione)"
+  tasso_ral: 0.06
+  verifica_manuale: "2026-12-17, 0/2 cifre trovate sulla pagina originale; 1 cifra letta male (bonus di 6.000 € preso per stipendio): lettore corretto e test aggiunto prima di accendere"
+  note: "ACCESA in fase 2. PROPOSTA: collegare (35 in Italia, 1 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "Zambon"
@@ -5682,11 +5682,11 @@
   tos_url: "https://www.alfasigma.com/legal-notice/"
   tos_esito: "silente"
   tos_estratto: "y. Any use of the contents of this Website for purposes other than personal or for commercial purposes is not allowed without the written permission of Alfasigma. In all other cases, whole or partial reproduction in analogue or digital form is prohibited without the written permission of the author and publisher. The following is allowed with prior written permission from Alfasigma: quoting from t"
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://jobs.alfasigma.com/services/rss/job/?locale=it_IT&keywords= | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  stato: "collegata"
+  annunci_italia: 21
+  tasso_ral: 0.74
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://jobs.alfasigma.com/services/rss/job/?locale=it_IT&keywords= | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Farmaceutica, sanità e biomedicale"
 - azienda: "Sanofi Italia"
@@ -5808,11 +5808,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://jobs.boehringer-ingelheim.com/services/rss/job/?locale=it_IT&keywords="
+  stato: "collegata"
+  annunci_italia: 3
+  tasso_ral: 0.33
+  verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://jobs.boehringer-ingelheim.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Farmaceutica, sanità e biomedicale"
 - azienda: "Johnson & Johnson Italia"
@@ -6053,18 +6053,18 @@
   gruppo: "Siemens Healthineers"
   settore: "Sanità e assistenza"
   sito_carriere: "https://www.siemens-healthineers.com/careers"
-  ats: "avature"
-  endpoint: "https://0907955455.avature.net/stayconnected/SearchJobs/feed/"
+  ats: "diretto"
+  endpoint: "https://careers.siemens-healthineers.com/varian/global/en/sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: "https://www.siemens-healthineers.com/corporate/terms-of-use"
   tos_esito: "silente"
   tos_estratto: "withstanding the provisions of section 4 of these Terms of Use, any brand names and other Siemens Healthineers Contents made available on the Siemens Healthineers Website may not be modified, copied, reproduced, sold, rented, supplemented or used in any other way without the prior written permission of Siemens Healthineers. 5.2 These Terms of Use shall not confer any rights in copyrights or other "
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore avature: fetch failed | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  stato: "collegata"
+  annunci_italia: 13
+  tasso_ral: 0.62
+  verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore avature: fetch failed | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Farmaceutica, sanità e biomedicale"
 - azienda: "Illy"
@@ -6132,11 +6132,11 @@
   tos_url: "https://www.fresenius.com/Legal-Disclaimer"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
+  stato: "in_attesa"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "sitemap degli annunci in robots.txt [https://careers.fresenius.com/sitemap.xml]: leggibile col lettore sitemap, da configurare"
+  note: "16 annunci italiani nel campione, 0 con RAL; sitemap globale di 3.000 pagine: in attesa. sitemap degli annunci in robots.txt [https://careers.fresenius.com/sitemap.xml]: leggibile col lettore sitemap, da configurare"
   tipo_fonte: "azienda"
   categoria: "Farmaceutica, sanità e biomedicale"
 - azienda: "Centro Cardiologico Monzino"
@@ -6276,11 +6276,11 @@
   tos_url: "https://int.diasorin.com/en/legal-notices"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://jobs.diasorin.com/services/rss/job/?locale=it_IT&keywords="
+  stato: "collegata"
+  annunci_italia: 4
+  tasso_ral: 1
+  verifica_manuale: "2026-12-17, 4/4 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/). lettore successfactors: robots.txt vieta https://jobs.diasorin.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Farmaceutica, sanità e biomedicale"
 - azienda: "Lactalis Italia"
@@ -6510,11 +6510,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://jobs.todsgroup.com/services/rss/job/?locale=it_IT&keywords="
+  stato: "collegata"
+  annunci_italia: 7
+  tasso_ral: 0.57
+  verifica_manuale: "2026-12-17, 4/4 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://jobs.todsgroup.com/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Alimentare, beni di consumo e lusso"
 - azienda: "Dolce & Gabbana"
@@ -6528,11 +6528,11 @@
   tos_url: "https://www.dolcegabbana.com/en-us/customer-care/conditions-of-use"
   tos_esito: "silente"
   tos_estratto: "ellectual property rights by Dolce &amp; Gabbana S.r.l., an Italian company with registered offices in Via Goldoni 10 - 20129, Milan (Italy) - and/or the Provider and other rights owners. You may not reproduce in any form, in whole or in part, dolcegabbana.com and/or its Contents without the express written consent of Dolce &amp; Gabbana S.r.l. and the Provider. Dolce &amp; Gabbana S.r.l. and/or t"
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://jobs.dolcegabbana.com/services/rss/job/?locale=it_IT&keywords= | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  stato: "collegata"
+  annunci_italia: 10
+  tasso_ral: 0.9
+  verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://jobs.dolcegabbana.com/services/rss/job/?locale=it_IT&keywords= | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Alimentare, beni di consumo e lusso"
 - azienda: "Sanpellegrino"
@@ -6576,17 +6576,17 @@
   settore: "Marketing e design"
   sito_carriere: "https://careers.loreal.com/en"
   ats: "radancy"
-  endpoint: ""
+  endpoint: "https://careers.loreal.com/sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: "https://careers.loreal.com/en/terms-of-use"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
+  stato: "collegata"
+  annunci_italia: 17
   tasso_ral: 0
-  verifica_manuale: ""
-  note: "ATS radancy: serve un connettore o la configurazione"
+  verifica_manuale: "2026-12-17, 0/0 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). ATS radancy: serve un connettore o la configurazione"
   tipo_fonte: "azienda"
   categoria: "Alimentare, beni di consumo e lusso"
 - azienda: "Kiko"
@@ -6690,11 +6690,11 @@
   tos_url: "https://www.otb.net/it/termini-legali"
   tos_esito: "silente"
   tos_estratto: "ificare - in tutto o in parte - o vendere alcun materiale contenuto in questo Sito. Nessun diritto o altra pretesa possono essere considerati come conferiti all'utente in seguito al download e/o alla copia dei materiali sopra menzionati. Tutti i segni, i modelli, i disegni, i marchi, i loghi visualizzati nel Sito sono protetti e, pertanto, è vietata la riproduzione, la distribuzione, la pubblicazi"
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://careers.otb.net/services/rss/job/?locale=it_IT&keywords= | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  stato: "collegata"
+  annunci_italia: 11
+  tasso_ral: 1
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://careers.otb.net/services/rss/job/?locale=it_IT&keywords= | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Alimentare, beni di consumo e lusso"
 - azienda: "Valentino"
@@ -6978,11 +6978,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://lavoraconnoi.finiper.it/services/rss/job/?locale=it_IT&keywords="
+  stato: "collegata"
+  annunci_italia: 13
+  tasso_ral: 0.92
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://lavoraconnoi.finiper.it/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Retail e grande distribuzione"
 - azienda: "Eurospin"
@@ -7068,11 +7068,11 @@
   tos_url: "https://support.teamtailor.com/"
   tos_esito: "silente"
   tos_estratto: "Feed RSS pubblico del sito carriere."
-  stato: "da_fare"
+  stato: "collegata"
   annunci_italia: 39
   tasso_ral: 0.9
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (39 in Italia, 35 con RAL nel campione)"
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2. PROPOSTA: collegare (39 in Italia, 35 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Retail e grande distribuzione"
 - azienda: "Pam Panorama"
@@ -7116,17 +7116,17 @@
   settore: "Negozi e supermercati"
   sito_carriere: "https://carriera.aldi.it/"
   ats: "successfactors"
-  endpoint: ""
+  endpoint: "https://carriera.aldi.it/sitemap.xml?sitemap=jobs&cHash=f95bccf40a7c28ec92b9ed53f9555455"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: "https://www.aldi.it/servizi-aldi/gift-card/condizioni-d-uso"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "ATS successfactors: serve un connettore o la configurazione"
+  stato: "collegata"
+  annunci_italia: 40
+  tasso_ral: 0.95
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/). ATS successfactors: serve un connettore o la configurazione"
   tipo_fonte: "azienda"
   categoria: "Retail e grande distribuzione"
 - azienda: "Penny Italia"
@@ -7428,11 +7428,11 @@
   tos_url: "https://support.teamtailor.com/"
   tos_esito: "silente"
   tos_estratto: "Feed RSS pubblico del sito carriere."
-  stato: "da_fare"
+  stato: "collegata"
   annunci_italia: 100
   tasso_ral: 0.75
-  verifica_manuale: ""
-  note: "PROPOSTA: collegare (100 in Italia, 75 con RAL nel campione)"
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2. PROPOSTA: collegare (100 in Italia, 75 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Retail e grande distribuzione"
 - azienda: "Il Gigante"
@@ -7554,11 +7554,11 @@
   tos_url: "https://www.burgerking.it/terms-and-conditions"
   tos_esito: "silente"
   tos_estratto: "ng Corporation con sede in 5505 Blue Lagoon Drive, Miami, Florida 33126 (USA) e/o di altre societ&agrave; appartenenti al gruppo societario Burger King. &Egrave; fatto espresso divieto agli utenti di copiare, modificare, decodificare, duplicare, distribuire le Propriet&agrave; Burger King nonch&eacute; di creare opere derivate da o basate sulle Propriet&agrave; Burger King nonch&eacute; derivate d"
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://careers.qsrp.com/services/rss/job/?locale=it_IT&keywords= | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  stato: "collegata"
+  annunci_italia: 96
+  tasso_ral: 0.65
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://careers.qsrp.com/services/rss/job/?locale=it_IT&keywords= | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Retail e grande distribuzione"
 - azienda: "GLS Italy"
@@ -7918,7 +7918,7 @@
   annunci_italia: 13
   tasso_ral: 0.92
   verifica_manuale: ""
-  note: "PROPOSTA: collegare (13 in Italia, 12 con RAL nel campione)"
+  note: "Coperta dalla fonte Aeroporti di Roma (stesso feed Oracle). PROPOSTA: collegare (13 in Italia, 12 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Logistica e trasporti"
 - azienda: "ATAC"
@@ -7986,11 +7986,11 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "lettore successfactors: robots.txt vieta https://careers.stradeanas.it/services/rss/job/?locale=it_IT&keywords="
+  stato: "collegata"
+  annunci_italia: 1
+  tasso_ral: 1
+  verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/). lettore successfactors: robots.txt vieta https://careers.stradeanas.it/services/rss/job/?locale=it_IT&keywords="
   tipo_fonte: "azienda"
   categoria: "Logistica e trasporti"
 - azienda: "Aeroporto di Bologna"
@@ -8357,18 +8357,18 @@
   gruppo: "Gavio"
   settore: "Tecnici ed edilizia"
   sito_carriere: "https://careers.itinera-spa.it/"
-  ats: ""
-  endpoint: ""
+  ats: "diretto"
+  endpoint: "https://careers.itinera-spa.it/page-sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "sitemap degli annunci in robots.txt [https://careers.itinera-spa.it/sitemap_index.xml]: leggibile col lettore sitemap, da configurare"
+  stato: "collegata"
+  annunci_italia: 6
+  tasso_ral: 0.67
+  verifica_manuale: "2026-12-17, 4/4 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /posizion). sitemap degli annunci in robots.txt [https://careers.itinera-spa.it/sitemap_index.xml]: leggibile col lettore sitemap, da configurare"
   tipo_fonte: "azienda"
   categoria: "Ingegneria, costruzioni e immobiliare"
 - azienda: "NH Hotels Italia"
@@ -8520,35 +8520,35 @@
   settore: "Ristorazione e turismo"
   sito_carriere: "https://www.gardaland.it/lavora-con-noi/"
   ats: "icims"
-  endpoint: ""
+  endpoint: "https://careers-it-merlinentertainments.icims.com/sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "ATS icims: serve un connettore o la configurazione"
+  stato: "collegata"
+  annunci_italia: 5
+  tasso_ral: 0.4
+  verifica_manuale: "2026-12-17, 2/2 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /jobs/). ATS icims: serve un connettore o la configurazione"
   tipo_fonte: "azienda"
   categoria: "Turismo e ospitalità"
 - azienda: "Accor Italia"
   gruppo: "Accor"
   settore: "Ristorazione e turismo"
   sito_carriere: "https://careers.accor.com/"
-  ats: ""
-  endpoint: ""
+  ats: "diretto"
+  endpoint: "https://careers.accor.com/vacanciessitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: "https://group.accor.com/en/legal-terms"
   tos_esito: "silente"
   tos_estratto: "site for his own hotel reservation needs. He is authorized to extract and/or re-use part of the content of this site for the purpose of personally consulting it, provided that such extraction and/or re-use does not concern a qualitatively or quantitatively substantial part of the content of this site. The extraction and/or repeated re-use of the content, even non substantial, of this site is also "
-  stato: "da_fare"
-  annunci_italia: 0
-  tasso_ral: 0
-  verifica_manuale: ""
-  note: "sitemap degli annunci in robots.txt [https://careers.accor.com/sitemap.xml https://careers.accor.com/vacanciessitemap.xml]: leggibile col lettore sitemap, da configurare | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  stato: "collegata"
+  annunci_italia: 114
+  tasso_ral: 0.2
+  verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). sitemap degli annunci in robots.txt [https://careers.accor.com/sitemap.xml https://careers.accor.com/vacanciessitemap.xml]: leggibile col lettore sitemap, da configurare | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
   tipo_fonte: "azienda"
   categoria: "Turismo e ospitalità"
 - azienda: "Starhotels"
@@ -8659,3 +8659,37 @@
   note: ""
   tipo_fonte: "azienda"
   categoria: "Turismo e ospitalità"
+- azienda: "Marsh McLennan"
+  gruppo: ""
+  settore: "Consulenza e progetti"
+  sito_carriere: "https://www.oliverwyman.com/en/careers/alumni/"
+  ats: "phenom"
+  endpoint: "https://careers.marsh.com/ca/fr/sitemap.xml"
+  robots_ok: true
+  robots_controllato_il: "2026-12-17"
+  tos_url: "https://github.com/lever/postings-api ; https://www.oliverwyman.com/en/policies/terms-of-use/"
+  tos_esito: "silente"
+  tos_estratto: ""
+  stato: "collegata"
+  annunci_italia: 20
+  tasso_ral: 0.83
+  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). Sito carriere di gruppo (careers.marsh.com); "
+  tipo_fonte: "azienda"
+- azienda: "Indra Group"
+  gruppo: ""
+  settore: "Tech e IT"
+  sito_carriere: "https://careers.indragroup.com/"
+  ats: "successfactors"
+  endpoint: "https://careers.indragroup.com/sitemap.xml"
+  robots_ok: true
+  robots_controllato_il: "2026-12-17"
+  tos_url: ""
+  tos_esito: "silente"
+  tos_estratto: ""
+  stato: "collegata"
+  annunci_italia: 3
+  tasso_ral: 1
+  verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
+  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). Sito carriere di gruppo (careers.indragroup.com); "
+  tipo_fonte: "azienda"

@@ -172,6 +172,80 @@
       "nome": "AXA Italia",
       "ats": "jibe",
       "url": "https://careers.axa.com"
+    },
+    {
+      "nome": "Databricks",
+      "ats": "greenhouse",
+      "slug": "databricks"
+    },
+    {
+      "nome": "Datadog",
+      "ats": "greenhouse",
+      "slug": "datadog"
+    },
+    {
+      "nome": "Adyen",
+      "ats": "greenhouse",
+      "slug": "adyen"
+    },
+    {
+      "nome": "MongoDB",
+      "ats": "greenhouse",
+      "slug": "mongodb"
+    },
+    {
+      "nome": "Var Group",
+      "ats": "teamtailor",
+      "url": "https://www.careers.vargroup.com"
+    },
+    {
+      "nome": "INWIT",
+      "ats": "oracle",
+      "host": "fa-euqw-saasfaprod1.fa.ocs.oraclecloud.com",
+      "site": "CX_2001"
+    },
+    {
+      "nome": "Retelit",
+      "ats": "teamtailor",
+      "url": "https://careers.retelit.it"
+    },
+    {
+      "nome": "Axpo Italia",
+      "ats": "teamtailor",
+      "url": "https://careers.axpo.com"
+    },
+    {
+      "nome": "Groupama Italia",
+      "ats": "oracle",
+      "host": "eocd.fa.em2.oraclecloud.com",
+      "site": "CX_1001"
+    },
+    {
+      "nome": "AGSM AIM",
+      "ats": "oracle",
+      "host": "fa-ewci-saasfaprod1.fa.ocs.oraclecloud.com",
+      "site": "CX_1"
+    },
+    {
+      "nome": "Tetra Pak Italia",
+      "ats": "successfactors",
+      "url": "https://jobs.tetrapak.com"
+    },
+    {
+      "nome": "Brembo",
+      "ats": "oracle",
+      "host": "fa-eonj-saasfaprod1.fa.ocs.oraclecloud.com",
+      "site": "CX_1001"
+    },
+    {
+      "nome": "Brico Center",
+      "ats": "teamtailor",
+      "url": "https://lavoraconnoi.bricocenter.it"
+    },
+    {
+      "nome": "Old Wild West",
+      "ats": "teamtailor",
+      "url": "https://lavoraconnoi.cigierre.com"
     }
   ]
 }
