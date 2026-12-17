@@ -249,3 +249,16 @@ test('"compreso tra i 40 e i 50K" è una fascia 40-50K', () => {
   const x = analizza("Inquadramento e retribuzione commisurati all'esperienza maturata. compreso tra i 40 e i 50K Annuncio valido").cifra;
   assert.deepEqual([x.da, x.a], [40000, 50000]);
 });
+
+test('leva 1: formati della lista già riconosciuti', () => {
+  const c = (t) => { const x = analizza('Cerchiamo una persona per il nostro team. ' + t).cifra; return x ? [x.da, x.a, x.periodo] : null; };
+  assert.deepEqual(c('Ral 35/45K'), [35000, 45000, 'anno']);
+  assert.deepEqual(c('RAL 35k–45k'), [35000, 45000, 'anno']);
+  assert.deepEqual(c('range 40/50K'), [40000, 50000, 'anno']);
+  assert.deepEqual(c('RAL fino a 50k'), [null, 50000, 'anno']);
+  assert.deepEqual(c('RAL da 40k'), [40000, null, 'anno']);
+  assert.deepEqual(c('RAL: 45.000 + bonus'), [45000, 45000, 'anno']);
+  assert.deepEqual(c('Compensation range: 50.000 - 60.000 EUR gross per year'), [50000, 60000, 'anno']);
+  assert.deepEqual(c('Cosa offriamo:\n- contratto a tempo indeterminato\n- RAL 32.000-36.000 €'), [32000, 36000, 'anno']);
+  assert.deepEqual(c('What we offer\n• Base salary €55,000 – €65,000'), [55000, 65000, 'anno']);
+});
