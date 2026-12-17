@@ -1341,14 +1341,14 @@
   endpoint: "https://jobs-it.pwc.com/intern/it/it/sitemap.xml"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://www.pwc.com/us/en/america-in-motion/executive-insights-midterms-2026.html"
-  tos_esito: "silente"
-  tos_estratto: ""
-  stato: "collegata"
+  tos_url: "https://www.pwc.com/it/it/legal-privacy/termini-condizioni.html"
+  tos_esito: "vietato"
+  tos_estratto: "I Termini si applicano a www.pwc.com (incluso www.pwc.com/it) e ogni altro sito web di PwC accessibile tramite www.pwc.com. L'utente accetta di non: [...] Scaricare e archiviare sistematicamente il contenuto dei Siti web. Utilizzare qualsiasi robot, spider, applicazione di ricerca/recupero di Siti web o altro dispositivo manuale o automatico per (a) recuperare, indicizzare, \"raschiare\", \"estrarre dati\" o raccogliere contenuti dai Siti web"
+  stato: "vietata_tos"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: "2026-12-17, 10/10 cifre controllate sulla pagina originale"
-  note: "ACCESA (leva 3): sito carriere vetrina sul dominio aziendale, letto da sitemap e JobPosting; myworkdayjobs.com non viene mai chiamato. "
+  note: "SPENTA il 17/12 dopo la rilettura delle condizioni d'uso (richiesta di Christian): vietano robot e estrazione di dati anche dal sito carriere. Da chiedere a PwC un feed o un permesso scritto. Era accesa dalla mattina del 17/12 (leva 3), mai pubblicata."
   tipo_fonte: "azienda"
   categoria: "Workday vetrina (leva 3)"
 - azienda: "Menarini"
@@ -1450,13 +1450,13 @@
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: "https://www.eng.it/it/legal/termini-di-utilizzo-del-sito"
-  tos_esito: "silente"
-  tos_estratto: "asi titolo di licenze o diritti d’uso su copyright, marchi, brevetti, segreti commerciali o altri diritti di proprietà industriale e intellettuale Engineering o di terzi. È vietata qualsiasi forma di riproduzione, distribuzione, trasmissione, modifica o utilizzo, estrazione o riutilizzazione sistematica, in tutto o in parte, dei Contenuti del Sito senza preventiva autorizzazione scritta di Enginee"
-  stato: "collegata"
+  tos_esito: "vietato"
+  tos_estratto: "È vietata qualsiasi forma di riproduzione, distribuzione, trasmissione, modifica o utilizzo, estrazione o riutilizzazione sistematica, in tutto o in parte, dei Contenuti del Sito senza preventiva autorizzazione scritta di Engineering"
+  stato: "vietata_tos"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: "2026-12-17, 0 cifre (20 annunci italiani senza RAL) cifre controllate sulla pagina originale"
-  note: "ACCESA (leva 3): sito carriere vetrina sul dominio aziendale, letto da sitemap e JobPosting; myworkdayjobs.com non viene mai chiamato. "
+  note: "SPENTA il 17/12 dopo la rilettura delle condizioni d'uso: vietano estrazione e riutilizzazione sistematica. Aveva 0 annunci con RAL."
   tipo_fonte: "azienda"
   categoria: "Workday vetrina (leva 3)"
 - azienda: "CDP"
