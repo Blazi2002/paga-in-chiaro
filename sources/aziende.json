@@ -24,7 +24,8 @@
     {
       "nome": "Ali Professional",
       "ats": "workable",
-      "slug": "aliprofessional"
+      "slug": "aliprofessional",
+      "agenzia": true
     },
     {
       "nome": "ESW",
@@ -596,6 +597,11 @@
       "nome": "OneStream",
       "ats": "greenhouse",
       "slug": "onestream"
+    },
+    {
+      "nome": "Yepoda",
+      "ats": "ashby",
+      "slug": "yepoda"
     }
   ]
 }

@@ -329,6 +329,90 @@
    "azione": "spenta",
    "stato": "vietata_tos",
    "motivo": "Flipp: condizioni d'uso vietano lo scraping"
+  },
+  {
+   "azienda": "Ali Professional",
+   "data": "2026-12-17",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "agenzia (Ali Lavoro, ricerca e selezione per aziende clienti): annunci 'tramite agenzia' e tetto 25% per settore; condizioni d'uso alilavoro.it art. 14 vietano la riproduzione: solo_fatti"
+  },
+  {
+   "azienda": "InterSystems",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "InterSystems: le condizioni vietano l'uso dei contenuti del sito (decisione di Christian del 17/12)"
+  },
+  {
+   "azienda": "G-P",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "G-P: uso solo personale e non commerciale (decisione di Christian del 17/12)"
+  },
+  {
+   "azienda": "wspitaly",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "WSP: uso solo personale, non commerciale o educativo (decisione di Christian del 17/12)"
+  },
+  {
+   "azienda": "Appian Corporation ",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "Appian: uso solo personale e non commerciale (decisione di Christian del 17/12)"
+  },
+  {
+   "azienda": "epackpro",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "ePackPro: vieta anche l'uso dei contenuti (decisione di Christian del 17/12)"
+  },
+  {
+   "azienda": "Netskope",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "Netskope: uso solo personale e non commerciale (decisione di Christian del 17/12)"
+  },
+  {
+   "azienda": "Hourglass Cosmetics",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "Hourglass: uso solo personale e non commerciale (decisione di Christian del 17/12)"
+  },
+  {
+   "azienda": "Lovable",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "Lovable: vieta ogni uso commerciale dei contenuti (decisione di Christian del 17/12)"
+  },
+  {
+   "azienda": "Yepoda",
+   "data": "2026-12-17",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "solo_fatti: l'imprint vieta la riproduzione, non la lettura (decisione di Christian del 17/12)"
+  },
+  {
+   "azienda": "winid",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "esclusa",
+   "motivo": "Actual Talent, società di selezione: nuova agenzia non approvata (decisione di Christian del 17/12)"
+  },
+  {
+   "azienda": "irfid-1748962415",
+   "data": "2026-12-17",
+   "azione": "spenta",
+   "stato": "esclusa",
+   "motivo": "identità incerta: il sito rimanda a un portale e-learning, annunci per cliniche diverse (decisione di Christian del 17/12)"
   }
  ]
 }
