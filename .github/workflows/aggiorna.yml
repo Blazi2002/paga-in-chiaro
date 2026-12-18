@@ -29,6 +29,8 @@ jobs:
     timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # sempre l'ultimo registro, anche se il giro è rimasto in coda
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -36,7 +38,10 @@ jobs:
       - name: Già aggiornato oggi?
         id: oggi
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(node -p "require('./data/stats.json').aggiornato")" = "$(date -u +%F)" ]; then
+          # guarda l'ultima versione su main, non quella di quando il giro è stato messo in coda:
+          # due giri in fila non devono rileggere le fonti (il secondo ritenterebbe le fonti appena bloccate)
+          git fetch -q --depth=1 origin main && AGG=$(git show origin/main:data/stats.json | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>console.log(JSON.parse(s).aggiornato))")
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$AGG" = "$(date -u +%F)" ]; then
             echo "salta=si" >> "$GITHUB_OUTPUT"; echo "Dati già aggiornati oggi: niente da fare."
           fi
       - name: Cache degli annunci delle agenzie
