@@ -137,3 +137,24 @@ test('società di ricerca e selezione su un ATS: annuncio "tramite agenzia"', as
   assert.equal(r.annuncio.tramite, 'Tailor&Fox');
   assert.equal(normalizza({ ...g, agenzia: undefined }).annuncio.tramite, null);
 });
+
+test('tetto agenzie: 15% nei settori qualificati, 25% negli altri; prima chi dichiara il cliente o il suo settore', async () => {
+  const { applicaTetto, gruppoAgenzia } = await import('../scripts/tetto.mjs');
+  const { settoreClienteDichiarato } = await import('../src/normalizza.js');
+  assert.equal(settoreClienteDichiarato('Per azienda cliente operante nel settore automotive, ricerchiamo un ingegnere.'), 'automotive');
+  assert.equal(settoreClienteDichiarato('Ricerchiamo per importante cliente del settore metalmeccanico un operaio.'), 'metalmeccanico');
+  assert.equal(settoreClienteDichiarato('Randstad ricerca un magazziniere.'), null);
+  const mk = (area, n, extra = {}) => Array.from({ length: n }, (_, i) => ({ area, tramite: extra.tramite ?? null, pubblicato: `2026-12-${String(10 + (i % 9)).padStart(2, '0')}`, ...extra }));
+  // 85 dirette + 40 agenzie in Tech (qualificato), 75 dirette + 40 agenzie in Logistica
+  const lista = [...mk('Tech e IT', 85), ...mk('Tech e IT', 30, { tramite: 'Randstad' }), ...mk('Tech e IT', 10, { tramite: 'Synergie', settoreCliente: 'automotive' }),
+    ...mk('Logistica e magazzino', 75), ...mk('Logistica e magazzino', 40, { tramite: 'Manpower' })];
+  const QUAL = new Set(['Tech e IT']);
+  const e = applicaTetto(lista, (s) => (QUAL.has(s) ? 0.15 : 0.25), 'settore');
+  const conta = (area) => lista.filter((a) => a.area === area && a.tramite).length;
+  assert.equal(conta('Tech e IT'), 15); // 85 * 0.15 / 0.85
+  assert.equal(conta('Logistica e magazzino'), 25); // 75 * 0.25 / 0.75
+  // le 10 con settore del cliente dichiarato entrano tutte, prima delle altre
+  assert.equal(lista.filter((a) => a.area === 'Tech e IT' && a.settoreCliente).length, 10);
+  assert.equal(gruppoAgenzia({ settoreCliente: 'automotive' }), 0);
+  assert.ok(e.conSettoreCliente >= 10);
+});

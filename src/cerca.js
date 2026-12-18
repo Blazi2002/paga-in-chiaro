@@ -9,7 +9,9 @@ const REPO = 'https://github.com/Blazi2002/paga-in-chiaro';
 const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
 let DATI = { annunci: [] };
-let STATO = { tipo: 'lavoro', q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', nascondiVecchi: true };
+let STATO = { tipo: 'lavoro', q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', nascondiVecchi: true, soloDirette: false };
+// "Solo aziende dirette": fuori gli annunci pubblicati tramite un'agenzia per il lavoro o di selezione
+export const passaDirette = (a, stato) => !(stato.soloDirette && a.tramite);
 const aperti = new Set();
 let PROFILO = null;
 let INDICE = null;
@@ -122,6 +124,7 @@ function filtra(conSettore = true) {
     // stage e lavori non si mescolano: si sceglie cosa cercare
     if ((STATO.tipo === 'stage') !== Boolean(a.stage)) return false;
     if (STATO.nascondiVecchi && a.vecchio) return false;
+    if (!passaDirette(a, STATO)) return false;
     if (STATO.regione && a.regione !== STATO.regione) return false;
     if (STATO.citta && a.citta !== STATO.citta) return false;
     if (conSettore && STATO.area && a.area !== STATO.area) return false;
@@ -346,7 +349,7 @@ function nuovaRicerca() {
 }
 
 function azzera() {
-  STATO = { tipo: STATO.tipo, q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', nascondiVecchi: true };
+  STATO = { tipo: STATO.tipo, q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', nascondiVecchi: true, soloDirette: false };
   sincronizza();
   nuovaRicerca();
 }
@@ -365,6 +368,7 @@ function sincronizza() {
   opzioniCitta();
   $('f-citta').value = STATO.citta;
   $('f-vecchi').checked = !STATO.nascondiVecchi;
+  $('f-dirette').checked = Boolean(STATO.soloDirette);
   $('f-min').value = STATO.min;
   $('f-ordine').value = STATO.ordine;
 }
@@ -414,6 +418,7 @@ export function initCerca(dati, stats) {
   $('f-citta').addEventListener('change', () => { STATO.citta = $('f-citta').value; nuovaRicerca(); });
   $('f-regione').addEventListener('change', () => { STATO.regione = $('f-regione').value; STATO.citta = ''; opzioniCitta(); nuovaRicerca(); });
   $('f-vecchi').addEventListener('change', () => { STATO.nascondiVecchi = !$('f-vecchi').checked; nuovaRicerca(); });
+  $('f-dirette').addEventListener('change', () => { STATO.soloDirette = $('f-dirette').checked; nuovaRicerca(); });
   $('f-settore').addEventListener('click', (e) => {
     const b = e.target.closest('button[data-settore]');
     if (b && !b.disabled) scegliSettore(b.dataset.settore);

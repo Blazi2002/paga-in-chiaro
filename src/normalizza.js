@@ -146,6 +146,7 @@ export function normalizza(grezzo) {
       tramite: agenziaDi(g),
       ...(daGuardare ? { daGuardare } : {}),
       cliente: agenziaDi(g) ? clienteDichiarato(testo, g.titolo, agenziaDi(g)) : null,
+      ...(agenziaDi(g) && settoreClienteDichiarato(testo) ? { settoreCliente: settoreClienteDichiarato(testo) } : {}),
       citta: posto?.comune ?? null,
       provincia: posto?.sigla ?? null,
       regione: posto?.regione ?? null,
@@ -192,6 +193,22 @@ const CLIENTE_RE = [
   new RegExp(`(?:[Rr]icerca|[Ss]eleziona|[Cc]erca)\\s+per\\s+${NOME}\\s+${FORMA}`),
 ];
 const NON_NOMI = /^(Prestigios\w*|Comune|Ente|Site|Sito|Societ\w*|Aziend\w*|Important\w*|Nota|Primaria|Prestigiosa|Azienda|Società|Societa|Realtà|Realta|Il|La|Lo|Un|Una|Nostro|Nostra|Cliente|Leader|Multinazionale|Storica|Solida|Gruppo|Group|Per|Del|Della|Settore|Ns|Spa|Srl)\b/;
+// Settore dell'azienda cliente dichiarato dall'agenzia ("azienda cliente operante nel settore automotive",
+// "realtà leader nel settore farmaceutico", "our client, a company in the banking sector")
+const SETTORE_CLIENTE = [
+  /(?:client[ea]|aziend[ae]|realtà|societ[àa]|gruppo|multinazionale|impresa)[^.\n]{0,60}?\b(?:operante|attiv[ao]|leader|specializzat[ao]|che opera)\s+(?:nel|nella|nei|negli|nell'|in)\s+(?:(?:settore|ambito|campo|mercato|comparto)\s+(?:del|della|dei|degli|delle|dell')?\s*)?([a-zà-ù'\- ]{3,40}?)(?=[,.;:()\n]|\s+(?:con|che|e|per|ricerca|sita|situat|in provincia|un|una|uno|a\s+[A-Z]))/i,
+  /client[ea]?[^.\n]{0,40}?\bdel\s+settore\s+([a-zà-ù'\- ]{3,40}?)(?=[,.;:()\n]|\s+(?:con|che|e|per|ricerca|sita|un|una|uno|un'))/i,
+  /(?:our|a)\s+client[^.\n]{0,40}?\bin\s+the\s+([a-z\- ]{3,30}?)\s+(?:sector|industry|field)/i,
+];
+export function settoreClienteDichiarato(testo) {
+  const t = String(testo || '').slice(0, 4000);
+  for (const re of SETTORE_CLIENTE) {
+    const m = t.match(re);
+    if (m && !/^(?:proprio|suo|nostro|loro|italia|lombardia)$/i.test(m[1].trim())) return m[1].trim().toLowerCase();
+  }
+  return null;
+}
+
 export function clienteDichiarato(testo, titolo, agenzia) {
   const t = `${titolo || ''}\n${testo || ''}`.slice(0, 4000);
   for (const re of CLIENTE_RE) {
