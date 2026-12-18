@@ -42808,3 +42808,7 @@
   note: "Scoperta con Common Crawl il 2026-12-17: 5 annunci in Italia oggi, 0 con cifra (API ufficiale greenhouse, slug \"stonepatrocina\"). Da fare: condizioni d'uso, robots.txt, campione, verifica a mano. Esempi: Auxiliar de Atendimento Logístico | CNH A (Moto) | Divinópolis/MG | Auxiliar de Atendimento Logístico (CNH A)| Niterói/RJ [Noturno] | Auxiliar de Atendimento Logístico - CNH B (Carro) | Belo Horizonte/MG [Noturno]"
   tipo_fonte: "azienda"
   categoria: "Scoperta Common Crawl"
+- azienda: "Bacheca Workable (Italia)"
+  ats: "workable"
+  stato: "bloccata"
+  note: "2026-12-18: jobs.workable.com: HTTP 429 durante il giro notturno."
