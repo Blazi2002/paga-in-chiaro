@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { regoleRobots, consentito, richiesta, BLOCCHI, UA } from '../scripts/rete.mjs';
+import { regoleRobots, consentito, richiesta, BLOCCHI, UA, RALLENTATI, intervalloDi, attesaRetryAfter } from '../scripts/rete.mjs';
 
 test('robots.txt: gruppo *, Allow più lungo vince, wildcard', () => {
   const r = regoleRobots('User-agent: Googlebot\nDisallow: /\n\nUser-agent: *\nDisallow: /search\nDisallow: /*?q=\nAllow: /search/jobs\n');
@@ -16,7 +16,7 @@ test('robots.txt: un gruppo dedicato a noi prevale su *', () => {
   assert.equal(consentito(regoleRobots('User-agent: *\nDisallow: /\n'), 'https://x.it/a'), false);
 });
 
-test('una richiesta al secondo per dominio, UA dichiarato, 429 = bloccata', async () => {
+test('una richiesta al secondo per dominio, UA dichiarato, 403 = bloccata subito', async () => {
   process.env.RETE_INTERVALLO_MS = '1000';
   const vecchio = globalThis.fetch;
   const tempi = [];
@@ -25,7 +25,7 @@ test('una richiesta al secondo per dominio, UA dichiarato, 429 = bloccata', asyn
     if (String(u).endsWith('robots.txt')) return new Response('', { status: 404 });
     tempi.push(Date.now());
     ua = o.headers['User-Agent'];
-    return new Response(String(u).includes('troppo') ? 'no' : 'ok', { status: String(u).includes('troppo') ? 429 : 200 });
+    return new Response(String(u).includes('troppo') ? 'no' : 'ok', { status: String(u).includes('troppo') ? 403 : 200 });
   };
   try {
     await Promise.all([1, 2, 3].map((n) => richiesta(`https://lento.example/p${n}`)));
@@ -47,4 +47,34 @@ test('mai chiavi nei messaggi e nei file', async () => {
   const s = senzaSegreti('https://api.adzuna.com/v1/api/jobs/it/search/1?app_id=abc123&app_key=SEGRETO&where=Roma e https://it.jooble.org/api/CHIAVE');
   assert.ok(!/abc123|SEGRETO|CHIAVE/.test(s), s);
   assert.ok(s.includes('where=Roma'));
+});
+
+test('429: si rispetta Retry-After, si dimezza il ritmo, la fonte non si riprova nel giro; al secondo 429 il dominio si ferma (non è "bloccata")', async () => {
+  const vecchio = globalThis.fetch;
+  const tempi = [];
+  globalThis.fetch = async (u) => {
+    if (String(u).endsWith('robots.txt')) return new Response('', { status: 404 });
+    tempi.push([String(u), Date.now()]);
+    return String(u).includes('troppe')
+      ? new Response('slow down', { status: 429, headers: { 'Retry-After': '2' } })
+      : new Response('ok', { status: 200 });
+  };
+  try {
+    await assert.rejects(richiesta('https://piano.example/troppe1'), (e) => e.rallentata && !e.bloccata && e.attesaMs === 2000);
+    assert.ok(!BLOCCHI.has('piano.example'));
+    assert.equal(RALLENTATI.get('piano.example'), 1);
+    assert.equal(intervalloDi('piano.example'), 2000); // ritmo dimezzato
+    const t429 = tempi.at(-1)[1];
+    await richiesta('https://piano.example/altra-fonte'); // un'altra fonte sullo stesso dominio aspetta Retry-After
+    assert.ok(tempi.at(-1)[1] - t429 >= 1950, String(tempi.at(-1)[1] - t429));
+    await assert.rejects(richiesta('https://piano.example/troppe2'), (e) => e.rallentata);
+    const n = tempi.length;
+    await assert.rejects(richiesta('https://piano.example/qualunque'), (e) => e.rallentata);
+    assert.equal(tempi.length, n); // dopo due 429 il dominio si ferma fino al giro dopo, senza chiedere
+  } finally {
+    globalThis.fetch = vecchio;
+  }
+  assert.equal(attesaRetryAfter('120'), 120000);
+  assert.equal(attesaRetryAfter(undefined), 60000);
+  assert.equal(attesaRetryAfter(new Date(Date.UTC(2026, 11, 18, 12, 0, 30)).toUTCString(), Date.UTC(2026, 11, 18, 12, 0, 0)), 30000);
 });

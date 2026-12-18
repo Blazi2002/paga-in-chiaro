@@ -11,6 +11,8 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { richiesta, robotsConsente, ROBOTS, Bloccata, VietataRobots } from './rete.mjs';
+// nella scoperta un 429 vale come blocco: ci si ferma al primo (regola di Christian per i giri della domenica)
+const ferma = (e) => e instanceof Bloccata || Boolean(e?.rallentata);
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CARTELLA = join(root, 'data/scoperta');
@@ -82,7 +84,7 @@ async function chiama(url, tentativi = 6) {
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return await res.text();
     } catch (e) {
-      if (e instanceof Bloccata || e instanceof VietataRobots) throw e;
+      if (ferma(e) || e instanceof VietataRobots) throw e;
       if (t >= tentativi) throw e;
       const attesa = Math.min(300000, 20000 * 2 ** t);
       console.log(`  indice lento (${e.message}): aspetto ${attesa / 1000}s`);
@@ -123,14 +125,14 @@ async function raccogli(minuti = 300) {
       const k = `${c}|${s.url}`;
       if (stato.fatti[k]?.finito) continue;
       let tot;
-      try { tot = stato.fatti[k]?.pagine ?? await pagine(c, s); } catch (e) { console.log(`ERRORE ${k}: ${e.message}`); if (e instanceof Bloccata) return salva(stato); continue; }
+      try { tot = stato.fatti[k]?.pagine ?? await pagine(c, s); } catch (e) { console.log(`ERRORE ${k}: ${e.message}`); if (ferma(e)) return salva(stato); continue; }
       stato.fatti[k] = stato.fatti[k] || { pagine: tot, lette: 0 };
       for (let p = stato.fatti[k].lette; p < tot; p++) {
         if (Date.now() > fine) { console.log('tempo finito: riprendo alla prossima esecuzione'); return salva(stato); }
         let testo;
         try {
           testo = await chiama(`${INDICE}/${c}-index?url=${encodeURIComponent(s.url)}&output=json&fl=url,status&filter=status:200&page=${p}`);
-        } catch (e) { console.log(`ERRORE ${k} p${p}: ${e.message}`); if (e instanceof Bloccata) return salva(stato); break; }
+        } catch (e) { console.log(`ERRORE ${k} p${p}: ${e.message}`); if (ferma(e)) return salva(stato); break; }
         for (const riga of testo.split('\n')) {
           if (!riga) continue;
           let u;
@@ -203,8 +205,8 @@ async function conferma(minuti = 300) {
         conf.provate[k] = { errore: String(e.message).slice(0, 80) };
         // ATS con un sottodominio per azienda (Personio, Recruitee, Teamtailor, Breezy): il blocco vale solo per quell'azienda.
         // ATS con un host unico (Workable, Greenhouse, Lever, Ashby, SmartRecruiters): ci fermiamo su tutto l'ATS.
-        if (e instanceof Bloccata && (!SOTTODOMINI.has(ats) || PRUDENTI.has(ats))) { bloccati.add(ats); console.log(`ATS ${ats} BLOCCATO (${e.message}): mi fermo su questo ATS fino al prossimo giro`); }
-        else if (e instanceof Bloccata) console.log(`  ${k}: ${e.message} (solo questa azienda)`);
+        if (ferma(e) && (!SOTTODOMINI.has(ats) || PRUDENTI.has(ats))) { bloccati.add(ats); console.log(`ATS ${ats} BLOCCATO (${e.message}): mi fermo su questo ATS fino al prossimo giro`); }
+        else if (ferma(e)) console.log(`  ${k}: ${e.message} (solo questa azienda)`);
       }
       if (Object.keys(conf.provate).length % 50 === 0) writeFileSync(FILE_CONF, JSON.stringify(conf) + '\n');
     }

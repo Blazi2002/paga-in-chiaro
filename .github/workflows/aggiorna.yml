@@ -9,7 +9,13 @@ on:
     - cron: '13 3 * * *'   # 4:13, di riserva
     - cron: '41 4 * * *'   # 5:41, di riserva
     - cron: '23 6 * * *'   # 7:23, di riserva
+  # avvio esterno (cron-job.org alle 2:07 UTC, vedi docs/avvio-esterno.md); forza=true rifà il giro anche se i dati di oggi ci sono già
   workflow_dispatch:
+    inputs:
+      forza:
+        description: Rifai il giro anche se i dati di oggi ci sono già
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -41,7 +47,7 @@ jobs:
           # guarda l'ultima versione su main, non quella di quando il giro è stato messo in coda:
           # due giri in fila non devono rileggere le fonti (il secondo ritenterebbe le fonti appena bloccate)
           git fetch -q --depth=1 origin main && AGG=$(git show origin/main:data/stats.json | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>console.log(JSON.parse(s).aggiornato))")
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$AGG" = "$(date -u +%F)" ]; then
+          if [ "${{ github.event_name }}" != "push" ] && [ "${{ inputs.forza }}" != "true" ] && [ "$AGG" = "$(date -u +%F)" ]; then
             echo "salta=si" >> "$GITHUB_OUTPUT"; echo "Dati già aggiornati oggi: niente da fare."
           fi
       - name: Cache degli annunci delle agenzie

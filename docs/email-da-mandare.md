@@ -74,6 +74,27 @@ Le condizioni d'uso di pwc.com, che valgono anche per il sito carriere, vietano 
 
 ---
 
+## 5. Workable: accesso alla bacheca pubblica (jobs.workable.com)
+
+**A:** partnerships@workable.com (in alternativa, il modulo contatti su workable.com)
+**Oggetto:** Richiesta di accesso alla Job Board per un motore di ricerca di annunci con retribuzione (Italia)
+
+Buongiorno,
+
+sono Christian, e gestisco Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/): un motore di ricerca gratuito che in Italia mostra solo gli annunci con la retribuzione scritta, come chiede il D.Lgs. 96/2026 sulla trasparenza retributiva. Il codice è pubblico: https://github.com/Blazi2002/paga-in-chiaro
+
+Molte aziende italiane che usano Workable indicano la RAL nei loro annunci. Il pulsante "Candidati" di ogni scheda porterebbe sempre all'annuncio originale su Workable: per voi e per le aziende sarebbe traffico qualificato, non un'alternativa.
+
+Le vostre Job Board Terms (§15.2) limitano l'uso del sito alla ricerca di lavoro. Per questo non leggiamo la bacheca. Vi chiediamo:
+- un permesso scritto per leggere gli annunci in Italia dall'API della bacheca, a un ritmo che decidete voi (noi proponiamo una richiesta ogni 2 secondi, una volta al giorno, con User-Agent dichiarato), oppure
+- un feed o un programma partner già previsto per gli aggregatori.
+
+Mostreremmo solo titolo, azienda, luogo, cifra e link, senza copiare il testo degli annunci.
+
+Grazie per l'attenzione,
+Christian
+Paga in chiaro
+
 ## Da contattare dopo il lancio (decisione del 17/12/2026)
 
 Queste aziende pubblicano annunci con la RAL, ma le loro condizioni d'uso non permettono di usarli senza consenso. Sono **spente** nel registro con una `decisione_manuale`: si riaccendono solo con un permesso scritto, tramite `scripts/decisione.mjs`.

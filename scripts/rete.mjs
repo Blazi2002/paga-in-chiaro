@@ -2,7 +2,9 @@
 // - ci presentiamo sempre con lo stesso User-Agent dichiarato;
 // - al massimo una richiesta al secondo per dominio, mai due insieme sullo stesso dominio;
 // - rispettiamo robots.txt (gruppo PagaInChiaroBot o, se manca, il gruppo *);
-// - 403, 429 o una pagina di verifica anti-bot: il dominio è "bloccato" per tutto il giro e non insistiamo;
+// - 403 o una pagina di verifica anti-bot: il dominio è "bloccato" per tutto il giro e non insistiamo;
+// - 429 (troppe richieste): rispettiamo Retry-After, dimezziamo il ritmo su quel dominio e la fonte non si riprova
+//   nello stesso giro; al secondo 429 il dominio si ferma fino al giro dopo (regola di Christian del 18/12);
 // - errori di rete o 5xx: riproviamo con attese crescenti (backoff), al massimo 2 volte.
 
 import { AsyncLocalStorage } from 'node:async_hooks';
@@ -22,6 +24,9 @@ const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
 export class Bloccata extends Error {
   constructor(host, motivo) { super(`bloccata: ${host} (${senzaSegreti(motivo)})`); this.host = host; this.motivo = motivo; this.bloccata = true; }
 }
+export class Rallentata extends Error {
+  constructor(host, attesaMs) { super(`rallentata: ${host} (HTTP 429, Retry-After ${Math.round(attesaMs / 1000)} s)`); this.host = host; this.attesaMs = attesaMs; this.rallentata = true; }
+}
 export class VietataRobots extends Error {
   constructor(url) { super(`robots.txt vieta ${senzaSegreti(url)}`); this.url = senzaSegreti(url); this.robots = true; }
 }
@@ -30,6 +35,19 @@ export const BLOCCHI = new Map(); // host -> motivo
 export const ROBOTS = new Map(); // host -> { testo, regole }
 const code = new Map(); // host -> promessa dell'ultima richiesta
 const ultima = new Map(); // host -> istante dell'ultima richiesta
+export const INTERVALLI = new Map(); // host -> ms tra due richieste (se diverso da quello di base)
+export const RALLENTATI = new Map(); // host -> quanti 429 in questo giro
+const pausaFino = new Map(); // host -> istante prima del quale non si chiede niente (Retry-After)
+export const impostaIntervallo = (host, ms) => INTERVALLI.set(host, Math.max(INTERVALLO, ms));
+export const intervalloDi = (host) => INTERVALLI.get(host) ?? INTERVALLO;
+// Retry-After: secondi o data HTTP; se manca, 60 secondi
+export function attesaRetryAfter(valore, adesso = Date.now()) {
+  if (valore == null || valore === '') return 60000;
+  if (/^\d+$/.test(String(valore).trim())) return Number(valore) * 1000;
+  const t = Date.parse(valore);
+  return Number.isNaN(t) ? 60000 : Math.max(0, t - adesso);
+}
+const ATTESA_MAX = 15 * 60 * 1000;
 
 const PROTEZIONE = /_Incapsula_Resource|cf-chl|challenge-platform|cf_chl_opt|Just a moment\.\.\.|Attention Required! \| Cloudflare|captcha-delivery|datadome|px-captcha|perimeterx|_pxhd|akamai.{0,40}(?:bot|challenge)|<title>Access Denied<\/title>/i;
 export const sembraProtezione = (testo) => PROTEZIONE.test(String(testo).slice(0, 8000));
@@ -112,7 +130,7 @@ async function inCoda(host, lavoro) {
   code.set(host, prima.then(() => mia));
   await prima;
   try {
-    const attesa = (ultima.get(host) || 0) + INTERVALLO - Date.now();
+    const attesa = Math.max((ultima.get(host) || 0) + intervalloDi(host), pausaFino.get(host) || 0) - Date.now();
     if (attesa > 0) await pausa(attesa);
     return await lavoro();
   } finally {
@@ -126,6 +144,7 @@ export async function richiesta(url, opzioni = {}) {
   const u = new URL(url);
   const host = u.host;
   if (BLOCCHI.has(host)) { segna('bloccata', `${host}: ${BLOCCHI.get(host)}`); throw new Bloccata(host, BLOCCHI.get(host)); }
+  if ((RALLENTATI.get(host) || 0) >= 2) { segna('rallentata', `${host}: fermo fino al prossimo giro (due 429)`); throw new Rallentata(host, 0); }
   if (opzioni.rispettaRobots !== false && !(await robotsConsente(url))) { segna('robots', url); throw new VietataRobots(url); }
   const tentativi = opzioni.tentativi ?? 2;
   for (let t = 0; ; t++) {
@@ -142,7 +161,17 @@ export async function richiesta(url, opzioni = {}) {
       if (t < tentativi) { await pausa(2000 * 2 ** t); continue; }
       throw e;
     }
-    if (res.status === 403 || res.status === 429) {
+    if (res.status === 429) {
+      const ms = attesaRetryAfter(res.headers.get('retry-after'));
+      RALLENTATI.set(host, (RALLENTATI.get(host) || 0) + 1);
+      impostaIntervallo(host, intervalloDi(host) * 2);
+      // un Retry-After troppo lungo vale come "fermati per stanotte"
+      if (ms > ATTESA_MAX) RALLENTATI.set(host, 2);
+      else pausaFino.set(host, Date.now() + ms);
+      segna('rallentata', `${host}: HTTP 429`);
+      throw new Rallentata(host, ms);
+    }
+    if (res.status === 403) {
       BLOCCHI.set(host, `HTTP ${res.status}`);
       segna('bloccata', `${host}: HTTP ${res.status}`);
       throw new Bloccata(host, `HTTP ${res.status}`);
