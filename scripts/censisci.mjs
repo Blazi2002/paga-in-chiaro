@@ -144,7 +144,7 @@ async function scarica(url, accetta = 'text/html,application/xhtml+xml,*/*;q=0.8
     if (sembraProtezione(testo)) { BLOCCHI.set(new URL(r.url || url).host, 'verifica anti-bot'); return { stato: 'protezione', finale: r.url || url, testo: '' }; }
     return { stato: r.status, finale: r.url || url, testo };
   } catch (e) {
-    return { stato: e.bloccata ? 'bloccata' : e.robots ? 'robots' : 'errore', finale: url, testo: '', errore: String(e.message).slice(0, 120) };
+    return { stato: e.bloccata || e.rallentata ? 'bloccata' : e.robots ? 'robots' : 'errore', finale: url, testo: '', errore: String(e.message).slice(0, 120) };
   }
 }
 const dominioBase = (u) => { try { return new URL(u).hostname.split('.').slice(-2).join('.'); } catch { return ''; } };
@@ -221,9 +221,9 @@ async function campione(cfg, nome) {
       }
     }
     const italia = lista.length - (scarti['fuori Italia'] || 0) - (scarti['dati mancanti'] || 0);
-    return { letti: lista.length, italia, conRal: ok.length, sospette: sospette.length, esempiSospetti: sospette.slice(0, 3), scarti, sec: Math.round((Date.now() - t0) / 1000), bloccata: store.bloccata || null, robots: store.robots || null, esempi: ok.slice(0, 5).map((a) => ({ titolo: a.titolo, citta: a.citta, ral: `${a.ralAnnua.da}-${a.ralAnnua.a}`, dove: (a.dove || '').slice(0, 160), url: a.url })) };
+    return { letti: lista.length, italia, conRal: ok.length, sospette: sospette.length, esempiSospetti: sospette.slice(0, 3), scarti, sec: Math.round((Date.now() - t0) / 1000), bloccata: store.bloccata || store.rallentata || null, robots: store.robots || null, esempi: ok.slice(0, 5).map((a) => ({ titolo: a.titolo, citta: a.citta, ral: `${a.ralAnnua.da}-${a.ralAnnua.a}`, dove: (a.dove || '').slice(0, 160), url: a.url })) };
   } catch (e) {
-    return { errore: String(e.message).slice(0, 160), bloccata: store.bloccata || (e.bloccata ? e.message : null), robots: store.robots || (e.robots ? e.url : null), sec: Math.round((Date.now() - t0) / 1000) };
+    return { errore: String(e.message).slice(0, 160), bloccata: store.bloccata || (e.bloccata || e.rallentata ? e.message : null), robots: store.robots || (e.robots ? e.url : null), sec: Math.round((Date.now() - t0) / 1000) };
   }
 }
 
@@ -335,7 +335,7 @@ async function censisci(az) {
         const res = await richiesta(url, { metodo: 'POST', corpo: JSON.stringify({ limit: 1, offset: 0, searchText: 'Italia', appliedFacets: {} }), intestazioni: { 'Content-Type': 'application/json' }, accetta: 'application/json', tentativi: 0 });
         r.workday = { endpoint: url, stato: res.status };
       } catch (e) {
-        r.workday = { endpoint: url, stato: e.bloccata ? 'bloccata' : e.robots ? 'robots' : 'errore', errore: String(e.message).slice(0, 100) };
+        r.workday = { endpoint: url, stato: e.bloccata || e.rallentata ? 'bloccata' : e.robots ? 'robots' : 'errore', errore: String(e.message).slice(0, 100) };
       }
     }
   }

@@ -413,6 +413,13 @@
    "azione": "spenta",
    "stato": "esclusa",
    "motivo": "identità incerta: il sito rimanda a un portale e-learning, annunci per cliniche diverse (decisione di Christian del 17/12)"
+  },
+  {
+   "azienda": "Bacheca Workable (Italia)",
+   "data": "2026-12-18",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "Workable Job Board Terms §15.2: uso solo per cercare lavoro e candidarsi; resta spenta finché Workable non concede un accesso (decisione di Christian del 18/12). Se riaccesa: una richiesta ogni 2 secondi e regola del 429."
   }
  ]
 }

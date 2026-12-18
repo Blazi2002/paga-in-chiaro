@@ -9,9 +9,10 @@ import { LETTORI, adzuna, workableBacheca, linkAperto, jooble } from './fonti.mj
 import { scriviDatiSito } from './dati-sito.mjs';
 import { scriviControlli } from './controlli.mjs';
 import { normalizza } from '../src/normalizza.js';
-import { contesto, ROBOTS, senzaSegreti } from './rete.mjs';
+import { contesto, ROBOTS, senzaSegreti, impostaIntervallo, intervalloDi } from './rete.mjs';
 import { createHash } from 'node:crypto';
 import { applicaTetto } from './tetto.mjs';
+import { aggiorna429 } from './regola429.mjs';
 import { caricaRegistro, salvaRegistro, voceRegistro, caricaDecisioni, fonteAmmessa, spenta, violazioni, soloFatti, soloFattiAnnuncio } from './registro.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -34,6 +35,12 @@ const perFonte = [];
 const registro = caricaRegistro();
 const decisioni = caricaDecisioni();
 const ammessa = (nome) => fonteAmmessa(registro, nome, decisioni);
+// Ritmo per dominio deciso nel registro: intervallo_ms (es. 2000 = una richiesta ogni 2 secondi) su host_lettura;
+// dopo una notte con 429 il ritmo su quel dominio si dimezza (intervallo raddoppiato) finché la fonte non torna normale.
+for (const v of registro) {
+  if (v.host_lettura && +v.intervallo_ms) impostaIntervallo(v.host_lettura, +v.intervallo_ms);
+  if (+v.notti_429 > 0 && v.host_429) impostaIntervallo(v.host_429, 2 * Math.max(+v.intervallo_ms || 0, intervalloDi(v.host_429)));
+}
 
 // Legge una fonte dentro il suo "contesto": se un dominio la blocca (403, 429, verifica anti-bot)
 // o robots.txt vieta un percorso, lo sappiamo e i suoi annunci non entrano.
@@ -46,6 +53,11 @@ async function leggiFonte(nome, ats, fn, minuti = Number(process.env.MINUTI_PER_
   const store = {};
   try {
     const lista = await contesto.run(store, () => conTempo(fn(), minuti, nome));
+    if (store.rallentata && !store.bloccata) {
+      perFonte.push({ nome, ats, letti: 0, rallentata: store.rallentata });
+      console.warn(`🐢 ${nome}: ${store.rallentata}. Stanotte saltata (niente riprove nel giro); la prossima notte a ritmo dimezzato.`);
+      return;
+    }
     if (store.bloccata) {
       perFonte.push({ nome, ats, letti: 0, bloccata: store.bloccata });
       console.warn(`⛔ ${nome}: ${store.bloccata}. Fonte bloccata: i suoi annunci non entrano e non insistiamo.`);
@@ -56,7 +68,8 @@ async function leggiFonte(nome, ats, fn, minuti = Number(process.env.MINUTI_PER_
     console.log(`✓ ${nome} (${ats}): ${lista.length} annunci${store.robots ? ' (alcuni percorsi vietati da robots.txt saltati)' : ''}`);
   } catch (e) {
     const blocco = store.bloccata || (e.bloccata ? e.message : null);
-    perFonte.push({ nome, ats, letti: 0, errore: senzaSegreti(e.message), ...(blocco ? { bloccata: blocco } : {}), ...(store.robots ? { robots: store.robots } : {}) });
+    const lenta = !blocco && (store.rallentata || (e.rallentata ? e.message : null));
+    perFonte.push({ nome, ats, letti: 0, errore: senzaSegreti(e.message), ...(blocco ? { bloccata: blocco } : {}), ...(lenta ? { rallentata: lenta } : {}), ...(store.robots ? { robots: store.robots } : {}) });
     console.warn(`${blocco ? '⛔' : '✗'} ${nome} (${ats}): ${e.message}`);
   }
 }
@@ -116,6 +129,9 @@ if (process.env.JOOBLE_API_KEY) {
 const oggiReg = new Date().toISOString().slice(0, 10);
 const cambiateStanotte = [];
 for (const f of perFonte) {
+  // 429: una notte saltata non spegne la fonte; dopo 3 notti consecutive diventa "bloccata", con la decisione registrata
+  const esito429 = aggiorna429(voceRegistro(registro, f.nome), f, oggiReg);
+  if (esito429) { cambiateStanotte.push({ nome: f.nome, motivo: esito429 }); continue; }
   if (!f.bloccata && !(f.robots && !f.letti)) continue;
   let v = voceRegistro(registro, f.nome);
   if (!v) { v = { azienda: f.nome, ats: f.ats }; registro.push(v); }

@@ -42810,5 +42810,11 @@
   categoria: "Scoperta Common Crawl"
 - azienda: "Bacheca Workable (Italia)"
   ats: "workable"
-  stato: "bloccata"
+  tos_url: "https://jobs.workable.com/terms (Workable Job Board Terms, lette a mano dalla chat il 2026-12-18)"
+  tos_esito: "vietata"
+  tos_estratto: "Nessuna clausola esplicita su robot o scraping. §15.2: uso consentito \"only for the purpose of looking for a job and applying to job Openings published on the Website\"; §5.1: \"a limited, non-exclusive right to access and use the Website and the Services\"; §15.2: \"All rights in and to the Software and the Website not expressly granted to You are reserved\". La ripubblicazione degli annunci non rientra nell uso consentito: come le clausole \"solo uso personale\", la fonte resta spenta finché Workable non concede un accesso."
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-18 | spenta | Workable Job Board Terms §15.2: uso solo per cercare lavoro e candidarsi; resta spenta finché Workable non concede un accesso (decisione di Christian del 18/12). Se riaccesa: una richiesta ogni 2 secondi e regola del 429."
   note: "2026-12-18: jobs.workable.com: HTTP 429 durante il giro notturno."
+  host_lettura: "jobs.workable.com"
+  intervallo_ms: 2000
