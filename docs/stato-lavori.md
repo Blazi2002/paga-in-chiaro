@@ -7,6 +7,14 @@
   - Errori: settore 19,5%; altri 4,6%. Corretti tutti, ogni errore con un test.
   - Irideos spenta (doppione di Retelit). Old Wild West rinominata Cigierre. Digital Pills è un'agenzia.
   - Restano da decidere (Christian): le 6 fonti sopra il 5% nel campione, che dopo le correzioni risultano giuste. Sono Cigierre, Engie, Digital Pills, Octopus, Lexroom, Il Gabbiano.
+- **Ripubblicazione del 19/12 alle 14:20,** dai dati già raccolti, senza leggere le fonti (`scripts/ripubblica.mjs`): 3.591 → 3.576 annunci.
+  - Tolti 12 annunci Octopus in Francia, 1 Lexroom a Barcellona, 2 Kampaay con solo OTE.
+  - 10 titoli Engie corretti; 74 settori riclassificati dal titolo.
+- **Domenica 20/12, promemoria delle 11:07:**
+  - ricontrollare tutti gli annunci di Cigierre, Engie, Digital Pills, Octopus, Lexroom e Il Gabbiano, e spegnere chi ha ancora errori;
+  - controllare i settori su 100 annunci nuovi;
+  - report.
+- **Ogni lunedì alle 10:43:** controllo dei settori su 100 annunci a caso (attività programmata, sessione nuova).
 - **Prossimi passi:**
   - controllare l'effetto delle correzioni sul giro di stanotte (settori, Octopus senza annunci francesi, titoli Engie);
   - ogni settimana 100 titoli a caso per i settori.
