@@ -1,0 +1,31 @@
+URL: https://apply.workable.com/aliprofessional/j/E0E2382457/
+HTTP: 200
+Origine: pagina originale (quasi vuota) + lettore workable (fonte ufficiale)
+Scaricata: 2026-12-19T12:36:57.572Z
+------------------------------------------------------------
+System & Network Engineer - Ali Professional
+System & Network Engineer - Ali Professional - - - - - - - - - - - - - - -
+
+System & Network Engineer
+Rome | Metropolitan City of Rome Capital | Italy | IT | Rome Italy
+Ali Professional è la divisione di Ali Spa specializzata nella ricerca e selezione di profili specialistici e sulle figure di Middle & Top Management . 
+ Ricerchiamo un/una SYSTEM & NETWORK ENGINEER per azienda operante nel settore dell'Information and Communication Technology, dell'Ingegneria e della trasformazione digitale. La risorsa entrerà a far parte del team IT & System Operations , occupandosi direttamente della gestione, della configurazione e del monitoraggio dell'infrastruttura di rete e sistemistica e garantendo il supporto tecnico agli utenti, la continuità dei servizi del cliente e l'efficienza degli apparati di rete e Data Center.
+ Responsabilità principali 
+- Installazione, configurazione, aggiornamento e risoluzione dei problemi su dispositivi di rete di diversi vendor (Cisco, Huawei, Enterasys), con diagnosi dei guasti sulle linee in rame e in fibra ottica.
+- Gestione dei firewall Palo Alto e delle connessioni VPN GlobalProtect, con governo degli accessi alla rete tramite la soluzione NAC PacketFence.
+- Amministrazione e mantenimento dei servizi DNS e DHCP in ambiente Linux.
+- Controllo continuo delle prestazioni e della disponibilità dell'infrastruttura di rete con PRTG e ManageEngine 365, intercettando e analizzando le anomalie prima che diventino criticità.
+- Interventi fisici in Data Center: cablaggio, montaggio a rack, installazione e avvio in produzione di apparati e server.
+- Supporto al team nell'aggiunta delle postazioni al dominio e assistenza tecnica di 1° e 2° livello sui servizi di rete (Windows Active Directory, Linux, macOS, postazioni utente), oltre alla stesura e all'aggiornamento della documentazione tecnica di rete con il pacchetto Office.
+- Almeno 2 anni di esperienza come Network Engineer, Network Specialist o in posizioni simili fortemente orientate al networking.
+- Solida pratica su dispositivi di rete Cisco, Huawei ed Enterasys e nella diagnosi dei guasti su cablaggi in rame e fibra ottica.
+- Conoscenza sul campo dei firewall Palo Alto, delle VPN GlobalProtect e delle soluzioni NAC (PacketFence).
+- Ottima conoscenza dei servizi DNS e DHCP in ambiente Linux e degli strumenti di monitoraggio come PRTG e ManageEngine.
+- Esperienza diretta in Data Center: cablaggio, montaggio a rack, installazione e avvio in produzione degli apparati.
+- Buone competenze sistemistiche di base (Active Directory, Windows, Linux, macOS) per integrare i sistemi con la rete, insieme a grande precisione nella stesura della documentazione tecnica con il pacchetto Office.
+- Spiccate doti di problem solving, capacità di lavorare in autonomia e di mantenere la calma sotto pressione, attitudine al lavoro in team.
+- RAL compresa in un range tra i 30K - 35K (commisurata all'effettiva esperienza del candidato)
+- Percorso di crescita strutturato
+- Modalità di lavoro full on-site su Roma (Casaccia)
+ #ALIPRORETEA
+

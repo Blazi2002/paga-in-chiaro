@@ -1,0 +1,35 @@
+URL: https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3396
+HTTP: 200
+Origine: pagina originale (quasi vuota) + lettore oracle (fonte ufficiale)
+Scaricata: 2026-12-19T12:37:01.040Z
+------------------------------------------------------------
+UNIPOL_External Career Site
+UNIPOL_External Career Site - - - - - - -
+
+Solvency II Analyst
+MILANO, LOMBARDIA, Italy | IT
+Unipol Assicurazioni S.p.A., compagnia assicurativa multi-ramo del Gruppo Unipol, leader in Italia nei rami Danni, nel quadro di un potenziamento della propria Direzione Finanza , è alla ricerca di un brillante analista finanziario da inserire nel ruolo di: 
+ Solvency II Analyst 
+ Sede di lavoro: Milano 
+ Modalità di lavoro: full time in sede 
+ Il profilo ricercato, inserito nel contesto organizzativo dell’area Monitoraggio Solvency , Ingegneria Finanziaria e Asset Allocation Strategica verrà coinvolto in progetti aziendali di natura quantitativa finalizzati a supportare le decisioni strategiche e finanziarie della Direzione Finanza in linea con la direttiva europea Solvency II . 
+ Sarà quindi incaricato del monitoraggio gestionale delle grandezze Solvency II e supporterà il team nell’efficientamento del processo di monitoraggio partecipando allo sviluppo di nuovi tool integrati con l’AI per elaborazione dei KPI. 
+ Principali attività: 
+- Supporto alle analisi Solvency II (in applicazione al modello interno); 
+- Gestione operativa e analisi dei risultati prodotti dai motori attuariali; utilizzo dell’applicativo RAFM (o strumenti analoghi) per valutazioni integrate attivi-passivi; 
+- Supporto quantitativo alle valutazioni Solvency II ed elaborazione di simulazioni prospettiche con riferimento anche agli impatti derivanti dalle partecipazioni bancarie; 
+- Analisi dell’assorbimento di capitale in relazione alle scelte di investimento operate dalla Direzione; valutazione dell’impatto delle strategie finanziarie sul profilo di rischio; 
+- Sviluppo di tool interni basati sull’AI per velocizzare e armonizzare i processi interni di monitoraggio. 
+ Requisiti : 
+- Laurea magistrale ad indirizzo statistico/finanziario conseguita con ottima votazione finale; 
+- Esperienza professionale di almeno 3 anni in ruolo analogo acquisita all'interno dell'area Finanza , Risk o Pianificazione di una compagnia assicurativa o, alternativamente, presso società di consulenza attuariale/finanziaria; 
+- Ottima conoscenza della normativa Solvency II; 
+- Solide competenze quantitative (statistica, matematica finanziaria, modellistica); 
+- Ottima familiarità con le più comuni soluzioni di AI generativa e tecniche di prompting (in particolare Microsoft Copilot), oltre a solide basi di analisi dati e programmazione in Python e MATLAB . 
+ Il/la candidato/a in possesso delle competenze ed esperienze richieste sarà inserito/a con rapporto di lavoro a tempo indeterminato ai sensi del CCNL ANIA alle seguenti condizioni retributive e benefit: 
+- Retribuzione Annua Lorda: da €. 38.000 a €. 45.000 + Bonus individuale e Premio Aziendale Variabile 
+- Polizza Sanitaria 
+- Buoni Pasto 
+ La ricerca è rivolta a candidati ambosessi ai sensi della L. 903/77 e D.lgs. 198/2006. 
+ Rappresenta un requisito preferenziale per la selezione l’appartenenza alle categorie protette (ex art. 1 L. 68/99).
+
