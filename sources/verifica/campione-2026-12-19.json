@@ -1,0 +1,5643 @@
+{
+ "creato": "2026-12-19T12:28:44.948Z",
+ "seme": 20261219,
+ "totalePubblicato": 3591,
+ "quote": {
+  "Produzione e operai": 6,
+  "Ingegneria e R&D": 25,
+  "Tecnici ed edilizia": 6,
+  "Logistica e magazzino": 11,
+  "Tech e IT": 31,
+  "Marketing e design": 7,
+  "Altro": 7,
+  "HR, legale e uffici": 6,
+  "Negozi e supermercati": 38,
+  "Consulenza e progetti": 6,
+  "Vendite e business": 10,
+  "Finanza e amministrazione": 12,
+  "Ristorazione e turismo": 17,
+  "Pulizie e servizi": 6,
+  "Sanità e assistenza": 6,
+  "Assistenza clienti": 6
+ },
+ "campione": [
+  {
+   "n": 1,
+   "id": "jt2mq6",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:OTB",
+   "azienda": "OTB",
+   "tramite": null,
+   "titolo": "Client Advisor - Corso Garibaldi Milano [New Store Opening]",
+   "area": "Negozi e supermercati",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23813.86,
+    "a": 26500,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23814,
+    "a": 26500
+   },
+   "soloFatti": false,
+   "url": "https://careers.otb.net/job/Milano-Client-Advisor-Corso-Garibaldi-Milano-New-Store-Opening/1379896857/"
+  },
+  {
+   "n": 2,
+   "id": "ya09db",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Club del Sole",
+   "azienda": "Club del Sole",
+   "tramite": null,
+   "titolo": "RESPONSABILE MARKET",
+   "area": "Negozi e supermercati",
+   "luogo": "Viareggio Family Collection | Viale dei Tigli, 52 | Viareggio | Italy",
+   "citta": "Viareggio",
+   "provincia": "LU",
+   "regione": "Toscana",
+   "modalita": "In sede",
+   "ral": {
+    "da": 1700,
+    "a": 2000,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 22100,
+    "a": 26000
+   },
+   "soloFatti": false,
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8894648-responsabile-market"
+  },
+  {
+   "n": 3,
+   "id": "19yadvg",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Dolce & Gabbana",
+   "azienda": "Dolce & Gabbana",
+   "tramite": null,
+   "titolo": "Business Processes Analyst - Retail & POS",
+   "area": "Negozi e supermercati",
+   "luogo": "Milano, MI, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 35000,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 35000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.dolcegabbana.com/job/Milano-Business-Processes-Analyst-Retail-&-POS-MI/1454424833/"
+  },
+  {
+   "n": 4,
+   "id": "l1dchb",
+   "fonte": "greenhouse",
+   "gruppo": "greenhouse:Deliveroo",
+   "azienda": "Deliveroo",
+   "tramite": null,
+   "titolo": "Head of New Vertical, Italy – 3P (Grocery & Retail)",
+   "area": "Negozi e supermercati",
+   "luogo": "Milan, Italy | Milan, Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 100000,
+    "a": 125000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 100000,
+    "a": 125000
+   },
+   "soloFatti": false,
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8489185"
+  },
+  {
+   "n": 5,
+   "id": "scxm92",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Var Group",
+   "azienda": "Var Group",
+   "tramite": null,
+   "titolo": "Sales Advisor",
+   "area": "Negozi e supermercati",
+   "luogo": "BOLOGNA | Via Larga, 31 | Bologna | Italy",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 45000,
+    "a": 50000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 50000
+   },
+   "soloFatti": false,
+   "url": "https://www.careers.vargroup.com/jobs/8095040-sales-advisor"
+  },
+  {
+   "n": 6,
+   "id": "p3dsas",
+   "fonte": "diretto",
+   "gruppo": "diretto:Carrefour",
+   "azienda": "Carrefour",
+   "tramite": null,
+   "titolo": "Responsabile Rollout e Manutenzione Retail",
+   "area": "Negozi e supermercati",
+   "luogo": "MILANO - Headquarter, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 31500,
+    "a": 35500,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 31500,
+    "a": 35500
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.carrefour.it/offertedilavoro/884920"
+  },
+  {
+   "n": 7,
+   "id": "pydym8",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Intesa Sanpaolo",
+   "azienda": "Intesa Sanpaolo",
+   "tramite": null,
+   "titolo": "Business Analyst - Digital Retail Projects",
+   "area": "Negozi e supermercati",
+   "luogo": "Milano - Torino, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 40000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-Business-Analyst-Digital-Retail-Projects/1466223033/"
+  },
+  {
+   "n": 8,
+   "id": "1pb5j56",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Brico Center",
+   "azienda": "Brico Center",
+   "tramite": null,
+   "titolo": "Stage Addetta/o alla Vendita",
+   "area": "Negozi e supermercati",
+   "luogo": "Benevento | Strada Statale 7 | Italy",
+   "citta": "Benevento",
+   "provincia": "BN",
+   "regione": "Campania",
+   "modalita": "In sede",
+   "ral": {
+    "da": 800,
+    "a": 800,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 10400,
+    "a": 10400
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8658602-stage-addetta-o-alla-vendita"
+  },
+  {
+   "n": 9,
+   "id": "1pas9rj",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Old Wild West",
+   "azienda": "Old Wild West",
+   "tramite": null,
+   "titolo": "Responsabile di cucina Pizzikotto - Nuova Apertura Pizzikotto Modena Lido Park",
+   "area": "Negozi e supermercati",
+   "luogo": "Pizzikotto Modena Lido Park | Parco Sandro Pertini | Modena | Italy",
+   "citta": "Modena",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8912905-responsabile-di-cucina-pizzikotto-nuova-apertura-pizzikotto-modena-lido-park"
+  },
+  {
+   "n": 10,
+   "id": "9xzjna",
+   "fonte": "diretto",
+   "gruppo": "diretto:OVS",
+   "azienda": "OVS",
+   "tramite": null,
+   "titolo": "Sales Assistant OVS SpA (Lucca) - Appartenente Categorie protette Art. 1 L. 68-99",
+   "area": "Negozi e supermercati",
+   "luogo": "Italia",
+   "citta": "Lucca",
+   "provincia": "LU",
+   "regione": "Toscana",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23000,
+    "a": 25000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23000,
+    "a": 25000
+   },
+   "soloFatti": false,
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9100-sales-assistant-ovs-spa-lucca-appartenente-categorie-protette-art-1-l-68-99-lucca&language=it"
+  },
+  {
+   "n": 11,
+   "id": "kfxbnv",
+   "fonte": "capgemini",
+   "gruppo": "capgemini:Capgemini",
+   "azienda": "Capgemini",
+   "tramite": null,
+   "titolo": "Consumer Products & Retail Strategy & Transformation Managing Consultant",
+   "area": "Negozi e supermercati",
+   "luogo": "Milano | Italia",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 38000,
+    "a": 71000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 71000
+   },
+   "soloFatti": false,
+   "url": "https://careers.capgemini.com/job/Milano-Consumer-Products-&-Retail-Strategy-&-Transformation-Managing-Consultant/1462768333/?feedId=388633&utm_source=CareerSite&tcsource=apply"
+  },
+  {
+   "n": 12,
+   "id": "1b6ikm8",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Finiper",
+   "azienda": "Finiper",
+   "tramite": null,
+   "titolo": "Assistant Store Manager Rom'antica Novara",
+   "area": "Negozi e supermercati",
+   "luogo": "Assistant Store Manager Rom&apos;antica Novara 1447966133 , Italia",
+   "citta": "Novara",
+   "provincia": "NO",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23500,
+    "a": 26000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio",
+    "periodoCorretto": "ora"
+   },
+   "ralAnnua": {
+    "da": 23500,
+    "a": 26000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.finiper.it/job/Assistant-Store-Manager-Rom&apos;antica-Novara/1447966133/"
+  },
+  {
+   "n": 13,
+   "id": "1b60phc",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Esselunga",
+   "azienda": "Esselunga",
+   "tramite": null,
+   "titolo": "Addetto/a alla Vendita Full Time - Bolzano",
+   "area": "Negozi e supermercati",
+   "luogo": "Trentino Alto Adige, IT",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "In sede",
+   "ral": {
+    "da": 26763.94,
+    "a": 26763.94,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 26764,
+    "a": 26764
+   },
+   "soloFatti": false,
+   "url": "https://esselungajob.it/job/Trentino-Alto-Adige-Addettoa-alla-Vendita-Full-Time-Bolzano/1282861101/"
+  },
+  {
+   "n": 14,
+   "id": "1ok803w",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Randstad",
+   "azienda": "Randstad",
+   "tramite": "Randstad",
+   "titolo": "addetta/o vendite",
+   "area": "Negozi e supermercati",
+   "luogo": "Fano, Marche, IT",
+   "citta": "Fano",
+   "provincia": "PU",
+   "regione": "Marche",
+   "modalita": "In sede",
+   "ral": {
+    "da": 18000,
+    "a": 22000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 18000,
+    "a": 22000
+   },
+   "soloFatti": false,
+   "url": "https://www.randstad.it/offerte-lavoro/addettao-vendite_fano_e38e2297-dda8-42b1-95a7-62c719a0d7c1/"
+  },
+  {
+   "n": 15,
+   "id": "gbnnht",
+   "fonte": "teamtailor",
+   "gruppo": "agenzia:Studio Santagostino",
+   "azienda": "Studio Santagostino",
+   "tramite": "Studio Santagostino",
+   "titolo": "SALES ASSISTANT - LOMBARDIA E PIEMONTE",
+   "area": "Negozi e supermercati",
+   "luogo": "PROVINCIA DI BRESCIA | Piazza Paolo VI 29, Brescia | BRESCIA | Italy | PROVINCIA DI MILANO | Via Vivaio 1, Milano | MILANO | PROVINCIA DI MONZA E BRIANZA | Via Tommaso Grossi 9, Monza | MONZA | PROVINCIA DI COMO | Via Borgovico 148, Como | COMO",
+   "citta": "Brescia",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 28500,
+    "a": 28500,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28500,
+    "a": 28500
+   },
+   "soloFatti": false,
+   "url": "https://studiosantagostino-1746448557.teamtailor.com/jobs/8774988-sales-assistant-lombardia-e-piemonte"
+  },
+  {
+   "n": 16,
+   "id": "d4dshi",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Synergie",
+   "azienda": "Synergie",
+   "tramite": "Synergie",
+   "titolo": "REFERENTE REPARTO SUSHI - SETTORE GDO - TRIESTE",
+   "area": "Negozi e supermercati",
+   "luogo": "Trieste, Friuli Venezia Giulia, ITA",
+   "citta": "Trieste",
+   "provincia": "TS",
+   "regione": "Friuli-Venezia Giulia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 25000,
+    "a": 29000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 29000
+   },
+   "soloFatti": false,
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/referente-reparto-sushi-settore-gdo-trieste-370539"
+  },
+  {
+   "n": 17,
+   "id": "15bs8ww",
+   "fonte": "ashby",
+   "gruppo": "ashby:Yepoda",
+   "azienda": "Yepoda",
+   "tramite": null,
+   "titolo": "Assistente Vendite Part-Time – 6 mesi (m/f/x)",
+   "area": "Negozi e supermercati",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 25500,
+    "a": 25500,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25500,
+    "a": 25500
+   },
+   "soloFatti": true,
+   "url": "https://jobs.ashbyhq.com/yepoda/646bc979-fb62-4863-8976-64c991e95572"
+  },
+  {
+   "n": 18,
+   "id": "1ionf9k",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Terna",
+   "azienda": "Terna",
+   "tramite": null,
+   "titolo": "Specialista Area Staff - Categorie Protette (L. 68/99)",
+   "area": "Negozi e supermercati",
+   "luogo": "Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 38145.83,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38146,
+    "a": 38146
+   },
+   "soloFatti": false,
+   "url": "https://jobs.terna.it/job/Specialista-Area-Staff-Categorie-Protette-%28L_-6899%29/824351102/"
+  },
+  {
+   "n": 19,
+   "id": "5qpp5w",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Irideos",
+   "azienda": "Irideos",
+   "tramite": null,
+   "titolo": "Customer Operations Manager",
+   "area": "Negozi e supermercati",
+   "luogo": "Milano | Via Pola, 9 | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 55000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 55000
+   },
+   "soloFatti": false,
+   "url": "https://careers.retelit.it/jobs/8786654-customer-operations-manager"
+  },
+  {
+   "n": 20,
+   "id": "qq7t0v",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Praesidium",
+   "azienda": "Praesidium",
+   "tramite": null,
+   "titolo": "Promoter PETFOOD - VINCI",
+   "area": "Negozi e supermercati",
+   "luogo": "Firenze | Viuzzo delle Case Nuove | Italy | Campi Bisenzio | Novoli | Florence | Firenze Santa Maria Novella",
+   "citta": "Firenze",
+   "provincia": "FI",
+   "regione": "Toscana",
+   "modalita": "In sede",
+   "ral": {
+    "da": 9.27,
+    "a": 9.27,
+    "periodo": "ora",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 15944,
+    "a": 15944
+   },
+   "soloFatti": false,
+   "url": "https://praesidium.teamtailor.com/jobs/7510244-promoter-petfood-vinci"
+  },
+  {
+   "n": 21,
+   "id": "12tszd8",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:MediaWorld",
+   "azienda": "MediaWorld",
+   "tramite": null,
+   "titolo": "Addetti/e Vendita Torino (Corso Giulio Cesare)",
+   "area": "Negozi e supermercati",
+   "luogo": "Torino, IT, 10154",
+   "citta": "Torino",
+   "provincia": "TO",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23300,
+    "a": 23300,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23300,
+    "a": 23300
+   },
+   "soloFatti": false,
+   "url": "https://careers.mediamarktsaturn.com/MediaWorld/job/Torino-Addettie-Vendita-Torino-%28Corso-Giulio-Cesare%29-10154/965680701/"
+  },
+  {
+   "n": 22,
+   "id": "1k8kew",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:EssilorLuxottica",
+   "azienda": "EssilorLuxottica",
+   "tramite": null,
+   "titolo": "Health, Safety & Environment Retail Italia Internship",
+   "area": "Negozi e supermercati",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 900,
+    "a": 900,
+    "periodo": "mese",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 11700,
+    "a": 11700
+   },
+   "soloFatti": false,
+   "url": "https://careers.essilorluxottica.com/job/Milano-Health%2C-Safety-&-Environment-Retail-Italia-Internship/1401305133/"
+  },
+  {
+   "n": 23,
+   "id": "yu7yo",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Cassa Centrale Banca",
+   "azienda": "Cassa Centrale Banca",
+   "tramite": null,
+   "titolo": "Addetto/a Organizzazione ambito Normativa Interna",
+   "area": "Negozi e supermercati",
+   "luogo": "Trento, IT, 38100",
+   "citta": "Trento",
+   "provincia": "TN",
+   "regione": "Trentino-Alto Adige",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 35650,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35650,
+    "a": 35650
+   },
+   "soloFatti": false,
+   "url": "https://jobs.cassacentrale.it/job/Trento-Addettoa-Organizzazione-ambito-Normativa-Interna-38100/1413349133/"
+  },
+  {
+   "n": 24,
+   "id": "1ctw9qc",
+   "fonte": "diretto",
+   "gruppo": "diretto:Nexi",
+   "azienda": "Nexi",
+   "tramite": null,
+   "titolo": "Nexi SmartPOS Cassa",
+   "area": "Negozi e supermercati",
+   "luogo": "Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "Da remoto",
+   "ral": {
+    "a": 3000,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 39000,
+    "a": 39000
+   },
+   "soloFatti": false,
+   "url": "https://www.nexi.it/shop/it/offerta-smartpos-cassa-registratore-cassa-telematico"
+  },
+  {
+   "n": 25,
+   "id": "3uzx8a",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Manpower",
+   "azienda": "Manpower",
+   "tramite": "Manpower",
+   "titolo": "Addetto Scaffalista part-time 20h mattina",
+   "area": "Negozi e supermercati",
+   "luogo": "Lombardia, CR, IT",
+   "citta": "Castelleone",
+   "provincia": "CR",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 760,
+    "a": 800,
+    "periodo": "mese",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 9880,
+    "a": 10400
+   },
+   "soloFatti": false,
+   "url": "https://www.manpower.it/it/annuncio-lavoro/gdo/acquisti/addetto-scaffalista-part-time-20h-mattina/1064753"
+  },
+  {
+   "n": 26,
+   "id": "10f6fs",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Obicà Mozzarella Bar",
+   "azienda": "Obicà Mozzarella Bar",
+   "tramite": null,
+   "titolo": "Store Manager",
+   "area": "Negozi e supermercati",
+   "luogo": "BURGEZ Torino Giolitti | Via Giovanni Giolitti, 16 | Turin | Italy",
+   "citta": "Torino",
+   "provincia": "TO",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 24000,
+    "a": 25000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 24000,
+    "a": 25000
+   },
+   "soloFatti": false,
+   "url": "https://obicamozzarellabar.teamtailor.com/jobs/8530289-store-manager"
+  },
+  {
+   "n": 27,
+   "id": "1lfmq56",
+   "fonte": "oracle",
+   "gruppo": "oracle:Unipol",
+   "azienda": "Unipol",
+   "tramite": null,
+   "titolo": "Specialista Reclami e Antifrode | Danni Auto",
+   "area": "Negozi e supermercati",
+   "luogo": "TORINO, PIEMONTE, Italy | IT",
+   "citta": "Torino",
+   "provincia": "TO",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 38000,
+    "a": 43000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 43000
+   },
+   "soloFatti": false,
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3363"
+  },
+  {
+   "n": 28,
+   "id": "fduzwg",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Tod's",
+   "azienda": "Tod's",
+   "tramite": null,
+   "titolo": "Sales Assistant Full Time DEV Verona",
+   "area": "Negozi e supermercati",
+   "luogo": "VERONA, VR, IT",
+   "citta": "Verona",
+   "provincia": "VR",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 26000,
+    "a": 26000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 26000,
+    "a": 26000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.todsgroup.com/job/VERONA-Sales-Assistant-Full-Time-DEV-Verona-VR/1379253755/"
+  },
+  {
+   "n": 29,
+   "id": "19je7vg",
+   "fonte": "workable",
+   "gruppo": "agenzia:Ali Professional",
+   "azienda": "Ali Professional",
+   "tramite": "Ali Professional",
+   "titolo": "Store Manager | Bologna",
+   "area": "Negozi e supermercati",
+   "luogo": "Bologna | Metropolitan City of Bologna | Italy | IT | Bologna Italy",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "soloFatti": true,
+   "url": "https://apply.workable.com/aliprofessional/j/1F4B19443C/"
+  },
+  {
+   "n": 30,
+   "id": "lvqhtc",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Target Italia",
+   "azienda": "Target Italia",
+   "tramite": null,
+   "titolo": "Merchandiser elettronica",
+   "area": "Negozi e supermercati",
+   "luogo": "Via Aldo Vernetti | Cairo Montenotte | Italy",
+   "citta": "Cairo Montenotte",
+   "provincia": "SV",
+   "regione": "Liguria",
+   "modalita": "In sede",
+   "ral": {
+    "da": 9.27,
+    "a": 9.27,
+    "periodo": "ora",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 15944,
+    "a": 15944
+   },
+   "soloFatti": false,
+   "url": "https://targetitalia.teamtailor.com/jobs/8032654-merchandiser-elettronica"
+  },
+  {
+   "n": 31,
+   "id": "1atjtpl",
+   "fonte": "radancy",
+   "gruppo": "radancy:IKEA",
+   "azienda": "IKEA",
+   "tramite": null,
+   "titolo": "Stage Vendita & Progettazione - IKEA Store",
+   "area": "Negozi e supermercati",
+   "luogo": "Pisa, Pisa, Italy",
+   "citta": "Pisa",
+   "provincia": "PI",
+   "regione": "Toscana",
+   "modalita": "In sede",
+   "ral": {
+    "da": 850,
+    "a": 850,
+    "periodo": "mese",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 11050,
+    "a": 11050
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ikea.com/it/lavoro/pisa/stage-vendita-and-progettazione-ikea-store/24107/104716443920"
+  },
+  {
+   "n": 32,
+   "id": "amb64g",
+   "fonte": "icims",
+   "gruppo": "icims:Moncler",
+   "azienda": "Moncler",
+   "tramite": null,
+   "titolo": "Outlet Client Advisor - Serravalle",
+   "area": "Negozi e supermercati",
+   "luogo": "Serravalle Scrivia, UNAVAILABLE, Italy",
+   "citta": "Serravalle Scrivia",
+   "provincia": "AL",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 25000,
+    "a": 30000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 30000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.monclergroup.com/jobs/33840?lang=en-gb"
+  },
+  {
+   "n": 33,
+   "id": "5qpp5w",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Retelit",
+   "azienda": "Retelit",
+   "tramite": null,
+   "titolo": "Customer Operations Manager",
+   "area": "Negozi e supermercati",
+   "luogo": "Milano | Via Pola, 9 | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 55000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 55000
+   },
+   "soloFatti": false,
+   "url": "https://careers.retelit.it/jobs/8786654-customer-operations-manager"
+  },
+  {
+   "n": 34,
+   "id": "11xauz4",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Umana",
+   "azienda": "Umana",
+   "tramite": "Umana",
+   "titolo": "ADDETTI ALLA VENDITA",
+   "area": "Negozi e supermercati",
+   "luogo": "Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "In sede",
+   "ral": {
+    "da": 24000,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 24000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://www.umana.it/per-le-persone/offerte-di-lavoro/addetti-alla-vendita/315610/"
+  },
+  {
+   "n": 35,
+   "id": "g373c",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Aldi Italia",
+   "azienda": "Aldi Italia",
+   "tramite": null,
+   "titolo": "Apprendista Addetto Vendite (m/f/x) - Salò (BS)",
+   "area": "Negozi e supermercati",
+   "luogo": "Salò BS, IT",
+   "citta": "Salò",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 13267.38,
+    "a": 13267.38,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 13267,
+    "a": 13267
+   },
+   "soloFatti": false,
+   "url": "https://carriera.aldi.it/job/1426522233"
+  },
+  {
+   "n": 36,
+   "id": "rw98p5",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Leroy Merlin",
+   "azienda": "Leroy Merlin",
+   "tramite": null,
+   "titolo": "Manager Relazione Cliente",
+   "area": "Negozi e supermercati",
+   "luogo": "Milano | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 34500,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 34500,
+    "a": 45000
+   },
+   "soloFatti": false,
+   "url": "https://lavoro.leroymerlin.it/jobs/8808827-manager-relazione-cliente"
+  },
+  {
+   "n": 37,
+   "id": "1ldvv4m",
+   "fonte": "amazon",
+   "gruppo": "amazon:Amazon",
+   "azienda": "Amazon",
+   "tramite": null,
+   "titolo": "Graduate Area/Shift Manager - Pisa",
+   "area": "Negozi e supermercati",
+   "luogo": "Pisa | IT, PI, Pisa | Italia",
+   "citta": "Pisa",
+   "provincia": "PI",
+   "regione": "Toscana",
+   "modalita": "In sede",
+   "ral": {
+    "da": 38200,
+    "a": 38200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38200,
+    "a": 38200
+   },
+   "soloFatti": false,
+   "url": "https://www.amazon.jobs/it/jobs/10633330/graduate-area-shift-manager-pisa"
+  },
+  {
+   "n": 38,
+   "id": "1s7y9ey",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Engie Italia",
+   "azienda": "Engie Italia",
+   "tramite": null,
+   "titolo": "${translations[locale].headerString}",
+   "area": "Negozi e supermercati",
+   "luogo": "Bolzano Manutentore elettrico 39100 1369737055 , Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "In sede",
+   "ral": {
+    "da": 29000,
+    "a": 37000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 29000,
+    "a": 37000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.engie.com/job/Bolzano-Manutentore-elettrico-39100/1369737055/"
+  },
+  {
+   "n": 39,
+   "id": "1kg9051",
+   "fonte": "ashby",
+   "gruppo": "ashby:Kong",
+   "azienda": "Kong",
+   "tramite": null,
+   "titolo": "Software Engineer, AI Gateway",
+   "area": "Tech e IT",
+   "luogo": "Milan, Italy | Milano | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 63750,
+    "a": 78750,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 63750,
+    "a": 78750
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/kong/89265243-4f58-42bb-9488-9713c0eb108e"
+  },
+  {
+   "n": 40,
+   "id": "1rvcncg",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Cassa Centrale Banca",
+   "azienda": "Cassa Centrale Banca",
+   "tramite": null,
+   "titolo": "Senior IT Functional & Technical Analyst - Sistemi di Credito - Allitude",
+   "area": "Tech e IT",
+   "luogo": "Trento, IT, 38121",
+   "citta": "Trento",
+   "provincia": "TN",
+   "regione": "Trentino-Alto Adige",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 39773,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 39773,
+    "a": 39773
+   },
+   "soloFatti": false,
+   "url": "https://jobs.cassacentrale.it/job/Trento-Senior-IT-Functional-&-Technical-Analyst-Sistemi-di-Credito-Allitude-38121/1461657933/"
+  },
+  {
+   "n": 41,
+   "id": "1n8z253",
+   "fonte": "workable",
+   "gruppo": "workable:Moneyfarm",
+   "azienda": "Moneyfarm",
+   "tramite": null,
+   "titolo": "Lead Data Engineer",
+   "area": "Tech e IT",
+   "luogo": "Milan | Metropolitan City of Milan | Italy | IT | Milan Italy | Cagliari Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 55000,
+    "a": 73000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 73000
+   },
+   "soloFatti": false,
+   "url": "https://apply.workable.com/moneyfarm/j/6BD7278DBA/"
+  },
+  {
+   "n": 42,
+   "id": "17wt65k",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Diasorin",
+   "azienda": "Diasorin",
+   "tramite": null,
+   "titolo": "Corporate IT Senior Business Analyst - HR",
+   "area": "Tech e IT",
+   "luogo": "Saluggia, VC, IT",
+   "citta": "Saluggia",
+   "provincia": "VC",
+   "regione": "Piemonte",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 35200,
+    "a": 35200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35200,
+    "a": 35200
+   },
+   "soloFatti": false,
+   "url": "https://jobs.diasorin.com/job/Saluggia-Corporate-IT-Senior-Business-Analyst-HR-VC-13040/1329358857/"
+  },
+  {
+   "n": 43,
+   "id": "1a6cpwr",
+   "fonte": "ashby",
+   "gruppo": "ashby:Nebuly",
+   "azienda": "Nebuly",
+   "tramite": null,
+   "titolo": "QA Analyst",
+   "area": "Tech e IT",
+   "luogo": "Turin | Turin | Italy",
+   "citta": "Torino",
+   "provincia": "TO",
+   "regione": "Piemonte",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 25000,
+    "a": 35000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 35000
+   },
+   "soloFatti": true,
+   "url": "https://jobs.ashbyhq.com/nebuly/8e9007de-d19f-4a1e-8bb5-9442474bf5c1"
+  },
+  {
+   "n": 44,
+   "id": "tut8lm",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Manpower",
+   "azienda": "Manpower",
+   "tramite": "Manpower",
+   "titolo": "Programmatore CAM",
+   "area": "Tech e IT",
+   "luogo": "Emilia-Romagna, MO, IT",
+   "citta": "Castelvetro di Modena",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 35000,
+    "a": 42000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 42000
+   },
+   "soloFatti": false,
+   "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/produzione/programmatore-cam/1039003"
+  },
+  {
+   "n": 45,
+   "id": "v2mmuk",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Pirelli",
+   "azienda": "Pirelli",
+   "tramite": null,
+   "titolo": "SAP Junior Logistic Specialist",
+   "area": "Tech e IT",
+   "luogo": "Bari SAP Junior Logistic Specialist 1462942233 , Italia",
+   "citta": "Bari",
+   "provincia": "BA",
+   "regione": "Puglia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 32000,
+    "a": 32000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 32000,
+    "a": 32000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.pirelli.com/Italy-062b8d1/job/Bari-SAP-Junior-Logistic-Specialist/1462942233/"
+  },
+  {
+   "n": 46,
+   "id": "tzo22i",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:ATM Milano",
+   "azienda": "ATM Milano",
+   "tramite": null,
+   "titolo": "SISTEMISTA ELETTRICO",
+   "area": "Tech e IT",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 32000,
+    "a": 44000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 32000,
+    "a": 44000
+   },
+   "soloFatti": false,
+   "url": "https://carriere.atm.it/job/Milano-SISTEMISTA-ELETTRICO/819835602/"
+  },
+  {
+   "n": 47,
+   "id": "1s0gv8k",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Alfasigma",
+   "azienda": "Alfasigma",
+   "tramite": null,
+   "titolo": "Sr. Specialist, IT SAP Finance",
+   "area": "Tech e IT",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 48000,
+    "a": 68000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 48000,
+    "a": 68000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.alfasigma.com/job/Bologna-Sr_-Specialist%2C-IT-SAP-Finance/1418341033/"
+  },
+  {
+   "n": 48,
+   "id": "1x5ga4z",
+   "fonte": "amazon",
+   "gruppo": "amazon:Amazon",
+   "azienda": "Amazon",
+   "tramite": null,
+   "titolo": "IT Support Technician, Opstech Solution",
+   "area": "Tech e IT",
+   "luogo": "Jesi | IT, AN, Jesi | Italia",
+   "citta": "Jesi",
+   "provincia": "AN",
+   "regione": "Marche",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 25700,
+    "a": 25700,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25700,
+    "a": 25700
+   },
+   "soloFatti": false,
+   "url": "https://www.amazon.jobs/it/jobs/10610335/it-support-technician-opstech-solution"
+  },
+  {
+   "n": 49,
+   "id": "ioqh02",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Digital Pills",
+   "azienda": "Digital Pills",
+   "tramite": null,
+   "titolo": "Senior Software Engineer, Data & AI | Digital Pills",
+   "area": "Tech e IT",
+   "luogo": "Piedmont | Piemonte | Italy | Torino | Turin",
+   "citta": "Torino",
+   "provincia": "TO",
+   "regione": "Piemonte",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 45000,
+    "a": 55000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 55000
+   },
+   "soloFatti": false,
+   "url": "https://recruiting.welyk.tech/jobs/8506800-senior-software-engineer-data-ai-digital-pills"
+  },
+  {
+   "n": 50,
+   "id": "lbadfc",
+   "fonte": "diretto",
+   "gruppo": "diretto:Carrefour",
+   "azienda": "Carrefour",
+   "tramite": null,
+   "titolo": "Stage - Servizio di Prevenzione e Protezione",
+   "area": "Tech e IT",
+   "luogo": "MILANO - Headquarter, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 700,
+    "a": 700,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 9100,
+    "a": 9100
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.carrefour.it/offertedilavoro/890884"
+  },
+  {
+   "n": 51,
+   "id": "8xj3xo",
+   "fonte": "breezy",
+   "gruppo": "breezy:FAAC Technologies",
+   "azienda": "FAAC Technologies",
+   "tramite": null,
+   "titolo": "Supplier Development Engineer",
+   "area": "Tech e IT",
+   "luogo": "Bologna | Italia | IT",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "soloFatti": false,
+   "url": "https://faac-group.breezy.hr/p/a86ed565505501-supplier-development-engineer"
+  },
+  {
+   "n": 52,
+   "id": "mhd5wo",
+   "fonte": "phenom",
+   "gruppo": "phenom:BCG",
+   "azienda": "BCG",
+   "tramite": null,
+   "titolo": "Senior AI Tech Consultant Enterprise Solutions - Milan | BCG Platinion",
+   "area": "Tech e IT",
+   "luogo": "Milano, Milano, Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 62000,
+    "a": 66000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 62000,
+    "a": 66000
+   },
+   "soloFatti": false,
+   "url": "https://careers.bcg.com/global/en/job/52330/Senior-AI-Tech-Consultant-Enterprise-Solutions-Milan-BCG-Platinion"
+  },
+  {
+   "n": 53,
+   "id": "185c8qk",
+   "fonte": "ashby",
+   "gruppo": "ashby:Satispay",
+   "azienda": "Satispay",
+   "tramite": null,
+   "titolo": "Data Analyst - Growth & Marketing",
+   "area": "Tech e IT",
+   "luogo": "Milan, Italy | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 43000,
+    "a": 50000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 43000,
+    "a": 50000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/satispay/262699ba-617a-4b8e-8370-0b43ac00155f"
+  },
+  {
+   "n": 54,
+   "id": "1pt7zdi",
+   "fonte": "oracle",
+   "gruppo": "oracle:Groupama Italia",
+   "azienda": "Groupama Italia",
+   "tramite": null,
+   "titolo": "Data Analyst",
+   "area": "Tech e IT",
+   "luogo": "ROMA, LAZIO, Italy | IT",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 40000
+   },
+   "soloFatti": false,
+   "url": "https://eocd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1001/job/335"
+  },
+  {
+   "n": 55,
+   "id": "dg8hk",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Technoprobe",
+   "azienda": "Technoprobe",
+   "tramite": null,
+   "titolo": "Group Consolidation Specialist",
+   "area": "Tech e IT",
+   "luogo": "Cernusco Lombardone, LC, IT",
+   "citta": "Cernusco Lombardone",
+   "provincia": "LC",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 40000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 45000
+   },
+   "soloFatti": false,
+   "url": "https://career.technoprobe.com/job/Cernusco-Lombardone-Group-Consolidation-Specialist-LC/1377209455/"
+  },
+  {
+   "n": 56,
+   "id": "c8lk0c",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Chiesi",
+   "azienda": "Chiesi",
+   "tramite": null,
+   "titolo": "QA Training & Documentation Specialist",
+   "area": "Tech e IT",
+   "luogo": "Parma, IT",
+   "citta": "Parma",
+   "provincia": "PR",
+   "regione": "Emilia-Romagna",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 36000,
+    "a": 36000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 36000,
+    "a": 36000
+   },
+   "soloFatti": false,
+   "url": "https://careers.chiesi.com/job/Parma-QA-Training-&-Documentation-Specialist/1364542957/"
+  },
+  {
+   "n": 57,
+   "id": "1swthzk",
+   "fonte": "breezy",
+   "gruppo": "breezy:WellD",
+   "azienda": "WellD",
+   "tramite": null,
+   "titolo": "[IT] Senior Backend Developer (Java)",
+   "area": "Tech e IT",
+   "luogo": "Milano | Italia | IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 36000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 36000,
+    "a": 40000
+   },
+   "soloFatti": false,
+   "url": "https://welld-sagl.breezy.hr/p/9b570f895c7e-it-senior-backend-developer-java"
+  },
+  {
+   "n": 58,
+   "id": "e0jtm2",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Recordati",
+   "azienda": "Recordati",
+   "tramite": null,
+   "titolo": "SAP FI Specialist",
+   "area": "Tech e IT",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 45000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 45000
+   },
+   "soloFatti": false,
+   "url": "https://careers.recordati.com/job/Milano-SAP-FI-Specialist/1360653355/"
+  },
+  {
+   "n": 59,
+   "id": "19ccr8r",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Var Group",
+   "azienda": "Var Group",
+   "tramite": null,
+   "titolo": "Jr Cloud Engineer",
+   "area": "Tech e IT",
+   "luogo": "Torino | Via Ernesto Lugaro, 15 | Italy",
+   "citta": "Torino",
+   "provincia": "TO",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 600,
+    "a": 600,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 7800,
+    "a": 7800
+   },
+   "soloFatti": false,
+   "url": "https://www.careers.vargroup.com/jobs/8197628-jr-cloud-engineer"
+  },
+  {
+   "n": 60,
+   "id": "18rjc2j",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Agile Lab",
+   "azienda": "Agile Lab",
+   "tramite": null,
+   "titolo": "Cloudera CDP Engineer / Specialist (Remote)",
+   "area": "Tech e IT",
+   "luogo": "Roma | Rome | Italy",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 35000,
+    "a": 55000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 55000
+   },
+   "soloFatti": false,
+   "url": "https://careers.agilelab.it/jobs/6078966-cloudera-cdp-engineer-specialist-remote"
+  },
+  {
+   "n": 61,
+   "id": "8yylkt",
+   "fonte": "ashby",
+   "gruppo": "ashby:Ashby",
+   "azienda": "Ashby",
+   "tramite": null,
+   "titolo": "Senior Software Engineer, Product Engineering - EU",
+   "area": "Tech e IT",
+   "luogo": "Italia (remoto)",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 108000,
+    "a": 145000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 108000,
+    "a": 145000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/Ashby/3b9b0141-86e7-46b2-b6b4-ed039b84cdc4"
+  },
+  {
+   "n": 62,
+   "id": "4f6ieq",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Retelit",
+   "azienda": "Retelit",
+   "tramite": null,
+   "titolo": "Customer Cloud Operations Senior Manager",
+   "area": "Tech e IT",
+   "luogo": "Milano | Via Pola, 9 | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 60000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 60000,
+    "a": 60000
+   },
+   "soloFatti": false,
+   "url": "https://careers.retelit.it/jobs/8879432-customer-cloud-operations-senior-manager"
+  },
+  {
+   "n": 63,
+   "id": "tkjdcd",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Dpway",
+   "azienda": "Dpway",
+   "tramite": null,
+   "titolo": "Qlik Sense Developer",
+   "area": "Tech e IT",
+   "luogo": "DPWAY S.r.l. - Roma | Via della Bufalotta, 374 | Roma | Italy",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 25000,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 35000
+   },
+   "soloFatti": false,
+   "url": "https://lavoro.dpway.it/jobs/8814614-qlik-sense-developer"
+  },
+  {
+   "n": 64,
+   "id": "1q56xw8",
+   "fonte": "icims",
+   "gruppo": "icims:Moncler",
+   "azienda": "Moncler",
+   "tramite": null,
+   "titolo": "PLM Specialist",
+   "area": "Tech e IT",
+   "luogo": "Milano, UNAVAILABLE, Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 45000,
+    "a": 55000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 55000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.monclergroup.com/jobs/33221?lang=en-gb"
+  },
+  {
+   "n": 65,
+   "id": "1oih5u4",
+   "fonte": "diretto",
+   "gruppo": "diretto:OVS",
+   "azienda": "OVS",
+   "tramite": null,
+   "titolo": "Business Analyst (Stage curriculare)",
+   "area": "Tech e IT",
+   "luogo": "Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 500,
+    "a": 500,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 7000,
+    "a": 7000
+   },
+   "soloFatti": false,
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8981-business-analyst-stage-curriculare-mestre&language=it"
+  },
+  {
+   "n": 66,
+   "id": "1plak5x",
+   "fonte": "greenhouse",
+   "gruppo": "greenhouse:WPP Media",
+   "azienda": "WPP Media",
+   "tramite": null,
+   "titolo": "Senior Associate, Activation Programmatic, Italy",
+   "area": "Tech e IT",
+   "luogo": "Milan, Italy | Milano, Milan, Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 25000,
+    "a": 42000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 42000
+   },
+   "soloFatti": false,
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5474375008"
+  },
+  {
+   "n": 67,
+   "id": "18t846s",
+   "fonte": "workable",
+   "gruppo": "agenzia:Ali Professional",
+   "azienda": "Ali Professional",
+   "tramite": "Ali Professional",
+   "titolo": "System & Network Engineer",
+   "area": "Tech e IT",
+   "luogo": "Rome | Metropolitan City of Rome Capital | Italy | IT | Rome Italy",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "In sede",
+   "ral": {
+    "da": 30000,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 35000
+   },
+   "soloFatti": true,
+   "url": "https://apply.workable.com/aliprofessional/j/E0E2382457/"
+  },
+  {
+   "n": 68,
+   "id": "1qa6lf8",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Indra Group",
+   "azienda": "Indra Group",
+   "tramite": null,
+   "titolo": "OT/ICS Cybersecurity Consultant",
+   "area": "Tech e IT",
+   "luogo": "Italy, IT",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "In sede",
+   "ral": {
+    "da": 28748.59,
+    "a": 42000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28749,
+    "a": 42000
+   },
+   "soloFatti": false,
+   "url": "https://careers.indragroup.com/job/Italy-OTICS-Cybersecurity-Consultant/1376917855/"
+  },
+  {
+   "n": 69,
+   "id": "1epwcdm",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Umana",
+   "azienda": "Umana",
+   "tramite": "Umana",
+   "titolo": "ADDETTO CENTRALE OPERATIVA JUNIOR",
+   "area": "Tech e IT",
+   "luogo": "Milano, MI, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 800,
+    "a": 800,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 10400,
+    "a": 10400
+   },
+   "soloFatti": false,
+   "url": "https://www.umana.it/per-le-persone/offerte-di-lavoro/addetto-centrale-operativa-junior/317043/"
+  },
+  {
+   "n": 70,
+   "id": "1qjmppw",
+   "fonte": "ashby",
+   "gruppo": "ashby:Axelera AI",
+   "azienda": "Axelera AI",
+   "tramite": null,
+   "titolo": "Senior CPU Design Engineer",
+   "area": "Ingegneria e R&D",
+   "luogo": "Hybrid/Remote - Europe (incl. UK) | Florence (on-site) | Milan (on-site) | Italy (Hybrid) | Italy (remote) | European Union",
+   "citta": "Firenze",
+   "provincia": "FI",
+   "regione": "Toscana",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 75000,
+    "a": 85000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 75000,
+    "a": 85000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/axelera/14e5eef8-375c-49dc-b46a-33d60b1ce2ae"
+  },
+  {
+   "n": 71,
+   "id": "8fc2sg",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Ferrero",
+   "azienda": "Ferrero",
+   "tramite": null,
+   "titolo": "Quality Specialist",
+   "area": "Ingegneria e R&D",
+   "luogo": "Pozzuolo Martesana, MI, IT",
+   "citta": "Pozzuolo Martesana",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 43249,
+    "a": 43249,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 43249,
+    "a": 43249
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ferrero.com/job/Pozzuolo-Martesana-Quality-Specialist-MI/1460360633/"
+  },
+  {
+   "n": 72,
+   "id": "10amyhm",
+   "fonte": "oracle",
+   "gruppo": "oracle:Unipol",
+   "azienda": "Unipol",
+   "tramite": null,
+   "titolo": "Solvency II Analyst",
+   "area": "Ingegneria e R&D",
+   "luogo": "MILANO, LOMBARDIA, Italy | IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 38000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 45000
+   },
+   "soloFatti": false,
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3396"
+  },
+  {
+   "n": 73,
+   "id": "189zk2e",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Leaf Space",
+   "azienda": "Leaf Space",
+   "tramite": null,
+   "titolo": "Senior Digital Signal Processing Engineer (Space Communications)",
+   "area": "Ingegneria e R&D",
+   "luogo": "Leaf Space | Via Cavour, 2 | Lomazzo | Italy",
+   "citta": "Lomazzo",
+   "provincia": "CO",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 55000,
+    "a": 70000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 70000
+   },
+   "soloFatti": false,
+   "url": "https://leafspace.teamtailor.com/jobs/8167181-senior-digital-signal-processing-engineer-space-communications"
+  },
+  {
+   "n": 74,
+   "id": "1dd3gfb",
+   "fonte": "greenhouse",
+   "gruppo": "greenhouse:Jensen Hughes",
+   "azienda": "Jensen Hughes",
+   "tramite": null,
+   "titolo": "Fire Protection Systems CAD/BIM Drafter - Protected Category (L68/99)",
+   "area": "Ingegneria e R&D",
+   "luogo": "Milano, Milan, Italy | Milano, Milan, Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 28000,
+    "a": 32000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 32000
+   },
+   "soloFatti": false,
+   "url": "https://job-boards.greenhouse.io/jensenhughes/jobs/5508118008"
+  },
+  {
+   "n": 75,
+   "id": "1t2ik4o",
+   "fonte": "ashby",
+   "gruppo": "ashby:Legora",
+   "azienda": "Legora",
+   "tramite": null,
+   "titolo": "Solutions Engineer - Milan",
+   "area": "Ingegneria e R&D",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 72000,
+    "a": 105000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 72000,
+    "a": 105000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/legora/5a51ffc6-f780-4c55-b130-5fc9ad51c31f"
+  },
+  {
+   "n": 76,
+   "id": "dibt0o",
+   "fonte": "diretto",
+   "gruppo": "diretto:Carrefour",
+   "azienda": "Carrefour",
+   "tramite": null,
+   "titolo": "Resp. Progettazione Tecnica e Manutenzione",
+   "area": "Ingegneria e R&D",
+   "luogo": "MILANO - Headquarter, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 44000,
+    "a": 52000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 44000,
+    "a": 52000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.carrefour.it/offertedilavoro/884889"
+  },
+  {
+   "n": 77,
+   "id": "7ddk7o",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Engineering Manager",
+   "area": "Ingegneria e R&D",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 80000,
+    "a": 120000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 80000,
+    "a": 120000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/ecb1e7a1-33b1-4516-bfce-cba46094d99a"
+  },
+  {
+   "n": 78,
+   "id": "l5hvou",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Manpower",
+   "azienda": "Manpower",
+   "tramite": "Manpower",
+   "titolo": "Perito/a Chimico per controllo qualità prodotto",
+   "area": "Ingegneria e R&D",
+   "luogo": "Emilia-Romagna, RE, IT",
+   "citta": "Montecchio Emilia",
+   "provincia": "RE",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 27000,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 27000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/peritoa-chimico-per-controllo-qualita-prodotto/1071484"
+  },
+  {
+   "n": 79,
+   "id": "1893yze",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Terna",
+   "azienda": "Terna",
+   "tramite": null,
+   "titolo": "Project Engineer - Categorie Protette (L. 68/99)",
+   "area": "Ingegneria e R&D",
+   "luogo": "Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 40050.67,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40051,
+    "a": 40051
+   },
+   "soloFatti": false,
+   "url": "https://jobs.terna.it/job/Project-Engineer-Categorie-Protette-%28L_-6899%29/824351002/"
+  },
+  {
+   "n": 80,
+   "id": "du8npy",
+   "fonte": "oracle",
+   "gruppo": "oracle:Aeroporti di Roma",
+   "azienda": "Aeroporti di Roma",
+   "tramite": null,
+   "titolo": "PROFESSIONAL UFFICIO TECNICO IMPIANTI",
+   "area": "Ingegneria e R&D",
+   "luogo": "ROMA, Italy | IT",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 45000,
+    "a": 55000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 55000
+   },
+   "soloFatti": false,
+   "url": "https://iacrgs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/69"
+  },
+  {
+   "n": 81,
+   "id": "10dh9f7",
+   "fonte": "amazon",
+   "gruppo": "amazon:Amazon",
+   "azienda": "Amazon",
+   "tramite": null,
+   "titolo": "Amazon Key – Founding GTM engineer / B2B Growth marketer, Amazon Key, Amazon Key",
+   "area": "Ingegneria e R&D",
+   "luogo": "Milan | IT, MI, Milan | Italia",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 44300,
+    "a": 44300,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 44300,
+    "a": 44300
+   },
+   "soloFatti": false,
+   "url": "https://www.amazon.jobs/it/jobs/10605813/amazon-key-founding-gtm-engineer-b2b-growth-marketer-amazon-key-amazon-key"
+  },
+  {
+   "n": 82,
+   "id": "1u5otb8",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:CNH",
+   "azienda": "CNH",
+   "tramite": null,
+   "titolo": "Ingegnere/Progettista di sistemi di installazione motori",
+   "area": "Ingegneria e R&D",
+   "luogo": "Modena IngegnereProgettista di sistemi di installazione motori 1373798155 , Italia",
+   "citta": "Modena",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 39000,
+    "a": 47000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 39000,
+    "a": 47000
+   },
+   "soloFatti": false,
+   "url": "https://join.cnh.com/job/Modena-IngegnereProgettista-di-sistemi-di-installazione-motori/1373798155/"
+  },
+  {
+   "n": 83,
+   "id": "16sc0gk",
+   "fonte": "diretto",
+   "gruppo": "diretto:Itinera",
+   "azienda": "Itinera",
+   "tramite": null,
+   "titolo": "Addetto/a Ufficio Tecnico",
+   "area": "Ingegneria e R&D",
+   "luogo": "Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "In sede",
+   "ral": {
+    "da": 35000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 35000
+   },
+   "soloFatti": false,
+   "url": "https://careers.itinera-spa.it/posizioni/addetto-a-ufficio-tecnico/"
+  },
+  {
+   "n": 84,
+   "id": "n0cks4",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Technoprobe",
+   "azienda": "Technoprobe",
+   "tramite": null,
+   "titolo": "System Electronic Engineer",
+   "area": "Ingegneria e R&D",
+   "luogo": "Osnago, LC, IT",
+   "citta": "Osnago",
+   "provincia": "LC",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 35000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 45000
+   },
+   "soloFatti": false,
+   "url": "https://career.technoprobe.com/job/Osnago-System-Electronic-Engineer-LC/1373302455/"
+  },
+  {
+   "n": 85,
+   "id": "1ekjs1c",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Randstad",
+   "azienda": "Randstad",
+   "tramite": "Randstad",
+   "titolo": "progettista meccanico -settore difesa (M/F/NB)",
+   "area": "Ingegneria e R&D",
+   "luogo": "La Spezia, Liguria, IT",
+   "citta": "La Spezia",
+   "provincia": "SP",
+   "regione": "Liguria",
+   "modalita": "In sede",
+   "ral": {
+    "da": 30000,
+    "a": 40000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 40000
+   },
+   "soloFatti": false,
+   "url": "https://www.randstad.it/offerte-lavoro/progettista-meccanico-settore-difesa-mfnb_la-spezia_3b3edbf3-b79a-4439-91da-b43cb310f93d/"
+  },
+  {
+   "n": 86,
+   "id": "hky2j4",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Intesa Sanpaolo",
+   "azienda": "Intesa Sanpaolo",
+   "tramite": null,
+   "titolo": "Junior System Engineer",
+   "area": "Ingegneria e R&D",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 35650,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35650,
+    "a": 35650
+   },
+   "soloFatti": false,
+   "url": "https://jobs.intesasanpaolo.com/job/Milano-Junior-System-Engineer/1466723833/"
+  },
+  {
+   "n": 87,
+   "id": "1e11ux8",
+   "fonte": "diretto",
+   "gruppo": "diretto:Centro Cardiologico Monzino",
+   "azienda": "Centro Cardiologico Monzino",
+   "tramite": null,
+   "titolo": "Addetto/a Servizio Prevenzione e Protezione",
+   "area": "Ingegneria e R&D",
+   "luogo": "Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "In sede",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "soloFatti": false,
+   "url": "https://www.cardiologicomonzino.it/it/annunci-lavoro/2026/10/13/addettoa-servizio-prevenzione-e-protezione/518/"
+  },
+  {
+   "n": 88,
+   "id": "101fqpc",
+   "fonte": "recruitee",
+   "gruppo": "recruitee:Deerns",
+   "azienda": "Deerns",
+   "tramite": null,
+   "titolo": "Mechanical Engineer (HVAC)",
+   "area": "Ingegneria e R&D",
+   "luogo": "Milano, Lombardia, Italy | Milano | Italy | IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 33000,
+    "a": 42000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 33000,
+    "a": 42000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.deerns.com/o/mechanical-engineer-hvac-3"
+  },
+  {
+   "n": 89,
+   "id": "9cmu9s",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Diasorin",
+   "azienda": "Diasorin",
+   "tramite": null,
+   "titolo": "Corporate Investor & ESG Relations Analyst",
+   "area": "Ingegneria e R&D",
+   "luogo": "Bresso, Mila, IT",
+   "citta": "Bresso",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 41225,
+    "a": 41225,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 41225,
+    "a": 41225
+   },
+   "soloFatti": false,
+   "url": "https://jobs.diasorin.com/job/Bresso-Corporate-Investor-&-ESG-Relations-Analyst-Mila/1374608857/"
+  },
+  {
+   "n": 90,
+   "id": "1qa1h60",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Ariston Group",
+   "azienda": "Ariston Group",
+   "tramite": null,
+   "titolo": "THERMODYNAMIC ENGINEER HHP",
+   "area": "Ingegneria e R&D",
+   "luogo": "Agrate Brianza, Agra, IT",
+   "citta": "Agrate Brianza",
+   "provincia": "MB",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 40000,
+    "a": 58000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 58000
+   },
+   "soloFatti": false,
+   "url": "https://careers.aristongroup.com/job/Agrate-Brianza-THERMODYNAMIC-ENGINEER-HHP-Agra-20864/1462688333/"
+  },
+  {
+   "n": 91,
+   "id": "7olgqi",
+   "fonte": "teamtailor",
+   "gruppo": "agenzia:Studio Santagostino",
+   "azienda": "Studio Santagostino",
+   "tramite": "Studio Santagostino",
+   "titolo": "RSPP – RESPONSABILE DEL SERVIZIO DI PREVENZIONE E PROTEZIONE",
+   "area": "Ingegneria e R&D",
+   "luogo": "PROVINCIA DI LODI | Via Fanfulla 14, Lodi | LODI | Italy",
+   "citta": "Lodi",
+   "provincia": "LO",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 50000,
+    "a": 63000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 50000,
+    "a": 63000
+   },
+   "soloFatti": false,
+   "url": "https://studiosantagostino-1746448557.teamtailor.com/jobs/8798455-rspp-responsabile-del-servizio-di-prevenzione-e-protezione"
+  },
+  {
+   "n": 92,
+   "id": "1xeb4up",
+   "fonte": "oracle",
+   "gruppo": "oracle:AGSM AIM",
+   "azienda": "AGSM AIM",
+   "tramite": null,
+   "titolo": "STAGE CURRICULARE",
+   "area": "Ingegneria e R&D",
+   "luogo": "Verona, Italy | IT | Vicenza, Italy",
+   "citta": "Verona",
+   "provincia": "VR",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 500,
+    "a": 500,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 6500,
+    "a": 6500
+   },
+   "soloFatti": false,
+   "url": "https://fa-ewci-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/146"
+  },
+  {
+   "n": 93,
+   "id": "1q40w07",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Revolv Space",
+   "azienda": "Revolv Space",
+   "tramite": null,
+   "titolo": "Senior Electronics Design Engineer",
+   "area": "Ingegneria e R&D",
+   "luogo": "Turin, Italy | Via Gressoney, 29B | Turin | Italy",
+   "citta": "Torino",
+   "provincia": "TO",
+   "regione": "Piemonte",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 60000,
+    "a": 70000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 60000,
+    "a": 70000
+   },
+   "soloFatti": false,
+   "url": "https://careers.revolvspace.com/jobs/8762354-senior-electronics-design-engineer"
+  },
+  {
+   "n": 94,
+   "id": "r0xhb4",
+   "fonte": "oracle",
+   "gruppo": "oracle:Brembo",
+   "azienda": "Brembo",
+   "tramite": null,
+   "titolo": "Facility Engineer",
+   "area": "Ingegneria e R&D",
+   "luogo": "STEZZANO, Italy | IT",
+   "citta": "Stezzano",
+   "provincia": "BG",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 31879.38,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 31879,
+    "a": 31879
+   },
+   "soloFatti": false,
+   "url": "https://fa-eonj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1001/job/2047"
+  },
+  {
+   "n": 95,
+   "id": "mhqto",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Esselunga",
+   "azienda": "Esselunga",
+   "tramite": null,
+   "titolo": "Barista Full Time Bar Atlantic",
+   "area": "Ristorazione e turismo",
+   "luogo": "Piemonte, IT",
+   "citta": null,
+   "provincia": null,
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 22121.26,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 22121,
+    "a": 22121
+   },
+   "soloFatti": false,
+   "url": "https://esselungajob.it/job/Lombardia-Barista-Full-Time-Bar-Atlantic/1287599401/"
+  },
+  {
+   "n": 96,
+   "id": "1e88u6e",
+   "fonte": "diretto",
+   "gruppo": "diretto:Carrefour",
+   "azienda": "Carrefour",
+   "tramite": null,
+   "titolo": "Category Buyer Specialist - Panificati e Pasticceria",
+   "area": "Ristorazione e turismo",
+   "luogo": "MILANO - Properties, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 33000,
+    "a": 37000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 33000,
+    "a": 37000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.carrefour.it/offertedilavoro/882936"
+  },
+  {
+   "n": 97,
+   "id": "k6luv6",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Burger King Italia",
+   "azienda": "Burger King Italia",
+   "tramite": null,
+   "titolo": "Addetto/Addetta ristorazione - Burger King Lodi",
+   "area": "Ristorazione e turismo",
+   "luogo": "Lodi (LO), IT, 26900",
+   "citta": "Lodi",
+   "provincia": "LO",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 7634.71,
+    "a": 12724.57,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio",
+    "periodoCorretto": "mese"
+   },
+   "ralAnnua": {
+    "da": 7635,
+    "a": 12725
+   },
+   "soloFatti": false,
+   "url": "https://careers.qsrp.com/BurgerKing/job/Lodi-%28LO%29-AddettoAddetta-ristorazione-Burger-King-Lodi-26900/1338877055/"
+  },
+  {
+   "n": 98,
+   "id": "7ilxp4",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Rina",
+   "azienda": "Rina",
+   "tramite": null,
+   "titolo": "Genoa Marine Surveyor",
+   "area": "Ristorazione e turismo",
+   "luogo": "GENOVA, IT, 16128",
+   "citta": "Genova",
+   "provincia": "GE",
+   "regione": "Liguria",
+   "modalita": "In sede",
+   "ral": {
+    "da": 35000,
+    "a": 42000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 42000
+   },
+   "soloFatti": false,
+   "url": "https://careers.rina.org/job/GENOVA-Genoa-Marine-Surveyor-16128/1374018455/"
+  },
+  {
+   "n": 99,
+   "id": "dk02nw",
+   "fonte": "diretto",
+   "gruppo": "diretto:McDonald's Italia",
+   "azienda": "McDonald's Italia",
+   "tramite": null,
+   "titolo": "Crew Member",
+   "area": "Ristorazione e turismo",
+   "luogo": "Montesarchio, Campania, IT",
+   "citta": "Montesarchio",
+   "provincia": "BN",
+   "regione": "Campania",
+   "modalita": "In sede",
+   "ral": {
+    "da": 1212,
+    "a": 1600,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 16968,
+    "a": 22400
+   },
+   "soloFatti": false,
+   "url": "https://careers.mcdonalds.it/crew-member/job/P8-409541-1"
+  },
+  {
+   "n": 100,
+   "id": "vmd9uc",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Finiper",
+   "azienda": "Finiper",
+   "tramite": null,
+   "titolo": "NUOVA APERTURA ROM'ANTICA GENOVA - Crew multifunzione pizzaiol*/banconista - Rom'antica",
+   "area": "Ristorazione e turismo",
+   "luogo": "NUOVA APERTURA ROM&apos;ANTICA GENOVA Crew multifunzione pizzaiolbanconista Rom&, Italia",
+   "citta": "Genova",
+   "provincia": "GE",
+   "regione": "Liguria",
+   "modalita": "In sede",
+   "ral": {
+    "da": 22200,
+    "a": 23500,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 22200,
+    "a": 23500
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.finiper.it/job/NUOVA-APERTURA-ROM&apos;ANTICA-GENOVA-Crew-multifunzione-pizzaiolbanconista-Rom&apos;antica/1436329433/"
+  },
+  {
+   "n": 101,
+   "id": "13xh5ng",
+   "fonte": "workable",
+   "gruppo": "agenzia:Ali Professional",
+   "azienda": "Ali Professional",
+   "tramite": "Ali Professional",
+   "titolo": "Direttore/trice Ristorante & Birreria - Como",
+   "area": "Ristorazione e turismo",
+   "luogo": "Como | Province of Como | Italy | IT | Como Italy",
+   "citta": "Como",
+   "provincia": "CO",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 26829,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 26829,
+    "a": 35000
+   },
+   "soloFatti": true,
+   "url": "https://apply.workable.com/aliprofessional/j/431BE3FCCE/"
+  },
+  {
+   "n": 102,
+   "id": "1ogxykg",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Synergie",
+   "azienda": "Synergie",
+   "tramite": "Synergie",
+   "titolo": "ADDETTO/A MENSA OSPEDALIERA - PART TIME 20H",
+   "area": "Ristorazione e turismo",
+   "luogo": "Rho, Lombardia, ITA",
+   "citta": "Rho",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 1550,
+    "a": 1550,
+    "periodo": "mese",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20150,
+    "a": 20150
+   },
+   "soloFatti": false,
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-mensa-ospedaliera-part-time-20h-369344"
+  },
+  {
+   "n": 103,
+   "id": "1t7wc18",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "BDR | Italian Market (Milan)",
+   "area": "Ristorazione e turismo",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 38000,
+    "a": 43000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 43000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/ef61ab73-68cc-410b-b07a-cefd943dd8ba"
+  },
+  {
+   "n": 104,
+   "id": "10oelon",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Old Wild West",
+   "azienda": "Old Wild West",
+   "tramite": null,
+   "titolo": "Addetto/a pizza Pizzikotto - Opportunità a Parma Torelli",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Parma Torelli | VIA TORELLI, 15 | Parma | Italia",
+   "citta": "Parma",
+   "provincia": "PR",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8872558-addetto-a-pizza-pizzikotto-opportunita-a-parma-torelli"
+  },
+  {
+   "n": 105,
+   "id": "lk05l8",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Cassa Centrale Banca",
+   "azienda": "Cassa Centrale Banca",
+   "tramite": null,
+   "titolo": "Receptionist (Categorie Protette L. 68/99)",
+   "area": "Ristorazione e turismo",
+   "luogo": "Bologna, IT, 40127",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 35650,
+    "a": 35650,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35650,
+    "a": 35650
+   },
+   "soloFatti": false,
+   "url": "https://jobs.cassacentrale.it/job/Bologna-Receptionist-%28Categorie-Protette-L_-6899%29-40127/1457715533/"
+  },
+  {
+   "n": 106,
+   "id": "3vpdpc",
+   "fonte": "diretto",
+   "gruppo": "diretto:Accor Italia",
+   "azienda": "Accor Italia",
+   "tramite": null,
+   "titolo": "Housekeeping Manager",
+   "area": "Ristorazione e turismo",
+   "luogo": "Mama Shelter Roma, Rome, Italy",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "In sede",
+   "ral": {
+    "da": 30000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 40000
+   },
+   "soloFatti": false,
+   "url": "https://careers.accor.com/global/en/job/housekeeping-manager-in-mama-shelter-roma-rome-italy-jid-119271"
+  },
+  {
+   "n": 107,
+   "id": "117avbw",
+   "fonte": "diretto",
+   "gruppo": "diretto:Club Med",
+   "azienda": "Club Med",
+   "tramite": null,
+   "titolo": "Pizzaiolo (M/W)",
+   "area": "Ristorazione e turismo",
+   "luogo": "Milan, Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 22984.78,
+    "a": 22984.78,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 22985,
+    "a": 22985
+   },
+   "soloFatti": false,
+   "url": "https://www.clubmedjobs.com/en/job/italy/pizzaiolo-m-w/2748/15723965120"
+  },
+  {
+   "n": 108,
+   "id": "4ojbro",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:CNH",
+   "azienda": "CNH",
+   "tramite": null,
+   "titolo": "Chef de la Conception Technique",
+   "area": "Ristorazione e turismo",
+   "luogo": "Modena Chef de la Conception Technique 1375059655 , Italia",
+   "citta": "Modena",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 39000,
+    "a": 59800,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 39000,
+    "a": 59800
+   },
+   "soloFatti": false,
+   "url": "https://join.cnh.com/job/Modena-Chef-de-la-Conception-Technique/1375059655/"
+  },
+  {
+   "n": 109,
+   "id": "ujois4",
+   "fonte": "inrecruiting",
+   "gruppo": "inrecruiting:Banco BPM",
+   "azienda": "Banco BPM",
+   "tramite": null,
+   "titolo": "AIUTO CUOCO/A PER MENSA AZIENDALE",
+   "area": "Ristorazione e turismo",
+   "luogo": "Milano, Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23700,
+    "a": 23700,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23700,
+    "a": 23700
+   },
+   "soloFatti": false,
+   "url": "https://gruppobancobpm.intervieweb.it/jobs/aiuto-cuocoa-per-mensa-aziendale-430/it/"
+  },
+  {
+   "n": 110,
+   "id": "1g56zk4",
+   "fonte": "icims",
+   "gruppo": "icims:Gardaland",
+   "azienda": "Gardaland",
+   "tramite": null,
+   "titolo": "Aiuto Cuoco/a Hotel - Gardaland",
+   "area": "Ristorazione e turismo",
+   "luogo": "Veneto-Garda, UNAVAILABLE, IT",
+   "citta": null,
+   "provincia": null,
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 1604.11,
+    "periodo": "mese",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20853,
+    "a": 20853
+   },
+   "soloFatti": false,
+   "url": "https://careers-it-merlinentertainments.icims.com/jobs/3791/aiuto-cuoco-a-hotel---gardaland/job"
+  },
+  {
+   "n": 111,
+   "id": "14gbna0",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Manpower",
+   "azienda": "Manpower",
+   "tramite": "Manpower",
+   "titolo": "Addetti/e bar-ristoro GDO Bologna e provincia",
+   "area": "Ristorazione e turismo",
+   "luogo": "Emilia-Romagna, BO, IT",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 1600,
+    "a": 2000,
+    "periodo": "mese",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 22400,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addettie-bar-ristoro-gdo-bologna-e-provincia/965095"
+  },
+  {
+   "n": 112,
+   "id": "18x0com",
+   "fonte": "diretto",
+   "gruppo": "diretto:OVS",
+   "azienda": "OVS",
+   "tramite": null,
+   "titolo": "Distributor - Stock controller",
+   "area": "Finanza e amministrazione",
+   "luogo": "Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "In sede",
+   "ral": {
+    "da": 25000,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8889-distributor-stock-controller-madrid&language=it"
+  },
+  {
+   "n": 113,
+   "id": "15kzd48",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Praesidium",
+   "azienda": "Praesidium",
+   "tramite": null,
+   "titolo": "Auditor Settore Beauty - ALSENO ( PC)",
+   "area": "Finanza e amministrazione",
+   "luogo": "Alseno | Italy",
+   "citta": "Alseno",
+   "provincia": "PC",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 9.11,
+    "a": 9.11,
+    "periodo": "ora",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 15669,
+    "a": 15669
+   },
+   "soloFatti": false,
+   "url": "https://praesidium.teamtailor.com/jobs/8228224-auditor-settore-beauty-alseno-pc"
+  },
+  {
+   "n": 114,
+   "id": "9ejorv",
+   "fonte": "amazon",
+   "gruppo": "amazon:Amazon",
+   "azienda": "Amazon",
+   "tramite": null,
+   "titolo": "Financial Analyst Intern 2027",
+   "area": "Finanza e amministrazione",
+   "luogo": "Milan | IT, MI, Milan | Italia",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 1800,
+    "a": 1800,
+    "periodo": "mese",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23400,
+    "a": 23400
+   },
+   "soloFatti": false,
+   "url": "https://www.amazon.jobs/it/jobs/10554505/financial-analyst-intern-2027"
+  },
+  {
+   "n": 115,
+   "id": "pzh8cw",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Alfasigma",
+   "azienda": "Alfasigma",
+   "tramite": null,
+   "titolo": "Specialist, Global Internal Audit",
+   "area": "Finanza e amministrazione",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 42000,
+    "a": 46000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 42000,
+    "a": 46000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.alfasigma.com/job/Milano-Specialist%2C-Global-Internal-Audit/1455519433/"
+  },
+  {
+   "n": 116,
+   "id": "5uml9c",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:EssilorLuxottica",
+   "azienda": "EssilorLuxottica",
+   "tramite": null,
+   "titolo": "Merchandising Financial Planning Internship",
+   "area": "Finanza e amministrazione",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 900,
+    "a": 900,
+    "periodo": "mese",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 11700,
+    "a": 11700
+   },
+   "soloFatti": false,
+   "url": "https://careers.essilorluxottica.com/job/Milano-Merchandising-Financial-Planning-Internship/1465410133/"
+  },
+  {
+   "n": 117,
+   "id": "16qo3wk",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Recordati",
+   "azienda": "Recordati",
+   "tramite": null,
+   "titolo": "Head of HQ Compliance Centre of Expertise",
+   "area": "Finanza e amministrazione",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 80000,
+    "a": 80000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 80000,
+    "a": 80000
+   },
+   "soloFatti": false,
+   "url": "https://careers.recordati.com/job/Milano-Head-of-HQ-Compliance-Centre-of-Expertise/1378853355/"
+  },
+  {
+   "n": 118,
+   "id": "ge0awp",
+   "fonte": "recruitee",
+   "gruppo": "recruitee:Joivy",
+   "azienda": "Joivy",
+   "tramite": null,
+   "titolo": "Admin & Accounting Internship",
+   "area": "Finanza e amministrazione",
+   "luogo": "Milan, Lombardia, Italy | Milan | Italy | IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 800,
+    "a": 800,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 10400,
+    "a": 10400
+   },
+   "soloFatti": false,
+   "url": "https://career.joivy.com/o/admin-accounting-internship-1"
+  },
+  {
+   "n": 119,
+   "id": "byhg9u",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Randstad",
+   "azienda": "Randstad",
+   "tramite": "Randstad",
+   "titolo": "Contabile prestigiosa società Assicurazioni",
+   "area": "Finanza e amministrazione",
+   "luogo": "Roma, Lazio, IT",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 35000,
+    "a": 35000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 35000
+   },
+   "soloFatti": false,
+   "url": "https://www.randstad.it/offerte-lavoro/contabile-prestigiosa-societa-assicurazioni_roma_780de7de-191c-4de0-aaa3-8d6d71c34387/"
+  },
+  {
+   "n": 120,
+   "id": "1iktg04",
+   "fonte": "diretto",
+   "gruppo": "diretto:Ducati",
+   "azienda": "Ducati",
+   "tramite": null,
+   "titolo": "TAX SPECIALIST",
+   "area": "Finanza e amministrazione",
+   "luogo": "Italia",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 31634.07,
+    "a": 31634.07,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 31634,
+    "a": 31634
+   },
+   "soloFatti": false,
+   "url": "https://careers.ducati.com/job/view-job.php?id=612-tax-specialist-bologna&language=it"
+  },
+  {
+   "n": 121,
+   "id": "17y0hlc",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:OTB",
+   "azienda": "OTB",
+   "tramite": null,
+   "titolo": "Controller",
+   "area": "Finanza e amministrazione",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 40000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 40000
+   },
+   "soloFatti": false,
+   "url": "https://careers.otb.net/job/Milano-Controller/1372184857/"
+  },
+  {
+   "n": 122,
+   "id": "185wkao",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Aldi Italia",
+   "azienda": "Aldi Italia",
+   "tramite": null,
+   "titolo": "Tax Specialist (m/f/x)",
+   "area": "Finanza e amministrazione",
+   "luogo": "Verona VR, IT",
+   "citta": "Verona",
+   "provincia": "VR",
+   "regione": "Veneto",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 36000,
+    "a": 42000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 36000,
+    "a": 42000
+   },
+   "soloFatti": false,
+   "url": "https://carriera.aldi.it/job/1403924933"
+  },
+  {
+   "n": 123,
+   "id": "12ltunu",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:CNH",
+   "azienda": "CNH",
+   "tramite": null,
+   "titolo": "Junior Treasury Specialist",
+   "area": "Finanza e amministrazione",
+   "luogo": "Torino Junior Treasury Specialist 1374623855 , Italia",
+   "citta": "Torino",
+   "provincia": "TO",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 34125,
+    "a": 52325,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 34125,
+    "a": 52325
+   },
+   "soloFatti": false,
+   "url": "https://join.cnh.com/job/Torino-Junior-Treasury-Specialist/1374623855/"
+  },
+  {
+   "n": 124,
+   "id": "1dmoak2",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Webuild",
+   "azienda": "Webuild",
+   "tramite": null,
+   "titolo": "Buyer",
+   "area": "Logistica e magazzino",
+   "luogo": "Trento, Italia",
+   "citta": "Trento",
+   "provincia": "TN",
+   "regione": "Trentino-Alto Adige",
+   "modalita": "In sede",
+   "ral": {
+    "da": 35000,
+    "a": 42000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 42000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.webuildgroup.com/job/Trento-Buyer/1442923633/"
+  },
+  {
+   "n": 125,
+   "id": "1l55b5c",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Technoprobe",
+   "azienda": "Technoprobe",
+   "tramite": null,
+   "titolo": "Design Planner",
+   "area": "Logistica e magazzino",
+   "luogo": "Vimercate, MB, IT",
+   "citta": "Vimercate",
+   "provincia": "MB",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 35000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 45000
+   },
+   "soloFatti": false,
+   "url": "https://career.technoprobe.com/job/Vimercate-Design-Planner-MB/1329840755/"
+  },
+  {
+   "n": 126,
+   "id": "vabewl",
+   "fonte": "oracle",
+   "gruppo": "oracle:INWIT",
+   "azienda": "INWIT",
+   "tramite": null,
+   "titolo": "Contract Renegotiation",
+   "area": "Logistica e magazzino",
+   "luogo": "Lazio, Italy | IT | Veneto, Italy",
+   "citta": null,
+   "provincia": null,
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "soloFatti": false,
+   "url": "https://fa-euqw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_2001/job/71"
+  },
+  {
+   "n": 127,
+   "id": "kl6ry6",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "Autista - Area Disabilità",
+   "area": "Logistica e magazzino",
+   "luogo": "Ghedi (BS) | Italia | IT",
+   "citta": "Ghedi",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 567,
+    "a": 567,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 7371,
+    "a": 7371
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/2ac3e448db0801-autista-area-disabilita"
+  },
+  {
+   "n": 128,
+   "id": "inprwk",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Ferrero",
+   "azienda": "Ferrero",
+   "tramite": null,
+   "titolo": "Fresystem Warehouse Spare Parts Management Referent",
+   "area": "Logistica e magazzino",
+   "luogo": "Caivano, NA, IT",
+   "citta": "Caivano",
+   "provincia": "NA",
+   "regione": "Campania",
+   "modalita": "In sede",
+   "ral": {
+    "da": 33287,
+    "a": 33287,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 33287,
+    "a": 33287
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ferrero.com/job/Caivano-Fresystem-Warehouse-Spare-Parts-Management-Referent-NA/1448644133/"
+  },
+  {
+   "n": 129,
+   "id": "r1rtpp",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Axpo Italia",
+   "azienda": "Axpo Italia",
+   "tramite": null,
+   "titolo": "Procurement Specialist (f/m/d)",
+   "area": "Logistica e magazzino",
+   "luogo": "Genova | Metropolitan City of Genoa | Italy",
+   "citta": "Genova",
+   "provincia": "GE",
+   "regione": "Liguria",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 38000,
+    "a": 48000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 48000
+   },
+   "soloFatti": false,
+   "url": "https://careers.axpo.com/jobs/8912879-procurement-specialist-f-m-d"
+  },
+  {
+   "n": 130,
+   "id": "1v2y488",
+   "fonte": "diretto",
+   "gruppo": "diretto:Carrefour",
+   "azienda": "Carrefour",
+   "tramite": null,
+   "titolo": "Junior Buyer Procurement",
+   "area": "Logistica e magazzino",
+   "luogo": "MILANO - Headquarter, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 33000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 33000,
+    "a": 40000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.carrefour.it/offertedilavoro/805176"
+  },
+  {
+   "n": 131,
+   "id": "qsmvvq",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:EY",
+   "azienda": "EY",
+   "tramite": null,
+   "titolo": "Senior Consultant - Supply Chain - Procurement - Milano",
+   "area": "Logistica e magazzino",
+   "luogo": "Milano, IT, 20123",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 33000,
+    "a": 44000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 33000,
+    "a": 44000
+   },
+   "soloFatti": false,
+   "url": "https://careers.ey.com/ey/job/Milano-Senior-Consultant-Supply-Chain-Procurement-Milano-20123/1432337533/"
+  },
+  {
+   "n": 132,
+   "id": "13n5zna",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Umana",
+   "azienda": "Umana",
+   "tramite": "Umana",
+   "titolo": "IMPIEGATO UFFICIO SPEDIZIONI PART-TIME",
+   "area": "Logistica e magazzino",
+   "luogo": "Roma, RM, IT",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "In sede",
+   "ral": {
+    "da": 24400,
+    "a": 24400,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 24400,
+    "a": 24400
+   },
+   "soloFatti": false,
+   "url": "https://www.umana.it/per-le-persone/offerte-di-lavoro/impiegato-ufficio-spedizioni-part-time/316078/"
+  },
+  {
+   "n": 133,
+   "id": "18d9lig",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Alfasigma",
+   "azienda": "Alfasigma",
+   "tramite": null,
+   "titolo": "Global Procurement Category Manager",
+   "area": "Logistica e magazzino",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 65000,
+    "a": 75000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 65000,
+    "a": 75000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.alfasigma.com/job/Bologna-Global-Procurement-Category-Manager/1450429933/"
+  },
+  {
+   "n": 134,
+   "id": "ma8ota",
+   "fonte": "oracle",
+   "gruppo": "oracle:Groupama Italia",
+   "azienda": "Groupama Italia",
+   "tramite": null,
+   "titolo": "Buyer Junior",
+   "area": "Logistica e magazzino",
+   "luogo": "ROMA, LAZIO, Italy | IT",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 37000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 37000,
+    "a": 37000
+   },
+   "soloFatti": false,
+   "url": "https://eocd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1001/job/339"
+  },
+  {
+   "n": 135,
+   "id": "13z0uba",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Manpower",
+   "azienda": "Manpower",
+   "tramite": "Manpower",
+   "titolo": "ADD. SEGRETERIA COMMERCIALE",
+   "area": "Vendite e business",
+   "luogo": "Lazio, RM, IT",
+   "citta": "Ciampino",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 1800,
+    "a": 1800,
+    "periodo": "mese",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25200,
+    "a": 25200
+   },
+   "soloFatti": false,
+   "url": "https://www.manpower.it/it/annuncio-lavoro/manifattura/amministrazione/add-segreteria-commerciale/1072961"
+  },
+  {
+   "n": 136,
+   "id": "1aon86a",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Synergie",
+   "azienda": "Synergie",
+   "tramite": "Synergie",
+   "titolo": "TECHNICAL SALES SPECIALIST – EXPORT",
+   "area": "Vendite e business",
+   "luogo": "Parma, Emilia-Romagna, IT",
+   "citta": "Parma",
+   "provincia": "PR",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "soloFatti": false,
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/technical-sales-specialist-export-370245"
+  },
+  {
+   "n": 137,
+   "id": "8k9s7g",
+   "fonte": "diretto",
+   "gruppo": "diretto:Sanofi Italia",
+   "azienda": "Sanofi Italia",
+   "tramite": null,
+   "titolo": "Commercial Graduate (Sanofi Italy Skills Accelerator Graduate Programme)",
+   "area": "Vendite e business",
+   "luogo": "Milano, Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 45000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 45000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.sanofi.com/en/job/milan/commercial-graduate-sanofi-italy-skills-accelerator-graduate-programme/2649/47624450304"
+  },
+  {
+   "n": 138,
+   "id": "1b4tngu",
+   "fonte": "ashby",
+   "gruppo": "ashby:Doctolib",
+   "azienda": "Doctolib",
+   "tramite": null,
+   "titolo": "Sales Enablement Intern (x/f/m) - Milan",
+   "area": "Vendite e business",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 1000,
+    "a": 1000,
+    "periodo": "mese",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 13000,
+    "a": 13000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/doctolib/062257db-d287-47d5-a27a-aa1ccae2dd47"
+  },
+  {
+   "n": 139,
+   "id": "1ksqwio",
+   "fonte": "diretto",
+   "gruppo": "diretto:Siemens Healthineers Italia",
+   "azienda": "Siemens Healthineers Italia",
+   "tramite": null,
+   "titolo": "Product Sales Expert x-Ray & Mammography - Triveneto, Italy (m/f/d)",
+   "area": "Vendite e business",
+   "luogo": "Padua, Veneto, Italy | Veneto, Italy | Emilia-Romagna, Italy",
+   "citta": "Padova",
+   "provincia": "PD",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 46000,
+    "a": 61000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 46000,
+    "a": 61000
+   },
+   "soloFatti": false,
+   "url": "https://careers.siemens-healthineers.com/global/fr/job/P-100581/Product-Sales-Expert-x-Ray-Mammography-Triveneto-Italy-m-f-d"
+  },
+  {
+   "n": 140,
+   "id": "1ijtgym",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Var Group",
+   "azienda": "Var Group",
+   "tramite": null,
+   "titolo": "Sales Specialist (categorie protette)",
+   "area": "Vendite e business",
+   "luogo": "MILANO | Via Privata Gaetano Sbodio, 2 | Milano | Italy | BOLOGNA | Via Larga, 31 | Bologna",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 30000,
+    "a": 37000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 37000
+   },
+   "soloFatti": false,
+   "url": "https://www.careers.vargroup.com/jobs/8579092-sales-specialist-categorie-protette"
+  },
+  {
+   "n": 141,
+   "id": "to3v5l",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Digitouch",
+   "azienda": "Digitouch",
+   "tramite": null,
+   "titolo": "Strategic Account Manager",
+   "area": "Vendite e business",
+   "luogo": "Milano | Via Antonio Zarotto, 2/a | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 45000,
+    "a": 50000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 50000
+   },
+   "soloFatti": false,
+   "url": "https://careers.gruppodigitouch.it/jobs/7682344-strategic-account-manager"
+  },
+  {
+   "n": 142,
+   "id": "188bstm",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Digital Pills",
+   "azienda": "Digital Pills",
+   "tramite": null,
+   "titolo": "BDR (Business Development Representative) | Levels",
+   "area": "Vendite e business",
+   "luogo": "Milano | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 28000,
+    "a": 30000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 30000
+   },
+   "soloFatti": false,
+   "url": "https://recruiting.welyk.tech/jobs/8800534-bdr-business-development-representative-levels"
+  },
+  {
+   "n": 143,
+   "id": "1yyskyc",
+   "fonte": "greenhouse",
+   "gruppo": "greenhouse:OneStream",
+   "azienda": "OneStream",
+   "tramite": null,
+   "titolo": "Account Executive, Italy",
+   "area": "Vendite e business",
+   "luogo": "Milan | Milan",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 90000,
+    "a": 100000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 90000,
+    "a": 100000
+   },
+   "soloFatti": false,
+   "url": "https://job-boards.greenhouse.io/onestream/jobs/4425326009"
+  },
+  {
+   "n": 144,
+   "id": "17pyos8",
+   "fonte": "diretto",
+   "gruppo": "diretto:Kering",
+   "azienda": "Kering",
+   "tramite": null,
+   "titolo": "POMELLATO Boutique Manager - Florence",
+   "area": "Vendite e business",
+   "luogo": "Firenze, IT",
+   "citta": "Firenze",
+   "provincia": "FI",
+   "regione": "Toscana",
+   "modalita": "In sede",
+   "ral": {
+    "da": 50000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 50000,
+    "a": 50000
+   },
+   "soloFatti": false,
+   "url": "https://www.kering.com/it/talenti/offerte-di-lavoro/europe/pomellato-boutique-manager-florence/"
+  },
+  {
+   "n": 145,
+   "id": "rehqi0",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Technoprobe",
+   "azienda": "Technoprobe",
+   "tramite": null,
+   "titolo": "Layout Designer",
+   "area": "Marketing e design",
+   "luogo": "Vimercate, MB, IT",
+   "citta": "Vimercate",
+   "provincia": "MB",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 25000,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://career.technoprobe.com/job/Vimercate-Layout-Designer-MB/1376300655/"
+  },
+  {
+   "n": 146,
+   "id": "1ghyqw8",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Employer Branding Specialist",
+   "area": "Marketing e design",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 35000,
+    "a": 45000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 45000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/22ffc1f6-cd15-4f00-9f49-c9136c241291"
+  },
+  {
+   "n": 147,
+   "id": "1sm62k0",
+   "fonte": "oracle",
+   "gruppo": "oracle:Groupama Italia",
+   "azienda": "Groupama Italia",
+   "tramite": null,
+   "titolo": "Product Manager Vita e Linea Persone",
+   "area": "Marketing e design",
+   "luogo": "ROMA, LAZIO, Italy | IT",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 40000
+   },
+   "soloFatti": false,
+   "url": "https://eocd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1001/job/347"
+  },
+  {
+   "n": 148,
+   "id": "p7qg86",
+   "fonte": "diretto",
+   "gruppo": "diretto:Accor Italia",
+   "azienda": "Accor Italia",
+   "tramite": null,
+   "titolo": "Front Desk Agent",
+   "area": "Marketing e design",
+   "luogo": "Novotel Milano Linate Aeroporto, Milan, Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23000,
+    "a": 23000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23000,
+    "a": 23000
+   },
+   "soloFatti": false,
+   "url": "https://careers.accor.com/global/en/job/front-desk-agent-in-novotel-milano-linate-aeroporto-milan-italy-jid-121149"
+  },
+  {
+   "n": 149,
+   "id": "1a7o05z",
+   "fonte": "greenhouse",
+   "gruppo": "greenhouse:Databricks",
+   "azienda": "Databricks",
+   "tramite": null,
+   "titolo": "Solutions Architect Digital Natives & Scaleups Italy",
+   "area": "Marketing e design",
+   "luogo": "Milan, Italy | Milan, Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 92300,
+    "a": 126950,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 92300,
+    "a": 126950
+   },
+   "soloFatti": false,
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8921583002"
+  },
+  {
+   "n": 150,
+   "id": "12ogywu",
+   "fonte": "diretto",
+   "gruppo": "diretto:OVS",
+   "azienda": "OVS",
+   "tramite": null,
+   "titolo": "Assistant Product Manager - Menswear",
+   "area": "Marketing e design",
+   "luogo": "Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": "Veneto",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 25000,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9186-assistant-product-manager-menswear-mestre&language=it"
+  },
+  {
+   "n": 151,
+   "id": "bou58s",
+   "fonte": "ashby",
+   "gruppo": "ashby:MioDottore",
+   "azienda": "MioDottore",
+   "tramite": null,
+   "titolo": "Digital Marketing Automation",
+   "area": "Marketing e design",
+   "luogo": "Rome | Rome | Italy",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/miodottore/864bf4e4-1e0c-419d-9b1e-9360401b66ab"
+  },
+  {
+   "n": 152,
+   "id": "9kf40a",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Anas",
+   "azienda": "Anas",
+   "tramite": null,
+   "titolo": "Specialist di Sala Operativa Territoriale-Colle di Tenda (Piemonte)_CON FRANCESE _TEMPO DETERMINATO",
+   "area": "Altro",
+   "luogo": "Limone Piemonte, Piem, IT",
+   "citta": "Limone Piemonte",
+   "provincia": "CN",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 39449.2,
+    "a": 39449.2,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 39449,
+    "a": 39449
+   },
+   "soloFatti": false,
+   "url": "https://careers.stradeanas.it/job/Limone-Piemonte-Specialist-di-Sala-Operativa-Territoriale-Colle-di-Tenda-%28Piemonte%29_CON-FRANCESE-_TEMPO-DETERMINATO-Piem/1376868255/"
+  },
+  {
+   "n": 153,
+   "id": "n4kzov",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Club del Sole",
+   "azienda": "Club del Sole",
+   "tramite": null,
+   "titolo": "BAGNINO CON BREVETTO SALVATAGGIO",
+   "area": "Altro",
+   "luogo": "Vigna sul Mar Family Collection | Via Capanno di G. Garibaldi, 20 | Lido di Pomposa | Italy",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "In sede",
+   "ral": {
+    "da": 1400,
+    "a": 1600,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 18200,
+    "a": 20800
+   },
+   "soloFatti": false,
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8898018-bagnino-con-brevetto-salvataggio"
+  },
+  {
+   "n": 154,
+   "id": "1uvm1ii",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Synergie",
+   "azienda": "Synergie",
+   "tramite": "Synergie",
+   "titolo": "CHINESIOLOGO/A PER RIABILITAZIONE MOTORIA",
+   "area": "Altro",
+   "luogo": "Ferrara, Emilia-Romagna, ITA",
+   "citta": "Ferrara",
+   "provincia": "FE",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 24000,
+    "a": 26000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 24000,
+    "a": 26000
+   },
+   "soloFatti": false,
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/chinesiologoa-per-riabilitazione-motoria-369432"
+  },
+  {
+   "n": 155,
+   "id": "kxwd9e",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:CNH",
+   "azienda": "CNH",
+   "tramite": null,
+   "titolo": "Ingeniero Sistemas I",
+   "area": "Altro",
+   "luogo": "Modena Ingeniero Sistemas I 1381541355 , Italia",
+   "citta": "Modena",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 39000,
+    "a": 59800,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 39000,
+    "a": 59800
+   },
+   "soloFatti": false,
+   "url": "https://join.cnh.com/job/Modena-Ingeniero-Sistemas-I/1381541355/"
+  },
+  {
+   "n": 156,
+   "id": "1u9uvy2",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Manpower",
+   "azienda": "Manpower",
+   "tramite": "Manpower",
+   "titolo": "SORVEGLIANTE DI CAVA",
+   "area": "Altro",
+   "luogo": "Piemonte, AT, IT",
+   "citta": "Moncalvo",
+   "provincia": "AT",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 40000,
+    "a": 50000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 50000
+   },
+   "soloFatti": false,
+   "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/sorvegliante-di-cava/1054024"
+  },
+  {
+   "n": 157,
+   "id": "16xdulk",
+   "fonte": "breezy",
+   "gruppo": "breezy:Méthode",
+   "azienda": "Méthode",
+   "tramite": null,
+   "titolo": "Microsoft BI & Analytics Specialist",
+   "area": "Altro",
+   "luogo": "San Vendemiano | Italia | IT",
+   "citta": "San Vendemiano",
+   "provincia": "TV",
+   "regione": "Veneto",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 29000,
+    "a": 39000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 29000,
+    "a": 39000
+   },
+   "soloFatti": false,
+   "url": "https://methode.breezy.hr/p/1e1f5c9f982e01-microsoft-bi-analytics-specialist"
+  },
+  {
+   "n": 158,
+   "id": "m25wos",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Engie Italia",
+   "azienda": "Engie Italia",
+   "tramite": null,
+   "titolo": "${translations[locale].headerString}",
+   "area": "Altro",
+   "luogo": "Venezia Manutentore Termoidraulico 47476 1374345055 , Italia",
+   "citta": "Venezia",
+   "provincia": "VE",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 29000,
+    "a": 37000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 29000,
+    "a": 37000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.engie.com/job/Venezia-Manutentore-Termoidraulico-47476/1374345055/"
+  },
+  {
+   "n": 159,
+   "id": "14aweux",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Superviseur·se CVC/HAVC - Pompes à chaleur - France",
+   "area": "Produzione e operai",
+   "luogo": "Paris (FR) | Paris (FR) | Lille (FR) | Amiens (FR) | FR",
+   "citta": null,
+   "provincia": "FR",
+   "regione": "Lazio",
+   "modalita": "In sede",
+   "ral": {
+    "da": 2900,
+    "a": 2900,
+    "periodo": "mese",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 37700,
+    "a": 37700
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/6e4e80c5-66f3-437b-9a72-0b07056bb3f5"
+  },
+  {
+   "n": 160,
+   "id": "jzfyh1",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:IMESA",
+   "azienda": "IMESA",
+   "tramite": null,
+   "titolo": "Cablatore Elettrico",
+   "area": "Produzione e operai",
+   "luogo": "Jesi | Via Giuseppe di Vittorio, 14 | Italy",
+   "citta": "Jesi",
+   "provincia": "AN",
+   "regione": "Marche",
+   "modalita": "In sede",
+   "ral": {
+    "da": 26000,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 26000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://imesaspa.teamtailor.com/jobs/8880499-cablatore-elettrico"
+  },
+  {
+   "n": 161,
+   "id": "1s9ei2i",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Randstad",
+   "azienda": "Randstad",
+   "tramite": "Randstad",
+   "titolo": "saldatore a filo continuo (f/m/nb) - collesalvetti",
+   "area": "Produzione e operai",
+   "luogo": "Italia",
+   "citta": "Collesalvetti",
+   "provincia": "LI",
+   "regione": "Toscana",
+   "modalita": "In sede",
+   "ral": {
+    "da": 28000,
+    "a": 30000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 30000
+   },
+   "soloFatti": false,
+   "url": "https://www.randstad.it/offerte-lavoro/saldatore-a-filo-continuo-fmnb-collesalvetti_livorno_54d3718d-768d-4f1a-a923-ad311629c8f3/"
+  },
+  {
+   "n": 162,
+   "id": "1wu9br5",
+   "fonte": "greenhouse",
+   "gruppo": "greenhouse:WPP Media",
+   "azienda": "WPP Media",
+   "tramite": null,
+   "titolo": "Senior Associate, Activation Linear Planning, Italy",
+   "area": "Produzione e operai",
+   "luogo": "Rome, Italy | Roma, Rome, Italy",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 25000,
+    "a": 42000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 42000
+   },
+   "soloFatti": false,
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5466163008"
+  },
+  {
+   "n": 163,
+   "id": "16f6qmm",
+   "fonte": "oracle",
+   "gruppo": "oracle:Groupama Italia",
+   "azienda": "Groupama Italia",
+   "tramite": null,
+   "titolo": "Operations Broker",
+   "area": "Produzione e operai",
+   "luogo": "MILANO, LOMBARDIA, Italy | IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 34000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 34000,
+    "a": 34000
+   },
+   "soloFatti": false,
+   "url": "https://eocd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1001/job/328"
+  },
+  {
+   "n": 164,
+   "id": "1aojxeq",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Synergie",
+   "azienda": "Synergie",
+   "tramite": "Synergie",
+   "titolo": "OPERAIO / OPERAIA ADDETTO/A AI MACCHINARI - SAN PIETRO IN GU (PD)",
+   "area": "Produzione e operai",
+   "luogo": "San Pietro in Gu, Veneto, IT",
+   "citta": "San Pietro in Gu",
+   "provincia": "PD",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23000,
+    "a": 26000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23000,
+    "a": 26000
+   },
+   "soloFatti": false,
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/operaio-operaia-addettoa-ai-macchinari-san-pietro-in-gu-pd-370543"
+  },
+  {
+   "n": 165,
+   "id": "mxzztu",
+   "fonte": "ashby",
+   "gruppo": "ashby:Enpal",
+   "azienda": "Enpal",
+   "tramite": null,
+   "titolo": "Tecnico per Impianti Fotovoltaici e Pompe di Calore — Trento",
+   "area": "Tecnici ed edilizia",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 22549,
+    "a": 25000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 22549,
+    "a": 25000
+   },
+   "soloFatti": true,
+   "url": "https://jobs.ashbyhq.com/enpal/8455bd05-fb0a-4b01-aa9b-ab0e9aa1d357"
+  },
+  {
+   "n": 166,
+   "id": "cb21p9",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Gruppo Montenegro",
+   "azienda": "Gruppo Montenegro",
+   "tramite": null,
+   "titolo": "Manutentore meccanico",
+   "area": "Tecnici ed edilizia",
+   "luogo": "Zola Predosa | Via Enrico Fermi, 4 | Italy",
+   "citta": "Zola Predosa",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 38000,
+    "a": 42000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 42000
+   },
+   "soloFatti": false,
+   "url": "https://gruppomontenegro.teamtailor.com/jobs/8913408-manutentore-meccanico"
+  },
+  {
+   "n": 167,
+   "id": "hj8smq",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Synergie",
+   "azienda": "Synergie",
+   "tramite": "Synergie",
+   "titolo": "MANUTENTORE ELETTRICO INDUSTRIALE (M/F)",
+   "area": "Tecnici ed edilizia",
+   "luogo": "Viadana, Lombardia, ITA",
+   "citta": "Viadana",
+   "provincia": "MN",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 38000,
+    "a": 38000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 38000
+   },
+   "soloFatti": false,
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/manutentore-elettrico-industriale-mf-370542"
+  },
+  {
+   "n": 168,
+   "id": "1fgprxc",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:ATM Milano",
+   "azienda": "ATM Milano",
+   "tramite": null,
+   "titolo": "MANUTENZIONE ELETTRICA/ELETTROMECCANICA VEICOLI",
+   "area": "Tecnici ed edilizia",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 27500,
+    "a": 31500,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 27500,
+    "a": 31500
+   },
+   "soloFatti": false,
+   "url": "https://carriere.atm.it/job/Milano-MANUTENZIONE-ELETTRICAELETTROMECCANICA-VEICOLI/1349279657/"
+  },
+  {
+   "n": 169,
+   "id": "1qb9191",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Brico Center",
+   "azienda": "Brico Center",
+   "tramite": null,
+   "titolo": "Responsabile Tecnico di Area - Lombardia",
+   "area": "Tecnici ed edilizia",
+   "luogo": "Sede - Rozzano | Bricocenter Headquarters | Rozzano | Italy",
+   "citta": "Rozzano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 34500,
+    "a": 48000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 34500,
+    "a": 48000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8833287-responsabile-tecnico-di-area-lombardia"
+  },
+  {
+   "n": 170,
+   "id": "17gxjz4",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Technoprobe",
+   "azienda": "Technoprobe",
+   "tramite": null,
+   "titolo": "Manutentore",
+   "area": "Tecnici ed edilizia",
+   "luogo": "Cernusco Lombardone, LC, IT",
+   "citta": "Cernusco Lombardone",
+   "provincia": "LC",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 28000,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 35000
+   },
+   "soloFatti": false,
+   "url": "https://career.technoprobe.com/job/Cernusco-Lombardone-Manutentore-LC/1369449955/"
+  },
+  {
+   "n": 171,
+   "id": "16ucw9s",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Dolce & Gabbana",
+   "azienda": "Dolce & Gabbana",
+   "tramite": null,
+   "titolo": "Italy Payroll Specialist",
+   "area": "HR, legale e uffici",
+   "luogo": "Milano, MI, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 32000,
+    "a": 32000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 32000,
+    "a": 32000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.dolcegabbana.com/job/Milano-Italy-Payroll-Specialist-MI/1211728601/"
+  },
+  {
+   "n": 172,
+   "id": "13xpbey",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Synergie",
+   "azienda": "Synergie",
+   "tramite": "Synergie",
+   "titolo": "IMPIEGATO/A HR - RISORSE UMANE",
+   "area": "HR, legale e uffici",
+   "luogo": "Parma, Emilia-Romagna, IT",
+   "citta": "Parma",
+   "provincia": "PR",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 38000,
+    "a": 43000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 43000
+   },
+   "soloFatti": false,
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/impiegatoa-hr-risorse-umane-370337"
+  },
+  {
+   "n": 173,
+   "id": "1cisq2i",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Leroy Merlin",
+   "azienda": "Leroy Merlin",
+   "tramite": null,
+   "titolo": "Legal Advisor",
+   "area": "HR, legale e uffici",
+   "luogo": "Rozzano Milano | Leroy Merlin Italia Headquarters | Rozzano | Italy",
+   "citta": "Rozzano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 36000,
+    "a": 54000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 36000,
+    "a": 54000
+   },
+   "soloFatti": false,
+   "url": "https://lavoro.leroymerlin.it/jobs/8670868-legal-advisor"
+  },
+  {
+   "n": 174,
+   "id": "162hjkp",
+   "fonte": "breezy",
+   "gruppo": "breezy:FAAC Technologies",
+   "azienda": "FAAC Technologies",
+   "tramite": null,
+   "titolo": "Tenders & Project Specialist",
+   "area": "HR, legale e uffici",
+   "luogo": "Bologna | Italia | IT",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 32000,
+    "a": 38000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 32000,
+    "a": 38000
+   },
+   "soloFatti": false,
+   "url": "https://faac-group.breezy.hr/p/2c06f4cda68d01-tenders-project-specialist"
+  },
+  {
+   "n": 175,
+   "id": "1x8yp97",
+   "fonte": "recruitee",
+   "gruppo": "recruitee:Deerns",
+   "azienda": "Deerns",
+   "tramite": null,
+   "titolo": "People & Culture Officer",
+   "area": "HR, legale e uffici",
+   "luogo": "Roma, Lazio, Italy | Roma | Italy | IT",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 35000,
+    "a": 45000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 45000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.deerns.com/o/people-culture-officer"
+  },
+  {
+   "n": 176,
+   "id": "1taoh38",
+   "fonte": "diretto",
+   "gruppo": "diretto:OVS",
+   "azienda": "OVS",
+   "tramite": null,
+   "titolo": "Recruiting & Talent Attraction Specialist",
+   "area": "HR, legale e uffici",
+   "luogo": "Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": "Veneto",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 24000,
+    "a": 26000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 24000,
+    "a": 26000
+   },
+   "soloFatti": false,
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8974-recruiting-talent-attraction-specialist-mestre&language=it"
+  },
+  {
+   "n": 177,
+   "id": "z516ul",
+   "fonte": "greenhouse",
+   "gruppo": "greenhouse:WPP Media",
+   "azienda": "WPP Media",
+   "tramite": null,
+   "titolo": "Senior Manager, Strategy, Italy",
+   "area": "Consulenza e progetti",
+   "luogo": "Milan, Italy | Milano, Milan, Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 38000,
+    "a": 72000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 72000
+   },
+   "soloFatti": false,
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5490810008"
+  },
+  {
+   "n": 178,
+   "id": "r1oa5q",
+   "fonte": "diretto",
+   "gruppo": "diretto:OVS",
+   "azienda": "OVS",
+   "tramite": null,
+   "titolo": "Marketing Strategy Manager",
+   "area": "Consulenza e progetti",
+   "luogo": "Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": "Veneto",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 50000,
+    "a": 55000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 50000,
+    "a": 55000
+   },
+   "soloFatti": false,
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8922-marketing-strategy-manager-mestre&language=it"
+  },
+  {
+   "n": 179,
+   "id": "1xxjewo",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:ATM Milano",
+   "azienda": "ATM Milano",
+   "tramite": null,
+   "titolo": "PROJECT MANAGER",
+   "area": "Consulenza e progetti",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 30000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 40000
+   },
+   "soloFatti": false,
+   "url": "https://carriere.atm.it/job/Milano-PROJECT-MANAGER/1362124957/"
+  },
+  {
+   "n": 180,
+   "id": "7g48qs",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:EY",
+   "azienda": "EY",
+   "tramite": null,
+   "titolo": "Senior Consultant Forensic Investigation & eDiscovery - Milano/Roma",
+   "area": "Consulenza e progetti",
+   "luogo": "Roma, IT, 00187",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 33000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 33000,
+    "a": 40000
+   },
+   "soloFatti": false,
+   "url": "https://careers.ey.com/ey/job/Milano-Senior-Consultant-Forensic-Investigation-&-eDiscovery-MilanoRoma-20123/1458570033/"
+  },
+  {
+   "n": 181,
+   "id": "1fc4trt",
+   "fonte": "oracle",
+   "gruppo": "oracle:AGSM AIM",
+   "azienda": "AGSM AIM",
+   "tramite": null,
+   "titolo": "PROJECT MANAGER IMPIANTI EOLICI",
+   "area": "Consulenza e progetti",
+   "luogo": "Verona, Italy | IT | Firenze, Italy",
+   "citta": "Verona",
+   "provincia": "VR",
+   "regione": "Veneto",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 38000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 45000
+   },
+   "soloFatti": false,
+   "url": "https://fa-ewci-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/182"
+  },
+  {
+   "n": 182,
+   "id": "x5vnpw",
+   "fonte": "oracle",
+   "gruppo": "oracle:Unipol",
+   "azienda": "Unipol",
+   "tramite": null,
+   "titolo": "Strategy & Business Insights Lead",
+   "area": "Consulenza e progetti",
+   "luogo": "BOLOGNA, EMILIA ROMAGNA, Italy | IT",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 55000,
+    "a": 68000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 68000
+   },
+   "soloFatti": false,
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3379"
+  },
+  {
+   "n": 183,
+   "id": "1i9aco4",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Aldi Italia",
+   "azienda": "Aldi Italia",
+   "tramite": null,
+   "titolo": "Addetto Pulizie (m/f/x) - Villorba (TV)",
+   "area": "Pulizie e servizi",
+   "luogo": "Villorba TV, IT",
+   "citta": "Villorba",
+   "provincia": "TV",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 644.2,
+    "a": 644.2,
+    "periodo": "mese",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 9019,
+    "a": 9019
+   },
+   "soloFatti": false,
+   "url": "https://carriera.aldi.it/job/1445163533"
+  },
+  {
+   "n": 184,
+   "id": "9gjs30",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Club del Sole",
+   "azienda": "Club del Sole",
+   "tramite": null,
+   "titolo": "AIUTO CUCINA",
+   "area": "Pulizie e servizi",
+   "luogo": "Vigna sul Mar Family Collection | Via Capanno di G. Garibaldi, 20 | Lido di Pomposa | Italy",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "In sede",
+   "ral": {
+    "da": 1500,
+    "a": 1900,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 19500,
+    "a": 24700
+   },
+   "soloFatti": false,
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8902602-aiuto-cucina"
+  },
+  {
+   "n": 185,
+   "id": "zup1ys",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Recordati",
+   "azienda": "Recordati",
+   "tramite": null,
+   "titolo": "Search and Evaluation Manager",
+   "area": "Pulizie e servizi",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 70000,
+    "a": 70000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 70000,
+    "a": 70000
+   },
+   "soloFatti": false,
+   "url": "https://careers.recordati.com/job/Milano-Search-and-Evaluation-Manager/1369385855/"
+  },
+  {
+   "n": 186,
+   "id": "1v1wffe",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "Addetto/a Pulizie Jolly (contratto a chiamata) - Asili Nido di Brescia, Cellatica e Paderno Franciacorta",
+   "area": "Pulizie e servizi",
+   "luogo": "Brescia (BS) | Italia | IT",
+   "citta": "Brescia",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 8,
+    "a": 8,
+    "periodo": "ora",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 13760,
+    "a": 13760
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/cb0b5e3a143a01-addetto-a-pulizie-jolly-contratto-a-chiamata-asili-nido-di-brescia-cellatica-e-paderno-franciacorta"
+  },
+  {
+   "n": 187,
+   "id": "npiyb4",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Lavazza",
+   "azienda": "Lavazza",
+   "tramite": null,
+   "titolo": "Global Revenue Senior Specialist",
+   "area": "Pulizie e servizi",
+   "luogo": "Gutieres, IT, IT",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 53000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 53000,
+    "a": 53000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lavazza.com/job/Gutieres-Global-Revenue-Senior-Specialist-IT/1461027633/"
+  },
+  {
+   "n": 188,
+   "id": "5fhzxe",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:ATM Milano",
+   "azienda": "ATM Milano",
+   "tramite": null,
+   "titolo": "SUPPORTO TECNICO CONTROL ROOM H24",
+   "area": "Pulizie e servizi",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 28100,
+    "a": 28100,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28100,
+    "a": 28100
+   },
+   "soloFatti": false,
+   "url": "https://carriere.atm.it/job/Milano-SUPPORTO-TECNICO-CONTROL-ROOM-H24/1372406057/"
+  },
+  {
+   "n": 189,
+   "id": "1aaaic2",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Randstad",
+   "azienda": "Randstad",
+   "tramite": "Randstad",
+   "titolo": "INFERMIERE",
+   "area": "Sanità e assistenza",
+   "luogo": "Cortemaggiore, Emilia-Romagna, IT",
+   "citta": "Cortemaggiore",
+   "provincia": "PC",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 22000,
+    "a": 28000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 22000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://www.randstad.it/offerte-lavoro/infermiere_cortemaggiore_b5b48483-2520-44f7-a6bb-f619ffa80479/"
+  },
+  {
+   "n": 190,
+   "id": "r83vqy",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Synergie",
+   "azienda": "Synergie",
+   "tramite": "Synergie",
+   "titolo": "EDUCATORE/EDUCATRICE",
+   "area": "Sanità e assistenza",
+   "luogo": "Casalpusterlengo, Lombardia, ITA",
+   "citta": "Casalpusterlengo",
+   "provincia": "LO",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 1400,
+    "a": 1650,
+    "periodo": "mese",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 18200,
+    "a": 21450
+   },
+   "soloFatti": false,
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/educatoreeducatrice-369891"
+  },
+  {
+   "n": 191,
+   "id": "12x6r74",
+   "fonte": "diretto",
+   "gruppo": "diretto:Centro Cardiologico Monzino",
+   "azienda": "Centro Cardiologico Monzino",
+   "tramite": null,
+   "titolo": "Infermiere Addetto al Controllo delle Infezioni Correlate alle Pratiche Assistenziali",
+   "area": "Sanità e assistenza",
+   "luogo": "Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "In sede",
+   "ral": {
+    "da": 25000,
+    "a": 30000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 30000
+   },
+   "soloFatti": false,
+   "url": "https://www.cardiologicomonzino.it/it/annunci-lavoro/2026/11/19/infermiere-addetto-al-controllo-delle-infezioni-correlate-alle-pratich/520/"
+  },
+  {
+   "n": 192,
+   "id": "1m5iqhw",
+   "fonte": "amazon",
+   "gruppo": "amazon:Amazon",
+   "azienda": "Amazon",
+   "tramite": null,
+   "titolo": "Regional Health Manager (Medico del lavoro), WHS Global Medical and Health Team",
+   "area": "Sanità e assistenza",
+   "luogo": "Milan | IT, MI, Milan | Italia",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 72800,
+    "a": 72800,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 72800,
+    "a": 72800
+   },
+   "soloFatti": false,
+   "url": "https://www.amazon.jobs/it/jobs/10458278/regional-health-manager-medico-del-lavoro-whs-global-medical-and-health-team"
+  },
+  {
+   "n": 193,
+   "id": "yo2fy9",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "Educatore/Educatrice - Centro Riabilitativo per l'Autismo e le Neurodivergenze",
+   "area": "Sanità e assistenza",
+   "luogo": "Ghedi (BS) | Italia | IT",
+   "citta": "Ghedi",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 11600,
+    "a": 15300,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 11600,
+    "a": 15300
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/4f09732d5f9b01-educatore-educatrice-centro-riabilitativo-per-l-autismo-e-le-neurodivergenze"
+  },
+  {
+   "n": 194,
+   "id": "1dilr0i",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Umana",
+   "azienda": "Umana",
+   "tramite": "Umana",
+   "titolo": "FARMACISTA PART-TIME",
+   "area": "Sanità e assistenza",
+   "luogo": "Catania, CT, IT",
+   "citta": "Catania",
+   "provincia": "CT",
+   "regione": "Sicilia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 31000,
+    "a": 31000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 31000,
+    "a": 31000
+   },
+   "soloFatti": false,
+   "url": "https://www.umana.it/per-le-persone/offerte-di-lavoro/farmacista-part-time/317203/"
+  },
+  {
+   "n": 195,
+   "id": "lcpekk",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Intesa Sanpaolo",
+   "azienda": "Intesa Sanpaolo",
+   "tramite": null,
+   "titolo": "Junior System Engineer - Progettazione e Governance Soluzioni Contact Center",
+   "area": "Assistenza clienti",
+   "luogo": "Milano - Bologna, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 35650,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35650,
+    "a": 35650
+   },
+   "soloFatti": false,
+   "url": "https://jobs.intesasanpaolo.com/job/Milano-Bologna-Junior-System-Engineer-Progettazione-e-Governance-Soluzioni-Contact-Center/1459638933/"
+  },
+  {
+   "n": 196,
+   "id": "1ww1vw4",
+   "fonte": "recruitee",
+   "gruppo": "recruitee:Mia-Platform",
+   "azienda": "Mia-Platform",
+   "tramite": null,
+   "titolo": "Customer Success Manager",
+   "area": "Assistenza clienti",
+   "luogo": "Milano , Lombardia, Italy | Milano  | Italy | IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 45000,
+    "a": 60000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 60000
+   },
+   "soloFatti": false,
+   "url": "https://miaplatform.recruitee.com/o/customer-success-manager-2"
+  },
+  {
+   "n": 197,
+   "id": "14nqof2",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Synergie",
+   "azienda": "Synergie",
+   "tramite": "Synergie",
+   "titolo": "VENDITORE/TRICE TELEFONICO/A INBOUND - DA REMOTO",
+   "area": "Assistenza clienti",
+   "luogo": "Cernusco sul Naviglio, Lombardia, ITA",
+   "citta": "Cernusco sul Naviglio",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 22500,
+    "a": 22500,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 22500,
+    "a": 22500
+   },
+   "soloFatti": false,
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/venditoretrice-telefonicoa-inbound-da-remoto-370389"
+  },
+  {
+   "n": 198,
+   "id": "1nyuuio",
+   "fonte": "icims",
+   "gruppo": "icims:Moncler",
+   "azienda": "Moncler",
+   "tramite": null,
+   "titolo": "Customer Service Specialist",
+   "area": "Assistenza clienti",
+   "luogo": "Ravarino, UNAVAILABLE, Italy",
+   "citta": "Ravarino",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 26000,
+    "a": 30000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 26000,
+    "a": 30000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.monclergroup.com/jobs/34818?lang=en-gb"
+  },
+  {
+   "n": 199,
+   "id": "mjkg9w",
+   "fonte": "oracle",
+   "gruppo": "oracle:Unipol",
+   "azienda": "Unipol",
+   "tramite": null,
+   "titolo": "Addetto Gestione Operativa Servizi Telematici | Categorie Protette (ex art 1° L. 68/99)",
+   "area": "Assistenza clienti",
+   "luogo": "BOLOGNA, EMILIA ROMAGNA, Italy | IT",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 28000,
+    "a": 34000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 34000
+   },
+   "soloFatti": false,
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3368"
+  },
+  {
+   "n": 200,
+   "id": "kws2cp",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Assistenza Clienti  - Categorie Protette Legge 68/99",
+   "area": "Assistenza clienti",
+   "luogo": "Ancarano (IT) | Ancarano (IT) | Ascoli Piceno (IT) | Fermo (IT) | San Benedetto del Tronto (IT) | Teramo (IT) | IT",
+   "citta": "Ancarano",
+   "provincia": "TE",
+   "regione": "Abruzzo",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23000,
+    "a": 28000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/cd34af11-5824-4c26-a2d3-9895c11ece6b"
+  }
+ ]
+}
