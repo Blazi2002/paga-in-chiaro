@@ -204,7 +204,8 @@ export function settoreClienteDichiarato(testo) {
   const t = String(testo || '').slice(0, 4000);
   for (const re of SETTORE_CLIENTE) {
     const m = t.match(re);
-    if (m && !/^(?:proprio|suo|nostro|loro|italia|lombardia)$/i.test(m[1].trim())) return m[1].trim().toLowerCase();
+    const v = m && m[1].trim().toLowerCase().replace(/^(?:del|della|dei|degli|delle|dell'|di|il|la|lo|l')\s*/, '').trim();
+    if (v && v.length >= 3 && !/^(?:proprio|suo|nostro|loro|italia|lombardia|settore|ambito|mercato|campo|comparto|contesto)$/.test(v)) return v;
   }
   return null;
 }

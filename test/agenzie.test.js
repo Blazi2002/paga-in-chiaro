@@ -158,3 +158,9 @@ test('tetto agenzie: 15% nei settori qualificati, 25% negli altri; prima chi dic
   assert.equal(gruppoAgenzia({ settoreCliente: 'automotive' }), 0);
   assert.ok(e.conSettoreCliente >= 10);
 });
+
+test('settore del cliente: niente parole vuote ("settore", "della …")', async () => {
+  const { settoreClienteDichiarato } = await import('../src/normalizza.js');
+  assert.equal(settoreClienteDichiarato('Per azienda cliente leader nel settore della distribuzione, ricerchiamo'), 'distribuzione');
+  assert.equal(settoreClienteDichiarato('Per azienda cliente operante nel settore, ricerchiamo un addetto.'), null);
+});
