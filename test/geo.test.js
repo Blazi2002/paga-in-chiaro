@@ -85,3 +85,7 @@ test('titolo che dice estero anche se l\'ATS dice Italia: "Spain (Remote)", "Zon
   const ok = normalizza({ fonte: 'workable', titolo: 'Export Manager Germania', azienda: 'X', luogo: 'Bologna', url: 'https://example.com/j/2', testo: 'RAL 40.000 € lordi annui' });
   assert.ok(ok.annuncio);
 });
+test('verifica del 19/12: "Paris (FR)", "Cergy-Pontoise (FR)" non sono la provincia di Frosinone; "Sora (FR)" sì', () => {
+  for (const t of ['Paris (FR) | Paris (FR) | FR', 'Cergy-Pontoise (FR) | Cergy-Pontoise (FR) | Evreux', 'Paris (FR) | Paris (FR) | Lille (FR) | Amiens (FR)', 'München (DE)', 'Lyon (FR) | Grenoble (FR)']) assert.equal(inItalia(t), false, t);
+  for (const t of ['Sora (FR)', 'Cassino (FR) | IT', 'Sede (CO)', 'Frosinone']) assert.equal(inItalia(t), true, t);
+});

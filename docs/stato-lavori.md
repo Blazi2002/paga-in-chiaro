@@ -1,4 +1,17 @@
-# Stato dei lavori: dove ripartire (aggiornato il 17/12/2026 alle 23:59)
+# Stato dei lavori: dove ripartire (aggiornato il 19/12/2026)
+
+## 19/12: fatto
+
+- **Riepilogo dei giri del 18 e del 19:** nessun ⚠️. Tetto agenzie al 15% nei settori qualificati. 3.591 annunci, 48,5% qualificati (51,7% tra i diretti).
+- **Verifica indipendente su 200 annunci:** report in `docs/verifica-2026-12-19.md`.
+  - Errori: settore 19,5%; altri 4,6%. Corretti tutti, ogni errore con un test.
+  - Irideos spenta (doppione di Retelit). Old Wild West rinominata Cigierre. Digital Pills è un'agenzia.
+  - Restano da decidere (Christian): le 6 fonti sopra il 5% nel campione, che dopo le correzioni risultano giuste. Sono Cigierre, Engie, Digital Pills, Octopus, Lexroom, Il Gabbiano.
+- **Prossimi passi:**
+  - controllare l'effetto delle correzioni sul giro di stanotte (settori, Octopus senza annunci francesi, titoli Engie);
+  - ogni settimana 100 titoli a caso per i settori.
+
+
 
 Questo file serve a riprendere senza perdere il filo. Prima di tutto leggi qui, poi `docs/report-17-12-notte.md`.
 

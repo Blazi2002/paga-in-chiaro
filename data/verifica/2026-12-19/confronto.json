@@ -1,0 +1,1953 @@
+[
+ {
+  "n": 1,
+  "gruppo": "successfactors:OTB",
+  "fonte": "successfactors",
+  "area": "Negozi e supermercati",
+  "titolo": "Client Advisor - Corso Garibaldi Milano [New Store Opening]",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 2,
+  "gruppo": "teamtailor:Club del Sole",
+  "fonte": "teamtailor",
+  "area": "Negozi e supermercati",
+  "titolo": "RESPONSABILE MARKET",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 3,
+  "gruppo": "successfactors:Dolce & Gabbana",
+  "fonte": "successfactors",
+  "area": "Negozi e supermercati",
+  "titolo": "Business Processes Analyst - Retail & POS",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 4,
+  "gruppo": "greenhouse:Deliveroo",
+  "fonte": "greenhouse",
+  "area": "Negozi e supermercati",
+  "titolo": "Head of New Vertical, Italy – 3P (Grocery & Retail)",
+  "origine": "API Greenhouse",
+  "seg": []
+ },
+ {
+  "n": 5,
+  "gruppo": "teamtailor:Var Group",
+  "fonte": "teamtailor",
+  "area": "Negozi e supermercati",
+  "titolo": "Sales Advisor",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 6,
+  "gruppo": "diretto:Carrefour",
+  "fonte": "diretto",
+  "area": "Negozi e supermercati",
+  "titolo": "Responsabile Rollout e Manutenzione Retail",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 7,
+  "gruppo": "successfactors:Intesa Sanpaolo",
+  "fonte": "successfactors",
+  "area": "Negozi e supermercati",
+  "titolo": "Business Analyst - Digital Retail Projects",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 8,
+  "gruppo": "teamtailor:Brico Center",
+  "fonte": "teamtailor",
+  "area": "Negozi e supermercati",
+  "titolo": "Stage Addetta/o alla Vendita",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 9,
+  "gruppo": "teamtailor:Old Wild West",
+  "fonte": "teamtailor",
+  "area": "Negozi e supermercati",
+  "titolo": "Responsabile di cucina Pizzikotto - Nuova Apertura Pizzikotto Modena Lido Park",
+  "origine": "pagina originale",
+  "seg": [
+   "azienda: \"Old Wild West\" non compare nella pagina"
+  ]
+ },
+ {
+  "n": 10,
+  "gruppo": "diretto:OVS",
+  "fonte": "diretto",
+  "area": "Negozi e supermercati",
+  "titolo": "Sales Assistant OVS SpA (Lucca) - Appartenente Categorie protette Art. 1 L. 68-99",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 11,
+  "gruppo": "capgemini:Capgemini",
+  "fonte": "capgemini",
+  "area": "Negozi e supermercati",
+  "titolo": "Consumer Products & Retail Strategy & Transformation Managing Consultant",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 12,
+  "gruppo": "successfactors:Finiper",
+  "fonte": "successfactors",
+  "area": "Negozi e supermercati",
+  "titolo": "Assistant Store Manager Rom'antica Novara",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 13,
+  "gruppo": "successfactors:Esselunga",
+  "fonte": "successfactors",
+  "area": "Negozi e supermercati",
+  "titolo": "Addetto/a alla Vendita Full Time - Bolzano",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 14,
+  "gruppo": "agenzia:Randstad",
+  "fonte": "agenzia",
+  "area": "Negozi e supermercati",
+  "titolo": "addetta/o vendite",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 15,
+  "gruppo": "agenzia:Studio Santagostino",
+  "fonte": "teamtailor",
+  "area": "Negozi e supermercati",
+  "titolo": "SALES ASSISTANT - LOMBARDIA E PIEMONTE",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 16,
+  "gruppo": "agenzia:Synergie",
+  "fonte": "agenzia",
+  "area": "Negozi e supermercati",
+  "titolo": "REFERENTE REPARTO SUSHI - SETTORE GDO - TRIESTE",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 17,
+  "gruppo": "ashby:Yepoda",
+  "fonte": "ashby",
+  "area": "Negozi e supermercati",
+  "titolo": "Assistente Vendite Part-Time – 6 mesi (m/f/x)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 18,
+  "gruppo": "successfactors:Terna",
+  "fonte": "successfactors",
+  "area": "Negozi e supermercati",
+  "titolo": "Specialista Area Staff - Categorie Protette (L. 68/99)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 19,
+  "gruppo": "teamtailor:Irideos",
+  "fonte": "teamtailor",
+  "area": "Negozi e supermercati",
+  "titolo": "Customer Operations Manager",
+  "origine": "pagina originale",
+  "seg": [
+   "cifra: pubblicata annua, nella pagina sembra mensile o oraria: ecomunicazioni contratto: tempo indeterminato orario: full time retribuzione iniziale: da 55.000 € per la posizione e prevista una componente variabile, collegata al raggiungimento di ob",
+   "azienda: \"Irideos\" non compare nella pagina"
+  ]
+ },
+ {
+  "n": 20,
+  "gruppo": "teamtailor:Praesidium",
+  "fonte": "teamtailor",
+  "area": "Negozi e supermercati",
+  "titolo": "Promoter PETFOOD - VINCI",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 21,
+  "gruppo": "successfactors:MediaWorld",
+  "fonte": "successfactors",
+  "area": "Negozi e supermercati",
+  "titolo": "Addetti/e Vendita Torino (Corso Giulio Cesare)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 22,
+  "gruppo": "successfactors:EssilorLuxottica",
+  "fonte": "successfactors",
+  "area": "Negozi e supermercati",
+  "titolo": "Health, Safety & Environment Retail Italia Internship",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 23,
+  "gruppo": "successfactors:Cassa Centrale Banca",
+  "fonte": "successfactors",
+  "area": "Negozi e supermercati",
+  "titolo": "Addetto/a Organizzazione ambito Normativa Interna",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 24,
+  "gruppo": "diretto:Nexi",
+  "fonte": "diretto",
+  "area": "Negozi e supermercati",
+  "titolo": "Nexi SmartPOS Cassa",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 25,
+  "gruppo": "agenzia:Manpower",
+  "fonte": "agenzia",
+  "area": "Negozi e supermercati",
+  "titolo": "Addetto Scaffalista part-time 20h mattina",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 26,
+  "gruppo": "teamtailor:Obicà Mozzarella Bar",
+  "fonte": "teamtailor",
+  "area": "Negozi e supermercati",
+  "titolo": "Store Manager",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 27,
+  "gruppo": "oracle:Unipol",
+  "fonte": "oracle",
+  "area": "Negozi e supermercati",
+  "titolo": "Specialista Reclami e Antifrode | Danni Auto",
+  "origine": "pagina originale (quasi vuota) + lettore oracle (fonte ufficiale)",
+  "seg": []
+ },
+ {
+  "n": 28,
+  "gruppo": "successfactors:Tod's",
+  "fonte": "successfactors",
+  "area": "Negozi e supermercati",
+  "titolo": "Sales Assistant Full Time DEV Verona",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 29,
+  "gruppo": "agenzia:Ali Professional",
+  "fonte": "workable",
+  "area": "Negozi e supermercati",
+  "titolo": "Store Manager | Bologna",
+  "origine": "pagina originale (quasi vuota) + lettore workable (fonte ufficiale)",
+  "seg": []
+ },
+ {
+  "n": 30,
+  "gruppo": "teamtailor:Target Italia",
+  "fonte": "teamtailor",
+  "area": "Negozi e supermercati",
+  "titolo": "Merchandiser elettronica",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 31,
+  "gruppo": "radancy:IKEA",
+  "fonte": "radancy",
+  "area": "Negozi e supermercati",
+  "titolo": "Stage Vendita & Progettazione - IKEA Store",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 32,
+  "id": "amb64g",
+  "fonte": "icims",
+  "gruppo": "icims:Moncler",
+  "azienda": "Moncler",
+  "tramite": null,
+  "titolo": "Outlet Client Advisor - Serravalle",
+  "area": "Negozi e supermercati",
+  "luogo": "Serravalle Scrivia, UNAVAILABLE, Italy",
+  "citta": "Serravalle Scrivia",
+  "provincia": "AL",
+  "regione": "Piemonte",
+  "modalita": "In sede",
+  "ral": {
+   "da": 25000,
+   "a": 30000,
+   "periodo": "anno",
+   "tipo": "lordo",
+   "dichiarata": "testo dell’annuncio"
+  },
+  "ralAnnua": {
+   "da": 25000,
+   "a": 30000
+  },
+  "soloFatti": false,
+  "url": "https://jobs.monclergroup.com/jobs/33840?lang=en-gb",
+  "seg": [
+   "non verificabile: fetch failed"
+  ]
+ },
+ {
+  "n": 33,
+  "gruppo": "teamtailor:Retelit",
+  "fonte": "teamtailor",
+  "area": "Negozi e supermercati",
+  "titolo": "Customer Operations Manager",
+  "origine": "pagina originale",
+  "seg": [
+   "cifra: pubblicata annua, nella pagina sembra mensile o oraria: ecomunicazioni contratto: tempo indeterminato orario: full time retribuzione iniziale: da 55.000 € per la posizione e prevista una componente variabile, collegata al raggiungimento di ob"
+  ]
+ },
+ {
+  "n": 34,
+  "gruppo": "agenzia:Umana",
+  "fonte": "agenzia",
+  "area": "Negozi e supermercati",
+  "titolo": "ADDETTI ALLA VENDITA",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 35,
+  "gruppo": "successfactors:Aldi Italia",
+  "fonte": "successfactors",
+  "area": "Negozi e supermercati",
+  "titolo": "Apprendista Addetto Vendite (m/f/x) - Salò (BS)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 36,
+  "gruppo": "teamtailor:Leroy Merlin",
+  "fonte": "teamtailor",
+  "area": "Negozi e supermercati",
+  "titolo": "Manager Relazione Cliente",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 37,
+  "gruppo": "amazon:Amazon",
+  "fonte": "amazon",
+  "area": "Negozi e supermercati",
+  "titolo": "Graduate Area/Shift Manager - Pisa",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 38,
+  "gruppo": "successfactors:Engie Italia",
+  "fonte": "successfactors",
+  "area": "Negozi e supermercati",
+  "titolo": "${translations[locale].headerString}",
+  "origine": "pagina originale",
+  "seg": [
+   "titolo: \"${translations[locale].headerString}\" non torna con la pagina (Manutentore elettrico Job Details | ENGIE)"
+  ]
+ },
+ {
+  "n": 39,
+  "gruppo": "ashby:Kong",
+  "fonte": "ashby",
+  "area": "Tech e IT",
+  "titolo": "Software Engineer, AI Gateway",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 40,
+  "gruppo": "successfactors:Cassa Centrale Banca",
+  "fonte": "successfactors",
+  "area": "Tech e IT",
+  "titolo": "Senior IT Functional & Technical Analyst - Sistemi di Credito - Allitude",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 41,
+  "gruppo": "workable:Moneyfarm",
+  "fonte": "workable",
+  "area": "Tech e IT",
+  "titolo": "Lead Data Engineer",
+  "origine": "pagina originale (quasi vuota) + lettore workable (fonte ufficiale)",
+  "seg": []
+ },
+ {
+  "n": 42,
+  "gruppo": "successfactors:Diasorin",
+  "fonte": "successfactors",
+  "area": "Tech e IT",
+  "titolo": "Corporate IT Senior Business Analyst - HR",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 43,
+  "gruppo": "ashby:Nebuly",
+  "fonte": "ashby",
+  "area": "Tech e IT",
+  "titolo": "QA Analyst",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 44,
+  "gruppo": "agenzia:Manpower",
+  "fonte": "agenzia",
+  "area": "Tech e IT",
+  "titolo": "Programmatore CAM",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 45,
+  "gruppo": "successfactors:Pirelli",
+  "fonte": "successfactors",
+  "area": "Tech e IT",
+  "titolo": "SAP Junior Logistic Specialist",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 46,
+  "gruppo": "successfactors:ATM Milano",
+  "fonte": "successfactors",
+  "area": "Tech e IT",
+  "titolo": "SISTEMISTA ELETTRICO",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 47,
+  "gruppo": "successfactors:Alfasigma",
+  "fonte": "successfactors",
+  "area": "Tech e IT",
+  "titolo": "Sr. Specialist, IT SAP Finance",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 48,
+  "gruppo": "amazon:Amazon",
+  "fonte": "amazon",
+  "area": "Tech e IT",
+  "titolo": "IT Support Technician, Opstech Solution",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 49,
+  "gruppo": "teamtailor:Digital Pills",
+  "fonte": "teamtailor",
+  "area": "Tech e IT",
+  "titolo": "Senior Software Engineer, Data & AI | Digital Pills",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 50,
+  "gruppo": "diretto:Carrefour",
+  "fonte": "diretto",
+  "area": "Tech e IT",
+  "titolo": "Stage - Servizio di Prevenzione e Protezione",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 51,
+  "gruppo": "breezy:FAAC Technologies",
+  "fonte": "breezy",
+  "area": "Tech e IT",
+  "titolo": "Supplier Development Engineer",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 52,
+  "gruppo": "phenom:BCG",
+  "fonte": "phenom",
+  "area": "Tech e IT",
+  "titolo": "Senior AI Tech Consultant Enterprise Solutions - Milan | BCG Platinion",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 53,
+  "gruppo": "ashby:Satispay",
+  "fonte": "ashby",
+  "area": "Tech e IT",
+  "titolo": "Data Analyst - Growth & Marketing",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 54,
+  "gruppo": "oracle:Groupama Italia",
+  "fonte": "oracle",
+  "area": "Tech e IT",
+  "titolo": "Data Analyst",
+  "origine": "pagina originale (quasi vuota) + lettore oracle (fonte ufficiale)",
+  "seg": []
+ },
+ {
+  "n": 55,
+  "gruppo": "successfactors:Technoprobe",
+  "fonte": "successfactors",
+  "area": "Tech e IT",
+  "titolo": "Group Consolidation Specialist",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 56,
+  "gruppo": "successfactors:Chiesi",
+  "fonte": "successfactors",
+  "area": "Tech e IT",
+  "titolo": "QA Training & Documentation Specialist",
+  "origine": "pagina originale",
+  "seg": [
+   "luogo: la pagina parla di un paese estero e non dell'Italia"
+  ]
+ },
+ {
+  "n": 57,
+  "gruppo": "breezy:WellD",
+  "fonte": "breezy",
+  "area": "Tech e IT",
+  "titolo": "[IT] Senior Backend Developer (Java)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 58,
+  "gruppo": "successfactors:Recordati",
+  "fonte": "successfactors",
+  "area": "Tech e IT",
+  "titolo": "SAP FI Specialist",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 59,
+  "gruppo": "teamtailor:Var Group",
+  "fonte": "teamtailor",
+  "area": "Tech e IT",
+  "titolo": "Jr Cloud Engineer",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 60,
+  "gruppo": "teamtailor:Agile Lab",
+  "fonte": "teamtailor",
+  "area": "Tech e IT",
+  "titolo": "Cloudera CDP Engineer / Specialist (Remote)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 61,
+  "gruppo": "ashby:Ashby",
+  "fonte": "ashby",
+  "area": "Tech e IT",
+  "titolo": "Senior Software Engineer, Product Engineering - EU",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 62,
+  "gruppo": "teamtailor:Retelit",
+  "fonte": "teamtailor",
+  "area": "Tech e IT",
+  "titolo": "Customer Cloud Operations Senior Manager",
+  "origine": "pagina originale",
+  "seg": [
+   "cifra: pubblicata annua, nella pagina sembra mensile o oraria: ni contratto: tempo indeterminato orario: full time retribuzione iniziale: a partire da € 60.000 per la posizione e prevista una componente variabile, collegata al raggiungimento di obie"
+  ]
+ },
+ {
+  "n": 63,
+  "gruppo": "teamtailor:Dpway",
+  "fonte": "teamtailor",
+  "area": "Tech e IT",
+  "titolo": "Qlik Sense Developer",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 64,
+  "id": "1q56xw8",
+  "fonte": "icims",
+  "gruppo": "icims:Moncler",
+  "azienda": "Moncler",
+  "tramite": null,
+  "titolo": "PLM Specialist",
+  "area": "Tech e IT",
+  "luogo": "Milano, UNAVAILABLE, Italy",
+  "citta": "Milano",
+  "provincia": "MI",
+  "regione": "Lombardia",
+  "modalita": "In sede",
+  "ral": {
+   "da": 45000,
+   "a": 55000,
+   "periodo": "anno",
+   "tipo": "lordo",
+   "dichiarata": "testo dell’annuncio"
+  },
+  "ralAnnua": {
+   "da": 45000,
+   "a": 55000
+  },
+  "soloFatti": false,
+  "url": "https://jobs.monclergroup.com/jobs/33221?lang=en-gb",
+  "seg": [
+   "non verificabile: fetch failed"
+  ]
+ },
+ {
+  "n": 65,
+  "gruppo": "diretto:OVS",
+  "fonte": "diretto",
+  "area": "Tech e IT",
+  "titolo": "Business Analyst (Stage curriculare)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 66,
+  "gruppo": "greenhouse:WPP Media",
+  "fonte": "greenhouse",
+  "area": "Tech e IT",
+  "titolo": "Senior Associate, Activation Programmatic, Italy",
+  "origine": "API Greenhouse",
+  "seg": []
+ },
+ {
+  "n": 67,
+  "gruppo": "agenzia:Ali Professional",
+  "fonte": "workable",
+  "area": "Tech e IT",
+  "titolo": "System & Network Engineer",
+  "origine": "pagina originale (quasi vuota) + lettore workable (fonte ufficiale)",
+  "seg": []
+ },
+ {
+  "n": 68,
+  "gruppo": "successfactors:Indra Group",
+  "fonte": "successfactors",
+  "area": "Tech e IT",
+  "titolo": "OT/ICS Cybersecurity Consultant",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 69,
+  "gruppo": "agenzia:Umana",
+  "fonte": "agenzia",
+  "area": "Tech e IT",
+  "titolo": "ADDETTO CENTRALE OPERATIVA JUNIOR",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 70,
+  "gruppo": "ashby:Axelera AI",
+  "fonte": "ashby",
+  "area": "Ingegneria e R&D",
+  "titolo": "Senior CPU Design Engineer",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 71,
+  "gruppo": "successfactors:Ferrero",
+  "fonte": "successfactors",
+  "area": "Ingegneria e R&D",
+  "titolo": "Quality Specialist",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 72,
+  "gruppo": "oracle:Unipol",
+  "fonte": "oracle",
+  "area": "Ingegneria e R&D",
+  "titolo": "Solvency II Analyst",
+  "origine": "pagina originale (quasi vuota) + lettore oracle (fonte ufficiale)",
+  "seg": []
+ },
+ {
+  "n": 73,
+  "gruppo": "teamtailor:Leaf Space",
+  "fonte": "teamtailor",
+  "area": "Ingegneria e R&D",
+  "titolo": "Senior Digital Signal Processing Engineer (Space Communications)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 74,
+  "gruppo": "greenhouse:Jensen Hughes",
+  "fonte": "greenhouse",
+  "area": "Ingegneria e R&D",
+  "titolo": "Fire Protection Systems CAD/BIM Drafter - Protected Category (L68/99)",
+  "origine": "API Greenhouse",
+  "seg": []
+ },
+ {
+  "n": 75,
+  "gruppo": "ashby:Legora",
+  "fonte": "ashby",
+  "area": "Ingegneria e R&D",
+  "titolo": "Solutions Engineer - Milan",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 76,
+  "gruppo": "diretto:Carrefour",
+  "fonte": "diretto",
+  "area": "Ingegneria e R&D",
+  "titolo": "Resp. Progettazione Tecnica e Manutenzione",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 77,
+  "gruppo": "ashby:Lexroom",
+  "fonte": "ashby",
+  "area": "Ingegneria e R&D",
+  "titolo": "Engineering Manager",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 78,
+  "gruppo": "agenzia:Manpower",
+  "fonte": "agenzia",
+  "area": "Ingegneria e R&D",
+  "titolo": "Perito/a Chimico per controllo qualità prodotto",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 79,
+  "gruppo": "successfactors:Terna",
+  "fonte": "successfactors",
+  "area": "Ingegneria e R&D",
+  "titolo": "Project Engineer - Categorie Protette (L. 68/99)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 80,
+  "gruppo": "oracle:Aeroporti di Roma",
+  "fonte": "oracle",
+  "area": "Ingegneria e R&D",
+  "titolo": "PROFESSIONAL UFFICIO TECNICO IMPIANTI",
+  "origine": "pagina originale (quasi vuota) + lettore oracle (fonte ufficiale)",
+  "seg": []
+ },
+ {
+  "n": 81,
+  "gruppo": "amazon:Amazon",
+  "fonte": "amazon",
+  "area": "Ingegneria e R&D",
+  "titolo": "Amazon Key – Founding GTM engineer / B2B Growth marketer, Amazon Key, Amazon Key",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 82,
+  "gruppo": "successfactors:CNH",
+  "fonte": "successfactors",
+  "area": "Ingegneria e R&D",
+  "titolo": "Ingegnere/Progettista di sistemi di installazione motori",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 83,
+  "gruppo": "diretto:Itinera",
+  "fonte": "diretto",
+  "area": "Ingegneria e R&D",
+  "titolo": "Addetto/a Ufficio Tecnico",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 84,
+  "gruppo": "successfactors:Technoprobe",
+  "fonte": "successfactors",
+  "area": "Ingegneria e R&D",
+  "titolo": "System Electronic Engineer",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 85,
+  "gruppo": "agenzia:Randstad",
+  "fonte": "agenzia",
+  "area": "Ingegneria e R&D",
+  "titolo": "progettista meccanico -settore difesa (M/F/NB)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 86,
+  "gruppo": "successfactors:Intesa Sanpaolo",
+  "fonte": "successfactors",
+  "area": "Ingegneria e R&D",
+  "titolo": "Junior System Engineer",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 87,
+  "gruppo": "diretto:Centro Cardiologico Monzino",
+  "fonte": "diretto",
+  "area": "Ingegneria e R&D",
+  "titolo": "Addetto/a Servizio Prevenzione e Protezione",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 88,
+  "gruppo": "recruitee:Deerns",
+  "fonte": "recruitee",
+  "area": "Ingegneria e R&D",
+  "titolo": "Mechanical Engineer (HVAC)",
+  "origine": "pagina originale",
+  "seg": [
+   "cifra: 33000-42000 (anno) non trovata nella pagina"
+  ]
+ },
+ {
+  "n": 89,
+  "gruppo": "successfactors:Diasorin",
+  "fonte": "successfactors",
+  "area": "Ingegneria e R&D",
+  "titolo": "Corporate Investor & ESG Relations Analyst",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 90,
+  "gruppo": "successfactors:Ariston Group",
+  "fonte": "successfactors",
+  "area": "Ingegneria e R&D",
+  "titolo": "THERMODYNAMIC ENGINEER HHP",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 91,
+  "gruppo": "agenzia:Studio Santagostino",
+  "fonte": "teamtailor",
+  "area": "Ingegneria e R&D",
+  "titolo": "RSPP – RESPONSABILE DEL SERVIZIO DI PREVENZIONE E PROTEZIONE",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 92,
+  "gruppo": "oracle:AGSM AIM",
+  "fonte": "oracle",
+  "area": "Ingegneria e R&D",
+  "titolo": "STAGE CURRICULARE",
+  "origine": "pagina originale (quasi vuota) + lettore oracle (fonte ufficiale)",
+  "seg": [
+   "azienda: \"AGSM AIM\" non compare nella pagina"
+  ]
+ },
+ {
+  "n": 93,
+  "gruppo": "teamtailor:Revolv Space",
+  "fonte": "teamtailor",
+  "area": "Ingegneria e R&D",
+  "titolo": "Senior Electronics Design Engineer",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 94,
+  "gruppo": "oracle:Brembo",
+  "fonte": "oracle",
+  "area": "Ingegneria e R&D",
+  "titolo": "Facility Engineer",
+  "origine": "pagina originale (quasi vuota) + lettore oracle (fonte ufficiale)",
+  "seg": []
+ },
+ {
+  "n": 95,
+  "gruppo": "successfactors:Esselunga",
+  "fonte": "successfactors",
+  "area": "Ristorazione e turismo",
+  "titolo": "Barista Full Time Bar Atlantic",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 96,
+  "gruppo": "diretto:Carrefour",
+  "fonte": "diretto",
+  "area": "Ristorazione e turismo",
+  "titolo": "Category Buyer Specialist - Panificati e Pasticceria",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 97,
+  "gruppo": "successfactors:Burger King Italia",
+  "fonte": "successfactors",
+  "area": "Ristorazione e turismo",
+  "titolo": "Addetto/Addetta ristorazione - Burger King Lodi",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 98,
+  "gruppo": "successfactors:Rina",
+  "fonte": "successfactors",
+  "area": "Ristorazione e turismo",
+  "titolo": "Genoa Marine Surveyor",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 99,
+  "gruppo": "diretto:McDonald's Italia",
+  "fonte": "diretto",
+  "area": "Ristorazione e turismo",
+  "titolo": "Crew Member",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 100,
+  "gruppo": "successfactors:Finiper",
+  "fonte": "successfactors",
+  "area": "Ristorazione e turismo",
+  "titolo": "NUOVA APERTURA ROM'ANTICA GENOVA - Crew multifunzione pizzaiol*/banconista - Rom'antica",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 101,
+  "gruppo": "agenzia:Ali Professional",
+  "fonte": "workable",
+  "area": "Ristorazione e turismo",
+  "titolo": "Direttore/trice Ristorante & Birreria - Como",
+  "origine": "pagina originale (quasi vuota) + lettore workable (fonte ufficiale)",
+  "seg": []
+ },
+ {
+  "n": 102,
+  "gruppo": "agenzia:Synergie",
+  "fonte": "agenzia",
+  "area": "Ristorazione e turismo",
+  "titolo": "ADDETTO/A MENSA OSPEDALIERA - PART TIME 20H",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 103,
+  "gruppo": "ashby:Lexroom",
+  "fonte": "ashby",
+  "area": "Ristorazione e turismo",
+  "titolo": "BDR | Italian Market (Milan)",
+  "origine": "pagina originale",
+  "seg": [
+   "cifra: vicino alla cifra c'è \"OTE\": ewarding your contribution we value excellence and share success: - annual salary range: €38,000 – €43,000 ote - equity package: align your growth with the company’s long-term success. b"
+  ]
+ },
+ {
+  "n": 104,
+  "gruppo": "teamtailor:Old Wild West",
+  "fonte": "teamtailor",
+  "area": "Ristorazione e turismo",
+  "titolo": "Addetto/a pizza Pizzikotto - Opportunità a Parma Torelli",
+  "origine": "pagina originale",
+  "seg": [
+   "azienda: \"Old Wild West\" non compare nella pagina"
+  ]
+ },
+ {
+  "n": 105,
+  "gruppo": "successfactors:Cassa Centrale Banca",
+  "fonte": "successfactors",
+  "area": "Ristorazione e turismo",
+  "titolo": "Receptionist (Categorie Protette L. 68/99)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 106,
+  "gruppo": "diretto:Accor Italia",
+  "fonte": "diretto",
+  "area": "Ristorazione e turismo",
+  "titolo": "Housekeeping Manager",
+  "origine": "pagina originale",
+  "seg": [
+   "link: HTTP 504",
+   "cifra: 30000-40000 (anno) non trovata nella pagina",
+   "luogo: \"Roma\" non compare nella pagina (luogo letto: Mama Shelter Roma, Rome, Italy)",
+   "titolo: \"Housekeeping Manager\" non torna con la pagina (504 Gateway Time-out)"
+  ]
+ },
+ {
+  "n": 107,
+  "gruppo": "diretto:Club Med",
+  "fonte": "diretto",
+  "area": "Ristorazione e turismo",
+  "titolo": "Pizzaiolo (M/W)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 108,
+  "gruppo": "successfactors:CNH",
+  "fonte": "successfactors",
+  "area": "Ristorazione e turismo",
+  "titolo": "Chef de la Conception Technique",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 109,
+  "gruppo": "inrecruiting:Banco BPM",
+  "fonte": "inrecruiting",
+  "area": "Ristorazione e turismo",
+  "titolo": "AIUTO CUOCO/A PER MENSA AZIENDALE",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 110,
+  "id": "1g56zk4",
+  "fonte": "icims",
+  "gruppo": "icims:Gardaland",
+  "azienda": "Gardaland",
+  "tramite": null,
+  "titolo": "Aiuto Cuoco/a Hotel - Gardaland",
+  "area": "Ristorazione e turismo",
+  "luogo": "Veneto-Garda, UNAVAILABLE, IT",
+  "citta": null,
+  "provincia": null,
+  "regione": "Veneto",
+  "modalita": "In sede",
+  "ral": {
+   "da": 1604.11,
+   "periodo": "mese",
+   "tipo": "lordo",
+   "dichiarata": "testo dell’annuncio"
+  },
+  "ralAnnua": {
+   "da": 20853,
+   "a": 20853
+  },
+  "soloFatti": false,
+  "url": "https://careers-it-merlinentertainments.icims.com/jobs/3791/aiuto-cuoco-a-hotel---gardaland/job",
+  "seg": [
+   "non verificabile: robots.txt vieta https://careers-it-merlinentertainments.icims.com/jobs/3791/aiuto-cuoco-a-hotel---gardaland/job"
+  ]
+ },
+ {
+  "n": 111,
+  "gruppo": "agenzia:Manpower",
+  "fonte": "agenzia",
+  "area": "Ristorazione e turismo",
+  "titolo": "Addetti/e bar-ristoro GDO Bologna e provincia",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 112,
+  "gruppo": "diretto:OVS",
+  "fonte": "diretto",
+  "area": "Finanza e amministrazione",
+  "titolo": "Distributor - Stock controller",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 113,
+  "gruppo": "teamtailor:Praesidium",
+  "fonte": "teamtailor",
+  "area": "Finanza e amministrazione",
+  "titolo": "Auditor Settore Beauty - ALSENO ( PC)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 114,
+  "gruppo": "amazon:Amazon",
+  "fonte": "amazon",
+  "area": "Finanza e amministrazione",
+  "titolo": "Financial Analyst Intern 2027",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 115,
+  "gruppo": "successfactors:Alfasigma",
+  "fonte": "successfactors",
+  "area": "Finanza e amministrazione",
+  "titolo": "Specialist, Global Internal Audit",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 116,
+  "gruppo": "successfactors:EssilorLuxottica",
+  "fonte": "successfactors",
+  "area": "Finanza e amministrazione",
+  "titolo": "Merchandising Financial Planning Internship",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 117,
+  "gruppo": "successfactors:Recordati",
+  "fonte": "successfactors",
+  "area": "Finanza e amministrazione",
+  "titolo": "Head of HQ Compliance Centre of Expertise",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 118,
+  "gruppo": "recruitee:Joivy",
+  "fonte": "recruitee",
+  "area": "Finanza e amministrazione",
+  "titolo": "Admin & Accounting Internship",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 119,
+  "gruppo": "agenzia:Randstad",
+  "fonte": "agenzia",
+  "area": "Finanza e amministrazione",
+  "titolo": "Contabile prestigiosa società Assicurazioni",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 120,
+  "gruppo": "diretto:Ducati",
+  "fonte": "diretto",
+  "area": "Finanza e amministrazione",
+  "titolo": "TAX SPECIALIST",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 121,
+  "gruppo": "successfactors:OTB",
+  "fonte": "successfactors",
+  "area": "Finanza e amministrazione",
+  "titolo": "Controller",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 122,
+  "gruppo": "successfactors:Aldi Italia",
+  "fonte": "successfactors",
+  "area": "Finanza e amministrazione",
+  "titolo": "Tax Specialist (m/f/x)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 123,
+  "gruppo": "successfactors:CNH",
+  "fonte": "successfactors",
+  "area": "Finanza e amministrazione",
+  "titolo": "Junior Treasury Specialist",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 124,
+  "gruppo": "successfactors:Webuild",
+  "fonte": "successfactors",
+  "area": "Logistica e magazzino",
+  "titolo": "Buyer",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 125,
+  "gruppo": "successfactors:Technoprobe",
+  "fonte": "successfactors",
+  "area": "Logistica e magazzino",
+  "titolo": "Design Planner",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 126,
+  "gruppo": "oracle:INWIT",
+  "fonte": "oracle",
+  "area": "Logistica e magazzino",
+  "titolo": "Contract Renegotiation",
+  "origine": "pagina originale (quasi vuota) + lettore oracle (fonte ufficiale)",
+  "seg": []
+ },
+ {
+  "n": 127,
+  "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+  "fonte": "breezy",
+  "area": "Logistica e magazzino",
+  "titolo": "Autista - Area Disabilità",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 128,
+  "gruppo": "successfactors:Ferrero",
+  "fonte": "successfactors",
+  "area": "Logistica e magazzino",
+  "titolo": "Fresystem Warehouse Spare Parts Management Referent",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 129,
+  "gruppo": "teamtailor:Axpo Italia",
+  "fonte": "teamtailor",
+  "area": "Logistica e magazzino",
+  "titolo": "Procurement Specialist (f/m/d)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 130,
+  "gruppo": "diretto:Carrefour",
+  "fonte": "diretto",
+  "area": "Logistica e magazzino",
+  "titolo": "Junior Buyer Procurement",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 131,
+  "gruppo": "successfactors:EY",
+  "fonte": "successfactors",
+  "area": "Logistica e magazzino",
+  "titolo": "Senior Consultant - Supply Chain - Procurement - Milano",
+  "origine": "pagina originale",
+  "seg": [
+   "luogo: la pagina parla di un paese estero e non dell'Italia"
+  ]
+ },
+ {
+  "n": 132,
+  "gruppo": "agenzia:Umana",
+  "fonte": "agenzia",
+  "area": "Logistica e magazzino",
+  "titolo": "IMPIEGATO UFFICIO SPEDIZIONI PART-TIME",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 133,
+  "gruppo": "successfactors:Alfasigma",
+  "fonte": "successfactors",
+  "area": "Logistica e magazzino",
+  "titolo": "Global Procurement Category Manager",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 134,
+  "gruppo": "oracle:Groupama Italia",
+  "fonte": "oracle",
+  "area": "Logistica e magazzino",
+  "titolo": "Buyer Junior",
+  "origine": "pagina originale (quasi vuota) + lettore oracle (fonte ufficiale)",
+  "seg": []
+ },
+ {
+  "n": 135,
+  "gruppo": "agenzia:Manpower",
+  "fonte": "agenzia",
+  "area": "Vendite e business",
+  "titolo": "ADD. SEGRETERIA COMMERCIALE",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 136,
+  "gruppo": "agenzia:Synergie",
+  "fonte": "agenzia",
+  "area": "Vendite e business",
+  "titolo": "TECHNICAL SALES SPECIALIST – EXPORT",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 137,
+  "gruppo": "diretto:Sanofi Italia",
+  "fonte": "diretto",
+  "area": "Vendite e business",
+  "titolo": "Commercial Graduate (Sanofi Italy Skills Accelerator Graduate Programme)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 138,
+  "gruppo": "ashby:Doctolib",
+  "fonte": "ashby",
+  "area": "Vendite e business",
+  "titolo": "Sales Enablement Intern (x/f/m) - Milan",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 139,
+  "gruppo": "diretto:Siemens Healthineers Italia",
+  "fonte": "diretto",
+  "area": "Vendite e business",
+  "titolo": "Product Sales Expert x-Ray & Mammography - Triveneto, Italy (m/f/d)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 140,
+  "gruppo": "teamtailor:Var Group",
+  "fonte": "teamtailor",
+  "area": "Vendite e business",
+  "titolo": "Sales Specialist (categorie protette)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 141,
+  "gruppo": "teamtailor:Digitouch",
+  "fonte": "teamtailor",
+  "area": "Vendite e business",
+  "titolo": "Strategic Account Manager",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 142,
+  "gruppo": "teamtailor:Digital Pills",
+  "fonte": "teamtailor",
+  "area": "Vendite e business",
+  "titolo": "BDR (Business Development Representative) | Levels",
+  "origine": "pagina originale",
+  "seg": [
+   "azienda: \"Digital Pills\" non compare nella pagina"
+  ]
+ },
+ {
+  "n": 143,
+  "gruppo": "greenhouse:OneStream",
+  "fonte": "greenhouse",
+  "area": "Vendite e business",
+  "titolo": "Account Executive, Italy",
+  "origine": "API Greenhouse",
+  "seg": []
+ },
+ {
+  "n": 144,
+  "id": "17pyos8",
+  "fonte": "diretto",
+  "gruppo": "diretto:Kering",
+  "azienda": "Kering",
+  "tramite": null,
+  "titolo": "POMELLATO Boutique Manager - Florence",
+  "area": "Vendite e business",
+  "luogo": "Firenze, IT",
+  "citta": "Firenze",
+  "provincia": "FI",
+  "regione": "Toscana",
+  "modalita": "In sede",
+  "ral": {
+   "da": 50000,
+   "periodo": "anno",
+   "tipo": "lordo",
+   "dichiarata": "testo dell’annuncio"
+  },
+  "ralAnnua": {
+   "da": 50000,
+   "a": 50000
+  },
+  "soloFatti": false,
+  "url": "https://www.kering.com/it/talenti/offerte-di-lavoro/europe/pomellato-boutique-manager-florence/",
+  "seg": [
+   "non verificabile: bloccata: www.kering.com (HTTP 403)"
+  ]
+ },
+ {
+  "n": 145,
+  "gruppo": "successfactors:Technoprobe",
+  "fonte": "successfactors",
+  "area": "Marketing e design",
+  "titolo": "Layout Designer",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 146,
+  "gruppo": "ashby:Lexroom",
+  "fonte": "ashby",
+  "area": "Marketing e design",
+  "titolo": "Employer Branding Specialist",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 147,
+  "gruppo": "oracle:Groupama Italia",
+  "fonte": "oracle",
+  "area": "Marketing e design",
+  "titolo": "Product Manager Vita e Linea Persone",
+  "origine": "pagina originale (quasi vuota) + lettore oracle (fonte ufficiale)",
+  "seg": []
+ },
+ {
+  "n": 148,
+  "gruppo": "diretto:Accor Italia",
+  "fonte": "diretto",
+  "area": "Marketing e design",
+  "titolo": "Front Desk Agent",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 149,
+  "gruppo": "greenhouse:Databricks",
+  "fonte": "greenhouse",
+  "area": "Marketing e design",
+  "titolo": "Solutions Architect Digital Natives & Scaleups Italy",
+  "origine": "API Greenhouse",
+  "seg": []
+ },
+ {
+  "n": 150,
+  "gruppo": "diretto:OVS",
+  "fonte": "diretto",
+  "area": "Marketing e design",
+  "titolo": "Assistant Product Manager - Menswear",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 151,
+  "gruppo": "ashby:MioDottore",
+  "fonte": "ashby",
+  "area": "Marketing e design",
+  "titolo": "Digital Marketing Automation",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 152,
+  "gruppo": "successfactors:Anas",
+  "fonte": "successfactors",
+  "area": "Altro",
+  "titolo": "Specialist di Sala Operativa Territoriale-Colle di Tenda (Piemonte)_CON FRANCESE _TEMPO DETERMINATO",
+  "origine": "pagina originale",
+  "seg": [
+   "luogo: \"Limone Piemonte\" non compare nella pagina (luogo letto: Limone Piemonte, Piem, IT)"
+  ]
+ },
+ {
+  "n": 153,
+  "gruppo": "teamtailor:Club del Sole",
+  "fonte": "teamtailor",
+  "area": "Altro",
+  "titolo": "BAGNINO CON BREVETTO SALVATAGGIO",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 154,
+  "gruppo": "agenzia:Synergie",
+  "fonte": "agenzia",
+  "area": "Altro",
+  "titolo": "CHINESIOLOGO/A PER RIABILITAZIONE MOTORIA",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 155,
+  "gruppo": "successfactors:CNH",
+  "fonte": "successfactors",
+  "area": "Altro",
+  "titolo": "Ingeniero Sistemas I",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 156,
+  "gruppo": "agenzia:Manpower",
+  "fonte": "agenzia",
+  "area": "Altro",
+  "titolo": "SORVEGLIANTE DI CAVA",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 157,
+  "gruppo": "breezy:Méthode",
+  "fonte": "breezy",
+  "area": "Altro",
+  "titolo": "Microsoft BI & Analytics Specialist",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 158,
+  "gruppo": "successfactors:Engie Italia",
+  "fonte": "successfactors",
+  "area": "Altro",
+  "titolo": "${translations[locale].headerString}",
+  "origine": "pagina originale",
+  "seg": [
+   "titolo: \"${translations[locale].headerString}\" non torna con la pagina (Manutentore Termoidraulico Dettagli lavoro | ENGIE)"
+  ]
+ },
+ {
+  "n": 159,
+  "gruppo": "lever:Octopus Energy Italia",
+  "fonte": "lever",
+  "area": "Produzione e operai",
+  "titolo": "Superviseur·se CVC/HAVC - Pompes à chaleur - France",
+  "origine": "pagina originale",
+  "seg": [
+   "luogo: regione \"Lazio\" non compare (luogo letto: Paris (FR) | Paris (FR) | Lille (FR) | Amiens (FR) | FR)",
+   "luogo: la pagina parla di un paese estero e non dell'Italia"
+  ]
+ },
+ {
+  "n": 160,
+  "gruppo": "teamtailor:IMESA",
+  "fonte": "teamtailor",
+  "area": "Produzione e operai",
+  "titolo": "Cablatore Elettrico",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 161,
+  "gruppo": "agenzia:Randstad",
+  "fonte": "agenzia",
+  "area": "Produzione e operai",
+  "titolo": "saldatore a filo continuo (f/m/nb) - collesalvetti",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 162,
+  "gruppo": "greenhouse:WPP Media",
+  "fonte": "greenhouse",
+  "area": "Produzione e operai",
+  "titolo": "Senior Associate, Activation Linear Planning, Italy",
+  "origine": "API Greenhouse",
+  "seg": []
+ },
+ {
+  "n": 163,
+  "gruppo": "oracle:Groupama Italia",
+  "fonte": "oracle",
+  "area": "Produzione e operai",
+  "titolo": "Operations Broker",
+  "origine": "pagina originale (quasi vuota) + lettore oracle (fonte ufficiale)",
+  "seg": []
+ },
+ {
+  "n": 164,
+  "gruppo": "agenzia:Synergie",
+  "fonte": "agenzia",
+  "area": "Produzione e operai",
+  "titolo": "OPERAIO / OPERAIA ADDETTO/A AI MACCHINARI - SAN PIETRO IN GU (PD)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 165,
+  "gruppo": "ashby:Enpal",
+  "fonte": "ashby",
+  "area": "Tecnici ed edilizia",
+  "titolo": "Tecnico per Impianti Fotovoltaici e Pompe di Calore — Trento",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 166,
+  "gruppo": "teamtailor:Gruppo Montenegro",
+  "fonte": "teamtailor",
+  "area": "Tecnici ed edilizia",
+  "titolo": "Manutentore meccanico",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 167,
+  "gruppo": "agenzia:Synergie",
+  "fonte": "agenzia",
+  "area": "Tecnici ed edilizia",
+  "titolo": "MANUTENTORE ELETTRICO INDUSTRIALE (M/F)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 168,
+  "gruppo": "successfactors:ATM Milano",
+  "fonte": "successfactors",
+  "area": "Tecnici ed edilizia",
+  "titolo": "MANUTENZIONE ELETTRICA/ELETTROMECCANICA VEICOLI",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 169,
+  "gruppo": "teamtailor:Brico Center",
+  "fonte": "teamtailor",
+  "area": "Tecnici ed edilizia",
+  "titolo": "Responsabile Tecnico di Area - Lombardia",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 170,
+  "gruppo": "successfactors:Technoprobe",
+  "fonte": "successfactors",
+  "area": "Tecnici ed edilizia",
+  "titolo": "Manutentore",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 171,
+  "gruppo": "successfactors:Dolce & Gabbana",
+  "fonte": "successfactors",
+  "area": "HR, legale e uffici",
+  "titolo": "Italy Payroll Specialist",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 172,
+  "gruppo": "agenzia:Synergie",
+  "fonte": "agenzia",
+  "area": "HR, legale e uffici",
+  "titolo": "IMPIEGATO/A HR - RISORSE UMANE",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 173,
+  "gruppo": "teamtailor:Leroy Merlin",
+  "fonte": "teamtailor",
+  "area": "HR, legale e uffici",
+  "titolo": "Legal Advisor",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 174,
+  "gruppo": "breezy:FAAC Technologies",
+  "fonte": "breezy",
+  "area": "HR, legale e uffici",
+  "titolo": "Tenders & Project Specialist",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 175,
+  "gruppo": "recruitee:Deerns",
+  "fonte": "recruitee",
+  "area": "HR, legale e uffici",
+  "titolo": "People & Culture Officer",
+  "origine": "pagina originale",
+  "seg": [
+   "cifra: 35000-45000 (anno) non trovata nella pagina"
+  ]
+ },
+ {
+  "n": 176,
+  "gruppo": "diretto:OVS",
+  "fonte": "diretto",
+  "area": "HR, legale e uffici",
+  "titolo": "Recruiting & Talent Attraction Specialist",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 177,
+  "gruppo": "greenhouse:WPP Media",
+  "fonte": "greenhouse",
+  "area": "Consulenza e progetti",
+  "titolo": "Senior Manager, Strategy, Italy",
+  "origine": "API Greenhouse",
+  "seg": []
+ },
+ {
+  "n": 178,
+  "gruppo": "diretto:OVS",
+  "fonte": "diretto",
+  "area": "Consulenza e progetti",
+  "titolo": "Marketing Strategy Manager",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 179,
+  "gruppo": "successfactors:ATM Milano",
+  "fonte": "successfactors",
+  "area": "Consulenza e progetti",
+  "titolo": "PROJECT MANAGER",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 180,
+  "gruppo": "successfactors:EY",
+  "fonte": "successfactors",
+  "area": "Consulenza e progetti",
+  "titolo": "Senior Consultant Forensic Investigation & eDiscovery - Milano/Roma",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 181,
+  "gruppo": "oracle:AGSM AIM",
+  "fonte": "oracle",
+  "area": "Consulenza e progetti",
+  "titolo": "PROJECT MANAGER IMPIANTI EOLICI",
+  "origine": "pagina originale (quasi vuota) + lettore oracle (fonte ufficiale)",
+  "seg": [
+   "azienda: \"AGSM AIM\" non compare nella pagina"
+  ]
+ },
+ {
+  "n": 182,
+  "gruppo": "oracle:Unipol",
+  "fonte": "oracle",
+  "area": "Consulenza e progetti",
+  "titolo": "Strategy & Business Insights Lead",
+  "origine": "pagina originale (quasi vuota) + lettore oracle (fonte ufficiale)",
+  "seg": []
+ },
+ {
+  "n": 183,
+  "gruppo": "successfactors:Aldi Italia",
+  "fonte": "successfactors",
+  "area": "Pulizie e servizi",
+  "titolo": "Addetto Pulizie (m/f/x) - Villorba (TV)",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 184,
+  "gruppo": "teamtailor:Club del Sole",
+  "fonte": "teamtailor",
+  "area": "Pulizie e servizi",
+  "titolo": "AIUTO CUCINA",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 185,
+  "gruppo": "successfactors:Recordati",
+  "fonte": "successfactors",
+  "area": "Pulizie e servizi",
+  "titolo": "Search and Evaluation Manager",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 186,
+  "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+  "fonte": "breezy",
+  "area": "Pulizie e servizi",
+  "titolo": "Addetto/a Pulizie Jolly (contratto a chiamata) - Asili Nido di Brescia, Cellatica e Paderno Franciacorta",
+  "origine": "pagina originale",
+  "seg": [
+   "cifra: 8-8 (ora) non trovata nella pagina"
+  ]
+ },
+ {
+  "n": 187,
+  "gruppo": "successfactors:Lavazza",
+  "fonte": "successfactors",
+  "area": "Pulizie e servizi",
+  "titolo": "Global Revenue Senior Specialist",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 188,
+  "gruppo": "successfactors:ATM Milano",
+  "fonte": "successfactors",
+  "area": "Pulizie e servizi",
+  "titolo": "SUPPORTO TECNICO CONTROL ROOM H24",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 189,
+  "gruppo": "agenzia:Randstad",
+  "fonte": "agenzia",
+  "area": "Sanità e assistenza",
+  "titolo": "INFERMIERE",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 190,
+  "gruppo": "agenzia:Synergie",
+  "fonte": "agenzia",
+  "area": "Sanità e assistenza",
+  "titolo": "EDUCATORE/EDUCATRICE",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 191,
+  "gruppo": "diretto:Centro Cardiologico Monzino",
+  "fonte": "diretto",
+  "area": "Sanità e assistenza",
+  "titolo": "Infermiere Addetto al Controllo delle Infezioni Correlate alle Pratiche Assistenziali",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 192,
+  "gruppo": "amazon:Amazon",
+  "fonte": "amazon",
+  "area": "Sanità e assistenza",
+  "titolo": "Regional Health Manager (Medico del lavoro), WHS Global Medical and Health Team",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 193,
+  "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+  "fonte": "breezy",
+  "area": "Sanità e assistenza",
+  "titolo": "Educatore/Educatrice - Centro Riabilitativo per l'Autismo e le Neurodivergenze",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 194,
+  "gruppo": "agenzia:Umana",
+  "fonte": "agenzia",
+  "area": "Sanità e assistenza",
+  "titolo": "FARMACISTA PART-TIME",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 195,
+  "gruppo": "successfactors:Intesa Sanpaolo",
+  "fonte": "successfactors",
+  "area": "Assistenza clienti",
+  "titolo": "Junior System Engineer - Progettazione e Governance Soluzioni Contact Center",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 196,
+  "gruppo": "recruitee:Mia-Platform",
+  "fonte": "recruitee",
+  "area": "Assistenza clienti",
+  "titolo": "Customer Success Manager",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 197,
+  "gruppo": "agenzia:Synergie",
+  "fonte": "agenzia",
+  "area": "Assistenza clienti",
+  "titolo": "VENDITORE/TRICE TELEFONICO/A INBOUND - DA REMOTO",
+  "origine": "pagina originale",
+  "seg": []
+ },
+ {
+  "n": 198,
+  "id": "1nyuuio",
+  "fonte": "icims",
+  "gruppo": "icims:Moncler",
+  "azienda": "Moncler",
+  "tramite": null,
+  "titolo": "Customer Service Specialist",
+  "area": "Assistenza clienti",
+  "luogo": "Ravarino, UNAVAILABLE, Italy",
+  "citta": "Ravarino",
+  "provincia": "MO",
+  "regione": "Emilia-Romagna",
+  "modalita": "In sede",
+  "ral": {
+   "da": 26000,
+   "a": 30000,
+   "periodo": "anno",
+   "tipo": "lordo",
+   "dichiarata": "testo dell’annuncio"
+  },
+  "ralAnnua": {
+   "da": 26000,
+   "a": 30000
+  },
+  "soloFatti": false,
+  "url": "https://jobs.monclergroup.com/jobs/34818?lang=en-gb",
+  "seg": [
+   "non verificabile: fetch failed"
+  ]
+ },
+ {
+  "n": 199,
+  "gruppo": "oracle:Unipol",
+  "fonte": "oracle",
+  "area": "Assistenza clienti",
+  "titolo": "Addetto Gestione Operativa Servizi Telematici | Categorie Protette (ex art 1° L. 68/99)",
+  "origine": "pagina originale (quasi vuota) + lettore oracle (fonte ufficiale)",
+  "seg": []
+ },
+ {
+  "n": 200,
+  "gruppo": "lever:Octopus Energy Italia",
+  "fonte": "lever",
+  "area": "Assistenza clienti",
+  "titolo": "Assistenza Clienti  - Categorie Protette Legge 68/99",
+  "origine": "pagina originale",
+  "seg": []
+ }
+]

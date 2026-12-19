@@ -1,3 +1,4 @@
+import { trovaLuogo } from '../src/geo.js';
 // Lettori delle fonti di annunci. Ogni lettore riceve la voce di
 // sources/aziende.json e restituisce annunci "grezzi" in un formato comune:
 //
@@ -342,6 +343,21 @@ export function luogoTeamtailor(it) {
   return [...new Set((luoghi.length ? luoghi : [campo(it, 'tt:location')]).map((x) => htmlInTesto(x.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim()).filter(Boolean))].join(' | ');
 }
 
+// Alcuni feed SuccessFactors (Engie) hanno nel titolo il segnaposto del modello ("${translations[locale].headerString}"):
+// allora il titolo si ricava dall'indirizzo, "/job/Sassari-Manutentore-Elettrico-46346/1380944355/" → "Manutentore Elettrico"
+export function titoloSuccessFactors(titolo, link) {
+  if (titolo && !/\$\{|\{\{|translations\[/.test(titolo)) return titolo;
+  const slug = decodeURIComponent((String(link || '').match(/\/job\/([^/]+)\//) || [])[1] || '');
+  const pezzi = slug.split('-').filter(Boolean);
+  while (pezzi.length && /^\d+$/.test(pezzi.at(-1))) pezzi.pop();
+  for (let n = Math.min(3, pezzi.length - 1); n >= 1; n--) {
+    const prima = pezzi.slice(0, n).join(' ');
+    const l = trovaLuogo(prima);
+    if (l?.comune && l.comune.toLowerCase().replace(/[^a-z]/g, '') === prima.toLowerCase().replace(/[^a-z]/g, '')) { pezzi.splice(0, n); break; }
+  }
+  return pezzi.join(' ') || titolo;
+}
+
 // --- Teamtailor (feed RSS pubblico della pagina carriere)
 export async function teamtailor(az) {
   const base = az.url || `https://${az.slug}.teamtailor.com`;
@@ -514,7 +530,7 @@ export async function successfactors(az) {
     const luogoTitolo = (titolo.match(/\(([^()]+)\)\s*$/) || [])[1] || '';
     const testo = htmlInTesto(campo(it, 'description'));
     return {
-      fonte: 'successfactors', idEsterno: campo(it, 'link'), titolo: titolo.replace(/\s*\([^()]+\)\s*$/, ''), azienda: az.nome,
+      fonte: 'successfactors', idEsterno: campo(it, 'link'), titolo: titoloSuccessFactors(titolo.replace(/\s*\([^()]+\)\s*$/, ''), campo(it, 'link')), azienda: az.nome,
       luogo: [luogoTitolo, (testo.match(/Job Location:\s*([^\n]+)/i) || [])[1]].filter(Boolean).join(' | '),
       testo, url: campo(it, 'link'),
       pubblicato: campo(it, 'pubDate') ? new Date(campo(it, 'pubDate')).toISOString() : null,

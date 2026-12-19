@@ -303,3 +303,14 @@ test("migliaia con l'apostrofo: \"RAL EUR 35'000-45'000\"", () => {
   assert.equal(r.cifra.a, 45000);
   assert.equal(r.cifra.periodo, 'anno');
 });
+
+test('verifica del 19/12: OTE scritto dopo la fascia ("€38,000 – €43,000 OTE") non è la RAL', () => {
+  assert.equal(analizza('- Annual salary range: €38,000 – €43,000 OTE - Equity package: align your growth').cifra, null);
+  assert.equal(analizza('Retribuzione: fisso 28-30k + variabile senza tetto, OTE 37-43k').cifra.da, 28000);
+});
+
+test('verifica del 19/12: decimali all\'inglese nelle cifre orarie ("€8.32+ all’ora", "9.50 € all’ora")', () => {
+  assert.equal(analizza('Retribuzione: €8.32+ all’ora').cifra.da, 8.32);
+  assert.equal(analizza('Retribuzione: 9.50 € lordi all’ora').cifra.da, 9.5);
+  assert.equal(analizza('Retribuzione: 1.500 € lordi al mese').cifra.da, 1500); // le migliaia col punto restano migliaia
+});

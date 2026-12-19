@@ -3,7 +3,7 @@
 
 import { CCNL, CCNL_SENZA_TABELLA } from './ccnl.js';
 
-const AMT = String.raw`\d{1,3}(?:[ \u00a0\u202f]\d{3})+(?:,\d{1,2})?(?![\d.,])|\d{1,3}\.\d(?=\s?[kK](?![a-zA-Z]))|\d{1,3}(?:\.\d{3})+(?:,\d{1,3})?(?!\d)|\d{1,3}(?:,\d{3})+(?:\.\d{1,2})?(?!\d)|\d+(?:,\d{1,2})?`;
+const AMT = String.raw`\d{1,3}(?:[ \u00a0\u202f]\d{3})+(?:,\d{1,2})?(?![\d.,])|\d{1,3}\.\d(?=\s?[kK](?![a-zA-Z]))|\d{1,3}(?:\.\d{3})+(?:,\d{1,3})?(?!\d)|\d{1,3}(?:,\d{3})+(?:\.\d{1,2})?(?!\d)|\d{1,3}\.\d{2}(?![\d.,])|\d+(?:,\d{1,2})?`; // \d.\d{2}: decimali all'inglese (€8.32/ora, verifica del 19/12)
 const TOKEN_RE = new RegExp(String.raw`(?<![\d.,])(${AMT})(\s?[kK](?![a-zA-Z]))?`, 'g');
 
 const VAGHE = [
@@ -226,7 +226,9 @@ export function analizza(testoGrezzo) {
     }
   }
   const token = tutti.filter((_, i) => ok[i]);
-  const gruppi = raggruppa(token, testo).map((g) => descriviGruppo(g, testo));
+  // "€38,000 – €43,000 OTE": OTE scritto subito dopo la fascia (verifica del 19/12, Lexroom) → non è la RAL
+  const oteDopo = (g) => /^\s*(?:€|euro|eur)?\s*[(\-–—]?\s*(?:ote\b|on[- ]target)/i.test(testo.slice(g.end, g.end + 20));
+  const gruppi = raggruppa(token, testo).filter((g) => !oteDopo(g)).map((g) => descriviGruppo(g, testo));
   const ordinati = [...gruppi].sort((x, y) => y.punteggio - x.punteggio || x.start - y.start);
   const cifra = ordinati[0] || null;
 

@@ -244,7 +244,7 @@
       "url": "https://lavoraconnoi.bricocenter.it"
     },
     {
-      "nome": "Old Wild West",
+      "nome": "Cigierre",
       "ats": "teamtailor",
       "url": "https://lavoraconnoi.cigierre.com"
     },
@@ -327,7 +327,8 @@
     {
       "nome": "Digital Pills",
       "ats": "teamtailor",
-      "url": "https://recruiting.welyk.tech"
+      "url": "https://recruiting.welyk.tech",
+      "agenzia": true
     },
     {
       "nome": "Agile Lab",
