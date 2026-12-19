@@ -3,10 +3,10 @@
 export const SETTORI = [
   // Regole precise prima di tutto (verifica indipendente del 19/12: 1 annuncio su 5 era nel settore sbagliato,
   // soprattutto ruoli d'ufficio finiti in Negozi per la parola "Retail" e titoli in francese o spagnolo).
-  ['Ristorazione e turismo', /\bcucin[ae]\b|aiuto cucina|\bfront desk\b/i],
+  ['Ristorazione e turismo', /^(?!.*(?:montator|installat|progettist|arred|vendit|showroom)).*(?:\bcucin[ae]\b|aiuto cucina|\bfront desk\b)/i],
   ['Ingegneria e R&D', /\bingenier[oa]s?\b|\bing[ée]nieur|\bchef de (?:la conception|projet|produit)|health,? safety|\bhse\b|prevenzione e protezione|\brspp\b|supplier (?:development|quality) engineer|\bqa training|documentation specialist/i],
-  ['Marketing e design', /marketing strategy|\bactivation\b|media planning|linear planning|programmatic/i],
-  ['Finanza e amministrazione', /consolidat|solvency|investor relations|\besg relations|revenue (?:senior )?(?:specialist|analyst|accountant)|\bbroker\b|antifrode|danni auto|relazione cliente/i],
+  ['Marketing e design', /marketing strategy|\bactivation (?:linear|programmatic|media)|media planning|linear planning|programmatic/i],
+  ['Finanza e amministrazione', /^(?!.*(?:developer|\bsap\b|software|\bit analyst)).*(?:consolidat|solvency|investor relations|\besg relations|revenue (?:senior )?(?:specialist|analyst|accountant)|\bbroker\b|antifrode|danni auto|relazione cliente)/i],
   ['Tech e IT', /business (?:process(?:es)? )?analyst|\bbi\b.*analytics|analytics specialist|solutions? architect/i],
   ['Vendite e business', /\bbdr\b|\bsdr\b|\bgtm\b|go-to-market|head of new vertical|growth manager/i],
   // consulenti tecnici (cyber, Dynamics, SAP, AI…) restano in Tech: qui solo consulenza di direzione e processi

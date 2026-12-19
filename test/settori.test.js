@@ -117,3 +117,10 @@ test('consulenti tecnici restano in Tech, consulenti di processo vanno in Consul
   assert.equal(trovaSettore('Senior Consultant - Supply Chain & Operations - Milano'), 'Consulenza e progetti');
   assert.equal(trovaSettore('Finance Strategy & Transformation Senior Consultant'), 'Consulenza e progetti');
 });
+
+test('regole precise senza esagerare: montatore di cucine, SAP Solvency, presales', () => {
+  assert.notEqual(trovaSettore('MONTATORE/TRICE DI CUCINE PROFESSIONALI'), 'Ristorazione e turismo');
+  assert.equal(trovaSettore('IT Analyst / Developer SAP – Solvency II'), 'Tech e IT');
+  assert.notEqual(trovaSettore('Technology Presales & Activation Leader'), 'Marketing e design');
+  assert.notEqual(trovaSettore('Junior Proposal Specialist - Deal Activation Area'), 'Marketing e design');
+});

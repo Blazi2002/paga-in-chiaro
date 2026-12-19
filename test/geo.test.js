@@ -89,3 +89,8 @@ test('verifica del 19/12: "Paris (FR)", "Cergy-Pontoise (FR)" non sono la provin
   for (const t of ['Paris (FR) | Paris (FR) | FR', 'Cergy-Pontoise (FR) | Cergy-Pontoise (FR) | Evreux', 'Paris (FR) | Paris (FR) | Lille (FR) | Amiens (FR)', 'München (DE)', 'Lyon (FR) | Grenoble (FR)']) assert.equal(inItalia(t), false, t);
   for (const t of ['Sora (FR)', 'Cassino (FR) | IT', 'Sede (CO)', 'Frosinone']) assert.equal(inItalia(t), true, t);
 });
+test('verifica del 19/12: città estera tra parentesi in fondo al titolo ("BDR | Italian Market (Barcelona)")', async () => {
+  const { titoloEstero } = await import('../src/normalizza.js');
+  assert.equal(titoloEstero('BDR | Italian Market (Barcelona)'), true);
+  assert.equal(titoloEstero('BDR | Italian Market (Milan)'), false);
+});
