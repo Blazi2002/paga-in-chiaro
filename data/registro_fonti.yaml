@@ -7426,7 +7426,7 @@
   note: ""
   tipo_fonte: "azienda"
   categoria: "Retail e grande distribuzione"
-- azienda: "Old Wild West"
+- azienda: "Cigierre"
   gruppo: "Cigierre"
   settore: "Ristorazione e turismo"
   sito_carriere: "https://www.cigierre.com/it/offerte-di-lavoro"
@@ -7441,7 +7441,7 @@
   annunci_italia: 100
   tasso_ral: 0.75
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
-  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. ACCESA in fase 2. PROPOSTA: collegare (100 in Italia, 75 con RAL nel campione)"
+  note: "2026-12-19: rinominata da \"Old Wild West\": il sito carriere è del gruppo Cigierre (Old Wild West, Pizzikotto, Wiener Haus, Shi's, Temakinho…); la verifica del 19/12 ha trovato annunci Pizzikotto attribuiti a Old Wild West. Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. ACCESA in fase 2. PROPOSTA: collegare (100 in Italia, 75 con RAL nel campione)"
   tipo_fonte: "azienda"
   categoria: "Retail e grande distribuzione"
 - azienda: "Il Gigante"
@@ -15284,7 +15284,8 @@
   tos_url: "https://retelit.it/it/legal/note-legali/"
   tos_esito: "consentito"
   tos_estratto: "Note legali del gruppo Retelit lette il 2026-12-17: nessun divieto di lettura automatica o di estrazione."
-  stato: "collegata"
+  stato: "esclusa"
+  decisione_manuale: "2026-12-19 | spenta | verifica del 19/12: stessa pagina carriere di Retelit (careers.retelit.it), annunci doppi"
   annunci_italia: 3
   tasso_ral: 0.67
   verifica_manuale: "2026-12-17, 2/2 cifre trovate sulla pagina originale"
@@ -25474,11 +25475,12 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo Privacy Policy, Cookie Policy e Quality Policy). Gli annunci si leggono dal canale pubblico dell'ATS."
   stato: "collegata"
+  decisione_manuale: "2026-12-19 | accesa | verifica del 19/12: pubblica ricerche per aziende clienti (Welyk), quindi agenzia: annunci 'tramite agenzia' e nel tetto"
   annunci_italia: 18
   tasso_ral: 0.78
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
-  note: "Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso."
-  tipo_fonte: "azienda"
+  note: "2026-12-19: la pagina Teamtailor (recruiting.welyk.tech, Welyk) pubblica ricerche per aziende clienti (Satispay, Levels, Agile Lab, Laura…): agenzia, agenzia:true in sources/aziende.json, nel tetto. Accesa il 2026-12-17 dopo la lettura a mano delle condizioni d'uso."
+  tipo_fonte: "agenzia"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Ithaca"
   gruppo: ""

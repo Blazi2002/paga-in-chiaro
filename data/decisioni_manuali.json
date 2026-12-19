@@ -420,6 +420,20 @@
    "azione": "spenta",
    "stato": "vietata_tos",
    "motivo": "Workable Job Board Terms §15.2: uso solo per cercare lavoro e candidarsi; resta spenta finché Workable non concede un accesso (decisione di Christian del 18/12). Se riaccesa: una richiesta ogni 2 secondi e regola del 429."
+  },
+  {
+   "azienda": "Digital Pills",
+   "data": "2026-12-19",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "verifica del 19/12: pubblica ricerche per aziende clienti (Welyk), quindi agenzia: annunci 'tramite agenzia' e nel tetto"
+  },
+  {
+   "azienda": "Irideos",
+   "data": "2026-12-19",
+   "azione": "spenta",
+   "stato": "esclusa",
+   "motivo": "verifica del 19/12: stessa pagina carriere di Retelit (careers.retelit.it), annunci doppi"
   }
  ]
 }

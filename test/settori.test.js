@@ -70,3 +70,50 @@ test('promoter e merchandiser nei punti vendita sono lavoro in negozio; merchand
   assert.equal(trovaSettore('Merchandiser Elettronica di consumo'), 'Negozi e supermercati');
   assert.equal(trovaSettore('E-Commerce Merchandise Manager'), 'Marketing e design');
 });
+
+test("verifica del 19/12: i titoli finiti nel settore sbagliato vanno nel settore giusto", () => {
+  const casi = {
+    "Business Processes Analyst - Retail & POS": "Tech e IT",
+    "Head of New Vertical, Italy – 3P (Grocery & Retail)": "Vendite e business",
+    "Business Analyst - Digital Retail Projects": "Tech e IT",
+    "Responsabile di cucina Pizzikotto - Nuova Apertura Pizzikotto Modena": "Ristorazione e turismo",
+    "Consumer Products & Retail Strategy & Transformation Manager": "Consulenza e progetti",
+    "Customer Operations Manager": "Assistenza clienti",
+    "Health, Safety & Environment Retail Italia International": "Ingegneria e R&D",
+    "Addetto/a Organizzazione ambito Normativa Interna": "HR, legale e uffici",
+    "Specialista Reclami e Antifrode | Danni Auto": "Finanza e amministrazione",
+    "SISTEMISTA ELETTRICO": "Tecnici ed edilizia",
+    "Stage - Servizio di Prevenzione e Protezione": "Ingegneria e R&D",
+    "Supplier Development Engineer": "Ingegneria e R&D",
+    "Group Consolidation Specialist": "Finanza e amministrazione",
+    "QA Training & Documentation Specialist": "Ingegneria e R&D",
+    "Solvency II Analyst": "Finanza e amministrazione",
+    "Amazon Key – Founding GTM engineer / B2B Growth manager": "Vendite e business",
+    "Corporate Investor & ESG Relations Analyst": "Finanza e amministrazione",
+    "Category Buyer Specialist - Panificati e Pasticceria": "Logistica e magazzino",
+    "Genoa Marine Surveyor": "Tecnici ed edilizia",
+    "BDR | Italian Market (Milan)": "Vendite e business",
+    "Chef de la Conception Technique": "Ingegneria e R&D",
+    "Senior Consultant - Supply Chain - Procurement - Milano": "Consulenza e progetti",
+    "POMELLATO Boutique Manager - Florence": "Negozi e supermercati",
+    "Front Desk Agent": "Ristorazione e turismo",
+    "Solutions Architect Digital Natives & Scaleups Italy": "Tech e IT",
+    "Ingeniero Sistemas I": "Ingegneria e R&D",
+    "Microsoft BI & Analytics Specialist": "Tech e IT",
+    "Senior Associate, Activation Linear Planning, Italy": "Marketing e design",
+    "Operations Broker": "Finanza e amministrazione",
+    "Marketing Strategy Manager": "Marketing e design",
+    "AIUTO CUCINA": "Ristorazione e turismo",
+    "Global Revenue Senior Specialist": "Finanza e amministrazione",
+    "Manager Relazione Cliente": "Finanza e amministrazione",
+    "Manutentore elettrico": "Tecnici ed edilizia"
+  };
+  for (const [titolo, atteso] of Object.entries(casi)) assert.equal(trovaSettore(titolo), atteso, titolo);
+});
+
+test('consulenti tecnici restano in Tech, consulenti di processo vanno in Consulenza', () => {
+  assert.equal(trovaSettore('Microsoft Dynamics 365 F&O Consultant (Operations)'), 'Tech e IT');
+  assert.equal(trovaSettore('Cyber Security Senior Consultant - Security Strategy & Governance'), 'Tech e IT');
+  assert.equal(trovaSettore('Senior Consultant - Supply Chain & Operations - Milano'), 'Consulenza e progetti');
+  assert.equal(trovaSettore('Finance Strategy & Transformation Senior Consultant'), 'Consulenza e progetti');
+});

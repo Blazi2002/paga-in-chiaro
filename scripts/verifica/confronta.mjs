@@ -18,7 +18,7 @@ function formati(n, periodo) {
   for (const s of ['.', ',', ' ', "'", '']) {
     const base = sep(int, s);
     if (dec) { out.add(`${base},${String(dec).padStart(2, '0')}`); out.add(`${base}.${String(dec).padStart(2, '0')}`); if (dec % 10 === 0) out.add(`${base},${dec / 10}`); }
-    else out.add(base);
+    else { out.add(base); out.add(`${base},00`); out.add(`${base}.00`); }
   }
   if (!dec && int >= 1000 && int % 1000 === 0) { const k = int / 1000; out.add(`${k}k`); out.add(`${k} k`); out.add(`${k}.000`); out.add(`${k} mila`); }
   if (!dec && int >= 1000 && int % 100 === 0 && int % 1000) { const k = (int / 1000).toString(); out.add(`${k}k`); out.add(`${k.replace('.', ',')}k`); out.add(`${k} k`); out.add(`${k.replace('.', ',')} k`); }
@@ -41,7 +41,7 @@ for (const a of campione) {
   if (!r) { righe.push({ ...a, seg: ['non scaricata'] }); continue; }
   const f = `${dir}/${String(a.n).padStart(3, '0')}.txt`;
   const testo = existsSync(f) ? readFileSync(f, 'utf8').split('-'.repeat(60)).slice(1).join('') : '';
-  if (r.bloccata || r.rallentata || (!testo.trim() && r.errore)) { righe.push({ ...a, seg: [`non verificabile: ${r.errore}`], origine: r.origine }); continue; }
+  if (!r.ok || r.bloccata || r.rallentata || r.errore && testo.trim().length < 300) { righe.push({ ...a, seg: [`non verificabile: ${r.errore}`], origine: r.origine }); continue; }
   if (r.chiusa) seg.push(`link: ${r.nonTrovata ? 'annuncio non più presente nella fonte' : r.http >= 400 ? `HTTP ${r.http}` : 'la pagina dice che è chiusa'}`);
   // cifra
   const per = a.ral?.periodo;

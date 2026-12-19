@@ -66,10 +66,30 @@ const FORESTIERO = new RegExp('(^|[^a-z])(' + [
 ].map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?![a-z])');
 const STATI_USA = /,\s*(AK|AZ|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|MA|MD|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|SC|SD|TX|UT|WA|WV|WI|WY)\b(?!\))/; // senza le sigle che sono anche province italiane (MI, PA, TN, VA, ME, MT, OR, AR, MO, RI, VT, CA, CO, CT, AL, MN, MS)
 // Segni d'Italia nel testo: "Italia/Italy", sigla di provincia tra parentesi, IT, nome di regione o di provincia
+const GENERICHE = /^(?:sede|sedi|provincia|prov\.?|zona|area|presso|ufficio|filiale|stabilimento|italia|italy|)$/;
+const PER_PROVINCIA = new Map();
+for (const [nome, sigla] of COMUNI) { if (!PER_PROVINCIA.has(sigla)) PER_PROVINCIA.set(sigla, []); PER_PROVINCIA.get(sigla).push(norm(nome)); }
+function distanza(a, b) {
+  if (Math.abs(a.length - b.length) > 2) return 9;
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[a.length][b.length];
+}
+// la sigla tra parentesi è affidabile se prima c'è un comune italiano (anche scritto con un errore: "Villese (GO)"),
+// un comune di quella provincia o una parola generica
+function siglaAffidabile(prima, sigla) {
+  const k = norm(prima).replace(/^.*\b(?:a|in|di|presso)\s+/, '');
+  if (GENERICHE.test(k) || PER_NOME.has(k) || PER_NOME.has(k.split(' ').pop()) || !/[a-z]/.test(k)) return true;
+  const soglia = k.length >= 6 ? 2 : 1;
+  return (PER_PROVINCIA.get(sigla) || []).some((c) => distanza(k, c) <= soglia);
+}
 function segnoItaliano(t) {
   const n = norm(t);
   if (/(^|[^a-z])(ital(?:y|ia|ie|ien|ian|iano|iana))(?![a-z])/.test(n) || /(^|[^A-Za-z])IT([^A-Za-z]|$)/.test(t)) return true;
-  if ([...String(t).matchAll(/\(([A-Z]{2})\)/g)].some((m) => PROVINCE[m[1]])) return true;
+  // una sigla tra parentesi è un segno d'Italia solo dopo un comune italiano o una parola generica ("Sede (CO)"),
+  // non dopo "Paris (FR)" o "Lyon (FR)"
+  if ([...String(t).matchAll(/([^|,;()]*?)\s*\(([A-Z]{2})\)/g)].some((m) => PROVINCE[m[2]] && siglaAffidabile(m[1], m[2]))) return true;
   if (REGIONI.some((r) => n.includes(norm(r))) || Object.keys(REGIONI_EN).some((r) => n.includes(r))) return true;
   return /(provincia di|province of|metropolitan city of|citta metropolitana di)/.test(n);
 }
@@ -136,7 +156,11 @@ export function trovaLuogo(...testi) {
   }
   // una sigla da sola dopo un nome che non è un comune italiano ("Fort Morgan, CO", "Bethel, ME", "Dubois, PA")
   // senza nessun altro segno d'Italia è uno stato USA, non una provincia: vale solo tra parentesi
-  const sigleSicure = italiano ? sigleNelTesto : [...testo.matchAll(/\(([A-Z]{2})\)/g)].map((m) => m[1]).filter((s) => PROVINCE[s]);
+  // "Paris (FR)", "Cergy-Pontoise (FR)": la sigla tra parentesi vale solo se prima c'è un comune italiano
+  // o una parola generica ("Sede (CO)"); altrimenti è la sigla di un paese (verifica del 19/12: Octopus in Francia → Lazio)
+  const sigleSicure = italiano ? sigleNelTesto : [...testo.matchAll(/([^|,;()]*?)\s*\(([A-Z]{2})\)/g)]
+    .filter((m) => PROVINCE[m[2]] && siglaAffidabile(m[1], m[2]))
+    .map((m) => m[2]);
   if (sigleSicure.length) {
     const s = sigleSicure[0];
     return { comune: null, sigla: s, provincia: PROVINCE[s][0], regione: PROVINCE[s][1] };

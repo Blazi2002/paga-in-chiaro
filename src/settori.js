@@ -1,6 +1,21 @@
 // Settori in cui dividiamo gli annunci. Si decide dal titolo; se il titolo non basta, dall'inizio del testo.
 // L'ordine conta: vince la prima regola che corrisponde (le più specifiche prima).
 export const SETTORI = [
+  // Regole precise prima di tutto (verifica indipendente del 19/12: 1 annuncio su 5 era nel settore sbagliato,
+  // soprattutto ruoli d'ufficio finiti in Negozi per la parola "Retail" e titoli in francese o spagnolo).
+  ['Ristorazione e turismo', /\bcucin[ae]\b|aiuto cucina|\bfront desk\b/i],
+  ['Ingegneria e R&D', /\bingenier[oa]s?\b|\bing[ée]nieur|\bchef de (?:la conception|projet|produit)|health,? safety|\bhse\b|prevenzione e protezione|\brspp\b|supplier (?:development|quality) engineer|\bqa training|documentation specialist/i],
+  ['Marketing e design', /marketing strategy|\bactivation\b|media planning|linear planning|programmatic/i],
+  ['Finanza e amministrazione', /consolidat|solvency|investor relations|\besg relations|revenue (?:senior )?(?:specialist|analyst|accountant)|\bbroker\b|antifrode|danni auto|relazione cliente/i],
+  ['Tech e IT', /business (?:process(?:es)? )?analyst|\bbi\b.*analytics|analytics specialist|solutions? architect/i],
+  ['Vendite e business', /\bbdr\b|\bsdr\b|\bgtm\b|go-to-market|head of new vertical|growth manager/i],
+  // consulenti tecnici (cyber, Dynamics, SAP, AI…) restano in Tech: qui solo consulenza di direzione e processi
+  ['Consulenza e progetti', /^(?!.*(?:cyber|security|dynamics|\bsap\b|\bai\b|software|cloud|\bdata\b|salesforce)).*(?:\bconsultant\b.*\b(?:supply chain|procurement|strategy|transformation|operations|management|business|forensic)|strategy (?:&|and) transformation)/i],
+  ['Negozi e supermercati', /boutique manager|client advisor/i],
+  ['Tecnici ed edilizia', /sistemista elettric|surveyor/i],
+  ['Logistica e magazzino', /category buyer|\bbuyer\b/i],
+  ['Assistenza clienti', /customer operations/i],
+  ['HR, legale e uffici', /normativa interna/i],
   // operai e stampa prima di tutto: "digitale", "(PR)" e simili non devono trascinarli altrove
   ['Produzione e operai', /\boperai|\boperaio|stampa digitale|stampator|serigraf|tipograf|stampa a caldo|estrusion|\btrance\b|rimaglio|miscelazion|laminator|carropontist|piegatur|saldobrasatur|cucitur|macchine da cucire|smarchio|\bcnc\b|programmator[ei] (?:cnc|cad)|cad\/cam|linee automatiche|\blinee\b|carteggiat/i],
   ['Pulizie e servizi', /pulizi|cleaning|sanificaz|disinfest|portier|portin|custode|parrucch|sorveglianza|guardiania|control room|estetist|pedicure|lavanderi|vigilan|guardia giurata|steward(?:ing)? (?:di )?sicurezza|addett[oa] ai servizi/i],
