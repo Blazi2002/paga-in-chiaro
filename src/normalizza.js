@@ -74,6 +74,8 @@ const TITOLO_ESTERO = [
   new RegExp(`\\b(?:${PAESI_TITOLO})\\b\\s*[([\\-–]?\\s*(?:remote|remoto|based)`, 'i'),
   new RegExp(`(?:remote|based in|located in)\\s*[-–:,]?\\s*(?:${PAESI_TITOLO})\\b`, 'i'),
   /españa|deutschland|österreich|sverige|nederland|polska|türkiye/i,
+  // città estera tra parentesi in fondo al titolo: "BDR | Italian Market (Barcelona)" (verifica del 19/12)
+  /\((?:barcelona|madrid|paris|london|berlin|lisbon|lisboa|dublin|amsterdam|munich|münchen|zurich|zürich|vienna|wien|warsaw|prague|praha)\)\s*$/i,
 ];
 // "Solutions Consultant - Spain (Remote)", "Visual Merchandiser Zona Suroeste España": il posto è all'estero.
 // "Export Manager Germania" resta: è un ruolo in Italia che segue un mercato estero.

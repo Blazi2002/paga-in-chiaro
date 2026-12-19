@@ -2,7 +2,7 @@
  "aggiornato": "2026-12-19",
  "letti": 34556,
  "inItalia": 27532,
- "conRal": 3591,
+ "conRal": 3576,
  "quotaConRal": 82,
  "chiusiAlControllo": 0,
  "quote": {
@@ -1103,5 +1103,147 @@
    "letti": 0,
    "saltata": "bloccata"
   }
- ]
+ ],
+ "ripubblicato": {
+  "quando": "2026-12-19T13:20:17.172Z",
+  "tolti": [
+   {
+    "motivo": "fuori Italia",
+    "azienda": "Octopus Energy Italia",
+    "titolo": "Responsable Comptable & Reporting H/F",
+    "luogo": "Paris (FR) | Paris (FR) | FR"
+   },
+   {
+    "motivo": "cifra OTE, non RAL",
+    "azienda": "Kampaay",
+    "titolo": "Enterprise Sales Executive",
+    "luogo": "WAO Isola | Via Luigi Porro Lambertenghi, 7 | Milano | Italy"
+   },
+   {
+    "motivo": "fuori Italia",
+    "azienda": "Octopus Energy Italia",
+    "titolo": "Comptable général sénior H/F",
+    "luogo": "Paris (FR) | Paris (FR) | FR"
+   },
+   {
+    "motivo": "fuori Italia",
+    "azienda": "Octopus Energy Italia",
+    "titolo": "Senior Financial Accountant H/F",
+    "luogo": "Paris (FR) | Paris (FR) | FR"
+   },
+   {
+    "motivo": "fuori Italia",
+    "azienda": "Octopus Energy Italia",
+    "titolo": "Comptable sénior H/F",
+    "luogo": "Paris (FR) | Paris (FR) | FR"
+   },
+   {
+    "motivo": "fuori Italia",
+    "azienda": "Octopus Energy Italia",
+    "titolo": "Couvreur·euse BTP H/F",
+    "luogo": "Cergy-Pontoise (FR) | Cergy-Pontoise (FR) | Beauvais (FR) | Evreux (FR) | FR"
+   },
+   {
+    "motivo": "fuori Italia",
+    "azienda": "Octopus Energy Italia",
+    "titolo": "Couvreur·euse H/F",
+    "luogo": "Cergy-Pontoise (FR) | Cergy-Pontoise (FR) | Evreux (FR) | Beauvais (FR) | FR"
+   },
+   {
+    "motivo": "fuori Italia",
+    "azienda": "Octopus Energy Italia",
+    "titolo": "Chef·fe de projet CVC/HAVC - Pompes à chaleur - France",
+    "luogo": "Paris (FR) | Paris (FR) | Lille (FR) | Amiens (FR) | FR"
+   },
+   {
+    "motivo": "fuori Italia",
+    "azienda": "Octopus Energy Italia",
+    "titolo": "Superviseur·se CVC/HAVC - Pompes à chaleur - France",
+    "luogo": "Paris (FR) | Paris (FR) | Lille (FR) | Amiens (FR) | FR"
+   },
+   {
+    "motivo": "fuori Italia",
+    "azienda": "Octopus Energy Italia",
+    "titolo": "Lead Mechanical Engineer H/F Heat Pumps - France",
+    "luogo": "Paris (FR) | Paris (FR) | Lille (FR) | Amiens (FR) | FR"
+   },
+   {
+    "motivo": "fuori Italia",
+    "azienda": "Lexroom",
+    "titolo": "BDR | Italian Market (Barcelona)",
+    "luogo": "Milan | Milan | Italy"
+   },
+   {
+    "motivo": "fuori Italia",
+    "azienda": "Octopus Energy Italia",
+    "titolo": "Electricien·ne H/F",
+    "luogo": "Cergy-Pontoise (FR) | Cergy-Pontoise (FR) | Beauvais (FR) | Evreux (FR) | FR"
+   },
+   {
+    "motivo": "fuori Italia",
+    "azienda": "Octopus Energy Italia",
+    "titolo": "Installateur·trice BTP H/F",
+    "luogo": "Cergy-Pontoise (FR) | Cergy-Pontoise (FR) | Evreux (FR) | Beauvais (FR) | FR"
+   },
+   {
+    "motivo": "fuori Italia",
+    "azienda": "Octopus Energy Italia",
+    "titolo": "Poseur·euse de panneaux photovoltaïques H/F",
+    "luogo": "Cergy-Pontoise (FR) | Cergy-Pontoise (FR) | Evreux (FR) | Beauvais (FR) | FR"
+   },
+   {
+    "motivo": "cifra OTE, non RAL",
+    "azienda": "Kampaay",
+    "titolo": "Account Manager",
+    "luogo": "WAO Isola | Via Luigi Porro Lambertenghi, 7 | Milano | Italy"
+   }
+  ],
+  "cambiati": {
+   "settore": 69,
+   "titolo": 10,
+   "cifra": 1
+  },
+  "settoriCambiati": {
+   "Marketing e design → Tecnici ed edilizia": 2,
+   "Negozi e supermercati → Tecnici ed edilizia": 1,
+   "Ingegneria e R&D → Tecnici ed edilizia": 2,
+   "Altro → Tecnici ed edilizia": 1,
+   "Ristorazione e turismo → Ingegneria e R&D": 1,
+   "Altro → Ingegneria e R&D": 7,
+   "Produzione e operai → Ingegneria e R&D": 2,
+   "HR, legale e uffici → Ingegneria e R&D": 1,
+   "Consulenza e progetti → Marketing e design": 1,
+   "Tech e IT → Logistica e magazzino": 3,
+   "Altro → Tech e IT": 3,
+   "Finanza e amministrazione → Consulenza e progetti": 3,
+   "Negozi e supermercati → Ristorazione e turismo": 1,
+   "Pulizie e servizi → Ristorazione e turismo": 2,
+   "Marketing e design → Ristorazione e turismo": 1,
+   "Ingegneria e R&D → Finanza e amministrazione": 2,
+   "Negozi e supermercati → Vendite e business": 1,
+   "Tech e IT → Finanza e amministrazione": 2,
+   "Negozi e supermercati → Tech e IT": 2,
+   "Tech e IT → Ingegneria e R&D": 3,
+   "Logistica e magazzino → Consulenza e progetti": 3,
+   "Negozi e supermercati → HR, legale e uffici": 1,
+   "Pulizie e servizi → Finanza e amministrazione": 3,
+   "Negozi e supermercati → Consulenza e progetti": 1,
+   "Ristorazione e turismo → Tecnici ed edilizia": 1,
+   "Negozi e supermercati → Finanza e amministrazione": 2,
+   "Negozi e supermercati → Ingegneria e R&D": 1,
+   "Negozi e supermercati → Assistenza clienti": 2,
+   "Ristorazione e turismo → Vendite e business": 2,
+   "Tech e IT → Tecnici ed edilizia": 1,
+   "Ingegneria e R&D → Vendite e business": 2,
+   "Produzione e operai → Marketing e design": 1,
+   "Tech e IT → Marketing e design": 1,
+   "Marketing e design → Tech e IT": 1,
+   "Ristorazione e turismo → Logistica e magazzino": 1,
+   "Vendite e business → Negozi e supermercati": 1,
+   "Produzione e operai → Finanza e amministrazione": 1,
+   "Finanza e amministrazione → Vendite e business": 1,
+   "Marketing e design → Assistenza clienti": 1,
+   "Vendite e business → Consulenza e progetti": 1
+  }
+ }
 }
