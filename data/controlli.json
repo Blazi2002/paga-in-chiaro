@@ -1,14 +1,95 @@
 {
- "totale": 3818,
+ "totale": 3591,
  "sospetti": [
   {
    "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Manpower",
-   "titolo": "Venditore/Venditrici auto",
-   "citta": "Lanciano",
-   "cifra": "600-600 mese",
-   "annua": "7800-7800",
-   "url": "https://www.manpower.it/it/annuncio-lavoro/consulenza-e-servizi/sales/venditorevenditrici-auto/1072926"
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "titolo": "Autista - Area Disabilità",
+   "citta": "Ghedi",
+   "cifra": "567-567 mese",
+   "annua": "7371-7371",
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/2ac3e448db0801-autista-area-disabilita"
+  },
+  {
+   "motivo": "sotto 10K annui, non part-time né stage",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "titolo": "Educatore/Educatrice - R.S.A. \"Richiedei\"",
+   "citta": "Gussago",
+   "cifra": "650-680 mese",
+   "annua": "8450-8840",
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/76dccb5cfa7e01-educatore-educatrice-r-s-a-richiedei"
+  },
+  {
+   "motivo": "sotto 10K annui, non part-time né stage",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "titolo": "nfermiere/a - R.S.A. \"Fondazione Richiedei\"",
+   "citta": "Gussago",
+   "cifra": "600-682 mese",
+   "annua": "7800-8866",
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/d16fe26e46cb01-nfermiere-a-r-s-a-fondazione-richiedei"
+  },
+  {
+   "motivo": "dati strutturati e testo diversi",
+   "azienda": "Synergie",
+   "titolo": "REFERENTE REPARTO SUSHI - SETTORE GDO - TRIESTE",
+   "citta": "Trieste",
+   "cifra": "25000-29000 anno",
+   "annua": "25000-29000",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/referente-reparto-sushi-settore-gdo-trieste-370539"
+  },
+  {
+   "motivo": "dati strutturati e testo diversi",
+   "azienda": "Synergie",
+   "titolo": "REFERENTE REPARTO MACELLERIA - SETTORE GDO - TRIESTE",
+   "citta": "Trieste",
+   "cifra": "25000-29000 anno",
+   "annua": "25000-29000",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-referente-reparto-macelleria-settore-gdo-trieste-370538"
+  },
+  {
+   "motivo": "dati strutturati e testo diversi",
+   "azienda": "Synergie",
+   "titolo": "CARRELLISTA MAGAZZINIERE/A CON PATENTE MULETTO",
+   "citta": "Numana",
+   "cifra": "11.42-11.42 ora",
+   "annua": "19642-19642",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/carrellista-magazzinierea-con-patente-muletto-370489"
+  },
+  {
+   "motivo": "dati strutturati e testo diversi",
+   "azienda": "Synergie",
+   "titolo": "4 ADDETTI/E ALLA MOVIMENTAZIONE MERCI – FACCHINI",
+   "citta": "Mantova",
+   "cifra": "1648.74-1648.74 mese",
+   "annua": "21434-21434",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/4-addettie-alla-movimentazione-merci-facchini-370469"
+  },
+  {
+   "motivo": "dati strutturati e testo diversi",
+   "azienda": "Synergie",
+   "titolo": "IMPIEGATO/IMPIEGATA UFFICIO AMMINISTRATIVO CONTABILE - Settore Metalmeccanica",
+   "citta": "Cordignano",
+   "cifra": "28000-35000 anno",
+   "annua": "28000-35000",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/impiegatoimpiegata-ufficio-amministrativo-contabile-settore-metalmeccanica-370402"
+  },
+  {
+   "motivo": "dati strutturati e testo diversi",
+   "azienda": "Synergie",
+   "titolo": "IMPIEGATO/A AMMINISTRATIVO-CONTABILE JUNIOR",
+   "citta": "Alba",
+   "cifra": "1600-1600 mese",
+   "annua": "20800-20800",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/impiegatoa-amministrativocontabile-junior-370334"
+  },
+  {
+   "motivo": "dati strutturati e testo diversi",
+   "azienda": "Synergie",
+   "titolo": "Addetto/a all'ufficio tecnico",
+   "citta": "Gonzaga",
+   "cifra": "25602.98-25602.98 anno",
+   "annua": "25603-25603",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-allufficio-tecnico-370258"
   },
   {
    "motivo": "dati strutturati e testo diversi",
@@ -18,42 +99,6 @@
    "cifra": "2031.69-2031.69 mese",
    "annua": "26412-26412",
    "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/educatoreeducatrice-professionale-l19-370235"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Synergie",
-   "titolo": "ADDETTO / ADDETTA MENSA | Part-time Mattino | Besana Brianza",
-   "citta": "Besana in Brianza",
-   "cifra": "1491.57-1491.57 mese",
-   "annua": "19390-19390",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addetto-addetta-mensa-parttime-mattino-besana-brianza-370195"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Synergie",
-   "titolo": "ISTRUTTORE/ISTRUTTRICE TECNICO/A INFORMATICO",
-   "citta": "Senigallia",
-   "cifra": "2019.63-2019.63 mese",
-   "annua": "26255-26255",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/istruttoreistruttrice-tecnicoa-informatico-370177"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Synergie",
-   "titolo": "ADDETTO/A AL MONTAGGIO MECCANICO SU COMMESSA-COLOGNOLA AI COLLI (VR)",
-   "citta": "Colognola ai Colli",
-   "cifra": "-33000 anno",
-   "annua": "33000-33000",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-montaggio-meccanico-su-commessacolognola-ai-colli-vr-370140"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Randstad",
-   "titolo": "Addetto all'accettazione per Clinica Privata",
-   "citta": "Roma",
-   "cifra": "25000-25000 anno",
-   "annua": "25000-25000",
-   "url": "https://www.randstad.it/offerte-lavoro/addetto-allaccettazione-per-clinica-privata_roma_03376a1e-856f-48c8-a1ca-41d51c15ffbc/"
   },
   {
    "motivo": "sotto 10K annui, non part-time né stage",
@@ -117,24 +162,6 @@
    "cifra": "114000-122000 anno",
    "annua": "114000-122000",
    "url": "https://careers.bcg.com/global/en/job/58819/Principal-Tech-For-Financial-Institutions-Milan-BCG-Platinion"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Synergie",
-   "titolo": "Analista contratti e forniture",
-   "citta": "Napoli",
-   "cifra": "32000-32000 anno",
-   "annua": "32000-32000",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/analista-contratti-e-forniture-368688"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Synergie",
-   "titolo": "Analista e configuratore SAP",
-   "citta": "Napoli",
-   "cifra": "35000-35000 anno",
-   "annua": "35000-35000",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/analista-e-configuratore-sap-368530"
   },
   {
    "motivo": "sotto 10K annui, non part-time né stage",
@@ -209,15 +236,6 @@
    "url": "https://jobs.ashbyhq.com/everai/ca50c750-55c2-465f-8057-270cb8d9f08f"
   },
   {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Synergie",
-   "titolo": "PROJECT MANAGER_SETT.MECCANICO ELETTROTECNICO",
-   "citta": "Napoli",
-   "cifra": "35000-40000 anno",
-   "annua": "35000-40000",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/project-managersettmeccanico-elettrotecnico-365875"
-  },
-  {
    "motivo": "sopra 120K senza ruolo di vertice",
    "azienda": "Marsh McLennan",
    "titolo": "Oliver Wyman – Engagement Manager (m/f/d) – Insurance and Asset Management – Milan, Italy",
@@ -252,33 +270,6 @@
    "cifra": "92300-126950 anno",
    "annua": "92300-126950",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8921583002"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Randstad",
-   "titolo": "IT Business Analyst (f/m/nb)",
-   "citta": "Roma",
-   "cifra": "35000-40000 anno",
-   "annua": "35000-40000",
-   "url": "https://www.randstad.it/offerte-lavoro/it-business-analyst-fmnb_roma_340c117d-8877-48c5-8521-4ac5604f7cb3/"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Randstad",
-   "titolo": "Senior FullStack Developer (Java/Angular) - m/f/nb",
-   "citta": "Trento",
-   "cifra": "40000-45000 anno",
-   "annua": "40000-45000",
-   "url": "https://www.randstad.it/offerte-lavoro/senior-fullstack-developer-javaangular-mfnb_trento_8402e1fd-3856-4911-9da2-7bf14b0bb205/"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Randstad",
-   "titolo": "Sistemista IT - Borgosesia (VC) on-site M/F/NB",
-   "citta": "Borgosesia",
-   "cifra": "30000-30000 anno",
-   "annua": "30000-30000",
-   "url": "https://www.randstad.it/offerte-lavoro/sistemista-it-borgosesia-vc-on-site-mfnb_borgosesia_e5f3cd70-a20f-4438-936a-03953ccca37e/"
   },
   {
    "motivo": "fascia molto ampia",
@@ -347,66 +338,21 @@
  "cali": [
   {
    "azienda": "Umana",
-   "ieri": 247,
-   "oggi": 123
-  },
-  {
-   "azienda": "Ali Professional",
-   "ieri": 689,
-   "oggi": 32
-  },
-  {
-   "azienda": "Ali Lavoro",
-   "ieri": 32,
-   "oggi": 0
-  },
-  {
-   "azienda": "KPMG",
-   "ieri": 164,
-   "oggi": 0
-  },
-  {
-   "azienda": "Belmond",
-   "ieri": 61,
-   "oggi": 0
-  },
-  {
-   "azienda": "Webranking",
-   "ieri": 21,
-   "oggi": 0
+   "ieri": 123,
+   "oggi": 23
   }
  ],
- "senzaCitta": 328,
- "settoreAltro": 136,
+ "senzaCitta": 259,
+ "settoreAltro": 133,
  "fonti": {
-  "bloccate": [
-   {
-    "nome": "Bacheca Workable (Italia)",
-    "motivo": "jobs.workable.com: HTTP 429"
-   }
-  ],
+  "bloccate": [],
   "robotsVieta": [],
-  "crollate": [
+  "crollate": [],
+  "saltate": [
    {
     "nome": "Bacheca Workable (Italia)",
-    "ieri": 2084,
-    "oggi": 0,
-    "errore": "bloccata: jobs.workable.com (HTTP 429)"
+    "stato": "vietata_tos"
    },
-   {
-    "nome": "AXA Italia",
-    "ieri": 25,
-    "oggi": 0,
-    "errore": "fetch failed"
-   },
-   {
-    "nome": "KPMG",
-    "ieri": 210,
-    "oggi": 0,
-    "errore": null
-   }
-  ],
-  "saltate": [
    {
     "nome": "Iliad",
     "stato": "bloccata"
@@ -470,128 +416,128 @@
   ]
  },
  "quote": {
-  "azienda": 2868,
+  "azienda": 2872,
   "aggregatore": 0,
-  "agenzia": 950
+  "agenzia": 719
  },
  "agenziePerSettore": [
   {
-   "settore": "Tech e IT",
-   "aziende": 487,
-   "agenzie": 162,
+   "settore": "Produzione e operai",
+   "aziende": 51,
+   "agenzie": 17,
    "quota": 25,
-   "agenzieLette": 313
+   "agenzieLette": 4924
+  },
+  {
+   "settore": "Tecnici ed edilizia",
+   "aziende": 75,
+   "agenzie": 25,
+   "quota": 25,
+   "agenzieLette": 1874
   },
   {
    "settore": "Logistica e magazzino",
-   "aziende": 141,
-   "agenzie": 47,
+   "aziende": 144,
+   "agenzie": 48,
    "quota": 25,
-   "agenzieLette": 2251
-  },
-  {
-   "settore": "Marketing e design",
-   "aziende": 105,
-   "agenzie": 35,
-   "quota": 25,
-   "agenzieLette": 119
+   "agenzieLette": 2325
   },
   {
    "settore": "Negozi e supermercati",
-   "aziende": 648,
-   "agenzie": 216,
+   "aziende": 664,
+   "agenzie": 221,
    "quota": 25,
-   "agenzieLette": 2384
+   "agenzieLette": 2448
+  },
+  {
+   "settore": "Sanità e assistenza",
+   "aziende": 45,
+   "agenzie": 15,
+   "quota": 25,
+   "agenzieLette": 446
+  },
+  {
+   "settore": "Assistenza clienti",
+   "aziende": 24,
+   "agenzie": 8,
+   "quota": 25,
+   "agenzieLette": 179
   },
   {
    "settore": "Altro",
-   "aziende": 102,
-   "agenzie": 34,
-   "quota": 25,
-   "agenzieLette": 93
-  },
-  {
-   "settore": "Finanza e amministrazione",
-   "aziende": 186,
-   "agenzie": 62,
-   "quota": 25,
-   "agenzieLette": 1021
-  },
-  {
-   "settore": "Pulizie e servizi",
-   "aziende": 66,
-   "agenzie": 22,
-   "quota": 25,
-   "agenzieLette": 590
-  },
-  {
-   "settore": "Ingegneria e R&D",
-   "aziende": 386,
-   "agenzie": 128,
-   "quota": 24.9,
-   "agenzieLette": 1329
+   "aziende": 100,
+   "agenzie": 33,
+   "quota": 24.8,
+   "agenzieLette": 100
   },
   {
    "settore": "Ristorazione e turismo",
-   "aziende": 220,
-   "agenzie": 73,
-   "quota": 24.9,
-   "agenzieLette": 904
-  },
-  {
-   "settore": "Vendite e business",
-   "aziende": 158,
-   "agenzie": 52,
+   "aziende": 224,
+   "agenzie": 74,
    "quota": 24.8,
-   "agenzieLette": 624
+   "agenzieLette": 920
   },
   {
-   "settore": "Consulenza e progetti",
-   "aziende": 86,
-   "agenzie": 28,
-   "quota": 24.6,
-   "agenzieLette": 82
+   "settore": "Pulizie e servizi",
+   "aziende": 61,
+   "agenzie": 20,
+   "quota": 24.7,
+   "agenzieLette": 619
+  },
+  {
+   "settore": "Tech e IT",
+   "aziende": 480,
+   "agenzie": 84,
+   "quota": 14.9,
+   "agenzieLette": 346
   },
   {
    "settore": "HR, legale e uffici",
    "aziende": 86,
-   "agenzie": 28,
-   "quota": 24.6,
-   "agenzieLette": 675
+   "agenzie": 15,
+   "quota": 14.9,
+   "agenzieLette": 693
   },
   {
-   "settore": "Tecnici ed edilizia",
-   "aziende": 77,
-   "agenzie": 25,
-   "quota": 24.5,
-   "agenzieLette": 1727
+   "settore": "Ingegneria e R&D",
+   "aziende": 379,
+   "agenzie": 66,
+   "quota": 14.8,
+   "agenzieLette": 1395
   },
   {
-   "settore": "Produzione e operai",
-   "aziende": 53,
-   "agenzie": 17,
-   "quota": 24.3,
-   "agenzieLette": 4696
+   "settore": "Marketing e design",
+   "aziende": 104,
+   "agenzie": 18,
+   "quota": 14.8,
+   "agenzieLette": 134
   },
   {
-   "settore": "Sanità e assistenza",
-   "aziende": 44,
-   "agenzie": 14,
-   "quota": 24.1,
-   "agenzieLette": 442
+   "settore": "Vendite e business",
+   "aziende": 155,
+   "agenzie": 27,
+   "quota": 14.8,
+   "agenzieLette": 659
   },
   {
-   "settore": "Assistenza clienti",
-   "aziende": 23,
-   "agenzie": 7,
-   "quota": 23.3,
-   "agenzieLette": 171
+   "settore": "Finanza e amministrazione",
+   "aziende": 190,
+   "agenzie": 33,
+   "quota": 14.8,
+   "agenzieLette": 1058
+  },
+  {
+   "settore": "Consulenza e progetti",
+   "aziende": 90,
+   "agenzie": 15,
+   "quota": 14.3,
+   "agenzieLette": 94
   }
  ],
  "settoriQuasiTuttiAgenzie": [],
  "robotsCambiati": [
-  "careers.bcg.com",
-  "careers.marsh.com",
-  "careers.siemens-healthineers.com"
+  "careers.siemens-healthineers.com",
+  "careers.geaerospace.com",
+  "careers.bakerhughes.com"
  ]
 }
