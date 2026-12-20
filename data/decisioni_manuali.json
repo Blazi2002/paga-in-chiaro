@@ -448,6 +448,20 @@
    "azione": "spenta",
    "stato": "in_attesa",
    "motivo": "controllo completo del 20/12: 17 annunci su 31 mostravano come RAL una fascia OTE (il campo retribuzione di Ashby non dice OTE, il testo sì). Corretto il 20/12 con test (OTE nel testo annulla il campo); da riaccendere solo dopo un nuovo controllo completo (decisione di Christian)"
+  },
+  {
+   "azienda": "pomelo-care",
+   "data": "2026-12-20",
+   "azione": "spenta",
+   "stato": "esclusa",
+   "motivo": "scoperta Common Crawl del 20/12: Pomelo Care è un'azienda di telemedicina degli Stati Uniti; l'unico annuncio preso come italiano era 'Registered Dietitian (RD) | NY License', lavoro negli USA (decisione di Christian: scartare se all'estero)"
+  },
+  {
+   "azienda": "Tabel GmbH",
+   "data": "2026-12-20",
+   "azione": "spenta",
+   "stato": "esclusa",
+   "motivo": "scoperta Common Crawl del 20/12: agenzia tedesca, gli annunci con cifra sono lavori in Germania ('Germania - Order Picker – 15€/oră'), non in Italia (decisione di Christian: scartare se all'estero)"
   }
  ]
 }

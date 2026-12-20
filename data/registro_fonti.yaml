@@ -42849,7 +42849,8 @@
 - azienda: "pomelo-care"
   ats: "ashby"
   endpoint: "pomelo-care"
-  stato: "da_fare"
+  stato: "esclusa"
+  decisione_manuale: "2026-12-20 | spenta | scoperta Common Crawl del 20/12: Pomelo Care è un'azienda di telemedicina degli Stati Uniti; l'unico annuncio preso come italiano era 'Registered Dietitian (RD) | NY License', lavoro negli USA (decisione di Christian: scartare se all'estero)"
   annunci_italia: 1
   note: "Scoperta con Common Crawl il 2026-12-20: 1 annunci in Italia oggi, 1 con cifra (API ufficiale ashby, slug \"pomelo-care\"). Da fare: condizioni d'uso, robots.txt, campione, verifica a mano. Esempi: Registered Dietitian (RD) | NY License"
   tipo_fonte: "azienda"
@@ -43225,7 +43226,8 @@
 - azienda: "Tabel GmbH"
   ats: "recruitee"
   endpoint: "tabelgruppe"
-  stato: "da_fare"
+  stato: "esclusa"
+  decisione_manuale: "2026-12-20 | spenta | scoperta Common Crawl del 20/12: agenzia tedesca, gli annunci con cifra sono lavori in Germania ('Germania - Order Picker – 15€/oră'), non in Italia (decisione di Christian: scartare se all'estero)"
   annunci_italia: 3
   note: "Scoperta con Common Crawl il 2026-12-20: 3 annunci in Italia oggi, 3 con cifra (API ufficiale recruitee, slug \"tabelgruppe\"). Da fare: condizioni d'uso, robots.txt, campione, verifica a mano. Esempi: Germania - Order Picker – 15€/oră + bonus | Germania - Order Picker – 15€/oră și bonus | Germania - Operatori preluare comenzi (m/f/d) – 15€/oră + bonus, începere imediată"
   tipo_fonte: "azienda"
