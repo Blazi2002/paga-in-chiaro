@@ -1,0 +1,4321 @@
+{
+ "creato": "2026-12-20T10:08:03.431Z",
+ "nota": "Tutti gli annunci pubblicati il 20/12 delle sei fonti lasciate accese dopo la verifica del 19/12",
+ "campione": [
+  {
+   "n": 1,
+   "id": "twop84",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Engie Italia",
+   "azienda": "Engie Italia",
+   "tramite": null,
+   "titolo": "${translations[locale].headerString}",
+   "area": "Vendite e business",
+   "luogo": "Milano Sales Manager 42997 1380623255 , Italia",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 41000,
+    "a": 56000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 41000,
+    "a": 56000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.engie.com/job/Milano-Sales-Manager-42997/1380623255/"
+  },
+  {
+   "n": 2,
+   "id": "q75fmo",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Engie Italia",
+   "azienda": "Engie Italia",
+   "tramite": null,
+   "titolo": "${translations[locale].headerString}",
+   "area": "Marketing e design",
+   "luogo": "Sassari Manutentore Elettrico 46346 1380944355 , Italia",
+   "citta": "Sassari",
+   "provincia": "SS",
+   "regione": "Sardegna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 28000,
+    "a": 36000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 36000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.engie.com/job/Sassari-Manutentore-Elettrico-46346/1380944355/"
+  },
+  {
+   "n": 3,
+   "id": "1mlzjhs",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Engie Italia",
+   "azienda": "Engie Italia",
+   "tramite": null,
+   "titolo": "${translations[locale].headerString}",
+   "area": "Marketing e design",
+   "luogo": "Nuoro Manutentore Elettrico 45722 1380944755 , Italia",
+   "citta": "Nuoro",
+   "provincia": "NU",
+   "regione": "Sardegna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 28000,
+    "a": 36000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 36000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.engie.com/job/Nuoro-Manutentore-Elettrico-45722/1380944755/"
+  },
+  {
+   "n": 4,
+   "id": "1lb3nnk",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Engie Italia",
+   "azienda": "Engie Italia",
+   "tramite": null,
+   "titolo": "${translations[locale].headerString}",
+   "area": "Finanza e amministrazione",
+   "luogo": "Roma Senior Market Risk & Middle Office 40966 1381182055 , Italia",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "In sede",
+   "ral": {
+    "da": 49973.2,
+    "a": 58792,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 49973,
+    "a": 58792
+   },
+   "soloFatti": false,
+   "url": "https://jobs.engie.com/job/Roma-Senior-Market-Risk-&-Middle-Office-40966/1381182055/"
+  },
+  {
+   "n": 5,
+   "id": "4b6lh0",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Engie Italia",
+   "azienda": "Engie Italia",
+   "tramite": null,
+   "titolo": "${translations[locale].headerString}",
+   "area": "Ingegneria e R&D",
+   "luogo": "Torino Manutentore Elettrico 48849 1368797355 , Italia",
+   "citta": "Torino",
+   "provincia": "TO",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 28000,
+    "a": 36000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 36000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.engie.com/job/Torino-Manutentore-Elettrico-48849/1368797355/"
+  },
+  {
+   "n": 6,
+   "id": "1yep0c6",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Engie Italia",
+   "azienda": "Engie Italia",
+   "tramite": null,
+   "titolo": "${translations[locale].headerString}",
+   "area": "Altro",
+   "luogo": "Padova Project Engineer 44056 1370229155 , Italia",
+   "citta": "Padova",
+   "provincia": "PD",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 36000,
+    "a": 46000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 36000,
+    "a": 46000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.engie.com/job/Padova-Project-Engineer-44056/1370229155/"
+  },
+  {
+   "n": 7,
+   "id": "1s7y9ey",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Engie Italia",
+   "azienda": "Engie Italia",
+   "tramite": null,
+   "titolo": "${translations[locale].headerString}",
+   "area": "Negozi e supermercati",
+   "luogo": "Bolzano Manutentore elettrico 39100 1369737055 , Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "In sede",
+   "ral": {
+    "da": 29000,
+    "a": 37000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 29000,
+    "a": 37000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.engie.com/job/Bolzano-Manutentore-elettrico-39100/1369737055/"
+  },
+  {
+   "n": 8,
+   "id": "m25wos",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Engie Italia",
+   "azienda": "Engie Italia",
+   "tramite": null,
+   "titolo": "${translations[locale].headerString}",
+   "area": "Altro",
+   "luogo": "Venezia Manutentore Termoidraulico 47476 1374345055 , Italia",
+   "citta": "Venezia",
+   "provincia": "VE",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 29000,
+    "a": 37000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 29000,
+    "a": 37000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.engie.com/job/Venezia-Manutentore-Termoidraulico-47476/1374345055/"
+  },
+  {
+   "n": 9,
+   "id": "1abf8tc",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Engie Italia",
+   "azienda": "Engie Italia",
+   "tramite": null,
+   "titolo": "${translations[locale].headerString}",
+   "area": "Produzione e operai",
+   "luogo": "Ravenna Conduttore e Manutentore 49684 1378051355 , Italia",
+   "citta": "Ravenna",
+   "provincia": "RA",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 32000,
+    "a": 41000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 32000,
+    "a": 41000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.engie.com/job/Ravenna-Conduttore-e-Manutentore-49684/1378051355/"
+  },
+  {
+   "n": 10,
+   "id": "153rlmi",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Engie Italia",
+   "azienda": "Engie Italia",
+   "tramite": null,
+   "titolo": "${translations[locale].headerString}",
+   "area": "Vendite e business",
+   "luogo": "Verona Technical Sales Engineer 49919 1379236655 , Italia",
+   "citta": "Verona",
+   "provincia": "VR",
+   "regione": "Veneto",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 36000,
+    "a": 44000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 36000,
+    "a": 44000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.engie.com/job/Verona-Technical-Sales-Engineer-49919/1379236655/"
+  },
+  {
+   "n": 11,
+   "id": "vi2zbn",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Supervisore di Area - Pizzikotto",
+   "area": "Ristorazione e turismo",
+   "luogo": "Milano | Milan | Italy | Torino | Turin | Verona | Padova | Padua | Bologna",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 36000,
+    "a": 45000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 36000,
+    "a": 45000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8914298-supervisore-di-area-pizzikotto"
+  },
+  {
+   "n": 12,
+   "id": "1pas9rj",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di cucina Pizzikotto - Nuova Apertura Pizzikotto Modena Lido Park",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Modena Lido Park | Parco Sandro Pertini | Modena | Italy",
+   "citta": "Modena",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8912905-responsabile-di-cucina-pizzikotto-nuova-apertura-pizzikotto-modena-lido-park"
+  },
+  {
+   "n": 13,
+   "id": "1mqj3bw",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di sala Pizzikotto - Nuova Apertura Pizzikotto Modena Lido Park",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Modena Lido Park | Parco Sandro Pertini | Modena | Italy",
+   "citta": "Modena",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8912484-responsabile-di-sala-pizzikotto-nuova-apertura-pizzikotto-modena-lido-park"
+  },
+  {
+   "n": 14,
+   "id": "1nzl5oi",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e di sala Old Wild West - Opportunità a Cassino",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Cassino | VIA CASILINA SUD, KM 140, 250 | Cassino | Italia",
+   "citta": "Cassino",
+   "provincia": "FR",
+   "regione": "Lazio",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8911827-camerieri-e-di-sala-old-wild-west-opportunita-a-cassino"
+  },
+  {
+   "n": 15,
+   "id": "12ol5h8",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di sala Pizzikotto - Opportunità a Baragalla",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Baragalla | VIA TENNI 39/A | Reggio nell'Emilia | Italia",
+   "citta": "Reggio nell'Emilia",
+   "provincia": "RE",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8909805-responsabile-di-sala-pizzikotto-opportunita-a-baragalla"
+  },
+  {
+   "n": 16,
+   "id": "8eyw48",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "A.S.A.- R.S.A.  \"Fondazione Richiedei\"",
+   "area": "Altro",
+   "luogo": "Gussago (BS) | Italia | IT",
+   "citta": "Gussago",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 1460,
+    "a": 1460,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 18980,
+    "a": 18980
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/c5357298ef6201-a-s-a-r-s-a--fondazione-richiedei"
+  },
+  {
+   "n": 17,
+   "id": "kl6ry6",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "Autista - Area Disabilità",
+   "area": "Logistica e magazzino",
+   "luogo": "Ghedi (BS) | Italia | IT",
+   "citta": "Ghedi",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 567,
+    "a": 567,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 7371,
+    "a": 7371
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/2ac3e448db0801-autista-area-disabilita"
+  },
+  {
+   "n": 18,
+   "id": "1j2qkrg",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "Educatore/Educatrice - R.S.A. \"Richiedei\"",
+   "area": "Sanità e assistenza",
+   "luogo": "Gussago (BS) | Italia | IT",
+   "citta": "Gussago",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 650,
+    "a": 680,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 8450,
+    "a": 8840
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/76dccb5cfa7e01-educatore-educatrice-r-s-a-richiedei"
+  },
+  {
+   "n": 19,
+   "id": "xqywjt",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "nfermiere/a - R.S.A. \"Fondazione Richiedei\"",
+   "area": "Altro",
+   "luogo": "Gussago (BS) | Italia | IT",
+   "citta": "Gussago",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 600,
+    "a": 682,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 7800,
+    "a": 8866
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/d16fe26e46cb01-nfermiere-a-r-s-a-fondazione-richiedei"
+  },
+  {
+   "n": 20,
+   "id": "1w7tfxc",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di sala Old Wild West - Opportunità a Varese",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Varese | VIA TONALE, 3 | Varese | Italia",
+   "citta": "Varese",
+   "provincia": "VA",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8906504-responsabile-di-sala-old-wild-west-opportunita-a-varese"
+  },
+  {
+   "n": 21,
+   "id": "gzf1g1",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Coordinatore sedi e servizi generali",
+   "area": "Altro",
+   "luogo": "Ascoli Piceno (IT) | Ascoli Piceno (IT) | Ancarano (IT) | IT",
+   "citta": "Ascoli Piceno",
+   "provincia": "AP",
+   "regione": "Marche",
+   "modalita": "In sede",
+   "ral": {
+    "da": 37000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 37000,
+    "a": 37000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/7163c9ab-3408-4af6-901c-c237d733cffb"
+  },
+  {
+   "n": 22,
+   "id": "1jwi5qw",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Accounting Specialist (Milan)",
+   "area": "Finanza e amministrazione",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 28000,
+    "a": 35000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 35000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/5a076e1b-cab8-4b30-9426-8da2e3299624"
+  },
+  {
+   "n": 23,
+   "id": "1oc0zeq",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "A.S.A. - R.S.A. \"Residenza Vittoria\"",
+   "area": "Altro",
+   "luogo": "Brescia (BS) | Italia | IT",
+   "citta": "Brescia",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 1300,
+    "a": 1380,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 16900,
+    "a": 17940
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/718e75ec087c01-a-s-a-r-s-a--residenza-vittoria"
+  },
+  {
+   "n": 24,
+   "id": "1guakjx",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetto/a pizza Pizzikotto - Opportunità a Milano Bisceglie",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Milano Bisceglie | Via Bisceglie, 70 | Milano | Italia",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8897979-addetto-a-pizza-pizzikotto-opportunita-a-milano-bisceglie"
+  },
+  {
+   "n": 25,
+   "id": "ybem6i",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e Pizzikotto - Opportunità a Milano Bisceglie",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Milano Bisceglie | Via Bisceglie, 70 | Milano | Italia",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8897961-camerieri-e-pizzikotto-opportunita-a-milano-bisceglie"
+  },
+  {
+   "n": 26,
+   "id": "1uuv44o",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e Pizzikotto - Opportunità ad Alessandria",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Alessandria | Via Achille Sclavo | Alessandria | Italy",
+   "citta": "Alessandria",
+   "provincia": "AL",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8897910-camerieri-e-pizzikotto-opportunita-ad-alessandria"
+  },
+  {
+   "n": 27,
+   "id": "1cwhalh",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetto/a pizza Pizzikotto - Opportunità a Milano Santa Giulia",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Milano Santa Giulia | Via Luigi Russolo 5 | Milano | Italia",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8897889-addetto-a-pizza-pizzikotto-opportunita-a-milano-santa-giulia"
+  },
+  {
+   "n": 28,
+   "id": "plv3th",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di sala Pizzikotto - Opportunità a Carpi",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Carpi | VIA ALDO MORO, 22 | Carpi | Italia",
+   "citta": "Carpi",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8897860-responsabile-di-sala-pizzikotto-opportunita-a-carpi"
+  },
+  {
+   "n": 29,
+   "id": "ci7m8h",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e Pizzikotto - Opportunità a Reggio Emilia Gramsci",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Reggio Gramsci | VIA GRAMSCI, 52 | Reggio nell'Emilia | Italia",
+   "citta": "Reggio nell'Emilia",
+   "provincia": "RE",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8897348-camerieri-e-pizzikotto-opportunita-a-reggio-emilia-gramsci"
+  },
+  {
+   "n": 30,
+   "id": "inpaqt",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di sala Old Wild West - Opportunità a Rimini",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Rimini | VIA CADUTI DI NASSIRIYA, 20 | Rimini | Italia",
+   "citta": "Rimini",
+   "provincia": "RN",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8892924-responsabile-di-sala-old-wild-west-opportunita-a-rimini"
+  },
+  {
+   "n": 31,
+   "id": "n6pvpo",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di sala Pizzikotto - Opportunità a Casalecchio di Reno",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Casalecchio di Reno | Via del Lavoro, 53 | Casalecchio di Reno | Italia",
+   "citta": "Casalecchio di Reno",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8890922-responsabile-di-sala-pizzikotto-opportunita-a-casalecchio-di-reno"
+  },
+  {
+   "n": 32,
+   "id": "1xwyx2q",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Direttore/trice di ristorante Pizzikotto - Opportunità a Casalecchio di Reno",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Casalecchio di Reno | Via del Lavoro, 53 | Casalecchio di Reno | Italia",
+   "citta": "Casalecchio di Reno",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 26829,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 26829,
+    "a": 35000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8890905-direttore-trice-di-ristorante-pizzikotto-opportunita-a-casalecchio-di-reno"
+  },
+  {
+   "n": 33,
+   "id": "1bxvcyk",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetti/e di cucina Old Wild West - Market Da Vinci - Fiumicino",
+   "area": "Ristorazione e turismo",
+   "luogo": "old wild west da vinci | Via Geminiano Montanari, 6 | Fiumicino | Italy",
+   "citta": "Fiumicino",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8887927-addetti-e-di-cucina-old-wild-west-market-da-vinci-fiumicino"
+  },
+  {
+   "n": 34,
+   "id": "1njmy4q",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e di sala Old Wild West - Opportunità ad Affi",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Affi | Via Pascoli, 10 B | Affi | Italia",
+   "citta": "Affi",
+   "provincia": "VR",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8884688-camerieri-e-di-sala-old-wild-west-opportunita-ad-affi"
+  },
+  {
+   "n": 35,
+   "id": "5u56v7",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e di sala Old Wild West - Opportunità a Bergamo",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Bergamo | VIALE GIULIO CESARE, 18 | Bergamo | Italia",
+   "citta": "Bergamo",
+   "provincia": "BG",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8884658-camerieri-e-di-sala-old-wild-west-opportunita-a-bergamo"
+  },
+  {
+   "n": 36,
+   "id": "w3t751",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetti/e cucina Old Wild West - Opportunità a Vercelli",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Vercelli | TANGENZIALE SUD, 13 | Vercelli | Italia",
+   "citta": "Vercelli",
+   "provincia": "VC",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8883119-addetti-e-cucina-old-wild-west-opportunita-a-vercelli"
+  },
+  {
+   "n": 37,
+   "id": "1k0cofw",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Junior Software Engineer",
+   "area": "Tech e IT",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 30000,
+    "a": 50000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 50000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/7b7a11b0-d862-4509-91dc-2c934f6d63be"
+  },
+  {
+   "n": 38,
+   "id": "8u0zk8",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Event Specialist",
+   "area": "HR, legale e uffici",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 25000,
+    "a": 35000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 35000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/2190ddf3-89d7-452b-b192-3ba851df3394"
+  },
+  {
+   "n": 39,
+   "id": "1l1sofe",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetti/e cucina Old Wild West - Opportunità a Vinovo",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Vinovo | STRADA DEBOUCHÈ | Nichelino | Italia",
+   "citta": "Nichelino",
+   "provincia": "TO",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8874037-addetti-e-cucina-old-wild-west-opportunita-a-vinovo"
+  },
+  {
+   "n": 40,
+   "id": "1kddxw2",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetto/a cucina Pizzikotto - Opportunità a Parma Torelli",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Parma Torelli | VIA TORELLI, 15 | Parma | Italia",
+   "citta": "Parma",
+   "provincia": "PR",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8872563-addetto-a-cucina-pizzikotto-opportunita-a-parma-torelli"
+  },
+  {
+   "n": 41,
+   "id": "10oelon",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetto/a pizza Pizzikotto - Opportunità a Parma Torelli",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Parma Torelli | VIA TORELLI, 15 | Parma | Italia",
+   "citta": "Parma",
+   "provincia": "PR",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8872558-addetto-a-pizza-pizzikotto-opportunita-a-parma-torelli"
+  },
+  {
+   "n": 42,
+   "id": "25e6kd",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di sala Pizzikotto - Opportunità a Tavagnacco",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Tavagnacco | Via Nazionale, 1 | Tavagnacco | Italia",
+   "citta": "Tavagnacco",
+   "provincia": "UD",
+   "regione": "Friuli-Venezia Giulia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8872308-responsabile-di-sala-pizzikotto-opportunita-a-tavagnacco"
+  },
+  {
+   "n": 43,
+   "id": "oj5z1i",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Crew Member Smashie - Nuova Apertura Centro Commerciale BariBlu",
+   "area": "Ristorazione e turismo",
+   "luogo": "Smashie Bari Blu | Centro Commerciale Bariblu | Triggiano | Italy",
+   "citta": "Triggiano",
+   "provincia": "BA",
+   "regione": "Puglia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8871490-crew-member-smashie-nuova-apertura-centro-commerciale-bariblu"
+  },
+  {
+   "n": 44,
+   "id": "1w73h6t",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Shift Manager Smashie - Centro Commerciale BariBlu",
+   "area": "Negozi e supermercati",
+   "luogo": "Smashie Bari Blu | Centro Commerciale Bariblu | Triggiano | Italy",
+   "citta": "Triggiano",
+   "provincia": "BA",
+   "regione": "Puglia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8871453-shift-manager-smashie-centro-commerciale-bariblu"
+  },
+  {
+   "n": 45,
+   "id": "1k0zw6",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e di sala Old Wild West - Opportunità a CASAMASSIMA",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Casamassima | VIA NOICATTARO, 2 | Casamassima | Italia",
+   "citta": "Casamassima",
+   "provincia": "BA",
+   "regione": "Puglia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8871071-camerieri-e-di-sala-old-wild-west-opportunita-a-casamassima"
+  },
+  {
+   "n": 46,
+   "id": "z9sel0",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetti/e cucina Old Wild West - Opportunità a FRANCAVILLA",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Francavilla a Mare | VIA NAZIONALE ADRIATICA NORD, 121 | Francavilla al Mare | Italia",
+   "citta": "Francavilla al Mare",
+   "provincia": "CH",
+   "regione": "Abruzzo",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8870977-addetti-e-cucina-old-wild-west-opportunita-a-francavilla"
+  },
+  {
+   "n": 47,
+   "id": "jp9b23",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e di sala Old Wild West - Opportunità ad Oderzo",
+   "area": "Ristorazione e turismo",
+   "luogo": "OId Wild West Oderzo | Via Pezzulo ang. Via dei Paleoventi | Oderzo | Italia",
+   "citta": "Oderzo",
+   "provincia": "TV",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8870859-camerieri-e-di-sala-old-wild-west-opportunita-ad-oderzo"
+  },
+  {
+   "n": 48,
+   "id": "q3oiaq",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e Pizzikotto - Opportunità a Parma San Leonardo",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Parma San Leonardo | Largo Lucrezia Agujari, 6/A Parma | Parma | Italia",
+   "citta": "Parma",
+   "provincia": "PR",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8870841-camerieri-e-pizzikotto-opportunita-a-parma-san-leonardo"
+  },
+  {
+   "n": 49,
+   "id": "yjf4us",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e Pizzikotto - Opportunità a Parma Calatafimi",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Parma Calatafimi | VIA CALATAFIMI, 51/A | Parma | Italia",
+   "citta": "Parma",
+   "provincia": "PR",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8870833-camerieri-e-pizzikotto-opportunita-a-parma-calatafimi"
+  },
+  {
+   "n": 50,
+   "id": "5l3y4r",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "PROVINCIA DI ASCOLI-DIRETTORE-GRUPPO CIGIERRE",
+   "area": "Ristorazione e turismo",
+   "luogo": "Cigierre Ascoli | Ascoli Piceno | Italy",
+   "citta": "Ascoli Piceno",
+   "provincia": "AP",
+   "regione": "Marche",
+   "modalita": "In sede",
+   "ral": {
+    "da": 26829,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 26829,
+    "a": 35000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8870821-provincia-di-ascoli-direttore-gruppo-cigierre"
+  },
+  {
+   "n": 51,
+   "id": "6u9xaf",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetti/e cucina Wiener Haus - Opportunità ad Arese",
+   "area": "Ristorazione e turismo",
+   "luogo": "Wiener Haus Arese | VIALE EUGENIO LURAGHI, 11 | Arese | Italia",
+   "citta": "Arese",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8870816-addetti-e-cucina-wiener-haus-opportunita-ad-arese"
+  },
+  {
+   "n": 52,
+   "id": "24o8db",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e Wiener Haus - Opportunità a Arese",
+   "area": "Ristorazione e turismo",
+   "luogo": "Wiener Haus Arese | VIALE EUGENIO LURAGHI, 11 | Arese | Italia",
+   "citta": "Arese",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8870776-camerieri-e-wiener-haus-opportunita-a-arese"
+  },
+  {
+   "n": 53,
+   "id": "l2pv97",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Crew Member Smashie - Opportunità a VICENZA",
+   "area": "Ristorazione e turismo",
+   "luogo": "Smashie Vicenza | Strada Padana Verso Padova, 60 | Vicenza | Italy",
+   "citta": "Vicenza",
+   "provincia": "VI",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8870656-crew-member-smashie-opportunita-a-vicenza"
+  },
+  {
+   "n": 54,
+   "id": "7ddk7o",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Engineering Manager",
+   "area": "Ingegneria e R&D",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 80000,
+    "a": 120000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 80000,
+    "a": 120000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/ecb1e7a1-33b1-4516-bfce-cba46094d99a"
+  },
+  {
+   "n": 55,
+   "id": "iqneck",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Store Manager Smashie - Centro Commerciale BariBlu",
+   "area": "Negozi e supermercati",
+   "luogo": "Smashie Bari Blu | Centro Commerciale Bariblu | Triggiano | Italy",
+   "citta": "Triggiano",
+   "provincia": "BA",
+   "regione": "Puglia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 25210,
+    "a": 28660,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25210,
+    "a": 28660
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8869085-store-manager-smashie-centro-commerciale-bariblu"
+  },
+  {
+   "n": 56,
+   "id": "lwk8ap",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e di sala Old Wild West - Opportunità a Milano Bicocca",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Bicocca Village | VIA CHIESE ANG. VIALE SARCA | Milano | Italia",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8868966-camerieri-e-di-sala-old-wild-west-opportunita-a-milano-bicocca"
+  },
+  {
+   "n": 57,
+   "id": "m89v8q",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetti/e cucina Old Wild West - Opportunità a Padova",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Padova | VIA VENEZIA 51/A | Padova | Italia",
+   "citta": "Padova",
+   "provincia": "PD",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8868945-addetti-e-cucina-old-wild-west-opportunita-a-padova"
+  },
+  {
+   "n": 58,
+   "id": "bcjkuq",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Opportunità come Addetti/e cucina - Old Wild West Sesto Fiorentino",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Sesto Fiorentino | VIA PETROSA, 19 | Sesto Fiorentino | Italia",
+   "citta": "Sesto Fiorentino",
+   "provincia": "FI",
+   "regione": "Toscana",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8868856-opportunita-come-addetti-e-cucina-old-wild-west-sesto-fiorentino"
+  },
+  {
+   "n": 59,
+   "id": "grnqz4",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Vice Direttore Old Wild West - Opportunità a Carpi",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Carpi | VIA DELL'INTEGRAZIONE, 7 | Carpi | Italia",
+   "citta": "Carpi",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 25210,
+    "a": 29660,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25210,
+    "a": 29660
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8868528-vice-direttore-old-wild-west-opportunita-a-carpi"
+  },
+  {
+   "n": 60,
+   "id": "oulf0h",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Coordinatore/trice di Cucina - Opportunità a Carpi",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Carpi | VIA DELL'INTEGRAZIONE, 7 | Carpi | Italia",
+   "citta": "Carpi",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8868512-coordinatore-trice-di-cucina-opportunita-a-carpi"
+  },
+  {
+   "n": 61,
+   "id": "u8xeba",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetti/e cucina Old Wild West - Opportunità a Tradate",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Tradate | VIA DELLA FORNACE CORTELLEZZI | Tradate | Italia",
+   "citta": "Tradate",
+   "provincia": "VA",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8868325-addetti-e-cucina-old-wild-west-opportunita-a-tradate"
+  },
+  {
+   "n": 62,
+   "id": "oabg5d",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Ambasciatore Octopus Energy",
+   "area": "Altro",
+   "luogo": "Roma (IT) | Roma (IT) | IT",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20000,
+    "a": 20000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/a7a4c598-621b-42f2-b6db-f405fbf10e34"
+  },
+  {
+   "n": 63,
+   "id": "2f1cew",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di sala Pizzikotto - Opportunità a Modena Est",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Modena Est | Via Emilia Est, 401 | Modena | Italia",
+   "citta": "Modena",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8862581-responsabile-di-sala-pizzikotto-opportunita-a-modena-est"
+  },
+  {
+   "n": 64,
+   "id": "1lk4pm6",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di sala Wiener Haus - Opportunità a Portogruaro",
+   "area": "Ristorazione e turismo",
+   "luogo": "Wiener Haus Portogruaro | VIA PRATIGUORI, 24 | Portogruaro | Italia",
+   "citta": "Portogruaro",
+   "provincia": "VE",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8862501-responsabile-di-sala-wiener-haus-opportunita-a-portogruaro"
+  },
+  {
+   "n": 65,
+   "id": "w6wrsg",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Field Account Executive | Italian Market (Ancona)",
+   "area": "Vendite e business",
+   "luogo": "Italy - Full Remote | Italy | Italy",
+   "citta": "Ancona",
+   "provincia": "AN",
+   "regione": "Marche",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 40000,
+    "a": 65000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 65000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/be7fd1ce-a6ce-4196-81a3-a25591aac81e"
+  },
+  {
+   "n": 66,
+   "id": "i6xmz0",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Field Account Executive | Italian Market (Napoli)",
+   "area": "Vendite e business",
+   "luogo": "Italy - Full Remote | Italy | Italy",
+   "citta": "Napoli",
+   "provincia": "NA",
+   "regione": "Campania",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 40000,
+    "a": 65000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 65000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/b178ecf3-cfad-4ee9-93de-0dc96ef62f1c"
+  },
+  {
+   "n": 67,
+   "id": "1nxuwfw",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Field Account Executive | Italian Market (Torino)",
+   "area": "Vendite e business",
+   "luogo": "Italy - Full Remote | Italy | Italy",
+   "citta": "Torino",
+   "provincia": "TO",
+   "regione": "Piemonte",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 40000,
+    "a": 65000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 65000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/59f8c309-2a62-448c-b998-72abf8198ea4"
+  },
+  {
+   "n": 68,
+   "id": "1a55nqk",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Field Account Executive | Italian Market (Treviso)",
+   "area": "Vendite e business",
+   "luogo": "Italy - Full Remote | Italy | Italy",
+   "citta": "Treviso",
+   "provincia": "TV",
+   "regione": "Veneto",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 40000,
+    "a": 65000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 65000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/341e9def-1aef-4893-8848-63e708c8db33"
+  },
+  {
+   "n": 69,
+   "id": "9ihy7c",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Field Account Executive | Italian Market (Genova)",
+   "area": "Vendite e business",
+   "luogo": "Italy - Full Remote | Italy | Italy",
+   "citta": "Genova",
+   "provincia": "GE",
+   "regione": "Liguria",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 40000,
+    "a": 65000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 65000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/f7c3ade8-e762-44a0-9ca7-07df9e1cc7b0"
+  },
+  {
+   "n": 70,
+   "id": "xkv51w",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Field Account Executive | Italian Market (Roma)",
+   "area": "Vendite e business",
+   "luogo": "Italy - Full Remote | Italy | Italy",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 40000,
+    "a": 65000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 65000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/964e2054-ede3-4096-85a6-b6c43795c0a8"
+  },
+  {
+   "n": 71,
+   "id": "jtj3xo",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Talent Acquisition Specialist | German-speaking",
+   "area": "HR, legale e uffici",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 25000,
+    "a": 35000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 35000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/af663b60-da1e-43c3-841e-f140f111bd64"
+  },
+  {
+   "n": 72,
+   "id": "196uimp",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Digital Energy Specialist",
+   "area": "Marketing e design",
+   "luogo": "Milan (IT) | Milan (IT) | IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 23000,
+    "a": 28000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/e899a37c-d8d2-49be-9fbb-662c0327a91b"
+  },
+  {
+   "n": 73,
+   "id": "1k1d4px",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e di sala Old Wild West - Opportunità a Castelletto Sopra Ticino",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Castelletto Ticino | VIA SEMPIONE, 185 | Castelletto sopra Ticino | Italia",
+   "citta": "Castelletto sopra Ticino",
+   "provincia": "NO",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8844885-camerieri-e-di-sala-old-wild-west-opportunita-a-castelletto-sopra-ticino"
+  },
+  {
+   "n": 74,
+   "id": "8me181",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e Pizzikotto - Opportunità a PIACENZA",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Piacenza | VIA EMILIA PARMENSE, 21 | Piacenza | Italia",
+   "citta": "Piacenza",
+   "provincia": "PC",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8840681-camerieri-e-pizzikotto-opportunita-a-piacenza"
+  },
+  {
+   "n": 75,
+   "id": "1bckgit",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetto/a cucina Pizzikotto - Opportunità a PIACENZA",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Piacenza | VIA EMILIA PARMENSE, 21 | Piacenza | Italia",
+   "citta": "Piacenza",
+   "provincia": "PC",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8840650-addetto-a-cucina-pizzikotto-opportunita-a-piacenza"
+  },
+  {
+   "n": 76,
+   "id": "rv3233",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetto/a pizza Pizzikotto - Opportunità a PIACENZA",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Piacenza | VIA EMILIA PARMENSE, 21 | Piacenza | Italia",
+   "citta": "Piacenza",
+   "provincia": "PC",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8840637-addetto-a-pizza-pizzikotto-opportunita-a-piacenza"
+  },
+  {
+   "n": 77,
+   "id": "19l5omx",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Shift Manager Smashie - FERRARA",
+   "area": "Negozi e supermercati",
+   "luogo": "Smashie Ferrara | Via Giuseppe Giusti, 4 | Ferrara | Italy",
+   "citta": "Ferrara",
+   "provincia": "FE",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8839259-shift-manager-smashie-ferrara"
+  },
+  {
+   "n": 78,
+   "id": "m7uczc",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetti/e cucina Old Wild West - Opportunità a Savignano",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Savignano | PIAZZA FRATELLI LUMIERE, 22 | Savignano sul Rubicone | Italia",
+   "citta": "Savignano sul Rubicone",
+   "provincia": "FC",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8838263-addetti-e-cucina-old-wild-west-opportunita-a-savignano"
+  },
+  {
+   "n": 79,
+   "id": "s60ai2",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e di sala Old Wild West - Opportunità a Savignano",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Savignano | PIAZZA FRATELLI LUMIERE, 22 | Savignano sul Rubicone | Italia",
+   "citta": "Savignano sul Rubicone",
+   "provincia": "FC",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8838240-camerieri-e-di-sala-old-wild-west-opportunita-a-savignano"
+  },
+  {
+   "n": 80,
+   "id": "1ds5uea",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di sala Old Wild West - Opportunità a Outlet Vicolungo",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Vicolungo | Piazza Santa Caterina, 1 | Vicolungo | Italy",
+   "citta": "Vicolungo",
+   "provincia": "NO",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8837723-responsabile-di-sala-old-wild-west-opportunita-a-outlet-vicolungo"
+  },
+  {
+   "n": 81,
+   "id": "1qioqfh",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di cucina Old Wild West - Opportunità a Padova",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Padova | VIA VENEZIA 51/A | Padova | Italia",
+   "citta": "Padova",
+   "provincia": "PD",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8831912-responsabile-di-cucina-old-wild-west-opportunita-a-padova"
+  },
+  {
+   "n": 82,
+   "id": "dn7tnr",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetti/e cucina Old Wild West - Opportunità a Pradamano",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Pradamano | VIA PIERPAOLO PASOLINI, 6/1 | Pradamano | Italia",
+   "citta": "Pradamano",
+   "provincia": "UD",
+   "regione": "Friuli-Venezia Giulia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8821524-addetti-e-cucina-old-wild-west-opportunita-a-pradamano"
+  },
+  {
+   "n": 83,
+   "id": "m8vb34",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e Old Wild West - Opportunità a Siena Toselli",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Siena Toselli | Viale Pietro Toselli, 41 | Siena | Italy",
+   "citta": "Siena",
+   "provincia": "SI",
+   "regione": "Toscana",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8821504-camerieri-e-old-wild-west-opportunita-a-siena-toselli"
+  },
+  {
+   "n": 84,
+   "id": "ysbxtj",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e di sala Old Wild West - Opportunità a Schio",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Schio | VIALE DELL'INDUSTRIA, 185 | Schio | Italia",
+   "citta": "Schio",
+   "provincia": "VI",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8821421-camerieri-e-di-sala-old-wild-west-opportunita-a-schio"
+  },
+  {
+   "n": 85,
+   "id": "177vvv7",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetto/a pizza Pizzikotto - Opportunità a Parma San Leonardo",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Parma San Leonardo | Largo Lucrezia Agujari, 6/A Parma | Parma | Italia",
+   "citta": "Parma",
+   "provincia": "PR",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8821346-addetto-a-pizza-pizzikotto-opportunita-a-parma-san-leonardo"
+  },
+  {
+   "n": 86,
+   "id": "1ccpo8",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetti/e cucina Old Wild West - Opportunità a Genova Porto Antico",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West - Genova Porto Antico | VIA MAGAZZINI DEL COTONE | Genova | Italia",
+   "citta": "Genova",
+   "provincia": "GE",
+   "regione": "Liguria",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8821096-addetti-e-cucina-old-wild-west-opportunita-a-genova-porto-antico"
+  },
+  {
+   "n": 87,
+   "id": "1h7dz6o",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e di sala Old Wild West - Opportunità a Genova Porto Antico",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West - Genova Porto Antico | VIA MAGAZZINI DEL COTONE | Genova | Italia",
+   "citta": "Genova",
+   "provincia": "GE",
+   "regione": "Liguria",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8821078-camerieri-e-di-sala-old-wild-west-opportunita-a-genova-porto-antico"
+  },
+  {
+   "n": 88,
+   "id": "7u62pa",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "Addetto/a servizi di supporto operativo L.68/99 - art. 14",
+   "area": "Altro",
+   "luogo": "Gavardo (BS) | Italia | IT",
+   "citta": "Gavardo",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 9572,
+    "a": 9572,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio",
+    "periodoCorretto": "mese"
+   },
+   "ralAnnua": {
+    "da": 9572,
+    "a": 9572
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/a3d3d9b095bf01-addetto-a-servizi-di-supporto-operativo-l-68-99-art-14"
+  },
+  {
+   "n": 89,
+   "id": "19jspie",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e Old Wild West - Opportunità a Novara",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Novara c.so Vittoria | CORSO DELLA VITTORIA, 52 | Novara | Italia",
+   "citta": "Novara",
+   "provincia": "NO",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8815463-camerieri-e-old-wild-west-opportunita-a-novara"
+  },
+  {
+   "n": 90,
+   "id": "kcxj6l",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetti/e cucina Old Wild West - Opportunità a Trento La Cittadella",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Trento La Cittadella | Via Gemma de Gresti 6 | Trento | Italia",
+   "citta": "Trento",
+   "provincia": "TN",
+   "regione": "Trentino-Alto Adige",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8813028-addetti-e-cucina-old-wild-west-opportunita-a-trento-la-cittadella"
+  },
+  {
+   "n": 91,
+   "id": "f6e27g",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e di sala Old Wild West - Opportunità a Trento C.C. La Cittadella",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Trento La Cittadella | Via Gemma de Gresti 6 | Trento | Italia",
+   "citta": "Trento",
+   "provincia": "TN",
+   "regione": "Trentino-Alto Adige",
+   "modalita": "In sede",
+   "ral": {
+    "da": 17697,
+    "a": 19909,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 17697,
+    "a": 19909
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8813006-camerieri-e-di-sala-old-wild-west-opportunita-a-trento-c-c-la-cittadella"
+  },
+  {
+   "n": 92,
+   "id": "11fh6hj",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di sala Old Wild West Oderzo",
+   "area": "Ristorazione e turismo",
+   "luogo": "OId Wild West Oderzo | Via Pezzulo ang. Via dei Paleoventi | Oderzo | Italia",
+   "citta": "Oderzo",
+   "provincia": "TV",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8812874-responsabile-di-sala-old-wild-west-oderzo"
+  },
+  {
+   "n": 93,
+   "id": "9g9oo9",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetto/a cucina America Graffiti - Opportunità a Concorezzo",
+   "area": "Ristorazione e turismo",
+   "luogo": "America Graffiti Concorezzo | Via Don Minzoni, 41 | Concorezzo | Italia",
+   "citta": "Concorezzo",
+   "provincia": "MB",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8812266-addetto-a-cucina-america-graffiti-opportunita-a-concorezzo"
+  },
+  {
+   "n": 94,
+   "id": "4xholw",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di sala Old Wild West - Opportunità a Castelletto sopra Ticino",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Castelletto Ticino | VIA SEMPIONE, 185 | Castelletto sopra Ticino | Italia",
+   "citta": "Castelletto sopra Ticino",
+   "provincia": "NO",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8808461-responsabile-di-sala-old-wild-west-opportunita-a-castelletto-sopra-ticino"
+  },
+  {
+   "n": 95,
+   "id": "y48ar9",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetti/e cucina - Opportunità in provincia di Modena - Gruppo Cigierre",
+   "area": "Ristorazione e turismo",
+   "luogo": "Cigierre Sassuolo | Sassuolo | Italy",
+   "citta": "Sassuolo",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8800541-addetti-e-cucina-opportunita-in-provincia-di-modena-gruppo-cigierre"
+  },
+  {
+   "n": 96,
+   "id": "1whfhb5",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e Pizzikotto - Opportunità a Modena est",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Modena Est | Via Emilia Est, 401 | Modena | Italia",
+   "citta": "Modena",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8788980-camerieri-e-pizzikotto-opportunita-a-modena-est"
+  },
+  {
+   "n": 97,
+   "id": "1s3jlr3",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e di sala Old Wild West - Opportunità a CAGLIARI GILLA",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Cagliari | PIAZZA UNIONE SARDA | Cagliari | Italia",
+   "citta": "Cagliari",
+   "provincia": "CA",
+   "regione": "Sardegna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8788611-camerieri-e-di-sala-old-wild-west-opportunita-a-cagliari-gilla"
+  },
+  {
+   "n": 98,
+   "id": "12k2xhe",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di sala Wiener Haus - Opportunità a ARESE",
+   "area": "Ristorazione e turismo",
+   "luogo": "Wiener Haus Arese | VIALE EUGENIO LURAGHI, 11 | Arese | Italia",
+   "citta": "Arese",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8787832-responsabile-di-sala-wiener-haus-opportunita-a-arese"
+  },
+  {
+   "n": 99,
+   "id": "1s77138",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e Pizzikotto - Opportunità a Casalecchio di Reno",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Casalecchio di Reno | Via del Lavoro, 53 | Casalecchio di Reno | Italia",
+   "citta": "Casalecchio di Reno",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8787778-camerieri-e-pizzikotto-opportunita-a-casalecchio-di-reno"
+  },
+  {
+   "n": 100,
+   "id": "swbz5f",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e Old Wild West - Opportunità a Pavia",
+   "area": "Ristorazione e turismo",
+   "luogo": "Old Wild West Pavia | VIA VIGENTINA, 19 | Pavia | Italia",
+   "citta": "Pavia",
+   "provincia": "PV",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8787682-camerieri-e-old-wild-west-opportunita-a-pavia"
+  },
+  {
+   "n": 101,
+   "id": "1bv8b64",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "BDR | Italian Market (Rome)",
+   "area": "Vendite e business",
+   "luogo": "Rome | Rome | Italy",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 38000,
+    "a": 43000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 43000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/86641b25-0298-489b-b205-9cba0ea6cf2e"
+  },
+  {
+   "n": 102,
+   "id": "twqa10",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Graduate Program Sales | Italian Market (Rome)",
+   "area": "Vendite e business",
+   "luogo": "Rome | Rome | Italy",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 40000,
+    "a": 60000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 60000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/1f664784-3ff0-49c8-b113-3d32a400e8fa"
+  },
+  {
+   "n": 103,
+   "id": "115s7ue",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Camerieri/e America Graffiti - Opportunità a San Giovanni Lupatoto",
+   "area": "Ristorazione e turismo",
+   "luogo": "America Graffiti San Giovanni Lupatoto | VIA CÀ NOVA ZAMPIERI 35 | San Giovanni Lupatoto | Italia",
+   "citta": "San Giovanni Lupatoto",
+   "provincia": "VR",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8780881-camerieri-e-america-graffiti-opportunita-a-san-giovanni-lupatoto"
+  },
+  {
+   "n": 104,
+   "id": "1a3wt9o",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Addetto/a pizza Pizzikotto - Opportunità a Cremona",
+   "area": "Ristorazione e turismo",
+   "luogo": "Pizzikotto Cremona | VIA ERIDANO, 9 | Cremona | Italia",
+   "citta": "Cremona",
+   "provincia": "CR",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20882,
+    "a": 23200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20882,
+    "a": 23200
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8780497-addetto-a-pizza-pizzikotto-opportunita-a-cremona"
+  },
+  {
+   "n": 105,
+   "id": "1ghyqw8",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Employer Branding Specialist",
+   "area": "Marketing e design",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 35000,
+    "a": 45000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 45000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/22ffc1f6-cd15-4f00-9f49-c9136c241291"
+  },
+  {
+   "n": 106,
+   "id": "f0hsz7",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "Addetto/a alle Pulizie L.68  -  ART.14 Categoria protetta  - Verolanuova (BS)",
+   "area": "Pulizie e servizi",
+   "luogo": "Verolanuova (BS) | Italia | IT",
+   "citta": "Verolanuova",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 500,
+    "a": 1000,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 6500,
+    "a": 13000
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/b0aa5e3cee5801-addetto-a-alle-pulizie-l-68-art-14-categoria-protetta--verolanuova-bs"
+  },
+  {
+   "n": 107,
+   "id": "1g1dpck",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "RevOps | Sales Operations Specialist",
+   "area": "Vendite e business",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 28000,
+    "a": 45000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 45000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/1cb1bddd-a6a8-478d-83b2-17c1a4ce4f43"
+  },
+  {
+   "n": 108,
+   "id": "7bp87x",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Technical Office Specialist",
+   "area": "Ristorazione e turismo",
+   "luogo": "Cigierre Headquarter | Via Nazionale, 35 | Feletto Umberto | Italy",
+   "citta": "Tavagnacco",
+   "provincia": "UD",
+   "regione": "Friuli-Venezia Giulia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 30000,
+    "a": 42000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 42000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8768297-technical-office-specialist"
+  },
+  {
+   "n": 109,
+   "id": "qox310",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Facility Manager Equipment",
+   "area": "HR, legale e uffici",
+   "luogo": "Cigierre Headquarter | Via Nazionale, 35 | Feletto Umberto | Italy",
+   "citta": "Tavagnacco",
+   "provincia": "UD",
+   "regione": "Friuli-Venezia Giulia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 30000,
+    "a": 42000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 30000,
+    "a": 42000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8768266-facility-manager-equipment"
+  },
+  {
+   "n": 110,
+   "id": "1pz5687",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile di sala-Gruppo Cigierre",
+   "area": "Ristorazione e turismo",
+   "luogo": "Cigierre Sassuolo | Sassuolo | Italy",
+   "citta": "Sassuolo",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8766700-responsabile-di-sala-gruppo-cigierre"
+  },
+  {
+   "n": 111,
+   "id": "bt88nz",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Cigierre",
+   "azienda": "Cigierre",
+   "tramite": null,
+   "titolo": "Responsabile cucina-Gruppo Cigierre",
+   "area": "Ristorazione e turismo",
+   "luogo": "Cigierre Sassuolo | Sassuolo | Italy",
+   "citta": "Sassuolo",
+   "provincia": "MO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23698,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23698,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8766574-responsabile-cucina-gruppo-cigierre"
+  },
+  {
+   "n": 112,
+   "id": "hnsaqx",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Operations Director",
+   "area": "Altro",
+   "luogo": "Ascoli Piceno (IT) | Ascoli Piceno (IT) | Roma (IT) | IT",
+   "citta": "Ascoli Piceno",
+   "provincia": "AP",
+   "regione": "Marche",
+   "modalita": "In sede",
+   "ral": {
+    "da": 80000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 80000,
+    "a": 80000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/b76f2306-2617-4fa7-9e8f-3a980d9fd59f"
+  },
+  {
+   "n": 113,
+   "id": "yo2fy9",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "Educatore/Educatrice - Centro Riabilitativo per l'Autismo e le Neurodivergenze",
+   "area": "Sanità e assistenza",
+   "luogo": "Ghedi (BS) | Italia | IT",
+   "citta": "Ghedi",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 11600,
+    "a": 15300,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 11600,
+    "a": 15300
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/4f09732d5f9b01-educatore-educatrice-centro-riabilitativo-per-l-autismo-e-le-neurodivergenze"
+  },
+  {
+   "n": 114,
+   "id": "15au4ex",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Workplace Operations Coordinator",
+   "area": "Altro",
+   "luogo": "Ancarano (IT) | Ancarano (IT) | Ascoli Piceno (IT) | IT",
+   "citta": "Ancarano",
+   "provincia": "TE",
+   "regione": "Abruzzo",
+   "modalita": "In sede",
+   "ral": {
+    "da": 37000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 37000,
+    "a": 37000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/17e30055-b917-45f7-bfb5-e5ee6c1235e8"
+  },
+  {
+   "n": 115,
+   "id": "10i3zbw",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "Addetto/a alle Pulizie L.68  -  ART.14 Categoria protetta  - Gottolengo (BS)",
+   "area": "Pulizie e servizi",
+   "luogo": "Gottolengo (BS) | Italia | IT",
+   "citta": "Gottolengo",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 500,
+    "a": 1000,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 6500,
+    "a": 13000
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/8ddc72f11f5001-addetto-a-alle-pulizie-l-68-art-14-categoria-protetta-gottolengo-bs"
+  },
+  {
+   "n": 116,
+   "id": "1v1wffe",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "Addetto/a Pulizie Jolly (contratto a chiamata) - Asili Nido di Brescia, Cellatica e Paderno Franciacorta",
+   "area": "Pulizie e servizi",
+   "luogo": "Brescia (BS) | Italia | IT",
+   "citta": "Brescia",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 8.32,
+    "a": 8.32,
+    "periodo": "ora",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 14310,
+    "a": 14310
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/cb0b5e3a143a01-addetto-a-pulizie-jolly-contratto-a-chiamata-asili-nido-di-brescia-cellatica-e-paderno-franciacorta"
+  },
+  {
+   "n": 117,
+   "id": "xkme1i",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "Operatore/Operatrice - C.S.S. \"Antigua\"",
+   "area": "Produzione e operai",
+   "luogo": "Pontevico (BS) | Italia | IT",
+   "citta": "Pontevico",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 1016.59,
+    "a": 1016.59,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 13216,
+    "a": 13216
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/8d86f368f00f01-operatore-operatrice-c-s-s-antigua"
+  },
+  {
+   "n": 118,
+   "id": "1maj0bo",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Account Executive Manager - Mid Market | Italian Market (Milan)",
+   "area": "Vendite e business",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 100000,
+    "a": 120000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 100000,
+    "a": 120000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/0587bfee-439a-4d2f-97b1-a699bfe7aaed"
+  },
+  {
+   "n": 119,
+   "id": "4zupy0",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Legal and Privacy Intern",
+   "area": "HR, legale e uffici",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 900,
+    "a": 900,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 11700,
+    "a": 11700
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/cbd99602-92a4-4280-bacd-653c71be40e5"
+  },
+  {
+   "n": 120,
+   "id": "61dzyw",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Data Engineer",
+   "area": "Tech e IT",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 60000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 60000,
+    "a": 85000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/d63f1f94-3832-463f-907d-c258933ced01"
+  },
+  {
+   "n": 121,
+   "id": "1mq9jom",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "Responsabile Sociale",
+   "area": "Altro",
+   "luogo": "Pontevico (BS) | Italia | IT",
+   "citta": "Pontevico",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 1100,
+    "a": 1200,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 14300,
+    "a": 15600
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/65f15049f35b01-responsabile-sociale"
+  },
+  {
+   "n": 122,
+   "id": "p4vhvo",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "Impiegato ufficio contratti e gare - Area commerciale",
+   "area": "Vendite e business",
+   "luogo": "Pontevico (BS) | Italia | IT",
+   "citta": "Pontevico",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 1500,
+    "a": 1650,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 19500,
+    "a": 21450
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/e134c2e2511f01-impiegato-ufficio-contratti-e-gare-area-commerciale"
+  },
+  {
+   "n": 123,
+   "id": "17v76fk",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Staff Engineer",
+   "area": "Ingegneria e R&D",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 80000,
+    "a": 120000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 80000,
+    "a": 120000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/5d411db7-7f27-4eb4-aea9-0e6d7c4210d6"
+  },
+  {
+   "n": 124,
+   "id": "kmsrj0",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Security & Compliance Lead",
+   "area": "Finanza e amministrazione",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 70000,
+    "a": 100000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 70000,
+    "a": 100000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/3a22c39f-d4ff-4cce-8316-cfae12628140"
+  },
+  {
+   "n": 125,
+   "id": "nymd71",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Specialista Amministrazione del Personale",
+   "area": "Finanza e amministrazione",
+   "luogo": "Ascoli Piceno (IT) | Ascoli Piceno (IT) | Ancarano (IT) | IT",
+   "citta": "Ascoli Piceno",
+   "provincia": "AP",
+   "regione": "Marche",
+   "modalita": "In sede",
+   "ral": {
+    "da": 27000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 27000,
+    "a": 27000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/67ac26a7-4db0-4793-9600-0eb82027f2fa"
+  },
+  {
+   "n": 126,
+   "id": "1az12jk",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "HR Operations Manager – Payroll & HRIS",
+   "area": "HR, legale e uffici",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 55000,
+    "a": 65000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 55000,
+    "a": 65000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/3b12b458-85aa-4cce-a8e0-381037f126dd"
+  },
+  {
+   "n": 127,
+   "id": "o9r81l",
+   "fonte": "breezy",
+   "gruppo": "breezy:Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "tramite": null,
+   "titolo": "ASACOM - Assistente Ad Personam a.s.26/27 (Ex ADP)",
+   "area": "Altro",
+   "luogo": "Brescia (BS) | Italia | IT",
+   "citta": "Brescia",
+   "provincia": "BS",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 800,
+    "a": 1400,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 10400,
+    "a": 18200
+   },
+   "soloFatti": false,
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/bfcd55758b1901-asacom-assistente-ad-personam-a-s-26-27-ex-adp"
+  },
+  {
+   "n": 128,
+   "id": "a6385",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "UI/UX Designer",
+   "area": "Marketing e design",
+   "luogo": "Ancarano (IT) | Ancarano (IT) | Ascoli Piceno (IT) | IT",
+   "citta": "Ancarano",
+   "provincia": "TE",
+   "regione": "Abruzzo",
+   "modalita": "In sede",
+   "ral": {
+    "da": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 28000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/87968dbe-dbaf-438f-9535-b5039fc6a89b"
+  },
+  {
+   "n": 129,
+   "id": "2vq4m8",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Senior Cloud Engineer",
+   "area": "Tech e IT",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 60000,
+    "a": 85000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 60000,
+    "a": 85000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/03c3982a-0513-487b-ad09-399a984bd543"
+  },
+  {
+   "n": 130,
+   "id": "fpvfk0",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Renewal Specialist | Italian Market (Milan)",
+   "area": "HR, legale e uffici",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 25000,
+    "a": 25000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 25000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/f032c555-8c8e-40f7-99b5-3cdb3791ebc8"
+  },
+  {
+   "n": 131,
+   "id": "11xuhy4",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Graduate Program Sales | Italian Market (Milan)",
+   "area": "Vendite e business",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 40000,
+    "a": 60000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 60000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/3b61a3c7-8a9f-4a4a-8e43-16bb6a3d600b"
+  },
+  {
+   "n": 132,
+   "id": "2m2ii8",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Team Manager Customer Success | SMB (Milan)",
+   "area": "Assistenza clienti",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 70000,
+    "a": 90000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 70000,
+    "a": 90000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/011a48e3-cf94-4aa1-ba6b-3949adb94411"
+  },
+  {
+   "n": 133,
+   "id": "1t7wc18",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "BDR | Italian Market (Milan)",
+   "area": "Vendite e business",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 38000,
+    "a": 43000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 43000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/ef61ab73-68cc-410b-b07a-cefd943dd8ba"
+  },
+  {
+   "n": 134,
+   "id": "mx39jt",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Senior Accountant",
+   "area": "Finanza e amministrazione",
+   "luogo": "Milan (IT) | Milan (IT) | IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 42000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 42000,
+    "a": 42000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/c1e549d5-cb3e-41ef-87c5-a2838309c1d0"
+  },
+  {
+   "n": 135,
+   "id": "1p3ehbw",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Account Executive | SMB | Italian Market (Milan)",
+   "area": "Vendite e business",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 60000,
+    "a": 70000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 60000,
+    "a": 70000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/21003ba5-f1e1-4075-99dd-a0ad7bf40592"
+  },
+  {
+   "n": 136,
+   "id": "15dx664",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Account Executive | SMB | Italian Market (Rome)",
+   "area": "Vendite e business",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 60000,
+    "a": 70000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 60000,
+    "a": 70000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/5d76fdb1-025c-450d-96a6-48fe2808308b"
+  },
+  {
+   "n": 137,
+   "id": "19ea0gx",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Assistenza Clienti  - Categorie Protette Legge 68/99",
+   "area": "Assistenza clienti",
+   "luogo": "Roma (IT) | Roma (IT) | IT",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23000,
+    "a": 28000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/c803dc23-10e8-421b-83a9-dd0c2e5d4a34"
+  },
+  {
+   "n": 138,
+   "id": "14kjjqt",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Assistenza Clienti",
+   "area": "Assistenza clienti",
+   "luogo": "Roma (IT) | Roma (IT) | IT",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23000,
+    "a": 28000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/bacde4b2-defc-48ba-b76c-f837e4488478"
+  },
+  {
+   "n": 139,
+   "id": "1h07fuh",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "People Operations Specialist",
+   "area": "HR, legale e uffici",
+   "luogo": "Ascoli Piceno (IT) | Ascoli Piceno (IT) | Ancarano (IT) | IT",
+   "citta": "Ascoli Piceno",
+   "provincia": "AP",
+   "regione": "Marche",
+   "modalita": "In sede",
+   "ral": {
+    "da": 27000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 27000,
+    "a": 27000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/643bf1a9-f777-4402-aac1-c6ad0f4bcb47"
+  },
+  {
+   "n": 140,
+   "id": "u7t36d",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Energy Specialist",
+   "area": "Altro",
+   "luogo": "Ancarano (IT) | Ancarano (IT) | Ascoli Piceno (IT) | Fermo (IT) | San Benedetto del Tronto (IT) | Teramo (IT) | IT",
+   "citta": "Ancarano",
+   "provincia": "TE",
+   "regione": "Abruzzo",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23000,
+    "a": 28000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/210776d8-b462-424e-9712-8b224c0ddea2"
+  },
+  {
+   "n": 141,
+   "id": "ao3hks",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Account Manager | SMB | Italian Market (Milan)",
+   "area": "Vendite e business",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 38000,
+    "a": 58000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 58000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/0540aa2a-fb7c-42f1-adb7-833c21a4a248"
+  },
+  {
+   "n": 142,
+   "id": "195f9w",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Senior AI Engineer",
+   "area": "Tech e IT",
+   "luogo": "Milan | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 70000,
+    "a": 100000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 70000,
+    "a": 100000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/e1e5fa36-09fa-488c-bf4c-ab60f6768ccc"
+  },
+  {
+   "n": 143,
+   "id": "1lv0ao8",
+   "fonte": "ashby",
+   "gruppo": "ashby:Lexroom",
+   "azienda": "Lexroom",
+   "tramite": null,
+   "titolo": "Account Executive Manager | SMB | Italian Market (Milan)",
+   "area": "Vendite e business",
+   "luogo": "Milan | Rome | Milan | Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 85000,
+    "a": 100000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 85000,
+    "a": 100000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.ashbyhq.com/lexroom/7b0a0dec-b367-4628-93f4-6e40a6f5b9cb"
+  },
+  {
+   "n": 144,
+   "id": "1n2k29t",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Ambasciatore Octopus Energy",
+   "area": "Altro",
+   "luogo": "Verona (IT) | Verona (IT) | IT",
+   "citta": "Verona",
+   "provincia": "VR",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20000,
+    "a": 20000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/0dbcfc7c-738f-41b0-8914-35d6fb0f711a"
+  },
+  {
+   "n": 145,
+   "id": "1sw6gg5",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Energy Specialist",
+   "area": "Altro",
+   "luogo": "Roma (IT) | Roma (IT) | IT",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23000,
+    "a": 28000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/c61e2fa2-5dfc-4e5c-b680-41058d3bffa7"
+  },
+  {
+   "n": 146,
+   "id": "18c7qax",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Entra nella Rivoluzione Energetica Octopus: ti aspettiamo il 21 e il 22 dicembre!",
+   "area": "Altro",
+   "luogo": "Roma (IT) | Roma (IT) | IT",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23000,
+    "a": 28000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/dbf48c49-1de7-4873-bee8-aec1e52bb06f"
+  },
+  {
+   "n": 147,
+   "id": "1oef65l",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Ambasciatore Octopus Energy",
+   "area": "Altro",
+   "luogo": "Cagliari (CA) | Cagliari (CA) | IT",
+   "citta": "Cagliari",
+   "provincia": "CA",
+   "regione": "Sardegna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20000,
+    "a": 20000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/b5b20af8-4cd5-4fed-bd8f-caf9fe0c4cf3"
+  },
+  {
+   "n": 148,
+   "id": "pi63jp",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Ambasciatore Octopus Energy",
+   "area": "Altro",
+   "luogo": "Ascoli Piceno (IT) | Ascoli Piceno (IT) | Ancarano (IT) | IT",
+   "citta": "Ascoli Piceno",
+   "provincia": "AP",
+   "regione": "Marche",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20000,
+    "a": 20000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/88d56828-d217-48af-b248-d833208f0a0a"
+  },
+  {
+   "n": 149,
+   "id": "frnk85",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Assistenza Clienti",
+   "area": "Assistenza clienti",
+   "luogo": "Ancarano (IT) | Ancarano (IT) | Ascoli Piceno (IT) | Fermo (IT) | San Benedetto del Tronto (IT) | Teramo (IT) | IT",
+   "citta": "Ancarano",
+   "provincia": "TE",
+   "regione": "Abruzzo",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23000,
+    "a": 28000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/15fd74cd-2c09-4d5d-8353-f25b79ae42f6"
+  },
+  {
+   "n": 150,
+   "id": "1xiooip",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Credit Specialist",
+   "area": "Finanza e amministrazione",
+   "luogo": "Ascoli Piceno (IT) | Ascoli Piceno (IT) | IT",
+   "citta": "Ascoli Piceno",
+   "provincia": "AP",
+   "regione": "Marche",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20000,
+    "a": 28000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/0884a692-8fec-4d63-855d-66f674aba4cc"
+  },
+  {
+   "n": 151,
+   "id": "sgd4k9",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Specialista recupero crediti",
+   "area": "Finanza e amministrazione",
+   "luogo": "Ascoli Piceno (IT) | Ascoli Piceno (IT) | IT",
+   "citta": "Ascoli Piceno",
+   "provincia": "AP",
+   "regione": "Marche",
+   "modalita": "In sede",
+   "ral": {
+    "da": 20000,
+    "a": 28000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/96703d10-e2ac-463a-ab72-537a7c0e111f"
+  },
+  {
+   "n": 152,
+   "id": "evy7r5",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Digital Energy Specialist",
+   "area": "Marketing e design",
+   "luogo": "Ancarano (IT) | Ancarano (IT) | IT",
+   "citta": "Ancarano",
+   "provincia": "TE",
+   "regione": "Abruzzo",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 23000,
+    "a": 28000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/a3c395cc-ea24-42ba-a3a8-bcc61caeace3"
+  },
+  {
+   "n": 153,
+   "id": "kws2cp",
+   "fonte": "lever",
+   "gruppo": "lever:Octopus Energy Italia",
+   "azienda": "Octopus Energy Italia",
+   "tramite": null,
+   "titolo": "Assistenza Clienti  - Categorie Protette Legge 68/99",
+   "area": "Assistenza clienti",
+   "luogo": "Ancarano (IT) | Ancarano (IT) | Ascoli Piceno (IT) | Fermo (IT) | San Benedetto del Tronto (IT) | Teramo (IT) | IT",
+   "citta": "Ancarano",
+   "provincia": "TE",
+   "regione": "Abruzzo",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23000,
+    "a": 28000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.lever.co/octoenergy/cd34af11-5824-4c26-a2d3-9895c11ece6b"
+  }
+ ]
+}
