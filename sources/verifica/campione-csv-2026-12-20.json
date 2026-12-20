@@ -1,0 +1,870 @@
+{
+ "creato": "2026-12-20T14:08:28.914Z",
+ "seme": 20261220,
+ "totalePubblicato": 2943,
+ "quote": {
+  "Tecnici ed edilizia": 1,
+  "Ingegneria e R&D": 2,
+  "Produzione e operai": 2,
+  "Logistica e magazzino": 2,
+  "Vendite e business": 2,
+  "Sanità e assistenza": 2,
+  "Consulenza e progetti": 2,
+  "Altro": 2,
+  "HR, legale e uffici": 2,
+  "Negozi e supermercati": 1,
+  "Marketing e design": 2,
+  "Tech e IT": 2,
+  "Finanza e amministrazione": 2,
+  "Pulizie e servizi": 2,
+  "Ristorazione e turismo": 2,
+  "Assistenza clienti": 2
+ },
+ "campione": [
+  {
+   "n": 1,
+   "id": "gap3i8",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Webuild",
+   "azienda": "Webuild",
+   "tramite": null,
+   "titolo": "Assistente di Cantiere",
+   "area": "Tecnici ed edilizia",
+   "luogo": "Messina, Italia",
+   "citta": "Messina",
+   "provincia": "ME",
+   "regione": "Sicilia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 45000,
+    "a": 55000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 55000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.webuildgroup.com/job/Messina-Assistente-di-Cantiere/1261569101/"
+  },
+  {
+   "n": 2,
+   "id": "1ylm3ch",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Gruppo Montenegro",
+   "azienda": "Gruppo Montenegro",
+   "tramite": null,
+   "titolo": "HSE Specialist",
+   "area": "Ingegneria e R&D",
+   "luogo": "Dolzago | Via Montecuccoli, 1 | Italy",
+   "citta": "Dolzago",
+   "provincia": "LC",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 34000,
+    "a": 37000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 34000,
+    "a": 37000
+   },
+   "soloFatti": false,
+   "url": "https://gruppomontenegro.teamtailor.com/jobs/8843282-hse-specialist"
+  },
+  {
+   "n": 3,
+   "id": "wrpofx",
+   "fonte": "greenhouse",
+   "gruppo": "greenhouse:MongoDB",
+   "azienda": "MongoDB",
+   "tramite": null,
+   "titolo": "Associate Technical Services Engineer (Tues-Sat Shift)",
+   "area": "Ingegneria e R&D",
+   "luogo": "Milan | Milan, Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 46000,
+    "a": 68000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 46000,
+    "a": 68000
+   },
+   "soloFatti": false,
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8258710"
+  },
+  {
+   "n": 4,
+   "id": "syd65y",
+   "fonte": "diretto",
+   "gruppo": "diretto:Ducati",
+   "azienda": "Ducati",
+   "tramite": null,
+   "titolo": "OPERATORE ASSEMBLAGGIO VEICOLO/MOTORE",
+   "area": "Produzione e operai",
+   "luogo": "Italia",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 29000,
+    "a": 29000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 29000,
+    "a": 29000
+   },
+   "soloFatti": false,
+   "url": "https://careers.ducati.com/job/view-job.php?id=590-operatore-assemblaggio-veicolo-motore-bologna&language=it"
+  },
+  {
+   "n": 5,
+   "id": "qu43s0",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:ATM Milano",
+   "azienda": "ATM Milano",
+   "tramite": null,
+   "titolo": "CONDUCENTI CON PATENTE D E CQC PERSONE - MILANO",
+   "area": "Produzione e operai",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 29508.66,
+    "a": 29508.66,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 29509,
+    "a": 29509
+   },
+   "soloFatti": false,
+   "url": "https://carriere.atm.it/job/Milano-CONDUCENTI-CON-PATENTE-D-E-CQC-PERSONE-MILANO/1349589857/"
+  },
+  {
+   "n": 6,
+   "id": "1da0vvc",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Club del Sole",
+   "azienda": "Club del Sole",
+   "tramite": null,
+   "titolo": "MAGAZZINIERE TUTTO FARE",
+   "area": "Logistica e magazzino",
+   "luogo": "Le Gorette Cecina Easy Camping Village | Via Campilunghi | Cecina | Italy",
+   "citta": "Cecina",
+   "provincia": "LI",
+   "regione": "Toscana",
+   "modalita": "In sede",
+   "ral": {
+    "da": 1500,
+    "a": 1700,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 19500,
+    "a": 22100
+   },
+   "soloFatti": false,
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8894630-magazziniere-tutto-fare"
+  },
+  {
+   "n": 7,
+   "id": "1ai0asg",
+   "fonte": "workable",
+   "gruppo": "agenzia:Ali Professional",
+   "azienda": "Ali Professional",
+   "tramite": "Ali Professional",
+   "titolo": "Magazziniere - Categorie protette l.68/99",
+   "area": "Logistica e magazzino",
+   "luogo": "Como | Province of Como | Italy | IT | Como Italy",
+   "citta": "Como",
+   "provincia": "CO",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 25000,
+    "a": 28000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 28000
+   },
+   "soloFatti": true,
+   "url": "https://apply.workable.com/aliprofessional/j/BB9CFD87BE/"
+  },
+  {
+   "n": 8,
+   "id": "xhhmnb",
+   "fonte": "teamtailor",
+   "gruppo": "agenzia:Tailor&Fox",
+   "azienda": "Tailor&Fox",
+   "tramite": "Tailor&Fox",
+   "titolo": "Key Account Manager - Utility & Digital Field Solutions",
+   "area": "Vendite e business",
+   "luogo": "Monza | Italy",
+   "citta": "Monza",
+   "provincia": "MB",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 40000,
+    "a": 50000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 40000,
+    "a": 50000
+   },
+   "soloFatti": false,
+   "url": "https://tailorfox.teamtailor.com/jobs/8599912-key-account-manager-utility-digital-field-solutions"
+  },
+  {
+   "n": 9,
+   "id": "1v2jo18",
+   "fonte": "inrecruiting",
+   "gruppo": "inrecruiting:Banco BPM",
+   "azienda": "Banco BPM",
+   "tramite": null,
+   "titolo": "Consulente Clientela Rete Commerciale - Regione Piemonte",
+   "area": "Vendite e business",
+   "luogo": "Acqui Terme, AL, IT",
+   "citta": "Acqui Terme",
+   "provincia": "AL",
+   "regione": "Piemonte",
+   "modalita": "In sede",
+   "ral": {
+    "da": 32233,
+    "a": 32233,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 32233,
+    "a": 32233
+   },
+   "soloFatti": false,
+   "url": "https://gruppobancobpm.intervieweb.it/jobs/consulente-clientela-rete-commerciale-regione-piemonte-394/it/"
+  },
+  {
+   "n": 10,
+   "id": "xfw2uc",
+   "fonte": "diretto",
+   "gruppo": "diretto:Centro Cardiologico Monzino",
+   "azienda": "Centro Cardiologico Monzino",
+   "tramite": null,
+   "titolo": "DIRIGENTE MEDICO ANESTESISTA",
+   "area": "Sanità e assistenza",
+   "luogo": "Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "In sede",
+   "ral": {
+    "da": 60000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 60000,
+    "a": 60000
+   },
+   "soloFatti": false,
+   "url": "https://www.cardiologicomonzino.it/it/annunci-lavoro/2026/11/24/dirigente-medico-anestesista/509/"
+  },
+  {
+   "n": 11,
+   "id": "1kl4sos",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Manpower",
+   "azienda": "Manpower",
+   "tramite": "Manpower",
+   "titolo": "Recruiting Day Manpower per Biofarma Group - 20 NOVEMBRE",
+   "area": "Sanità e assistenza",
+   "luogo": "Friuli-Venezia Giulia, UD, IT",
+   "citta": "Venezia",
+   "provincia": "VE",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 24000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 24000,
+    "a": 24000
+   },
+   "soloFatti": false,
+   "url": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/produzione/recruiting-day-manpower-per-biofarma-group-20-novembre/1056509"
+  },
+  {
+   "n": 12,
+   "id": "1dtas0o",
+   "fonte": "oracle",
+   "gruppo": "oracle:Aeroporti di Roma",
+   "azienda": "Aeroporti di Roma",
+   "tramite": null,
+   "titolo": "SENIOR DESIGN PROJECT MANAGER – ELECTRICAL SYSTEMS",
+   "area": "Consulenza e progetti",
+   "luogo": "ROMA, Italy | IT",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 50000,
+    "a": 60000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 50000,
+    "a": 60000
+   },
+   "soloFatti": false,
+   "url": "https://iacrgs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/24"
+  },
+  {
+   "n": 13,
+   "id": "pafbe8",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Randstad",
+   "azienda": "Randstad",
+   "tramite": "Randstad",
+   "titolo": "Consulente d'arredo",
+   "area": "Consulenza e progetti",
+   "luogo": "Senigallia, Marche, IT",
+   "citta": "Senigallia",
+   "provincia": "AN",
+   "regione": "Marche",
+   "modalita": "In sede",
+   "ral": {
+    "da": 22000,
+    "a": 28000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 22000,
+    "a": 28000
+   },
+   "soloFatti": false,
+   "url": "https://www.randstad.it/offerte-lavoro/consulente-darredo_senigallia_b3c412a9-607d-47f0-8122-0feb74332411/"
+  },
+  {
+   "n": 14,
+   "id": "t8sifk",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:EY",
+   "azienda": "EY",
+   "tramite": null,
+   "titolo": "Senior Manager - Public Sector - Assurance Area Nord Italia",
+   "area": "Altro",
+   "luogo": "Torino, TO, IT",
+   "citta": "Torino",
+   "provincia": "TO",
+   "regione": "Piemonte",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 63500,
+    "a": 75000,
+    "periodo": "anno",
+    "tipo": "non indicato",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 63500,
+    "a": 75000
+   },
+   "soloFatti": false,
+   "url": "https://careers.ey.com/ey/job/Torino-Senior-Manager-Public-Sector-Assurance-Area-Nord-Italia-TO-10125/1444284933/"
+  },
+  {
+   "n": 15,
+   "id": "18p8n4w",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:ITA Airways",
+   "azienda": "ITA Airways",
+   "tramite": null,
+   "titolo": "Phase In/Out Specialist",
+   "area": "Altro",
+   "luogo": "Italia",
+   "citta": null,
+   "provincia": null,
+   "regione": null,
+   "modalita": "In sede",
+   "ral": {
+    "da": 23383.78,
+    "a": 37500,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23384,
+    "a": 37500
+   },
+   "soloFatti": false,
+   "url": "https://career.ita-airways.com/job/Roma-Phase-InOut-Specialist-RM/1330451155/"
+  },
+  {
+   "n": 16,
+   "id": "1rk49d2",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Intesa Sanpaolo",
+   "azienda": "Intesa Sanpaolo",
+   "tramite": null,
+   "titolo": "Product Legal Senior Specialist",
+   "area": "HR, legale e uffici",
+   "luogo": "Milano, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 45000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 45000,
+    "a": 45000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.intesasanpaolo.com/job/Milano-Product-Legal-Senior-Specialist/1452436333/"
+  },
+  {
+   "n": 17,
+   "id": "d4jc1g",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Humanitas",
+   "azienda": "Humanitas",
+   "tramite": null,
+   "titolo": "Team Member Front Office Fisico",
+   "area": "HR, legale e uffici",
+   "luogo": "Milano, Mila, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 21000,
+    "a": 24000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 21000,
+    "a": 24000
+   },
+   "soloFatti": false,
+   "url": "https://jobs.humanitas.it/job/Milano-Team-Member-Front-Office-Fisico-Mila-20123/1368565257/"
+  },
+  {
+   "n": 18,
+   "id": "1oohi45",
+   "fonte": "greenhouse",
+   "gruppo": "greenhouse:WPP Media",
+   "azienda": "WPP Media",
+   "tramite": null,
+   "titolo": "Senior Associate, Activation Search & Social, Italy",
+   "area": "Marketing e design",
+   "luogo": "Milan, Italy | Milano, Milan, Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 25000,
+    "a": 42000,
+    "periodo": "anno",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 42000
+   },
+   "soloFatti": false,
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5469670008"
+  },
+  {
+   "n": 19,
+   "id": "1uwfmbw",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Target Italia",
+   "azienda": "Target Italia",
+   "tramite": null,
+   "titolo": "Brand Expert - Friuli Venezia Giulia",
+   "area": "Marketing e design",
+   "luogo": "Friuli-Venezia Giulia | Italy",
+   "citta": "Venezia",
+   "provincia": "VE",
+   "regione": "Veneto",
+   "modalita": "In sede",
+   "ral": {
+    "da": 900,
+    "a": 900,
+    "periodo": "mese",
+    "tipo": "non indicato",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 12600,
+    "a": 12600
+   },
+   "soloFatti": false,
+   "url": "https://targetitalia.teamtailor.com/jobs/8812629-brand-expert-friuli-venezia-giulia"
+  },
+  {
+   "n": 20,
+   "id": "h60tfi",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Dpway",
+   "azienda": "Dpway",
+   "tramite": null,
+   "titolo": "Java Developer",
+   "area": "Tech e IT",
+   "luogo": "DPWAY S.r.l. - Roma | Via della Bufalotta, 374 | Roma | Italy",
+   "citta": "Roma",
+   "provincia": "RM",
+   "regione": "Lazio",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 25000,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 25000,
+    "a": 35000
+   },
+   "soloFatti": false,
+   "url": "https://lavoro.dpway.it/jobs/8317758-java-developer"
+  },
+  {
+   "n": 21,
+   "id": "15d0piu",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Synergie",
+   "azienda": "Synergie",
+   "tramite": "Synergie",
+   "titolo": "PHP BACKEND DEVELOPER",
+   "area": "Tech e IT",
+   "luogo": "Fondi, Lazio, ITA",
+   "citta": "Fondi",
+   "provincia": "LT",
+   "regione": "Lazio",
+   "modalita": "In sede",
+   "ral": {
+    "da": 1600,
+    "a": 2000,
+    "periodo": "mese",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20800,
+    "a": 26000
+   },
+   "soloFatti": false,
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/php-backend-developer-369284"
+  },
+  {
+   "n": 22,
+   "id": "1mfgyaq",
+   "fonte": "diretto",
+   "gruppo": "diretto:Accor Italia",
+   "azienda": "Accor Italia",
+   "tramite": null,
+   "titolo": "Night Auditor (M/F/NB) PART TIME",
+   "area": "Finanza e amministrazione",
+   "luogo": "MAMA SHELTER LAKE COMO, Como, Italy",
+   "citta": "Como",
+   "provincia": "CO",
+   "regione": "Lombardia",
+   "modalita": "Da remoto",
+   "ral": {
+    "da": 27000,
+    "a": 28500,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 27000,
+    "a": 28500
+   },
+   "soloFatti": false,
+   "url": "https://careers.accor.com/global/en/job/night-auditor-m-f-nb-part-time-in-mama-shelter-lake-como-como-italy-jid-120472"
+  },
+  {
+   "n": 23,
+   "id": "1u145jm",
+   "fonte": "agenzia",
+   "gruppo": "agenzia:Synergie",
+   "azienda": "Synergie",
+   "tramite": "Synergie",
+   "titolo": "ADDETTI/E AMMINISTRATIVI/E | PREVISTA FORMAZIONE GRATUITA E POSSIBILITÀ DI INSERIMENTO",
+   "area": "Finanza e amministrazione",
+   "luogo": "Bari, Puglia, IT",
+   "citta": "Bari",
+   "provincia": "BA",
+   "regione": "Puglia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 1615,
+    "a": 1615,
+    "periodo": "mese",
+    "valuta": "EUR",
+    "tipo": "lordo",
+    "dichiarata": "campo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 20995,
+    "a": 20995
+   },
+   "soloFatti": false,
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettie-amministrativie-prevista-formazione-gratuita-e-possibilita-di-inserimento-370449"
+  },
+  {
+   "n": 24,
+   "id": "ik9mhw",
+   "fonte": "successfactors",
+   "gruppo": "successfactors:Aldi Italia",
+   "azienda": "Aldi Italia",
+   "tramite": null,
+   "titolo": "Addetto Pulizie (m/f/x) - Milano (M) - Categorie Protette (Legge 68/99)",
+   "area": "Pulizie e servizi",
+   "luogo": "Milano MI, IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 751.56,
+    "a": 751.56,
+    "periodo": "mese",
+    "tipo": "lordo",
+    "mensilita": 14,
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 10522,
+    "a": 10522
+   },
+   "soloFatti": false,
+   "url": "https://carriera.aldi.it/job/1444638833"
+  },
+  {
+   "n": 25,
+   "id": "nksy5h",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Axpo Italia",
+   "azienda": "Axpo Italia",
+   "tramite": null,
+   "titolo": "Controlling & Reporting Specialist (f/m/d)",
+   "area": "Pulizie e servizi",
+   "luogo": "Genova | Metropolitan City of Genoa | Italy",
+   "citta": "Genova",
+   "provincia": "GE",
+   "regione": "Liguria",
+   "modalita": "Ibrido",
+   "ral": {
+    "da": 27500,
+    "a": 35000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 27500,
+    "a": 35000
+   },
+   "soloFatti": false,
+   "url": "https://careers.axpo.com/jobs/8890157-controlling-reporting-specialist-f-m-d"
+  },
+  {
+   "n": 26,
+   "id": "59zx7b",
+   "fonte": "teamtailor",
+   "gruppo": "teamtailor:Obicà Mozzarella Bar",
+   "azienda": "Obicà Mozzarella Bar",
+   "tramite": null,
+   "titolo": "Pizzaiolo/a",
+   "area": "Ristorazione e turismo",
+   "luogo": "Obicà Cagliari | Via Roma, 141 | Cagliari | Italy",
+   "citta": "Cagliari",
+   "provincia": "CA",
+   "regione": "Sardegna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23000,
+    "a": 24000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23000,
+    "a": 24000
+   },
+   "soloFatti": false,
+   "url": "https://obicamozzarellabar.teamtailor.com/jobs/8880552-pizzaiolo-a"
+  },
+  {
+   "n": 27,
+   "id": "1voyjss",
+   "fonte": "oracle",
+   "gruppo": "oracle:Unipol",
+   "azienda": "Unipol",
+   "tramite": null,
+   "titolo": "Receptionist turnante - UNA Hotels Cusani",
+   "area": "Ristorazione e turismo",
+   "luogo": "MILANO, LOMBARDIA, Italy | IT",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 23500,
+    "a": 29000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 23500,
+    "a": 29000
+   },
+   "soloFatti": false,
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3133"
+  },
+  {
+   "n": 28,
+   "id": "1113s6i",
+   "fonte": "oracle",
+   "gruppo": "oracle:Unipol",
+   "azienda": "Unipol",
+   "tramite": null,
+   "titolo": "Digital Sales & Customer Experience Specialist",
+   "area": "Assistenza clienti",
+   "luogo": "BOLOGNA, EMILIA ROMAGNA, Italy | IT",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "modalita": "In sede",
+   "ral": {
+    "da": 38000,
+    "a": 43000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 38000,
+    "a": 43000
+   },
+   "soloFatti": false,
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3345"
+  },
+  {
+   "n": 29,
+   "id": "5t8dq3",
+   "fonte": "amazon",
+   "gruppo": "amazon:Amazon",
+   "azienda": "Amazon",
+   "tramite": null,
+   "titolo": "FTC Sr. Customer Experience Manager, Amazon Shipping",
+   "area": "Assistenza clienti",
+   "luogo": "Milan | IT, MI, Milan | Italia",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 71200,
+    "a": 71200,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 71200,
+    "a": 71200
+   },
+   "soloFatti": false,
+   "url": "https://www.amazon.jobs/it/jobs/10630931/ftc-sr-customer-experience-manager-amazon-shipping"
+  },
+  {
+   "n": 30,
+   "id": "1rk0t5w",
+   "fonte": "workable",
+   "gruppo": "agenzia:Ali Professional",
+   "azienda": "Ali Professional",
+   "tramite": "Ali Professional",
+   "titolo": "Store Manager settore Luxury Food | Milano Linate",
+   "area": "Negozi e supermercati",
+   "luogo": "Milan | Metropolitan City of Milan | Italy | IT | Milan Italy | Linate Italy",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "modalita": "In sede",
+   "ral": {
+    "da": 35000,
+    "a": 40000,
+    "periodo": "anno",
+    "tipo": "lordo",
+    "dichiarata": "testo dell’annuncio"
+   },
+   "ralAnnua": {
+    "da": 35000,
+    "a": 40000
+   },
+   "soloFatti": true,
+   "url": "https://apply.workable.com/aliprofessional/j/47E2F74712/"
+  }
+ ]
+}
