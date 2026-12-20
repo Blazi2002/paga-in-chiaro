@@ -57,21 +57,35 @@ export function agenziePerSettore(annunci, tetto) {
   return r;
 }
 
+const oraRoma = (iso) => new Date(iso).toLocaleString('it-IT', { timeZone: 'Europe/Rome', hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit' });
+
 export function scriviControlli(annunci, prec, extra = {}) {
   const r = controlla(annunci, prec);
   r.fonti = controllaFonti(extra.fonti, extra.fontiPrec);
   r.quote = extra.quote || null;
   Object.assign(r, agenziePerSettore(annunci, extra.tetto));
   r.robotsCambiati = extra.robotsCambiati || [];
+  r.sospesi = extra.sospesi || { totale: 0, perFonte: [] };
+  r.conExtra = extra.conExtra ?? null;
+  r.campioneExtra = extra.campioneExtra || [];
+  r.avvio = extra.avvio || null;
   writeFileSync(join(root, 'data/controlli.json'), JSON.stringify(r, null, 1) + '\n');
   const perMotivo = r.sospetti.reduce((m, s) => ((m[s.motivo] = (m[s.motivo] || 0) + 1), m), {});
   const testo = [
     `## Controlli del giro`,
+    ...(r.avvio ? [`Avvio: **${r.avvio.evento}**${r.avvio.creato ? `, chiesto alle ${oraRoma(r.avvio.creato)} (ora italiana)` : ''}${r.avvio.minutiInCoda != null ? `, partito dopo ${r.avvio.minutiInCoda} min di coda` : ''}${r.avvio.evento === 'workflow_dispatch' ? '' : ' ⚠️ non è partito dall’avvio esterno'}.`, ''] : []),
     `Annunci pubblicati: **${r.totale}**. Senza città: ${r.senzaCitta}. Settore "Altro": ${r.settoreAltro}.`,
     '',
     `### Cifre da guardare a mano (${r.sospetti.length})`,
     ...Object.entries(perMotivo).map(([m, n]) => `- ${m}: ${n}`),
     ...r.sospetti.slice(0, 25).map((s) => `  - ${s.azienda}: ${s.titolo} (${s.cifra}) ${s.url}`),
+    '',
+    `### Annunci sospesi: cifra ambigua, non pubblicati (${r.sospesi.totale})`,
+    'Lista completa in data/da-guardare.json; si sbloccano con data/cifre-controllate.json.',
+    ...r.sospesi.perFonte.map((f) => `- ${f.quota > 10 ? '⚠️ ' : ''}${f.nome}: ${f.sospesi} su ${f.totale} (${String(f.quota).replace('.', ',')}%)`),
+    '',
+    `### Pubblicati con "+ bonus/variabile" (${r.conExtra ?? '—'})`,
+    ...(r.campioneExtra.length ? ['20 a caso da controllare a mano (fino al 27/12):', ...r.campioneExtra.map((x) => `- ${x.azienda}: ${x.titolo} (${x.cifra}) ${x.url}${x.dove ? `\n  “${x.dove}”` : ''}`)] : []),
     '',
     `### Aziende che calano di colpo (${r.cali.length})`,
     ...r.cali.map((c) => `- ${c.azienda}: da ${c.ieri} a ${c.oggi}`),

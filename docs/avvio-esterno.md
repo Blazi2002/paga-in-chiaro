@@ -48,3 +48,19 @@
 ## Se il token finisce dove non deve
 
 Revocalo subito dalla stessa pagina dei token, poi creane uno nuovo e aggiornalo su cron-job.org.
+
+## 4. Secondo lavoro: scoperta della domenica (Common Crawl)
+
+Stesso token, stesse intestazioni del lavoro notturno. Cambiano solo indirizzo e orario.
+
+- URL: `https://api.github.com/repos/Blazi2002/paga-in-chiaro/actions/workflows/scoperta-cc.yml/dispatches`
+- Metodo: POST
+- Orario: ogni domenica alle 10:17, fuso Europe/Rome
+- Intestazioni: Accept `application/vnd.github+json`, Authorization `Bearer <token>`, X-GitHub-Api-Version `2022-11-28`, Content-Type `application/json`
+- Corpo: `{"ref":"main"}`
+- Risposta attesa: 204. Se oggi un giro è già partito, il workflow si ferma da solo ("Scoperta già partita oggi").
+
+## 5. Scadenze
+
+- Il token scade il **18/12/2027**: a novembre 2027 crearne uno nuovo con gli stessi permessi e sostituirlo in entrambi i lavori.
+- La versione API `2022-11-28` è in dismissione dal **10/03/2028**: aggiornare X-GitHub-Api-Version in entrambi i lavori.

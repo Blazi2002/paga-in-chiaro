@@ -5,10 +5,16 @@ name: Scoperta settimanale (Common Crawl)
 # 3) conferma dalle API ufficiali degli ATS (annunci in Italia oggi);
 # 4) le aziende confermate entrano nel registro come da_fare (poi metodologia completa, a mano).
 on:
+  # Parte dall'avvio esterno (cron-job.org, workflow_dispatch la domenica alle 10:17 ora italiana).
+  # L'orario di GitHub è solo di riserva, dopo: se oggi un giro è già partito, si ferma subito.
   schedule:
-    - cron: '17 9 * * 0'   # domenica, 10:17 in Italia d'inverno
+    - cron: '17 11 * * 0'   # domenica, 12:17 in Italia d'inverno, di riserva
   workflow_dispatch:
     inputs:
+      forza:
+        description: Riparti anche se oggi un giro è già partito
+        type: boolean
+        default: false
       raccolte:
         description: Quante raccolte recenti di Common Crawl
         default: '4'
@@ -17,11 +23,32 @@ on:
         default: '150'
 permissions:
   contents: write
+  actions: read   # per vedere se oggi un giro è già partito
 concurrency:
   group: scoperta-cc
   cancel-in-progress: false
 jobs:
+  gia-partito:
+    runs-on: ubuntu-latest
+    outputs:
+      salta: ${{ steps.oggi.outputs.salta }}
+    steps:
+      - name: Già partito oggi?
+        id: oggi
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # un altro giro di questo workflow creato oggi (ora italiana), non annullato: non ripartire
+          OGGI=$(TZ=Europe/Rome date +%F)
+          ALTRI=$(TZ=Europe/Rome gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/scoperta-cc.yml/runs?per_page=20" \
+            --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID}) | select(.conclusion != \"cancelled\" and .conclusion != \"skipped\") | select((.created_at | fromdate | strflocaltime(\"%Y-%m-%d\")) == \"${OGGI}\") | .id] | length" 2>/dev/null || echo errore)
+          echo "Altri giri partiti oggi (${OGGI}): ${ALTRI}"
+          if [ "${{ inputs.forza }}" != "true" ] && [ "${ALTRI}" != "0" ] && [ "${ALTRI}" != "errore" ]; then
+            echo "salta=si" >> "$GITHUB_OUTPUT"; echo "Scoperta già partita oggi: niente da fare."
+          fi
   scoperta:
+    needs: gia-partito
+    if: needs.gia-partito.outputs.salta != 'si'
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:

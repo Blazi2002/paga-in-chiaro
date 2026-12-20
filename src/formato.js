@@ -7,7 +7,7 @@ const DIZ = ['azienda', 'citta', 'provincia', 'regione', 'modalita', 'area', 'co
 // colonne di ogni riga, nell'ordine
 const COL = ['id', 'titolo', ...DIZ, 'url', 'pubblicato', 'da', 'a', 'mensilita', 'annuaDa', 'annuaA', 'benefit', 'flag', 'comp', 'anniMin'];
 // soloFatti: fonte per cui mostriamo solo dati di fatto, senza frasi citate dall'annuncio
-const F = { partTime: 1, fasciaLarga: 2, vecchio: 4, ccnlOk: 8, stage: 16, soloFatti: 32 };
+const F = { partTime: 1, fasciaLarga: 2, vecchio: 4, ccnlOk: 8, stage: 16, soloFatti: 32, extra: 64 };
 export const PEZZI_DETTAGLI = 64;
 
 export function pezzoDi(id) {
@@ -29,7 +29,7 @@ export function codifica(annunci, extra = {}) {
       ...a, periodo: a.ral?.periodo, tipo: a.ral?.tipo, da: a.ral?.da ?? null, a: a.ral?.a ?? null, mensilita: a.ral?.mensilita ?? null,
       annuaDa: a.ralAnnua?.da ?? null, annuaA: a.ralAnnua?.a ?? null,
     };
-    const flag = (a.partTime ? F.partTime : 0) | (a.fasciaLarga ? F.fasciaLarga : 0) | (a.vecchio ? F.vecchio : 0) | (a.ccnl?.esito === 'ok' ? F.ccnlOk : 0) | (a.stage ? F.stage : 0) | (a.soloFatti ? F.soloFatti : 0);
+    const flag = (a.partTime ? F.partTime : 0) | (a.fasciaLarga ? F.fasciaLarga : 0) | (a.vecchio ? F.vecchio : 0) | (a.ccnl?.esito === 'ok' ? F.ccnlOk : 0) | (a.stage ? F.stage : 0) | (a.soloFatti ? F.soloFatti : 0) | (a.extra ? F.extra : 0);
     return COL.map((c) => {
       if (DIZ.includes(c)) return voce(c, val[c]);
       if (c === 'benefit') return (a.benefit || []).map((b) => voce('benefit', b));
@@ -58,7 +58,7 @@ export function decodifica(dati) {
       anniMin: pos.anniMin != null ? r[pos.anniMin] : null,
       tramite: pos.tramite != null ? d('tramite', r) : (d('fonte', r) === 'agenzia' ? d('azienda', r) : null),
       cliente: pos.cliente != null ? d('cliente', r) : null,
-      partTime: Boolean(flag & F.partTime), fasciaLarga: Boolean(flag & F.fasciaLarga), vecchio: Boolean(flag & F.vecchio), stage: Boolean(flag & F.stage), soloFatti: Boolean(flag & F.soloFatti),
+      partTime: Boolean(flag & F.partTime), fasciaLarga: Boolean(flag & F.fasciaLarga), vecchio: Boolean(flag & F.vecchio), stage: Boolean(flag & F.stage), soloFatti: Boolean(flag & F.soloFatti), extra: Boolean(flag & F.extra),
       ccnl: flag & F.ccnlOk ? { esito: 'ok' } : null,
       dettagliDa: pezzoDi(r[pos.id]),
     };

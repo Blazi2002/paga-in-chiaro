@@ -603,7 +603,6 @@
       "nome": "Nexi",
       "fonte": "diretto",
       "sitemaps": [
-        "https://www.nexi.it/shop/it.sitemap.xml",
         "https://www.nexi.it/new/it.sitemap.xml"
       ],
       "filtro": "/offert"

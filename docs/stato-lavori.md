@@ -1,4 +1,24 @@
-# Stato dei lavori: dove ripartire (aggiornato il 19/12/2026)
+# Stato dei lavori: dove ripartire (aggiornato il 20/12/2026)
+
+## Avvio esterno (attivo dal 20/12)
+
+- **Giro notturno**: cron-job.org chiama workflow_dispatch su `aggiorna.yml` ogni giorno alle 03:07 Europe/Rome. Test del 20/12: risposta 204, actions=write; il giro di prova si è fermato con "Dati già aggiornati oggi".
+- Gli orari di GitHub restano di riserva, spostati DOPO le 3:07 (4:13, 5:41, 7:23 d'inverno): se i dati di oggi ci sono già si fermano subito.
+- Il riepilogo notturno dice come è partito il giro (evento, ora della richiesta, minuti di coda) e mette ⚠️ se non è partito dall'avvio esterno.
+- **Scoperta della domenica (Common Crawl)**: workflow `scoperta-cc.yml`, secondo lavoro su cron-job.org la domenica alle 10:17 Europe/Rome (lo crea Christian, stesso token). Riserva GitHub alle 12:17 d'inverno; se un giro è già partito oggi, si ferma subito (`forza` per ripartire a mano).
+- **Token fine-grained**: solo questo repo, solo Actions: write. **Scade il 18/12/2027.** Non deve mai finire nel repo.
+- **Versione API GitHub** usata nell'intestazione: `2022-11-28`. GitHub ne ha segnalato la dismissione il **10/03/2028**.
+- **Promemoria a novembre 2027**: rinnovare il token e aggiornare X-GitHub-Api-Version su entrambi i lavori di cron-job.org (attività programmata).
+
+## 20/12 pomeriggio: controllo di coerenza sulle cifre (ogni notte, tutte le fonti)
+
+- Regola (opzione A scelta da Christian): l'annuncio NON si pubblica e va in `data/da-guardare.json` se vicino alla cifra c'è OTE, on target, commissioni, provvigioni, "fino a"/"up to" + cifra (non le date di scadenza), o se campo strutturato e testo hanno cifre diverse (oltre il 3%).
+- Variabile/bonus: sospeso solo se la cifra non è dichiarata come RAL/fisso/base o se il bonus è dentro la cifra; altrimenti si pubblica con l'etichetta **"+ bonus/variabile"** sulla scheda.
+- Si sblocca a mano in `data/cifre-controllate.json` (`{"<id>": {"esito": "pubblica"|"scarta", "firma": "da-a-periodo", "nota", "data"}}`); se la cifra cambia la decisione non vale più.
+- Riepilogo notturno: sospesi per fonte, ⚠️ sopra il 10% della fonte. Fino al 27/12: 20 annunci a caso tra quelli passati con "+ bonus/variabile", da controllare per vedere se la regola sbaglia.
+- Stima sul campione stratificato del 19/12: 3,5% sospesi, 11% con "+ bonus/variabile".
+- Gli errori di rete nel riepilogo ora riportano la causa (codice e messaggio), non solo "fetch failed".
+- Nexi: tolto il sitemap dello shop (pubblicava una pagina prodotto, "SmartPOS Cassa", come annuncio).
 
 ## 20/12: fatto (controlli chiesti il 19/12)
 

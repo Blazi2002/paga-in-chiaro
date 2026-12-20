@@ -7,6 +7,7 @@ import { trovaBenefit, trovaModalita, trovaContratto, inItalia, annuo, entita } 
 import { trovaSettore } from './settori.js';
 import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from './competenze.js';
 import { trovaLuogo, luogoDalTesto } from './geo.js';
+import { controllaCoerenza } from './coerenza.js';
 
 function hash(s) {
   let h = 2166136261;
@@ -152,6 +153,9 @@ export function normalizza(grezzo) {
   if (annuaA > 150000 && !RUOLO_DI_VERTICE.test(g.titolo)) return { scarto: 'cifra non plausibile' };
 
   const tutto = `${g.titolo}\n${testo}`;
+  // controllo di coerenza sulla cifra (20/12): se è ambigua l'annuncio resta sospeso finché non lo guardiamo a mano
+  const campoStip = g.retribuzione ? { da: g.retribuzione.da, a: g.retribuzione.a, periodo: g.retribuzione.periodo } : null;
+  const coerenza = controllaCoerenza({ testo: tutto, ral, campo: campoStip, scritto: a.cifra });
   const dalCampo = trovaLuogo(g.luogo);
   const posto = dalCampo?.comune ? dalCampo : (luogoDalTesto(testo) || trovaLuogo(g.titolo) || dalCampo);
   return {
@@ -162,6 +166,9 @@ export function normalizza(grezzo) {
       // agenzia per il lavoro che pubblica l'annuncio (null = annuncio dell'azienda) e azienda cliente, se dichiarata
       tramite: agenziaDi(g),
       ...(daGuardare ? { daGuardare } : {}),
+      ...(coerenza?.sospeso ? { sospeso: coerenza.sospeso, estrattoSospeso: coerenza.estratto } : {}),
+      // bonus o variabile oltre alla RAL fissa: sul sito l'etichetta "+ bonus/variabile"
+      ...(coerenza?.extra ? { extra: true } : {}),
       cliente: agenziaDi(g) ? clienteDichiarato(testo, g.titolo, agenziaDi(g)) : null,
       ...(agenziaDi(g) && settoreClienteDichiarato(testo) ? { settoreCliente: settoreClienteDichiarato(testo) } : {}),
       citta: posto?.comune ?? null,

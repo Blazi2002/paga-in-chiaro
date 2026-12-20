@@ -12,6 +12,8 @@ import { normalizza } from '../src/normalizza.js';
 import { contesto, ROBOTS, senzaSegreti, impostaIntervallo, intervalloDi } from './rete.mjs';
 import { createHash } from 'node:crypto';
 import { applicaTetto } from './tetto.mjs';
+import { esitoControllato, firmaCifra } from '../src/coerenza.js';
+import { dettaglioErrore } from './rete.mjs';
 import { aggiorna429 } from './regola429.mjs';
 import { caricaRegistro, salvaRegistro, voceRegistro, caricaDecisioni, fonteAmmessa, spenta, violazioni, soloFatti, soloFattiAnnuncio } from './registro.mjs';
 
@@ -69,8 +71,8 @@ async function leggiFonte(nome, ats, fn, minuti = Number(process.env.MINUTI_PER_
   } catch (e) {
     const blocco = store.bloccata || (e.bloccata ? e.message : null);
     const lenta = !blocco && (store.rallentata || (e.rallentata ? e.message : null));
-    perFonte.push({ nome, ats, letti: 0, errore: senzaSegreti(e.message), ...(blocco ? { bloccata: blocco } : {}), ...(lenta ? { rallentata: lenta } : {}), ...(store.robots ? { robots: store.robots } : {}) });
-    console.warn(`${blocco ? '⛔' : '✗'} ${nome} (${ats}): ${e.message}`);
+    perFonte.push({ nome, ats, letti: 0, errore: senzaSegreti(dettaglioErrore(e)), ...(blocco ? { bloccata: blocco } : {}), ...(lenta ? { rallentata: lenta } : {}), ...(store.robots ? { robots: store.robots } : {}) });
+    console.warn(`${blocco ? '⛔' : '✗'} ${nome} (${ats}): ${dettaglioErrore(e)}`);
   }
 }
 
@@ -153,7 +155,19 @@ if (existsSync(join(root, 'data/annunci-manuali.json'))) {
   console.log(`✓ Annunci inviati direttamente: ${manuali.length}`);
 }
 
+// come è partito il giro: evento e orari (l'avvio esterno di cron-job.org è un workflow_dispatch alle 3:07)
+function avvio() {
+  const creato = process.env.RUN_CREATO || null;
+  const iniziato = process.env.RUN_INIZIATO || null;
+  const ritardo = creato && iniziato ? Math.round((Date.parse(iniziato) - Date.parse(creato)) / 60000) : null;
+  return { evento: process.env.GITHUB_EVENT_NAME || 'locale', creato, iniziato, minutiInCoda: ritardo };
+}
 const scarti = {};
+// Controllo di coerenza sulle cifre (20/12): gli annunci con cifra ambigua non si pubblicano finché
+// non c'è una decisione in data/cifre-controllate.json ({ id: { esito: "pubblica"|"scarta", firma, nota, data } }).
+const controllate = existsSync(join(root, 'data/cifre-controllate.json')) ? leggi('data/cifre-controllate.json') : {};
+const sospesi = [];
+const passatiPerFonte = {};
 const visti = new Map(); // chiave -> posizione in annunci
 const annunci = [];
 let inItalia = 0;
@@ -174,6 +188,18 @@ for (const g of grezzi) {
     continue;
   }
   inItalia++;
+  passatiPerFonte[g._az] = (passatiPerFonte[g._az] || 0) + 1;
+  if (r.annuncio.sospeso) {
+    const esito = esitoControllato(controllate, r.annuncio);
+    if (esito === 'scarta') { scarti['cifra scartata a mano'] = (scarti['cifra scartata a mano'] || 0) + 1; continue; }
+    if (esito !== 'pubblica') {
+      const x = r.annuncio;
+      sospesi.push({ id: x.id, fonte: g._az, azienda: x.tramite && x.cliente ? x.cliente : x.azienda, titolo: x.titolo, url: x.url, cifra: firmaCifra(x.ral), dichiarata: x.ral.dichiarata, motivo: x.sospeso, estratto: x.estrattoSospeso });
+      continue;
+    }
+  }
+  delete r.annuncio.sospeso;
+  delete r.annuncio.estrattoSospeso;
   // per le agenzie conta l'azienda cliente, se dichiarata: così l'annuncio dell'agenzia e quello dell'azienda coincidono
   const chiave = `${r.annuncio.cliente || r.annuncio.azienda}|${r.annuncio.titolo}|${r.annuncio.citta}`.toLowerCase().replace(/[^a-z0-9|]+/g, '');
   const base = soloFatti(registro, g._az) ? soloFattiAnnuncio(r.annuncio) : r.annuncio;
@@ -296,7 +322,16 @@ for (const [host, promessa] of ROBOTS) {
 writeFileSync(fileImpronte, JSON.stringify(impronte, null, 1) + '\n');
 const fileStats = join(root, 'data/stats.json');
 const fontiPrec = existsSync(fileStats) ? JSON.parse(readFileSync(fileStats, 'utf8')).fonti || [] : [];
-scriviControlli(annunci, prec?.esempio ? [] : prec?.annunci || [], { fonti: perFonte, fontiPrec, quote, robotsCambiati, tetto });
+// annunci sospesi per fonte; ⚠️ sopra il 10% della fonte
+const sospesiPerFonte = Object.entries(sospesi.reduce((m, x) => ((m[x.fonte] = (m[x.fonte] || 0) + 1), m), {}))
+  .map(([nome, n]) => ({ nome, sospesi: n, totale: passatiPerFonte[nome] || n, quota: Math.round((n / (passatiPerFonte[nome] || n)) * 1000) / 10 }))
+  .sort((x, y) => y.sospesi - x.sospesi);
+writeFileSync(join(root, 'data/da-guardare.json'), JSON.stringify({ aggiornato: oggi, nota: 'Annunci con cifra ambigua, non pubblicati. Per sbloccarli: data/cifre-controllate.json', perFonte: sospesiPerFonte, annunci: sospesi }, null, 1) + '\n');
+// per i primi 7 giorni (fino al 27/12): 20 annunci a caso tra quelli passati con "+ bonus/variabile", da controllare a mano
+const conExtra = annunci.filter((a) => a.extra);
+const seme = [...oggi].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+const campioneExtra = oggi <= (regole.campioneExtraFinoAl || '') ? conExtra.map((a, i) => ({ a, k: ((i + 1) * 2654435761 + seme) >>> 0 })).sort((x, y) => x.k - y.k).slice(0, 20).map(({ a }) => ({ azienda: a.tramite && a.cliente ? a.cliente : a.azienda, titolo: a.titolo, cifra: firmaCifra(a.ral), dove: a.dove, url: a.url })) : [];
+scriviControlli(annunci, prec?.esempio ? [] : prec?.annunci || [], { fonti: perFonte, fontiPrec, quote, robotsCambiati, tetto, sospesi: { totale: sospesi.length, perFonte: sospesiPerFonte }, conExtra: conExtra.length, campioneExtra, avvio: avvio() });
 writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
   aggiornato: oggi,
   letti: grezzi.length,
@@ -311,6 +346,10 @@ writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
   robotsCambiati,
   vecchi: annunci.filter((a) => a.vecchio).length,
   scarti,
+  sospesi: sospesi.length,
+  sospesiPerFonte,
+  conExtra: conExtra.length,
+  avvio: avvio(),
   fonti: perFonte,
 }, null, 1) + '\n');
 

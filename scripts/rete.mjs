@@ -193,3 +193,12 @@ export async function leggiTesto(url, opzioni = {}) {
   if (!res.ok) throw new Error(`HTTP ${res.status} su ${senzaSegreti(url)}`);
   return testo;
 }
+
+// "fetch failed" da solo non dice niente: aggiungiamo la causa di rete (codice e messaggio, anche annidati)
+// es. "fetch failed — UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (www.ferrero.com:443)"
+export function dettaglioErrore(e) {
+  const cause = [];
+  for (let c = e?.cause, i = 0; c && i < 3; c = c.cause, i++) cause.push([c.code, c.message].filter(Boolean).join(': '));
+  return [e?.message || String(e), ...cause.filter(Boolean)].join(' — ').slice(0, 300);
+}
+

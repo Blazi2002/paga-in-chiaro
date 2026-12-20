@@ -2,11 +2,10 @@ name: Aggiorna annunci e pubblica
 
 on:
   schedule:
-    # GitHub non garantisce l'orario dei giri programmati e a volte li salta:
-    # mettiamo tre orari, il primo che parte aggiorna e gli altri si fermano subito.
-    - cron: '37 1 * * *'   # 2:37 ora italiana
-    - cron: '7 2 * * *'    # 3:07, di riserva
-    - cron: '13 3 * * *'   # 4:13, di riserva
+    # Il giro parte dall'avvio esterno (cron-job.org, workflow_dispatch alle 3:07 ora italiana, attivo dal 20/12).
+    # Questi orari di GitHub sono solo di riserva e cadono DOPO le 3:07: se i dati di oggi ci sono già si fermano subito.
+    # (GitHub non garantisce l'orario dei giri programmati: spesso partono con ore di ritardo.)
+    - cron: '13 3 * * *'   # 4:13 ora italiana d'inverno, di riserva
     - cron: '41 4 * * *'   # 5:41, di riserva
     - cron: '23 6 * * *'   # 7:23, di riserva
   # avvio esterno (cron-job.org alle 2:07 UTC, vedi docs/avvio-esterno.md); forza=true rifà il giro anche se i dati di oggi ci sono già
@@ -23,6 +22,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read   # per leggere quando è stato chiesto il giro (ritardo della coda nel riepilogo)
 
 # i push (solo pubblicazione) hanno un gruppo loro: così non tengono in coda né cancellano il giro notturno
 concurrency:
@@ -60,6 +60,13 @@ jobs:
       - name: Controllo del registro (nessuna fonte spenta accesa)
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         run: node scripts/controlla-registro.mjs
+      - name: Come è partito il giro
+        if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" --jq '"RUN_CREATO=\(.created_at)\nRUN_INIZIATO=\(.run_started_at)"' >> "$GITHUB_ENV" || true
+          echo "Evento: ${{ github.event_name }}"
       - name: Leggi gli annunci dalle fonti
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         env:

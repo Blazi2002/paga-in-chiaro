@@ -78,3 +78,10 @@ test('429: si rispetta Retry-After, si dimezza il ritmo, la fonte non si riprova
   assert.equal(attesaRetryAfter(undefined), 60000);
   assert.equal(attesaRetryAfter(new Date(Date.UTC(2026, 11, 18, 12, 0, 30)).toUTCString(), Date.UTC(2026, 11, 18, 12, 0, 0)), 30000);
 });
+
+test('errore di rete: il riepilogo dice la causa, non solo "fetch failed" (20/12, Ferrero/Tetra Pak/Moncler)', async () => {
+  const { dettaglioErrore } = await import('../scripts/rete.mjs');
+  const e = new TypeError('fetch failed', { cause: Object.assign(new Error('Connect Timeout Error (www.ferrero.com:443)'), { code: 'UND_ERR_CONNECT_TIMEOUT' }) });
+  assert.equal(dettaglioErrore(e), 'fetch failed — UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (www.ferrero.com:443)');
+  assert.equal(dettaglioErrore(new Error('HTTP 500')), 'HTTP 500');
+});
