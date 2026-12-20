@@ -13,6 +13,8 @@ export const SETTORI = [
   ['Ristorazione e turismo', /lavaggio stoviglie/i],
   ['Negozi e supermercati', /operatore di filiale/i],
   ['Ingegneria e R&D', /biostatistic/i],
+  // RSA e servizi socio-sanitari (Il Gabbiano, 20/12): A.S.A., infermieri, ASACOM, operatori di comunità socio-sanitarie
+  ['Sanità e assistenza', /\ba\.s\.a\.|\br\.s\.a\.|\brsa\b|infermier|\basacom\b|assistente ad personam|\bc\.s\.s\./i],
   ['Ristorazione e turismo', /^(?!.*(?:montator|installat|progettist|arred|vendit|showroom)).*(?:\bcucin[ae]\b|aiuto cucina|\bfront desk\b)/i],
   ['Ingegneria e R&D', /\bingenier[oa]s?\b|\bing[ée]nieur|\bchef de (?:la conception|projet|produit)|health,? safety|\bhse\b|prevenzione e protezione|\brspp\b|supplier (?:development|quality) engineer|\bqa training|documentation specialist/i],
   ['Marketing e design', /marketing strategy|\bactivation (?:linear|programmatic|media)|media planning|linear planning|programmatic/i],

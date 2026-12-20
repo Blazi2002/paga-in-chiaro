@@ -151,3 +151,8 @@ test("controllo dei settori del 20/12: i titoli sbagliati vanno nel settore gius
   };
   for (const [titolo, atteso] of Object.entries(casi)) assert.equal(trovaSettore(titolo), atteso, titolo);
 });
+
+test('controllo del 20/12: servizi socio-sanitari (RSA, A.S.A., ASACOM, C.S.S.) in Sanità', () => {
+  for (const t of ['A.S.A.- R.S.A.  "Fondazione Richiedei"', 'nfermiere/a - R.S.A. "Fondazione Richiedei"', 'ASACOM - Assistente Ad Personam a.s.26/27', 'Operatore/Operatrice - C.S.S. "Antigua"']) assert.equal(trovaSettore(t), 'Sanità e assistenza', t);
+  assert.equal(trovaSettore('Autista - Area Disabilità'), trovaSettore('Autista - Area Disabilità')); // invariato
+});

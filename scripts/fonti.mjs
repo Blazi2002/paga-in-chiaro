@@ -1,4 +1,3 @@
-import { trovaLuogo } from '../src/geo.js';
 // Lettori delle fonti di annunci. Ogni lettore riceve la voce di
 // sources/aziende.json e restituisce annunci "grezzi" in un formato comune:
 //
@@ -85,7 +84,8 @@ export async function ashby(az) {
   const dati = await getJson(`https://api.ashbyhq.com/posting-api/job-board/${az.slug}?includeCompensation=true`);
   return (dati.jobs || []).filter((j) => j.isListed !== false).map((j) => {
     // "€96.6K – €150K • OTE 50/50": la cifra è fisso + variabile a obiettivo, non la RAL
-    const ote = /\bOTE\b|on[- ]target/i.test(j.compensation?.compensationTierSummary || '');
+    // Lexroom (verifica del 20/12): il campo dice "€40K – €65K", il testo dice "€40.000 - 65.000 OTE"
+    const ote = /\bOTE\b|on[- ]target/i.test(j.compensation?.compensationTierSummary || '') || oteNelTesto(j.descriptionPlain || htmlInTesto(j.descriptionHtml || ''));
     const c = ote ? null : (j.compensation?.summaryComponents || []).find((x) => x.compensationType === 'Salary');
     const indirizzo = j.address?.postalAddress || {};
     return {
@@ -343,20 +343,11 @@ export function luogoTeamtailor(it) {
   return [...new Set((luoghi.length ? luoghi : [campo(it, 'tt:location')]).map((x) => htmlInTesto(x.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim()).filter(Boolean))].join(' | ');
 }
 
-// Alcuni feed SuccessFactors (Engie) hanno nel titolo il segnaposto del modello ("${translations[locale].headerString}"):
-// allora il titolo si ricava dall'indirizzo, "/job/Sassari-Manutentore-Elettrico-46346/1380944355/" → "Manutentore Elettrico"
-export function titoloSuccessFactors(titolo, link) {
-  if (titolo && !/\$\{|\{\{|translations\[/.test(titolo)) return titolo;
-  const slug = decodeURIComponent((String(link || '').match(/\/job\/([^/]+)\//) || [])[1] || '');
-  const pezzi = slug.split('-').filter(Boolean);
-  while (pezzi.length && /^\d+$/.test(pezzi.at(-1))) pezzi.pop();
-  for (let n = Math.min(3, pezzi.length - 1); n >= 1; n--) {
-    const prima = pezzi.slice(0, n).join(' ');
-    const l = trovaLuogo(prima);
-    if (l?.comune && l.comune.toLowerCase().replace(/[^a-z]/g, '') === prima.toLowerCase().replace(/[^a-z]/g, '')) { pezzi.splice(0, n); break; }
-  }
-  return pezzi.join(' ') || titolo;
-}
+// titolo con il segnaposto del modello (Engie): ora lo corregge normalizza() per tutte le fonti
+export { titoloDaSegnaposto as titoloSuccessFactors } from '../src/normalizza.js';
+
+// "€40.000 - 65.000 OTE", "OTE €70,000 – €90,000", "30,000 OTE": una cifra con OTE accanto
+export const oteNelTesto = (t) => /\d[\d.,]*\s*(?:k|€)?\s*(?:€\s*)?[(\-–—]?\s*\bOTE\b|\bOTE\b\s*:?\s*(?:€|eur)?\s*\d|on[- ]target earnings?\D{0,20}\d/i.test(String(t || ''));
 
 // --- Teamtailor (feed RSS pubblico della pagina carriere)
 export async function teamtailor(az) {
@@ -530,7 +521,7 @@ export async function successfactors(az) {
     const luogoTitolo = (titolo.match(/\(([^()]+)\)\s*$/) || [])[1] || '';
     const testo = htmlInTesto(campo(it, 'description'));
     return {
-      fonte: 'successfactors', idEsterno: campo(it, 'link'), titolo: titoloSuccessFactors(titolo.replace(/\s*\([^()]+\)\s*$/, ''), campo(it, 'link')), azienda: az.nome,
+      fonte: 'successfactors', idEsterno: campo(it, 'link'), titolo: titolo.replace(/\s*\([^()]+\)\s*$/, ''), azienda: az.nome,
       luogo: [luogoTitolo, (testo.match(/Job Location:\s*([^\n]+)/i) || [])[1]].filter(Boolean).join(' | '),
       testo, url: campo(it, 'link'),
       pubblicato: campo(it, 'pubDate') ? new Date(campo(it, 'pubDate')).toISOString() : null,

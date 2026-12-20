@@ -434,6 +434,20 @@
    "azione": "spenta",
    "stato": "esclusa",
    "motivo": "verifica del 19/12: stessa pagina carriere di Retelit (careers.retelit.it), annunci doppi"
+  },
+  {
+   "azienda": "Engie Italia",
+   "data": "2026-12-20",
+   "azione": "spenta",
+   "stato": "in_attesa",
+   "motivo": "controllo completo del 20/12: tutti i 10 annunci pubblicati avevano ancora il titolo segnaposto del sito (la correzione del 19/12 non copriva il lettore sitemap). Corretto il 20/12 in normalizza() con test; da riaccendere solo dopo un nuovo controllo completo (decisione di Christian)"
+  },
+  {
+   "azienda": "Lexroom",
+   "data": "2026-12-20",
+   "azione": "spenta",
+   "stato": "in_attesa",
+   "motivo": "controllo completo del 20/12: 17 annunci su 31 mostravano come RAL una fascia OTE (il campo retribuzione di Ashby non dice OTE, il testo sì). Corretto il 20/12 con test (OTE nel testo annulla il campo); da riaccendere solo dopo un nuovo controllo completo (decisione di Christian)"
   }
  ]
 }

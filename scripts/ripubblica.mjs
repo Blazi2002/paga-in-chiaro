@@ -11,8 +11,9 @@ import { inItalia } from '../src/extract.js';
 import { titoloEstero } from '../src/normalizza.js';
 import { trovaSettore, ALTRO } from '../src/settori.js';
 import { analizza } from '../src/analyzer.js';
-import { titoloSuccessFactors } from './fonti.mjs';
+import { titoloDaSegnaposto } from '../src/normalizza.js';
 import { scriviDatiSito } from './dati-sito.mjs';
+import { caricaRegistro, caricaDecisioni, fonteAmmessa } from './registro.mjs';
 
 const prova = process.argv.includes('--prova');
 const dati = JSON.parse(readFileSync('data/jobs.json', 'utf8'));
@@ -20,10 +21,15 @@ const tolti = [];
 const cambiati = { settore: 0, titolo: 0, cifra: 0 };
 const settoriCambiati = {};
 const annunci = [];
+const registro = caricaRegistro();
+const decisioni = caricaDecisioni();
+const nomeFonte = (a) => (a.fonte === 'agenzia' ? a.azienda : a.tramite && a.tramite !== a.azienda ? a.tramite : a.azienda);
 for (const a of dati.annunci) {
+  // fonti spente a mano dopo la raccolta di oggi: i loro annunci escono subito
+  if (!fonteAmmessa(registro, nomeFonte(a), decisioni).ok && !fonteAmmessa(registro, a.azienda, decisioni).ok) { tolti.push({ motivo: 'fonte spenta', a }); continue; }
   if ((a.modalita !== 'Da remoto' && !inItalia(a.luogo || '')) || titoloEstero(a.titolo)) { tolti.push({ motivo: 'fuori Italia', a }); continue; }
-  if (a.fonte === 'successfactors') {
-    const t = titoloSuccessFactors(a.titolo, a.url);
+  {
+    const t = titoloDaSegnaposto(a.titolo, a.url);
     if (t !== a.titolo) { a.titolo = t; cambiati.titolo++; }
   }
   if (a.dove && /\bote\b|on[- ]target/i.test(a.dove) && !analizza(a.dove).cifra) { tolti.push({ motivo: 'cifra OTE, non RAL', a }); continue; }

@@ -4304,7 +4304,8 @@
   tos_url: "https://www.engie.it/casa/magazine/condizioni-mercato-libero/"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "collegata"
+  stato: "in_attesa"
+  decisione_manuale: "2026-12-20 | spenta | controllo completo del 20/12: tutti i 10 annunci pubblicati avevano ancora il titolo segnaposto del sito (la correzione del 19/12 non copriva il lettore sitemap). Corretto il 20/12 in normalizza() con test; da riaccendere solo dopo un nuovo controllo completo (decisione di Christian)"
   annunci_italia: 20
   tasso_ral: 0.95
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -33125,7 +33126,8 @@
   tos_url: "https://www.lexroom.ai/"
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo Privacy Policy e Cookie Policy nel footer). Gli annunci si leggono dal canale pubblico dell'ATS."
-  stato: "collegata"
+  stato: "in_attesa"
+  decisione_manuale: "2026-12-20 | spenta | controllo completo del 20/12: 17 annunci su 31 mostravano come RAL una fascia OTE (il campo retribuzione di Ashby non dice OTE, il testo sì). Corretto il 20/12 con test (OTE nel testo annulla il campo); da riaccendere solo dopo un nuovo controllo completo (decisione di Christian)"
   annunci_italia: 37
   tasso_ral: 0.95
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"

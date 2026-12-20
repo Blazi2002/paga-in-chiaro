@@ -81,9 +81,24 @@ const TITOLO_ESTERO = [
 // "Export Manager Germania" resta: è un ruolo in Italia che segue un mercato estero.
 export const titoloEstero = (t) => !/\bital(?:y|ia)\b/i.test(String(t || '')) && TITOLO_ESTERO.some((re) => re.test(String(t || '')));
 
+// Alcuni siti (Engie, SuccessFactors) mettono nel titolo il segnaposto del modello ("${translations[locale].headerString}"):
+// il titolo si ricava dall'indirizzo, "/job/Sassari-Manutentore-Elettrico-46346/1380944355/" → "Manutentore Elettrico"
+export function titoloDaSegnaposto(titolo, link) {
+  if (titolo && !/\$\{|\{\{|translations\[/.test(titolo)) return titolo;
+  const slug = decodeURIComponent((String(link || '').match(/\/job\/([^/]+)\//) || [])[1] || '');
+  const pezzi = slug.split('-').filter(Boolean);
+  while (pezzi.length && /^\d+$/.test(pezzi.at(-1))) pezzi.pop();
+  for (let n = Math.min(3, pezzi.length - 1); n >= 1; n--) {
+    const prima = pezzi.slice(0, n).join(' ');
+    const l = trovaLuogo(prima);
+    if (l?.comune && l.comune.toLowerCase().replace(/[^a-z]/g, '') === prima.toLowerCase().replace(/[^a-z]/g, '')) { pezzi.splice(0, n); break; }
+  }
+  return pezzi.join(' ') || titolo;
+}
+
 export function normalizza(grezzo) {
   // il testo può arrivare dalla cache con entità HTML non ancora decodificate
-  const g = { ...grezzo, titolo: grezzo.titolo && entita(String(grezzo.titolo)) };
+  const g = { ...grezzo, titolo: grezzo.titolo && titoloDaSegnaposto(entita(String(grezzo.titolo)), grezzo.url) };
   const testo = pulisciDatiPersonali(entita(String(g.testo || '')));
   if (!g.titolo || !g.url) return { scarto: 'dati mancanti' };
   if (linkGenerico(g.url)) return { scarto: 'link generico (non porta all\u2019annuncio)' };
