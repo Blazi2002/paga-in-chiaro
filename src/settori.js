@@ -3,6 +3,16 @@
 export const SETTORI = [
   // Regole precise prima di tutto (verifica indipendente del 19/12: 1 annuncio su 5 era nel settore sbagliato,
   // soprattutto ruoli d'ufficio finiti in Negozi per la parola "Retail" e titoli in francese o spagnolo).
+  // controllo dei settori del 20/12 (100 annunci nuovi): altri titoli d'ufficio e tecnici finiti nel posto sbagliato
+  ['Tecnici ed edilizia', /customer service (?:technician|engineer)|field service|site operations/i],
+  ['Tech e IT', /\bsystem analyst|application (?:maintenance|specialist)|\boss architect|\bmoc\b|\bsql server/i],
+  ['HR, legale e uffici', /costo del lavoro/i],
+  ['Finanza e amministrazione', /financial reporting|global reporting|planning (?:&|and) control|^assurance\b/i],
+  ['Vendite e business', /product specialist|tecnico commerciale|vendor manager/i],
+  ['Logistica e magazzino', /logistics area manager/i],
+  ['Ristorazione e turismo', /lavaggio stoviglie/i],
+  ['Negozi e supermercati', /operatore di filiale/i],
+  ['Ingegneria e R&D', /biostatistic/i],
   ['Ristorazione e turismo', /^(?!.*(?:montator|installat|progettist|arred|vendit|showroom)).*(?:\bcucin[ae]\b|aiuto cucina|\bfront desk\b)/i],
   ['Ingegneria e R&D', /\bingenier[oa]s?\b|\bing[ée]nieur|\bchef de (?:la conception|projet|produit)|health,? safety|\bhse\b|prevenzione e protezione|\brspp\b|supplier (?:development|quality) engineer|\bqa training|documentation specialist/i],
   ['Marketing e design', /marketing strategy|\bactivation (?:linear|programmatic|media)|media planning|linear planning|programmatic/i],

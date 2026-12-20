@@ -124,3 +124,30 @@ test('regole precise senza esagerare: montatore di cucine, SAP Solvency, presale
   assert.notEqual(trovaSettore('Technology Presales & Activation Leader'), 'Marketing e design');
   assert.notEqual(trovaSettore('Junior Proposal Specialist - Deal Activation Area'), 'Marketing e design');
 });
+
+test("controllo dei settori del 20/12: i titoli sbagliati vanno nel settore giusto", () => {
+  const casi = {
+    "IFRS 17 Application Specialist – SQL Server.": "Tech e IT",
+    "Field Projects Site Operations Specialist": "Tecnici ed edilizia",
+    "System Analyst": "Tech e IT",
+    "Tecnico Moc Junior": "Tech e IT",
+    "Application Maintenance JR Specialist": "Tech e IT",
+    "PLANNING & CONTROL ANALYST": "Finanza e amministrazione",
+    "Operatore di Filiale (m/f/x) - Trieste (TS)": "Negozi e supermercati",
+    "Logistics Area Manager, FC Operations": "Logistica e magazzino",
+    "IT APPLICATION SPECIALIST": "Tech e IT",
+    "Associate Vendor Manager- fixed term contract (12 months)": "Vendite e business",
+    "Assurance - Candidatura Spontanea Stage & Entry Level": "Finanza e amministrazione",
+    "TREZZO SULL' ADDA_ADDETTI/E LAVAGGIO STOVIGLIE - Sostituzione": "Ristorazione e turismo",
+    "OSS Architect - Autonomous Networks": "Tech e IT",
+    "Product Specialist CARDIO-PED Bari": "Vendite e business",
+    "Senior Biostatistician": "Ingegneria e R&D",
+    "Specialista Costo del lavoro": "HR, legale e uffici",
+    "Business Analytics & Global Reporting Lead": "Finanza e amministrazione",
+    "TECNICO COMMERCIALE - SETTORE CLEANING": "Vendite e business",
+    "Financial Reporting Expert": "Finanza e amministrazione",
+    "Customer Service Technician": "Tecnici ed edilizia",
+    "Customer Service Engineer Molecular Imaging -Siciliy, Italy": "Tecnici ed edilizia"
+  };
+  for (const [titolo, atteso] of Object.entries(casi)) assert.equal(trovaSettore(titolo), atteso, titolo);
+});
