@@ -13,7 +13,7 @@ const ALIAS = {
   'reggio calabria': 'reggio di calabria', 'forli': "forli'", 'pesaro urbino': 'pesaro', 'monza brianza': 'monza', 'l aquila': "l'aquila",
   'sesto s. giovanni': 'sesto san giovanni',
   // frazioni e nomi corti visti nell'archivio (20/12)
-  mestre: 'venezia', marghera: 'venezia', torrazza: 'torrazza piemonte', 'passo corese': 'fara in sabina', 'cologna spiaggia': 'roseto degli abruzzi', 'caslino al piano': 'cadorago', 'agrate': 'agrate brianza', 'san donato': 'san donato milanese', 'pozzuoli (na)': 'pozzuoli',
+  mestre: 'venezia', marghera: 'venezia', frattocchie: 'marino', 'marino frattocchie': 'marino', 'fiumicino aeroporto': 'fiumicino', torrazza: 'torrazza piemonte', 'passo corese': 'fara in sabina', 'cologna spiaggia': 'roseto degli abruzzi', 'caslino al piano': 'cadorago', 'agrate': 'agrate brianza', 'san donato': 'san donato milanese', 'pozzuoli (na)': 'pozzuoli',
 };
 
 const REGIONI_EN = {
@@ -260,6 +260,13 @@ export function luogoDaUrl(url) {
 // purché il comune trovato stia nella provincia o regione indicata dal campo (se il campo ne indica una).
 export function scegliLuogo({ luogo: campo = '', testo = '', titolo = '', url = '', sede = '' } = {}) {
   const dalCampo = trovaLuogo(campo);
+  // il posto di lavoro dichiarato nel testo ("Sede di lavoro: Fiumicino Aeroporto", "Work location: Ozzano dell'Emilia (BO)",
+  // "📍 Sede di lavoro Alta Valle Susa (TO)") vince sul campo luogo, che spesso è la sede legale o la filiale (controllo del 20/12)
+  const dich = luogoDichiarato(testo);
+  // più sedi dichiarate ("Roma o Milano") che comprendono quella del campo: vale il campo
+  const nelDichiarato = dalCampo?.comune && dich && norm(dich.testo).includes(norm(String(dalCampo.comune).split('/')[0]));
+  if (dich?.comune && !nelDichiarato) { const { testo: _t, ...l } = dich; return l; }
+  if (dich?.sigla && dalCampo?.comune && dalCampo.sigla === dich.sigla && !dich.testo.toLowerCase().includes(String(dalCampo.comune).toLowerCase().split('/')[0])) return { comune: null, sigla: dich.sigla, provincia: dich.provincia, regione: dich.regione };
   if (dalCampo?.comune) return dalCampo;
   const candidati = [luogoDalTesto(testo), luogoDalTitolo(titolo), luogoDaUrl(url), sede ? trovaLuogo(sede) : null];
   const compatibile = (c) => c?.comune && (!dalCampo || (dalCampo.sigla ? c.sigla === dalCampo.sigla : !dalCampo.regione || c.regione === dalCampo.regione));
@@ -278,4 +285,19 @@ export function luogoDalTitolo(titolo) {
     if (l) return l;
   }
   return null;
+}
+
+// Posto di lavoro dichiarato con un'etichetta forte (non "sede legale", non "filiale di riferimento")
+export function luogoDichiarato(testo) {
+  const m = String(testo || '').match(/(?:sede di lavoro|luogo di lavoro|work location|località di lavoro|📍\s*sede(?: di lavoro)?|presso la sede di)\s*:?\s*([^\n.;•·]{2,60})/i);
+  if (!m) return null;
+  const pezzo = m[1].replace(/\s+(?:il presente|l'offerta|la sede non|orario|contratto|tipologia|job summary|candidati|ambito)\b.*$/i, '');
+  // "Full remote, ma si prediligono profili su Roma…": non è un posto di lavoro
+  if (/remot/i.test(pezzo)) return null;
+  // indirizzi: "Via Vicenza 25, 39100 Bolzano BZ" → la via non è il comune; si tolgono via e CAP
+  const senzaVia = pezzo
+    .replace(/\b(?:via|viale|v\.le|piazza|p\.za|piazzale|corso|c\.so|largo|strada|vicolo|contrada)\s+[^,\d]{1,40}?\s*\d*[a-z]?\s*(?:,|(?=\s\d{5}\b)|$)/gi, ' ')
+    .replace(/\b\d{5}\b/g, ' ').replace(/\s+/g, ' ').trim();
+  const l = luogoDalTesto(`Sede di lavoro: ${senzaVia}`) || trovaLuogo(senzaVia);
+  return l ? { ...l, testo: pezzo } : null;
 }

@@ -10,18 +10,18 @@
   "incoerenti": 4
  },
  "remoti": {
-  "totale": 179,
-  "conPagina": 171,
-  "confermati": 171,
+  "totale": 154,
+  "conPagina": 146,
+  "confermati": 146,
   "nonConfermati": 0
  },
- "partTime": 912,
+ "partTime": 909,
  "scaduti": 0,
  "perFonte": [
   {
    "nome": "Manpower",
    "annunci": 184,
-   "senzaComune": 50,
+   "senzaComune": 49,
    "senzaProvincia": 5,
    "incoerenti": 0
   },
@@ -121,6 +121,13 @@
    "annunci": 4,
    "senzaComune": 1,
    "senzaProvincia": 1,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Synergie",
+   "annunci": 181,
+   "senzaComune": 1,
+   "senzaProvincia": 0,
    "incoerenti": 0
   },
   {

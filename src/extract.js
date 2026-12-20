@@ -39,8 +39,12 @@ export function trovaModalita(testo, extra = {}, opz = {}) {
   if (REMOTO_ESPLICITO.test(t)) return 'Da remoto';
   // il campo luogo dell'ATS dice "Remote" ("Bologna or Remote"): conta, ma mai per un ruolo con sede fisica
   if (extra.remotoNelLuogo && !opz.sedeFisica) return 'Da remoto';
+  // modalità dichiarata in sede ("Sede di lavoro: Di persona", "Modalità: in presenza") vince sulle frasi generiche
+  if (/(?:sede di lavoro|modalit[aà](?: di lavoro)?|workplace(?: type)?|tipo di lavoro)\s*:?\s*(?:di persona|in presenza|in sede|on-?site)\b/.test(t)) return 'In sede';
+  // ruoli con sede fisica (ristorante, negozio, ospedale…): ibrido solo se è detto come modalità di quel lavoro,
+  // non per la frase aziendale "crediamo in un modello di lavoro flessibile e ibrido" (Burger King, controllo del 20/12)
+  if (opz.sedeFisica) return /(?:modalit[aà](?: di lavoro)?|workplace(?: type)?|work model|tipo di lavoro)\s*:?\s*(?:ibrid|hybrid)|smart working (?:di |per )?\d|\d\s*giorn[oi] (?:di |in )?(?:smart|remoto)/.test(t) ? 'Ibrido' : 'In sede';
   if (extra.ibrido === true || /\bibrid|hybrid|smart[\s-]?working|lavoro agile/.test(t) || IBRIDO_GIORNI.test(t)) return 'Ibrido';
-  if (opz.sedeFisica) return 'In sede';
   if (extra.remoto === true || REMOTO_MODALITA.test(t)) return 'Da remoto';
   return 'In sede';
 }

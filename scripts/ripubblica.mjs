@@ -15,7 +15,7 @@ import { titoloDaSegnaposto } from '../src/normalizza.js';
 import { scriviDatiSito } from './dati-sito.mjs';
 import { applicaTetto } from './tetto.mjs';
 import { caricaRegistro, caricaDecisioni, fonteAmmessa } from './registro.mjs';
-import { scegliLuogo, trovaLuogo, senzaNomiComposti } from '../src/geo.js';
+import { scegliLuogo, trovaLuogo, senzaNomiComposti, luogoDichiarato } from '../src/geo.js';
 import { trovaModalita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO } from '../src/extract.js';
 import { scaduto } from '../src/scadenze.js';
 import { caricaPagine } from './verifica/pagine.mjs';
@@ -65,7 +65,8 @@ for (const a of dati.annunci) {
     const nl = (x) => senzaNomiComposti(String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’`´]/g, "'").replace(/\s+/g, ' ')).replace(/-/g, ' ');
     const giaNelCampo = (a.citta && nl(a.luogo).includes(nl(a.citta.split('/')[0]))) || (a.regione && nl(a.luogo).includes(nl(a.regione)) && (!campo?.sigla || !a.provincia || campo.sigla === a.provincia));
     const contraddice = campo && a.regione && !giaNelCampo && (campo.regione !== a.regione || (campo.sigla && a.provincia && campo.sigla !== a.provincia));
-    const p = !nuovo ? null : !a.citta ? (nuovo.comune || !a.regione || contraddice ? nuovo : null) : (campo?.comune && !giaNelCampo) || contraddice ? nuovo : null;
+    const dichiarato = pagina ? luogoDichiarato(pagina) : null;
+    const p = !nuovo ? null : dichiarato?.comune || (dichiarato?.sigla && !dichiarato.comune && a.citta && dichiarato.sigla === a.provincia) ? nuovo : !a.citta ? (nuovo.comune || !a.regione || contraddice ? nuovo : null) : (campo?.comune && !giaNelCampo) || contraddice ? nuovo : null;
     if (p && ((p.comune ?? null) !== (a.citta ?? null) || (p.sigla ?? null) !== (a.provincia ?? null) || (p.regione ?? null) !== (a.regione ?? null))) {
       a.citta = p.comune ?? null; a.provincia = p.sigla ?? null; a.regione = p.regione ?? null; cambiati.luogo++;
     }

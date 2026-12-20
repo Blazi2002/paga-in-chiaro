@@ -136,3 +136,29 @@ test('14. part-time: campo strutturato, ore, contratto, e la cifra riferita al t
   assert.equal(tempoParziale('Responsabile di sala', 'Tipologia oraria: 30 ore Inquadramento: 4° livello'), true);
   assert.equal(tempoParziale('Thermodynamic Engineer', 'Country All Function All Full or Part Time All Position Level All'), false);
 });
+
+test('controllo a mano del 20/12 (100 annunci): il posto di lavoro dichiarato nel testo vince sul campo (sede legale o filiale)', () => {
+  assert.equal(scegliLuogo({ luogo: 'ROMA, Italy | IT', testo: 'Sede di lavoro: Fiumicino Aeroporto Tipologia di offerta: contratto' }).comune, 'Fiumicino');
+  assert.equal(scegliLuogo({ luogo: 'Rimini, 45, IT', testo: 'Work location: Ozzano dell’Emilia (BO) JOB SUMMARY' }).comune, "Ozzano dell'Emilia");
+  const valle = scegliLuogo({ luogo: 'Torino, Piemonte, ITA', testo: '📍 Sede di lavoro Alta Valle Susa (TO) La sede non è servita dai mezzi' });
+  assert.equal(valle.comune, null); assert.equal(valle.sigla, 'TO');
+  assert.equal(scegliLuogo({ luogo: 'Marino frattocchie, IT, 40' }).comune, 'Marino');
+  assert.equal(scegliLuogo({ luogo: 'Milano, MI, IT', testo: 'Filiale UMANA di riferimento: Alzate Brianza' }).comune, 'Milano');
+  assert.equal(scegliLuogo({ luogo: 'Friuli-Venezia Giulia, TS, IT', testo: 'da inserire presso la sede di Trieste. La risorsa' }).comune, 'Trieste');
+});
+
+test('controllo a mano del 20/12: ristorante non è ibrido per la frase aziendale; "Sede di lavoro: Di persona" è in sede', () => {
+  const bk = 'Sede di lavoro: Di persona. Crediamo in un modello di lavoro flessibile e ibrido, ma offriamo anche uffici moderni';
+  assert.equal(trovaModalita(bk, {}, { sedeFisica: true }), 'In sede');
+  assert.equal(trovaModalita('Crediamo in un modello di lavoro flessibile e ibrido', {}, { sedeFisica: true }), 'In sede');
+  assert.equal(trovaModalita('Modalità di lavoro: ibrida', {}, { sedeFisica: true }), 'Ibrido');
+  assert.equal(trovaModalita('Crediamo in un modello di lavoro flessibile e ibrido'), 'Ibrido');
+});
+
+test('posto dichiarato: la via non è il comune, "Roma o Milano" non toglie il campo, "Full remote" non è un posto', async () => {
+  const { luogoDichiarato } = await import('../src/geo.js');
+  assert.equal(luogoDichiarato('LUOGO DI LAVORO Via Vicenza 25, 39100 Bolzano BZ AMBITO DI ATTIVITÀ').comune, 'Bolzano/Bozen');
+  assert.equal(luogoDichiarato('Sede di lavoro: Viale Lombardia 12, Milano').comune, 'Milano');
+  assert.equal(luogoDichiarato('Sede di lavoro : Full remote, ma si prediligono profili su Roma'), null);
+  assert.equal(scegliLuogo({ luogo: 'Milano, Lombardia, IT', testo: 'Sede di lavoro: Roma o Milano; - Modalità' }).comune, 'Milano');
+});

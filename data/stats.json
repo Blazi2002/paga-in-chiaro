@@ -1128,63 +1128,17 @@
   }
  ],
  "ripubblicato": {
-  "quando": "2026-12-20T14:30:14.126Z",
-  "tolti": [
-   {
-    "motivo": "scaduto (data di scadenza o evento già passata: 31.12.2021)",
-    "azienda": "Nexi",
-    "titolo": "Nexi SmartPOS Cassa",
-    "luogo": "Italia"
-   },
-   {
-    "motivo": "scaduto (data nel titolo già passata: 20 NOVEMBRE)",
-    "azienda": "Manpower",
-    "titolo": "Recruiting Day Manpower per Biofarma Group - 20 NOVEMBRE",
-    "luogo": "Friuli-Venezia Giulia, UD, IT"
-   },
-   {
-    "motivo": "la cifra è un bonus di periodo, non lo stipendio",
-    "azienda": "Target Italia",
-    "titolo": "Brand Expert - Sicilia",
-    "luogo": "Sicily | Sicilia | Italy"
-   },
-   {
-    "motivo": "la cifra è un bonus di periodo, non lo stipendio",
-    "azienda": "Target Italia",
-    "titolo": "Brand Expert - Friuli Venezia Giulia",
-    "luogo": "Friuli-Venezia Giulia | Italy"
-   },
-   {
-    "motivo": "scaduto (data nel titolo già passata: 22 dicembre)",
-    "azienda": "Octopus Energy Italia",
-    "titolo": "Entra nella Rivoluzione Energetica Octopus: ti aspettiamo il 21 e il 22 dicembre!",
-    "luogo": "Roma (IT) | Roma (IT) | IT"
-   }
-  ],
+  "quando": "2026-12-20T14:47:07.482Z",
+  "tolti": [],
   "cambiati": {
-   "settore": 23,
+   "settore": 0,
    "titolo": 0,
    "cifra": 0,
-   "luogo": 138,
-   "modalita": 119,
-   "partTime": 72,
-   "tempoPieno": 13
+   "luogo": 11,
+   "modalita": 25,
+   "partTime": 5,
+   "tempoPieno": 0
   },
-  "settoriCambiati": {
-   "Altro → Ingegneria e R&D": 1,
-   "Pulizie e servizi → Finanza e amministrazione": 6,
-   "Marketing e design → Negozi e supermercati": 1,
-   "Negozi e supermercati → Finanza e amministrazione": 1,
-   "Ingegneria e R&D → Finanza e amministrazione": 1,
-   "Negozi e supermercati → Logistica e magazzino": 1,
-   "Finanza e amministrazione → Ristorazione e turismo": 1,
-   "Consulenza e progetti → Negozi e supermercati": 3,
-   "Consulenza e progetti → Vendite e business": 1,
-   "Altro → Finanza e amministrazione": 1,
-   "Negozi e supermercati → HR, legale e uffici": 1,
-   "Pulizie e servizi → Logistica e magazzino": 1,
-   "Consulenza e progetti → Tech e IT": 3,
-   "Consulenza e progetti → HR, legale e uffici": 1
-  }
+  "settoriCambiati": {}
  }
 }
