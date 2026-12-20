@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy · Paga in chiaro</title>
+<meta name="description" content="Quali dati usa Paga in chiaro: niente account, il CV resta nel browser, nessun dato personale dagli annunci.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#000,#f2f2f2);--grey:light-dark(#666,#9a9a9a);--rule:light-dark(#000,#f2f2f2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:clamp(24px,5vw,64px) max(5vw,16px)}
+h1{font-variation-settings:"wdth" 112;font-weight:800;font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0 0 8px;border-top:6px solid var(--rule);padding-top:16px}
+h2{font-variation-settings:"wdth" 112;font-weight:800;font-size:22px;line-height:1.2;margin:32px 0 8px}
+p,li{max-width:66ch}
+.small{color:var(--grey);font-size:14px}
+a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+  <p><a href="./">← Paga in chiaro</a></p>
+  <h1>Privacy</h1>
+  <p class="small">Aggiornata il 20 dicembre 2026.</p>
+
+  <h2>Niente account, niente tracciamento</h2>
+  <p>Per usare Paga in chiaro non serve registrarsi. Il sito non usa cookie di profilazione né strumenti di statistica. È ospitato su GitHub Pages, che come ogni server registra l’indirizzo IP delle richieste; il carattere tipografico arriva da Google Fonts.</p>
+
+  <h2>Il tuo CV resta sul tuo dispositivo</h2>
+  <p>Se carichi il CV per vedere il match con gli annunci, il file viene letto nel browser e non viene inviato a nessuno: né a noi, né a terzi.</p>
+
+  <h2>Gli annunci: solo fatti, nessun dato personale</h2>
+  <p>Leggiamo le pagine carriere pubbliche delle aziende e delle agenzie per il lavoro. Dagli annunci prendiamo titolo, azienda, luogo, cifra, contratto e benefit. Non pubblichiamo nomi, email o telefoni di selezionatori o referenti. Il pulsante “Candidati” porta sempre all’annuncio originale: la candidatura la gestisce l’azienda.</p>
+
+  <h2>Classificazione dei settori con l’intelligenza artificiale</h2>
+  <p>Per assegnare il settore a un annuncio usiamo prima il reparto dichiarato dall’azienda e alcune regole fisse. Quando non bastano, possiamo usare un modello di intelligenza artificiale (Claude di Anthropic). Al modello inviamo <strong>solo il titolo dell’annuncio e l’inizio della sua descrizione</strong> (al massimo 500 caratteri), dopo aver tolto email, numeri di telefono, indirizzi web e nomi di referenti. Non inviamo mai dati delle persone che usano il sito, né il CV. Ogni titolo viene classificato una sola volta e il risultato (titolo e settore) è conservato nel codice pubblico del progetto.</p>
+
+  <h2>Contatti</h2>
+  <p>Per domande o per segnalare un dato che non dovrebbe esserci: <a href="https://github.com/Blazi2002/paga-in-chiaro/issues">apri una segnalazione su GitHub</a>.</p>
+</main>
+</body>
+</html>

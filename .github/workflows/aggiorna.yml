@@ -76,7 +76,7 @@ jobs:
           JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
         run: node scripts/ingest.mjs
       - name: Salva la cache delle agenzie (anche se il giro fallisce)
-        if: always() && hashFiles('data-cache/agenzie.json') != ''
+        if: always() && (hashFiles('data-cache/agenzie.json') != '' || hashFiles('data-cache/descrizioni.json') != '')
         uses: actions/cache/save@v4
         with:
           path: data-cache

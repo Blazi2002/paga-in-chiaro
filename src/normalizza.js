@@ -171,6 +171,8 @@ export function normalizza(grezzo) {
       // agenzia per il lavoro che pubblica l'annuncio (null = annuncio dell'azienda) e azienda cliente, se dichiarata
       tramite: agenziaDi(g),
       ...(daGuardare ? { daGuardare } : {}),
+      // reparto o team dichiarato dall'ATS: non si mostra, serve a scegliere il settore
+      ...(g.reparto ? { reparto: String(g.reparto).slice(0, 120) } : {}),
       ...(coerenza?.sospeso ? { sospeso: coerenza.sospeso, estrattoSospeso: coerenza.estratto } : {}),
       // bonus o variabile oltre alla RAL fissa: sul sito l'etichetta "+ bonus/variabile"
       ...(coerenza?.extra ? { extra: true } : {}),

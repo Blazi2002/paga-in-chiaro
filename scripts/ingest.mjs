@@ -14,6 +14,7 @@ import { createHash } from 'node:crypto';
 import { applicaTetto } from './tetto.mjs';
 import { esitoControllato, firmaCifra } from '../src/coerenza.js';
 import { dettaglioErrore } from './rete.mjs';
+import { pulisciDescrizione } from '../src/settori-ai.js';
 import { aggiorna429 } from './regola429.mjs';
 import { caricaRegistro, salvaRegistro, voceRegistro, caricaDecisioni, fonteAmmessa, spenta, violazioni, soloFatti, soloFattiAnnuncio } from './registro.mjs';
 
@@ -169,6 +170,7 @@ const scarti = {};
 // non c'è una decisione in data/cifre-controllate.json ({ id: { esito: "pubblica"|"scarta", firma, nota, data } }).
 const controllate = existsSync(join(root, 'data/cifre-controllate.json')) ? leggi('data/cifre-controllate.json') : {};
 const sospesi = [];
+const descrizioni = new Map();
 const passatiPerFonte = {};
 const visti = new Map(); // chiave -> posizione in annunci
 const annunci = [];
@@ -202,6 +204,9 @@ for (const g of grezzi) {
   }
   delete r.annuncio.sospeso;
   delete r.annuncio.estrattoSospeso;
+  // inizio della descrizione, ripulito da dati personali: resta nella cache privata del giro (non nel repository)
+  // e serve solo alla classificazione del settore (sistema misto del 20/12)
+  descrizioni.set(r.annuncio.id, pulisciDescrizione(g.testo));
   // per le agenzie conta l'azienda cliente, se dichiarata: così l'annuncio dell'agenzia e quello dell'azienda coincidono
   const chiave = `${r.annuncio.cliente || r.annuncio.azienda}|${r.annuncio.titolo}|${r.annuncio.citta}`.toLowerCase().replace(/[^a-z0-9|]+/g, '');
   const base = soloFatti(registro, g._az) ? soloFattiAnnuncio(r.annuncio) : r.annuncio;
@@ -307,6 +312,7 @@ if (prec && !prec.esempio && precTotale >= 200 && totaleSenzaTetto < precTotale 
 writeFileSync(fileStorico, JSON.stringify(storico) + '\n');
 // file compatto: un annuncio per riga, senza campi vuoti (il sito tratta assente come vuoto)
 const compatto = (o) => JSON.stringify(o, (k, v) => (v === null || v === false ? undefined : v));
+writeFileSync(join(root, 'data-cache/descrizioni.json'), JSON.stringify(Object.fromEntries(annunci.map((a) => [a.id, { t: a.titolo, d: descrizioni.get(a.id) || '' }]))));
 writeFileSync(join(root, 'data/jobs.json'), `{"aggiornato":${JSON.stringify(oggi)},"esempio":false,"totaleSenzaTetto":${totaleSenzaTetto},"annunci":[\n${annunci.map(compatto).join(',\n')}\n]}\n`);
 scriviDatiSito({ aggiornato: oggi, esempio: false, annunci });
 // robots.txt: impronta di ogni dominio letto stanotte, per accorgersi se cambia da una notte all'altra

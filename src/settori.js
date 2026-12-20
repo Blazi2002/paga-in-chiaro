@@ -89,3 +89,17 @@ export function trovaSettore(titolo = '', testo = '') {
   }
   return ALTRO;
 }
+
+// Regole "forzate" (casi noti, decise a mano nelle verifiche): sono le righe precise in cima a SETTORI,
+// prima delle regole generiche per parola ("operai e stampa prima di tutto…"). Nel sistema misto del 20/12
+// valgono come override sopra reparto ATS e AI.
+const PRIMA_GENERICA = SETTORI.findIndex(([, re]) => /stampa digitale/.test(re.source));
+export const REGOLE_FORZATE = SETTORI.slice(0, PRIMA_GENERICA);
+export function settoreForzato(titolo = '') {
+  const t = pulisciTitolo(String(titolo || ''));
+  for (const [nome, re, opz] of REGOLE_FORZATE) {
+    if (opz?.soloMisto && tuttoMaiuscolo(t)) continue;
+    if (re.test(t)) return nome;
+  }
+  return null;
+}

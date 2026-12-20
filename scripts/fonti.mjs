@@ -35,6 +35,9 @@ function retribuzione(da, a, periodo, valuta) {
   return { da: min ?? max, a: max ?? min, periodo, valuta: 'EUR' };
 }
 
+// Reparto o team dichiarato dall'ATS ("Engineering", "Finance", "Sales / EMEA"): serve a scegliere il settore (20/12)
+const reparto = (...v) => [...new Set(v.flat().filter((x) => typeof x === 'string' && x.trim()).map((x) => htmlInTesto(x).trim()))].join(' / ').slice(0, 120) || null;
+
 // --- Greenhouse -------------------------------------------------------------
 export async function greenhouse(az) {
   const base = az.eu ? 'https://boards-api.eu.greenhouse.io' : 'https://boards-api.greenhouse.io';
@@ -52,6 +55,7 @@ export async function greenhouse(az) {
       url: j.absolute_url,
       pubblicato: j.first_published || j.updated_at,
       retribuzione: r ? retribuzione(r.min_cents / 100, r.max_cents / 100, 'anno', r.currency_type) : null,
+      reparto: reparto((j.departments || []).map((d) => d.name)),
     };
   });
 }
@@ -75,6 +79,7 @@ export async function lever(az) {
       retribuzione: s ? retribuzione(s.min, s.max, periodoDa(s.interval), s.currency) : null,
       remoto: j.workplaceType === 'remote',
       ibrido: j.workplaceType === 'hybrid',
+      reparto: reparto(j.categories?.department, j.categories?.team),
     };
   });
 }
@@ -100,6 +105,7 @@ export async function ashby(az) {
       retribuzione: c ? retribuzione(c.minValue, c.maxValue, periodoDa(c.interval), c.currencyCode) : null,
       remoto: j.isRemote === true || j.workplaceType === 'Remote',
       ibrido: j.workplaceType === 'Hybrid',
+      reparto: reparto(j.department, j.team),
     };
   });
 }
@@ -125,7 +131,7 @@ export async function workable(az, { maxDettagli = 300 } = {}) {
     if (!token) break;
   }
   if (maxDettagli === 0) {
-    return elenco.map((j) => ({ fonte: 'workable', idEsterno: j.shortcode, titolo: j.title, azienda: az.nome, luogo: [j.location?.city, j.location?.country, ...(j.locations || []).map((l) => `${l.city || ''} ${l.country || ''}`)].filter(Boolean).join(' | '), testo: '', url: `https://apply.workable.com/${az.slug}/j/${j.shortcode}/` }));
+    return elenco.map((j) => ({ fonte: 'workable', idEsterno: j.shortcode, titolo: j.title, azienda: az.nome, reparto: reparto(j.department), luogo: [j.location?.city, j.location?.country, ...(j.locations || []).map((l) => `${l.city || ''} ${l.country || ''}`)].filter(Boolean).join(' | '), testo: '', url: `https://apply.workable.com/${az.slug}/j/${j.shortcode}/` }));
   }
   const out = [];
   const luogoW = (j) => [j.location?.city, j.location?.country, ...(j.locations || []).map((l) => `${l.city || ''} ${l.country || ''}`), j.remote ? 'remote' : ''].join(' ');
@@ -149,6 +155,7 @@ export async function workable(az, { maxDettagli = 300 } = {}) {
       pubblicato: j.published,
       remoto: j.remote === true || j.workplace === 'remote',
       ibrido: j.workplace === 'hybrid',
+      reparto: reparto(j.department),
     });
     await pausa(250);
   }
@@ -170,6 +177,7 @@ export async function recruitee(az) {
     retribuzione: j.salary ? retribuzione(j.salary.min, j.salary.max, periodoDa(j.salary.period), j.salary.currency) : null,
     remoto: j.remote === true,
     ibrido: j.hybrid === true,
+    reparto: reparto(j.department, j.category_code),
   }));
 }
 
@@ -204,6 +212,7 @@ export async function smartrecruiters(az, { maxDettagli = 300 } = {}) {
       url: `https://jobs.smartrecruiters.com/${az.slug}/${j.id}`,
       pubblicato: j.releasedDate,
       remoto: j.location?.remote === true,
+      reparto: reparto(j.department?.label, j.function?.label),
     });
     await pausa(250);
   }
@@ -365,6 +374,7 @@ export async function teamtailor(az) {
       pubblicato: campo(it, 'pubDate') ? new Date(campo(it, 'pubDate')).toISOString() : null,
       remoto: /<remoteStatus>fully|remote_status[^>]*>fully/i.test(it),
       ibrido: /<remoteStatus>hybrid|remote_status[^>]*>hybrid/i.test(it),
+      reparto: reparto(campo(it, 'teamtailor:department'), campo(it, 'department'), campo(it, 'tt:department')),
     };
   });
 }
@@ -385,6 +395,7 @@ export async function personio(az) {
       testo: `${descr}\n${campo(p, 'employmentType')} ${campo(p, 'schedule')}`,
       url: campo(p, 'applyUrl') || `https://${az.slug}.jobs.personio.${dominio}/job/${id}`,
       pubblicato: campo(p, 'createdAt'),
+      reparto: reparto(campo(p, 'department'), campo(p, 'recruitingCategory'), campo(p, 'occupationCategory')),
     };
   });
 }
@@ -402,6 +413,7 @@ export async function breezy(az) {
     url: j.url,
     pubblicato: j.published_date,
     remoto: j.location?.is_remote === true,
+    reparto: reparto(j.department),
   }));
 }
 
@@ -525,6 +537,7 @@ export async function successfactors(az) {
       luogo: [luogoTitolo, (testo.match(/Job Location:\s*([^\n]+)/i) || [])[1]].filter(Boolean).join(' | '),
       testo, url: campo(it, 'link'),
       pubblicato: campo(it, 'pubDate') ? new Date(campo(it, 'pubDate')).toISOString() : null,
+      reparto: reparto(campo(it, 'category'), (testo.match(/(?:Job Category|Categoria|Area|Function|Funzione)\s*:\s*([^\n]{2,60})/i) || [])[1]),
     };
   });
 }
@@ -784,6 +797,7 @@ export function daPaginaAnnuncio(html, url, az) {
       luogo: [remotoJsonLd(jp), luogoJsonLd(jp)].filter(Boolean).join(' | ') || luogoDaRegex(html, az) || az.luogoPredefinito || (az.paese === 'estero' ? '' : 'Italia'), testo: htmlInTesto(jp.description), url,
       ...(remotoJsonLd(jp) ? { remoto: true } : {}),
       pubblicato: jp.datePosted, scade: isoOppure(jp.validThrough), retribuzione: salarioJsonLd(jp),
+      reparto: reparto([jp.occupationalCategory].flat(), [jp.industry].flat()),
     };
   }
   const md = microdatiJobPosting(html);
