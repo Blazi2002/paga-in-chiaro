@@ -24,13 +24,58 @@ export function trovaBenefit(testo) {
   return BENEFIT.filter(([, re]) => re.test(t)).map(([nome]) => nome);
 }
 
-export function trovaModalita(testo, extra = {}) {
+// Modalità di lavoro. Verifica di Christian del 20/12: un "Night Auditor" in hotel risultava "Da remoto" perché
+// bastava la parola "remote" ovunque nel testo. Ora:
+//  - "Da remoto" solo se il testo lo dice come modalità del lavoro (full remote, lavoro da remoto, remote position…)
+//    o se lo dice il campo dell'ATS;
+//  - un ruolo con sede fisica (hotel, negozio, cantiere, ospedale, magazzino, produzione) è da remoto solo se il testo
+//    dice esplicitamente full remote / 100% da remoto: il campo dell'ATS e le menzioni generiche non bastano.
+const REMOTO_ESPLICITO = /(?:location|sede)\s*:\s*(?:full[\s-]?)?remote\b|\bor remote\b|\bremote or hybrid\b|\bremote (?:across|anywhere in|from anywhere in) (?:europe|italy|italia|the eu)|full[\s-]?remote|100\s?% (?:remote|da remoto|in remoto)|completamente (?:da|in) remoto|interamente (?:da|in) remoto|fully remote|remote[- ]only|solo da remoto/;
+const REMOTO_MODALITA = /\b(?:remote|remoto) (?:work|working|position|role|job|contract|opportunity|first|friendly|setup)\b|\bremote-first\b|\bwork(?:ing)? (?:from home|remotely)\b|\blavoro (?:da|in) remoto\b|\b(?:posizione|ruolo|contratto|attivit[aà]) (?:da|in) remoto\b|(?:location|sede|luogo di lavoro|modalit[aà](?: di lavoro)?)\s*:\s*(?:full[\s-]?)?(?:remote|remoto|da remoto)\b|\(remote\)|\bremote,? (?:italy|italia|eu|europe|emea)\b/;
+const IBRIDO_GIORNI = /mostly remote|partly remote|partially remote|meeting in the office|remote (?:and|\/|or) (?:office|on-?site)|in (?:the )?office \d|\d\s*(?:giorn[oi]|days?)[^.\n]{0,25}(?:da|in) remoto|(?:da|in) remoto[^.\n]{0,25}\d\s*(?:giorn[oi]|days?)/;
+export const SEDE_FISICA = new Set(['Ristorazione e turismo', 'Negozi e supermercati', 'Sanità e assistenza', 'Logistica e magazzino', 'Produzione e operai', 'Tecnici ed edilizia', 'Pulizie e servizi']);
+export function trovaModalita(testo, extra = {}, opz = {}) {
   const t = String(testo || '').toLowerCase();
-  if (extra.remoto === true || /full[\s-]?remote|100\s?% (?:remote|da remoto)|completamente da remoto|interamente da remoto|fully remote/.test(t)) return 'Da remoto';
-  if (extra.ibrido === true || /\bibrid|hybrid|smart[\s-]?working|lavoro agile/.test(t)) return 'Ibrido';
-  if (/\bremote\b|da remoto/.test(t)) return 'Da remoto';
+  if (REMOTO_ESPLICITO.test(t)) return 'Da remoto';
+  // il campo luogo dell'ATS dice "Remote" ("Bologna or Remote"): conta, ma mai per un ruolo con sede fisica
+  if (extra.remotoNelLuogo && !opz.sedeFisica) return 'Da remoto';
+  if (extra.ibrido === true || /\bibrid|hybrid|smart[\s-]?working|lavoro agile/.test(t) || IBRIDO_GIORNI.test(t)) return 'Ibrido';
+  if (opz.sedeFisica) return 'In sede';
+  if (extra.remoto === true || REMOTO_MODALITA.test(t)) return 'Da remoto';
   return 'In sede';
 }
+
+// Part-time (verifica del 20/12). In ordine:
+//  1. il titolo ("PART TIME", "Full Time");
+//  2. l'annuncio offre entrambi ("part time o full time", "Full time e Part time") → no;
+//  3. ore settimanali dichiarate sotto le 36 ("su 21h", "20 ore settimanali", "Tipologia oraria: 30 ore") → sì;
+//  4. il campo strutturato ("Part time / Tempo pieno: Part time") o il contratto ("Offriamo contratto Part-Time") → sì;
+//  5. "part-time" nel testo senza nessun full-time. Le frasi che riferiscono la cifra al tempo pieno
+//     ("the base salary corresponds to a full-time basis. For part-time hours…") non contano né per l'uno né per l'altro.
+const RIF_TEMPO_PIENO = /(?:su base|on a|riferit[ao] a(?:d)? (?:un )?(?:impiego|contratto)?|corresponds to working on a|for a|based on a)\s*(?:full[\s-]?time|tempo pieno)(?: basis)?|for part[\s-]?time hours|(?:pro-?rated|riproporzionat\w*|riparametrat\w*|proporzionat\w*|da riproporzionare)[^.\n]{0,40}(?:part[\s-]?time|tempo parziale|orario)|(?:in the case of|nel caso di|per (?:un )?(?:impiego|rapport\w*)(?: di lavoro)? a) (?:part[\s-]?time|tempo parziale)|full or part time all/gi;
+export function tempoParziale(titolo = '', testo = '', orario = null) {
+  const ti = String(titolo || '').toLowerCase();
+  const t = String(testo || '').toLowerCase().replace(RIF_TEMPO_PIENO, ' ');
+  const pt = /part[\s-]?time|\btempo parziale\b/;
+  const pieno = /full[\s-]?time|tempo pieno/;
+  if (pt.test(ti)) return !pieno.test(ti);
+  if (pieno.test(ti)) return false;
+  const campo = t.match(/part[\s-]?time\s*\/\s*tempo pieno\s*:\s*(part[\s-]?time|tempo pieno)/);
+  const resto = t.replace(/part[\s-]?time\s*\/\s*tempo pieno\s*:\s*(?:part[\s-]?time|tempo pieno)/g, ' ');
+  if (/part[\s-]?time,? (?:o|e|\/|or|and|oppure) full[\s-]?time|full[\s-]?time,? (?:o|e|\/|or|and|oppure) part[\s-]?time|(?:part[\s-]?time|full[\s-]?time) (?:o|e) (?:a )?tempo (?:pieno|parziale)/.test(resto)) return false;
+  if (orario?.partTime) return true;
+  const ore = [...resto.matchAll(/\b(\d{1,2}(?:[.,]\d)?)\s*(?:h|ore)\b(\s*(?:settimanali|a settimana|alla settimana|per settimana|\/\s*week|per week|weekly|\/\s*sett))?/g)]
+    .filter((m) => m[2] || /(?:\bsu|\bda|part[\s-]?time|tipologia oraria|monte ore(?: pari a)?|orario(?: di lavoro)?)\s*:?\s*$/.test(resto.slice(Math.max(0, m.index - 22), m.index)))
+    .map((m) => parseFloat(m[1].replace(',', '.')));
+  if (ore.some((n) => n >= 8 && n < 36)) return true;
+  if (ore.some((n) => n >= 36 && n <= 48)) return false;
+  if (campo) return /part/.test(campo[1]);
+  if (/(?:contratto|offriamo|orario(?: di lavoro)?|tipo(?:logia)? (?:di )?(?:occupazione|contratto|orario))\s*:?\s*(?:\S+\s){0,3}?part[\s-]?time|part[\s-]?time (?:verticale|orizzontale|misto|\d)|tempo parziale/.test(resto)) return true;
+  return pt.test(resto) && !pieno.test(resto);
+}
+
+// "€27,000 – €28,500 (AL 100%)": la cifra di un part-time riferita al tempo pieno (Accor, verifica del 20/12)
+export const RIFERITA_TEMPO_PIENO = /\b(?:al|a|at)\s*100\s*%|full[\s-]?time equivalent|\bfte\b|riferit[ao] (?:al )?(?:tempo pieno|full[\s-]?time)|parametrat[ao] (?:al )?(?:tempo pieno|full[\s-]?time)|su base (?:full[\s-]?time|tempo pieno)|(?:based on|for) (?:a )?full[\s-]?time/i;
 
 export function trovaContratto(testo) {
   const t = String(testo || '').toLowerCase();

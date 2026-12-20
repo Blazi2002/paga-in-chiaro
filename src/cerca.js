@@ -37,6 +37,8 @@ function cifraGrande(a) {
   else if (r.periodo === 'mese') sotto = `${r.tipo === 'non indicato' ? 'al mese' : 'lordi al mese'}${r.mensilita ? `, ${r.mensilita} mensilità` : ''}`;
   else if (r.periodo === 'giorno') sotto = r.tipo === 'non indicato' ? 'al giorno' : 'lordi al giorno';
   else sotto = r.tipo === 'non indicato' ? 'all’ora' : 'lordi all’ora';
+  // part-time: la riga sotto la cifra lo dice sempre, così una paga part-time non sembra uno stipendio pieno (20/12)
+  if (a.partTime) sotto += r.tempoPieno ? ', riferita al tempo pieno (il posto è part-time)' : ', part-time';
   return { testo, sotto };
 }
 
@@ -57,9 +59,10 @@ export const SOLO_FATTI = 'Cifra letta dall’annuncio ufficiale, apri il link p
 export function scheda(a, conSettore = false) {
   const c = cifraGrande(a);
   const dove = a.citta ? `${a.citta}${a.provincia ? ` (${a.provincia})` : ''}` : a.regione || (a.modalita === 'Da remoto' ? 'Italia (remoto)' : null);
-  const meta = [dove, a.modalita.toLowerCase(), a.contratto?.toLowerCase(), a.partTime ? 'part-time' : null].filter(Boolean).join(', ');
+  const meta = [dove, a.modalita.toLowerCase(), a.contratto?.toLowerCase()].filter(Boolean).join(', ');
   const ben = a.benefit.slice(0, 4).map((b) => `<li>${esc(b)}</li>`).join('') + (a.benefit.length > 4 ? `<li class="piu">+${a.benefit.length - 4}</li>` : '');
   const segnali = [];
+  if (a.partTime) segnali.push('<span class="pt">Part-time</span>');
   if (a.ccnl?.esito === 'ok') segnali.push('<span class="ok">Sopra il minimo del contratto</span>');
   if (a.stage) segnali.unshift(`<span class="stage">Stage${a.ral.periodo === 'mese' ? ` – rimborso ${esc(cifraGrande(a).testo)}/mese` : ''}</span>`);
   if (a.fasciaLarga) segnali.push('<span class="warn">Fascia ampia</span>');

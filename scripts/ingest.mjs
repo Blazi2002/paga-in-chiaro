@@ -162,6 +162,8 @@ function avvio() {
   const ritardo = creato && iniziato ? Math.round((Date.parse(iniziato) - Date.parse(creato)) / 60000) : null;
   return { evento: process.env.GITHUB_EVENT_NAME || 'locale', creato, iniziato, minutiInCoda: ritardo };
 }
+// aziende con una sola sede (es. Centro Cardiologico Monzino → Milano): il luogo quando l'annuncio non lo dice
+const SEDI = new Map([...aziende, ...agenzie].filter((az) => az.sede).map((az) => [az.nome, az.sede]));
 const scarti = {};
 // Controllo di coerenza sulle cifre (20/12): gli annunci con cifra ambigua non si pubblicano finché
 // non c'è una decisione in data/cifre-controllate.json ({ id: { esito: "pubblica"|"scarta", firma, nota, data } }).
@@ -178,7 +180,7 @@ const priorita = (a) => (['adzuna', 'jooble'].includes(a.fonte) ? 3 : a.tramite 
 for (const g of grezzi) {
   let r;
   try {
-    r = normalizza(g);
+    r = normalizza(SEDI.has(g._az) ? { ...g, sedeUnica: SEDI.get(g._az) } : g);
   } catch (e) {
     console.warn(`! annuncio saltato (${g.url || g.titolo}): ${e.message}`);
     continue;

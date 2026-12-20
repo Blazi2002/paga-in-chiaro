@@ -610,6 +610,7 @@
     {
       "nome": "Centro Cardiologico Monzino",
       "fonte": "diretto",
+      "sede": "Milano",
       "sitemaps": [
         "https://www.cardiologicomonzino.it/it/sitemap/job-adverts/"
       ],

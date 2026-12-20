@@ -78,6 +78,8 @@ function eCifraDiStipendio(t, testo) {
   if (/(?:[$£]|\b(?:usd|gbp|chf))\s*[\d.,]+\s*[kK]?\s*(?:-|–|—|to)\s*$/.test(prima)) return false;
   // importi che non sono stipendio: quote, costi, buoni pasto, fatturato...
   if (!chiaveSubitoPrima && !stage && /(?:quota|iscrizion|costo|prezzo|\brata|investiment|fatturato|budget|capitale|finanziament|buon\w* pasto|ticket|voucher|rimborso|rimbroso|reimbursement|welfare|indennit\S* aggiuntiv\w*|in aggiunta|aggiuntiv\w*|una tantum|valore di|del valore|bonus|premi[oa]? (?:di |annual|produzion|risultat|performance)|incentiv\w*|commission\w*|provvigion\w*)[^.\n]{0,25}$/.test(prima)) return false;
+  // "circa 900€ a trimestre": bonus o premio di periodo, non lo stipendio (verifica di Christian del 20/12, Target Italia)
+  if (/^\s*(?:€|euro\b|eur\b)?\s*(?:netti\s+|lordi\s+)?(?:a|al|per|ogni|\/)\s*(?:trimestre|semestre|quarter|bimestre)|^\s*(?:€|euro\b|eur\b)?\s*(?:trimestral|semestral|quarterly)/.test(dopo)) return false;
   if (/^\s*(?:€|euro\b|eur\b)?\s*(?:ciascun|cadauno|a seduta|per seduta|a sessione|per session|a visita|per visita|a consegna|per consegna|a pezzo)/.test(dopo)) return false;
   if (/^\s*(?:€|euro|eur)?\s*(?:di |in )?(?:buon\w* pasto|ticket|voucher|di welfare|al giorno|per giorno|per ogni giorn|a pasto)/.test(dopo)) return false;
   // "€750 annual budget for training", "€1,200/year travel discount": budget e sconti, non stipendio

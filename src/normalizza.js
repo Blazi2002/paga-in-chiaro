@@ -3,11 +3,12 @@
 
 import { analizza } from './analyzer.js';
 import { CCNL } from './ccnl.js';
-import { trovaBenefit, trovaModalita, trovaContratto, inItalia, annuo, entita } from './extract.js';
+import { trovaBenefit, trovaModalita, trovaContratto, inItalia, annuo, entita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO } from './extract.js';
 import { trovaSettore } from './settori.js';
 import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from './competenze.js';
-import { trovaLuogo, luogoDalTesto } from './geo.js';
+import { trovaLuogo, luogoDalTesto, scegliLuogo } from './geo.js';
 import { controllaCoerenza } from './coerenza.js';
+import { scaduto } from './scadenze.js';
 
 function hash(s) {
   let h = 2166136261;
@@ -112,6 +113,8 @@ export function normalizza(grezzo) {
   if (/^\s*nicosia\s*$/i.test(String(g.luogo || '')) && !/ital|sicilia|enna/i.test(testo.slice(0, 3000))) return { scarto: 'fuori Italia' };
   if (ESCLUSE.test(`${g.azienda || ''} ${g.titolo || ''}`) || ESCLUSE.test(testo.slice(0, 1500))) return { scarto: 'azienda esclusa' };
   if (/\b(offerta|annuncio|posizione) (di )?(prova|test)\b|^(test|prova)$/i.test(g.titolo.trim())) return { scarto: 'annuncio di prova' };
+  // data già passata nel titolo, o nel testo accanto a una scadenza o a un evento (recruiting day, colloqui…)
+  if (scaduto({ titolo: g.titolo, testo, pubblicato: dataIso(g.pubblicato)?.slice(0, 10) || null, oggi: g.oggi || new Date().toISOString().slice(0, 10) })) return { scarto: 'scaduto (data già passata)' };
 
   const a = analizza(`${g.titolo}\n${testo}`);
   let ral = null;
@@ -156,8 +159,10 @@ export function normalizza(grezzo) {
   // controllo di coerenza sulla cifra (20/12): se è ambigua l'annuncio resta sospeso finché non lo guardiamo a mano
   const campoStip = g.retribuzione ? { da: g.retribuzione.da, a: g.retribuzione.a, periodo: g.retribuzione.periodo } : null;
   const coerenza = controllaCoerenza({ testo: tutto, ral, campo: campoStip, scritto: a.cifra });
-  const dalCampo = trovaLuogo(g.luogo);
-  const posto = dalCampo?.comune ? dalCampo : (luogoDalTesto(testo) || trovaLuogo(g.titolo) || dalCampo);
+  const settore = trovaSettore(g.titolo, testo);
+  // cifra di un part-time riferita al tempo pieno ("(AL 100%)"), scritta accanto alla cifra
+  if (dove && RIFERITA_TEMPO_PIENO.test(dove)) ral = { ...ral, tempoPieno: true };
+  const posto = scegliLuogo({ luogo: g.luogo, testo, titolo: g.titolo, url: g.url, sede: g.sedeUnica });
   return {
     annuncio: {
       id: hash(`${g.fonte}:${g.idEsterno}:${g.url}`),
@@ -175,12 +180,12 @@ export function normalizza(grezzo) {
       provincia: posto?.sigla ?? null,
       regione: posto?.regione ?? null,
       luogo: remoto && !posto?.comune ? 'Italia (remoto)' : g.luogo,
-      modalita: remoto ? 'Da remoto' : trovaModalita(tutto, { remoto: g.remoto, ibrido: g.ibrido }),
+      modalita: remoto && !SEDE_FISICA.has(settore) ? 'Da remoto' : trovaModalita(tutto, { remoto: g.remoto, ibrido: g.ibrido }, { sedeFisica: SEDE_FISICA.has(settore) }),
       contratto: trovaContratto(tutto),
-      partTime: /part[\s-]?time/i.test(tutto) || Boolean(a.orario?.partTime),
+      partTime: tempoParziale(g.titolo, testo, a.orario),
       // stage e tirocini: mostrati a parte, con il rimborso mensile, e fuori dalle mediane degli stipendi
       stage: /\b(stage|stagista|stagiaire|tirocin\w*|tirocinante|internship|intern)\b/i.test(g.titolo) || (ral.periodo === 'mese' && /rimborso spese/i.test(dove || '')),
-      area: trovaSettore(g.titolo, testo),
+      area: settore,
       // per il confronto con il CV: cosa chiede l'annuncio
       comp: trovaCompetenze(testo, { titolo: g.titolo }),
       livello: livelloRichiesto(g.titolo, testo),

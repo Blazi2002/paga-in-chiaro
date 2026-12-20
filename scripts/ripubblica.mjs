@@ -15,11 +15,19 @@ import { titoloDaSegnaposto } from '../src/normalizza.js';
 import { scriviDatiSito } from './dati-sito.mjs';
 import { applicaTetto } from './tetto.mjs';
 import { caricaRegistro, caricaDecisioni, fonteAmmessa } from './registro.mjs';
+import { scegliLuogo, trovaLuogo, senzaNomiComposti } from '../src/geo.js';
+import { trovaModalita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO } from '../src/extract.js';
+import { scaduto } from '../src/scadenze.js';
+import { caricaPagine } from './verifica/pagine.mjs';
 
 const prova = process.argv.includes('--prova');
+const oggi = new Date().toISOString().slice(0, 10);
+// testi delle pagine già salvate dalle verifiche (nessuna richiesta nuova alle fonti)
+const PAGINE = caricaPagine();
+const SEDI = new Map([...JSON.parse(readFileSync('sources/aziende.json', 'utf8')).aziende, ...JSON.parse(readFileSync('sources/agenzie.json', 'utf8')).agenzie].filter((x) => x.sede).map((x) => [x.nome, x.sede]));
 const dati = JSON.parse(readFileSync('data/jobs.json', 'utf8'));
 const tolti = [];
-const cambiati = { settore: 0, titolo: 0, cifra: 0 };
+const cambiati = { settore: 0, titolo: 0, cifra: 0, luogo: 0, modalita: 0, partTime: 0, tempoPieno: 0 };
 const settoriCambiati = {};
 const annunci = [];
 const registro = caricaRegistro();
@@ -43,8 +51,39 @@ for (const a of dati.annunci) {
       cambiati.cifra++;
     }
   }
+  // verifica di Christian del 20/12: scadenze, bonus trimestrali, luoghi, modalità, part-time
+  const pagina = PAGINE.get(a.id) || '';
+  const sc = scaduto({ titolo: a.titolo, testo: `${pagina}\n${a.dove || ''}`, pubblicato: a.pubblicato || a.vistoDal, oggi });
+  if (sc) { tolti.push({ motivo: `scaduto (${sc})`, a }); continue; }
+  if (a.ral?.dichiarata?.startsWith('testo') && a.dove && /trimestr|semestr|quarter/i.test(a.dove) && !analizza(a.dove).cifra) { tolti.push({ motivo: 'la cifra è un bonus di periodo, non lo stipendio', a }); continue; }
+  {
+    // senza il testo completo il comune trovato la notte (spesso dal testo) si tiene, salvo che contraddica il campo luogo
+    // della fonte (es. "Friuli-Venezia Giulia, UD" pubblicato come Venezia) o che il campo stesso dia un comune
+    const nuovo = scegliLuogo({ luogo: a.luogo, testo: pagina, titolo: a.titolo, url: a.url, sede: SEDI.get(a.azienda) });
+    const campo = trovaLuogo(a.luogo || '');
+    // più sedi nel campo ("Lazio | Lombardia", "Marghera | Vicenza"): se il comune o la regione di prima ci sono, non c'è contraddizione
+    const nl = (x) => senzaNomiComposti(String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’`´]/g, "'").replace(/\s+/g, ' ')).replace(/-/g, ' ');
+    const giaNelCampo = (a.citta && nl(a.luogo).includes(nl(a.citta.split('/')[0]))) || (a.regione && nl(a.luogo).includes(nl(a.regione)) && (!campo?.sigla || !a.provincia || campo.sigla === a.provincia));
+    const contraddice = campo && a.regione && !giaNelCampo && (campo.regione !== a.regione || (campo.sigla && a.provincia && campo.sigla !== a.provincia));
+    const p = !nuovo ? null : !a.citta ? (nuovo.comune || !a.regione || contraddice ? nuovo : null) : (campo?.comune && !giaNelCampo) || contraddice ? nuovo : null;
+    if (p && ((p.comune ?? null) !== (a.citta ?? null) || (p.sigla ?? null) !== (a.provincia ?? null) || (p.regione ?? null) !== (a.regione ?? null))) {
+      a.citta = p.comune ?? null; a.provincia = p.sigla ?? null; a.regione = p.regione ?? null; cambiati.luogo++;
+    }
+  }
+  if (a.dove && RIFERITA_TEMPO_PIENO.test(a.dove) && !a.ral.tempoPieno) { a.ral = { ...a.ral, tempoPieno: true }; cambiati.tempoPieno++; }
+  if (pagina) {
+    const pt = tempoParziale(a.titolo, pagina.replace(/offerte di lavoro - part time - smart working - senza diploma/gi, ' '));
+    if (pt !== Boolean(a.partTime)) { a.partTime = pt; cambiati.partTime++; }
+  } else if (/part[\s-]?time/i.test(a.titolo) && !/full[\s-]?time/i.test(a.titolo) && !a.partTime) { a.partTime = true; cambiati.partTime++; }
   const s = trovaSettore(a.titolo);
   if (s !== ALTRO && s !== a.area) { const k = `${a.area} → ${s}`; settoriCambiati[k] = (settoriCambiati[k] || 0) + 1; a.area = s; cambiati.settore++; }
+  // "Da remoto" solo se il testo lo dice come modalità, e mai per un ruolo con sede fisica senza "full remote"
+  if (a.modalita === 'Da remoto') {
+    // menu dei siti delle agenzie ("part time - smart working - senza diploma") tolti: non parlano di questo annuncio
+    const pulita = pagina.replace(/offerte di lavoro - part time - smart working - senza diploma/gi, ' ');
+    const m = pagina ? trovaModalita(`${a.titolo}\n${pulita}`, { remotoNelLuogo: /\bremote\b|\bremoto\b/i.test(a.luogo || '') }, { sedeFisica: SEDE_FISICA.has(a.area) }) : SEDE_FISICA.has(a.area) ? 'In sede' : a.modalita;
+    if (m !== a.modalita) { a.modalita = m; cambiati.modalita++; }
+  }
   annunci.push(a);
 }
 // il tetto alle agenzie si riapplica dopo aver cambiato i settori: ogni settore resta entro il 15% / 25% (20/12)

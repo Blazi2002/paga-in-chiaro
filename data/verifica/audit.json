@@ -1,0 +1,227 @@
+{
+ "file": "data/jobs.json",
+ "aggiornato": "2026-12-20",
+ "totale": 3318,
+ "luoghi": {
+  "senzaComune": 114,
+  "senzaProvincia": 61,
+  "soloRegione": 21,
+  "nessunLuogo": 40,
+  "incoerenti": 4
+ },
+ "remoti": {
+  "totale": 179,
+  "conPagina": 171,
+  "confermati": 171,
+  "nonConfermati": 0
+ },
+ "partTime": 912,
+ "scaduti": 0,
+ "perFonte": [
+  {
+   "nome": "Manpower",
+   "annunci": 184,
+   "senzaComune": 50,
+   "senzaProvincia": 5,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Amazon",
+   "annunci": 151,
+   "senzaComune": 11,
+   "senzaProvincia": 3,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Club del Sole",
+   "annunci": 50,
+   "senzaComune": 11,
+   "senzaProvincia": 11,
+   "incoerenti": 0
+  },
+  {
+   "nome": "OVS",
+   "annunci": 293,
+   "senzaComune": 5,
+   "senzaProvincia": 5,
+   "incoerenti": 2
+  },
+  {
+   "nome": "Umana",
+   "annunci": 18,
+   "senzaComune": 5,
+   "senzaProvincia": 5,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Esselunga",
+   "annunci": 26,
+   "senzaComune": 4,
+   "senzaProvincia": 4,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Siemens Healthineers Italia",
+   "annunci": 8,
+   "senzaComune": 4,
+   "senzaProvincia": 4,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Lavazza",
+   "annunci": 4,
+   "senzaComune": 4,
+   "senzaProvincia": 4,
+   "incoerenti": 0
+  },
+  {
+   "nome": "INWIT",
+   "annunci": 6,
+   "senzaComune": 3,
+   "senzaProvincia": 3,
+   "incoerenti": 1
+  },
+  {
+   "nome": "Everai",
+   "annunci": 3,
+   "senzaComune": 3,
+   "senzaProvincia": 3,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Nearform",
+   "annunci": 2,
+   "senzaComune": 2,
+   "senzaProvincia": 2,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Ashby",
+   "annunci": 2,
+   "senzaComune": 2,
+   "senzaProvincia": 2,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Randstad",
+   "annunci": 190,
+   "senzaComune": 0,
+   "senzaProvincia": 0,
+   "incoerenti": 1
+  },
+  {
+   "nome": "Itinera",
+   "annunci": 4,
+   "senzaComune": 1,
+   "senzaProvincia": 1,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Terna",
+   "annunci": 4,
+   "senzaComune": 1,
+   "senzaProvincia": 1,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Indra Group",
+   "annunci": 1,
+   "senzaComune": 1,
+   "senzaProvincia": 1,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Anas",
+   "annunci": 7,
+   "senzaComune": 1,
+   "senzaProvincia": 1,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Tailor&Fox",
+   "annunci": 23,
+   "senzaComune": 1,
+   "senzaProvincia": 1,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Jensen Hughes",
+   "annunci": 10,
+   "senzaComune": 1,
+   "senzaProvincia": 1,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Zscaler",
+   "annunci": 1,
+   "senzaComune": 1,
+   "senzaProvincia": 1,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Camunda",
+   "annunci": 1,
+   "senzaComune": 1,
+   "senzaProvincia": 1,
+   "incoerenti": 0
+  },
+  {
+   "nome": "LemFi",
+   "annunci": 1,
+   "senzaComune": 1,
+   "senzaProvincia": 1,
+   "incoerenti": 0
+  },
+  {
+   "nome": "Datadog",
+   "annunci": 1,
+   "senzaComune": 1,
+   "senzaProvincia": 1,
+   "incoerenti": 0
+  }
+ ],
+ "incoerenti": [
+  {
+   "id": "1u8pe2a",
+   "fonte": "Randstad",
+   "titolo": "ponteggiatore (m/f/nb)",
+   "luogo": "Italia",
+   "pubblicato": "La Spezia (SP, Liguria)",
+   "motivi": [
+    "indirizzo: Carrara"
+   ]
+  },
+  {
+   "id": "hv08bw",
+   "fonte": "OVS",
+   "titolo": "Sales Assistant OVS SpA (Isernia) - Appartenente Categorie protette Art. 1 L. 68-99",
+   "luogo": "Italia",
+   "pubblicato": "Molise (CB, Molise)",
+   "motivi": [
+    "titolo: Isernia"
+   ]
+  },
+  {
+   "id": "o8r590",
+   "fonte": "OVS",
+   "titolo": "Sales Assistant UPIM (Montecchio)",
+   "luogo": "Italia",
+   "pubblicato": "Montecchio Maggiore (VI, Veneto)",
+   "motivi": [
+    "titolo: Montecchio"
+   ]
+  },
+  {
+   "id": "kb3c9p",
+   "fonte": "INWIT",
+   "titolo": "Specialista Costo del lavoro",
+   "luogo": "Lazio, Italy | IT | Lombardia, Italy",
+   "pubblicato": "Roma (RM, Lazio)",
+   "motivi": [
+    "campo: Lombardia"
+   ]
+  }
+ ],
+ "remotiNonConfermati": [],
+ "scadutiLista": []
+}

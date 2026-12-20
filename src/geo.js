@@ -11,7 +11,9 @@ const ALIAS = {
   milan: 'milano', rome: 'roma', turin: 'torino', florence: 'firenze', naples: 'napoli', genoa: 'genova', venice: 'venezia',
   padua: 'padova', syracuse: 'siracusa', mantua: 'mantova', leghorn: 'livorno', bozen: 'bolzano', 'reggio emilia': "reggio nell'emilia",
   'reggio calabria': 'reggio di calabria', 'forli': "forli'", 'pesaro urbino': 'pesaro', 'monza brianza': 'monza', 'l aquila': "l'aquila",
-  'sesto s. giovanni': 'sesto san giovanni', 'san donato': 'san donato milanese', 'pozzuoli (na)': 'pozzuoli',
+  'sesto s. giovanni': 'sesto san giovanni',
+  // frazioni e nomi corti visti nell'archivio (20/12)
+  mestre: 'venezia', marghera: 'venezia', torrazza: 'torrazza piemonte', 'passo corese': 'fara in sabina', 'cologna spiaggia': 'roseto degli abruzzi', 'caslino al piano': 'cadorago', 'agrate': 'agrate brianza', 'san donato': 'san donato milanese', 'pozzuoli (na)': 'pozzuoli',
 };
 
 const REGIONI_EN = {
@@ -21,10 +23,19 @@ const REGIONI_EN = {
 };
 
 const PER_NOME = new Map();
+// varianti dei nomi (verifica di Christian del 20/12): i comuni bilingui "Bolzano/Bozen", "Brunico/Bruneck" si cercano
+// anche per ciascuna parte; quelli con l'apostrofo anche senza ("Pomigliano DArco", "Casirate Dadda")
+const varianti = (nome) => {
+  const out = new Set([norm(nome)]);
+  for (const parte of nome.split('/')) out.add(norm(parte));
+  for (const v of [...out]) if (v.includes("'")) { out.add(v.replace(/'/g, '')); out.add(v.replace(/'/g, ' ')); }
+  return [...out].filter(Boolean);
+};
 for (const [nome, sigla] of COMUNI) {
-  const k = norm(nome);
-  if (!PER_NOME.has(k)) PER_NOME.set(k, []);
-  PER_NOME.get(k).push([nome, sigla]);
+  for (const k of varianti(nome)) {
+    if (!PER_NOME.has(k)) PER_NOME.set(k, []);
+    if (!PER_NOME.get(k).some((c) => c[0] === nome && c[1] === sigla)) PER_NOME.get(k).push([nome, sigla]);
+  }
 }
 
 // capoluoghi: il comune che porta il nome (o la prima parte) della provincia
@@ -100,7 +111,9 @@ export function estero(t) {
 
 function luogo(nome, sigla) {
   const [provincia, regione] = PROVINCE[sigla] || [null, null];
-  return { comune: nome, sigla, provincia, regione };
+  // "Lana/Lana", "Bolzano/Bozen": il nome italiano basta quando le due forme coincidono
+  const [it, de] = String(nome).split('/');
+  return { comune: de && norm(de) === norm(it) ? it : nome, sigla, provincia, regione };
 }
 
 export function trovaLuogo(...testi) {
@@ -126,7 +139,9 @@ export function trovaLuogo(...testi) {
       const c = PER_NOME.get(norm(conSigla[1]))?.find((x) => x[1] === conSigla[2]);
       if (c) return luogo(...c);
     }
-    let k = norm(parte).replace(/^(?:sede di |comune di |citta di )/, '');
+    // "Città di Castello" è il nome del comune: il prefisso "città di" si toglie solo se il nome intero non è un comune
+    let k = norm(parte);
+    if (!PER_NOME.has(ALIAS[k] || k)) k = k.replace(/^(?:sede di |comune di |citta di )/, '');
     k = ALIAS[k] || k;
     const trovati = PER_NOME.get(k);
     if (!trovati) continue;
@@ -140,14 +155,17 @@ export function trovaLuogo(...testi) {
   }
   if (soloCapoluoghi) return null;
   // 2. un capoluogo citato dentro il testo (anche con nome inglese)
-  let k2 = n;
+  // i nomi di regione e di provincia composti contengono nomi di comuni ("Friuli Venezia Giulia" → Venezia,
+  // "Valle d'Aosta" → Aosta, "Forlì-Cesena" → Cesena): si tolgono prima di cercare un capoluogo (verifica di Christian del 20/12)
+  let k2 = senzaNomiComposti(n);
   for (const [en, it] of Object.entries(ALIAS)) k2 = k2.replace(new RegExp(`(^|[^a-z])${esc(en)}(?![a-z])`, 'g'), `$1${it}`);
   let meglio = null;
   for (const [re, nome, sigla] of CAPO_RE) {
     const m = k2.match(re);
     if (m && (!meglio || m.index < meglio.i)) meglio = { i: m.index, nome, sigla };
   }
-  if (meglio) return luogo(meglio.nome, meglio.sigla);
+  // una sigla di provincia scritta nel luogo ("Friuli-Venezia Giulia, UD") vince su un capoluogo di un'altra provincia
+  if (meglio && (!sigleNelTesto.length || sigleNelTesto.includes(meglio.sigla))) return luogo(meglio.nome, meglio.sigla);
   // 3. una provincia ("Provincia di Varese", "(VA)")
   const mp = n.match(/(?:provincia di|province of|metropolitan city of|citta metropolitana di)\s+([a-z' -]+)/);
   if (mp) {
@@ -165,22 +183,99 @@ export function trovaLuogo(...testi) {
     const s = sigleSicure[0];
     return { comune: null, sigla: s, provincia: PROVINCE[s][0], regione: PROVINCE[s][1] };
   }
-  // 4. solo la regione
-  for (const r of REGIONI) if (n.includes(norm(r))) return { comune: null, sigla: null, provincia: null, regione: r };
+  // 3b. province dal nome composto ("Monza e Brianza", "Forlì-Cesena"): la provincia, non un comune
+  const nt = n.replace(/-/g, ' ');
+  for (const [re, sigla] of PROVINCE_COMPOSTE) if (re.test(nt) && PROVINCE[sigla]) return { comune: null, sigla, provincia: PROVINCE[sigla][0], regione: PROVINCE[sigla][1] };
+  // 4. solo la regione ("Friuli Venezia Giulia" scritto con o senza trattini)
+  for (const r of REGIONI) if (nt.includes(norm(r).replace(/-/g, ' '))) return { comune: null, sigla: null, provincia: null, regione: r };
   for (const [en, r] of Object.entries(REGIONI_EN)) if (n.includes(en)) return { comune: null, sigla: null, provincia: null, regione: r };
   return null;
 }
 
+const NOMI_COMPOSTI = /friuli[- ]?venezia[- ]?giulia|venezia[- ]giulia|emilia[- ]?romagna|trentino[- ]?alto[- ]?adige(?:\/s[uü]dtirol)?|trentino[- ]?s[uü]dtirol|valle d'aosta|vallee d'aoste|aosta valley|monza e (?:della )?brianza|forli[- ]?cesena|pesaro (?:e )?urbino|massa[- ]?carrara|barletta[- ]?andria[- ]?trani|verbano[- ]?cusio[- ]?ossola|carbonia[- ]?iglesias|sud sardegna/g;
+const PROVINCE_COMPOSTE = [[/monza e (?:della )?brianza/, 'MB'], [/forli cesena/, 'FC'], [/pesaro (?:e )?urbino/, 'PU'], [/massa carrara/, 'MS'], [/barletta andria trani/, 'BT'], [/verbano cusio ossola/, 'VB'], [/sud sardegna|carbonia iglesias/, 'SU']];
+export const senzaNomiComposti = (n) => String(n).replace(NOMI_COMPOSTI, ' ');
+
 // Sede indicata nel testo dell'annuncio: "Sede di lavoro: Schio"
 export function luogoDalTesto(testo) {
-  const m = String(testo || '').match(/(?:sede di lavoro|luogo di lavoro|sede operativa|work location|location|sede)\s*:\s*([^\n.;:•·]{2,60})/i);
-  if (!m) return null;
-  // prova le prime 1-5 parole come nome di comune, dalla più lunga
-  const parole = m[1].trim().split(/\s+/);
-  for (let n = Math.min(5, parole.length); n >= 1; n--) {
-    const k = norm(parole.slice(0, n).join(' ').replace(/[,()]+$/, ''));
-    const c = PER_NOME.get(ALIAS[k] || k);
-    if (c) return luogo(...(c.find((x) => CAPOLUOGHI.includes(x)) || c[0]));
+  // tutte le occorrenze, nell'ordine: "Sede Treviso", "sulla sede di Roma", "Luogo di lavoro: Italia, Trentino-Alto Adige, Bolzano"
+  // (verifica del 20/12); la sede legale o amministrativa non è il posto di lavoro
+  const re = /(?:sede di lavoro|luogo di lavoro|sede operativa|work location|location|(?:sulla|nella|presso la) sede di|sede(?! legale| amministrativa| centrale| sociale))\s*:?\s*([^\n.;:•·]{2,60})/gi;
+  let regione = null;
+  for (const m of String(testo || '').matchAll(re)) {
+    for (const pezzo of m[1].split(/\s*,\s*/)) {
+      const parole = pezzo.trim().split(/\s+/);
+      if (!/^[A-ZÀ-Ü]/.test(parole[0] || '')) continue;
+      // prova le prime 1-5 parole come nome di comune, dalla più lunga
+      for (let n = Math.min(5, parole.length); n >= 1; n--) {
+        const k = norm(parole.slice(0, n).join(' ').replace(/[,()]+$/, ''));
+        const c = PER_NOME.get(ALIAS[k] || k);
+        if (c && !AMBIGUI.has(k)) return luogo(...(c.find((x) => CAPOLUOGHI.includes(x)) || c[0]));
+      }
+    }
+    regione ||= trovaLuogo(m[1]);
   }
-  return trovaLuogo(m[1]);
+  return regione;
+}
+
+// Luogo dall'indirizzo dell'annuncio (verifica di Christian del 20/12: ITA Airways "…/job/Roma-Phase-InOut-Specialist-RM/…"
+// aveva il comune vuoto). Solo forme sicure:
+//  - SuccessFactors "/job/<Comune>-<titolo>-<PR>/": il comune in testa e la sigla della sua provincia in coda;
+//  - "/job/<Comune>-<titolo>/" senza sigla: solo se il comune in testa è un capoluogo;
+//  - "…_<comune>_<codice>/" (Randstad) e "…-<comune>-italy-jid-…" (Accor).
+export function luogoDaUrl(url) {
+  let path;
+  try { path = decodeURIComponent(new URL(url).pathname); } catch { return null; }
+  const prova = (parole, sigla, soloCapoluogo) => {
+    for (let n = Math.min(4, parole.length); n >= 1; n--) {
+      const k0 = norm(parole.slice(0, n).join(' ').replace(/[()]/g, ''));
+      const k = ALIAS[k0] || k0;
+      const trovati = PER_NOME.get(k);
+      if (!trovati || AMBIGUI.has(k)) continue;
+      const c = sigla ? trovati.find((x) => x[1] === sigla) : trovati.find((x) => CAPOLUOGHI.includes(x)) || (trovati.length === 1 ? trovati[0] : null);
+      // senza sigla, in testa a un titolo: capoluogo, oppure un nome di comune di almeno due parole ("Pomigliano DArco")
+      if (c && (!soloCapoluogo || CAPOLUOGHI.includes(c) || (n >= 2 && trovati.length === 1))) return luogo(...c);
+    }
+    return null;
+  };
+  const sf = path.match(/\/job\/([^/]+)\/\d+/);
+  if (sf) {
+    const p = sf[1].split('-').filter(Boolean);
+    const sigla = [...p].reverse().find((x) => /^[A-Z]{2}$/.test(x) && PROVINCE[x] && x !== 'IT');
+    const r = sigla ? prova(p, sigla) : prova(p, null, true);
+    if (r) return r;
+  }
+  const rs = path.match(/_([a-z'-]+)_[0-9a-f-]{8,}\/?$/i);
+  if (rs) { const r = prova(rs[1].split('-'), null, false) || null; if (r) return r; }
+  const ac = path.match(/-([a-z-]+)-italy-jid-\d+/i);
+  if (ac) {
+    const p = ac[1].split('-');
+    for (let i = p.length - 1; i >= Math.max(0, p.length - 4); i--) { const r = prova(p.slice(i), null, false); if (r) return r; }
+  }
+  return null;
+}
+
+// Scelta del luogo dell'annuncio (usata dal giro notturno e dalla ripubblicazione):
+// il campo luogo della fonte se dà un comune; altrimenti testo, titolo, indirizzo e sede unica dell'azienda,
+// purché il comune trovato stia nella provincia o regione indicata dal campo (se il campo ne indica una).
+export function scegliLuogo({ luogo: campo = '', testo = '', titolo = '', url = '', sede = '' } = {}) {
+  const dalCampo = trovaLuogo(campo);
+  if (dalCampo?.comune) return dalCampo;
+  const candidati = [luogoDalTesto(testo), luogoDalTitolo(titolo), luogoDaUrl(url), sede ? trovaLuogo(sede) : null];
+  const compatibile = (c) => c?.comune && (!dalCampo || (dalCampo.sigla ? c.sigla === dalCampo.sigla : !dalCampo.regione || c.regione === dalCampo.regione));
+  return candidati.find(compatibile) || dalCampo || candidati.find(Boolean) || null;
+}
+
+// Luogo dal titolo: solo dopo il ruolo ("Addetto Vendite - Mestre (VE)", "Sales Assistant OVS (Cantù)", "… a Bologna"),
+// mai la prima parola del titolo: "Perito/a Chimico" non è il comune di Perito (verifica del 20/12)
+export function luogoDalTitolo(titolo) {
+  const t = String(titolo || '');
+  const pezzi = t.split(/\s[-–|]\s|[()[\]]|,\s/).map((x) => x.trim()).filter(Boolean).slice(1);
+  const dopoPreposizione = t.match(/\b(?:a|di|in|presso|zona|sede di|area)\s+([A-ZÀ-Ü][\wÀ-ÿ'’ ]{2,40})$/);
+  if (dopoPreposizione) pezzi.push(dopoPreposizione[1]);
+  for (const p of pezzi) {
+    const l = trovaLuogo(p.replace(/\b(?:nuova apertura|appartenente alle categorie protette)\b/gi, ''));
+    if (l) return l;
+  }
+  return null;
 }

@@ -11,7 +11,7 @@ const mescola = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math
 const dati = JSON.parse(readFileSync('data/jobs.json', 'utf8'));
 const nome = process.argv[4] || '';
 // annunci già controllati in campioni precedenti: si escludono, così ogni controllo guarda annunci nuovi
-const giaVisti = new Set(readdirSync('sources/verifica').filter((f) => f.startsWith('campione')).flatMap((f) => JSON.parse(readFileSync(`sources/verifica/${f}`, 'utf8')).campione.map((a) => a.id)));
+const giaVisti = new Set(readdirSync('sources/verifica').filter((f) => f.startsWith('campione') && !f.includes('-pagine-')).flatMap((f) => JSON.parse(readFileSync(`sources/verifica/${f}`, 'utf8')).campione.map((a) => a.id)));
 const annunci = dati.annunci.filter((a) => !giaVisti.has(a.id));
 const fonteDi = (a) => (a.tramite || a.fonte === 'agenzia' ? `agenzia:${a.tramite || a.azienda}` : `${a.fonte}:${a.azienda}`);
 const perSettore = {};

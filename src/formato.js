@@ -7,7 +7,7 @@ const DIZ = ['azienda', 'citta', 'provincia', 'regione', 'modalita', 'area', 'co
 // colonne di ogni riga, nell'ordine
 const COL = ['id', 'titolo', ...DIZ, 'url', 'pubblicato', 'da', 'a', 'mensilita', 'annuaDa', 'annuaA', 'benefit', 'flag', 'comp', 'anniMin'];
 // soloFatti: fonte per cui mostriamo solo dati di fatto, senza frasi citate dall'annuncio
-const F = { partTime: 1, fasciaLarga: 2, vecchio: 4, ccnlOk: 8, stage: 16, soloFatti: 32, extra: 64 };
+const F = { partTime: 1, fasciaLarga: 2, vecchio: 4, ccnlOk: 8, stage: 16, soloFatti: 32, extra: 64, tempoPieno: 128 };
 export const PEZZI_DETTAGLI = 64;
 
 export function pezzoDi(id) {
@@ -29,7 +29,7 @@ export function codifica(annunci, extra = {}) {
       ...a, periodo: a.ral?.periodo, tipo: a.ral?.tipo, da: a.ral?.da ?? null, a: a.ral?.a ?? null, mensilita: a.ral?.mensilita ?? null,
       annuaDa: a.ralAnnua?.da ?? null, annuaA: a.ralAnnua?.a ?? null,
     };
-    const flag = (a.partTime ? F.partTime : 0) | (a.fasciaLarga ? F.fasciaLarga : 0) | (a.vecchio ? F.vecchio : 0) | (a.ccnl?.esito === 'ok' ? F.ccnlOk : 0) | (a.stage ? F.stage : 0) | (a.soloFatti ? F.soloFatti : 0) | (a.extra ? F.extra : 0);
+    const flag = (a.partTime ? F.partTime : 0) | (a.fasciaLarga ? F.fasciaLarga : 0) | (a.vecchio ? F.vecchio : 0) | (a.ccnl?.esito === 'ok' ? F.ccnlOk : 0) | (a.stage ? F.stage : 0) | (a.soloFatti ? F.soloFatti : 0) | (a.extra ? F.extra : 0) | (a.ral?.tempoPieno ? F.tempoPieno : 0);
     return COL.map((c) => {
       if (DIZ.includes(c)) return voce(c, val[c]);
       if (c === 'benefit') return (a.benefit || []).map((b) => voce('benefit', b));
@@ -50,7 +50,7 @@ export function decodifica(dati) {
     return {
       id: r[pos.id], titolo: r[pos.titolo], azienda: d('azienda', r), citta: d('citta', r), provincia: d('provincia', r), regione: d('regione', r),
       modalita: d('modalita', r) || 'In sede', area: d('area', r), contratto: d('contratto', r), fonte: d('fonte', r), url: r[pos.url], pubblicato: r[pos.pubblicato],
-      ral: { da: r[pos.da], a: r[pos.a], periodo: d('periodo', r), tipo: d('tipo', r), mensilita: r[pos.mensilita] },
+      ral: { da: r[pos.da], a: r[pos.a], periodo: d('periodo', r), tipo: d('tipo', r), mensilita: r[pos.mensilita], tempoPieno: Boolean(flag & F.tempoPieno) },
       ralAnnua: { da: r[pos.annuaDa], a: r[pos.annuaA] },
       benefit: (r[pos.benefit] || []).map((i) => dati.diz.benefit[i]),
       comp: pos.comp != null ? (r[pos.comp] || []).map((i) => dati.diz.comp[i]) : [],
