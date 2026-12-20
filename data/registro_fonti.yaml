@@ -1151,11 +1151,11 @@
   tos_url: "https://www.italgas.it/note-legali/"
   tos_esito: "silente"
   tos_estratto: "ini, grafica, video, la loro disposizione e i loro adattamenti sullo stesso sito sono soggetti alle leggi sulla proprietà intellettuale e protetti da copyright e da diritti d’autore. Non è consentito copiare, alterare, distribuire, pubblicare o utilizzare su altri siti per uso commerciale questi contenuti senza autorizzazione specifica di Italgas. Il sito contiene immagini coperte da diritto d’aut"
-  stato: "collegata"
+  stato: "bloccata"
   annunci_italia: 25
   tasso_ral: ""
   verifica_manuale: ""
-  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.italgas.it/note-legali/): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 25 | condizioni d'uso: clausola generica sulla riproduzione dei contenuti"
+  note: "2026-12-20: carriere.italgas.it: HTTP 403 durante il giro notturno. Condizioni d'uso rilette il 2026-12-17 (https://www.italgas.it/note-legali/): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 25 | condizioni d'uso: clausola generica sulla riproduzione dei contenuti"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "MBDA"
@@ -5384,11 +5384,11 @@
   tos_url: "https://www.bakerhughes.com/terms"
   tos_esito: "silente"
   tos_estratto: "use such Marks and may not be used or interfered with in any manner without the express written consent of BHC.&nbsp; Except as otherwise expressly authorized by these Terms of Use, You may not copy, reproduce, modify, lease, loan, sell, create derivative works from, upload, transmit, or distribute the Intellectual Property of the Website in any way without BHC’s, or the appropriate third party's "
-  stato: "collegata"
+  stato: "bloccata"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: "2026-12-17, 4/4 cifre controllate sulla pagina originale"
-  note: "ACCESA (leva 3): sito carriere vetrina sul dominio aziendale, letto da sitemap e JobPosting; myworkdayjobs.com non viene mai chiamato. "
+  note: "2026-12-20: careers.bakerhughes.com: verifica anti-bot durante il giro notturno. ACCESA (leva 3): sito carriere vetrina sul dominio aziendale, letto da sitemap e JobPosting; myworkdayjobs.com non viene mai chiamato. "
   tipo_fonte: "azienda"
   categoria: "Workday vetrina (leva 3)"
 - azienda: "Atlas Copco Italia"
@@ -8530,8 +8530,8 @@
   sito_carriere: "https://www.gardaland.it/lavora-con-noi/"
   ats: "icims"
   endpoint: "https://careers-it-merlinentertainments.icims.com/sitemap.xml"
-  robots_ok: true
-  robots_controllato_il: "2026-12-17"
+  robots_ok: false
+  robots_controllato_il: "2026-12-20"
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
@@ -8539,7 +8539,7 @@
   annunci_italia: 5
   tasso_ral: 0.4
   verifica_manuale: "2026-12-17, 2/2 cifre trovate sulla pagina originale"
-  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. ACCESA in fase 2 (lettore sitemap, filtro /jobs/). ATS icims: serve un connettore o la configurazione"
+  note: "2026-12-20: robots.txt vieta il percorso letto (https://careers-it-merlinentertainments.icims.com/sitemap.xml). Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. ACCESA in fase 2 (lettore sitemap, filtro /jobs/). ATS icims: serve un connettore o la configurazione"
   tipo_fonte: "azienda"
   categoria: "Turismo e ospitalità"
 - azienda: "Accor Italia"

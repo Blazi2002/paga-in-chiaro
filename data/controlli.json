@@ -1,5 +1,5 @@
 {
- "totale": 3591,
+ "totale": 3385,
  "sospetti": [
   {
    "motivo": "sotto 10K annui, non part-time né stage",
@@ -76,15 +76,6 @@
   {
    "motivo": "dati strutturati e testo diversi",
    "azienda": "Synergie",
-   "titolo": "IMPIEGATO/A AMMINISTRATIVO-CONTABILE JUNIOR",
-   "citta": "Alba",
-   "cifra": "1600-1600 mese",
-   "annua": "20800-20800",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/impiegatoa-amministrativocontabile-junior-370334"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Synergie",
    "titolo": "Addetto/a all'ufficio tecnico",
    "citta": "Gonzaga",
    "cifra": "25602.98-25602.98 anno",
@@ -119,15 +110,6 @@
    "url": "https://careers.bcg.com/global/en/job/58991/Principal-Tech-Digital-Advantage-ERP-Italy"
   },
   {
-   "motivo": "oltre 35 € l’ora",
-   "azienda": "Baker Hughes",
-   "titolo": "Lead Design Engineer – Compressors & Radial Expanders Industrialization and Digital Development (d/f/m)",
-   "citta": "Firenze",
-   "cifra": "43.6-43.6 ora",
-   "annua": "74992-74992",
-   "url": "https://careers.bakerhughes.com/it/it/job/R171959/Lead-Design-Engineer-Compressors-Radial-Expanders-Industrialization-and-Digital-Development-d-f-m"
-  },
-  {
    "motivo": "sopra 120K senza ruolo di vertice",
    "azienda": "Kong",
    "titolo": "Enterprise Account Executive Italy",
@@ -144,15 +126,6 @@
    "cifra": "750-750 mese",
    "annua": "9750-9750",
    "url": "https://careers.kampaay.com/jobs/8859898-legal-specialist"
-  },
-  {
-   "motivo": "oltre 35 € l’ora",
-   "azienda": "Baker Hughes",
-   "titolo": "Lead Engineer, Mechanical, Product Design and Engineering (d/f/m)",
-   "citta": "Firenze",
-   "cifra": "43.6-43.6 ora",
-   "annua": "74992-74992",
-   "url": "https://careers.bakerhughes.com/it/it/job/R171972/Lead-Engineer-Mechanical-Product-Design-and-Engineering-d-f-m"
   },
   {
    "motivo": "sopra 120K senza ruolo di vertice",
@@ -337,17 +310,82 @@
  ],
  "cali": [
   {
-   "azienda": "Umana",
-   "ieri": 123,
-   "oggi": 23
+   "azienda": "Ferrero",
+   "ieri": 24,
+   "oggi": 0
+  },
+  {
+   "azienda": "Old Wild West",
+   "ieri": 76,
+   "oggi": 0
+  },
+  {
+   "azienda": "Italgas",
+   "ieri": 26,
+   "oggi": 0
+  },
+  {
+   "azienda": "Baker Hughes",
+   "ieri": 40,
+   "oggi": 0
+  },
+  {
+   "azienda": "Moncler",
+   "ieri": 44,
+   "oggi": 0
   }
  ],
- "senzaCitta": 259,
- "settoreAltro": 133,
+ "senzaCitta": 234,
+ "settoreAltro": 98,
  "fonti": {
-  "bloccate": [],
-  "robotsVieta": [],
-  "crollate": [],
+  "bloccate": [
+   {
+    "nome": "Baker Hughes",
+    "motivo": "careers.bakerhughes.com: verifica anti-bot"
+   },
+   {
+    "nome": "Italgas",
+    "motivo": "carriere.italgas.it: HTTP 403"
+   }
+  ],
+  "robotsVieta": [
+   {
+    "nome": "Gardaland",
+    "percorso": "https://careers-it-merlinentertainments.icims.com/sitemap.xml"
+   }
+  ],
+  "crollate": [
+   {
+    "nome": "Ferrero",
+    "ieri": 400,
+    "oggi": 0,
+    "errore": "fetch failed"
+   },
+   {
+    "nome": "Tetra Pak Italia",
+    "ieri": 216,
+    "oggi": 0,
+    "errore": "fetch failed"
+   },
+   {
+    "nome": "Baker Hughes",
+    "ieri": 617,
+    "oggi": 0,
+    "errore": "bloccata: careers.bakerhughes.com (verifica anti-bot)"
+   },
+   {
+    "nome": "Italgas",
+    "ieri": 28,
+    "oggi": 0,
+    "errore": null
+   },
+   {
+    "nome": "Moncler",
+    "ieri": 282,
+    "oggi": 0,
+    "errore": null
+   }
+  ],
   "saltate": [
    {
     "nome": "Bacheca Workable (Italia)",
@@ -386,6 +424,10 @@
     "stato": "collegata"
    },
    {
+    "nome": "Irideos",
+    "stato": "esclusa"
+   },
+   {
     "nome": "KPMG",
     "stato": "vietata_tos"
    },
@@ -416,126 +458,128 @@
   ]
  },
  "quote": {
-  "azienda": 2872,
+  "azienda": 2710,
   "aggregatore": 0,
-  "agenzia": 719
+  "agenzia": 675
  },
  "agenziePerSettore": [
   {
-   "settore": "Produzione e operai",
-   "aziende": 51,
-   "agenzie": 17,
-   "quota": 25,
-   "agenzieLette": 4924
-  },
-  {
    "settore": "Tecnici ed edilizia",
-   "aziende": 75,
-   "agenzie": 25,
+   "aziende": 66,
+   "agenzie": 22,
    "quota": 25,
-   "agenzieLette": 1874
+   "agenzieLette": 1835
   },
   {
-   "settore": "Logistica e magazzino",
-   "aziende": 144,
-   "agenzie": 48,
+   "settore": "Produzione e operai",
+   "aziende": 30,
+   "agenzie": 10,
    "quota": 25,
-   "agenzieLette": 2325
-  },
-  {
-   "settore": "Negozi e supermercati",
-   "aziende": 664,
-   "agenzie": 221,
-   "quota": 25,
-   "agenzieLette": 2448
+   "agenzieLette": 4823
   },
   {
    "settore": "Sanità e assistenza",
    "aziende": 45,
    "agenzie": 15,
    "quota": 25,
-   "agenzieLette": 446
+   "agenzieLette": 429
   },
   {
-   "settore": "Assistenza clienti",
-   "aziende": 24,
-   "agenzie": 8,
+   "settore": "Negozi e supermercati",
+   "aziende": 648,
+   "agenzie": 216,
    "quota": 25,
-   "agenzieLette": 179
-  },
-  {
-   "settore": "Altro",
-   "aziende": 100,
-   "agenzie": 33,
-   "quota": 24.8,
-   "agenzieLette": 100
-  },
-  {
-   "settore": "Ristorazione e turismo",
-   "aziende": 224,
-   "agenzie": 74,
-   "quota": 24.8,
-   "agenzieLette": 920
+   "agenzieLette": 2409
   },
   {
    "settore": "Pulizie e servizi",
-   "aziende": 61,
-   "agenzie": 20,
+   "aziende": 51,
+   "agenzie": 17,
+   "quota": 25,
+   "agenzieLette": 622
+  },
+  {
+   "settore": "Ristorazione e turismo",
+   "aziende": 222,
+   "agenzie": 74,
+   "quota": 25,
+   "agenzieLette": 1015
+  },
+  {
+   "settore": "Logistica e magazzino",
+   "aziende": 125,
+   "agenzie": 41,
    "quota": 24.7,
-   "agenzieLette": 619
+   "agenzieLette": 2274
   },
   {
-   "settore": "Tech e IT",
-   "aziende": 480,
-   "agenzie": 84,
-   "quota": 14.9,
-   "agenzieLette": 346
+   "settore": "Altro",
+   "aziende": 74,
+   "agenzie": 24,
+   "quota": 24.5,
+   "agenzieLette": 101
   },
   {
-   "settore": "HR, legale e uffici",
-   "aziende": 86,
-   "agenzie": 15,
-   "quota": 14.9,
-   "agenzieLette": 693
-  },
-  {
-   "settore": "Ingegneria e R&D",
-   "aziende": 379,
-   "agenzie": 66,
-   "quota": 14.8,
-   "agenzieLette": 1395
-  },
-  {
-   "settore": "Marketing e design",
-   "aziende": 104,
-   "agenzie": 18,
-   "quota": 14.8,
-   "agenzieLette": 134
+   "settore": "Assistenza clienti",
+   "aziende": 25,
+   "agenzie": 8,
+   "quota": 24.2,
+   "agenzieLette": 175
   },
   {
    "settore": "Vendite e business",
-   "aziende": 155,
+   "aziende": 153,
    "agenzie": 27,
-   "quota": 14.8,
-   "agenzieLette": 659
+   "quota": 15,
+   "agenzieLette": 650
+  },
+  {
+   "settore": "Tech e IT",
+   "aziende": 455,
+   "agenzie": 80,
+   "quota": 15,
+   "agenzieLette": 351
+  },
+  {
+   "settore": "Ingegneria e R&D",
+   "aziende": 355,
+   "agenzie": 62,
+   "quota": 14.9,
+   "agenzieLette": 1373
   },
   {
    "settore": "Finanza e amministrazione",
    "aziende": 190,
    "agenzie": 33,
    "quota": 14.8,
-   "agenzieLette": 1058
+   "agenzieLette": 1048
+  },
+  {
+   "settore": "Marketing e design",
+   "aziende": 93,
+   "agenzie": 16,
+   "quota": 14.7,
+   "agenzieLette": 132
   },
   {
    "settore": "Consulenza e progetti",
-   "aziende": 90,
-   "agenzie": 15,
+   "aziende": 94,
+   "agenzie": 16,
+   "quota": 14.5,
+   "agenzieLette": 91
+  },
+  {
+   "settore": "HR, legale e uffici",
+   "aziende": 84,
+   "agenzie": 14,
    "quota": 14.3,
-   "agenzieLette": 94
+   "agenzieLette": 679
   }
  ],
  "settoriQuasiTuttiAgenzie": [],
  "robotsCambiati": [
+  "careers.bcg.com",
+  "careers.marsh.com",
   "careers.siemens-healthineers.com",
   "careers.geaerospace.com",
   "careers.bakerhughes.com"
