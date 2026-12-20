@@ -75,6 +75,15 @@ jobs:
           ADZUNA_MAX_CHIAMATE: ${{ vars.ADZUNA_MAX_CHIAMATE }}
           JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
         run: node scripts/ingest.mjs
+      - name: Settori dei titoli nuovi con l'AI (solo se c'è la chiave; solo titolo e inizio descrizione, senza dati personali)
+        if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node scripts/settori-ai.mjs --max 1500
+      - name: Applica il metodo dei settori scelto (sources/regole.json → metodoSettori)
+        if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
+        run: node scripts/applica-settori.mjs
       - name: Salva la cache delle agenzie (anche se il giro fallisce)
         if: always() && (hashFiles('data-cache/agenzie.json') != '' || hashFiles('data-cache/descrizioni.json') != '')
         uses: actions/cache/save@v4
