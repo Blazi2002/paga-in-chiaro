@@ -11,7 +11,9 @@ import { LETTORI } from '../fonti.mjs';
 const file = process.argv[2];
 const { campione } = JSON.parse(readFileSync(file, 'utf8'));
 const giorno = file.match(/(\d{4}-\d{2}-\d{2})/)[1];
-const dir = `data/verifica/${giorno}`;
+// cartella: data/verifica/<data>, oppure <data>-<nome> per i campioni con un nome nuovo (dal 20/12 pomeriggio)
+const nomeCampione = (file.match(/campione-([a-z]+)-\d{4}/) || [])[1];
+const dir = `data/verifica/${giorno}${nomeCampione && !['settori', 'seifonti', 'csv'].includes(nomeCampione) ? `-${nomeCampione}` : ''}`;
 mkdirSync(dir, { recursive: true });
 const aziende = JSON.parse(readFileSync('sources/aziende.json', 'utf8')).aziende;
 const CHIUSA = /no longer (?:available|accepting|open)|position (?:has been )?(?:filled|closed)|job (?:is )?(?:closed|expired)|annuncio (?:non è più|scadut)|posizione (?:chiusa|non più disponibile)|offerta (?:scaduta|non più disponibile)|this job has expired|page not found|pagina non trovata|404/i;

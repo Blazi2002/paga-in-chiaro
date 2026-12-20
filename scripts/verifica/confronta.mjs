@@ -6,7 +6,9 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 const file = process.argv[2];
 const { campione } = JSON.parse(readFileSync(file, 'utf8'));
 const giorno = file.match(/(\d{4}-\d{2}-\d{2})/)[1];
-const dir = `data/verifica/${giorno}`;
+// cartella: data/verifica/<data>, oppure <data>-<nome> per i campioni con un nome nuovo (dal 20/12 pomeriggio)
+const nomeCampione = (file.match(/campione-([a-z]+)-\d{4}/) || [])[1];
+const dir = `data/verifica/${giorno}${nomeCampione && !['settori', 'seifonti', 'csv'].includes(nomeCampione) ? `-${nomeCampione}` : ''}`;
 const indice = JSON.parse(readFileSync(`${dir}/indice.json`, 'utf8'));
 const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u00a0\u202f\u2009]/g, ' ').toLowerCase();
 const INGLESE = { milano: 'milan', roma: 'rome', torino: 'turin', firenze: 'florence', napoli: 'naples', genova: 'genoa', venezia: 'venice', padova: 'padua', mantova: 'mantua', 'reggio emilia': 'reggio', siracusa: 'syracuse' };
