@@ -1,5 +1,16 @@
 # Stato dei lavori: dove ripartire (aggiornato il 20/12/2026)
 
+## 20/12 notte: settori, sistema misto (decisione di Christian)
+
+- Definizioni dei 15 settori + Altro su base ESCO/ISCO-08: docs/settori-definizioni.md (usate per etichettare e come istruzioni per l'AI).
+- Set di riferimento: test/dati/settori-riferimento.json, 298 annunci etichettati a mano senza guardare la classificazione (270 a caso stratificati + 28 del CSV ancora pubblicati; 2 del CSV non più pubblicati). 78 titoli ambigui con alternative accettate.
+- Misura (scripts/verifica/misura-settori.mjs): **regole attuali 21,5% di errori (20,7% pesato)**. Reparto + regole e reparto + AI + regole si misurano dopo il giro del 21/12 (il reparto ATS si legge da stanotte; l'AI serve la chiave ANTHROPIC_API_KEY nei secret).
+- Pronti: lettura del reparto dagli ATS (Greenhouse, Lever, Ashby, Teamtailor, Personio, Recruitee, SmartRecruiters, Workable, Breezy, SuccessFactors, JobPosting), mappa reparto → settore (src/reparti.js), modulo AI (src/settori-ai.js: Haiku 5.5, risposta vincolata ai 16 settori + confidenza, cache per titolo in data/settori-ai.json, email/telefoni/link/referenti tolti), descrizioni solo nella cache privata del giro, interruttore sources/regole.json → metodoSettori (oggi "regole"), lista data/settori-da-guardare.json.
+- Costo stimato AI: ~0,00006 $ a titolo con cache del prompt (0,0002 senza); arretrato ~3.000 titoli < 1 $; 1,8–7 $ al mese anche con 1.000 titoli nuovi a notte.
+- Live solo con un metodo sotto il 5% pesato. Misura programmata il 21/12 alle 8:13.
+- Pagina privacy (privacy.html) con la classificazione AI; nel piè di pagina tolte Workable e Adzuna dalle fonti (non più usate).
+- Scoperta del 20/12: Pomelo Care e Tabel GmbH spente (lavori all'estero). Le altre 56 "da fare" restano da lavorare col metodo solito, prima le qualificate (Yokohama, Coros, Tuidi, Omnishopper, Bondora, Dtact, Agentify, N2JSoft, Cattaneo Zanetto Pomposo, Goodman): bassa priorità.
+
 ## 20/12 sera: verifica completa dopo il controllo di Christian su 30 annunci
 
 - Cause corrette con regola e test (162 test): nomi di regione con comuni dentro (Friuli Venezia Giulia → Venezia), comuni bilingui e senza apostrofo, frazioni note, luogo da indirizzo, sede unica (Monzino → Milano), posto di lavoro dichiarato nel testo prima del campo; "Da remoto" solo se il testo lo dice come modalità (mai per sedi fisiche); ristoranti e negozi non ibridi per frasi aziendali; settori: parole dentro altre parole, assurance, night auditor, consulente d'arredo/del lavoro/applicativo/immobiliare, brand expert, aviazione; date passate = scaduto; part-time (etichetta, ore, campo, "riferita al tempo pieno"); bonus trimestrale non è stipendio (Target).
