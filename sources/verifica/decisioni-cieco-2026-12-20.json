@@ -1,23 +1,323 @@
-{"nota":"Settore deciso a mano dal titolo (e dalla pagina per i casi segnati), PRIMA di guardare la classificazione. 'anche' = alternative accettabili per titoli ambigui.",
-"decisioni":{
-"1":["Negozi e supermercati"],"2":["Negozi e supermercati"],"3":["Negozi e supermercati"],"4":["Negozi e supermercati","Logistica e magazzino"],"5":["Negozi e supermercati"],
-"6":["Negozi e supermercati"],"7":["Marketing e design"],"8":["Tech e IT"],"9":["Tech e IT"],"10":["Ingegneria e R&D","Tecnici ed edilizia"],
-"11":["Tech e IT"],"12":["Tech e IT"],"13":["Ingegneria e R&D"],"14":["Ingegneria e R&D"],"15":["Tech e IT"],
-"16":["Ingegneria e R&D"],"17":["Tech e IT"],"18":["Ingegneria e R&D"],"19":["Ingegneria e R&D"],"20":["Ingegneria e R&D"],
-"21":["Finanza e amministrazione"],"22":["Finanza e amministrazione"],"23":["Finanza e amministrazione"],"24":["Finanza e amministrazione"],"25":["PAGINA"],
-"26":["Finanza e amministrazione"],"27":["Finanza e amministrazione"],"28":["Ristorazione e turismo"],"29":["Ristorazione e turismo"],"30":["Ristorazione e turismo"],
-"31":["Ristorazione e turismo"],"32":["Ristorazione e turismo"],"33":["PAGINA"],"34":["Negozi e supermercati"],"35":["Tecnici ed edilizia"],
-"36":["Logistica e magazzino"],"37":["PAGINA"],"38":["Tecnici ed edilizia"],"39":["Ingegneria e R&D","Tecnici ed edilizia"],"40":["Ingegneria e R&D","Tecnici ed edilizia"],
-"41":["Logistica e magazzino"],"42":["Logistica e magazzino"],"43":["Logistica e magazzino"],"44":["Logistica e magazzino"],"45":["PAGINA"],
-"46":["Finanza e amministrazione"],"47":["Vendite e business"],"48":["Vendite e business"],"49":["Vendite e business"],"50":["Vendite e business"],
-"51":["Vendite e business"],"52":["Finanza e amministrazione"],"53":["Sanità e assistenza"],"54":["Sanità e assistenza"],"55":["Sanità e assistenza"],
-"56":["Sanità e assistenza"],"57":["Sanità e assistenza"],"58":["Sanità e assistenza"],"59":["Consulenza e progetti"],"60":["Consulenza e progetti"],
-"61":["PAGINA"],"62":["Consulenza e progetti"],"63":["Logistica e magazzino","Consulenza e progetti"],"64":["Consulenza e progetti"],"65":["Tecnici ed edilizia","Ristorazione e turismo"],
-"66":["HR, legale e uffici"],"67":["Tech e IT"],"68":["HR, legale e uffici"],"69":["Tech e IT"],"70":["Marketing e design"],
-"71":["HR, legale e uffici","Altro"],"72":["HR, legale e uffici"],"73":["HR, legale e uffici"],"74":["HR, legale e uffici"],"75":["HR, legale e uffici"],
-"76":["Assistenza clienti","HR, legale e uffici"],"77":["Ingegneria e R&D"],"78":["Produzione e operai","Ingegneria e R&D","Tecnici ed edilizia"],"79":["Produzione e operai"],"80":["Produzione e operai","Tecnici ed edilizia"],
-"81":["Ingegneria e R&D","Produzione e operai"],"82":["Vendite e business"],"83":["Marketing e design"],"84":["Ingegneria e R&D"],"85":["Marketing e design"],
-"86":["Marketing e design","Vendite e business"],"87":["Marketing e design"],"88":["Marketing e design"],"89":["Pulizie e servizi"],"90":["Pulizie e servizi"],
-"91":["Pulizie e servizi","Negozi e supermercati"],"92":["Pulizie e servizi"],"93":["Pulizie e servizi"],"94":["Pulizie e servizi","Negozi e supermercati"],"95":["Tecnici ed edilizia","Tech e IT"],
-"96":["Assistenza clienti"],"97":["Assistenza clienti"],"98":["Assistenza clienti"],"99":["Assistenza clienti"],"100":["Assistenza clienti"]
-}}
+{
+"nota": "Settore deciso a mano dal titolo (e dalla pagina per i casi segnati), PRIMA di guardare la classificazione. 'anche' = alternative accettabili per titoli ambigui. I numeri 25, 33, 37, 45, 61 decisi leggendo la pagina.",
+"decisioni": {
+"1": [
+"Negozi e supermercati"
+],
+"2": [
+"Negozi e supermercati"
+],
+"3": [
+"Negozi e supermercati"
+],
+"4": [
+"Negozi e supermercati",
+"Logistica e magazzino"
+],
+"5": [
+"Negozi e supermercati"
+],
+"6": [
+"Negozi e supermercati"
+],
+"7": [
+"Marketing e design"
+],
+"8": [
+"Tech e IT"
+],
+"9": [
+"Tech e IT"
+],
+"10": [
+"Ingegneria e R&D",
+"Tecnici ed edilizia"
+],
+"11": [
+"Tech e IT"
+],
+"12": [
+"Tech e IT"
+],
+"13": [
+"Ingegneria e R&D"
+],
+"14": [
+"Ingegneria e R&D"
+],
+"15": [
+"Tech e IT"
+],
+"16": [
+"Ingegneria e R&D"
+],
+"17": [
+"Tech e IT"
+],
+"18": [
+"Ingegneria e R&D"
+],
+"19": [
+"Ingegneria e R&D"
+],
+"20": [
+"Ingegneria e R&D"
+],
+"21": [
+"Finanza e amministrazione"
+],
+"22": [
+"Finanza e amministrazione"
+],
+"23": [
+"Finanza e amministrazione"
+],
+"24": [
+"Finanza e amministrazione"
+],
+"25": [
+"Consulenza e progetti"
+],
+"26": [
+"Finanza e amministrazione"
+],
+"27": [
+"Finanza e amministrazione"
+],
+"28": [
+"Ristorazione e turismo"
+],
+"29": [
+"Ristorazione e turismo"
+],
+"30": [
+"Ristorazione e turismo"
+],
+"31": [
+"Ristorazione e turismo"
+],
+"32": [
+"Ristorazione e turismo"
+],
+"33": [
+"HR, legale e uffici",
+"Pulizie e servizi"
+],
+"34": [
+"Negozi e supermercati"
+],
+"35": [
+"Tecnici ed edilizia"
+],
+"36": [
+"Logistica e magazzino"
+],
+"37": [
+"Tech e IT"
+],
+"38": [
+"Tecnici ed edilizia"
+],
+"39": [
+"Ingegneria e R&D",
+"Tecnici ed edilizia"
+],
+"40": [
+"Ingegneria e R&D",
+"Tecnici ed edilizia"
+],
+"41": [
+"Logistica e magazzino"
+],
+"42": [
+"Logistica e magazzino"
+],
+"43": [
+"Logistica e magazzino"
+],
+"44": [
+"Logistica e magazzino"
+],
+"45": [
+"Logistica e magazzino",
+"Tecnici ed edilizia"
+],
+"46": [
+"Finanza e amministrazione"
+],
+"47": [
+"Vendite e business"
+],
+"48": [
+"Vendite e business"
+],
+"49": [
+"Vendite e business"
+],
+"50": [
+"Vendite e business"
+],
+"51": [
+"Vendite e business"
+],
+"52": [
+"Finanza e amministrazione"
+],
+"53": [
+"Sanità e assistenza"
+],
+"54": [
+"Sanità e assistenza"
+],
+"55": [
+"Sanità e assistenza"
+],
+"56": [
+"Sanità e assistenza"
+],
+"57": [
+"Sanità e assistenza"
+],
+"58": [
+"Sanità e assistenza"
+],
+"59": [
+"Consulenza e progetti"
+],
+"60": [
+"Consulenza e progetti"
+],
+"61": [
+"Tech e IT"
+],
+"62": [
+"Consulenza e progetti"
+],
+"63": [
+"Logistica e magazzino",
+"Consulenza e progetti"
+],
+"64": [
+"Consulenza e progetti"
+],
+"65": [
+"Tecnici ed edilizia",
+"Ristorazione e turismo"
+],
+"66": [
+"HR, legale e uffici"
+],
+"67": [
+"Tech e IT"
+],
+"68": [
+"HR, legale e uffici"
+],
+"69": [
+"Tech e IT"
+],
+"70": [
+"Marketing e design"
+],
+"71": [
+"HR, legale e uffici",
+"Altro"
+],
+"72": [
+"HR, legale e uffici"
+],
+"73": [
+"HR, legale e uffici"
+],
+"74": [
+"HR, legale e uffici"
+],
+"75": [
+"HR, legale e uffici"
+],
+"76": [
+"Assistenza clienti",
+"HR, legale e uffici"
+],
+"77": [
+"Ingegneria e R&D"
+],
+"78": [
+"Produzione e operai",
+"Ingegneria e R&D",
+"Tecnici ed edilizia"
+],
+"79": [
+"Produzione e operai"
+],
+"80": [
+"Produzione e operai",
+"Tecnici ed edilizia"
+],
+"81": [
+"Ingegneria e R&D",
+"Produzione e operai"
+],
+"82": [
+"Vendite e business"
+],
+"83": [
+"Marketing e design"
+],
+"84": [
+"Ingegneria e R&D"
+],
+"85": [
+"Marketing e design"
+],
+"86": [
+"Marketing e design",
+"Vendite e business"
+],
+"87": [
+"Marketing e design"
+],
+"88": [
+"Marketing e design"
+],
+"89": [
+"Pulizie e servizi"
+],
+"90": [
+"Pulizie e servizi"
+],
+"91": [
+"Pulizie e servizi",
+"Negozi e supermercati"
+],
+"92": [
+"Pulizie e servizi"
+],
+"93": [
+"Pulizie e servizi"
+],
+"94": [
+"Pulizie e servizi",
+"Negozi e supermercati"
+],
+"95": [
+"Tecnici ed edilizia",
+"Tech e IT"
+],
+"96": [
+"Assistenza clienti"
+],
+"97": [
+"Assistenza clienti"
+],
+"98": [
+"Assistenza clienti"
+],
+"99": [
+"Assistenza clienti"
+],
+"100": [
+"Assistenza clienti"
+]
+}
+}
