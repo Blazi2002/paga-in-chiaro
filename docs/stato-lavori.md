@@ -1,5 +1,13 @@
 # Stato dei lavori: dove ripartire (aggiornato il 20/12/2026)
 
+## 20/12 sera: verifica completa dopo il controllo di Christian su 30 annunci
+
+- Cause corrette con regola e test (162 test): nomi di regione con comuni dentro (Friuli Venezia Giulia → Venezia), comuni bilingui e senza apostrofo, frazioni note, luogo da indirizzo, sede unica (Monzino → Milano), posto di lavoro dichiarato nel testo prima del campo; "Da remoto" solo se il testo lo dice come modalità (mai per sedi fisiche); ristoranti e negozi non ibridi per frasi aziendali; settori: parole dentro altre parole, assurance, night auditor, consulente d'arredo/del lavoro/applicativo/immobiliare, brand expert, aviazione; date passate = scaduto; part-time (etichetta, ore, campo, "riferita al tempo pieno"); bonus trimestrale non è stipendio (Target).
+- Ripubblicato offline (pagine già salvate dalle verifiche, nessuna lettura nuova): 3.327 → 3.318. Comune vuoto 228 → 114; provincia vuota 157 → 61; "Da remoto" 299 → 154 (60 in sede, 84 ibrido); part-time 52 tolti e 25 aggiunti; 13 cifre "riferite al tempo pieno"; tolti 3 scaduti, 2 Target (cifra = bonus), 4 di agenzia per il tetto.
+- Controllo a mano su 100 annunci nuovi (decisioni registrate prima del confronto, sources/verifica/decisioni-cieco-2026-12-20.json): **settori 23/100, pesato 20,5%** → sopra il 5%: niente altre regole, Christian decide un approccio diverso. **Luoghi 6/100** (cause corrette, da rimisurare su un campione nuovo dopo il giro di stanotte). **Modalità 1/100**.
+- **Niente lancio** finché luoghi e settori non sono sotto il 5%.
+- Il giro di stanotte applica tutte le regole sul testo completo (anche controllo di coerenza sulle cifre).
+
 ## Avvio esterno (attivo dal 20/12)
 
 - **Giro notturno**: cron-job.org chiama workflow_dispatch su `aggiorna.yml` ogni giorno alle 03:07 Europe/Rome. Test del 20/12: risposta 204, actions=write; il giro di prova si è fermato con "Dati già aggiornati oggi".
