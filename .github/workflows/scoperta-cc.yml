@@ -43,6 +43,11 @@ jobs:
           ALTRI=$(TZ=Europe/Rome gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/scoperta-cc.yml/runs?per_page=20" \
             --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID}) | select(.conclusion != \"cancelled\" and .conclusion != \"skipped\") | select((.created_at | fromdate | strflocaltime(\"%Y-%m-%d\")) == \"${OGGI}\") | .id] | length" 2>/dev/null || echo errore)
           echo "Altri giri partiti oggi (${OGGI}): ${ALTRI}"
+          # nel riepilogo: come è partito il giro (avvio esterno = workflow_dispatch alle 10:17 ora italiana)
+          RUN=$(TZ=Europe/Rome gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" --jq '"chiesto alle \(.created_at | fromdate | strflocaltime("%H:%M")), partito alle \(.run_started_at | fromdate | strflocaltime("%H:%M")) (ora italiana)"' 2>/dev/null || echo "orari non disponibili")
+          AVV="Avvio: **${{ github.event_name }}**, ${RUN}."
+          [ "${{ github.event_name }}" != "workflow_dispatch" ] && AVV="${AVV} ⚠️ non è partito dall'avvio esterno"
+          echo "${AVV}" | tee -a "$GITHUB_STEP_SUMMARY"
           if [ "${{ inputs.forza }}" != "true" ] && [ "${ALTRI}" != "0" ] && [ "${ALTRI}" != "errore" ]; then
             echo "salta=si" >> "$GITHUB_OUTPUT"; echo "Scoperta già partita oggi: niente da fare."
           fi

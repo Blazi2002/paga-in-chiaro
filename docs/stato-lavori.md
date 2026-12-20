@@ -5,10 +5,11 @@
 - **Giro notturno**: cron-job.org chiama workflow_dispatch su `aggiorna.yml` ogni giorno alle 03:07 Europe/Rome. Test del 20/12: risposta 204, actions=write; il giro di prova si è fermato con "Dati già aggiornati oggi".
 - Gli orari di GitHub restano di riserva, spostati DOPO le 3:07 (4:13, 5:41, 7:23 d'inverno): se i dati di oggi ci sono già si fermano subito.
 - Il riepilogo notturno dice come è partito il giro (evento, ora della richiesta, minuti di coda) e mette ⚠️ se non è partito dall'avvio esterno.
-- **Scoperta della domenica (Common Crawl)**: workflow `scoperta-cc.yml`, secondo lavoro su cron-job.org la domenica alle 10:17 Europe/Rome (lo crea Christian, stesso token). Riserva GitHub alle 12:17 d'inverno; se un giro è già partito oggi, si ferma subito (`forza` per ripartire a mano).
+- **Scoperta della domenica (Common Crawl)**: workflow `scoperta-cc.yml`. Secondo lavoro su cron-job.org **creato e attivo dal 20/12**: "Paga in chiaro - scoperta domenica", POST su scoperta-cc.yml/dispatches, ogni domenica alle 10:17 Europe/Rome, stesso token e header. Non testato il 20/12 (la scoperta era già stata avviata a mano alle 14:59); **prima esecuzione 27/12**, da controllare nel riepilogo (avvio da workflow_dispatch alle 10:17). Riserva GitHub alle 12:17 d'inverno; se un giro è già partito oggi, si ferma subito (`forza` per ripartire a mano).
 - **Token fine-grained**: solo questo repo, solo Actions: write. **Scade il 18/12/2027.** Non deve mai finire nel repo.
 - **Versione API GitHub** usata nell'intestazione: `2022-11-28`. GitHub ne ha segnalato la dismissione il **10/03/2028**.
-- **Promemoria a novembre 2027**: rinnovare il token e aggiornare X-GitHub-Api-Version su entrambi i lavori di cron-job.org (attività programmata).
+- **Promemoria il 3/11/2027 alle 10:41** (attività programmata): rinnovare il token e aggiornare X-GitHub-Api-Version su entrambi i lavori di cron-job.org (giro notturno e "Paga in chiaro - scoperta domenica").
+- Il riepilogo della scoperta ora dice come è partita (evento, ora della richiesta e di partenza) e mette ⚠️ se non è partita dall'avvio esterno.
 
 ## 20/12 pomeriggio: controllo di coerenza sulle cifre (ogni notte, tutte le fonti)
 
