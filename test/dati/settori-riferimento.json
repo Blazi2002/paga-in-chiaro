@@ -1,0 +1,3150 @@
+{
+ "nota": "Set di riferimento dei settori etichettato a mano il 20/12/2026 secondo docs/settori-definizioni.md, senza guardare la classificazione. settore = etichetta; anche = altre risposte accettabili per titoli ambigui. strato = settore pubblicato al momento dell estrazione (solo per pesare i tassi, non usato per etichettare). 143 e 168 decisi leggendo la pagina.",
+ "creato": "2026-12-20",
+ "annunci": [
+  {
+   "n": 1,
+   "id": "1j66oj",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 2,
+   "id": "127fdv1",
+   "titolo": "Addetta/o alla Vendita - Categorie Protette legge 68/99",
+   "azienda": "Brico Center",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 3,
+   "id": "1j3m0ww",
+   "titolo": "Graduate Area/Shift Manager - Lazio",
+   "azienda": "Amazon",
+   "settore": "Logistica e magazzino",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 4,
+   "id": "qt673e",
+   "titolo": "COMMESSO SETTORE GDO (F/M/NB) - MARANELLO (MO)",
+   "azienda": "Randstad",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 5,
+   "id": "1rg5sb7",
+   "titolo": "Consulente d'Arredo Paop - weekend",
+   "azienda": "IKEA",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 6,
+   "id": "29y76y",
+   "titolo": "Promoter PET FOOD - ROMA",
+   "azienda": "Praesidium",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 7,
+   "id": "g0220k",
+   "titolo": "Sales Advisor",
+   "azienda": "Var Group",
+   "settore": "Vendite e business",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 8,
+   "id": "7uv5cw",
+   "titolo": "Deputy Store Director BOH",
+   "azienda": "Dolce & Gabbana",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 9,
+   "id": "k46zxc",
+   "titolo": "Addetto/a alla Vendita Full Time - Modena",
+   "azienda": "Esselunga",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 10,
+   "id": "etqaww",
+   "titolo": "Client Advisor - Orio al Serio",
+   "azienda": "OTB",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 11,
+   "id": "1er6p4",
+   "titolo": "Addett* vendite - VG Milano V.le Belisario",
+   "azienda": "Finiper",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 12,
+   "id": "1ugkei0",
+   "titolo": "ADDETTO/A VENDITE SETTORE PROFUMERIA- CATEGORIE PROTETTE L.68/99",
+   "azienda": "Synergie",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 13,
+   "id": "gsv0bu",
+   "titolo": "Project Manager | Service Model Retail",
+   "azienda": "Unipol",
+   "settore": "Consulenza e progetti",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 14,
+   "id": "y4jq4a",
+   "titolo": "VICE STORE MANAGER - LUXURY RETAIL",
+   "azienda": "Studio Santagostino",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 15,
+   "id": "1gnjgys",
+   "titolo": "Retail Merchandiser HLATAM",
+   "azienda": "EssilorLuxottica",
+   "settore": "Marketing e design",
+   "anche": [
+    "Vendite e business"
+   ],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 16,
+   "id": "erzw58",
+   "titolo": "Addetti/e vendita SUPERMERCATO - CERVIGNANO DEL FRIULI (UD)",
+   "azienda": "Manpower",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 17,
+   "id": "d7jvi4",
+   "titolo": "GUCCI Client Advisor - Bologna (Fixed Term Contract)",
+   "azienda": "Kering",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 18,
+   "id": "1ctvd7z",
+   "titolo": "ADDETTO/A VENDITE MARKET",
+   "azienda": "Club del Sole",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 19,
+   "id": "1cdeock",
+   "titolo": "OOperatore di Filiale (m/f/x) - Categorie Protette (Legge 68/99) Calolziocorte (LC) -",
+   "azienda": "Aldi Italia",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 20,
+   "id": "1v5shco",
+   "titolo": "Sales Assistant Full-Time Roma Rinascente Roger Vivier",
+   "azienda": "Tod's",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 21,
+   "id": "azgm4",
+   "titolo": "Capo/a Reparto Salumi e Gastronomia",
+   "azienda": "Carrefour",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 22,
+   "id": "1mdb5n0",
+   "titolo": "Addetti/e Vendita Bologna",
+   "azienda": "MediaWorld",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 23,
+   "id": "vese8w",
+   "titolo": "Sales Assistant UPIM (Latina) - Appartenente Categorie protette Art. 1 L. 68-99",
+   "azienda": "OVS",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 24,
+   "id": "b7dp9g",
+   "titolo": "Merchandiser elettronica di consumo",
+   "azienda": "Target Italia",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 25,
+   "id": "j8rtxo",
+   "titolo": "Addetto/a Casse",
+   "azienda": "Leroy Merlin",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 26,
+   "id": "hgdkih",
+   "titolo": "Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 27,
+   "id": "1qymj3i",
+   "titolo": "Graduate Area/Shift Manager - Abruzzo",
+   "azienda": "Amazon",
+   "settore": "Logistica e magazzino",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 28,
+   "id": "yf56q",
+   "titolo": "​​ADDETTO CASSA PART TIME WEEK END (F/M/NB)",
+   "azienda": "Randstad",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 29,
+   "id": "14s5psx",
+   "titolo": "Stage Vendita & Progettazione - IKEA Store",
+   "azienda": "IKEA",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 30,
+   "id": "1p2cb25",
+   "titolo": "Field Account",
+   "azienda": "Praesidium",
+   "settore": "Vendite e business",
+   "anche": [
+    "Negozi e supermercati"
+   ],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 31,
+   "id": "jb9p4r",
+   "titolo": "Junior Application Support",
+   "azienda": "Var Group",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 32,
+   "id": "1fderis",
+   "titolo": "Senior Client Advisor",
+   "azienda": "Dolce & Gabbana",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 33,
+   "id": "xvie1s",
+   "titolo": "Addetto/a alla Vendita Full Time Periodo Natalizio - Milano",
+   "azienda": "Esselunga",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 34,
+   "id": "1eiwvmo",
+   "titolo": "Stock Keeper PT 24-30h - Orio al Serio",
+   "azienda": "OTB",
+   "settore": "Negozi e supermercati",
+   "anche": [
+    "Logistica e magazzino"
+   ],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 35,
+   "id": "1awqras",
+   "titolo": "Store Manager - Rom'antica - Vicenza",
+   "azienda": "Finiper",
+   "settore": "Ristorazione e turismo",
+   "anche": [
+    "Negozi e supermercati"
+   ],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 36,
+   "id": "cnkckm",
+   "titolo": "5 ADDETTI/E VENDITA - PRATO (PO)",
+   "azienda": "Synergie",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 37,
+   "id": "que4ba",
+   "titolo": "RETAIL ACCOUNTANT",
+   "azienda": "Studio Santagostino",
+   "settore": "Finanza e amministrazione",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 38,
+   "id": "1pfksxu",
+   "titolo": "STAGE PART TIME ADDETTI VENDITA – Ragusa e provincia",
+   "azienda": "Manpower",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 39,
+   "id": "12gb7k4",
+   "titolo": "DODO Client Advisor Brescia (Fixed term, Full-time 40h)",
+   "azienda": "Kering",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 40,
+   "id": "wdxxca",
+   "titolo": "ADDETTO/A VENDITE MARKET",
+   "azienda": "Club del Sole",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 41,
+   "id": "7c39fc",
+   "titolo": "Apprendista Addetto Vendite (m/f/x) - Zola Predosa (BO)",
+   "azienda": "Aldi Italia",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 42,
+   "id": "vhzok8",
+   "titolo": "Assistant Store Manager Hogan Milano",
+   "azienda": "Tod's",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 43,
+   "id": "hw0t0g",
+   "titolo": "Addetti/e Vendita Milano Carugate",
+   "azienda": "MediaWorld",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 44,
+   "id": "18vjcc",
+   "titolo": "Sales Assistant OVS SpA (Pescara) - Appartenente Categorie protette Art. 1 L. 68-99",
+   "azienda": "OVS",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 45,
+   "id": "aofvau",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 46,
+   "id": "1m8krm1",
+   "titolo": "Addetto/a Vendite Weekend",
+   "azienda": "Leroy Merlin",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 47,
+   "id": "18nh1x",
+   "titolo": "Stage Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 48,
+   "id": "1ojmojs",
+   "titolo": "Graduate Area/Shift Manager - Bergamo",
+   "azienda": "Amazon",
+   "settore": "Logistica e magazzino",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 49,
+   "id": "uj6sda",
+   "titolo": "COMMESSO SETTORE GDO (F/M/NB) - OSTIGLIA (MN)",
+   "azienda": "Randstad",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 50,
+   "id": "1379jjq",
+   "titolo": "Promoter settore informatico Cesano Boscone",
+   "azienda": "Praesidium",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 51,
+   "id": "14sjebe",
+   "titolo": "Sales Advisor Public Sector",
+   "azienda": "Var Group",
+   "settore": "Vendite e business",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 52,
+   "id": "9bqqcs",
+   "titolo": "Conduttore/ice di Impianto Alimentare (Gastronomia) - Pioltello (MI)",
+   "azienda": "Esselunga",
+   "settore": "Produzione e operai",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 53,
+   "id": "4a0uvg",
+   "titolo": "Assistant Store Manager - Corso Garibaldi Milano [New Store Opening]",
+   "azienda": "OTB",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 54,
+   "id": "5js7wm",
+   "titolo": "Banconista La Yogurteria - Reggio Emilia",
+   "azienda": "Finiper",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 55,
+   "id": "y5pudg",
+   "titolo": "ADDETTO/A AL REPARTO PRODUZIONE",
+   "azienda": "Synergie",
+   "settore": "Produzione e operai",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 56,
+   "id": "nr3ku8",
+   "titolo": "Addetto Addetta Supermercato - FIUGGI",
+   "azienda": "Manpower",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 57,
+   "id": "lvyttg",
+   "titolo": "SAINT LAURENT Store Director - Milano Rinascente",
+   "azienda": "Kering",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 58,
+   "id": "1yvsnu3",
+   "titolo": "RESPONSABILE MARKET",
+   "azienda": "Club del Sole",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 59,
+   "id": "13i6yx8",
+   "titolo": "Assistant Store Manager (m/f/x) - Padova (PD)",
+   "azienda": "Aldi Italia",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 60,
+   "id": "w011g8",
+   "titolo": "Sales Assistant Full Time Fay Milano",
+   "azienda": "Tod's",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 61,
+   "id": "13dee86",
+   "titolo": "Addetti/e Vendita Marghera",
+   "azienda": "MediaWorld",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 62,
+   "id": "9amnew",
+   "titolo": "Store Manager Trainee OVS SpA (Veneto)",
+   "azienda": "OVS",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 63,
+   "id": "1josdsi",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 64,
+   "id": "1crrwos",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": false
+  },
+  {
+   "n": 65,
+   "id": "ejnn16",
+   "titolo": "IT Application Specialist",
+   "azienda": "Reale Mutua",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 66,
+   "id": "x8lwsi",
+   "titolo": "Security Consulting Practitioner - CAT PROT l.68/99 (M/F/NB)",
+   "azienda": "Randstad",
+   "settore": "Tech e IT",
+   "anche": [
+    "Consulenza e progetti"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 67,
+   "id": "n2bnmc",
+   "titolo": "LLM Engineer — Post-Training (Remote - Italy)",
+   "azienda": "Everai",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 68,
+   "id": "328m72",
+   "titolo": "JUNIOR SOFTWARE DEVELOPER",
+   "azienda": "Studio Santagostino",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 69,
+   "id": "sf5ady",
+   "titolo": "ICT R&D - Business Analyst - Product Lifecycle Management CAD / (E)CAD",
+   "azienda": "CNH",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 70,
+   "id": "155cyx",
+   "titolo": "Technical Support Engineer",
+   "azienda": "Nebuly",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 71,
+   "id": "li1k00",
+   "titolo": "Senior Cyber Security Architect - Allitude",
+   "azienda": "Cassa Centrale Banca",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 72,
+   "id": "9336jm",
+   "titolo": "Responsabile IT",
+   "azienda": "Webuild",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 73,
+   "id": "10hsi64",
+   "titolo": "Enterprise Architect",
+   "azienda": "Lavazza",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 74,
+   "id": "1qt6mgg",
+   "titolo": "Sr. Specialist, IT SAP Controlling",
+   "azienda": "Alfasigma",
+   "settore": "Tech e IT",
+   "anche": [
+    "Finanza e amministrazione"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 75,
+   "id": "y7myim",
+   "titolo": "Data Engineer",
+   "azienda": "EY",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 76,
+   "id": "1r9ijr6",
+   "titolo": "DATA CENTER SPECIALIST",
+   "azienda": "Aeroporti di Roma",
+   "settore": "Tech e IT",
+   "anche": [
+    "Tecnici ed edilizia"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 77,
+   "id": "pby76k",
+   "titolo": "Customer Data Analyst",
+   "azienda": "OVS",
+   "settore": "Tech e IT",
+   "anche": [
+    "Marketing e design"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 78,
+   "id": "1tq18ny",
+   "titolo": "Senior Backend Software Engineer - Consumer Wealth",
+   "azienda": "Satispay",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 79,
+   "id": "1evgwfc",
+   "titolo": "Software Application Engineer",
+   "azienda": "Rina",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 80,
+   "id": "kxh15s",
+   "titolo": "JUNIOR DATA ANALYST – CATEGORIA PROTETTA L.68/99",
+   "azienda": "Tailor&Fox",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 81,
+   "id": "1if7w88",
+   "titolo": "SAP Finance Specialist",
+   "azienda": "Carrefour",
+   "settore": "Tech e IT",
+   "anche": [
+    "Finanza e amministrazione"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 82,
+   "id": "166vj3l",
+   "titolo": "Product Manager, Royalties (AI-first)",
+   "azienda": "Musixmatch",
+   "settore": "Tech e IT",
+   "anche": [
+    "Marketing e design"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 83,
+   "id": "tem4uw",
+   "titolo": "SAP Functional Analyst (SD Module)",
+   "azienda": "FAAC Technologies",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 84,
+   "id": "1wsgvly",
+   "titolo": "Software Test Automation - Medical Devices",
+   "azienda": "Capgemini",
+   "settore": "Tech e IT",
+   "anche": [
+    "Ingegneria e R&D"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 85,
+   "id": "180fyid",
+   "titolo": "Software Engineer",
+   "azienda": "Leaf Space",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 86,
+   "id": "1344jdg",
+   "titolo": "ICT Project Manager",
+   "azienda": "Objectway",
+   "settore": "Tech e IT",
+   "anche": [
+    "Consulenza e progetti"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 87,
+   "id": "exd1a2",
+   "titolo": "Data Analyst | Processi Amministrativi Sinistri",
+   "azienda": "Unipol",
+   "settore": "Tech e IT",
+   "anche": [
+    "Finanza e amministrazione"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 88,
+   "id": "1d4ltj8",
+   "titolo": "Visiting Forward Deployed AI Scientist, Italy - BCG X",
+   "azienda": "BCG",
+   "settore": "Tech e IT",
+   "anche": [
+    "Consulenza e progetti"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 89,
+   "id": "fu4tt4",
+   "titolo": "Senior/Staff Software Engineer - Heterogeneous Computing",
+   "azienda": "Axelera AI",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 90,
+   "id": "1ieq3ue",
+   "titolo": "Software Engineer",
+   "azienda": "Mia-Platform",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 91,
+   "id": "yiju92",
+   "titolo": "Business Analyst Auto",
+   "azienda": "Groupama Italia",
+   "settore": "Finanza e amministrazione",
+   "anche": [
+    "Tech e IT",
+    "Consulenza e progetti"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 92,
+   "id": "ontb6c",
+   "titolo": "Industrial Automation Software Architect",
+   "azienda": "Pirelli",
+   "settore": "Tech e IT",
+   "anche": [
+    "Ingegneria e R&D"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 93,
+   "id": "zi38a8",
+   "titolo": "Identity Security Engineer",
+   "azienda": "Intesa Sanpaolo",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 94,
+   "id": "2nsto6",
+   "titolo": "SAP Senior Business Analyst SD&Supply Chain",
+   "azienda": "Brembo",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 95,
+   "id": "1i66kyy",
+   "titolo": "JUNIOR DATA ANALYST",
+   "azienda": "ATM Milano",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 96,
+   "id": "1tmveq8",
+   "titolo": "Medical Graduate (Sanofi Italy Graduate Skills Accelerator Programme)",
+   "azienda": "Sanofi Italia",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "Sanità e assistenza"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 97,
+   "id": "15pya2q",
+   "titolo": "Senior Data Engineer",
+   "azienda": "Nearform",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 98,
+   "id": "1iw0hk6",
+   "titolo": "QA Change Control, Validation and Monitoring Specialist",
+   "azienda": "Chiesi",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 99,
+   "id": "d72mvm",
+   "titolo": "Network Security",
+   "azienda": "Dpway",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 100,
+   "id": "fjttmg",
+   "titolo": "Data Architect – Databricks",
+   "azienda": "Var Group",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 101,
+   "id": "14ki3ce",
+   "titolo": "Data Scientist - Generative AI",
+   "azienda": "EssilorLuxottica",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 102,
+   "id": "123r337",
+   "titolo": "Data Scientist GenAI",
+   "azienda": "Prima",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 103,
+   "id": "69zna8",
+   "titolo": "IT Manufacturing & Purchasing Associate Manager",
+   "azienda": "Barilla",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 104,
+   "id": "11pwli6",
+   "titolo": "CRM Solution Specialist",
+   "azienda": "Humanitas",
+   "settore": "Tech e IT",
+   "anche": [
+    "Marketing e design"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 105,
+   "id": "1s8wsyg",
+   "titolo": "Design Software Engineer",
+   "azienda": "Technoprobe",
+   "settore": "Tech e IT",
+   "anche": [
+    "Ingegneria e R&D"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 106,
+   "id": "6f6gwa",
+   "titolo": "Board Developer",
+   "azienda": "Méthode",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "Tech e IT"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 107,
+   "id": "1ooq23l",
+   "titolo": "Software Developer - Riservato cat. protette L.68/99 (Art. 1 e Art. 18)",
+   "azienda": "Lipari Consulting",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 108,
+   "id": "iquy5y",
+   "titolo": "IT Support Technician, Ops Tech Sol Delivery, Ops Tech Sol Delivery",
+   "azienda": "Amazon",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 109,
+   "id": "ai73h4",
+   "titolo": "Data Engineer I (On Site - Rome)",
+   "azienda": "Agile Lab",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 110,
+   "id": "1cniy7i",
+   "titolo": "PROGRAMMATORE PLC - TEMPO INDETERMINATO",
+   "azienda": "Manpower",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "Tech e IT",
+    "Tecnici ed edilizia"
+   ],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 111,
+   "id": "1mmkfyv",
+   "titolo": "Senior Software Engineer - Backend",
+   "azienda": "Moneyfarm",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": false
+  },
+  {
+   "n": 112,
+   "id": "il15r6",
+   "titolo": "Product Engineer II - PHP",
+   "azienda": "Docebo",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 113,
+   "id": "1yzhjn1",
+   "titolo": "Design Engineer - EU",
+   "azienda": "Ashby",
+   "settore": "Tech e IT",
+   "anche": [
+    "Marketing e design"
+   ],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 114,
+   "id": "1foy3t5",
+   "titolo": "DevSecOps Engineer",
+   "azienda": "Leaf Space",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 115,
+   "id": "5c9b04",
+   "titolo": "Manutentore Albergo - Shift Engineer",
+   "azienda": "Accor Italia",
+   "settore": "Tecnici ed edilizia",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 116,
+   "id": "1q9nz29",
+   "titolo": "Specialista Junior in Salute e Sicurezza sul Lavoro - Gesta srl",
+   "azienda": "Strategic Management Partners",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "Consulenza e progetti"
+   ],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 117,
+   "id": "17xgtmy",
+   "titolo": "Clinical Engineering Supervisor",
+   "azienda": "Humanitas",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "Sanità e assistenza"
+   ],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 118,
+   "id": "qp35rk",
+   "titolo": "PRODUCT MANAGEMENT - RENEWABLE WATER HEATING SOLUTIONS",
+   "azienda": "Ariston Group",
+   "settore": "Marketing e design",
+   "anche": [
+    "Ingegneria e R&D"
+   ],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 119,
+   "id": "1wn1xma",
+   "titolo": "Computer Vision System Engineer",
+   "azienda": "Pirelli",
+   "settore": "Tech e IT",
+   "anche": [
+    "Ingegneria e R&D"
+   ],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 120,
+   "id": "1h29f7g",
+   "titolo": "Regulatory Affair Consultant",
+   "azienda": "Capgemini",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "Consulenza e progetti"
+   ],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 121,
+   "id": "1ioz1u8",
+   "titolo": "Preventivista Disegnatore CAD",
+   "azienda": "Randstad",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "Vendite e business"
+   ],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 122,
+   "id": "11d5vui",
+   "titolo": "Senior Infrastructure Engineer",
+   "azienda": "Var Group",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 123,
+   "id": "3qccnz",
+   "titolo": "Lead Consulting Engineer - Nuclear Safety",
+   "azienda": "Jensen Hughes",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "Consulenza e progetti"
+   ],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 124,
+   "id": "rmwhew",
+   "titolo": "JUNIOR MECHANICAL ENGINEER",
+   "azienda": "ATM Milano",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 125,
+   "id": "1ur5fig",
+   "titolo": "Product Engineer Automatic Assembly Machine",
+   "azienda": "Technoprobe",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 126,
+   "id": "16wqcvy",
+   "titolo": "Growth Engineer (Milan)",
+   "azienda": "Eight Sleep",
+   "settore": "Tech e IT",
+   "anche": [
+    "Marketing e design"
+   ],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 127,
+   "id": "rubc7c",
+   "titolo": "Electronics Design Engineer",
+   "azienda": "Revolv Space",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 128,
+   "id": "1twe5e",
+   "titolo": "Senior Engineering Manager - Consumer Domain",
+   "azienda": "Satispay",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 129,
+   "id": "xl1h90",
+   "titolo": "Progettista Elettrico - Media Tensione Secondaria",
+   "azienda": "IMESA",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 130,
+   "id": "1mtfvyl",
+   "titolo": "Workplace Health & Safety Specialist, Workplace Health and Safety",
+   "azienda": "Amazon",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 131,
+   "id": "1wk1yjm",
+   "titolo": "INGEGNERE MECCANICO PROGETTISTA",
+   "azienda": "Manpower",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 132,
+   "id": "gdpop6",
+   "titolo": "Senior Middleware Engineer - Servizi di Cache",
+   "azienda": "Intesa Sanpaolo",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 133,
+   "id": "tl6s7g",
+   "titolo": "Quality Assurance Specialist",
+   "azienda": "Ali Professional",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 134,
+   "id": "ur02pz",
+   "titolo": "COLLABORATORE INVESTIGATIVO - TUTELA AZIENDALE",
+   "azienda": "Tailor&Fox",
+   "settore": "Altro",
+   "anche": [
+    "HR, legale e uffici",
+    "Pulizie e servizi"
+   ],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 135,
+   "id": "m1kffi",
+   "titolo": "ELECTRIC/ELECTRONIC SUPPLIER QUALITY ENGINEER",
+   "azienda": "Ducati",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 136,
+   "id": "12khtkg",
+   "titolo": "Senior Microsoft System Engineer",
+   "azienda": "Objectway",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 137,
+   "id": "c4wlck",
+   "titolo": "Analista Progettazione Tecnica e Manutenzione",
+   "azienda": "Carrefour",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "Tecnici ed edilizia"
+   ],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 138,
+   "id": "1bn19fr",
+   "titolo": "Progettista di impianti elettrici e speciali",
+   "azienda": "Deerns",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 139,
+   "id": "11t9q02",
+   "titolo": "Contract Administrator",
+   "azienda": "Webuild",
+   "settore": "HR, legale e uffici",
+   "anche": [
+    "Finanza e amministrazione",
+    "Consulenza e progetti"
+   ],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 140,
+   "id": "1dulw44",
+   "titolo": "Addetto/a Qualità e Ambiente",
+   "azienda": "Itinera",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 141,
+   "id": "1hx7pou",
+   "titolo": "Environment, Health, and Safety Communication & Training Assistant",
+   "azienda": "EssilorLuxottica",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "HR, legale e uffici"
+   ],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 142,
+   "id": "19jw2ns",
+   "titolo": "Junior Engineer - Categorie Protette (L. 68/99)",
+   "azienda": "Terna",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 143,
+   "id": "10azcv0",
+   "titolo": "PROJECT DEVELOPMENT MANAGER",
+   "azienda": "Studio Santagostino",
+   "settore": "Consulenza e progetti",
+   "anche": [
+    "Marketing e design"
+   ],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 144,
+   "id": "ef1h10",
+   "titolo": "Environmental Specialist",
+   "azienda": "Chiesi",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 145,
+   "id": "vu8rh8",
+   "titolo": "Mill Engineering and Technology Specialist",
+   "azienda": "Barilla",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 146,
+   "id": "w0m3z6",
+   "titolo": "Specialist, Supplier & ESO Quality Operations - 1y Temporary Maternity Cover",
+   "azienda": "Alfasigma",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": false
+  },
+  {
+   "n": 147,
+   "id": "1irqy9k",
+   "titolo": "AIUTO CUOCO/A - PART TIME 30H",
+   "azienda": "Synergie",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 148,
+   "id": "175tig8",
+   "titolo": "Crew Member",
+   "azienda": "McDonald's Italia",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 149,
+   "id": "wai8i",
+   "titolo": "Chef de Partie (M/W)",
+   "azienda": "Club Med",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 150,
+   "id": "1jcd9ed",
+   "titolo": "Restaurant Manager",
+   "azienda": "Obicà Mozzarella Bar",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 151,
+   "id": "1yk1q2i",
+   "titolo": "Cameriere/a di sala - Milano Risorgimento",
+   "azienda": "Esselunga",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 152,
+   "id": "1amy92q",
+   "titolo": "Crew multifunzione Pizzaiolo/a - Banconista - Rom'antica Ancona - PT",
+   "azienda": "Finiper",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 153,
+   "id": "17rbnn8",
+   "titolo": "Addetto Hospitality - Milano",
+   "azienda": "EY",
+   "settore": "HR, legale e uffici",
+   "anche": [
+    "Pulizie e servizi",
+    "Ristorazione e turismo"
+   ],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 154,
+   "id": "1b03mx0",
+   "titolo": "Housekeeping Supervisor - Part time (F/M/X)",
+   "azienda": "Accor Italia",
+   "settore": "Ristorazione e turismo",
+   "anche": [
+    "Pulizie e servizi"
+   ],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 155,
+   "id": "s3e0ev",
+   "titolo": "LAVAPIATTI",
+   "azienda": "Club del Sole",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 156,
+   "id": "yap7b2",
+   "titolo": "Commis di Sala Breakfast (Part-time 21h) (Categoria Protetta ex. art.1 L 68/99) - Trastevere Roma | UNA Esperienze",
+   "azienda": "Unipol",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 157,
+   "id": "qoaqje",
+   "titolo": "Addetta Mensa",
+   "azienda": "Randstad",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 158,
+   "id": "17r56b",
+   "titolo": "Fire & Life Safety Engineer/Consultant-Hospitality Sector",
+   "azienda": "Jensen Hughes",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "Consulenza e progetti"
+   ],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 159,
+   "id": "1en4ak2",
+   "titolo": "Addetto/Addetta ristorazione - Burger King Treviso",
+   "azienda": "Burger King Italia",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 160,
+   "id": "1lsidma",
+   "titolo": "Addetto/a alla ristorazione - PART TIME",
+   "azienda": "Manpower",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 161,
+   "id": "x11ek2",
+   "titolo": "ADDETTO/A FAST FOOD - PART TIME 24 ORE",
+   "azienda": "Synergie",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 162,
+   "id": "18plmk8",
+   "titolo": "Trainee Shift Leader",
+   "azienda": "McDonald's Italia",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 163,
+   "id": "1nvtigk",
+   "titolo": "Kitchen Assistant (M/W)",
+   "azienda": "Club Med",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 164,
+   "id": "eavagf",
+   "titolo": "Cameriere/a di Sala",
+   "azienda": "Obicà Mozzarella Bar",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 165,
+   "id": "bdpw0",
+   "titolo": "Allievo/a Responsabile Bar Atlantic",
+   "azienda": "Esselunga",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": false
+  },
+  {
+   "n": 166,
+   "id": "1x2xga0",
+   "titolo": "Specialista Soluzioni Finanziarie Vita",
+   "azienda": "Groupama Italia",
+   "settore": "Finanza e amministrazione",
+   "anche": [],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 167,
+   "id": "3nj67q",
+   "titolo": "CONDUCENTI CON PATENTE D. CQC FINANZIATA DA ATM",
+   "azienda": "ATM Milano",
+   "settore": "Logistica e magazzino",
+   "anche": [],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 168,
+   "id": "1ujswda",
+   "titolo": "RESPONSABILE OPERATIONS",
+   "azienda": "Studio Santagostino",
+   "settore": "Produzione e operai",
+   "anche": [
+    "Logistica e magazzino",
+    "Consulenza e progetti"
+   ],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 169,
+   "id": "1fxhk54",
+   "titolo": "Controller",
+   "azienda": "Humanitas",
+   "settore": "Finanza e amministrazione",
+   "anche": [],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 170,
+   "id": "xyz9o0",
+   "titolo": "Project Manager ambito Credito",
+   "azienda": "Cassa Centrale Banca",
+   "settore": "Consulenza e progetti",
+   "anche": [
+    "Finanza e amministrazione"
+   ],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 171,
+   "id": "1kfvkui",
+   "titolo": "MARKETING REPORTING - REGION EUROPE",
+   "azienda": "Pirelli",
+   "settore": "Marketing e design",
+   "anche": [
+    "Finanza e amministrazione"
+   ],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 172,
+   "id": "1wcmiuk",
+   "titolo": "Addetto/a alla Contabilità generale appartenente alle categorie protette",
+   "azienda": "Equalis Cooperativa Sociale",
+   "settore": "Finanza e amministrazione",
+   "anche": [],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 173,
+   "id": "drzsi3",
+   "titolo": "Website & CRO Manager",
+   "azienda": "Moneyfarm",
+   "settore": "Marketing e design",
+   "anche": [
+    "Tech e IT"
+   ],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 174,
+   "id": "1xhi2dy",
+   "titolo": "CUSTOMER ACCOUNTING SPECIALIST",
+   "azienda": "Randstad",
+   "settore": "Finanza e amministrazione",
+   "anche": [],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 175,
+   "id": "1qsxwzk",
+   "titolo": "Private Debt Portfolio Manager",
+   "azienda": "Intesa Sanpaolo",
+   "settore": "Finanza e amministrazione",
+   "anche": [],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 176,
+   "id": "1i6lnt8",
+   "titolo": "Public Funding Finance Manager",
+   "azienda": "Axelera AI",
+   "settore": "Finanza e amministrazione",
+   "anche": [],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 177,
+   "id": "1evjl83",
+   "titolo": "OpenText Specialist",
+   "azienda": "Dpway",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 178,
+   "id": "yf91oq",
+   "titolo": "Principal Tech For Financial Institutions - Milan | BCG Platinion",
+   "azienda": "BCG",
+   "settore": "Consulenza e progetti",
+   "anche": [
+    "Tech e IT"
+   ],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 179,
+   "id": "eld55s",
+   "titolo": "Global Sterility Assurance Lead",
+   "azienda": "Chiesi",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 180,
+   "id": "1krc5rm",
+   "titolo": "ACCOUNTING SPECIALIST",
+   "azienda": "Var Group",
+   "settore": "Finanza e amministrazione",
+   "anche": [],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 181,
+   "id": "112hfw6",
+   "titolo": "Junior Plant Controller",
+   "azienda": "Barilla",
+   "settore": "Finanza e amministrazione",
+   "anche": [],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 182,
+   "id": "guoho8",
+   "titolo": "Digital Compliance Senior Consultant - Risk Consulting",
+   "azienda": "EY",
+   "settore": "Consulenza e progetti",
+   "anche": [
+    "Finanza e amministrazione"
+   ],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 183,
+   "id": "tjkl1w",
+   "titolo": "Chief Accountant F/M/X",
+   "azienda": "Accor Italia",
+   "settore": "Finanza e amministrazione",
+   "anche": [],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": false
+  },
+  {
+   "n": 184,
+   "id": "1f9rxqe",
+   "titolo": "ICT Purchasing Category Buyer",
+   "azienda": "Brembo",
+   "settore": "Logistica e magazzino",
+   "anche": [
+    "Tech e IT"
+   ],
+   "strato": "Logistica e magazzino",
+   "dalCsv": false
+  },
+  {
+   "n": 185,
+   "id": "1j2w6le",
+   "titolo": "Jr Event Specialist [stage curriculare]",
+   "azienda": "Kampaay",
+   "settore": "Marketing e design",
+   "anche": [
+    "Ristorazione e turismo"
+   ],
+   "strato": "Logistica e magazzino",
+   "dalCsv": false
+  },
+  {
+   "n": 186,
+   "id": "1xt9rzq",
+   "titolo": "Addetto/a al magazzino",
+   "azienda": "Leroy Merlin",
+   "settore": "Logistica e magazzino",
+   "anche": [
+    "Negozi e supermercati"
+   ],
+   "strato": "Logistica e magazzino",
+   "dalCsv": false
+  },
+  {
+   "n": 187,
+   "id": "xiw9w0",
+   "titolo": "Supply Chain Planner",
+   "azienda": "Recordati",
+   "settore": "Logistica e magazzino",
+   "anche": [],
+   "strato": "Logistica e magazzino",
+   "dalCsv": false
+  },
+  {
+   "n": 188,
+   "id": "gp1jn6",
+   "titolo": "MANUTENZIONE IMPIANTI TRASPORTO VERTICALE",
+   "azienda": "ATM Milano",
+   "settore": "Tecnici ed edilizia",
+   "anche": [],
+   "strato": "Logistica e magazzino",
+   "dalCsv": false
+  },
+  {
+   "n": 189,
+   "id": "yx4pnj",
+   "titolo": "Logistics Area Manager",
+   "azienda": "Amazon",
+   "settore": "Logistica e magazzino",
+   "anche": [],
+   "strato": "Logistica e magazzino",
+   "dalCsv": false
+  },
+  {
+   "n": 190,
+   "id": "1uc2i0c",
+   "titolo": "Carrellista - Categorie protette l. 68/99",
+   "azienda": "Ali Professional",
+   "settore": "Logistica e magazzino",
+   "anche": [],
+   "strato": "Logistica e magazzino",
+   "dalCsv": false
+  },
+  {
+   "n": 191,
+   "id": "3umem7",
+   "titolo": "MAGAZZINIERE ESPERTO",
+   "azienda": "Tailor&Fox",
+   "settore": "Logistica e magazzino",
+   "anche": [],
+   "strato": "Logistica e magazzino",
+   "dalCsv": false
+  },
+  {
+   "n": 192,
+   "id": "1qaeahu",
+   "titolo": "Magazziniere OVS (Torino Nord)",
+   "azienda": "OVS",
+   "settore": "Logistica e magazzino",
+   "anche": [
+    "Negozi e supermercati"
+   ],
+   "strato": "Logistica e magazzino",
+   "dalCsv": false
+  },
+  {
+   "n": 193,
+   "id": "5u5rbg",
+   "titolo": "Operations Supervisor | Interporto di Bologna",
+   "azienda": "Manpower",
+   "settore": "Logistica e magazzino",
+   "anche": [],
+   "strato": "Logistica e magazzino",
+   "dalCsv": false
+  },
+  {
+   "n": 194,
+   "id": "116x5t0",
+   "titolo": "Test Engineer & Test Driver_Automotive",
+   "azienda": "Capgemini",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Logistica e magazzino",
+   "dalCsv": false
+  },
+  {
+   "n": 195,
+   "id": "n5qbvu",
+   "titolo": "Subcontracting Buyer",
+   "azienda": "Webuild",
+   "settore": "Logistica e magazzino",
+   "anche": [],
+   "strato": "Logistica e magazzino",
+   "dalCsv": false
+  },
+  {
+   "n": 196,
+   "id": "zrgx8k",
+   "titolo": "Allievo/a Responsabile - Pavia",
+   "azienda": "Esselunga",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Logistica e magazzino",
+   "dalCsv": false
+  },
+  {
+   "n": 197,
+   "id": "1hc07y4",
+   "titolo": "BUYER - CATEGORIA PROTETTA L.68/99",
+   "azienda": "Studio Santagostino",
+   "settore": "Logistica e magazzino",
+   "anche": [],
+   "strato": "Logistica e magazzino",
+   "dalCsv": false
+  },
+  {
+   "n": 198,
+   "id": "7isket",
+   "titolo": "Business Development Representative Intern",
+   "azienda": "Compri",
+   "settore": "Vendite e business",
+   "anche": [],
+   "strato": "Vendite e business",
+   "dalCsv": false
+  },
+  {
+   "n": 199,
+   "id": "et9aky",
+   "titolo": "Brembo Solutions Sales Engineer",
+   "azienda": "Brembo",
+   "settore": "Vendite e business",
+   "anche": [
+    "Ingegneria e R&D"
+   ],
+   "strato": "Vendite e business",
+   "dalCsv": false
+  },
+  {
+   "n": 200,
+   "id": "req2we",
+   "titolo": "JUNIOR TECHNICAL SALES - SETTORE CHIMICO",
+   "azienda": "Studio Santagostino",
+   "settore": "Vendite e business",
+   "anche": [],
+   "strato": "Vendite e business",
+   "dalCsv": false
+  },
+  {
+   "n": 201,
+   "id": "mmumi0",
+   "titolo": "Sales Specialist Swine ( Brescia / Mantova / Bergamo )",
+   "azienda": "Boehringer Ingelheim Italia",
+   "settore": "Vendite e business",
+   "anche": [],
+   "strato": "Vendite e business",
+   "dalCsv": false
+  },
+  {
+   "n": 202,
+   "id": "17klmku",
+   "titolo": "Specialista in conformità commerciale",
+   "azienda": "CNH",
+   "settore": "HR, legale e uffici",
+   "anche": [
+    "Logistica e magazzino"
+   ],
+   "strato": "Vendite e business",
+   "dalCsv": false
+  },
+  {
+   "n": 203,
+   "id": "1fqkivq",
+   "titolo": "Product Specialist CARDIO-PED Palermo",
+   "azienda": "Recordati",
+   "settore": "Vendite e business",
+   "anche": [],
+   "strato": "Vendite e business",
+   "dalCsv": false
+  },
+  {
+   "n": 204,
+   "id": "nkfjts",
+   "titolo": "impiegato commerciale junior (m/f/nb)",
+   "azienda": "Randstad",
+   "settore": "Vendite e business",
+   "anche": [],
+   "strato": "Vendite e business",
+   "dalCsv": false
+  },
+  {
+   "n": 205,
+   "id": "15ddbgo",
+   "titolo": "ESG Steering Senior Specialist",
+   "azienda": "Intesa Sanpaolo",
+   "settore": "Finanza e amministrazione",
+   "anche": [
+    "Consulenza e progetti"
+   ],
+   "strato": "Vendite e business",
+   "dalCsv": false
+  },
+  {
+   "n": 206,
+   "id": "n62ubz",
+   "titolo": "Commercial Strategy Manager",
+   "azienda": "Deliveroo",
+   "settore": "Vendite e business",
+   "anche": [
+    "Consulenza e progetti"
+   ],
+   "strato": "Vendite e business",
+   "dalCsv": false
+  },
+  {
+   "n": 207,
+   "id": "rk0vp0",
+   "titolo": "Beauty Sales Specialist SHAKA (Mantova)",
+   "azienda": "OVS",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Vendite e business",
+   "dalCsv": false
+  },
+  {
+   "n": 208,
+   "id": "eekef2",
+   "titolo": "COMMERCIALE TECNICO – CARPENTERIA METALLICA",
+   "azienda": "Tailor&Fox",
+   "settore": "Vendite e business",
+   "anche": [],
+   "strato": "Vendite e business",
+   "dalCsv": false
+  },
+  {
+   "n": 209,
+   "id": "t5goss",
+   "titolo": "Account Executive - Mid Market",
+   "azienda": "Legora",
+   "settore": "Vendite e business",
+   "anche": [],
+   "strato": "Vendite e business",
+   "dalCsv": false
+  },
+  {
+   "n": 210,
+   "id": "8dywh8",
+   "titolo": "Sales Executive MICE",
+   "azienda": "Accor Italia",
+   "settore": "Vendite e business",
+   "anche": [
+    "Ristorazione e turismo"
+   ],
+   "strato": "Vendite e business",
+   "dalCsv": false
+  },
+  {
+   "n": 211,
+   "id": "13j945k",
+   "titolo": "Media Advisor",
+   "azienda": "Digitouch",
+   "settore": "Marketing e design",
+   "anche": [],
+   "strato": "Consulenza e progetti",
+   "dalCsv": false
+  },
+  {
+   "n": 212,
+   "id": "17xjdsk",
+   "titolo": "Project Manager | Business Vita",
+   "azienda": "Unipol",
+   "settore": "Consulenza e progetti",
+   "anche": [
+    "Finanza e amministrazione"
+   ],
+   "strato": "Consulenza e progetti",
+   "dalCsv": false
+  },
+  {
+   "n": 213,
+   "id": "1arl3e",
+   "titolo": "CREATIVE & DIGITAL STRATEGY LEAD – HEALTHCARE & PHARMA",
+   "azienda": "Studio Santagostino",
+   "settore": "Marketing e design",
+   "anche": [],
+   "strato": "Consulenza e progetti",
+   "dalCsv": false
+  },
+  {
+   "n": 214,
+   "id": "1ondq14",
+   "titolo": "DIS Business Operations & Program Manager",
+   "azienda": "Technoprobe",
+   "settore": "Consulenza e progetti",
+   "anche": [
+    "Altro"
+   ],
+   "strato": "Consulenza e progetti",
+   "dalCsv": false
+  },
+  {
+   "n": 215,
+   "id": "15ioukt",
+   "titolo": "Project Manager – ESA/EU/ASI Space Projects",
+   "azienda": "Leaf Space",
+   "settore": "Consulenza e progetti",
+   "anche": [
+    "Ingegneria e R&D"
+   ],
+   "strato": "Consulenza e progetti",
+   "dalCsv": false
+  },
+  {
+   "n": 216,
+   "id": "79ab5s",
+   "titolo": "Consulente ambientale settore acque",
+   "azienda": "Ali Professional",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "Consulenza e progetti"
+   ],
+   "strato": "Consulenza e progetti",
+   "dalCsv": false
+  },
+  {
+   "n": 217,
+   "id": "vb6web",
+   "titolo": "Business Strategy Associate",
+   "azienda": "Prima",
+   "settore": "Consulenza e progetti",
+   "anche": [],
+   "strato": "Consulenza e progetti",
+   "dalCsv": false
+  },
+  {
+   "n": 218,
+   "id": "2nni2",
+   "titolo": "Oliver Wyman – Consultant (m/f/d) – Italy",
+   "azienda": "Marsh McLennan",
+   "settore": "Consulenza e progetti",
+   "anche": [],
+   "strato": "Consulenza e progetti",
+   "dalCsv": false
+  },
+  {
+   "n": 219,
+   "id": "9b51cu",
+   "titolo": "Access Security Technology Operations",
+   "azienda": "Intesa Sanpaolo",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Marketing e design",
+   "dalCsv": false
+  },
+  {
+   "n": 220,
+   "id": "vd2wkp",
+   "titolo": "Life Sciences Vertical Lead",
+   "azienda": "Var Group",
+   "settore": "Vendite e business",
+   "anche": [
+    "Consulenza e progetti"
+   ],
+   "strato": "Marketing e design",
+   "dalCsv": false
+  },
+  {
+   "n": 221,
+   "id": "15ggbtm",
+   "titolo": "Junior Graphic Designer / Direct Marketing",
+   "azienda": "Carrefour",
+   "settore": "Marketing e design",
+   "anche": [],
+   "strato": "Marketing e design",
+   "dalCsv": false
+  },
+  {
+   "n": 222,
+   "id": "1s3chb1",
+   "titolo": "SOC Analyst L1",
+   "azienda": "Dpway",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Marketing e design",
+   "dalCsv": false
+  },
+  {
+   "n": 223,
+   "id": "h24va0",
+   "titolo": "Stage Employer Branding (m/f/x) - Verona (VR)",
+   "azienda": "Aldi Italia",
+   "settore": "HR, legale e uffici",
+   "anche": [
+    "Marketing e design"
+   ],
+   "strato": "Marketing e design",
+   "dalCsv": false
+  },
+  {
+   "n": 224,
+   "id": "1h210rk",
+   "titolo": "Computer Vision Team Lead",
+   "azienda": "Pirelli",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Marketing e design",
+   "dalCsv": false
+  },
+  {
+   "n": 225,
+   "id": "bwwgiu",
+   "titolo": "Account Director",
+   "azienda": "RTB House",
+   "settore": "Vendite e business",
+   "anche": [],
+   "strato": "Marketing e design",
+   "dalCsv": false
+  },
+  {
+   "n": 226,
+   "id": "dmgup6",
+   "titolo": "Tirocinio in digitalizzazione",
+   "azienda": "Synergie",
+   "settore": "Tech e IT",
+   "anche": [
+    "HR, legale e uffici"
+   ],
+   "strato": "Marketing e design",
+   "dalCsv": false
+  },
+  {
+   "n": 227,
+   "id": "18pf7c8",
+   "titolo": "Advertising Media Specialist",
+   "azienda": "OVS",
+   "settore": "Marketing e design",
+   "anche": [],
+   "strato": "Tecnici ed edilizia",
+   "dalCsv": false
+  },
+  {
+   "n": 228,
+   "id": "1fyh4gs",
+   "titolo": "Specialista Impianti Meccanici",
+   "azienda": "Humanitas",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "Tecnici ed edilizia"
+   ],
+   "strato": "Tecnici ed edilizia",
+   "dalCsv": false
+  },
+  {
+   "n": 229,
+   "id": "6uwewl",
+   "titolo": "MANUTENTORE ELETTROMECCANICO TRASFERTISTA",
+   "azienda": "Tailor&Fox",
+   "settore": "Tecnici ed edilizia",
+   "anche": [],
+   "strato": "Tecnici ed edilizia",
+   "dalCsv": false
+  },
+  {
+   "n": 230,
+   "id": "iez3rc",
+   "titolo": "Manutentore, Neviano",
+   "azienda": "Chiesi",
+   "settore": "Tecnici ed edilizia",
+   "anche": [],
+   "strato": "Tecnici ed edilizia",
+   "dalCsv": false
+  },
+  {
+   "n": 231,
+   "id": "1kri6ms",
+   "titolo": "Team Leader | Riparazioni Meccaniche",
+   "azienda": "Unipol",
+   "settore": "Tecnici ed edilizia",
+   "anche": [
+    "Finanza e amministrazione"
+   ],
+   "strato": "Tecnici ed edilizia",
+   "dalCsv": false
+  },
+  {
+   "n": 232,
+   "id": "d0vusm",
+   "titolo": "Manutentore Elettromeccanico",
+   "azienda": "Amazon",
+   "settore": "Tecnici ed edilizia",
+   "anche": [],
+   "strato": "Tecnici ed edilizia",
+   "dalCsv": false
+  },
+  {
+   "n": 233,
+   "id": "2eqdjc",
+   "titolo": "installatore vetri autoveicoli (m/f/nb)",
+   "azienda": "Randstad",
+   "settore": "Tecnici ed edilizia",
+   "anche": [],
+   "strato": "Tecnici ed edilizia",
+   "dalCsv": false
+  },
+  {
+   "n": 234,
+   "id": "j3x1vf",
+   "titolo": "Talent Acquisition Partner",
+   "azienda": "Prima",
+   "settore": "HR, legale e uffici",
+   "anche": [],
+   "strato": "HR, legale e uffici",
+   "dalCsv": false
+  },
+  {
+   "n": 235,
+   "id": "1daoapw",
+   "titolo": "Assistente di direzione Junior",
+   "azienda": "Webuild",
+   "settore": "HR, legale e uffici",
+   "anche": [],
+   "strato": "HR, legale e uffici",
+   "dalCsv": false
+  },
+  {
+   "n": 236,
+   "id": "4y7336",
+   "titolo": "Mid/Senior Talent Acquisition Specialist (Remote - Italy)",
+   "azienda": "Everai",
+   "settore": "HR, legale e uffici",
+   "anche": [],
+   "strato": "HR, legale e uffici",
+   "dalCsv": false
+  },
+  {
+   "n": 237,
+   "id": "42jgg",
+   "titolo": "Addetto/a alla Reception - Headquarter Esselunga - Pioltello (MI)",
+   "azienda": "Esselunga",
+   "settore": "HR, legale e uffici",
+   "anche": [],
+   "strato": "HR, legale e uffici",
+   "dalCsv": false
+  },
+  {
+   "n": 238,
+   "id": "1cycz4u",
+   "titolo": "Executive Assistant - Categorie Protette L.68/99",
+   "azienda": "Manpower",
+   "settore": "HR, legale e uffici",
+   "anche": [],
+   "strato": "HR, legale e uffici",
+   "dalCsv": false
+  },
+  {
+   "n": 239,
+   "id": "xwcild",
+   "titolo": "CONSULENTE DEL LAVORO",
+   "azienda": "Tailor&Fox",
+   "settore": "HR, legale e uffici",
+   "anche": [],
+   "strato": "HR, legale e uffici",
+   "dalCsv": false
+  },
+  {
+   "n": 240,
+   "id": "150o6ii",
+   "titolo": "IMPIEGATO/A TECNICO/A",
+   "azienda": "Synergie",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "Tecnici ed edilizia"
+   ],
+   "strato": "HR, legale e uffici",
+   "dalCsv": false
+  },
+  {
+   "n": 241,
+   "id": "17ac4ke",
+   "titolo": "Fisioterapista ADI (f/m/nb)",
+   "azienda": "Randstad",
+   "settore": "Sanità e assistenza",
+   "anche": [],
+   "strato": "Sanità e assistenza",
+   "dalCsv": false
+  },
+  {
+   "n": 242,
+   "id": "cg7iu2",
+   "titolo": "FISIOTERAPISTA",
+   "azienda": "Manpower",
+   "settore": "Sanità e assistenza",
+   "anche": [],
+   "strato": "Sanità e assistenza",
+   "dalCsv": false
+  },
+  {
+   "n": 243,
+   "id": "1u764t4",
+   "titolo": "Infermieri in Area Critica o Blocco Operatorio",
+   "azienda": "Centro Cardiologico Monzino",
+   "settore": "Sanità e assistenza",
+   "anche": [],
+   "strato": "Sanità e assistenza",
+   "dalCsv": false
+  },
+  {
+   "n": 244,
+   "id": "imcvzm",
+   "titolo": "TECNICO SANITARIO DI LABORATORIO BIOMEDICO",
+   "azienda": "Synergie",
+   "settore": "Sanità e assistenza",
+   "anche": [],
+   "strato": "Sanità e assistenza",
+   "dalCsv": false
+  },
+  {
+   "n": 245,
+   "id": "3zs9zc",
+   "titolo": "Infermiere/a Strumentista | Blocco Operatorio",
+   "azienda": "Humanitas",
+   "settore": "Sanità e assistenza",
+   "anche": [],
+   "strato": "Sanità e assistenza",
+   "dalCsv": false
+  },
+  {
+   "n": 246,
+   "id": "vp9vpm",
+   "titolo": "Educatore Professionale (f/m/nb) - Piombino (LI)",
+   "azienda": "Randstad",
+   "settore": "Sanità e assistenza",
+   "anche": [],
+   "strato": "Sanità e assistenza",
+   "dalCsv": false
+  },
+  {
+   "n": 247,
+   "id": "1lajspr",
+   "titolo": "Operations Supervisor, Amazon Urban",
+   "azienda": "Amazon",
+   "settore": "Logistica e magazzino",
+   "anche": [],
+   "strato": "Altro",
+   "dalCsv": false
+  },
+  {
+   "n": 248,
+   "id": "8hkzxz",
+   "titolo": "Country Manager - HOP",
+   "azienda": "Deliveroo",
+   "settore": "Vendite e business",
+   "anche": [
+    "Altro"
+   ],
+   "strato": "Altro",
+   "dalCsv": false
+  },
+  {
+   "n": 249,
+   "id": "nqxuwq",
+   "titolo": "ADDETTO/A TAPPEZZERIA ESPERTO/A",
+   "azienda": "Synergie",
+   "settore": "Produzione e operai",
+   "anche": [],
+   "strato": "Altro",
+   "dalCsv": false
+  },
+  {
+   "n": 250,
+   "id": "r5wot7",
+   "titolo": "Delivery Head Insurance",
+   "azienda": "Capgemini",
+   "settore": "Tech e IT",
+   "anche": [
+    "Consulenza e progetti"
+   ],
+   "strato": "Altro",
+   "dalCsv": false
+  },
+  {
+   "n": 251,
+   "id": "e6khss",
+   "titolo": "INTELIGÊNCIA DE NEGÓCIOS E PRECIFICAÇÃO",
+   "azienda": "CNH",
+   "settore": "Tech e IT",
+   "anche": [
+    "Finanza e amministrazione",
+    "Vendite e business"
+   ],
+   "strato": "Altro",
+   "dalCsv": false
+  },
+  {
+   "n": 252,
+   "id": "vv42b4",
+   "titolo": "Theoretical Knowledge Instructor",
+   "azienda": "ITA Airways",
+   "settore": "Altro",
+   "anche": [],
+   "strato": "Altro",
+   "dalCsv": false
+  },
+  {
+   "n": 253,
+   "id": "14k9nfq",
+   "titolo": "Operatore/Operatrice",
+   "azienda": "Technoprobe",
+   "settore": "Produzione e operai",
+   "anche": [],
+   "strato": "Produzione e operai",
+   "dalCsv": false
+  },
+  {
+   "n": 254,
+   "id": "19riffe",
+   "titolo": "un/a Saldatore/Saldatrice",
+   "azienda": "Manpower",
+   "settore": "Produzione e operai",
+   "anche": [
+    "Tecnici ed edilizia"
+   ],
+   "strato": "Produzione e operai",
+   "dalCsv": false
+  },
+  {
+   "n": 255,
+   "id": "e1g27a",
+   "titolo": "Engenheiro de Sistemas Sênior",
+   "azienda": "CNH",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "Tech e IT"
+   ],
+   "strato": "Produzione e operai",
+   "dalCsv": false
+  },
+  {
+   "n": 256,
+   "id": "1inehdq",
+   "titolo": "Plant Senior Technologist",
+   "azienda": "Barilla",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Produzione e operai",
+   "dalCsv": false
+  },
+  {
+   "n": 257,
+   "id": "ic6yvz",
+   "titolo": "OPERATORE / OPERATRICE DI PRODUZIONE - PERITO MECCANICO",
+   "azienda": "Studio Santagostino",
+   "settore": "Produzione e operai",
+   "anche": [],
+   "strato": "Produzione e operai",
+   "dalCsv": false
+  },
+  {
+   "n": 258,
+   "id": "m20r3s",
+   "titolo": "SALDATURA COSTRUZIONI E ARMAMENTO",
+   "azienda": "ATM Milano",
+   "settore": "Tecnici ed edilizia",
+   "anche": [],
+   "strato": "Produzione e operai",
+   "dalCsv": false
+  },
+  {
+   "n": 259,
+   "id": "1mp5zio",
+   "titolo": "Addetto/a al Servizio Sorveglianza - Torino",
+   "azienda": "Esselunga",
+   "settore": "Pulizie e servizi",
+   "anche": [],
+   "strato": "Pulizie e servizi",
+   "dalCsv": false
+  },
+  {
+   "n": 260,
+   "id": "olwyjm",
+   "titolo": "Sr. Analyst , Global Operational Excellence",
+   "azienda": "Amazon",
+   "settore": "Logistica e magazzino",
+   "anche": [
+    "Consulenza e progetti"
+   ],
+   "strato": "Pulizie e servizi",
+   "dalCsv": false
+  },
+  {
+   "n": 261,
+   "id": "1y2djqo",
+   "titolo": "ADDETTO PULIZIE - JESI",
+   "azienda": "Randstad",
+   "settore": "Pulizie e servizi",
+   "anche": [],
+   "strato": "Pulizie e servizi",
+   "dalCsv": false
+  },
+  {
+   "n": 262,
+   "id": "1qhncro",
+   "titolo": "Addetto/a Pizza/Banco - Rom'Antica Parma - Part Time 24h",
+   "azienda": "Finiper",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Pulizie e servizi",
+   "dalCsv": false
+  },
+  {
+   "n": 263,
+   "id": "q89znk",
+   "titolo": "ADDETTO/A ALLE PULIZIE CIVILI - PART TIME",
+   "azienda": "Synergie",
+   "settore": "Pulizie e servizi",
+   "anche": [],
+   "strato": "Pulizie e servizi",
+   "dalCsv": false
+  },
+  {
+   "n": 264,
+   "id": "pn35q0",
+   "titolo": "Capital Markets Structuring Associate",
+   "azienda": "Intesa Sanpaolo",
+   "settore": "Finanza e amministrazione",
+   "anche": [],
+   "strato": "Pulizie e servizi",
+   "dalCsv": false
+  },
+  {
+   "n": 265,
+   "id": "145dum2",
+   "titolo": "Customer service specialist",
+   "azienda": "Randstad",
+   "settore": "Assistenza clienti",
+   "anche": [],
+   "strato": "Assistenza clienti",
+   "dalCsv": false
+  },
+  {
+   "n": 266,
+   "id": "dk33mw",
+   "titolo": "Junior Customer Care Representative (L.68/99)",
+   "azienda": "Satispay",
+   "settore": "Assistenza clienti",
+   "anche": [],
+   "strato": "Assistenza clienti",
+   "dalCsv": false
+  },
+  {
+   "n": 267,
+   "id": "r3fzt8",
+   "titolo": "Junior Software Engineer - Progettazione e Governance Soluzioni Contact Center",
+   "azienda": "Intesa Sanpaolo",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Assistenza clienti",
+   "dalCsv": false
+  },
+  {
+   "n": 268,
+   "id": "3tndpr",
+   "titolo": "Customer Success Manager",
+   "azienda": "Agile Lab",
+   "settore": "Assistenza clienti",
+   "anche": [
+    "Vendite e business"
+   ],
+   "strato": "Assistenza clienti",
+   "dalCsv": false
+  },
+  {
+   "n": 269,
+   "id": "1gccjja",
+   "titolo": "Addetto call center",
+   "azienda": "Manpower",
+   "settore": "Assistenza clienti",
+   "anche": [],
+   "strato": "Assistenza clienti",
+   "dalCsv": false
+  },
+  {
+   "n": 270,
+   "id": "6m07es",
+   "titolo": "Senior System Engineer - Progettazione e Governance Soluzioni Contact Center",
+   "azienda": "Intesa Sanpaolo",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Assistenza clienti",
+   "dalCsv": false
+  },
+  {
+   "n": 271,
+   "id": "gap3i8",
+   "titolo": "Assistente di Cantiere",
+   "azienda": "Webuild",
+   "settore": "Tecnici ed edilizia",
+   "anche": [],
+   "strato": "Tecnici ed edilizia",
+   "dalCsv": true
+  },
+  {
+   "n": 272,
+   "id": "1ylm3ch",
+   "titolo": "HSE Specialist",
+   "azienda": "Gruppo Montenegro",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": true
+  },
+  {
+   "n": 273,
+   "id": "wrpofx",
+   "titolo": "Associate Technical Services Engineer (Tues-Sat Shift)",
+   "azienda": "MongoDB",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": true
+  },
+  {
+   "n": 274,
+   "id": "syd65y",
+   "titolo": "OPERATORE ASSEMBLAGGIO VEICOLO/MOTORE",
+   "azienda": "Ducati",
+   "settore": "Produzione e operai",
+   "anche": [],
+   "strato": "Produzione e operai",
+   "dalCsv": true
+  },
+  {
+   "n": 275,
+   "id": "qu43s0",
+   "titolo": "CONDUCENTI CON PATENTE D E CQC PERSONE - MILANO",
+   "azienda": "ATM Milano",
+   "settore": "Logistica e magazzino",
+   "anche": [],
+   "strato": "Produzione e operai",
+   "dalCsv": true
+  },
+  {
+   "n": 276,
+   "id": "1da0vvc",
+   "titolo": "MAGAZZINIERE TUTTO FARE",
+   "azienda": "Club del Sole",
+   "settore": "Logistica e magazzino",
+   "anche": [],
+   "strato": "Logistica e magazzino",
+   "dalCsv": true
+  },
+  {
+   "n": 277,
+   "id": "1ai0asg",
+   "titolo": "Magazziniere - Categorie protette l.68/99",
+   "azienda": "Ali Professional",
+   "settore": "Logistica e magazzino",
+   "anche": [],
+   "strato": "Logistica e magazzino",
+   "dalCsv": true
+  },
+  {
+   "n": 278,
+   "id": "xhhmnb",
+   "titolo": "Key Account Manager - Utility & Digital Field Solutions",
+   "azienda": "Tailor&Fox",
+   "settore": "Vendite e business",
+   "anche": [],
+   "strato": "Vendite e business",
+   "dalCsv": true
+  },
+  {
+   "n": 279,
+   "id": "1v2jo18",
+   "titolo": "Consulente Clientela Rete Commerciale - Regione Piemonte",
+   "azienda": "Banco BPM",
+   "settore": "Finanza e amministrazione",
+   "anche": [
+    "Vendite e business"
+   ],
+   "strato": "Vendite e business",
+   "dalCsv": true
+  },
+  {
+   "n": 280,
+   "id": "xfw2uc",
+   "titolo": "DIRIGENTE MEDICO ANESTESISTA",
+   "azienda": "Centro Cardiologico Monzino",
+   "settore": "Sanità e assistenza",
+   "anche": [],
+   "strato": "Sanità e assistenza",
+   "dalCsv": true
+  },
+  {
+   "n": 281,
+   "id": "1dtas0o",
+   "titolo": "SENIOR DESIGN PROJECT MANAGER – ELECTRICAL SYSTEMS",
+   "azienda": "Aeroporti di Roma",
+   "settore": "Ingegneria e R&D",
+   "anche": [
+    "Consulenza e progetti"
+   ],
+   "strato": "Consulenza e progetti",
+   "dalCsv": true
+  },
+  {
+   "n": 282,
+   "id": "pafbe8",
+   "titolo": "Consulente d'arredo",
+   "azienda": "Randstad",
+   "settore": "Negozi e supermercati",
+   "anche": [],
+   "strato": "Negozi e supermercati",
+   "dalCsv": true
+  },
+  {
+   "n": 283,
+   "id": "t8sifk",
+   "titolo": "Senior Manager - Public Sector - Assurance Area Nord Italia",
+   "azienda": "EY",
+   "settore": "Consulenza e progetti",
+   "anche": [
+    "Finanza e amministrazione"
+   ],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": true
+  },
+  {
+   "n": 284,
+   "id": "18p8n4w",
+   "titolo": "Phase In/Out Specialist",
+   "azienda": "ITA Airways",
+   "settore": "Ingegneria e R&D",
+   "anche": [],
+   "strato": "Ingegneria e R&D",
+   "dalCsv": true
+  },
+  {
+   "n": 285,
+   "id": "1rk49d2",
+   "titolo": "Product Legal Senior Specialist",
+   "azienda": "Intesa Sanpaolo",
+   "settore": "HR, legale e uffici",
+   "anche": [],
+   "strato": "HR, legale e uffici",
+   "dalCsv": true
+  },
+  {
+   "n": 286,
+   "id": "d4jc1g",
+   "titolo": "Team Member Front Office Fisico",
+   "azienda": "Humanitas",
+   "settore": "Assistenza clienti",
+   "anche": [
+    "HR, legale e uffici"
+   ],
+   "strato": "HR, legale e uffici",
+   "dalCsv": true
+  },
+  {
+   "n": 287,
+   "id": "1oohi45",
+   "titolo": "Senior Associate, Activation Search & Social, Italy",
+   "azienda": "WPP Media",
+   "settore": "Marketing e design",
+   "anche": [],
+   "strato": "Marketing e design",
+   "dalCsv": true
+  },
+  {
+   "n": 288,
+   "id": "h60tfi",
+   "titolo": "Java Developer",
+   "azienda": "Dpway",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": true
+  },
+  {
+   "n": 289,
+   "id": "15d0piu",
+   "titolo": "PHP BACKEND DEVELOPER",
+   "azienda": "Synergie",
+   "settore": "Tech e IT",
+   "anche": [],
+   "strato": "Tech e IT",
+   "dalCsv": true
+  },
+  {
+   "n": 290,
+   "id": "1mfgyaq",
+   "titolo": "Night Auditor (M/F/NB) PART TIME",
+   "azienda": "Accor Italia",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": true
+  },
+  {
+   "n": 291,
+   "id": "1u145jm",
+   "titolo": "ADDETTI/E AMMINISTRATIVI/E | PREVISTA FORMAZIONE GRATUITA E POSSIBILITÀ DI INSERIMENTO",
+   "azienda": "Synergie",
+   "settore": "HR, legale e uffici",
+   "anche": [
+    "Finanza e amministrazione"
+   ],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": true
+  },
+  {
+   "n": 292,
+   "id": "ik9mhw",
+   "titolo": "Addetto Pulizie (m/f/x) - Milano (M) - Categorie Protette (Legge 68/99)",
+   "azienda": "Aldi Italia",
+   "settore": "Pulizie e servizi",
+   "anche": [],
+   "strato": "Pulizie e servizi",
+   "dalCsv": true
+  },
+  {
+   "n": 293,
+   "id": "nksy5h",
+   "titolo": "Controlling & Reporting Specialist (f/m/d)",
+   "azienda": "Axpo Italia",
+   "settore": "Finanza e amministrazione",
+   "anche": [],
+   "strato": "Finanza e amministrazione",
+   "dalCsv": true
+  },
+  {
+   "n": 294,
+   "id": "59zx7b",
+   "titolo": "Pizzaiolo/a",
+   "azienda": "Obicà Mozzarella Bar",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": true
+  },
+  {
+   "n": 295,
+   "id": "1voyjss",
+   "titolo": "Receptionist turnante - UNA Hotels Cusani",
+   "azienda": "Unipol",
+   "settore": "Ristorazione e turismo",
+   "anche": [],
+   "strato": "Ristorazione e turismo",
+   "dalCsv": true
+  },
+  {
+   "n": 296,
+   "id": "1113s6i",
+   "titolo": "Digital Sales & Customer Experience Specialist",
+   "azienda": "Unipol",
+   "settore": "Vendite e business",
+   "anche": [
+    "Marketing e design",
+    "Assistenza clienti"
+   ],
+   "strato": "Assistenza clienti",
+   "dalCsv": true
+  },
+  {
+   "n": 297,
+   "id": "5t8dq3",
+   "titolo": "FTC Sr. Customer Experience Manager, Amazon Shipping",
+   "azienda": "Amazon",
+   "settore": "Assistenza clienti",
+   "anche": [
+    "Logistica e magazzino"
+   ],
+   "strato": "Assistenza clienti",
+   "dalCsv": true
+  },
+  {
+   "n": 298,
+   "id": "1rk0t5w",
+   "titolo": "Store Manager settore Luxury Food | Milano Linate",
+   "azienda": "Ali Professional",
+   "settore": "Negozi e supermercati",
+   "anche": [
+    "Ristorazione e turismo"
+   ],
+   "strato": "Negozi e supermercati",
+   "dalCsv": true
+  }
+ ]
+}
