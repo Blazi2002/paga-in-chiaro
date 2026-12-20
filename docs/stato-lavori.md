@@ -1,5 +1,18 @@
 # Stato dei lavori: dove ripartire (aggiornato il 19/12/2026)
 
+## 20/12: fatto (controlli chiesti il 19/12)
+
+- Giro notturno del 20/12 pubblicato (3.385 annunci, nessun ⚠️). Bloccate Baker Hughes (challenge anti-bot) e Italgas (403). Crollate a 0 per errori di rete: Ferrero, Tetra Pak, Moncler (da guardare stanotte).
+- Controllo settori su 100 annunci nuovi (seme 20261220): 22 errori, **11,0% pesato** (era 20,2% il 19/12). 21 regole + test.
+- Controllo completo delle sei fonti (153 annunci, pagine in data/verifica/2026-12-20):
+  - **Engie Italia spenta** (in_attesa): 10/10 titoli ancora segnaposto. Causa: Engie passa dal lettore sitemap, la correzione era solo nel lettore RSS. Ora il segnaposto si corregge in normalizza() per tutte le fonti (test).
+  - **Lexroom spenta** (in_attesa): 17/31 fasce OTE pubblicate come RAL. Il campo Ashby non dice OTE, il testo sì. Ora "cifra + OTE" nel testo annulla il campo (test).
+  - Cigierre, Octopus, Il Gabbiano: nessun errore di cifra, titolo, luogo, azienda o link. Il Gabbiano: 4 settori sbagliati (RSA, ASA, ASACOM, C.S.S.) → regola Sanità + test.
+  - Digital Pills: 0 annunci pubblicati (agenzia, fuori dal tetto).
+  - Engie e Lexroom tornano solo dopo un nuovo controllo completo, su decisione di Christian.
+- Ripubblicato offline: 3.385 → 3.327 (41 Engie/Lexroom; 17 di agenzia per riapplicare il tetto dopo i cambi di settore). ripubblica.mjs ora toglie le fonti spente e riapplica il tetto.
+- Common Crawl della domenica (09:17 UTC): alle 10:15 UTC GitHub non l'aveva ancora avviato (ritardi frequenti).
+
 ## 19/12: fatto
 
 - **Riepilogo dei giri del 18 e del 19:** nessun ⚠️. Tetto agenzie al 15% nei settori qualificati. 3.591 annunci, 48,5% qualificati (51,7% tra i diretti).

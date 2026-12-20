@@ -13,6 +13,7 @@ import { trovaSettore, ALTRO } from '../src/settori.js';
 import { analizza } from '../src/analyzer.js';
 import { titoloDaSegnaposto } from '../src/normalizza.js';
 import { scriviDatiSito } from './dati-sito.mjs';
+import { applicaTetto } from './tetto.mjs';
 import { caricaRegistro, caricaDecisioni, fonteAmmessa } from './registro.mjs';
 
 const prova = process.argv.includes('--prova');
@@ -46,6 +47,12 @@ for (const a of dati.annunci) {
   if (s !== ALTRO && s !== a.area) { const k = `${a.area} → ${s}`; settoriCambiati[k] = (settoriCambiati[k] || 0) + 1; a.area = s; cambiati.settore++; }
   annunci.push(a);
 }
+// il tetto alle agenzie si riapplica dopo aver cambiato i settori: ogni settore resta entro il 15% / 25% (20/12)
+const regole = JSON.parse(readFileSync('sources/regole.json', 'utf8'));
+const QUAL = new Set(regole.settoriQualificati || []);
+const primaTetto = annunci.length;
+const tetto = applicaTetto(annunci, (s) => (QUAL.has(s) ? regole.quotaQualificati : regole.quotaAgenzie), regole.tettoPer || 'settore');
+if (annunci.length < primaTetto) console.log(`tetto agenzie riapplicato: tolti ${primaTetto - annunci.length} annunci di agenzia (pubblicati ${tetto.agenziePubblicate})`);
 console.log(`annunci: ${dati.annunci.length} → ${annunci.length}; tolti ${tolti.length}`);
 for (const t of tolti) console.log(`  tolto (${t.motivo}): ${t.a.azienda} | ${t.a.titolo} | ${String(t.a.luogo).slice(0, 60)}`);
 console.log('cambiati:', JSON.stringify(cambiati));
