@@ -241,5 +241,57 @@
     "https://careers.baywa-re.com/sitemap_index.xml"
    ]
   }
+ ],
+ "giro3": [
+  {
+   "nome": "Reply",
+   "partenza": [
+    "https://www.reply.com/it/about/careers/pages/sitemap.xml",
+    "https://www.reply.com/it/about/careers/contents/sitemap.xml"
+   ]
+  },
+  {
+   "nome": "Enel",
+   "partenza": [
+    "https://jobs.enel.com/it_IT/careers/sitemap.xml",
+    "https://jobs.enel.com/it_IT/careers/JobOpenings/?jobRecordsPerPage=50&jobOffset=0"
+   ]
+  },
+  {
+   "nome": "TIM",
+   "partenza": [
+    "https://timretailrecruiting.gruppotim.it/jobs",
+    "https://timretailrecruiting.gruppotim.it/jobs/job-list"
+   ]
+  },
+  {
+   "nome": "JYSK",
+   "partenza": [
+    "https://lavoro.jysk.it/",
+    "https://lavoro.jysk.it/sitemap.xml"
+   ]
+  },
+  {
+   "nome": "S2E",
+   "partenza": [
+    "https://s2e.intervieweb.it/it/career",
+    "https://s2e.intervieweb.it/s2e/it/career",
+    "https://solutions2enterprises.com/termini-e-condizioni/"
+   ]
+  },
+  {
+   "nome": "BayWa r.e.",
+   "partenza": [
+    "https://careers.baywa-re.com/__sitemap__/jobs.xml"
+   ]
+  },
+  {
+   "nome": "Apleona",
+   "partenza": [
+    "https://jobs.apleona.com/search?f%5Bcountry%5D=Italy",
+    "https://jobs.apleona.com/it/search",
+    "https://jobs.apleona.com/it/"
+   ]
+  }
  ]
 }

@@ -19,7 +19,7 @@ const slug = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,
 const MAI = /myworkday(?:jobs|site)\.com|linkedin\.|indeed\.|infojobs|glassdoor|monster\.|subito\.it|facebook|instagram|twitter|youtube|tiktok/i;
 const SISTEMI = /(?:[a-z0-9-]+\.)+(?:myworkdayjobs\.com|successfactors\.(?:eu|com)|sapsf\.(?:eu|com)|oraclecloud\.com|avature\.net|taleo\.net|csod\.com|intervieweb\.it|inrecruiting\.com|teamtailor\.com|greenhouse\.io|lever\.co|ashbyhq\.com|workable\.com|recruitee\.com|smartrecruiters\.com|personio\.(?:de|com)|icims\.com|eightfold\.ai|phenompeople\.com|jobs2web\.com|bamboohr\.com|altamirahrm\.com|allibo\.com|arca24\.com|cezannehr\.com|factorialhr\.[a-z]+|join\.com|softgarden\.io|emply\.com|hr-manager\.net|varbi\.com|jobylon\.com|zucchetti[a-z.]*|ncorehr\.com|traffit\.com|harri\.com|hireology\.com|breezy\.hr|gestmax\.eu|talentsoft\.com|jobvite\.com|umantis\.com)[^"'\s<>\\)]*/gi;
 const CARR = /posizion|opportunit|lavora|career|carrier|\bjobs?\b|vacanc|candidat|annunc|offert|join-?us|work-with-us|selezion|recruit|concors|avvis/i;
-const NO = /investor|press|news|prodott|product|shop|store|blog|\.(?:pdf|jpe?g|png|svg|zip|docx?|css|js)(?:\?|$)|privacy|cookie/i;
+const NO = /investor|press|news|prodott|product|shop|store|blog|\.(?:pdf|jpe?g|png|svg|zip|docx?|css|js)(?:\?|$)|privacy|cookie|login|passwor|account|recovery|cdn-cgi|accessibility/i;
 const LEG = /termini|condizioni|terms|legal|note-legali|disclaimer|conditions|imprint|impressum/i;
 const base2 = (u) => new URL(u).hostname.split('.').slice(-2).join('.');
 
@@ -67,7 +67,7 @@ for (const az of lista) {
       const t = `${u.href} ${m[2].replace(/<[^>]+>/g, ' ')}`;
       const suo = domini.has(base2(u.href)); SISTEMI.lastIndex = 0; const ats = SISTEMI.test(u.href); SISTEMI.lastIndex = 0;
       if (suo && LEG.test(t) && !/privacy|cookie/i.test(u.href) && !/\.pdf/i.test(u.href)) coda.push({ url: u.href, peso: legali < 3 ? 12 : 1, legale: true });
-      else if (ats) coda.push({ url: u.href, peso: 11 });
+      else if (ats && !NO.test(u.href)) coda.push({ url: u.href, peso: 11 });
       else if (suo && CARR.test(t) && !NO.test(u.href)) coda.push({ url: u.href, peso: /posizioni aperte|offerte di lavoro|open positions|job openings|vacanc|search|cerca|annunci/i.test(t) ? 9 : 5 });
       else if (CARR.test(new URL(u.href).hostname)) coda.push({ url: u.href, peso: 8 });
     }
