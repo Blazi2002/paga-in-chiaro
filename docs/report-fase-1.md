@@ -63,7 +63,7 @@ Openjobmetis e Hunters Group restano spente. Hunters vieta anche lo scraping nel
 - **Sitemap da configurare**: 72 candidati, tra cui SuccessFactors con feed RSS vietato ma sitemap permesso, Phenom, Arca24 e siti propri. È il bacino più grande e lo sto provando adesso.
 - **Realisticamente**, con le regole attuali le dirette arriveranno a qualche migliaio di annunci con RAL, non a 7–8 mila. Il resto è dietro Workday e dietro i blocchi anti-bot: lì serve un accordo o un feed ufficiale, non un lettore.
 
-## Gruppo ENAV
+## Gruppo escluso per conflitto di interessi
 
 Escluso da tutte le fonti, dagli elenchi (anche `sources/grandi-aziende.json`) e da ogni annuncio, anche quando un'agenzia lo nomina come cliente. Il filtro è nel codice e ha un test.
 

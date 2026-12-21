@@ -250,7 +250,7 @@ async function provaSlug(az) {
 // --- Censimento di un'azienda
 async function censisci(az) {
   const r = { azienda: az.nome, gruppo: az.gruppo || '', settore: az.settore || '', categoria: az.categoria, tipo: az.tipo, dominio: az.dominio, pagine: [], ats: {}, note: [] };
-  if (ESCLUSE.test(az.nome)) return { ...r, stato: 'esclusa', note: ['Gruppo ENAV: escluso per scelta del progetto'] };
+  if (ESCLUSE.test(az.nome)) return { ...r, stato: 'esclusa', note: ['Gruppo escluso per conflitto di interessi'] };
   const home = az.dominio ? `https://www.${az.dominio.replace(/^www\./, '')}/` : '';
   const inizio = [...az.carriere];
   if (home) inizio.push(home);

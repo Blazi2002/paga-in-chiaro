@@ -41,7 +41,7 @@ Lo stesso dato è in `data/stats.json` (`quote`, `quotePercento`, `tettoAgenzie`
 
 Altre regole:
 - **GDPR**: dal testo degli annunci tolgo email, numeri di telefono e nomi dopo "Referente", "Recruiter", "Contattare" e simili. Il test è in `test/ingest.test.js`.
-- **Gruppo ENAV** (Enav, Techno Sky, IDS AirNav): escluso in ogni fonte, anche quando un'agenzia lo nomina.
+- **Un gruppo escluso per conflitto di interessi**: escluso in ogni fonte, anche quando un'agenzia lo nomina.
 - **Testi**: il link "Candidati" porta sempre all'annuncio originale. La scheda mostra cifra, ruolo, luogo, benefit e la sola frase dove abbiamo letto la cifra.
 
 ## Cosa resta fuori (non tecnico)

@@ -25,7 +25,7 @@ function estratto(testo, start, end) {
 
 export const RUOLO_DI_VERTICE = /\b(chief|ceo|cto|cfo|coo|cio|ciso|vp|vice president|director|direttore|direttrice|head of|general manager|managing director|country manager|partner)\b/i;
 
-// Gruppo ENAV escluso da tutte le fonti e da tutti gli elenchi pubblici (scelta del progetto)
+// Un gruppo escluso per conflitto di interessi: fuori da tutte le fonti e da tutti gli elenchi pubblici (scelta del progetto)
 const ESCLUSE = /\b(enav|techno ?sky|ids airnav)\b/i;
 
 // GDPR: dagli annunci togliamo email, telefoni e nomi dei referenti. Restano i contatti generici.

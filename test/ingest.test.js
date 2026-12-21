@@ -154,7 +154,7 @@ test('GDPR: via email, telefoni e nomi dei referenti; restano le cifre', async (
   assert.ok(t.includes('30.000-35.000'));
 });
 
-test('gruppo ENAV escluso ovunque', () => {
+test('gruppo escluso per conflitto di interessi: escluso ovunque', () => {
   assert.equal(normalizza({ fonte: 'agenzia', idEsterno: 'e', titolo: 'Tecnico', azienda: 'Randstad', url: 'u', luogo: 'Roma', testo: 'Per Techno Sky ricerchiamo tecnico. RAL 30.000 €' }).scarto, 'azienda esclusa');
   assert.equal(normalizza({ fonte: 'inrecruiting', idEsterno: 'e2', titolo: 'Controllore', azienda: 'ENAV', url: 'u', luogo: 'Roma', testo: 'RAL 40.000 €' }).scarto, 'azienda esclusa');
 });

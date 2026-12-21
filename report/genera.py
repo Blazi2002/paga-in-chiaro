@@ -54,7 +54,7 @@ STATI = {
     "da_fare": "Trovata, da configurare o da controllare (condizioni d'uso)",
     "bloccata": "Il sito ci ha fermato (403, verifica anti-bot o 429 ripetuti): non si riprova",
     "vietata_tos": "Le condizioni d'uso vietano la lettura automatica: spenta",
-    "esclusa": "Esclusa per scelta (es. gruppo ENAV, doppioni, lavori all'estero)",
+    "esclusa": "Esclusa per scelta (es. un gruppo escluso per conflitto di interessi, doppioni, lavori all'estero)",
     "portale_non_trovato": "Nessuna pagina carriere leggibile trovata",
 }
 
@@ -245,7 +245,7 @@ Tutto gira su GitHub Actions; il codice è pubblico, mentre le copie di pagine d
 <h3>Regole fisse</h3>
 <ul class="stretto">
   <li>Nessun aggiramento: niente proxy, rotazione di indirizzi, browser automatici per superare controlli, login o CAPTCHA.</li>
-  <li>Esclusi per scelta i grandi portali (LinkedIn, Indeed, InfoJobs, Glassdoor, Monster, Subito Lavoro) e il gruppo ENAV.</li>
+  <li>Esclusi per scelta i grandi portali (LinkedIn, Indeed, InfoJobs, Glassdoor, Monster, Subito Lavoro) e un gruppo escluso per conflitto di interessi.</li>
   <li>Nessun dato personale: niente nomi, email o telefoni di selezionatori; “Candidati” porta sempre all'annuncio originale.</li>
   <li><b>Tetto alle agenzie</b>: al massimo il {pc(d['tetti']['qualificati'], 0)} degli annunci nei settori qualificati e il {pc(d['tetti']['agenzie'], 0)} negli altri, per lasciare spazio alle aziende dirette.</li>
   <li><b>Rimozione entro 48 ore</b> su richiesta di un'azienda (pagina “Note legali e rimozione”): l'esclusione vale per sempre e si ripubblica subito, senza rileggere le fonti.
