@@ -1,0 +1,5968 @@
+{
+ "nota": "Set di riferimento dei luoghi: 300 annunci nuovi (sources/verifica/campione-luoghi-2026-12-21.json), etichettati a mano alla cieca il 21/12/2026 leggendo la pagina originale salvata (data/verifica/2026-12-21-luoghi), senza guardare il luogo pubblicato. tipo: comune, piu-sedi (va bene una qualsiasi), provincia, regione, remoto, italia (tutta Italia), estero. anche = altre etichette accettabili. Parte \"sviluppo\" = n dispari (se ne guardano gli errori per correggere le regole); parte \"prova\" = n pari (non si guardano: misurano il \"dopo\" alla cieca).",
+ "creato": "2026-12-21",
+ "campione": "sources/verifica/campione-luoghi-2026-12-21.json",
+ "annunci": [
+  {
+   "n": 1,
+   "id": "1p69k9u",
+   "titolo": "COMMESSO SETTORE GDO (F/M/NB) - BUSTO ARSIZIO (VA)",
+   "azienda": "Randstad",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Busto Arsizio"
+   ],
+   "sigle": [
+    "VA"
+   ],
+   "sigla": "VA",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "1fjb0v4",
+   "titolo": "GUCCI Retail Area Manager Italy",
+   "azienda": "Kering",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ],
+   "anche": [
+    {
+     "tipo": "italia"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "id": "c4fdws",
+   "titolo": "Promoter PETFOOD SAN DONA' DI PIAVE",
+   "azienda": "Praesidium",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "San Donà di Piave"
+   ],
+   "sigle": [
+    "VE"
+   ],
+   "sigla": "VE",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 4,
+   "id": "9gtxk0",
+   "titolo": "Addetto/a alla Vendita (cat. protette L. 68/99) Part Time - Bolzano",
+   "azienda": "Esselunga",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Bolzano/Bozen"
+   ],
+   "sigle": [
+    "BZ"
+   ],
+   "sigla": "BZ",
+   "regione": "Trentino-Alto Adige",
+   "regioni": [
+    "Trentino-Alto Adige"
+   ]
+  },
+  {
+   "n": 5,
+   "id": "bqkolu",
+   "titolo": "Graduate Area/Shift Manager - Lombardia",
+   "azienda": "Amazon",
+   "strato": "Negozi e supermercati",
+   "tipo": "regione",
+   "regione": "Lombardia",
+   "anche": [
+    {
+     "tipo": "piu-sedi",
+     "comuni": [
+      "Origgio",
+      "Burago di Molgora",
+      "Pioltello",
+      "Castegnato",
+      "Peschiera Borromeo",
+      "Milano"
+     ],
+     "sigle": [
+      "VA",
+      "MB",
+      "MI",
+      "BS",
+      "MI",
+      "MI"
+     ],
+     "sigla": "VA",
+     "regione": "Lombardia",
+     "regioni": [
+      "Lombardia",
+      "Lombardia",
+      "Lombardia",
+      "Lombardia",
+      "Lombardia",
+      "Lombardia"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "id": "1nua22g",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Nardò"
+   ],
+   "sigle": [
+    "LE"
+   ],
+   "sigla": "LE",
+   "regione": "Puglia",
+   "regioni": [
+    "Puglia"
+   ]
+  },
+  {
+   "n": 7,
+   "id": "tcohxy",
+   "titolo": "Stage Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Asti"
+   ],
+   "sigle": [
+    "AT"
+   ],
+   "sigla": "AT",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 8,
+   "id": "lli36u",
+   "titolo": "ADDETTI/E GASTRONOMIA SUPERMERCATO CON ESPERIENZA PORTO SAN GIORGIO",
+   "azienda": "Manpower",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Porto San Giorgio"
+   ],
+   "sigle": [
+    "FM"
+   ],
+   "sigla": "FM",
+   "regione": "Marche",
+   "regioni": [
+    "Marche"
+   ]
+  },
+  {
+   "n": 9,
+   "id": "gf78bm",
+   "titolo": "Capi Reparto GDO (Macelleria, Gastronomia, Ortofrutta, Scatolame) - Ancona",
+   "azienda": "Synergie",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Ancona"
+   ],
+   "sigle": [
+    "AN"
+   ],
+   "sigla": "AN",
+   "regione": "Marche",
+   "regioni": [
+    "Marche"
+   ]
+  },
+  {
+   "n": 10,
+   "id": "8a28p5",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Corsico"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 11,
+   "id": "1crqhdw",
+   "titolo": "Sales Assistant OVS (Bolzano)",
+   "azienda": "OVS",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Bolzano/Bozen"
+   ],
+   "sigle": [
+    "BZ"
+   ],
+   "sigla": "BZ",
+   "regione": "Trentino-Alto Adige",
+   "regioni": [
+    "Trentino-Alto Adige"
+   ]
+  },
+  {
+   "n": 12,
+   "id": "36cbw8",
+   "titolo": "Addetto Vendite (m/f/x) - Rovereto, Via del Brennero (TN)",
+   "azienda": "Aldi Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Rovereto"
+   ],
+   "sigle": [
+    "TN"
+   ],
+   "sigla": "TN",
+   "regione": "Trentino-Alto Adige",
+   "regioni": [
+    "Trentino-Alto Adige"
+   ]
+  },
+  {
+   "n": 13,
+   "id": "17bz7c0",
+   "titolo": "Addetti/e Vendita Padova",
+   "azienda": "MediaWorld",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Padova"
+   ],
+   "sigle": [
+    "PD"
+   ],
+   "sigla": "PD",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 14,
+   "id": "1lg8pya",
+   "titolo": "COMMESSO SETTORE GDO (F/M/NB) - LECCO E PROVINCIA",
+   "azienda": "Randstad",
+   "strato": "Negozi e supermercati",
+   "tipo": "provincia",
+   "sigla": "LC",
+   "regione": "Lombardia",
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "La Valletta Brianza"
+     ],
+     "sigle": [
+      "LC"
+     ],
+     "sigla": "LC",
+     "regione": "Lombardia",
+     "regioni": [
+      "Lombardia"
+     ]
+    },
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Lecco"
+     ],
+     "sigle": [
+      "LC"
+     ],
+     "sigla": "LC",
+     "regione": "Lombardia",
+     "regioni": [
+      "Lombardia"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "id": "rla92c",
+   "titolo": "BALENCIAGA Sales & Client Advisor (Chinese Speaker) - Milano Montenapoleone",
+   "azienda": "Kering",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 16,
+   "id": "1qb2jhw",
+   "titolo": "Promoter Pet Food Monza",
+   "azienda": "Praesidium",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Monza"
+   ],
+   "sigle": [
+    "MB"
+   ],
+   "sigla": "MB",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 17,
+   "id": "1g2x33k",
+   "titolo": "Graduate Area/Shift Manager - Alessandria",
+   "azienda": "Amazon",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Alessandria"
+   ],
+   "sigle": [
+    "AL"
+   ],
+   "sigla": "AL",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 18,
+   "id": "puzwh9",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Olbia"
+   ],
+   "sigle": [
+    "SS"
+   ],
+   "sigla": "SS",
+   "regione": "Sardegna",
+   "regioni": [
+    "Sardegna"
+   ]
+  },
+  {
+   "n": 19,
+   "id": "ozc82",
+   "titolo": "Stage Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 20,
+   "id": "1plczb6",
+   "titolo": "ADDETTI/E GASTRONOMIA CON ESPERIENZA SUPERMERCATO ANAGNI FR",
+   "azienda": "Manpower",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Anagni"
+   ],
+   "sigle": [
+    "FR"
+   ],
+   "sigla": "FR",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 21,
+   "id": "p8rzao",
+   "titolo": "UN/UNA STORE MANAGER - PRATO (PO)",
+   "azienda": "Synergie",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Prato"
+   ],
+   "sigle": [
+    "PO"
+   ],
+   "sigla": "PO",
+   "regione": "Toscana",
+   "regioni": [
+    "Toscana"
+   ]
+  },
+  {
+   "n": 22,
+   "id": "gxxmju",
+   "titolo": "Stage Risorse Umane Negozio",
+   "azienda": "Leroy Merlin",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Roma"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 23,
+   "id": "ipctt6",
+   "titolo": "Sales Assistant OVS (Tivoli)",
+   "azienda": "OVS",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Tivoli"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 24,
+   "id": "1ez65ag",
+   "titolo": "Assistant Store Manager (m/f/x) - Monza (MB)",
+   "azienda": "Aldi Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Monza"
+   ],
+   "sigle": [
+    "MB"
+   ],
+   "sigla": "MB",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 25,
+   "id": "1xp550g",
+   "titolo": "Addetti/e Vendita Firenze Novoli",
+   "azienda": "MediaWorld",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Firenze"
+   ],
+   "sigle": [
+    "FI"
+   ],
+   "sigla": "FI",
+   "regione": "Toscana",
+   "regioni": [
+    "Toscana"
+   ]
+  },
+  {
+   "n": 26,
+   "id": "1hsgjm2",
+   "titolo": "addetto al reparto guaine (m/f/nb)",
+   "azienda": "Randstad",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Villanova sull'Arda"
+   ],
+   "sigle": [
+    "PC"
+   ],
+   "sigla": "PC",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 27,
+   "id": "zn62p4",
+   "titolo": "Promoter PETFOOD - COMO",
+   "azienda": "Praesidium",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Como"
+   ],
+   "sigle": [
+    "CO"
+   ],
+   "sigla": "CO",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 28,
+   "id": "1raju9v",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Cosenza"
+   ],
+   "sigle": [
+    "CS"
+   ],
+   "sigla": "CS",
+   "regione": "Calabria",
+   "regioni": [
+    "Calabria"
+   ]
+  },
+  {
+   "n": 29,
+   "id": "kc1gdh",
+   "titolo": "Capo Settore Supply Chain",
+   "azienda": "Brico Center",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 30,
+   "id": "89lau6",
+   "titolo": "Addetti e addette allestimento merce e cassa supermercato MACERATA",
+   "azienda": "Manpower",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Macerata"
+   ],
+   "sigle": [
+    "MC"
+   ],
+   "sigla": "MC",
+   "regione": "Marche",
+   "regioni": [
+    "Marche"
+   ]
+  },
+  {
+   "n": 31,
+   "id": "rv417m",
+   "titolo": "ADDETTO/A GDO - Supermercato",
+   "azienda": "Synergie",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Montevarchi"
+   ],
+   "sigle": [
+    "AR"
+   ],
+   "sigla": "AR",
+   "regione": "Toscana",
+   "regioni": [
+    "Toscana"
+   ]
+  },
+  {
+   "n": 32,
+   "id": "fo6i16",
+   "titolo": "Addetto/a Casse",
+   "azienda": "Leroy Merlin",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Torre Annunziata"
+   ],
+   "sigle": [
+    "NA"
+   ],
+   "sigla": "NA",
+   "regione": "Campania",
+   "regioni": [
+    "Campania"
+   ]
+  },
+  {
+   "n": 33,
+   "id": "zsvoc2",
+   "titolo": "Sales Assistant OVS (Capena)",
+   "azienda": "OVS",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Capena"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 34,
+   "id": "33qzhs",
+   "titolo": "Buying Manager Ortofrutta (m/f/x) - Verona (VR)",
+   "azienda": "Aldi Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Verona"
+   ],
+   "sigle": [
+    "VR"
+   ],
+   "sigla": "VR",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 35,
+   "id": "1u4mmc8",
+   "titolo": "Addetti/e Vendita Como",
+   "azienda": "MediaWorld",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Lipomo"
+   ],
+   "sigle": [
+    "CO"
+   ],
+   "sigla": "CO",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 36,
+   "id": "106k95u",
+   "titolo": "addetto allestimento catering aeroportuale",
+   "azienda": "Randstad",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Cardano al Campo"
+   ],
+   "sigle": [
+    "VA"
+   ],
+   "sigla": "VA",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 37,
+   "id": "j086wj",
+   "titolo": "Promoter PETFOOD - SANTA MARIA DI SALA",
+   "azienda": "Praesidium",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Santa Maria di Sala"
+   ],
+   "sigle": [
+    "VE"
+   ],
+   "sigla": "VE",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 38,
+   "id": "1tqz975",
+   "titolo": "Promoter PC e Tablet - Periodo Natalizio",
+   "azienda": "Target Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Fiumicino"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 39,
+   "id": "1jh8fvc",
+   "titolo": "Addetta/o alla Vendita reparto Idraulica, elettricità, ferramenta e utensileria",
+   "azienda": "Brico Center",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Lodi"
+   ],
+   "sigle": [
+    "LO"
+   ],
+   "sigla": "LO",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 40,
+   "id": "gxer6y",
+   "titolo": "ADDETTI/E PESCHERIA SUPERMERCATO CON ESPERIENZA PORTO SAN GIORGIO",
+   "azienda": "Manpower",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Porto San Giorgio"
+   ],
+   "sigle": [
+    "FM"
+   ],
+   "sigla": "FM",
+   "regione": "Marche",
+   "regioni": [
+    "Marche"
+   ]
+  },
+  {
+   "n": 41,
+   "id": "dq3ipg",
+   "titolo": "ADDETTO/ADDETTA REPARTO STAMPA FLEXOGRAFICA - BAGNOLI DI SOPRA (PD)",
+   "azienda": "Synergie",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Bagnoli di Sopra"
+   ],
+   "sigle": [
+    "PD"
+   ],
+   "sigla": "PD",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 42,
+   "id": "lvfvxn",
+   "titolo": "Addetto/a Vendite Weekend",
+   "azienda": "Leroy Merlin",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Pantigliate"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 43,
+   "id": "2nvc4w",
+   "titolo": "Sales Assistant UPIM (Alba)",
+   "azienda": "OVS",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Alba"
+   ],
+   "sigle": [
+    "CN"
+   ],
+   "sigla": "CN",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 44,
+   "id": "1e50w5w",
+   "titolo": "Addetto Vendite (m/f/x) - Mestre (VE) Via Don Luigi Peron",
+   "azienda": "Aldi Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Venezia"
+   ],
+   "sigle": [
+    "VE"
+   ],
+   "sigla": "VE",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 45,
+   "id": "1b90xhi",
+   "titolo": "Addetti/e Vendita Rieti",
+   "azienda": "MediaWorld",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Cittaducale"
+   ],
+   "sigle": [
+    "RI"
+   ],
+   "sigla": "RI",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 46,
+   "id": "ai2e8e",
+   "titolo": "COMMESSO SETTORE GDO (F/M/NB) - SAN GIULIANO MILANESE (MI)",
+   "azienda": "Randstad",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "San Giuliano Milanese"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 47,
+   "id": "1v9j6v9",
+   "titolo": "Promoter Pet food Trezzano S/Naviglio",
+   "azienda": "Praesidium",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Trezzano sul Naviglio"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 48,
+   "id": "tku2h8",
+   "titolo": "Brand Expert - Lombardia",
+   "azienda": "Target Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "regione",
+   "regione": "Lombardia"
+  },
+  {
+   "n": 49,
+   "id": "1nomoe1",
+   "titolo": "Addetta/o alla Vendita reparto Decorazione, Illuminazione e Vernici",
+   "azienda": "Brico Center",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Lodi"
+   ],
+   "sigle": [
+    "LO"
+   ],
+   "sigla": "LO",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 50,
+   "id": "8tubm",
+   "titolo": "Addetti/e vendita SUPERMERCATO - TREVISO (TV) e provincia",
+   "azienda": "Manpower",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Treviso"
+   ],
+   "sigle": [
+    "TV"
+   ],
+   "sigla": "TV",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ],
+   "anche": [
+    {
+     "tipo": "provincia",
+     "sigla": "TV",
+     "regione": "Veneto"
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "id": "7hyh5q",
+   "titolo": "ADDETTO/A VENDITE PRODOTTI TECNICI - FULL TIME - TRENTO NORD",
+   "azienda": "Synergie",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Trento"
+   ],
+   "sigle": [
+    "TN"
+   ],
+   "sigla": "TN",
+   "regione": "Trentino-Alto Adige",
+   "regioni": [
+    "Trentino-Alto Adige"
+   ],
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Lavis"
+     ],
+     "sigle": [
+      "TN"
+     ],
+     "sigla": "TN",
+     "regione": "Trentino-Alto Adige",
+     "regioni": [
+      "Trentino-Alto Adige"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "id": "11rgnqp",
+   "titolo": "Addetto/a Vendite Weekend",
+   "azienda": "Leroy Merlin",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Ancona"
+   ],
+   "sigle": [
+    "AN"
+   ],
+   "sigla": "AN",
+   "regione": "Marche",
+   "regioni": [
+    "Marche"
+   ]
+  },
+  {
+   "n": 53,
+   "id": "x5drjg",
+   "titolo": "Sales Assistant OVS (Nocera Inferiore)",
+   "azienda": "OVS",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Nocera Inferiore"
+   ],
+   "sigle": [
+    "SA"
+   ],
+   "sigla": "SA",
+   "regione": "Campania",
+   "regioni": [
+    "Campania"
+   ]
+  },
+  {
+   "n": 54,
+   "id": "x936qo",
+   "titolo": "Addetto Vendite (m/f/x) - Gravellona Toce (VB)",
+   "azienda": "Aldi Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Gravellona Toce"
+   ],
+   "sigle": [
+    "VB"
+   ],
+   "sigla": "VB",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 55,
+   "id": "z5mwps",
+   "titolo": "Addetti/e Vendita Terni",
+   "azienda": "MediaWorld",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Terni"
+   ],
+   "sigle": [
+    "TR"
+   ],
+   "sigla": "TR",
+   "regione": "Umbria",
+   "regioni": [
+    "Umbria"
+   ]
+  },
+  {
+   "n": 56,
+   "id": "xwcuqq",
+   "titolo": "COMMESSO SETTORE GDO (F/M/NB) - CAMBIAGO (MI)",
+   "azienda": "Randstad",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Cambiago"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 57,
+   "id": "1qo1chq",
+   "titolo": "Promoter settore Informatico GALLARATE",
+   "azienda": "Praesidium",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Gallarate"
+   ],
+   "sigle": [
+    "VA"
+   ],
+   "sigla": "VA",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 58,
+   "id": "1731jf2",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Cesena"
+   ],
+   "sigle": [
+    "FC"
+   ],
+   "sigla": "FC",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 59,
+   "id": "1ae7e2a",
+   "titolo": "Addetta/o alla Vendita Soluzioni: arredo bagno, porte e suolo",
+   "azienda": "Brico Center",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Rovereto"
+   ],
+   "sigle": [
+    "TN"
+   ],
+   "sigla": "TN",
+   "regione": "Trentino-Alto Adige",
+   "regioni": [
+    "Trentino-Alto Adige"
+   ]
+  },
+  {
+   "n": 60,
+   "id": "13k4akq",
+   "titolo": "ADDETTI e ADDETTE VARI REPARTI SUPERMERCATO VICENZA",
+   "azienda": "Manpower",
+   "strato": "Negozi e supermercati",
+   "tipo": "provincia",
+   "sigla": "VI",
+   "regione": "Veneto",
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Vicenza"
+     ],
+     "sigle": [
+      "VI"
+     ],
+     "sigla": "VI",
+     "regione": "Veneto",
+     "regioni": [
+      "Veneto"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 61,
+   "id": "xygz6u",
+   "titolo": "ADDETTA/O ALLA CASSA",
+   "azienda": "Synergie",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Bolzano/Bozen"
+   ],
+   "sigle": [
+    "BZ"
+   ],
+   "sigla": "BZ",
+   "regione": "Trentino-Alto Adige",
+   "regioni": [
+    "Trentino-Alto Adige"
+   ]
+  },
+  {
+   "n": 62,
+   "id": "xmkqk1",
+   "titolo": "Manager Vendite",
+   "azienda": "Leroy Merlin",
+   "strato": "Negozi e supermercati",
+   "tipo": "piu-sedi",
+   "comuni": [
+    "Arese",
+    "Baranzate",
+    "Busnago",
+    "Carugate",
+    "Corsico",
+    "Lissone",
+    "Milano",
+    "Nova Milanese",
+    "Pantigliate",
+    "Rozzano"
+   ],
+   "sigle": [
+    "MI",
+    "MI",
+    "MB",
+    "MI",
+    "MI",
+    "MB",
+    "MI",
+    "MB",
+    "MI",
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia",
+    "Lombardia",
+    "Lombardia",
+    "Lombardia",
+    "Lombardia",
+    "Lombardia",
+    "Lombardia",
+    "Lombardia",
+    "Lombardia",
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 63,
+   "id": "10nfz3y",
+   "titolo": "Sales Assistant OVS SpA (Lonato del Garda) - Appartenente Categorie protette Art. 1 L. 68-99",
+   "azienda": "OVS",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Lonato del Garda"
+   ],
+   "sigle": [
+    "BS"
+   ],
+   "sigla": "BS",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 64,
+   "id": "oetkts",
+   "titolo": "Addetto Vendite (m/f/x) - Modena (MO)",
+   "azienda": "Aldi Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Modena"
+   ],
+   "sigle": [
+    "MO"
+   ],
+   "sigla": "MO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 65,
+   "id": "16vtkf4",
+   "titolo": "Addetti/e Vendita Udine",
+   "azienda": "MediaWorld",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Tavagnacco"
+   ],
+   "sigle": [
+    "UD"
+   ],
+   "sigla": "UD",
+   "regione": "Friuli-Venezia Giulia",
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ]
+  },
+  {
+   "n": 66,
+   "id": "vzs7da",
+   "titolo": "COMMESSO SETTORE GDO (F/M/NB) - PREGNANA MILANESE (MI)",
+   "azienda": "Randstad",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Pregnana Milanese"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 67,
+   "id": "4kwz4w",
+   "titolo": "Promoter pet food Piacenza",
+   "azienda": "Praesidium",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Piacenza"
+   ],
+   "sigle": [
+    "PC"
+   ],
+   "sigla": "PC",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 68,
+   "id": "1ggyj76",
+   "titolo": "Merchandiser Tech - Viadana",
+   "azienda": "Target Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Viadana"
+   ],
+   "sigle": [
+    "MN"
+   ],
+   "sigla": "MN",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 69,
+   "id": "pqkrf0",
+   "titolo": "Allieva/o Capo Settore 🎓 - Italia",
+   "azienda": "Brico Center",
+   "strato": "Negozi e supermercati",
+   "tipo": "italia"
+  },
+  {
+   "n": 70,
+   "id": "12fkrla",
+   "titolo": "Addetti e addette vendita SUPERMERCATO PADOVA e provincia",
+   "azienda": "Manpower",
+   "strato": "Negozi e supermercati",
+   "tipo": "provincia",
+   "sigla": "PD",
+   "regione": "Veneto",
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Padova"
+     ],
+     "sigle": [
+      "PD"
+     ],
+     "sigla": "PD",
+     "regione": "Veneto",
+     "regioni": [
+      "Veneto"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 71,
+   "id": "1l726yi",
+   "titolo": "ADDETTO/A VENDITA - CAT. PROT. L.68/99",
+   "azienda": "Synergie",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Magnago"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 72,
+   "id": "10djdae",
+   "titolo": "Addetto/a Vendite Weekend",
+   "azienda": "Leroy Merlin",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Baranzate"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 73,
+   "id": "1p24n9w",
+   "titolo": "Store Manager Trainee OVS SpA (Piemonte)",
+   "azienda": "OVS",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Novara"
+   ],
+   "sigle": [
+    "NO"
+   ],
+   "sigla": "NO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ],
+   "anche": [
+    {
+     "tipo": "regione",
+     "regione": "Piemonte"
+    }
+   ]
+  },
+  {
+   "n": 74,
+   "id": "1atp6qw",
+   "titolo": "Addetto Vendite (m/f/x) - Como (CO)",
+   "azienda": "Aldi Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Como"
+   ],
+   "sigle": [
+    "CO"
+   ],
+   "sigla": "CO",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 75,
+   "id": "5elaik",
+   "titolo": "Addetti/e Vendita Bergamo",
+   "azienda": "MediaWorld",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Curno"
+   ],
+   "sigle": [
+    "BG"
+   ],
+   "sigla": "BG",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 76,
+   "id": "xqhpqa",
+   "titolo": "COMMESSO SETTORE GDO (F/M/NB) - FIRENZE E PROVINCIA",
+   "azienda": "Randstad",
+   "strato": "Negozi e supermercati",
+   "tipo": "provincia",
+   "sigla": "FI",
+   "regione": "Toscana",
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Firenze"
+     ],
+     "sigle": [
+      "FI"
+     ],
+     "sigla": "FI",
+     "regione": "Toscana",
+     "regioni": [
+      "Toscana"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 77,
+   "id": "11i50u3",
+   "titolo": "Promoter Pet food Rozzano",
+   "azienda": "Praesidium",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Rozzano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 78,
+   "id": "1xulqzt",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Siderno"
+   ],
+   "sigle": [
+    "RC"
+   ],
+   "sigla": "RC",
+   "regione": "Calabria",
+   "regioni": [
+    "Calabria"
+   ]
+  },
+  {
+   "n": 79,
+   "id": "g8gyb2",
+   "titolo": "Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "La Spezia"
+   ],
+   "sigle": [
+    "SP"
+   ],
+   "sigla": "SP",
+   "regione": "Liguria",
+   "regioni": [
+    "Liguria"
+   ]
+  },
+  {
+   "n": 80,
+   "id": "yw8xrm",
+   "titolo": "Addetti/e banchi serviti, casse e scaffali GDO - BIELLA",
+   "azienda": "Manpower",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Biella"
+   ],
+   "sigle": [
+    "BI"
+   ],
+   "sigla": "BI",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 81,
+   "id": "eors76",
+   "titolo": "REFERENTE REPARTO MACELLERIA - SETTORE GDO - NUOVA APERTURA TRIESTE",
+   "azienda": "Synergie",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Trieste"
+   ],
+   "sigle": [
+    "TS"
+   ],
+   "sigla": "TS",
+   "regione": "Friuli-Venezia Giulia",
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ]
+  },
+  {
+   "n": 82,
+   "id": "169q3dq",
+   "titolo": "Addetto/a Vendita - Comfort Tiburtina",
+   "azienda": "Leroy Merlin",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Roma"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 83,
+   "id": "19t1xcu",
+   "titolo": "Sales Assistant OVS SpA (Parma) - Appartenente Categorie protette Art. 1 L. 68-99",
+   "azienda": "OVS",
+   "strato": "Negozi e supermercati",
+   "tipo": "provincia",
+   "sigla": "PR",
+   "regione": "Emilia-Romagna",
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Parma"
+     ],
+     "sigle": [
+      "PR"
+     ],
+     "sigla": "PR",
+     "regione": "Emilia-Romagna",
+     "regioni": [
+      "Emilia-Romagna"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 84,
+   "id": "1hfaof4",
+   "titolo": "Apprendista Addetto Vendite (m/f/x) - Bolgare (BG)",
+   "azienda": "Aldi Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Bolgare"
+   ],
+   "sigle": [
+    "BG"
+   ],
+   "sigla": "BG",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 85,
+   "id": "1ggodfs",
+   "titolo": "Addetti/e Vendita Teramo",
+   "azienda": "MediaWorld",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Teramo"
+   ],
+   "sigle": [
+    "TE"
+   ],
+   "sigla": "TE",
+   "regione": "Abruzzo",
+   "regioni": [
+    "Abruzzo"
+   ]
+  },
+  {
+   "n": 86,
+   "id": "lu57eo",
+   "titolo": "COMMESSO SETTORE GDO (F/M/NB) - PIACENZA E PROVINCIA",
+   "azienda": "Randstad",
+   "strato": "Negozi e supermercati",
+   "tipo": "provincia",
+   "sigla": "PC",
+   "regione": "Emilia-Romagna",
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Piacenza"
+     ],
+     "sigle": [
+      "PC"
+     ],
+     "sigla": "PC",
+     "regione": "Emilia-Romagna",
+     "regioni": [
+      "Emilia-Romagna"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 87,
+   "id": "a0291v",
+   "titolo": "Promoter Pet food Zola Pedrosa",
+   "azienda": "Praesidium",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Zola Predosa"
+   ],
+   "sigle": [
+    "BO"
+   ],
+   "sigla": "BO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 88,
+   "id": "16uqayq",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Corigliano-Rossano"
+   ],
+   "sigle": [
+    "CS"
+   ],
+   "sigla": "CS",
+   "regione": "Calabria",
+   "regioni": [
+    "Calabria"
+   ]
+  },
+  {
+   "n": 89,
+   "id": "yd5ftm",
+   "titolo": "Stage Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Lodi"
+   ],
+   "sigle": [
+    "LO"
+   ],
+   "sigla": "LO",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 90,
+   "id": "xtqcr6",
+   "titolo": "Addetti/e banchi serviti, casse e scaffali GDO - NOVARA",
+   "azienda": "Manpower",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Novara"
+   ],
+   "sigle": [
+    "NO"
+   ],
+   "sigla": "NO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 91,
+   "id": "i50f7a",
+   "titolo": "ADDETTO/A VENDITE - PREDAZZO",
+   "azienda": "Synergie",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Predazzo"
+   ],
+   "sigle": [
+    "TN"
+   ],
+   "sigla": "TN",
+   "regione": "Trentino-Alto Adige",
+   "regioni": [
+    "Trentino-Alto Adige"
+   ]
+  },
+  {
+   "n": 92,
+   "id": "1xidhor",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Lissone"
+   ],
+   "sigle": [
+    "MB"
+   ],
+   "sigla": "MB",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 93,
+   "id": "35oigy",
+   "titolo": "Sales Assistant CROFF (Cortina)",
+   "azienda": "OVS",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Cortina d'Ampezzo"
+   ],
+   "sigle": [
+    "BL"
+   ],
+   "sigla": "BL",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 94,
+   "id": "45rjhc",
+   "titolo": "Apprendista Addetto Vendite (m/f/x) - Filiale di Brescia, Via Triumplina (BS)",
+   "azienda": "Aldi Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Brescia"
+   ],
+   "sigle": [
+    "BS"
+   ],
+   "sigla": "BS",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 95,
+   "id": "q3yz88",
+   "titolo": "Addetti/e Vendita Bologna (Casalecchio di Reno)",
+   "azienda": "MediaWorld",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Casalecchio di Reno"
+   ],
+   "sigle": [
+    "BO"
+   ],
+   "sigla": "BO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 96,
+   "id": "q8sg66",
+   "titolo": "COMMESSO SETTORE GDO (F/M/NB) - LEGNANO (MI)",
+   "azienda": "Randstad",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Legnano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 97,
+   "id": "vx10ty",
+   "titolo": "Promoter Pet food Venezia",
+   "azienda": "Praesidium",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Venezia"
+   ],
+   "sigle": [
+    "VE"
+   ],
+   "sigla": "VE",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 98,
+   "id": "f1egwk",
+   "titolo": "Merchandiser intermittente - Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "strato": "Negozi e supermercati",
+   "tipo": "comune",
+   "comuni": [
+    "Ravenna"
+   ],
+   "sigle": [
+    "RA"
+   ],
+   "sigla": "RA",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 99,
+   "id": "1yqt448",
+   "titolo": "PROGRAMMATORE PLC - settore energy/chimica/oil&gas",
+   "azienda": "Studio Santagostino",
+   "strato": "Tech e IT",
+   "tipo": "provincia",
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Milano"
+     ],
+     "sigle": [
+      "MI"
+     ],
+     "sigla": "MI",
+     "regione": "Lombardia",
+     "regioni": [
+      "Lombardia"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 100,
+   "id": "6fdmp",
+   "titolo": "Network Specialist",
+   "azienda": "Dpway",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Roma"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 101,
+   "id": "t1llka",
+   "titolo": "IT Governance Specialist",
+   "azienda": "Unipol",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 102,
+   "id": "odelr5",
+   "titolo": "AI Engineer",
+   "azienda": "Musixmatch",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Bologna"
+   ],
+   "sigle": [
+    "BO"
+   ],
+   "sigla": "BO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "anche": [
+    {
+     "tipo": "remoto"
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "id": "10c3qmg",
+   "titolo": "SAP S/4HANA Treasury - Cash & Liquidity Architect",
+   "azienda": "Ferrero",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Alba"
+   ],
+   "sigle": [
+    "CN"
+   ],
+   "sigla": "CN",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 104,
+   "id": "avq4lx",
+   "titolo": "Tecnico Sistemista",
+   "azienda": "Var Group",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Bologna"
+   ],
+   "sigle": [
+    "BO"
+   ],
+   "sigla": "BO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 105,
+   "id": "1p3uzqo",
+   "titolo": "TECHNICAL SUPPORT SPECIALIST (f/m/nb)",
+   "azienda": "Randstad",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Santa Lucia di Piave"
+   ],
+   "sigle": [
+    "TV"
+   ],
+   "sigla": "TV",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 106,
+   "id": "13s6298",
+   "titolo": "Industrial Controlling Specialist",
+   "azienda": "Technoprobe",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Cernusco Lombardone"
+   ],
+   "sigle": [
+    "LC"
+   ],
+   "sigla": "LC",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 107,
+   "id": "1iz9igz",
+   "titolo": "Data Scientist (Delivery)",
+   "azienda": "Nebuly",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Torino"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 108,
+   "id": "zooen6",
+   "titolo": "Junior Business Analyst & IT Governance",
+   "azienda": "Manpower",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Genova"
+   ],
+   "sigle": [
+    "GE"
+   ],
+   "sigla": "GE",
+   "regione": "Liguria",
+   "regioni": [
+    "Liguria"
+   ]
+  },
+  {
+   "n": 109,
+   "id": "upsfk0",
+   "titolo": "Senior SAP Integration Solutions Project Manager",
+   "azienda": "Pirelli",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 110,
+   "id": "7broyq",
+   "titolo": "HELP DESK I LIVELLO",
+   "azienda": "Synergie",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Sorbolo Mezzani"
+   ],
+   "sigle": [
+    "PR"
+   ],
+   "sigla": "PR",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Parma"
+     ],
+     "sigle": [
+      "PR"
+     ],
+     "sigla": "PR",
+     "regione": "Emilia-Romagna",
+     "regioni": [
+      "Emilia-Romagna"
+     ]
+    },
+    {
+     "tipo": "provincia",
+     "sigla": "PR",
+     "regione": "Emilia-Romagna"
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "id": "xvyusg",
+   "titolo": "IT Program & Project Management - Core Lending & Credit Data Feeding",
+   "azienda": "Intesa Sanpaolo",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 112,
+   "id": "hn8hi3",
+   "titolo": "Senior Data Engineer",
+   "azienda": "Prima",
+   "strato": "Tech e IT",
+   "tipo": "remoto"
+  },
+  {
+   "n": 113,
+   "id": "14f4w5g",
+   "titolo": "Software Engineer, Backend (L. 68/99)",
+   "azienda": "Satispay",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 114,
+   "id": "joo94u",
+   "titolo": "Senior SRE/DevOps Engineer (on-site Roma)",
+   "azienda": "Agile Lab",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Roma"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 115,
+   "id": "1l9t5z5",
+   "titolo": "Senior Delivery Consultant - AI/ML, Professional Services",
+   "azienda": "Amazon",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 116,
+   "id": "1gqokxi",
+   "titolo": "Senior AI Tech Consultant - Milan | BCG Platinion",
+   "azienda": "BCG",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 117,
+   "id": "bq1q38",
+   "titolo": "BUSINESS INTELLIGENCE & PRICING",
+   "azienda": "CNH",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Torino"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 118,
+   "id": "69ct15",
+   "titolo": "Senior Software Engineer, AI Gateway (Machine Learning)",
+   "azienda": "Kong",
+   "strato": "Tech e IT",
+   "tipo": "remoto",
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Milano"
+     ],
+     "sigle": [
+      "MI"
+     ],
+     "sigla": "MI",
+     "regione": "Lombardia",
+     "regioni": [
+      "Lombardia"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "id": "12orkey",
+   "titolo": "Agile Coach/Scrum Master",
+   "azienda": "Reale Mutua",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Torino"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 120,
+   "id": "18hawjq",
+   "titolo": "Network & Communications Sr Analyst",
+   "azienda": "Barilla",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Parma"
+   ],
+   "sigle": [
+    "PR"
+   ],
+   "sigla": "PR",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 121,
+   "id": "t4fue6",
+   "titolo": "Senior Consultant Digital Finance Transformation / Progetti SAP - FAAS Milano",
+   "azienda": "EY",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 122,
+   "id": "1mfld0m",
+   "titolo": "OPERATIONS & BUSINESS PROCESS MANAGER",
+   "azienda": "Studio Santagostino",
+   "strato": "Tech e IT",
+   "tipo": "provincia",
+   "sigla": "MI",
+   "regione": "Lombardia"
+  },
+  {
+   "n": 123,
+   "id": "1nt6nr7",
+   "titolo": "PL/SQL Developer",
+   "azienda": "Dpway",
+   "strato": "Tech e IT",
+   "tipo": "remoto"
+  },
+  {
+   "n": 124,
+   "id": "1a677le",
+   "titolo": "Senior Software Analyst-Engineer | Anagrafiche e MDM",
+   "azienda": "Unipol",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Bologna"
+   ],
+   "sigle": [
+    "BO"
+   ],
+   "sigla": "BO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 125,
+   "id": "1a1zn7k",
+   "titolo": "Helpdesk Tecnico di 1 livello",
+   "azienda": "Var Group",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Reggio nell'Emilia"
+   ],
+   "sigle": [
+    "RE"
+   ],
+   "sigla": "RE",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 126,
+   "id": "dx5o00",
+   "titolo": "PROGRAMMATORE ROBOT",
+   "azienda": "Randstad",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Castenedolo"
+   ],
+   "sigle": [
+    "BS"
+   ],
+   "sigla": "BS",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 127,
+   "id": "188mko8",
+   "titolo": "SAP MM Business Analyst",
+   "azienda": "Technoprobe",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Vimercate"
+   ],
+   "sigle": [
+    "MB"
+   ],
+   "sigla": "MB",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 128,
+   "id": "sfwtc5",
+   "titolo": "AI Engineer",
+   "azienda": "Nebuly",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Torino"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ],
+   "anche": [
+    {
+     "tipo": "remoto"
+    }
+   ]
+  },
+  {
+   "n": 129,
+   "id": "1lw0le",
+   "titolo": "ICT Microsoft Dynamics 365 Analyst - Appartenente alle categorie protette L.68/99",
+   "azienda": "Manpower",
+   "strato": "Tech e IT",
+   "tipo": "piu-sedi",
+   "comuni": [
+    "Milano",
+    "Fabriano"
+   ],
+   "sigle": [
+    "MI",
+    "AN"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia",
+    "Marche"
+   ]
+  },
+  {
+   "n": 130,
+   "id": "1lufl5c",
+   "titolo": "Salesforce Developer",
+   "azienda": "Pirelli",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Bari"
+   ],
+   "sigle": [
+    "BA"
+   ],
+   "sigla": "BA",
+   "regione": "Puglia",
+   "regioni": [
+    "Puglia"
+   ]
+  },
+  {
+   "n": 131,
+   "id": "kd2l2q",
+   "titolo": "NETWORK & SECURITY ENGINEER",
+   "azienda": "Synergie",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Sesto San Giovanni"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 132,
+   "id": "glwgw2",
+   "titolo": "Senior Software Engineer - Afc & Digital Compliance",
+   "azienda": "Intesa Sanpaolo",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Torino"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 133,
+   "id": "18nxhrf",
+   "titolo": "Senior Data Scientist GenAI",
+   "azienda": "Prima",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Roma"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 134,
+   "id": "pr6qsc",
+   "titolo": "Software Engineer III, Backend - Consumer Growth Domain",
+   "azienda": "Satispay",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 135,
+   "id": "1ct8myc",
+   "titolo": "Data Engineer II (Onsite - Rome)",
+   "azienda": "Agile Lab",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Roma"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 136,
+   "id": "1djvpiv",
+   "titolo": "Specialista della sicurezza fisica dei Data Center, DC Security",
+   "azienda": "Amazon",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 137,
+   "id": "1jantpy",
+   "titolo": "AI Tech Architect - Milan | BCG Platinion",
+   "azienda": "BCG",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 138,
+   "id": "1t53vww",
+   "titolo": "Senior Telematics Software Engineer",
+   "azienda": "CNH",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Torino"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 139,
+   "id": "1knc447",
+   "titolo": "Senior Software Engineer (Security Champion), Runtimes",
+   "azienda": "Kong",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 140,
+   "id": "18tj8nq",
+   "titolo": "Data Scientist",
+   "azienda": "Reale Mutua",
+   "strato": "Tech e IT",
+   "tipo": "piu-sedi",
+   "comuni": [
+    "Torino",
+    "Milano"
+   ],
+   "sigle": [
+    "TO",
+    "MI"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte",
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 141,
+   "id": "mk6ecm",
+   "titolo": "AI Solution Architect",
+   "azienda": "EY",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 142,
+   "id": "19hl2ll",
+   "titolo": "Junior DBA",
+   "azienda": "Dpway",
+   "strato": "Tech e IT",
+   "tipo": "remoto"
+  },
+  {
+   "n": 143,
+   "id": "bz1jqy",
+   "titolo": "FullStack Software & AI Engineer",
+   "azienda": "Unipol",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Bologna"
+   ],
+   "sigle": [
+    "BO"
+   ],
+   "sigla": "BO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 144,
+   "id": "z7eyfk",
+   "titolo": "SAP Consultant",
+   "azienda": "Var Group",
+   "strato": "Tech e IT",
+   "tipo": "piu-sedi",
+   "comuni": [
+    "Bari",
+    "Bologna",
+    "Empoli",
+    "Genova",
+    "Jesi",
+    "Milano",
+    "Padova",
+    "Reggio nell'Emilia",
+    "Roma",
+    "Torino",
+    "Treviso",
+    "Verona"
+   ],
+   "sigle": [
+    "BA",
+    "BO",
+    "FI",
+    "GE",
+    "AN",
+    "MI",
+    "PD",
+    "RE",
+    "RM",
+    "TO",
+    "TV",
+    "VR"
+   ],
+   "sigla": "BA",
+   "regione": "Puglia",
+   "regioni": [
+    "Puglia",
+    "Emilia-Romagna",
+    "Toscana",
+    "Liguria",
+    "Marche",
+    "Lombardia",
+    "Veneto",
+    "Emilia-Romagna",
+    "Lazio",
+    "Piemonte",
+    "Veneto",
+    "Veneto"
+   ]
+  },
+  {
+   "n": 145,
+   "id": "13fw0e",
+   "titolo": "Software Engineer",
+   "azienda": "Randstad",
+   "strato": "Tech e IT",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 146,
+   "id": "1xa3ola",
+   "titolo": "Manager Sicurezza sul Lavoro, Workplace Health and Safety",
+   "azienda": "Amazon",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Torrazza Piemonte"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 147,
+   "id": "2vpimx",
+   "titolo": "CAPOMACCHINA TRAFILA",
+   "azienda": "Tailor&Fox",
+   "strato": "Ingegneria e R&D",
+   "tipo": "provincia",
+   "sigla": "LC",
+   "regione": "Lombardia"
+  },
+  {
+   "n": 148,
+   "id": "bxepdm",
+   "titolo": "Health & Safety Specialist - Sant'Angelo dei Lombardi",
+   "azienda": "Ferrero",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Sant'Angelo dei Lombardi"
+   ],
+   "sigle": [
+    "AV"
+   ],
+   "sigla": "AV",
+   "regione": "Campania",
+   "regioni": [
+    "Campania"
+   ]
+  },
+  {
+   "n": 149,
+   "id": "1rtnbdu",
+   "titolo": "Specialista Impianti Elettrici e Speciali Junior",
+   "azienda": "Humanitas",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Rozzano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 150,
+   "id": "vne92i",
+   "titolo": "Infrastructure System Engineer",
+   "azienda": "Var Group",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Empoli"
+   ],
+   "sigle": [
+    "FI"
+   ],
+   "sigla": "FI",
+   "regione": "Toscana",
+   "regioni": [
+    "Toscana"
+   ]
+  },
+  {
+   "n": 151,
+   "id": "lobvqq",
+   "titolo": "ADDETTO AL CONTROLLO QUALITA' - SETTORE ALIMENTARE",
+   "azienda": "Manpower",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Castellana Grotte"
+   ],
+   "sigle": [
+    "BA"
+   ],
+   "sigla": "BA",
+   "regione": "Puglia",
+   "regioni": [
+    "Puglia"
+   ]
+  },
+  {
+   "n": 152,
+   "id": "16zfhri",
+   "titolo": "RSPP - Health&Safety manager",
+   "azienda": "Carrefour",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 153,
+   "id": "a04vd8",
+   "titolo": "Junior Field Application Engineer",
+   "azienda": "Technoprobe",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Cernusco Lombardone"
+   ],
+   "sigle": [
+    "LC"
+   ],
+   "sigla": "LC",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 154,
+   "id": "1kazq59",
+   "titolo": "Senior Electrical Engineer",
+   "azienda": "Deerns",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 155,
+   "id": "14pseoi",
+   "titolo": "Senior Bridge Engineer",
+   "azienda": "Rina",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Genova"
+   ],
+   "sigle": [
+    "GE"
+   ],
+   "sigla": "GE",
+   "regione": "Liguria",
+   "regioni": [
+    "Liguria"
+   ]
+  },
+  {
+   "n": 156,
+   "id": "4rs77s",
+   "titolo": "Biochemistry Development Operator",
+   "azienda": "Diasorin",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Saluggia"
+   ],
+   "sigle": [
+    "VC"
+   ],
+   "sigla": "VC",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 157,
+   "id": "1ibjtfj",
+   "titolo": "Disegnatore CAD/BIM Sistemi di Protezione Antincendio Categorie Protette (L. 68/99)",
+   "azienda": "Jensen Hughes",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 158,
+   "id": "dqmdag",
+   "titolo": "IMPIEGATO/A UFFICIO TECNICO – AUTOCAD 2D E DISTINTE BASE - RAL €27K-30K",
+   "azienda": "Synergie",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "San Stino di Livenza"
+   ],
+   "sigle": [
+    "VE"
+   ],
+   "sigla": "VE",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 159,
+   "id": "1pryf3q",
+   "titolo": "Ingeniero/Diseñador de sistemas de instalación de motores",
+   "azienda": "CNH",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Modena"
+   ],
+   "sigle": [
+    "MO"
+   ],
+   "sigla": "MO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 160,
+   "id": "103oefi",
+   "titolo": "Automation Application Engineer",
+   "azienda": "IMESA",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Jesi"
+   ],
+   "sigle": [
+    "AN"
+   ],
+   "sigla": "AN",
+   "regione": "Marche",
+   "regioni": [
+    "Marche"
+   ]
+  },
+  {
+   "n": 161,
+   "id": "769ik4",
+   "titolo": "Product Assortment Execution Internship",
+   "azienda": "EssilorLuxottica",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 162,
+   "id": "1w3iwbk",
+   "titolo": "Senior Technical Leader, Analytical Method Development and Validation, GRD CMC",
+   "azienda": "Chiesi",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Parma"
+   ],
+   "sigle": [
+    "PR"
+   ],
+   "sigla": "PR",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 163,
+   "id": "8jsk9r",
+   "titolo": "Ground Station Systems Engineer",
+   "azienda": "Leaf Space",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Lomazzo"
+   ],
+   "sigle": [
+    "CO"
+   ],
+   "sigla": "CO",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 164,
+   "id": "zkglka",
+   "titolo": "Industrial Planning Manager",
+   "azienda": "Brembo",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Stezzano"
+   ],
+   "sigle": [
+    "BG"
+   ],
+   "sigla": "BG",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 165,
+   "id": "188z4w",
+   "titolo": "Future Talent - Quality Engineer",
+   "azienda": "Tetra Pak Italia",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Sezzadio"
+   ],
+   "sigle": [
+    "AL"
+   ],
+   "sigla": "AL",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 166,
+   "id": "106fh1s",
+   "titolo": "Addetto Opere all'Aperto",
+   "azienda": "Webuild",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Salerno"
+   ],
+   "sigle": [
+    "SA"
+   ],
+   "sigla": "SA",
+   "regione": "Campania",
+   "regioni": [
+    "Campania"
+   ],
+   "anche": [
+    {
+     "tipo": "provincia",
+     "sigla": "SA",
+     "regione": "Campania"
+    }
+   ]
+  },
+  {
+   "n": 167,
+   "id": "kph5qy",
+   "titolo": "PROGETTISTA",
+   "azienda": "Umana",
+   "strato": "Ingegneria e R&D",
+   "tipo": "provincia",
+   "sigla": "BL",
+   "regione": "Veneto"
+  },
+  {
+   "n": 168,
+   "id": "szp8gq",
+   "titolo": "Senior Consultant - BIM, Digital Twin ed Infrastructure - Roma / Milano",
+   "azienda": "EY",
+   "strato": "Ingegneria e R&D",
+   "tipo": "piu-sedi",
+   "comuni": [
+    "Roma",
+    "Milano"
+   ],
+   "sigle": [
+    "RM",
+    "MI"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio",
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 169,
+   "id": "52cia",
+   "titolo": "Maintenance Engineer",
+   "azienda": "Randstad",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Caselle Torinese"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ],
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Torino"
+     ],
+     "sigle": [
+      "TO"
+     ],
+     "sigla": "TO",
+     "regione": "Piemonte",
+     "regioni": [
+      "Piemonte"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 170,
+   "id": "189sk3z",
+   "titolo": "Tecnico/a Sicurezza sul Lavoro",
+   "azienda": "Amazon",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Casirate d'Adda"
+   ],
+   "sigle": [
+    "BG"
+   ],
+   "sigla": "BG",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 171,
+   "id": "5jguci",
+   "titolo": "ADDETTO IMPIANTI",
+   "azienda": "Tailor&Fox",
+   "strato": "Ingegneria e R&D",
+   "tipo": "provincia",
+   "sigla": "LC",
+   "regione": "Lombardia"
+  },
+  {
+   "n": 172,
+   "id": "wjurx8",
+   "titolo": "Quality System Food Safety Specialist - Parental Leave Substitution",
+   "azienda": "Ferrero",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Caivano"
+   ],
+   "sigle": [
+    "NA"
+   ],
+   "sigla": "NA",
+   "regione": "Campania",
+   "regioni": [
+    "Campania"
+   ]
+  },
+  {
+   "n": 173,
+   "id": "bbsp98",
+   "titolo": "Clinical Engineering Senior Specialist",
+   "azienda": "Humanitas",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Rozzano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 174,
+   "id": "1gyh78i",
+   "titolo": "Junior Industrial Planning Engineer",
+   "azienda": "Manpower",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Varese"
+   ],
+   "sigle": [
+    "VA"
+   ],
+   "sigla": "VA",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 175,
+   "id": "h12kui",
+   "titolo": "Mechanical Designer",
+   "azienda": "Technoprobe",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Osnago"
+   ],
+   "sigle": [
+    "LC"
+   ],
+   "sigla": "LC",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 176,
+   "id": "i2voqx",
+   "titolo": "Electrical Engineer",
+   "azienda": "Deerns",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 177,
+   "id": "pwl1u4",
+   "titolo": "Junior FPGA site engineer",
+   "azienda": "Rina",
+   "strato": "Ingegneria e R&D",
+   "tipo": "comune",
+   "comuni": [
+    "Roma"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 178,
+   "id": "1716db4",
+   "titolo": "Addetto/Addetta ristorazione - Burger King Pomezia",
+   "azienda": "Burger King Italia",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Pomezia"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 179,
+   "id": "1kbu3t7",
+   "titolo": "Barista",
+   "azienda": "Obicà Mozzarella Bar",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Ferno"
+   ],
+   "sigle": [
+    "VA"
+   ],
+   "sigla": "VA",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 180,
+   "id": "q17ogk",
+   "titolo": "CHEF DE RANG - EXTRA E DI SURROGA (M/F/NB)",
+   "azienda": "Accor Italia",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Como"
+   ],
+   "sigle": [
+    "CO"
+   ],
+   "sigla": "CO",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 181,
+   "id": "ryschu",
+   "titolo": "Guest Experience Leader",
+   "azienda": "McDonald's Italia",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Ancona"
+   ],
+   "sigle": [
+    "AN"
+   ],
+   "sigla": "AN",
+   "regione": "Marche",
+   "regioni": [
+    "Marche"
+   ]
+  },
+  {
+   "n": 182,
+   "id": "1cx4ugg",
+   "titolo": "BARISTA - AEROPORTO TREVISO",
+   "azienda": "Randstad",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Treviso"
+   ],
+   "sigle": [
+    "TV"
+   ],
+   "sigla": "TV",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 183,
+   "id": "17tx0tm",
+   "titolo": "ADDETTO/A CAFFETTERIA E SERVIZIO BAR PER PUNTO RISTORO ALL'INTERNO DI UN SUPERMERCATO",
+   "azienda": "Synergie",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Aosta"
+   ],
+   "sigle": [
+    "AO"
+   ],
+   "sigla": "AO",
+   "regione": "Valle d'Aosta",
+   "regioni": [
+    "Valle d'Aosta"
+   ]
+  },
+  {
+   "n": 184,
+   "id": "1k67yy2",
+   "titolo": "Addetto/a alla ristorazione -part time",
+   "azienda": "Manpower",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Roma"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 185,
+   "id": "1kp95uu",
+   "titolo": "Specialista di eventi - UNA HOTELS Expo Fiera Milano",
+   "azienda": "Unipol",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Pero"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 186,
+   "id": "1d9073y",
+   "titolo": "CHEF",
+   "azienda": "Club del Sole",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Roseto degli Abruzzi"
+   ],
+   "sigle": [
+    "TE"
+   ],
+   "sigla": "TE",
+   "regione": "Abruzzo",
+   "regioni": [
+    "Abruzzo"
+   ]
+  },
+  {
+   "n": 187,
+   "id": "1wd8nqa",
+   "titolo": "Addetto/Addetta ristorazione - Burger King Reggio Emilia",
+   "azienda": "Burger King Italia",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Reggio nell'Emilia"
+   ],
+   "sigle": [
+    "RE"
+   ],
+   "sigla": "RE",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 188,
+   "id": "bxfpaj",
+   "titolo": "Cameriere/a di Sala - part-time 24h",
+   "azienda": "Obicà Mozzarella Bar",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Torino"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 189,
+   "id": "f1hbao",
+   "titolo": "Chef de partie",
+   "azienda": "Accor Italia",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Roma"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 190,
+   "id": "geniwq",
+   "titolo": "Guest Experience Leader",
+   "azienda": "McDonald's Italia",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Venezia"
+   ],
+   "sigle": [
+    "VE"
+   ],
+   "sigla": "VE",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 191,
+   "id": "sdbsce",
+   "titolo": "OPERATORE DI RISTORAZIONE (f/m/nb)",
+   "azienda": "Randstad",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Vado Ligure"
+   ],
+   "sigle": [
+    "SV"
+   ],
+   "sigla": "SV",
+   "regione": "Liguria",
+   "regioni": [
+    "Liguria"
+   ]
+  },
+  {
+   "n": 192,
+   "id": "vg8lq",
+   "titolo": "CAMERIERE/A RESPONSABILE DI SALA",
+   "azienda": "Synergie",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Cellatica"
+   ],
+   "sigle": [
+    "BS"
+   ],
+   "sigla": "BS",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 193,
+   "id": "1py62m2",
+   "titolo": "BANCONISTA RISTORAZIONE - SESTRI LEVANTE - L.68/99 ART. 1",
+   "azienda": "Manpower",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Sestri Levante"
+   ],
+   "sigle": [
+    "GE"
+   ],
+   "sigla": "GE",
+   "regione": "Liguria",
+   "regioni": [
+    "Liguria"
+   ],
+   "anche": [
+    {
+     "tipo": "provincia",
+     "sigla": "GE",
+     "regione": "Liguria"
+    }
+   ]
+  },
+  {
+   "n": 194,
+   "id": "1al7p1c",
+   "titolo": "Lavapiatti (Categoria Protetta ex. art.1 L 68/99) - UNA HOTELS Vittoria",
+   "azienda": "Unipol",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Firenze"
+   ],
+   "sigle": [
+    "FI"
+   ],
+   "sigla": "FI",
+   "regione": "Toscana",
+   "regioni": [
+    "Toscana"
+   ]
+  },
+  {
+   "n": 195,
+   "id": "4vc2no",
+   "titolo": "PIZZAIOLO",
+   "azienda": "Club del Sole",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Comacchio"
+   ],
+   "sigle": [
+    "FE"
+   ],
+   "sigla": "FE",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 196,
+   "id": "kd10j4",
+   "titolo": "Addetto/Addetta ristorazione - Burger King Milano - Zavattari",
+   "azienda": "Burger King Italia",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 197,
+   "id": "1v3o6re",
+   "titolo": "Pizzaiolo/a -PART-TIME 35h",
+   "azienda": "Obicà Mozzarella Bar",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Palermo"
+   ],
+   "sigle": [
+    "PA"
+   ],
+   "sigla": "PA",
+   "regione": "Sicilia",
+   "regioni": [
+    "Sicilia"
+   ]
+  },
+  {
+   "n": 198,
+   "id": "12km6jo",
+   "titolo": "Addetto mensa I municipio (m/f/nb)",
+   "azienda": "Randstad",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Roma"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 199,
+   "id": "1j8xv74",
+   "titolo": "RESTAURANT MANAGER/DIRETTORE RISTORANTE",
+   "azienda": "Synergie",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Modena"
+   ],
+   "sigle": [
+    "MO"
+   ],
+   "sigla": "MO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 200,
+   "id": "1hfog0y",
+   "titolo": "BANCONISTA RISTORAZIONE - MELE (GE) - L.68/99 ART. 1",
+   "azienda": "Manpower",
+   "strato": "Ristorazione e turismo",
+   "tipo": "comune",
+   "comuni": [
+    "Mele"
+   ],
+   "sigle": [
+    "GE"
+   ],
+   "sigla": "GE",
+   "regione": "Liguria",
+   "regioni": [
+    "Liguria"
+   ],
+   "anche": [
+    {
+     "tipo": "provincia",
+     "sigla": "GE",
+     "regione": "Liguria"
+    }
+   ]
+  },
+  {
+   "n": 201,
+   "id": "1s0ov2w",
+   "titolo": "Trade Compliance Specialist",
+   "azienda": "CNH",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Torino"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 202,
+   "id": "s46i46",
+   "titolo": "Strategic Projects Manager",
+   "azienda": "Satispay",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 203,
+   "id": "16kzaho",
+   "titolo": "Sr. Manager, Financial Planning & Analysis and Category",
+   "azienda": "Alfasigma",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 204,
+   "id": "1ah9hxw",
+   "titolo": "Specialista Previdenza Complementare",
+   "azienda": "Groupama Italia",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Roma"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 205,
+   "id": "zuiqvg",
+   "titolo": "Merchandise Controller (Stage)",
+   "azienda": "OVS",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Venezia"
+   ],
+   "sigle": [
+    "VE"
+   ],
+   "sigla": "VE",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 206,
+   "id": "yh6b8q",
+   "titolo": "Administration & Accounting Specialist",
+   "azienda": "Humanitas",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Torino"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 207,
+   "id": "9a8mds",
+   "titolo": "Contabile Specialista Fondi",
+   "azienda": "Objectway",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 208,
+   "id": "187szvd",
+   "titolo": "IMPIEGATO/A CONTABILE",
+   "azienda": "Studio Santagostino",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 209,
+   "id": "cfirhm",
+   "titolo": "M&A Internship",
+   "azienda": "EssilorLuxottica",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 210,
+   "id": "1hm8j62",
+   "titolo": "Segretario/a amministrativo/a",
+   "azienda": "Synergie",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Villanova d'Asti"
+   ],
+   "sigle": [
+    "AT"
+   ],
+   "sigla": "AT",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ],
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Chieri"
+     ],
+     "sigle": [
+      "TO"
+     ],
+     "sigla": "TO",
+     "regione": "Piemonte",
+     "regioni": [
+      "Piemonte"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 211,
+   "id": "1tgptpe",
+   "titolo": "IMPIEGATO/A AMMINISTRATIVO/A",
+   "azienda": "Manpower",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Urgnano"
+   ],
+   "sigle": [
+    "BG"
+   ],
+   "sigla": "BG",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 212,
+   "id": "pz0gyw",
+   "titolo": "Responsabile Amministrativo",
+   "azienda": "Webuild",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Napoli"
+   ],
+   "sigle": [
+    "NA"
+   ],
+   "sigla": "NA",
+   "regione": "Campania",
+   "regioni": [
+    "Campania"
+   ],
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Afragola"
+     ],
+     "sigle": [
+      "NA"
+     ],
+     "sigla": "NA",
+     "regione": "Campania",
+     "regioni": [
+      "Campania"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 213,
+   "id": "1psn479",
+   "titolo": "AMMINISTRATIVO/A VILLAGGIO",
+   "azienda": "Club del Sole",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Monfalcone"
+   ],
+   "sigle": [
+    "GO"
+   ],
+   "sigla": "GO",
+   "regione": "Friuli-Venezia Giulia",
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ]
+  },
+  {
+   "n": 214,
+   "id": "wofic3",
+   "titolo": "Claims Handler - Riservato iscritti ART.1 L. 68/99",
+   "azienda": "Prima",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 215,
+   "id": "1om9o2q",
+   "titolo": "Specialista valutazione rischi - Triveneto",
+   "azienda": "Reale Mutua",
+   "strato": "Finanza e amministrazione",
+   "tipo": "piu-sedi",
+   "comuni": [
+    "Udine",
+    "Padova"
+   ],
+   "sigle": [
+    "UD",
+    "PD"
+   ],
+   "sigla": "UD",
+   "regione": "Friuli-Venezia Giulia",
+   "regioni": [
+    "Friuli-Venezia Giulia",
+    "Veneto"
+   ],
+   "anche": [
+    {
+     "tipo": "regione",
+     "regione": "Veneto"
+    },
+    {
+     "tipo": "regione",
+     "regione": "Friuli-Venezia Giulia"
+    }
+   ]
+  },
+  {
+   "n": 216,
+   "id": "13fquqo",
+   "titolo": "ECM Senior Analyst Mid Cap",
+   "azienda": "Intesa Sanpaolo",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 217,
+   "id": "1eheqgq",
+   "titolo": "Junior Consultant Technology Risk",
+   "azienda": "EY",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 218,
+   "id": "1ejuhe",
+   "titolo": "Oliver Wyman – Engagement Manager (m/f/d) – Insurance and Asset Management – Milan, Italy",
+   "azienda": "Marsh McLennan",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 219,
+   "id": "yq3n2t",
+   "titolo": "INVESTIGATORE ANTIFRODE - SETTORE ASSICURATIVO",
+   "azienda": "Tailor&Fox",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Modena"
+   ],
+   "sigle": [
+    "MO"
+   ],
+   "sigla": "MO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 220,
+   "id": "hbciqy",
+   "titolo": "Internal Audit Specialist - AML",
+   "azienda": "Cassa Centrale Banca",
+   "strato": "Finanza e amministrazione",
+   "tipo": "piu-sedi",
+   "comuni": [
+    "Trento",
+    "Udine",
+    "Cuneo",
+    "Bologna",
+    "Brescia",
+    "Bari"
+   ],
+   "sigle": [
+    "TN",
+    "UD",
+    "CN",
+    "BO",
+    "BS",
+    "BA"
+   ],
+   "sigla": "TN",
+   "regione": "Trentino-Alto Adige",
+   "regioni": [
+    "Trentino-Alto Adige",
+    "Friuli-Venezia Giulia",
+    "Piemonte",
+    "Emilia-Romagna",
+    "Lombardia",
+    "Puglia"
+   ]
+  },
+  {
+   "n": 221,
+   "id": "1cp9kc0",
+   "titolo": "Responsabile Attuariato Riserve e Sinistri",
+   "azienda": "Unipol",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Verona"
+   ],
+   "sigle": [
+    "VR"
+   ],
+   "sigla": "VR",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 222,
+   "id": "b972v6",
+   "titolo": "Corporate Development and M&A Specialist",
+   "azienda": "Pirelli",
+   "strato": "Finanza e amministrazione",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 223,
+   "id": "yfl1yk",
+   "titolo": "Magazziniere OVS (Terni)",
+   "azienda": "OVS",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Terni"
+   ],
+   "sigle": [
+    "TR"
+   ],
+   "sigla": "TR",
+   "regione": "Umbria",
+   "regioni": [
+    "Umbria"
+   ]
+  },
+  {
+   "n": 224,
+   "id": "1bdki08",
+   "titolo": "MAGAZZINIERE",
+   "azienda": "Synergie",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Nola"
+   ],
+   "sigle": [
+    "NA"
+   ],
+   "sigla": "NA",
+   "regione": "Campania",
+   "regioni": [
+    "Campania"
+   ]
+  },
+  {
+   "n": 225,
+   "id": "1os08pn",
+   "titolo": "Addetta/o alla Logistica",
+   "azienda": "Brico Center",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Mantova"
+   ],
+   "sigle": [
+    "MN"
+   ],
+   "sigla": "MN",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 226,
+   "id": "1uqitk0",
+   "titolo": "BUYER DIRECT MATERIALS",
+   "azienda": "Ariston Group",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Fabriano"
+   ],
+   "sigle": [
+    "AN"
+   ],
+   "sigla": "AN",
+   "regione": "Marche",
+   "regioni": [
+    "Marche"
+   ]
+  },
+  {
+   "n": 227,
+   "id": "4li46q",
+   "titolo": "Addetto/a al magazzino",
+   "azienda": "Leroy Merlin",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Pantigliate"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 228,
+   "id": "1mmp9ar",
+   "titolo": "Logistics Systems Specialist (WMS SUPERUSER)",
+   "azienda": "IKEA",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Piacenza"
+   ],
+   "sigle": [
+    "PC"
+   ],
+   "sigla": "PC",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 229,
+   "id": "u5gwz5",
+   "titolo": "MAGAZZINIERE TUTTO FARE",
+   "azienda": "Club del Sole",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Viareggio"
+   ],
+   "sigle": [
+    "LU"
+   ],
+   "sigla": "LU",
+   "regione": "Toscana",
+   "regioni": [
+    "Toscana"
+   ]
+  },
+  {
+   "n": 230,
+   "id": "zx9qpc",
+   "titolo": "Addetto/a al Ricevimento Merci Centro di Distribuzione - Biandrate (NO)",
+   "azienda": "Esselunga",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Biandrate"
+   ],
+   "sigle": [
+    "NO"
+   ],
+   "sigla": "NO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 231,
+   "id": "maxqwj",
+   "titolo": "BUYER - COMPONENTISTICA INDUSTRIALE",
+   "azienda": "Studio Santagostino",
+   "strato": "Logistica e magazzino",
+   "tipo": "provincia",
+   "sigla": "MB",
+   "regione": "Lombardia"
+  },
+  {
+   "n": 232,
+   "id": "1b7sr4w",
+   "titolo": "Industrial Supply Chain Manager Balvano - Warehouse & Logistics",
+   "azienda": "Ferrero",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Balvano"
+   ],
+   "sigle": [
+    "PZ"
+   ],
+   "sigla": "PZ",
+   "regione": "Basilicata",
+   "regioni": [
+    "Basilicata"
+   ]
+  },
+  {
+   "n": 233,
+   "id": "1e0zx4b",
+   "titolo": "H&S Expert",
+   "azienda": "Prima",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 234,
+   "id": "1vmngck",
+   "titolo": "Autista Consegnatario/a Patente C + CQC merci",
+   "azienda": "Ali Professional",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Roncade"
+   ],
+   "sigle": [
+    "TV"
+   ],
+   "sigla": "TV",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 235,
+   "id": "1yodmi2",
+   "titolo": "Industrialization Specialist",
+   "azienda": "IMESA",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Jesi"
+   ],
+   "sigle": [
+    "AN"
+   ],
+   "sigla": "AN",
+   "regione": "Marche",
+   "regioni": [
+    "Marche"
+   ]
+  },
+  {
+   "n": 236,
+   "id": "1eipw5m",
+   "titolo": "Warehouse team leader",
+   "azienda": "Randstad",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Cambiano"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 237,
+   "id": "yjaz56",
+   "titolo": "Specialista Compliance Distribuzione Assicurativa",
+   "azienda": "Unipol",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Bologna"
+   ],
+   "sigle": [
+    "BO"
+   ],
+   "sigla": "BO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 238,
+   "id": "4egl4o",
+   "titolo": "Internship in Acea",
+   "azienda": "Acea",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Roma"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 239,
+   "id": "1hqu8i8",
+   "titolo": "AUTISTA MANUTENZIONE BAGNI CHIMICI",
+   "azienda": "Umana",
+   "strato": "Logistica e magazzino",
+   "tipo": "comune",
+   "comuni": [
+    "Alzate Brianza"
+   ],
+   "sigle": [
+    "CO"
+   ],
+   "sigla": "CO",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ],
+   "anche": [
+    {
+     "tipo": "regione",
+     "regione": "Lombardia"
+    }
+   ]
+  },
+  {
+   "n": 240,
+   "id": "1ll5r1k",
+   "titolo": "SAP Presales Manager",
+   "azienda": "Var Group",
+   "strato": "Vendite e business",
+   "tipo": "piu-sedi",
+   "comuni": [
+    "Milano",
+    "Roma",
+    "Empoli",
+    "Rozzano",
+    "Fabriano",
+    "Jesi",
+    "Potenza Picena",
+    "San Benedetto del Tronto"
+   ],
+   "sigle": [
+    "MI",
+    "RM",
+    "FI",
+    "MI",
+    "AN",
+    "AN",
+    "MC",
+    "AP"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia",
+    "Lazio",
+    "Toscana",
+    "Lombardia",
+    "Marche",
+    "Marche",
+    "Marche",
+    "Marche"
+   ]
+  },
+  {
+   "n": 241,
+   "id": "nnqjwp",
+   "titolo": "Area Manager, Logistics",
+   "azienda": "Amazon",
+   "strato": "Vendite e business",
+   "tipo": "comune",
+   "comuni": [
+    "Casirate d'Adda"
+   ],
+   "sigle": [
+    "BG"
+   ],
+   "sigla": "BG",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 242,
+   "id": "17vyfu0",
+   "titolo": "Area Manager (m/f/x) - Nord-Ovest",
+   "azienda": "Aldi Italia",
+   "strato": "Vendite e business",
+   "tipo": "comune",
+   "comuni": [
+    "Landriano"
+   ],
+   "sigle": [
+    "PV"
+   ],
+   "sigla": "PV",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 243,
+   "id": "rc5bva",
+   "titolo": "Sales - Maternity Cover",
+   "azienda": "OTB",
+   "strato": "Vendite e business",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 244,
+   "id": "1l7p027",
+   "titolo": "Senior Growth Manager - Italy to Nigeria",
+   "azienda": "LemFi",
+   "strato": "Vendite e business",
+   "tipo": "remoto"
+  },
+  {
+   "n": 245,
+   "id": "1if9bu2",
+   "titolo": "Sales Operations & Pricing Intern",
+   "azienda": "Enpal",
+   "strato": "Vendite e business",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 246,
+   "id": "xa1si5",
+   "titolo": "SPECIALISTA SVILUPPO DEL BUSINESS - SERVIZI SMART",
+   "azienda": "AGSM AIM",
+   "strato": "Vendite e business",
+   "tipo": "piu-sedi",
+   "comuni": [
+    "Vicenza",
+    "Verona"
+   ],
+   "sigle": [
+    "VI",
+    "VR"
+   ],
+   "sigla": "VI",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto",
+    "Veneto"
+   ]
+  },
+  {
+   "n": 247,
+   "id": "1xvymqc",
+   "titolo": "SALES AREA MANAGER - LAZIO | FRENCH SPEAKER",
+   "azienda": "Ali Professional",
+   "strato": "Vendite e business",
+   "tipo": "regione",
+   "regione": "Lazio"
+  },
+  {
+   "n": 248,
+   "id": "111b2zi",
+   "titolo": "Marketplace Operations Intern (x/f/m)",
+   "azienda": "Doctolib",
+   "strato": "Vendite e business",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 249,
+   "id": "96pkli",
+   "titolo": "TECNICO COMMERCIALE JUNIOR",
+   "azienda": "Studio Santagostino",
+   "strato": "Vendite e business",
+   "tipo": "provincia",
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Milano"
+     ],
+     "sigle": [
+      "MI"
+     ],
+     "sigla": "MI",
+     "regione": "Lombardia",
+     "regioni": [
+      "Lombardia"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 250,
+   "id": "11qb37q",
+   "titolo": "Sales Development Representative Welfare, Napoli (L.68/99)",
+   "azienda": "Satispay",
+   "strato": "Vendite e business",
+   "tipo": "comune",
+   "comuni": [
+    "Napoli"
+   ],
+   "sigle": [
+    "NA"
+   ],
+   "sigla": "NA",
+   "regione": "Campania",
+   "regioni": [
+    "Campania"
+   ]
+  },
+  {
+   "n": 251,
+   "id": "1jseaxg",
+   "titolo": "Beauty Sales Specialist SHAKA (Milano)",
+   "azienda": "OVS",
+   "strato": "Vendite e business",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 252,
+   "id": "1a0pvy2",
+   "titolo": "BACK OFFICE COMMERCIALE - INGLESE",
+   "azienda": "Synergie",
+   "strato": "Vendite e business",
+   "tipo": "comune",
+   "comuni": [
+    "Villa di Serio"
+   ],
+   "sigle": [
+    "BG"
+   ],
+   "sigla": "BG",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 253,
+   "id": "uchrzi",
+   "titolo": "MECCANICO D'OFFICINA (F/M/NB)",
+   "azienda": "Randstad",
+   "strato": "Tecnici ed edilizia",
+   "tipo": "comune",
+   "comuni": [
+    "Vignate"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 254,
+   "id": "1rob81a",
+   "titolo": "Tecnico Manutentore Meccanico",
+   "azienda": "Ferrero",
+   "strato": "Tecnici ed edilizia",
+   "tipo": "comune",
+   "comuni": [
+    "Pozzuolo Martesana"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 255,
+   "id": "18msjds",
+   "titolo": "GEOMETRA DI CANTIERE",
+   "azienda": "Umana",
+   "strato": "Tecnici ed edilizia",
+   "tipo": "provincia",
+   "sigla": "BG",
+   "regione": "Lombardia",
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Grumello del Monte"
+     ],
+     "sigle": [
+      "BG"
+     ],
+     "sigla": "BG",
+     "regione": "Lombardia",
+     "regioni": [
+      "Lombardia"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 256,
+   "id": "1ugvxtu",
+   "titolo": "Supervisore Caposquadra di Manutenzione",
+   "azienda": "Amazon",
+   "strato": "Tecnici ed edilizia",
+   "tipo": "piu-sedi",
+   "comuni": [
+    "Calenzano",
+    "Milano",
+    "Roma"
+   ],
+   "sigle": [
+    "FI",
+    "MI",
+    "RM"
+   ],
+   "sigla": "FI",
+   "regione": "Toscana",
+   "regioni": [
+    "Toscana",
+    "Lombardia",
+    "Lazio"
+   ]
+  },
+  {
+   "n": 257,
+   "id": "19bwwgw",
+   "titolo": "Manutentore",
+   "azienda": "Technoprobe",
+   "strato": "Tecnici ed edilizia",
+   "tipo": "comune",
+   "comuni": [
+    "Cernusco Lombardone"
+   ],
+   "sigle": [
+    "LC"
+   ],
+   "sigla": "LC",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 258,
+   "id": "1vjo7va",
+   "titolo": "Trouble Shooter",
+   "azienda": "ITA Airways",
+   "strato": "Tecnici ed edilizia",
+   "tipo": "comune",
+   "comuni": [
+    "Fiumicino"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 259,
+   "id": "1adcc1v",
+   "titolo": "Multi Site Manager",
+   "azienda": "Deliveroo",
+   "strato": "Tecnici ed edilizia",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 260,
+   "id": "loo2l0",
+   "titolo": "Field Service Engineer - Impianti Trattamento Acque",
+   "azienda": "Ali Professional",
+   "strato": "Tecnici ed edilizia",
+   "tipo": "comune",
+   "comuni": [
+    "Sannazzaro de' Burgondi"
+   ],
+   "sigle": [
+    "PV"
+   ],
+   "sigla": "PV",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 261,
+   "id": "1wd6b1r",
+   "titolo": "Product Manager",
+   "azienda": "Prima",
+   "strato": "Marketing e design",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 262,
+   "id": "107eo2m",
+   "titolo": "IMPIEGATO MARKETING e COMMUNICATION SPECIALIST",
+   "azienda": "Randstad",
+   "strato": "Marketing e design",
+   "tipo": "comune",
+   "comuni": [
+    "Prato"
+   ],
+   "sigle": [
+    "PO"
+   ],
+   "sigla": "PO",
+   "regione": "Toscana",
+   "regioni": [
+    "Toscana"
+   ]
+  },
+  {
+   "n": 263,
+   "id": "pph195",
+   "titolo": "PCC Specialist",
+   "azienda": "Var Group",
+   "strato": "Marketing e design",
+   "tipo": "piu-sedi",
+   "comuni": [
+    "Bologna",
+    "Milano",
+    "Empoli",
+    "Torino"
+   ],
+   "sigle": [
+    "BO",
+    "MI",
+    "FI",
+    "TO"
+   ],
+   "sigla": "BO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna",
+    "Lombardia",
+    "Toscana",
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 264,
+   "id": "yyx1tw",
+   "titolo": "Product Marketing Specialist",
+   "azienda": "CNH",
+   "strato": "Marketing e design",
+   "tipo": "comune",
+   "comuni": [
+    "Modena"
+   ],
+   "sigle": [
+    "MO"
+   ],
+   "sigla": "MO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 265,
+   "id": "qdz1rq",
+   "titolo": "Technical Product Manager – Sistemi Energetici",
+   "azienda": "Enpal",
+   "strato": "Marketing e design",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 266,
+   "id": "vv7pzj",
+   "titolo": "Junior Events & Communication Specialist (Categorie Protette L. 68/99) - Remote",
+   "azienda": "Agile Lab",
+   "strato": "Marketing e design",
+   "tipo": "remoto"
+  },
+  {
+   "n": 267,
+   "id": "yyzeos",
+   "titolo": "Digital Performance Marketing Specialist",
+   "azienda": "EssilorLuxottica",
+   "strato": "Marketing e design",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 268,
+   "id": "uuq646",
+   "titolo": "Senior Product Manager - Payments",
+   "azienda": "Satispay",
+   "strato": "Marketing e design",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 269,
+   "id": "1tc0ag",
+   "titolo": "Principal Technology, Media & Telecommunication - Milan | BCG Platinion",
+   "azienda": "BCG",
+   "strato": "Consulenza e progetti",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 270,
+   "id": "ky0uay",
+   "titolo": "First Deployment Technical Program Manager, Robotics Delivery & Packaging Innovation",
+   "azienda": "Amazon",
+   "strato": "Consulenza e progetti",
+   "tipo": "comune",
+   "comuni": [
+    "Vercelli"
+   ],
+   "sigle": [
+    "VC"
+   ],
+   "sigla": "VC",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 271,
+   "id": "1svffom",
+   "titolo": "SENIOR DESIGN PROJECT MANAGER - AIRPORT & ROAD INFRASTRUCTURE",
+   "azienda": "Aeroporti di Roma",
+   "strato": "Consulenza e progetti",
+   "tipo": "comune",
+   "comuni": [
+    "Fiumicino"
+   ],
+   "sigle": [
+    "RM"
+   ],
+   "sigla": "RM",
+   "regione": "Lazio",
+   "regioni": [
+    "Lazio"
+   ]
+  },
+  {
+   "n": 272,
+   "id": "15edc82",
+   "titolo": "Business Consultant - Riservavo cat. protette L.68/99 (Art. 1 e Art. 18)",
+   "azienda": "Lipari Consulting",
+   "strato": "Consulenza e progetti",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 273,
+   "id": "1bf9jx4",
+   "titolo": "Technology Program Manager",
+   "azienda": "Technoprobe",
+   "strato": "Consulenza e progetti",
+   "tipo": "comune",
+   "comuni": [
+    "Osnago"
+   ],
+   "sigle": [
+    "LC"
+   ],
+   "sigla": "LC",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 274,
+   "id": "dktqkg",
+   "titolo": "Energy Associate Project Manager - Offshore project",
+   "azienda": "Rina",
+   "strato": "Consulenza e progetti",
+   "tipo": "comune",
+   "comuni": [
+    "Genova"
+   ],
+   "sigle": [
+    "GE"
+   ],
+   "sigla": "GE",
+   "regione": "Liguria",
+   "regioni": [
+    "Liguria"
+   ]
+  },
+  {
+   "n": 275,
+   "id": "190h6xc",
+   "titolo": "PMO de Compras de P&S Global",
+   "azienda": "CNH",
+   "strato": "Consulenza e progetti",
+   "tipo": "comune",
+   "comuni": [
+    "Torino"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 276,
+   "id": "pmrxyc",
+   "titolo": "Stage HR Employee Relations",
+   "azienda": "Humanitas",
+   "strato": "HR, legale e uffici",
+   "tipo": "comune",
+   "comuni": [
+    "Assago"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 277,
+   "id": "1oh94dm",
+   "titolo": "STRUMENTISTA - CONTRATTO A TEMPO INDETERMINATO",
+   "azienda": "Manpower",
+   "strato": "HR, legale e uffici",
+   "tipo": "regione",
+   "regione": "Sicilia",
+   "anche": [
+    {
+     "tipo": "comune",
+     "comuni": [
+      "Priolo Gargallo"
+     ],
+     "sigle": [
+      "SR"
+     ],
+     "sigla": "SR",
+     "regione": "Sicilia",
+     "regioni": [
+      "Sicilia"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 278,
+   "id": "qt38iw",
+   "titolo": "Executive Compensation Specialist",
+   "azienda": "Unipol",
+   "strato": "HR, legale e uffici",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 279,
+   "id": "cvomut",
+   "titolo": "HR SPECIALIST - LEARNING & DEVELOPMENT",
+   "azienda": "Tailor&Fox",
+   "strato": "HR, legale e uffici",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ],
+   "anche": [
+    {
+     "tipo": "provincia",
+     "sigla": "MI",
+     "regione": "Lombardia"
+    }
+   ]
+  },
+  {
+   "n": 280,
+   "id": "42l04c",
+   "titolo": "HR Operations Specialist",
+   "azienda": "Satispay",
+   "strato": "HR, legale e uffici",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 281,
+   "id": "f3eqhy",
+   "titolo": "Data Center Manager",
+   "azienda": "Amazon",
+   "strato": "HR, legale e uffici",
+   "tipo": "comune",
+   "comuni": [
+    "Milano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 282,
+   "id": "4ew7k9",
+   "titolo": "Assistente Accoglienza Cliente",
+   "azienda": "Brico Center",
+   "strato": "HR, legale e uffici",
+   "tipo": "comune",
+   "comuni": [
+    "Castelletto sopra Ticino"
+   ],
+   "sigle": [
+    "NO"
+   ],
+   "sigla": "NO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 283,
+   "id": "wmflo4",
+   "titolo": "Systemingenieur I",
+   "azienda": "CNH",
+   "strato": "Altro",
+   "tipo": "comune",
+   "comuni": [
+    "Modena"
+   ],
+   "sigle": [
+    "MO"
+   ],
+   "sigla": "MO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 284,
+   "id": "27t0n6",
+   "titolo": "OPERATION MANAGER",
+   "azienda": "Umana",
+   "strato": "Altro",
+   "tipo": "comune",
+   "comuni": [
+    "Venezia"
+   ],
+   "sigle": [
+    "VE"
+   ],
+   "sigla": "VE",
+   "regione": "Veneto",
+   "regioni": [
+    "Veneto"
+   ]
+  },
+  {
+   "n": 285,
+   "id": "1rtwgu8",
+   "titolo": "Addetto Gestione Guardaroba Ospedaliero – Part-time 30 ore (M/F/NB)",
+   "azienda": "Randstad",
+   "strato": "Altro",
+   "tipo": "comune",
+   "comuni": [
+    "Bologna"
+   ],
+   "sigle": [
+    "BO"
+   ],
+   "sigla": "BO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 286,
+   "id": "w27sdc",
+   "titolo": "Engenheiro/Projetista de Sistemas de Instalação de Motores",
+   "azienda": "CNH",
+   "strato": "Altro",
+   "tipo": "comune",
+   "comuni": [
+    "Modena"
+   ],
+   "sigle": [
+    "MO"
+   ],
+   "sigla": "MO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 287,
+   "id": "ti4fcy",
+   "titolo": "TRAINING ADDETTO ALLA LAMINAZIONE (F/M/NB)B)",
+   "azienda": "Randstad",
+   "strato": "Altro",
+   "tipo": "comune",
+   "comuni": [
+    "Modena"
+   ],
+   "sigle": [
+    "MO"
+   ],
+   "sigla": "MO",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 288,
+   "id": "1r7pguw",
+   "titolo": "Spezialist für Handelskonformität",
+   "azienda": "CNH",
+   "strato": "Altro",
+   "tipo": "comune",
+   "comuni": [
+    "Torino"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 289,
+   "id": "1juhqry",
+   "titolo": "ADDETTO/A ALLE PULIZIE _Peschiera Borromeo",
+   "azienda": "Manpower",
+   "strato": "Pulizie e servizi",
+   "tipo": "comune",
+   "comuni": [
+    "Peschiera Borromeo"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 290,
+   "id": "1j2m8",
+   "titolo": "Addetto Pulizie (m/f/x) - Bibbiano (RE)",
+   "azienda": "Aldi Italia",
+   "strato": "Pulizie e servizi",
+   "tipo": "comune",
+   "comuni": [
+    "Bibbiano"
+   ],
+   "sigle": [
+    "RE"
+   ],
+   "sigla": "RE",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 291,
+   "id": "19usehy",
+   "titolo": "GUARDIANO/A NOTTURNO",
+   "azienda": "Club del Sole",
+   "strato": "Pulizie e servizi",
+   "tipo": "comune",
+   "comuni": [
+    "Grado"
+   ],
+   "sigle": [
+    "GO"
+   ],
+   "sigla": "GO",
+   "regione": "Friuli-Venezia Giulia",
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ]
+  },
+  {
+   "n": 292,
+   "id": "tuip10",
+   "titolo": "Addetto Pulizie (m/f/x) - Villanuova Sul Clisi (BS)",
+   "azienda": "Aldi Italia",
+   "strato": "Pulizie e servizi",
+   "tipo": "comune",
+   "comuni": [
+    "Villanuova sul Clisi"
+   ],
+   "sigle": [
+    "BS"
+   ],
+   "sigla": "BS",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 293,
+   "id": "rv2n5p",
+   "titolo": "ADDETTO/A SPIAGGIA",
+   "azienda": "Club del Sole",
+   "strato": "Pulizie e servizi",
+   "tipo": "comune",
+   "comuni": [
+    "Comacchio"
+   ],
+   "sigle": [
+    "FE"
+   ],
+   "sigla": "FE",
+   "regione": "Emilia-Romagna",
+   "regioni": [
+    "Emilia-Romagna"
+   ]
+  },
+  {
+   "n": 294,
+   "id": "kgxam0",
+   "titolo": "Addetto Pulizie (m/f/x) - Pontevico (BS)",
+   "azienda": "Aldi Italia",
+   "strato": "Pulizie e servizi",
+   "tipo": "comune",
+   "comuni": [
+    "Pontevico"
+   ],
+   "sigle": [
+    "BS"
+   ],
+   "sigla": "BS",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 295,
+   "id": "1jtf28",
+   "titolo": "Medico specialista in Medicina Nucleare",
+   "azienda": "Humanitas",
+   "strato": "Sanità e assistenza",
+   "tipo": "comune",
+   "comuni": [
+    "Rozzano"
+   ],
+   "sigle": [
+    "MI"
+   ],
+   "sigla": "MI",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 296,
+   "id": "hfguzq",
+   "titolo": "Tecnico di Radiologia",
+   "azienda": "Humanitas",
+   "strato": "Sanità e assistenza",
+   "tipo": "comune",
+   "comuni": [
+    "Castellanza"
+   ],
+   "sigle": [
+    "VA"
+   ],
+   "sigla": "VA",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 297,
+   "id": "1403ukc",
+   "titolo": "Infermiere Strumentista",
+   "azienda": "Humanitas",
+   "strato": "Sanità e assistenza",
+   "tipo": "comune",
+   "comuni": [
+    "Castellanza"
+   ],
+   "sigle": [
+    "VA"
+   ],
+   "sigla": "VA",
+   "regione": "Lombardia",
+   "regioni": [
+    "Lombardia"
+   ]
+  },
+  {
+   "n": 298,
+   "id": "1gr6xzm",
+   "titolo": "OSS - Legge 68/99",
+   "azienda": "Humanitas",
+   "strato": "Sanità e assistenza",
+   "tipo": "comune",
+   "comuni": [
+    "Torino"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 299,
+   "id": "1vra9i4",
+   "titolo": "Infermiere di Pronto Soccorso",
+   "azienda": "Humanitas",
+   "strato": "Sanità e assistenza",
+   "tipo": "comune",
+   "comuni": [
+    "Torino"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  },
+  {
+   "n": 300,
+   "id": "1pgu9pm",
+   "titolo": "Infermiere Legge 68/99 art. 1",
+   "azienda": "Humanitas",
+   "strato": "Sanità e assistenza",
+   "tipo": "comune",
+   "comuni": [
+    "Torino"
+   ],
+   "sigle": [
+    "TO"
+   ],
+   "sigla": "TO",
+   "regione": "Piemonte",
+   "regioni": [
+    "Piemonte"
+   ]
+  }
+ ]
+}
