@@ -1,5 +1,5 @@
 {
- "il": "2026-12-21T12:05:20.813Z",
+ "il": "2026-12-21T12:07:50.104Z",
  "regoleRicalcolate": true,
  "esito": {
   "regole attuali": {
@@ -41,10 +41,10 @@
    ]
   },
   "reparto + regole": {
-   "errori": 29,
+   "errori": 28,
    "annunci": 299,
-   "grezzo": 0.09698996655518395,
-   "pesato": 0.1038545954996396,
+   "grezzo": 0.09364548494983277,
+   "pesato": 0.10064339900411301,
    "elenco": [
     "43. ADDETTI/E ALLE PRODUZIONI PIOLTELLO — Manpower: \"Negozi e supermercati\" (giusto: Produzione e operai)",
     "109. AUTOMATION ENGINEER — Studio Santagostino: \"Tech e IT\" (giusto: Ingegneria e R&D)",
@@ -58,7 +58,6 @@
     "214. Head of Global Operational Compliance — Chiesi: \"Finanza e amministrazione\" (giusto: HR, legale e uffici / Ingegneria e R&D)",
     "218. Design and Construction Manager, Construction Project team — Amazon: \"Logistica e magazzino\" (giusto: Ingegneria e R&D / Tecnici ed edilizia / Consulenza e progetti)",
     "223. DL CIVILE — Aeroporti di Roma: \"Logistica e magazzino\" (giusto: Ingegneria e R&D / Tecnici ed edilizia)",
-    "228. Addetta/o alla Logistica — Brico Center: \"Negozi e supermercati\" (giusto: Logistica e magazzino)",
     "239. FICC Sales Vice President - Flow Credit — Intesa Sanpaolo: \"Vendite e business\" (giusto: Finanza e amministrazione)",
     "240. Beauty Sales Specialist SHAKA (Mantova) - Appartenente Categorie protette Art. 1 L. 68-99 — OVS: \"Vendite e business\" (giusto: Negozi e supermercati)",
     "241. Sales Manager Milano Rinascente — Dolce & Gabbana: \"Vendite e business\" (giusto: Negozi e supermercati)",
@@ -77,43 +76,58 @@
     "287. Responsabile Sicurezza Fisica – Data Center — Amazon: \"Altro\" (giusto: Pulizie e servizi / Tech e IT)"
    ]
   },
-  "reparto + AI + regole [settori-ai-claude-sonnet-5-5.json]": {
-   "errori": 12,
+  "reparto + AI + regole [settori-ai-claude-haiku-5-5.json]": {
+   "errori": 15,
    "annunci": 299,
-   "grezzo": 0.04013377926421405,
-   "pesato": 0.04102646950119954,
+   "grezzo": 0.05016722408026756,
+   "pesato": 0.05168014879247889,
    "elenco": [
-    "3. Store manager (f/m/nb) — Randstad: \"Ristorazione e turismo\" (giusto: Negozi e supermercati)",
+    "93. Workforce Planning Data Analyst — Unipol: \"Finanza e amministrazione\" (giusto: Tech e IT / HR, legale e uffici)",
+    "125. IT Supply Chain and Logistics Associate Manager — Barilla: \"Logistica e magazzino\" (giusto: Tech e IT)",
+    "136. Data Governance Project Management Specialist — Intesa Sanpaolo: \"Finanza e amministrazione\" (giusto: Consulenza e progetti / Tech e IT)",
+    "147. TECNICO PER LE CONSULENZE IN CANTIERE IN MATERIA DI SALUTE E SICUREZZA SUL LAVORO (f/m/nb) — Randstad: \"Altro\" (giusto: Ingegneria e R&D / Consulenza e progetti)",
+    "155. Audio Engineer Lead — EssilorLuxottica: \"Altro\" (giusto: Ingegneria e R&D / Tech e IT)",
+    "190. Guest Experience Leader — McDonald's Italia: \"Altro\" (giusto: Ristorazione e turismo)",
+    "206. Contabile Middle Fondi Alternative — Objectway: \"Pulizie e servizi\" (giusto: Finanza e amministrazione)",
+    "214. Head of Global Operational Compliance — Chiesi: \"Altro\" (giusto: HR, legale e uffici / Ingegneria e R&D)",
+    "221. Manager, Procurement Cluster Countries — Alfasigma: \"Altro\" (giusto: Logistica e magazzino)",
+    "225. Logistic Engineer — Colnago: \"Altro\" (giusto: Logistica e magazzino / Ingegneria e R&D)",
+    "240. Beauty Sales Specialist SHAKA (Mantova) - Appartenente Categorie protette Art. 1 L. 68-99 — OVS: \"Vendite e business\" (giusto: Negozi e supermercati)",
+    "241. Sales Manager Milano Rinascente — Dolce & Gabbana: \"Vendite e business\" (giusto: Negozi e supermercati)",
+    "245. VP, Regional RX (Prescription Medicines) Commercial Operations Lead — Alfasigma: \"Altro\" (giusto: Vendite e business / Consulenza e progetti)",
+    "253. Profili di Supporto Tecnico - Categorie Protette — Anas: \"Altro\" (giusto: Tecnici ed edilizia / Ingegneria e R&D / HR, legale e uffici)",
+    "261. Product Manager - Payments — Satispay: \"Finanza e amministrazione\" (giusto: Tech e IT / Marketing e design)"
+   ]
+  },
+  "reparto + AI + regole [settori-ai-claude-sonnet-5-5.json]": {
+   "errori": 8,
+   "annunci": 299,
+   "grezzo": 0.026755852842809364,
+   "pesato": 0.027030378398108776,
+   "elenco": [
     "8. STORE MANAGER — Synergie: \"Ristorazione e turismo\" (giusto: Negozi e supermercati)",
     "93. Workforce Planning Data Analyst — Unipol: \"Assistenza clienti\" (giusto: Tech e IT / HR, legale e uffici)",
     "125. IT Supply Chain and Logistics Associate Manager — Barilla: \"Logistica e magazzino\" (giusto: Tech e IT)",
     "136. Data Governance Project Management Specialist — Intesa Sanpaolo: \"Altro\" (giusto: Consulenza e progetti / Tech e IT)",
-    "151. Machine Manufacturing Engineer — Technoprobe: \"Produzione e operai\" (giusto: Ingegneria e R&D)",
     "206. Contabile Middle Fondi Alternative — Objectway: \"Pulizie e servizi\" (giusto: Finanza e amministrazione)",
-    "228. Addetta/o alla Logistica — Brico Center: \"Negozi e supermercati\" (giusto: Logistica e magazzino)",
     "234. Consulente Clientela Rete Commerciale — Banco BPM: \"Altro\" (giusto: Finanza e amministrazione / Vendite e business)",
     "249. Style Specialist - Womanswear — OVS: \"Negozi e supermercati\" (giusto: Marketing e design)",
-    "253. Profili di Supporto Tecnico - Categorie Protette — Anas: \"Altro\" (giusto: Tecnici ed edilizia / Ingegneria e R&D / HR, legale e uffici)",
-    "272. IMPIEGATI GESTIONE/OTTIMIZZAZIONE PROCESSI JUNIOR — Umana: \"Ingegneria e R&D\" (giusto: Consulenza e progetti / HR, legale e uffici / Logistica e magazzino)"
+    "253. Profili di Supporto Tecnico - Categorie Protette — Anas: \"Altro\" (giusto: Tecnici ed edilizia / Ingegneria e R&D / HR, legale e uffici)"
    ]
   },
   "reparto + AI + regole [settori-ai-claude-opus-5-5.json]": {
-   "errori": 12,
+   "errori": 8,
    "annunci": 299,
-   "grezzo": 0.04013377926421405,
-   "pesato": 0.04235042484708372,
+   "grezzo": 0.026755852842809364,
+   "pesato": 0.028354333743992946,
    "elenco": [
-    "3. Store manager (f/m/nb) — Randstad: \"Ristorazione e turismo\" (giusto: Negozi e supermercati)",
     "8. STORE MANAGER — Synergie: \"Ristorazione e turismo\" (giusto: Negozi e supermercati)",
     "88. Allievo/a Responsabile Gastronomia Magazzino E-Commerce - Castelmaggiore (BO) — Esselunga: \"Altro\" (giusto: Negozi e supermercati / Logistica e magazzino)",
-    "151. Machine Manufacturing Engineer — Technoprobe: \"Produzione e operai\" (giusto: Ingegneria e R&D)",
     "157. Specialista Impianti Elettrici e Speciali — Humanitas: \"Altro\" (giusto: Ingegneria e R&D / Tecnici ed edilizia)",
     "206. Contabile Middle Fondi Alternative — Objectway: \"Pulizie e servizi\" (giusto: Finanza e amministrazione)",
     "214. Head of Global Operational Compliance — Chiesi: \"Altro\" (giusto: HR, legale e uffici / Ingegneria e R&D)",
-    "228. Addetta/o alla Logistica — Brico Center: \"Negozi e supermercati\" (giusto: Logistica e magazzino)",
     "249. Style Specialist - Womanswear — OVS: \"Negozi e supermercati\" (giusto: Marketing e design)",
     "253. Profili di Supporto Tecnico - Categorie Protette — Anas: \"Altro\" (giusto: Tecnici ed edilizia / Ingegneria e R&D / HR, legale e uffici)",
-    "272. IMPIEGATI GESTIONE/OTTIMIZZAZIONE PROCESSI JUNIOR — Umana: \"Ingegneria e R&D\" (giusto: Consulenza e progetti / HR, legale e uffici / Logistica e magazzino)",
     "283. UN/UNA RESPONSABILE REPARTO LAVAGGIO — Manpower: \"Altro\" (giusto: Pulizie e servizi / Ristorazione e turismo / Produzione e operai)"
    ]
   }
