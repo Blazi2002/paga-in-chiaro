@@ -1,5 +1,11 @@
 # Stato dei lavori: dove ripartire (aggiornato il 20/12/2026)
 
+## 21/12 8:13: misura dei metodi dei settori
+
+- Chiave ANTHROPIC_API_KEY non ancora nei secret: il passo AI del giro si è fermato ("chiave mancante"), costo 0. Metodo 3 non misurabile.
+- Reparto ATS letto su 778 annunci su 3.022; decide il settore in 344 (434 ambigui: "Engineering", "Operations", nomi di marchi come "Old wild west", "Pizzikotto").
+- Sul set di riferimento (277 dei 298 ancora pubblicati): regole attuali 22,4% (21,4% pesato); reparto + regole 20,2% (18,9% pesato). Nessuno sotto il 5%: metodoSettori resta "regole", niente cambiato. Etichette ricontrollate sulle definizioni: nessuna correzione.
+
 ## 21/12 mattina: primo giro con avvio esterno e controllo cifre
 
 - Giro partito da workflow_dispatch alle 03:07:11 (0 minuti di coda), pubblicato alle 03:55: 3.022 annunci.
