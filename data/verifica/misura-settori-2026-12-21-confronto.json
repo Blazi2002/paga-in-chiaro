@@ -1,5 +1,5 @@
 {
- "il": "2026-12-21T12:01:06.556Z",
+ "il": "2026-12-21T12:05:20.813Z",
  "regoleRicalcolate": true,
  "esito": {
   "regole attuali": {
@@ -75,6 +75,46 @@
     "285. IT ARCHITECT — ATM Milano: \"Altro\" (giusto: Tech e IT)",
     "286. Dealer Payment & Controlling Support (m/f/nb) — Randstad: \"Altro\" (giusto: Finanza e amministrazione)",
     "287. Responsabile Sicurezza Fisica – Data Center — Amazon: \"Altro\" (giusto: Pulizie e servizi / Tech e IT)"
+   ]
+  },
+  "reparto + AI + regole [settori-ai-claude-sonnet-5-5.json]": {
+   "errori": 12,
+   "annunci": 299,
+   "grezzo": 0.04013377926421405,
+   "pesato": 0.04102646950119954,
+   "elenco": [
+    "3. Store manager (f/m/nb) — Randstad: \"Ristorazione e turismo\" (giusto: Negozi e supermercati)",
+    "8. STORE MANAGER — Synergie: \"Ristorazione e turismo\" (giusto: Negozi e supermercati)",
+    "93. Workforce Planning Data Analyst — Unipol: \"Assistenza clienti\" (giusto: Tech e IT / HR, legale e uffici)",
+    "125. IT Supply Chain and Logistics Associate Manager — Barilla: \"Logistica e magazzino\" (giusto: Tech e IT)",
+    "136. Data Governance Project Management Specialist — Intesa Sanpaolo: \"Altro\" (giusto: Consulenza e progetti / Tech e IT)",
+    "151. Machine Manufacturing Engineer — Technoprobe: \"Produzione e operai\" (giusto: Ingegneria e R&D)",
+    "206. Contabile Middle Fondi Alternative — Objectway: \"Pulizie e servizi\" (giusto: Finanza e amministrazione)",
+    "228. Addetta/o alla Logistica — Brico Center: \"Negozi e supermercati\" (giusto: Logistica e magazzino)",
+    "234. Consulente Clientela Rete Commerciale — Banco BPM: \"Altro\" (giusto: Finanza e amministrazione / Vendite e business)",
+    "249. Style Specialist - Womanswear — OVS: \"Negozi e supermercati\" (giusto: Marketing e design)",
+    "253. Profili di Supporto Tecnico - Categorie Protette — Anas: \"Altro\" (giusto: Tecnici ed edilizia / Ingegneria e R&D / HR, legale e uffici)",
+    "272. IMPIEGATI GESTIONE/OTTIMIZZAZIONE PROCESSI JUNIOR — Umana: \"Ingegneria e R&D\" (giusto: Consulenza e progetti / HR, legale e uffici / Logistica e magazzino)"
+   ]
+  },
+  "reparto + AI + regole [settori-ai-claude-opus-5-5.json]": {
+   "errori": 12,
+   "annunci": 299,
+   "grezzo": 0.04013377926421405,
+   "pesato": 0.04235042484708372,
+   "elenco": [
+    "3. Store manager (f/m/nb) — Randstad: \"Ristorazione e turismo\" (giusto: Negozi e supermercati)",
+    "8. STORE MANAGER — Synergie: \"Ristorazione e turismo\" (giusto: Negozi e supermercati)",
+    "88. Allievo/a Responsabile Gastronomia Magazzino E-Commerce - Castelmaggiore (BO) — Esselunga: \"Altro\" (giusto: Negozi e supermercati / Logistica e magazzino)",
+    "151. Machine Manufacturing Engineer — Technoprobe: \"Produzione e operai\" (giusto: Ingegneria e R&D)",
+    "157. Specialista Impianti Elettrici e Speciali — Humanitas: \"Altro\" (giusto: Ingegneria e R&D / Tecnici ed edilizia)",
+    "206. Contabile Middle Fondi Alternative — Objectway: \"Pulizie e servizi\" (giusto: Finanza e amministrazione)",
+    "214. Head of Global Operational Compliance — Chiesi: \"Altro\" (giusto: HR, legale e uffici / Ingegneria e R&D)",
+    "228. Addetta/o alla Logistica — Brico Center: \"Negozi e supermercati\" (giusto: Logistica e magazzino)",
+    "249. Style Specialist - Womanswear — OVS: \"Negozi e supermercati\" (giusto: Marketing e design)",
+    "253. Profili di Supporto Tecnico - Categorie Protette — Anas: \"Altro\" (giusto: Tecnici ed edilizia / Ingegneria e R&D / HR, legale e uffici)",
+    "272. IMPIEGATI GESTIONE/OTTIMIZZAZIONE PROCESSI JUNIOR — Umana: \"Ingegneria e R&D\" (giusto: Consulenza e progetti / HR, legale e uffici / Logistica e magazzino)",
+    "283. UN/UNA RESPONSABILE REPARTO LAVAGGIO — Manpower: \"Altro\" (giusto: Pulizie e servizi / Ristorazione e turismo / Produzione e operai)"
    ]
   }
  }
