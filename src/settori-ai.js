@@ -69,7 +69,7 @@ export function normalizzaTitolo(t) {
 }
 
 // Chiave della cache (decisione di Christian del 21/12): lo stesso titolo può essere lavori diversi.
-// - annunci di agenzia: titolo + settore del cliente dichiarato nel testo ("operante nel settore ristorativo");
+// - annunci di agenzia: titolo + azienda cliente, o settore del cliente dichiarato nel testo ("operante nel settore ristorativo");
 //   se il testo non lo dice, titolo + annuncio (ognuno classificato a sé: il cliente cambia da annuncio ad annuncio);
 // - titoli generici di aziende dirette ("Store manager", "Responsabile", "Addetto"…): titolo + azienda.
 // Gli altri titoli restano per titolo, come prima.
@@ -96,7 +96,12 @@ export function rispostaAI(cache, a, descrizione = '') {
 export function chiaveCache(a, descrizione = '') {
   const k = normalizzaTitolo(a.titolo);
   if (!k) return k;
-  if (a.tramite) { const s = settoreCliente(descrizione); return s ? `${k} | settore ${s}` : `${k} | annuncio ${a.id}`; }
+  if (a.tramite) {
+    // azienda cliente dichiarata, poi settore del cliente già letto dal giro (normalizza), poi dal testo, infine l'annuncio
+    if (a.cliente) return `${k} | ${normalizzaTitolo(a.cliente)}`;
+    const s = a.settoreCliente ? String(a.settoreCliente).toLowerCase() : settoreCliente(descrizione);
+    return s ? `${k} | settore ${s}` : `${k} | annuncio ${a.id}`;
+  }
   if (titoloGenerico(k)) return `${k} | ${normalizzaTitolo(a.azienda)}`;
   return k;
 }

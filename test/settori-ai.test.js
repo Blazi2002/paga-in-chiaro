@@ -55,6 +55,8 @@ test('chiave della cache: agenzie con il settore del cliente (o per annuncio), t
   assert.equal(ris, 'store manager | settore ristorativo');
   assert.equal(moda, 'store manager | settore retail fashion');
   assert.equal(chiaveCache({ id: 'a3', titolo: 'Addetta Mensa', azienda: 'Randstad', tramite: 'Randstad' }, 'Cerchiamo addetta.'), 'addetta mensa | annuncio a3');
+  assert.equal(chiaveCache({ id: 'a4', titolo: 'Store manager', azienda: 'Randstad', tramite: 'Randstad', cliente: 'Rom\'antica' }), 'store manager | rom antica');
+  assert.equal(chiaveCache({ id: 'a5', titolo: 'Store manager', azienda: 'Randstad', tramite: 'Randstad', settoreCliente: 'ristorativo' }), 'store manager | settore ristorativo');
   assert.equal(chiaveCache({ id: 'd1', titolo: 'Store manager', azienda: 'Aldi Italia' }), 'store manager | aldi italia');
   assert.equal(chiaveCache({ id: 'd2', titolo: 'Senior Backend Software Engineer', azienda: 'Leaf Space' }), 'senior backend software engineer');
   assert.ok(titoloGenerico('responsabile') && titoloGenerico('addetto vendite') && !titoloGenerico('responsabile sicurezza fisica data center'));
