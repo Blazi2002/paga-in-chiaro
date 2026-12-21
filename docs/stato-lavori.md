@@ -21,7 +21,7 @@
 - Tetto di spesa: 1 $ a notte (`--spesa 1`). Prima i titoli mai classificati; quelli vecchi tengono la risposta di Haiku finché non vengono rifatti.
 - Costi con Sonnet: arretrato intero (2.054 titoli) circa 1,9 $, in due notti; titoli nuovi circa 2 $ al mese; ogni modifica alle definizioni rifà tutto (circa 1,9 $).
 - Credito: 10 $ prepagati, spesi finora circa 0,83 $.
-- Errori residui di Sonnet sul set nuovo (8, dopo revisione): 2 dal reparto (Objectway "BPO Security Services" → Pulizie; nessun altro), 3 confidenza bassa → Altro, 3 AI sbagliata (Store manager di un negozio di moda messo in Ristorazione perché lo stesso titolo è classificato una volta sola; Style Specialist OVS → Negozi; Workforce Planning Analyst → Assistenza clienti).
+- Errori residui di Sonnet sul set nuovo (8, dopo revisione): 1 dal reparto (Objectway "BPO Security Services" → Pulizie), 3 confidenza bassa → Altro, 4 AI sbagliata (Store manager di un negozio di moda messo in Ristorazione perché lo stesso titolo è classificato una volta sola; Style Specialist OVS → Negozi; Workforce Planning Analyst → Assistenza clienti; IT Supply Chain Manager Barilla → Logistica).
 - Da guardare nel controllo settimanale: titoli uguali con lavori diversi nelle agenzie (44 annunci); il segmento "Security" nel reparto di Objectway.
 
 ## 21/12 pomeriggio: misura dei tre metodi con l'AI (chiave attiva)
