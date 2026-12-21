@@ -8,12 +8,15 @@ import { readFileSync, existsSync } from 'node:fs';
 import { settoreForzato, trovaSettore } from '../../src/settori.js';
 import { writeFileSync } from 'node:fs';
 import { settoreDaReparto } from '../../src/reparti.js';
-import { normalizzaTitolo, settoreMisto } from '../../src/settori-ai.js';
+import { normalizzaTitolo, settoreMisto, repartoUtile } from '../../src/settori-ai.js';
 
-const rif = JSON.parse(readFileSync('test/dati/settori-riferimento.json', 'utf8')).annunci;
+const argv = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : null; };
+const rif = JSON.parse(readFileSync(argv('--rif') || 'test/dati/settori-riferimento.json', 'utf8')).annunci;
 const pub = JSON.parse(readFileSync('data/jobs.json', 'utf8')).annunci;
 const perId = new Map(pub.map((a) => [a.id, a]));
-const ai = existsSync('data/settori-ai.json') ? JSON.parse(readFileSync('data/settori-ai.json', 'utf8')) : {};
+const fileAi = (argv('--ai') || 'data/settori-ai.json').split(',');
+const aiPer = Object.fromEntries(fileAi.filter((f) => existsSync(f)).map((f) => [f, JSON.parse(readFileSync(f, 'utf8'))]));
+const ai = Object.values(aiPer)[0] || {};
 // descrizioni del giro (cache privata, solo dentro GitHub Actions): le regole attuali si ricalcolano con il codice di oggi
 const descr = existsSync('data-cache/descrizioni.json') ? JSON.parse(readFileSync('data-cache/descrizioni.json', 'utf8')) : null;
 const regoleOggi = (a) => (descr ? trovaSettore(a.titolo, descr[a.id]?.d || '') : a.area);
@@ -21,11 +24,11 @@ const quota = {}; for (const a of pub) quota[a.area] = (quota[a.area] || 0) + 1;
 
 const metodi = {
   'regole attuali': (a) => regoleOggi(a),
-  'reparto + regole': (a) => settoreForzato(a.titolo) || settoreDaReparto(a.reparto) || regoleOggi(a),
-  'reparto + AI + regole': (a) => settoreMisto({ forzato: settoreForzato(a.titolo), daReparto: settoreDaReparto(a.reparto), ai: ai[normalizzaTitolo(a.titolo)] }).settore,
+  'reparto + regole': (a) => settoreForzato(a.titolo) || settoreDaReparto(repartoUtile(a)) || regoleOggi(a),
 };
+for (const [f, c] of Object.entries(aiPer)) metodi[`reparto + AI + regole [${f.replace(/^data\/(?:verifica\/)?/, '')}]`] = (a) => settoreMisto({ forzato: settoreForzato(a.titolo), daReparto: settoreDaReparto(repartoUtile(a)), ai: c[normalizzaTitolo(a.titolo)] }).settore;
 const presenti = rif.filter((r) => perId.has(r.id));
-console.log(`set di riferimento: ${rif.length} annunci, ancora pubblicati: ${presenti.length}; con reparto ATS: ${presenti.filter((r) => perId.get(r.id).reparto).length}; reparto che decide: ${presenti.filter((r) => settoreDaReparto(perId.get(r.id).reparto)).length}; titoli con AI in cache: ${presenti.filter((r) => ai[normalizzaTitolo(perId.get(r.id).titolo)]).length}`);
+console.log(`set di riferimento: ${rif.length} annunci, ancora pubblicati: ${presenti.length}; con reparto ATS: ${presenti.filter((r) => perId.get(r.id).reparto).length}; reparto che decide: ${presenti.filter((r) => settoreDaReparto(perId.get(r.id).reparto)).length}; titoli con AI in cache: ${presenti.filter((r) => ai[normalizzaTitolo(perId.get(r.id).titolo)]).length}; reparto usato (non agenzie): ${presenti.filter((r) => settoreDaReparto(repartoUtile(perId.get(r.id)))).length}`);
 const esito = {};
 for (const [nome, f] of Object.entries(metodi)) {
   const strati = {}; const errori = [];
@@ -42,4 +45,4 @@ for (const [nome, f] of Object.entries(metodi)) {
   if (process.argv.includes('--errori')) errori.forEach((e) => console.log('  -', e));
 }
 console.log(`\nregole ricalcolate con il codice di oggi: ${descr ? 'sì (descrizioni del giro)' : 'no (settore pubblicato)'}`);
-if (process.argv.includes('--salva')) writeFileSync(`data/verifica/misura-settori-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify({ il: new Date().toISOString(), regoleRicalcolate: Boolean(descr), esito }, null, 1) + '\n');
+if (process.argv.includes('--salva')) writeFileSync(`data/verifica/misura-settori-${new Date().toISOString().slice(0, 10)}${argv('--nome') ? '-' + argv('--nome') : ''}.json`, JSON.stringify({ il: new Date().toISOString(), regoleRicalcolate: Boolean(descr), esito }, null, 1) + '\n');

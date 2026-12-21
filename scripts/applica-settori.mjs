@@ -6,7 +6,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { settoreForzato } from '../src/settori.js';
 import { settoreDaReparto } from '../src/reparti.js';
-import { normalizzaTitolo, settoreMisto } from '../src/settori-ai.js';
+import { normalizzaTitolo, settoreMisto, repartoUtile } from '../src/settori-ai.js';
 import { scriviDatiSito } from './dati-sito.mjs';
 
 const regole = JSON.parse(readFileSync('sources/regole.json', 'utf8'));
@@ -18,7 +18,7 @@ const daGuardare = [];
 let cambiati = 0;
 for (const a of dati.annunci) {
   const forzato = settoreForzato(a.titolo);
-  const daReparto = settoreDaReparto(a.reparto);
+  const daReparto = settoreDaReparto(repartoUtile(a));
   let s;
   if (metodo === 'reparto') s = forzato || daReparto || a.area;
   else {

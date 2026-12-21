@@ -6,7 +6,18 @@
 
 import { ORDINE_SETTORI } from './settori.js';
 
+// modello in produzione: sources/regole.json → modelloSettori (default il più economico)
 export const MODELLO = 'claude-haiku-5-5';
+export const PREZZI = { // $ per milione di token, prompt sotto i 100.000 token (pagina prezzi Anthropic, 21/12/2026)
+  'claude-haiku-5-5': { in: 0.10, out: 0.50, letto: 0.01, scritto: 0.125 },
+  'claude-sonnet-5-5': { in: 2, out: 10, letto: 0.10, scritto: 2.5 },
+  'claude-opus-5-5': { in: 4, out: 20, letto: 0.20, scritto: 5 },
+};
+// versione delle definizioni: se cambiano, i titoli si riclassificano
+export function versioneDefinizioni(testo) {
+  let h = 5381; for (const c of String(testo)) h = ((h * 33) ^ c.charCodeAt(0)) >>> 0;
+  return h.toString(36);
+}
 export const SETTORI_AI = ORDINE_SETTORI; // 15 settori + "Altro"
 
 // "Software Engineer (m/f/d) - Milano" e "software engineer m/w/d" sono lo stesso titolo
@@ -65,9 +76,9 @@ Per ogni annuncio rispondi con il settore e la confidenza:
 Rispondi solo con lo strumento "classifica".`;
 }
 
-export function richiesta(definizioni, voci) {
+export function richiesta(definizioni, voci, modello = MODELLO) {
   return {
-    model: MODELLO,
+    model: modello,
     max_tokens: 60 + 40 * voci.length,
     system: [{ type: 'text', text: istruzioni(definizioni), cache_control: { type: 'ephemeral' } }],
     tools: [STRUMENTO],
@@ -77,11 +88,11 @@ export function richiesta(definizioni, voci) {
 }
 
 // Una chiamata per un gruppo di annunci (20-25): ritorna [{ settore, confidenza }] nello stesso ordine, e l'uso di token.
-export async function classificaGruppo(definizioni, voci, { chiave, fetchFn = fetch } = {}) {
+export async function classificaGruppo(definizioni, voci, { chiave, fetchFn = fetch, modello = MODELLO } = {}) {
   const r = await fetchFn('https://api.anthropic.com/v1/messages', {
     method: 'POST',
     headers: { 'x-api-key': chiave, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-    body: JSON.stringify(richiesta(definizioni, voci)),
+    body: JSON.stringify(richiesta(definizioni, voci, modello)),
   });
   if (!r.ok) throw Object.assign(new Error(`API ${r.status}`), { status: r.status });
   const d = await r.json();
@@ -97,10 +108,15 @@ export async function classificaGruppo(definizioni, voci, { chiave, fetchFn = fe
   };
 }
 
-// costo in dollari (Haiku 5.5, prompt sotto i 100.000 token: 0,10 $/MTok in ingresso, 0,50 $ in uscita, cache 0,01 $ letta, 0,125 $ scritta)
-export function costo(uso = {}) {
-  return ((uso.input_tokens || 0) * 0.10 + (uso.output_tokens || 0) * 0.50 + (uso.cache_read_input_tokens || 0) * 0.01 + (uso.cache_creation_input_tokens || 0) * 0.125) / 1e6;
+// costo in dollari dall'uso di token restituito dall'API
+export function costo(uso = {}, modello = MODELLO) {
+  const p = PREZZI[modello] || PREZZI[MODELLO];
+  return ((uso.input_tokens || 0) * p.in + (uso.output_tokens || 0) * p.out + (uso.cache_read_input_tokens || 0) * p.letto + (uso.cache_creation_input_tokens || 0) * p.scritto) / 1e6;
 }
+
+// Il reparto dichiarato dall'ATS vale solo per gli annunci delle aziende: per le agenzie è il reparto di chi seleziona,
+// non del lavoro (Tailor&Fox mette un data analyst sotto "Supply Chain") — decisione di Christian del 21/12
+export const repartoUtile = (a) => (a.tramite ? null : a.reparto);
 
 // settore finale col sistema misto: forzato → reparto → AI (confidenza alta/media) → Altro (da guardare)
 export function settoreMisto({ forzato, daReparto, ai }) {

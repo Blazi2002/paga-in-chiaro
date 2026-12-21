@@ -46,3 +46,30 @@ I settori sono 15, più "Altro". I primi sette sono i **settori qualificati** (s
 10. **Stage e tirocini** prendono il settore del lavoro ("Internship Trade Marketing" → Marketing e design).
 11. **Recruiting day, open day, candidatura spontanea, categorie protette** senza ruolo: si guarda la descrizione; se non dice il lavoro → Altro.
 12. **Dubbio vero** tra due settori: si sceglie quello che una persona in cerca di quel lavoro filtrerebbe per primo; se non si riesce, Altro (e va nella lista da guardare a mano).
+
+## Casi che si confondono, con esempi (aggiunti il 21/12 dagli errori misurati)
+
+**Negozio, vendita o ristorazione?**
+- *Negozi e supermercati*: chi vende, serve o tiene in ordine **dentro un punto vendita aperto al pubblico**. "Addetto/a alla Vendita Full Time - Modena" (Esselunga) → Negozi. "Addetti/e Vendita Milano Carugate" (MediaWorld) → Negozi. "Sales Assistant OVS (Pescara) – categorie protette" → Negozi. "Capo reparto salumi", "banco gastronomia/pescheria del supermercato" → Negozi. "Retail Merchandiser" che lavora in sede sull'assortimento → Marketing e design; il merchandiser che allestisce gli scaffali nei negozi → Negozi.
+- *Vendite e business*: chi vende **fuori dal negozio**: ad aziende, enti, rivenditori, porta a porta, al telefono. "Sales Advisor Public Sector" → Vendite. "Field Account" che visita i punti vendita per un marchio → Vendite. "Operatore telesales" → Vendite.
+- *Ristorazione e turismo*: chi **prepara o serve cibo e bevande**, anche dentro un supermercato o un centro commerciale: bar, pizzeria, gelateria, yogurteria, ristorante, fast food, mensa. "Banconista La Yogurteria" → Ristorazione. "Addetto/a Pizza/Banco - Rom'Antica" → Ristorazione. "Barista Bar Atlantic" (Esselunga) → Ristorazione.
+- La **sorveglianza** in un negozio ("Addetto/a al Servizio Sorveglianza - Esselunga") → Pulizie e servizi, non Negozi.
+
+**Autisti.** Chi guida per lavoro, merci o persone, è *Logistica e magazzino*: "Conducenti con patente D e CQC" (autobus ATM) → Logistica. Autisti di camion, furgoni, autobus, tram, corrieri, rider: sempre Logistica, mai Altro.
+
+**"Engineer": software o meccanico?**
+- *Tech e IT*: software, dati, cloud, reti e sistemi informatici. "Senior Infrastructure Engineer" (Var Group) → Tech. "Design Engineer" in un'azienda di software (interfacce) → Tech. Site Reliability, DevOps, Middleware, Network/System Engineer di sistemi IT → Tech.
+- *Ingegneria e R&D*: prodotti fisici, macchine, elettronica, impianti, processi. "Product Engineer Automatic Assembly Machine" → Ingegneria. "Board Developer" (schede elettroniche) → Ingegneria. "Junior Engineer" di un gestore di rete elettrica (Terna) → Ingegneria.
+- *Tecnici ed edilizia* è per chi installa, manutiene e ripara sul campo, non per gli ingegneri che progettano.
+
+**Sicurezza: di che tipo?**
+- Salute e sicurezza sul lavoro (HSE, EHS, RSPP, "Workplace Health & Safety Specialist", "Specialista in Salute e Sicurezza sul Lavoro") → *Ingegneria e R&D*, mai Sanità.
+- Vigilanza, sorveglianza, controlli di sicurezza in aeroporto → *Pulizie e servizi*.
+- Sicurezza informatica (cyber, SOC, identity security) → *Tech e IT*.
+
+**Altri casi ricorrenti.**
+- "Categorie protette (L. 68/99)", "stage", "recruiting day" nel titolo non dicono il lavoro: si guarda il resto del titolo. "Junior Engineer - Categorie Protette" → il settore di "Junior Engineer".
+- "Addetti amministrativi" generici → *HR, legale e uffici*; contabilità, fatture, bilancio → *Finanza e amministrazione*.
+- "Customer service specialist" → *Assistenza clienti*, anche in un'azienda di logistica.
+- Programmi per laureati in un'azienda farmaceutica ("Medical Graduate") → *Ingegneria e R&D* (area scientifica).
+- "Addetto Hospitality" in un ufficio (accoglienza, sale riunioni) → *HR, legale e uffici*.

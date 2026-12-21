@@ -1,0 +1,56 @@
+name: Confronto dei modelli AI sui settori
+# Classifica gli annunci di un set di riferimento con più modelli (file separati, non tocca quello in produzione)
+# e misura i metodi sul set etichettato a mano. Decisione di Christian del 21/12.
+on:
+  workflow_dispatch:
+    inputs:
+      campione:
+        description: Campione (sources/verifica/…json)
+        required: true
+      etichette:
+        description: Etichette a mano (test/dati/…json)
+        required: true
+      modelli:
+        description: Modelli separati da spazio
+        default: claude-haiku-5-5 claude-sonnet-5-5 claude-opus-5-5
+permissions:
+  contents: write
+concurrency:
+  group: aggiorna
+  cancel-in-progress: false
+jobs:
+  confronta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Descrizioni del giro notturno (cache privata)
+        uses: actions/cache/restore@v4
+        with:
+          path: data-cache
+          key: agenzie-${{ github.run_id }}
+          restore-keys: agenzie-
+      - name: Classifica con ogni modello
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          FILES=""
+          for M in ${{ inputs.modelli }}; do
+            node scripts/settori-ai.mjs --solo "${{ inputs.campione }}" --modello "$M" --cache "data/verifica/settori-ai-$M.json"
+            FILES="$FILES,data/verifica/settori-ai-$M.json"
+          done
+          echo "FILES=${FILES#,}" >> "$GITHUB_ENV"
+      - name: Misura
+        run: node scripts/verifica/misura-settori.mjs --rif "${{ inputs.etichette }}" --ai "$FILES" --errori --salva --nome confronto
+      - name: Salva i risultati (solo titoli, settori e conteggi)
+        run: |
+          git config user.name "paga-in-chiaro-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/verifica/settori-ai-*.json data/verifica/misura-settori-*.json data/settori-ai-uso.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Confronto dei modelli AI sui settori $(date -u +%F)"
+          git pull --rebase origin main && git push
