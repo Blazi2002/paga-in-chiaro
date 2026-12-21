@@ -129,6 +129,26 @@ Queste aziende pubblicano annunci con la RAL, ma le loro condizioni d'uso non pe
 | Candid Health | 1 | "You agree not to (i) use, copy, reproduce, modify, translate…" i contenuti dei Servizi | https://candidhealth.com/terms-of-use |
 | Capco | 7 | "Any reproduction, modification, or other use is expressly prohibited"; visualizzazione, download e stampa consentiti solo per "your personal, non-commercial home use" | https://www.capco.com/Terms-of-use |
 
+### Aggiunte il 21/12 (grandi aziende)
+
+Verificate il 21/12 sulle pagine ufficiali (copie nel repository privato, aziende/). Il numero di annunci con RAL non è noto: non li abbiamo letti.
+
+| Azienda | Perché è spenta | Clausola | Pagina |
+|---|---|---|---|
+| BIP | vieta crawler e bot | "using automated systems (including… web scraping tools, crawlers, bots)" (2.2 d) | https://www.bip-group.com/terms-conditions |
+| Eni | vieta riproduzione, banche dati e link diretti | "riprodurre, pubblicare, distribuire, costituire in banca dati… deep linking" | https://www.eni.com/it-IT/termini-e-condizioni.html |
+| TIM (e TIM Retail) | vieta la riproduzione senza permesso | "cannot be copied, reproduced, transferred, uploaded, published or distributed in any way" | https://www.gruppotim.it/en/footer/legal-notes.html |
+| Reply | robots.txt vieta l'elenco degli annunci | Disallow: /*/about/careers/*/job-search | https://www.reply.com/robots.txt |
+| Lindt | vieta uso commerciale e link diretti; annunci su Workday | "Reproduction, sale or use for commercial purpose is not permitted" | https://www.lindt-spruengli.com/terms-of-use/ |
+| Howden | vieta l'uso commerciale; annunci su Workday | "for commercial purposes without obtaining a licence" | https://www.howdengroup.com/it-it/terms-and-conditions |
+| Ayvens | vieta riproduzione e diffusione; annunci su Workday | "Qualunque riproduzione, rappresentazione, diffusione o ri-diffusione" | https://www.ayvens.com/it-it/termini-e-condizioni/ |
+| Primadonna | vieta la riproduzione, anche con un link | "vietata la riproduzione totale o parziale del Sito, anche tramite link ipertestuale" | https://www.primadonnacollection.com/terms.html |
+| ISS Italia | solo uso personale, niente link diretti | "solo per uso personale e non commerciale" | https://www.it.issworld.com/disclaimer |
+| Rocco Forte Hotels | il sito risponde 403 al nostro bot (un solo tentativo) | – | https://www.roccofortehotels.com |
+| Leonardo | bloccata: annunci solo su Workday, che non si legge | – | registro |
+| NTT Data | bloccata: robots.txt vieta la lettura | – | registro |
+| Iliad | bloccata: robots.txt vieta la lettura | – | registro |
+
 **Bozza (da adattare per ognuna):**
 
 > **Oggetto:** Richiesta di permesso: i vostri annunci di lavoro su Paga in chiaro

@@ -1,4 +1,20 @@
-# Stato dei lavori: dove ripartire (aggiornato il 20/12/2026)
+# Stato dei lavori: dove ripartire (aggiornato il 21/12/2026)
+
+## 21/12 sera: priorità grandi aziende
+
+Richiesta di Christian (21:29). 27 aziende, esiti in sources/lotti/grandi-esiti-2026-12-21.json, letture salvate nel repository privato (aziende/ e prove/).
+
+**Collegate** (leggono dal giro del 22/12): Enel, JYSK, Bauli, S2E, Schnell, Croce Rossa Italiana, Apleona Italy, Sintesia e KanbanBOX, Base.com. Tutti gli annunci con cifra controllati a mano sulla pagina originale; i settori li assegna l'AI nel giro notturno e vanno ricontrollati il 22/12.
+
+**Lettori**
+- Intervieweb: molti annunci non hanno i dati strutturati e il lettore li saltava (Banco BPM 5 letti su 10). Ora legge i campi della pagina: retribuzione, sede, modalità, testo completo. Avio passa da 0 a 10 annunci con cifra.
+- Avature (Enel): elenco a pagine "JobOpenings", perché il feed non esiste più.
+- Siti SuccessFactors: gli indirizzi con un comune che non è capoluogo ("/job/Maranello-…") non venivano letti. Vale per tutte le fonti di quel tipo: stanotte più pagine da leggere.
+- robots.txt ora si controlla anche sulla pagina d'arrivo di ogni rinvio (prova su 309 indirizzi: nessuna fonte collegata persa). Crawl-delay rispettato.
+
+**Regole nuove, ognuna con un test** (test/grandi-aziende.test.js): pacchetto totale con variabile sospeso; cifra "al mese" impossibile sospesa se la pagina non dice che è annua; campo stipendio a 0 ignorato; part-time e cifre "da riproporzionare"; apprendista che parte da una percentuale; "entro 3 settimane" non è una data; esperienza in stage e partita IVA dell'azienda non sono il contratto. Confronto prima/dopo su 1.827 pagine salvate: cambiano 103 campi, controllati, nessun peggioramento trovato.
+
+**Gruppo escluso**: src/gruppo-escluso.js. I nomi non sono più scritti nel codice pubblico (ci sono solo le impronte); si controllano nome, titolo, indirizzo e tutto il testo, e il lettore Intervieweb non apre nemmeno le sue pagine. Aggiunta una controllata del gruppo che mancava. Nella cronologia di git i nomi restano.
 
 ## 21/12 pomeriggio (4): copie di pagine di terzi fuori dal repository pubblico, email, hosting
 

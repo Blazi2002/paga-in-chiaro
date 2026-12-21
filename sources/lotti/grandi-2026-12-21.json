@@ -378,7 +378,8 @@
    "elenchi": [
     "https://jobs.apleona.com/it/search"
    ],
-   "filtro": "jobs\\.apleona\\.com/it/offer-redirect/\\?offerApiId="
+   "filtro": "jobs\\.apleona\\.com/it/offer-redirect/\\?offerApiId=",
+   "titoloPrimaRiga": true
   }
  ],
  "giro4": [

@@ -146,3 +146,13 @@ test('correzioni trovate leggendo le pagine del 21/12', () => {
   // rimborso spese mensile nel campo: è uno stage anche senza la parola nel titolo (S2E)
   assert.equal(leggi('Inserimento in Stage. Rimborso spese mensile: 600 – 1000 €', { titolo: 'Neodiplomati IT', retribuzione: retribuzioneIntervieweb('Intervallo 600,00-1.000,00 EUR al mese') }).annuncio.stage, true);
 });
+
+test('Apleona Italy: titolo e posto dalla prima riga del testo, non dal modello in tedesco', () => {
+  const h = (titolo, citta, testo) => `<script type="application/ld+json">${JSON.stringify({ '@type': 'JobPosting', title: titolo, description: testo, jobLocation: { address: { addressLocality: citta, addressCountry: 'IT' } } })}</script>`;
+  const az = { nome: 'Apleona Italy', fonte: 'diretto', titoloPrimaRiga: true };
+  const a = normalizza(daPaginaAnnuncio(h('Technische/r Leiter/in', 'Mailand', '<p>Caposquadra elettricista - Isola della Scala</p><p>RAL da 30.000 € a 35.000 €.</p>'), 'https://azienda.it/job/1/a', az)).annuncio;
+  assert.equal(a.titolo, 'Caposquadra elettricista - Isola della Scala');
+  assert.equal(a.citta, 'Isola della Scala');
+  const b = normalizza(daPaginaAnnuncio(h('Electrician', 'Mailand', '<p>Manutentore Frigorista Itinerante</p><p>RAL 40K-45K.</p>'), 'https://azienda.it/job/1/b', az)).annuncio;
+  assert.equal(b.citta, 'Milano');
+});

@@ -1,0 +1,271 @@
+{
+ "data": "2026-12-21",
+ "nota": "Esito della richiesta PRIORITÀ GRANDI AZIENDE (21/12, 21:29). Si applica con: node scripts/accendi-lotto.mjs",
+ "spente": [
+  {
+   "nome": "BIP",
+   "tos_url": "https://www.bip-group.com/terms-conditions",
+   "estratto": "2.2(d): \"using automated systems (including… web scraping tools, crawlers, bots)\"",
+   "motivo": "condizioni d'uso (2.2 d) vietano crawler e bot; annunci su Oracle Cloud non letti come scorciatoia",
+   "nuova": false,
+   "stato": "vietata_tos"
+  },
+  {
+   "nome": "Eni",
+   "tos_url": "https://www.eni.com/it-IT/termini-e-condizioni.html",
+   "estratto": "vieta di \"riprodurre, pubblicare, distribuire, costituire in banca dati… deep linking\"",
+   "motivo": "condizioni d'uso: niente riproduzione, estrazione o deep linking senza consenso scritto",
+   "nuova": false,
+   "stato": "vietata_tos"
+  },
+  {
+   "nome": "TIM",
+   "tos_url": "https://www.gruppotim.it/en/footer/legal-notes.html",
+   "estratto": "\"cannot be copied, reproduced, transferred, uploaded, published or distributed in any way\"",
+   "motivo": "note legali: niente riproduzione o pubblicazione senza permesso scritto (stesso caso di Sibill e Unobravo)",
+   "nuova": false,
+   "stato": "vietata_tos"
+  },
+  {
+   "nome": "ISS Italia",
+   "tos_url": "https://www.it.issworld.com/disclaimer",
+   "estratto": "uso \"personale e non commerciale\"; vietato collegarsi a contenuti specifici senza consenso",
+   "motivo": "disclaimer: solo uso personale, niente copia né link diretti senza consenso",
+   "nuova": false,
+   "stato": "vietata_tos"
+  },
+  {
+   "nome": "Lindt",
+   "tos_url": "https://www.lindt-spruengli.com/terms-of-use/",
+   "estratto": "\"Reproduction, sale or use for commercial purpose is not permitted\"; niente \"deep linking\"",
+   "motivo": "condizioni d'uso: niente uso commerciale né link diretti; annunci su Workday",
+   "nuova": true,
+   "stato": "vietata_tos"
+  },
+  {
+   "nome": "Howden",
+   "tos_url": "https://www.howdengroup.com/it-it/terms-and-conditions",
+   "estratto": "vietato usare i materiali \"for commercial purposes without obtaining a licence\"",
+   "motivo": "condizioni d'uso: niente uso commerciale senza licenza; annunci su Workday",
+   "nuova": true,
+   "stato": "vietata_tos"
+  },
+  {
+   "nome": "Ayvens",
+   "tos_url": "https://www.ayvens.com/it-it/termini-e-condizioni/",
+   "estratto": "vieta \"qualunque riproduzione, rappresentazione, diffusione o ri-diffusione\"",
+   "motivo": "condizioni d'uso: niente riproduzione o diffusione dei contenuti; annunci su Workday",
+   "nuova": true,
+   "stato": "vietata_tos"
+  },
+  {
+   "nome": "Primadonna",
+   "tos_url": "https://www.primadonnacollection.com/terms.html",
+   "estratto": "\"vietata la riproduzione totale o parziale del Sito, anche tramite link ipertestuale\"",
+   "motivo": "condizioni d'uso: niente riproduzione, nemmeno tramite link",
+   "nuova": true,
+   "stato": "vietata_tos"
+  },
+  {
+   "nome": "Rocco Forte Hotels",
+   "tos_url": "",
+   "estratto": "",
+   "motivo": "il sito risponde 403 al nostro bot (21/12): nessun nuovo tentativo",
+   "nuova": true,
+   "stato": "bloccata"
+  },
+  {
+   "nome": "Reply",
+   "tos_url": "https://www.reply.com/en/impressum",
+   "estratto": "robots.txt vieta /*/about/careers/*/job-search",
+   "motivo": "robots.txt vieta l'elenco degli annunci; nei sitemap permessi non ci sono annunci",
+   "nuova": false,
+   "stato": "bloccata"
+  }
+ ],
+ "accese": [
+  {
+   "nome": "Enel",
+   "ats": "avature",
+   "nuova": false,
+   "annunci": 4,
+   "verifica": "4 annunci su 4 controllati a mano sulla pagina: 0 errori dopo la correzione della sede",
+   "tos_url": "https://www.enel.com/it/note-legali",
+   "tos_esito": "silente",
+   "estratto": "Nessuna clausola su lettura automatica o riproduzione degli annunci.",
+   "sito": "https://jobs.enel.com/it_IT/careers",
+   "endpoint": "https://jobs.enel.com/it_IT/careers/JobOpenings/",
+   "settore": "Energia e ambiente",
+   "identita": "sito carriere ufficiale jobs.enel.com",
+   "note": "Collegata il 2026-12-21 (richiesta di Christian sulle grandi aziende). robots.txt e condizioni salvati nel repository privato (aziende/ e prove/). Identità: sito carriere ufficiale jobs.enel.com",
+   "config": {
+    "url": "https://jobs.enel.com/it_IT/careers",
+    "elencoPagine": "JobOpenings"
+   }
+  },
+  {
+   "nome": "Bauli",
+   "ats": "inrecruiting",
+   "slug": "bauli",
+   "nuova": true,
+   "annunci": 17,
+   "verifica": "16 annunci su 16 controllati a mano: 0 errori dopo la correzione di sede, contratto e part-time",
+   "tos_url": "https://www.bauligroup.com/legal-notes",
+   "tos_esito": "silente",
+   "estratto": "Nessuna clausola su lettura automatica o riproduzione.",
+   "sito": "https://www.bauligroup.com/job-opportunities",
+   "endpoint": "https://www.bauligroup.com/job-opportunities",
+   "settore": "Alimentare",
+   "identita": "indirizzo dell'elenco preso dal sito ufficiale dell'azienda",
+   "note": "Collegata il 2026-12-21 (richiesta di Christian sulle grandi aziende). robots.txt e condizioni salvati nel repository privato (aziende/ e prove/). Identità: indirizzo dell'elenco preso dal sito ufficiale dell'azienda",
+   "config": {
+    "elenchi": [
+     "https://www.bauligroup.com/job-opportunities"
+    ]
+   }
+  },
+  {
+   "nome": "Croce Rossa Italiana",
+   "ats": "inrecruiting",
+   "nuova": true,
+   "annunci": 14,
+   "verifica": "6 annunci con cifra su 6 controllati a mano: 5 pubblicabili, 1 sospeso (apprendistato)",
+   "tos_url": "",
+   "tos_esito": "silente",
+   "estratto": "Nessuna pagina di condizioni trovata su cri.it e cri.intervieweb.it (note legali: 404).",
+   "sito": "https://cri.it",
+   "endpoint": "https://cri.intervieweb.it/it/career",
+   "settore": "Non profit",
+   "identita": "cri.intervieweb.it, marchio e testi della Croce Rossa Italiana",
+   "note": "Collegata il 2026-12-21 (richiesta di Christian sulle grandi aziende). robots.txt e condizioni salvati nel repository privato (aziende/ e prove/). Identità: cri.intervieweb.it, marchio e testi della Croce Rossa Italiana",
+   "config": {
+    "elenco": "https://cri.intervieweb.it/it/career"
+   }
+  },
+  {
+   "nome": "Schnell",
+   "ats": "inrecruiting",
+   "slug": "schnell",
+   "nuova": true,
+   "annunci": 11,
+   "verifica": "10 annunci con cifra su 10 controllati a mano: 0 errori",
+   "tos_url": "",
+   "tos_esito": "silente",
+   "estratto": "Nessuna pagina di condizioni trovata su www.schnell.it.",
+   "sito": "https://www.schnell.it",
+   "endpoint": "https://zinrec.intervieweb.it/schnell/it/career",
+   "settore": "Macchinari industriali",
+   "identita": "indirizzo dell'elenco preso dal sito ufficiale dell'azienda",
+   "note": "Collegata il 2026-12-21 (richiesta di Christian sulle grandi aziende). robots.txt e condizioni salvati nel repository privato (aziende/ e prove/). Identità: indirizzo dell'elenco preso dal sito ufficiale dell'azienda",
+   "config": {
+    "datoreDaAnnuncio": true
+   }
+  },
+  {
+   "nome": "Sintesia e KanbanBOX",
+   "ats": "inrecruiting",
+   "slug": "Sintesia",
+   "nuova": true,
+   "annunci": 3,
+   "verifica": "3 annunci su 3 controllati a mano: 0 errori dopo la correzione di modalità e contratto",
+   "tos_url": "",
+   "tos_esito": "silente",
+   "estratto": "Nessuna pagina di condizioni trovata su sintesia.com e kanbanbox.com.",
+   "sito": "https://www.sintesia.com/lavora-con-noi/posizioni-aperte/",
+   "endpoint": "https://www.sintesia.com/lavora-con-noi/posizioni-aperte/",
+   "settore": "Consulenza",
+   "identita": "indirizzo dell'elenco preso dal sito ufficiale dell'azienda",
+   "note": "Collegata il 2026-12-21 (richiesta di Christian sulle grandi aziende). robots.txt e condizioni salvati nel repository privato (aziende/ e prove/). Identità: indirizzo dell'elenco preso dal sito ufficiale dell'azienda",
+   "config": {
+    "elenchi": [
+     "https://www.sintesia.com/lavora-con-noi/posizioni-aperte/",
+     "https://www.kanbanbox.com/it/posizioni-aperte/"
+    ]
+   }
+  },
+  {
+   "nome": "S2E",
+   "ats": "inrecruiting",
+   "nuova": true,
+   "annunci": 11,
+   "verifica": "11 annunci su 11 controllati a mano: 0 errori",
+   "tos_url": "",
+   "tos_esito": "silente",
+   "estratto": "Nessuna pagina di condizioni trovata su solutions2enterprises.com (404).",
+   "sito": "https://solutions2enterprises.com/lavoraconnoi/",
+   "endpoint": "https://s2e.intervieweb.it/it/career",
+   "settore": "Consulenza IT",
+   "identita": "indirizzo dell'elenco preso dal sito ufficiale dell'azienda",
+   "note": "Collegata il 2026-12-21 (richiesta di Christian sulle grandi aziende). robots.txt e condizioni salvati nel repository privato (aziende/ e prove/). Identità: indirizzo dell'elenco preso dal sito ufficiale dell'azienda",
+   "config": {
+    "elenco": "https://s2e.intervieweb.it/it/career"
+   }
+  },
+  {
+   "nome": "Base.com",
+   "ats": "workable",
+   "slug": "base-com",
+   "nuova": true,
+   "annunci": 1,
+   "verifica": "1 annuncio italiano su 1 controllato a mano: 0 errori",
+   "tos_url": "https://static.cdn.baselinker.com/other/docs/Base_Terms_of_Service_en-US.pdf",
+   "tos_esito": "silente",
+   "estratto": "Il divieto di bot (5.3.2) riguarda i clienti che usano il software, non il sito né gli annunci.",
+   "sito": "https://base.com",
+   "endpoint": "https://apply.workable.com/api/v3/accounts/base-com/jobs",
+   "settore": "Software",
+   "identita": "conto Workable base-com, testi e marchio Base.com",
+   "note": "Collegata il 2026-12-21 (richiesta di Christian sulle grandi aziende). robots.txt e condizioni salvati nel repository privato (aziende/ e prove/). Identità: conto Workable base-com, testi e marchio Base.com"
+  },
+  {
+   "nome": "JYSK",
+   "ats": "diretto",
+   "nuova": true,
+   "annunci": 40,
+   "verifica": "40 annunci su 40 controllati (cifra, comune, orario): 0 errori dopo la correzione del part-time",
+   "tos_url": "https://lavoro.jysk.it/it/termini-c-condizioni",
+   "tos_esito": "silente",
+   "estratto": "La pagina contiene solo l'informativa sui candidati; termini e note legali di jysk.it non parlano di riproduzione.",
+   "sito": "https://lavoro.jysk.it",
+   "endpoint": "https://lavoro.jysk.it/offerte-di-lavoro",
+   "settore": "Arredamento e retail",
+   "identita": "sito carriere ufficiale lavoro.jysk.it",
+   "note": "Collegata il 2026-12-21 (richiesta di Christian sulle grandi aziende). robots.txt e condizioni salvati nel repository privato (aziende/ e prove/). Identità: sito carriere ufficiale lavoro.jysk.it",
+   "dove": "agenzie",
+   "config": {
+    "fonte": "diretto",
+    "elenchi": [
+     "https://lavoro.jysk.it/offerte-di-lavoro"
+    ],
+    "filtro": "lavoro\\.jysk\\.it/offerte-di-lavoro/[a-z0-9]",
+    "senzaQuery": true,
+    "salarioRe": "Salary\\s*:\\s*EUR\\s*(?<da>[\\d.,]+)(?:\\s*-\\s*EUR\\s*(?<a>[\\d.,]+))?\\s*-\\s*(?<periodo>yearly|monthly|hourly)",
+    "orarioDaDati": true
+   }
+  },
+  {
+   "nome": "Apleona Italy",
+   "ats": "diretto",
+   "nuova": true,
+   "annunci": 8,
+   "verifica": "6 annunci con cifra su 6 controllati a mano: 0 errori dopo la correzione di titolo e luogo",
+   "tos_url": "https://apleona.com/impressum/",
+   "tos_esito": "silente",
+   "estratto": "\"Alle Rechte sind vorbehalten\"; nessun divieto di lettura automatica; chiede di citare la fonte.",
+   "sito": "https://jobs.apleona.com/it/",
+   "endpoint": "https://jobs.apleona.com/it/search",
+   "settore": "Facility management",
+   "identita": "sito carriere ufficiale jobs.apleona.com/it",
+   "note": "Collegata il 2026-12-21 (richiesta di Christian sulle grandi aziende). robots.txt e condizioni salvati nel repository privato (aziende/ e prove/). Identità: sito carriere ufficiale jobs.apleona.com/it",
+   "dove": "agenzie",
+   "config": {
+    "fonte": "diretto",
+    "elenchi": [
+     "https://jobs.apleona.com/it/search"
+    ],
+    "filtro": "jobs\\.apleona\\.com/it/offer-redirect/\\?offerApiId=",
+    "titoloPrimaRiga": true
+   }
+  }
+ ]
+}

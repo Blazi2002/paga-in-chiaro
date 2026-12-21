@@ -462,6 +462,76 @@
    "azione": "spenta",
    "stato": "esclusa",
    "motivo": "scoperta Common Crawl del 20/12: agenzia tedesca, gli annunci con cifra sono lavori in Germania ('Germania - Order Picker – 15€/oră'), non in Italia (decisione di Christian: scartare se all'estero)"
+  },
+  {
+   "azienda": "BIP",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "condizioni d'uso (2.2 d) vietano crawler e bot; annunci su Oracle Cloud non letti come scorciatoia"
+  },
+  {
+   "azienda": "Eni",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "condizioni d'uso: niente riproduzione, estrazione o deep linking senza consenso scritto"
+  },
+  {
+   "azienda": "TIM",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "note legali: niente riproduzione o pubblicazione senza permesso scritto (stesso caso di Sibill e Unobravo)"
+  },
+  {
+   "azienda": "ISS Italia",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "disclaimer: solo uso personale, niente copia né link diretti senza consenso"
+  },
+  {
+   "azienda": "Lindt",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "condizioni d'uso: niente uso commerciale né link diretti; annunci su Workday"
+  },
+  {
+   "azienda": "Howden",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "condizioni d'uso: niente uso commerciale senza licenza; annunci su Workday"
+  },
+  {
+   "azienda": "Ayvens",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "condizioni d'uso: niente riproduzione o diffusione dei contenuti; annunci su Workday"
+  },
+  {
+   "azienda": "Primadonna",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "condizioni d'uso: niente riproduzione, nemmeno tramite link"
+  },
+  {
+   "azienda": "Rocco Forte Hotels",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "bloccata",
+   "motivo": "il sito risponde 403 al nostro bot (21/12): nessun nuovo tentativo"
+  },
+  {
+   "azienda": "Reply",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "bloccata",
+   "motivo": "robots.txt vieta l'elenco degli annunci; nei sitemap permessi non ci sono annunci"
   }
  ]
 }

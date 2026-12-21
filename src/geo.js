@@ -8,7 +8,7 @@ const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 // nomi stranieri o abbreviati -> nome del comune
 const ALIAS = {
-  milan: 'milano', rome: 'roma', turin: 'torino', florence: 'firenze', naples: 'napoli', genoa: 'genova', venice: 'venezia',
+  milan: 'milano', mailand: 'milano', rome: 'roma', turin: 'torino', florence: 'firenze', naples: 'napoli', genoa: 'genova', venice: 'venezia',
   padua: 'padova', syracuse: 'siracusa', mantua: 'mantova', leghorn: 'livorno', bozen: 'bolzano', 'reggio emilia': "reggio nell'emilia",
   'reggio calabria': 'reggio di calabria', 'forli': "forli'", 'pesaro urbino': 'pesaro', 'monza brianza': 'monza', 'l aquila': "l'aquila",
   'sesto s. giovanni': 'sesto san giovanni',

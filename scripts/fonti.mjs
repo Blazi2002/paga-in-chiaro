@@ -10,7 +10,7 @@
 
 import { htmlInTesto, inItalia } from '../src/extract.js';
 import { PROVINCE } from '../src/geo-dati.js';
-import { comuneEsatto } from '../src/geo.js';
+import { comuneEsatto, luogoDalTitolo } from '../src/geo.js';
 import { delGruppoEscluso } from '../src/gruppo-escluso.js';
 
 import { richiesta, leggiTesto, Bloccata, senzaSegreti, robotsConsente, ROBOTS, dettaglioErrore } from './rete.mjs';
@@ -914,8 +914,13 @@ export function daPaginaAnnuncio(html, url, az) {
   const fonte = az.fonte || 'agenzia';
   const jp = jobPostingDa(html);
   if (jp) {
+    // Apleona Italy: il titolo nei dati è un modello in tedesco o inglese ("Technische/r Leiter/in") e il luogo è la sede
+    // legale ("Mailand"); titolo e posto veri sono nella prima riga del testo ("Caposquadra elettricista - Verona/Isola della Scala")
+    const primaRiga = az.titoloPrimaRiga ? htmlInTesto(jp.description).split('\n').map((r) => r.trim()).find(Boolean) || '' : '';
+    const titoloVero = primaRiga.length >= 8 && primaRiga.length <= 110 ? primaRiga : htmlInTesto(jp.title);
+    if (az.titoloPrimaRiga && luogoDalTitolo(titoloVero)) jp.jobLocation = { address: { addressCountry: 'IT' } };
     return {
-      fonte, idEsterno: url, titolo: htmlInTesto(jp.title), azienda: az.nome,
+      fonte, idEsterno: url, titolo: titoloVero, azienda: az.nome,
       luogo: [remotoJsonLd(jp), luogoJsonLd(jp)].filter(Boolean).join(' | ') || luogoDaRegex(html, az) || az.luogoPredefinito || (az.paese === 'estero' ? '' : 'Italia'), testo: htmlInTesto(jp.description), url,
       ...(remotoJsonLd(jp) ? { remoto: true } : {}),
       // az.orarioDaDati: il sito indica bene tempo pieno/parziale nei dati strutturati (JYSK)

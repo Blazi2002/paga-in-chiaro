@@ -603,6 +603,50 @@
       "nome": "Yepoda",
       "ats": "ashby",
       "slug": "yepoda"
+    },
+    {
+      "nome": "Enel",
+      "ats": "avature",
+      "url": "https://jobs.enel.com/it_IT/careers",
+      "elencoPagine": "JobOpenings"
+    },
+    {
+      "nome": "Bauli",
+      "ats": "inrecruiting",
+      "slug": "bauli",
+      "elenchi": [
+        "https://www.bauligroup.com/job-opportunities"
+      ]
+    },
+    {
+      "nome": "Croce Rossa Italiana",
+      "ats": "inrecruiting",
+      "elenco": "https://cri.intervieweb.it/it/career"
+    },
+    {
+      "nome": "Schnell",
+      "ats": "inrecruiting",
+      "slug": "schnell",
+      "datoreDaAnnuncio": true
+    },
+    {
+      "nome": "Sintesia e KanbanBOX",
+      "ats": "inrecruiting",
+      "slug": "Sintesia",
+      "elenchi": [
+        "https://www.sintesia.com/lavora-con-noi/posizioni-aperte/",
+        "https://www.kanbanbox.com/it/posizioni-aperte/"
+      ]
+    },
+    {
+      "nome": "S2E",
+      "ats": "inrecruiting",
+      "elenco": "https://s2e.intervieweb.it/it/career"
+    },
+    {
+      "nome": "Base.com",
+      "ats": "workable",
+      "slug": "base-com"
     }
   ]
 }
