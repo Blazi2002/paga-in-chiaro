@@ -13,7 +13,8 @@
     "trova": "node scripts/trova.mjs",
     "scopri": "node scripts/scopri.mjs",
     "start": "npx --yes serve@14.2.4 .",
-    "report": "python3 report/genera.py"
+    "report": "python3 report/genera.py",
+    "report-sera": "python3 report/sera.py"
   },
   "engines": {
     "node": ">=20"

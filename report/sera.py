@@ -1,0 +1,146 @@
+"""Report della sera (docs/decisioni-operative.md, "Ritmo"): un riepilogo breve in Markdown, solo dai dati del repository.
+
+Contiene: annunci pubblicati e nuovi per fonte, regione e settore; fonti accese, spente e in attesa con motivo;
+tassi d'errore; checklist del lancio; distanza dagli obiettivi al 15 gennaio.
+
+Uso: python3 report/sera.py   → stampa il report e lo salva in report/out/sera-<data>.md (escluso da git)
+"""
+import glob
+import json
+import subprocess
+from collections import Counter
+from pathlib import Path
+
+import yaml
+
+RADICE = Path(__file__).resolve().parent.parent
+SUD = {"Abruzzo", "Molise", "Campania", "Puglia", "Basilicata", "Calabria", "Sicilia", "Sardegna"}
+
+
+def git(*a):
+    return subprocess.run(["git", *a], cwd=RADICE, capture_output=True, text=True, check=True).stdout
+
+
+def leggi(p):
+    return json.loads((RADICE / p).read_text(encoding="utf-8"))
+
+
+def versione_precedente(percorso, oggi, chiave="aggiornato"):
+    """Ultima versione del file con data diversa da oggi (il giorno pubblicato prima)."""
+    for sha in git("log", "--format=%H", "--", percorso).split():
+        testo = git("show", f"{sha}:{percorso}")
+        try:
+            j = json.loads(testo) if percorso.endswith(".json") else yaml.safe_load(testo)
+        except Exception:
+            continue
+        if isinstance(j, dict) and j.get(chiave) and j[chiave] < oggi:
+            return j
+        if percorso.endswith(".yaml") and git("log", "-1", "--format=%cs", sha).strip() < oggi:
+            return j
+    return None
+
+
+def pc(x):
+    return f"{x * 100:.1f}%".replace(".", ",")
+
+
+def n(x):
+    return f"{x:,}".replace(",", ".")
+
+
+def fonte(a):
+    return a.get("tramite") or (a["azienda"] if a.get("fonte") != "agenzia" else a["azienda"])
+
+
+def tabella(titolo, oggi_c, nuovi_c, limite=12):
+    righe = [f"| {titolo} | Pubblicati | Nuovi |", "|---|---:|---:|"]
+    for k, v in oggi_c.most_common(limite):
+        righe.append(f"| {k} | {n(v)} | {n(nuovi_c.get(k, 0))} |")
+    altri = sum(v for k, v in oggi_c.items() if k not in dict(oggi_c.most_common(limite)))
+    if altri:
+        righe.append(f"| altri ({len(oggi_c) - limite}) | {n(altri)} | {n(sum(v for k, v in nuovi_c.items() if k not in dict(oggi_c.most_common(limite))))} |")
+    return "\n".join(righe)
+
+
+def main():
+    jobs = leggi("data/jobs.json")
+    oggi = jobs["aggiornato"]
+    annunci = jobs["annunci"]
+    ieri = versione_precedente("data/jobs.json", oggi)
+    vecchi = {a["id"] for a in ieri["annunci"]} if ieri else set()
+    nuovi = [a for a in annunci if a["id"] not in vecchi]
+    regole = leggi("sources/regole.json")
+    qual = set(regole.get("settoriQualificati", []))
+    stats = leggi("data/stats.json")
+    out = [f"# Report della sera, {oggi[8:]}/{oggi[5:7]}/{oggi[:4]}", ""]
+    out.append(f"**{n(len(annunci))} annunci pubblicati**, {n(len(nuovi))} nuovi rispetto al {ieri['aggiornato'][8:]}/{ieri['aggiornato'][5:7] if ieri else '–'}"
+               + (f" ({n(len(ieri['annunci']))} il giorno prima)." if ieri else "."))
+    out.append("")
+    out.append("## Per fonte\n\n" + tabella("Fonte", Counter(fonte(a) for a in annunci), Counter(fonte(a) for a in nuovi)))
+    out.append("\n## Per regione\n\n" + tabella("Regione", Counter(a.get("regione") or "non indicata" for a in annunci), Counter(a.get("regione") or "non indicata" for a in nuovi), 21))
+    out.append("\n## Per settore\n\n" + tabella("Settore", Counter(a.get("area") or "Altro" for a in annunci), Counter(a.get("area") or "Altro" for a in nuovi), 20))
+
+    # fonti: stato nel registro e cambi rispetto al giorno prima
+    reg = yaml.safe_load((RADICE / "data/registro_fonti.yaml").read_text(encoding="utf-8"))
+    stati = Counter(f.get("stato") for f in reg)
+    reg_prima = None
+    for sha in git("log", "--format=%H %cs", "--", "data/registro_fonti.yaml").splitlines():
+        h, d = sha.split()
+        if d < oggi:
+            reg_prima = yaml.safe_load(git("show", f"{h}:data/registro_fonti.yaml"))
+            break
+    prima = {(f.get("azienda"), f.get("endpoint")): f.get("stato") for f in (reg_prima or [])}
+    accese = [f for f in reg if f.get("stato") == "collegata" and prima.get((f.get("azienda"), f.get("endpoint"))) not in (None, "collegata")]
+    spente = [f for f in reg if prima.get((f.get("azienda"), f.get("endpoint"))) == "collegata" and f.get("stato") != "collegata"]
+    out.append("\n## Fonti\n")
+    out.append("Registro: " + ", ".join(f"{k} {n(v)}" for k, v in stati.most_common()) + ".")
+    out.append(f"\n- Accese da ieri: {len(accese)}" + ("".join(f"\n  - {f['azienda']} ({f.get('ats') or f.get('tipo_fonte')})" for f in accese[:15])))
+    out.append(f"- Spente da ieri: {len(spente)}" + ("".join(f"\n  - {f['azienda']}: {f.get('stato')}, {(f.get('note') or '')[:120]}" for f in spente[:15])))
+    for c in stats.get("fontiCambiate", []):
+        out.append(f"- Nel giro di stanotte: {c['nome']}: {c['motivo']}")
+    out.append(f"- In attesa: {n(stati.get('in_attesa', 0))}; da fare: {n(stati.get('da_fare', 0))}.")
+    out.append(f"- Sospesi dal controllo delle cifre: {n(stats.get('sospesi', 0))}.")
+
+    # tassi d'errore: le misure più recenti
+    out.append("\n## Tassi d'errore (alla cieca, ultime misure)\n")
+    cifre = sorted(glob.glob(str(RADICE / "data/verifica/misura-cifre-*.json")))
+    if cifre:
+        m = json.loads(Path(cifre[-1]).read_text())
+        out.append(f"- Cifre: {pc(m['pesato'])} pesato ({m['errori']} su {m['annunci']}, pubblicato del {m['data']}); soglia 2%.")
+    luoghi = sorted(glob.glob(str(RADICE / "data/verifica/misura-luoghi-*tutto*.json")))
+    if luoghi:
+        m = json.loads(Path(luoghi[-1]).read_text())
+        out.append(f"- Luoghi: {pc(m.get('pesato', m.get('grezzo', 0)))} pesato ({Path(luoghi[-1]).name}); soglia 5%.")
+    conf = RADICE / "data/verifica/misura-settori-2026-12-21-confronto.json"
+    sett = sorted(glob.glob(str(RADICE / "data/verifica/misura-settori-*.json")))
+    if sett:
+        m = json.loads(Path(sett[-1]).read_text())
+        es = m.get("esito", {})
+        k = next((k for k in es if "sonnet" in k), next(iter(es), None))
+        if k:
+            out.append(f"- Settori: {pc(es[k]['pesato'])} pesato ({Path(sett[-1]).name}); soglia 5%.")
+    elif conf.exists():
+        pass
+
+    # checklist e obiettivi
+    sud = sum(1 for a in annunci if a.get("regione") in SUD)
+    q = sum(1 for a in annunci if a.get("area") in qual)
+    out.append("\n## Checklist del lancio\n")
+    out.append(f"- [{'x' if len(annunci) >= 4000 else ' '}] Almeno 4.000 annunci verificati ({n(len(annunci))})")
+    out.append("- [ ] Qualità sotto le soglie alla cieca (cifre 2%, settori e luoghi 5%): vedi sopra")
+    out.append("- [ ] Cloudflare Pages, dominio e statistiche attivi")
+    out.append("- [ ] Controllo indipendente su 30 annunci")
+    out.append("- [ ] Giro da utente di Christian")
+    out.append("\n## Obiettivi al 15 gennaio\n")
+    out.append("| Obiettivo | Meta | Oggi | Manca |\n|---|---:|---:|---:|")
+    out.append(f"| Annunci verificati | 6.000 | {n(len(annunci))} | {n(max(0, 6000 - len(annunci)))} |")
+    out.append(f"| Sud e isole | 15% | {pc(sud / len(annunci))} | {max(0, 15 - sud / len(annunci) * 100):.1f} punti |".replace(".", ",", 1))
+    out.append(f"| Settori qualificati | 50% | {pc(q / len(annunci))} | {max(0, 50 - q / len(annunci) * 100):.1f} punti |".replace(".", ",", 1))
+    testo = "\n".join(out) + "\n"
+    (RADICE / "report/out").mkdir(parents=True, exist_ok=True)
+    (RADICE / f"report/out/sera-{oggi}.md").write_text(testo, encoding="utf-8")
+    print(testo)
+
+
+if __name__ == "__main__":
+    main()
