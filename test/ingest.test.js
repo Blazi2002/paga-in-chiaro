@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { lever, greenhouse, ashby, recruitee } from '../scripts/fonti.mjs';
 import { normalizza } from '../src/normalizza.js';
+import { analizza } from '../src/analyzer.js';
 import { trovaBenefit, trovaModalita, trovaCitta, inItalia, htmlInTesto } from '../src/extract.js';
 
 function finto(risposte) {
@@ -221,4 +222,27 @@ test('misura cifre 21/12, n. 18: campo "lorda" ma il testo dice la stessa cifra 
   const lordo = normalizza({ fonte: 'synergie', idEsterno: 's19', titolo: 'Magazziniere', azienda: 'Synergie', url: 'https://example.it/b', luogo: 'Teverola',
     retribuzione: { da: 1760, a: 1760, periodo: 'mese' }, testo: 'Contratto in somministrazione. Retribuzione: € 1.760 lordi mensili.' });
   assert.equal(lordo.scarto, undefined);
+});
+
+test('"lordo" solo se la pagina lo dice (regola del 21/12): campo strutturato senza RAL/lordo/gross → non indicato', () => {
+  const base = { titolo: 'Addetto vendite', luogo: 'Milano', testo: 'Cerchiamo addetto vendite. Contratto a tempo determinato, part-time 20 ore.' };
+  // campo JobPosting senza nessuna parola da lordo nella pagina (Randstad, Lever, Greenhouse, Ashby…)
+  const r1 = normalizza({ ...base, fonte: 'agenzia', idEsterno: 'l1', azienda: 'Randstad', url: 'https://www.randstad.it/offerte-lavoro/x', retribuzione: { da: 9, a: 11, periodo: 'ora' } });
+  assert.equal(r1.annuncio.ral.tipo, 'non indicato');
+  const r2 = normalizza({ ...base, fonte: 'lever', idEsterno: 'l2', azienda: 'Prima', url: 'https://jobs.eu.lever.co/prima/x', retribuzione: { da: 55000, a: 85000, periodo: 'anno' } });
+  assert.equal(r2.annuncio.ral.tipo, 'non indicato');
+  // la stessa cifra nel testo con "RAL" o "lordi" vicino → lordo
+  const r3 = normalizza({ ...base, testo: 'Si offre inserimento diretto, RAL (25-34.000€). Retribuzione annua: 25000€ - 34000€', fonte: 'agenzia', idEsterno: 'l3', azienda: 'Randstad', url: 'https://www.randstad.it/offerte-lavoro/y', retribuzione: { da: 25000, a: 34000, periodo: 'anno' } });
+  assert.equal(r3.annuncio.ral.tipo, 'lordo');
+  const r4 = normalizza({ ...base, testo: 'CCNL Commercio, 5° livello. Retribuzione mensile lorda di 1689,00€ con quattordici mensilità.', fonte: 'agenzia', idEsterno: 'l4', azienda: 'Synergie', url: 'https://www.example.it/a', retribuzione: { da: 1690, a: 1690, periodo: 'mese' } });
+  assert.equal(r4.annuncio.ral.tipo, 'lordo'); // 1.689 lordi nel testo, 1690 nel campo: entro il 3%
+  // Synergie: il campo sul sito è etichettato "Retribuzione Lorda"
+  const r5 = normalizza({ ...base, fonte: 'agenzia', idEsterno: 'l5', azienda: 'Synergie', url: 'https://www.synergie-italia.it/candidato/offerte-di-lavoro/addetto-1', retribuzione: { da: 8.33, a: 8.33, periodo: 'ora' } });
+  assert.equal(r5.annuncio.ral.tipo, 'lordo');
+});
+
+test('"lordo" nel testo: "net gross allowance" non dice quale → non indicato; "brutto" vale lordo', () => {
+  assert.equal(analizza('Salary: €950 monthly internship net gross allowance.').cifra.tipo, 'non indicato');
+  assert.equal(analizza('Stipendio: 1.800 € brutto al mese').cifra.tipo, 'lordo');
+  assert.equal(analizza('Retribuzione: 600 euro al mese per stage extracurriculare').cifra.tipo, 'non indicato');
 });

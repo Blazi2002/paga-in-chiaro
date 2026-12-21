@@ -5,7 +5,8 @@
 //   periodo — anno, mese o ora sbagliato;
 //   netto_come_lordo — pubblicato lordo ma la pagina dice netto;
 //   da_non_pubblicare — la pagina non ha una paga fissa pubblicabile (solo OTE, solo provvigioni, solo netto...).
-// A parte (non nel tasso): "lordo" pubblicato quando la pagina non dice né RAL, né lordo, né gross.
+//   etichetta — lordo/netto sbagliato (dal 21/12 pomeriggio conta come errore).
+// --pubblicato oggi: misura sul data/jobs.json di oggi invece che sul giorno del campione (la misura "dopo").
 // Tasso grezzo e pesato sugli strati (campo/testo × periodo), come per settori e luoghi.
 // Uso: node scripts/verifica/misura-cifre.mjs [--rif test/dati/cifre-riferimento.json] [--parte sviluppo|prova|tutto] [--errori] [--salva]
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -17,12 +18,14 @@ const parte = arg('--parte') || 'tutto';
 const rif = JSON.parse(readFileSync(rifFile, 'utf8'));
 const camp = JSON.parse(readFileSync(rif.campione, 'utf8'));
 // il pubblicato del giorno del campione (dal commit indicato nel riferimento), non quello di oggi
-const jobs = JSON.parse(rif.commit ? execFileSync('git', ['show', `${rif.commit}:data/jobs.json`], { encoding: 'utf8', maxBuffer: 1 << 30 }) : readFileSync('data/jobs.json', 'utf8'));
+const oggi = arg('--pubblicato') === 'oggi';
+const jobs = JSON.parse(rif.commit && !oggi ? execFileSync('git', ['show', `${rif.commit}:data/jobs.json`], { encoding: 'utf8', maxBuffer: 1 << 30 }) : readFileSync('data/jobs.json', 'utf8'));
 const perId = new Map(jobs.annunci.map((a) => [a.id, a]));
 
 const vicino = (x, y) => x != null && y != null && Math.abs(x - y) / Math.max(x, y) <= 0.01;
-// errori principali (contano nel tasso): cifra, periodo, da_non_pubblicare, netto_come_lordo.
-// secondario (contato a parte): lordo_non_detto = pubblicato "lordo" ma la pagina non dice né RAL né lordo né gross.
+// errori (contano tutti nel tasso): cifra, periodo, da_non_pubblicare, e l'etichetta lordo/netto sbagliata:
+//   netto_come_lordo, lordo_non_detto (pubblicato "lordo" ma la pagina non dice RAL, lordo o gross),
+//   lordo_non_mostrato (la pagina dice lordo, la scheda "lordo o netto non indicato").
 export function confronta(pub, e) {
   if (!e.pubblicabile) return { errori: ['da_non_pubblicare'], secondari: [] };
   const r = pub.ral || {};
@@ -35,9 +38,13 @@ export function confronta(pub, e) {
     else if (e.cifre.some((c) => c.periodo === periodo)) errori.push('cifra');
     else errori.push('cifra', 'periodo');
   }
-  if (r.tipo === 'lordo' && e.tipo === 'netto') errori.push('netto_come_lordo');
-  const secondari = r.tipo === 'lordo' && e.tipo === 'non detto' ? ['lordo_non_detto'] : [];
-  return { errori, secondari };
+  // etichetta lordo/netto: conta come errore (decisione di Christian del 21/12, ore 16)
+  // il tipo può dipendere dalla cifra: una cifra accettabile può avere il suo (es. annua senza "lordo", mensile "lorda")
+  const tipo = e.cifre.find((c) => c.tipo && c.periodo === periodo && stessaCifra(c))?.tipo || e.tipo;
+  if (r.tipo === 'lordo' && tipo === 'netto') errori.push('netto_come_lordo');
+  if (r.tipo === 'lordo' && tipo === 'non detto') errori.push('lordo_non_detto');
+  if (r.tipo !== 'lordo' && tipo === 'lordo') errori.push('lordo_non_mostrato');
+  return { errori, secondari: [] };
 }
 
 if (process.argv[1]?.endsWith('misura-cifre.mjs')) {
@@ -62,9 +69,9 @@ if (process.argv[1]?.endsWith('misura-cifre.mjs')) {
   for (const r of errati) for (const t of r.errori) perTipo[t] = (perTipo[t] || 0) + 1;
   const esclusi = rif.etichette.filter((e) => e.escluso).length;
   const secondari = righe.filter((r) => r.secondari.length).length;
-  const ris = { data: rif.creato, parte, annunci: righe.length, esclusi, errori: errati.length, grezzo: +(errati.length / righe.length).toFixed(4), pesato: +pesato.toFixed(4), perTipo, perStrato,
+  const ris = { data: oggi ? jobs.aggiornato : rif.creato, campione: rif.creato, parte, annunci: righe.length, esclusi, errori: errati.length, grezzo: +(errati.length / righe.length).toFixed(4), pesato: +pesato.toFixed(4), perTipo, perStrato,
     lordoNonDetto: secondari };
   console.log(JSON.stringify(ris));
   if (process.argv.includes('--errori') && (parte !== 'prova' || rif.unaVolta)) for (const r of errati) console.log(r.n, r.strato, r.errori.join('+'), JSON.stringify(r.pub), '→ pagina:', JSON.stringify({ cifre: r.e.cifre, tipo: r.e.tipo, nota: r.e.nota }));
-  if (process.argv.includes('--salva')) writeFileSync(`data/verifica/misura-cifre-${rif.creato}-${parte}.json`, JSON.stringify({ ...ris, errati: parte === 'prova' ? undefined : errati.map((r) => ({ n: r.n, errori: r.errori })) }, null, 1) + '\n');
+  if (process.argv.includes('--salva')) writeFileSync(`data/verifica/misura-cifre-${rif.creato}-${parte}${oggi ? `-pubblicato-${jobs.aggiornato}` : ''}.json`, JSON.stringify({ ...ris, errati: parte === 'prova' ? undefined : errati.map((r) => ({ n: r.n, errori: r.errori })) }, null, 1) + '\n');
 }

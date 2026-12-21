@@ -190,7 +190,7 @@ def genera(d, cartella):
     def riga_di(m):
         g = {"2026-12-19": "19/12", "2026-12-20a": "20/12 matt.", "2026-12-20b": "20/12 sera", "2026-12-21": "21/12 matt.", "2026-12-21b": "21/12 pom."}.get(m["data"], m.get("etichetta", m["data"]))
         return f"{g} ({m['annunci']})"
-    pannelli = [("cifre", "Cifre", "obiettivo 2%", 2, "19/12: cifra uguale alla pagina.\nPoi: misura nuova alla cieca, stratificata."),
+    pannelli = [("cifre", "Cifre", "obiettivo 2%", 2, "19/12: solo la cifra. Dal 21/12 conta anche\nl'etichetta lordo/netto (più severo)."),
                 ("settori", "Settori", "obiettivo 5%", 5, "Pesato sul peso dei settori.\n21/12 pom.: metodo con Sonnet, in produzione dal 22/12."),
                 ("luoghi", "Luoghi", "obiettivo 5%", 5, "19/12: giusto se coincide la provincia.\nDal 20/12: deve coincidere il comune (più severo)."),
                 ("modalita", "Modalità di lavoro", "obiettivo 5%", 5, "In sede, ibrido o da remoto.\n ")]

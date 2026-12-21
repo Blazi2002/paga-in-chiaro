@@ -168,7 +168,7 @@ def raccogli():
     usa("data/verifica/misura-luoghi-*.json", "misura dei luoghi sul set di 300 annunci")
 
     # cifre: misura alla cieca su 100 annunci nuovi (la più recente)
-    cifre = sorted((RADICE / "data/verifica").glob("misura-cifre-*-tutto.json"))
+    cifre = sorted(f for f in (RADICE / "data/verifica").glob("misura-cifre-*-tutto.json"))
     d["misura_cifre"] = json.loads(cifre[-1].read_text(encoding="utf-8")) if cifre else None
     d["misure_cifre"] = []
     if d["misura_cifre"]:
@@ -181,6 +181,17 @@ def raccogli():
     d["sospesi_conteggi"] = [json.loads(f.read_text(encoding="utf-8")) for f in sosp]
     if sosp:
         usa("data/verifica/sospesi-*.json", "sospesi per motivo e per fonte (da data/da-guardare.json di ogni giro)")
+    cl = sorted((RADICE / "data/verifica").glob("cambi-lordo-*.json"))
+    d["cambi_lordo"] = json.loads(cl[-1].read_text(encoding="utf-8")) if cl else None
+    if cl:
+        usa(f"data/verifica/{cl[-1].name}", "annunci che cambiano etichetta lordo/netto con la regola del 21/12, per fonte")
+    dopo = sorted((RADICE / "data/verifica").glob("misura-cifre-*-tutto-pubblicato-*.json"))
+    d["misura_cifre_dopo"] = json.loads(dopo[-1].read_text(encoding="utf-8")) if dopo else None
+    if d["misura_cifre_dopo"]:
+        m = d["misura_cifre_dopo"]
+        g = m["data"][8:10] + "/" + m["data"][5:7]
+        d["misure_cifre"].append({"data": m["data"], "etichetta": f"{g} stessi ann.", "dimensione": "cifre", "tasso": m["pesato"], "tipo": "pesato", "annunci": m["annunci"], "set": "cieca"})
+        usa(f"data/verifica/{dopo[-1].name}", "misura delle cifre sugli stessi annunci, sul pubblicato del giorno dopo")
     dec = sorted((RADICE / "sources/verifica").glob("decisioni-sospesi-*.json"))
     d["sospesi_controllo"] = json.loads(dec[-1].read_text(encoding="utf-8")) if dec else None
     if dec:

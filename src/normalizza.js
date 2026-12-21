@@ -98,6 +98,25 @@ export function titoloDaSegnaposto(titolo, link) {
   return pezzi.join(' ') || titolo;
 }
 
+// "Lordo" solo se la pagina lo dice (regola di Christian del 21/12): RAL, lordo, gross o equivalente vicino alla
+// stessa cifra nel testo, oppure un campo che sul sito della fonte è etichettato come lordo. Altrimenti la scheda
+// mostra "lordo o netto non indicato". Campi con l'etichetta "Retribuzione Lorda" sulla pagina (verificato sulle
+// pagine originali del 21/12): Synergie.
+const CAMPO_LORDO_SUL_SITO = /(?:^|\.)synergie-italia\.it$/i;
+export const PAROLA_LORDO = /\blord[oiae]\b|\blord[oiae]\s|\bral\b|r\.a\.l\.?|\bgross\b|\bbrut(?:to|ta|ti|o|a)?\b|before tax/i;
+export function campoLordo(g, r, a) {
+  try { if (CAMPO_LORDO_SUL_SITO.test(new URL(g.url).hostname)) return 'lordo'; } catch { /* url non valido */ }
+  const tt = `${g.titolo}\n${pulisciDatiPersonali(entita(String(g.testo || '')))}`;
+  if (posizioniCifra(tt, r).some((p) => PAROLA_LORDO.test(tt.slice(Math.max(0, p.start - 90), p.end + 30)))) return 'lordo';
+  // la stessa cifra scritta un po' diversa nel testo (1.689 € lordi contro 1690 nel campo), entro il 3%
+  const c = a?.cifra;
+  if (c?.tipo === 'lordo' && c.periodo === r.periodo) {
+    const vic = (x, y) => x != null && y != null && Math.abs(x - y) / Math.max(x, y) <= 0.03;
+    if (vic(c.da ?? c.a, r.da ?? r.a) && vic(c.a ?? c.da, r.a ?? r.da)) return 'lordo';
+  }
+  return 'non indicato';
+}
+
 export function normalizza(grezzo) {
   // il testo può arrivare dalla cache con entità HTML non ancora decodificate
   const g = { ...grezzo, titolo: grezzo.titolo && titoloDaSegnaposto(entita(String(grezzo.titolo)), grezzo.url) };
@@ -122,7 +141,7 @@ export function normalizza(grezzo) {
   let daGuardare = null;
   if (g.retribuzione) {
     const { origine, ...r } = g.retribuzione;
-    ral = { ...r, tipo: 'lordo', dichiarata: 'campo dell’annuncio' };
+    ral = { ...r, tipo: campoLordo(g, r, a), dichiarata: 'campo dell’annuncio' };
     // il campo dice "lorda" ma il testo scrive la stessa cifra come netta ("800 € netti mensili"): vale il testo,
     // e una cifra solo netta non si pubblica (misura cifre 21/12, n. 18)
     const tt = `${g.titolo}\n${testo}`;

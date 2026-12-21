@@ -145,8 +145,10 @@ function descriviGruppo(g, testo) {
 
   let tipo = 'non indicato';
   const lontano = prima.slice(-90) + ' ' + dopo.slice(0, 30);
-  if (/nett/.test(finestra) || (/nett/.test(lontano) && !/lord|\bral\b/.test(finestra))) tipo = 'netto';
-  else if (/lord|\bral\b|gross/.test(lontano)) tipo = 'lordo';
+  // "net gross allowance": netto e lordo insieme, la pagina non dice quale (misura cifre 21/12, n. 12)
+  if (/\bnet(?:t[oia])?\s*(?:\/|or|o|e|and)?\s*(?:gross|lord)|(?:gross|lord[oia])\s*(?:\/|or|o|e|and)?\s*\bnet/.test(lontano)) tipo = 'non indicato';
+  else if (/nett/.test(finestra) || (/nett/.test(lontano) && !/lord|\bral\b/.test(finestra))) tipo = 'netto';
+  else if (/lord|\bral\b|r\.a\.l|gross|brut/.test(lontano)) tipo = 'lordo';
 
   let da = min;
   let a = g.valori.length > 1 ? max : min;

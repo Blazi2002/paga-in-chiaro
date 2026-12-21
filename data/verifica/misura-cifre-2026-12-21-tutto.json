@@ -1,19 +1,21 @@
 {
  "data": "2026-12-21",
+ "campione": "2026-12-21",
  "parte": "tutto",
  "annunci": 98,
  "esclusi": 2,
- "errori": 2,
- "grezzo": 0.0204,
- "pesato": 0.0169,
+ "errori": 14,
+ "grezzo": 0.1429,
+ "pesato": 0.0992,
  "perTipo": {
+  "lordo_non_detto": 12,
   "netto_come_lordo": 1,
   "cifra": 1
  },
  "perStrato": {
   "testo-mese": {
    "annunci": 11,
-   "errori": 0
+   "errori": 1
   },
   "testo-anno": {
    "annunci": 45,
@@ -21,11 +23,11 @@
   },
   "campo-ora": {
    "annunci": 10,
-   "errori": 0
+   "errori": 4
   },
   "campo-anno": {
    "annunci": 12,
-   "errori": 0
+   "errori": 7
   },
   "campo-mese": {
    "annunci": 10,
@@ -36,8 +38,32 @@
    "errori": 0
   }
  },
- "lordoNonDetto": 12,
+ "lordoNonDetto": 0,
  "errati": [
+  {
+   "n": 5,
+   "errori": [
+    "lordo_non_detto"
+   ]
+  },
+  {
+   "n": 6,
+   "errori": [
+    "lordo_non_detto"
+   ]
+  },
+  {
+   "n": 12,
+   "errori": [
+    "lordo_non_detto"
+   ]
+  },
+  {
+   "n": 15,
+   "errori": [
+    "lordo_non_detto"
+   ]
+  },
   {
    "n": 18,
    "errori": [
@@ -48,6 +74,54 @@
    "n": 22,
    "errori": [
     "cifra"
+   ]
+  },
+  {
+   "n": 26,
+   "errori": [
+    "lordo_non_detto"
+   ]
+  },
+  {
+   "n": 30,
+   "errori": [
+    "lordo_non_detto"
+   ]
+  },
+  {
+   "n": 57,
+   "errori": [
+    "lordo_non_detto"
+   ]
+  },
+  {
+   "n": 58,
+   "errori": [
+    "lordo_non_detto"
+   ]
+  },
+  {
+   "n": 62,
+   "errori": [
+    "lordo_non_detto"
+   ]
+  },
+  {
+   "n": 83,
+   "errori": [
+    "lordo_non_detto"
+   ]
+  },
+  {
+   "n": 87,
+   "errori": [
+    "lordo_non_detto"
+   ]
+  },
+  {
+   "n": 88,
+   "errori": [
+    "lordo_non_detto"
    ]
   }
  ]

@@ -34,9 +34,9 @@ function cifraGrande(a) {
   else testo = anno ? `${kappa(r.da).replace('K', '')}–${kappa(r.a)}` : `${euro(r.da).replace(' €', '')}–${euro(r.a)}`;
   let sotto;
   if (anno) sotto = r.tipo === 'non indicato' ? 'all’anno, lordo o netto non indicato' : 'RAL lorda annua';
-  else if (r.periodo === 'mese') sotto = `${r.tipo === 'non indicato' ? 'al mese' : 'lordi al mese'}${r.mensilita ? `, ${r.mensilita} mensilità` : ''}`;
-  else if (r.periodo === 'giorno') sotto = r.tipo === 'non indicato' ? 'al giorno' : 'lordi al giorno';
-  else sotto = r.tipo === 'non indicato' ? 'all’ora' : 'lordi all’ora';
+  else if (r.periodo === 'mese') sotto = `${r.tipo === 'non indicato' ? 'al mese, lordo o netto non indicato' : 'lordi al mese'}${r.mensilita ? `, ${r.mensilita} mensilità` : ''}`;
+  else if (r.periodo === 'giorno') sotto = r.tipo === 'non indicato' ? 'al giorno, lordo o netto non indicato' : 'lordi al giorno';
+  else sotto = r.tipo === 'non indicato' ? 'all’ora, lordo o netto non indicato' : 'lordi all’ora';
   // part-time: la riga sotto la cifra lo dice sempre, così una paga part-time non sembra uno stipendio pieno (20/12)
   if (a.partTime) sotto += r.tempoPieno ? ', riferita al tempo pieno (il posto è part-time)' : ', part-time';
   return { testo, sotto };

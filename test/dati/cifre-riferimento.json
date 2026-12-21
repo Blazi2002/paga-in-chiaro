@@ -208,10 +208,12 @@
     {
      "da": 2009.48,
      "a": 2009.48,
-     "periodo": "mese"
+     "periodo": "mese",
+     "tipo": "lordo"
     }
    ],
-   "tipo": "lordo"
+   "tipo": "non detto",
+   "correzione": "21/12 ore 16, dopo il confronto: 'lordo' sulla pagina si riferisce solo ai 2.009,48 € mensili del livello CCNL; la cifra annua 22.000–28.000 è scritta senza RAL, lordo o gross."
   },
   {
    "n": 17,

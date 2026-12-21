@@ -105,22 +105,40 @@ def costruisci(d, cartella, figure):
     sc = d.get("sospesi_conteggi") or []
     ult = sc[-1] if sc else {}
     giorni_s = [c["data"] for c in sc]
+    pg = ult.get("perGruppo", {"agenzie": {}, "dirette": {}})
+    prec = sc[-2] if len(sc) > 1 else None
     righe_sosp = "".join(
-        "<tr><td>" + e(MOTIVI.get(k, k)) + "</td>" + "".join(f"<td class='num'>{n(c['perMotivo'].get(k, 0))}</td>" for c in sc) + "</tr>"
+        f"<tr><td>{e(MOTIVI.get(k, k))}</td><td class='num'>{n(pg['agenzie'].get(k, 0))}</td><td class='num'>{n(pg['dirette'].get(k, 0))}</td>"
+        + (f"<td class='num'>{n(prec['perMotivo'].get(k, 0))}</td>" if prec else "") + "</tr>"
         for k in sorted(ult.get("perMotivo", {}), key=lambda k: -ult["perMotivo"][k]))
-    tot_sosp = "".join(f"<td class='num'>{n(c['totale'])}</td>" for c in sc)
-    testa_sosp = "".join(f"<th class='num'>{e(data_it(g)[:5])}</th>" for g in giorni_s)
+    tg = ult.get("totaleGruppo", {})
+    tot_sosp = f"<td class='num'>{n(tg.get('agenzie', 0))}</td><td class='num'>{n(tg.get('dirette', 0))}</td>" + (f"<td class='num'>{n(prec['totale'])}</td>" if prec else "")
+    testa_sosp = (f"<th class='num'>Agenzie {e(data_it(ult['data'])[:5]) if ult else ''}</th><th class='num'>Dirette</th>"
+                  + (f"<th class='num'>Tutti {e(data_it(prec['data'])[:5])}</th>" if prec else ""))
     fonti_sosp = ", ".join(f"{e(f['fonte'])} {n(f['totale'])}" for f in ult.get("perFonte", [])[:6])
     ct = ult.get("campoTestoPerPeriodo", {})
     stesso_periodo = sum(v for k, v in ct.items() if k.split(", testo ")[0].replace("campo ", "") == k.split(", testo ")[-1])
     ctl = d.get("sospesi_controllo")
     if ctl and ctl.get("riepilogo"):
         r = ctl["riepilogo"]
-        testo_controllo = (f"Controllo a mano di {r['controllati']} sospesi a caso del {e(data_it(ctl['data']))} sulla pagina originale: "
-                           f"<b>{r['giusti']} erano giusti da pubblicare</b> ({pc(r['giusti'] / r['controllati'])} grezzo, {pc(r.get('pesato', r['giusti'] / r['controllati']))} pesato sui motivi). "
-                           + e(r.get("conclusione", "")))
+        pgr = r.get("perGruppo", {})
+        parti = []
+        for gr, nome in (("dirette", "aziende dirette"), ("agenzie", "agenzie")):
+            x = pgr.get(gr)
+            if x:
+                parti.append(f"{nome}: <b>{x['giusti']} giusti su {x['controllati']}</b>" + (f" ({e(', '.join(x['fonti']))})" if x.get("fonti") else ""))
+        testo_controllo = (f"Controllo a mano di {r['controllati']} sospesi del {e(data_it(ctl['data']))} sulla pagina originale, metà agenzie e metà aziende dirette: "
+                           + "; ".join(parti) + f". Pesato su gruppo e motivo: {pc(r.get('pesato', r['giusti'] / r['controllati']))} giusti da pubblicare. " + e(r.get("conclusione", "")))
     else:
-        testo_controllo = "Controllo a mano di 50 sospesi a caso sulla pagina originale: dopo il giro del 22/12, <b>non disponibile</b> in questa versione."
+        testo_controllo = ("Controllo a mano di 50 sospesi sulla pagina originale (25 di agenzie, 25 di aziende dirette): dopo il giro del 22/12, "
+                           "<b>non disponibile</b> in questa versione.")
+    cl = d.get("cambi_lordo")
+    if cl:
+        testo_lordo = (f"Con la regola nuova {n(cl['daLordoANonIndicato'])} annunci passano da “lordo” a “lordo o netto non indicato” ({e(data_it(cl['prima'])[:5])} → {e(data_it(cl['dopo'])[:5])}): "
+                       + e(", ".join(f"{f['fonte']} {f['daLordoANonIndicato']}" for f in cl["perFonte"][:8])) + ".")
+    else:
+        testo_lordo = "Quanti annunci cambiano etichetta, per fonte: dopo il giro del 22/12, <b>non disponibile</b> in questa versione."
+    mcd = d.get("misura_cifre_dopo")
     righe_luoghi = "".join(f"<tr><td>{e(t)}</td><td class='num'>{v}</td></tr>" for t, v in sorted(luoghi.get("perTipo", {}).items(), key=lambda x: -x[1]))
     righe_uso = "".join(
         f"<tr><td>{e(u['il'][:10])}</td><td>{e(u['modello'].replace('claude-', '').replace('-5-5', ' 5.5').title())}</td>"
@@ -181,8 +199,8 @@ delle aziende e li rende confrontabili.</p>
       contro il {pc(regole_nuovo[0])} delle sole regole. È in produzione dal giro della notte del 22 dicembre.</li>
   <li><b>Luoghi:</b> {pc(luoghi.get('pesato', 0))} di errori sul set di riferimento di 300 annunci (dati pubblicati il {oggi}): <b>sopra l'obiettivo del 5%</b>.
       Le cause trovate sono corrette; la misura “dopo”, alla cieca, è fissata per il 22 dicembre.</li>
-  <li><b>Cifre:</b> {pc(mc.get('pesato', 0))} di errori pesati ({mc.get('errori', 0)} su {mc.get('annunci', 0)}, {pc(mc.get('grezzo', 0))} grezzo) alla cieca su annunci nuovi, obiettivo 2%;
-      i due errori sono corretti. Sospesi dal controllo delle cifre: {n(ult.get('totale', 0))} il {e(data_it(ult['data'])) if ult else '–'}, quasi tutti “campo e testo diversi”.</li>
+  <li><b>Cifre:</b> {pc(mc.get('pesato', 0))} di errori pesati ({mc.get('errori', 0)} su {mc.get('annunci', 0)}) alla cieca su annunci nuovi, contando anche l'etichetta lordo/netto (obiettivo 2%);
+      {mc.get('perTipo', {}).get('lordo_non_detto', 0)} errori su {mc.get('errori', 0)} sono “lordo” non scritto sulla pagina: da stanotte la scheda dice “lordo o netto non indicato”. Sospesi dal controllo delle cifre: {n(ult.get('totale', 0))} il {e(data_it(ult['data'])) if ult else '–'}, quasi tutti “campo e testo diversi”.</li>
   <li><b>Costi:</b> l'unica spesa è il credito prepagato per l'AI ({eur(d['credito'].get('caricato', 0), 0)}); finora spesi {eur(d['ai_totale'])}.</li>
 </ul>
 <h3>Cosa manca al lancio</h3>
@@ -331,9 +349,11 @@ tetto alle agenzie (dal 18/12), controllo di coerenza delle cifre (dal 21/12) e 
 </div>
 <div>
 <p>{mc.get('annunci', 0) + mc.get('esclusi', 0)} annunci nuovi del {oggi}, stratificati per origine della cifra (campo o testo) e periodo, etichettati sulla pagina originale senza guardare il pubblicato
-({mc.get('esclusi', 0)} pagine salvate senza testo, fuori dalla misura). Obiettivo: sotto il 2%. I due errori: un campo “lordo” con il testo che dice
-“800 € netti” (ora non si pubblica: solo netto) e una fascia “100.000 gross and 125.000 gross” letta come 100.000. Corretti con regole e test dal giro del 22/12.
-A parte: {mc.get('lordoNonDetto', 0)} annunci mostrano “lordo” senza che la pagina dica RAL, lordo o gross.</p>
+({mc.get('esclusi', 0)} pagine salvate senza testo, fuori dalla misura). Obiettivo: sotto il 2%. Conta come errore anche l'etichetta lordo/netto sbagliata.</p>
+<p>Errori: {mc.get('perTipo', {}).get('lordo_non_detto', 0)} “lordo” mostrato senza che la pagina dica RAL, lordo o gross (quasi tutti campi strutturati), un “800 € netti” pubblicato come lordo,
+una fascia “100.000 gross and 125.000 gross” letta come 100.000. Tutti corretti con regole e test dal giro del 22/12.
+{('Stessi annunci sul pubblicato del ' + data_it(mcd['data']) + ': <b>' + pc(mcd['pesato']) + ' pesato</b> (' + str(mcd['errori']) + ' su ' + str(mcd['annunci']) + ').') if mcd else 'La misura “dopo” sugli stessi annunci si fa sul pubblicato del 22/12.'}</p>
+<p>{testo_lordo}</p>
 </div>
 </div>
 <h3>Sospesi dal controllo delle cifre</h3>

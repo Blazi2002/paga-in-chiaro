@@ -8,6 +8,25 @@
   "fino_a": 126,
   "provvigioni": 23
  },
+ "perGruppo": {
+  "agenzie": {
+   "provvigioni": 11,
+   "campo_testo": 2477,
+   "fino_a": 102,
+   "variabile_bonus": 8
+  },
+  "dirette": {
+   "campo_testo": 7,
+   "ote": 5,
+   "variabile_bonus": 50,
+   "fino_a": 24,
+   "provvigioni": 12
+  }
+ },
+ "totaleGruppo": {
+  "agenzie": 2598,
+  "dirette": 98
+ },
  "campoTestoPerPeriodo": {
   "campo anno, testo anno": 1230,
   "campo anno, testo mese": 150,
