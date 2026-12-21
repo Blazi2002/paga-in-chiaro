@@ -10,6 +10,7 @@
 
 import { htmlInTesto, inItalia } from '../src/extract.js';
 import { PROVINCE } from '../src/geo-dati.js';
+import { comuneEsatto } from '../src/geo.js';
 
 import { richiesta, leggiTesto, Bloccata, senzaSegreti, robotsConsente, ROBOTS, dettaglioErrore } from './rete.mjs';
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -442,12 +443,20 @@ export function jobPostingDa(html) {
   }
   return null;
 }
-function luogoJsonLd(jp) {
+export function luogoJsonLd(jp) {
   return [jp.jobLocation].flat().filter(Boolean).map((l) => {
     const a = l.address || {};
-    return [a.addressLocality, a.addressRegion, a.addressCountry?.name || a.addressCountry].filter(Boolean).join(', ');
+    // Manpower scrive la regione in addressLocality e il comune in streetAddress ("Puglia" / "BA" / "Castellana Grotte"):
+    // se la località non è un comune e la "via" è esattamente un comune, il comune è quello (luoghi del 21/12)
+    const via = typeof a.streetAddress === 'string' ? a.streetAddress.trim() : '';
+    const sigla = /^[A-Z]{2}$/.test(a.addressRegion || '') ? a.addressRegion : null;
+    const comuneVia = via && !/\d|\b(?:via|viale|v\.le|piazza|p\.za|corso|c\.so|strada|largo|vicolo|loc\.|localit)/i.test(via)
+      && !comuneEsatto(a.addressLocality || '') && comuneEsatto(via, sigla) ? via : null;
+    return [comuneVia, a.addressLocality, a.addressRegion, a.addressCountry?.name || a.addressCountry].filter(Boolean).join(', ');
   }).join(' | ');
 }
+// la pagina in cache ha un luogo senza comune ("Puglia, BA, IT"): la rileggiamo una volta con il lettore nuovo
+export const luogoDaRileggere = (c) => Boolean(c?.grezzo && !c.rl && /^[^,|]+,\s*[A-Z]{2},\s*IT$/.test(String(c.grezzo.luogo || '').trim()) && !comuneEsatto(String(c.grezzo.luogo).split(',')[0]));
 function salarioJsonLd(jp) {
   const b = jp.baseSalary;
   if (!b) return null;
@@ -526,6 +535,21 @@ export async function oracle(az, { maxDettagli = 400 } = {}) {
   return out;
 }
 
+// città all'inizio dell'indirizzo di un annuncio SuccessFactors: le prime 1-4 parole che sono esattamente un comune
+export function cittaDaUrlSf(url) {
+  const m = String(url || '').match(/\/job\/([^/?#]+)\/\d+\/?(?:[?#].*)?$/);
+  if (!m) return '';
+  let slug = m[1].replace(/&apos;|&#39;/g, "'");
+  try { slug = decodeURIComponent(slug); } catch { /* indirizzo con % non valido: lo usiamo com'è */ }
+  const parole = slug.replace(/\([^)]*\)/g, ' ').split(/-+/).filter(Boolean);
+  for (let k = Math.min(4, parole.length - 1); k >= 1; k--) {
+    const nome = parole.slice(0, k).join(' ');
+    const l = comuneEsatto(nome);
+    if (l) return l.comune;
+  }
+  return '';
+}
+
 // --- SAP SuccessFactors, siti "Career Site Builder" (feed pubblico degli annunci)
 export async function successfactors(az) {
   const base = az.url.replace(/\/$/, '');
@@ -534,10 +558,13 @@ export async function successfactors(az) {
   return blocchi(xml, 'item').map((it) => {
     const titolo = htmlInTesto(campo(it, 'title'));
     const luogoTitolo = (titolo.match(/\(([^()]+)\)\s*$/) || [])[1] || '';
+    // il comune nell'indirizzo dell'annuncio (".../job/Milano-Junior-Consultant.../123/") viene dal campo città del sito:
+    // va per primo (EY: il titolo del feed dava "Roma, IT, 00187" per un lavoro a Milano, luoghi del 21/12)
+    const luogoUrl = cittaDaUrlSf(campo(it, 'link'));
     const testo = htmlInTesto(campo(it, 'description'));
     return {
       fonte: 'successfactors', idEsterno: campo(it, 'link'), titolo: titolo.replace(/\s*\([^()]+\)\s*$/, ''), azienda: az.nome,
-      luogo: [luogoTitolo, (testo.match(/Job Location:\s*([^\n]+)/i) || [])[1]].filter(Boolean).join(' | '),
+      luogo: [luogoUrl, luogoTitolo, (testo.match(/Job Location:\s*([^\n]+)/i) || [])[1]].filter(Boolean).join(' | '),
       testo, url: campo(it, 'link'),
       pubblicato: campo(it, 'pubDate') ? new Date(campo(it, 'pubDate')).toISOString() : null,
       reparto: reparto(campo(it, 'category'), (testo.match(/(?:Job Category|Categoria|Area|Function|Funzione)\s*:\s*([^\n]{2,60})/i) || [])[1]),
@@ -752,7 +779,8 @@ export async function sitemap(az, ctx = {}) {
     let c = cache.get(url);
     // le pagine lette dai dati strutturati (hanno 'scade') non cambiano con la versione del lettore di testo
     const superata = c && c.v !== VERSIONE_LETTORE && !(c.grezzo && 'scade' in c.grezzo);
-    if (!c || superata || (lastmod && c.lastmod !== lastmod)) {
+    const rileggiLuogo = luogoDaRileggere(c);
+    if (!c || superata || rileggiLuogo || (lastmod && c.lastmod !== lastmod)) {
       if (nuovi >= max || Date.now() > fine || erroriDiFila >= 15 || bloccato) {
         if (c?.grezzo) out.push(c.grezzo); // vecchia versione, ancora nel sitemap: la aggiorniamo la notte dopo
         continue;
@@ -777,7 +805,7 @@ export async function sitemap(az, ctx = {}) {
       }
       protezioniDiFila = 0;
       if (html) grezzo = daPaginaAnnuncio(html, url, az);
-      c = { lastmod, grezzo, v: VERSIONE_LETTORE };
+      c = { lastmod, grezzo, v: VERSIONE_LETTORE, ...(rileggiLuogo ? { rl: 1 } : {}) };
       cache.set(url, c);
       await pausa(Number(process.env.AGENZIE_PAUSA_MS || 0));
     }

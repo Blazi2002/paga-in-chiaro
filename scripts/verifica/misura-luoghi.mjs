@@ -3,6 +3,7 @@
 // Uso: node scripts/verifica/misura-luoghi.mjs [--rif test/dati/luoghi-riferimento.json] [--ricalcola] [--parte sviluppo|prova|tutto] [--errori] [--salva] [--nome X]
 //   --ricalcola  rifà la scelta del luogo con il codice di oggi dagli ingressi salvati dal giro
 //                (data-cache/luoghi-ingressi.json, cache privata: solo dentro GitHub Actions)
+//   --rigido     con --ricalcola: ordine rigido campo → indirizzo → titolo → testo (senza l'eccezione del posto dichiarato)
 //   --parte      sviluppo = annunci con n dispari (si guardano gli errori per correggere le regole),
 //                prova = n pari (non si guardano: servono a misurare "dopo" alla cieca), tutto = entrambi
 //   --errori     elenca gli errori (mai per la parte "prova", per non contaminarla)
@@ -15,6 +16,7 @@ const arg = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.a
 const rifFile = arg('--rif') || 'test/dati/luoghi-riferimento.json';
 const parte = arg('--parte') || 'tutto';
 const ricalcola = process.argv.includes('--ricalcola');
+const rigido = process.argv.includes('--rigido'); // ordine rigido campo → indirizzo → titolo → testo, per confronto
 const rif = JSON.parse(readFileSync(rifFile, 'utf8'));
 const { annunci } = JSON.parse(readFileSync('data/jobs.json', 'utf8'));
 const perId = new Map(annunci.map((a) => [a.id, a]));
@@ -28,7 +30,7 @@ const primo = (c) => norm(String(c || '').split('/')[0]);
 function luogoDi(a) {
   const ing = ingressi?.[a.id];
   if (!ing) return { citta: a.citta || null, provincia: a.provincia || null, regione: a.regione || null, luogo: a.luogo || '', modalita: a.modalita || '' };
-  const posto = scegliLuogo({ luogo: ing.c, testo: ing.d, titolo: a.titolo, url: ing.u, sede: ing.s });
+  const posto = scegliLuogo({ luogo: ing.c, testo: ing.d, titolo: a.titolo, url: ing.u, sede: ing.s, rigido });
   const remoto = remotoAperto(String(ing.c || ''), ing.d);
   return {
     citta: posto?.comune ?? null, provincia: posto?.sigla ?? null, regione: posto?.regione ?? null,

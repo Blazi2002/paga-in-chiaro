@@ -19,6 +19,8 @@ const ALIAS = {
   'marina romea': 'ravenna', 'marina di ravenna': 'ravenna', 'punta marina': 'ravenna', 'lido adriano': 'ravenna', 'milano marittima': 'cervia',
   'lido di jesolo': 'jesolo', 'marina julia': 'monfalcone', 'sottomarina': 'chioggia', 'bibione': 'san michele al tagliamento', 'lido di venezia': 'venezia',
   'lido di camaiore': 'camaiore', 'marina di pietrasanta': 'pietrasanta', 'ostia': 'roma', 'lido di ostia': 'roma', frattocchie: 'marino', 'marino frattocchie': 'marino', 'fiumicino aeroporto': 'fiumicino', torrazza: 'torrazza piemonte', 'passo corese': 'fara in sabina', 'cologna spiaggia': 'roseto degli abruzzi', 'caslino al piano': 'cadorago', 'agrate': 'agrate brianza', 'san donato': 'san donato milanese', 'pozzuoli (na)': 'pozzuoli',
+  // refusi visti nei titoli (luoghi del 21/12)
+  'zola pedrosa': 'zola predosa',
 };
 
 const REGIONI_EN = {
@@ -121,6 +123,18 @@ function luogo(nome, sigla) {
   return { comune: de && norm(de) === norm(it) ? it : nome, sigla, provincia, regione };
 }
 
+// il testo è esattamente il nome di un comune (o di una frazione nota): per i campi strutturati e gli indirizzi
+export function comuneEsatto(nome, sigla = null) {
+  // "SAN DONA' DI PIAVE", "CANTU'": l'apostrofo al posto dell'accento
+  let k = norm(nome).replace(/([aeiou])'(?= |$)/g, '$1');
+  k = ALIAS[k] || k;
+  const trovati = PER_NOME.get(k);
+  if (!trovati) return null;
+  const c = (sigla && trovati.find((x) => x[1] === sigla)) || trovati.find((x) => CAPOLUOGHI.includes(x)) || trovati[0];
+  return luogo(...c);
+}
+export const capoluogo = (l) => Boolean(l?.comune && CAPOLUOGHI.some(([n, s]) => s === l.sigla && norm(n) === norm(String(l.comune).split('/')[0])));
+
 export function trovaLuogo(...testi) {
   // più sedi separate da "|": quelle chiaramente all'estero non contano
   const tutte = testi.filter(Boolean).join(' | ');
@@ -159,6 +173,13 @@ export function trovaLuogo(...testi) {
     return luogo(...scelto);
   }
   if (soloCapoluoghi) return null;
+  // "Provincia di Lecco", "in provincia di Belluno": la provincia, non il capoluogo (luoghi del 21/12)
+  const mp0 = n.match(/(?:provincia(?: (?:nord|sud|est|ovest)(?:[- ](?:est|ovest))?)? di|province of)\s+([a-z' -]+)/);
+  if (mp0) {
+    const nome = mp0[1].trim();
+    const sigla = PROV_PER_NOME.get(nome) || PROV_PER_NOME.get(nome.split(' ')[0]) || PROV_PER_NOME.get(nome.split(/ (?:e|\(|nord|sud|est|ovest)\b/)[0]);
+    if (sigla) return { comune: null, sigla, provincia: PROVINCE[sigla][0], regione: PROVINCE[sigla][1] };
+  }
   // 2. un capoluogo citato dentro il testo (anche con nome inglese)
   // i nomi di regione e di provincia composti contengono nomi di comuni ("Friuli Venezia Giulia" → Venezia,
   // "Valle d'Aosta" → Aosta, "Forlì-Cesena" → Cesena): si tolgono prima di cercare un capoluogo (verifica di Christian del 20/12)
@@ -225,6 +246,12 @@ export function luogoDalTesto(testo) {
     }
     regione ||= trovaLuogo(m[1]);
   }
+  // nessuna etichetta, ma "in provincia di Belluno (BL)" nel testo: la provincia (Umana, luoghi del 21/12)
+  if (!regione?.sigla) {
+    const mp = String(testo || '').match(/\b(?:in|nella)\s+provincia\s+di\s+([A-ZÀ-Ü][A-Za-zÀ-ÿ'’ -]{2,30}?)\s*(?:\(([A-Z]{2})\))?(?=[\s,.;:)]|$)/);
+    const p = mp && trovaLuogo(`provincia di ${mp[1]}`);
+    if (p?.sigla && (!mp[2] || mp[2] === p.sigla)) return p;
+  }
   return regione;
 }
 
@@ -268,8 +295,10 @@ export function luogoDaUrl(url) {
 // Scelta del luogo dell'annuncio (usata dal giro notturno e dalla ripubblicazione):
 // il campo luogo della fonte se dà un comune; altrimenti testo, titolo, indirizzo e sede unica dell'azienda,
 // purché il comune trovato stia nella provincia o regione indicata dal campo (se il campo ne indica una).
-export function scegliLuogo({ luogo: campo = '', testo = '', titolo = '', url = '', sede = '' } = {}) {
+export function scegliLuogo({ luogo: campo = '', testo = '', titolo = '', url = '', sede = '', rigido = false } = {}) {
   const dalCampo = trovaLuogo(campo);
+  // ordine rigido (solo per la misura del 21/12): campo → indirizzo → titolo → testo, senza eccezioni
+  if (rigido) return (dalCampo?.comune && dalCampo) || [luogoDaUrl(url), luogoDalTitolo(titolo), luogoDalTesto(testo), sede ? trovaLuogo(sede) : null].find((c) => c?.comune) || dalCampo || null;
   // il posto di lavoro dichiarato nel testo ("Sede di lavoro: Fiumicino Aeroporto", "Work location: Ozzano dell'Emilia (BO)",
   // "📍 Sede di lavoro Alta Valle Susa (TO)") vince sul campo luogo, che spesso è la sede legale o la filiale (controllo del 20/12)
   const dich = luogoDichiarato(testo);
@@ -281,8 +310,20 @@ export function scegliLuogo({ luogo: campo = '', testo = '', titolo = '', url = 
   if (dich?.sigla && dalCampo?.comune && dalCampo.sigla === dich.sigla && (soloProvincia || !dich.testo.toLowerCase().includes(String(dalCampo.comune).toLowerCase().split('/')[0]))) return { comune: null, sigla: dich.sigla, provincia: dich.provincia, regione: dich.regione };
   // "Job location: Club Med in Italy or France": più paesi, il campo (sede dell'ufficio) non dice il posto di lavoro
   if (/location:\s*[^.\n]{0,40}\b(?:italy|italia)\s+(?:or|o|and|e|\/)\s+(?:france|francia|spain|spagna|switzerland|svizzera|greece|grecia|portugal|portogallo|abroad|estero)\b/i.test(testo)) return null;
+  // il campo elenca comuni di 3 o più province della stessa regione ("Rome | Latina | Frosinone | Viterbo | Rieti"):
+  // il lavoro è nella regione, non nel primo comune (luoghi del 21/12)
+  const sigleCampo = new Set(String(campo).split('|').map((p) => trovaLuogo(p)).filter((l) => l?.sigla).map((l) => l.sigla));
+  if (sigleCampo.size >= 3 && new Set([...sigleCampo].map((s) => PROVINCE[s]?.[1])).size === 1) {
+    const regione = PROVINCE[[...sigleCampo][0]][1];
+    return { comune: null, sigla: null, provincia: null, regione };
+  }
+  // il campo dà il capoluogo, il titolo nomina dopo il ruolo un altro comune della stessa regione che non è capoluogo
+  // ("Promoter PETFOOD SAN DONA' DI PIAVE" con campo "Treviso", "Merchandiser Tech - Viadana" con "Mantua"): vale il titolo
+  const dalTitolo = luogoDalTitolo(titolo);
+  if (dalCampo?.comune && dalTitolo?.comune && dalTitolo.comune !== dalCampo.comune && dalTitolo.regione === dalCampo.regione && capoluogo(dalCampo) && !capoluogo(dalTitolo)) return dalTitolo;
   if (dalCampo?.comune) return dalCampo;
-  const candidati = [luogoDalTesto(testo), luogoDalTitolo(titolo), luogoDaUrl(url), sede ? trovaLuogo(sede) : null];
+  // senza comune nel campo: indirizzo → titolo → testo → sede unica dell'azienda (ordine deciso da Christian il 21/12)
+  const candidati = [luogoDaUrl(url), luogoDalTitolo(titolo), luogoDalTesto(testo), sede ? trovaLuogo(sede) : null];
   const compatibile = (c) => c?.comune && (!dalCampo || (dalCampo.sigla ? c.sigla === dalCampo.sigla : !dalCampo.regione || c.regione === dalCampo.regione));
   return candidati.find(compatibile) || dalCampo || candidati.find(Boolean) || null;
 }
@@ -298,12 +339,21 @@ export function luogoDalTitolo(titolo) {
     const l = trovaLuogo(p.replace(/\b(?:nuova apertura|appartenente alle categorie protette)\b/gi, ''));
     if (l) return l;
   }
+  // il comune in fondo al titolo senza separatori ("Promoter PETFOOD SAN DONA' DI PIAVE", "Promoter Pet food Zola Pedrosa"):
+  // prima le parole finali più lunghe; mai il titolo intero, mai parole che sono anche nomi comuni ("Vita")
+  const parole = t.replace(/\([^)]*\)|\[[^\]]*\]/g, ' ').trim().split(/\s+/);
+  for (let k = Math.min(4, parole.length - 1); k >= 1; k--) {
+    const fine = parole.slice(-k).join(' ');
+    if (!/^[A-ZÀ-Ü]/.test(fine) || (k === 1 && /^(?:vita|sala|campo|monte|porto|villa|ponte|marina|terme|re|lana)$/i.test(fine))) continue;
+    const l = comuneEsatto(fine);
+    if (l) return l;
+  }
   return null;
 }
 
 // Posto di lavoro dichiarato con un'etichetta forte (non "sede legale", non "filiale di riferimento")
 export function luogoDichiarato(testo) {
-  const m = String(testo || '').match(/(?:sede di lavoro|luogo di lavoro|work location|località di lavoro|📍\s*sede(?: di lavoro)?|presso la sede di)\s*:?\s*([^\n.;•·]{2,60})/i);
+  const m = String(testo || '').match(/(?:sede di lavoro|luogo di lavoro|work location|località di lavoro|📍\s*sede(?: di lavoro)?|presso la sede di|\bsede\s*:)\s*:?\s*([^\n.;•·]{2,60})/i);
   if (!m) return null;
   const pezzo = m[1].replace(/\s+(?:il presente|l'offerta|la sede non|orario|contratto|tipologia|job summary|candidati|ambito)\b.*$/i, '');
   // "Full remote, ma si prediligono profili su Roma…": non è un posto di lavoro

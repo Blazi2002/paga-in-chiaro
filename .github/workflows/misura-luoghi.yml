@@ -1,0 +1,42 @@
+name: Misura dei luoghi
+# Manuale. Rimisura i luoghi sul set di riferimento (test/dati/luoghi-riferimento.json) con il codice di oggi,
+# dagli ingressi salvati dal giro notturno nella cache privata (nessuna lettura delle fonti).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: aggiorna
+  cancel-in-progress: false
+jobs:
+  misura:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Ingressi del giro notturno (cache privata)
+        uses: actions/cache/restore@v4
+        with:
+          path: data-cache
+          key: agenzie-${{ github.run_id }}
+          restore-keys: agenzie-
+      - name: Misura
+        run: |
+          for P in prova sviluppo tutto; do
+            node scripts/verifica/misura-luoghi.mjs --parte $P --salva --nome pubblicato
+            node scripts/verifica/misura-luoghi.mjs --parte $P --ricalcola --salva --nome ricalcolato
+            node scripts/verifica/misura-luoghi.mjs --parte $P --ricalcola --rigido --salva --nome ordine-rigido
+          done
+          node scripts/verifica/misura-luoghi.mjs --parte sviluppo --ricalcola --errori
+      - name: Salva i risultati (solo conteggi)
+        run: |
+          git config user.name "paga-in-chiaro-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/verifica/misura-luoghi-*.json
+          git diff --cached --quiet || git commit -m "Misura dei luoghi $(date -u +%F)"
+          git pull --rebase origin main && git push

@@ -94,3 +94,33 @@ test('verifica del 19/12: città estera tra parentesi in fondo al titolo ("BDR |
   assert.equal(titoloEstero('BDR | Italian Market (Barcelona)'), true);
   assert.equal(titoloEstero('BDR | Italian Market (Milan)'), false);
 });
+
+test('luoghi del 21/12 (set nuovo, parte sviluppo): ogni errore una regola', async () => {
+  const { trovaLuogo, scegliLuogo, luogoDichiarato, luogoDalTitolo } = await import('../src/geo.js');
+  // "Provincia di Lecco", "provincia nord-ovest di Monza e Brianza", "in provincia di Belluno (BL)": la provincia, non il capoluogo
+  assert.deepEqual([trovaLuogo('Provincia di Lecco')?.comune, trovaLuogo('Provincia di Lecco')?.sigla], [null, 'LC']);
+  assert.deepEqual([trovaLuogo('provincia nord-ovest di Monza e Brianza')?.comune, trovaLuogo('provincia nord-ovest di Monza e Brianza')?.sigla], [null, 'MB']);
+  assert.equal(scegliLuogo({ luogo: 'Lecco | Italy', testo: 'Sede di lavoro: Provincia di Lecco .' }).comune, null);
+  assert.equal(scegliLuogo({ luogo: 'Lecco | Italy', testo: 'Sede di lavoro: Provincia di Lecco .' }).sigla, 'LC');
+  // campo = capoluogo, titolo = comune vero (Praesidium, Target)
+  assert.equal(scegliLuogo({ luogo: 'Treviso | Italy', titolo: "Promoter PETFOOD SAN DONA' DI PIAVE" }).comune, 'San Donà di Piave');
+  assert.equal(scegliLuogo({ luogo: 'Venice | Italy', titolo: 'Promoter PETFOOD - SANTA MARIA DI SALA' }).comune, 'Santa Maria di Sala');
+  assert.equal(scegliLuogo({ luogo: 'Bologna | Italy', titolo: 'Promoter Pet food Zola Pedrosa' }).comune, 'Zola Predosa');
+  // ma non al contrario: campo = comune vero, titolo = capoluogo del negozio ("Addetti/e Vendita Bergamo" a Curno)
+  assert.equal(scegliLuogo({ luogo: 'Curno, IT', titolo: 'Addetti/e Vendita Bergamo' }).comune, 'Curno');
+  assert.equal(luogoDalTitolo('Sales Specialist Ramo Vita'), null);
+  // "Sede : Pero (MI)" nel testo vince sul campo "MILANO, LOMBARDIA" (UNA Hotels Expo Fiera Milano)
+  assert.equal(luogoDichiarato('ambiente di lavoro inclusivo. Sede : Pero (MI)')?.comune, 'Pero');
+  assert.equal(scegliLuogo({ luogo: 'MILANO, LOMBARDIA, Italy | IT', testo: "all' UNA HOTELS Expo Fiera Milano di Pero (MI). Sede : Pero (MI)" }).comune, 'Pero');
+  // il campo elenca comuni di 3+ province della stessa regione: la regione (Ali Professional, Sales Area Manager Lazio)
+  const lazio = scegliLuogo({ luogo: 'Rome | Metropolitan City of Rome Capital | Italy | IT | Rome Italy | Latina Italy | Frosinone Italy | Aprilia Italy | Viterbo Italy | Rieti Italy', titolo: 'SALES AREA MANAGER - LAZIO' });
+  assert.deepEqual([lazio.comune, lazio.regione], [null, 'Lazio']);
+  // due province o regioni diverse: resta il primo comune
+  assert.equal(scegliLuogo({ luogo: 'Milano | Roma | Torino' }).comune, 'Milano');
+});
+
+test('luoghi del 21/12: "in provincia di Belluno (BL)" nel testo senza altre etichette → la provincia', async () => {
+  const { scegliLuogo } = await import('../src/geo.js');
+  const l = scegliLuogo({ luogo: 'Italia', testo: 'Per importante realtà leader nel settore manufacturing made in Italy in provincia di Belluno (BL), cerchiamo PROGETTISTA' });
+  assert.deepEqual([l?.comune, l?.sigla], [null, 'BL']);
+});
