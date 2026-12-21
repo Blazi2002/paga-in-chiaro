@@ -12,13 +12,19 @@
 // Tasso = annunci sbagliati / annunci con un esito (grezzo, non pesato).
 //
 // Soglie a cricchetto (data/qualita/soglie.json, salvate dal giro): l'ultimo tasso misurato è la soglia massima.
-//   - tasso di stanotte > soglia → BLOCCA: esce con errore, il giro non salva e non pubblica (resta il sito di ieri),
-//     e il riepilogo dice quali annunci sono peggiorati;
-//   - tasso ≤ soglia → la soglia scende al tasso di stanotte (mai sale) e lo stato si aggiorna.
+// Margine per il rumore (decisione di Christian del 21/12, 20:34): errori attesi alla soglia = soglia × annunci misurati.
+//   - almeno 2 errori in più → BLOCCA: esce con errore, il giro non salva e non pubblica (resta il sito di ieri),
+//     scrive il blocco in data/qualita/blocchi.json e il riepilogo dice quali annunci sono peggiorati;
+//   - 1 errore in più (meno di 2) → ⚠️ segnalato, non blocca, la soglia resta quella;
+//   - nessun errore in più → la soglia scende al tasso di stanotte (mai sale) e lo stato si aggiorna.
+// Annunci cambiati alla fonte: se titolo, luogo o descrizione di un annuncio del set non sono più quelli della notte
+// prima (impronta in data/qualita/stato.json), l'etichetta può essere vecchia: l'annuncio esce dalla misura finché
+// non viene rietichettato sulla pagina nuova, ed è segnalato.
 // Le soglie non si allargano mai: lo script non le alza e test/cricchetto.test.js controlla la cronologia.
 //
 // Uso: node scripts/controlla-qualita.mjs [--prova]   (--prova: misura e stampa, non scrive niente)
 import { readFileSync, writeFileSync, existsSync, mkdirSync, appendFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { confronta as confrontaCifra } from './verifica/misura-cifre.mjs';
 import { giudicaTutto as giudicaLuogo } from './verifica/misura-luoghi.mjs';
 
@@ -64,9 +70,23 @@ export function setDiRiferimento() {
   return sets;
 }
 
-// misura: esiti di stanotte + esiti precedenti per gli annunci non pubblicati
-export function misura(annunci, statoPrima = {}) {
+// impronta del contenuto alla fonte (non dei campi che calcoliamo noi): titolo, luogo come scritto, descrizione
+export function impronta(a, descrizione = '') {
+  const t = [a.titolo, a.luogo, String(descrizione || '').replace(/\s+/g, ' ').trim()].join('\n');
+  return createHash('sha1').update(t).digest('hex').slice(0, 16);
+}
+
+// misura: esiti di stanotte + esiti precedenti per gli annunci non pubblicati; esclusi gli annunci cambiati alla fonte
+export function misura(annunci, statoPrima = {}, { impronte = {}, improntePrima = {}, cambiatiPrima = {}, oggi = '' } = {}) {
   const perId = new Map(annunci.map((a) => [a.id, a]));
+  const cambiati = { ...cambiatiPrima };
+  const nuoviCambiati = [];
+  for (const [id, imp] of Object.entries(impronte)) {
+    if (improntePrima[id] && improntePrima[id] !== imp && !cambiati[id]) {
+      cambiati[id] = { il: oggi, titolo: perId.get(id)?.titolo || null, azienda: perId.get(id)?.azienda || null };
+      nuoviCambiati.push(id);
+    }
+  }
   const sets = setDiRiferimento();
   const risultato = {}; const stato = {}; const peggiorati = {};
   for (const [ind, voci] of Object.entries(sets)) {
@@ -74,7 +94,7 @@ export function misura(annunci, statoPrima = {}) {
     const esiti = {};
     let misurati = 0; let ereditati = 0; let errori = 0;
     for (const v of voci) {
-      if (!v.id) continue;
+      if (!v.id || cambiati[v.id]) continue;
       const a = perId.get(v.id);
       let esito;
       if (a) { esito = v.giudica(a); misurati++; } else if (prima[v.id]) { esito = prima[v.id]; ereditati++; } else continue;
@@ -86,46 +106,70 @@ export function misura(annunci, statoPrima = {}) {
     risultato[ind] = { annunci: conEsito, misuratiStanotte: misurati, ereditati, errori, tasso: conEsito ? +(errori / conEsito).toFixed(4) : null };
     stato[ind] = esiti;
   }
-  return { risultato, stato, peggiorati };
+  return { risultato, stato, peggiorati, cambiati, nuoviCambiati };
 }
 
 // cricchetto: fuori soglia se il tasso supera la soglia; altrimenti la soglia scende al tasso (non sale mai)
+export const MARGINE = 2; // annunci sbagliati in più rispetto alla soglia per bloccare
 export function decidi(soglie, risultato) {
-  const sopra = []; const nuove = { ...soglie };
+  const sopra = []; const attenzione = []; const nuove = { ...soglie };
   for (const [ind, r] of Object.entries(risultato)) {
     if (r.tasso == null) continue;
-    if (soglie[ind] != null && r.tasso > soglie[ind] + 1e-9) sopra.push(ind);
-    else nuove[ind] = soglie[ind] == null ? r.tasso : Math.min(soglie[ind], r.tasso);
+    if (soglie[ind] == null) { nuove[ind] = r.tasso; continue; }
+    const inPiu = r.errori - soglie[ind] * r.annunci; // errori oltre quelli ammessi dalla soglia
+    // tolleranza 0,05 annunci: le soglie sono salvate con 4 decimali, gli errori sono numeri interi
+    if (inPiu >= MARGINE - 0.05) sopra.push(ind);
+    else if (inPiu > 0.05) attenzione.push(ind);
+    else nuove[ind] = Math.min(soglie[ind], r.tasso);
   }
-  return { sopra, nuove: sopra.length ? { ...soglie } : nuove };
+  return { sopra, attenzione, nuove: sopra.length ? { ...soglie } : nuove };
 }
 
 if (process.argv[1]?.endsWith('controlla-qualita.mjs')) {
   const jobs = leggi('data/jobs.json');
   const soglie = existsSync(FILE_SOGLIE) ? leggi(FILE_SOGLIE) : { soglie: {} };
-  const statoPrima = existsSync(FILE_STATO) ? leggi(FILE_STATO).esiti || {} : {};
-  const { risultato, stato, peggiorati } = misura(jobs.annunci, statoPrima);
-  const { sopra, nuove } = decidi(soglie.soglie, risultato);
+  const prima = existsSync(FILE_STATO) ? leggi(FILE_STATO) : {};
+  // descrizioni del giro (cache privata del workflow, se c'è) per riconoscere gli annunci cambiati alla fonte
+  const descr = existsSync('data-cache/descrizioni.json') ? leggi('data-cache/descrizioni.json') : {};
+  const idSet = new Set(Object.values(setDiRiferimento()).flat().map((v) => v.id).filter(Boolean));
+  const impronte = {};
+  for (const a of jobs.annunci) if (idSet.has(a.id)) impronte[a.id] = impronta(a, descr[a.id]?.d ?? descr[a.id] ?? '');
+  const { risultato, stato, peggiorati, cambiati, nuoviCambiati } = misura(jobs.annunci, prima.esiti || {},
+    { impronte, improntePrima: prima.impronte || {}, cambiatiPrima: prima.cambiati || {}, oggi: jobs.aggiornato });
+  const { sopra, attenzione, nuove } = decidi(soglie.soglie, risultato);
   const righe = [];
   for (const [ind, r] of Object.entries(risultato)) {
     const s = soglie.soglie[ind];
-    const fuori = sopra.includes(ind);
-    righe.push(`${fuori ? '❌' : '✅'} ${NOMI[ind]}: ${r.errori} su ${r.annunci} = ${(r.tasso * 100).toFixed(1)}% (soglia ${s != null ? (s * 100).toFixed(1) + '%' : 'nessuna'}; misurati stanotte ${r.misuratiStanotte}, ereditati ${r.ereditati})`);
+    const segno = sopra.includes(ind) ? '❌' : attenzione.includes(ind) ? '⚠️' : '✅';
+    const ammessi = s != null ? (s * r.annunci).toFixed(1) : '–';
+    righe.push(`${segno} ${NOMI[ind]}: ${r.errori} su ${r.annunci} = ${(r.tasso * 100).toFixed(1)}% (soglia ${s != null ? (s * 100).toFixed(1) + '%' : 'nessuna'}, cioè ${ammessi} errori ammessi; blocca da ${MARGINE} in più; misurati stanotte ${r.misuratiStanotte}, ereditati ${r.ereditati})`);
   }
   const dett = Object.entries(peggiorati).flatMap(([ind, xs]) => xs.map((x) => `   - ${NOMI[ind]}: ${x.azienda} | ${x.titolo} (${x.id}) → ${x.tipo || 'sbagliato'}`));
-  const testo = ['### Cancello di qualità (la qualità può solo salire)', ...righe, ...(dett.length ? ['Annunci del set di riferimento giusti ieri e sbagliati stanotte:', ...dett] : [])].join('\n');
+  const camb = nuoviCambiati.map((id) => `   - ${cambiati[id].azienda} | ${cambiati[id].titolo} (${id})`);
+  const daRietichettare = Object.keys(cambiati).length;
+  const testo = ['### Cancello di qualità (la qualità può solo salire)', ...righe,
+    ...(dett.length ? ['Annunci del set di riferimento giusti ieri e sbagliati stanotte:', ...dett] : []),
+    ...(camb.length ? ['Annunci del set cambiati alla fonte stanotte (fuori dalla misura finché non si rietichettano):', ...camb] : []),
+    ...(daRietichettare ? [`Annunci del set da rietichettare sulla pagina nuova: ${daRietichettare} (data/qualita/stato.json → cambiati)`] : [])].join('\n');
   console.log(testo);
   if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, testo + '\n');
+  mkdirSync('data/qualita', { recursive: true });
+  const FILE_BLOCCHI = 'data/qualita/blocchi.json';
+  const blocchi = existsSync(FILE_BLOCCHI) ? leggi(FILE_BLOCCHI) : [];
   if (sopra.length) {
-    console.error(`\nPUBBLICAZIONE BLOCCATA: peggiorano ${sopra.map((x) => NOMI[x]).join(', ')}. Il sito resta quello di ieri.`);
+    if (!prova) {
+      blocchi.push({ data: jobs.aggiornato, indicatori: sopra, risultato: Object.fromEntries(sopra.map((k) => [k, { ...risultato[k], soglia: soglie.soglie[k] }])),
+        colpevoli: Object.fromEntries(sopra.map((k) => [k, peggiorati[k] || []])) });
+      writeFileSync(FILE_BLOCCHI, JSON.stringify(blocchi, null, 1) + '\n');
+    }
+    console.error(`\nPUBBLICAZIONE BLOCCATA: peggiorano ${sopra.map((x) => NOMI[x]).join(', ')} di almeno ${MARGINE} annunci. Il sito resta quello di ieri.`);
     process.exit(1);
   }
   if (!prova) {
     writeFileSync(FILE_SOGLIE, JSON.stringify({ nota: soglie.nota, aggiornate: jobs.aggiornato, soglie: nuove }, null, 1) + '\n');
-    mkdirSync('data/qualita', { recursive: true });
-    writeFileSync(FILE_STATO, JSON.stringify({ aggiornato: jobs.aggiornato, risultato, esiti: stato }) + '\n');
+    writeFileSync(FILE_STATO, JSON.stringify({ aggiornato: jobs.aggiornato, risultato, attenzione, esiti: stato, impronte: { ...(prima.impronte || {}), ...impronte }, cambiati }) + '\n');
     const storico = existsSync('data/qualita/storico.json') ? leggi('data/qualita/storico.json') : [];
-    storico.push({ data: jobs.aggiornato, ...Object.fromEntries(Object.entries(risultato).map(([k, r]) => [k, r.tasso])) });
+    storico.push({ data: jobs.aggiornato, ...Object.fromEntries(Object.entries(risultato).map(([k, r]) => [k, r.tasso])), ...(attenzione.length ? { attenzione } : {}) });
     writeFileSync('data/qualita/storico.json', JSON.stringify(storico, null, 1) + '\n');
   }
 }

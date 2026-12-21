@@ -43,3 +43,18 @@ test('email di contatto: nelle pagine non c\'è in chiaro (la compone il browser
   }
   assert.match(readFileSync('note-legali.html', 'utf8'), /gestito da Christian \(su GitHub/);
 });
+
+test('dominio definitivo pagainchiaro.it (21/12): canonical su ogni pagina, sitemap e robots.txt', async () => {
+  const { DOMINIO, sitemap, FILE_SITO } = await import('../scripts/prepara-sito.mjs');
+  assert.equal(DOMINIO, 'https://pagainchiaro.it');
+  for (const [f, p] of [['index.html', '/'], ['privacy.html', '/privacy.html'], ['note-legali.html', '/note-legali.html']]) {
+    assert.match(readFileSync(f, 'utf8'), new RegExp(`<link rel="canonical" href="https://pagainchiaro\\.it${p.replace('.', '\\.')}">`), f);
+  }
+  const sm = sitemap(['/'], '2026-12-21');
+  assert.match(sm, /<loc>https:\/\/pagainchiaro\.it\/<\/loc>/);
+  const robots = readFileSync('robots.txt', 'utf8');
+  assert.match(robots, /Sitemap: https:\/\/pagainchiaro\.it\/sitemap\.xml/);
+  assert.match(robots, /User-agent: GPTBot\nDisallow: \//); // niente addestramento AI
+  assert.doesNotMatch(robots, /Disallow: \/data/); // i dati servono a Google per vedere gli annunci
+  assert.ok(FILE_SITO.includes('robots.txt'));
+});

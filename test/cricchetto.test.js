@@ -45,13 +45,42 @@ test('le soglie di qualità si stringono soltanto (cronologia di data/qualita/so
 });
 
 test('cricchetto: un indicatore che peggiora blocca, uno che migliora stringe la soglia', () => {
+  // decisione del 21/12 (20:34): blocca solo con almeno 2 annunci sbagliati in più rispetto alla soglia; 1 in più = ⚠️
   const s = { cifre: 0.05, luoghi: 0.08 };
-  const meglio = decidi(s, { cifre: { tasso: 0.03 }, luoghi: { tasso: 0.08 } });
+  const meglio = decidi(s, { cifre: { tasso: 0.03, errori: 3, annunci: 100 }, luoghi: { tasso: 0.08, errori: 24, annunci: 300 } });
   assert.deepEqual(meglio.sopra, []);
+  assert.deepEqual(meglio.attenzione, []);
   assert.deepEqual(meglio.nuove, { cifre: 0.03, luoghi: 0.08 });
-  const peggio = decidi(s, { cifre: { tasso: 0.02 }, luoghi: { tasso: 0.0801 } });
-  assert.deepEqual(peggio.sopra, ['luoghi']);
+  const peggio = decidi(s, { cifre: { tasso: 0.02, errori: 2, annunci: 100 }, luoghi: { tasso: 26 / 300, errori: 26, annunci: 300 } });
+  assert.deepEqual(peggio.sopra, ['luoghi']); // 26 contro 24 ammessi: 2 in più
   assert.deepEqual(peggio.nuove, s); // se si blocca, nessuna soglia cambia
-  assert.deepEqual(decidi({}, { settori: { tasso: 0.17 } }).nuove, { settori: 0.17 }); // prima misura = prima soglia
-  assert.deepEqual(decidi({ modalita: 0 }, { modalita: { tasso: 0.01 } }).sopra, ['modalita']);
+  assert.deepEqual(decidi({}, { settori: { tasso: 0.17, errori: 17, annunci: 100 } }).nuove, { settori: 0.17 }); // prima misura = prima soglia
+  assert.deepEqual(decidi({ modalita: 0 }, { modalita: { tasso: 2 / 96, errori: 2, annunci: 96 } }).sopra, ['modalita']);
+});
+
+test('margine per il rumore: un solo annuncio in più segnala ⚠️ ma non blocca, e la soglia non sale', () => {
+  const s = { luoghi: 0.08 };
+  const uno = decidi(s, { luoghi: { tasso: 25 / 300, errori: 25, annunci: 300 } });
+  assert.deepEqual(uno.sopra, []);
+  assert.deepEqual(uno.attenzione, ['luoghi']);
+  assert.equal(uno.nuove.luoghi, 0.08); // la soglia resta, non sale al 8,3%
+  assert.deepEqual(decidi({ settori: 0.1736 }, { settori: { tasso: 0.1736, errori: 100, annunci: 576 } }).attenzione, []); // arrotondamento non conta
+  assert.deepEqual(decidi({ modalita: 0 }, { modalita: { tasso: 1 / 96, errori: 1, annunci: 96 } }).sopra, []);
+});
+
+test('annunci cambiati alla fonte: escono dalla misura e restano fuori finché non si rietichettano', async () => {
+  const { misura, impronta } = await import('../scripts/controlla-qualita.mjs');
+  const { annunci } = JSON.parse(readFileSync('data/jobs.json', 'utf8'));
+  const base = misura(annunci);
+  const id = Object.keys(base.stato.luoghi)[0];
+  const a = annunci.find((x) => x.id === id);
+  const imp = impronta(a, 'descrizione di ieri');
+  assert.notEqual(impronta(a, 'descrizione cambiata'), imp);
+  assert.equal(impronta({ ...a }, 'descrizione  di   ieri'), imp); // spazi diversi: stesso contenuto
+  const m = misura(annunci, base.stato, { impronte: { [id]: impronta(a, 'descrizione cambiata') }, improntePrima: { [id]: imp }, oggi: '2026-12-22' });
+  assert.deepEqual(m.nuoviCambiati, [id]);
+  assert.ok(!(id in m.stato.luoghi));
+  assert.equal(m.risultato.luoghi.annunci, base.risultato.luoghi.annunci - 1);
+  const dopo = misura(annunci, m.stato, { impronte: { [id]: impronta(a, 'descrizione cambiata') }, improntePrima: { [id]: impronta(a, 'descrizione cambiata') }, cambiatiPrima: m.cambiati });
+  assert.ok(!(id in dopo.stato.luoghi)); // resta fuori anche la notte dopo
 });

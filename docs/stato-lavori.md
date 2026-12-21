@@ -309,3 +309,11 @@ Chi ha un clone vecchio del repository deve rifarlo da zero.
 ## 21/12 sera: la qualità può solo salire
 
 - Regola permanente in docs/decisioni-operative.md. Cancello di qualità nel giro notturno (scripts/controlla-qualita.mjs): se un indicatore supera la sua soglia a cricchetto il giro non salva e non pubblica e apre una segnalazione. Soglie iniziali (pubblicato del 21/12, grezzo): cifre 14,3%, settori 17,4%, luoghi 8,7%, modalità 0%. Test: test/cricchetto.test.js, minimi in test/minimi.json (203 test, 770 controlli).
+
+## 21/12 sera (20:34): cancello robusto, lancio, modello, priorità, dominio
+
+- Cancello di qualità: blocca solo con 2+ annunci sbagliati in più della soglia (1 = ⚠️); annunci del set cambiati alla fonte esclusi finché non si rietichettano; blocchi registrati in data/qualita/blocchi.json (anche quando il giro non salva) e avviso in cima al report della sera dopo due notti; settori AI a temperatura 0 (con ripiego segnalato se il modello la rifiuta) e cache.
+- Lancio lunedì 18/1/2027 (slitta di una settimana se un criterio non è vero); calendario in docs/decisioni-operative.md; conto alla rovescia nel report della sera.
+- Modello: niente account, dati personali, pagamenti; solo traffico e notorietà.
+- Priorità nuove: PA prima (report entro il 24/12), poi aziende per annunci con RAL stimati, pagine SEO prima del lancio, mappa delle fonti dopo.
+- Dominio https://pagainchiaro.it: canonical su tutte le pagine, robots.txt (addestramento AI bloccato), sitemap.xml generata da prepara-sito. Niente CNAME finché il DNS non è attivo.

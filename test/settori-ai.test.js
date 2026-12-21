@@ -107,3 +107,21 @@ test('credito finito: l\'errore 400 "credit balance is too low" è riconosciuto 
   const fetchFn = async () => ({ ok: false, status: 400, text: async () => '{"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API."}}' });
   await assert.rejects(classificaGruppo('d', [{ titolo: 'x' }], { chiave: 'k', fetchFn }), (e) => e.creditoFinito === true && e.status === 400);
 });
+
+test('stabilità dei settori (21/12): temperatura 0 in ogni richiesta, stessa chiave di cache per lo stesso annuncio', async () => {
+  const { richiesta, chiaveCache, classificaGruppo, avvisiStabilita } = await import('../src/settori-ai.js');
+  for (const m of ['claude-sonnet-5-5', 'claude-haiku-5-5']) assert.equal(richiesta('def', [{ titolo: 'Contabile' }], m).temperature, 0);
+  const a = { id: 'x1', titolo: 'Contabile senior', azienda: 'Ferrero' };
+  assert.equal(chiaveCache(a, 'descr'), chiaveCache({ ...a }, 'descr'));
+  // un modello che rifiuta la temperatura: si riprova una volta senza e lo si segnala
+  const corpi = [];
+  const fetchFn = async (_u, o) => {
+    const b = JSON.parse(o.body); corpi.push(b);
+    if ('temperature' in b) return new Response(JSON.stringify({ error: { message: 'temperature is not supported' } }), { status: 400 });
+    return new Response(JSON.stringify({ content: [{ type: 'tool_use', name: 'classifica', input: { risultati: [{ n: 1, settore: 'Finanza e amministrazione', confidenza: 'alta' }] } }], usage: {} }), { status: 200 });
+  };
+  await classificaGruppo('def', [{ titolo: 'Contabile' }], { chiave: 'k', fetchFn, modello: 'claude-sonnet-5-5' }).catch(() => null);
+  assert.equal(corpi.length, 2);
+  assert.ok(!('temperature' in corpi[1]));
+  assert.ok(avvisiStabilita.some((x) => /temperature/.test(x)));
+});

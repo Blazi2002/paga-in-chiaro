@@ -155,9 +155,13 @@ Rispondi solo con lo strumento "classifica".`;
 
 export const STRUMENTO_OBBLIGATO = (modello) => /haiku/.test(modello);
 
-export function richiesta(definizioni, voci, modello = MODELLO) {
+// Stabilità (decisione di Christian del 21/12): stesse risposte per lo stesso titolo. La cache (data/settori-ai.json,
+// chiave titolo + azienda/cliente) fa sì che un titolo già classificato non si richieda più; la temperatura 0 toglie
+// la casualità quando si chiede. Se un modello rifiutasse il parametro, si riprova una volta senza e lo si segnala.
+export function richiesta(definizioni, voci, modello = MODELLO, { senzaTemperatura = false } = {}) {
   return {
     model: modello,
+    ...(senzaTemperatura ? {} : { temperature: 0 }),
     // senza strumento obbligato il modello può ragionare prima di rispondere: più spazio (si paga solo quello usato)
     max_tokens: STRUMENTO_OBBLIGATO(modello) ? 60 + 40 * voci.length : 8000,
     system: [{ type: 'text', text: istruzioni(definizioni), cache_control: { type: 'ephemeral' } }],
@@ -169,15 +173,25 @@ export function richiesta(definizioni, voci, modello = MODELLO) {
 }
 
 // Una chiamata per un gruppo di annunci (20-25): ritorna [{ settore, confidenza }] nello stesso ordine, e l'uso di token.
+export const avvisiStabilita = [];
 export async function classificaGruppo(definizioni, voci, { chiave, fetchFn = fetch, modello = MODELLO } = {}) {
-  const r = await fetchFn('https://api.anthropic.com/v1/messages', {
+  const chiedi = (opz) => fetchFn('https://api.anthropic.com/v1/messages', {
     method: 'POST',
     headers: { 'x-api-key': chiave, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-    body: JSON.stringify(richiesta(definizioni, voci, modello)),
+    body: JSON.stringify(richiesta(definizioni, voci, modello, opz)),
   });
+  let r = await chiedi();
+  let corpo = null;
   if (!r.ok) {
     // il corpo dell'errore dice il motivo (modello, parametro): lo teniamo, senza mai stampare la chiave
-    const corpo = await r.text().catch(() => '');
+    corpo = await r.text().catch(() => '');
+    if (r.status === 400 && /temperature/i.test(corpo)) {
+      if (!avvisiStabilita.length) avvisiStabilita.push(`${modello} non accetta temperature 0: risposte stabili solo grazie alla cache`);
+      r = await chiedi({ senzaTemperatura: true });
+      corpo = r.ok ? null : await r.text().catch(() => '');
+    }
+  }
+  if (!r.ok) {
     // credito finito: Anthropic risponde 400 "credit balance is too low" (vale per tutti i modelli dello stesso conto)
     throw Object.assign(new Error(`API ${r.status} ${corpo.slice(0, 300)}`), { status: r.status, creditoFinito: /credit balance/i.test(corpo) });
   }

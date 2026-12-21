@@ -9,7 +9,7 @@
 // Scrive: data/settori-ai.json = { "<titolo normalizzato>": { settore, confidenza, modello, il } } (solo titoli, pubblici).
 // Senza ANTHROPIC_API_KEY non fa niente. La chiave sta solo nei secret di GitHub.
 import { readFileSync, writeFileSync, existsSync, appendFileSync } from 'node:fs';
-import { riepilogoSpesa, chiaveCache, pulisciDescrizione, classificaGruppo, costo, MODELLO, versioneDefinizioni, repartoUtile, blocchiDefinizioni, daRifare } from '../src/settori-ai.js';
+import { riepilogoSpesa, chiaveCache, pulisciDescrizione, classificaGruppo, avvisiStabilita, costo, MODELLO, versioneDefinizioni, repartoUtile, blocchiDefinizioni, daRifare } from '../src/settori-ai.js';
 import { settoreForzato } from '../src/settori.js';
 import { settoreDaReparto } from '../src/reparti.js';
 
@@ -100,4 +100,5 @@ if (fatti || creditoFinito) storico.push(creditoFinito ? { ...voce, creditoFinit
 writeFileSync(FILE_USO, JSON.stringify(storico, null, 1) + '\n');
 const conf = Object.values(cache).reduce((m, x) => ((m[x.confidenza] = (m[x.confidenza] || 0) + 1), m), {});
 riepiloga(fatti ? voce : null);
+for (const x of avvisiStabilita) { console.log(`⚠️ ${x}`); if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, `\n⚠️ ${x}\n`); }
 console.log(`fatto: ${fatti} titoli, costo ${spesa.toFixed(4)} $; cache ${Object.keys(cache).length} titoli, confidenza ${JSON.stringify(conf)}`);

@@ -145,9 +145,9 @@ def costruisci(d, cartella, figure):
     criteri = [
         ("Qualità sotto le soglie, alla cieca", f"cifre {pc(cifre_err) if cifre_err is not None else 'non disponibile'} (soglia 2%); settori {pc(settori_err) if settori_err is not None else 'non disponibile'} (5%, set di riferimento, metodo in produzione dal 22/12); luoghi {pc(luoghi_err) if luoghi_err is not None else 'non disponibile'} (5%, prima delle correzioni del 22/12)", stato(qual_ok)),
         ("Almeno 4.000 annunci verificati", f"{n(bo['totale'])} {bo['come']}", stato(bo["totale"] >= 4000)),
-        ("Cloudflare Pages, dominio e statistiche attivi", "piano pronto e approvato; il dominio lo compra Christian prima del lancio", NO),
-        ("Controllo indipendente su 30 annunci", "Christian ne ha controllati 30 il 20/12, prima delle correzioni: da rifare sullo stato finale", NO),
-        ("Giro da utente di Christian", "da fare", NO),
+        ("Cloudflare Pages, dominio e statistiche attivi", "dominio pagainchiaro.it comprato (in attesa del DNS); Cloudflare Pages e statistiche entro il 12/1", NO),
+        ("Controllo indipendente su 30 annunci", "15–16/1 (quello del 20/12 era prima delle correzioni)", NO),
+        ("Giro da utente di Christian", "15–16/1", NO),
     ]
     righe_lancio = "".join(f"<tr><td>{e(c)}</td><td>{x}</td><td>{st_}</td></tr>" for c, x, st_ in criteri)
     veri = sum(1 for *_, st_ in criteri if st_ == SI)
@@ -473,7 +473,8 @@ La spesa AI è calcolata dai token restituiti dall'API (data/settori-ai-uso.json
   </tbody>
 </table>
 <h3>Checklist del lancio ({veri} criteri su {len(criteri)} veri)</h3>
-<p class="nota">Nessuna data: si lancia quando tutti i criteri sono veri insieme (docs/decisioni-operative.md, decisione del 21/12/2026).</p>
+<p><b>Lancio: lunedì 18 gennaio 2027, al mattino</b> (mancano {(__import__("datetime").date(2027, 1, 18) - __import__("datetime").date.fromisoformat(d["aggiornato"])).days} giorni dal {oggi}). Si lancia solo se tutti i criteri sono veri insieme, altrimenti slitta di una settimana: la data non vale più della qualità.
+Calendario: entro il 12/1 Cloudflare Pages, statistiche e repo privato; dal 15/1 solo correzioni; 15–16/1 controllo indipendente su 30 annunci e giro da utente; 17/1 dati per il post di lancio.</p>
 <table class="piccola">
   <thead><tr><th>Criterio</th><th>Stato al {oggi}</th><th>Fatto</th></tr></thead>
   <tbody>{righe_lancio}</tbody>

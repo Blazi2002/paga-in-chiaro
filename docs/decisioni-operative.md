@@ -40,7 +40,18 @@ Professionisti di 25–35 anni, lavori qualificati, grandi città. Il sito resta
 
 ## 5. Lancio
 
-Non c'è una data, solo criteri. Devono essere veri tutti insieme:
+**Data: lunedì 18 gennaio 2027, al mattino** (decisa il 21/12 alle 20:34). Si lancia solo se tutti i criteri sono veri insieme; altrimenti il lancio slitta di una settimana, e così via. La data non vale più della qualità.
+
+**Calendario:**
+
+| Quando | Cosa |
+|---|---|
+| entro il 12/1 | Cloudflare Pages, statistiche, repo privato con codice proprietario |
+| dal 15/1 | solo correzioni, niente novità |
+| 15–16/1 | controllo indipendente su 30 annunci e giro da utente di Christian |
+| 17/1 | dati aggiornati per il post di lancio |
+
+**Criteri, tutti veri insieme:**
 
 - qualità sotto le soglie (punto 4);
 - almeno **4.000 annunci verificati**;
@@ -48,7 +59,28 @@ Non c'è una data, solo criteri. Devono essere veri tutti insieme:
 - controllo indipendente su 30 annunci fatto;
 - giro da utente di Christian fatto.
 
-Il report tiene una checklist del lancio con lo stato di ogni criterio.
+Il report tiene una checklist del lancio con lo stato di ogni criterio. Il report della sera ha il conto alla rovescia.
+
+## Modello
+
+Deciso il 21/12 alle 20:34.
+
+- Niente account, niente dati personali, niente a pagamento per gli utenti.
+- L'obiettivo di adesso è solo traffico e notorietà.
+- Eventuali entrate future vengono solo dal traffico o dal B2B, e solo quando ci sarà traffico.
+
+## Dominio
+
+**https://pagainchiaro.it** è l'indirizzo definitivo per canonical, sitemap, robots.txt, dati strutturati e pagine SEO (21/12).
+
+- Lo ha comprato Christian su Aruba; è in attesa della validazione DNS del Registro .it.
+- È già su Cloudflare (piano Free, stato Pending), con nameserver asa.ns.cloudflare.com e wesley.ns.cloudflare.com. Christian li imposta su Aruba appena il dominio è attivo.
+- Bot su Cloudflare: ricerca e agenti consentiti, bot di addestramento AI bloccati.
+- **Entro il 5/1** Claude prepara la lista esatta dei passi, con cosa deve fare Christian:
+  - collegamento del dominio: prima GitHub Pages se conviene, poi Cloudflare Pages entro il 12/1, con i record DNS;
+  - redirect da blazi2002.github.io/paga-in-chiaro senza perdere nulla su Google;
+  - Cloudflare Web Analytics senza cookie e Google Search Console;
+  - repo privato e licenza proprietaria: impatto su workflow, segreti, cron-job.org, token e minuti di Actions.
 
 ## 6. Obiettivi al 15 gennaio 2027
 
@@ -100,6 +132,14 @@ Decisa da Christian il 21/12/2026 alle 19:43.
 
 Il giro notturno parte solo se tutti i test passano.
 
+**Robustezza al rumore** (decisa il 21/12 alle 20:34, senza abbassare la qualità):
+
+- **Margine.** Un indicatore blocca solo con almeno 2 annunci sbagliati in più rispetto a quelli ammessi dalla soglia (soglia × annunci misurati). Con 1 annuncio in più c'è un ⚠️, ma non blocca, e la soglia non sale.
+- **Annunci cambiati alla fonte.** Se titolo, luogo o descrizione di un annuncio del set cambiano rispetto alla notte prima, l'annuncio esce dalla misura e viene segnalato. Resta fuori finché non si rietichetta sulla pagina nuova: un'etichetta vecchia non deve contare né a favore né contro.
+- **Blocco prolungato.** Dopo due notti di fila di blocco, il report della sera apre con un avviso, gli annunci colpevoli e una proposta di correzione.
+- **Campione nuovo ogni mese.** Una volta al mese, per ogni indicatore, almeno 100 annunci mai visti, etichettati alla cieca: misurano la qualità vera ed evitano che le regole si adattino solo al set fisso.
+- **Settori con l'AI stabili.** Stesse risposte per lo stesso titolo: cache per titolo e azienda o cliente, e temperatura 0 nelle richieste.
+
 **Eccezione: le rimozioni su richiesta** (`rimuovi.yml`) si pubblicano sempre, per l'impegno delle 48 ore. Togliere un annuncio non peggiora i tassi, perché l'annuncio tiene il suo ultimo esito.
 
 ## 7. Budget
@@ -107,7 +147,25 @@ Il giro notturno parte solo se tutti i test passano.
 Fino a **100 € al mese** in tutto, tra licenze, AI e dominio. Ogni spesa nuova la approva Christian prima.
 Il dominio lo compra Christian prima del lancio (21/12).
 
-## Piano di crescita (in quest'ordine)
+## Piano di crescita
+
+**Ordine nuovo deciso il 21/12 alle 20:34** (sostituisce quello sotto):
+
+1. **Pubblica amministrazione per prima.**
+   - Ordine: inPA, Gazzetta Ufficiale concorsi, poi ASL e aziende ospedaliere, università ed enti di ricerca.
+   - Per ognuna si verificano condizioni d'uso, robots.txt e feed.
+   - Dove il riuso citando la fonte è consentito, si collega passando dal cancello di qualità. Lo stipendio viene dal bando o dalla tabella del contratto pubblico, e la scheda lo dichiara.
+   - Report entro il 24/12.
+2. **Aziende "da_fare" e "in_attesa".** Prima quelle con più annunci con RAL stimati, poi il Sud, poi i settori qualificati.
+3. **Pagine per Google (SEO), da pubblicare prima del lancio.**
+   - Una pagina per ogni combinazione di città o regione e settore con abbastanza annunci (es. "Lavoro con RAL a Milano – Tech e IT").
+   - Pagine "Stipendi" per settore e città.
+   - Ogni pagina ha titolo, descrizione, dati strutturati JobPosting, sitemap e link interni.
+   - Solo pagine con contenuto vero, sopra una soglia minima di annunci: niente pagine vuote né duplicate.
+4. **Mappa delle fonti**: dopo i punti 1 e 2.
+5. Sospesi e scoperta restano come sotto.
+
+Ordine precedente (21/12, mattina):
 
 a) **Aziende in attesa.** Lavorare le 827 aziende "da_fare" e le 211 "in_attesa" del registro.
    - Ordine: prima Sud e isole, poi settori qualificati, poi annunci con RAL.

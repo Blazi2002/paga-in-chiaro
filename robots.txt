@@ -1,0 +1,30 @@
+# Paga in chiaro (https://pagainchiaro.it). Motori di ricerca e agenti benvenuti; niente addestramento di modelli AI
+# (stessa scelta delle impostazioni bot di Cloudflare, decisione del 21/12/2026).
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://pagainchiaro.it/sitemap.xml

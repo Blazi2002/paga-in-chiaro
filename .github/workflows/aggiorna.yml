@@ -109,6 +109,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          # salva solo il registro dei blocchi (data/qualita/blocchi.json): i dati di stanotte non si salvano
+          cp data/qualita/blocchi.json /tmp/blocchi.json
+          git config user.name "paga-in-chiaro-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git stash push --include-untracked -- data/ || true
+          git pull --rebase origin main
+          cp /tmp/blocchi.json data/qualita/blocchi.json
+          git add data/qualita/blocchi.json
+          git diff --cached --quiet || git commit -m "Pubblicazione bloccata dal cancello di qualità $(date -u +%F)"
+          git push || true
           gh issue create --title "Pubblicazione bloccata: un indicatore di qualità è peggiorato ($(date -u +%F))" \
             --body "Il cancello di qualità (scripts/controlla-qualita.mjs) ha bloccato il giro: il sito resta quello del giorno prima. Dettagli nel riepilogo del giro: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
       - name: Salva la cache delle agenzie (anche se il giro fallisce)

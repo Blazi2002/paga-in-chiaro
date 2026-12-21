@@ -72,7 +72,34 @@ def main():
     regole = leggi("sources/regole.json")
     qual = set(regole.get("settoriQualificati", []))
     stats = leggi("data/stats.json")
-    out = [f"# Report della sera, {oggi[8:]}/{oggi[5:7]}/{oggi[:4]}", ""]
+    from datetime import date, datetime
+    from zoneinfo import ZoneInfo
+    giorno = datetime.now(ZoneInfo("Europe/Rome")).date()
+    out = [f"# Report della sera, {giorno.strftime('%d/%m/%Y')}", ""]
+    # blocco del cancello di qualità per due notti di fila: avviso in cima (decisione del 21/12, 20:34)
+    fb = RADICE / "data/qualita/blocchi.json"
+    blocchi = json.loads(fb.read_text()) if fb.exists() else []
+    date_b = sorted({b["data"] for b in blocchi})
+    if len(date_b) >= 2:
+        d1, d2 = date.fromisoformat(date_b[-2]), date.fromisoformat(date_b[-1])
+        if (d2 - d1).days == 1 and (giorno - d2).days <= 1:
+            ult = [b for b in blocchi if b["data"] == date_b[-1]][-1]
+            out.append(f"## 🚨 PUBBLICAZIONE BLOCCATA DA DUE NOTTI ({d1.strftime('%d/%m')} e {d2.strftime('%d/%m')})\n")
+            for k in ult["indicatori"]:
+                r = ult["risultato"][k]
+                out.append(f"- **{k}**: {r['errori']} errori su {r['annunci']} (soglia {pc(r['soglia'])}, ammessi {r['soglia'] * r['annunci']:.1f})")
+                for c in ult["colpevoli"].get(k, [])[:20]:
+                    out.append(f"  - {c.get('azienda')} | {c.get('titolo')} ({c['id']}): {c.get('tipo') or 'sbagliato'}")
+            out.append("\n**Proposta di correzione:** vedi le righe sopra (scritte da Claude nel messaggio della sera).\n")
+    elif blocchi and blocchi[-1]["data"] == oggi:
+        out.append(f"⚠️ Stanotte la pubblicazione è stata bloccata dal cancello di qualità ({', '.join(blocchi[-1]['indicatori'])}): il sito è quello di ieri.\n")
+    lancio = date(2027, 1, 18)
+    giorni = (lancio - giorno).days
+    out.append(f"**Lancio: lunedì 18 gennaio 2027, mattina — mancano {giorni} giorni.** Si lancia solo se tutti i criteri sono veri, altrimenti slitta di una settimana.\n")
+    out.append("Calendario: entro il 12/1 Cloudflare Pages, statistiche e repo privato; dal 15/1 solo correzioni; 15–16/1 controllo indipendente su 30 annunci e giro da utente; 17/1 dati per il post di lancio.\n")
+    av = RADICE / "docs/avanzamento.md"
+    if av.exists():
+        out.append(av.read_text(encoding="utf-8").strip() + "\n")
     out.append(f"**{n(len(annunci))} annunci pubblicati**, {n(len(nuovi))} nuovi rispetto al {ieri['aggiornato'][8:]}/{ieri['aggiornato'][5:7] if ieri else '–'}"
                + (f" ({n(len(ieri['annunci']))} il giorno prima)." if ieri else "."))
     out.append("")
@@ -127,8 +154,12 @@ def main():
     if sq.exists() and st.exists():
         soglie = json.loads(sq.read_text())["soglie"]
         ris = json.loads(st.read_text())["risultato"]
-        out.append("- Cancello di qualità del giro (tasso grezzo sui set di riferimento, soglia a cricchetto): "
-                   + "; ".join(f"{k} {pc(r['tasso'])} (soglia {pc(soglie.get(k, r['tasso']))})" for k, r in ris.items() if r.get("tasso") is not None) + ".")
+        att = json.loads(st.read_text()).get("attenzione", [])
+        cam = json.loads(st.read_text()).get("cambiati", {})
+        out.append("- Cancello di qualità del giro (tasso grezzo sui set di riferimento, soglia a cricchetto; blocca da 2 annunci in più): "
+                   + "; ".join(f"{'⚠️ ' if k in att else ''}{k} {pc(r['tasso'])} (soglia {pc(soglie.get(k, r['tasso']))})" for k, r in ris.items() if r.get("tasso") is not None) + ".")
+        if cam:
+            out.append(f"- Annunci del set di riferimento cambiati alla fonte, fuori dalla misura finché non si rietichettano: {len(cam)}.")
 
     # checklist e obiettivi
     sud = sum(1 for a in annunci if a.get("regione") in SUD)
