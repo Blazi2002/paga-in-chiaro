@@ -1759,5 +1759,70 @@
     "https://www.tailorfox.com/"
    ]
   }
+ ],
+ "piattaforme": [
+  {
+   "nome": "Greenhouse",
+   "partenza": [
+    "https://www.greenhouse.com/legal",
+    "https://www.greenhouse.com/website-terms-of-use"
+   ]
+  },
+  {
+   "nome": "Lever",
+   "partenza": [
+    "https://www.lever.co/terms-of-service",
+    "https://www.lever.co/legal"
+   ]
+  },
+  {
+   "nome": "Ashby",
+   "partenza": [
+    "https://www.ashbyhq.com/terms",
+    "https://www.ashbyhq.com/legal"
+   ]
+  },
+  {
+   "nome": "SmartRecruiters",
+   "partenza": [
+    "https://www.smartrecruiters.com/legal/",
+    "https://www.smartrecruiters.com/legal/terms-of-use/"
+   ]
+  },
+  {
+   "nome": "Teamtailor",
+   "partenza": [
+    "https://www.teamtailor.com/en/terms/",
+    "https://www.teamtailor.com/en/legal/"
+   ]
+  },
+  {
+   "nome": "Personio",
+   "partenza": [
+    "https://www.personio.com/terms/",
+    "https://www.personio.com/legal-notice/"
+   ]
+  },
+  {
+   "nome": "Recruitee",
+   "partenza": [
+    "https://recruitee.com/terms-of-service",
+    "https://tellent.com/legal"
+   ]
+  },
+  {
+   "nome": "Workable",
+   "partenza": [
+    "https://www.workable.com/terms",
+    "https://www.workable.com/job-board-terms"
+   ]
+  },
+  {
+   "nome": "InRecruiting",
+   "partenza": [
+    "https://www.in-recruiting.com/it/",
+    "https://www.intervieweb.it/"
+   ]
+  }
  ]
 }
