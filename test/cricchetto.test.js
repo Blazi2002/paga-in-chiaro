@@ -84,3 +84,23 @@ test('annunci cambiati alla fonte: escono dalla misura e restano fuori finché n
   const dopo = misura(annunci, m.stato, { impronte: { [id]: impronta(a, 'descrizione cambiata') }, improntePrima: { [id]: impronta(a, 'descrizione cambiata') }, cambiatiPrima: m.cambiati });
   assert.ok(!(id in dopo.stato.luoghi)); // resta fuori anche la notte dopo
 });
+
+test('fonte spenta (Randstad, Manpower): i suoi annunci escono dal set, gli errori ammessi sugli altri restano gli stessi', async () => {
+  const { congela } = await import('../scripts/controlla-qualita.mjs');
+  // set di 576 con soglia 0.1736 (100 errori); escono 54 annunci con 5 errori: sui 522 rimasti ne restano ammessi 95
+  const esclusi = { settori: Object.fromEntries(Array.from({ length: 54 }, (_, i) => [`x${i}`, { fonte: 'Randstad', ok: i >= 5 }])) };
+  const f = congela(esclusi);
+  assert.deepEqual(f, { settori: { annunci: 54, errori: 5 } });
+  const s = { settori: 0.1736 };
+  const uguale = decidi(s, { settori: { tasso: 95 / 522, errori: 95, annunci: 522 } }, f);
+  assert.deepEqual(uguale.sopra, []);
+  assert.deepEqual(uguale.attenzione, []);
+  assert.ok(uguale.nuove.settori <= 0.1736); // la soglia non sale
+  assert.deepEqual(decidi(s, { settori: { tasso: 97 / 522, errori: 97, annunci: 522 } }, f).sopra, ['settori']); // 2 errori in più bloccano come prima
+  // i set veri: nessun annuncio delle fonti spente resta nella misura
+  const e = JSON.parse(readFileSync('data/qualita/esclusi.json', 'utf8'));
+  const { misura } = await import('../scripts/controlla-qualita.mjs');
+  const stato = JSON.parse(readFileSync('data/qualita/stato.json', 'utf8')).esiti;
+  const m = misura([], stato, { esclusi: e.annunci });
+  for (const [ind, ids] of Object.entries(e.annunci)) for (const id of Object.keys(ids)) assert.ok(!(id in m.stato[ind]));
+});

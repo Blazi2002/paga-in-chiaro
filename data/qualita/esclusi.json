@@ -1,0 +1,477 @@
+{
+ "nota": "Annunci tolti dai set di riferimento perché la fonte è stata spenta. Scritto da scripts/escludi-dal-riferimento.mjs; ok = ultimo esito misurato.",
+ "fonti": {
+  "Randstad": "2026-12-22",
+  "Manpower": "2026-12-22"
+ },
+ "annunci": {
+  "cifre": {
+   "1b7r7h2": {
+    "fonte": "Randstad",
+    "ok": false
+   },
+   "1jb2yde": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "rrwe2i": {
+    "fonte": "Randstad",
+    "ok": false
+   },
+   "1u8pe2a": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1h29qa": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "1gw1zuo": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "3r2t9e": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "otydi2": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "heg6b6": {
+    "fonte": "Randstad",
+    "ok": false
+   },
+   "1ak4gzm": {
+    "fonte": "Randstad",
+    "ok": false
+   },
+   "10po7xe": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1mndpr6": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "103zs6i": {
+    "fonte": "Manpower",
+    "ok": true
+   }
+  },
+  "settori": {
+   "qt673e": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "erzw58": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "1pfksxu": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "uj6sda": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "nr3ku8": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "1cniy7i": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "1ioz1u8": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1wk1yjm": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "qoaqje": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1lsidma": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "1xhi2dy": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "5u5rbg": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "nkfjts": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "2eqdjc": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1cycz4u": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "17ac4ke": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "cg7iu2": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "vp9vpm": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "19riffe": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "1y2djqo": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "145dum2": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1gccjja": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "2hfl24": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "10qqh68": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "tiph16": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "m272y2": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "11f061m": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1kule4a": {
+    "fonte": "Manpower",
+    "ok": false
+   },
+   "14p3frm": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "nin6fm": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "3a64ac": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "87g4aw": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "1hdrmto": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "5xfxva": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "1yikyjq": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1nz6zjo": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "106hhya": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1albghi": {
+    "fonte": "Manpower",
+    "ok": false
+   },
+   "10fs9ds": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "dd45vm": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "ackr5m": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1uf4xye": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "aybb2a": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "158vf98": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "1wn9frm": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "6h4gq": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "1qjhg82": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "h8d2oy": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "anfexi": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "y1idoi": {
+    "fonte": "Randstad",
+    "ok": false
+   },
+   "teo1ii": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "yxh1r6": {
+    "fonte": "Manpower",
+    "ok": false
+   },
+   "i9jk5u": {
+    "fonte": "Randstad",
+    "ok": false
+   },
+   "e3ew14": {
+    "fonte": "Manpower",
+    "ok": true
+   }
+  },
+  "luoghi": {
+   "1p69k9u": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "lli36u": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "1lg8pya": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1plczb6": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "1hsgjm2": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "89lau6": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "106k95u": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "gxer6y": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "ai2e8e": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "8tubm": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "xwcuqq": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "13k4akq": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "vzs7da": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "12fkrla": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "xqhpqa": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "yw8xrm": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "lu57eo": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "xtqcr6": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "q8sg66": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1p3uzqo": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "zooen6": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "dx5o00": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1lw0le": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "13fw0e": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "lobvqq": {
+    "fonte": "Manpower",
+    "ok": false
+   },
+   "52cia": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1gyh78i": {
+    "fonte": "Manpower",
+    "ok": false
+   },
+   "1cx4ugg": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1k67yy2": {
+    "fonte": "Manpower",
+    "ok": false
+   },
+   "sdbsce": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1py62m2": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "12km6jo": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1hfog0y": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "1tgptpe": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "1eipw5m": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "uchrzi": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "107eo2m": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1oh94dm": {
+    "fonte": "Manpower",
+    "ok": false
+   },
+   "1rtwgu8": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "ti4fcy": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1juhqry": {
+    "fonte": "Manpower",
+    "ok": false
+   }
+  },
+  "modalita": {
+   "u1ue42": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1qtl3yi": {
+    "fonte": "Manpower",
+    "ok": true
+   },
+   "z5d9m2": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1h1b47y": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "7zoani": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "lvosga": {
+    "fonte": "Randstad",
+    "ok": true
+   },
+   "1vd6ti": {
+    "fonte": "Manpower",
+    "ok": true
+   }
+  }
+ }
+}

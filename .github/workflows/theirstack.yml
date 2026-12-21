@@ -1,0 +1,48 @@
+name: Prova TheirStack
+# Manuale. Valutazione di TheirStack chiesta da Christian il 22/12/2026: non pubblica e non compra niente.
+# I dati ricevuti vanno solo nel repository PRIVATO; nei log solo conteggi.
+on:
+  workflow_dispatch:
+    inputs:
+      comando:
+        type: choice
+        options: [catalogo, campione]
+        default: catalogo
+      piano:
+        description: File col piano delle ricerche
+        default: sources/theirstack/piano-2026-12-22.json
+permissions:
+  contents: read
+concurrency:
+  group: theirstack
+  cancel-in-progress: false
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/checkout@v4
+        with:
+          repository: Blazi2002/paga-in-chiaro-privato
+          token: ${{ secrets.PRIVATO_TOKEN }}
+          path: privato
+      - name: Esegui
+        env:
+          THEIRSTACK_API_KEY: ${{ secrets.THEIRSTACK_API_KEY }}
+          COMANDO: ${{ inputs.comando }}
+          PIANO: ${{ inputs.piano }}
+        run: node scripts/theirstack.mjs "$COMANDO" "$PIANO"
+      - name: Salva nel repository privato
+        if: always()
+        run: |
+          cd privato
+          git config user.name "paga-in-chiaro-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -qm "TheirStack $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

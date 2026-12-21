@@ -178,3 +178,10 @@ Verificate il 21/12 sulle pagine ufficiali (copie nel repository privato, aziend
 | ALTEN | sito che risponde 403 al nostro lettore | https://www.alten.it/ |
 
 Indra Group e Unobravo erano ancora accese sotto un secondo nome: spente il 21/12, valgono le righe del 17/12.
+
+### Aggiunte il 22/12 (decisione di Christian)
+
+| Azienda | Annunci con stipendio (21/12) | Clausola in breve | Pagina |
+|---|---:|---|---|
+| Randstad | 175 | vietati estrazione e riutilizzo di parti sostanziali del sito, anche con un link | https://www.randstad.it/termini-e-condizioni/ |
+| Manpower | 172 | vietati riproduzione e link da siti di terzi senza autorizzazione scritta | https://www.manpower.it/terms-of-use |

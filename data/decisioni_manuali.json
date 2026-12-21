@@ -581,6 +581,20 @@
    "azione": "spenta",
    "stato": "vietata_tos",
    "motivo": "richiesta di Christian del 21/12 (collega solo quelle permesse): solo uso personale e non commerciale"
+  },
+  {
+   "azienda": "Randstad",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian del 22/12: le condizioni d'uso del sito delle offerte vietano estrazione e riutilizzo, anche con un link"
+  },
+  {
+   "azienda": "Manpower",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian del 22/12: le condizioni d'uso del sito delle offerte vietano riproduzione e link senza autorizzazione scritta"
   }
  ]
 }

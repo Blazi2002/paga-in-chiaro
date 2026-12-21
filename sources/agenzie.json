@@ -9,21 +9,6 @@
       "filtro": "/offerte-di-lavoro/.+-\\d+$"
     },
     {
-      "nome": "Manpower",
-      "sitemaps": [
-        "https://www.manpower.it/sitemap/italy/it-manpower/sitemap_job-offer.xml"
-      ],
-      "filtro": "/annuncio-lavoro/"
-    },
-    {
-      "nome": "Randstad",
-      "sitemaps": [
-        "https://www.randstad.it/sitemaps/jobs/it/sitemap-jobdetails.xml",
-        "https://www.randstad.it/sitemaps/jobs/it/sitemap-jobdetails-2.xml"
-      ],
-      "filtro": "/offerte-lavoro/[^/]+_[^/]+_[0-9a-f-]{36}/?$"
-    },
-    {
       "nome": "Umana",
       "sitemaps": [
         "https://www.umana.it/jobs-sitemap.xml"

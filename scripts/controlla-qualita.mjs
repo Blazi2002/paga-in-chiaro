@@ -20,6 +20,9 @@
 // Annunci cambiati alla fonte: se titolo, luogo o descrizione di un annuncio del set non sono più quelli della notte
 // prima (impronta in data/qualita/stato.json), l'etichetta può essere vecchia: l'annuncio esce dalla misura finché
 // non viene rietichettato sulla pagina nuova, ed è segnalato.
+// Fonti spente per decisione di Christian (22/12, Randstad e Manpower): i loro annunci escono dai set (data/qualita/esclusi.json,
+// scritto da scripts/escludi-dal-riferimento.mjs). La soglia non cambia e non si allarga: agli errori ammessi sul set intero
+// si tolgono gli errori che quegli annunci avevano nell'ultima misura, quindi sui rimasti gli errori ammessi restano gli stessi.
 // Le soglie non si allargano mai: lo script non le alza e test/cricchetto.test.js controlla la cronologia.
 //
 // Uso: node scripts/controlla-qualita.mjs [--prova]   (--prova: misura e stampa, non scrive niente)
@@ -32,6 +35,7 @@ const leggi = (f) => JSON.parse(readFileSync(f, 'utf8'));
 const prova = process.argv.includes('--prova');
 const FILE_SOGLIE = 'data/qualita/soglie.json';
 const FILE_STATO = 'data/qualita/stato.json';
+const FILE_ESCLUSI = 'data/qualita/esclusi.json';
 const NOMI = { cifre: 'cifre', settori: 'settori', luoghi: 'luoghi', modalita: 'modalità' };
 
 const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
@@ -77,7 +81,7 @@ export function impronta(a, descrizione = '') {
 }
 
 // misura: esiti di stanotte + esiti precedenti per gli annunci non pubblicati; esclusi gli annunci cambiati alla fonte
-export function misura(annunci, statoPrima = {}, { impronte = {}, improntePrima = {}, cambiatiPrima = {}, oggi = '' } = {}) {
+export function misura(annunci, statoPrima = {}, { impronte = {}, improntePrima = {}, cambiatiPrima = {}, oggi = '', esclusi = {} } = {}) {
   const perId = new Map(annunci.map((a) => [a.id, a]));
   const cambiati = { ...cambiatiPrima };
   const nuoviCambiati = [];
@@ -94,7 +98,7 @@ export function misura(annunci, statoPrima = {}, { impronte = {}, improntePrima 
     const esiti = {};
     let misurati = 0; let ereditati = 0; let errori = 0;
     for (const v of voci) {
-      if (!v.id || cambiati[v.id]) continue;
+      if (!v.id || cambiati[v.id] || esclusi[ind]?.[v.id]) continue;
       const a = perId.get(v.id);
       let esito;
       if (a) { esito = v.giudica(a); misurati++; } else if (prima[v.id]) { esito = prima[v.id]; ereditati++; } else continue;
@@ -111,16 +115,21 @@ export function misura(annunci, statoPrima = {}, { impronte = {}, improntePrima 
 
 // cricchetto: fuori soglia se il tasso supera la soglia; altrimenti la soglia scende al tasso (non sale mai)
 export const MARGINE = 2; // annunci sbagliati in più rispetto alla soglia per bloccare
-export function decidi(soglie, risultato) {
+// congelati: per ogni indicatore, gli annunci esclusi dal set e quanti erano sbagliati nell'ultima misura
+export function congela(esclusi = {}) {
+  return Object.fromEntries(Object.entries(esclusi).map(([ind, ids]) => [ind, { annunci: Object.keys(ids).length, errori: Object.values(ids).filter((x) => !x.ok).length }]));
+}
+export function decidi(soglie, risultato, congelati = {}) {
   const sopra = []; const attenzione = []; const nuove = { ...soglie };
   for (const [ind, r] of Object.entries(risultato)) {
     if (r.tasso == null) continue;
     if (soglie[ind] == null) { nuove[ind] = r.tasso; continue; }
-    const inPiu = r.errori - soglie[ind] * r.annunci; // errori oltre quelli ammessi dalla soglia
+    const f = congelati[ind] || { annunci: 0, errori: 0 };
+    const inPiu = r.errori + f.errori - soglie[ind] * (r.annunci + f.annunci); // errori oltre quelli ammessi dalla soglia
     // tolleranza 0,05 annunci: le soglie sono salvate con 4 decimali, gli errori sono numeri interi
     if (inPiu >= MARGINE - 0.05) sopra.push(ind);
     else if (inPiu > 0.05) attenzione.push(ind);
-    else nuove[ind] = Math.min(soglie[ind], r.tasso);
+    else nuove[ind] = Math.min(soglie[ind], f.annunci ? +((r.errori + f.errori) / (r.annunci + f.annunci)).toFixed(4) : r.tasso);
   }
   return { sopra, attenzione, nuove: sopra.length ? { ...soglie } : nuove };
 }
@@ -131,18 +140,21 @@ if (process.argv[1]?.endsWith('controlla-qualita.mjs')) {
   const prima = existsSync(FILE_STATO) ? leggi(FILE_STATO) : {};
   // descrizioni del giro (cache privata del workflow, se c'è) per riconoscere gli annunci cambiati alla fonte
   const descr = existsSync('data-cache/descrizioni.json') ? leggi('data-cache/descrizioni.json') : {};
+  const esclusi = existsSync(FILE_ESCLUSI) ? leggi(FILE_ESCLUSI).annunci : {};
+  const congelati = congela(esclusi);
   const idSet = new Set(Object.values(setDiRiferimento()).flat().map((v) => v.id).filter(Boolean));
   const impronte = {};
   for (const a of jobs.annunci) if (idSet.has(a.id)) impronte[a.id] = impronta(a, descr[a.id]?.d ?? descr[a.id] ?? '');
   const { risultato, stato, peggiorati, cambiati, nuoviCambiati } = misura(jobs.annunci, prima.esiti || {},
-    { impronte, improntePrima: prima.impronte || {}, cambiatiPrima: prima.cambiati || {}, oggi: jobs.aggiornato });
-  const { sopra, attenzione, nuove } = decidi(soglie.soglie, risultato);
+    { impronte, improntePrima: prima.impronte || {}, cambiatiPrima: prima.cambiati || {}, oggi: jobs.aggiornato, esclusi });
+  const { sopra, attenzione, nuove } = decidi(soglie.soglie, risultato, congelati);
   const righe = [];
   for (const [ind, r] of Object.entries(risultato)) {
     const s = soglie.soglie[ind];
     const segno = sopra.includes(ind) ? '❌' : attenzione.includes(ind) ? '⚠️' : '✅';
-    const ammessi = s != null ? (s * r.annunci).toFixed(1) : '–';
-    righe.push(`${segno} ${NOMI[ind]}: ${r.errori} su ${r.annunci} = ${(r.tasso * 100).toFixed(1)}% (soglia ${s != null ? (s * 100).toFixed(1) + '%' : 'nessuna'}, cioè ${ammessi} errori ammessi; blocca da ${MARGINE} in più; misurati stanotte ${r.misuratiStanotte}, ereditati ${r.ereditati})`);
+    const f = congelati[ind] || { annunci: 0, errori: 0 };
+    const ammessi = s != null ? (s * (r.annunci + f.annunci) - f.errori).toFixed(1) : '–';
+    righe.push(`${segno} ${NOMI[ind]}: ${r.errori} su ${r.annunci} = ${(r.tasso * 100).toFixed(1)}% (soglia ${s != null ? (s * 100).toFixed(1) + '%' : 'nessuna'}, cioè ${ammessi} errori ammessi; blocca da ${MARGINE} in più; misurati stanotte ${r.misuratiStanotte}, ereditati ${r.ereditati}${f.annunci ? `, fuori dal set ${f.annunci} di fonti spente` : ''})`);
   }
   const dett = Object.entries(peggiorati).flatMap(([ind, xs]) => xs.map((x) => `   - ${NOMI[ind]}: ${x.azienda} | ${x.titolo} (${x.id}) → ${x.tipo || 'sbagliato'}`));
   const camb = nuoviCambiati.map((id) => `   - ${cambiati[id].azienda} | ${cambiati[id].titolo} (${id})`);

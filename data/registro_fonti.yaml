@@ -501,7 +501,8 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "collegata"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12: le condizioni d'uso del sito delle offerte vietano estrazione e riutilizzo, anche con un link"
   annunci_italia: 5606
   tasso_ral: ""
   verifica_manuale: ""
@@ -773,7 +774,8 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "collegata"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12: le condizioni d'uso del sito delle offerte vietano riproduzione e link senza autorizzazione scritta"
   annunci_italia: 2059
   tasso_ral: ""
   verifica_manuale: ""
