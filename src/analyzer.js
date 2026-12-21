@@ -323,7 +323,7 @@ export function analizza(testoGrezzo) {
   const sottoMinimo = confronto?.esito === 'sotto';
   if (sottoMinimo) {
     bollino = 'rosso';
-    motivi.unshift('La cifra è sotto il minimo del contratto collettivo indicato.');
+    motivi.unshift('La cifra è più bassa del minimo della tabella del contratto collettivo indicato.');
   }
 
   // --- Note ---
@@ -331,10 +331,10 @@ export function analizza(testoGrezzo) {
   if (apprendistato) note.push('È un apprendistato: per legge la paga può partire più bassa del livello finale, quindi il confronto col minimo pieno è solo indicativo.');
   if (tirocinio) note.push('È un tirocinio o uno stage: non è lavoro dipendente, quindi i minimi del contratto non si applicano. Si applica l’indennità minima della tua Regione.');
   if (partitaIva) note.push('Cercano qualcuno con partita IVA: niente contratto collettivo né minimi da lavoro dipendente.');
-  if (soloProvvigioni) note.push('Il compenso è a provvigione: lo stipendio non è garantito.');
+  if (soloProvvigioni) note.push('Il compenso indicato è a provvigione: la cifra dipende dai risultati.');
   if (orario.partTime && !orario.ore) note.push('È un part-time ma non dice quante ore: il confronto col minimo non è possibile.');
   if (/candidatur\w* spontane|sempre apert|futur\w* (?:esigenz|opportunit|inseriment)|banca dati|nostro database|autocandidatur/i.test(testo)) {
-    note.push('Sembra una raccolta di curriculum per il futuro: potrebbe non esserci un posto aperto adesso.');
+    note.push('Il testo usa formule da raccolta di candidature (“candidatura spontanea”, “future esigenze”, “banca dati”).');
   }
   if (bollino === 'rosso' && !cifra) note.push('La legge (D.Lgs. 96/2026) permette di comunicare la cifra anche prima del primo colloquio: puoi chiederla.');
 

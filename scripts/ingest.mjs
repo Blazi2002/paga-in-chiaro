@@ -15,6 +15,7 @@ import { applicaTetto } from './tetto.mjs';
 import { esitoControllato, firmaCifra } from '../src/coerenza.js';
 import { dettaglioErrore } from './rete.mjs';
 import { pulisciDescrizione } from '../src/settori-ai.js';
+import { applicaEsclusioni } from '../src/esclusioni.js';
 import { pulisciDatiPersonali } from '../src/normalizza.js';
 import { entita } from '../src/extract.js';
 import { aggiorna429 } from './regola429.mjs';
@@ -254,6 +255,14 @@ if (daControllare.length) console.log(`Link controllati: ${daControllare.length}
 for (let i = annunci.length - 1; i >= 0; i--) {
   if (annunci[i]._chiuso) annunci.splice(i, 1);
   else delete annunci[i]._verifica;
+}
+
+// Esclusioni su richiesta (sources/esclusioni.json, rimozione entro 48 ore): prima del tetto, sempre
+{
+  const fileEscl = join(root, 'sources/esclusioni.json');
+  const { tenuti, tolti } = applicaEsclusioni(annunci, existsSync(fileEscl) ? leggi('sources/esclusioni.json').esclusioni : []);
+  if (tolti.length) console.log(`Esclusi su richiesta: ${tolti.length} annunci`);
+  annunci.splice(0, annunci.length, ...tenuti);
 }
 
 // Tetto alle agenzie per il lavoro: al massimo quotaAgenzie (25%) degli annunci pubblicati.

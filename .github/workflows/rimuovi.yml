@@ -1,0 +1,69 @@
+name: Rimuovi (su richiesta)
+# Manuale. Rimozione entro 48 ore (pagina Note legali e rimozione): aggiunge l'azienda o l'annuncio a
+# sources/esclusioni.json, toglie subito gli annunci dai dati pubblicati SENZA rileggere le fonti,
+# fa girare i test e ripubblica il sito. Il giro notturno rispetta il file da quel momento in poi.
+on:
+  workflow_dispatch:
+    inputs:
+      tipo:
+        description: Cosa rimuovere
+        type: choice
+        options: [azienda, annuncio]
+      valore:
+        description: Nome dell'azienda, oppure id o indirizzo dell'annuncio
+        required: true
+      motivo:
+        description: Motivo (es. "richiesta dell'azienda via email del 22/12")
+        required: true
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: aggiorna
+  cancel-in-progress: false
+jobs:
+  rimuovi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Esclusione e dati del sito
+        env:
+          TIPO: ${{ inputs.tipo }}
+          VALORE: ${{ inputs.valore }}
+          MOTIVO: ${{ inputs.motivo }}
+        run: node scripts/escludi.mjs "--$TIPO" "$VALORE" --motivo "$MOTIVO"
+      - name: Test (si ripubblica solo se passano)
+        run: npm test
+      - name: Salva
+        env:
+          TIPO: ${{ inputs.tipo }}
+          VALORE: ${{ inputs.valore }}
+        run: |
+          git config user.name "paga-in-chiaro-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add sources/esclusioni.json data/
+          git commit -m "Rimozione su richiesta: $TIPO $VALORE"
+          git pull --rebase origin main && git push
+  pubblica:
+    needs: rimuovi
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4

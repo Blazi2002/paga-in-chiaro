@@ -18,6 +18,7 @@ import { caricaRegistro, caricaDecisioni, fonteAmmessa } from './registro.mjs';
 import { scegliLuogo, trovaLuogo, senzaNomiComposti, luogoDichiarato } from '../src/geo.js';
 import { trovaModalita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO } from '../src/extract.js';
 import { scaduto } from '../src/scadenze.js';
+import { esclusoDa } from '../src/esclusioni.js';
 import { caricaPagine } from './verifica/pagine.mjs';
 
 const prova = process.argv.includes('--prova');
@@ -33,7 +34,10 @@ const annunci = [];
 const registro = caricaRegistro();
 const decisioni = caricaDecisioni();
 const nomeFonte = (a) => (a.fonte === 'agenzia' ? a.azienda : a.tramite && a.tramite !== a.azienda ? a.tramite : a.azienda);
+const ESCLUSIONI = JSON.parse(readFileSync('sources/esclusioni.json', 'utf8')).esclusioni;
 for (const a of dati.annunci) {
+  // esclusioni su richiesta: sempre, prima di tutto
+  if (esclusoDa(a, ESCLUSIONI)) { tolti.push({ motivo: 'escluso su richiesta', a }); continue; }
   // fonti spente a mano dopo la raccolta di oggi: i loro annunci escono subito
   if (!fonteAmmessa(registro, nomeFonte(a), decisioni).ok && !fonteAmmessa(registro, a.azienda, decisioni).ok) { tolti.push({ motivo: 'fonte spenta', a }); continue; }
   if ((a.modalita !== 'Da remoto' && !inItalia(a.luogo || '')) || titoloEstero(a.titolo)) { tolti.push({ motivo: 'fuori Italia', a }); continue; }

@@ -84,7 +84,7 @@ function bloccoContratto(r) {
   const chi = `${esc(k.ccnl)}, livello ${esc(k.livello)}${k.partTime ? `, part-time ${k.partTime} ore` : ''}`;
   const fonte = `<p class="small">Tabella in vigore dal ${dataLunga(k.validoDal)}, tempo pieno senza scatti, ${k.mensilita} mensilità. Fonti: ${k.fonti.map((f, i) => `<a href="${esc(f)}" target="_blank" rel="noopener">${i + 1}</a>`).join(', ')}. Da verificare sul testo ufficiale.</p>`;
 
-  if (k.esito === 'stima') return blocco(T, `<span class="num">${euro(k.minimi.anno)}</span><span class="sub">all’anno lordi, cioè ${euro(k.minimi.mese)} al mese. È il minimo per ${chi}: l’offerta non può essere più bassa.</span>${fonte}`);
+  if (k.esito === 'stima') return blocco(T, `<span class="num">${euro(k.minimi.anno)}</span><span class="sub">all’anno lordi, cioè ${euro(k.minimi.mese)} al mese. È il minimo della tabella per ${chi}.</span>${fonte}`);
   if (k.esito === 'netto') return blocco(T, `<p class="m0">${chi}: il minimo è ${euro(k.minimi.mese)} lordi al mese. L’annuncio dà una cifra netta, che non si può confrontare.</p>${fonte}`);
   if (k.esito === 'part-time') return blocco(T, `<p class="m0">${chi}: il minimo a tempo pieno è ${euro(k.minimi.mese)} lordi al mese, ma senza le ore del part-time non possiamo riproporzionarlo.</p>${fonte}`);
 
@@ -119,7 +119,7 @@ function mostra() {
   out.innerHTML = `
     <div class="verdict">
       <div class="disc ${r.bollino}">${r.bollino[0].toUpperCase() + r.bollino.slice(1)}</div>
-      <div><h2>${r.sottoMinimo ? 'Paga sotto il minimo' : TITOLI[r.bollino]}</h2><ul>${r.motivi.map((m) => `<li>${esc(m)}</li>`).join('')}</ul></div>
+      <div><h2>${r.sottoMinimo ? 'Cifra sotto il minimo della tabella' : TITOLI[r.bollino]}</h2><ul>${r.motivi.map((m) => `<li>${esc(m)}</li>`).join('')}</ul></div>
     </div>
     ${bloccoCifra(r, testo)}${bloccoContratto(r)}${bloccoNote(r)}${bloccoMail(r, testo)}`;
 

@@ -1,0 +1,4 @@
+{
+ "nota": "Annunci e aziende da non pubblicare, su richiesta (pagina Note legali e rimozione: entro 48 ore). Le rispettano il giro notturno, scripts/ripubblica.mjs e scripts/escludi.mjs. Per aggiungerne una: workflow Rimuovi (rimuovi.yml) o node scripts/escludi.mjs.",
+ "esclusioni": []
+}
