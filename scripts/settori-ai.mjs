@@ -47,12 +47,13 @@ for (let i = 0; i < lista.length; i += GRUPPO) {
   let ris;
   for (let tentativo = 0; tentativo < 3; tentativo++) {
     try { ris = await classificaGruppo(definizioni, pezzo.map(([, v]) => v), { chiave, modello }); break; } catch (e) {
-      console.log(`errore ${e.message}${tentativo < 2 ? ', riprovo tra 20 s' : ''}`);
-      if (e.status && e.status < 429 && e.status !== 408) break;
+      const definitivo = e.status && e.status < 429 && e.status !== 408;
+      console.log(`errore ${e.message}${!definitivo && tentativo < 2 ? ', riprovo tra 20 s' : ''}`);
+      if (definitivo) break;
       await new Promise((r) => setTimeout(r, 20000));
     }
   }
-  if (!ris) { console.log('mi fermo: il modello non risponde'); break; }
+  if (!ris) { console.log('mi fermo: il modello non ha risposto'); break; }
   spesa += costo(ris.uso, modello);
   uso.chiamate++;
   for (const k of ['input_tokens', 'output_tokens', 'cache_read_input_tokens', 'cache_creation_input_tokens']) uso[k] += ris.uso?.[k] || 0;

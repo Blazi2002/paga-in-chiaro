@@ -94,7 +94,11 @@ export async function classificaGruppo(definizioni, voci, { chiave, fetchFn = fe
     headers: { 'x-api-key': chiave, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
     body: JSON.stringify(richiesta(definizioni, voci, modello)),
   });
-  if (!r.ok) throw Object.assign(new Error(`API ${r.status}`), { status: r.status });
+  if (!r.ok) {
+    // il corpo dell'errore dice il motivo (modello, parametro): lo teniamo, senza mai stampare la chiave
+    const corpo = await r.text().catch(() => '');
+    throw Object.assign(new Error(`API ${r.status} ${corpo.slice(0, 300)}`), { status: r.status });
+  }
   const d = await r.json();
   const uso = d.usage || {};
   const blocco = (d.content || []).find((c) => c.type === 'tool_use');
