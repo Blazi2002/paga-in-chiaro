@@ -1,0 +1,71 @@
+@page {
+  size: A4;
+  margin: 20mm 19mm 20mm 19mm;
+  @bottom-left { content: "Paga in chiaro – Report di progetto"; font: 7.5pt Inter, sans-serif; color: #8b96a5; }
+  @bottom-right { content: "pagina " counter(page) " di " counter(pages); font: 7.5pt Inter, sans-serif; color: #8b96a5; }
+}
+@page copertina { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+html { font-family: Inter, "DejaVu Sans", sans-serif; font-size: 9.6pt; line-height: 1.45; color: #1d2733; }
+body { margin: 0; }
+h1, h2, h3 { color: #1d2733; line-height: 1.15; }
+h2 { font-size: 19pt; font-weight: 800; margin: 0 0 8pt; padding-top: 6pt; border-top: 3pt solid #264f86; }
+h3 { font-size: 11.5pt; font-weight: 700; margin: 12pt 0 4pt; }
+p { margin: 0 0 6pt; }
+ul, ol { margin: 0 0 6pt; padding-left: 14pt; }
+li { margin-bottom: 2pt; }
+.stretto li { margin-bottom: 1pt; }
+code { font-size: 8.3pt; color: #264f86; }
+a { color: inherit; text-decoration: none; }
+.lead { font-size: 11pt; }
+.nota { font-size: 8pt; color: #55616f; }
+.capitolo { page-break-before: always; }
+
+/* copertina */
+.copertina { page: copertina; height: 297mm; box-sizing: border-box; padding: 38mm 22mm 20mm; background: #264f86; color: white; position: relative; }
+.copertina .marchio { font-size: 13pt; font-weight: 700; letter-spacing: 0.3pt; border-top: 4pt solid white; padding-top: 8pt; width: 60mm; }
+.copertina h1 { color: white; font-size: 40pt; font-weight: 800; margin: 18mm 0 4mm; }
+.copertina .data { font-size: 14pt; opacity: 0.9; }
+.numeri-copertina { display: flex; gap: 10mm; margin-top: 42mm; }
+.numeri-copertina div { border-top: 1.5pt solid rgba(255,255,255,0.7); padding-top: 4pt; width: 48mm; }
+.numeri-copertina b { display: block; font-size: 30pt; font-weight: 800; }
+.numeri-copertina span { font-size: 9.5pt; opacity: 0.9; }
+.nota-copertina { position: absolute; bottom: 20mm; left: 22mm; right: 22mm; font-size: 8.5pt; opacity: 0.85; }
+
+/* indice */
+.indice { page-break-before: always; }
+.indice ol { list-style: none; padding: 0; font-size: 12pt; }
+.indice li { border-bottom: 0.6pt solid #dfe3e8; padding: 6pt 0; counter-increment: voce; }
+.indice li::before { content: counter(voce) ".  "; font-weight: 700; color: #264f86; }
+.indice li:last-child::before { content: ""; }
+.indice a::after { content: leader(".") target-counter(attr(href), page); color: #55616f; }
+
+/* numeri chiave */
+.kpi { display: flex; flex-wrap: wrap; gap: 4mm; margin: 6pt 0 4pt; }
+.kpi div { width: 53mm; border-top: 2pt solid #264f86; padding-top: 3pt; }
+.kpi b { display: block; font-size: 19pt; font-weight: 800; color: #264f86; }
+.kpi span { font-size: 8pt; color: #55616f; }
+
+/* due colonne */
+.due { display: flex; gap: 7mm; }
+.due > div { flex: 1; }
+.giro > div:first-child { flex: 0 0 100mm; }
+
+/* figure */
+figure { margin: 6pt 0 10pt; page-break-inside: avoid; }
+figure img { width: 100%; }
+figcaption { font-size: 7.8pt; color: #55616f; margin-top: 3pt; }
+.giro figure img { width: 100mm; max-height: none; }
+
+/* tabelle */
+table { border-collapse: collapse; width: 100%; font-size: 8.4pt; margin: 4pt 0 6pt; page-break-inside: avoid; }
+th { text-align: left; font-weight: 700; border-bottom: 1.2pt solid #1d2733; padding: 3pt 5pt 3pt 0; }
+td { border-bottom: 0.5pt solid #dfe3e8; padding: 3pt 5pt 3pt 0; vertical-align: top; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+tfoot td, tr.tot td { font-weight: 700; border-top: 1pt solid #1d2733; }
+table.piccola { font-size: 8.2pt; }
+table.rischi td:nth-child(2), table.rischi td:nth-child(3) { white-space: nowrap; }
+.appendice code { word-break: break-all; }
+
+figure.schermo img { width: auto; max-width: 100%; max-height: 98mm; border: 0.6pt solid #dfe3e8; }
+figure.diagramma img { width: auto; max-width: 100%; max-height: 165mm; display: block; margin: 0 auto; }
+figure.giro-fig img { max-height: 170mm; }

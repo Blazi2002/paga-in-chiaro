@@ -1,0 +1,432 @@
+"""Paga in chiaro – Report di progetto (PDF).
+
+Uso:  npm run report        (oppure: python3 report/genera.py)
+Esce: report/out/Paga-in-chiaro-Report-di-progetto-<data>.pdf, più report/out/dati-usati.md.
+La cartella report/out non va nel repository né nel sito: il PDF si manda a mano.
+
+Serve: Python 3 con matplotlib, PyYAML, WeasyPrint; Graphviz (dot); Node con Playwright e Google Chrome
+per gli screenshot del sito (costruito in locale con scripts/prepara-sito.mjs, nessuna rete esterna).
+Tutti i numeri vengono da report/dati.py (file del repository e cronologia git); le misure di qualità fatte
+a mano sono in report/misure-qualita.json con la loro fonte.
+"""
+import datetime
+import html
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+QUI = Path(__file__).resolve().parent
+RADICE = QUI.parent
+sys.path.insert(0, str(QUI))
+import dati as modulo_dati  # noqa: E402
+import diagrammi  # noqa: E402
+import grafici  # noqa: E402
+
+MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
+
+
+def n(x):
+    return f"{x:,.0f}".replace(",", ".")
+
+
+def pc(x, cifre=1):
+    return f"{x * 100:.{cifre}f}".replace(".", ",") + "%"
+
+
+def eur(x, cifre=2):
+    return f"{x:,.{cifre}f}".replace(",", "X").replace(".", ",").replace("X", ".") + " $"
+
+
+def data_lunga(iso):
+    a, m, g = (int(v) for v in iso[:10].split("-"))
+    return f"{g} {MESI[m - 1]} {a}"
+
+
+def e(t):
+    return html.escape(str(t))
+
+
+STATI = {
+    "collegata": "Letta ogni notte: annunci pubblicati",
+    "in_attesa": "Lecita, ma oggi senza annunci con la RAL, oppure spenta in attesa di un controllo",
+    "da_fare": "Trovata, da configurare o da controllare (condizioni d'uso)",
+    "bloccata": "Il sito ci ha fermato (403, verifica anti-bot o 429 ripetuti): non si riprova",
+    "vietata_tos": "Le condizioni d'uso vietano la lettura automatica: spenta",
+    "esclusa": "Esclusa per scelta (es. gruppo ENAV, doppioni, lavori all'estero)",
+    "portale_non_trovato": "Nessuna pagina carriere leggibile trovata",
+}
+
+
+def costruisci(d, cartella, figure):
+    oggi = data_lunga(d["aggiornato"])
+    giro = d["giro"]
+    tot = d["totale"]
+    q_ag = d["n_agenzie"] / tot
+    med, n_med = d["ral_mediana_tutti"]
+    luoghi = d["misure_luoghi"].get("misura-luoghi-2026-12-21-tutto-prima-pubblicato.json", {})
+    luoghi_prova = d["misure_luoghi"].get("misura-luoghi-2026-12-21-prova-prima-pubblicato.json", {})
+    conf = d["confronti_settori"]
+    cieco = {}
+    for _, es in conf[:3]:
+        cieco.update(es)
+    son = next(v for k, v in cieco.items() if "sonnet" in k)
+    opu = next(v for k, v in cieco.items() if "opus" in k)
+    hai = next(v for k, v in cieco.items() if "haiku" in k)
+    regole_nuovo = cieco["regole attuali"]
+    stati = dict(d["stati"])
+    collegate = stati.get("collegata", 0)
+    nuovi = d["nuovi_per_giorno"]
+    ultimi_nuovi = [v for _, v in nuovi[-2:]]
+    quota_ai = d["ai_titoli_cache"] / tot
+    stima = [v * 30 * quota_ai * d["sonnet_per_titolo"] for v in ultimi_nuovi]
+    arretrato = d["ai_titoli_cache"] * d["sonnet_per_titolo"]
+    andamento = d["andamento"]
+    reg = dict(d["regioni"])
+    sud = sum(reg.get(r, 0) for r in ("Abruzzo", "Molise", "Campania", "Puglia", "Basilicata", "Calabria", "Sicilia", "Sardegna"))
+
+    def figura(nome, didascalia="", classe=""):
+        return f'<figure class="{classe}"><img src="{figure[nome]}">{f"<figcaption>{didascalia}</figcaption>" if didascalia else ""}</figure>'
+
+    righe_stati = "".join(
+        f"<tr><td>{e(s)}</td><td class='num'>{n(v)}</td><td>{e(STATI.get(s, ''))}</td></tr>" for s, v in d["stati"])
+    righe_ats = ", ".join(f"{e(a)} {v}" for a, v in d["collegate_ats"][:8])
+    righe_luoghi = "".join(f"<tr><td>{e(t)}</td><td class='num'>{v}</td></tr>" for t, v in sorted(luoghi.get("perTipo", {}).items(), key=lambda x: -x[1]))
+    righe_uso = "".join(
+        f"<tr><td>{e(u['il'][:10])}</td><td>{e(u['modello'].replace('claude-', '').replace('-5-5', ' 5.5').title())}</td>"
+        f"<td>{'arretrato dei titoli (produzione)' if u.get('file') in (None, 'data/settori-ai.json') else 'confronto dei modelli'}</td>"
+        f"<td class='num'>{n(u['titoli'])}</td><td class='num'>{eur(u['costoDollari'], 4)}</td></tr>"
+        for u in d["ai_uso"] if u.get("costoDollari"))
+
+    return f"""<!doctype html><html lang="it"><head><meta charset="utf-8">
+<title>Paga in chiaro – Report di progetto</title><link rel="stylesheet" href="stile.css"></head><body>
+
+<section class="copertina">
+  <div class="marchio">Paga in chiaro</div>
+  <h1>Report di progetto</h1>
+  <p class="data">{oggi}</p>
+  <div class="numeri-copertina">
+    <div><b>{n(tot)}</b><span>annunci con la RAL scritta</span></div>
+    <div><b>{n(d['n_aziende'])}</b><span>aziende e agenzie</span></div>
+    <div><b>{n(collegate)}</b><span>fonti lette ogni notte</span></div>
+  </div>
+  <p class="nota-copertina">Dati del giro notturno del {oggi}. Stato del codice: commit {e(d['commit'])} del repository pubblico Blazi2002/paga-in-chiaro.
+  Documento interno: i numeri vengono dai file del progetto; l'elenco completo è nell'ultima pagina.</p>
+</section>
+
+<nav class="indice">
+  <h2>Indice</h2>
+  <ol>
+    <li><a href="#s1">Sommario esecutivo</a></li>
+    <li><a href="#s2">Il prodotto</a></li>
+    <li><a href="#s3">Come funziona</a></li>
+    <li><a href="#s4">Le fonti e le regole</a></li>
+    <li><a href="#s5">I numeri</a></li>
+    <li><a href="#s6">La qualità</a></li>
+    <li><a href="#s7">Costi</a></li>
+    <li><a href="#s8">Rischi e prossimi passi</a></li>
+    <li><a href="#s9">Dati usati</a></li>
+  </ol>
+</nav>
+
+<section id="s1" class="capitolo">
+<h2>1. Sommario esecutivo</h2>
+<p class="lead"><b>Paga in chiaro</b> è un motore di ricerca di lavoro per l'Italia che mostra <b>solo annunci con lo stipendio scritto</b>.
+Ogni scheda mette in evidenza la RAL, poi ruolo, azienda, luogo e modalità; il pulsante “Candidati” porta sempre all'annuncio originale.</p>
+<p><b>Perché esiste.</b> Il D.Lgs. 96/2026, in vigore dal 7 giugno 2026, recepisce la direttiva (UE) 2023/970 sulla trasparenza retributiva:
+gli annunci di lavoro devono indicare la retribuzione iniziale o la fascia prevista. Molti annunci la scrivono già; Paga in chiaro li raccoglie dai siti ufficiali
+delle aziende e li rende confrontabili.</p>
+<div class="kpi">
+  <div><b>{n(tot)}</b><span>annunci pubblicati il {oggi}</span></div>
+  <div><b>{n(med / 1000)}K €</b><span>RAL mediana (lorda annua, {n(n_med)} annunci a tempo pieno)</span></div>
+  <div><b>{pc(d['n_qualificati'] / tot, 0)}</b><span>nei 7 settori qualificati ({n(d['n_qualificati'])})</span></div>
+  <div><b>{pc(q_ag, 0)}</b><span>tramite agenzia ({n(d['n_agenzie'])}); il resto da aziende dirette</span></div>
+  <div><b>{n(giro['letti'])}</b><span>annunci letti stanotte, {n(giro['inItalia'])} in Italia</span></div>
+  <div><b>{n(d['n_test'])}</b><span>test automatici, {d['test_falliti']} falliti</span></div>
+</div>
+<h3>Stato al {oggi}</h3>
+<ul>
+  <li><b>Il sito funziona</b> ed è aggiornato ogni notte in automatico (avvio esterno alle 3:07; il {oggi} dati pubblicati alle 3:55).</li>
+  <li><b>Settori:</b> il metodo con l'AI (reparto dichiarato + modello Sonnet + regole) sbaglia il {pc(son[0])} sul set di riferimento nuovo, alla cieca,
+      contro il {pc(regole_nuovo[0])} delle sole regole. È in produzione dal giro della notte del 22 dicembre.</li>
+  <li><b>Luoghi:</b> {pc(luoghi.get('pesato', 0))} di errori sul set di riferimento di 300 annunci (dati pubblicati il {oggi}): <b>sopra l'obiettivo del 5%</b>.
+      Le cause trovate sono corrette; la misura “dopo”, alla cieca, è fissata per il 22 dicembre.</li>
+  <li><b>Costi:</b> l'unica spesa è il credito prepagato per l'AI ({eur(d['credito'].get('caricato', 0), 0)}); finora spesi {eur(d['ai_totale'])}.</li>
+</ul>
+<h3>Cosa manca al lancio</h3>
+<ol>
+  <li>Luoghi sotto il 5% alla cieca (regola del progetto: niente lancio finché luoghi e settori non sono sotto il 5%).</li>
+  <li>Conferma dei settori con il controllo settimanale sul metodo in produzione.</li>
+  <li>Passaggio a Cloudflare Pages con un dominio proprio e statistiche delle visite senza cookie (approvato, da attivare prima del lancio).</li>
+</ol>
+</section>
+
+<section id="s2" class="capitolo">
+<h2>2. Il prodotto</h2>
+<p>Il sito ha tre sezioni. Non servono account; il CV e il testo degli annunci incollati non lasciano il browser di chi li usa.</p>
+<div class="due">
+<div>
+<h3>Cerca lavoro</h3>
+<p>Annunci divisi in 16 settori, con filtri per regione, città, modalità (in sede, ibrido, da remoto), RAL minima, benefit e “solo aziende dirette”.
+La cifra è in grande; sotto, se è lorda annua, part-time o riferita al tempo pieno. Le etichette dicono fatti: “+ bonus/variabile”, “Fascia ampia”, “Aperto da più di 3 mesi”.</p>
+</div>
+<div>
+<h3>Controlla un annuncio</h3>
+<p>Si incolla il testo di un annuncio: il sito dice se c'è una cifra, se è lorda o netta e, quando l'annuncio indica contratto collettivo e livello,
+la confronta con il minimo della tabella del contratto. Se la cifra manca, propone un testo per chiederla.</p>
+</div>
+</div>
+{figura('cerca', classe='schermo', didascalia='Cerca lavoro: filtri a sinistra, annunci per settore con la RAL in evidenza (sito costruito in locale con i dati del ' + oggi + ').')}
+{figura('controlla', classe='schermo', didascalia='Controlla un annuncio: l’esempio “Sotto il minimo” (annuncio inventato, incluso nel sito).')}
+<h3>Match col CV</h3>
+<p>Chi carica il CV vede gli annunci ordinati per affinità: il sito legge competenze, anni di esperienza, titolo di studio e città, che si possono correggere a mano.
+Il file viene letto nel browser e non viene inviato a nessuno.</p>
+{figura('cv', classe='schermo', didascalia='Match col CV: profilo letto da un CV di prova del progetto (test/cv/contabile.txt) e annunci con la percentuale di affinità.')}
+</section>
+
+<section id="s3" class="capitolo">
+<h2>3. Come funziona</h2>
+<p>Ogni notte il sistema legge le pagine carriere pubbliche delle aziende e delle agenzie, capisce cosa dice ogni annuncio, lo controlla e pubblica solo quelli con una cifra lorda.
+Tutto gira su GitHub Actions; il codice è pubblico, mentre le copie di pagine di terzi usate per le verifiche stanno in un repository privato.</p>
+{figura('architettura', classe='diagramma', didascalia='Architettura: dalle fonti alla scheda pubblicata. Tratteggiati i servizi esterni e il repository privato.')}
+<div class="due">
+<div>
+<h3>Le cinque fasi</h3>
+<ol class="stretto">
+  <li><b>Fonti</b>: siti carriere ufficiali (gestiti da piattaforme come SuccessFactors o Teamtailor) e siti delle agenzie.</li>
+  <li><b>Lettura</b>: un lettore per tipo di sito; legge solo le fonti “collegate” del registro.</li>
+  <li><b>Comprensione</b>: cifra (lordo/netto, periodo, fascia), luogo (comuni ISTAT), modalità, part-time, scadenza, settore.</li>
+  <li><b>Controlli</b>: coerenza della cifra, esclusioni su richiesta, tetto alle agenzie.</li>
+  <li><b>Pubblicazione</b>: dati del sito e pagina pubblica.</li>
+</ol>
+</div>
+<div>
+<h3>Il {oggi} in numeri</h3>
+<table class="piccola">
+  <tr><td>Annunci letti</td><td class="num">{n(giro['letti'])}</td></tr>
+  <tr><td>in Italia</td><td class="num">{n(giro['inItalia'])}</td></tr>
+  <tr><td>scartati: senza RAL</td><td class="num">{n(giro['scarti'].get('senza RAL', 0))}</td></tr>
+  <tr><td>scartati: solo cifra netta</td><td class="num">{n(giro['scarti'].get('solo netto', 0))}</td></tr>
+  <tr><td>scartati: provvigioni o partita IVA</td><td class="num">{n(giro['scarti'].get('provvigioni o partita IVA', 0))}</td></tr>
+  <tr><td>scartati: scaduti</td><td class="num">{n(giro['scarti'].get('scaduto (data già passata)', 0))}</td></tr>
+  <tr><td>scartati: cifra non plausibile</td><td class="num">{n(giro['scarti'].get('cifra non plausibile', 0))}</td></tr>
+  <tr><td>sospesi dal controllo della cifra</td><td class="num">{n(giro['sospesi'] or 0)}</td></tr>
+  <tr class="tot"><td>Pubblicati</td><td class="num">{n(tot)}</td></tr>
+</table>
+<p class="nota">Il {oggi} era la prima notte del controllo di coerenza: 1.209 sospesi erano falsi allarmi, corretti con test, e tornano dal giro successivo
+(docs/stato-lavori.md). Gli annunci di agenzia oltre il tetto non entrano tra i pubblicati.</p>
+</div>
+</div>
+<h3>Il giro notturno</h3>
+{figura('giro', classe='diagramma giro-fig')}
+<div class="due">
+<div>
+<p><b>Avvio.</b> Un servizio esterno gratuito (cron-job.org) avvia il giro alle 3:07; gli orari programmati di GitHub restano di riserva e si fermano subito se i dati di oggi ci sono già.</p>
+<p><b>Protezioni.</b> Se gli annunci crollano di colpo il giro tiene i dati del giorno prima. Una fonte spenta nel registro non può essere letta: un controllo lo verifica all'inizio di ogni giro.</p>
+</div>
+<div>
+<p><b>Rispetto dei siti.</b> robots.txt sempre, un bot dichiarato (PagaInChiaroBot), una richiesta al secondo per dominio. 403 o verifica anti-bot: la fonte diventa “bloccata” e non si riprova. 429: si rallenta e non si riprova nella stessa notte.</p>
+<p><b>Riepilogo.</b> Ogni giro scrive fonti bloccate o crollate, sospesi per fonte, spesa AI e avvisi; sopra la soglia di spesa apre una segnalazione.</p>
+</div>
+</div>
+</section>
+
+<section id="s4" class="capitolo">
+<h2>4. Le fonti e le regole</h2>
+<h3>Come si collega una fonte</h3>
+<ol class="stretto">
+  <li><b>Scoperta</b>: elenchi di aziende e ricerche su Common Crawl trovano la pagina carriere e il tipo di sito.</li>
+  <li><b>Controllo tecnico</b>: robots.txt, un lettore che funziona, quanti annunci in Italia hanno la RAL.</li>
+  <li><b>Condizioni d'uso</b>: si leggono le pagine legali del sito. Se vietano la lettura automatica la fonte è “vietata_tos”; se vietano solo la riproduzione
+      va in <b>solo_fatti</b> (la scheda mostra solo dati di fatto, senza frasi dell'annuncio). I dubbi legali li decide il responsabile del progetto.</li>
+  <li><b>Collegamento</b>: stato “collegata” nel registro; ogni accensione o spegnimento manuale passa da uno script che registra data e motivo.</li>
+</ol>
+<h3>Regole fisse</h3>
+<ul class="stretto">
+  <li>Nessun aggiramento: niente proxy, rotazione di indirizzi, browser automatici per superare controlli, login o CAPTCHA.</li>
+  <li>Esclusi per scelta i grandi portali (LinkedIn, Indeed, InfoJobs, Glassdoor, Monster, Subito Lavoro) e il gruppo ENAV.</li>
+  <li>Nessun dato personale: niente nomi, email o telefoni di selezionatori; “Candidati” porta sempre all'annuncio originale.</li>
+  <li><b>Tetto alle agenzie</b>: al massimo il {pc(d['tetti']['qualificati'], 0)} degli annunci nei settori qualificati e il {pc(d['tetti']['agenzie'], 0)} negli altri, per lasciare spazio alle aziende dirette.</li>
+  <li><b>Rimozione entro 48 ore</b> su richiesta di un'azienda (pagina “Note legali e rimozione”): l'esclusione vale per sempre e si ripubblica subito, senza rileggere le fonti.
+      Esclusioni registrate al {oggi}: {d['n_esclusioni']}.</li>
+</ul>
+<h3>Il registro delle fonti al {oggi}</h3>
+<table>
+  <thead><tr><th>Stato</th><th class="num">Fonti</th><th>Significato</th></tr></thead>
+  <tbody>{righe_stati}</tbody>
+  <tfoot><tr><td>Totale</td><td class="num">{n(d['n_registro'])}</td><td>{n(d['n_decisioni'])} decisioni manuali registrate; {d['solo_fatti']} fonti in solo_fatti</td></tr></tfoot>
+</table>
+<p class="nota">Le {n(collegate)} fonti collegate: {d['collegate_tipo'][0][1]} aziende e {dict(d['collegate_tipo']).get('agenzia', 0)} agenzie. Per tipo di sito: {righe_ats}, altri.
+Fonte: data/registro_fonti.yaml, data/decisioni_manuali.json.</p>
+</section>
+
+<section id="s5" class="capitolo">
+<h2>5. I numeri</h2>
+<p>Fotografia degli annunci pubblicati il {oggi}: {n(tot)} annunci di {n(d['n_aziende'])} aziende e agenzie, in 16 settori.
+Tra questi {n(d['n_stage'])} stage o tirocini e {n(d['n_parttime'])} part-time. Modalità: {', '.join(f'{e(m.lower())} {n(v)}' for m, v in d['modalita'])}.</p>
+{figura('settori')}
+{figura('regioni')}
+<p>La Lombardia da sola ha il {pc(dict(d['regioni'])['Lombardia'] / tot, 0)} degli annunci. Sud e isole (Abruzzo, Molise, Campania, Puglia, Basilicata, Calabria, Sicilia, Sardegna) insieme ne hanno {n(sud)}, il {pc(sud / tot, 0)}: è il vuoto più grande da colmare con nuove fonti.</p>
+{figura('agenzie')}
+{figura('ral')}
+<p>La RAL è il punto medio della fascia lorda annua (le cifre mensili e orarie sono riportate all'anno). Stage e part-time sono esclusi perché non confrontabili con uno stipendio pieno.</p>
+{figura('aziende')}
+{figura('andamento')}
+<p>Il calo dal 17 al 21 dicembre ({n(andamento[0][1]['conRal'])} → {n(andamento[-1][1]['conRal'])}) viene soprattutto da controlli più severi:
+tetto alle agenzie (dal 18/12), controllo di coerenza delle cifre (dal 21/12) e scadenze. In più il 21/12 Capgemini ha risposto 403 ed è stata bloccata (183 annunci, docs/stato-lavori.md).</p>
+</section>
+
+<section id="s6" class="capitolo">
+<h2>6. La qualità</h2>
+<h3>Come si misura</h3>
+<ul class="stretto">
+  <li><b>Campioni a caso</b> tra gli annunci pubblicati, divisi per settore e per fonte, controllati sulla pagina originale salvata.</li>
+  <li><b>Alla cieca</b>: la risposta giusta si scrive e si registra <i>prima</i> di guardare il pubblicato. Una correzione successiva si fa solo con il motivo scritto, preso dalla pagina.</li>
+  <li><b>Set di riferimento</b> di 300 annunci per settori e per luoghi. Per i luoghi il set è diviso in due metà:
+      <b>sviluppo</b> (se ne guardano gli errori per correggere le regole) e <b>prova</b> (non si guarda: misura il “dopo” senza contaminazione).</li>
+  <li><b>Errore pesato</b>: ogni settore pesa quanto pesa tra gli annunci pubblicati, così un campione con più negozi non falsa il totale.</li>
+  <li>Obiettivo per il lancio: <b>sotto il 5%</b> per luoghi e settori. Ogni errore trovato diventa una regola e un test automatico.</li>
+</ul>
+{figura('qualita')}
+<p class="nota">Cifre: 2 errori su 194 nella verifica del 19/12 (fasce “OTE” e un decimale orario), poi corretti con regole. Dal 20/12 ogni notte un controllo di coerenza
+sospende le cifre dubbie (OTE, provvigioni, “fino a”, campo e testo diversi) invece di pubblicarle; non c'è ancora una nuova misura a campione delle cifre: <b>non disponibile</b>.</p>
+<h3>Settori: tre metodi e tre modelli</h3>
+<p>Sul set di riferimento nuovo (299 annunci, etichettati alla cieca il 21/12) il metodo con l'AI riduce gli errori di oltre la metà rispetto alle sole regole. Sonnet e Opus sbagliano
+quasi uguale ({pc(son[0])} e {pc(opu[0])} pesati), meglio di Haiku ({pc(hai[0])}); tra i due si tiene il più economico (Sonnet).
+Dopo la revisione di 6 etichette, fatta su tutti i disaccordi e con il motivo letto dalla pagina, Sonnet scende al {pc(conf[-1][1][next(k for k in conf[-1][1] if 'sonnet' in k)][0])}.</p>
+{figura('metodi')}
+<h3>Luoghi: dove sbagliamo</h3>
+<div class="due">
+<div>
+<table class="piccola">
+  <thead><tr><th>Tipo di errore (set di 300, pubblicato del {oggi})</th><th class="num">Annunci</th></tr></thead>
+  <tbody>{righe_luoghi}</tbody>
+  <tfoot><tr><td>Totale ({pc(luoghi.get('grezzo', 0))} grezzo, {pc(luoghi.get('pesato', 0))} pesato)</td><td class="num">{luoghi.get('errori', 0)}</td></tr></tfoot>
+</table>
+</div>
+<div>
+<p>Nessun annuncio estero e nessun omonimo tra gli errori. Le cause principali: campo della fonte con la sede legale o il capoluogo invece del posto di lavoro,
+“provincia di …” letta come capoluogo, città scritta in un campo diverso. Sono corrette con regole e test e valgono dal giro del 22/12.
+Metà prova, prima delle correzioni: {pc(luoghi_prova.get('pesato', 0))} pesato.</p>
+</div>
+</div>
+</section>
+
+<section id="s7" class="capitolo">
+<h2>7. Costi</h2>
+<div class="due">
+<div>
+<h3>Spese reali finora</h3>
+<table class="piccola">
+  <tr><td>Hosting del sito (GitHub Pages)</td><td class="num">0 €</td></tr>
+  <tr><td>Esecuzione dei giri (GitHub Actions, repository pubblico)</td><td class="num">0 €</td></tr>
+  <tr><td>Avvio esterno (cron-job.org)</td><td class="num">0 €</td></tr>
+  <tr><td>Credito AI caricato (prepagato, senza ricarica automatica)</td><td class="num">{eur(d['credito'].get('caricato', 0), 0)}</td></tr>
+  <tr class="tot"><td>di cui speso al {oggi}</td><td class="num">{eur(d['ai_totale'])}</td></tr>
+</table>
+<p class="nota">GitHub Actions è gratuito per i runner standard nei repository pubblici; cron-job.org è un servizio gratuito (documentazione dei due servizi, consultata il 21/12/2026).
+La spesa AI è calcolata dai token restituiti dall'API (data/settori-ai-uso.json).</p>
+</div>
+<div>
+<h3>Spesa AI, voce per voce</h3>
+<table class="piccola">
+  <thead><tr><th>Data</th><th>Modello</th><th>Uso</th><th class="num">Titoli</th><th class="num">Costo</th></tr></thead>
+  <tbody>{righe_uso}</tbody>
+</table>
+</div>
+</div>
+<h3>Stima mensile</h3>
+<ul>
+  <li><b>Titoli nuovi con Sonnet</b>: {eur(d['sonnet_per_titolo'], 5)} a titolo (misurato sul confronto dei modelli). Con {ultimi_nuovi[0]}–{ultimi_nuovi[-1]} annunci nuovi al giorno
+      (20 e 21 dicembre) e circa il {pc(quota_ai, 0)} che passa dall'AI: <b>da {eur(stima[0])} a {eur(stima[-1])} al mese</b>. Stima: dipende da quante fonti nuove si collegano.</li>
+  <li><b>Una tantum</b>: riclassificare con Sonnet i {n(d['ai_titoli_cache'])} titoli già classificati con Haiku costa circa {eur(arretrato)}, diviso in più notti (tetto di 1 $ a notte).</li>
+  <li><b>Modifiche alle definizioni dei settori</b>: si rifanno solo i titoli dei settori toccati; nel caso peggiore (tutti) circa {eur(arretrato)}.</li>
+  <li><b>Hosting prima del lancio</b>: Cloudflare Pages e Web Analytics hanno un piano gratuito; serve un dominio proprio (costo annuo da verificare all'acquisto).</li>
+  <li>Avviso automatico quando la spesa supera {eur(d['credito'].get('avvisoOltre', 7), 0)} su {eur(d['credito'].get('caricato', 10), 0)}; se il credito finisce il giro continua con le risposte già salvate e con le regole.</li>
+</ul>
+</section>
+
+<section id="s8" class="capitolo">
+<h2>8. Rischi e prossimi passi</h2>
+<table class="rischi">
+  <thead><tr><th>Rischio</th><th>Probabilità</th><th>Impatto</th><th>Mitigazione</th></tr></thead>
+  <tbody>
+  <tr><td>Errori di lettura sopra il 5% (oggi i luoghi)</td><td>Alta</td><td>Alto</td><td>Misure alla cieca, ogni errore una regola e un test; lancio bloccato finché non si scende; AI sui luoghi già approvata se le regole non bastano.</td></tr>
+  <tr><td>Una fonte cambia formato o ci blocca (es. Capgemini, 403 il 21/12)</td><td>Media</td><td>Medio</td><td>Nessun nuovo tentativo senza ok; protezione contro i crolli; riepilogo notturno; molte fonti piccole invece di poche grandi.</td></tr>
+  <tr><td>Richieste di rimozione o condizioni d'uso che cambiano</td><td>Media</td><td>Medio</td><td>Lettura delle condizioni prima di collegare, solo_fatti, rimozione entro 48 ore, testi solo fattuali, note legali.</td></tr>
+  <tr><td>Limiti di GitHub Pages (uso non commerciale, banda indicativa di 100 GB al mese)</td><td>Media dopo il lancio</td><td>Alto</td><td>Passaggio a Cloudflare Pages prima del lancio (piano pronto, approvato).</td></tr>
+  <tr><td>Credito AI esaurito</td><td>Bassa</td><td>Basso</td><td>Contatore, avviso a 7 $, tetto di 1 $ a notte, giro che continua con cache e regole.</td></tr>
+  <tr><td>Scadenza di token e chiavi (dicembre 2027)</td><td>Certa</td><td>Alto</td><td>Promemoria automatico il 3 novembre 2027 con i passi per ogni credenziale.</td></tr>
+  <tr><td>Dati personali o copie di pagine di terzi pubblicati per errore</td><td>Bassa</td><td>Alto</td><td>Pulizia dei testi, copie solo nel repository privato, blocchi automatici (test, controllo su ogni push).</td></tr>
+  <tr><td>Progetto gestito da una sola persona</td><td>Certa</td><td>Medio</td><td>Automazione, registro delle decisioni e stato dei lavori sempre aggiornati.</td></tr>
+  </tbody>
+</table>
+<div class="due">
+<div>
+<h3>Prima del lancio</h3>
+<ol class="stretto">
+  <li>Luoghi sotto il 5% sulla metà prova, alla cieca (misura del 22/12).</li>
+  <li>Settori: primo controllo settimanale del metodo con Sonnet (28/12).</li>
+  <li>Capgemini: un solo tentativo il 22/12; se resta 403, contatto dopo il lancio.</li>
+  <li>Cloudflare Pages, dominio, Cloudflare Web Analytics, pagina privacy aggiornata.</li>
+  <li>Engie e Lexroom restano spente fino a un nuovo controllo completo.</li>
+</ol>
+</div>
+<div>
+<h3>Dopo il lancio</h3>
+<ol class="stretto">
+  <li>Email già preparate alle aziende con condizioni d'uso restrittive, per chiedere il permesso.</li>
+  <li>Nuove fonti: {n(stati.get('da_fare', 0))} trovate e da lavorare, prima quelle dei settori qualificati e del sud.</li>
+  <li>Controlli settimanali di settori e luoghi; lista settimanale dei sospesi.</li>
+  <li>Un modello di sostenibilità ancora da definire (oggi il progetto è gratuito e open source).</li>
+</ol>
+</div>
+</div>
+</section>
+
+<section id="s9" class="capitolo appendice">
+<h2>Dati usati</h2>
+<p>Tutti i numeri del report sono calcolati da <code>report/dati.py</code> sullo stato del repository al commit {e(d['commit'])}. Per rigenerare il report: <code>npm run report</code>.</p>
+<table class="piccola">
+  <thead><tr><th>File</th><th>Cosa se ne usa</th></tr></thead>
+  <tbody>{''.join(f"<tr><td><code>{e(u['file'])}</code></td><td>{e(u['cosa'])}</td></tr>" for u in d['usati'])}
+  <tr><td><code>sito costruito in locale</code></td><td>screenshot (scripts/prepara-sito.mjs + report/screenshot.mjs), con i dati del {oggi}</td></tr>
+  <tr><td><code>npm test</code></td><td>numero di test automatici ({n(d['n_test'])} in {d['n_file_test']} file)</td></tr>
+  </tbody>
+</table>
+<p class="nota">Fonti esterne citate: D.Lgs. 7 maggio 2026, n. 96 (GU n. 125 del 1° giugno 2026), in vigore dal 7 giugno 2026; documentazione di GitHub (limiti di Pages, costi di Actions)
+e FAQ di cron-job.org, consultate il 21/12/2026.</p>
+</section>
+</body></html>"""
+
+
+def main():
+    oggi = datetime.date.today().isoformat()
+    uscita = QUI / "out"
+    uscita.mkdir(exist_ok=True)
+    lavoro = Path(tempfile.mkdtemp(prefix="report-"))
+    d = modulo_dati.raccogli()
+    print("dati raccolti:", d["totale"], "annunci del", d["aggiornato"])
+    figure = {}
+    figure.update(grafici.genera(d, lavoro))
+    figure.update(diagrammi.genera(lavoro))
+    sito = lavoro / "sito"
+    subprocess.run(["node", "scripts/prepara-sito.mjs", str(sito)], cwd=RADICE, check=True, capture_output=True)
+    subprocess.run(["node", str(QUI / "screenshot.mjs"), str(sito), str(lavoro)], cwd=RADICE, check=True)
+    figure.update({"cerca": "sito-cerca.png", "controlla": "sito-controlla.png", "cv": "sito-cv.png"})
+    shutil.copy(QUI / "stile.css", lavoro / "stile.css")
+    pagina = costruisci(d, lavoro, figure)
+    (lavoro / "report.html").write_text(pagina, encoding="utf-8")
+    from weasyprint import HTML
+    pdf = uscita / f"Paga-in-chiaro-Report-di-progetto-{oggi}.pdf"
+    documento = HTML(filename=str(lavoro / "report.html")).render()
+    documento.write_pdf(str(pdf))
+    righe = [f"# Dati usati per il report del {oggi}", "", f"Commit: {d['commit']}", ""]
+    righe += [f"- `{u['file']}`: {u['cosa']}" for u in d["usati"]]
+    (uscita / "dati-usati.md").write_text("\n".join(righe) + "\n", encoding="utf-8")
+    print(f"PDF: {pdf} ({len(documento.pages)} pagine)")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,106 @@
+{
+ "nota": "Misure di qualità fatte a mano finora, su campioni di annunci pubblicati scelti a caso (stratificati per settore) e controllati sulla pagina originale. Ogni voce riporta la fonte. Le misure del 21/12 sui set di riferimento (settori 299 annunci, luoghi 300) si leggono direttamente da data/verifica/ e non sono ripetute qui. Le cifre non sono state rimisurate su un campione casuale dopo il 19/12: dal 20/12 c'è il controllo di coerenza notturno, che è un controllo e non una misura.",
+ "misure": [
+  {
+   "data": "2026-12-19",
+   "campione": "200 annunci (194 per cifre e luoghi), verifica indipendente",
+   "dimensione": "cifre",
+   "errori": 2,
+   "annunci": 194,
+   "tasso": 0.01,
+   "tipo": "grezzo",
+   "fonte": "docs/verifica-2026-12-19.md"
+  },
+  {
+   "data": "2026-12-19",
+   "campione": "200 annunci (194 per cifre e luoghi), verifica indipendente",
+   "dimensione": "settori",
+   "errori": 39,
+   "annunci": 200,
+   "tasso": 0.195,
+   "tipo": "grezzo",
+   "fonte": "docs/verifica-2026-12-19.md"
+  },
+  {
+   "data": "2026-12-19",
+   "campione": "200 annunci (194 per cifre e luoghi), verifica indipendente",
+   "dimensione": "luoghi",
+   "errori": 1,
+   "annunci": 194,
+   "tasso": 0.005,
+   "tipo": "grezzo",
+   "fonte": "docs/verifica-2026-12-19.md (in quel controllo il luogo era giusto se coincideva la provincia)"
+  },
+  {
+   "data": "2026-12-20a",
+   "campione": "100 annunci nuovi, controllo dei settori (seme 20261220)",
+   "dimensione": "settori",
+   "errori": 22,
+   "annunci": 100,
+   "tasso": 0.11,
+   "tipo": "pesato",
+   "fonte": "docs/stato-lavori.md, sezione 20/12: fatto",
+   "nota_data": "20/12 mattina"
+  },
+  {
+   "data": "2026-12-20b",
+   "campione": "100 annunci nuovi alla cieca (sera)",
+   "dimensione": "settori",
+   "errori": 23,
+   "annunci": 100,
+   "tasso": 0.205,
+   "tipo": "pesato",
+   "fonte": "docs/stato-lavori.md, sezione 20/12 sera; sources/verifica/decisioni-cieco-2026-12-20.json"
+  },
+  {
+   "data": "2026-12-20b",
+   "campione": "100 annunci nuovi alla cieca (sera)",
+   "dimensione": "luoghi",
+   "errori": 6,
+   "annunci": 100,
+   "tasso": 0.06,
+   "tipo": "grezzo",
+   "fonte": "docs/stato-lavori.md, sezione 20/12 sera"
+  },
+  {
+   "data": "2026-12-20b",
+   "campione": "100 annunci nuovi alla cieca (sera)",
+   "dimensione": "modalita",
+   "errori": 1,
+   "annunci": 100,
+   "tasso": 0.01,
+   "tipo": "grezzo",
+   "fonte": "docs/stato-lavori.md, sezione 20/12 sera"
+  },
+  {
+   "data": "2026-12-21",
+   "campione": "96 annunci nuovi alla cieca (mattina)",
+   "dimensione": "settori",
+   "errori": 22,
+   "annunci": 96,
+   "tasso": 0.144,
+   "tipo": "pesato",
+   "fonte": "docs/stato-lavori.md, sezione 21/12 9:41; sources/verifica/decisioni-cieco-2026-12-21.json"
+  },
+  {
+   "data": "2026-12-21",
+   "campione": "96 annunci nuovi alla cieca (mattina)",
+   "dimensione": "luoghi",
+   "errori": 7,
+   "annunci": 96,
+   "tasso": 0.073,
+   "tipo": "grezzo",
+   "fonte": "docs/stato-lavori.md, sezione 21/12 9:41"
+  },
+  {
+   "data": "2026-12-21",
+   "campione": "96 annunci nuovi alla cieca (mattina)",
+   "dimensione": "modalita",
+   "errori": 0,
+   "annunci": 96,
+   "tasso": 0.0,
+   "tipo": "grezzo",
+   "fonte": "docs/stato-lavori.md, sezione 21/12 9:41"
+  }
+ ]
+}

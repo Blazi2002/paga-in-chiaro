@@ -12,7 +12,8 @@
     "esempio": "node scripts/esempio.mjs",
     "trova": "node scripts/trova.mjs",
     "scopri": "node scripts/scopri.mjs",
-    "start": "npx --yes serve@14.2.4 ."
+    "start": "npx --yes serve@14.2.4 .",
+    "report": "python3 report/genera.py"
   },
   "engines": {
     "node": ">=20"
