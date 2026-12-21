@@ -297,3 +297,10 @@ Chi ha un clone vecchio del repository deve rifarlo da zero.
 - **Cifre, misura alla cieca** (100 annunci nuovi, stratificati per campo/testo e periodo; 2 pagine senza testo escluse): 2 errori su 98, **2,0% grezzo, 1,7% pesato** (obiettivo 2%). Errori: campo "lordo" con testo "800 € netti" (ora: solo netto, non si pubblica) e fascia "100.000 gross and 125.000 gross" letta come 100.000. Corretti con regole e test, validi dal giro del 22/12. A parte: 12 annunci mostrano "lordo" senza che la pagina dica RAL, lordo o gross. File: test/dati/cifre-riferimento.json, data/verifica/misura-cifre-2026-12-21-tutto.json, scripts/verifica/misura-cifre.mjs.
 - **Sospesi del 21/12**: 2.696, di cui 2.484 "campo e testo diversi", 126 "fino a", 58 variabile/bonus, 23 provvigioni, 5 OTE (data/verifica/sospesi-2026-12-21.json). Dopo il giro del 22/12: nuovi conteggi e controllo a mano di 50 sospesi (scripts/verifica/sospesi.mjs).
 - Il gruppo escluso è citato come "un gruppo escluso per conflitto di interessi" in report, censimento, test e documenti; il nome resta solo nel filtro che lo esclude.
+
+## 21/12 sera: decisioni operative
+
+- Salvate in docs/decisioni-operative.md (valgono da oggi; le cambia solo Christian).
+- Tetto nuovo alle agenzie (5% qualificati, 15% altri, 10% sul totale): pronto in scripts/tetto.mjs (applicaTettoConTotale) ma **spento**. Simulazione sul pubblicato del 21/12: si perdono 345 annunci su 3.022 (agenzie da 612 a 267), di cui 20 al Sud; restano solo annunci d'agenzia con cliente dichiarato (data/verifica/simula-tetto-2026-12-21.json). Si accende solo dopo l'ok di Christian.
+- Report: checklist del lancio (0 criteri su 5 veri) e obiettivi al 15 gennaio (3.022/6.000 annunci, Sud 7,0%/15%, qualificati 45,5%/50%).
+- Report della sera automatico alle 20:43 (python3 report/sera.py).
