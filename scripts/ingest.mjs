@@ -11,7 +11,7 @@ import { scriviControlli } from './controlli.mjs';
 import { normalizza } from '../src/normalizza.js';
 import { contesto, ROBOTS, senzaSegreti, impostaIntervallo, intervalloDi } from './rete.mjs';
 import { createHash } from 'node:crypto';
-import { applicaTetto } from './tetto.mjs';
+import { applicaTetto, applicaTettoConTotale } from './tetto.mjs';
 import { esitoControllato, firmaCifra } from '../src/coerenza.js';
 import { dettaglioErrore } from './rete.mjs';
 import { pulisciDescrizione } from '../src/settori-ai.js';
@@ -265,7 +265,7 @@ for (let i = annunci.length - 1; i >= 0; i--) {
   annunci.splice(0, annunci.length, ...tenuti);
 }
 
-// Tetto alle agenzie per il lavoro: al massimo quotaAgenzie (25%) degli annunci pubblicati.
+// Tetto alle agenzie per il lavoro (sources/regole.json; dal 22/12: 5% qualificati, 15% altri, 10% sul totale).
 // Priorità: 1) agenzia che dichiara l'azienda cliente; 2) fascia stretta e contratto indicato; 3) gli altri.
 // Dentro ogni gruppo alterniamo le agenzie e preferiamo gli annunci più recenti.
 const regole = existsSync(join(root, 'sources/regole.json')) ? leggi('sources/regole.json') : {};
@@ -274,8 +274,11 @@ const totaleSenzaTetto = annunci.length;
 // nei settori qualificati il tetto è più basso (15%): lì le agenzie riempirebbero il posto delle aziende dirette
 const QUALIFICATI = new Set(regole.settoriQualificati || []);
 const quotaDi = regole.quotaQualificati != null && !process.env.QUOTA_AGENZIE ? (settore) => (QUALIFICATI.has(settore) ? regole.quotaQualificati : QUOTA) : QUOTA;
-const tetto = applicaTetto(annunci, quotaDi, regole.tettoPer || 'totale');
-if (tetto.perGruppo) console.log(`Tetto agenzie ${Math.round(QUOTA * 100)}% (${Math.round((regole.quotaQualificati ?? QUOTA) * 100)}% nei settori qualificati): pubblicati ${tetto.agenziePubblicate} annunci di agenzia su ${tetto.agenzieLette} (con cliente dichiarato ${tetto.perGruppo[0]}, fascia stretta e contratto ${tetto.perGruppo[1]}, altri ${tetto.perGruppo[2]})`);
+// dal 22/12 anche un massimo sul totale (quotaAgenzieTotale, 10%)
+const tetto = regole.quotaAgenzieTotale != null && !process.env.QUOTA_AGENZIE
+  ? applicaTettoConTotale(annunci, quotaDi, regole.quotaAgenzieTotale, QUALIFICATI)
+  : applicaTetto(annunci, quotaDi, regole.tettoPer || 'totale');
+if (tetto.perGruppo) console.log(`Tetto agenzie ${Math.round(QUOTA * 100)}% (${Math.round((regole.quotaQualificati ?? QUOTA) * 100)}% nei settori qualificati${regole.quotaAgenzieTotale != null ? `, massimo ${Math.round(regole.quotaAgenzieTotale * 100)}% sul totale` : ''}): pubblicati ${tetto.agenziePubblicate} annunci di agenzia su ${tetto.agenzieLette} (con cliente dichiarato ${tetto.perGruppo[0]}, solo settore del cliente ${tetto.perGruppo[1]}, fascia stretta e contratto ${tetto.perGruppo[2]}, altri ${tetto.perGruppo[3]})`);
 const quote = {
   azienda: annunci.filter((a) => !a.tramite && !['adzuna', 'jooble'].includes(a.fonte)).length,
   aggregatore: annunci.filter((a) => !a.tramite && ['adzuna', 'jooble'].includes(a.fonte)).length,

@@ -140,27 +140,30 @@ def costruisci(d, cartella, figure):
     SI, NO, ATT = "<span class='si'>sì</span>", "<span class='no'>no</span>", "<span class='att'>in corso</span>"
     def stato(ok, quasi=False):
         return SI if ok else (ATT if quasi else NO)
+    bo = d["base_obiettivi"]
     qual_ok = all(x is not None for x in (cifre_err, luoghi_err, settori_err)) and cifre_err < 0.02 and luoghi_err < 0.05 and settori_err < 0.05
     criteri = [
         ("Qualità sotto le soglie, alla cieca", f"cifre {pc(cifre_err) if cifre_err is not None else 'non disponibile'} (soglia 2%); settori {pc(settori_err) if settori_err is not None else 'non disponibile'} (5%, set di riferimento, metodo in produzione dal 22/12); luoghi {pc(luoghi_err) if luoghi_err is not None else 'non disponibile'} (5%, prima delle correzioni del 22/12)", stato(qual_ok)),
-        ("Almeno 4.000 annunci verificati", f"{n(d["totale"])} pubblicati il {oggi}", stato(d["totale"] >= 4000)),
-        ("Cloudflare Pages, dominio e statistiche attivi", "piano pronto e approvato; dominio da comprare (spesa da approvare)", NO),
+        ("Almeno 4.000 annunci verificati", f"{n(bo['totale'])} {bo['come']}", stato(bo["totale"] >= 4000)),
+        ("Cloudflare Pages, dominio e statistiche attivi", "piano pronto e approvato; il dominio lo compra Christian prima del lancio", NO),
         ("Controllo indipendente su 30 annunci", "Christian ne ha controllati 30 il 20/12, prima delle correzioni: da rifare sullo stato finale", NO),
         ("Giro da utente di Christian", "da fare", NO),
     ]
     righe_lancio = "".join(f"<tr><td>{e(c)}</td><td>{x}</td><td>{st_}</td></tr>" for c, x, st_ in criteri)
     veri = sum(1 for *_, st_ in criteri if st_ == SI)
-    quota_sud = d["n_sud"] / d["totale"] if d["totale"] else 0
-    quota_q = d["n_qualificati"] / d["totale"] if d["totale"] else 0
-    obiettivi = [("Annunci verificati", "6.000", n(d["totale"]), n(max(0, 6000 - d["totale"])) + " annunci"),
-                 ("Sud e isole", "15%", pc(quota_sud), f"{(0.15 - quota_sud) * 100:.1f} punti".replace(".", ",") if quota_sud < 0.15 else "raggiunto"),
-                 ("Settori qualificati", "50%", pc(quota_q), f"{(0.5 - quota_q) * 100:.1f} punti".replace(".", ",") if quota_q < 0.5 else "raggiunto")]
+    quota_sud, quota_q, tot_bo = bo["quota_sud"], bo["quota_q"], bo["totale"]
+    manca = lambda meta: n(max(0, meta - tot_bo)) + " annunci" if tot_bo < meta else "raggiunto"
+    punti = lambda meta, q: f"{(meta - q) * 100:.1f} punti".replace(".", ",") if q < meta else "raggiunto"
+    obiettivi = [("Annunci verificati: base", "6.000", n(tot_bo), manca(6000)),
+                 ("Annunci verificati: ambizioso", "10.000", n(tot_bo), manca(10000)),
+                 ("Sud e isole", "15%", pc(quota_sud), punti(0.15, quota_sud)),
+                 ("Settori qualificati", "50%", pc(quota_q), punti(0.5, quota_q))]
     righe_obiettivi = "".join(f"<tr><td>{e(a)}</td><td class='num'>{b}</td><td class='num'>{c}</td><td class='num'>{e(dd)}</td></tr>" for a, b, c, dd in obiettivi)
     tt = d.get("simula_tetto")
     if tt:
-        testo_tetto = (f"Tetto nuovo alle agenzie (5% nei settori qualificati, 15% negli altri, massimo 10% sul totale), <b>non ancora applicato</b>: sul pubblicato del {e(data_it(tt['data']))} "
-                       f"si perderebbero <b>{n(tt['persi'])} annunci</b> su {n(tt['pubblicati'])} (agenzie da {n(tt['agenzie'])} a {n(tt['agenzieDopo'])}), di cui {n(tt['sud']['persi'])} al Sud. "
-                       f"Resterebbero solo annunci d'agenzia con il cliente dichiarato. Quota Sud da {pc(tt['sud']['quotaPrima'])} a {pc(tt['sud']['quotaDopo'])}, qualificati da {pc(tt['qualificati']['quotaPrima'])} a {pc(tt['qualificati']['quotaDopo'])}.")
+        testo_tetto = (f"Tetto nuovo alle agenzie (5% nei settori qualificati, 15% negli altri, massimo 10% sul totale), attivo dal giro del 22/12: sul pubblicato del {e(data_it(tt['data']))} "
+                       f"si perdono <b>{n(tt['persi'])} annunci</b> su {n(tt['pubblicati'])} (agenzie da {n(tt['agenzie'])} a {n(tt['agenzieDopo'])}), di cui {n(tt['sud']['persi'])} al Sud. "
+                       f"Restano solo annunci d'agenzia che dichiarano l'azienda cliente ({n(tt['tenutiConCliente'])}) o il suo settore. Quota Sud da {pc(tt['sud']['quotaPrima'])} a {pc(tt['sud']['quotaDopo'])}, qualificati da {pc(tt['qualificati']['quotaPrima'])} a {pc(tt['qualificati']['quotaDopo'])}.")
     else:
         testo_tetto = ""
     cl = d.get("cambi_lordo")
@@ -236,7 +239,7 @@ delle aziende e li rende confrontabili.</p>
 </ul>
 <h3>Cosa manca al lancio</h3>
 <p>{veri} criteri su {len(criteri)} sono veri (checklist completa nel capitolo 8). Mancano: {e("; ".join(x[0] for x in criteri if x[2] != SI))}.
-Obiettivi al 15 gennaio: {n(d["totale"])} annunci su 6.000, Sud e isole al {pc(quota_sud)} (meta 15%), settori qualificati al {pc(quota_q)} (meta 50%).</p>
+Obiettivi al 15 gennaio, contati con il tetto nuovo alle agenzie: {n(tot_bo)} annunci su 6.000 (base) e 10.000 (ambizioso); Sud e isole al {pc(quota_sud)} (meta 15%); settori qualificati al {pc(quota_q)} (meta 50%).</p>
 </section>
 
 <section id="s2" class="capitolo">
@@ -482,6 +485,8 @@ La spesa AI è calcolata dai token restituiti dall'API (data/settori-ai-uso.json
   <thead><tr><th>Obiettivo</th><th class="num">Meta</th><th class="num">Oggi</th><th class="num">Manca</th></tr></thead>
   <tbody>{righe_obiettivi}</tbody>
 </table>
+<p class="nota">Conteggi {e(bo['come'])}. L'obiettivo ambizioso è raggiungibile solo con fonti grandi nuove (inPA o una licenza aggregatore).
+Il cancello di qualità vale più di qualsiasi obiettivo: nessun controllo si allenta per avvicinarsi a un numero.</p>
 <p class="nota">{testo_tetto}</p>
 </div>
 <div>

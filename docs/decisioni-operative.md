@@ -20,6 +20,8 @@ Professionisti di 25–35 anni, lavori qualificati, grandi città. Il sito resta
   - dentro il tetto passano prima gli annunci che dichiarano l'azienda cliente;
   - etichetta "tramite agenzia" sempre.
 - **Prima di applicare il nuovo tetto** si dice a Christian quanti annunci si perdono: in totale, per settore e al Sud.
+  Fatto il 21/12: sul pubblicato del 21/12 si perdono 345 annunci su 3.022, di cui 21 al Sud (data/verifica/simula-tetto-2026-12-21.json).
+  **Il 21/12 alle 18:00 Christian ha approvato il tetto: attivo dal giro del 22/12.**
 - Aggregatori solo con licenza. Dai loro annunci si escludono quelli d'agenzia e gli stipendi stimati.
 
 ## 4. Cancello di qualità per ogni fonte nuova
@@ -50,13 +52,22 @@ Il report tiene una checklist del lancio con lo stato di ogni criterio.
 
 ## 6. Obiettivi al 15 gennaio 2027
 
-- 6.000 annunci verificati;
+Aggiornati il 21/12 alle 18:00. **Tutti gli obiettivi si contano sugli annunci con il tetto nuovo alle agenzie.**
+
+- annunci verificati:
+  - **base: 6.000**;
+  - **ambizioso: 10.000**, raggiungibile solo con fonti grandi nuove (inPA o una licenza aggregatore). Il report mostra la distanza da entrambi;
 - Sud e isole al 15% degli annunci;
 - settori qualificati al 50% degli annunci.
+
+## Il cancello di qualità viene prima dei numeri
+
+Deciso il 21/12 alle 18:00. Il cancello di qualità vale più di qualsiasi obiettivo numerico. Se per avvicinarsi a un obiettivo bisognerebbe allentare un controllo, il controllo non si allenta e si avvisa Christian.
 
 ## 7. Budget
 
 Fino a **100 € al mese** in tutto, tra licenze, AI e dominio. Ogni spesa nuova la approva Christian prima.
+Il dominio lo compra Christian prima del lancio (21/12).
 
 ## Piano di crescita (in quest'ordine)
 
@@ -114,6 +125,9 @@ Il censimento comprende tutte le fonti di annunci con stipendio in Italia, una r
 Per le stime non si leggono fonti vietate. Se una fonte non è stimabile, si scrive.
 
 ## Ritmo
+
+Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorno, report della sera alle 20:43.
+
 
 - Si lavora a blocchi, per non esaurire il limite del piano in un giorno.
 - Ogni sera c'è un report con:

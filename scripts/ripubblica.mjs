@@ -13,7 +13,7 @@ import { trovaSettore, ALTRO } from '../src/settori.js';
 import { analizza } from '../src/analyzer.js';
 import { titoloDaSegnaposto } from '../src/normalizza.js';
 import { scriviDatiSito } from './dati-sito.mjs';
-import { applicaTetto } from './tetto.mjs';
+import { applicaTetto, applicaTettoConTotale } from './tetto.mjs';
 import { caricaRegistro, caricaDecisioni, fonteAmmessa } from './registro.mjs';
 import { scegliLuogo, trovaLuogo, senzaNomiComposti, luogoDichiarato } from '../src/geo.js';
 import { trovaModalita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO } from '../src/extract.js';
@@ -95,7 +95,8 @@ for (const a of dati.annunci) {
 const regole = JSON.parse(readFileSync('sources/regole.json', 'utf8'));
 const QUAL = new Set(regole.settoriQualificati || []);
 const primaTetto = annunci.length;
-const tetto = applicaTetto(annunci, (s) => (QUAL.has(s) ? regole.quotaQualificati : regole.quotaAgenzie), regole.tettoPer || 'settore');
+const quotaDi = (s) => (QUAL.has(s) ? regole.quotaQualificati : regole.quotaAgenzie);
+const tetto = regole.quotaAgenzieTotale != null ? applicaTettoConTotale(annunci, quotaDi, regole.quotaAgenzieTotale, QUAL) : applicaTetto(annunci, quotaDi, regole.tettoPer || 'settore');
 if (annunci.length < primaTetto) console.log(`tetto agenzie riapplicato: tolti ${primaTetto - annunci.length} annunci di agenzia (pubblicati ${tetto.agenziePubblicate})`);
 console.log(`annunci: ${dati.annunci.length} → ${annunci.length}; tolti ${tolti.length}`);
 for (const t of tolti) console.log(`  tolto (${t.motivo}): ${t.a.azienda} | ${t.a.titolo} | ${String(t.a.luogo).slice(0, 60)}`);

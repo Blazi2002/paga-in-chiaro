@@ -9,10 +9,10 @@
  "quotaAgenzieDopo": 0.1,
  "sud": {
   "prima": 212,
-  "persi": 20,
-  "dopo": 192,
+  "persi": 21,
+  "dopo": 191,
   "quotaPrima": 0.07,
-  "quotaDopo": 0.072
+  "quotaDopo": 0.071
  },
  "qualificati": {
   "quotaPrima": 0.455,
@@ -20,14 +20,14 @@
  },
  "persiPerAgenzia": {
   "Umana": 8,
-  "Randstad": 104,
-  "Manpower": 99,
-  "Synergie": 97,
+  "Randstad": 111,
+  "Manpower": 82,
+  "Synergie": 107,
   "Ali Professional": 11,
   "Studio Santagostino": 11,
   "Tailor&Fox": 15
  },
- "tenutiConCliente": 267,
+ "tenutiConCliente": 29,
  "perSettore": [
   {
    "settore": "Negozi e supermercati",
@@ -180,7 +180,7 @@
   "Puglia": 5,
   "Sardegna": 2,
   "Abruzzo": 2,
-  "Calabria": 1
+  "Calabria": 2
  },
  "massimoTotale": 267
 }

@@ -71,6 +71,15 @@ def raccogli():
     if st:
         usa(f"data/verifica/{st[-1].name}", "simulazione del tetto alle agenzie deciso il 21/12 (non applicato)")
     usa("docs/decisioni-operative.md", "criteri del lancio, soglie di qualità e obiettivi al 15 gennaio")
+    # obiettivi e checklist si contano sugli annunci con il tetto nuovo alle agenzie (decisione del 21/12, ore 18):
+    # prima che il tetto sia attivo nel pubblicato, si usa la simulazione dello stesso giorno
+    tt = d["simula_tetto"]
+    if tt and regole.get("tettoNuovoDal") and jobs["aggiornato"] < regole["tettoNuovoDal"] and tt["data"] == jobs["aggiornato"]:
+        d["base_obiettivi"] = {"totale": tt["dopo"], "sud": tt["sud"]["dopo"], "quota_sud": tt["sud"]["quotaDopo"], "quota_q": tt["qualificati"]["quotaDopo"],
+                               "come": f"con il tetto nuovo alle agenzie simulato sul pubblicato del {jobs['aggiornato'][8:]}/{jobs['aggiornato'][5:7]} (attivo dal giro del {regole['tettoNuovoDal'][8:]}/{regole['tettoNuovoDal'][5:7]})"}
+    else:
+        d["base_obiettivi"] = {"totale": d["totale"], "sud": d["n_sud"], "quota_sud": d["n_sud"] / d["totale"] if d["totale"] else 0,
+                               "quota_q": d["n_qualificati"] / d["totale"] if d["totale"] else 0, "come": "sul pubblicato, con il tetto alle agenzie attivo"}
 
     agenzie = [a for a in annunci if a.get("tramite")]
     d["n_agenzie"] = len(agenzie)

@@ -1,13 +1,13 @@
 // Tetto alle agenzie per il lavoro: al massimo "quota" degli annunci pubblicati (toglie dalla lista quelli in più).
 // modo "totale": la quota vale sul totale; modo "settore": vale dentro ogni settore
 // (così le agenzie non schiacciano le aziende neanche nei settori qualificati).
-// Priorità: 1) agenzia che dichiara l'azienda cliente o il suo settore; 2) fascia stretta e contratto indicato; 3) gli altri.
+// Priorità (21/12): 1) agenzia che dichiara l'azienda cliente; 2) solo il settore del cliente; 3) fascia stretta e contratto indicato; 4) gli altri.
 // Dentro ogni gruppo alterniamo le agenzie e preferiamo gli annunci più recenti.
-export const gruppoAgenzia = (a) => (a.cliente || a.settoreCliente ? 0 : a.contratto && (!a.ral?.a || !a.ral?.da || a.ral.a / a.ral.da <= 1.25) ? 1 : 2);
+export const gruppoAgenzia = (a) => (a.cliente ? 0 : a.settoreCliente ? 1 : a.contratto && (!a.ral?.a || !a.ral?.da || a.ral.a / a.ral.da <= 1.25) ? 2 : 3);
 
 function scegli(diAgenzia, max) {
   const scelti = [];
-  for (const g of [0, 1, 2]) {
+  for (const g of [0, 1, 2, 3]) {
     const perAgenzia = new Map();
     for (const a of diAgenzia.filter((x) => gruppoAgenzia(x) === g).sort((x, y) => String(y.pubblicato).localeCompare(String(x.pubblicato)))) {
       if (!perAgenzia.has(a.tramite)) perAgenzia.set(a.tramite, []);
@@ -51,15 +51,14 @@ export function applicaTetto(annunci, quota, modo = 'totale') {
   const tenuti = new Set(scelti);
   for (let i = annunci.length - 1; i >= 0; i--) if (annunci[i].tramite && !tenuti.has(annunci[i])) annunci.splice(i, 1);
   esito.agenziePubblicate = scelti.length;
-  esito.perGruppo = [0, 1, 2].map((g) => scelti.filter((a) => gruppoAgenzia(a) === g).length);
+  esito.perGruppo = [0, 1, 2, 3].map((g) => scelti.filter((a) => gruppoAgenzia(a) === g).length);
   esito.conSettoreCliente = scelti.filter((a) => !a.cliente && a.settoreCliente).length;
   return esito;
 }
 
-// Tetto deciso il 21/12 (docs/decisioni-operative.md, punto 3), NON ancora attivo: si accende in sources/regole.json
-// solo dopo l'ok di Christian sulle perdite. Quota per settore (5% qualificati, 15% altri) e in più un massimo sul
-// totale (10%): se la somma dei settori lo supera, si tolgono prima gli annunci senza cliente dichiarato (gruppo 2,
-// poi 1, poi 0), partendo dai settori non qualificati e dagli annunci meno recenti.
+// Tetto deciso il 21/12 (docs/decisioni-operative.md, punto 3), attivo dal giro del 22/12 (ok di Christian del 21/12, 18:00). Quota per settore (5% qualificati, 15% altri) e in più un massimo sul
+// totale (10%): se la somma dei settori lo supera, si tolgono prima gli annunci senza cliente dichiarato (gruppo 3,
+// poi 2, 1, 0), partendo dai settori non qualificati e dagli annunci meno recenti.
 export function applicaTettoConTotale(annunci, quota, massimoTotale, qualificati = new Set()) {
   const esito = applicaTetto(annunci, quota, 'settore');
   const ag = annunci.filter((a) => a.tramite);
@@ -71,7 +70,9 @@ export function applicaTettoConTotale(annunci, quota, massimoTotale, qualificati
     const via = new Set(ordine.slice(0, ag.length - max));
     for (let i = annunci.length - 1; i >= 0; i--) if (via.has(annunci[i])) annunci.splice(i, 1);
   }
-  esito.agenziePubblicate = annunci.filter((a) => a.tramite).length;
+  const tenuti = annunci.filter((a) => a.tramite);
+  esito.agenziePubblicate = tenuti.length;
+  esito.perGruppo = [0, 1, 2, 3].map((g) => tenuti.filter((a) => gruppoAgenzia(a) === g).length);
   esito.massimoTotale = max;
   return esito;
 }

@@ -97,7 +97,7 @@ test('tetto agenzie: 25% del totale, prima chi dichiara il cliente, agenzie alte
   const agenzie = lista.filter((a) => a.tramite);
   assert.equal(agenzie.length, 10); // 30 dirette -> al massimo 10 di agenzia (25% di 40)
   assert.ok(agenzie.some((a) => a.id === 'c1'));
-  assert.deepEqual(e.perGruppo, [1, 9, 0]); // poi quelli con fascia stretta e contratto
+  assert.deepEqual(e.perGruppo, [1, 0, 9, 0]); // poi quelli con fascia stretta e contratto
   assert.equal(applicaTetto([...dirette], 0.25).agenziePubblicate, 0);
 });
 
@@ -155,7 +155,8 @@ test('tetto agenzie: 15% nei settori qualificati, 25% negli altri; prima chi dic
   assert.equal(conta('Logistica e magazzino'), 25); // 75 * 0.25 / 0.75
   // le 10 con settore del cliente dichiarato entrano tutte, prima delle altre
   assert.equal(lista.filter((a) => a.area === 'Tech e IT' && a.settoreCliente).length, 10);
-  assert.equal(gruppoAgenzia({ settoreCliente: 'automotive' }), 0);
+  assert.equal(gruppoAgenzia({ settoreCliente: 'automotive' }), 1); // dal 21/12: prima chi dichiara l'azienda cliente (0), poi il solo settore (1)
+  assert.equal(gruppoAgenzia({ cliente: 'Ferrero', settoreCliente: 'alimentare' }), 0);
   assert.ok(e.conSettoreCliente >= 10);
 });
 
@@ -163,4 +164,22 @@ test('settore del cliente: niente parole vuote ("settore", "della …")', async 
   const { settoreClienteDichiarato } = await import('../src/normalizza.js');
   assert.equal(settoreClienteDichiarato('Per azienda cliente leader nel settore della distribuzione, ricerchiamo'), 'distribuzione');
   assert.equal(settoreClienteDichiarato('Per azienda cliente operante nel settore, ricerchiamo un addetto.'), null);
+});
+
+test('tetto del 21/12: 5% nei qualificati, 15% negli altri, massimo 10% sul totale; prima l\'azienda cliente dichiarata', async () => {
+  const { applicaTettoConTotale } = await import('../scripts/tetto.mjs');
+  const mk = (area, n, extra = {}) => Array.from({ length: n }, (_, i) => ({ area, tramite: extra.tramite ?? null, pubblicato: `2026-12-${String(10 + (i % 9)).padStart(2, '0')}`, ...extra }));
+  const QUAL = new Set(['Tech e IT']);
+  // Tech: 190 dirette, 30 agenzie (10 con cliente); Negozi: 170 dirette, 60 agenzie (5 con cliente)
+  const lista = [...mk('Tech e IT', 190), ...mk('Tech e IT', 20, { tramite: 'Randstad' }), ...mk('Tech e IT', 10, { tramite: 'Synergie', cliente: 'Azienda X' }),
+    ...mk('Negozi e supermercati', 170), ...mk('Negozi e supermercati', 55, { tramite: 'Manpower' }), ...mk('Negozi e supermercati', 5, { tramite: 'Manpower', cliente: 'Azienda Y' })];
+  const e = applicaTettoConTotale(lista, (s) => (QUAL.has(s) ? 0.05 : 0.15), 0.10, QUAL);
+  const ag = (area) => lista.filter((a) => a.tramite && (!area || a.area === area));
+  assert.equal(ag('Tech e IT').length, 10); // 190 * 0.05 / 0.95 = 10
+  assert.ok(ag('Tech e IT').every((a) => a.cliente)); // passano prima quelle con il cliente dichiarato
+  assert.ok(ag().length <= Math.floor((360 * 0.10) / 0.90)); // massimo 10% sul totale: 40
+  assert.equal(ag().length, 40);
+  assert.ok(ag().length / lista.length <= 0.10);
+  assert.equal(ag('Negozi e supermercati').filter((a) => a.cliente).length, 5); // le dichiarate restano
+  assert.equal(e.agenziePubblicate, 40);
 });

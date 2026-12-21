@@ -125,17 +125,26 @@ def main():
     # checklist e obiettivi
     sud = sum(1 for a in annunci if a.get("regione") in SUD)
     q = sum(1 for a in annunci if a.get("area") in qual)
+    tot, q_sud, q_q, come = len(annunci), sud / len(annunci), q / len(annunci), "pubblicato"
+    # obiettivi contati sugli annunci con il tetto nuovo alle agenzie (decisione del 21/12): prima che sia attivo, la simulazione
+    sim = RADICE / f"data/verifica/simula-tetto-{oggi}.json"
+    if regole.get("tettoNuovoDal") and oggi < regole["tettoNuovoDal"] and sim.exists():
+        t = json.loads(sim.read_text())
+        tot, q_sud, q_q, come = t["dopo"], t["sud"]["quotaDopo"], t["qualificati"]["quotaDopo"], "con il tetto nuovo simulato"
     out.append("\n## Checklist del lancio\n")
-    out.append(f"- [{'x' if len(annunci) >= 4000 else ' '}] Almeno 4.000 annunci verificati ({n(len(annunci))})")
+    out.append(f"- [{'x' if tot >= 4000 else ' '}] Almeno 4.000 annunci verificati ({n(tot)}, {come})")
     out.append("- [ ] Qualità sotto le soglie alla cieca (cifre 2%, settori e luoghi 5%): vedi sopra")
-    out.append("- [ ] Cloudflare Pages, dominio e statistiche attivi")
+    out.append("- [ ] Cloudflare Pages, dominio (lo compra Christian) e statistiche attivi")
     out.append("- [ ] Controllo indipendente su 30 annunci")
     out.append("- [ ] Giro da utente di Christian")
-    out.append("\n## Obiettivi al 15 gennaio\n")
+    out.append(f"\n## Obiettivi al 15 gennaio ({come})\n")
     out.append("| Obiettivo | Meta | Oggi | Manca |\n|---|---:|---:|---:|")
-    out.append(f"| Annunci verificati | 6.000 | {n(len(annunci))} | {n(max(0, 6000 - len(annunci)))} |")
-    out.append(f"| Sud e isole | 15% | {pc(sud / len(annunci))} | {max(0, 15 - sud / len(annunci) * 100):.1f} punti |".replace(".", ",", 1))
-    out.append(f"| Settori qualificati | 50% | {pc(q / len(annunci))} | {max(0, 50 - q / len(annunci) * 100):.1f} punti |".replace(".", ",", 1))
+    out.append(f"| Annunci verificati, base | 6.000 | {n(tot)} | {n(max(0, 6000 - tot))} |")
+    out.append(f"| Annunci verificati, ambizioso | 10.000 | {n(tot)} | {n(max(0, 10000 - tot))} |")
+    punti = lambda meta, x: f"{max(0, meta - x * 100):.1f} punti".replace(".", ",")
+    out.append(f"| Sud e isole | 15% | {pc(q_sud)} | {punti(15, q_sud)} |")
+    out.append(f"| Settori qualificati | 50% | {pc(q_q)} | {punti(50, q_q)} |")
+    out.append("\nIl cancello di qualità vale più di qualsiasi obiettivo: nessun controllo si allenta per avvicinarsi a un numero.")
     testo = "\n".join(out) + "\n"
     (RADICE / "report/out").mkdir(parents=True, exist_ok=True)
     (RADICE / f"report/out/sera-{oggi}.md").write_text(testo, encoding="utf-8")
