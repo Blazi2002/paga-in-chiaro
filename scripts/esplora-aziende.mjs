@@ -37,7 +37,7 @@ async function pagina(url) {
 }
 
 for (const az of lista) {
-  const dir = join(PRIVATO, 'aziende', slug(az.nome));
+  const dir = join(PRIVATO, 'aziende', slug(az.nome) + (/^giro\d$/.test(quali) ? `-${quali}` : ''));
   mkdirSync(dir, { recursive: true });
   const meta = { nome: az.nome, il: new Date().toISOString(), pagine: [], sistemi: {}, robots: {}, legali: [], jobPosting: 0 };
   const coda = az.partenza.map((url, i) => ({ url, peso: 20 - i }));
