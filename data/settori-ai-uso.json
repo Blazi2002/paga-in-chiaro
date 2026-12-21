@@ -9,5 +9,44 @@
   "cache_creation_input_tokens": 5411,
   "chiamate": 102,
   "costoDollari": 0.08781
+ },
+ {
+  "il": "2026-12-21T11:49:57.251Z",
+  "modello": "claude-haiku-5-5",
+  "versione": "1kzhtbb",
+  "file": "data/verifica/settori-ai-claude-haiku-5-5.json",
+  "titoli": 225,
+  "input_tokens": 53974,
+  "output_tokens": 7236,
+  "cache_read_input_tokens": 76384,
+  "cache_creation_input_tokens": 6944,
+  "chiamate": 12,
+  "costoDollari": 0.01065
+ },
+ {
+  "il": "2026-12-21T11:49:57.559Z",
+  "modello": "claude-sonnet-5-5",
+  "versione": "1kzhtbb",
+  "file": "data/verifica/settori-ai-claude-sonnet-5-5.json",
+  "titoli": 225,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation_input_tokens": 0,
+  "chiamate": 0,
+  "costoDollari": 0
+ },
+ {
+  "il": "2026-12-21T11:49:57.877Z",
+  "modello": "claude-opus-5-5",
+  "versione": "1kzhtbb",
+  "file": "data/verifica/settori-ai-claude-opus-5-5.json",
+  "titoli": 225,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation_input_tokens": 0,
+  "chiamate": 0,
+  "costoDollari": 0
  }
 ]
