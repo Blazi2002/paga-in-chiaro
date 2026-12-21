@@ -41,6 +41,6 @@ Ho visto che <nome community> chiede la RAL negli annunci che pubblica: è esatt
 Se vi interessa, ne parliamo quando volete in una call di 15 minuti.
 
 Grazie e buon lavoro,
-Christian La Rosa
+Christian
 Paga in chiaro: https://blazi2002.github.io/paga-in-chiaro/
 Codice sorgente: https://github.com/Blazi2002/paga-in-chiaro
