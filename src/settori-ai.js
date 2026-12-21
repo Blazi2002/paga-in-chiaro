@@ -21,12 +21,84 @@ export function versioneDefinizioni(testo) {
 export const SETTORI_AI = ORDINE_SETTORI; // 15 settori + "Altro"
 
 // "Software Engineer (m/f/d) - Milano" e "software engineer m/w/d" sono lo stesso titolo
+// Riclassificazioni mirate (decisione di Christian del 21/12): quando cambiano le definizioni si rifanno solo i titoli
+// dei settori toccati. Il file si divide in blocchi (righe della tabella, regole numerate, punti elenco, paragrafi);
+// per ogni blocco aggiunto, tolto o cambiato si guardano i settori che nomina. Se un blocco cambiato non nomina
+// nessun settore (istruzioni generali), si rifà tutto: è l'unico modo affidabile.
+const NOMI_SETTORI = [
+  ['Tech e IT', /\bTech\b/], ['Ingegneria e R&D', /\bIngegneria\b/], ['Finanza e amministrazione', /\bFinanza\b/],
+  ['Consulenza e progetti', /\bConsulenza\b/], ['Vendite e business', /\bVendite\b/], ['Marketing e design', /\bMarketing\b/],
+  ['HR, legale e uffici', /\bHR\b/], ['Assistenza clienti', /\bAssistenza clienti\b/], ['Negozi e supermercati', /\bNegozi\b/],
+  ['Ristorazione e turismo', /\bRistorazione\b/], ['Sanità e assistenza', /\bSanità\b/], ['Logistica e magazzino', /\bLogistica\b/],
+  ['Produzione e operai', /\bProduzione\b/], ['Tecnici ed edilizia', /\bTecnici\b/], ['Pulizie e servizi', /\bPulizie\b/], ['Altro', /\bAltro\b/],
+];
+export function blocchiDefinizioni(testo) {
+  const blocchi = [];
+  let cur = null;
+  for (const riga of String(testo).split('\n')) {
+    const r = riga.trim();
+    if (!r) { cur = null; continue; }
+    if (!cur || /^(\||- |\d+\.\s|#|\*\*)/.test(r)) { cur = { testo: r }; blocchi.push(cur); } else cur.testo += ' ' + r;
+  }
+  return blocchi.map((b) => ({ h: versioneDefinizioni(b.testo), settori: NOMI_SETTORI.filter(([, re]) => re.test(b.testo)).map(([n]) => n) }));
+}
+// settori toccati passando dai blocchi vecchi ai nuovi: un insieme di nomi, oppure 'tutti'
+export function settoriToccati(vecchi, nuovi) {
+  if (!vecchi) return 'tutti';
+  const conta = (l) => l.reduce((m, b) => m.set(b.h, (m.get(b.h) || 0) + 1), new Map());
+  const cv = conta(vecchi); const cn = conta(nuovi);
+  const cambiati = [...vecchi.filter((b) => (cn.get(b.h) || 0) < cv.get(b.h)), ...nuovi.filter((b) => (cv.get(b.h) || 0) < cn.get(b.h))];
+  if (cambiati.some((b) => !b.settori.length)) return 'tutti';
+  return new Set(cambiati.flatMap((b) => b.settori));
+}
+// una risposta in cache va rifatta? (stesso modello richiesto; con definizioni vecchie solo se il suo settore è toccato)
+export function daRifare(voce, { modello, versione, versioni }) {
+  if (!voce) return true;
+  if (voce.modello !== modello) return true;
+  if (voce.versione === versione) return false;
+  const t = settoriToccati(versioni[voce.versione], versioni[versione]);
+  return t === 'tutti' || t.has(voce.settore) || voce.settore === 'Altro' || voce.confidenza === 'bassa';
+}
+
 export function normalizzaTitolo(t) {
   return String(t || '').toLowerCase()
     .replace(/\((?:[mfwdxnb]{1,2}\s*[/|,]\s*)+[mfwdxnb]{1,2}\)|\b(?:[mfwdx]\s*\/\s*){1,3}[mfwdx]\b|\bm\/f\b|\b(?:he|she|they)\/\w+\b/g, ' ')
     .replace(/\([^)]*\)|\[[^\]]*\]/g, ' ')
     .replace(/[^\p{L}\p{N}&+#. ]+/gu, ' ')
     .replace(/\s+/g, ' ').trim();
+}
+
+// Chiave della cache (decisione di Christian del 21/12): lo stesso titolo può essere lavori diversi.
+// - annunci di agenzia: titolo + settore del cliente dichiarato nel testo ("operante nel settore ristorativo");
+//   se il testo non lo dice, titolo + annuncio (ognuno classificato a sé: il cliente cambia da annuncio ad annuncio);
+// - titoli generici di aziende dirette ("Store manager", "Responsabile", "Addetto"…): titolo + azienda.
+// Gli altri titoli restano per titolo, come prima.
+const GENERICI = new Set(('store manager responsabile responsabili addetto addetta addetti addette addetto/a impiegato impiegata impiegati impiegate '
+  + 'operatore operatrice operatori operaio operaia operai tecnico tecnica tecnici consulente consulenti manager assistant assistente assistenti '
+  + 'specialista specialist coordinatore coordinatrice capo team area shift vice junior senior stage stagista tirocinio tirocinante intern internship '
+  + 'collaboratore collaboratrice figura figure profilo profili risorsa risorse supervisor supervisore direttore direttrice').split(' '));
+export function titoloGenerico(k) {
+  const p = String(k || '').split(' ').filter(Boolean);
+  return p.length > 0 && p.length <= 3 && GENERICI.has(p[0]);
+}
+const VUOTE = new Set(['in', 'di', 'e', 'ed', 'con', 'per', 'che', 'a', 'ad', 'da', 'è', 'il', 'lo', 'la', 'i', 'gli', 'le', 'un', 'una', 'uno', 'of', 'the', 'and']);
+export function settoreCliente(descrizione) {
+  const m = String(descrizione || '').slice(0, 800).match(/\b(?:nel|nello|nella|del|dello|della|al|di)\s+(?:settore|comparto|mercato)\s+(?:del(?:la|lo|le|l'|l’)?\s*|dei\s+|degli\s+)?([\p{L}&'’-]+(?:\s+[\p{L}&'’-]+)?)/iu);
+  if (!m) return null;
+  const parole = m[1].toLowerCase().split(/\s+/).filter((w) => !VUOTE.has(w));
+  while (parole.length && VUOTE.has(parole[parole.length - 1])) parole.pop();
+  return parole.length && parole[0].length >= 3 ? parole.join(' ') : null;
+}
+// risposta dell'AI per un annuncio: prima la chiave nuova, poi (finché non è rifatta) quella vecchia per solo titolo
+export function rispostaAI(cache, a, descrizione = '') {
+  return cache[chiaveCache(a, descrizione)] || cache[normalizzaTitolo(a.titolo)];
+}
+export function chiaveCache(a, descrizione = '') {
+  const k = normalizzaTitolo(a.titolo);
+  if (!k) return k;
+  if (a.tramite) { const s = settoreCliente(descrizione); return s ? `${k} | settore ${s}` : `${k} | annuncio ${a.id}`; }
+  if (titoloGenerico(k)) return `${k} | ${normalizzaTitolo(a.azienda)}`;
+  return k;
 }
 
 // nessun dato personale verso il modello: via email, telefoni, link e le righe con referenti o contatti
@@ -101,7 +173,8 @@ export async function classificaGruppo(definizioni, voci, { chiave, fetchFn = fe
   if (!r.ok) {
     // il corpo dell'errore dice il motivo (modello, parametro): lo teniamo, senza mai stampare la chiave
     const corpo = await r.text().catch(() => '');
-    throw Object.assign(new Error(`API ${r.status} ${corpo.slice(0, 300)}`), { status: r.status });
+    // credito finito: Anthropic risponde 400 "credit balance is too low" (vale per tutti i modelli dello stesso conto)
+    throw Object.assign(new Error(`API ${r.status} ${corpo.slice(0, 300)}`), { status: r.status, creditoFinito: /credit balance/i.test(corpo) });
   }
   const d = await r.json();
   const uso = d.usage || {};
@@ -114,6 +187,26 @@ export async function classificaGruppo(definizioni, voci, { chiave, fetchFn = fe
     }),
     uso,
   };
+}
+
+// Spesa cumulata (decisione di Christian del 21/12): somma dei costi calcolati dai token restituiti dall'API,
+// da confrontare col credito caricato (sources/regole.json → creditoAI). Avviso ⚠️ oltre la soglia, per ricaricare in tempo.
+export function spesaCumulata(storico = []) {
+  return Number(storico.reduce((t, x) => t + (x.costoDollari || 0), 0).toFixed(4));
+}
+export function riepilogoSpesa(storico = [], credito = {}, stanotte = null) {
+  const totale = spesaCumulata(storico);
+  const caricato = credito.caricato ?? 10;
+  const soglia = credito.avvisoOltre ?? caricato * 0.7;
+  const finito = storico.length > 0 && storico[storico.length - 1].creditoFinito === true;
+  const avviso = finito || totale > soglia;
+  const fmt = (x) => x.toFixed(2).replace('.', ',');
+  const righe = ['### Spesa AI (settori)',
+    `- Spesa stimata dai token: **${fmt(totale)} $** su ${fmt(caricato)} $ caricati (resta circa ${fmt(Math.max(0, caricato - totale))} $)`];
+  if (stanotte) righe.push(`- Stanotte: ${stanotte.titoli} titoli, ${fmt(stanotte.costoDollari)} $ (${stanotte.modello})`);
+  if (finito) righe.push('- ⚠️ **Credito finito**: il giro continua con le risposte già in cache; i titoli nuovi prendono il settore dalle regole. Ricaricare e aggiornare creditoAI.caricato.');
+  else if (totale > soglia) righe.push(`- ⚠️ **Spesa oltre ${fmt(soglia)} $**: ricaricare prima che il credito finisca, poi aggiornare creditoAI.caricato in sources/regole.json.`);
+  return { testo: righe.join('\n'), totale, avviso, finito };
 }
 
 // costo in dollari dall'uso di token restituito dall'API

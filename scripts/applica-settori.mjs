@@ -6,13 +6,15 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { settoreForzato } from '../src/settori.js';
 import { settoreDaReparto } from '../src/reparti.js';
-import { normalizzaTitolo, settoreMisto, repartoUtile } from '../src/settori-ai.js';
+import { rispostaAI, settoreMisto, repartoUtile } from '../src/settori-ai.js';
 import { scriviDatiSito } from './dati-sito.mjs';
 
 const regole = JSON.parse(readFileSync('sources/regole.json', 'utf8'));
 const metodo = regole.metodoSettori || 'regole';
 if (metodo === 'regole') { console.log('metodo dei settori: regole (nessun cambio)'); process.exit(0); }
 const dati = JSON.parse(readFileSync('data/jobs.json', 'utf8'));
+// descrizioni del giro (cache privata): servono per la chiave degli annunci di agenzia (settore del cliente)
+const descr = existsSync('data-cache/descrizioni.json') ? JSON.parse(readFileSync('data-cache/descrizioni.json', 'utf8')) : {};
 const ai = existsSync('data/settori-ai.json') ? JSON.parse(readFileSync('data/settori-ai.json', 'utf8')) : {};
 const daGuardare = [];
 let cambiati = 0;
@@ -22,7 +24,7 @@ for (const a of dati.annunci) {
   let s;
   if (metodo === 'reparto') s = forzato || daReparto || a.area;
   else {
-    const r = settoreMisto({ forzato, daReparto, ai: ai[normalizzaTitolo(a.titolo)], regole: a.area });
+    const r = settoreMisto({ forzato, daReparto, ai: rispostaAI(ai, a, descr[a.id]?.d || ''), regole: a.area });
     s = r.settore;
     if (r.daGuardare) daGuardare.push({ id: a.id, titolo: a.titolo, azienda: a.azienda, motivo: r.metodo === 'ai-bassa' ? 'confidenza bassa' : 'titolo non ancora classificato dall\'AI: vale la regola' });
   }

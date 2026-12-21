@@ -8,7 +8,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { settoreForzato, trovaSettore } from '../../src/settori.js';
 import { writeFileSync } from 'node:fs';
 import { settoreDaReparto } from '../../src/reparti.js';
-import { normalizzaTitolo, settoreMisto, repartoUtile } from '../../src/settori-ai.js';
+import { normalizzaTitolo, rispostaAI, settoreMisto, repartoUtile } from '../../src/settori-ai.js';
 
 const argv = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : null; };
 const rif = JSON.parse(readFileSync(argv('--rif') || 'test/dati/settori-riferimento.json', 'utf8')).annunci;
@@ -26,9 +26,9 @@ const metodi = {
   'regole attuali': (a) => regoleOggi(a),
   'reparto + regole': (a) => settoreForzato(a.titolo) || settoreDaReparto(repartoUtile(a)) || regoleOggi(a),
 };
-for (const [f, c] of Object.entries(aiPer)) metodi[`reparto + AI + regole [${f.replace(/^data\/(?:verifica\/)?/, '')}]`] = (a) => settoreMisto({ forzato: settoreForzato(a.titolo), daReparto: settoreDaReparto(repartoUtile(a)), ai: c[normalizzaTitolo(a.titolo)] }).settore;
+for (const [f, c] of Object.entries(aiPer)) metodi[`reparto + AI + regole [${f.replace(/^data\/(?:verifica\/)?/, '')}]`] = (a) => settoreMisto({ forzato: settoreForzato(a.titolo), daReparto: settoreDaReparto(repartoUtile(a)), ai: rispostaAI(c, a, descr?.[a.id]?.d || '') }).settore;
 const presenti = rif.filter((r) => perId.has(r.id));
-console.log(`set di riferimento: ${rif.length} annunci, ancora pubblicati: ${presenti.length}; con reparto ATS: ${presenti.filter((r) => perId.get(r.id).reparto).length}; reparto che decide: ${presenti.filter((r) => settoreDaReparto(perId.get(r.id).reparto)).length}; titoli con AI in cache: ${presenti.filter((r) => ai[normalizzaTitolo(perId.get(r.id).titolo)]).length}; reparto usato (non agenzie): ${presenti.filter((r) => settoreDaReparto(repartoUtile(perId.get(r.id)))).length}`);
+console.log(`set di riferimento: ${rif.length} annunci, ancora pubblicati: ${presenti.length}; con reparto ATS: ${presenti.filter((r) => perId.get(r.id).reparto).length}; reparto che decide: ${presenti.filter((r) => settoreDaReparto(perId.get(r.id).reparto)).length}; titoli con AI in cache: ${presenti.filter((r) => rispostaAI(ai, perId.get(r.id), descr?.[r.id]?.d || '')).length}; reparto usato (non agenzie): ${presenti.filter((r) => settoreDaReparto(repartoUtile(perId.get(r.id)))).length}`);
 const esito = {};
 for (const [nome, f] of Object.entries(metodi)) {
   const strati = {}; const errori = [];

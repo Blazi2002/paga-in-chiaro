@@ -22,6 +22,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write   # avviso quando la spesa AI supera la soglia
   actions: read   # per leggere quando è stato chiesto il giro (ritardo della coda nel riepilogo)
 
 # i push (solo pubblicazione) hanno un gruppo loro: così non tengono in coda né cancellano il giro notturno
@@ -77,10 +78,25 @@ jobs:
         run: node scripts/ingest.mjs
       - name: Settori dei titoli nuovi con l'AI (solo se c'è la chiave; solo titolo e inizio descrizione, senza dati personali)
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
+        id: ai
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node scripts/settori-ai.mjs --max 4000 --spesa 1
+      - name: Avviso credito AI (spesa oltre la soglia o credito finito)
+        if: steps.ai.outputs.avviso == 'si'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SPESA: ${{ steps.ai.outputs.spesa }}
+          FINITO: ${{ steps.ai.outputs.finito }}
+        run: |
+          # una sola segnalazione aperta alla volta: GitHub manda una notifica a Christian
+          if [ -z "$(gh issue list --state open --label credito-ai --json number --jq '.[].number')" ]; then
+            gh label create credito-ai --color D93F0B --description "Spesa AI dei settori" 2>/dev/null || true
+            if [ "$FINITO" = "si" ]; then T="⚠️ Credito AI finito: i titoli nuovi prendono il settore dalle regole"; else T="⚠️ Spesa AI a $SPESA \$: ricaricare il credito"; fi
+            gh issue create --label credito-ai --title "$T" --body "Spesa stimata dai token: $SPESA \$ (soglia e credito in sources/regole.json → creditoAI). Dopo la ricarica aggiornare creditoAI.caricato e chiudere questa segnalazione. Il giro notturno non si blocca: con il credito finito valgono le risposte in cache e le regole."
+          fi
       - name: Applica il metodo dei settori scelto (sources/regole.json → metodoSettori)
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         run: node scripts/applica-settori.mjs
