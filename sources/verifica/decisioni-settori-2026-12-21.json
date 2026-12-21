@@ -1,0 +1,23 @@
+{
+ "nota": "Controllo settimanale dei settori del 21/12/2026 sul campione campione-settori-2026-12-21.json (seme 20261221). Settore deciso a mano dal titolo (e dall'azienda solo per scegliere tra due letture), secondo docs/settori-definizioni.md. Sono elencati solo gli errori; gli altri 82 annunci sono nel settore giusto o in uno accettabile. Dubbi non contati: n.16 'Capo Area e Capo Squadra-SIRACUSA' (il titolo non dice il lavoro), n.10, 65, 66, 69, 70, 76, 93 (Altro o il settore pubblicato sono accettabili).",
+ "errori": [
+  {"n": 5, "titolo": "MANUTENTORE ELETTROMECCANICO PLC", "pubblicato": "Tech e IT", "giusto": "Tecnici ed edilizia", "regola": true},
+  {"n": 9, "titolo": "Process Reengineering Specialist – Insurance Life Products", "pubblicato": "Ingegneria e R&D", "giusto": "Consulenza e progetti", "anche": ["Finanza e amministrazione"], "regola": true},
+  {"n": 15, "titolo": "Forward Deployed Engineer", "pubblicato": "Ingegneria e R&D", "giusto": "Tech e IT", "regola": true},
+  {"n": 17, "titolo": "Tecnico di Laboratorio Analisi", "pubblicato": "Ingegneria e R&D", "giusto": "Sanità e assistenza", "regola": true},
+  {"n": 20, "titolo": "Shift Manager", "pubblicato": "Negozi e supermercati", "giusto": "Ristorazione e turismo", "regola": true},
+  {"n": 22, "titolo": "Graduate Area/Shift Manager Parma", "pubblicato": "Negozi e supermercati", "giusto": "Logistica e magazzino", "regola": true},
+  {"n": 41, "titolo": "operatore portuale di banchina (m/f/nb)", "pubblicato": "Produzione e operai", "giusto": "Logistica e magazzino", "regola": true},
+  {"n": 42, "titolo": "Manutentore Elettrico - Lavorazioni Meccaniche Dischi", "pubblicato": "Produzione e operai", "giusto": "Tecnici ed edilizia", "regola": true},
+  {"n": 44, "titolo": "INTERN - Production Planning", "pubblicato": "Produzione e operai", "giusto": "Logistica e magazzino", "regola": true},
+  {"n": 49, "titolo": "Stage Graphic Design (stage curriculare)", "pubblicato": "Tecnici ed edilizia", "giusto": "Marketing e design", "regola": true},
+  {"n": 55, "titolo": "Vehicle Dynamic Test Driver", "pubblicato": "Logistica e magazzino", "giusto": "Ingegneria e R&D", "regola": true},
+  {"n": 63, "titolo": "Site Search & Acquisition Specialist", "pubblicato": "Marketing e design", "giusto": "Altro", "anche": ["Tecnici ed edilizia"], "regola": false, "motivo": "ricerca e acquisizione di siti per antenne (INWIT): non è marketing, ma nessun settore è chiaramente giusto; niente regola"},
+  {"n": 64, "titolo": "SOC Analyst L1", "pubblicato": "Marketing e design", "giusto": "Tech e IT", "regola": true},
+  {"n": 67, "titolo": "DIAGNOSTICA E MONITORAGGIO IMPIANTI", "pubblicato": "Altro", "giusto": "Tecnici ed edilizia", "regola": true},
+  {"n": 68, "titolo": "CAPO IMPIANTO - SETTORE TRATTAMENTO RIFIUTI", "pubblicato": "Altro", "giusto": "Produzione e operai", "anche": ["Tecnici ed edilizia"], "regola": true},
+  {"n": 83, "titolo": "Stock Manager - Roma PdS", "pubblicato": "HR, legale e uffici", "giusto": "Logistica e magazzino", "anche": ["Negozi e supermercati"], "regola": true},
+  {"n": 87, "titolo": "Acheteur Facility Management (FM) (H/F)", "pubblicato": "HR, legale e uffici", "giusto": "Logistica e magazzino", "regola": true},
+  {"n": 94, "titolo": "IT SERVICE CONTROL ROOM", "pubblicato": "Pulizie e servizi", "giusto": "Tech e IT", "regola": true}
+ ]
+}

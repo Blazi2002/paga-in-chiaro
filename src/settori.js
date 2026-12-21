@@ -7,6 +7,17 @@ export const SETTORI = [
   ['Tecnici ed edilizia', /customer service (?:technician|engineer)|field service|site operations/i],
   ['Tech e IT', /\bsystem analyst|application (?:maintenance|specialist)|\boss architect|\bmoc\b|\bsql server/i],
   ['HR, legale e uffici', /costo del lavoro/i],
+  // controllo settimanale del 21/12 (100 annunci nuovi): titoli trascinati altrove da una parola sola
+  // ("PLC", "Lavorazioni", "Control Room", "Production", "Shift Manager" letto come negozio)
+  ['Tecnici ed edilizia', /\bmanutentor[ei]|diagnostica e monitoraggio impianti/i],
+  ['Tech e IT', /\bit service\b|\bsoc (?:analyst|specialist|engineer|l[1-3])\b|security operations? cent|forward deployed/i],
+  ['Sanità e assistenza', /tecnic[oa] (?:di )?laboratorio (?:di )?analisi/i],
+  ['Logistica e magazzino', /\barea\/shift manager|production planning|\bportual[ei]\b|stock manager|\bacheteu(?:r|se)\b/i],
+  ['Ristorazione e turismo', /^\s*(?:trainee |junior )?shift (?:manager|leader)\b/i],
+  ['Ingegneria e R&D', /\btest driver\b/i],
+  ['Marketing e design', /graphic design/i],
+  ['Produzione e operai', /\bcapo impianto\b/i],
+  ['Consulenza e progetti', /\breengineering\b/i],
   // "Senior Manager - Assurance": la revisione contabile (assurance) ovunque nel titolo, non solo all'inizio (verifica di Christian del 20/12)
   ['Finanza e amministrazione', /financial reporting|global reporting|planning (?:&|and) control|controlling (?:&|and) reporting|(?<!quality |information |software |product )\bassurance\b/i],
   // verifica di Christian del 20/12: i titoli che sembravano d'altro settore per una parola sola
@@ -44,7 +55,7 @@ export const SETTORI = [
   // promoter e merchandiser nei punti vendita (paga oraria, CCNL Terziario): lavoro in negozio, non commerciale B2B né marketing.
   // "Visual merchandiser", "merchandise manager", "merchandising intern" restano nel marketing.
   ['Negozi e supermercati', /\bpromoter\b|^\s*merchandiser\b(?! (?:manager|planner|analyst))/i],
-  ['Negozi e supermercati', /addett[oaie](?:\/[aoie])?(?: e addett[ae])? (?:alle |alla |ai )?vendit|addett[ie] vendita|\bgdo\b|banchi serviti|banco (?:gastronomia|macelleria|pescheria|salumi)|\bcass[ae]\b|scaffal|inventari|allestimento|responsabile di reparto|addett[oaie](?:\/[aoie])? (?:ai|al) repart|reparti? freschi|allievo responsabile|capo settore|shift manager|shop assistant|operazioni ausiliarie alla vendita|nuova apertura|commess|cassier|store manager|\bstore\b|negozio|retail|sales assistant|sales advisor|visual merchandis|banconist|scaffalist|capo ?reparto|vice ?responsabile (?:di )?(?:punto vendita|negozio)|punto vendita|gastronomia|macell|salumier|pescheria|ortofrutta|panettier|addett[oa] (?:al |ai )?(?:banco|reparto|rifornimento)|beauty advisor|client advisor|\bottic[oa]\b|salumeri|consulente (?:di )?bellezza|fashion consultant|personal shopper|supermercat|ipermercat/i],
+  ['Negozi e supermercati', /addett[oaie](?:\/[aoie])?(?: e addett[ae])? (?:alle |alla |ai )?vendit|addett[ie] vendita|\bgdo\b|banchi serviti|banco (?:gastronomia|macelleria|pescheria|salumi)|\bcass[ae]\b|scaffal|inventari|allestimento|responsabile di reparto|addett[oaie](?:\/[aoie])? (?:ai|al) repart|reparti? freschi|allievo responsabile|capo settore|shop assistant|operazioni ausiliarie alla vendita|nuova apertura|commess|cassier|store manager|\bstore\b|negozio|retail|sales assistant|sales advisor|visual merchandis|banconist|scaffalist|capo ?reparto|vice ?responsabile (?:di )?(?:punto vendita|negozio)|punto vendita|gastronomia|macell|salumier|pescheria|ortofrutta|panettier|addett[oa] (?:al |ai )?(?:banco|reparto|rifornimento)|beauty advisor|client advisor|\bottic[oa]\b|salumeri|consulente (?:di )?bellezza|fashion consultant|personal shopper|supermercat|ipermercat/i],
   ['Assistenza clienti', /customer (?:service|care|support|experience|success)|assistenza clienti|servizio clienti|call ?center|contact ?center|operator[ei] telefonic|inbound|back ?office clienti/i],
   ['HR, legale e uffici', /compensation (?:&|and) benefits|development (?:&|and) compensation|talent development|learning (?:&|and) development|people development|\blegal\b|\blegale\b|avvocat|giurist|counsel\b|paralegal|\btraining (?:coordinator|specialist|manager)/i],
   // logistica di magazzino prima delle vendite: "ICQA Area Manager" non è un commerciale

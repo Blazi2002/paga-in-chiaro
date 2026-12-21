@@ -156,3 +156,33 @@ test('controllo del 20/12: servizi socio-sanitari (RSA, A.S.A., ASACOM, C.S.S.) 
   for (const t of ['A.S.A.- R.S.A.  "Fondazione Richiedei"', 'nfermiere/a - R.S.A. "Fondazione Richiedei"', 'ASACOM - Assistente Ad Personam a.s.26/27', 'Operatore/Operatrice - C.S.S. "Antigua"']) assert.equal(trovaSettore(t), 'Sanità e assistenza', t);
   assert.equal(trovaSettore('Autista - Area Disabilità'), trovaSettore('Autista - Area Disabilità')); // invariato
 });
+
+test('controllo settimanale del 21/12: titoli del campione nel settore giusto', () => {
+  const casi = {
+    'MANUTENTORE ELETTROMECCANICO PLC': 'Tecnici ed edilizia',
+    'Manutentore Elettrico - Lavorazioni Meccaniche Dischi': 'Tecnici ed edilizia',
+    "Manutentore d'Hotel - Principi di Piemonte UNA Esperienze": 'Tecnici ed edilizia',
+    'DIAGNOSTICA E MONITORAGGIO IMPIANTI': 'Tecnici ed edilizia',
+    'Process Reengineering Specialist – Insurance Life Products': 'Consulenza e progetti',
+    'Forward Deployed Engineer': 'Tech e IT',
+    'SOC Analyst L1': 'Tech e IT',
+    'Senior Consultant Forensic Security Operations Center - Roma': 'Tech e IT',
+    'IT SERVICE CONTROL ROOM': 'Tech e IT',
+    'Tecnico di Laboratorio Analisi': 'Sanità e assistenza',
+    'Shift Manager': 'Ristorazione e turismo',
+    'Trainee Shift Leader': 'Ristorazione e turismo',
+    'Graduate Area/Shift Manager Parma': 'Logistica e magazzino',
+    'operatore portuale di banchina (m/f/nb)': 'Logistica e magazzino',
+    'INTERN - Production Planning': 'Logistica e magazzino',
+    'Stock Manager - Roma PdS': 'Logistica e magazzino',
+    'Acheteur Facility Management (FM) (H/F)': 'Logistica e magazzino',
+    'Vehicle Dynamic Test Driver': 'Ingegneria e R&D',
+    'Stage Graphic Design (stage curriculare)': 'Marketing e design',
+    'CAPO IMPIANTO - SETTORE TRATTAMENTO RIFIUTI': 'Produzione e operai',
+  };
+  for (const [titolo, atteso] of Object.entries(casi)) assert.equal(trovaSettore(titolo), atteso, titolo);
+  // titoli vicini che restano dove erano
+  assert.equal(trovaSettore('Addetto Gestione Parcheggi e Control Room'), 'Pulizie e servizi');
+  assert.equal(trovaSettore('Production Manager'), 'Produzione e operai');
+  assert.equal(trovaSettore('Area Europe Demand Planning Analyst'), 'Logistica e magazzino');
+});
