@@ -24,6 +24,15 @@ Professionisti di 25–35 anni, lavori qualificati, grandi città. Il sito resta
   **Il 21/12 alle 18:00 Christian ha approvato il tetto: attivo dal giro del 22/12.**
 - Aggregatori solo con licenza. Dai loro annunci si escludono quelli d'agenzia e gli stipendi stimati.
 
+**Condizioni d'uso delle fonti (decisione del 22/12):**
+- Divieto di robot, estrazione o link, sul sito delle offerte o che lo copre chiaramente: Christian vede la lista, poi la fonte si spegne. Randstad e Manpower spente dal giro del 22/12.
+- Solo limiti all'uso commerciale o alla riproduzione: la fonte resta accesa in modalità solo_fatti (nessuna frase copiata, solo fatti e link).
+- Banco BPM resta spenta.
+- **Se un'azienda ci scrive**, la fonte si spegne subito e i suoi annunci escono entro 48 ore.
+- **Il parere legale si fa dopo il lancio.**
+- Workday: si aprono solo le aziende con robots.txt che permette e nessun divieto trovato nelle condizioni. Le "non chiaro" restano chiuse.
+- TheirStack: solo prova interna. Non si pubblica e non si compra niente finché non decide Christian.
+
 ## 4. Cancello di qualità per ogni fonte nuova
 
 1. Identità della fonte confermata.

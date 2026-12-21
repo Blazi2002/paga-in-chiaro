@@ -10,7 +10,10 @@ export const FILE_REGISTRO = process.env.REGISTRO_FILE ? resolve(process.env.REG
 // Registro delle decisioni manuali (solo aggiunte, mai riscritto da processi automatici): seconda difesa se il registro
 // venisse sostituito da una versione vecchia.
 export const FILE_DECISIONI = process.env.DECISIONI_FILE ? resolve(process.env.DECISIONI_FILE) : join(root, 'data/decisioni_manuali.json');
-export const CAMPI = ['azienda', 'gruppo', 'settore', 'sito_carriere', 'ats', 'endpoint', 'robots_ok', 'robots_controllato_il', 'tos_url', 'tos_esito', 'tos_estratto', 'stato', 'decisione_manuale', 'solo_fatti', 'annunci_italia', 'tasso_ral', 'verifica_manuale', 'note'];
+export const CAMPI = ['azienda', 'gruppo', 'settore', 'sito_carriere', 'ats', 'endpoint', 'robots_ok', 'robots_controllato_il', 'tos_url', 'tos_esito', 'tos_estratto', 'stato', 'decisione_manuale', 'solo_fatti', 'condizioni', 'annunci_italia', 'tasso_ral', 'verifica_manuale', 'note'];
+// condizioni: esito della lettura delle condizioni d'uso. limiti = c'è una clausola che limita uso, copia, lettura automatica o link
+// (annunci "a rischio" nel report della sera); nessun_limite = lette, nessun divieto; non_trovate = non trovate o non leggibili
+export const CONDIZIONI = ['limiti', 'nessun_limite', 'non_trovate'];
 export const STATI = ['collegata', 'in_attesa', 'bloccata', 'vietata_tos', 'portale_non_trovato', 'da_fare', 'esclusa'];
 
 function valore(v) {

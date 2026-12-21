@@ -47,3 +47,12 @@ test('registro: Amplifon e Nebuly sono in modalità solo_fatti', () => {
   assert.equal(soloFatti(r, 'Nebuly'), true);
   assert.equal(soloFatti(r, 'Lexroom'), false);
 });
+
+test('condizioni con limiti: ogni fonte accesa con una clausola che limita uso o copia mostra solo fatti (decisione del 22/12)', async () => {
+  const { CONDIZIONI } = await import('../scripts/registro.mjs');
+  const r = caricaRegistro().filter((v) => v.stato === 'collegata');
+  const limiti = r.filter((v) => v.condizioni === 'limiti');
+  assert.ok(limiti.length > 0);
+  assert.deepEqual(limiti.filter((v) => v.solo_fatti !== true).map((v) => v.azienda), []);
+  assert.deepEqual(r.filter((v) => v.condizioni && !CONDIZIONI.includes(v.condizioni)).map((v) => v.azienda), []);
+});

@@ -148,6 +148,8 @@ if (process.argv[1]?.endsWith('controlla-qualita.mjs')) {
   const { risultato, stato, peggiorati, cambiati, nuoviCambiati } = misura(jobs.annunci, prima.esiti || {},
     { impronte, improntePrima: prima.impronte || {}, cambiatiPrima: prima.cambiati || {}, oggi: jobs.aggiornato, esclusi });
   const { sopra, attenzione, nuove } = decidi(soglie.soglie, risultato, congelati);
+  // soglia sul set di stanotte: uguale a quella salvata, tranne quando dal set sono usciti annunci di fonti spente
+  for (const [ind, r] of Object.entries(risultato)) { const f = congelati[ind]; const s = soglie.soglie[ind]; if (f?.annunci && s != null && r.annunci) r.sogliaSulSet = +((s * (r.annunci + f.annunci) - f.errori) / r.annunci).toFixed(4); }
   const righe = [];
   for (const [ind, r] of Object.entries(risultato)) {
     const s = soglie.soglie[ind];

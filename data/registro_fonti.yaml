@@ -13,6 +13,7 @@
   tos_esito: "silente"
   tos_estratto: "API pubblica del sito carriere Workable (widget): nessuna clausola trovata che la vieti."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
@@ -31,6 +32,7 @@
   tos_esito: "consentito"
   tos_estratto: "Job Board API pubblica e documentata: \"pull your jobs from Greenhouse ... to display on your careers page\" (GET senza autenticazione)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
@@ -49,8 +51,9 @@
   tos_esito: "solo_fatti"
   tos_estratto: "Nessuna clausola su accesso automatico, robot o scraping. Art. 14: \"Nessuna parte della piattaforma, del sito web o dei Servizi può essere riprodotta in qualsiasi forma né con alcun mezzo.\" Art. 8 (per il candidato registrato): non potrà \"utilizzare, copiare, adattare, modificare\" i contenuti. Vieta la riproduzione, non la lettura: solo_fatti, come Amplifon."
   stato: "collegata"
-  decisione_manuale: "2026-12-17 | accesa | agenzia (Ali Lavoro, ricerca e selezione per aziende clienti): annunci 'tramite agenzia' e tetto 25% per settore; condizioni d'uso alilavoro.it art. 14 vietano la riproduzione: solo_fatti"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
   solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 701
   tasso_ral: ""
   verifica_manuale: ""
@@ -69,6 +72,8 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
@@ -87,6 +92,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 49
   tasso_ral: ""
   verifica_manuale: ""
@@ -105,6 +111,7 @@
   tos_esito: "consentito"
   tos_estratto: "Postings API pubblica e documentata per elencare gli annunci pubblicati (GET senza chiave)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 34
   tasso_ral: ""
   verifica_manuale: ""
@@ -123,6 +130,8 @@
   tos_esito: "silente"
   tos_estratto: "API pubblica del sito carriere Workable (widget): nessuna clausola trovata che la vieti."
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 8
   tasso_ral: ""
   verifica_manuale: ""
@@ -141,6 +150,7 @@
   tos_esito: "silente"
   tos_estratto: "014(a)(1) and (5) are deemed to be “commercial computer software” and “commercial computer software documentation.” Consistent with DFAR section 227.7202 and FAR section 12.212, any use modification, reproduction, release, performance, display, or disclosure of such commercial software or commercial software documentation by the U.S. Government will be governed solely by the terms of this Agreemen"
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: ""
@@ -178,6 +188,8 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
@@ -214,6 +226,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 3
   tasso_ral: ""
   verifica_manuale: ""
@@ -232,6 +245,7 @@
   tos_esito: "silente"
   tos_estratto: "Feed RSS pubblico del sito carriere."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: ""
@@ -250,6 +264,7 @@
   tos_esito: "consentito"
   tos_estratto: "Careers Site API pubblica e documentata (\"public, no authentication\")."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 2
   tasso_ral: ""
   verifica_manuale: ""
@@ -268,6 +283,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
@@ -286,6 +302,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "nessun_limite"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
@@ -304,6 +321,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 2
   tasso_ral: ""
   verifica_manuale: ""
@@ -322,6 +342,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 88
   tasso_ral: ""
   verifica_manuale: ""
@@ -340,6 +361,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
@@ -358,6 +382,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 14
   tasso_ral: ""
   verifica_manuale: ""
@@ -394,6 +421,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
@@ -412,6 +440,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 149
   tasso_ral: ""
   verifica_manuale: ""
@@ -430,6 +459,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
@@ -448,6 +478,7 @@
   tos_esito: "silente"
   tos_estratto: "Feed RSS pubblico del sito carriere."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 74
   tasso_ral: ""
   verifica_manuale: ""
@@ -466,6 +497,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 12
   tasso_ral: ""
   verifica_manuale: ""
@@ -484,6 +516,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 6
   tasso_ral: ""
   verifica_manuale: ""
@@ -521,6 +554,9 @@
   tos_esito: "silente"
   tos_estratto: "e, figurative or consisting in a slogan, related to them (hereinafter the “Ferrero Trademarks”) are the exclusive property of Ferrero S.p.A. and/or of other Companies of the Ferrero Group. Any use or reproduction of such Ferrero Trademarks for whatever reasons or by any means is expressly and strictly prohibited and shall be prosecuted under relevant laws. The trademarks, logos, and characters bel"
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 25
   tasso_ral: ""
   verifica_manuale: ""
@@ -539,6 +575,8 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 13
   tasso_ral: ""
   verifica_manuale: ""
@@ -557,6 +595,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 3360
   tasso_ral: ""
   verifica_manuale: ""
@@ -575,6 +614,9 @@
   tos_esito: "silente"
   tos_estratto: "chiviati, trasmessi o comunque utilizzati in qualsiasi forma o con qualsiasi mezzo e modo, senza la previa autorizzazione scritta da parte di Acea SpA. Se non espressamente previsto, non è consentito copiare, modificare, caricare, scaricare, trasmettere, ripubblicare, fare display per la ridistribuzione a terzi per scopi commerciali, se non con richiesta preliminare di consenso scritto ad Acea SpA"
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 3
   tasso_ral: ""
   verifica_manuale: ""
@@ -612,6 +654,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "nessun_limite"
   annunci_italia: 83
   tasso_ral: ""
   verifica_manuale: ""
@@ -649,6 +692,8 @@
   tos_esito: "silente"
   tos_estratto: "s, images, illustrations, music, sounds…). These elements are the exclusive property of AXA or are licensed to AXA, and AXA is the sole authorized user of such elements. Any other complete or partial reproduction, representation or communication of the pages, the data and any other element constituting the Website, by any process and on any support, as well as their modification, is prohibited, wi"
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 4
   tasso_ral: ""
   verifica_manuale: ""
@@ -667,6 +712,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 52
   tasso_ral: ""
   verifica_manuale: ""
@@ -685,6 +733,9 @@
   tos_esito: "silente"
   tos_estratto: "in tutto o in parte – su alcun tipo di supporto, riprodurli, copiarli, pubblicarli e utilizzarli a scopo commerciale senza preventiva autorizzazione scritta di Webuild, salva la possibilità di farne copia per uso esclusivamente personale. Le informazioni contenute nel Sito non costituiscono sollecitazione al pubblico risparmio e non sono volte a promuovere alcuna forma di investimento o commercio,"
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 68
   tasso_ral: ""
   verifica_manuale: ""
@@ -703,6 +754,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 34
   tasso_ral: ""
   verifica_manuale: ""
@@ -721,6 +775,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "nessun_limite"
   annunci_italia: 67
   tasso_ral: ""
   verifica_manuale: ""
@@ -739,6 +794,7 @@
   tos_esito: "silente"
   tos_estratto: "014(a)(1) and (5) are deemed to be “commercial computer software” and “commercial computer software documentation.” Consistent with DFAR section 227.7202 and FAR section 12.212, any use modification, reproduction, release, performance, display, or disclosure of such commercial software or commercial software documentation by the U.S. Government will be governed solely by the terms of this Agreemen"
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: ""
@@ -757,6 +813,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 40
   tasso_ral: ""
   verifica_manuale: ""
@@ -831,6 +888,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 10
   tasso_ral: ""
   verifica_manuale: ""
@@ -849,6 +907,8 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 5
   tasso_ral: ""
   verifica_manuale: ""
@@ -867,6 +927,8 @@
   tos_esito: "silente"
   tos_estratto: "attraverso il Sito, e non può essere venduto e/o ceduto e/o altrimenti distribuito a titolo oneroso o gratuito senza l’espressa autorizzazione scritta di Umana. È altresì vietato il trasferimento, la copia, la riproduzione, la trasformazione, la pubblicazione, la distribuzione, la memorizzazione o l’estrazione con qualsiasi mezzo, anche automatico, lo sfruttamento economico di parte o di tutto il "
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 1179
   tasso_ral: ""
   verifica_manuale: ""
@@ -885,6 +947,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 56
   tasso_ral: ""
   verifica_manuale: ""
@@ -903,6 +968,8 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 8
   tasso_ral: ""
   verifica_manuale: ""
@@ -921,6 +988,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
@@ -939,6 +1007,9 @@
   tos_esito: "silente"
   tos_estratto: "companies on the basis of commercial agreements. All trademarks are filed with the relevant Italian or International authorities and are protected by applicable Intellectual Property laws. Any use or reproduction of any type shall be forbidden in the event of lack of written authorisation by the holders of the relevant trademark rights. Any content of this Website may be printed either directly or"
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
@@ -957,6 +1028,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 6
   tasso_ral: ""
   verifica_manuale: ""
@@ -975,6 +1047,9 @@
   tos_esito: "silente"
   tos_estratto: "014(a)(1) and (5) are deemed to be “commercial computer software” and “commercial computer software documentation.” Consistent with DFAR section 227.7202 and FAR section 12.212, any use modification, reproduction, release, performance, display, or disclosure of such commercial software or commercial software documentation by the U.S. Government will be governed solely by the terms of this Agreemen"
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
@@ -993,6 +1068,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 12
   tasso_ral: ""
   verifica_manuale: ""
@@ -1011,6 +1087,7 @@
   tos_esito: "silente"
   tos_estratto: "014(a)(1) and (5) are deemed to be “commercial computer software” and “commercial computer software documentation.” Consistent with DFAR section 227.7202 and FAR section 12.212, any use modification, reproduction, release, performance, display, or disclosure of such commercial software or commercial software documentation by the U.S. Government will be governed solely by the terms of this Agreemen"
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 4
   tasso_ral: ""
   verifica_manuale: ""
@@ -1029,6 +1106,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 278
   tasso_ral: ""
   verifica_manuale: ""
@@ -1065,6 +1145,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 7
   tasso_ral: ""
   verifica_manuale: ""
@@ -1083,6 +1164,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 5
   tasso_ral: ""
   verifica_manuale: ""
@@ -1101,6 +1185,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 10
   tasso_ral: ""
   verifica_manuale: ""
@@ -1119,6 +1204,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 45
   tasso_ral: ""
   verifica_manuale: ""
@@ -1191,6 +1279,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 4
   tasso_ral: ""
   verifica_manuale: ""
@@ -1209,6 +1298,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 32
   tasso_ral: ""
   verifica_manuale: ""
@@ -1227,6 +1317,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 17
   tasso_ral: ""
   verifica_manuale: ""
@@ -1499,6 +1592,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 40
   tasso_ral: 0
   verifica_manuale: "2026-12-17, 0/0 cifre trovate sulla pagina originale"
@@ -1590,6 +1686,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 18
   tasso_ral: 1
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -1806,6 +1903,9 @@
   tos_esito: "consentito"
   tos_estratto: "Condizioni d'uso lette il 2026-12-17: nessun divieto di lettura automatica o di estrazione."
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 4
   tasso_ral: 0.25
   verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
@@ -1950,6 +2050,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "nessun_limite"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: "2026-12-17, 2/2 cifre controllate sulla pagina originale"
@@ -2202,6 +2303,8 @@
   tos_esito: "silente"
   tos_estratto: "yright, patent and trademark laws, and various other intellectual property rights and unfair competition laws, and Databricks reserves and retains all rights in and to such Content. Any reproduction, redistribution or other use or exploitation of Software in violation of any applicable Software License or in violation of any license granted under these Terms or, if applicable, under a Services Agr"
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 6
   tasso_ral: 0.33
   verifica_manuale: "2026-12-17, 2/2 cifre trovate sulla pagina originale"
@@ -2292,6 +2395,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 6
   tasso_ral: 0.17
   verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
@@ -2400,6 +2504,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 2
   tasso_ral: 0.5
   verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
@@ -2418,6 +2523,8 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 3
   tasso_ral: 0.33
   verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
@@ -2490,6 +2597,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 72
   tasso_ral: 0.99
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -3053,6 +3161,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 8
   tasso_ral: 0.75
   verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
@@ -3071,6 +3182,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 66
   tasso_ral: 0.95
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -3089,6 +3203,9 @@
   tos_esito: "silente"
   tos_estratto: "riale. Allo stesso modo, il layout grafico e HTML, i singoli elementi grafici, i testi, la struttura e l’architettura del sito e dei suoi servizi sono proprietà esclusiva di Retelit e ne è vietato il riutilizzo salva autorizzazione scritta della nostra Società. All&#8217;Utente non è concessa alcuna licenza né diritto d&#8217;uso e pertanto non è consentito registrare tali contenuti &#8211; in tut"
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 3
   tasso_ral: 0.67
   verifica_manuale: "2026-12-17, 2/2 cifre trovate sulla pagina originale"
@@ -3793,6 +3910,8 @@
   tos_esito: "silente"
   tos_estratto: "o Bancario o di Società con cui sono stati stipulati specifici accordi ed è, pertanto, protetto dalle norme sul diritto d'autore e sui segni distintivi. È, quindi, vietato ogni utilizzo, estrazione o riproduzione di tale materiale, anche parziale, su qualsiasi supporto digitale o cartaceo in assenza di previa autorizzazione. &nbsp; Link di servizio Trasparenza Dati societari Privacy Cookies Note l"
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 10
   tasso_ral: 0.8
   verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
@@ -3829,6 +3948,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 21
   tasso_ral: 0.81
   verifica_manuale: "2026-12-17, 10/10 cifre controllate sulla pagina originale"
@@ -4172,6 +4292,9 @@
   tos_esito: "silente"
   tos_estratto: "G website, downloading, and copying data from this website or its parts do not give the user any rights to content, the software, the registered trademark or other website elements. Any modification, reproduction or use of the website, the Axpo Holding AG logo or its parts for public or commercial purposes without the prior consent of Axpo Holding AG is strictly prohibited. Liability Although Axpo"
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 1
   tasso_ral: 1
   verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
@@ -4226,6 +4349,8 @@
   tos_esito: "silente"
   tos_estratto: "diligenza nell’implementare le informazioni presenti nel sito, potrebbero tuttavia non essere garantite l’esattezza, la completezza e l’aggiornamento tempestivo delle informazioni fornite. Divieto di riproduzione e distribuzione dei contenuti del sito La riproduzione&nbsp;e&nbsp;la distribuzione&nbsp;dei contenuti del sito, in qualsiasi forma attuate anche tramite&nbsp;collegamento informatico (li"
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 10
   tasso_ral: 0.9
   verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
@@ -4443,6 +4568,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 4
   tasso_ral: 0.5
   verifica_manuale: "2026-12-17, 0/2 cifre trovate sulla pagina originale; le 2 cifre giuste (35-40K e 38-45K); il controllo automatico le dava errate perché la pagina Oracle è fatta in JavaScript"
@@ -4587,6 +4715,7 @@
   tos_esito: "silente"
   tos_estratto: "Nessuna clausola su lettura automatica o riproduzione degli annunci."
   stato: "collegata"
+  condizioni: "nessun_limite"
   annunci_italia: 4
   tasso_ral: ""
   verifica_manuale: "2026-12-21, 4 annunci su 4 controllati a mano sulla pagina: 0 errori dopo la correzione della sede"
@@ -4749,6 +4878,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 78
   tasso_ral: 0.85
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -4767,6 +4897,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: "2026-12-17, 1/1 cifre controllate sulla pagina originale"
@@ -5037,6 +5170,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: 0.14
   verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
@@ -5073,6 +5207,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 5
   tasso_ral: 0.8
   verifica_manuale: "2026-12-17, 4/4 cifre trovate sulla pagina originale"
@@ -5343,6 +5480,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 7
   tasso_ral: 1
   verifica_manuale: "2026-12-17, 4/5 cifre trovate sulla pagina originale; 1 cifra letta male (refuso 34.000,200 nella fonte): lettore corretto e test aggiunto prima di accendere"
@@ -5469,6 +5609,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "nessun_limite"
   annunci_italia: 20
   tasso_ral: 0.9
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -5487,6 +5628,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 32
   tasso_ral: 1
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -5523,6 +5665,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 35
   tasso_ral: 0.06
   verifica_manuale: "2026-12-17, 0/2 cifre trovate sulla pagina originale; 1 cifra letta male (bonus di 6.000 € preso per stipendio): lettore corretto e test aggiunto prima di accendere"
@@ -5703,6 +5848,9 @@
   tos_esito: "silente"
   tos_estratto: "y. Any use of the contents of this Website for purposes other than personal or for commercial purposes is not allowed without the written permission of Alfasigma. In all other cases, whole or partial reproduction in analogue or digital form is prohibited without the written permission of the author and publisher. The following is allowed with prior written permission from Alfasigma: quoting from t"
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 21
   tasso_ral: 0.74
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -5721,6 +5869,9 @@
   tos_esito: "consentito"
   tos_estratto: "Condizioni d'uso lette il 2026-12-17: nessun divieto di lettura automatica o di estrazione."
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 11
   tasso_ral: 0.18
   verifica_manuale: "2026-12-17, 2/2 cifre trovate sulla pagina originale"
@@ -5829,6 +5980,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 3
   tasso_ral: 0.33
   verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"
@@ -6081,6 +6233,9 @@
   tos_esito: "silente"
   tos_estratto: "withstanding the provisions of section 4 of these Terms of Use, any brand names and other Siemens Healthineers Contents made available on the Siemens Healthineers Website may not be modified, copied, reproduced, sold, rented, supplemented or used in any other way without the prior written permission of Siemens Healthineers. 5.2 These Terms of Use shall not confer any rights in copyrights or other "
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 13
   tasso_ral: 0.62
   verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
@@ -6171,6 +6326,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo Privacy Policy, Policy Cookies, Privacy 5x1000). Gli annunci si leggono dal canale pubblico dell'ATS."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
@@ -6297,6 +6453,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 4
   tasso_ral: 1
   verifica_manuale: "2026-12-17, 4/4 cifre trovate sulla pagina originale"
@@ -6531,6 +6690,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 7
   tasso_ral: 0.57
   verifica_manuale: "2026-12-17, 4/4 cifre trovate sulla pagina originale"
@@ -6549,6 +6709,8 @@
   tos_esito: "silente"
   tos_estratto: "ellectual property rights by Dolce &amp; Gabbana S.r.l., an Italian company with registered offices in Via Goldoni 10 - 20129, Milan (Italy) - and/or the Provider and other rights owners. You may not reproduce in any form, in whole or in part, dolcegabbana.com and/or its Contents without the express written consent of Dolce &amp; Gabbana S.r.l. and the Provider. Dolce &amp; Gabbana S.r.l. and/or t"
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 10
   tasso_ral: 0.9
   verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
@@ -6603,6 +6765,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "nessun_limite"
   annunci_italia: 17
   tasso_ral: 0
   verifica_manuale: "2026-12-17, 0/0 cifre trovate sulla pagina originale"
@@ -6711,6 +6874,9 @@
   tos_esito: "silente"
   tos_estratto: "ificare - in tutto o in parte - o vendere alcun materiale contenuto in questo Sito. Nessun diritto o altra pretesa possono essere considerati come conferiti all'utente in seguito al download e/o alla copia dei materiali sopra menzionati. Tutti i segni, i modelli, i disegni, i marchi, i loghi visualizzati nel Sito sono protetti e, pertanto, è vietata la riproduzione, la distribuzione, la pubblicazi"
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 11
   tasso_ral: 1
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -6999,6 +7165,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 13
   tasso_ral: 0.92
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -7089,6 +7256,7 @@
   tos_esito: "silente"
   tos_estratto: "Feed RSS pubblico del sito carriere."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 39
   tasso_ral: 0.9
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -7143,6 +7311,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 40
   tasso_ral: 0.95
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -7450,6 +7621,7 @@
   tos_esito: "silente"
   tos_estratto: "Feed RSS pubblico del sito carriere."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 100
   tasso_ral: 0.75
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -7576,6 +7748,8 @@
   tos_esito: "silente"
   tos_estratto: "ng Corporation con sede in 5505 Blue Lagoon Drive, Miami, Florida 33126 (USA) e/o di altre societ&agrave; appartenenti al gruppo societario Burger King. &Egrave; fatto espresso divieto agli utenti di copiare, modificare, decodificare, duplicare, distribuire le Propriet&agrave; Burger King nonch&eacute; di creare opere derivate da o basate sulle Propriet&agrave; Burger King nonch&eacute; derivate d"
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 96
   tasso_ral: 0.65
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -8008,6 +8182,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: 1
   verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
@@ -8387,6 +8562,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 6
   tasso_ral: 0.67
   verifica_manuale: "2026-12-17, 4/4 cifre trovate sulla pagina originale"
@@ -8531,6 +8707,8 @@
   tos_esito: "consentito"
   tos_estratto: "Condizioni d'uso lette il 2026-12-17: nessun divieto di lettura automatica o di estrazione."
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 14
   tasso_ral: 0.5
   verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
@@ -8549,6 +8727,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 5
   tasso_ral: 0.4
   verifica_manuale: "2026-12-17, 2/2 cifre trovate sulla pagina originale"
@@ -8567,6 +8746,8 @@
   tos_esito: "silente"
   tos_estratto: "site for his own hotel reservation needs. He is authorized to extract and/or re-use part of the content of this site for the purpose of personally consulting it, provided that such extraction and/or re-use does not concern a qualitatively or quantitatively substantial part of the content of this site. The extraction and/or repeated re-use of the content, even non substantial, of this site is also "
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 114
   tasso_ral: 0.2
   verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
@@ -8693,6 +8874,9 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 20
   tasso_ral: 0.83
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -8776,6 +8960,8 @@
   tos_esito: "consentito"
   tos_estratto: "Job Board API pubblica e documentata."
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 5
   tasso_ral: 1
   verifica_manuale: "2026-12-17, 5/5 cifre controllate sulla pagina originale e lette a mano"
@@ -9136,6 +9322,9 @@
   tos_esito: "consentito"
   tos_estratto: "Job Board API pubblica e documentata."
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 6
   tasso_ral: 0.5
   verifica_manuale: "2026-12-17, 3/3 cifre controllate sulla pagina originale e lette a mano"
@@ -9316,6 +9505,7 @@
   tos_esito: "consentito"
   tos_estratto: "Public Job Posting API documentata."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: 1
   verifica_manuale: "2026-12-17, 1/1 cifre controllate sulla pagina originale e lette a mano"
@@ -9802,6 +9992,7 @@
   tos_esito: "consentito"
   tos_estratto: "Postings API pubblica e documentata."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 6
   tasso_ral: 0.83
   verifica_manuale: "2026-12-17, 5/5 cifre controllate sulla pagina originale e lette a mano"
@@ -10325,6 +10516,8 @@
   tos_esito: "consentito"
   tos_estratto: "Public Job Posting API documentata."
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 7
   tasso_ral: 0.29
   verifica_manuale: "2026-12-17, 2/2 cifre controllate sulla pagina originale e lette a mano"
@@ -10433,6 +10626,7 @@
   tos_esito: "consentito"
   tos_estratto: "Public Job Posting API documentata."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: 1
   verifica_manuale: "2026-12-17, 1/1 cifre controllate sulla pagina originale e lette a mano"
@@ -10557,6 +10751,8 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: "2026-12-17, 10/10 cifre controllate sulla pagina originale"
@@ -12269,6 +12465,8 @@
   tos_esito: "consentito"
   tos_estratto: "Condizioni d'uso lette il 2026-12-17: nessun divieto di lettura automatica o di estrazione. Annunci letti dal canale pubblico dell'ATS."
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 11
   tasso_ral: 0.73
   verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
@@ -12323,6 +12521,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (nessuna pagina di condizioni d'uso; sul sito carriere solo Data & privacy e Cookie Policy). Gli annunci si leggono dal canale pubblico dell'ATS."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 12
   tasso_ral: 0.92
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
@@ -12341,6 +12540,7 @@
   tos_esito: "consentito"
   tos_estratto: "Condizioni d'uso lette il 2026-12-17: nessun divieto di lettura automatica o di estrazione. Annunci letti dal canale pubblico dell'ATS."
   stato: "collegata"
+  condizioni: "nessun_limite"
   annunci_italia: 39
   tasso_ral: 0.85
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -12395,8 +12595,9 @@
   tos_esito: "consentito_solo_fatti"
   tos_estratto: "\"La riproduzione dei materiali contenuti all'interno del sito, con qualsiasi mezzo analogico o digitale, non è consentita\". Nessun divieto di lettura automatica; i termini non citano il sito candidati (Oracle)."
   stato: "collegata"
-  decisione_manuale: "2026-12-17 | accesa | decisione di Christian: accesa in modalità solo_fatti. La clausola (amplifon.com/it/termini-d-uso: 'La riproduzione dei materiali contenuti all'interno del sito, con qualsiasi mezzo analogico o digitale, non è consentita') riguarda la riproduzione dei materiali e non vieta la lettura automatica; noi non riproduciamo testo: solo cifra, ruolo, azienda, luogo, modalità, contratto, benefit e il link all'annuncio originale"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
   solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 80
   tasso_ral: 0.25
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
@@ -12505,6 +12706,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (nessuna condizione d'uso del sito (solo termini del servizio per gli utenti finali)). Gli annunci si leggono dal canale pubblico dell'ATS."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 2
   tasso_ral: 0.5
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
@@ -14435,6 +14637,7 @@
   stato: "collegata"
   decisione_manuale: "2026-12-17 | accesa | decisione di Christian: accesa in modalità solo_fatti. La clausola (nebuly.com/legal/terms-and-conditions: '(iv) extract, replicate or derive Nebuly's software') riguarda la licenza del software, non gli annunci; per prudenza la scheda mostra solo dati di fatto e il link"
   solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 10
   tasso_ral: 0.6
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
@@ -14490,6 +14693,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo Privacy & Cookie Policy e pagina FESR). Gli annunci si leggono dal canale pubblico dell'ATS."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 5
   tasso_ral: 1
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
@@ -14580,6 +14784,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo privacy, cookie, codice etico, modello 231, whistleblowing). Gli annunci si leggono dal canale pubblico dell'ATS."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 10
   tasso_ral: 1
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
@@ -16849,6 +17054,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo informativa protezione dati). Gli annunci si leggono dal canale pubblico dell'ATS."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 5
   tasso_ral: 1
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
@@ -18416,6 +18622,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo informativa privacy e cookie). Gli annunci si leggono dal canale pubblico dell'ATS."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 3
   tasso_ral: 1
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
@@ -18758,6 +18965,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo informativa privacy e cookie). Gli annunci si leggono dal canale pubblico dell'ATS."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 25
   tasso_ral: 0.96
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
@@ -22826,6 +23034,9 @@
   tos_esito: "consentito"
   tos_estratto: "Termini e condizioni letti il 2026-12-17: nessun divieto di lettura automatica o di estrazione."
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 6
   tasso_ral: 0.83
   verifica_manuale: "2026-12-17, 5 cifre controllate: corrette (2 scritte come 50-70k€ OTE)"
@@ -25491,6 +25702,7 @@
   tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo Privacy Policy, Cookie Policy e Quality Policy). Gli annunci si leggono dal canale pubblico dell'ATS."
   stato: "collegata"
   decisione_manuale: "2026-12-19 | accesa | verifica del 19/12: pubblica ricerche per aziende clienti (Welyk), quindi agenzia: annunci 'tramite agenzia' e nel tetto"
+  condizioni: "non_trovate"
   annunci_italia: 18
   tasso_ral: 0.78
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
@@ -28407,6 +28619,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo privacy e cookie policy). Gli annunci si leggono dal canale pubblico dell'ATS."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 5
   tasso_ral: 0.4
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
@@ -33970,6 +34183,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo Privacy policy e Cookie policy). Gli annunci si leggono dal canale pubblico dell'ATS."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 2
   tasso_ral: 0.5
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
@@ -35968,6 +36182,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (nessuna pagina di condizioni d'uso). Gli annunci si leggono dal canale pubblico dell'ATS."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 2
   tasso_ral: 1
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
@@ -36094,6 +36309,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: letto a mano il 2026-12-17 (solo Privacy Policy e Cookie Policy). Gli annunci si leggono dal canale pubblico dell'ATS."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 2
   tasso_ral: 0.5
   verifica_manuale: "2026-12-17, cifre controllate sulla pagina originale"
@@ -36758,6 +36974,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso, solo privacy e cookie (iubenda)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 3
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 3/3 cifre trovate sulla pagina originale"
@@ -36773,6 +36990,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: la pagina 'Privacy e termini d'uso' contiene solo l'informativa privacy."
   stato: "collegata"
+  condizioni: "nessun_limite"
   annunci_italia: 11
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -36860,6 +37078,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: termini e condizioni letti (vendita e uso del sito), nessuna clausola su lettura automatica o riproduzione."
   stato: "collegata"
+  condizioni: "nessun_limite"
   annunci_italia: 3
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 3/3 cifre trovate sulla pagina originale"
@@ -36995,6 +37214,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: la pagina 'Terms of use' è un indice di accordi per i clienti (DPA, condizioni generali, acceptable use); niente per chi visita il sito."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 3
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 3/3 cifre controllate sul campo retribuzione ufficiale dell'API Ashby (EUR, Milano)"
@@ -37290,6 +37510,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso, solo privacy e cookie (iubenda), whistleblowing e codice etico."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 59
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -37346,6 +37567,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: le condizioni generali riguardano espositori e visitatori delle fiere; l'imprint non parla di riproduzione o accesso automatico."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 1/1 cifra trovata sulla pagina originale"
@@ -37393,6 +37615,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso (solo privacy): nessun divieto trovato. Letto dai file di scarica-tos (data/tos/teamtailor-gruppomontenegro)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 3
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 3 cifre controllate (pagina originale o, per le pagine in JavaScript di Ashby, campo retribuzione ufficiale dell'API)"
@@ -37440,6 +37663,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: il link 'Termini e Condizioni' porta alla privacy policy, che non parla di riproduzione o accesso automatico."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 4
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 4/4 cifre trovate sulla pagina originale"
@@ -37487,6 +37711,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso (solo privacy): nessun divieto trovato. Letto dai file di scarica-tos (data/tos/teamtailor-oneexpressitaliaspa)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 1 cifre controllate (pagina originale o, per le pagine in JavaScript di Ashby, campo retribuzione ufficiale dell'API)"
@@ -37562,8 +37787,9 @@
   tos_esito: "consentito_solo_fatti"
   tos_estratto: "\"It is, therefore, forbidden to copy, reproduce, edit, update, mail, transmit or duplicate such Objectway Content in any way, shape or form\""
   stato: "collegata"
-  decisione_manuale: "2026-12-17 | accesa | decisione di Christian (17/12 sera): accesa in modalità solo_fatti. La clausola (https://objectway.com/terms-of-use/: \"It is, therefore, forbidden to copy, reproduce, edit, update, mail, transmit or duplicate such Objectway Content in any way, shape or form\") riguarda la riproduzione dei contenuti, non vieta la lettura automatica; noi non riproduciamo testo"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
   solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 11
   verifica_manuale: "2026-12-17, cifre controllate (file scarica-tos)"
   note: "Accesa il 17/12 per decisione di Christian, in modalità solo_fatti (scheda senza frasi dell'annuncio). Ragionamento in decisione_manuale."
@@ -37646,6 +37872,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: termini del servizio per i clienti: nessun divieto di lettura automatica o di riproduzione per chi visita il sito. Letto dai file di scarica-tos (data/tos/ashby-ashby)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 63
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 2 cifre controllate (pagina originale o, per le pagine in JavaScript di Ashby, campo retribuzione ufficiale dell'API)"
@@ -37765,6 +37992,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna condizione d'uso per chi visita il sito, solo contratti per i clienti."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 1/1 cifra controllata sulla fascia ufficiale Greenhouse ('Base Pay Range', EUR)"
@@ -37820,6 +38048,9 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: terms of use letti: vietano accessi non autorizzati, interferenze con il sito e usi illeciti; nessun divieto di lettura automatica né di riproduzione degli annunci. Letto dai file di scarica-tos (data/tos/ashby-kong)."
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 131
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 8 cifre controllate (pagina originale o, per le pagine in JavaScript di Ashby, campo retribuzione ufficiale dell'API)"
@@ -37845,6 +38076,7 @@
   stato: "collegata"
   decisione_manuale: "2026-12-17 | accesa | decisione di Christian (17/12 sera): accesa in modalità solo_fatti. La clausola (https://www.ingeteam.com (aviso legal): \"Se prohíbe la reproducción total o parcial del contenido de esta web sin autorización expresa de Ingeteam\") riguarda la riproduzione dei contenuti, non vieta la lettura automatica; noi non riproduciamo testo"
   solo_fatti: true
+  condizioni: "non_trovate"
   annunci_italia: 1
   verifica_manuale: "2026-12-17, cifre controllate (file scarica-tos)"
   note: "Accesa il 17/12 per decisione di Christian, in modalità solo_fatti (scheda senza frasi dell'annuncio). Ragionamento in decisione_manuale."
@@ -37953,6 +38185,7 @@
   stato: "collegata"
   decisione_manuale: "2026-12-17 | accesa | decisione di Christian (17/12 sera): accesa in modalità solo_fatti. La clausola (https://www.eightsleep.com/terms (termini del servizio): \"You may not: (a) copy, modify, adapt, or create derivative works of the Services or any software\") riguarda la riproduzione dei contenuti, non vieta la lettura automatica; noi non riproduciamo testo"
   solo_fatti: true
+  condizioni: "non_trovate"
   annunci_italia: 12
   verifica_manuale: "2026-12-17, cifre controllate (file scarica-tos)"
   note: "Accesa il 17/12 per decisione di Christian, in modalità solo_fatti (scheda senza frasi dell'annuncio). Ragionamento in decisione_manuale."
@@ -38023,8 +38256,9 @@
   tos_esito: "consentito_solo_fatti"
   tos_estratto: "\"…including reproduction, redistribution, modification and publication for any purpose other than that mentioned above – is prohibited\""
   stato: "collegata"
-  decisione_manuale: "2026-12-17 | accesa | decisione di Christian (17/12 sera): accesa in modalità solo_fatti. La clausola (https://camunda.com (imprint): \"…including reproduction, redistribution, modification and publication for any purpose other than that mentioned above – is prohibited\") riguarda la riproduzione dei contenuti, non vieta la lettura automatica; noi non riproduciamo testo"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
   solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 3
   verifica_manuale: "2026-12-17, cifre controllate (file scarica-tos)"
   note: "Accesa il 17/12 per decisione di Christian, in modalità solo_fatti (scheda senza frasi dell'annuncio). Ragionamento in decisione_manuale."
@@ -38127,8 +38361,9 @@
   tos_esito: "consentito_solo_fatti"
   tos_estratto: "\"Any reproduction of information or data, in particular the use of texts, parts of texts, images or other content, requires the prior consent of the provider\""
   stato: "collegata"
-  decisione_manuale: "2026-12-17 | accesa | decisione di Christian (17/12 sera): accesa in modalità solo_fatti. La clausola (https://www.enpal.com/imprint: \"Any reproduction of information or data, in particular the use of texts, parts of texts, images or other content, requires the prior consent of the provider\") riguarda la riproduzione dei contenuti, non vieta la lettura automatica; noi non riproduciamo testo"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
   solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 17
   verifica_manuale: "2026-12-17, cifre controllate (file scarica-tos)"
   note: "Accesa il 17/12 per decisione di Christian, in modalità solo_fatti (scheda senza frasi dell'annuncio). Ragionamento in decisione_manuale."
@@ -38303,6 +38538,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: il disclaimer non vieta lettura automatica né riproduzione; la pagina Terms & Conditions riguarda solo i contratti con i clienti (The New Rules 2011)"
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 62
   verifica_manuale: "2026-12-17, 7/7 cifre trovate sulla pagina originale"
   note: "Accesa il 2026-12-17 (Common Crawl, condizioni d'uso lette a mano). Identità: Deerns Groep BV, deerns.com, ingegneria impiantistica; annunci a Milano e Roma."
@@ -38621,6 +38857,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso del sito (solo condizioni generali di fornitura e privacy): nessun divieto trovato. Letto dai file di scarica-tos (data/tos/teamtailor-imesaspa)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 7
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 7 cifre controllate (pagina originale o, per le pagine in JavaScript di Ashby, campo retribuzione ufficiale dell'API)"
@@ -38996,6 +39233,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: termini del servizio: vietano di usare come propria la proprietà intellettuale di LemFi e il reverse engineering; nessun divieto di lettura automatica. Letto dai file di scarica-tos (data/tos/ashby-lemfi)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 29
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 1 cifre controllate (pagina originale o, per le pagine in JavaScript di Ashby, campo retribuzione ufficiale dell'API)"
@@ -39083,6 +39321,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso sul sito (solo privacy e documenti di whistleblowing): nessun divieto trovato. Letto dai file di scarica-tos (data/tos/breezy-methode)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 4
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 3 cifre controllate (pagina originale o, per le pagine in JavaScript di Ashby, campo retribuzione ufficiale dell'API)"
@@ -39318,6 +39557,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso (solo privacy): nessun divieto trovato. Letto dai file di scarica-tos (data/tos/breezy-welld-sagl)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 1 cifre controllate (pagina originale o, per le pagine in JavaScript di Ashby, campo retribuzione ufficiale dell'API)"
@@ -39349,6 +39589,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna condizione d'uso; solo privacy e documenti di policy."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 1/1 cifra trovata sulla pagina originale (part-time 50%, scritto nel titolo)"
@@ -39460,6 +39701,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso, solo informativa privacy e whistleblowing."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 1/1 cifra trovata sulla pagina originale"
@@ -39667,6 +39909,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso: la pagina Compliance ha solo privacy e protezione dei dati"
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 170
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
   note: "Accesa il 2026-12-17 (Common Crawl, condizioni d'uso lette a mano). Identità: Jensen Hughes, jensenhughes.com, ingegneria antincendio; annunci a Milano."
@@ -39713,6 +39956,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso (solo privacy): nessun divieto trovato. Letto dai file di scarica-tos (data/tos/ashby-everai)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 57
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 3 cifre controllate (pagina originale o, per le pagine in JavaScript di Ashby, campo retribuzione ufficiale dell'API)"
@@ -39988,6 +40232,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso: nel footer solo Privacy Policy e Cookie Policy"
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 71
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
   note: "Accesa il 2026-12-17 (Common Crawl, condizioni d'uso lette a mano). Identità: Tailor & Fox S.r.l., P.IVA IT 10314580969, Via Carducci 26, Milano: società di executive search (annunci \"per importante azienda cliente\"). Classificata come AGENZIA: annunci \"tramite agenzia\" e nel tetto del 25% per settore."
@@ -40058,6 +40303,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso: nel footer solo informative privacy"
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 30
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
   note: "Accesa il 2026-12-17 (Common Crawl, condizioni d'uso lette a mano). Identità: S.A. Studio Santagostino Srl, P.IVA 02560320158, Via Privata delle Stelline 1, Milano: consulenza HR e ricerca e selezione (annunci \"per conto di un'azienda cliente\"). Classificata come AGENZIA: annunci \"tramite agenzia\" e nel tetto del 25% per settore."
@@ -40200,6 +40446,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: sul sito solo condizioni di vendita: nessun divieto di lettura automatica o di riproduzione. Letto dai file di scarica-tos (data/tos/ashby-axelera)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 26
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 4 cifre controllate (pagina originale o, per le pagine in JavaScript di Ashby, campo retribuzione ufficiale dell'API)"
@@ -40243,6 +40490,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso, solo privacy e whistleblowing."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 5
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
@@ -40322,6 +40570,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: sul sito solo condizioni di vendita, regolamento gift card e privacy. Letto dai file di scarica-tos (data/tos/teamtailor-clubdelsolesrl)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 73
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -40385,6 +40634,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: termini per i clienti del software e note legali: nessun divieto di lettura automatica o di riproduzione. Letto dai file di scarica-tos (data/tos/ashby-plancraft)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 10
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 1 cifre controllate (pagina originale o, per le pagine in JavaScript di Ashby, campo retribuzione ufficiale dell'API)"
@@ -40436,8 +40686,9 @@
   tos_esito: "consentito"
   tos_estratto: "\"every form of utilizing, reproducing or processing works subject to copyright protection on our web pages requires the prior consent of the respective owner of the rights\": vieta la riproduzione, non la lettura (solo_fatti)."
   stato: "collegata"
-  decisione_manuale: "2026-12-17 | accesa | solo_fatti: l'imprint vieta la riproduzione, non la lettura (decisione di Christian del 17/12)"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
   solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 2
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 2/2 cifre controllate (testo ufficiale: \"circa €25.500 lordi annui per contratto full-time\")"
@@ -40553,6 +40804,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso, solo privacy e cookie (iubenda), whistleblowing e codice etico."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 41
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -40604,6 +40856,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso, solo privacy."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 1/1 cifra trovata sulla pagina originale"
@@ -40652,6 +40905,9 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: \"Sono consentite citazioni a titolo di cronaca o recensione se accompagnate dall'indicazione della fonte\"; nessun divieto di lettura."
   stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 2
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 2/2 cifre trovate sulla pagina originale"
@@ -40747,6 +41003,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso; la pagina Legal ha solo Modern Slavery e Anti-Bribery."
   stato: "collegata"
+  condizioni: "nessun_limite"
   annunci_italia: 2
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 2/2 cifre trovate sulla pagina originale"
@@ -40830,6 +41087,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso, solo privacy. Letto dai file di scarica-tos (data/tos/teamtailor-obicamozzarellabar)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 17
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
@@ -40869,6 +41127,8 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: condizioni di prodotto e servizio: nessun divieto di lettura automatica o di riproduzione dei contenuti del sito. Letto dai file di scarica-tos (data/tos/ashby-netgear)."
   stato: "collegata"
+  solo_fatti: true
+  condizioni: "limiti"
   annunci_italia: 51
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 1 cifre controllate (pagina originale o, per le pagine in JavaScript di Ashby, campo retribuzione ufficiale dell'API)"
@@ -42077,6 +42337,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: impressum letto, nessuna clausola su lettura automatica o riproduzione."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 1/1 cifra controllata (testo ufficiale: \"between €33,950 and €37,000\")"
@@ -42188,6 +42449,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso nel footer (solo policy aziendali e privacy center)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 1/1 cifra trovata sulla pagina originale"
@@ -42583,6 +42845,7 @@
   tos_esito: "consentito"
   tos_estratto: "nessun divieto trovato: nessuna pagina di condizioni d'uso, solo privacy, cookie e accessibilità."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: "2026-12-17, 1/1 cifra controllata sulla fascia ufficiale Greenhouse ('Gross annual base salary', EUR)"
@@ -43353,6 +43616,7 @@
   tos_esito: "silente"
   tos_estratto: "Nessuna clausola su lettura automatica o riproduzione."
   stato: "collegata"
+  condizioni: "nessun_limite"
   annunci_italia: 17
   tasso_ral: ""
   verifica_manuale: "2026-12-21, 16 annunci su 16 controllati a mano: 0 errori dopo la correzione di sede, contratto e part-time"
@@ -43370,6 +43634,7 @@
   tos_esito: "silente"
   tos_estratto: "Nessuna pagina di condizioni trovata su cri.it e cri.intervieweb.it (note legali: 404)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 14
   tasso_ral: ""
   verifica_manuale: "2026-12-21, 6 annunci con cifra su 6 controllati a mano: 5 pubblicabili, 1 sospeso (apprendistato)"
@@ -43387,6 +43652,7 @@
   tos_esito: "silente"
   tos_estratto: "Nessuna pagina di condizioni trovata su www.schnell.it."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 11
   tasso_ral: ""
   verifica_manuale: "2026-12-21, 10 annunci con cifra su 10 controllati a mano: 0 errori"
@@ -43404,6 +43670,7 @@
   tos_esito: "silente"
   tos_estratto: "Nessuna pagina di condizioni trovata su sintesia.com e kanbanbox.com."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 3
   tasso_ral: ""
   verifica_manuale: "2026-12-21, 3 annunci su 3 controllati a mano: 0 errori dopo la correzione di modalità e contratto"
@@ -43421,6 +43688,7 @@
   tos_esito: "silente"
   tos_estratto: "Nessuna pagina di condizioni trovata su solutions2enterprises.com (404)."
   stato: "collegata"
+  condizioni: "non_trovate"
   annunci_italia: 11
   tasso_ral: ""
   verifica_manuale: "2026-12-21, 11 annunci su 11 controllati a mano: 0 errori"
@@ -43438,6 +43706,7 @@
   tos_esito: "silente"
   tos_estratto: "Il divieto di bot (5.3.2) riguarda i clienti che usano il software, non il sito né gli annunci."
   stato: "collegata"
+  condizioni: "nessun_limite"
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: "2026-12-21, 1 annuncio italiano su 1 controllato a mano: 0 errori"
@@ -43455,6 +43724,7 @@
   tos_esito: "silente"
   tos_estratto: "La pagina contiene solo l'informativa sui candidati; termini e note legali di jysk.it non parlano di riproduzione."
   stato: "collegata"
+  condizioni: "nessun_limite"
   annunci_italia: 40
   tasso_ral: ""
   verifica_manuale: "2026-12-21, 40 annunci su 40 controllati (cifra, comune, orario): 0 errori dopo la correzione del part-time"
@@ -43472,6 +43742,7 @@
   tos_esito: "silente"
   tos_estratto: "\"Alle Rechte sind vorbehalten\"; nessun divieto di lettura automatica; chiede di citare la fonte."
   stato: "collegata"
+  condizioni: "nessun_limite"
   annunci_italia: 8
   tasso_ral: ""
   verifica_manuale: "2026-12-21, 6 annunci con cifra su 6 controllati a mano: 0 errori dopo la correzione di titolo e luogo"

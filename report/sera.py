@@ -110,6 +110,19 @@ def main():
     else:
         out.append("\n**Usciti oggi:** non disponibile (il giro di oggi non ha scritto data/usciti.json).")
 
+    # annunci sicuri e a rischio secondo le condizioni d'uso lette (campo "condizioni" del registro; richiesta del 22/12)
+    reg_c = yaml.safe_load((RADICE / "data/registro_fonti.yaml").read_text(encoding="utf-8"))
+    cond = {f["azienda"]: f.get("condizioni") for f in reg_c if f.get("stato") == "collegata"}
+    # condizioni non lette o non trovate: né sicuri né a rischio
+    def gruppo(a):
+        return {"limiti": "rischio", "nessun_limite": "sicuri"}.get(cond.get(a.get("tramite") or a["azienda"]) or cond.get(a["azienda"]), "verificare")
+    cg = Counter(gruppo(a) for a in annunci)
+    cn = Counter(gruppo(a) for a in nuovi)
+    tot = max(1, len(annunci))
+    out.append(f"\n**Sicuri: {n(cg['sicuri'])}** ({pc(cg['sicuri'] / tot)}, {n(cn['sicuri'])} nuovi): condizioni d'uso lette, nessun divieto trovato."
+               + f"\n**A rischio: {n(cg['rischio'])}** ({pc(cg['rischio'] / tot)}, {n(cn['rischio'])} nuovi): le condizioni limitano uso, copia, lettura automatica o link; mostriamo solo fatti e link."
+               + f"\n**Da verificare: {n(cg['verificare'])}** ({pc(cg['verificare'] / tot)}, {n(cn['verificare'])} nuovi): condizioni non trovate o non leggibili, quindi né sicuri né a rischio.")
+
     # proiezione al 18/1 al ritmo netto degli ultimi 7 giorni. I giorni prima del 17/12 erano di avvio (dati di prova,
     # poi la pulizia di Adzuna): non contano. Accanto, il ritmo "organico" (nuovi meno scaduti alla fonte) dai file
     # data/usciti.json dei giorni passati, che non risente degli eventi una tantum.
@@ -193,7 +206,7 @@ def main():
         att = json.loads(st.read_text()).get("attenzione", [])
         cam = json.loads(st.read_text()).get("cambiati", {})
         out.append("- Cancello di qualità del giro (tasso grezzo sui set di riferimento, soglia a cricchetto; blocca da 2 annunci in più): "
-                   + "; ".join(f"{'⚠️ ' if k in att else ''}{k} {pc(r['tasso'])} (soglia {pc(soglie.get(k, r['tasso']))})" for k, r in ris.items() if r.get("tasso") is not None) + ".")
+                   + "; ".join(f"{'⚠️ ' if k in att else ''}{k} {pc(r['tasso'])} (soglia {pc(r.get('sogliaSulSet', soglie.get(k, r['tasso'])))})" for k, r in ris.items() if r.get("tasso") is not None) + ".")
         if cam:
             out.append(f"- Annunci del set di riferimento cambiati alla fonte, fuori dalla misura finché non si rietichettano: {len(cam)}.")
 
