@@ -1,5 +1,46 @@
 # Stato dei lavori: dove ripartire (aggiornato il 20/12/2026)
 
+## 21/12 pomeriggio (2): spesa AI, chiave della cache, riclassificazioni mirate, luoghi
+
+Decisioni di Christian (13:38): contatore della spesa con avviso, chiave per agenzie e titoli generici, riclassificazioni solo dei settori toccati, priorità ai luoghi.
+
+**Spesa AI**
+- Contatore dai token in data/settori-ai-uso.json.
+- Riepilogo notturno: sezione "Spesa AI (settori)".
+- Sopra 7 $ su 10 (sources/regole.json → creditoAI): ⚠️ nel riepilogo e una segnalazione su GitHub (etichetta credito-ai), che manda una notifica a Christian.
+- Credito finito (errore "credit balance"): il giro si ferma senza bloccarsi. Valgono le risposte in cache; i titoli nuovi prendono il settore dalle regole. Haiku usa lo stesso credito, quindi non è un ripiego in quel caso.
+- Errore definitivo di Sonnet per altri motivi: ripiego su Haiku.
+- Spesa finora: 0,83 $.
+
+**Chiave della cache**
+- Agenzie: titolo + azienda cliente, oppure titolo + settore del cliente, oppure titolo + annuncio.
+- Titoli generici: titolo + azienda.
+- 701 annunci hanno la chiave nuova. Finché non è classificata vale la risposta vecchia per titolo.
+
+**Riclassificazioni mirate**
+- Le definizioni sono divise in blocchi. Si rifanno solo i titoli dei settori nominati dai blocchi cambiati, più Altro e le risposte a confidenza bassa.
+- Un blocco cambiato che non nomina settori fa rifare tutto.
+- Regola di scrittura: un esempio di confine nomina sempre tutti e due i settori.
+
+**Luoghi**
+- Set nuovo di 300 annunci (sources/verifica/campione-luoghi-2026-12-21.json), etichettato alla cieca dalle pagine originali (test/dati/luoghi-riferimento.json).
+- Etichette: 264 comune, 11 più sedi, 14 provincia, 4 regione, 6 remoto, 1 Italia.
+- Parte sviluppo = n dispari (si guardano gli errori), parte prova = n pari (alla cieca).
+- Prima (pubblicato del 21/12): tutto 8,7% grezzo / 8,9% pesato; prova 6,0% / 6,3%; sviluppo 11,3% / 11,7%.
+- Tipi d'errore su 300: comune sbagliato 10, area presa come comune 7, vuoto 5, meno preciso 4. Nessun estero, nessun omonimo.
+- Correzioni (regola + test):
+  - "provincia di X" = provincia;
+  - comune in fondo al titolo quando il campo è il capoluogo;
+  - "Sede:" come etichetta forte;
+  - 3 o più province della stessa regione nel campo = regione;
+  - JSON-LD di Manpower (comune in streetAddress), con le pagine in cache rilette una volta;
+  - città dall'indirizzo SuccessFactors (EY);
+  - "in provincia di X" nel testo;
+  - refuso "Zola Pedrosa".
+- Ordine delle fonti: campo → indirizzo → titolo → testo. Eccezione mantenuta: il posto di lavoro dichiarato con un'etichetta forte vince sul campo (errori del 20/12). Domani si misura anche l'ordine rigido.
+- Ingressi della scelta del luogo salvati dal giro nella cache privata (data-cache/luoghi-ingressi.json): rimisura senza rileggere le fonti (workflow misura-luoghi.yml).
+- Domani 22/12 alle 8:41: misura dopo il giro, report a Christian.
+
 ## 21/12 sera: metodo "reparto + AI + regole" in produzione, confronto dei modelli
 
 - Decisione di Christian (12:31): in produzione da stanotte il metodo misto; il 5% resta l'obiettivo per il lancio.
