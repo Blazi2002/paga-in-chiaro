@@ -97,5 +97,28 @@
     "https://www.rheinmetall.com/en/meta/navigations/footer/imprint"
    ]
   }
+ ],
+ "letture": [
+  {
+   "nome": "OHB Italia",
+   "lettore": "sitemap",
+   "fonte": "diretto",
+   "elenchi": [
+    "https://www.ohb-italia.it/jobs/"
+   ],
+   "filtro": "ohb-italia\\.it/jobs/[a-z0-9]",
+   "senzaQuery": true
+  },
+  {
+   "nome": "D-Orbit",
+   "lettore": "sitemap",
+   "fonte": "factorial",
+   "elenchi": [
+    "https://dorbit-space.factorial.it/"
+   ],
+   "filtro": "factorial\\.it/job_posting/[a-z0-9]",
+   "senzaQuery": true,
+   "luogoRe": "(?:Hybrid|On-?site|Remote)?\\s*\\(([^()]{3,60}, (?:Italy|Portugal))\\)"
+  }
  ]
 }

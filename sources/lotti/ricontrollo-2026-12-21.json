@@ -1824,5 +1824,99 @@
     "https://www.intervieweb.it/"
    ]
   }
+ ],
+ "cc-nuove": [
+  {
+   "nome": "Rocco Forte Hotels",
+   "partenza": [
+    "https://www.roccofortehotels.com/",
+    "https://careers.roccofortehotels.com/",
+    "https://www.roccofortehotels.com/terms-and-conditions/"
+   ]
+  },
+  {
+   "nome": "Lungarno Collection",
+   "partenza": [
+    "https://www.lungarnocollection.com/",
+    "https://www.lungarnocollection.com/legal-notes"
+   ]
+  },
+  {
+   "nome": "Meatcrew",
+   "partenza": [
+    "https://www.meatcrew.it/",
+    "https://meatcrew.it/"
+   ]
+  },
+  {
+   "nome": "Tuidi",
+   "partenza": [
+    "https://www.tuidi.ai/",
+    "https://tuidi.ai/"
+   ]
+  },
+  {
+   "nome": "Yokohama Italia",
+   "partenza": [
+    "https://www.yokohama.it/",
+    "https://www.yokohama.eu/"
+   ]
+  },
+  {
+   "nome": "Cattaneo Zanetto Pomposo",
+   "partenza": [
+    "https://www.cattaneozanetto.it/",
+    "https://www.cattaneozanetto.com/"
+   ]
+  },
+  {
+   "nome": "Goodman",
+   "partenza": [
+    "https://www.goodman.com/",
+    "https://ce.goodman.com/"
+   ]
+  },
+  {
+   "nome": "Ebury",
+   "partenza": [
+    "https://ebury.com/",
+    "https://ebury.com/legal/"
+   ]
+  },
+  {
+   "nome": "Landor",
+   "partenza": [
+    "https://landor.com/",
+    "https://landor.com/legal"
+   ]
+  },
+  {
+   "nome": "TransPerfect",
+   "partenza": [
+    "https://www.transperfect.com/",
+    "https://www.transperfect.com/about/terms-use"
+   ]
+  },
+  {
+   "nome": "Omnishopper",
+   "partenza": [
+    "https://omnishopper.co/"
+   ]
+  },
+  {
+   "nome": "OHB Italia",
+   "partenza": [
+    "https://www.ohb-italia.it/",
+    "https://www.ohb-italia.it/privacy-policy/",
+    "https://www.ohb-italia.it/ethics-privacy-compliance/"
+   ]
+  },
+  {
+   "nome": "D-Orbit",
+   "partenza": [
+    "https://www.dorbit.space/",
+    "https://dorbit.space/privacy-policy"
+   ]
+  }
  ]
 }
