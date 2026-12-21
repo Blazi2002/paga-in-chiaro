@@ -9,11 +9,11 @@ Decisioni di Christian (14:39).
 - Cronologia riscritta con git filter-repo e push forzato.
 - Verifica su un clone nuovo: 0 percorsi vietati e 0 file con l'intestazione delle pagine salvate in tutti i 303 commit.
 - Restano pubblici i file nostri di data/verifica: misure, risposte dell'AI sul campione, audit.
-- Nuovo posto delle copie: il repository PRIVATO Blazi2002/paga-in-chiaro-privato.
-  - Da creare: lo crea Christian; io non posso creare repository da qui.
+- Nuovo posto delle copie: il repository PRIVATO Blazi2002/paga-in-chiaro-privato, creato da Christian il 21/12. Il token PRIVATO_TOKEN scade a dicembre 2027 ed è nel promemoria di novembre 2027.
+  - Copie caricate il 21/12: 2.870 file, verifica/ e tos/.
+  - Prova dei workflow il 21/12: scarica-tos.yml (nessuna pagina nuova) e verifica.yml (3 pagine riprovate, commit a037507 nel privato) sono riusciti, e il repo pubblico non ha ricevuto niente.
   - I workflow verifica.yml e scarica-tos.yml lo scaricano in ./privato con il secret PRIVATO_TOKEN e ci salvano le pagine.
   - Gli script leggono da privato/ (scripts/privato.mjs).
-  - Finché il repository e il secret non ci sono, quei due workflow si fermano al primo passo.
 - Copia di sicurezza: archivio inviato a Christian (paga-in-chiaro-privato-copie-2026-12-21.tar.gz) e cartella privato/ nel clone di lavoro (ignorata da git).
 - Blocchi contro il ritorno delle copie:
   - .gitignore;
