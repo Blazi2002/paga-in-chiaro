@@ -1,5 +1,5 @@
 {
- "il": "2026-12-21T11:49:58.022Z",
+ "il": "2026-12-21T12:01:06.556Z",
  "regoleRicalcolate": true,
  "esito": {
   "regole attuali": {
@@ -75,34 +75,6 @@
     "285. IT ARCHITECT — ATM Milano: \"Altro\" (giusto: Tech e IT)",
     "286. Dealer Payment & Controlling Support (m/f/nb) — Randstad: \"Altro\" (giusto: Finanza e amministrazione)",
     "287. Responsabile Sicurezza Fisica – Data Center — Amazon: \"Altro\" (giusto: Pulizie e servizi / Tech e IT)"
-   ]
-  },
-  "reparto + AI + regole [settori-ai-claude-haiku-5-5.json]": {
-   "errori": 20,
-   "annunci": 299,
-   "grezzo": 0.06688963210702341,
-   "pesato": 0.06888743639109625,
-   "elenco": [
-    "83. Addetto Scaffalista part-time 20h mattina — Manpower: \"Logistica e magazzino\" (giusto: Negozi e supermercati)",
-    "93. Workforce Planning Data Analyst — Unipol: \"Finanza e amministrazione\" (giusto: Tech e IT / HR, legale e uffici)",
-    "125. IT Supply Chain and Logistics Associate Manager — Barilla: \"Logistica e magazzino\" (giusto: Tech e IT)",
-    "136. Data Governance Project Management Specialist — Intesa Sanpaolo: \"Finanza e amministrazione\" (giusto: Consulenza e progetti / Tech e IT)",
-    "147. TECNICO PER LE CONSULENZE IN CANTIERE IN MATERIA DI SALUTE E SICUREZZA SUL LAVORO (f/m/nb) — Randstad: \"Altro\" (giusto: Ingegneria e R&D / Consulenza e progetti)",
-    "151. Machine Manufacturing Engineer — Technoprobe: \"Produzione e operai\" (giusto: Ingegneria e R&D)",
-    "155. Audio Engineer Lead — EssilorLuxottica: \"Altro\" (giusto: Ingegneria e R&D / Tech e IT)",
-    "190. Guest Experience Leader — McDonald's Italia: \"Altro\" (giusto: Ristorazione e turismo)",
-    "206. Contabile Middle Fondi Alternative — Objectway: \"Pulizie e servizi\" (giusto: Finanza e amministrazione)",
-    "214. Head of Global Operational Compliance — Chiesi: \"Altro\" (giusto: HR, legale e uffici / Ingegneria e R&D)",
-    "219. ADDETTO e ADDETTA AL CATERING AEREO VERONA — Manpower: \"Produzione e operai\" (giusto: Ristorazione e turismo / Logistica e magazzino)",
-    "221. Manager, Procurement Cluster Countries — Alfasigma: \"Altro\" (giusto: Logistica e magazzino)",
-    "225. Logistic Engineer — Colnago: \"Altro\" (giusto: Logistica e magazzino / Ingegneria e R&D)",
-    "228. Addetta/o alla Logistica — Brico Center: \"Negozi e supermercati\" (giusto: Logistica e magazzino)",
-    "240. Beauty Sales Specialist SHAKA (Mantova) - Appartenente Categorie protette Art. 1 L. 68-99 — OVS: \"Vendite e business\" (giusto: Negozi e supermercati)",
-    "241. Sales Manager Milano Rinascente — Dolce & Gabbana: \"Vendite e business\" (giusto: Negozi e supermercati)",
-    "245. VP, Regional RX (Prescription Medicines) Commercial Operations Lead — Alfasigma: \"Altro\" (giusto: Vendite e business / Consulenza e progetti)",
-    "253. Profili di Supporto Tecnico - Categorie Protette — Anas: \"Altro\" (giusto: Tecnici ed edilizia / Ingegneria e R&D / HR, legale e uffici)",
-    "261. Product Manager - Payments — Satispay: \"Finanza e amministrazione\" (giusto: Tech e IT / Marketing e design)",
-    "272. IMPIEGATI GESTIONE/OTTIMIZZAZIONE PROCESSI JUNIOR — Umana: \"Ingegneria e R&D\" (giusto: Consulenza e progetti / HR, legale e uffici / Logistica e magazzino)"
    ]
   }
  }
