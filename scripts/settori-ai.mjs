@@ -34,6 +34,7 @@ for (const a of target) {
 const lista = [...daFare.entries()].slice(0, max);
 console.log(`titoli da classificare: ${lista.length} (in cache: ${Object.keys(cache).length}; descrizioni disponibili: ${Object.keys(descr).length})`);
 let spesa = 0;
+const uso = { input_tokens: 0, output_tokens: 0, cache_read_input_tokens: 0, cache_creation_input_tokens: 0, chiamate: 0 };
 const GRUPPO = 20;
 for (let i = 0; i < lista.length; i += GRUPPO) {
   const pezzo = lista.slice(i, i + GRUPPO);
@@ -47,8 +48,15 @@ for (let i = 0; i < lista.length; i += GRUPPO) {
   }
   if (!ris) { console.log('mi fermo: il modello non risponde'); break; }
   spesa += costo(ris.uso);
+  uso.chiamate++;
+  for (const k of ['input_tokens', 'output_tokens', 'cache_read_input_tokens', 'cache_creation_input_tokens']) uso[k] += ris.uso?.[k] || 0;
   pezzo.forEach(([k], j) => { cache[k] = { ...ris.risultati[j], modello: MODELLO, il: new Date().toISOString().slice(0, 10) }; });
   writeFileSync(FILE, JSON.stringify(cache, null, 0).replace(/},"/g, '},\n"') + '\n');
 }
+// registro della spesa reale, letta dall'uso di token restituito dall'API
+const FILE_USO = 'data/settori-ai-uso.json';
+const storico = existsSync(FILE_USO) ? JSON.parse(readFileSync(FILE_USO, 'utf8')) : [];
+if (lista.length) storico.push({ il: new Date().toISOString(), modello: MODELLO, titoli: lista.length, ...uso, costoDollari: Number(spesa.toFixed(5)) });
+writeFileSync(FILE_USO, JSON.stringify(storico, null, 1) + '\n');
 const conf = Object.values(cache).reduce((m, x) => ((m[x.confidenza] = (m[x.confidenza] || 0) + 1), m), {});
 console.log(`fatto: ${lista.length} titoli, costo ${spesa.toFixed(4)} $; cache ${Object.keys(cache).length} titoli, confidenza ${JSON.stringify(conf)}`);

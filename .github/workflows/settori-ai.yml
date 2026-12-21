@@ -6,11 +6,11 @@ on:
     inputs:
       solo:
         description: Solo gli annunci di questo campione (vuoto = tutti i pubblicati)
-        default: sources/verifica/campione-riferimento-2026-12-20.json
+        default: ''
       tutti:
         description: Chiedi all'AI anche quando regola o reparto decidono già (per la misura)
         type: boolean
-        default: true
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -37,10 +37,12 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node scripts/settori-ai.mjs ${{ inputs.solo && format('--solo {0}', inputs.solo) || '' }} ${{ inputs.tutti && '--tutti' || '' }}
+      - name: Misura dei tre metodi sul set di riferimento
+        run: node scripts/verifica/misura-settori.mjs --errori --salva
       - name: Salva i settori (solo titoli e settore)
         run: |
           git config user.name "paga-in-chiaro-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/settori-ai.json 2>/dev/null || true
+          git add data/settori-ai.json data/settori-ai-uso.json data/verifica/misura-settori-*.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Settori con l'AI $(date -u +%F)"
           git pull --rebase origin main && git push
