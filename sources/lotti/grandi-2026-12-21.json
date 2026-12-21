@@ -1,0 +1,30 @@
+{
+ "nota": "Grandi aziende segnalate da Christian il 21/12/2026 (21:29): un test esterno ha trovato annunci italiani con lo stipendio. Qui solo gli indirizzi di partenza ufficiali da cui esplorare. Leonardo, NTT Data e Iliad sono già bloccate nel registro e restano così: non si leggono.",
+ "gruppo1": [
+  { "nome": "BIP", "partenza": ["https://www.bip-group.com/", "https://www.bip-group.com/job-openings", "https://www.bipconsulting.com/"] },
+  { "nome": "Eni", "partenza": ["https://www.eni.com/it-IT/carriere.html", "https://www.eni.com/it-IT/carriere/opportunita-lavoro.html"] },
+  { "nome": "Ferrari", "partenza": ["https://jobs.ferrari.com/", "https://jobs.ferrari.com/sitemap.xml"] },
+  { "nome": "Enel", "partenza": ["https://jobs.enel.com/it_IT/careers", "https://jobs.enel.com/it_IT/careers/SearchJobs"] },
+  { "nome": "Reply", "partenza": ["https://www.reply.com/it/about/careers/it", "https://www.reply.com/it/about/careers/it/professional"] },
+  { "nome": "Banco BPM", "partenza": ["https://gruppobancobpm.intervieweb.it/access/it/career", "https://gruppo.bancobpm.it/disclaimer/"] },
+  { "nome": "TIM", "partenza": ["https://www.gruppotim.it/it/carriere.html", "https://www.gruppotim.it/en/join-us/application-and-cv/to-apply.html"] }
+ ],
+ "gruppo2": [
+  { "nome": "Lindt", "partenza": ["https://www.lindt.it/", "https://www.lindt-spruengli.com/careers"] },
+  { "nome": "Menarini", "partenza": ["https://www.menarini.com/it-it/careers.html", "https://www.menarini.com/it-it/terms-and-conditions.html"] },
+  { "nome": "BayWa r.e.", "partenza": ["https://www.baywa-re.it/", "https://www.baywa-re.com/en/careers"] },
+  { "nome": "Howden", "partenza": ["https://www.howdengroup.com/it-it", "https://www.howdengroupholdings.com/careers"] },
+  { "nome": "Ayvens", "partenza": ["https://www.ayvens.com/it-it/", "https://careers.ayvens.com/"] },
+  { "nome": "Bauli", "partenza": ["https://www.bauligroup.it/", "https://www.bauli.it/"] },
+  { "nome": "Croce Rossa Italiana", "partenza": ["https://cri.it/", "https://cri.it/lavora-con-noi/"] },
+  { "nome": "Primadonna", "partenza": ["https://www.primadonnacollection.com/", "https://www.primadonnacollection.com/it/lavora-con-noi"] },
+  { "nome": "S2E", "partenza": ["https://www.s2e.it/"] },
+  { "nome": "Sintesia/KanbanBOX", "partenza": ["https://www.kanbanbox.com/", "https://www.sintesia.com/"] },
+  { "nome": "Schnell", "partenza": ["https://www.schnell.it/"] },
+  { "nome": "Apleona", "partenza": ["https://www.apleona.com/", "https://it.apleona.com/"] },
+  { "nome": "ISS International", "partenza": ["https://www.issitalia.it/", "https://www.issworld.com/it-it"] },
+  { "nome": "Rocco Forte Hotels", "partenza": ["https://www.roccofortehotels.com/", "https://www.roccofortehotels.com/careers"] },
+  { "nome": "Base.com", "partenza": ["https://base.com/it-IT/", "https://base.com/careers"] },
+  { "nome": "JYSK", "partenza": ["https://jysk.it/", "https://www.jysk.com/careers"] }
+ ]
+}

@@ -1,0 +1,62 @@
+name: Esplora un elenco di aziende
+# Manuale. Legge robots.txt, pagine carriere e pagine legali delle aziende di un elenco (scripts/esplora-aziende.mjs)
+# oppure esegue uno script di prova sulle fonti. Le copie delle pagine vanno solo nel repository PRIVATO.
+on:
+  workflow_dispatch:
+    inputs:
+      comando:
+        description: Cosa fare
+        type: choice
+        options: [esplora, pause-robots, prova-lettori]
+        default: esplora
+      elenco:
+        description: File con l'elenco
+        default: sources/lotti/grandi-2026-12-21.json
+      quali:
+        description: gruppo1, gruppo2 o nomi separati da virgola
+        default: gruppo1
+      pagine:
+        description: Pagine per azienda
+        default: '16'
+permissions:
+  contents: read
+concurrency:
+  group: esplora-aziende
+  cancel-in-progress: false
+jobs:
+  esplora:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Repository privato delle copie di pagine di terzi
+        uses: actions/checkout@v4
+        with:
+          repository: Blazi2002/paga-in-chiaro-privato
+          token: ${{ secrets.PRIVATO_TOKEN }}
+          path: privato
+      - name: Esegui
+        env:
+          COMANDO: ${{ inputs.comando }}
+          ELENCO: ${{ inputs.elenco }}
+          QUALI: ${{ inputs.quali }}
+          PAGINE: ${{ inputs.pagine }}
+        run: |
+          case "$COMANDO" in
+            esplora) node scripts/esplora-aziende.mjs "$ELENCO" "$QUALI" "$PAGINE" ;;
+            pause-robots) node scripts/pause-robots.mjs ;;
+            prova-lettori) node scripts/prova-lettori.mjs "$ELENCO" "$QUALI" ;;
+          esac
+      - name: Salva le copie nel repository privato
+        if: always()
+        run: |
+          cd privato
+          git config user.name "paga-in-chiaro-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -qm "Esplorazione aziende $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

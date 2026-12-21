@@ -85,3 +85,20 @@ test('errore di rete: il riepilogo dice la causa, non solo "fetch failed" (20/12
   assert.equal(dettaglioErrore(e), 'fetch failed — UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (www.ferrero.com:443)');
   assert.equal(dettaglioErrore(new Error('HTTP 500')), 'HTTP 500');
 });
+
+test('Crawl-delay del robots.txt: vale quello del nostro gruppo o di *, in millisecondi (BIP chiede 5 secondi)', async () => {
+  const { pausaRobots } = await import('../scripts/rete.mjs');
+  assert.equal(pausaRobots('User-agent: *\nCrawl-delay: 5\nDisallow: /admin'), 5000);
+  assert.equal(pausaRobots('User-agent: bingbot\nCrawl-delay: 30\n\nUser-agent: *\nDisallow: /x'), 0); // la pausa di un altro bot non è la nostra
+  assert.equal(pausaRobots('User-agent: *\nCrawl-delay: 2\n\nUser-agent: PagaInChiaroBot\nCrawl-delay: 10'), 10000);
+  assert.equal(pausaRobots('User-agent: *\nDisallow:'), 0);
+  assert.equal(pausaRobots('User-agent: *\nCrawl-delay: abc'), 0);
+});
+
+test('Crawl-delay: la pausa vale davvero tra due richieste allo stesso dominio, e non accorcia mai il ritmo di base', async () => {
+  const { impostaIntervallo, intervalloDi } = await import('../scripts/rete.mjs');
+  impostaIntervallo('bip.example', 5000);
+  assert.equal(intervalloDi('bip.example'), 5000);
+  impostaIntervallo('altro.example', 1);
+  assert.ok(intervalloDi('altro.example') >= intervalloDi('mai-visto.example'));
+});

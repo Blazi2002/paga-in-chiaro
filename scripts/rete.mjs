@@ -1,6 +1,7 @@
 // Rete "educata": tutte le letture passano da qui.
 // - ci presentiamo sempre con lo stesso User-Agent dichiarato;
 // - al massimo una richiesta al secondo per dominio, mai due insieme sullo stesso dominio;
+// - se il robots.txt chiede una pausa più lunga (Crawl-delay, nel gruppo che vale per noi) la rispettiamo (21/12);
 // - rispettiamo robots.txt (gruppo PagaInChiaroBot o, se manca, il gruppo *);
 // - 403 o una pagina di verifica anti-bot: il dominio è "bloccato" per tutto il giro e non insistiamo;
 // - 429 (troppe richieste): rispettiamo Retry-After, dimezziamo il ritmo su quel dominio e la fonte non si riprova
@@ -80,6 +81,26 @@ export function regoleRobots(testo) {
   return scelti.flatMap((g) => g.regole);
 }
 
+// Crawl-delay in millisecondi, dal gruppo che vale per noi (PagaInChiaroBot o, se manca, *); 0 se non c'è
+export function pausaRobots(testo) {
+  const gruppi = []; let corrente = null; let ultimoUa = false;
+  for (const grezza of String(testo || '').split(/\r?\n/)) {
+    const m = grezza.replace(/#.*$/, '').trim().match(/^([A-Za-z-]+)\s*:\s*(.*)$/);
+    if (!m) continue;
+    const chiave = m[1].toLowerCase(); const valore = m[2].trim();
+    if (chiave === 'user-agent') {
+      if (!ultimoUa || !corrente) { corrente = { ua: [], pausa: 0 }; gruppi.push(corrente); }
+      corrente.ua.push(valore.toLowerCase()); ultimoUa = true;
+    } else {
+      ultimoUa = false;
+      if (chiave === 'crawl-delay' && corrente && Number(valore) > 0) corrente.pausa = Math.max(corrente.pausa, Number(valore) * 1000);
+    }
+  }
+  const nostro = gruppi.filter((g) => g.ua.some((u) => u !== '*' && 'pagainchiarobot'.includes(u.replace(/\/.*$/, ''))));
+  const scelti = nostro.length ? nostro : gruppi.filter((g) => g.ua.includes('*'));
+  return scelti.reduce((t, g) => Math.max(t, g.pausa), 0);
+}
+
 function corrisponde(percorso, regola) {
   const esc = regola.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*');
   const re = new RegExp('^' + (esc.endsWith('\\$') ? esc.slice(0, -2) + '$' : esc));
@@ -107,7 +128,9 @@ async function caricaRobots(host, protocollo) {
       if (!res.ok) return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: res.status }; // robots irraggiungibile (5xx): per prudenza niente
       const testo = await res.text();
       if (sembraProtezione(testo)) return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: 'protezione' };
-      return { testo, regole: regoleRobots(testo), stato: 200 };
+      const pausaMs = pausaRobots(testo);
+      if (pausaMs > intervalloDi(host)) impostaIntervallo(host, pausaMs);
+      return { testo, regole: regoleRobots(testo), stato: 200, pausaMs };
     } catch {
       return { testo: '', regole: [], stato: 'errore' };
     }
