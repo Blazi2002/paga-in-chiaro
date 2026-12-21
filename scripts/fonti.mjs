@@ -448,6 +448,8 @@ export function jobPostingDa(html) {
 }
 export function luogoJsonLd(jp) {
   return [jp.jobLocation].flat().filter(Boolean).map((l) => {
+    // OHB Italia: l'indirizzo è una parola sola ("Milano"), non un oggetto
+    if (typeof l.address === 'string') return l.address.trim();
     const a = l.address || {};
     // Manpower scrive la regione in addressLocality e il comune in streetAddress ("Puglia" / "BA" / "Castellana Grotte"):
     // se la località non è un comune e la "via" è esattamente un comune, il comune è quello (luoghi del 21/12)
@@ -780,7 +782,7 @@ export async function sitemap(az, ctx = {}) {
       let html = '';
       try { html = await getTesto(u, 30000, 'text/html,application/xhtml+xml,*/*;q=0.8'); } catch { break; }
       const prima = voci.size;
-      for (const m of html.matchAll(/href="([^"]+)"/g)) {
+      for (const m of html.matchAll(/href=["']([^"']+)["']/g)) {
         let x;
         try { x = new URL(m[1].replace(/&amp;/g, '&'), u).href; } catch { continue; }
         if (filtro.test(x)) voci.set(az.senzaQuery ? x.split('?')[0] : x, '');
@@ -807,7 +809,7 @@ export async function sitemap(az, ctx = {}) {
     if (!xml) continue;
     if (az.elenchi?.includes(daLeggere[i])) {
       // pagina HTML con l'elenco degli annunci (siti senza sitemap degli annunci)
-      for (const m of xml.matchAll(/href="([^"]+)"/g)) {
+      for (const m of xml.matchAll(/href=["']([^"']+)["']/g)) { // Factorial (D-Orbit) scrive href='…'
         let u;
         try { u = new URL(m[1].replace(/&amp;/g, '&'), daLeggere[i]).href; } catch { continue; }
         if (filtro.test(u)) voci.set(az.senzaQuery ? u.split('?')[0] : u, '');

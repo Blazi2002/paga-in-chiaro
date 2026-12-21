@@ -225,3 +225,20 @@ test('categorie protette: si dice sulla scheda, solo quando l\'annuncio è riser
   assert.equal(sito.protette, true);
   assert.match(scheda(sito), /Categorie protette \(L\. 68\/99\)/);
 });
+
+test('difesa (22/12): OHB Italia scrive il luogo come parola sola, D-Orbit i link con apostrofi e "not a fully remote position"', async () => {
+  const { daPaginaAnnuncio, luogoJsonLd } = await import('../scripts/fonti.mjs');
+  const { trovaModalita } = await import('../src/extract.js');
+  const { normalizza } = await import('../src/normalizza.js');
+  assert.equal(luogoJsonLd({ jobLocation: { '@type': 'Place', address: 'Milano' } }), 'Milano');
+  assert.equal(trovaModalita('Hybrid. The role requires a regular on-site presence and is not a fully remote position.'), 'Ibrido');
+  assert.equal(trovaModalita('This is a fully remote position.'), 'Da remoto');
+  const P = '(?:Milano?|Rom[ae]|Torino|Turin)';
+  const az = { nome: 'OHB Italia', fonte: 'diretto', luogoRe: `(?:\\bin|preferably in|location:?) (${P}(?:(?:\\s*[,/]\\s*|\\s+(?:or|and|o|e)\\s+)+${P})*)` };
+  const html = '<h1>System Engineer</h1><script type="application/ld+json">{"@type":"JobPosting","title":"System Engineer","datePosted":"2026-10-05","description":"<p>OHB Italia is seeking for its unit in Rome, Milan or Turin a System Engineer.</p><p>The salary range is therefore as follows: €30,000–€60,000</p>"}</script><p>OHB Italia is seeking for its unit in Rome, Milan or Turin a System Engineer.</p>';
+  const g = daPaginaAnnuncio(html, 'https://www.ohb-italia.it/jobs/x/', az);
+  assert.equal(g.luogo, 'Rome, Milan or Turin');
+  const a = normalizza(g).annuncio;
+  assert.equal(a.citta, 'Roma');
+  assert.deepEqual([a.ral.da, a.ral.a], [30000, 60000]);
+});

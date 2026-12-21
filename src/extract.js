@@ -39,7 +39,8 @@ export function trovaModalita(testo, extra = {}, opz = {}) {
   // campo della pagina "Tipo di sede di lavoro: In presenza" (Intervieweb): vince sulle frasi generiche sullo smart working
   if (extra.campo) return extra.campo;
   // "non consideriamo proposte di collaborazione 100% remote" (Sintesia): non è un lavoro da remoto
-  if (/\bnon\b[^.\n]{0,80}(?:100\s*%|full|totalmente)[\s-]*(?:da )?remot[eo]/.test(t)) return /remot|ibrid|hybrid|smart[\s-]?working/.test(t) ? 'Ibrido' : 'In sede';
+  // "is not a fully remote position" (D-Orbit, 22/12): idem in inglese
+  if (/\bnon\b[^.\n]{0,80}(?:100\s*%|full|totalmente)[\s-]*(?:da )?remot[eo]|\bnot (?:a |an )?(?:100\s*%|fully|full|entirely|completely)[\s-]*remote\b/.test(t)) return /remot|ibrid|hybrid|smart[\s-]?working/.test(t) ? 'Ibrido' : 'In sede';
   if (REMOTO_ESPLICITO.test(t)) return 'Da remoto';
   // il campo luogo dell'ATS dice "Remote" ("Bologna or Remote"): conta, ma mai per un ruolo con sede fisica
   if (extra.remotoNelLuogo && !opz.sedeFisica) return 'Da remoto';
