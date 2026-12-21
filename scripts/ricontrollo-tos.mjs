@@ -12,9 +12,9 @@ import { htmlInTesto } from '../src/extract.js';
 const [file, gruppo, minuti = '100'] = process.argv.slice(2);
 const FINE = Date.now() + Number(minuti) * 60000;
 const dati = JSON.parse(readFileSync(file, 'utf8'));
-const lista = dati[gruppo];
+const lista = dati[gruppo] || [];
 const slug = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const MAI = /myworkday(?:jobs|site)\.com|linkedin\.|indeed\.|infojobs|glassdoor|monster\.|subito\.it|facebook|instagram|twitter|x\.com\/|youtube|tiktok|onetrust|iubenda|google\./i;
+const MAI = /myworkday(?:jobs|site)\.com|linkedin\.|indeed\.|infojobs|glassdoor|monster\.|subito\.it|facebook|instagram|twitter|\/\/(?:www\.)?x\.com|youtube|tiktok|onetrust|iubenda|google\./i;
 const LEG = /termini|condizioni|\bterms?\b|terms[-_ ]?(?:of|and)|\blegal|note[-_ ]?legal|disclaimer|conditions|imprint|impressum|avvertenze|informazioni[-_ ]legali|copyright|aviso|mentions/i;
 const VENDITA = /vendita|sale|shipping|spediz|reso|return|gift|promo|concors|fornitor|supplier|purchase|acquisto|loyalty|fidelity|warranty|garanzia/i;
 const NOLEG = /privacy|cookie|whistle|accessib|\.(?:zip|docx?|jpg|png)(?:\?|$)/i;
@@ -90,9 +90,13 @@ await Promise.all(Array.from({ length: 10 }, async () => { while (i < lista.leng
 if (dati.robots?.[gruppo]) {
   const dir = join(PRIVATO, 'ricontrollo', gruppo, '_robots'); mkdirSync(dir, { recursive: true });
   for (const h of dati.robots[gruppo]) {
+    // Workday: tutti i siti *.myworkdayjobs.com stanno sulla stessa infrastruttura e contano come un dominio solo.
+    // Una richiesta al minuto; al primo 429 ci si ferma e non si riprova nello stesso giro.
+    if (/lento/.test(gruppo) && h !== dati.robots[gruppo][0]) await new Promise((r) => setTimeout(r, 60000));
     await robotsConsente(`https://${h}/`); const r = await ROBOTS.get(h);
     writeFileSync(join(dir, `${h}.txt`), `stato: ${r.stato}\nletto il: ${new Date().toISOString()}\n${'-'.repeat(40)}\n${r.testo}\n`);
     console.log(`ROBOTS ${h}: ${r.stato}, ${r.testo.length} caratteri`);
+    if (r.stato === 429 && /lento/.test(gruppo)) { console.log('429: ci si ferma qui'); break; }
   }
 }
 process.exit(0);

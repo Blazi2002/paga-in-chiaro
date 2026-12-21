@@ -3,7 +3,7 @@
 
 import { analizza } from './analyzer.js';
 import { CCNL } from './ccnl.js';
-import { trovaBenefit, trovaModalita, trovaContratto, inItalia, annuo, entita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO } from './extract.js';
+import { trovaBenefit, trovaModalita, trovaContratto, inItalia, annuo, entita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO, categorieProtette, minimoDelContratto } from './extract.js';
 import { trovaSettore } from './settori.js';
 import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from './competenze.js';
 import { trovaLuogo, luogoDalTesto, scegliLuogo } from './geo.js';
@@ -167,6 +167,8 @@ export function normalizza(grezzo) {
     ral = { da: a.cifra.da, a: a.cifra.a, periodo: a.cifra.periodo, tipo: a.cifra.tipo, mensilita: a.cifra.mensilita, dichiarata: 'testo dell’annuncio' };
     dove = estratto(`${g.titolo}\n${testo}`, a.cifra.start, a.cifra.end);
   }
+  // il campo dà una cifra sola, il testo dice che è un minimo ("a partire da 45.000 €"): in scheda "da 45.000 €"
+  if (ral && ral.da != null && ral.da === ral.a && a.cifra && a.cifra.a == null && a.cifra.periodo === ral.periodo && Math.abs(a.cifra.da - ral.da) / ral.da <= 0.01) ral.a = null;
   if (!ral) return { scarto: a.cifra?.tipo === 'netto' ? 'solo netto' : 'senza RAL' };
   // Agenti a provvigione e partite IVA: la cifra è un guadagno stimato, non uno stipendio (filtro di qualità)
   const autonomo = /(?:p\.?\s?iva\b|partita iva)(?!\s*[.:]?\s*(?:n\.?\s*)?(?:it\s*)?\d)|procacciator|enasarco|agent[ei] di commercio|lavoratore autonomo|solo provvigion|potenziale (?:di )?guadagno|independent contractor/i.test(`${g.titolo}\n${testo.slice(0, 4000)}`);
@@ -192,6 +194,11 @@ export function normalizza(grezzo) {
   const settore = trovaSettore(g.titolo, testo);
   // cifra di un part-time riferita al tempo pieno ("(AL 100%)"), scritta accanto alla cifra
   if (dove && RIFERITA_TEMPO_PIENO.test(dove)) ral = { ...ral, tempoPieno: true };
+  // minimo del contratto collettivo (Bracco, Ferrero, Brembo): è una base, non l'offerta
+  if (ral.da != null && (ral.a == null || ral.a === ral.da)) {
+    const posti = [...posizioniCifra(tutto, ral), ...(a.cifra && a.cifra.da === ral.da ? [{ start: a.cifra.start, end: a.cifra.end }] : [])];
+    if (posti.some((p) => minimoDelContratto(tutto, p.start, p.end))) ral = { ...ral, a: null, minimoCcnl: true };
+  }
   const posto = scegliLuogo({ luogo: g.luogo, testo, titolo: g.titolo, url: g.url, sede: g.sedeUnica });
   return {
     annuncio: {
@@ -217,6 +224,7 @@ export function normalizza(grezzo) {
       partTime: typeof g.tempoParziale === 'boolean' && !/\b(?:3[6-9]|40)\s*(?:h\b|ore\b)/i.test(g.titolo) ? g.tempoParziale : tempoParziale(g.titolo, testo, a.orario),
       // stage e tirocini: mostrati a parte, con il rimborso mensile, e fuori dalle mediane degli stipendi
       stage: /\b(stage|stagista|stagiaire|tirocin\w*|tirocinante|internship|intern)\b/i.test(g.titolo) || (ral.periodo === 'mese' && /rimborso spese/i.test(dove || (posizioniCifra(tutto, ral)[0] ? tutto.slice(Math.max(0, posizioniCifra(tutto, ral)[0].start - 60), posizioniCifra(tutto, ral)[0].end) : ''))),
+      ...(categorieProtette(g.titolo, testo) ? { protette: true } : {}),
       area: settore,
       // per il confronto con il CV: cosa chiede l'annuncio
       comp: trovaCompetenze(testo, { titolo: g.titolo }),

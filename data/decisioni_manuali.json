@@ -539,6 +539,20 @@
    "azione": "spenta",
    "stato": "vietata_tos",
    "motivo": "decisione di Christian del 21/12: disclaimer, niente riuso commerciale senza autorizzazione scritta"
+  },
+  {
+   "azienda": "Indra Group",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "stessa azienda di Indra Italia, spenta da Christian il 17/12: l'aviso legal del sito carriere vieta l'uso commerciale"
+  },
+  {
+   "azienda": "Unobravo",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "stessa azienda di unobravointernational, spenta da Christian il 17/12: le condizioni vietano di usare o copiare i contenuti"
   }
  ]
 }

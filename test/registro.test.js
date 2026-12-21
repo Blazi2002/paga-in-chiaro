@@ -48,3 +48,15 @@ test('un salvataggio automatico non riaccende una fonte spenta (il caso KPMG)', 
   salvaRegistro([{ azienda: 'KPMG', stato: 'collegata', decisione_manuale: '2026-12-18 | accesa | feed ufficiale' }], { file, fileDecisioni, manuale: ['KPMG'] });
   assert.equal(voceRegistro(caricaRegistro(file), 'KPMG').stato, 'collegata');
 });
+
+test('una fonte accesa non può essere la stessa azienda di una spenta sotto un altro nome (Indra, Unobravo: 21/12)', async () => {
+  const { caricaRegistro, caricaDecisioni, spenta } = await import('../scripts/registro.mjs');
+  const reg = caricaRegistro(); const dec = caricaDecisioni();
+  const ats = /teamtailor\.com|greenhouse|lever\.co|ashbyhq|workable|recruitee|oraclecloud|breezy|github|intervieweb|myworkday|smartrecruiters|google|icims|personio|avature\.net/i;
+  const host = (u) => { try { const h = new URL(String(u).split(' ')[0]).hostname; return ats.test(h) ? null : h; } catch { return null; } };
+  // Irideos era un doppione di Retelit, non un divieto
+  const vietate = reg.filter((v) => v.stato === 'vietata_tos' && /\|\s*spenta\s*\|/.test(v.decisione_manuale || ''));
+  const proibiti = new Map(vietate.flatMap((v) => [host(v.sito_carriere), host(v.endpoint)].filter(Boolean).map((h) => [h, v.azienda])));
+  const errori = reg.filter((v) => v.stato === 'collegata' && !spenta(v, dec)).flatMap((v) => [host(v.sito_carriere), host(v.endpoint)].filter((h) => h && proibiti.has(h)).map((h) => `${v.azienda} usa ${h}, spento per ${proibiti.get(h)}`));
+  assert.deepEqual(errori, []);
+});

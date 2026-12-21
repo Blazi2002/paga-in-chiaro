@@ -9,6 +9,8 @@ import { delGruppoEscluso, impronta } from '../src/gruppo-escluso.js';
 import { trovaContratto, trovaModalita, tempoParziale } from '../src/extract.js';
 import { scaduto } from '../src/scadenze.js';
 import { trovaLuogo, scegliLuogo } from '../src/geo.js';
+import { codifica, decodifica } from '../src/formato.js';
+import { cifraGrande, scheda } from '../src/cerca.js';
 
 const leggi = (testo, x = {}) => normalizza({ fonte: 'diretto', idEsterno: '1', titolo: 'Impiegato', azienda: 'Azienda', url: 'https://azienda.it/job/impiegato/1', luogo: 'Milano', testo, ...x });
 
@@ -155,4 +157,71 @@ test('Apleona Italy: titolo e posto dalla prima riga del testo, non dal modello 
   assert.equal(a.citta, 'Isola della Scala');
   const b = normalizza(daPaginaAnnuncio(h('Electrician', 'Mailand', '<p>Manutentore Frigorista Itinerante</p><p>RAL 40K-45K.</p>'), 'https://azienda.it/job/1/b', az)).annuncio;
   assert.equal(b.citta, 'Milano');
+});
+
+// ---- Casi del gruppo 3 (Christian, 21/12 ore 22:21)
+test('"da X €" è un minimo: in scheda si legge "da", mai come cifra fissa', () => {
+  const casi = [
+    ['Gross Annual Salary starting from: 45.000€ Please note', 45000], ['Retribuzione Annua Lorda (RAL) a partire da: €44.000', 44000],
+    ['RAL a partire da - 32.000 €', 32000], ['The annual base salary for this role is at least EUR 87.000.', 87000],
+    ['Gross annual base salary from € 35.117,32 - Variable compensation', 35117.32], ['RAL (Retribuzione Annua Lorda) di partenza: € 29.685', 29685],
+    ['Retribuzione annua lorda (RAL) minima di ingresso: 23.700 euro lordi annui', 23700], ['RAL da 38.000 €', 38000], ['RAL 40K+ in base all\'esperienza', 40000],
+    ['Remuneration will start from €32.000 gross, depending on the experience', 32000],
+  ];
+  for (const [t, da] of casi) {
+    const a = leggi(t).annuncio;
+    assert.deepEqual([a.ral.da, a.ral.a], [da, null], t);
+    assert.match(cifraGrande(a).testo, /^da /, t);
+  }
+  // la cifra viene dal campo della pagina, il testo dice che è un minimo
+  assert.equal(leggi('RAL a partire da: 39.000€', { retribuzione: { da: 39000, a: 39000, periodo: 'anno', valuta: 'EUR' } }).annuncio.ral.a, null);
+  // non sono minimi: cifra fissa, fascia, cifra con bonus
+  for (const [t, da, a_] of [['RAL 35.000 €', 35000, 35000], ['RAL da 35.000 € a 40.000 €', 35000, 40000], ['RAL: 35.000 € + bonus annuale', 35000, 35000]]) {
+    const a = leggi(t).annuncio;
+    assert.deepEqual([a.ral.da, a.ral.a], [da, a_], t);
+    assert.ok(!/^da /.test(cifraGrande(a).testo), t);
+  }
+});
+
+test('Bracco: minimo del contratto collettivo, indicato come tale', () => {
+  for (const [t, da] of [
+    ['The guaranteed minimum base annual gross salary established by the CCNL for the applicable level is € 41.575,24. The overall compensation will be determined based on the experience.', 41575.24],
+    ['La retribuzione annua lorda base minima garantita prevista dal CCNL per il livello indicato è pari a € 26.946,00.', 26946],
+    ['RAL a partire da € 31.879,38 (minimo previsto da CCNL per il livello B1), in funzione di seniority', 31879.38],
+    ['Indicazione economica minima (base): a partire da €35.650 RAL (minimo contrattuale per Terza Area Professionale).', 35650],
+  ]) {
+    const a = leggi(t).annuncio;
+    assert.equal(a.ral.da, da, t);
+    assert.equal(a.ral.a, null, t);
+    assert.equal(a.ral.minimoCcnl, true, t);
+    assert.match(cifraGrande(a).sotto, /minimo del contratto collettivo/, t);
+    // resta anche nel formato compatto del sito
+    assert.equal(decodifica(codifica([{ ...a, stage: false }])).annunci[0].ral.minimoCcnl, true);
+  }
+  // un minimo dell'azienda, non del contratto
+  assert.ok(!leggi('CCNL Industria Alimentare - Initial annual gross salary of minimum € 53.000').annuncio.ral.minimoCcnl);
+  assert.ok(!leggi('RAL 30.000 €, CCNL Commercio, minimo 2 anni di esperienza').annuncio.ral.minimoCcnl);
+});
+
+test('SimCorp: annuncio Milano o Varsavia, vale solo la fascia per l\'Italia', () => {
+  const luogo = 'Milan, Italy | Warsaw, Poland';
+  const it = 'For Italy only:\nThe salary range for this position is between 34 880,00 and 52 320,00 EUR RAL in base compensation, under the CCNL Commercio framework.';
+  for (const t of [it, `For Poland only:\nThe salary range for this position is between 28 000,00 and 41 000,00 EUR gross per year.\n${it}`, `${it}\nFor Poland only:\nThe salary range for this position is between 60 000,00 and 90 000,00 EUR gross RAL per year.`]) {
+    const a = leggi(t, { luogo }).annuncio;
+    assert.deepEqual([a.ral.da, a.ral.a, a.citta], [34880, 52320, 'Milano'], t);
+  }
+  // solo la fascia per la Polonia, o in zloty: niente cifra per l'Italia
+  assert.equal(leggi('For Poland only:\nThe salary range for this position is between 28 000,00 and 41 000,00 EUR gross per year.', { luogo }).scarto, 'senza RAL');
+  assert.equal(leggi('Salary range: 180 000 - 260 000 PLN gross per year', { luogo }).scarto, 'senza RAL');
+});
+
+test('categorie protette: si dice sulla scheda, solo quando l\'annuncio è riservato', () => {
+  const t = 'RAL 30.000 €.';
+  for (const titolo of ['PMO - Categorie Protette (L. 68/99)', 'OSS - Legge 68/99', 'Sales Assistant - Appartenente Categorie protette Art. 1 L. 68-99', 'Impiegato categoria protetta']) assert.equal(leggi(t, { titolo }).annuncio.protette, true, titolo);
+  for (const x of ['Selezione riservata alle categorie protette (L. 68/99).', 'Requisito necessario: appartenenza alle categorie protette ai sensi della legge 68/99.', 'Stiamo ricercando un impiegato appartenente alle categorie protette (L. 68/99 Art. 1).']) assert.equal(leggi(`${t} ${x}`).annuncio.protette, true, x);
+  for (const x of ['La ricerca è rivolta anche a candidati appartenenti alle categorie protette (L. 68/99).', 'Costituisce titolo preferenziale l\'appartenenza alle categorie protette.', 'We strongly encourage applications from candidates belonging to protected categories (L. 68/99).', 'Offerta di lavoro tutelata dalla L. 68/99 – Categorie protette.']) assert.equal(leggi(`${t} ${x}`).annuncio.protette, undefined, x);
+  const a = leggi(t, { titolo: 'PMO - Categorie Protette (L. 68/99)' }).annuncio;
+  const sito = decodifica(codifica([a])).annunci[0];
+  assert.equal(sito.protette, true);
+  assert.match(scheda(sito), /Categorie protette \(L\. 68\/99\)/);
 });

@@ -18,7 +18,7 @@ let INDICE = null;
 const PAGINA = 24;
 let mostrati = PAGINA;
 
-function cifraGrande(a) {
+export function cifraGrande(a) {
   const r = a.ral;
   // stage: rimborso mensile, mai chiamato RAL
   if (a.stage && r.periodo === 'mese') {
@@ -39,6 +39,7 @@ function cifraGrande(a) {
   else sotto = r.tipo === 'non indicato' ? 'all’ora, lordo o netto non indicato' : 'lordi all’ora';
   // part-time: la riga sotto la cifra lo dice sempre, così una paga part-time non sembra uno stipendio pieno (20/12)
   if (a.partTime) sotto += r.tempoPieno ? ', riferita al tempo pieno (il posto è part-time)' : ', part-time';
+  if (r.minimoCcnl) sotto += ', minimo del contratto collettivo';
   return { testo, sotto };
 }
 
@@ -63,7 +64,8 @@ export function scheda(a, conSettore = false) {
   const ben = a.benefit.slice(0, 4).map((b) => `<li>${esc(b)}</li>`).join('') + (a.benefit.length > 4 ? `<li class="piu">+${a.benefit.length - 4}</li>` : '');
   const segnali = [];
   if (a.partTime) segnali.push('<span class="pt">Part-time</span>');
-  if (a.ccnl?.esito === 'ok') segnali.push('<span class="ok">Sopra il minimo del contratto</span>');
+  if (a.protette) segnali.push('<span class="pt">Categorie protette (L. 68/99)</span>');
+  if (a.ccnl?.esito === 'ok' && !a.ral.minimoCcnl) segnali.push('<span class="ok">Sopra il minimo del contratto</span>');
   if (a.stage) segnali.unshift(`<span class="stage">Stage${a.ral.periodo === 'mese' ? ` – rimborso ${esc(cifraGrande(a).testo)}/mese` : ''}</span>`);
   if (a.fasciaLarga) segnali.push('<span class="warn">Fascia ampia</span>');
   if (a.vecchio) segnali.push('<span class="warn">Aperto da più di 3 mesi</span>');

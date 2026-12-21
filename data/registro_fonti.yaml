@@ -158,7 +158,8 @@
   tos_url: "https://support.teamtailor.com/"
   tos_esito: "silente"
   tos_estratto: "Feed RSS pubblico del sito carriere."
-  stato: "collegata"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-21 | spenta | stessa azienda di unobravointernational, spenta da Christian il 17/12: le condizioni vietano di usare o copiare i contenuti"
   annunci_italia: 0
   tasso_ral: ""
   verifica_manuale: ""
@@ -8703,7 +8704,8 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "collegata"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-21 | spenta | stessa azienda di Indra Italia, spenta da Christian il 17/12: l'aviso legal del sito carriere vieta l'uso commerciale"
   annunci_italia: 3
   tasso_ral: 1
   verifica_manuale: "2026-12-17, 1/1 cifre trovate sulla pagina originale"

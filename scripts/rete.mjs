@@ -127,6 +127,8 @@ async function caricaRobots(host, protocollo) {
   const promessa = (async () => {
     try {
       const res = await fetch(`${protocollo}//${host}/robots.txt`, { headers: { 'User-Agent': UA }, redirect: 'follow', signal: AbortSignal.timeout(15000) });
+      // 429 sul robots.txt (Workday, 21/12): non sappiamo cosa permette, quindi per questo giro niente; prima valeva come "nessun robots"
+      if (res.status === 429) return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: 429 };
       if (res.status >= 400 && res.status < 500) return { testo: '', regole: [], stato: res.status }; // nessun robots: tutto permesso
       if (!res.ok) return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: res.status }; // robots irraggiungibile (5xx): per prudenza niente
       const testo = await res.text();

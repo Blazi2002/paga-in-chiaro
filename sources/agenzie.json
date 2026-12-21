@@ -478,15 +478,6 @@
       "filtro": "/jobs/"
     },
     {
-      "nome": "Indra Group",
-      "fonte": "successfactors",
-      "sitemaps": [
-        "https://careers.indragroup.com/sitemap.xml"
-      ],
-      "filtro": "/job/",
-      "soloItalia": true
-    },
-    {
       "nome": "Boehringer Ingelheim Italia",
       "fonte": "successfactors",
       "sitemaps": [

@@ -1720,6 +1720,25 @@
    "group.bnpparibas",
    "www.alten.it",
    "api.smartrecruiters.com"
+  ],
+  "workday-lento": [
+   "workday.wd5.myworkdayjobs.com",
+   "dxctechnology.wd1.myworkdayjobs.com",
+   "simcorp.wd3.myworkdayjobs.com",
+   "swisscom.wd103.myworkdayjobs.com",
+   "cgm.wd3.myworkdayjobs.com",
+   "fiserv.wd5.myworkdayjobs.com",
+   "mastercard.wd1.myworkdayjobs.com",
+   "sellagroup.wd3.myworkdayjobs.com",
+   "thales.wd3.myworkdayjobs.com",
+   "hitachi.wd1.myworkdayjobs.com",
+   "edwards.wd5.myworkdayjobs.com",
+   "astrazeneca.wd3.myworkdayjobs.com",
+   "csl.wd1.myworkdayjobs.com",
+   "bracco.wd103.myworkdayjobs.com",
+   "novartis.wd3.myworkdayjobs.com",
+   "airliquidehr.wd3.myworkdayjobs.com",
+   "leonardocompany.wd3.myworkdayjobs.com"
   ]
  }
 }

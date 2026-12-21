@@ -102,3 +102,11 @@ test('Crawl-delay: la pausa vale davvero tra due richieste allo stesso dominio, 
   impostaIntervallo('altro.example', 1);
   assert.ok(intervalloDi('altro.example') >= intervalloDi('mai-visto.example'));
 });
+
+test('robots.txt che risponde 429: per questo giro non si legge niente da quel sito', async () => {
+  const { createServer } = await import('node:http');
+  const { robotsConsente } = await import('../scripts/rete.mjs');
+  const srv = createServer((q, r) => { r.writeHead(429); r.end(); }).listen(0);
+  await new Promise((ok) => srv.once('listening', ok));
+  try { assert.equal(await robotsConsente(`http://127.0.0.1:${srv.address().port}/lavoro/1`), false); } finally { srv.close(); }
+});

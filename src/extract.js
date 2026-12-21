@@ -164,3 +164,26 @@ export function annuo(valore, periodo, mensilita = 13) {
   if (periodo === 'giorno') return valore * 220;
   return null;
 }
+
+// Annuncio riservato alle categorie protette (L. 68/99): si dice sulla scheda (decisione di Christian del 21/12).
+// Vale se lo dice il titolo o se il testo lo chiede; non per le frasi generiche ("la ricerca è rivolta anche a…",
+// "incoraggiamo le candidature di…", "verrà data priorità a…", né "Offerta di lavoro tutelata dalla L. 68/99" che Aeroporti
+// di Roma mette in tutti gli annunci).
+const PROTETTE = /categori[ae]\s+protett[ae]|\b(?:l\.?|legge|law|art\.?\s*\d+[^.\n]{0,12})\s*(?:n\.?\s*)?68\s*(?:\/|-|del\s+)\s*(?:19)?99|\bl\s?68\b|protected categor(?:y|ies)|collocamento mirato/i;
+const PROTETTE_CHIESTE = /(?:riservat\w+|esclusivamente|destinat\w+|solo|unicamente|reserved|exclusively)[^.;\n]{0,70}(?:categori[ae]\s+protett[ae]|68\s*\/\s*(?:19)?99|protected categor)|(?:richiest\w+|requisit\w+|necessari\w+|indispensabil\w+|obbligatori\w+|required)[^.;\n]{0,60}(?:appartenenza|iscrizione|belonging)[^.;\n]{0,60}(?:categori[ae]\s+protett[ae]|68\s*\/\s*(?:19)?99|collocamento mirato|protected categor)|(?:appartenenza|iscrizione)[^.;\n]{0,40}(?:categori[ae]\s+protett[ae]|68\s*\/\s*(?:19)?99|collocamento mirato)[^.;\n]{0,40}(?:richiest|necessari|indispensabil|obbligatori)|(?:cerc|ricerc|selezion)\w+[^.;\n]{0,80}\bappartenent[ei] alle categori[ae]\s+protett[ae]/i;
+const PROTETTE_GENERICHE = /\banche\b|incoraggi|priorit|preferenz|encourag|welcome|particular\w* attenzione|special consideration|titolo preferenziale|a tutt[ei]|\bcompres|inclus|plus\b|eventuale/i;
+export function categorieProtette(titolo = '', testo = '') {
+  if (PROTETTE.test(String(titolo))) return true;
+  for (const frase of String(testo).replace(/\b([Ll]|[Aa]rt|[Nn])\.\s*(?=\d)/g, '$1 ').split(/[.;\n]+(?=\s|[A-ZÀ-Ù-])/)) if (PROTETTE_CHIESTE.test(frase) && !PROTETTE_GENERICHE.test(frase)) return true;
+  return false;
+}
+
+// La cifra è il minimo del contratto collettivo, non l'offerta ("The guaranteed minimum base annual gross salary established
+// by the CCNL for the applicable level is € 41.575,24", Bracco; stessa frase per Ferrero e Brembo): in scheda si dice.
+const MINIMO_CCNL = /\bminim\w*\b[^.;\n]{0,90}\b(?:(?:previst|stabilit|fissat|garantit|definit)\w*\s+(?:dal|da|dai|nel)\s+(?:presente\s+|relativo\s+|vigente\s+)?(?:ccnl|contratto collettivo)|(?:established|set|provided|defined|required|guaranteed)\s+(?:by|under)\s+(?:the\s+)?(?:applicable\s+|relevant\s+)?(?:national\s+)?(?:ccnl|collective)|(?:da|del|di)\s+(?:ccnl|contratto collettivo))|\bminim[oi]\s+(?:contrattual[ei]|tabellar[ei])|\btrattamento\s+(?:economico\s+)?minimo\s+(?:contrattuale|del ccnl)/i;
+export function minimoDelContratto(testo, start, end) {
+  if (start == null) return false;
+  const prima = String(testo).slice(Math.max(0, start - 240), start).split(/[.;]\s+(?=[A-ZÀ-Ù])|\n/).at(-1);
+  const dopo = String(testo).slice(end, end + 60).split(/[.;\n]/)[0];
+  return MINIMO_CCNL.test(prima) || /^\s*(?:€|euro|eur)?\s*(?:ral\s*)?(?:lord\w+\s*)?(?:annu\w+\s*)?[(,–-]?\s*(?:come\s+)?minimo\s+(?:contrattuale|tabellare|(?:(?:previsto|stabilito)\s+)?(?:da|dal|del|di)\s+(?:ccnl|contratto collettivo))/i.test(dopo);
+}

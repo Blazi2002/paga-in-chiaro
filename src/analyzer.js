@@ -56,6 +56,17 @@ function trovaToken(testo) {
 // Paesi esteri: "Starting salary in Spain: € 75 000" in un annuncio aperto anche all'Italia non è la paga italiana
 const ESTERO = /\b(?:in|for|per|en|para|nel|nella|negli|in the)\s+(?:spain|spagna|españa|france|francia|germany|germania|deutschland|uk|the uk|united kingdom|regno unito|portugal|portogallo|the netherlands|netherlands|paesi bassi|poland|polonia|ireland|irlanda|belgium|belgio|switzerland|svizzera|austria|sweden|svezia|denmark|danimarca|usa|the us|united states|stati uniti|greece|grecia|romania|czech republic|lithuania|lituania)\b[^.\n]{0,30}$/;
 
+// Annuncio con più paesi ("Milano o Varsavia", SimCorp): "For Italy only: The salary range…" e, a parte, la fascia per la Polonia.
+// Vale solo la fascia sotto l'etichetta dell'Italia. Ritorna 'italia', 'estero' o null (nessuna etichetta).
+const PAESE_IT = "italy|italia|milano?|rom[ae]|turin|torino";
+const PAESE_EX = 'poland|polonia|warsaw|varsavia|germany|germania|france|francia|spain|spagna|portugal|portogallo|uk|united kingdom|regno unito|netherlands|paesi bassi|belgium|belgio|austria|switzerland|svizzera|denmark|danimarca|sweden|svezia|ireland|irlanda|romania|greece|grecia|czech republic|hungary|ungheria|usa|united states|stati uniti|india';
+const ETICHETTA_PAESE = new RegExp(`(?:^|[\\n.;(•|])[\\s-]*(?:only for|solo per|for|in|per|sede di)?\\s*(?:l')?(?:(${PAESE_IT})|(${PAESE_EX}))(?:\\s+only)?\\s*(?::|\\)|\\s[-–]\\s)`, 'gi');
+export function paeseDellaCifra(testo, start) {
+  const prima = testo.slice(Math.max(0, start - 260), start);
+  const ultima = [...prima.matchAll(ETICHETTA_PAESE)].at(-1);
+  return ultima ? (ultima[1] ? 'italia' : 'estero') : null;
+}
+
 function eCifraDiStipendio(t, testo) {
   const primaTutta = testo.slice(Math.max(0, t.start - 75), t.start).toLowerCase();
   if (ESTERO.test(primaTutta)) return false;
@@ -74,8 +85,10 @@ function eCifraDiStipendio(t, testo) {
   const stage = /\bstage\b|tirocin|internship|stagista|\bintern\b/i.test(testo) && /rimborso spese(?! chilometric| km| trasfert| di viaggio| viaggi)[^.\n]{0,25}$/.test(prima) && !/trasfert|chilometr|\bkm\b/.test(dopo);
 
   // altre valute: non le confrontiamo
-  if (/(?:\$|£|usd|gbp|chf)\s*$/.test(prima) || /^\s*(?:\$|£|usd\b|gbp\b|chf\b|dollar|pound)/.test(dopo)) return false;
+  if (/(?:\$|£|usd|gbp|chf|\bpln|zł|\bsek|\bnok|\bdkk|\bczk|\bhuf|\bron)\s*$/.test(prima) || /^\s*(?:\$|£|usd\b|gbp\b|chf\b|pln\b|zł|sek\b|nok\b|dkk\b|czk\b|huf\b|ron\b|dollar|pound)/.test(dopo)) return false;
   if (/(?:[$£]|\b(?:usd|gbp|chf))\s*[\d.,]+\s*[kK]?\s*(?:-|–|—|to)\s*$/.test(prima)) return false;
+  // "180 000 - 260 000 PLN": la valuta è scritta solo dopo il secondo estremo
+  if (/^\s*(?:-|–|—|to|and|a|e)\s*\d[\d., ]*k?\s*(?:\$|£|usd\b|gbp\b|chf\b|pln\b|zł|sek\b|nok\b|dkk\b|czk\b|huf\b|ron\b)/.test(testo.slice(t.end, t.end + 40).toLowerCase())) return false;
   // importi che non sono stipendio: quote, costi, buoni pasto, fatturato...
   if (!chiaveSubitoPrima && !stage && /(?:quota|iscrizion|costo|prezzo|\brata|investiment|fatturato|budget|capitale|finanziament|buon\w* pasto|ticket|voucher|rimborso|rimbroso|reimbursement|welfare|indennit\S* aggiuntiv\w*|in aggiunta|aggiuntiv\w*|una tantum|valore di|del valore|bonus|premi[oa]? (?:di |annual|produzion|risultat|performance)|incentiv\w*|commission\w*|provvigion\w*)[^.\n]{0,25}$/.test(prima)) return false;
   // "circa 900€ a trimestre": bonus o premio di periodo, non lo stipendio (verifica di Christian del 20/12, Target Italia)
@@ -125,6 +138,8 @@ function raggruppa(token, testo) {
   return gruppi;
 }
 
+const SOLO_MINIMO = /(?:a partire da|start(?:s|ing)?\s+(?:at|from)|minim\w*(?:\s+(?:garantit\w*|annu\w*|lord\w*|previst\w*|d['i]\s?ingresso|di partenza))*(?:\s+(?:di|è|pari a))?|\b(?:di |d')(?:partenza|ingresso)|\bda|\bfrom|almeno|at least|oltre|non inferiore a)(?:\s*\([^)]{0,30}\))?[\s:–—-]*(?:(?:€|euro|eur|circa|ca\.?)\s*)*$/;
+
 function descriviGruppo(g, testo) {
   const prima = testo.slice(Math.max(0, g.start - 90), g.start).toLowerCase();
   const vicinoPrima = prima.slice(-32);
@@ -160,7 +175,11 @@ function descriviGruppo(g, testo) {
   let a = g.valori.length > 1 ? max : min;
   if (g.valori.length === 1) {
     if (/(?:fino a|fino ad|up to|massim\w*(?: di)?|max\.?|tetto di)\s*(?:€|euro)?\s*$/.test(prima)) da = null;
-    else if (/(?:a partire da|starting (?:at|from)|minim\w*(?: garantit\w*)?(?: di)?|\bda|almeno|oltre|non inferiore a)\s*(?:€|euro)?\s*$/.test(prima)) a = null;
+    // "a partire da: 39.000€", "RAL a partire da - 32.000 €", "starting from: 45.000€", "at least EUR 54.000", "RAL di partenza: € 29.685":
+    // è un minimo e in scheda si legge "da" (Recordati, Reale Mutua, BCG, Diasorin: decisione di Christian del 21/12)
+    else if (SOLO_MINIMO.test(prima)) a = null;
+    // "40K+", "30.000 € in su", "35.000 € e oltre"; non "35.000 € + bonus"
+    else if (/^\+(?!\s*(?:bonus|variab|benefit|mbo|premi|incentiv|welfare|auto|ticket|buoni|provvig))(?=[\s.,;)]|$)|^\s*(?:€|euro|eur)?\s*(?:lord\w*\s*)?(?:annu\w*\s*)?(?:in su\b|a salire\b|e oltre\b|minim[oi]\b)/.test(dopo)) a = null;
   }
 
   let mensilita = null;
@@ -244,7 +263,8 @@ export function analizza(testoGrezzo) {
   const oteDopo = (g) => /^\s*(?:€|euro|eur)?\s*[(\-–—]?\s*(?:ote\b|on[- ]target)/i.test(testo.slice(g.end, g.end + 20));
   const gruppi = raggruppa(token, testo).filter((g) => !oteDopo(g)).map((g) => descriviGruppo(g, testo));
   const ordinati = [...gruppi].sort((x, y) => y.punteggio - x.punteggio || x.start - y.start);
-  const cifra = ordinati[0] || null;
+  const paesi = new Map(gruppi.map((g) => [g, paeseDellaCifra(testo, g.start)]));
+  const cifra = ordinati.find((g) => paesi.get(g) === 'italia') || ordinati.find((g) => paesi.get(g) !== 'estero') || null;
 
   const vaghe = [];
   for (const re of VAGHE) {
