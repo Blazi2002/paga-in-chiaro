@@ -37,7 +37,9 @@ export const SEDE_FISICA = new Set(['Ristorazione e turismo', 'Negozi e supermer
 export function trovaModalita(testo, extra = {}, opz = {}) {
   const t = String(testo || '').toLowerCase();
   // campo della pagina "Tipo di sede di lavoro: In presenza" (Intervieweb): vince sulle frasi generiche sullo smart working
-  if (extra.inSede === true && !/full[\s-]?remote/.test(t)) return 'In sede';
+  if (extra.campo) return extra.campo;
+  // "non consideriamo proposte di collaborazione 100% remote" (Sintesia): non è un lavoro da remoto
+  if (/\bnon\b[^.\n]{0,80}(?:100\s*%|full|totalmente)[\s-]*(?:da )?remot[eo]/.test(t)) return /remot|ibrid|hybrid|smart[\s-]?working/.test(t) ? 'Ibrido' : 'In sede';
   if (REMOTO_ESPLICITO.test(t)) return 'Da remoto';
   // il campo luogo dell'ATS dice "Remote" ("Bologna or Remote"): conta, ma mai per un ruolo con sede fisica
   if (extra.remotoNelLuogo && !opz.sedeFisica) return 'Da remoto';
@@ -65,13 +67,15 @@ export function tempoParziale(titolo = '', testo = '', orario = null) {
   const pt = /part[\s-]?time|\btempo parziale\b/;
   const pieno = /full[\s-]?time|tempo pieno/;
   if (pt.test(ti)) return !pieno.test(ti);
-  if (pieno.test(ti)) return false;
+  if (pieno.test(ti) || /\b(?:3[6-9]|40)\s*(?:h\b|ore\b)/.test(ti)) return false;
   const campo = t.match(/part[\s-]?time\s*\/\s*tempo pieno\s*:\s*(part[\s-]?time|tempo pieno)/);
   const resto = t.replace(/part[\s-]?time\s*\/\s*tempo pieno\s*:\s*(?:part[\s-]?time|tempo pieno)/g, ' ');
   if (/part[\s-]?time,? (?:o|e|\/|or|and|oppure) full[\s-]?time|full[\s-]?time,? (?:o|e|\/|or|and|oppure) part[\s-]?time|(?:part[\s-]?time|full[\s-]?time) (?:o|e) (?:a )?tempo (?:pieno|parziale)/.test(resto)) return false;
   if (orario?.partTime) return true;
   const ore = [...resto.matchAll(/\b(\d{1,2}(?:[.,]\d)?)\s*(?:h|ore)\b(\s*(?:settimanali|a settimana|alla settimana|per settimana|\/\s*week|per week|weekly|\/\s*sett))?/g)]
     .filter((m) => m[2] || /(?:\bsu|\bda|part[\s-]?time|tipologia oraria|monte ore(?: pari a)?|orario(?: di lavoro)?)\s*:?\s*$/.test(resto.slice(Math.max(0, m.index - 22), m.index)))
+    // "turni da 8 ore": sono le ore al giorno, non alla settimana (Bauli, 21/12)
+    .filter((m) => m[2] || parseFloat(m[1]) > 10)
     .map((m) => parseFloat(m[1].replace(',', '.')));
   if (ore.some((n) => n >= 8 && n < 36)) return true;
   if (ore.some((n) => n >= 36 && n <= 48)) return false;
@@ -84,10 +88,14 @@ export function tempoParziale(titolo = '', testo = '', orario = null) {
 export const RIFERITA_TEMPO_PIENO = /\b(?:al|a|at)\s*100\s*%|full[\s-]?time equivalent|\bfte\b|riferit[ao] (?:al |a |ad un |a un )?(?:contratto |orario )?(?:di lavoro )?(?:a )?(?:tempo pieno|full[\s-]?time)|\bda (?:ri)?(?:proporzionare|parametrare)\b|(?:retribuzione|stipendio|ral)(?: \w+){0,2} (?:full[\s-]?time|(?:a |per il )?tempo pieno)\b|parametrat[ao] (?:al )?(?:tempo pieno|full[\s-]?time)|su base (?:full[\s-]?time|tempo pieno)|(?:based on|for) (?:a )?full[\s-]?time/i;
 
 export function trovaContratto(testo) {
-  const t = String(testo || '').toLowerCase();
+  const t = String(testo || '').toLowerCase()
+    // "breve esperienza in stage", "non consideriamo collaborazioni con freelance": non è il contratto offerto (21/12)
+    .replace(/esperienz\w*[^.;:\n]{0,30}?\b(?:stage|tirocini\w*|internship)\b/g, ' ')
+    .replace(/\bnon\s+(?:consider|accett|valut|cerch|si (?:consider|accett|valut))\w*[^.;\n]{0,60}?(?:freelance|partit[ae] iva|p\.?\s?iva)\b/g, ' ');
   if (/apprendistato/.test(t)) return 'Apprendistato';
   if (/tirocinio|\bstage\b|internship|\bintern\b/.test(t)) return 'Stage';
-  if (/partita iva|\bp\.?\s?iva\b|freelance/.test(t)) return 'Partita IVA';
+  // "P.IVA 02895590962" in fondo alla pagina è la partita IVA dell'azienda, non il contratto
+  if (/(?:partita iva|\bp\.?\s?iva\b)(?!\s*[.:]?\s*(?:n\.?\s*)?(?:it\s*)?\d)|freelance/.test(t)) return 'Partita IVA';
   if (/(?:tempo|contratto) indeterminato|\bpermanent\b|full[- ]time permanent/.test(t)) return 'Indeterminato';
   if (/(?:tempo|contratto) determinato|fixed[- ]term|somministrazione/.test(t)) return 'Determinato';
   return null;

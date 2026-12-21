@@ -310,9 +310,9 @@ export function scegliLuogo({ luogo: campo = '', testo = '', titolo = '', url = 
   // "📍 Sede di lavoro Alta Valle Susa (TO)") vince sul campo luogo, che spesso è la sede legale o la filiale (controllo del 20/12)
   const dich = luogoDichiarato(testo);
   // più sedi dichiarate ("Roma o Milano") che comprendono quella del campo: vale il campo
-  const nelDichiarato = dalCampo?.comune && dich && norm(dich.testo).includes(norm(String(dalCampo.comune).split('/')[0]));
+  const nelDichiarato = dalCampo?.comune && dich && norm((dich.testo.match(/,/g) || []).length >= 2 ? dich.elenco : dich.testo.replace(/\([^)]*\)/g, ' ')).includes(norm(String(dalCampo.comune).split('/')[0]));
   const soloProvincia = dich && /provincia di|in provincia|hinterland|zone limitrofe|dintorni/i.test(dich.testo);
-  if (dich?.comune && (!nelDichiarato || (soloProvincia && norm(dich.comune) !== norm(String(dalCampo.comune))))) { const { testo: _t, ...l } = dich; return l; }
+  if (dich?.comune && (!nelDichiarato || (soloProvincia && norm(dich.comune) !== norm(String(dalCampo.comune))))) { const { testo: _t, elenco: _e, ...l } = dich; return l; }
   // "provincia di Lecco (LC)", "Hinterland Nord Milano": la provincia, non il capoluogo (controllo del 21/12)
   if (dich?.sigla && dalCampo?.comune && dalCampo.sigla === dich.sigla && (soloProvincia || !dich.testo.toLowerCase().includes(String(dalCampo.comune).toLowerCase().split('/')[0]))) return { comune: null, sigla: dich.sigla, provincia: dich.provincia, regione: dich.regione };
   // "Job location: Club Med in Italy or France": più paesi, il campo (sede dell'ufficio) non dice il posto di lavoro
@@ -362,7 +362,8 @@ export function luogoDalTitolo(titolo) {
 export function luogoDichiarato(testo) {
   const m = String(testo || '').match(/(?:sede di lavoro|luogo di lavoro|work location|località di lavoro|📍\s*sede(?: di lavoro)?|presso la sede di|\bsede\s*:)\s*:?\s*([^\n.;•·]{2,60})/i);
   if (!m) return null;
-  const pezzo = m[1].replace(/\s+(?:il presente|l'offerta|la sede non|orario|contratto|tipologia|job summary|candidati|ambito)\b.*$/i, '');
+  // "La sede di lavoro è Castel d'Azzano (Verona), ma farai parte di…": si tolgono il verbo e la frase che segue
+  const pezzo = m[1].replace(/^(?:è|e'|sarà|si trova)\s+(?:(?:a|ad|in|presso|sita|situata|hq|headquarter)\s+)*/i, '').replace(/\s*,?\s+ma\s.*$/i, '').replace(/’/g, "'").replace(/\s+(?:il presente|l'offerta|la sede non|orario|contratto|tipologia|job summary|candidati|ambito)\b.*$/i, '');
   // "Full remote, ma si prediligono profili su Roma…": non è un posto di lavoro
   if (/remot/i.test(pezzo)) return null;
   // indirizzi: "Via Vicenza 25, 39100 Bolzano BZ" → la via non è il comune; si tolgono via e CAP
@@ -370,5 +371,6 @@ export function luogoDichiarato(testo) {
     .replace(/\b(?:via|viale|v\.le|piazza|p\.za|piazzale|corso|c\.so|largo|strada|vicolo|contrada)\s+[^,\d]{1,40}?\s*\d*[a-z]?\s*(?:,|(?=\s\d{5}\b)|$)/gi, ' ')
     .replace(/\b\d{5}\b/g, ' ').replace(/\s+/g, ' ').trim();
   const l = luogoDalTesto(`Sede di lavoro: ${senzaVia}`) || trovaLuogo(senzaVia);
-  return l ? { ...l, testo: pezzo } : null;
+  // l'elenco completo delle sedi può andare oltre i 60 caratteri (Enel: "Sede: Torino, Milano, … Firenze, Bari, Palermo")
+  return l ? { ...l, testo: pezzo, elenco: String(testo).slice(m.index, m.index + 400).split(/\n|\.\s/)[0] } : null;
 }

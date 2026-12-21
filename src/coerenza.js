@@ -73,6 +73,8 @@ const DENTRO = /\b(?:totale|complessiv\w*|pacchetto|package|total (?:compensatio
 const BASE_PRIMA = /\b(?:ral|r\.a\.l|retribuzione|stipendio|salario|salary|fisso|base|paga|pay|lordi|gross|minimo)\b/gi;
 const BASE_DOPO = /^\s*(?:€|eur\b|euro)?\s*(?:\)|,)?\s*(?:lord[ia]|gross|annu[ia]|\/\s*(?:anno|year|mese)|all'anno|per anno|per year|al mese|mensil|di ral|ral\b|base)/i;
 
+const PACCHETTO = /(?:total(?:e)?|complessiv\w+|package|pacchetto)\b[^.]{0,200}\b(?:variabil[ei]|variable|bonus|mbo|incentiv\w+)\b/i;
+
 // "fino a" che non sia il legame della fascia pubblicata ("da 30.000 fino a 35.000")
 function finoA(testo, p, ral) {
   const da = Math.max(0, p.start - FINESTRA);
@@ -94,6 +96,12 @@ function esitoPosto(testo, p, ral) {
   const prima = testo.slice(Math.max(0, p.start - FINESTRA), p.start);
   const dopo = testo.slice(p.end, p.end + FINESTRA);
   const attorno = `${prima} ${testo.slice(p.start, p.end)} ${dopo}`;
+  // "The total compensation package, including gross annual salary, … variable components, will be in a range between € 56.000…"
+  // (Ferrari): pacchetto totale con dentro la parte variabile, non è la RAL. Si guarda tutta la frase prima della cifra.
+  const frase = testo.slice(Math.max(0, p.start - 260), p.start).split(/[.;\n]\s|\n/).at(-1);
+  if (PACCHETTO.test(frase) && !/\b(?:ral|r\.a\.l|fiss[oa]|base)\b[^,]{0,40}$/i.test(frase)) return { sospeso: 'pacchetto totale con parte variabile, non RAL' };
+  // "euro lordi 22.523,93 …: dal 1° al 12° mese: 80%" (Croce Rossa): è la cifra a regime, l'apprendista parte da meno
+  if (/^[^\n]{0,90}\n?[^\n]{0,40}dal 1\s*[°ºo]?[^.%\n]{0,40}\b[5-9]\d\s*%/i.test(testo.slice(p.end, p.end + 160))) return { sospeso: 'cifra a regime: l\'apprendista parte da una percentuale' };
   const sempre = attorno.match(SEMPRE);
   if (sempre) return { sospeso: `"${sempre[0].toLowerCase()}" vicino alla cifra` };
   const fino = finoA(testo, p, ral);

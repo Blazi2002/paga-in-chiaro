@@ -4,7 +4,8 @@
 
 const MESI = { gen: 1, gennaio: 1, jan: 1, january: 1, feb: 2, febbraio: 2, february: 2, mar: 3, marzo: 3, march: 3, apr: 4, aprile: 4, april: 4, mag: 5, maggio: 5, may: 5, giu: 6, giugno: 6, jun: 6, june: 6, lug: 7, luglio: 7, jul: 7, july: 7, ago: 8, agosto: 8, aug: 8, august: 8, set: 9, sett: 9, settembre: 9, sep: 9, sept: 9, september: 9, ott: 10, ottobre: 10, oct: 10, october: 10, nov: 11, novembre: 11, november: 11, dic: 12, dicembre: 12, dec: 12, december: 12 };
 const NOMI_MESI = Object.keys(MESI).sort((a, b) => b.length - a.length).join('|');
-const DATA = new RegExp(`\\b(\\d{1,2})(?:°|º)?\\s*(?:[/.-]\\s*(\\d{1,2})|[\\s-]+(${NOMI_MESI})\\.?)(?:\\s*[/.\\s-]\\s*(\\d{4}|\\d{2})\\b)?`, 'gi');
+// il mese deve finire lì: "entro 3 settimane" non è il 3 settembre (Sintesia, 21/12)
+const DATA = new RegExp(`\\b(\\d{1,2})(?:°|º)?\\s*(?:[/.-]\\s*(\\d{1,2})|[\\s-]+(${NOMI_MESI})(?![a-zà-ù])\\.?)(?:\\s*[/.\\s-]\\s*(\\d{4}|\\d{2})\\b)?`, 'gi');
 const EVENTO = /(?:scadenz\w*|scade\w*|entro(?: e non oltre)?(?: il| le ore [\d.:]+ del)?|candidature? (?:entro|fino)|termine(?: ultimo)?(?: per)?|fino al|valid[oa] fino|validit[aà]|deadline|apply by|closing date|recruiting day|open day|job day|career day|colloqui\w*|selezioni|evento|si terr[aà]|appuntamento|presentati|ti aspettiamo|il giorno|giornata)[^.\n]{0,40}$/i;
 
 const iso = (d) => d.toISOString().slice(0, 10);

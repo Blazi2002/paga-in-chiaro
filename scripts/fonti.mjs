@@ -522,7 +522,9 @@ export function paginaIntervieweb(html) {
   const retribuzioneCampo = retribuzioneIntervieweb(voce('Retribuzione'));
   const jp = jobPostingDa(h);
   const datore = voce('Azienda') || htmlInTesto(jp?.hiringOrganization?.name || '').trim();
-  const comuni = { datore, ...(/remoto|da casa/i.test(voce('Tipo di sede di lavoro')) ? { remoto: true } : {}), ...(/ibrido/i.test(voce('Tipo di sede di lavoro')) ? { ibrido: true } : {}), ...(/in presenza/i.test(voce('Tipo di sede di lavoro')) ? { inSede: true } : {}) };
+  const tipoSede = voce('Tipo di sede di lavoro');
+  const modalitaCampo = /ibrido/i.test(tipoSede) ? 'Ibrido' : /distanza|remoto|da casa/i.test(tipoSede) ? 'Da remoto' : /in presenza/i.test(tipoSede) ? 'In sede' : null;
+  const comuni = { datore, ...(modalitaCampo ? { modalitaCampo } : {}), ...(modalitaCampo === 'Da remoto' ? { remoto: true } : {}) };
   // il testo della pagina è completo: nei dati strutturati manca la sezione "Altre informazioni", dove spesso c'è la RAL
   const i = h.search(/id="description__body"/i);
   let corpo = i < 0 ? '' : h.slice(h.indexOf('>', i) + 1);
@@ -662,7 +664,7 @@ export async function avature(az, { maxDettagli = 150 } = {}) {
         const citta = campoPagina('Città|City');
         luogo = [luogoJsonLd(jp) || citta, v.luogo].filter(Boolean).join(', ');
         const modo = campoPagina('Modalità di lavoro|Work mode');
-        extra = { ...(/ibrid|hybrid/i.test(modo) ? { ibrido: true } : /presenza|on.?site/i.test(modo) ? { inSede: true } : {}) };
+        extra = { ...(/ibrid|hybrid/i.test(modo) ? { modalitaCampo: 'Ibrido' } : /in sede|presenza|on.?site/i.test(modo) ? { modalitaCampo: 'In sede' } : {}) };
         retr = salarioJsonLd(jp);
       } else {
         const corpo = html.replace(/<(script|style|nav|header|footer)[\s\S]*?<\/\1>/gi, ' ');

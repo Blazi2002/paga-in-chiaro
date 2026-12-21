@@ -341,14 +341,13 @@
    "datoreDaAnnuncio": true
   },
   {
-   "nome": "Sintesia",
+   "nome": "Sintesia e KanbanBOX",
    "ats": "inrecruiting",
    "slug": "Sintesia",
    "elenchi": [
     "https://www.sintesia.com/lavora-con-noi/posizioni-aperte/",
     "https://www.kanbanbox.com/it/posizioni-aperte/"
-   ],
-   "datoreDaAnnuncio": true
+   ]
   },
   {
    "nome": "S2E",
@@ -371,6 +370,43 @@
    "senzaQuery": true,
    "salarioRe": "Salary\\s*:\\s*EUR\\s*(?<da>[\\d.,]+)(?:\\s*-\\s*EUR\\s*(?<a>[\\d.,]+))?\\s*-\\s*(?<periodo>yearly|monthly|hourly)",
    "orarioDaDati": true
+  }
+ ],
+ "giro4": [
+  {
+   "nome": "Base.com",
+   "partenza": [
+    "https://base.com/en-US/terms/",
+    "https://base.com/it-IT/condizioni/"
+   ]
+  },
+  {
+   "nome": "Schnell",
+   "partenza": [
+    "https://www.schnell.it/it",
+    "https://www.schnell.it/it/note-legali"
+   ]
+  },
+  {
+   "nome": "Croce Rossa Italiana",
+   "partenza": [
+    "https://cri.it/note-legali/",
+    "https://cri.it/"
+   ]
+  },
+  {
+   "nome": "Sintesia",
+   "partenza": [
+    "https://www.sintesia.com/note-legali/",
+    "https://www.kanbanbox.com/it/termini-e-condizioni/"
+   ]
+  },
+  {
+   "nome": "S2E",
+   "partenza": [
+    "https://solutions2enterprises.com/",
+    "https://solutions2enterprises.com/privacy-policy/"
+   ]
   }
  ]
 }

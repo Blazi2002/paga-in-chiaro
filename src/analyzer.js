@@ -113,6 +113,12 @@ function raggruppa(token, testo) {
         i++;
         continue;
       }
+      // "da un valore minimo di euro 40.000 ad un valore massimo di euro 45.000" (Avio, 21/12)
+      if (gap.length <= 50 && b.valore > a.valore && /^\s*(?:€|euro|eur)?\s*(?:(?:lord[oia]|gross)\s+)?(?:e|ad?|to|and)\s+(?:(?:un|a)\s+)?(?:valore\s+)?(?:massimo|maximum)\s+(?:(?:di|of|pari a)\s+)?(?:€|euro|eur)?\s*$/i.test(gap)) {
+        gruppi.push({ start: a.start, end: b.end, valori: [a.valore, b.valore] });
+        i++;
+        continue;
+      }
     }
     gruppi.push({ start: a.start, end: a.end, valori: [a.valore] });
   }

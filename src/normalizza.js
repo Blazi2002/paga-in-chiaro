@@ -169,7 +169,7 @@ export function normalizza(grezzo) {
   }
   if (!ral) return { scarto: a.cifra?.tipo === 'netto' ? 'solo netto' : 'senza RAL' };
   // Agenti a provvigione e partite IVA: la cifra è un guadagno stimato, non uno stipendio (filtro di qualità)
-  const autonomo = /p\.?\s?iva\b|partita iva|procacciator|enasarco|agent[ei] di commercio|lavoratore autonomo|solo provvigion|potenziale (?:di )?guadagno|independent contractor/i.test(`${g.titolo}\n${testo.slice(0, 4000)}`);
+  const autonomo = /(?:p\.?\s?iva\b|partita iva)(?!\s*[.:]?\s*(?:n\.?\s*)?(?:it\s*)?\d)|procacciator|enasarco|agent[ei] di commercio|lavoratore autonomo|solo provvigion|potenziale (?:di )?guadagno|independent contractor/i.test(`${g.titolo}\n${testo.slice(0, 4000)}`);
   if (autonomo && !/\bral\b|retribuzione (?:annua )?lorda|stipendio (?:annuo|mensile) lordo|contratto (?:a tempo|di lavoro dipendente)/i.test(dove || '')) return { scarto: 'provvigioni o partita IVA' };
   ral = periodoPlausibile(ral);
   if (ral.da && ral.a && ral.a / ral.da > 4) return { scarto: 'cifra non plausibile' };
@@ -212,9 +212,9 @@ export function normalizza(grezzo) {
       provincia: posto?.sigla ?? null,
       regione: posto?.regione ?? null,
       luogo: remoto && !posto?.comune ? 'Italia (remoto)' : g.luogo,
-      modalita: remoto && !SEDE_FISICA.has(settore) ? 'Da remoto' : trovaModalita(tutto, { remoto: g.remoto, ibrido: g.ibrido, inSede: g.inSede }, { sedeFisica: SEDE_FISICA.has(settore) }),
+      modalita: remoto && !SEDE_FISICA.has(settore) ? 'Da remoto' : trovaModalita(tutto, { remoto: g.remoto, ibrido: g.ibrido, campo: g.modalitaCampo }, { sedeFisica: SEDE_FISICA.has(settore) }),
       contratto: trovaContratto(tutto),
-      partTime: typeof g.tempoParziale === 'boolean' ? g.tempoParziale : tempoParziale(g.titolo, testo, a.orario),
+      partTime: typeof g.tempoParziale === 'boolean' && !/\b(?:3[6-9]|40)\s*(?:h\b|ore\b)/i.test(g.titolo) ? g.tempoParziale : tempoParziale(g.titolo, testo, a.orario),
       // stage e tirocini: mostrati a parte, con il rimborso mensile, e fuori dalle mediane degli stipendi
       stage: /\b(stage|stagista|stagiaire|tirocin\w*|tirocinante|internship|intern)\b/i.test(g.titolo) || (ral.periodo === 'mese' && /rimborso spese/i.test(dove || (posizioniCifra(tutto, ral)[0] ? tutto.slice(Math.max(0, posizioniCifra(tutto, ral)[0].start - 60), posizioniCifra(tutto, ral)[0].end) : ''))),
       area: settore,
