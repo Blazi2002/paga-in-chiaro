@@ -40,7 +40,18 @@ export function posizioniCifra(testo, ral) {
 
 const ANNUO = { anno: 1, mese: 13, ora: 13 * 168, giorno: 13 * 21, settimana: 52 };
 const annuale = (v, periodo) => (v == null ? null : +v * (ANNUO[periodo] || 1));
+// Non sono "cifre diverse" (controllo del 21/12, 1.209 falsi allarmi su 2.484):
+//  - gli stessi numeri con un periodo letto diverso ("RAL 21K-23K Orario di lavoro" preso per orario);
+//  - la cifra del testo dentro la fascia del campo (campo 1.811–2.096 € per livelli, testo 1.811 € del 2° livello).
 function diverse(campo, scritto) {
+  const quasi = (x, y) => x != null && y != null && Math.abs(x - y) / Math.max(x, y) <= 0.03;
+  const [cd, ca] = [campo.da ?? campo.a, campo.a ?? campo.da];
+  const [sd, sa] = [scritto.da ?? scritto.a, scritto.a ?? scritto.da];
+  if (quasi(cd, sd) && quasi(ca, sa)) return false;
+  if (campo.periodo === scritto.periodo && sd >= cd * 0.97 && sa <= ca * 1.03) return false;
+  return diverseAnnue(campo, scritto);
+}
+function diverseAnnue(campo, scritto) {
   const c = [annuale(campo.da ?? campo.a, campo.periodo), annuale(campo.a ?? campo.da, campo.periodo)];
   const s = [annuale(scritto.da ?? scritto.a, scritto.periodo), annuale(scritto.a ?? scritto.da, scritto.periodo)];
   if (c.some((x) => !x) || s.some((x) => !x)) return false;

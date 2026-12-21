@@ -126,17 +126,20 @@ function descriviGruppo(g, testo) {
 
   let periodo = null;
   if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/|al|a|x|per)?\s*(?:mese|mensil|mensilmente|month|monthly)/.test(dopo)) periodo = 'mese';
-  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*h\b|\/\s*ora|l'ora|all'ora|per ora|orari|ora\b|per hour|an hour|hourly)/.test(dopo)) periodo = 'ora';
+  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*h\b|\/\s*ora|l'ora|all'ora|per ora|orari[ae]?\b|ora\b|per hour|an hour|hourly)/.test(dopo)) periodo = 'ora';
   else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:al giorno|a giornata|giornalier|\/\s*giorno|per giorno|per day|a day|daily)/.test(dopo)) periodo = 'giorno';
   else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*anno|all'anno|annu|l'anno|per anno|per annum|per year|a year|\/\s*year|yearly)/.test(dopo)) periodo = 'anno';
   else if (/mensil|al mese/.test(vicinoPrima)) periodo = 'mese';
-  else if (/orari|all'ora/.test(vicinoPrima)) periodo = 'ora';
+  // "paga oraria", "lordi orari", ma non "Orario di lavoro" (Randstad, controllo del 21/12)
+  else if (/\borari[ae]?\b|all'ora/.test(vicinoPrima)) periodo = 'ora';
   else if (/\bral\b|annu/.test(vicinoPrima)) periodo = 'anno';
 
   const max = Math.max(...g.valori);
   const min = Math.min(...g.valori);
   if (!periodo) periodo = max >= 10000 ? 'anno' : max >= 250 ? 'mese' : 'ora';
   if (periodo === 'anno' && max < 5000) periodo = max < 100 ? 'ora' : 'mese';
+  // nessuna paga oraria arriva a 200 €: "RAL 21K - 23K" letta come oraria è annua (o mensile)
+  if (periodo === 'ora' && max >= 200) periodo = max >= 10000 ? 'anno' : 'mese';
   if (periodo === 'mese' && min >= 10000) periodo = 'anno';
 
   let tipo = 'non indicato';

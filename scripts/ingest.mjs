@@ -5,7 +5,7 @@
 import { appendFileSync, readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LETTORI, adzuna, workableBacheca, linkAperto, jooble } from './fonti.mjs';
+import { LETTORI, adzuna, workableBacheca, linkAperto, jooble, AVVISI_LETTURA } from './fonti.mjs';
 import { scriviDatiSito } from './dati-sito.mjs';
 import { scriviControlli } from './controlli.mjs';
 import { normalizza } from '../src/normalizza.js';
@@ -67,7 +67,7 @@ async function leggiFonte(nome, ats, fn, minuti = Number(process.env.MINUTI_PER_
       return;
     }
     grezzi.push(...lista.map((g) => ({ ...g, _az: nome })));
-    perFonte.push({ nome, ats, letti: lista.length, ...(store.robots ? { robots: store.robots } : {}), ...(amm.nuova ? { nonRegistrata: true } : {}) });
+    perFonte.push({ nome, ats, letti: lista.length, ...(AVVISI_LETTURA.has(nome) ? { errore: senzaSegreti(AVVISI_LETTURA.get(nome)) } : {}), ...(store.robots ? { robots: store.robots } : {}), ...(amm.nuova ? { nonRegistrata: true } : {}) });
     console.log(`✓ ${nome} (${ats}): ${lista.length} annunci${store.robots ? ' (alcuni percorsi vietati da robots.txt saltati)' : ''}`);
   } catch (e) {
     const blocco = store.bloccata || (e.bloccata ? e.message : null);

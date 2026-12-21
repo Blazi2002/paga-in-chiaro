@@ -71,3 +71,16 @@ test('normalizza(): annuncio sospeso con OTE dal campo, "+ bonus/variabile" con 
   assert.equal(bonus.annuncio.extra, true);
   assert.equal(bonus.annuncio.sospeso, undefined);
 });
+
+test('controllo del 21/12: stessi numeri con periodo letto diverso, o testo dentro la fascia del campo, non sono cifre diverse', () => {
+  assert.equal(dalCampo('somministrazione; RAL 21K- 23K Orario di lavoro: su tre turni.', { da: 21000, a: 23000, periodo: 'anno' }), null);
+  assert.equal(dalCampo('Inquadramento e retribuzione lorda mensile: - 2° livello: € 1.811,11 lordi mensili.', { da: 1811.11, a: 2096.11, periodo: 'mese' }), null);
+  assert.match(dalCampo('RAL 24.000-26.000€; welfare da CCNL', { da: 22000, a: 25000, periodo: 'anno' })?.sospeso, /diversi/);
+  assert.match(dalCampo('ral a partire da 12.000 €', { da: 35000, a: 35000, periodo: 'anno' })?.sospeso, /diversi/);
+});
+
+test('"Orario di lavoro" dopo la cifra non la rende oraria; "lordi orari" sì', () => {
+  assert.equal(analizza('RAL 21K- 23K Orario di lavoro: su tre turni').cifra.periodo, 'anno');
+  assert.equal(analizza('Retribuzione: 25.000 € Orario: full time').cifra.periodo, 'anno');
+  assert.equal(analizza('Paga: 9,75 € lordi orari').cifra.periodo, 'ora');
+});

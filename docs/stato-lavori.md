@@ -1,5 +1,12 @@
 # Stato dei lavori: dove ripartire (aggiornato il 20/12/2026)
 
+## 21/12 mattina: primo giro con avvio esterno e controllo cifre
+
+- Giro partito da workflow_dispatch alle 03:07:11 (0 minuti di coda), pubblicato alle 03:55: 3.022 annunci.
+- Controllo cifre: 2.696 sospesi (2.484 per "campo e testo diversi", soprattutto Randstad 1.663 e Synergie 844; ⚠️ su Randstad 18%, Synergie 22% e diverse fonti piccole). 254 pubblicati con "+ bonus/variabile"; i 20 a caso sono nel riepilogo.
+- Falsi allarmi corretti con test (tornano dal giro di stanotte, nessuno sbloccato a mano): stessi numeri con periodo letto diverso (383, causa: "Orario di lavoro" dopo la cifra letto come paga oraria, corretto nell'analizzatore) e cifra del testo dentro la fascia del campo (826).
+- Ferrero (400 letti) e Tetra Pak (217) tornate. Moncler ancora a 0: "fetch failed" sul sitemap 3 volte; il lettore gestiva l'errore da sé e la causa non arrivava al riepilogo: corretto (AVVISI_LETTURA).
+
 ## 20/12 notte: settori, sistema misto (decisione di Christian)
 
 - Definizioni dei 15 settori + Altro su base ESCO/ISCO-08: docs/settori-definizioni.md (usate per etichettare e come istruzioni per l'AI).

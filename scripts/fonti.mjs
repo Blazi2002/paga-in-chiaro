@@ -11,7 +11,7 @@
 import { htmlInTesto, inItalia } from '../src/extract.js';
 import { PROVINCE } from '../src/geo-dati.js';
 
-import { richiesta, leggiTesto, Bloccata, senzaSegreti, robotsConsente, ROBOTS } from './rete.mjs';
+import { richiesta, leggiTesto, Bloccata, senzaSegreti, robotsConsente, ROBOTS, dettaglioErrore } from './rete.mjs';
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function getJson(url, opzioni = {}) {
@@ -34,6 +34,9 @@ function retribuzione(da, a, periodo, valuta) {
   if (!min && !max) return null;
   return { da: min ?? max, a: max ?? min, periodo, valuta: 'EUR' };
 }
+
+// errori di rete gestiti dentro un lettore (che poi restituisce 0 annunci): finiscono nel riepilogo della fonte
+export const AVVISI_LETTURA = new Map();
 
 // Reparto o team dichiarato dall'ATS ("Engineering", "Finance", "Sales / EMEA"): serve a scegliere il settore (20/12)
 const reparto = (...v) => [...new Set(v.flat().filter((x) => typeof x === 'string' && x.trim()).map((x) => htmlInTesto(x).trim()))].join(' / ').slice(0, 120) || null;
@@ -690,7 +693,9 @@ export async function sitemap(az, ctx = {}) {
         xml = await getTesto(daLeggere[i], 90000, az.elenchi?.includes(daLeggere[i]) ? 'text/html,application/xhtml+xml,*/*;q=0.8' : undefined);
         if (!az.elenchi?.includes(daLeggere[i]) && !/<(urlset|sitemapindex|rss)/i.test(xml)) { console.warn(`  ${az.nome}: il sitemap non è XML (protezione anti-bot?)`); xml = ''; break; }
       } catch (e) {
-        console.warn(`  ${az.nome}: sitemap ${daLeggere[i]} tentativo ${tentativo}: ${e.message}`);
+        // la causa di rete nel log e nel riepilogo (Moncler, controllo del 21/12: "fetch failed" non diceva niente)
+        console.warn(`  ${az.nome}: sitemap ${daLeggere[i]} tentativo ${tentativo}: ${dettaglioErrore(e)}`);
+        AVVISI_LETTURA.set(az.nome, `sitemap non letto dopo ${tentativo} tentativi: ${dettaglioErrore(e)}`);
         await pausa(5000 * tentativo);
       }
     }
