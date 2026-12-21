@@ -29,3 +29,17 @@ test('il sito pubblicato contiene solo pagine, codice del browser e dati pubblic
     assert.doesNotMatch(t, /upload-pages-artifact@v3\s+with:\s+path: \.\s/, w);
   }
 });
+
+test('email di contatto: nelle pagine non c\'è in chiaro (la compone il browser), ma c\'è per chi legge', () => {
+  for (const p of ['note-legali.html', 'privacy.html']) {
+    const t = readFileSync(p, 'utf8');
+    assert.doesNotMatch(t, /[\w.+-]+@[\w-]+\.[a-z]{2,}/i, `${p}: indirizzo in chiaro nell'HTML`);
+    assert.doesNotMatch(t, /mailto:/i, `${p}: mailto in chiaro`);
+    const m = t.match(/class="email" data-u="([^"]+)" data-d="([^"]+)">([^<]+)</);
+    assert.ok(m, p);
+    assert.equal(`${m[1]}@${m[2]}`, 'pagainchiaro.contatti@gmail.com');
+    assert.match(m[3], /chiocciola/);
+    assert.match(t, /querySelectorAll\('\.email'\)/);
+  }
+  assert.match(readFileSync('note-legali.html', 'utf8'), /gestito da Christian \(su GitHub/);
+});

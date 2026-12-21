@@ -30,7 +30,7 @@ footer p{border-top:2px solid var(--rule);padding-top:12px;margin:0}
   <p class="small">Aggiornate il 21 dicembre 2026.</p>
 
   <h2>Chi gestisce il sito</h2>
-  <p>Paga in chiaro è un progetto indipendente gestito da una persona, Christian (su GitHub: <a href="https://github.com/Blazi2002">Blazi2002</a>). Non è collegato alle aziende né alle agenzie per il lavoro di cui mostra gli annunci, e nessuna di loro paga per comparire o per essere messa in evidenza. Il codice è pubblico, con licenza AGPL-3.0.</p>
+  <p>Paga in chiaro è un progetto indipendente gestito da Christian (su GitHub: <a href="https://github.com/Blazi2002">Blazi2002</a>). Non è collegato alle aziende né alle agenzie per il lavoro di cui mostra gli annunci, e nessuna di loro paga per comparire o per essere messa in evidenza. Il codice è pubblico, con licenza AGPL-3.0.</p>
 
   <h2>Da dove vengono i dati</h2>
   <p>Gli annunci vengono dalle pagine carriere pubbliche e ufficiali delle aziende e delle agenzie per il lavoro, anche quando sono ospitate da piattaforme per la selezione del personale (per esempio SuccessFactors, Greenhouse, Lever, Teamtailor). Le leggiamo in automatico una volta al giorno, rispettando il file robots.txt e le condizioni d’uso di ogni sito.</p>
@@ -41,14 +41,24 @@ footer p{border-top:2px solid var(--rule);padding-top:12px;margin:0}
   <p>Paga in chiaro non raccoglie candidature, curriculum o dati di chi lo usa: non ci sono account né moduli. Se carichi il CV per vedere il match, resta nel tuo browser. Dagli annunci non pubblichiamo nomi, email o telefoni di selezionatori o referenti. I dettagli sono nella pagina <a href="privacy.html">Privacy</a>.</p>
 
   <h2>Rimozione entro 48 ore</h2>
-  <p>Se rappresenti un’azienda o un’agenzia e vuoi che un annuncio o tutti i vostri annunci non compaiano più su Paga in chiaro, scrivici: li togliamo entro 48 ore dalla richiesta, e da quel momento il sito non li ripubblica più. Lo stesso vale per un dato che secondo te non dovrebbe esserci.</p>
+  <p>Se rappresenti un’azienda o un’agenzia e vuoi che un annuncio o tutti i vostri annunci non compaiano più su Paga in chiaro, scrivici (l’indirizzo è qui sotto, in Contatti): li togliamo entro 48 ore dalla richiesta, e da quel momento il sito non li ripubblica più. Lo stesso vale per un dato che secondo te non dovrebbe esserci.</p>
   <p>Nella richiesta indica il link dell’annuncio su Paga in chiaro o sul vostro sito, oppure il nome dell’azienda, e chi sei. Non serve altro.</p>
 
   <h2>Contatti</h2>
-  <p>Per richieste di rimozione e per qualsiasi altra domanda: <a href="https://github.com/Blazi2002/paga-in-chiaro/issues">apri una segnalazione su GitHub</a>.</p>
+  <p>Per richieste di rimozione e per qualsiasi altra domanda scrivi a <span class="email" data-u="pagainchiaro.contatti" data-d="gmail.com">pagainchiaro.contatti [chiocciola] gmail [punto] com</span>. In alternativa puoi <a href="https://github.com/Blazi2002/paga-in-chiaro/issues">aprire una segnalazione su GitHub</a> (è pubblica).</p>
 </main>
 <footer>
   <p><a href="./">Paga in chiaro</a> · <a href="note-legali.html">Note legali e rimozione</a> · <a href="privacy.html">Privacy</a> · <a href="https://github.com/Blazi2002/paga-in-chiaro">Codice su GitHub</a></p>
 </footer>
+<script>
+// l'indirizzo email si compone nel browser: chi raccoglie indirizzi leggendo l'HTML non lo trova (note legali, 21/12)
+for (const e of document.querySelectorAll('.email')) {
+  const a = document.createElement('a');
+  const indirizzo = e.dataset.u + '\u0040' + e.dataset.d;
+  a.href = 'mail' + 'to:' + indirizzo;
+  a.textContent = indirizzo;
+  e.replaceChildren(a);
+}
+</script>
 </body>
 </html>

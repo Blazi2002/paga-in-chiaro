@@ -1,5 +1,7 @@
 # Email da mandare (le mandi tu, io non ho contattato nessuno)
 
+Mittente e indirizzo per le risposte: pagainchiaro.contatti@gmail.com (deciso il 21/12).
+
 ## 1. Adzuna: licenza o partnership
 
 **A:** info@adzuna.com (l'indirizzo indicato nelle condizioni dell'API). In alternativa, il modulo contatti di developer.adzuna.com.
@@ -19,6 +21,7 @@
 >
 > Thank you,
 > Christian La Rosa – Paga in chiaro
+> pagainchiaro.contatti@gmail.com
 
 Prima di mandarla: **rigenera la chiave API** (quella vecchia è finita in un commit pubblico il 17/12).
 
@@ -37,6 +40,7 @@ Prima di mandarla: **rigenera la chiave API** (quella vecchia è finita in un co
 >
 > Thank you,
 > Christian La Rosa – Paga in chiaro
+> pagainchiaro.contatti@gmail.com
 
 ## 3. Funzione Pubblica: feed dei bandi inPA
 
@@ -55,6 +59,7 @@ Prima di mandarla: **rigenera la chiave API** (quella vecchia è finita in un co
 >
 > Grazie per l'attenzione,
 > Christian La Rosa – Paga in chiaro
+> pagainchiaro.contatti@gmail.com
 
 ## 4. (Facoltativa) PwC Italia: permesso o feed
 
@@ -71,6 +76,7 @@ Le condizioni d'uso di pwc.com, che valgono anche per il sito carriere, vietano 
 >
 > Grazie,
 > Christian La Rosa – Paga in chiaro
+> pagainchiaro.contatti@gmail.com
 
 ---
 
@@ -94,6 +100,7 @@ Mostreremmo solo titolo, azienda, luogo, cifra e link, senza copiare il testo de
 Grazie per l'attenzione,
 Christian
 Paga in chiaro
+pagainchiaro.contatti@gmail.com
 
 ## Da contattare dopo il lancio (decisione del 17/12/2026)
 
@@ -136,3 +143,4 @@ Queste aziende pubblicano annunci con la RAL, ma le loro condizioni d'uso non pe
 >
 > Grazie,
 > Christian La Rosa, Paga in chiaro
+> pagainchiaro.contatti@gmail.com
