@@ -68,5 +68,34 @@
     "https://www.dorbit.space/careers"
    ]
   }
+ ],
+ "difesa2": [
+  {
+   "nome": "D-Orbit factorial",
+   "partenza": [
+    "https://dorbit-space.factorial.it/",
+    "https://dorbit-space.factorial.it/job_posting/product-assurance-manager-319052",
+    "https://dorbit-space.factorial.it/sitemap.xml",
+    "https://www.dorbit.space/terms-and-conditions",
+    "https://factorial.it/termini-e-condizioni"
+   ]
+  },
+  {
+   "nome": "OHB Italia sito",
+   "partenza": [
+    "https://www.ohb-italia.it/jobs/",
+    "https://www.ohb-italia.it/jobs/space-mission-project-manager-ref-pm_sat_2026/",
+    "https://www.ohb-italia.it/hiring/"
+   ]
+  },
+  {
+   "nome": "Rheinmetall Italia elenco",
+   "partenza": [
+    "https://www.rheinmetall.com/it/carriera/carriera-in-tutto-il-mondo/italia",
+    "https://www.rheinmetall.com/it/search/job",
+    "https://www.rheinmetall.com/en/meta/navigations/footer/legal-notice",
+    "https://www.rheinmetall.com/en/meta/navigations/footer/imprint"
+   ]
+  }
  ]
 }
