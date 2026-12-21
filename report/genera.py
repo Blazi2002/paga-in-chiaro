@@ -145,7 +145,7 @@ def costruisci(d, cartella, figure):
     criteri = [
         ("Qualità sotto le soglie, alla cieca", f"cifre {pc(cifre_err) if cifre_err is not None else 'non disponibile'} (soglia 2%); settori {pc(settori_err) if settori_err is not None else 'non disponibile'} (5%, set di riferimento, metodo in produzione dal 22/12); luoghi {pc(luoghi_err) if luoghi_err is not None else 'non disponibile'} (5%, prima delle correzioni del 22/12)", stato(qual_ok)),
         ("Almeno 4.000 annunci verificati", f"{n(bo['totale'])} {bo['come']}", stato(bo["totale"] >= 4000)),
-        ("Cloudflare Pages, dominio e statistiche attivi", "dominio pagainchiaro.it comprato (in attesa del DNS); Cloudflare Pages e statistiche entro il 12/1", NO),
+        ("Cloudflare Pages, dominio e statistiche attivi", "dominio pagainchiaro.it comprato, in attesa di attivazione su Aruba, già su Cloudflare; Cloudflare Pages e statistiche entro il 12/1", ATT),
         ("Controllo indipendente su 30 annunci", "15–16/1 (quello del 20/12 era prima delle correzioni)", NO),
         ("Giro da utente di Christian", "15–16/1", NO),
     ]

@@ -10,6 +10,8 @@ import { trovaLuogo, luogoDalTesto, scegliLuogo } from './geo.js';
 import { controllaCoerenza, posizioniCifra } from './coerenza.js';
 import { scaduto } from './scadenze.js';
 
+// id dell'annuncio (lo stesso che normalizza mette in annuncio.id): serve a dire perché un annuncio esce
+export const idDi = (g) => hash(`${g.fonte}:${g.idEsterno}:${g.url}`);
 function hash(s) {
   let h = 2166136261;
   for (const c of s) h = Math.imul(h ^ c.codePointAt(0), 16777619);

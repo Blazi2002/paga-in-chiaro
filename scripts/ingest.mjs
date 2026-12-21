@@ -8,7 +8,8 @@ import { fileURLToPath } from 'node:url';
 import { LETTORI, adzuna, workableBacheca, linkAperto, jooble, AVVISI_LETTURA } from './fonti.mjs';
 import { scriviDatiSito } from './dati-sito.mjs';
 import { scriviControlli } from './controlli.mjs';
-import { normalizza } from '../src/normalizza.js';
+import { normalizza, idDi } from '../src/normalizza.js';
+import { causaUscita, riepilogoUsciti } from './usciti.mjs';
 import { contesto, ROBOTS, senzaSegreti, impostaIntervallo, intervalloDi } from './rete.mjs';
 import { createHash } from 'node:crypto';
 import { applicaTetto, applicaTettoConTotale } from './tetto.mjs';
@@ -187,6 +188,8 @@ const passatiPerFonte = {};
 const visti = new Map(); // chiave -> posizione in annunci
 const annunci = [];
 let inItalia = 0;
+// perché un annuncio pubblicato ieri non c'è oggi (riga "Usciti oggi" del report della sera, decisione del 21/12)
+const motivoUscita = new Map();
 // Stesso annuncio da più fonti: teniamo una sola scheda.
 // Priorità: ATS ufficiale (0) > sito dell'azienda, JobPosting o sitemap (1) > agenzia (2) > aggregatore (3).
 const ATS_UFFICIALI = new Set(['greenhouse', 'lever', 'ashby', 'workable', 'recruitee', 'smartrecruiters', 'teamtailor', 'personio', 'breezy', 'inrecruiting', 'oracle', 'successfactors', 'avature', 'amazon', 'capgemini', 'jibe']);
@@ -201,15 +204,17 @@ for (const g of grezzi) {
   }
   if (r.scarto) {
     scarti[r.scarto] = (scarti[r.scarto] || 0) + 1;
+    motivoUscita.set(idDi(g), `scartato: ${r.scarto}`);
     continue;
   }
   inItalia++;
   passatiPerFonte[g._az] = (passatiPerFonte[g._az] || 0) + 1;
   if (r.annuncio.sospeso) {
     const esito = esitoControllato(controllate, r.annuncio);
-    if (esito === 'scarta') { scarti['cifra scartata a mano'] = (scarti['cifra scartata a mano'] || 0) + 1; continue; }
+    if (esito === 'scarta') { scarti['cifra scartata a mano'] = (scarti['cifra scartata a mano'] || 0) + 1; motivoUscita.set(r.annuncio.id, 'cifra scartata a mano'); continue; }
     if (esito !== 'pubblica') {
       const x = r.annuncio;
+      motivoUscita.set(x.id, 'sospeso dal controllo delle cifre');
       sospesi.push({ id: x.id, area: x.area, sospesoDal: SOSPESI_PRIMA.get(x.id) || oggiCache, fonte: g._az, azienda: x.tramite && x.cliente ? x.cliente : x.azienda, titolo: x.titolo, url: x.url, cifra: firmaCifra(x.ral), dichiarata: x.ral.dichiarata, motivo: x.sospeso, estratto: x.estrattoSospeso });
       continue;
     }
@@ -228,7 +233,7 @@ for (const g of grezzi) {
   const nuovo = { ...base, _verifica: g.daVerificare === true ? 'aggregatore' : g.controllaLink ? 'sitemap' : false };
   if (visti.has(chiave)) {
     const i = visti.get(chiave);
-    if (priorita(nuovo) < priorita(annunci[i])) annunci[i] = nuovo;
+    if (priorita(nuovo) < priorita(annunci[i])) { motivoUscita.set(annunci[i].id, 'doppione di un annuncio da una fonte migliore'); annunci[i] = nuovo; } else motivoUscita.set(nuovo.id, 'doppione di un annuncio da una fonte migliore');
     continue;
   }
   visti.set(chiave, annunci.length);
@@ -253,7 +258,7 @@ for (let i = 0; i < daControllare.length && Date.now() < fineControlli; i += 8) 
 }
 if (daControllare.length) console.log(`Link controllati: ${daControllare.length}, chiusi: ${chiusi}`);
 for (let i = annunci.length - 1; i >= 0; i--) {
-  if (annunci[i]._chiuso) annunci.splice(i, 1);
+  if (annunci[i]._chiuso) { motivoUscita.set(annunci[i].id, 'link chiuso'); annunci.splice(i, 1); }
   else delete annunci[i]._verifica;
 }
 
@@ -262,6 +267,7 @@ for (let i = annunci.length - 1; i >= 0; i--) {
   const fileEscl = join(root, 'sources/esclusioni.json');
   const { tenuti, tolti } = applicaEsclusioni(annunci, existsSync(fileEscl) ? leggi('sources/esclusioni.json').esclusioni : []);
   if (tolti.length) console.log(`Esclusi su richiesta: ${tolti.length} annunci`);
+  for (const t of tolti) motivoUscita.set(t.id ?? t.a?.id ?? t.annuncio?.id, 'escluso su richiesta');
   annunci.splice(0, annunci.length, ...tenuti);
 }
 
@@ -271,6 +277,7 @@ for (let i = annunci.length - 1; i >= 0; i--) {
 const regole = existsSync(join(root, 'sources/regole.json')) ? leggi('sources/regole.json') : {};
 const QUOTA = Number(process.env.QUOTA_AGENZIE ?? regole.quotaAgenzie ?? 1);
 const totaleSenzaTetto = annunci.length;
+const primaDelTetto = new Set(annunci.map((a) => a.id));
 // nei settori qualificati il tetto è più basso (15%): lì le agenzie riempirebbero il posto delle aziende dirette
 const QUALIFICATI = new Set(regole.settoriQualificati || []);
 const quotaDi = regole.quotaQualificati != null && !process.env.QUOTA_AGENZIE ? (settore) => (QUALIFICATI.has(settore) ? regole.quotaQualificati : QUOTA) : QUOTA;
@@ -279,6 +286,7 @@ const tetto = regole.quotaAgenzieTotale != null && !process.env.QUOTA_AGENZIE
   ? applicaTettoConTotale(annunci, quotaDi, regole.quotaAgenzieTotale, QUALIFICATI)
   : applicaTetto(annunci, quotaDi, regole.tettoPer || 'totale');
 if (tetto.perGruppo) console.log(`Tetto agenzie ${Math.round(QUOTA * 100)}% (${Math.round((regole.quotaQualificati ?? QUOTA) * 100)}% nei settori qualificati${regole.quotaAgenzieTotale != null ? `, massimo ${Math.round(regole.quotaAgenzieTotale * 100)}% sul totale` : ''}): pubblicati ${tetto.agenziePubblicate} annunci di agenzia su ${tetto.agenzieLette} (con cliente dichiarato ${tetto.perGruppo[0]}, solo settore del cliente ${tetto.perGruppo[1]}, fascia stretta e contratto ${tetto.perGruppo[2]}, altri ${tetto.perGruppo[3]})`);
+{ const dopo = new Set(annunci.map((a) => a.id)); for (const id of primaDelTetto) if (!dopo.has(id)) motivoUscita.set(id, 'tetto alle agenzie'); }
 const quote = {
   azienda: annunci.filter((a) => !a.tramite && !['adzuna', 'jooble'].includes(a.fonte)).length,
   aggregatore: annunci.filter((a) => !a.tramite && ['adzuna', 'jooble'].includes(a.fonte)).length,
@@ -340,6 +348,12 @@ writeFileSync(fileStorico, JSON.stringify(storico) + '\n');
 const compatto = (o) => JSON.stringify(o, (k, v) => (v === null || v === false ? undefined : v));
 writeFileSync(join(root, 'data-cache/luoghi-ingressi.json'), JSON.stringify(Object.fromEntries(annunci.map((a) => [a.id, ingressiLuogo.get(a.id)]).filter(([, v]) => v))));
 writeFileSync(join(root, 'data-cache/descrizioni.json'), JSON.stringify(Object.fromEntries(annunci.map((a) => [a.id, { t: a.titolo, d: descrizioni.get(a.id) || '' }]))));
+// usciti oggi, per causa (annunci pubblicati ieri che oggi non ci sono)
+if (prec && !prec.esempio) {
+  const oraIds = new Set(annunci.map((a) => a.id));
+  const usciti = (prec.annunci || []).filter((a) => !oraIds.has(a.id)).map((a) => ({ id: a.id, fonte: a.tramite || a.azienda, causa: causaUscita(a, motivoUscita, perFonte) }));
+  writeFileSync(join(root, 'data/usciti.json'), JSON.stringify(riepilogoUsciti(usciti, { data: oggi, prima: prec.annunci.length, ora: annunci.length, nuovi: (() => { const ieri = new Set((prec.annunci || []).map((p) => p.id)); return annunci.filter((a) => !ieri.has(a.id)).length; })() }), null, 1) + '\n');
+}
 writeFileSync(join(root, 'data/jobs.json'), `{"aggiornato":${JSON.stringify(oggi)},"esempio":false,"totaleSenzaTetto":${totaleSenzaTetto},"annunci":[\n${annunci.map(compatto).join(',\n')}\n]}\n`);
 scriviDatiSito({ aggiornato: oggi, esempio: false, annunci });
 // robots.txt: impronta di ogni dominio letto stanotte, per accorgersi se cambia da una notte all'altra

@@ -9,3 +9,6 @@
    - c) Pagine per Google, in parallelo ad a) e b): le prime pronte entro il 3/1, aggiornate a ogni giro, pubblicate appena il dominio è attivo.
    - d) Mappa delle fonti: dopo a) e b).
 5. **Dominio pagainchiaro.it**: per ora canonical e sitemap sull'indirizzo attuale; passaggio pronto con un solo comando (workflow "Passa al dominio"); lista dei passi per Christian entro il 5/1.
+6. **Report della sera** (21/12, 20:50): riga fissa "Usciti oggi, per causa" (il giro registra le cause da stanotte: data/usciti.json); proiezione al 18/1 (ritmo netto e, da domani, ritmo organico) e annunci al giorno che servono per 4.000; dominio "in corso" nella checklist.
+7. **Rimisura del 22/12 sera** sul pubblicato del primo giro con Sonnet, etichetta "lordo" e correzioni dei luoghi: programmata alle 18:37, confronto con le misure del 21/12.
+

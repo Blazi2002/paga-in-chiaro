@@ -102,6 +102,42 @@ def main():
         out.append(av.read_text(encoding="utf-8").strip() + "\n")
     out.append(f"**{n(len(annunci))} annunci pubblicati**, {n(len(nuovi))} nuovi rispetto al {ieri['aggiornato'][8:]}/{ieri['aggiornato'][5:7] if ieri else '–'}"
                + (f" ({n(len(ieri['annunci']))} il giorno prima)." if ieri else "."))
+    fu = RADICE / "data/usciti.json"
+    us = json.loads(fu.read_text()) if fu.exists() else None
+    if us and us.get("data") == oggi:
+        out.append(f"\n**Usciti oggi: {n(us['usciti'])}**, per causa: " + "; ".join(f"{c} {n(k)}" for c, k in us["perCausa"].items()) + "."
+                   + (f" ({us['ricostruito'].split(':')[0]}.)" if us.get("ricostruito") else ""))
+    else:
+        out.append("\n**Usciti oggi:** non disponibile (il giro di oggi non ha scritto data/usciti.json).")
+
+    # proiezione al 18/1 al ritmo netto degli ultimi 7 giorni. I giorni prima del 17/12 erano di avvio (dati di prova,
+    # poi la pulizia di Adzuna): non contano. Accanto, il ritmo "organico" (nuovi meno scaduti alla fonte) dai file
+    # data/usciti.json dei giorni passati, che non risente degli eventi una tantum.
+    INIZIO_REGIME = "2026-12-17"
+    conteggi = {}; nuovi_g = {}
+    for sha in git("log", "--format=%H", "--since=10 days ago", "--", "data/jobs.json").split():
+        try:
+            j = json.loads(git("show", f"{sha}:data/jobs.json"))
+        except Exception:
+            continue
+        conteggi.setdefault(j["aggiornato"], len(j["annunci"]))  # git log va dal più recente: resta l'ultima versione del giorno
+    conteggi[oggi] = len(annunci)
+    giorni_dati = sorted(d for d in conteggi if d >= INIZIO_REGIME and (date.fromisoformat(oggi) - date.fromisoformat(d)).days <= 7)
+    proiezione = None
+    if len(giorni_dati) >= 2:
+        g0, g1 = giorni_dati[0], giorni_dati[-1]
+        passati = (date.fromisoformat(g1) - date.fromisoformat(g0)).days
+        proiezione = (g0, g1, passati, (conteggi[g1] - conteggi[g0]) / passati)
+    organico = []
+    for sha in git("log", "--format=%H", "--since=8 days ago", "--", "data/usciti.json").split():
+        try:
+            u = json.loads(git("show", f"{sha}:data/usciti.json"))
+        except Exception:
+            continue
+        if u.get("ricostruito") or any(x["data"] == u["data"] for x in organico):
+            continue
+        scaduti = sum(k for c, k in u["perCausa"].items() if c.startswith("non più alla fonte"))
+        organico.append({"data": u["data"], "netto": u["nuovi"] - scaduti})
     out.append("")
     out.append("## Per fonte\n\n" + tabella("Fonte", Counter(fonte(a) for a in annunci), Counter(fonte(a) for a in nuovi)))
     out.append("\n## Per regione\n\n" + tabella("Regione", Counter(a.get("regione") or "non indicata" for a in annunci), Counter(a.get("regione") or "non indicata" for a in nuovi), 21))
@@ -173,9 +209,24 @@ def main():
     out.append("\n## Checklist del lancio\n")
     out.append(f"- [{'x' if tot >= 4000 else ' '}] Almeno 4.000 annunci verificati ({n(tot)}, {come})")
     out.append("- [ ] Qualità sotto le soglie alla cieca (cifre 2%, settori e luoghi 5%): vedi sopra")
-    out.append("- [ ] Cloudflare Pages, dominio (lo compra Christian) e statistiche attivi")
+    out.append("- [ ] Cloudflare Pages, dominio e statistiche attivi: **in corso** (pagainchiaro.it comprato, in attesa di attivazione su Aruba, già su Cloudflare)")
     out.append("- [ ] Controllo indipendente su 30 annunci")
     out.append("- [ ] Giro da utente di Christian")
+    al_lancio = (date(2027, 1, 18) - date.fromisoformat(oggi)).days
+    out.append("\n## Proiezione al 18/1\n")
+    if proiezione:
+        g0, g1, passati, ritmo = proiezione
+        stima = round(tot + ritmo * al_lancio)
+        out.append(f"- Ritmo netto: {ritmo:+.0f} annunci al giorno (dal {g0[8:]}/{g0[5:7]} al {g1[8:]}/{g1[5:7]}, {passati} giorni"
+                   + (": i dati a regime partono dal 17/12" if passati < 7 else "") + "). A questo ritmo il 18/1: circa "
+                   + f"**{n(max(0, stima))} annunci** ({come}).")
+        out.append("  Il ritmo netto comprende eventi una tantum (regole più severe, controllo delle cifre, fonti bloccate, tetto alle agenzie).")
+    if organico:
+        rit_org = sum(x["netto"] for x in organico) / len(organico)
+        out.append(f"- Ritmo organico (nuovi meno scaduti alla fonte, {len(organico)} giorni): {rit_org:+.0f} al giorno → il 18/1 circa **{n(max(0, round(tot + rit_org * al_lancio)))} annunci**.")
+    else:
+        out.append("- Ritmo organico (nuovi meno scaduti alla fonte): da domani, quando il giro registra le cause di uscita.")
+    out.append(f"- Per arrivare a 4.000 il 18/1 servono **{n(max(0, round((4000 - tot) / al_lancio)))} annunci netti in più al giorno** per {al_lancio} giorni (partendo da {n(tot)}).")
     out.append(f"\n## Obiettivi al 15 gennaio ({come})\n")
     out.append("| Obiettivo | Meta | Oggi | Manca |\n|---|---:|---:|---:|")
     out.append(f"| Annunci verificati, base | 6.000 | {n(tot)} | {n(max(0, 6000 - tot))} |")

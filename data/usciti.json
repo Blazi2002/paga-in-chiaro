@@ -1,0 +1,14 @@
+{
+ "data": "2026-12-21",
+ "ricostruito": "Ricostruito il 21/12 sera dai dati del giro (data/jobs.json del 20 e 21/12, data/da-guardare.json, data/stats.json): il giro del 21/12 non registrava ancora le cause. Agenzie: tetto o scadute insieme (non separabili a posteriori); altro: scaduti alla fonte o scartati da una regola.",
+ "prima": 3318,
+ "ora": 3022,
+ "nuovi": 99,
+ "usciti": 395,
+ "perCausa": {
+  "fonte bloccata (403, verifica anti-bot o CAPTCHA): Capgemini": 183,
+  "sospeso dal controllo delle cifre (prima notte del controllo)": 152,
+  "agenzie: tetto alle agenzie o scaduti": 32,
+  "non più alla fonte o scartato da una regola": 28
+ }
+}
