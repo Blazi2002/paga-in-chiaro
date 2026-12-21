@@ -4,7 +4,7 @@ dist/
 data-cache/
 _site/
 # copie integrali di pagine di terzi: solo nel repository privato (21/12)
-privato/
+privato
 data/tos/
 data/verifica/*/
 __pycache__/
