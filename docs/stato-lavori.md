@@ -1,5 +1,30 @@
 # Stato dei lavori: dove ripartire (aggiornato il 20/12/2026)
 
+## 21/12 pomeriggio (3): pre-lancio
+
+Decisioni di Christian (14:12):
+- ok all'AI sui luoghi se la metà prova resta sopra il 5% (tetto 1 $; promemoria del 22/12 aggiornato);
+- note legali;
+- esclusioni;
+- frasi solo fattuali;
+- piani per traffico e statistiche, da non attivare.
+
+Fatto:
+- **Note legali e rimozione** (note-legali.html), linkata nel piè di pagina di tutte le pagine. Manca l'indirizzo email: lo deve dare Christian. Per ora c'è il contatto tramite segnalazione su GitHub.
+- **Esclusioni** in sources/esclusioni.json (azienda o annuncio, motivo, data):
+  - le rispettano il giro notturno (prima del tetto agenzie) e scripts/ripubblica.mjs;
+  - per una rimozione immediata: workflow "Rimuovi (su richiesta)" (rimuovi.yml) oppure `node scripts/escludi.mjs`. Toglie dai dati pubblicati senza rileggere le fonti, fa girare i test e ripubblica.
+- **Frasi**:
+  - "Paga sotto il minimo" → "Cifra sotto il minimo della tabella";
+  - "l'offerta non può essere più bassa" → tolta;
+  - "rispetta il minimo" → "sopra o sotto il minimo della tabella";
+  - provvigioni e raccolta di candidature riscritte come fatti;
+  - meta description "Oltre 15.000 annunci" corretta.
+  - Un test blocca parole di giudizio: non conforme, illegale, viola la legge, irregolare…
+- **Sito pubblicato**: solo pagine, codice e dati pubblici (scripts/prepara-sito.mjs). Prima conteneva tutto il repository, comprese data/verifica (copie delle pagine degli annunci) e data/tos (condizioni d'uso scaricate).
+  - Domanda legale aperta per Christian: quelle copie restano comunque nel repository pubblico.
+- **Piano per traffico e statistiche**: docs/piano-traffico-e-statistiche.md. Proposta: Cloudflare Pages e Cloudflare Web Analytics. Niente attivato.
+
 ## 21/12 pomeriggio (2): spesa AI, chiave della cache, riclassificazioni mirate, luoghi
 
 Decisioni di Christian (13:38): contatore della spesa con avviso, chiave per agenzie e titoli generici, riclassificazioni solo dei settori toccati, priorità ai luoghi.
