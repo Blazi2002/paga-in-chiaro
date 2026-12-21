@@ -11,7 +11,7 @@
 5. **Dominio pagainchiaro.it**: per ora canonical e sitemap sull'indirizzo attuale; passaggio pronto con un solo comando (workflow "Passa al dominio"); lista dei passi per Christian entro il 5/1.
 6. **Report della sera** (21/12, 20:50): riga fissa "Usciti oggi, per causa" (il giro registra le cause da stanotte: data/usciti.json); proiezione al 18/1 (ritmo netto e, da domani, ritmo organico) e annunci al giorno che servono per 4.000; dominio "in corso" nella checklist.
 7. **Rimisura del 22/12 sera** sul pubblicato del primo giro con Sonnet, etichetta "lordo" e correzioni dei luoghi: programmata alle 18:37, confronto con le misure del 21/12.
-8. **Dominio, aggiunte del 21/12 alle 21:00**: il workflow "Passa al dominio" controlla anche HTTPS (record in "DNS only" finché GitHub non emette il certificato, Enforce HTTPS, niente rinvii infiniti); sito di rinvio dei vecchi indirizzi pronto (scripts/prepara-rinvio.mjs), da attivare quando il repo diventa privato.
+8. **Dominio, aggiunte del 21/12 alle 21:00**: il workflow "Passa al dominio" controlla anche HTTPS (record in "DNS only" finché GitHub non emette il certificato, Enforce HTTPS, niente rinvii infiniti); sito di rinvio dei vecchi indirizzi pronto (scripts/prepara-rinvio.mjs) nel repository Blazi2002/blazi2002.github.io, cartella paga-in-chiaro/ (approvato il 21/12 alle 21:04), da attivare quando il repo principale diventa privato.
 9. **Capgemini**: se domattina risponde ancora 403 resta bloccata, senza altri tentativi, e va nella lista "Da contattare dopo il lancio".
 10. **Sospesi**: nel controllo dei 50 di domattina, quanti annunci buoni erano bloccati per errore e da quale regola; correzioni solo senza far passare casi ambigui.
 

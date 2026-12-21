@@ -98,6 +98,11 @@ Il redirect 301 da blazi2002.github.io lo fa GitHub Pages da solo. A Christian r
   - Pronto `scripts/prepara-rinvio.mjs`. Genera un piccolo sito pubblico solo di pagine di rinvio (nessun codice né dati) per il repository del sito utente Blazi2002/blazi2002.github.io, nella cartella paga-in-chiaro/.
   - Ogni pagina pubblicata ha il suo file con rinvio immediato e canonical verso la stessa pagina su pagainchiaro.it. Tutti gli altri indirizzi passano dalla pagina 404, che mantiene percorso, parametri e ancora.
   - Si attiva nello stesso momento in cui il repository principale diventa privato. Il repository principale non cambia nome, così i lavori di cron-job.org restano validi.
+  - **Approvato il 21/12 alle 21:04.** Il repository Blazi2002/blazi2002.github.io non è usato per altro: si usa con la cartella paga-in-chiaro/.
+  - Il giorno del passaggio:
+    1. Christian crea il repository pubblico (se non esiste) con GitHub Pages dal ramo principale;
+    2. Claude genera il contenuto con `node scripts/prepara-rinvio.mjs` dopo l'ultima pubblicazione (così comprende anche le pagine per Google) e lo carica;
+    3. il repository principale diventa privato.
 
 - Lo ha comprato Christian su Aruba; è in attesa della validazione DNS del Registro .it.
 - È già su Cloudflare (piano Free, stato Pending), con nameserver asa.ns.cloudflare.com e wesley.ns.cloudflare.com. Christian li imposta su Aruba appena il dominio è attivo.
