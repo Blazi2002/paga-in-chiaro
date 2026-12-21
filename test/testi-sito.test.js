@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
 
 // Le frasi del sito descrivono fatti ("cifra non presente nell'annuncio"), mai giudizi su un'azienda (decisione del 21/12)
 const GIUDIZI = /\b(?:non conform\w*|illegal\w*|illecit\w*|viol(?:a|ano|azione) (?:la|della) legge|fuorilegge|irregolar\w*|non rispett\w*|scorrett\w*|truff\w*|abusiv\w*|in nero)\b/i;
@@ -76,4 +77,39 @@ test('passaggio al dominio con un solo comando: cambia tutti gli indirizzi del s
     assert.match(dopo, /<link rel="canonical" href="https:\/\/pagainchiaro\.it\//, f);
     assert.equal(dopo.replaceAll(sito.dominio, sito.attuale), prima); // cambia solo l'indirizzo
   }
+});
+
+test('rinvio dei vecchi indirizzi (21/12): ogni pagina porta alla stessa pagina su pagainchiaro.it, senza codice né dati', async () => {
+  const { preparaRinvio, paginaRinvio, pagina404, fileDi, PREFISSO } = await import('../scripts/prepara-rinvio.mjs');
+  const { mkdtempSync, readdirSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  assert.equal(PREFISSO, '/paga-in-chiaro');
+  assert.equal(fileDi('/'), 'paga-in-chiaro/index.html');
+  assert.equal(fileDi('/privacy.html'), 'paga-in-chiaro/privacy.html');
+  assert.equal(fileDi('/lavoro/milano/tech-e-it/'), 'paga-in-chiaro/lavoro/milano/tech-e-it/index.html');
+  const r = paginaRinvio('https://pagainchiaro.it/privacy.html');
+  assert.match(r, /<link rel="canonical" href="https:\/\/pagainchiaro\.it\/privacy\.html">/);
+  assert.match(r, /http-equiv="refresh" content="0; url=https:\/\/pagainchiaro\.it\/privacy\.html"/);
+  assert.match(r, /location\.search \+ location\.hash/); // parametri e ancore restano
+  const p404 = pagina404();
+  assert.match(p404, /"\/paga-in-chiaro"/);
+  assert.match(p404, /https:\/\/pagainchiaro\.it/);
+  const dir = mkdtempSync(join(tmpdir(), 'rinvio-'));
+  preparaRinvio(['/', '/privacy.html', '/note-legali.html'], dir);
+  const tutti = readdirSync(dir, { recursive: true }).map(String);
+  assert.ok(tutti.includes('404.html') && tutti.includes(join('paga-in-chiaro', 'note-legali.html')));
+  assert.ok(!tutti.some((f) => /\.(js|json|mjs|css)$/.test(f)), 'niente codice né dati nel repository di rinvio');
+});
+
+test('passaggio al dominio: si ferma con il proxy Cloudflare acceso finché HTTPS di GitHub non è pronto', async () => {
+  const { esitoDns, dietroCloudflare } = await import('../scripts/passa-al-dominio.mjs');
+  const pages = ['185.199.108.153', '185.199.109.153', '185.199.110.153', '185.199.111.153'];
+  assert.equal(esitoDns(pages, []).ok, true);
+  assert.equal(esitoDns([], ['blazi2002.github.io']).ok, true);
+  assert.ok(dietroCloudflare(['104.21.3.4']));
+  assert.equal(esitoDns(['104.21.3.4', '172.67.1.2'], []).ok, false); // nuvola arancione prima del certificato
+  assert.match(esitoDns(['104.21.3.4'], []).perche, /DNS only/);
+  assert.equal(esitoDns(['104.21.3.4'], [], true).ok, true); // certificato emesso e HTTPS imposto
+  assert.match(esitoDns(['104.21.3.4'], [], true).perche, /Full \(strict\)/);
+  assert.equal(esitoDns(['1.2.3.4'], []).ok, false);
 });

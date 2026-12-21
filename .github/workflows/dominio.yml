@@ -21,16 +21,40 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Il DNS punta a GitHub Pages?
+      - name: Il DNS punta a GitHub Pages in "DNS only" (nuvola grigia)?
         run: node scripts/passa-al-dominio.mjs --solo-dns
-      - name: Dominio nelle impostazioni Pages (se il token può; altrimenti va fatto a mano)
-        continue-on-error: true
+      - name: Dominio nelle impostazioni Pages
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           H=$(node -e "console.log(new URL(JSON.parse(require('fs').readFileSync('sources/sito.json','utf8')).dominio).hostname)")
-          gh api -X PUT "repos/${{ github.repository }}/pages" -f cname="$H" && echo "Dominio $H impostato su Pages"
-      - name: Aspetta che il dominio serva il sito (fino a 15 minuti, certificato HTTPS compreso)
+          ORA=$(gh api "repos/${{ github.repository }}/pages" --jq .cname || true)
+          if [ "$ORA" != "$H" ]; then
+            gh api -X PUT "repos/${{ github.repository }}/pages" -f cname="$H" \
+              || { echo "::error::Il token del workflow non può impostare il dominio: Settings → Pages → Custom domain = $H, poi rilancia."; exit 1; }
+          fi
+      - name: Certificato HTTPS di GitHub emesso e "Enforce HTTPS" attivo (fino a 60 minuti)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 60); do
+            STATO=$(gh api "repos/${{ github.repository }}/pages" --jq '.https_certificate.state // "nessuno"')
+            echo "certificato: $STATO"
+            if [ "$STATO" = "approved" ]; then
+              IMPOSTO=$(gh api "repos/${{ github.repository }}/pages" --jq '.https_enforced')
+              if [ "$IMPOSTO" != "true" ]; then
+                gh api -X PUT "repos/${{ github.repository }}/pages" -F https_enforced=true \
+                  || { echo "::error::Non posso attivare Enforce HTTPS: Settings → Pages → Enforce HTTPS, poi rilancia."; exit 1; }
+              fi
+              [ "$(gh api "repos/${{ github.repository }}/pages" --jq '.https_enforced')" = "true" ] && exit 0
+            fi
+            sleep 60
+          done
+          echo "::error::Certificato non ancora emesso: i record su Cloudflare devono restare in DNS only (nuvola grigia). Rilancia più tardi."
+          exit 1
+      - name: Il dominio serve il sito in HTTPS e http porta a https (fino a 15 minuti)
+        env:
+          HTTPS_PAGES_PRONTO: '1'
         run: |
           for i in $(seq 1 15); do
             node scripts/passa-al-dominio.mjs --solo-controlli && exit 0
@@ -38,6 +62,8 @@ jobs:
           done
           exit 1
       - name: Cambia l'indirizzo pubblico
+        env:
+          HTTPS_PAGES_PRONTO: '1'
         run: node scripts/passa-al-dominio.mjs
       - run: npm test
       - name: "Salva (un push del bot non fa ripartire gli altri workflow, la pubblicazione è nel job sotto)"

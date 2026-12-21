@@ -88,6 +88,17 @@ Se un controllo non passa, non cambia niente.
 
 Il redirect 301 da blazi2002.github.io lo fa GitHub Pages da solo. A Christian restano Search Console (proprietà Dominio con verifica TXT su Cloudflare) e l'invio della sitemap.
 
+**Aggiunte del 21/12 alle 21:00:**
+
+- **HTTPS.** Per GitHub Pages i record su Cloudflare si creano in "DNS only" (nuvola grigia), finché GitHub non ha emesso il certificato ed "Enforce HTTPS" è attivo. Solo dopo si valuta il proxy, con SSL "Full (strict)".
+  - Il workflow si ferma se trova il proxy acceso prima del certificato.
+  - Aspetta il certificato (fino a 60 minuti) e attiva Enforce HTTPS.
+  - Controlla che http porti a https e che non ci siano rinvii infiniti (tipici di SSL "Flexible").
+- **Rinvio dopo Cloudflare Pages e repo privato.** GitHub Pages del progetto si spegne e i vecchi indirizzi blazi2002.github.io/paga-in-chiaro/… darebbero 404.
+  - Pronto `scripts/prepara-rinvio.mjs`. Genera un piccolo sito pubblico solo di pagine di rinvio (nessun codice né dati) per il repository del sito utente Blazi2002/blazi2002.github.io, nella cartella paga-in-chiaro/.
+  - Ogni pagina pubblicata ha il suo file con rinvio immediato e canonical verso la stessa pagina su pagainchiaro.it. Tutti gli altri indirizzi passano dalla pagina 404, che mantiene percorso, parametri e ancora.
+  - Si attiva nello stesso momento in cui il repository principale diventa privato. Il repository principale non cambia nome, così i lavori di cron-job.org restano validi.
+
 - Lo ha comprato Christian su Aruba; è in attesa della validazione DNS del Registro .it.
 - È già su Cloudflare (piano Free, stato Pending), con nameserver asa.ns.cloudflare.com e wesley.ns.cloudflare.com. Christian li imposta su Aruba appena il dominio è attivo.
 - Bot su Cloudflare: ricerca e agenti consentiti, bot di addestramento AI bloccati.
@@ -106,6 +117,10 @@ Aggiornati il 21/12 alle 18:00. **Tutti gli obiettivi si contano sugli annunci c
   - **ambizioso: 10.000**, raggiungibile solo con fonti grandi nuove (inPA o una licenza aggregatore). Il report mostra la distanza da entrambi;
 - Sud e isole al 15% degli annunci;
 - settori qualificati al 50% degli annunci.
+
+## Fonti bloccate
+
+Deciso il 21/12 alle 21:00. Una fonte che risponde 403 dopo il tentativo unico resta bloccata: niente altri tentativi e niente strade alternative. Va nella lista "Da contattare dopo il lancio" di docs/email-da-mandare.md (vale per Capgemini dal 22/12).
 
 ## Il cancello di qualità viene prima dei numeri
 
@@ -176,6 +191,7 @@ Il dominio lo compra Christian prima del lancio (21/12).
    - Corretto il 21/12 alle 20:43: si fanno in parallelo ai punti 1 e 2, non dopo.
    - Le prime (città o regione × settore, e "Stipendi") devono essere pronte entro il 3/1, per pubblicarle appena il dominio è attivo e dare a Google almeno due settimane prima del lancio.
    - Si aggiornano da sole a ogni giro con i nuovi annunci.
+   - Pubblicazione (21/12, 21:00): sul dominio, se è attivo. Se il 3/1 non lo è ancora, si pubblicano sull'indirizzo attuale senza aspettare.
    - Una pagina per ogni combinazione di città o regione e settore con abbastanza annunci (es. "Lavoro con RAL a Milano – Tech e IT").
    - Pagine "Stipendi" per settore e città.
    - Ogni pagina ha titolo, descrizione, dati strutturati JobPosting, sitemap e link interni.
@@ -196,6 +212,8 @@ b) **Pubblica amministrazione: inPA e Gazzetta Ufficiale concorsi.**
    - Lo stipendio viene dal bando o dalla tabella del contratto pubblico, e la scheda dice da dove viene.
 
 c) **Sospesi.** Dopo il controllo dei 50 del 22/12, proporre le correzioni e misurare quanti annunci giusti tornano.
+   - Precisato il 21/12 alle 21:00: dire quanti erano annunci buoni bloccati per errore, e per quale regola.
+   - Se una regola blocca soprattutto annunci buoni, proporre come renderla più precisa senza far passare nessun caso ambiguo.
 
 d) **Scoperta.**
    - Common Crawl sulle raccolte degli ultimi 12 mesi e sui sistemi di selezione italiani ed europei (Personio, Recruitee, JOIN, Factorial, InRecruiting, Altamira…), rispettando la regola 429/403.
