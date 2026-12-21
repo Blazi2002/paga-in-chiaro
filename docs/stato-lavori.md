@@ -1,5 +1,29 @@
 # Stato dei lavori: dove ripartire (aggiornato il 20/12/2026)
 
+## 21/12 sera: metodo "reparto + AI + regole" in produzione, confronto dei modelli
+
+- Decisione di Christian (12:31): in produzione da stanotte il metodo misto; il 5% resta l'obiettivo per il lancio.
+- 2a fatto: esempi espliciti nelle definizioni (negozio/vendita/ristorazione, autisti, Engineer, sicurezza).
+- 2b fatto: il reparto ATS non vale per le agenzie (repartoUtile).
+- 2d fatto: set NUOVO di 299 annunci (uno strato non ne aveva abbastanza), etichettato alla cieca e committato prima del confronto (test/dati/settori-riferimento-2.json).
+- 2c fatto: errori pesati sul set nuovo, stesse regole e reparto, cambia solo il modello:
+
+| Modello | Etichette alla cieca | Dopo la revisione di 6 etichette | Costo per 225 titoli |
+|---|---|---|---|
+| Haiku 5.5 | 6,9% | 5,2% | 0,011 $ |
+| Sonnet 5.5 | 4,1% | 2,7% | 0,206 $ |
+| Opus 5.5 | 4,2% | 2,8% | 0,529 $ |
+| solo regole | 10,7% | 10,7% | — |
+
+- Revisione: 6 etichette corrette leggendo la pagina, guardando tutti i disaccordi di tutti i metodi (motivo scritto nel file, campo `corretto`). Il numero alla cieca è quello prudente.
+- Scelto **Sonnet**: sbaglia 2,8 punti meno di Haiku; Opus non fa meglio (differenza sotto 1 punto, costa 2,5 volte).
+- Sonnet e Opus rifiutano lo strumento obbligato (errore 400): per loro tool_choice "auto".
+- Tetto di spesa: 1 $ a notte (`--spesa 1`). Prima i titoli mai classificati; quelli vecchi tengono la risposta di Haiku finché non vengono rifatti.
+- Costi con Sonnet: arretrato intero (2.054 titoli) circa 1,9 $, in due notti; titoli nuovi circa 2 $ al mese; ogni modifica alle definizioni rifà tutto (circa 1,9 $).
+- Credito: 10 $ prepagati, spesi finora circa 0,83 $.
+- Errori residui di Sonnet sul set nuovo (8, dopo revisione): 2 dal reparto (Objectway "BPO Security Services" → Pulizie; nessun altro), 3 confidenza bassa → Altro, 3 AI sbagliata (Store manager di un negozio di moda messo in Ristorazione perché lo stesso titolo è classificato una volta sola; Style Specialist OVS → Negozi; Workforce Planning Analyst → Assistenza clienti).
+- Da guardare nel controllo settimanale: titoli uguali con lavori diversi nelle agenzie (44 annunci); il segmento "Security" nel reparto di Objectway.
+
 ## 21/12 pomeriggio: misura dei tre metodi con l'AI (chiave attiva)
 
 - Chiave ANTHROPIC_API_KEY nei secret dal 21/12, credito prepagato 10 $ senza ricarica, scade a dicembre 2027 (aggiunta al promemoria del 3/11/2027).
