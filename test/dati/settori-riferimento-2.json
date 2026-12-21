@@ -1,5 +1,5 @@
 {
- "nota": "Set NUOVO di 300 annunci etichettati a mano il 21/12/2026, alla cieca (senza guardare il settore pubblicato), seguendo docs/settori-definizioni.md con gli esempi aggiunti il 21/12. settore = etichetta principale, anche = altre etichette accettabili. Ordine di etichettatura mescolato per id. Il campione ha 299 annunci (uno strato non aveva abbastanza annunci). strato = settore pubblicato al momento dell estrazione, aggiunto solo dopo aver scritto le etichette, serve per il peso.",
+ "nota": "Set NUOVO di 300 annunci etichettati a mano il 21/12/2026, alla cieca (senza guardare il settore pubblicato), seguendo docs/settori-definizioni.md con gli esempi aggiunti il 21/12. settore = etichetta principale, anche = altre etichette accettabili. Ordine di etichettatura mescolato per id. Il campione ha 299 annunci (uno strato non aveva abbastanza annunci). strato = settore pubblicato al momento dell estrazione, aggiunto solo dopo aver scritto le etichette, serve per il peso. Dopo il confronto: 6 etichette riviste leggendo la pagina originale (campo corretto), su tutti i disaccordi di tutti i metodi, non solo del modello migliore.",
  "creato": "2026-12-21",
  "annunci": [
   {
@@ -27,10 +27,17 @@
    "id": "2hfl24",
    "titolo": "Store manager (f/m/nb)",
    "azienda": "Randstad",
-   "settore": "Negozi e supermercati",
-   "anche": [],
+   "settore": "Ristorazione e turismo",
+   "anche": [
+    "Negozi e supermercati"
+   ],
    "dalCsv": false,
-   "strato": "Negozi e supermercati"
+   "strato": "Negozi e supermercati",
+   "corretto": {
+    "il": "2026-12-21",
+    "prima": "Negozi e supermercati",
+    "motivo": "la pagina dice: azienda cliente del settore ristorativo, punto di riferimento del locale"
+   }
   },
   {
    "n": 4,
@@ -835,9 +842,16 @@
    "titolo": "Addetto Scaffalista part-time 20h mattina",
    "azienda": "Manpower",
    "settore": "Negozi e supermercati",
-   "anche": [],
+   "anche": [
+    "Logistica e magazzino"
+   ],
    "dalCsv": false,
-   "strato": "Negozi e supermercati"
+   "strato": "Negozi e supermercati",
+   "corretto": {
+    "il": "2026-12-21",
+    "prima": "Negozi e supermercati",
+    "motivo": "la pagina dice: ricevimento merci, carico/scarico; esperienza in magazzino o GDO"
+   }
   },
   {
    "n": 84,
@@ -1554,10 +1568,18 @@
    "id": "jppx7w",
    "titolo": "Machine Manufacturing Engineer",
    "azienda": "Technoprobe",
-   "settore": "Ingegneria e R&D",
-   "anche": [],
+   "settore": "Produzione e operai",
+   "anche": [
+    "Ingegneria e R&D",
+    "Tecnici ed edilizia"
+   ],
    "dalCsv": false,
-   "strato": "Ingegneria e R&D"
+   "strato": "Ingegneria e R&D",
+   "corretto": {
+    "il": "2026-12-21",
+    "prima": "Ingegneria e R&D",
+    "motivo": "la pagina dice: montaggio di macchine automatiche dal pre-assemblaggio, buona manualità (non progettazione)"
+   }
   },
   {
    "n": 152,
@@ -2266,10 +2288,16 @@
    "azienda": "Manpower",
    "settore": "Ristorazione e turismo",
    "anche": [
-    "Logistica e magazzino"
+    "Logistica e magazzino",
+    "Produzione e operai"
    ],
    "dalCsv": false,
-   "strato": "Logistica e magazzino"
+   "strato": "Logistica e magazzino",
+   "corretto": {
+    "il": "2026-12-21",
+    "prima": "Ristorazione e turismo / Logistica e magazzino",
+    "motivo": "la pagina dice: assembla i vassoi, aree di produzione del catering"
+   }
   },
   {
    "n": 220,
@@ -2365,9 +2393,16 @@
    "titolo": "Addetta/o alla Logistica",
    "azienda": "Brico Center",
    "settore": "Logistica e magazzino",
-   "anche": [],
+   "anche": [
+    "Negozi e supermercati"
+   ],
    "dalCsv": false,
-   "strato": "Logistica e magazzino"
+   "strato": "Logistica e magazzino",
+   "corretto": {
+    "il": "2026-12-21",
+    "prima": "Logistica e magazzino",
+    "motivo": "la pagina dice: flusso merci del negozio fino ai banchi e zone espositive"
+   }
   },
   {
    "n": 229,
@@ -2846,10 +2881,17 @@
    "settore": "Consulenza e progetti",
    "anche": [
     "HR, legale e uffici",
-    "Logistica e magazzino"
+    "Logistica e magazzino",
+    "Ingegneria e R&D",
+    "Produzione e operai"
    ],
    "dalCsv": false,
-   "strato": "HR, legale e uffici"
+   "strato": "HR, legale e uffici",
+   "corretto": {
+    "il": "2026-12-21",
+    "prima": "Consulenza e progetti / HR, legale e uffici / Logistica e magazzino",
+    "motivo": "la pagina dice: neolaureati in ingegneria per ottimizzare i processi di produzione in un azienda manifatturiera"
+   }
   },
   {
    "n": 273,

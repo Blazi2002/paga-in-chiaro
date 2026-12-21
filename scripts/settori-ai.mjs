@@ -3,6 +3,7 @@
 //   --modello  modello da usare (default: sources/regole.json → modelloSettori)
 //   --cache    file dei risultati (per confrontare modelli senza toccare quello in produzione)
 //   --solo   solo gli annunci di quel campione (per la misura sul set di riferimento)
+//   --spesa  tetto di spesa del giro in dollari (si ferma quando lo supera; i titoli mai classificati vanno per primi)
 //   --tutti  classifica con l'AI anche quando regola o reparto decidono già (per confrontare i metodi)
 // Legge: data/jobs.json, data-cache/descrizioni.json (cache privata del giro), docs/settori-definizioni.md.
 // Scrive: data/settori-ai.json = { "<titolo normalizzato>": { settore, confidenza, modello, il } } (solo titoli, pubblici).
@@ -37,12 +38,17 @@ for (const a of target) {
   if (!k || (cache[k] && cache[k].modello === modello && cache[k].versione === VERSIONE) || daFare.has(k)) continue;
   daFare.set(k, { titolo: a.titolo, descrizione: pulisciDescrizione(descr[a.id]?.d || '') });
 }
-const lista = [...daFare.entries()].slice(0, max);
+// prima i titoli mai classificati, poi quelli classificati con un altro modello o con definizioni vecchie
+// (finché non vengono rifatti, applica-settori usa la risposta vecchia: meglio delle sole regole)
+const lista = [...daFare.entries()].sort(([a], [b]) => Number(!!cache[a]) - Number(!!cache[b])).slice(0, max);
+const tetto = Number(arg('--spesa') || Infinity);
 console.log(`modello ${modello}, definizioni ${VERSIONE}; titoli da classificare: ${lista.length} (in cache: ${Object.keys(cache).length}; descrizioni disponibili: ${Object.keys(descr).length})`);
 let spesa = 0;
+let fatti = 0;
 const uso = { input_tokens: 0, output_tokens: 0, cache_read_input_tokens: 0, cache_creation_input_tokens: 0, chiamate: 0 };
 const GRUPPO = 20;
 for (let i = 0; i < lista.length; i += GRUPPO) {
+  if (spesa >= tetto) { console.log(`tetto di spesa raggiunto (${tetto} $): ${lista.length - i} titoli restano per le prossime notti`); break; }
   const pezzo = lista.slice(i, i + GRUPPO);
   let ris;
   for (let tentativo = 0; tentativo < 3; tentativo++) {
@@ -57,13 +63,14 @@ for (let i = 0; i < lista.length; i += GRUPPO) {
   spesa += costo(ris.uso, modello);
   uso.chiamate++;
   for (const k of ['input_tokens', 'output_tokens', 'cache_read_input_tokens', 'cache_creation_input_tokens']) uso[k] += ris.uso?.[k] || 0;
+  fatti += pezzo.length;
   pezzo.forEach(([k], j) => { cache[k] = { ...ris.risultati[j], modello, versione: VERSIONE, il: new Date().toISOString().slice(0, 10) }; });
   writeFileSync(FILE, JSON.stringify(cache, null, 0).replace(/},"/g, '},\n"') + '\n');
 }
 // registro della spesa reale, letta dall'uso di token restituito dall'API
 const FILE_USO = 'data/settori-ai-uso.json';
 const storico = existsSync(FILE_USO) ? JSON.parse(readFileSync(FILE_USO, 'utf8')) : [];
-if (lista.length) storico.push({ il: new Date().toISOString(), modello, versione: VERSIONE, file: FILE, titoli: lista.length, ...uso, costoDollari: Number(spesa.toFixed(5)) });
+if (fatti) storico.push({ il: new Date().toISOString(), modello, versione: VERSIONE, file: FILE, titoli: fatti, ...uso, costoDollari: Number(spesa.toFixed(5)) });
 writeFileSync(FILE_USO, JSON.stringify(storico, null, 1) + '\n');
 const conf = Object.values(cache).reduce((m, x) => ((m[x.confidenza] = (m[x.confidenza] || 0) + 1), m), {});
-console.log(`fatto: ${lista.length} titoli, costo ${spesa.toFixed(4)} $; cache ${Object.keys(cache).length} titoli, confidenza ${JSON.stringify(conf)}`);
+console.log(`fatto: ${fatti} titoli, costo ${spesa.toFixed(4)} $; cache ${Object.keys(cache).length} titoli, confidenza ${JSON.stringify(conf)}`);
