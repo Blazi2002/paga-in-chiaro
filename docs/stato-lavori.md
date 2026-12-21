@@ -1,5 +1,13 @@
 # Stato dei lavori: dove ripartire (aggiornato il 21/12/2026)
 
+## 21/12 notte: gruppo 3, Workday, condizioni d'uso
+
+- **Banco BPM, Indra Group, Unobravo** spente (le ultime due erano accese sotto un secondo nome; ora un test lo impedisce).
+- **robots.txt che risponde 429**: prima valeva come "nessun robots", ora per quel giro il sito non si legge (test in test/rete.test.js).
+- **Workday**: scripts/ricontrollo-tos.mjs con il gruppo "workday-lento" legge un robots.txt al minuto e si ferma al primo 429. Le aziende in attesa hanno la nota nel registro.
+- **Regole nuove con test** (test/grandi-aziende.test.js): "da X" è un minimo; minimo del contratto collettivo; fascia per l'Italia quando ce n'è una per paese, valute estere escluse; categorie protette. Prima e dopo su 1.827 pagine salvate: 43 cifre da fisse a "da", 32 minimi di contratto, 96 categorie protette, nessun altro campo cambiato.
+- Da fare: il cancello di qualità confronta le cifre ma non distingue "30.000" da "da 30.000": proposta da portare a Christian.
+
 ## 21/12 sera: priorità grandi aziende
 
 Richiesta di Christian (21:29). 27 aziende, esiti in sources/lotti/grandi-esiti-2026-12-21.json, letture salvate nel repository privato (aziende/ e prove/).
