@@ -1,5 +1,13 @@
 # Stato dei lavori: dove ripartire (aggiornato il 20/12/2026)
 
+## 21/12 9:41: rimisura su 100 annunci nuovi (96 ancora pubblicati)
+
+- Decisioni a mano prima del confronto (sources/verifica/decisioni-cieco-2026-12-21.json); 4 corrette dopo, con motivo scritto dalla pagina.
+- **Luoghi 7/96 = 7,3%** → ancora sopra il 5%. Cause corrette con test (valgono dal giro di stanotte): frazioni turistiche (Lido di Pomposa, Lido di Spina → Comacchio, e simili), "Hinterland Nord Milano (area Novate Milanese)", "Zone limitrofe a Palazzolo" letto come il comune di Zone (BS), "provincia di Lecco" pubblicata come Lecco, "Club Med in Italy or France" pubblicato come Milano (sede dell'ufficio), "sedi di Venezia" non letto.
+- **Modalità 0/96** (3 segnalate, tutte mie letture sbagliate).
+- **Settori 22/96, 14,4% pesato** (niente regole aggiunte: decisione sull'approccio in corso).
+- Niente lancio: luoghi e settori ancora sopra il 5%.
+
 ## 21/12 8:13: misura dei metodi dei settori
 
 - Chiave ANTHROPIC_API_KEY non ancora nei secret: il passo AI del giro si è fermato ("chiave mancante"), costo 0. Metodo 3 non misurabile.

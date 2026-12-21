@@ -1,5 +1,5 @@
 {
-"nota": "Decisioni a mano dal titolo e dalla pagina, prima di guardare il pubblicato (21/12). comune '' = vuoto accettato.",
+"nota": "Decisioni a mano dal titolo e dalla pagina, prima di guardare il pubblicato (21/12). comune '' = vuoto accettato. Correzioni dopo il confronto solo con motivo scritto, basate sulla pagina (59, 10, 11, 60).",
 "decisioni": {
 "39": {
 "settore": [
@@ -601,15 +601,18 @@
 "Consulenza e progetti"
 ],
 "comune": [
+"Roma",
 ""
 ],
 "provincia": [
+"RM",
 ""
 ],
 "modalita": [
 "Ibrido",
 "In sede"
-]
+],
+"motivo": "ricontrollato: la descrizione dice 'percorso professionale come PMO/Project control sulla sede di Roma' (prima avevo letto solo 'Località lavoro: Italia')"
 },
 "7": {
 "settore": [
@@ -882,9 +885,10 @@
 "PR"
 ],
 "modalita": [
-"Ibrido",
-"In sede"
-]
+"Da remoto",
+"Ibrido"
+],
+"motivo": "ricontrollato: la pagina dice 'remote or hybrid' ovunque in Europa: da remoto è un'opzione (regola del 20/12, come Nebuly)"
 },
 "21": {
 "settore": [
@@ -1066,8 +1070,10 @@
 "FI"
 ],
 "modalita": [
+"Ibrido",
 "In sede"
-]
+],
+"motivo": "ricontrollato: la pagina non dice la modalità; il campo dell'ATS (Workable) dice ibrido, che è un dato dell'annuncio"
 },
 "66": {
 "settore": [
@@ -1199,9 +1205,10 @@
 "PR"
 ],
 "modalita": [
-"Ibrido",
-"In sede"
-]
+"Da remoto",
+"Ibrido"
+],
+"motivo": "ricontrollato: la pagina dice 'remote or hybrid' ovunque in Europa: da remoto è un'opzione (regola del 20/12, come Nebuly)"
 },
 "12": {
 "settore": [

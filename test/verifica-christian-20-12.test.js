@@ -162,3 +162,14 @@ test('posto dichiarato: la via non è il comune, "Roma o Milano" non toglie il c
   assert.equal(luogoDichiarato('Sede di lavoro : Full remote, ma si prediligono profili su Roma'), null);
   assert.equal(scegliLuogo({ luogo: 'Milano, Lombardia, IT', testo: 'Sede di lavoro: Roma o Milano; - Modalità' }).comune, 'Milano');
 });
+
+test('rimisura del 21/12 (100 annunci): luoghi', () => {
+  assert.equal(scegliLuogo({ luogo: 'Vigna sul Mar Family Collection | Via Capanno di G. Garibaldi, 20 | Lido di Pomposa | Italy' }).comune, 'Comacchio');
+  assert.equal(scegliLuogo({ luogo: 'Spina Family Collection | Via del Campeggio, 99 | Lido di Spina | Italy' }).comune, 'Comacchio');
+  assert.equal(scegliLuogo({ luogo: 'Milan | Metropolitan City of Milan | Italy', testo: '📍 Sede di lavoro: Hinterland Nord Milano (area Novate Milanese) 🏭 L’azienda' }).comune, 'Novate Milanese');
+  assert.equal(scegliLuogo({ luogo: 'Lombardia, BS, IT', testo: "Sede di lavoro Zone limitrofe a Palazzolo sull'Oglio (BS) Si offre" }).comune, "Palazzolo sull'Oglio");
+  const lc = scegliLuogo({ luogo: 'Lecco | Italy', testo: 'Sede di lavoro: provincia di Lecco (LC). Area funzionale' });
+  assert.equal(lc.comune, null); assert.equal(lc.sigla, 'LC');
+  assert.equal(scegliLuogo({ luogo: 'Milan, Italy', testo: 'Contract Type Permanent Job location: Club Med in Italy or France Contract type: Seasonal' }), null);
+  assert.equal(scegliLuogo({ luogo: 'Veneto, VE, IT', testo: "da inserire all'interno del team operativo delle sedi di Venezia . La risorsa" }).comune, 'Venezia');
+});

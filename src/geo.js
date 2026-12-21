@@ -13,7 +13,12 @@ const ALIAS = {
   'reggio calabria': 'reggio di calabria', 'forli': "forli'", 'pesaro urbino': 'pesaro', 'monza brianza': 'monza', 'l aquila': "l'aquila",
   'sesto s. giovanni': 'sesto san giovanni',
   // frazioni e nomi corti visti nell'archivio (20/12)
-  mestre: 'venezia', marghera: 'venezia', frattocchie: 'marino', 'marino frattocchie': 'marino', 'fiumicino aeroporto': 'fiumicino', torrazza: 'torrazza piemonte', 'passo corese': 'fara in sabina', 'cologna spiaggia': 'roseto degli abruzzi', 'caslino al piano': 'cadorago', 'agrate': 'agrate brianza', 'san donato': 'san donato milanese', 'pozzuoli (na)': 'pozzuoli',
+  mestre: 'venezia', marghera: 'venezia',
+  // località turistiche che sono frazioni (Club del Sole e simili, controllo del 21/12)
+  'lido di pomposa': 'comacchio', 'lido di spina': 'comacchio', 'lido degli estensi': 'comacchio', 'lido delle nazioni': 'comacchio', 'vigna sul mar': 'comacchio',
+  'marina romea': 'ravenna', 'marina di ravenna': 'ravenna', 'punta marina': 'ravenna', 'lido adriano': 'ravenna', 'milano marittima': 'cervia',
+  'lido di jesolo': 'jesolo', 'marina julia': 'monfalcone', 'sottomarina': 'chioggia', 'bibione': 'san michele al tagliamento', 'lido di venezia': 'venezia',
+  'lido di camaiore': 'camaiore', 'marina di pietrasanta': 'pietrasanta', 'ostia': 'roma', 'lido di ostia': 'roma', frattocchie: 'marino', 'marino frattocchie': 'marino', 'fiumicino aeroporto': 'fiumicino', torrazza: 'torrazza piemonte', 'passo corese': 'fara in sabina', 'cologna spiaggia': 'roseto degli abruzzi', 'caslino al piano': 'cadorago', 'agrate': 'agrate brianza', 'san donato': 'san donato milanese', 'pozzuoli (na)': 'pozzuoli',
 };
 
 const REGIONI_EN = {
@@ -200,10 +205,15 @@ export const senzaNomiComposti = (n) => String(n).replace(NOMI_COMPOSTI, ' ');
 export function luogoDalTesto(testo) {
   // tutte le occorrenze, nell'ordine: "Sede Treviso", "sulla sede di Roma", "Luogo di lavoro: Italia, Trentino-Alto Adige, Bolzano"
   // (verifica del 20/12); la sede legale o amministrativa non è il posto di lavoro
-  const re = /(?:sede di lavoro|luogo di lavoro|sede operativa|work location|location|(?:sulla|nella|presso la) sede di|sede(?! legale| amministrativa| centrale| sociale))\s*:?\s*([^\n.;:•·]{2,60})/gi;
+  const re = /(?:sede di lavoro|luogo di lavoro|sede operativa|work location|location|(?:sulla|nella|presso la) sede di|(?:delle|nelle|presso le) sedi di|sede(?! legale| amministrativa| centrale| sociale))\s*:?\s*([^\n.;:•·]{2,60})/gi;
   let regione = null;
   for (const m of String(testo || '').matchAll(re)) {
-    for (const pezzo of m[1].split(/\s*,\s*/)) {
+    // "(area Novate Milanese)", "(zona Lambrate)": il posto preciso tra parentesi viene prima
+    const tra = m[1].match(/\((?:area|zona)\s+([^)]+)\)/i);
+    const pezzi = [...(tra ? [tra[1]] : []), ...m[1].split(/\s*,\s*/)];
+    for (const pezzoGrezzo of pezzi) {
+      // "Zone limitrofe a Palazzolo", "vicinanze Levate", "Hinterland Nord Milano": il comune è dopo ("Zone" è anche un comune bresciano)
+      const pezzo = pezzoGrezzo.replace(/^\s*(?:zone limitrofe a|zone limitrofe|zona di|zona|vicinanze(?: di)?|dintorni di|nei pressi di|area di|hinterland(?: (?:nord|sud|est|ovest))?(?: di)?)\s+/i, '');
       const parole = pezzo.trim().split(/\s+/);
       if (!/^[A-ZÀ-Ü]/.test(parole[0] || '')) continue;
       // prova le prime 1-5 parole come nome di comune, dalla più lunga
@@ -265,8 +275,12 @@ export function scegliLuogo({ luogo: campo = '', testo = '', titolo = '', url = 
   const dich = luogoDichiarato(testo);
   // più sedi dichiarate ("Roma o Milano") che comprendono quella del campo: vale il campo
   const nelDichiarato = dalCampo?.comune && dich && norm(dich.testo).includes(norm(String(dalCampo.comune).split('/')[0]));
-  if (dich?.comune && !nelDichiarato) { const { testo: _t, ...l } = dich; return l; }
-  if (dich?.sigla && dalCampo?.comune && dalCampo.sigla === dich.sigla && !dich.testo.toLowerCase().includes(String(dalCampo.comune).toLowerCase().split('/')[0])) return { comune: null, sigla: dich.sigla, provincia: dich.provincia, regione: dich.regione };
+  const soloProvincia = dich && /provincia di|in provincia|hinterland|zone limitrofe|dintorni/i.test(dich.testo);
+  if (dich?.comune && (!nelDichiarato || (soloProvincia && norm(dich.comune) !== norm(String(dalCampo.comune))))) { const { testo: _t, ...l } = dich; return l; }
+  // "provincia di Lecco (LC)", "Hinterland Nord Milano": la provincia, non il capoluogo (controllo del 21/12)
+  if (dich?.sigla && dalCampo?.comune && dalCampo.sigla === dich.sigla && (soloProvincia || !dich.testo.toLowerCase().includes(String(dalCampo.comune).toLowerCase().split('/')[0]))) return { comune: null, sigla: dich.sigla, provincia: dich.provincia, regione: dich.regione };
+  // "Job location: Club Med in Italy or France": più paesi, il campo (sede dell'ufficio) non dice il posto di lavoro
+  if (/location:\s*[^.\n]{0,40}\b(?:italy|italia)\s+(?:or|o|and|e|\/)\s+(?:france|francia|spain|spagna|switzerland|svizzera|greece|grecia|portugal|portogallo|abroad|estero)\b/i.test(testo)) return null;
   if (dalCampo?.comune) return dalCampo;
   const candidati = [luogoDalTesto(testo), luogoDalTitolo(titolo), luogoDaUrl(url), sede ? trovaLuogo(sede) : null];
   const compatibile = (c) => c?.comune && (!dalCampo || (dalCampo.sigla ? c.sigla === dalCampo.sigla : !dalCampo.regione || c.regione === dalCampo.regione));
