@@ -1,6 +1,6 @@
 # Piano per il traffico e per le statistiche delle visite
 
-Preparato il 21/12/2026. **Niente è attivo**: si fa solo dopo l'ok di Christian.
+Preparato il 21/12/2026. **Approvato da Christian il 21/12: Cloudflare Pages + Cloudflare Web Analytics, da attivare prima del lancio (non ora).**
 
 ## Quanto pesa una visita oggi
 

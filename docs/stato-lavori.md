@@ -1,5 +1,36 @@
 # Stato dei lavori: dove ripartire (aggiornato il 20/12/2026)
 
+## 21/12 pomeriggio (4): copie di pagine di terzi fuori dal repository pubblico, email, hosting
+
+Decisioni di Christian (14:39).
+
+**Copie di pagine di terzi**
+- data/verifica/<cartelle> (pagine degli annunci salvate per le verifiche, 8 cartelle) e data/tos (pagine legali e di carriera scaricate, 111 cartelle) sono stati tolti dal repository pubblico.
+- Cronologia riscritta con git filter-repo e push forzato.
+- Verifica su un clone nuovo: 0 percorsi vietati e 0 file con l'intestazione delle pagine salvate in tutti i 303 commit.
+- Restano pubblici i file nostri di data/verifica: misure, risposte dell'AI sul campione, audit.
+- Nuovo posto delle copie: il repository PRIVATO Blazi2002/paga-in-chiaro-privato.
+  - Da creare: lo crea Christian; io non posso creare repository da qui.
+  - I workflow verifica.yml e scarica-tos.yml lo scaricano in ./privato con il secret PRIVATO_TOKEN e ci salvano le pagine.
+  - Gli script leggono da privato/ (scripts/privato.mjs).
+  - Finché il repository e il secret non ci sono, quei due workflow si fermano al primo passo.
+- Copia di sicurezza: archivio inviato a Christian (paga-in-chiaro-privato-copie-2026-12-21.tar.gz) e cartella privato/ nel clone di lavoro (ignorata da git).
+- Blocchi contro il ritorno delle copie:
+  - .gitignore;
+  - test (test/copie.test.js);
+  - hook pre-commit (.githooks, attivo con `git config core.hooksPath .githooks`);
+  - workflow controllo-copie.yml su ogni push.
+- Come per la chiave Adzuna: GitHub può tenere i vecchi commit raggiungibili per indirizzo diretto finché non li pulisce. La pulizia completa si chiede al supporto di GitHub.
+
+**Email**
+- pagainchiaro.contatti@gmail.com in note legali e privacy.
+- Nelle pagine l'indirizzo è composto dal browser (nell'HTML non c'è in chiaro; senza JavaScript si legge "[chiocciola]").
+- La segnalazione su GitHub resta come alternativa.
+- L'indirizzo è anche nelle firme delle bozze in docs/email-da-mandare.md.
+- Come gestore: "Christian" e l'account GitHub.
+
+**Hosting**: Cloudflare Pages e Cloudflare Web Analytics approvati, da attivare prima del lancio (piano in docs/piano-traffico-e-statistiche.md).
+
 ## 21/12 pomeriggio (3): pre-lancio
 
 Decisioni di Christian (14:12):
