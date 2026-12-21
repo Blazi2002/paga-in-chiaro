@@ -317,3 +317,4 @@ Chi ha un clone vecchio del repository deve rifarlo da zero.
 - Modello: niente account, dati personali, pagamenti; solo traffico e notorietà.
 - Priorità nuove: PA prima (report entro il 24/12), poi aziende per annunci con RAL stimati, pagine SEO prima del lancio, mappa delle fonti dopo.
 - Dominio https://pagainchiaro.it: canonical su tutte le pagine, robots.txt (addestramento AI bloccato), sitemap.xml generata da prepara-sito. Niente CNAME finché il DNS non è attivo.
+- 20:43: canonical, sitemap e dati strutturati tornano su blazi2002.github.io/paga-in-chiaro (sources/sito.json); passaggio a pagainchiaro.it pronto in scripts/passa-al-dominio.mjs e .github/workflows/dominio.yml (si ferma se DNS o HTTPS non sono pronti). Pagine per Google in parallelo, prime pronte entro il 3/1.

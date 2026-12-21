@@ -73,6 +73,21 @@ Deciso il 21/12 alle 20:34.
 
 **https://pagainchiaro.it** è l'indirizzo definitivo per canonical, sitemap, robots.txt, dati strutturati e pagine SEO (21/12).
 
+**Correzione del 21/12 alle 20:43.** Finché il dominio non risponde, canonical, sitemap e dati strutturati restano sull'indirizzo attuale (https://blazi2002.github.io/paga-in-chiaro): un canonical verso un dominio irraggiungibile può far togliere le pagine da Google.
+
+Il robots.txt resta com'è.
+
+Il passaggio è pronto e si fa con un solo comando, il giorno in cui il dominio funziona: il workflow "Passa al dominio" (oppure `npm run passa-al-dominio`).
+
+1. Controlla che il DNS punti a GitHub Pages.
+2. Imposta il dominio nelle impostazioni Pages, se il token può farlo.
+3. Aspetta che https://pagainchiaro.it serva il sito.
+4. Solo a quel punto cambia canonical, og:url, dati strutturati, sitemap e CNAME, e ripubblica.
+
+Se un controllo non passa, non cambia niente.
+
+Il redirect 301 da blazi2002.github.io lo fa GitHub Pages da solo. A Christian restano Search Console (proprietà Dominio con verifica TXT su Cloudflare) e l'invio della sitemap.
+
 - Lo ha comprato Christian su Aruba; è in attesa della validazione DNS del Registro .it.
 - È già su Cloudflare (piano Free, stato Pending), con nameserver asa.ns.cloudflare.com e wesley.ns.cloudflare.com. Christian li imposta su Aruba appena il dominio è attivo.
 - Bot su Cloudflare: ricerca e agenti consentiti, bot di addestramento AI bloccati.
@@ -157,7 +172,10 @@ Il dominio lo compra Christian prima del lancio (21/12).
    - Dove il riuso citando la fonte è consentito, si collega passando dal cancello di qualità. Lo stipendio viene dal bando o dalla tabella del contratto pubblico, e la scheda lo dichiara.
    - Report entro il 24/12.
 2. **Aziende "da_fare" e "in_attesa".** Prima quelle con più annunci con RAL stimati, poi il Sud, poi i settori qualificati.
-3. **Pagine per Google (SEO), da pubblicare prima del lancio.**
+3. **Pagine per Google (SEO).**
+   - Corretto il 21/12 alle 20:43: si fanno in parallelo ai punti 1 e 2, non dopo.
+   - Le prime (città o regione × settore, e "Stipendi") devono essere pronte entro il 3/1, per pubblicarle appena il dominio è attivo e dare a Google almeno due settimane prima del lancio.
+   - Si aggiornano da sole a ogni giro con i nuovi annunci.
    - Una pagina per ogni combinazione di città o regione e settore con abbastanza annunci (es. "Lavoro con RAL a Milano – Tech e IT").
    - Pagine "Stipendi" per settore e città.
    - Ogni pagina ha titolo, descrizione, dati strutturati JobPosting, sitemap e link interni.

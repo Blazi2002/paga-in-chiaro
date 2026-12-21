@@ -1,0 +1,6 @@
+{
+ "nota": "Indirizzo pubblico del sito (canonical, sitemap, dati strutturati, pagine per Google). Finché pagainchiaro.it non risponde resta l'indirizzo GitHub Pages (decisione di Christian del 21/12, 20:43: un canonical verso un dominio irraggiungibile può far togliere le pagine da Google). Il passaggio si fa con un solo comando: npm run passa-al-dominio.",
+ "attuale": "https://blazi2002.github.io/paga-in-chiaro",
+ "dominio": "https://pagainchiaro.it",
+ "dominioAttivo": false
+}

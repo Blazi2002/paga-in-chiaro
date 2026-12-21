@@ -1,0 +1,71 @@
+# Passaggio a pagainchiaro.it con un solo comando (decisione di Christian del 21/12/2026): si lancia a mano il giorno
+# in cui il dominio funziona. Si ferma senza cambiare niente se il DNS non punta a GitHub Pages o se il dominio non
+# serve ancora il sito. Il redirect da blazi2002.github.io lo fa GitHub Pages da solo (301).
+name: Passa al dominio
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: aggiorna
+  cancel-in-progress: false
+jobs:
+  dominio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Il DNS punta a GitHub Pages?
+        run: node scripts/passa-al-dominio.mjs --solo-dns
+      - name: Dominio nelle impostazioni Pages (se il token può; altrimenti va fatto a mano)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          H=$(node -e "console.log(new URL(JSON.parse(require('fs').readFileSync('sources/sito.json','utf8')).dominio).hostname)")
+          gh api -X PUT "repos/${{ github.repository }}/pages" -f cname="$H" && echo "Dominio $H impostato su Pages"
+      - name: Aspetta che il dominio serva il sito (fino a 15 minuti, certificato HTTPS compreso)
+        run: |
+          for i in $(seq 1 15); do
+            node scripts/passa-al-dominio.mjs --solo-controlli && exit 0
+            sleep 60
+          done
+          exit 1
+      - name: Cambia l'indirizzo pubblico
+        run: node scripts/passa-al-dominio.mjs
+      - run: npm test
+      - name: "Salva (un push del bot non fa ripartire gli altri workflow, la pubblicazione è nel job sotto)"
+        run: |
+          git config user.name "paga-in-chiaro-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add index.html privacy.html note-legali.html sources/sito.json
+          git commit -m "Indirizzo pubblico: pagainchiaro.it"
+          git push
+
+  pubblica:
+    needs: dominio
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Solo i file del sito (con sitemap e CNAME del dominio)
+        run: node scripts/prepara-sito.mjs _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

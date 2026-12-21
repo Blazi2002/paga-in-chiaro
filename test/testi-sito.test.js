@@ -45,16 +45,35 @@ test('email di contatto: nelle pagine non c\'è in chiaro (la compone il browser
 });
 
 test('dominio definitivo pagainchiaro.it (21/12): canonical su ogni pagina, sitemap e robots.txt', async () => {
-  const { DOMINIO, sitemap, FILE_SITO } = await import('../scripts/prepara-sito.mjs');
-  assert.equal(DOMINIO, 'https://pagainchiaro.it');
+  // fino al passaggio (npm run passa-al-dominio) l'indirizzo pubblico resta GitHub Pages (decisione del 21/12, 20:43)
+  const { DOMINIO, INDIRIZZO, sitemap, FILE_SITO } = await import('../scripts/prepara-sito.mjs');
+  const sito = JSON.parse(readFileSync('sources/sito.json', 'utf8'));
+  assert.equal(sito.dominio, 'https://pagainchiaro.it');
+  assert.equal(INDIRIZZO, sito.dominioAttivo ? sito.dominio : sito.attuale);
+  assert.equal(DOMINIO, INDIRIZZO);
+  const esc = (x) => x.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');
   for (const [f, p] of [['index.html', '/'], ['privacy.html', '/privacy.html'], ['note-legali.html', '/note-legali.html']]) {
-    assert.match(readFileSync(f, 'utf8'), new RegExp(`<link rel="canonical" href="https://pagainchiaro\\.it${p.replace('.', '\\.')}">`), f);
+    const html = readFileSync(f, 'utf8');
+    assert.match(html, new RegExp(`<link rel="canonical" href="${esc(INDIRIZZO + p)}">`), f);
+    if (!sito.dominioAttivo) assert.doesNotMatch(html, /pagainchiaro\.it/, `${f}: nessun indirizzo verso il dominio non ancora attivo`);
   }
   const sm = sitemap(['/'], '2026-12-21');
-  assert.match(sm, /<loc>https:\/\/pagainchiaro\.it\/<\/loc>/);
+  assert.ok(sm.includes(`<loc>${INDIRIZZO}/</loc>`));
   const robots = readFileSync('robots.txt', 'utf8');
   assert.match(robots, /Sitemap: https:\/\/pagainchiaro\.it\/sitemap\.xml/);
   assert.match(robots, /User-agent: GPTBot\nDisallow: \//); // niente addestramento AI
   assert.doesNotMatch(robots, /Disallow: \/data/); // i dati servono a Google per vedere gli annunci
   assert.ok(FILE_SITO.includes('robots.txt'));
+});
+
+test('passaggio al dominio con un solo comando: cambia tutti gli indirizzi del sito e nient\'altro', async () => {
+  const { cambiaIndirizzo, PAGINE_HTML } = await import('../scripts/passa-al-dominio.mjs');
+  const sito = JSON.parse(readFileSync('sources/sito.json', 'utf8'));
+  for (const f of PAGINE_HTML) {
+    const prima = readFileSync(f, 'utf8');
+    const dopo = cambiaIndirizzo(prima, sito.attuale, sito.dominio);
+    assert.ok(!dopo.includes(sito.attuale), f);
+    assert.match(dopo, /<link rel="canonical" href="https:\/\/pagainchiaro\.it\//, f);
+    assert.equal(dopo.replaceAll(sito.dominio, sito.attuale), prima); // cambia solo l'indirizzo
+  }
 });

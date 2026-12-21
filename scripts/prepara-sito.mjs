@@ -1,14 +1,17 @@
 // Prepara la cartella pubblicata (_site) con SOLO i file del sito: pagine, codice del browser e dati pubblici.
 // Restano fuori le fonti, i documenti e gli script (le copie di pagine di terzi sono solo nel repository privato),
 // le fonti, i documenti e gli script: il sito non deve servire copie di pagine di terzi (note legali, 21/12).
-import { cpSync, existsSync, mkdirSync, rmSync, readdirSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, rmSync, readdirSync, writeFileSync, readFileSync } from 'node:fs';
 
 export const FILE_SITO = ['index.html', 'privacy.html', 'note-legali.html', 'robots.txt', 'src', 'data/elenco.json', 'data/stats.json', 'data/dettagli'];
-// indirizzo definitivo (decisione del 21/12): canonical, sitemap, robots.txt e dati strutturati usano questo
-export const DOMINIO = 'https://pagainchiaro.it';
+// indirizzo pubblico (sources/sito.json): GitHub Pages finché pagainchiaro.it non risponde, poi il dominio
+// (npm run passa-al-dominio). Canonical, sitemap e dati strutturati usano questo.
+const SITO = JSON.parse(readFileSync(new URL('../sources/sito.json', import.meta.url), 'utf8'));
+export const INDIRIZZO = SITO.dominioAttivo ? SITO.dominio : SITO.attuale;
+export const DOMINIO = INDIRIZZO; // nome vecchio, stesso valore
 export const PAGINE = ['/', '/privacy.html', '/note-legali.html'];
 export function sitemap(pagine = PAGINE, oggi = new Date().toISOString().slice(0, 10)) {
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pagine.map((p) => `  <url><loc>${DOMINIO}${p}</loc><lastmod>${oggi}</lastmod></url>`).join('\n')}\n</urlset>\n`;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pagine.map((p) => `  <url><loc>${INDIRIZZO}${p}</loc><lastmod>${oggi}</lastmod></url>`).join('\n')}\n</urlset>\n`;
 }
 
 export function preparaSito(dest = '_site') {
@@ -21,6 +24,8 @@ export function preparaSito(dest = '_site') {
     copiati.push(f);
   }
   writeFileSync(`${dest}/sitemap.xml`, sitemap());
+  // dominio attivo: file CNAME per GitHub Pages (con deploy da Actions il dominio va anche impostato nelle impostazioni Pages)
+  if (SITO.dominioAttivo) writeFileSync(`${dest}/CNAME`, new URL(SITO.dominio).hostname + '\n');
   copiati.push('sitemap.xml');
   return copiati;
 }

@@ -6,6 +6,6 @@
 4. **Crescita**:
    - a) Pubblica amministrazione: report entro il 24/12 (inPA, Gazzetta Ufficiale, poi ASL, aziende ospedaliere, università, enti di ricerca).
    - b) Aziende "da fare" e "in attesa" ordinate per annunci con RAL stimati, poi Sud, poi qualificati: da fare dopo il punto a).
-   - c) Pagine per Google con dominio pagainchiaro.it: prima del lancio.
+   - c) Pagine per Google, in parallelo ad a) e b): le prime pronte entro il 3/1, aggiornate a ogni giro, pubblicate appena il dominio è attivo.
    - d) Mappa delle fonti: dopo a) e b).
-5. **Dominio pagainchiaro.it**: indirizzo definitivo; lista dei passi per Christian entro il 5/1.
+5. **Dominio pagainchiaro.it**: per ora canonical e sitemap sull'indirizzo attuale; passaggio pronto con un solo comando (workflow "Passa al dominio"); lista dei passi per Christian entro il 5/1.
