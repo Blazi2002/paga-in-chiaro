@@ -1,0 +1,1428 @@
+{
+"nota": "Decisioni a mano dal titolo e dalla pagina, prima di guardare il pubblicato (21/12). comune '' = vuoto accettato.",
+"decisioni": {
+"39": {
+"settore": [
+"Produzione e operai"
+],
+"comune": [
+"Modena"
+],
+"provincia": [
+"MO"
+],
+"modalita": [
+"In sede"
+]
+},
+"63": {
+"settore": [
+"Consulenza e progetti",
+"Ingegneria e R&D"
+],
+"comune": [
+"San Donato Milanese"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"96": {
+"settore": [
+"Assistenza clienti",
+"Vendite e business"
+],
+"comune": [
+"Roma",
+""
+],
+"provincia": [
+"RM",
+""
+],
+"modalita": [
+"Da remoto"
+]
+},
+"36": {
+"settore": [
+"Tecnici ed edilizia"
+],
+"comune": [
+""
+],
+"provincia": [
+"LC"
+],
+"modalita": [
+"In sede"
+]
+},
+"6": {
+"settore": [
+"HR, legale e uffici",
+"Pulizie e servizi",
+"Ristorazione e turismo"
+],
+"comune": [
+"Treviso"
+],
+"provincia": [
+"TV"
+],
+"modalita": [
+"In sede"
+]
+},
+"79": {
+"settore": [
+"Assistenza clienti"
+],
+"comune": [
+"Assago"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede",
+"Ibrido"
+]
+},
+"27": {
+"settore": [
+"Tech e IT"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"29": {
+"settore": [
+"Pulizie e servizi",
+"Tech e IT"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"54": {
+"settore": [
+"Produzione e operai"
+],
+"comune": [
+"Trofarello"
+],
+"provincia": [
+"TO"
+],
+"modalita": [
+"In sede"
+]
+},
+"61": {
+"settore": [
+"Marketing e design",
+"Consulenza e progetti"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede",
+"Ibrido"
+]
+},
+"51": {
+"settore": [
+"Logistica e magazzino"
+],
+"comune": [
+"Falconara Marittima"
+],
+"provincia": [
+"AN"
+],
+"modalita": [
+"In sede"
+]
+},
+"18": {
+"settore": [
+"Negozi e supermercati"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"28": {
+"settore": [
+"Finanza e amministrazione"
+],
+"comune": [
+"Novate Milanese",
+""
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"45": {
+"settore": [
+"Tecnici ed edilizia"
+],
+"comune": [
+"Jesi"
+],
+"provincia": [
+"AN"
+],
+"modalita": [
+"In sede"
+]
+},
+"42": {
+"settore": [
+"Tecnici ed edilizia"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"64": {
+"settore": [
+"Consulenza e progetti",
+"Marketing e design"
+],
+"comune": [
+"",
+"Torino"
+],
+"provincia": [
+"",
+"TO"
+],
+"modalita": [
+"Ibrido"
+]
+},
+"88": {
+"settore": [
+"Sanità e assistenza"
+],
+"comune": [
+"Torino"
+],
+"provincia": [
+"TO"
+],
+"modalita": [
+"In sede"
+]
+},
+"16": {
+"settore": [
+"Negozi e supermercati"
+],
+"comune": [
+"Telve"
+],
+"provincia": [
+"TN"
+],
+"modalita": [
+"In sede"
+]
+},
+"76": {
+"settore": [
+"Logistica e magazzino"
+],
+"comune": [
+"Torrazza Piemonte"
+],
+"provincia": [
+"TO"
+],
+"modalita": [
+"In sede"
+]
+},
+"83": {
+"settore": [
+"Sanità e assistenza"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"8": {
+"settore": [
+"Marketing e design",
+"Ingegneria e R&D",
+"Vendite e business"
+],
+"comune": [
+"Bresso"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede",
+"Ibrido"
+]
+},
+"71": {
+"settore": [
+"Vendite e business"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede",
+"Ibrido"
+]
+},
+"73": {
+"settore": [
+"Vendite e business"
+],
+"comune": [
+"Ferrara"
+],
+"provincia": [
+"FE"
+],
+"modalita": [
+"In sede"
+]
+},
+"25": {
+"settore": [
+"Tech e IT",
+"Ingegneria e R&D"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"1": {
+"settore": [
+"Ristorazione e turismo"
+],
+"comune": [
+"Roma"
+],
+"provincia": [
+"RM"
+],
+"modalita": [
+"In sede"
+]
+},
+"95": {
+"settore": [
+"Assistenza clienti",
+"Vendite e business",
+"Tech e IT"
+],
+"comune": [
+"",
+"Milano"
+],
+"provincia": [
+"",
+"MI"
+],
+"modalita": [
+"Da remoto"
+]
+},
+"85": {
+"settore": [
+"Sanità e assistenza"
+],
+"comune": [
+"Rozzano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"67": {
+"settore": [
+"Pulizie e servizi",
+"Tech e IT"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"13": {
+"settore": [
+"Tech e IT"
+],
+"comune": [
+"Napoli"
+],
+"provincia": [
+"NA"
+],
+"modalita": [
+"In sede",
+"Ibrido"
+]
+},
+"80": {
+"settore": [
+"HR, legale e uffici"
+],
+"comune": [
+"Milano",
+"Roma"
+],
+"provincia": [
+"MI",
+"RM"
+],
+"modalita": [
+"Ibrido"
+]
+},
+"84": {
+"settore": [
+"Sanità e assistenza"
+],
+"comune": [
+"Torino"
+],
+"provincia": [
+"TO"
+],
+"modalita": [
+"In sede"
+]
+},
+"78": {
+"settore": [
+"HR, legale e uffici",
+"Marketing e design",
+"Consulenza e progetti"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede",
+"Ibrido"
+]
+},
+"91": {
+"settore": [
+"Pulizie e servizi"
+],
+"comune": [
+"Trieste"
+],
+"provincia": [
+"TS"
+],
+"modalita": [
+"In sede"
+]
+},
+"90": {
+"settore": [
+"Pulizie e servizi"
+],
+"comune": [
+"Comacchio"
+],
+"provincia": [
+"FE"
+],
+"modalita": [
+"In sede"
+]
+},
+"52": {
+"settore": [
+"Logistica e magazzino"
+],
+"comune": [
+"Resana"
+],
+"provincia": [
+"TV"
+],
+"modalita": [
+"In sede",
+"Ibrido"
+]
+},
+"92": {
+"settore": [
+"Pulizie e servizi",
+"Logistica e magazzino",
+"Altro"
+],
+"comune": [
+"Venezia"
+],
+"provincia": [
+"VE"
+],
+"modalita": [
+"In sede"
+]
+},
+"68": {
+"settore": [
+"Finanza e amministrazione"
+],
+"comune": [
+"Torino"
+],
+"provincia": [
+"TO"
+],
+"modalita": [
+"In sede"
+]
+},
+"33": {
+"settore": [
+"Finanza e amministrazione"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede",
+"Ibrido"
+]
+},
+"5": {
+"settore": [
+"Ristorazione e turismo"
+],
+"comune": [
+"Como"
+],
+"provincia": [
+"CO"
+],
+"modalita": [
+"In sede"
+]
+},
+"53": {
+"settore": [
+"Produzione e operai",
+"Pulizie e servizi"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"59": {
+"settore": [
+"Consulenza e progetti"
+],
+"comune": [
+""
+],
+"provincia": [
+""
+],
+"modalita": [
+"Ibrido",
+"In sede"
+]
+},
+"7": {
+"settore": [
+"Ingegneria e R&D"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede",
+"Ibrido"
+]
+},
+"49": {
+"settore": [
+"Logistica e magazzino"
+],
+"comune": [
+"Palazzolo sull'Oglio",
+""
+],
+"provincia": [
+"BS"
+],
+"modalita": [
+"In sede"
+]
+},
+"87": {
+"settore": [
+"Sanità e assistenza"
+],
+"comune": [
+"Torino"
+],
+"provincia": [
+"TO"
+],
+"modalita": [
+"In sede"
+]
+},
+"3": {
+"settore": [
+"Ristorazione e turismo"
+],
+"comune": [
+"Asti"
+],
+"provincia": [
+"AT"
+],
+"modalita": [
+"In sede"
+]
+},
+"19": {
+"settore": [
+"Negozi e supermercati"
+],
+"comune": [
+"Comacchio"
+],
+"provincia": [
+"FE"
+],
+"modalita": [
+"In sede"
+]
+},
+"14": {
+"settore": [
+"Negozi e supermercati"
+],
+"comune": [
+"Gorizia"
+],
+"provincia": [
+"GO"
+],
+"modalita": [
+"In sede"
+]
+},
+"17": {
+"settore": [
+"Negozi e supermercati"
+],
+"comune": [
+"Dormelletto"
+],
+"provincia": [
+"NO"
+],
+"modalita": [
+"In sede"
+]
+},
+"70": {
+"settore": [
+"Ingegneria e R&D",
+"Produzione e operai"
+],
+"comune": [
+"Colonnella"
+],
+"provincia": [
+"TE"
+],
+"modalita": [
+"In sede"
+]
+},
+"89": {
+"settore": [
+"Pulizie e servizi"
+],
+"comune": [
+"Scandicci"
+],
+"provincia": [
+"FI"
+],
+"modalita": [
+"In sede"
+]
+},
+"82": {
+"settore": [
+"HR, legale e uffici",
+"Ingegneria e R&D"
+],
+"comune": [
+"Napoli"
+],
+"provincia": [
+"NA"
+],
+"modalita": [
+"In sede"
+]
+},
+"94": {
+"settore": [
+"Pulizie e servizi"
+],
+"comune": [
+"Cittadella"
+],
+"provincia": [
+"PD"
+],
+"modalita": [
+"In sede"
+]
+},
+"38": {
+"settore": [
+"Produzione e operai",
+"Ingegneria e R&D"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"77": {
+"settore": [
+"HR, legale e uffici"
+],
+"comune": [
+"Bologna"
+],
+"provincia": [
+"BO"
+],
+"modalita": [
+"In sede"
+]
+},
+"4": {
+"settore": [
+"Ristorazione e turismo"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"20": {
+"settore": [
+"Negozi e supermercati"
+],
+"comune": [
+"Fano"
+],
+"provincia": [
+"PU"
+],
+"modalita": [
+"In sede"
+]
+},
+"23": {
+"settore": [
+"Tech e IT",
+"Consulenza e progetti"
+],
+"comune": [
+"Trento"
+],
+"provincia": [
+"TN"
+],
+"modalita": [
+"In sede"
+]
+},
+"30": {
+"settore": [
+"Finanza e amministrazione",
+"HR, legale e uffici"
+],
+"comune": [
+"Grado"
+],
+"provincia": [
+"GO"
+],
+"modalita": [
+"In sede"
+]
+},
+"44": {
+"settore": [
+"Tecnici ed edilizia"
+],
+"comune": [
+"Grado"
+],
+"provincia": [
+"GO"
+],
+"modalita": [
+"In sede"
+]
+},
+"11": {
+"settore": [
+"Ingegneria e R&D",
+"Sanità e assistenza"
+],
+"comune": [
+"Parma"
+],
+"provincia": [
+"PR"
+],
+"modalita": [
+"Ibrido",
+"In sede"
+]
+},
+"21": {
+"settore": [
+"Consulenza e progetti"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"Ibrido"
+]
+},
+"15": {
+"settore": [
+"Ristorazione e turismo",
+"Negozi e supermercati"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"57": {
+"settore": [
+"Marketing e design"
+],
+"comune": [
+"Modena"
+],
+"provincia": [
+"MO"
+],
+"modalita": [
+"In sede"
+]
+},
+"37": {
+"settore": [
+"Produzione e operai",
+"Tecnici ed edilizia"
+],
+"comune": [
+"Osnago"
+],
+"provincia": [
+"LC"
+],
+"modalita": [
+"In sede"
+]
+},
+"55": {
+"settore": [
+"Ristorazione e turismo"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"43": {
+"settore": [
+"Tecnici ed edilizia"
+],
+"comune": [
+"Cuvio"
+],
+"provincia": [
+"VA"
+],
+"modalita": [
+"In sede"
+]
+},
+"31": {
+"settore": [
+"Finanza e amministrazione"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"62": {
+"settore": [
+"Ingegneria e R&D",
+"Consulenza e progetti"
+],
+"comune": [
+"Roma"
+],
+"provincia": [
+"RM"
+],
+"modalita": [
+"Ibrido",
+"In sede"
+]
+},
+"22": {
+"settore": [
+"Tech e IT"
+],
+"comune": [
+"Treviso",
+"Milano",
+"Bergamo",
+"Bologna",
+"Parma",
+"Bolzano"
+],
+"provincia": [
+"TV",
+"MI",
+"BG",
+"BO",
+"PR",
+"BZ"
+],
+"modalita": [
+"Ibrido"
+]
+},
+"69": {
+"settore": [
+"Tecnici ed edilizia",
+"Ristorazione e turismo"
+],
+"comune": [
+""
+],
+"provincia": [
+""
+],
+"modalita": [
+"In sede"
+]
+},
+"24": {
+"settore": [
+"Tech e IT"
+],
+"comune": [
+"Roma"
+],
+"provincia": [
+"RM"
+],
+"modalita": [
+"Ibrido"
+]
+},
+"10": {
+"settore": [
+"Ingegneria e R&D"
+],
+"comune": [
+"Firenze"
+],
+"provincia": [
+"FI"
+],
+"modalita": [
+"In sede"
+]
+},
+"66": {
+"settore": [
+"Ingegneria e R&D",
+"Tecnici ed edilizia"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede",
+"Ibrido"
+]
+},
+"86": {
+"settore": [
+"Sanità e assistenza",
+"HR, legale e uffici"
+],
+"comune": [
+"Rozzano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"50": {
+"settore": [
+"Logistica e magazzino"
+],
+"comune": [
+"Cernusco Lombardone"
+],
+"provincia": [
+"LC"
+],
+"modalita": [
+"In sede"
+]
+},
+"41": {
+"settore": [
+"Marketing e design",
+"Vendite e business"
+],
+"comune": [
+"Bologna"
+],
+"provincia": [
+"BO"
+],
+"modalita": [
+"In sede"
+]
+},
+"46": {
+"settore": [
+"Tecnici ed edilizia"
+],
+"comune": [
+"Civitanova Marche"
+],
+"provincia": [
+"MC"
+],
+"modalita": [
+"In sede"
+]
+},
+"26": {
+"settore": [
+"Tech e IT"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"Ibrido"
+]
+},
+"74": {
+"settore": [
+"Finanza e amministrazione",
+"Vendite e business"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede",
+"Ibrido"
+]
+},
+"93": {
+"settore": [
+"Pulizie e servizi"
+],
+"comune": [
+"Fiumicino"
+],
+"provincia": [
+"RM"
+],
+"modalita": [
+"In sede"
+]
+},
+"60": {
+"settore": [
+"Consulenza e progetti",
+"Tech e IT"
+],
+"comune": [
+"Parma"
+],
+"provincia": [
+"PR"
+],
+"modalita": [
+"Ibrido",
+"In sede"
+]
+},
+"12": {
+"settore": [
+"Ingegneria e R&D"
+],
+"comune": [
+"Lomazzo"
+],
+"provincia": [
+"CO"
+],
+"modalita": [
+"Ibrido"
+]
+},
+"75": {
+"settore": [
+"Logistica e magazzino"
+],
+"comune": [
+"Verona"
+],
+"provincia": [
+"VR"
+],
+"modalita": [
+"Ibrido",
+"In sede"
+]
+},
+"2": {
+"settore": [
+"Ristorazione e turismo"
+],
+"comune": [
+"Torino"
+],
+"provincia": [
+"TO"
+],
+"modalita": [
+"In sede"
+]
+},
+"48": {
+"settore": [
+"Logistica e magazzino",
+"Tech e IT"
+],
+"comune": [
+"Milano",
+"Reggio Emilia",
+""
+],
+"provincia": [
+"MI",
+"RE",
+""
+],
+"modalita": [
+"In sede"
+]
+},
+"56": {
+"settore": [
+"Marketing e design"
+],
+"comune": [
+"Veduggio con Colzano"
+],
+"provincia": [
+"MB"
+],
+"modalita": [
+"Ibrido",
+"In sede"
+]
+},
+"81": {
+"settore": [
+"Vendite e business"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"47": {
+"settore": [
+"Logistica e magazzino"
+],
+"comune": [
+"Levate",
+""
+],
+"provincia": [
+"BG"
+],
+"modalita": [
+"In sede"
+]
+},
+"32": {
+"settore": [
+"Finanza e amministrazione"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"40": {
+"settore": [
+"Produzione e operai"
+],
+"comune": [
+"Casale Monferrato"
+],
+"provincia": [
+"AL"
+],
+"modalita": [
+"In sede"
+]
+},
+"34": {
+"settore": [
+"Marketing e design"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"Ibrido"
+]
+},
+"58": {
+"settore": [
+"HR, legale e uffici"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"72": {
+"settore": [
+"Assistenza clienti",
+"Tecnici ed edilizia"
+],
+"comune": [
+"Garbagnate Milanese"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"35": {
+"settore": [
+"Tecnici ed edilizia"
+],
+"comune": [
+"Balvano"
+],
+"provincia": [
+"PZ"
+],
+"modalita": [
+"In sede"
+]
+},
+"9": {
+"settore": [
+"Ingegneria e R&D",
+"Tecnici ed edilizia"
+],
+"comune": [
+"Milano"
+],
+"provincia": [
+"MI"
+],
+"modalita": [
+"In sede"
+]
+},
+"65": {
+"settore": [
+"Finanza e amministrazione",
+"Consulenza e progetti"
+],
+"comune": [
+"Genova"
+],
+"provincia": [
+"GE"
+],
+"modalita": [
+"Ibrido"
+]
+}
+}
+}
