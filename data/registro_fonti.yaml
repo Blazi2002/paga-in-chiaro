@@ -1138,7 +1138,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "Leva 3: nessuna sitemap degli annunci sul dominio aziendale (nessuno schema di annunci nel sitemap); resta bloccata (solo Workday). Workday: bloccata | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: solo uso non commerciale (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Già note come bloccate"
 - azienda: "Italgas"
@@ -1391,7 +1391,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "Leva 3: nessuna sitemap degli annunci sul dominio aziendale (nessuno schema di annunci nel sitemap); resta bloccata (solo Workday). Workday: bloccata"
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: nessuna condizione d'uso trovata sul sito (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Già note come bloccate"
 - azienda: "Allianz"
@@ -2106,14 +2106,14 @@
   endpoint: "https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://www.workday.com/en-us/legal.html"
+  tos_url: "https://www.workday.com/en-us/legal/site-terms.html"
   tos_esito: "silente"
   tos_estratto: ""
   stato: "bloccata"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "Workday: bloccata"
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: condizioni del sito Workday: niente raccolta automatica (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Elastic"
@@ -2138,18 +2138,18 @@
   gruppo: ""
   settore: "Tech e IT"
   sito_carriere: "https://www.salesforce.com/company/careers/?bc=HL"
-  ats: ""
+  ats: "workday"
   endpoint: ""
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://www.salesforce.com/company/legal/sfdc-website-terms-of-service/?bc=HL"
+  tos_url: "https://www.salesforce.com/company/legal/"
   tos_esito: "silente"
   tos_estratto: "that if you send us any information, ideas, suggestions, or other communications to us, those communications will not be confidential. Moreover, unless we tell you otherwise, we reserve the right to reproduce, use, disclose, and distribute such communications without any obligation to you. F. Content Posted by Others We are not responsible for, and do not endorse, Content posted by any other perso"
-  stato: "portale_non_trovato"
+  stato: "in_attesa"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: uso dei contenuti solo con permesso (non chiaro se vale per Workday) (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Snowflake"
@@ -2383,7 +2383,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "sito carriere: 403/429 o verifica anti-bot"
+  note: "403 anche al tentativo del 21/12: non si riprova (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Adyen"
@@ -2629,10 +2629,11 @@
   endpoint: "https://api.smartrecruiters.com/v1/companies/ni/postings?country=it"
   robots_ok: false
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://developers.smartrecruiters.com/docs/posting-api ; https://www.soprasteria.it/footer/termini-di-utilizzo"
-  tos_esito: "silente"
-  tos_estratto: "per scopi strettamente privati e non commerciali. 5.1. Documenti disponibili sul sito Per quanto riguarda i documenti disponibili sul Sito, che l'Utente è espressamente invitato a scaricare, la loro riproduzione è autorizzata solo a scopo informativo e per uso personale. Qualsiasi riproduzione e utilizzo di qualsiasi copia per qualsiasi altro scopo è severamente vietata e soggetta a preventivo con"
-  stato: "bloccata"
+  tos_url: "https://www.soprasteria.it/footer/termini-di-utilizzo"
+  tos_esito: "vietata"
+  tos_estratto: "termini di utilizzo: solo uso privato non commerciale; link ipertestuali solo con consenso"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-21 | spenta | richiesta di Christian del 21/12 (collega solo quelle permesse): solo uso privato non commerciale, link vietati senza consenso"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
@@ -2807,18 +2808,18 @@
   gruppo: "Swisscom"
   settore: "Tech e IT"
   sito_carriere: "https://www.vodafone.it/"
-  ats: ""
+  ats: "workday"
   endpoint: ""
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "portale_non_trovato"
+  stato: "in_attesa"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: ""
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: nessuna condizione d'uso trovata sul sito (gruppo Fastweb + Vodafone) (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
 - azienda: "Minsait"
@@ -3420,18 +3421,18 @@
   gruppo: ""
   settore: "Finanza e amministrazione"
   sito_carriere: "https://www.credem.it/content/credem/it/lavora-con-noi.html"
-  ats: ""
+  ats: "oracle"
   endpoint: ""
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "portale_non_trovato"
+  stato: "in_attesa"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: ""
+  note: "note legali non leggibili: il sito mostra una verifica anti-bot. Serve leggerle a mano prima di collegare (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Banche, finanza e assicurazioni"
 - azienda: "Cellnex Italia"
@@ -3569,10 +3570,11 @@
   endpoint: ""
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://it.finecobank.com/banking/condizioni-giovani/"
-  tos_esito: "silente"
-  tos_estratto: ""
-  stato: "portale_non_trovato"
+  tos_url: "https://it.finecobank.com/note-legali/"
+  tos_esito: "vietata"
+  tos_estratto: "note legali: vietati riproduzione, uso e web scraping dei contenuti senza consenso scritto"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-21 | spenta | richiesta di Christian del 21/12 (collega solo quelle permesse): le note legali vietano web scraping e riproduzione senza consenso scritto"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
@@ -3582,7 +3584,7 @@
 - azienda: "BNL BNP Paribas"
   gruppo: "BNP Paribas"
   settore: "Finanza e amministrazione"
-  sito_carriere: "https://bnl.it/careers"
+  sito_carriere: "https://group.bnpparibas/"
   ats: ""
   endpoint: ""
   robots_ok: true
@@ -3590,29 +3592,29 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "portale_non_trovato"
+  stato: "bloccata"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: ""
+  note: "group.bnpparibas risponde 403: non si legge (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Banche, finanza e assicurazioni"
 - azienda: "Banca Sella"
   gruppo: "Gruppo Sella"
   settore: "Finanza e amministrazione"
   sito_carriere: "https://www.sella.it/careers"
-  ats: ""
+  ats: "workday"
   endpoint: ""
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  tos_url: "https://www.sellagroup.eu/note-legali"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "portale_non_trovato"
+  stato: "in_attesa"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: ""
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: nessun divieto trovato (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Banche, finanza e assicurazioni"
 - azienda: "illimity"
@@ -3893,10 +3895,11 @@
   endpoint: ""
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://www.zurich.it/business/attivita-professionali/zurich-professioni-amministrative-e-legali"
-  tos_esito: "silente"
-  tos_estratto: ""
-  stato: "portale_non_trovato"
+  tos_url: "https://www.zurich.it/copyright"
+  tos_esito: "vietata"
+  tos_estratto: "copyright: vietato riprodurre, copiare o pubblicare; solo uso personale non commerciale"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-21 | spenta | richiesta di Christian del 21/12 (collega solo quelle permesse): le condizioni vietano riproduzione e uso commerciale"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
@@ -4934,18 +4937,18 @@
   gruppo: "Hitachi"
   settore: "Ingegneria e R&D"
   sito_carriere: "https://www.hitachirail.com/careers/vacancies/"
-  ats: ""
+  ats: "workday"
   endpoint: ""
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  tos_url: "https://www.hitachi.com/en/termsofuse/"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "portale_non_trovato"
+  stato: "in_attesa"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: ""
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: riproduzione solo con permesso (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "Alstom Italia"
@@ -5629,7 +5632,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "Leva 3: nessuna sitemap degli annunci sul dominio aziendale (sitemap vuoto o non leggibile); resta bloccata (solo Workday). Workday: bloccata | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: solo uso personale, link diretti vietati (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Farmaceutica, sanità e biomedicale"
 - azienda: "Angelini"
@@ -5654,7 +5657,7 @@
   gruppo: "AstraZeneca"
   settore: "Sanità e assistenza"
   sito_carriere: "https://www.astrazeneca.it/"
-  ats: ""
+  ats: "workday"
   endpoint: ""
   robots_ok: true
   robots_controllato_il: "2026-12-17"
@@ -5665,7 +5668,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "sito carriere: 403/429 o verifica anti-bot"
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: condizioni non leggibili (403) (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Farmaceutica, sanità e biomedicale"
 - azienda: "Dompé"
@@ -5755,7 +5758,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "Leva 3: vetrina lecita (www.novartis.com), 0 annunci italiani nel campione di 40, 0 con RAL: ricontrollo settimanale."
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: solo uso non commerciale (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Farmaceutica, sanità e biomedicale"
 - azienda: "Eli Lilly Italia"
@@ -12965,9 +12968,10 @@
   robots_ok: true
   robots_controllato_il: "2026-12-17"
   tos_url: "https://www.gevernova.com/terms"
-  tos_esito: "silente"
-  tos_estratto: ""
-  stato: "bloccata"
+  tos_esito: "vietata"
+  tos_estratto: "terms: solo uso personale e non commerciale"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-21 | spenta | richiesta di Christian del 21/12 (collega solo quelle permesse): solo uso personale e non commerciale"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
@@ -12982,14 +12986,14 @@
   endpoint: ""
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://dxc.com/about-us/legal-compliance"
+  tos_url: "https://dxc.com/legal"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "da_fare"
+  stato: "in_attesa"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "ATS workday: serve un connettore o la configurazione"
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: condizioni estese a tutti i siti controllati, vietata l'estrazione di dati (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva: liste pubbliche (Top Employers, Best Workplaces) e multinazionali (dicembre 2026)"
 - azienda: "AMD"
@@ -13061,7 +13065,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "Workday: bloccata"
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: condizioni non leggibili (403) (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Scoperta massiva: liste pubbliche (Top Employers, Best Workplaces) e multinazionali (dicembre 2026)"
 - azienda: "Visa"
@@ -43488,5 +43492,80 @@
   tasso_ral: ""
   verifica_manuale: ""
   note: "2026-12-21: sito leggibile, 31 annunci nel sitemap, nessuno in Italia."
+  tipo_fonte: "azienda"
+  categoria: "Grandi aziende (richiesta del 21/12)"
+- azienda: "SimCorp"
+  settore: ""
+  ats: "workday"
+  tos_url: "https://www.simcorp.com/legal/terms-of-use"
+  tos_esito: "silente"
+  stato: "in_attesa"
+  annunci_italia: 0
+  tasso_ral: ""
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: solo uso personale non commerciale (controllo del 2026-12-21)"
+  tipo_fonte: "azienda"
+  categoria: "Grandi aziende (richiesta del 21/12)"
+- azienda: "CompuGroup Medical"
+  settore: ""
+  ats: "workday"
+  tos_url: "https://www.cgm.com/ita_it/system/contatti.html"
+  tos_esito: "silente"
+  stato: "in_attesa"
+  annunci_italia: 0
+  tasso_ral: ""
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: riproduzione solo con consenso (controllo del 2026-12-21)"
+  tipo_fonte: "azienda"
+  categoria: "Grandi aziende (richiesta del 21/12)"
+- azienda: "Fiserv"
+  settore: ""
+  ats: "workday"
+  tos_url: "https://www.fiserv.com/en/about-fiserv/terms-of-use.html"
+  tos_esito: "silente"
+  stato: "in_attesa"
+  annunci_italia: 0
+  tasso_ral: ""
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: vietati spider e robot, anche sui siti collegati (controllo del 2026-12-21)"
+  tipo_fonte: "azienda"
+  categoria: "Grandi aziende (richiesta del 21/12)"
+- azienda: "Compass Lexecon"
+  settore: ""
+  ats: "workday"
+  tos_url: "https://www.compasslexecon.com/legal/terms-conditions"
+  tos_esito: "silente"
+  stato: "in_attesa"
+  annunci_italia: 0
+  tasso_ral: ""
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: vietati robot e copia (controllo del 2026-12-21)"
+  tipo_fonte: "azienda"
+  categoria: "Grandi aziende (richiesta del 21/12)"
+- azienda: "Edwards Lifesciences"
+  settore: ""
+  ats: "workday"
+  tos_url: "https://www.edwards.com/legal/legal-terms"
+  tos_esito: "silente"
+  stato: "in_attesa"
+  annunci_italia: 0
+  tasso_ral: ""
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: vietate copia e ridistribuzione (controllo del 2026-12-21)"
+  tipo_fonte: "azienda"
+  categoria: "Grandi aziende (richiesta del 21/12)"
+- azienda: "CSL Behring"
+  settore: ""
+  ats: "workday"
+  tos_esito: "silente"
+  stato: "in_attesa"
+  annunci_italia: 0
+  tasso_ral: ""
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: condizioni non leggibili (429) (controllo del 2026-12-21)"
+  tipo_fonte: "azienda"
+  categoria: "Grandi aziende (richiesta del 21/12)"
+- azienda: "Air Liquide"
+  settore: ""
+  ats: "workday"
+  tos_esito: "silente"
+  stato: "in_attesa"
+  annunci_italia: 0
+  tasso_ral: ""
+  note: "annunci su Workday: aspetta la decisione di Christian sulla regola Workday. Condizioni del sito aziendale: condizioni non leggibili (controllo del 2026-12-21)"
   tipo_fonte: "azienda"
   categoria: "Grandi aziende (richiesta del 21/12)"

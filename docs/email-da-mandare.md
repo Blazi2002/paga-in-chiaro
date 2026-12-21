@@ -165,3 +165,16 @@ Verificate il 21/12 sulle pagine ufficiali (copie nel repository privato, aziend
 > Grazie,
 > Christian, Paga in chiaro
 > pagainchiaro.contatti@gmail.com
+
+### Aggiunte il 21/12 (gruppo 3 delle grandi aziende e doppioni di aziende già spente)
+
+| Azienda | Clausola in breve | Pagina |
+|---|---|---|
+| FinecoBank | vietati riproduzione e web scraping senza consenso scritto | https://it.finecobank.com/note-legali/ |
+| Zurich Italia | vietato riprodurre, copiare, pubblicare; solo uso personale | https://www.zurich.it/copyright |
+| Sopra Steria | solo uso privato non commerciale; link solo con consenso | https://www.soprasteria.it/footer/termini-di-utilizzo |
+| GE Vernova | solo uso personale e non commerciale | https://www.gevernova.com/terms |
+| BNL BNP Paribas | sito che risponde 403 al nostro lettore | https://group.bnpparibas/ |
+| ALTEN | sito che risponde 403 al nostro lettore | https://www.alten.it/ |
+
+Indra Group e Unobravo erano ancora accese sotto un secondo nome: spente il 21/12, valgono le righe del 17/12.

@@ -1740,5 +1740,23 @@
    "airliquidehr.wd3.myworkdayjobs.com",
    "leonardocompany.wd3.myworkdayjobs.com"
   ]
- }
+ },
+ "da-rileggere": [
+  {
+   "nome": "Var Group",
+   "annunci": 65,
+   "partenza": [
+    "https://sitecore.vargroup.com/-/media/Project/Var%20Group%20Tenant/Var%20Group%20Corporate%20Website/Condizioni%20generali%20e%20SLA/Condizioni%20Generali%20di%20Vendita",
+    "https://www.careers.vargroup.com/",
+    "https://www.vargroup.com/"
+   ]
+  },
+  {
+   "nome": "Tailor&Fox",
+   "annunci": 22,
+   "partenza": [
+    "https://www.tailorfox.com/"
+   ]
+  }
+ ]
 }

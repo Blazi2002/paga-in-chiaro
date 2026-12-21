@@ -553,6 +553,34 @@
    "azione": "spenta",
    "stato": "vietata_tos",
    "motivo": "stessa azienda di unobravointernational, spenta da Christian il 17/12: le condizioni vietano di usare o copiare i contenuti"
+  },
+  {
+   "azienda": "FinecoBank",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "richiesta di Christian del 21/12 (collega solo quelle permesse): le note legali vietano web scraping e riproduzione senza consenso scritto"
+  },
+  {
+   "azienda": "Zurich Italia",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "richiesta di Christian del 21/12 (collega solo quelle permesse): le condizioni vietano riproduzione e uso commerciale"
+  },
+  {
+   "azienda": "Sopra Steria",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "richiesta di Christian del 21/12 (collega solo quelle permesse): solo uso privato non commerciale, link vietati senza consenso"
+  },
+  {
+   "azienda": "GE Vernova",
+   "data": "2026-12-21",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "richiesta di Christian del 21/12 (collega solo quelle permesse): solo uso personale e non commerciale"
   }
  ]
 }
