@@ -173,3 +173,8 @@ test('rimisura del 21/12 (100 annunci): luoghi', () => {
   assert.equal(scegliLuogo({ luogo: 'Milan, Italy', testo: 'Contract Type Permanent Job location: Club Med in Italy or France Contract type: Seasonal' }), null);
   assert.equal(scegliLuogo({ luogo: 'Veneto, VE, IT', testo: "da inserire all'interno del team operativo delle sedi di Venezia . La risorsa" }).comune, 'Venezia');
 });
+
+test('misura del 21/12: "Sterility Assurance" è qualità (Ingegneria), non revisione contabile', () => {
+  assert.notEqual(trovaSettore('Global Sterility Assurance Lead'), 'Finanza e amministrazione');
+  assert.equal(trovaSettore('Senior Manager - Public Sector - Assurance Area Nord Italia'), 'Finanza e amministrazione');
+});

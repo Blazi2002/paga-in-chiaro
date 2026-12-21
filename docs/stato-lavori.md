@@ -1,5 +1,13 @@
 # Stato dei lavori: dove ripartire (aggiornato il 20/12/2026)
 
+## 21/12 pomeriggio: misura dei tre metodi con l'AI (chiave attiva)
+
+- Chiave ANTHROPIC_API_KEY nei secret dal 21/12, credito prepagato 10 $ senza ricarica, scade a dicembre 2027 (aggiunta al promemoria del 3/11/2027).
+- Arretrato classificato: 2.032 titoli, 102 chiamate, costo reale 0,0878 $ (491.587 token in ingresso, 65.022 in uscita, 546.511 letti dalla cache, 5.411 scritti) — data/settori-ai-uso.json. Confidenza: alta 1.271, media 640, bassa 121.
+- Set di riferimento (277 ancora pubblicati), regole ricalcolate col codice di oggi (comprese le 17 regole del controllo settimanale): regole 20,2% (19,1% pesato); reparto + regole 18,1% (16,6%); reparto + AI + regole 9,7% (8,9%). Nessuno sotto il 5%: metodoSettori resta "regole".
+- Errori residui del metodo con l'AI (27): 14 risposte AI sbagliate con confidenza media/alta (negozio vs vendita vs ristorazione, autisti, "engineer" software/hardware, HSE), 8 confidenza bassa → Altro, 4 reparto ATS che è il team del selezionatore e non il lavoro (agenzie), 1 regola forzata ("Sterility Assurance" → Finanza, corretta con test).
+- Calo 3.318 → 3.022 (21/12): Capgemini bloccata (HTTP 403, 183 annunci), sospesi dal controllo cifre 152, agenzie fuori dal tetto o chiuse 32, chiusi alla fonte 28, nuovi +99 (Ferrero tornata con 24).
+
 ## 21/12 9:41: rimisura su 100 annunci nuovi (96 ancora pubblicati)
 
 - Decisioni a mano prima del confronto (sources/verifica/decisioni-cieco-2026-12-21.json); 4 corrette dopo, con motivo scritto dalla pagina.
