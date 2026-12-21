@@ -611,6 +611,26 @@
       ],
       "filtro": "jobs\\.apleona\\.com/it/offer-redirect/\\?offerApiId=",
       "titoloPrimaRiga": true
+    },
+    {
+      "nome": "OHB Italia",
+      "fonte": "diretto",
+      "elenchi": [
+        "https://www.ohb-italia.it/jobs/"
+      ],
+      "filtro": "ohb-italia\\.it/jobs/(?!feed|page|spontaneous)[a-z0-9]",
+      "senzaQuery": true,
+      "luogoRe": "(?:\\bin|preferably in|location:?) ((?:Milano?|Rom[ae]|Torino|Turin)(?:(?:\\s*[,/]\\s*|\\s+(?:or|and|o|e)\\s+)+(?:Milano?|Rom[ae]|Torino|Turin))*)"
+    },
+    {
+      "nome": "D-Orbit",
+      "fonte": "diretto",
+      "elenchi": [
+        "https://dorbit-space.factorial.it/"
+      ],
+      "filtro": "factorial\\.it/job_posting/[a-z0-9]",
+      "senzaQuery": true,
+      "luogoRe": "(?:Hybrid|On-?site|Remote)?\\s*\\(([^()]{3,60}, (?:Italy|Portugal))\\)"
     }
   ]
 }

@@ -6,7 +6,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { delGruppoEscluso } from '../src/gruppo-escluso.js';
-import { caricaRegistro, salvaRegistro, voceRegistro } from './registro.mjs';
+import { caricaRegistro, salvaRegistro, voceRegistro, caricaDecisioni, fonteAmmessa } from './registro.mjs';
 
 const lotto = JSON.parse(readFileSync(process.argv[2], 'utf8'));
 const oggi = lotto.data || new Date().toISOString().slice(0, 10);
@@ -33,6 +33,9 @@ const giaInLista = (x) => lista.some((a) => a.ats === x.ats && (x.slug ? a.slug 
 for (const x of lotto.accese || []) {
   // gruppo escluso per conflitto di interessi: non si collega mai, nemmeno per sbaglio
   if (delGruppoEscluso(x.nome, x.slug, x.identita, JSON.stringify(x.config || {}))) { console.error('!! azienda esclusa: non si collega'); continue; }
+  // la stessa azienda può stare nel registro sotto un'altra voce già spenta (Rocco Forte Hotels, 22/12): vale la decisione
+  const altra = reg.find((r) => r.azienda.toLowerCase() === x.nome.toLowerCase() && /\|\s*spenta\s*\|/.test(r.decisione_manuale || ''));
+  if (altra || fonteAmmessa(reg, x.nome, caricaDecisioni()).motivo === 'spenta a mano') { console.error(`!! ${x.nome}: già spenta (${altra?.decisione_manuale || 'decisione manuale'}), non la tocco`); continue; }
   let v = trova(reg, x);
   if (!v && x.nuova) { v = { azienda: x.nome, ats: x.ats, endpoint: x.endpoint || x.slug }; reg.push(v); }
   if (!v) { console.error(`?? ${x.slug}: voce non trovata`); continue; }
@@ -44,7 +47,7 @@ for (const x of lotto.accese || []) {
     stato: 'collegata', annunci_italia: x.annunci, tasso_ral: '',
     verifica_manuale: `${oggi}, ${x.verifica}`,
     note: x.note || `Accesa il ${oggi} (Common Crawl, condizioni d'uso lette a mano dai file di scarica-tos). Identità: ${x.identita}`,
-    ...(x.ats ? { ats: x.ats } : {}), ...(x.endpoint ? { endpoint: x.endpoint } : {}), ...(x.tos_esito ? { tos_esito: x.tos_esito } : {}), ...(x.sito ? { sito_carriere: x.sito } : {}), ...(x.settore ? { settore: x.settore } : {}),
+    ...(x.ats ? { ats: x.ats } : {}), ...(x.endpoint ? { endpoint: x.endpoint } : {}), ...(x.tos_esito ? { tos_esito: x.tos_esito } : {}), ...(x.sito ? { sito_carriere: x.sito } : {}), ...(x.settore ? { settore: x.settore } : {}), ...(x.condizioni ? { condizioni: x.condizioni } : {}),
     ...(x.nuova ? { tipo_fonte: 'azienda', categoria: 'Grandi aziende (richiesta del 21/12)' } : {}),
   });
   if (x.soloFatti) { v.solo_fatti = true; v.decisione_manuale = `${oggi} | accesa | ${x.motivoSoloFatti}`; }

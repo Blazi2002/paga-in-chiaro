@@ -1,0 +1,114 @@
+{
+ "data": "2026-12-22",
+ "spente": [
+  {
+   "nome": "Argotec",
+   "tos_url": "https://www.argotecgroup.com/terms-of-use",
+   "estratto": "terms of use: contenuti solo per uso personale, non commerciale; riproduzione solo con permesso",
+   "motivo": "richiesta di Christian del 22/12 (difesa: collega solo quelle permesse): solo uso personale non commerciale",
+   "stato": "vietata_tos"
+  },
+  {
+   "nome": "meatcrew",
+   "slug": "meatcrew",
+   "ats": "teamtailor",
+   "tos_url": "https://www.meatcrew.it/it/condizioni-generali-duso",
+   "estratto": "solo uso personale e non commerciale; niente copia o pubblicazione senza autorizzazione scritta",
+   "motivo": "richiesta di Christian del 22/12 (piattaforme: collega solo quelle permesse): solo uso personale non commerciale",
+   "stato": "vietata_tos"
+  },
+  {
+   "nome": "yokohama",
+   "slug": "yokohama",
+   "ats": "teamtailor",
+   "tos_url": "https://yokohama.it/disclaimer/",
+   "estratto": "link solo con autorizzazione scritta; vietato il deep linking",
+   "motivo": "richiesta di Christian del 22/12 (piattaforme: collega solo quelle permesse): vietati i link diretti",
+   "stato": "vietata_tos"
+  },
+  {
+   "nome": "Ebury",
+   "slug": "ebury",
+   "ats": "greenhouse",
+   "tos_url": "https://ebury.com/it-it/compliance-legal/legal/terms-of-use",
+   "estratto": "vietato l'uso dei contenuti per fini commerciali senza autorizzazione",
+   "motivo": "richiesta di Christian del 22/12 (piattaforme: collega solo quelle permesse): vietato l'uso commerciale",
+   "stato": "vietata_tos"
+  },
+  {
+   "nome": "Landor",
+   "slug": "landor",
+   "ats": "greenhouse",
+   "tos_url": "https://landor.com/en/terms-of-use/",
+   "estratto": "copia solo personale; vietati i link a pagine diverse dalla home senza permesso scritto",
+   "motivo": "richiesta di Christian del 22/12 (piattaforme: collega solo quelle permesse): vietati i link diretti",
+   "stato": "vietata_tos"
+  }
+ ],
+ "accese": [
+  {
+   "nome": "OHB Italia",
+   "ats": "diretto",
+   "nuova": false,
+   "dove": "agenzie",
+   "config": {
+    "fonte": "diretto",
+    "elenchi": [
+     "https://www.ohb-italia.it/jobs/"
+    ],
+    "filtro": "ohb-italia\\.it/jobs/(?!feed|page|spontaneous)[a-z0-9]",
+    "senzaQuery": true,
+    "luogoRe": "(?:\\bin|preferably in|location:?) ((?:Milano?|Rom[ae]|Torino|Turin)(?:(?:\\s*[,/]\\s*|\\s+(?:or|and|o|e)\\s+)+(?:Milano?|Rom[ae]|Torino|Turin))*)"
+   },
+   "annunci": 28,
+   "endpoint": "https://www.ohb-italia.it/jobs/",
+   "sito": "https://www.ohb-italia.it/careers/",
+   "settore": "Difesa e aerospazio",
+   "tos_url": "https://www.ohb-italia.it/privacy-policy/",
+   "tos_esito": "silente",
+   "estratto": "Nessuna pagina di condizioni d'uso sul sito (solo privacy); nessun divieto trovato.",
+   "condizioni": "non_trovate",
+   "verifica": "26 fasce su 26 confrontate col testo della pagina: 0 errori",
+   "identita": "OHB Italia S.p.A., Milano, annunci sul sito ufficiale ohb-italia.it"
+  },
+  {
+   "nome": "D-Orbit",
+   "ats": "factorial",
+   "nuova": false,
+   "dove": "agenzie",
+   "config": {
+    "fonte": "diretto",
+    "elenchi": [
+     "https://dorbit-space.factorial.it/"
+    ],
+    "filtro": "factorial\\.it/job_posting/[a-z0-9]",
+    "senzaQuery": true,
+    "luogoRe": "(?:Hybrid|On-?site|Remote)?\\s*\\(([^()]{3,60}, (?:Italy|Portugal))\\)"
+   },
+   "annunci": 15,
+   "endpoint": "https://dorbit-space.factorial.it/",
+   "sito": "https://dorbit-space.factorial.it/",
+   "settore": "Difesa e aerospazio",
+   "tos_url": "https://dorbit.space/privacy-policy/",
+   "tos_esito": "silente",
+   "estratto": "Trovata solo la privacy policy; nessun divieto trovato. Il sito www.dorbit.space non risponde al nostro lettore.",
+   "condizioni": "non_trovate",
+   "verifica": "12 fasce su 12 confrontate col testo: 0 errori (in un annuncio la pagina scrive due massimi diversi, 45.000 e 46.000: usiamo quello indicato come lordo)",
+   "identita": "D-Orbit S.p.A., Fino Mornasco; bacheca ufficiale su Factorial"
+  },
+  {
+   "nome": "Omnishopper",
+   "ats": "teamtailor",
+   "slug": "omnishopper",
+   "annunci": 3,
+   "sito": "https://www.omnishopper.co/",
+   "settore": "Marketing",
+   "tos_url": "https://www.omnishopper.co/",
+   "tos_esito": "silente",
+   "estratto": "Nessuna pagina di condizioni d'uso trovata.",
+   "condizioni": "non_trovate",
+   "verifica": "3 annunci su 3 controllati a mano: 0 errori",
+   "identita": "Omnishopper, agenzia di marketing a Milano; sito omnishopper.co collegato dalla bacheca"
+  }
+ ]
+}

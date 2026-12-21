@@ -309,3 +309,10 @@ Indra Group e Unobravo erano ancora accese sotto un secondo nome: spente il 21/1
 |---|---:|---|---|
 | Randstad | 175 | vietati estrazione e riutilizzo di parti sostanziali del sito, anche con un link | https://www.randstad.it/termini-e-condizioni/ |
 | Manpower | 172 | vietati riproduzione e link da siti di terzi senza autorizzazione scritta | https://www.manpower.it/terms-of-use |
+| Argotec | – | solo uso personale, non commerciale | https://www.argotecgroup.com/terms-of-use |
+| Meatcrew | 4 | solo uso personale, non commerciale | https://www.meatcrew.it/it/condizioni-generali-duso |
+| Yokohama Italia | 1 | link solo con autorizzazione scritta, vietato il deep linking | https://yokohama.it/disclaimer/ |
+| Ebury | 1 | vietato l'uso commerciale senza autorizzazione | https://ebury.com/it-it/compliance-legal/legal/terms-of-use |
+| Landor | 2 | vietati i link a pagine diverse dalla home | https://landor.com/en/terms-of-use/ |
+| Lungarno Collection | 17 | sito 403, condizioni non leggibili dal nostro lettore | https://www.lungarnocollection.com/ |
+| MBDA | – | sito 403 | https://www.mbda-systems.com/careers |

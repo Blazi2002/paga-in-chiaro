@@ -19,3 +19,9 @@
 13. **Workday**: risposta data il 21/12 (non chiaro); seconda lettura dei robots.txt programmata per il 22/12 alle 14:41, poi decide Christian. La regola non cambia fino ad allora.
 14. **Ricontrollo delle condizioni d'uso**: elenco mandato a Christian il 21/12 (foglio privato); decide lui fonte per fonte. Spente solo Indra Group e Unobravo, doppioni di aziende già spente il 17/12.
 15. **Schede**: "da" per le cifre minime, minimo del contratto collettivo dichiarato, solo la fascia per l'Italia negli annunci con più paesi, etichetta per le categorie protette. Dal giro del 22/12.
+16. **TheirStack** (22/12, solo prova interna): conteggi fatti (3.034 annunci aperti, 843 aziende), campione di 134 annunci in corso; report entro la sera del 22/12.
+17. **Randstad e Manpower** spente dal giro del 22/12; i loro annunci sono fuori dai set di riferimento, a parità di errori ammessi.
+18. **Condizioni d'uso**: 43 fonti con soli limiti a uso commerciale o riproduzione in solo_fatti; lista delle fonti con divieto di robot, estrazione o link mandata a Christian.
+19. **Difesa e aerospazio**: collegate OHB Italia e D-Orbit; MBDA, Fincantieri, ELT Group, Thales Alenia Space e Sitael bloccate; Argotec non permessa; Iveco Defence Vehicles senza portale; Rheinmetall Italia da finire entro il 24/12.
+20. **Email di permesso**: bozze pronte per OVS, Aldi, Intesa Sanpaolo, Burger King, Webuild e MediaWorld (docs/email-da-mandare.md).
+21. **Piattaforme in blocco**: primo passaggio fatto sulle aziende già trovate con Common Crawl; collegata Omnishopper. Resto entro il 28/12.

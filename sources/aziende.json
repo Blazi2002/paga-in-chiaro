@@ -637,6 +637,11 @@
       "nome": "Base.com",
       "ats": "workable",
       "slug": "base-com"
+    },
+    {
+      "nome": "Omnishopper",
+      "ats": "teamtailor",
+      "slug": "omnishopper"
     }
   ]
 }

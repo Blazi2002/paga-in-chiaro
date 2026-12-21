@@ -896,6 +896,41 @@
    "azione": "accesa",
    "stato": "collegata",
    "motivo": "decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  },
+  {
+   "azienda": "Argotec",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "richiesta di Christian del 22/12 (difesa: collega solo quelle permesse): solo uso personale non commerciale"
+  },
+  {
+   "azienda": "meatcrew",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "richiesta di Christian del 22/12 (piattaforme: collega solo quelle permesse): solo uso personale non commerciale"
+  },
+  {
+   "azienda": "yokohama",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "richiesta di Christian del 22/12 (piattaforme: collega solo quelle permesse): vietati i link diretti"
+  },
+  {
+   "azienda": "Ebury",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "richiesta di Christian del 22/12 (piattaforme: collega solo quelle permesse): vietato l'uso commerciale"
+  },
+  {
+   "azienda": "Landor",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "richiesta di Christian del 22/12 (piattaforme: collega solo quelle permesse): vietati i link diretti"
   }
  ]
 }

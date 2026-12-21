@@ -1,5 +1,13 @@
 # Stato dei lavori: dove ripartire (aggiornato il 21/12/2026)
 
+## 22/12 notte: TheirStack, condizioni, difesa
+
+- **TheirStack**: workflow theirstack.yml, script scripts/theirstack.mjs, piani in sources/theirstack/. Dati solo nel repository privato (theirstack/): le condizioni del piano gratuito permettono solo la valutazione interna. Niente nomi di selezionatori, email o telefoni.
+- **Fonti spente e cancello**: scripts/escludi-dal-riferimento.mjs toglie dai set gli annunci di una fonte spenta (data/qualita/esclusi.json); la soglia non cambia e gli errori ammessi sugli altri restano gli stessi. Da rilanciare ogni volta che si spegne una fonte presente nei set.
+- **Campo "condizioni"** nel registro (limiti, nessun_limite, non_trovate): lo scrive scripts/condizioni.mjs, lo usa il report della sera per "sicuri", "a rischio" e "da verificare".
+- **Lettori**: luogo scritto come parola sola nei dati strutturati (OHB Italia), link con apostrofi (Factorial, D-Orbit), "not a fully remote position" non è da remoto.
+- **accendi-lotto**: non accende più un'azienda già spenta sotto un'altra voce (Rocco Forte Hotels).
+
 ## 21/12 notte: gruppo 3, Workday, condizioni d'uso
 
 - **Banco BPM, Indra Group, Unobravo** spente (le ultime due erano accese sotto un secondo nome; ora un test lo impedisce).
