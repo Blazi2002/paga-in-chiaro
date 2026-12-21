@@ -34,3 +34,8 @@ test('sistema misto: regola forzata, poi reparto, poi AI; confidenza bassa → A
   assert.equal(settoreMisto({ ai: { settore: 'Tech e IT', confidenza: 'media' } }).settore, 'Tech e IT');
   assert.deepEqual(settoreMisto({ ai: { settore: 'Tech e IT', confidenza: 'bassa' } }), { settore: 'Altro', metodo: 'ai-bassa', daGuardare: true });
 });
+
+test('sistema misto: titolo non ancora classificato dall\'AI → valgono le regole (non Altro)', () => {
+  assert.equal(settoreMisto({ regole: 'Tech e IT' }).settore, 'Tech e IT');
+  assert.equal(settoreMisto({ ai: { settore: 'Tech e IT', confidenza: 'bassa' }, regole: 'Tech e IT' }).settore, 'Altro');
+});

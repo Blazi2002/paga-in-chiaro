@@ -80,7 +80,7 @@ jobs:
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: node scripts/settori-ai.mjs --max 1500
+        run: node scripts/settori-ai.mjs --max 4000
       - name: Applica il metodo dei settori scelto (sources/regole.json → metodoSettori)
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         run: node scripts/applica-settori.mjs

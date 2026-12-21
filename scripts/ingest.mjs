@@ -171,6 +171,9 @@ const scarti = {};
 const controllate = existsSync(join(root, 'data/cifre-controllate.json')) ? leggi('data/cifre-controllate.json') : {};
 const sospesi = [];
 const descrizioni = new Map();
+// da quando un annuncio è sospeso (per l'elenco del lunedì dei sospesi da più di 7 giorni, decisione del 21/12)
+const daGuardarePrima = existsSync(join(root, 'data/da-guardare.json')) ? leggi('data/da-guardare.json') : { annunci: [] };
+const SOSPESI_PRIMA = new Map((daGuardarePrima.annunci || []).map((x) => [x.id, x.sospesoDal || String(daGuardarePrima.aggiornato || oggiCache).slice(0, 10)]));
 const passatiPerFonte = {};
 const visti = new Map(); // chiave -> posizione in annunci
 const annunci = [];
@@ -198,7 +201,7 @@ for (const g of grezzi) {
     if (esito === 'scarta') { scarti['cifra scartata a mano'] = (scarti['cifra scartata a mano'] || 0) + 1; continue; }
     if (esito !== 'pubblica') {
       const x = r.annuncio;
-      sospesi.push({ id: x.id, fonte: g._az, azienda: x.tramite && x.cliente ? x.cliente : x.azienda, titolo: x.titolo, url: x.url, cifra: firmaCifra(x.ral), dichiarata: x.ral.dichiarata, motivo: x.sospeso, estratto: x.estrattoSospeso });
+      sospesi.push({ id: x.id, area: x.area, sospesoDal: SOSPESI_PRIMA.get(x.id) || oggiCache, fonte: g._az, azienda: x.tramite && x.cliente ? x.cliente : x.azienda, titolo: x.titolo, url: x.url, cifra: firmaCifra(x.ral), dichiarata: x.ral.dichiarata, motivo: x.sospeso, estratto: x.estrattoSospeso });
       continue;
     }
   }

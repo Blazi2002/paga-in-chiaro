@@ -22,9 +22,9 @@ for (const a of dati.annunci) {
   let s;
   if (metodo === 'reparto') s = forzato || daReparto || a.area;
   else {
-    const r = settoreMisto({ forzato, daReparto, ai: ai[normalizzaTitolo(a.titolo)] });
+    const r = settoreMisto({ forzato, daReparto, ai: ai[normalizzaTitolo(a.titolo)], regole: a.area });
     s = r.settore;
-    if (r.daGuardare) daGuardare.push({ id: a.id, titolo: a.titolo, azienda: a.azienda, motivo: r.metodo === 'ai-bassa' ? 'confidenza bassa' : 'titolo non ancora classificato' });
+    if (r.daGuardare) daGuardare.push({ id: a.id, titolo: a.titolo, azienda: a.azienda, motivo: r.metodo === 'ai-bassa' ? 'confidenza bassa' : 'titolo non ancora classificato dall\'AI: vale la regola' });
   }
   if (s !== a.area) { a.area = s; cambiati++; }
 }

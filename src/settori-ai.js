@@ -119,9 +119,12 @@ export function costo(uso = {}, modello = MODELLO) {
 export const repartoUtile = (a) => (a.tramite ? null : a.reparto);
 
 // settore finale col sistema misto: forzato → reparto → AI (confidenza alta/media) → Altro (da guardare)
-export function settoreMisto({ forzato, daReparto, ai }) {
+// Se il titolo non è ancora stato classificato dall'AI (API ferma, credito finito) valgono le regole: "Altro" solo per confidenza bassa.
+export function settoreMisto({ forzato, daReparto, ai, regole = null }) {
   if (forzato) return { settore: forzato, metodo: 'regola' };
   if (daReparto) return { settore: daReparto, metodo: 'reparto' };
   if (ai && ai.confidenza !== 'bassa') return { settore: ai.settore, metodo: 'ai' };
-  return { settore: 'Altro', metodo: ai ? 'ai-bassa' : 'nessuno', daGuardare: true };
+  if (ai) return { settore: 'Altro', metodo: 'ai-bassa', daGuardare: true };
+  if (regole) return { settore: regole, metodo: 'regole', daGuardare: true };
+  return { settore: 'Altro', metodo: 'nessuno', daGuardare: true };
 }
