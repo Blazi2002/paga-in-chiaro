@@ -19,3 +19,13 @@ test('ogni pagina del sito ha nel piè di pagina il link a Note legali e rimozio
   assert.ok(pagine.includes('note-legali.html'));
   for (const p of pagine) assert.match(readFileSync(p, 'utf8'), /<footer[\s\S]*href="note-legali\.html"[\s\S]*<\/footer>/, p);
 });
+
+test('il sito pubblicato contiene solo pagine, codice del browser e dati pubblici (mai pagine di terzi salvate)', async () => {
+  const { FILE_SITO } = await import('../scripts/prepara-sito.mjs');
+  for (const f of FILE_SITO) assert.doesNotMatch(f, /^(?:data\/(?:verifica|tos)|sources|docs|scripts|test)\b|^\.$/, f);
+  for (const w of ['.github/workflows/aggiorna.yml', '.github/workflows/rimuovi.yml']) {
+    const t = readFileSync(w, 'utf8');
+    assert.match(t, /prepara-sito\.mjs _site[\s\S]*path: _site/, w);
+    assert.doesNotMatch(t, /upload-pages-artifact@v3\s+with:\s+path: \.\s/, w);
+  }
+});
