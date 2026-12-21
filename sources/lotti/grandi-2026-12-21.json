@@ -293,5 +293,93 @@
     "https://jobs.apleona.com/it/"
    ]
   }
+ ],
+ "letture": [
+  {
+   "nome": "Ferrari",
+   "lettore": "sitemap",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.ferrari.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "Banco BPM",
+   "ats": "inrecruiting",
+   "elenco": "https://gruppobancobpm.intervieweb.it/access/it/career"
+  },
+  {
+   "nome": "Avio",
+   "ats": "inrecruiting",
+   "slug": "avio"
+  },
+  {
+   "nome": "Enel",
+   "ats": "avature",
+   "url": "https://jobs.enel.com/it_IT/careers",
+   "elencoPagine": "JobOpenings"
+  },
+  {
+   "nome": "Bauli",
+   "ats": "inrecruiting",
+   "slug": "bauli",
+   "elenchi": [
+    "https://www.bauligroup.com/job-opportunities"
+   ]
+  },
+  {
+   "nome": "Croce Rossa Italiana",
+   "ats": "inrecruiting",
+   "elenco": "https://cri.intervieweb.it/it/career"
+  },
+  {
+   "nome": "Schnell",
+   "ats": "inrecruiting",
+   "slug": "schnell",
+   "datoreDaAnnuncio": true
+  },
+  {
+   "nome": "Sintesia",
+   "ats": "inrecruiting",
+   "slug": "Sintesia",
+   "elenchi": [
+    "https://www.sintesia.com/lavora-con-noi/posizioni-aperte/",
+    "https://www.kanbanbox.com/it/posizioni-aperte/"
+   ],
+   "datoreDaAnnuncio": true
+  },
+  {
+   "nome": "S2E",
+   "ats": "inrecruiting",
+   "elenco": "https://s2e.intervieweb.it/it/career"
+  },
+  {
+   "nome": "Base.com",
+   "ats": "workable",
+   "slug": "base-com"
+  },
+  {
+   "nome": "JYSK",
+   "lettore": "sitemap",
+   "fonte": "sito",
+   "elenchi": [
+    "https://lavoro.jysk.it/offerte-di-lavoro"
+   ],
+   "filtro": "lavoro\\.jysk\\.it/offerte-di-lavoro/[a-z0-9]",
+   "senzaQuery": true,
+   "salarioRe": "Salary\\s*:\\s*EUR\\s*(?<da>[\\d.,]+)(?:\\s*-\\s*EUR\\s*(?<a>[\\d.,]+))?\\s*-\\s*(?<periodo>yearly|monthly|hourly)"
+  },
+  {
+   "nome": "BayWa r.e.",
+   "lettore": "sitemap",
+   "fonte": "sito",
+   "sitemaps": [
+    "https://careers.baywa-re.com/__sitemap__/jobs.xml"
+   ],
+   "filtro": "/en/find-your-job/",
+   "maxNuovi": 80
+  }
  ]
 }

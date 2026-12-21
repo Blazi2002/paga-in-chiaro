@@ -4,6 +4,7 @@
 // di annunci italiani (quanti, quanti con RAL, quante cifre sospette). Poi propone uno stato.
 // Uscite: data/censimento.json (tutto il dettaglio) e data/registro_fonti.yaml (una voce per fonte).
 // Uso: node scripts/censisci.mjs [nome1,nome2]   (CENSIMENTO_MINUTI, CENSIMENTO_PARALLELI)
+import { delGruppoEscluso } from '../src/gruppo-escluso.js';
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { richiesta, robotsConsente, sembraProtezione, contesto, BLOCCHI, ROBOTS } from './rete.mjs';
 import { LETTORI } from './fonti.mjs';
@@ -13,7 +14,6 @@ import { caricaRegistro, salvaRegistro, voceRegistro } from './registro.mjs';
 const OGGI = new Date().toISOString().slice(0, 10);
 const FINE = Date.now() + Number(process.env.CENSIMENTO_MINUTI || 110) * 60000;
 const solo = process.argv[2] ? new Set(process.argv[2].split(',').map((s) => s.trim().toLowerCase())) : null;
-const ESCLUSE = /\b(enav|techno ?sky|ids airnav)\b/i;
 const leggi = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
 function conTempo(p, ms) {
@@ -250,7 +250,7 @@ async function provaSlug(az) {
 // --- Censimento di un'azienda
 async function censisci(az) {
   const r = { azienda: az.nome, gruppo: az.gruppo || '', settore: az.settore || '', categoria: az.categoria, tipo: az.tipo, dominio: az.dominio, pagine: [], ats: {}, note: [] };
-  if (ESCLUSE.test(az.nome)) return { ...r, stato: 'esclusa', note: ['Gruppo escluso per conflitto di interessi'] };
+  if (delGruppoEscluso(az.nome)) return { ...r, stato: 'esclusa', note: ['Gruppo escluso per conflitto di interessi'] };
   const home = az.dominio ? `https://www.${az.dominio.replace(/^www\./, '')}/` : '';
   const inizio = [...az.carriere];
   if (home) inizio.push(home);

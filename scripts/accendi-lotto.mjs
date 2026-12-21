@@ -5,6 +5,7 @@
 // Uso: node scripts/accendi-lotto.mjs sources/lotti/<file>.json
 import { readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { delGruppoEscluso } from '../src/gruppo-escluso.js';
 import { caricaRegistro, salvaRegistro, voceRegistro } from './registro.mjs';
 
 const lotto = JSON.parse(readFileSync(process.argv[2], 'utf8'));
@@ -24,11 +25,14 @@ for (const x of lotto.spente || []) {
 const reg = caricaRegistro();
 const aziende = JSON.parse(readFileSync('sources/aziende.json', 'utf8'));
 const lista = aziende.aziende || aziende.fonti || aziende;
-const giaInLista = (x) => lista.some((a) => a.ats === x.ats && a.slug === x.slug);
+const giaInLista = (x) => lista.some((a) => a.ats === x.ats && (x.slug ? a.slug === x.slug : a.nome === x.nome));
 
 // 2. accese
 for (const x of lotto.accese || []) {
-  const v = trova(reg, x);
+  // gruppo escluso per conflitto di interessi: non si collega mai, nemmeno per sbaglio
+  if (delGruppoEscluso(x.nome, x.slug, x.identita, JSON.stringify(x.config || {}))) { console.error('!! azienda esclusa: non si collega'); continue; }
+  let v = trova(reg, x);
+  if (!v && x.nuova) { v = { azienda: x.nome, ats: x.ats, endpoint: x.endpoint || x.slug }; reg.push(v); }
   if (!v) { console.error(`?? ${x.slug}: voce non trovata`); continue; }
   if (v.decisione_manuale && /\|\s*spenta\s*\|/.test(v.decisione_manuale)) { console.error(`!! ${x.slug}: spenta a mano, non la tocco`); continue; }
   v.azienda = x.nome;

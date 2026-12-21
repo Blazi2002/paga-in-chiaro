@@ -139,6 +139,25 @@ function estratto(t, a, b) {
   return t.slice(Math.max(0, a - FINESTRA), Math.min(t.length, b + FINESTRA)).replace(/\s+/g, ' ').trim();
 }
 
+// Periodo impossibile corretto da noi (30.000 "al mese" → l'anno; Banco BPM e S2E, 21/12): vale solo se la pagina dice
+// altrove, accanto alla stessa cifra, che è annua (RAL, lordi annui, all'anno). Se l'unica etichetta è "al mese",
+// la cifra è ambigua: { sospeso, estratto }. posti: dove la cifra compare nel testo.
+const MENSILE_DOPO = /^[\s)]*(?:€|eur\b|euro\b)?\s*(?:lord[ie]|gross)?\s*(?:€|eur\b|euro\b)?\s*(?:al mese|\/\s*mese|mensil[ei]\b|per month|\/\s*month|monthly|a month)/i;
+const ANNUA_PRIMA = /\bral\b|r\.a\.l|annu[aoei]\b|\banno\b|\byear|\bannum/i;
+const ANNUA_DOPO = /^[\s)]*(?:€|eur\b|euro\b)?\s*(?:lord[ie]|gross|di)?\s*(?:€|eur\b|euro\b)?\s*(?:\(?ral\b|annu[aoei]\b|all['’]anno|l['’]anno|\/\s*anno|per anno|per year|\/\s*year|yearly|a year|per annum|p\.a\.)/i;
+export function periodoAmbiguo(testo, ral, scritto = null) {
+  if (ral?.periodo !== 'anno') return null;
+  const t = String(testo || '');
+  const posti = [...posizioniCifra(t, ral), ...(scritto?.start != null ? [{ start: scritto.start, end: scritto.end }] : [])];
+  const mensile = (p) => MENSILE_DOPO.test(t.slice(p.end, p.end + 40)) || /al mese|mensil[ei]\b|per month/i.test(t.slice(p.start, p.end));
+  if (!ral.periodoCorretto && !posti.some(mensile)) return null;
+  const annua = posti.some((p) => !mensile(p)
+    && (ANNUA_PRIMA.test(t.slice(Math.max(0, p.start - 110), p.start)) || ANNUA_PRIMA.test(t.slice(p.start, p.end)) || ANNUA_DOPO.test(t.slice(p.end, p.end + 40))));
+  if (annua) return null;
+  const p = posti[0];
+  return { sospeso: `cifra "${ral.periodoCorretto === 'ora' ? 'all\'ora' : 'al mese'}" impossibile, forse annua`, estratto: p ? estratto(t, p.start, p.end) : null };
+}
+
 // firma della cifra: se la cifra cambia, la decisione presa a mano non vale più
 export const firmaCifra = (ral) => `${ral?.da ?? ''}-${ral?.a ?? ''}-${ral?.periodo ?? ''}`;
 

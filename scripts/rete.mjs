@@ -33,6 +33,7 @@ export class VietataRobots extends Error {
 }
 
 export const BLOCCHI = new Map(); // host -> motivo
+export const RINVII_VIETATI = new Map(); // indirizzo chiesto -> arrivo vietato da robots.txt
 export const ROBOTS = new Map(); // host -> { testo, regole }
 const code = new Map(); // host -> promessa dell'ultima richiesta
 const ultima = new Map(); // host -> istante dell'ultima richiesta
@@ -169,6 +170,7 @@ export async function richiesta(url, opzioni = {}) {
   if (BLOCCHI.has(host)) { segna('bloccata', `${host}: ${BLOCCHI.get(host)}`); throw new Bloccata(host, BLOCCHI.get(host)); }
   if ((RALLENTATI.get(host) || 0) >= 2) { segna('rallentata', `${host}: fermo fino al prossimo giro (due 429)`); throw new Rallentata(host, 0); }
   if (opzioni.rispettaRobots !== false && !(await robotsConsente(url))) { segna('robots', url); throw new VietataRobots(url); }
+  const aMano = (opzioni.metodo || 'GET') === 'GET' && opzioni.rispettaRobots !== false;
   const tentativi = opzioni.tentativi ?? 2;
   for (let t = 0; ; t++) {
     let res;
@@ -176,7 +178,7 @@ export async function richiesta(url, opzioni = {}) {
       res = await inCoda(host, () => fetch(url, {
         method: opzioni.metodo || 'GET',
         body: opzioni.corpo,
-        redirect: 'follow',
+        redirect: aMano ? 'manual' : 'follow',
         headers: { 'User-Agent': UA, Accept: opzioni.accetta || '*/*', 'Accept-Language': 'it-IT,it;q=0.9,en;q=0.7', ...(opzioni.intestazioni || {}) },
         signal: AbortSignal.timeout(opzioni.ms || 25000),
       }));
@@ -200,6 +202,17 @@ export async function richiesta(url, opzioni = {}) {
       throw new Bloccata(host, `HTTP ${res.status}`);
     }
     if (res.status >= 500 && t < tentativi) { await pausa(2000 * 2 ** t); continue; }
+    // Rinvio (21/12): la pagina d'arrivo passa dagli stessi controlli della prima (robots.txt, blocchi, ritmo).
+    // Prima il rinvio si seguiva da solo e poteva finire su un percorso vietato (pagine di accesso di Intervieweb).
+    const arrivo = aMano && [301, 302, 303, 307, 308].includes(res.status) && res.headers.get('location');
+    if (arrivo) {
+      const passi = (opzioni.passi || 0) + 1;
+      if (passi > 10) throw new Error(`troppi rinvii: ${senzaSegreti(url)}`);
+      await res.body?.cancel().catch(() => {});
+      const dopo = new URL(arrivo, url).href;
+      if (!(await robotsConsente(dopo))) { RINVII_VIETATI.set(url, dopo); segna('robots', dopo); throw new VietataRobots(dopo); }
+      return richiesta(dopo, { ...opzioni, passi });
+    }
     return res;
   }
 }

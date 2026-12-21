@@ -7,8 +7,9 @@ import { trovaBenefit, trovaModalita, trovaContratto, inItalia, annuo, entita, t
 import { trovaSettore } from './settori.js';
 import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from './competenze.js';
 import { trovaLuogo, luogoDalTesto, scegliLuogo } from './geo.js';
-import { controllaCoerenza, posizioniCifra } from './coerenza.js';
+import { controllaCoerenza, periodoAmbiguo, posizioniCifra } from './coerenza.js';
 import { scaduto } from './scadenze.js';
+import { delGruppoEscluso } from './gruppo-escluso.js';
 
 // id dell'annuncio (lo stesso che normalizza mette in annuncio.id): serve a dire perché un annuncio esce
 export const idDi = (g) => hash(`${g.fonte}:${g.idEsterno}:${g.url}`);
@@ -26,9 +27,6 @@ function estratto(testo, start, end) {
 }
 
 export const RUOLO_DI_VERTICE = /\b(chief|ceo|cto|cfo|coo|cio|ciso|vp|vice president|director|direttore|direttrice|head of|general manager|managing director|country manager|partner)\b/i;
-
-// Un gruppo escluso per conflitto di interessi: fuori da tutte le fonti e da tutti gli elenchi pubblici (scelta del progetto)
-const ESCLUSE = /\b(enav|techno ?sky|ids airnav)\b/i;
 
 // GDPR: dagli annunci togliamo email, telefoni e nomi dei referenti. Restano i contatti generici.
 export function pulisciDatiPersonali(t) {
@@ -132,7 +130,8 @@ export function normalizza(grezzo) {
   if (titoloEstero(g.titolo)) return { scarto: 'fuori Italia (lo dice il titolo)' };
   // nomi di città italiane che sono anche città estere (Nicosia, Cipro): servono altri indizi d'Italia
   if (/^\s*nicosia\s*$/i.test(String(g.luogo || '')) && !/ital|sicilia|enna/i.test(testo.slice(0, 3000))) return { scarto: 'fuori Italia' };
-  if (ESCLUSE.test(`${g.azienda || ''} ${g.titolo || ''}`) || ESCLUSE.test(testo.slice(0, 1500))) return { scarto: 'azienda esclusa' };
+  // gruppo escluso per conflitto di interessi: nome, titolo, indirizzo (Intervieweb ospita anche lui), luogo e tutto il testo
+  if (delGruppoEscluso(g.azienda, g.titolo, g.url, g.datore, testo)) return { scarto: 'azienda esclusa' };
   if (/\b(offerta|annuncio|posizione) (di )?(prova|test)\b|^(test|prova)$/i.test(g.titolo.trim())) return { scarto: 'annuncio di prova' };
   // data già passata nel titolo, o nel testo accanto a una scadenza o a un evento (recruiting day, colloqui…)
   if (scaduto({ titolo: g.titolo, testo, pubblicato: dataIso(g.pubblicato)?.slice(0, 10) || null, oggi: g.oggi || new Date().toISOString().slice(0, 10) })) return { scarto: 'scaduto (data già passata)' };
@@ -183,7 +182,7 @@ export function normalizza(grezzo) {
   const tutto = `${g.titolo}\n${testo}`;
   // controllo di coerenza sulla cifra (20/12): se è ambigua l'annuncio resta sospeso finché non lo guardiamo a mano
   const campoStip = g.retribuzione ? { da: g.retribuzione.da, a: g.retribuzione.a, periodo: g.retribuzione.periodo } : null;
-  const coerenza = controllaCoerenza({ testo: tutto, ral, campo: campoStip, scritto: a.cifra });
+  const coerenza = periodoAmbiguo(tutto, ral, a.cifra) || controllaCoerenza({ testo: tutto, ral, campo: campoStip, scritto: a.cifra });
   const settore = trovaSettore(g.titolo, testo);
   // cifra di un part-time riferita al tempo pieno ("(AL 100%)"), scritta accanto alla cifra
   if (dove && RIFERITA_TEMPO_PIENO.test(dove)) ral = { ...ral, tempoPieno: true };

@@ -79,7 +79,7 @@ export function tempoParziale(titolo = '', testo = '', orario = null) {
 }
 
 // "€27,000 – €28,500 (AL 100%)": la cifra di un part-time riferita al tempo pieno (Accor, verifica del 20/12)
-export const RIFERITA_TEMPO_PIENO = /\b(?:al|a|at)\s*100\s*%|full[\s-]?time equivalent|\bfte\b|riferit[ao] (?:al )?(?:tempo pieno|full[\s-]?time)|parametrat[ao] (?:al )?(?:tempo pieno|full[\s-]?time)|su base (?:full[\s-]?time|tempo pieno)|(?:based on|for) (?:a )?full[\s-]?time/i;
+export const RIFERITA_TEMPO_PIENO = /\b(?:al|a|at)\s*100\s*%|full[\s-]?time equivalent|\bfte\b|riferit[ao] (?:al |a |ad un |a un )?(?:contratto |orario )?(?:di lavoro )?(?:a )?(?:tempo pieno|full[\s-]?time)|\bda (?:ri)?(?:proporzionare|parametrare)\b|(?:retribuzione|stipendio|ral)(?: \w+){0,2} (?:full[\s-]?time|(?:a |per il )?tempo pieno)\b|parametrat[ao] (?:al )?(?:tempo pieno|full[\s-]?time)|su base (?:full[\s-]?time|tempo pieno)|(?:based on|for) (?:a )?full[\s-]?time/i;
 
 export function trovaContratto(testo) {
   const t = String(testo || '').toLowerCase();

@@ -11,6 +11,7 @@
 import { htmlInTesto, inItalia } from '../src/extract.js';
 import { PROVINCE } from '../src/geo-dati.js';
 import { comuneEsatto } from '../src/geo.js';
+import { delGruppoEscluso } from '../src/gruppo-escluso.js';
 
 import { richiesta, leggiTesto, Bloccata, senzaSegreti, robotsConsente, ROBOTS, dettaglioErrore } from './rete.mjs';
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -28,8 +29,10 @@ function periodoDa(stringa) {
   return 'anno';
 }
 
-function retribuzione(da, a, periodo, valuta) {
+export function retribuzione(da, a, periodo, valuta) {
   if (valuta && String(valuta).toUpperCase() !== 'EUR') return null;
+  // campo a 0 (Leonardo, 21/12) o con il minimo a 0: non è una cifra, decide il testo dell'annuncio
+  if (da != null && da !== '' && Number(da) === 0) return null;
   const min = Number(da) || null;
   const max = Number(a) || null;
   if (!min && !max) return null;
@@ -474,24 +477,30 @@ const unici = (xs) => [...new Set(xs)];
 
 // --- InRecruiting (Intervieweb): ATS italiano molto diffuso. Elenco dalla pagina carriere,
 // dettaglio dai dati strutturati di ogni annuncio.
+// Tre forme: zinrec.intervieweb.it/<slug>/it/career; <azienda>.intervieweb.it/<qualcosa>/it/career (az.elenco);
+// elenco sul sito dell'azienda con gli annunci su un altro dominio Intervieweb (az.elenchi + az.slug: Bauli, Sintesia).
+// Il gruppo escluso per conflitto di interessi usa lo stesso sistema: le sue pagine non si aprono nemmeno.
 export async function inrecruiting(az, { maxDettagli = 150 } = {}) {
-  // due forme: zinrec.intervieweb.it/<slug>/it/career oppure <azienda>.intervieweb.it/<qualcosa>/it/career (az.elenco)
-  const elenco = az.elenco || `https://${az.host || 'zinrec.intervieweb.it'}/${az.slug}/it/career`;
-  const host = new URL(elenco).host;
-  const html = await getTesto(elenco);
-  const prefisso = az.elenco ? '' : `${az.slug}/`;
-  const link = unici((html.match(new RegExp(`https://${host.replace(/\./g, '\\.')}/${prefisso}jobs/[^"'\\s<>]+`, 'g')) || []).map((u) => u.replace(/&amp;/g, '&')));
+  const suoi = az.elenchi || null;
+  const elenchi = suoi || [az.elenco || `https://${az.host || 'zinrec.intervieweb.it'}/${az.slug}/it/career`];
+  if (delGruppoEscluso(az.nome, az.slug, ...elenchi)) return [];
+  let link = [];
+  for (const elenco of elenchi) {
+    const host = suoi ? '[a-z0-9-]+\\.intervieweb\\.it' : new URL(elenco).host.replace(/\./g, '\\.');
+    const prefisso = az.elenco ? '' : `${az.slug}/`;
+    const html = (await getTesto(elenco)).replace(/\\\//g, '/');
+    link.push(...(html.match(new RegExp(`https://${host}/${prefisso}jobs/[^"'\\s<>\\\\]+`, 'gi')) || []));
+  }
+  link = unici(link.map((u) => u.replace(/&amp;/g, '&'))).filter((u) => !delGruppoEscluso(u) && !/candidatura[-_]spontanea/i.test(u));
   if (maxDettagli === 0) return link.map((url) => ({ fonte: 'inrecruiting', idEsterno: url, titolo: url, azienda: az.nome, luogo: 'Italia', testo: '', url }));
   const out = [];
   for (const url of link.slice(0, maxDettagli)) {
     try {
-      const jp = jobPostingDa(await getTesto(url));
-      if (jp) {
-        out.push({
-          fonte: 'inrecruiting', idEsterno: url, titolo: htmlInTesto(jp.title), azienda: az.nome,
-          luogo: luogoJsonLd(jp) || 'Italia', testo: htmlInTesto(jp.description), url,
-          pubblicato: jp.datePosted, retribuzione: salarioJsonLd(jp),
-        });
+      const x = paginaIntervieweb(await getTesto(url));
+      if (x?.titolo) {
+        const { datore, ...campi } = x;
+        // gruppi con più società (Schnell): in scheda il datore scritto nell'annuncio
+        out.push({ fonte: 'inrecruiting', idEsterno: url, azienda: az.datoreDaAnnuncio && datore ? datore : az.nome, datore, url, ...campi });
       }
     } catch {
       // annuncio non leggibile: lo saltiamo
@@ -499,6 +508,41 @@ export async function inrecruiting(az, { maxDettagli = 150 } = {}) {
     await pausa(300);
   }
   return out;
+}
+
+// Pagina di un annuncio Intervieweb: dati strutturati JobPosting se ci sono, altrimenti i campi della pagina
+// (molti annunci non li hanno: il 21/12 erano 6 su 10 di Banco BPM). La riga "Retribuzione: Intervallo 30.000,00-37.000,00
+// EUR all'anno" è un campo a parte, che nei dati strutturati non compare mai.
+export function paginaIntervieweb(html) {
+  const h = String(html || '');
+  const voce = (nome) => {
+    const m = h.match(new RegExp(`<span class="subtitle__informations" title="${nome}"[^>]*>([\\s\\S]*?)</span>\\s*(?=<span class="subtitle__informations"|</div>)`, 'i'));
+    return m ? htmlInTesto(m[1].replace(/<span class="sr-only">[\s\S]*?<\/span>/gi, ' ')).replace(/\s+/g, ' ').trim() : '';
+  };
+  const retribuzioneCampo = retribuzioneIntervieweb(voce('Retribuzione'));
+  const jp = jobPostingDa(h);
+  const datore = voce('Azienda') || htmlInTesto(jp?.hiringOrganization?.name || '').trim();
+  const comuni = { datore, ...(/remoto|da casa/i.test(voce('Tipo di sede di lavoro')) ? { remoto: true } : {}), ...(/ibrido/i.test(voce('Tipo di sede di lavoro')) ? { ibrido: true } : {}) };
+  if (jp) {
+    return { ...comuni, titolo: htmlInTesto(jp.title), luogo: luogoJsonLd(jp) || voce('Sede') || 'Italia', testo: htmlInTesto(jp.description), pubblicato: jp.datePosted, retribuzione: salarioJsonLd(jp) || retribuzioneCampo };
+  }
+  const titolo = htmlInTesto((h.match(/id="description__vacancy-title"[^>]*>([\s\S]*?)<\/h\d>/i) || [])[1] || '').trim();
+  const i = h.search(/id="description__body"/i);
+  if (!titolo || i < 0) return null;
+  let corpo = h.slice(h.indexOf('>', i) + 1);
+  const fine = corpo.search(/id="description__apply-button"|id="vacancy__form"/i);
+  if (fine > 0) corpo = corpo.slice(0, fine).replace(/<[^<>]*$/, '');
+  return { ...comuni, titolo, luogo: voce('Sede') || 'Italia', testo: htmlInTesto(corpo.replace(/<(script|style|template)[\s\S]*?<\/\1>/gi, ' ')).slice(0, 15000), pubblicato: null, retribuzione: retribuzioneCampo };
+}
+// "Intervallo 30.000,00-37.000,00 EUR all'anno" · "A partire da 25.000,00 EUR all'anno" · "800,00-1.000,00 EUR al mese"
+export function retribuzioneIntervieweb(riga) {
+  const t = String(riga || '');
+  if (!/\bEUR\b|€/.test(t)) return null;
+  if (/fino a|massim|max/i.test(t)) return null; // solo il tetto: decide il testo
+  const n = [...t.matchAll(/\d{1,3}(?:\.\d{3})*(?:,\d{1,2})?|\d+(?:,\d{1,2})?/g)].map((m) => Number(m[0].replace(/\./g, '').replace(',', '.'))).filter((x) => x > 0);
+  if (!n.length || n.length > 2) return null;
+  const periodo = /all['’]anno|annu/i.test(t) ? 'anno' : /al mese|mensil/i.test(t) ? 'mese' : /all['’]ora|orari/i.test(t) ? 'ora' : null;
+  return periodo && { da: n[0], a: n[1] ?? n[0], periodo, valuta: 'EUR', origine: 'campo pagina' };
 }
 
 // --- Oracle Recruiting Cloud (API pubblica del sito candidati)
@@ -572,11 +616,34 @@ export async function successfactors(az) {
   });
 }
 
+// elenco "JobOpenings" di Avature: titolo, indirizzo e luogo di ogni riga
+export function vociAvature(html) {
+  return String(html || '').split(/<div class="article article--result"/).slice(1).map((r) => {
+    const a = r.match(/<a[^>]*href="([^"]*\/JobDetail\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/i);
+    const luogo = htmlInTesto((r.match(/subtitle--location"[^>]*>([\s\S]*?)<\/span>/i) || [])[1] || '').replace(/\s+/g, ' ').trim();
+    return a && { titolo: htmlInTesto(a[2]).replace(/\s+/g, ' ').trim(), url: a[1].replace(/&amp;/g, '&').replace(/\?.*$/, ''), luogo };
+  }).filter(Boolean);
+}
+
 // --- Avature (feed RSS pubblico + pagina di ogni annuncio)
 export async function avature(az, { maxDettagli = 150 } = {}) {
   const base = az.url.replace(/\/$/, '');
-  const xml = await getTesto(`${base}/SearchJobs/feed/?jobRecordsPerPage=500`);
-  const voci = blocchi(xml, 'item').map((it) => ({ titolo: htmlInTesto(campo(it, 'title')), url: campo(it, 'link'), data: campo(it, 'pubDate') }));
+  let voci = [];
+  if (az.elencoPagine) {
+    // siti senza feed completo (Enel): elenco a pagine "JobOpenings", solo gli annunci con sede in Italia
+    for (let da = 0, n = 0; n < (az.pagineMax || 40); n++) {
+      const pagina = vociAvature(await getTesto(`${base}/${az.elencoPagine}/?jobOffset=${da}`, 25000, 'text/html,*/*'));
+      const nuove = pagina.filter((v) => !voci.some((x) => x.url === v.url));
+      if (!nuove.length) break;
+      voci.push(...nuove);
+      da += pagina.length;
+    }
+    voci = voci.filter((v) => /\bital(?:y|ia)\b/i.test(v.luogo));
+  } else {
+    const xml = await getTesto(`${base}/SearchJobs/feed/?jobRecordsPerPage=500`);
+    voci = blocchi(xml, 'item').map((it) => ({ titolo: htmlInTesto(campo(it, 'title')), url: campo(it, 'link'), data: campo(it, 'pubDate') }));
+  }
+  if (maxDettagli === 0) return voci.map((v) => ({ fonte: 'avature', idEsterno: v.url, titolo: v.titolo, azienda: az.nome, luogo: v.luogo || '', testo: '', url: v.url }));
   const out = [];
   for (const v of voci.slice(0, maxDettagli)) {
     let testo = '';
@@ -821,6 +888,17 @@ export async function sitemap(az, ctx = {}) {
   return out;
 }
 
+// Campo stipendio scritto nella pagina ma non nei dati strutturati (JYSK: "Salary : EUR 50.000 - EUR 55.000 - yearly").
+// az.salarioRe: espressione con i gruppi "da", "a", "periodo".
+export function salarioDaPagina(html, az) {
+  if (!az.salarioRe) return null;
+  const g = htmlInTesto(String(html).replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')).replace(/\s+/g, ' ').match(new RegExp(az.salarioRe, 'i'))?.groups;
+  if (!g?.da) return null;
+  const num = (x) => (x ? Number(x.replace(/[.\s](?=\d{3}(?!\d))/g, '').replace(',', '.')) : null);
+  const r = retribuzione(num(g.da), num(g.a), /year|ann/i.test(g.periodo || '') ? 'anno' : /month|mes|mens/i.test(g.periodo || '') ? 'mese' : /hour|or[ae]/i.test(g.periodo || '') ? 'ora' : 'anno', 'EUR');
+  return r && { ...r, origine: 'campo pagina' };
+}
+
 export function daPaginaAnnuncio(html, url, az) {
   const fonte = az.fonte || 'agenzia';
   const jp = jobPostingDa(html);
@@ -829,7 +907,7 @@ export function daPaginaAnnuncio(html, url, az) {
       fonte, idEsterno: url, titolo: htmlInTesto(jp.title), azienda: az.nome,
       luogo: [remotoJsonLd(jp), luogoJsonLd(jp)].filter(Boolean).join(' | ') || luogoDaRegex(html, az) || az.luogoPredefinito || (az.paese === 'estero' ? '' : 'Italia'), testo: htmlInTesto(jp.description), url,
       ...(remotoJsonLd(jp) ? { remoto: true } : {}),
-      pubblicato: jp.datePosted, scade: isoOppure(jp.validThrough), retribuzione: salarioJsonLd(jp),
+      pubblicato: jp.datePosted, scade: isoOppure(jp.validThrough), retribuzione: salarioJsonLd(jp) || salarioDaPagina(html, az),
       reparto: reparto([jp.occupationalCategory].flat(), [jp.industry].flat()),
     };
   }

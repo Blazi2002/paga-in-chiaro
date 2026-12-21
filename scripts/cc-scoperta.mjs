@@ -7,6 +7,7 @@
 //   node scripts/cc-scoperta.mjs conferma [minuti]     -> chiama le API degli ATS, scrive data/scoperta/confermate.json
 //
 // Ritmo verso index.commoncrawl.org: una richiesta alla volta, 3 secondi di pausa, attesa lunga se il server è carico.
+import { delGruppoEscluso } from '../src/gruppo-escluso.js';
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -141,6 +142,7 @@ async function raccogli(minuti = 300) {
           let slug = s.slug(u);
           if (!slug) continue;
           slug = slug.replace(/[?#].*$/, '');
+          if (delGruppoEscluso(slug, u.hostname)) continue; // gruppo escluso per conflitto di interessi: nemmeno negli elenchi
           if (NO.has(slug.toLowerCase()) || slug.length > 80 || /\s{2}|[<>"]/.test(slug)) continue;
           const ck = chiaveSlug(s, slug);
           const v = stato.slug[ck] || (stato.slug[ck] = { ats: s.ats, slug, ...(s.eu ? { eu: true } : {}), ...(s.dominio ? { dominio: s.dominio } : {}), url: 0, italia: 0, esempi: [] });
