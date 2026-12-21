@@ -64,6 +64,13 @@ def raccogli():
         return "Non indicata"
 
     d["regioni"] = Counter(regione(a) for a in annunci).most_common()
+    SUD = {"Abruzzo", "Molise", "Campania", "Puglia", "Basilicata", "Calabria", "Sicilia", "Sardegna"}
+    d["n_sud"] = sum(1 for a in annunci if a.get("regione") in SUD)
+    st = sorted((RADICE / "data/verifica").glob("simula-tetto-*.json"))
+    d["simula_tetto"] = json.loads(st[-1].read_text(encoding="utf-8")) if st else None
+    if st:
+        usa(f"data/verifica/{st[-1].name}", "simulazione del tetto alle agenzie deciso il 21/12 (non applicato)")
+    usa("docs/decisioni-operative.md", "criteri del lancio, soglie di qualità e obiettivi al 15 gennaio")
 
     agenzie = [a for a in annunci if a.get("tramite")]
     d["n_agenzie"] = len(agenzie)

@@ -55,3 +55,24 @@ export function applicaTetto(annunci, quota, modo = 'totale') {
   esito.conSettoreCliente = scelti.filter((a) => !a.cliente && a.settoreCliente).length;
   return esito;
 }
+
+// Tetto deciso il 21/12 (docs/decisioni-operative.md, punto 3), NON ancora attivo: si accende in sources/regole.json
+// solo dopo l'ok di Christian sulle perdite. Quota per settore (5% qualificati, 15% altri) e in più un massimo sul
+// totale (10%): se la somma dei settori lo supera, si tolgono prima gli annunci senza cliente dichiarato (gruppo 2,
+// poi 1, poi 0), partendo dai settori non qualificati e dagli annunci meno recenti.
+export function applicaTettoConTotale(annunci, quota, massimoTotale, qualificati = new Set()) {
+  const esito = applicaTetto(annunci, quota, 'settore');
+  const ag = annunci.filter((a) => a.tramite);
+  const max = Math.floor(((annunci.length - ag.length) * massimoTotale) / (1 - massimoTotale));
+  if (ag.length > max) {
+    const ordine = [...ag].sort((x, y) => gruppoAgenzia(y) - gruppoAgenzia(x)
+      || Number(qualificati.has(x.area)) - Number(qualificati.has(y.area))
+      || String(x.pubblicato).localeCompare(String(y.pubblicato)));
+    const via = new Set(ordine.slice(0, ag.length - max));
+    for (let i = annunci.length - 1; i >= 0; i--) if (via.has(annunci[i])) annunci.splice(i, 1);
+  }
+  esito.agenziePubblicate = annunci.filter((a) => a.tramite).length;
+  esito.massimoTotale = max;
+  return esito;
+}
+

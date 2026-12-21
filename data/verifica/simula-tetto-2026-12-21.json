@@ -1,0 +1,186 @@
+{
+ "data": "2026-12-21",
+ "regola": "5% nei settori qualificati, 15% negli altri, massimo 10% sul totale; prima gli annunci con cliente dichiarato",
+ "pubblicati": 3022,
+ "agenzie": 612,
+ "persi": 345,
+ "dopo": 2677,
+ "agenzieDopo": 267,
+ "quotaAgenzieDopo": 0.1,
+ "sud": {
+  "prima": 212,
+  "persi": 20,
+  "dopo": 192,
+  "quotaPrima": 0.07,
+  "quotaDopo": 0.072
+ },
+ "qualificati": {
+  "quotaPrima": 0.455,
+  "quotaDopo": 0.46
+ },
+ "persiPerAgenzia": {
+  "Umana": 8,
+  "Randstad": 104,
+  "Manpower": 99,
+  "Synergie": 97,
+  "Ali Professional": 11,
+  "Studio Santagostino": 11,
+  "Tailor&Fox": 15
+ },
+ "tenutiConCliente": 267,
+ "perSettore": [
+  {
+   "settore": "Negozi e supermercati",
+   "qualificato": false,
+   "pubblicati": 857,
+   "agenzie": 214,
+   "persi": 102,
+   "agenzieDopo": 112,
+   "quotaAgenzieDopo": 0.148
+  },
+  {
+   "settore": "Tech e IT",
+   "qualificato": true,
+   "pubblicati": 427,
+   "agenzie": 64,
+   "persi": 45,
+   "agenzieDopo": 19,
+   "quotaAgenzieDopo": 0.05
+  },
+  {
+   "settore": "Ristorazione e turismo",
+   "qualificato": false,
+   "pubblicati": 289,
+   "agenzie": 72,
+   "persi": 35,
+   "agenzieDopo": 37,
+   "quotaAgenzieDopo": 0.146
+  },
+  {
+   "settore": "Ingegneria e R&D",
+   "qualificato": true,
+   "pubblicati": 311,
+   "agenzie": 46,
+   "persi": 33,
+   "agenzieDopo": 13,
+   "quotaAgenzieDopo": 0.047
+  },
+  {
+   "settore": "Finanza e amministrazione",
+   "qualificato": true,
+   "pubblicati": 228,
+   "agenzie": 34,
+   "persi": 24,
+   "agenzieDopo": 10,
+   "quotaAgenzieDopo": 0.049
+  },
+  {
+   "settore": "Logistica e magazzino",
+   "qualificato": false,
+   "pubblicati": 173,
+   "agenzie": 43,
+   "persi": 21,
+   "agenzieDopo": 22,
+   "quotaAgenzieDopo": 0.145
+  },
+  {
+   "settore": "Vendite e business",
+   "qualificato": true,
+   "pubblicati": 138,
+   "agenzie": 20,
+   "persi": 14,
+   "agenzieDopo": 6,
+   "quotaAgenzieDopo": 0.048
+  },
+  {
+   "settore": "Tecnici ed edilizia",
+   "qualificato": false,
+   "pubblicati": 93,
+   "agenzie": 23,
+   "persi": 12,
+   "agenzieDopo": 11,
+   "quotaAgenzieDopo": 0.136
+  },
+  {
+   "settore": "Altro",
+   "qualificato": false,
+   "pubblicati": 74,
+   "agenzie": 18,
+   "persi": 11,
+   "agenzieDopo": 7,
+   "quotaAgenzieDopo": 0.111
+  },
+  {
+   "settore": "Marketing e design",
+   "qualificato": true,
+   "pubblicati": 96,
+   "agenzie": 14,
+   "persi": 10,
+   "agenzieDopo": 4,
+   "quotaAgenzieDopo": 0.047
+  },
+  {
+   "settore": "HR, legale e uffici",
+   "qualificato": true,
+   "pubblicati": 92,
+   "agenzie": 13,
+   "persi": 9,
+   "agenzieDopo": 4,
+   "quotaAgenzieDopo": 0.048
+  },
+  {
+   "settore": "Consulenza e progetti",
+   "qualificato": true,
+   "pubblicati": 83,
+   "agenzie": 12,
+   "persi": 9,
+   "agenzieDopo": 3,
+   "quotaAgenzieDopo": 0.041
+  },
+  {
+   "settore": "Sanità e assistenza",
+   "qualificato": false,
+   "pubblicati": 49,
+   "agenzie": 12,
+   "persi": 6,
+   "agenzieDopo": 6,
+   "quotaAgenzieDopo": 0.14
+  },
+  {
+   "settore": "Produzione e operai",
+   "qualificato": false,
+   "pubblicati": 37,
+   "agenzie": 9,
+   "persi": 5,
+   "agenzieDopo": 4,
+   "quotaAgenzieDopo": 0.125
+  },
+  {
+   "settore": "Pulizie e servizi",
+   "qualificato": false,
+   "pubblicati": 46,
+   "agenzie": 11,
+   "persi": 5,
+   "agenzieDopo": 6,
+   "quotaAgenzieDopo": 0.146
+  },
+  {
+   "settore": "Assistenza clienti",
+   "qualificato": false,
+   "pubblicati": 29,
+   "agenzie": 7,
+   "persi": 4,
+   "agenzieDopo": 3,
+   "quotaAgenzieDopo": 0.12
+  }
+ ],
+ "perRegioneSud": {
+  "Campania": 7,
+  "Sicilia": 3,
+  "Puglia": 5,
+  "Sardegna": 2,
+  "Abruzzo": 2,
+  "Calabria": 1
+ },
+ "massimoTotale": 267
+}

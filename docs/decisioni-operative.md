@@ -1,0 +1,124 @@
+# Decisioni operative
+
+Decise da Christian il **21 dicembre 2026**. Valgono da questo giorno. Ogni cambio a queste regole lo decide Christian.
+
+## 1. Pubblico
+
+Professionisti di 25–35 anni, lavori qualificati, grandi città. Il sito resta aperto a tutti, ma le priorità si scelgono pensando a loro.
+
+## 2. Promessa
+
+> Sai quanto paga un lavoro prima di candidarti. Solo annunci con lo stipendio, verificati, dai siti ufficiali, senza account.
+
+## 3. Fonti
+
+- Prima i datori di lavoro diretti (aziende e pubblica amministrazione).
+- **Nessuna agenzia nuova come fonte.**
+- Agenzie già collegate:
+  - tetto del **5%** nei settori qualificati e del **15%** negli altri;
+  - massimo **10%** sul totale;
+  - dentro il tetto passano prima gli annunci che dichiarano l'azienda cliente;
+  - etichetta "tramite agenzia" sempre.
+- **Prima di applicare il nuovo tetto** si dice a Christian quanti annunci si perdono: in totale, per settore e al Sud.
+- Aggregatori solo con licenza. Dai loro annunci si escludono quelli d'agenzia e gli stipendi stimati.
+
+## 4. Cancello di qualità per ogni fonte nuova
+
+1. Identità della fonte confermata.
+2. robots.txt e condizioni d'uso salvati.
+3. 10 annunci verificati a mano:
+   - con 1 errore si corregge e si rifà la verifica;
+   - con 2 o più errori la fonte non si accende.
+4. Controllo di coerenza notturno e campione settimanale.
+5. Spegnimento automatico sopra il 5% di errori.
+
+**Soglie del sito, misurate alla cieca:**
+- cifre: sotto il 2%;
+- settori e luoghi: sotto il 5%.
+
+## 5. Lancio
+
+Non c'è una data, solo criteri. Devono essere veri tutti insieme:
+
+- qualità sotto le soglie (punto 4);
+- almeno **4.000 annunci verificati**;
+- Cloudflare Pages, dominio e statistiche attivi;
+- controllo indipendente su 30 annunci fatto;
+- giro da utente di Christian fatto.
+
+Il report tiene una checklist del lancio con lo stato di ogni criterio.
+
+## 6. Obiettivi al 15 gennaio 2027
+
+- 6.000 annunci verificati;
+- Sud e isole al 15% degli annunci;
+- settori qualificati al 50% degli annunci.
+
+## 7. Budget
+
+Fino a **100 € al mese** in tutto, tra licenze, AI e dominio. Ogni spesa nuova la approva Christian prima.
+
+## Piano di crescita (in quest'ordine)
+
+a) **Aziende in attesa.** Lavorare le 827 aziende "da_fare" e le 211 "in_attesa" del registro.
+   - Ordine: prima Sud e isole, poi settori qualificati, poi annunci con RAL.
+   - Usare i file già scaricati da GitHub.
+   - Raccogliere le richieste di permesso in un unico blocco.
+
+b) **Pubblica amministrazione: inPA e Gazzetta Ufficiale concorsi.**
+   - Verificare condizioni d'uso, robots.txt e feed.
+   - Se il riuso citando la fonte è consentito, collegarli.
+   - Lo stipendio viene dal bando o dalla tabella del contratto pubblico, e la scheda dice da dove viene.
+
+c) **Sospesi.** Dopo il controllo dei 50 del 22/12, proporre le correzioni e misurare quanti annunci giusti tornano.
+
+d) **Scoperta.**
+   - Common Crawl sulle raccolte degli ultimi 12 mesi e sui sistemi di selezione italiani ed europei (Personio, Recruitee, JOIN, Factorial, InRecruiting, Altamira…), rispettando la regola 429/403.
+   - JobPosting e sitemap per i siti delle PMI.
+
+## Censimento delle fonti (docs/mappa-fonti.md, solo analisi)
+
+Il censimento comprende tutte le fonti di annunci con stipendio in Italia, una riga per fonte:
+
+1. siti carriere, divisi per sistema di selezione (compresi quelli non ancora coperti; Workday solo dalle pagine vetrina);
+2. pubblica amministrazione:
+   - inPA e Gazzetta Ufficiale concorsi;
+   - ASL e aziende ospedaliere di tutte le regioni;
+   - università ed enti di ricerca;
+   - enti nazionali;
+   - società a partecipazione pubblica;
+3. servizi per l'impiego: portale nazionale del Ministero, portali delle 20 regioni, EURES;
+4. aggregatori (Adzuna, Jooble, Jobrapido, Careerjet, Talent.com e altri):
+   - API o programmi partner, e loro condizioni;
+   - quanti annunci resterebbero togliendo agenzie e stipendi stimati;
+5. bacheche istituzionali e di settore: AlmaLaurea, servizi carriere delle università, ITS Academy, ordini professionali, associazioni di categoria, community tech.
+
+**Agenzie.** Le agenzie non si censiscono come fonti. Serve solo un elenco di agenzie per il lavoro e società di ricerca e selezione attive in Italia, da usare come filtro su tutte le fonti.
+
+**Dati per ogni fonte:**
+- annunci stimati e quanti hanno la cifra;
+- quota Sud e quota qualificati;
+- canale;
+- robots.txt e condizioni d'uso;
+- liceità;
+- sforzo;
+- contatto.
+
+**In fondo al documento:**
+- classifica delle prime 20 fonti;
+- piano in tre gruppi:
+  - "si collega subito";
+  - "serve un accordo", con bozza di mail;
+  - "esclusa", con il motivo.
+
+Per le stime non si leggono fonti vietate. Se una fonte non è stimabile, si scrive.
+
+## Ritmo
+
+- Si lavora a blocchi, per non esaurire il limite del piano in un giorno.
+- Ogni sera c'è un report con:
+  - annunci pubblicati e nuovi per fonte, regione e settore;
+  - fonti accese, spente e in attesa, con il motivo;
+  - tassi d'errore;
+  - checklist del lancio;
+  - distanza dagli obiettivi.

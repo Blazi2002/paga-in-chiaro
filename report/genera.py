@@ -132,6 +132,37 @@ def costruisci(d, cartella, figure):
     else:
         testo_controllo = ("Controllo a mano di 50 sospesi sulla pagina originale (25 di agenzie, 25 di aziende dirette): dopo il giro del 22/12, "
                            "<b>non disponibile</b> in questa versione.")
+    # --- checklist del lancio e obiettivi (docs/decisioni-operative.md) ---
+    mcd_ = d.get("misura_cifre_dopo") or mc
+    cifre_err = mcd_.get("pesato") if mcd_ else None
+    luoghi_err = luoghi.get("pesato")
+    settori_err = son[0] if son else None
+    SI, NO, ATT = "<span class='si'>sì</span>", "<span class='no'>no</span>", "<span class='att'>in corso</span>"
+    def stato(ok, quasi=False):
+        return SI if ok else (ATT if quasi else NO)
+    qual_ok = all(x is not None for x in (cifre_err, luoghi_err, settori_err)) and cifre_err < 0.02 and luoghi_err < 0.05 and settori_err < 0.05
+    criteri = [
+        ("Qualità sotto le soglie, alla cieca", f"cifre {pc(cifre_err) if cifre_err is not None else 'non disponibile'} (soglia 2%); settori {pc(settori_err) if settori_err is not None else 'non disponibile'} (5%, set di riferimento, metodo in produzione dal 22/12); luoghi {pc(luoghi_err) if luoghi_err is not None else 'non disponibile'} (5%, prima delle correzioni del 22/12)", stato(qual_ok)),
+        ("Almeno 4.000 annunci verificati", f"{n(d["totale"])} pubblicati il {oggi}", stato(d["totale"] >= 4000)),
+        ("Cloudflare Pages, dominio e statistiche attivi", "piano pronto e approvato; dominio da comprare (spesa da approvare)", NO),
+        ("Controllo indipendente su 30 annunci", "Christian ne ha controllati 30 il 20/12, prima delle correzioni: da rifare sullo stato finale", NO),
+        ("Giro da utente di Christian", "da fare", NO),
+    ]
+    righe_lancio = "".join(f"<tr><td>{e(c)}</td><td>{x}</td><td>{st_}</td></tr>" for c, x, st_ in criteri)
+    veri = sum(1 for *_, st_ in criteri if st_ == SI)
+    quota_sud = d["n_sud"] / d["totale"] if d["totale"] else 0
+    quota_q = d["n_qualificati"] / d["totale"] if d["totale"] else 0
+    obiettivi = [("Annunci verificati", "6.000", n(d["totale"]), n(max(0, 6000 - d["totale"])) + " annunci"),
+                 ("Sud e isole", "15%", pc(quota_sud), f"{(0.15 - quota_sud) * 100:.1f} punti".replace(".", ",") if quota_sud < 0.15 else "raggiunto"),
+                 ("Settori qualificati", "50%", pc(quota_q), f"{(0.5 - quota_q) * 100:.1f} punti".replace(".", ",") if quota_q < 0.5 else "raggiunto")]
+    righe_obiettivi = "".join(f"<tr><td>{e(a)}</td><td class='num'>{b}</td><td class='num'>{c}</td><td class='num'>{e(dd)}</td></tr>" for a, b, c, dd in obiettivi)
+    tt = d.get("simula_tetto")
+    if tt:
+        testo_tetto = (f"Tetto nuovo alle agenzie (5% nei settori qualificati, 15% negli altri, massimo 10% sul totale), <b>non ancora applicato</b>: sul pubblicato del {e(data_it(tt['data']))} "
+                       f"si perderebbero <b>{n(tt['persi'])} annunci</b> su {n(tt['pubblicati'])} (agenzie da {n(tt['agenzie'])} a {n(tt['agenzieDopo'])}), di cui {n(tt['sud']['persi'])} al Sud. "
+                       f"Resterebbero solo annunci d'agenzia con il cliente dichiarato. Quota Sud da {pc(tt['sud']['quotaPrima'])} a {pc(tt['sud']['quotaDopo'])}, qualificati da {pc(tt['qualificati']['quotaPrima'])} a {pc(tt['qualificati']['quotaDopo'])}.")
+    else:
+        testo_tetto = ""
     cl = d.get("cambi_lordo")
     if cl:
         testo_lordo = (f"Con la regola nuova {n(cl['daLordoANonIndicato'])} annunci passano da “lordo” a “lordo o netto non indicato” ({e(data_it(cl['prima'])[:5])} → {e(data_it(cl['dopo'])[:5])}): "
@@ -204,11 +235,8 @@ delle aziende e li rende confrontabili.</p>
   <li><b>Costi:</b> l'unica spesa è il credito prepagato per l'AI ({eur(d['credito'].get('caricato', 0), 0)}); finora spesi {eur(d['ai_totale'])}.</li>
 </ul>
 <h3>Cosa manca al lancio</h3>
-<ol>
-  <li>Luoghi sotto il 5% alla cieca (regola del progetto: niente lancio finché luoghi e settori non sono sotto il 5%).</li>
-  <li>Conferma dei settori con il controllo settimanale sul metodo in produzione.</li>
-  <li>Passaggio a Cloudflare Pages con un dominio proprio e statistiche delle visite senza cookie (approvato, da attivare prima del lancio).</li>
-</ol>
+<p>{veri} criteri su {len(criteri)} sono veri (checklist completa nel capitolo 8). Mancano: {e("; ".join(x[0] for x in criteri if x[2] != SI))}.
+Obiettivi al 15 gennaio: {n(d["totale"])} annunci su 6.000, Sud e isole al {pc(quota_sud)} (meta 15%), settori qualificati al {pc(quota_q)} (meta 50%).</p>
 </section>
 
 <section id="s2" class="capitolo">
@@ -441,25 +469,30 @@ La spesa AI è calcolata dai token restituiti dall'API (data/settori-ai-uso.json
   <tr><td>Progetto gestito da una sola persona</td><td>Certa</td><td>Medio</td><td>Automazione, registro delle decisioni e stato dei lavori sempre aggiornati.</td></tr>
   </tbody>
 </table>
+<h3>Checklist del lancio ({veri} criteri su {len(criteri)} veri)</h3>
+<p class="nota">Nessuna data: si lancia quando tutti i criteri sono veri insieme (docs/decisioni-operative.md, decisione del 21/12/2026).</p>
+<table class="piccola">
+  <thead><tr><th>Criterio</th><th>Stato al {oggi}</th><th>Fatto</th></tr></thead>
+  <tbody>{righe_lancio}</tbody>
+</table>
 <div class="due">
 <div>
-<h3>Prima del lancio</h3>
-<ol class="stretto">
-  <li>Luoghi sotto il 5% sulla metà prova, alla cieca (misura del 22/12).</li>
-  <li>Settori: primo controllo settimanale del metodo con Sonnet (28/12).</li>
-  <li>Capgemini: un solo tentativo il 22/12; se resta 403, contatto dopo il lancio.</li>
-  <li>Cloudflare Pages, dominio, Cloudflare Web Analytics, pagina privacy aggiornata.</li>
-  <li>Engie e Lexroom restano spente fino a un nuovo controllo completo.</li>
-</ol>
+<h3>Obiettivi al 15 gennaio 2027</h3>
+<table class="piccola">
+  <thead><tr><th>Obiettivo</th><th class="num">Meta</th><th class="num">Oggi</th><th class="num">Manca</th></tr></thead>
+  <tbody>{righe_obiettivi}</tbody>
+</table>
+<p class="nota">{testo_tetto}</p>
 </div>
 <div>
-<h3>Dopo il lancio</h3>
+<h3>Piano di crescita, in quest'ordine</h3>
 <ol class="stretto">
-  <li>Email già preparate alle aziende con condizioni d'uso restrittive, per chiedere il permesso.</li>
-  <li>Nuove fonti: {n(stati.get('da_fare', 0))} trovate e da lavorare, prima quelle dei settori qualificati e del sud.</li>
-  <li>Controlli settimanali di settori e luoghi; lista settimanale dei sospesi.</li>
-  <li>Un modello di sostenibilità ancora da definire (oggi il progetto è gratuito e open source).</li>
+  <li>Le {n(stati.get('da_fare', 0))} aziende “da fare” e le {n(stati.get('in_attesa', 0))} “in attesa”: prima Sud e isole, poi settori qualificati, poi annunci con RAL. Permessi chiesti in un unico blocco.</li>
+  <li>Pubblica amministrazione: inPA e Gazzetta Ufficiale concorsi, se le condizioni d'uso consentono il riuso citando la fonte.</li>
+  <li>Sospesi: correzioni proposte dopo il controllo di 50 sospesi, e quanti annunci giusti tornano.</li>
+  <li>Scoperta: Common Crawl degli ultimi 12 mesi e sistemi di selezione italiani ed europei; JobPosting e sitemap delle PMI.</li>
 </ol>
+<p class="nota">Nessuna agenzia nuova come fonte. Ogni fonte nuova passa il cancello di qualità: 10 annunci verificati a mano, spegnimento automatico sopra il 5% di errori. Budget fino a 100 € al mese, ogni spesa nuova approvata prima.</p>
 </div>
 </div>
 </section>

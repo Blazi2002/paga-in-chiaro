@@ -69,3 +69,6 @@ table.rischi td:nth-child(2), table.rischi td:nth-child(3) { white-space: nowrap
 figure.schermo img { width: auto; max-width: 100%; max-height: 98mm; border: 0.6pt solid #dfe3e8; }
 figure.diagramma img { width: auto; max-width: 100%; max-height: 165mm; display: block; margin: 0 auto; }
 figure.giro-fig img { max-height: 170mm; }
+.si { color: #2f7d5b; font-weight: 600; }
+.no { color: #c4541b; font-weight: 600; }
+.att { color: #8b96a5; font-weight: 600; }
