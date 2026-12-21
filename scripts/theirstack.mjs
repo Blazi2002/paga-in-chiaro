@@ -24,6 +24,8 @@ async function chiedi(percorso, corpo) {
   const intestazioni = Object.fromEntries([...res.headers].filter(([k]) => /ratelimit|retry-after|credit/i.test(k)));
   return { stato: res.status, dati, testo, intestazioni };
 }
+// GDPR: niente nomi di selezionatori, email o telefoni, nemmeno nella copia privata
+const pulisci = (a) => { const { hiring_team, reports_to, manager_roles, ...x } = a; for (const k of ['description', 'job_description']) if (x[k]) x[k] = String(x[k]).replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, '[email]').replace(/(?:\+39|\b0\d{1,3}|\b3\d{2})[\s./-]?\d{3}[\s./-]?\d{3,4}\b/g, '[telefono]'); return x; };
 const saldo = async () => (await chiedi('/v1/billing/credit-balance')).dati;
 const salva = (nome, x) => writeFileSync(`${CARTELLA}/${nome}`, typeof x === 'string' ? x : JSON.stringify(x, null, 1) + '\n');
 
@@ -51,14 +53,17 @@ if (comando === 'catalogo') {
   for (const q of piano.ricerche) {
     if (esito.ricerche[q.id]) continue;
     if (spesi() + (q.corpo.limit || 25) > piano.tettoCrediti) { console.log(`tetto di ${piano.tettoCrediti} crediti: mi fermo`); break; }
-    let r = await chiedi('/v1/jobs/search', q.corpo);
+    // mai pagare due volte lo stesso annuncio
+    const visti = Object.values(esito.ricerche).flatMap((r) => r.annunci.map((a) => a.id));
+    const corpo = q.gruppo === 'conteggio' ? q.corpo : { ...q.corpo, job_id_not: visti };
+    let r = await chiedi('/v1/jobs/search', corpo);
     if (r.stato === 429) {
       const s = Math.min(3700, Number(r.intestazioni['retry-after'] || r.intestazioni['ratelimit-reset']?.split(',').pop() || 60) + 2);
       console.log(`429: aspetto ${s} s come chiede il servizio`); await pausa(s * 1000);
-      r = await chiedi('/v1/jobs/search', q.corpo);
+      r = await chiedi('/v1/jobs/search', corpo);
     }
     if (r.stato !== 200) { console.log(q.id, 'HTTP', r.stato, r.testo.slice(0, 300)); if ([401, 402, 403, 429].includes(r.stato)) break; esito.errori = [...(esito.errori || []), { id: q.id, stato: r.stato }]; continue; }
-    esito.ricerche[q.id] = { gruppo: q.gruppo, metadati: r.dati.metadata, annunci: r.dati.data || [] };
+    esito.ricerche[q.id] = { gruppo: q.gruppo, metadati: r.dati.metadata, annunci: (r.dati.data || []).map(pulisci) };
     console.log(q.id, 'totale', r.dati.metadata?.total_results ?? '-', 'aziende', r.dati.metadata?.total_companies ?? '-', 'annunci ricevuti', r.dati.data?.length || 0, '| crediti spesi', spesi());
     salva(F, esito);
     await pausa(piano.pausaMs || 7000);
