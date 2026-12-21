@@ -374,11 +374,11 @@
   tos_url: "https://www.capgemini.com/terms-of-use/"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "collegata"
+  stato: "bloccata"
   annunci_italia: 198
   tasso_ral: ""
   verifica_manuale: ""
-  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.capgemini.com/terms-of-use/): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 198"
+  note: "2026-12-21: cg-jobstream-api.azurewebsites.net: HTTP 403 durante il giro notturno. Condizioni d'uso rilette il 2026-12-17 (https://www.capgemini.com/terms-of-use/): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 198"
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Qonto"

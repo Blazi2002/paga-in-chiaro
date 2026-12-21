@@ -1,5 +1,5 @@
 {
- "totale": 3385,
+ "totale": 3022,
  "sospetti": [
   {
    "motivo": "sotto 10K annui, non part-time né stage",
@@ -27,69 +27,6 @@
    "cifra": "600-682 mese",
    "annua": "7800-8866",
    "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/d16fe26e46cb01-nfermiere-a-r-s-a-fondazione-richiedei"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Synergie",
-   "titolo": "REFERENTE REPARTO SUSHI - SETTORE GDO - TRIESTE",
-   "citta": "Trieste",
-   "cifra": "25000-29000 anno",
-   "annua": "25000-29000",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/referente-reparto-sushi-settore-gdo-trieste-370539"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Synergie",
-   "titolo": "REFERENTE REPARTO MACELLERIA - SETTORE GDO - TRIESTE",
-   "citta": "Trieste",
-   "cifra": "25000-29000 anno",
-   "annua": "25000-29000",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-referente-reparto-macelleria-settore-gdo-trieste-370538"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Synergie",
-   "titolo": "CARRELLISTA MAGAZZINIERE/A CON PATENTE MULETTO",
-   "citta": "Numana",
-   "cifra": "11.42-11.42 ora",
-   "annua": "19642-19642",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/carrellista-magazzinierea-con-patente-muletto-370489"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Synergie",
-   "titolo": "4 ADDETTI/E ALLA MOVIMENTAZIONE MERCI – FACCHINI",
-   "citta": "Mantova",
-   "cifra": "1648.74-1648.74 mese",
-   "annua": "21434-21434",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/4-addettie-alla-movimentazione-merci-facchini-370469"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Synergie",
-   "titolo": "IMPIEGATO/IMPIEGATA UFFICIO AMMINISTRATIVO CONTABILE - Settore Metalmeccanica",
-   "citta": "Cordignano",
-   "cifra": "28000-35000 anno",
-   "annua": "28000-35000",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/impiegatoimpiegata-ufficio-amministrativo-contabile-settore-metalmeccanica-370402"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Synergie",
-   "titolo": "Addetto/a all'ufficio tecnico",
-   "citta": "Gonzaga",
-   "cifra": "25602.98-25602.98 anno",
-   "annua": "25603-25603",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-allufficio-tecnico-370258"
-  },
-  {
-   "motivo": "dati strutturati e testo diversi",
-   "azienda": "Synergie",
-   "titolo": "EDUCATORE/EDUCATRICE PROFESSIONALE (L-19)",
-   "citta": "Trento",
-   "cifra": "2031.69-2031.69 mese",
-   "annua": "26412-26412",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/educatoreeducatrice-professionale-l19-370235"
   },
   {
    "motivo": "sotto 10K annui, non part-time né stage",
@@ -164,15 +101,6 @@
    "url": "https://careers.bcg.com/global/en/job/58941/Principal-Technology-Media-Telecommunication-Milan-BCG-Platinion"
   },
   {
-   "motivo": "fascia molto ampia",
-   "azienda": "Capgemini",
-   "titolo": "Subject Matter Expert (SME) - Life Sciences",
-   "citta": "Roma",
-   "cifra": "41779-111067 anno",
-   "annua": "41779-111067",
-   "url": "https://careers.capgemini.com/job/Roma-Subject-Matter-Expert-%28SME%29-Life-Sciences/1461152433/?feedId=388633&utm_source=CareerSite&tcsource=apply"
-  },
-  {
    "motivo": "sotto 10K annui, non part-time né stage",
    "azienda": "Alfasigma",
    "titolo": "Manager, Procurement Cluster Countries",
@@ -245,15 +173,6 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8921583002"
   },
   {
-   "motivo": "fascia molto ampia",
-   "azienda": "Capgemini",
-   "titolo": "Subject Matter Expert (SME) Energy & Utilities",
-   "citta": "Roma",
-   "cifra": "41779-111067 anno",
-   "annua": "41779-111067",
-   "url": "https://careers.capgemini.com/job/Rome-%28Roma%29-Subject-Matter-Expert-%28SME%29-Energy-&-Utilities/1422840033/?feedId=388633&utm_source=CareerSite&tcsource=apply"
-  },
-  {
    "motivo": "sotto 10K annui, non part-time né stage",
    "azienda": "Var Group",
    "titolo": "Jr Cloud Engineer",
@@ -284,7 +203,7 @@
    "motivo": "sotto 10K annui, non part-time né stage",
    "azienda": "Equalis Cooperativa Sociale",
    "titolo": "Addetto/a alle pulizie appartenente alle Categorie Protette (Legge 68/99) provincia di Bergamo",
-   "citta": "Milano",
+   "citta": "Stezzano",
    "cifra": "680- mese",
    "annua": "8840-8840",
    "url": "https://equalissocietacooperativasociale.teamtailor.com/jobs/7860240-addetto-a-alle-pulizie-appartenente-alle-categorie-protette-legge-68-99-provincia-di-bergamo"
@@ -297,91 +216,35 @@
    "cifra": "108000-145000 anno",
    "annua": "108000-145000",
    "url": "https://jobs.ashbyhq.com/Ashby/3b9b0141-86e7-46b2-b6b4-ed039b84cdc4"
-  },
-  {
-   "motivo": "sopra 120K senza ruolo di vertice",
-   "azienda": "Datadog",
-   "titolo": "Strategic Account Executive (Italy)",
-   "citta": null,
-   "cifra": "89500-121000 anno",
-   "annua": "89500-121000",
-   "url": "https://careers.datadoghq.com/detail/5742916/?gh_jid=5742916"
   }
  ],
  "cali": [
   {
-   "azienda": "Ferrero",
-   "ieri": 24,
-   "oggi": 0
-  },
-  {
-   "azienda": "Old Wild West",
-   "ieri": 76,
-   "oggi": 0
-  },
-  {
-   "azienda": "Italgas",
-   "ieri": 26,
-   "oggi": 0
-  },
-  {
-   "azienda": "Baker Hughes",
-   "ieri": 40,
-   "oggi": 0
-  },
-  {
-   "azienda": "Moncler",
-   "ieri": 44,
+   "azienda": "Capgemini",
+   "ieri": 183,
    "oggi": 0
   }
  ],
- "senzaCitta": 234,
- "settoreAltro": 98,
+ "senzaCitta": 117,
+ "settoreAltro": 74,
  "fonti": {
   "bloccate": [
    {
-    "nome": "Baker Hughes",
-    "motivo": "careers.bakerhughes.com: verifica anti-bot"
-   },
-   {
-    "nome": "Italgas",
-    "motivo": "carriere.italgas.it: HTTP 403"
+    "nome": "Capgemini",
+    "motivo": "cg-jobstream-api.azurewebsites.net: HTTP 403"
    }
   ],
-  "robotsVieta": [
-   {
-    "nome": "Gardaland",
-    "percorso": "https://careers-it-merlinentertainments.icims.com/sitemap.xml"
-   }
-  ],
+  "robotsVieta": [],
   "crollate": [
    {
-    "nome": "Ferrero",
-    "ieri": 400,
+    "nome": "Capgemini",
+    "ieri": 194,
     "oggi": 0,
-    "errore": "fetch failed"
+    "errore": "bloccata: cg-jobstream-api.azurewebsites.net (HTTP 403)"
    },
    {
-    "nome": "Tetra Pak Italia",
-    "ieri": 216,
-    "oggi": 0,
-    "errore": "fetch failed"
-   },
-   {
-    "nome": "Baker Hughes",
-    "ieri": 617,
-    "oggi": 0,
-    "errore": "bloccata: careers.bakerhughes.com (verifica anti-bot)"
-   },
-   {
-    "nome": "Italgas",
-    "ieri": 28,
-    "oggi": 0,
-    "errore": null
-   },
-   {
-    "nome": "Moncler",
-    "ieri": 282,
+    "nome": "Lexroom",
+    "ieri": 55,
     "oggi": 0,
     "errore": null
    }
@@ -428,6 +291,14 @@
     "stato": "esclusa"
    },
    {
+    "nome": "Lexroom",
+    "stato": "in_attesa"
+   },
+   {
+    "nome": "Italgas",
+    "stato": "bloccata"
+   },
+   {
     "nome": "KPMG",
     "stato": "vietata_tos"
    },
@@ -438,6 +309,18 @@
    {
     "nome": "Prada",
     "stato": "vietata_tos"
+   },
+   {
+    "nome": "Engie Italia",
+    "stato": "in_attesa"
+   },
+   {
+    "nome": "Gardaland",
+    "stato": "collegata"
+   },
+   {
+    "nome": "Baker Hughes",
+    "stato": "bloccata"
    },
    {
     "nome": "PwC",
@@ -458,122 +341,122 @@
   ]
  },
  "quote": {
-  "azienda": 2710,
+  "azienda": 2410,
   "aggregatore": 0,
-  "agenzia": 675
+  "agenzia": 612
  },
  "agenziePerSettore": [
   {
-   "settore": "Tecnici ed edilizia",
-   "aziende": 66,
-   "agenzie": 22,
-   "quota": 25,
-   "agenzieLette": 1835
-  },
-  {
-   "settore": "Produzione e operai",
-   "aziende": 30,
-   "agenzie": 10,
-   "quota": 25,
-   "agenzieLette": 4823
-  },
-  {
-   "settore": "Sanità e assistenza",
-   "aziende": 45,
-   "agenzie": 15,
-   "quota": 25,
-   "agenzieLette": 429
-  },
-  {
    "settore": "Negozi e supermercati",
-   "aziende": 648,
-   "agenzie": 216,
+   "aziende": 643,
+   "agenzie": 214,
    "quota": 25,
-   "agenzieLette": 2409
-  },
-  {
-   "settore": "Pulizie e servizi",
-   "aziende": 51,
-   "agenzie": 17,
-   "quota": 25,
-   "agenzieLette": 622
-  },
-  {
-   "settore": "Ristorazione e turismo",
-   "aziende": 222,
-   "agenzie": 74,
-   "quota": 25,
-   "agenzieLette": 1015
+   "agenzieLette": 2107
   },
   {
    "settore": "Logistica e magazzino",
-   "aziende": 125,
-   "agenzie": 41,
+   "aziende": 130,
+   "agenzie": 43,
+   "quota": 24.9,
+   "agenzieLette": 1852
+  },
+  {
+   "settore": "Ristorazione e turismo",
+   "aziende": 217,
+   "agenzie": 72,
+   "quota": 24.9,
+   "agenzieLette": 893
+  },
+  {
+   "settore": "Tecnici ed edilizia",
+   "aziende": 70,
+   "agenzie": 23,
    "quota": 24.7,
-   "agenzieLette": 2274
+   "agenzieLette": 1500
+  },
+  {
+   "settore": "Sanità e assistenza",
+   "aziende": 37,
+   "agenzie": 12,
+   "quota": 24.5,
+   "agenzieLette": 341
+  },
+  {
+   "settore": "Produzione e operai",
+   "aziende": 28,
+   "agenzie": 9,
+   "quota": 24.3,
+   "agenzieLette": 3985
   },
   {
    "settore": "Altro",
-   "aziende": 74,
-   "agenzie": 24,
-   "quota": 24.5,
-   "agenzieLette": 101
+   "aziende": 56,
+   "agenzie": 18,
+   "quota": 24.3,
+   "agenzieLette": 74
   },
   {
    "settore": "Assistenza clienti",
-   "aziende": 25,
-   "agenzie": 8,
-   "quota": 24.2,
-   "agenzieLette": 175
+   "aziende": 22,
+   "agenzie": 7,
+   "quota": 24.1,
+   "agenzieLette": 141
   },
   {
-   "settore": "Vendite e business",
-   "aziende": 153,
-   "agenzie": 27,
-   "quota": 15,
-   "agenzieLette": 650
+   "settore": "Pulizie e servizi",
+   "aziende": 35,
+   "agenzie": 11,
+   "quota": 23.9,
+   "agenzieLette": 495
   },
   {
    "settore": "Tech e IT",
-   "aziende": 455,
-   "agenzie": 80,
+   "aziende": 363,
+   "agenzie": 64,
    "quota": 15,
-   "agenzieLette": 351
-  },
-  {
-   "settore": "Ingegneria e R&D",
-   "aziende": 355,
-   "agenzie": 62,
-   "quota": 14.9,
-   "agenzieLette": 1373
+   "agenzieLette": 287
   },
   {
    "settore": "Finanza e amministrazione",
-   "aziende": 190,
-   "agenzie": 33,
+   "aziende": 194,
+   "agenzie": 34,
+   "quota": 14.9,
+   "agenzieLette": 874
+  },
+  {
+   "settore": "Ingegneria e R&D",
+   "aziende": 265,
+   "agenzie": 46,
    "quota": 14.8,
-   "agenzieLette": 1048
+   "agenzieLette": 1149
   },
   {
    "settore": "Marketing e design",
-   "aziende": 93,
-   "agenzie": 16,
-   "quota": 14.7,
-   "agenzieLette": 132
+   "aziende": 82,
+   "agenzie": 14,
+   "quota": 14.6,
+   "agenzieLette": 111
   },
   {
    "settore": "Consulenza e progetti",
-   "aziende": 94,
-   "agenzie": 16,
+   "aziende": 71,
+   "agenzie": 12,
    "quota": 14.5,
-   "agenzieLette": 91
+   "agenzieLette": 74
+  },
+  {
+   "settore": "Vendite e business",
+   "aziende": 118,
+   "agenzie": 20,
+   "quota": 14.5,
+   "agenzieLette": 538
   },
   {
    "settore": "HR, legale e uffici",
-   "aziende": 84,
-   "agenzie": 14,
-   "quota": 14.3,
-   "agenzieLette": 679
+   "aziende": 79,
+   "agenzie": 13,
+   "quota": 14.1,
+   "agenzieLette": 565
   }
  ],
  "settoriQuasiTuttiAgenzie": [],
@@ -581,7 +464,346 @@
   "careers.bcg.com",
   "careers.marsh.com",
   "careers.siemens-healthineers.com",
-  "careers.geaerospace.com",
-  "careers.bakerhughes.com"
- ]
+  "careers.geaerospace.com"
+ ],
+ "sospesi": {
+  "totale": 2696,
+  "perFonte": [
+   {
+    "nome": "Randstad",
+    "sospesi": 1663,
+    "totale": 9084,
+    "quota": 18.3
+   },
+   {
+    "nome": "Synergie",
+    "sospesi": 844,
+    "totale": 3755,
+    "quota": 22.5
+   },
+   {
+    "nome": "Manpower",
+    "sospesi": 90,
+    "totale": 4321,
+    "quota": 2.1
+   },
+   {
+    "nome": "Webuild",
+    "sospesi": 17,
+    "totale": 75,
+    "quota": 22.7
+   },
+   {
+    "nome": "Humanitas",
+    "sospesi": 10,
+    "totale": 76,
+    "quota": 13.2
+   },
+   {
+    "nome": "MioDottore",
+    "sospesi": 9,
+    "totale": 10,
+    "quota": 90
+   },
+   {
+    "nome": "EssilorLuxottica",
+    "sospesi": 8,
+    "totale": 32,
+    "quota": 25
+   },
+   {
+    "nome": "CNH",
+    "sospesi": 7,
+    "totale": 84,
+    "quota": 8.3
+   },
+   {
+    "nome": "Tailor&Fox",
+    "sospesi": 6,
+    "totale": 68,
+    "quota": 8.8
+   },
+   {
+    "nome": "Prima",
+    "sospesi": 4,
+    "totale": 37,
+    "quota": 10.8
+   },
+   {
+    "nome": "Doctolib",
+    "sospesi": 4,
+    "totale": 7,
+    "quota": 57.1
+   },
+   {
+    "nome": "Mia-Platform",
+    "sospesi": 4,
+    "totale": 5,
+    "quota": 80
+   },
+   {
+    "nome": "Kering",
+    "sospesi": 4,
+    "totale": 17,
+    "quota": 23.5
+   },
+   {
+    "nome": "Deliveroo",
+    "sospesi": 3,
+    "totale": 14,
+    "quota": 21.4
+   },
+   {
+    "nome": "Objectway",
+    "sospesi": 3,
+    "totale": 10,
+    "quota": 30
+   },
+   {
+    "nome": "Var Group",
+    "sospesi": 2,
+    "totale": 69,
+    "quota": 2.9
+   },
+   {
+    "nome": "Digital Pills",
+    "sospesi": 2,
+    "totale": 12,
+    "quota": 16.7
+   },
+   {
+    "nome": "Leaf Space",
+    "sospesi": 2,
+    "totale": 10,
+    "quota": 20
+   },
+   {
+    "nome": "OTB",
+    "sospesi": 2,
+    "totale": 14,
+    "quota": 14.3
+   },
+   {
+    "nome": "Datadog",
+    "sospesi": 1,
+    "totale": 1,
+    "quota": 100
+   },
+   {
+    "nome": "Ali Professional",
+    "sospesi": 1,
+    "totale": 82,
+    "quota": 1.2
+   },
+   {
+    "nome": "TrueLayer",
+    "sospesi": 1,
+    "totale": 1,
+    "quota": 100
+   },
+   {
+    "nome": "Enpal",
+    "sospesi": 1,
+    "totale": 12,
+    "quota": 8.3
+   },
+   {
+    "nome": "Ingeteam",
+    "sospesi": 1,
+    "totale": 1,
+    "quota": 100
+   },
+   {
+    "nome": "Jensen Hughes",
+    "sospesi": 1,
+    "totale": 12,
+    "quota": 8.3
+   },
+   {
+    "nome": "Obicà Mozzarella Bar",
+    "sospesi": 1,
+    "totale": 17,
+    "quota": 5.9
+   },
+   {
+    "nome": "Target Italia",
+    "sospesi": 1,
+    "totale": 40,
+    "quota": 2.5
+   },
+   {
+    "nome": "Umana",
+    "sospesi": 1,
+    "totale": 1253,
+    "quota": 0.1
+   },
+   {
+    "nome": "Avio Aero",
+    "sospesi": 1,
+    "totale": 1,
+    "quota": 100
+   },
+   {
+    "nome": "Dolce & Gabbana",
+    "sospesi": 1,
+    "totale": 9,
+    "quota": 11.1
+   },
+   {
+    "nome": "OVS",
+    "sospesi": 1,
+    "totale": 295,
+    "quota": 0.3
+   }
+  ]
+ },
+ "conExtra": 254,
+ "campioneExtra": [
+  {
+   "azienda": "Unipol",
+   "titolo": "Life Actuarial Analyst – New Business Profitability",
+   "cifra": "45000-55000-anno",
+   "dove": "…ato ai sensi del CCNL ANIA alle seguenti condizioni retributive e benefit: - Retribuzione Annua Lorda: da €. 45.000 a €. 55.000 + Premio Aziendale Variabile - Polizza Sanitaria - Buoni Pasto La ricerca è rivolta a…",
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3330"
+  },
+  {
+   "azienda": "Intesa Sanpaolo",
+   "titolo": "Junior Software Engineer - Progettazione e Governance Soluzioni Contact Center",
+   "cifra": "35650--anno",
+   "dove": "…essionali o di studio in contesti internazionali. Cosa ti offriamo - Retribuzione annua lorda a partire da 35.650 € - Il Gruppo prevede una componente variabile della remunerazione così come disciplinat…",
+   "url": "https://jobs.intesasanpaolo.com/job/Bologna-Milano-Junior-Software-Engineer-Progettazione-e-Governance-Soluzioni-Contact-Center/1467712633/"
+  },
+  {
+   "azienda": "Unipol",
+   "titolo": "Consolidated Financial Reporting Specialist",
+   "cifra": "45000-60000-anno",
+   "dove": "…ato ai sensi del CCNL ANIA alle seguenti condizioni retributive e benefit: - Retribuzione Annua Lorda: da €. 45.000 a €. 60.000 + Premio Aziendale Variabile - Polizza Assicurativa Sanitaria - Buoni Pasto - Supporto…",
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3377"
+  },
+  {
+   "azienda": "Unipol",
+   "titolo": "Senior Consultant Operations Commerciale",
+   "cifra": "42000-56000-anno",
+   "dove": "…ato ai sensi del CCNL delle Imprese Assicurative alle seguenti condizioni:  Retribuzione Annua Lorda: da € 42.000 a € 56.000+ Premio Aziendale Variabile  Polizza Sanitaria  Buoni Pasto La ricerca è rivolta…",
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3193"
+  },
+  {
+   "azienda": "Intesa Sanpaolo",
+   "titolo": "Linux Security AIOps Senior Engineer",
+   "cifra": "45000--anno",
+   "dove": "…essionali o di studio in contesti internazionali. Cosa ti offriamo - Retribuzione annua lorda a partire da 45.000 € - Il Gruppo prevede una componente variabile della remunerazione così come disciplinat…",
+   "url": "https://jobs.intesasanpaolo.com/job/Torino-Linux-Security-AIOps-Senior-Engineer/1439051033/"
+  },
+  {
+   "azienda": "Unipol",
+   "titolo": "Sales Account Corporate NLT | Lazio-Sicilia",
+   "cifra": "40000-50000-anno",
+   "dove": "…terminato ai sensi del CCNL Commercio alle seguenti condizioni retributive e benefit: - Retribuzione : da €. 40.000 a €. 50.000 + Bonus Individuale Variabile - Benefit: Auto aziendale ad uso promiscuo , Integrazione…",
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3355"
+  },
+  {
+   "azienda": "CNH",
+   "titolo": "PMO Acquisti P&S Globale",
+   "cifra": "60000-92000-anno",
+   "dove": "…ollaborazione e gestione del cambiamento. Trasparenza salariale Lo stipendio annuale per questo ruolo è di 60.000,00 € - 92.000,00 € più eventuali bonus applicabili (gli stipendi effettivi varieranno e si baseranno su va…",
+   "url": "https://join.cnh.com/job/Torino-PMO-Acquisti-P&S-Globale/1380972755/"
+  },
+  {
+   "azienda": "Intesa Sanpaolo",
+   "titolo": "AI & Data Specialist",
+   "cifra": "39000--anno",
+   "dove": "…blem solving, teamworking, curiosità e proattività Cosa ti offriamo - Retribuzione annua lorda a partire da 39.000€ - Il Gruppo prevede una componente variabile della remunerazione così come disciplinata…",
+   "url": "https://jobs.intesasanpaolo.com/job/Torino%2C-Brescia%2C-Bergamo-AI-&-Data-Specialist/1464591333/"
+  },
+  {
+   "azienda": "Unipol",
+   "titolo": "Legal Counsel | Privacy & Data Protection",
+   "cifra": "35000-43000-anno",
+   "dove": "…del CCNL Imprese di Assicurazione alle seguenti condizioni contrattuali : - Retribuzione Annua Lorda: da €. 35.000 a €. 43.000 + Premio Aziendale Variabile ; - Copertura sanitaria integrativa; previdenza complementa…",
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3308"
+  },
+  {
+   "azienda": "Intesa Sanpaolo",
+   "titolo": "Junior AI Platform Engineer",
+   "cifra": "35650--anno",
+   "dove": "…ituisce un plus la conoscenza di Opanshift, Kafka Cosa ti offriamo - Retribuzione annua lorda a partire da 35.650 € - Il Gruppo prevede una componente variabile della remunerazione così come disciplinat…",
+   "url": "https://jobs.intesasanpaolo.com/job/Torino-Junior-AI-Platform-Engineer/1467733833/"
+  },
+  {
+   "azienda": "Intesa Sanpaolo",
+   "titolo": "IT Program & Project Management - Core Lending & Credit Data Feeding",
+   "cifra": "40000--anno",
+   "dove": "…a di altri processi del credito e ambiti bancari. Cosa ti offriamo - Retribuzione annua lorda a partire da 40.000 € - Il Gruppo prevede una componente variabile della remunerazione così come disciplinat…",
+   "url": "https://jobs.intesasanpaolo.com/job/Milano-IT-Program-&-Project-Management-Core-Lending-&-Credit-Data-Feeding/1452850033/"
+  },
+  {
+   "azienda": "Ferrero",
+   "titolo": "Quality System Food Safety Specialist - Parental Leave Substitution",
+   "cifra": "43249-43249-anno",
+   "dove": "…entare). The guaranteed minimum base annual gross salary established by the CCNL for the applicable level is €43.249. The compensation package also includes an annual variable component with a target of up…",
+   "url": "https://jobs.ferrero.com/job/CAIVANO-Quality-System-Food-Safety-Specialist-Parental-Leave-Substitution-NA/1457329133/"
+  },
+  {
+   "azienda": "Unipol",
+   "titolo": "Senior AI Specialist",
+   "cifra": "45000-55000-anno",
+   "dove": "…delle Imprese Assicurative alle seguenti condizioni retributive e benefit: - Retribuzione Annua Lorda: da €. 45.000 a €. 55.000 + Premio Aziendale Variabile ; - Polizza Sanitaria; - Buoni Pasto. La ricerca è rivol…",
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3125"
+  },
+  {
+   "azienda": "Intesa Sanpaolo",
+   "titolo": "Junior Data Analyst",
+   "cifra": "35650--anno",
+   "dove": "…BI Desktop, Visual studio, SQL Management Studio) Cosa ti offriamo - Retribuzione annua lorda a partire da 35.650 € - Il Gruppo prevede una componente variabile della remunerazione così come disciplinat…",
+   "url": "https://jobs.intesasanpaolo.com/job/Torino-Milano-Junior-Data-Analyst/1465435533/"
+  },
+  {
+   "azienda": "Satispay",
+   "titolo": "Field Business Developer - Milan",
+   "cifra": "30000--anno",
+   "dove": "…Thursday + 1 of your choice), with the option to request extra remote time. Initial salary: Starting from €30,000 gross per annum (+ variable) We set this baseline using objective, gender-neutral criter…",
+   "url": "https://jobs.ashbyhq.com/satispay/74fd92af-66df-4729-ad75-0832bf7502ec"
+  },
+  {
+   "azienda": "Manpower",
+   "titolo": "Junior Business Analyst & IT Governance",
+   "cifra": "40000--anno",
+   "dove": "…: 1 giorno a settimana PACCHETTO RETRIBUTIVO CCNL Energia e Petrolio Inquadramento Impiegato RAL a partire da 40.000€ + bonus Ticket. EUR 12,00€",
+   "url": "https://www.manpower.it/it/annuncio-lavoro/energy-and-utilities/engineering/junior-business-analyst-it-governance/1070762"
+  },
+  {
+   "azienda": "Cigierre",
+   "titolo": "Responsabile di sala Old Wild West - Opportunità a Outlet Vicolungo",
+   "cifra": "23698-28000-anno",
+   "dove": "…za rilevante, secondo criteri oggettivi e neutri rispetto al genere. RAL: fascia retributiva compresa tra € 23.698 e € 28.000 lordi annui Variabile: sistema incentivante collegato agli obiettivi del ruolo, secondo…",
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8837723-responsabile-di-sala-old-wild-west-opportunita-a-outlet-vicolungo"
+  },
+  {
+   "azienda": "Accor Italia",
+   "titolo": "Chief Accountant F/M/X",
+   "cifra": "45000-53000-anno",
+   "dove": "…d proficiency in Microsoft Excel, knowledge of USUALI. ​ Additional Information - Gross annual salary range: 45.000 - 53.000 euro - Annual performance-based bonus (MBO) - Health insurance - ALL - Heartist® Program:…",
+   "url": "https://careers.accor.com/global/en/job/chief-accountant-f-m-x-in-orient-express-la-minerva-rome-italy-jid-111891"
+  },
+  {
+   "azienda": "Cigierre",
+   "titolo": "Responsabile di sala Pizzikotto - Opportunità a Casalecchio di Reno",
+   "cifra": "23698-28000-anno",
+   "dove": "…za rilevante, secondo criteri oggettivi e neutri rispetto al genere. RAL: fascia retributiva compresa tra € 23.698 e € 28.000 lordi annui Variabile: sistema incentivante collegato agli obiettivi del ruolo, secondo…",
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8890922-responsabile-di-sala-pizzikotto-opportunita-a-casalecchio-di-reno"
+  },
+  {
+   "azienda": "Unipol",
+   "titolo": "Specialista Reclami e Antifrode | Danni Auto",
+   "cifra": "38000-43000-anno",
+   "dove": "…to ai sensi del CCNL ANIA alle seguenti condizioni retributive e benefits: - Retribuzione Annua Lorda: da €. 38.000 a €. 43.000 + Bonus Individuale e Premio Aziendale Variabile - Polizza Sanitaria - Buoni Pasto La…",
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3363"
+  }
+ ],
+ "avvio": {
+  "evento": "workflow_dispatch",
+  "creato": "2026-12-21T02:07:11Z",
+  "iniziato": "2026-12-21T02:07:11Z",
+  "minutiInCoda": 0
+ }
 }
