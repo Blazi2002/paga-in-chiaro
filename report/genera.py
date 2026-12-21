@@ -24,6 +24,8 @@ import dati as modulo_dati  # noqa: E402
 import diagrammi  # noqa: E402
 import grafici  # noqa: E402
 
+data_it = grafici.data_it
+
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
 
 
@@ -92,6 +94,33 @@ def costruisci(d, cartella, figure):
     righe_stati = "".join(
         f"<tr><td>{e(s)}</td><td class='num'>{n(v)}</td><td>{e(STATI.get(s, ''))}</td></tr>" for s, v in d["stati"])
     righe_ats = ", ".join(f"{e(a)} {v}" for a, v in d["collegate_ats"][:8])
+    # --- cifre (misura alla cieca) e sospesi ---
+    mc = d.get("misura_cifre") or {}
+    NOMI_STRATI = {"testo-anno": "testo, all'anno", "testo-mese": "testo, al mese", "testo-ora": "testo, all'ora",
+                   "campo-anno": "campo, all'anno", "campo-mese": "campo, al mese", "campo-ora": "campo, all'ora"}
+    righe_cifre = "".join(f"<tr><td>{e(NOMI_STRATI.get(k, k))}</td><td class='num'>{v['annunci']}</td><td class='num'>{v['errori']}</td></tr>"
+                          for k, v in sorted(mc.get("perStrato", {}).items(), key=lambda x: -x[1]["annunci"]))
+    MOTIVI = {"campo_testo": "campo e testo con cifre diverse", "fino_a": "“fino a” / “up to”", "variabile_bonus": "variabile o bonus",
+              "provvigioni": "provvigioni o commissioni", "ote": "OTE / on target", "altro": "altro"}
+    sc = d.get("sospesi_conteggi") or []
+    ult = sc[-1] if sc else {}
+    giorni_s = [c["data"] for c in sc]
+    righe_sosp = "".join(
+        "<tr><td>" + e(MOTIVI.get(k, k)) + "</td>" + "".join(f"<td class='num'>{n(c['perMotivo'].get(k, 0))}</td>" for c in sc) + "</tr>"
+        for k in sorted(ult.get("perMotivo", {}), key=lambda k: -ult["perMotivo"][k]))
+    tot_sosp = "".join(f"<td class='num'>{n(c['totale'])}</td>" for c in sc)
+    testa_sosp = "".join(f"<th class='num'>{e(data_it(g)[:5])}</th>" for g in giorni_s)
+    fonti_sosp = ", ".join(f"{e(f['fonte'])} {n(f['totale'])}" for f in ult.get("perFonte", [])[:6])
+    ct = ult.get("campoTestoPerPeriodo", {})
+    stesso_periodo = sum(v for k, v in ct.items() if k.split(", testo ")[0].replace("campo ", "") == k.split(", testo ")[-1])
+    ctl = d.get("sospesi_controllo")
+    if ctl and ctl.get("riepilogo"):
+        r = ctl["riepilogo"]
+        testo_controllo = (f"Controllo a mano di {r['controllati']} sospesi a caso del {e(data_it(ctl['data']))} sulla pagina originale: "
+                           f"<b>{r['giusti']} erano giusti da pubblicare</b> ({pc(r['giusti'] / r['controllati'])} grezzo, {pc(r.get('pesato', r['giusti'] / r['controllati']))} pesato sui motivi). "
+                           + e(r.get("conclusione", "")))
+    else:
+        testo_controllo = "Controllo a mano di 50 sospesi a caso sulla pagina originale: dopo il giro del 22/12, <b>non disponibile</b> in questa versione."
     righe_luoghi = "".join(f"<tr><td>{e(t)}</td><td class='num'>{v}</td></tr>" for t, v in sorted(luoghi.get("perTipo", {}).items(), key=lambda x: -x[1]))
     righe_uso = "".join(
         f"<tr><td>{e(u['il'][:10])}</td><td>{e(u['modello'].replace('claude-', '').replace('-5-5', ' 5.5').title())}</td>"
@@ -152,6 +181,8 @@ delle aziende e li rende confrontabili.</p>
       contro il {pc(regole_nuovo[0])} delle sole regole. È in produzione dal giro della notte del 22 dicembre.</li>
   <li><b>Luoghi:</b> {pc(luoghi.get('pesato', 0))} di errori sul set di riferimento di 300 annunci (dati pubblicati il {oggi}): <b>sopra l'obiettivo del 5%</b>.
       Le cause trovate sono corrette; la misura “dopo”, alla cieca, è fissata per il 22 dicembre.</li>
+  <li><b>Cifre:</b> {pc(mc.get('pesato', 0))} di errori pesati ({mc.get('errori', 0)} su {mc.get('annunci', 0)}, {pc(mc.get('grezzo', 0))} grezzo) alla cieca su annunci nuovi, obiettivo 2%;
+      i due errori sono corretti. Sospesi dal controllo delle cifre: {n(ult.get('totale', 0))} il {e(data_it(ult['data'])) if ult else '–'}, quasi tutti “campo e testo diversi”.</li>
   <li><b>Costi:</b> l'unica spesa è il credito prepagato per l'AI ({eur(d['credito'].get('caricato', 0), 0)}); finora spesi {eur(d['ai_totale'])}.</li>
 </ul>
 <h3>Cosa manca al lancio</h3>
@@ -289,8 +320,36 @@ tetto alle agenzie (dal 18/12), controllo di coerenza delle cifre (dal 21/12) e 
   <li>Obiettivo per il lancio: <b>sotto il 5%</b> per luoghi e settori. Ogni errore trovato diventa una regola e un test automatico.</li>
 </ul>
 {figura('qualita')}
-<p class="nota">Cifre: 2 errori su 194 nella verifica del 19/12 (fasce “OTE” e un decimale orario), poi corretti con regole. Dal 20/12 ogni notte un controllo di coerenza
-sospende le cifre dubbie (OTE, provvigioni, “fino a”, campo e testo diversi) invece di pubblicarle; non c'è ancora una nuova misura a campione delle cifre: <b>non disponibile</b>.</p>
+<h3>Cifre: misura alla cieca</h3>
+<div class="due">
+<div>
+<table class="piccola">
+  <thead><tr><th>Dove e come era scritta la cifra</th><th class="num">Annunci</th><th class="num">Errori</th></tr></thead>
+  <tbody>{righe_cifre}</tbody>
+  <tfoot><tr><td>Totale ({pc(mc.get('grezzo', 0))} grezzo, {pc(mc.get('pesato', 0))} pesato)</td><td class="num">{mc.get('annunci', 0)}</td><td class="num">{mc.get('errori', 0)}</td></tr></tfoot>
+</table>
+</div>
+<div>
+<p>{mc.get('annunci', 0) + mc.get('esclusi', 0)} annunci nuovi del {oggi}, stratificati per origine della cifra (campo o testo) e periodo, etichettati sulla pagina originale senza guardare il pubblicato
+({mc.get('esclusi', 0)} pagine salvate senza testo, fuori dalla misura). Obiettivo: sotto il 2%. I due errori: un campo “lordo” con il testo che dice
+“800 € netti” (ora non si pubblica: solo netto) e una fascia “100.000 gross and 125.000 gross” letta come 100.000. Corretti con regole e test dal giro del 22/12.
+A parte: {mc.get('lordoNonDetto', 0)} annunci mostrano “lordo” senza che la pagina dica RAL, lordo o gross.</p>
+</div>
+</div>
+<h3>Sospesi dal controllo delle cifre</h3>
+<div class="due">
+<div>
+<table class="piccola">
+  <thead><tr><th>Motivo</th>{testa_sosp}</tr></thead>
+  <tbody>{righe_sosp}</tbody>
+  <tfoot><tr><td>Totale</td>{tot_sosp}</tr></tfoot>
+</table>
+</div>
+<div>
+<p>Fonti con più sospesi: {fonti_sosp}. Quasi tutti sono “campo e testo diversi”, soprattutto delle agenzie; in {n(stesso_periodo)} il campo e il testo hanno lo stesso periodo (anno con anno, mese con mese).</p>
+<p>{testo_controllo}</p>
+</div>
+</div>
 <h3>Settori: tre metodi e tre modelli</h3>
 <p>Sul set di riferimento nuovo (299 annunci, etichettati alla cieca il 21/12) il metodo con l'AI riduce gli errori di oltre la metà rispetto alle sole regole. Sonnet e Opus sbagliano
 quasi uguale ({pc(son[0])} e {pc(opu[0])} pesati), meglio di Haiku ({pc(hai[0])}); tra i due si tiene il più economico (Sonnet).

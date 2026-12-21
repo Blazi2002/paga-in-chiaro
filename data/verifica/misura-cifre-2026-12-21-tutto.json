@@ -1,0 +1,54 @@
+{
+ "data": "2026-12-21",
+ "parte": "tutto",
+ "annunci": 98,
+ "esclusi": 2,
+ "errori": 2,
+ "grezzo": 0.0204,
+ "pesato": 0.0169,
+ "perTipo": {
+  "netto_come_lordo": 1,
+  "cifra": 1
+ },
+ "perStrato": {
+  "testo-mese": {
+   "annunci": 11,
+   "errori": 0
+  },
+  "testo-anno": {
+   "annunci": 45,
+   "errori": 1
+  },
+  "campo-ora": {
+   "annunci": 10,
+   "errori": 0
+  },
+  "campo-anno": {
+   "annunci": 12,
+   "errori": 0
+  },
+  "campo-mese": {
+   "annunci": 10,
+   "errori": 1
+  },
+  "testo-ora": {
+   "annunci": 10,
+   "errori": 0
+  }
+ },
+ "lordoNonDetto": 12,
+ "errati": [
+  {
+   "n": 18,
+   "errori": [
+    "netto_come_lordo"
+   ]
+  },
+  {
+   "n": 22,
+   "errori": [
+    "cifra"
+   ]
+  }
+ ]
+}

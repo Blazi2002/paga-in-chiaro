@@ -1,5 +1,5 @@
 {
- "nota": "Misure di qualità fatte a mano finora, su campioni di annunci pubblicati scelti a caso (stratificati per settore) e controllati sulla pagina originale. Ogni voce riporta la fonte. Le misure del 21/12 sui set di riferimento (settori 299 annunci, luoghi 300) si leggono direttamente da data/verifica/ e non sono ripetute qui. Le cifre non sono state rimisurate su un campione casuale dopo il 19/12: dal 20/12 c'è il controllo di coerenza notturno, che è un controllo e non una misura.",
+ "nota": "Misure di qualità fatte a mano finora, su campioni di annunci pubblicati scelti a caso (stratificati per settore) e controllati sulla pagina originale. Ogni voce riporta la fonte. Le misure del 21/12 sui set di riferimento (settori 299 annunci, luoghi 300) si leggono direttamente da data/verifica/ e non sono ripetute qui. La misura delle cifre alla cieca del 21/12 (100 annunci nuovi) si legge da data/verifica/misura-cifre-2026-12-21-tutto.json.",
  "misure": [
   {
    "data": "2026-12-19",

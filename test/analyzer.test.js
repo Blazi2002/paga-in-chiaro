@@ -314,3 +314,11 @@ test('verifica del 19/12: decimali all\'inglese nelle cifre orarie ("€8.32+ al
   assert.equal(analizza('Retribuzione: 9.50 € lordi all’ora').cifra.da, 9.5);
   assert.equal(analizza('Retribuzione: 1.500 € lordi al mese').cifra.da, 1500); // le migliaia col punto restano migliaia
 });
+
+test('misura cifre 21/12, n. 22: "between EUR 100.000 gross and EUR 125.000 gross per year" è una fascia', () => {
+  const c = analizza('The expected base salary remuneration range for these positions is between EUR 100.000 gross and EUR 125.000 gross per year.').cifra;
+  assert.equal(c.da, 100000);
+  assert.equal(c.a, 125000);
+  assert.equal(c.periodo, 'anno');
+  assert.equal(c.tipo, 'lordo');
+});

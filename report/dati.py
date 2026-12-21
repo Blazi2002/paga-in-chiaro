@@ -167,6 +167,25 @@ def raccogli():
     d["misure_luoghi"] = luoghi
     usa("data/verifica/misura-luoghi-*.json", "misura dei luoghi sul set di 300 annunci")
 
+    # cifre: misura alla cieca su 100 annunci nuovi (la più recente)
+    cifre = sorted((RADICE / "data/verifica").glob("misura-cifre-*-tutto.json"))
+    d["misura_cifre"] = json.loads(cifre[-1].read_text(encoding="utf-8")) if cifre else None
+    d["misure_cifre"] = []
+    if d["misura_cifre"]:
+        m = d["misura_cifre"]
+        d["misure_cifre"].append({"data": m["data"] + "b", "dimensione": "cifre", "tasso": m["pesato"], "tipo": "pesato", "annunci": m["annunci"], "set": "cieca"})
+        usa(f"data/verifica/{cifre[-1].name} e test/dati/cifre-riferimento.json", "misura delle cifre alla cieca (100 annunci nuovi, stratificati)")
+
+    # sospesi dal controllo di coerenza: conteggi per motivo e per fonte, e il controllo a mano di un campione
+    sosp = sorted((RADICE / "data/verifica").glob("sospesi-*.json"))
+    d["sospesi_conteggi"] = [json.loads(f.read_text(encoding="utf-8")) for f in sosp]
+    if sosp:
+        usa("data/verifica/sospesi-*.json", "sospesi per motivo e per fonte (da data/da-guardare.json di ogni giro)")
+    dec = sorted((RADICE / "sources/verifica").glob("decisioni-sospesi-*.json"))
+    d["sospesi_controllo"] = json.loads(dec[-1].read_text(encoding="utf-8")) if dec else None
+    if dec:
+        usa(f"sources/verifica/{dec[-1].name}", "controllo a mano dei sospesi sulla pagina originale")
+
     # --- costi AI ---
     uso = leggi("data/settori-ai-uso.json")
     usa("data/settori-ai-uso.json", "spesa AI reale, calcolata dai token restituiti dall'API")

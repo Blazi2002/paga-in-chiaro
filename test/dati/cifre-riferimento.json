@@ -1,0 +1,1261 @@
+{
+ "nota": "Set di riferimento delle cifre: 100 annunci nuovi (sources/verifica/campione-cifre-2026-12-21.json, stratificati per origine della cifra e periodo), etichettati a mano alla cieca il 21/12/2026 leggendo la pagina originale salvata nel repository privato (verifica/2026-12-21-cifre), senza guardare la cifra pubblicata. cifre = valori accettabili (basta uno); tipo: lordo (la pagina dice RAL, lordo o gross), netto, non detto. Parte sviluppo = n dispari, prova = n pari. Misura una tantum: le misure successive usano 100 annunci nuovi, quindi dopo la misura del 21/12 si guardano gli errori di entrambe le parti per correggere le regole.",
+ "creato": "2026-12-21",
+ "campione": "sources/verifica/campione-cifre-2026-12-21.json",
+ "commit": "7e713ff",
+ "etichette": [
+  {
+   "n": 1,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 600,
+     "a": 600,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 2,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 39000,
+     "a": 59800,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 3,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 33000,
+     "a": 35000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 4,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 40000,
+     "a": 40000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 5,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 11,
+     "a": 12,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 6,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 28000,
+     "a": 32000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 7,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1343,
+     "a": 1343,
+     "periodo": "mese"
+    },
+    {
+     "da": 7.98,
+     "a": 7.98,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 8,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 45000,
+     "a": 45000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 9,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 30000,
+     "a": 50000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 10,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1690,
+     "a": 1690,
+     "periodo": "mese"
+    },
+    {
+     "da": 1689,
+     "a": 1689,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "14 mensilità"
+  },
+  {
+   "n": 11,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 13.13,
+     "a": 13.13,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 12,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 950,
+     "a": 950,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "non detto",
+   "nota": "\"net gross allowance\": lordo o netto non chiaro"
+  },
+  {
+   "n": 13,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 46000,
+     "a": 61000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 14,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 600,
+     "a": 600,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 15,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 9,
+     "a": 11,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 16,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 22000,
+     "a": 28000,
+     "periodo": "anno"
+    },
+    {
+     "da": 2009.48,
+     "a": 2009.48,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 17,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 23300,
+     "a": 23300,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "RAL full time, annuncio part-time"
+  },
+  {
+   "n": 18,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 800,
+     "a": 800,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "netto",
+   "nota": "campo dice lorda, testo dice 800 netti mensili"
+  },
+  {
+   "n": 19,
+   "escluso": true,
+   "nota": "pagina salvata senza il testo dell'annuncio"
+  },
+  {
+   "n": 20,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 26000,
+     "a": 29000,
+     "periodo": "anno"
+    },
+    {
+     "da": 28000,
+     "a": 28000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 21,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 30000,
+     "a": 30000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto",
+   "nota": "base 30.000 + bonus 10.000 target: va pubblicata la base"
+  },
+  {
+   "n": 22,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 100000,
+     "a": 125000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 23,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 33900,
+     "a": 33900,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 24,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 28000,
+     "a": 35000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 25,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 25000,
+     "a": 34998,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 26,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 55000,
+     "a": 85000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 27,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 23300,
+     "a": 30000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 28,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 2022.31,
+     "a": 2022.31,
+     "periodo": "mese"
+    },
+    {
+     "da": 28312.34,
+     "a": 28312.34,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 29,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 84000,
+     "a": 90000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 30,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 55000,
+     "a": 85000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 31,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 23000,
+     "a": 25000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 32,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 10.3,
+     "a": 10.3,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "pagina 410 (chiusa) ma testo leggibile"
+  },
+  {
+   "n": 33,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 92000,
+     "a": 126000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 34,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 30000,
+     "a": 35000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 35,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 25000,
+     "a": 35000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 36,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 25000,
+     "a": 34000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 37,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1760,
+     "a": 1760,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 38,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 60000,
+     "a": 60000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 39,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 35650,
+     "a": 35650,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 40,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 9.6,
+     "a": 9.6,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 41,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 9.33,
+     "a": 9.33,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 42,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 44500,
+     "a": 59500,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 43,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1800,
+     "a": 1800,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 44,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 35000,
+     "a": 40000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 45,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 760,
+     "a": 800,
+     "periodo": "mese"
+    },
+    {
+     "da": 9,
+     "a": 10,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 46,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1568.09,
+     "a": 1568.09,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "14 mensilità"
+  },
+  {
+   "n": 47,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 22000,
+     "a": 25000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "la pagina elenca anche altri annunci con altre RAL"
+  },
+  {
+   "n": 48,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 30000,
+     "a": 40000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 49,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 35000,
+     "a": 40000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 50,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 48000,
+     "a": 55000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 51,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 35000,
+     "a": 45000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 52,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 17400,
+     "a": 17400,
+     "periodo": "anno"
+    },
+    {
+     "da": 23313.36,
+     "a": 23313.36,
+     "periodo": "anno"
+    },
+    {
+     "da": 17400,
+     "a": 23313.36,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "RAL part time 17.400, full time 23.313,36"
+  },
+  {
+   "n": 53,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 27500,
+     "a": 31500,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 54,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 8.33,
+     "a": 8.33,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 55,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 900,
+     "a": 900,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 56,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 23000,
+     "a": 26000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 57,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 8,
+     "a": 9,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 58,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 9,
+     "a": 12,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 59,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 8.86,
+     "a": 8.86,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 60,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 13944,
+     "a": 13944,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 61,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1600,
+     "a": 1800,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 62,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 40000,
+     "a": 50000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 63,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 9.27,
+     "a": 9.27,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 64,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 40000,
+     "a": 45000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 65,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 9.27,
+     "a": 9.27,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 66,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 27768.52,
+     "a": 27768.52,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "+ premio di risultato 6.000"
+  },
+  {
+   "n": 67,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 10.12,
+     "a": 10.12,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 68,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 13267.38,
+     "a": 13267.38,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "RAL part-time 24h, 14 mensilità"
+  },
+  {
+   "n": 69,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 2065,
+     "a": 2161,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 70,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 30000,
+     "a": 39000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 71,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 30580.62,
+     "a": 30580.62,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 72,
+   "escluso": true,
+   "nota": "pagina salvata senza il testo dell'annuncio"
+  },
+  {
+   "n": 73,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 13.25,
+     "a": 13.25,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 74,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 10.3,
+     "a": 10.3,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 75,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 28000,
+     "a": 35000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 76,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 23300,
+     "a": 23300,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 77,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 800,
+     "a": 800,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "campo in ALL (lek) da ignorare"
+  },
+  {
+   "n": 78,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1020.59,
+     "a": 1020.59,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "14 mensilità, part-time 24h"
+  },
+  {
+   "n": 79,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 900,
+     "a": 900,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 80,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 18000,
+     "a": 22000,
+     "periodo": "anno"
+    },
+    {
+     "da": 1580,
+     "a": 1580,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 81,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 25000,
+     "a": 28000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "bonus fino a 15.000 a parte"
+  },
+  {
+   "n": 82,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 800,
+     "a": 800,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 83,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 107567.5,
+     "a": 132877.5,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto",
+   "nota": "campo baseSalary; nel testo provvigioni senza tetto, lontane dalla cifra"
+  },
+  {
+   "n": 84,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 41000,
+     "a": 41000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 85,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 35000,
+     "a": 43000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 86,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 800,
+     "a": 800,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 87,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 34000,
+     "a": 44000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 88,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 80000,
+     "a": 90000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 89,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 700,
+     "a": 700,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 90,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 9,
+     "a": 10,
+     "periodo": "ora"
+    },
+    {
+     "da": 9.67,
+     "a": 9.67,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 91,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 600,
+     "a": 800,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 92,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 50000,
+     "a": 60000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 93,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 40000,
+     "a": 45000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 94,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 70000,
+     "a": 80000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 95,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 9.75,
+     "a": 9.75,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 96,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 10.12,
+     "a": 10.12,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 97,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 8,
+     "a": 10,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 98,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 7634.71,
+     "a": 12724.57,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "14 mensilità"
+  },
+  {
+   "n": 99,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 38000,
+     "a": 38000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 100,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1660,
+     "a": 1660,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  }
+ ],
+ "unaVolta": true
+}

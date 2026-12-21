@@ -213,3 +213,12 @@ test('stage: segnati a parte, con il rimborso mensile', () => {
   const l = normalizza({ fonte: 'greenhouse', idEsterno: 'st2', titolo: 'Internal Auditor', azienda: 'X', url: 'u', luogo: 'Milano', testo: 'RAL 40.000 €' }).annuncio;
   assert.equal(l.stage, false);
 });
+
+test('misura cifre 21/12, n. 18: campo "lorda" ma il testo dice la stessa cifra netta → solo netto, non si pubblica', () => {
+  const r = normalizza({ fonte: 'synergie', idEsterno: 's18', titolo: 'Tirocinante addetto banco', azienda: 'Synergie', url: 'https://example.it/a', luogo: 'Giulianova',
+    retribuzione: { da: 800, a: 800, periodo: 'mese' }, testo: 'Tirocinio di 6 mesi. Rimborso spese pari a € 800 netti mensili; orario full time.' });
+  assert.equal(r.scarto, 'solo netto');
+  const lordo = normalizza({ fonte: 'synergie', idEsterno: 's19', titolo: 'Magazziniere', azienda: 'Synergie', url: 'https://example.it/b', luogo: 'Teverola',
+    retribuzione: { da: 1760, a: 1760, periodo: 'mese' }, testo: 'Contratto in somministrazione. Retribuzione: € 1.760 lordi mensili.' });
+  assert.equal(lordo.scarto, undefined);
+});

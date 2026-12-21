@@ -7,7 +7,7 @@ import { trovaBenefit, trovaModalita, trovaContratto, inItalia, annuo, entita, t
 import { trovaSettore } from './settori.js';
 import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from './competenze.js';
 import { trovaLuogo, luogoDalTesto, scegliLuogo } from './geo.js';
-import { controllaCoerenza } from './coerenza.js';
+import { controllaCoerenza, posizioniCifra } from './coerenza.js';
 import { scaduto } from './scadenze.js';
 
 function hash(s) {
@@ -123,6 +123,10 @@ export function normalizza(grezzo) {
   if (g.retribuzione) {
     const { origine, ...r } = g.retribuzione;
     ral = { ...r, tipo: 'lordo', dichiarata: 'campo dell’annuncio' };
+    // il campo dice "lorda" ma il testo scrive la stessa cifra come netta ("800 € netti mensili"): vale il testo,
+    // e una cifra solo netta non si pubblica (misura cifre 21/12, n. 18)
+    const tt = `${g.titolo}\n${testo}`;
+    if (posizioniCifra(tt, r).some((p) => /^\s*(?:€|euro|eur)?\s*(?:nett[oia]|net\b)/i.test(tt.slice(p.end, p.end + 20)))) return { scarto: 'solo netto' };
     // dati strutturati JobPosting e testo dell'annuncio in disaccordo: vince il testo, la scheda va guardata a mano
     if (origine === 'jsonld' && a.cifra && a.cifra.tipo !== 'netto') {
       const campo = annuo(r.da ?? r.a, r.periodo, 13);

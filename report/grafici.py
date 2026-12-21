@@ -166,10 +166,9 @@ def genera(d, cartella):
             "Fonte: cronologia git di data/stats.json (ultimo giro di ogni giorno).")
     out["andamento"] = salva(fig, cartella, "andamento")
 
-    # 7. qualità nel tempo
-    dims = [("cifre", "Cifre", BLU), ("settori", "Settori", ARANCIO), ("luoghi", "Luoghi", VERDE), ("modalita", "Modalità di lavoro", GRIGIO)]
+    # 7. qualità: una riga per misura, un pannello per dimensione. Niente linee tra i punti: i campioni sono
+    # diversi (dimensione, scelta, criterio), quindi i valori non formano un andamento.
     misure = list(d["misure"]["misure"])
-    # misure del 21/12 sui set di riferimento, lette dai file di misura
     luoghi = d["misure_luoghi"].get("misura-luoghi-2026-12-21-tutto-prima-pubblicato.json")
     if luoghi:
         misure.append({"data": "2026-12-21b", "dimensione": "luoghi", "tasso": luoghi["pesato"], "tipo": "pesato", "annunci": luoghi["annunci"]})
@@ -177,38 +176,54 @@ def genera(d, cartella):
     son = next((v for k, v in finale.items() if "sonnet" in k), None)
     if son:
         misure.append({"data": "2026-12-21b", "dimensione": "settori", "tasso": son[0], "tipo": "pesato", "annunci": son[3], "nuovo": True})
-    ordine = sorted({m["data"] for m in misure})
-    etichette = {"2026-12-19": "19/12\nverifica\n200 annunci", "2026-12-20a": "20/12 mattina\nsettori\n100 annunci", "2026-12-20b": "20/12 sera\nalla cieca\n100 annunci",
-                 "2026-12-21": "21/12 mattina\nalla cieca\n96 annunci", "2026-12-21b": "21/12 pomeriggio\nset di riferimento\n299-300 annunci"}
-    fig, ax = plt.subplots(figsize=(LARGO, 3.9))
-    fig.subplots_adjust(top=0.78, bottom=0.25)
-    for chiave, nome, colore in dims:
-        punti = [(ordine.index(m["data"]) + {"cifre": -0.15, "settori": -0.05, "luoghi": 0.05, "modalita": 0.15}[chiave], m["tasso"] * 100, m)
-                 for m in misure if m["dimensione"] == chiave]
-        if not punti:
-            continue
-        xs = [p[0] for p in punti]
-        ys = [p[1] for p in punti]
-        ax.plot(xs, ys, color=colore, linewidth=1, alpha=0.6)
-        ax.scatter(xs, ys, color=colore, s=26, zorder=3, label=nome)
-        for xx, yy, m in punti:
-            testo = f"{yy:.1f}%".replace(".", ",")
-            if m.get("nuovo"):
-                ax.text(xx + 0.06, yy - 1.0, testo + " (metodo con AI,\nin produzione dal 22/12)", fontsize=6.8, color=colore, va="top")
-                continue
-            ax.text(xx + 0.04, yy + 0.4, testo, fontsize=6.8, color=colore)
-    ax.axhline(5, color=INCHIOSTRO, linewidth=0.9, linestyle="--")
-    ax.text(-0.45, 5.5, "obiettivo per il lancio: sotto il 5%", fontsize=7.2, color=INCHIOSTRO, ha="left")
-    ax.set_xticks(range(len(ordine)), [etichette.get(o, o) for o in ordine], fontsize=7.4)
-    ax.set_xlim(-0.5, len(ordine) - 0.5)
-    ax.set_ylabel("annunci con errore, %")
-    ax.yaxis.grid(True, color=GRIGIO_CHIARO, linewidth=0.6)
-    ax.set_axisbelow(True)
-    ax.legend(loc="lower left", bbox_to_anchor=(0, 1.0), frameon=False, fontsize=7.6, ncol=4)
-    ax.set_ylim(0, 24)
-    cornice(fig, "Tasso d'errore nelle misure fatte finora",
-            "Percentuale di annunci con l'errore, per campione. Settori e set di riferimento pesati sul peso dei settori; gli altri grezzi.",
-            "Fonte: report/misure-qualita.json (docs/verifica-2026-12-19.md, docs/stato-lavori.md), data/verifica/misura-*.json. Campioni diversi: confronti indicativi.")
+    for m in d.get("misure_cifre", []):
+        misure.append(m)
+    TIPI = {  # che campione è: colore e forma
+        "verifica": ("verifica a caso sul pubblicato", GRIGIO, "o"),
+        "cieca": ("campione nuovo alla cieca", BLU, "s"),
+        "riferimento": ("set di riferimento alla cieca (299–300)", ARANCIO, "D"),
+    }
+    def tipo_di(m):
+        if m.get("set"):
+            return m["set"]
+        return {"2026-12-19": "verifica", "2026-12-20a": "verifica", "2026-12-21b": "riferimento"}.get(m["data"], "cieca")
+    def riga_di(m):
+        g = {"2026-12-19": "19/12", "2026-12-20a": "20/12 matt.", "2026-12-20b": "20/12 sera", "2026-12-21": "21/12 matt.", "2026-12-21b": "21/12 pom."}.get(m["data"], m.get("etichetta", m["data"]))
+        return f"{g} ({m['annunci']})"
+    pannelli = [("cifre", "Cifre", "obiettivo 2%", 2, "19/12: cifra uguale alla pagina.\nPoi: misura nuova alla cieca, stratificata."),
+                ("settori", "Settori", "obiettivo 5%", 5, "Pesato sul peso dei settori.\n21/12 pom.: metodo con Sonnet, in produzione dal 22/12."),
+                ("luoghi", "Luoghi", "obiettivo 5%", 5, "19/12: giusto se coincide la provincia.\nDal 20/12: deve coincidere il comune (più severo)."),
+                ("modalita", "Modalità di lavoro", "obiettivo 5%", 5, "In sede, ibrido o da remoto.\n ")]
+    fig, assi = plt.subplots(2, 2, figsize=(LARGO, 6.0))
+    fig.subplots_adjust(top=0.78, bottom=0.12, hspace=0.9, wspace=0.45, left=0.13, right=0.97)
+    for ax, (chiave, nome, obiettivo, soglia, nota) in zip(assi.flat, pannelli):
+        righe = sorted([m for m in misure if m["dimensione"] == chiave], key=lambda m: m["data"])
+        ys = list(range(len(righe)))[::-1]
+        for y, m in zip(ys, righe):
+            _, col, forma = TIPI[tipo_di(m)]
+            v = m["tasso"] * 100
+            ax.hlines(y, 0, v, color=col, linewidth=1.2, alpha=0.5)
+            ax.scatter([v], [y], color=col, marker=forma, s=30, zorder=3)
+            ax.text(v + 0.6, y, f"{v:.1f}%".replace(".", ","), va="center", fontsize=7.4, color=INCHIOSTRO)
+        ax.set_yticks(ys, [riga_di(m) for m in righe], fontsize=7.4)
+        ax.set_ylim(-0.75, max(len(righe), 1) - 0.4)
+        ax.axvline(soglia, color=INCHIOSTRO, linewidth=0.9, linestyle="--")
+        ax.text(soglia + 0.3, -0.62, obiettivo, fontsize=6.6, color=INCHIOSTRO, va="bottom")
+        ax.set_xlim(0, 25)
+        ax.xaxis.grid(True, color=GRIGIO_CHIARO, linewidth=0.6)
+        ax.set_axisbelow(True)
+        ax.tick_params(axis="x", labelsize=7.2)
+        ax.set_title(nome, loc="left", fontsize=9.5, fontweight="bold", color=INCHIOSTRO, pad=24)
+        ax.text(0, 1.02, nota, transform=ax.transAxes, fontsize=6.4, color=GRIGIO, va="bottom", linespacing=1.25)
+        if not righe:
+            ax.text(12.5, 0, "non disponibile", ha="center", va="center", fontsize=8, color=GRIGIO)
+    from matplotlib.lines import Line2D
+    fig.legend(handles=[Line2D([], [], color=c, marker=f, linestyle="", markersize=5.5, label=t) for t, c, f in TIPI.values()],
+               loc="upper left", bbox_to_anchor=(0.0, 0.915), ncol=3, frameon=False, fontsize=7.4)
+    fig.text(0.5, 0.045, "annunci con errore, %  (tra parentesi: annunci nel campione)", ha="center", fontsize=7.6, color=INCHIOSTRO)
+    cornice(fig, "Tasso d'errore: una misura per riga, campioni diversi",
+            "Ogni riga è un campione diverso (dimensione, scelta e criterio): le righe non formano un andamento nel tempo.",
+            "Fonte: report/misure-qualita.json (docs/verifica-2026-12-19.md, docs/stato-lavori.md), data/verifica/misura-*.json.")
     out["qualita"] = salva(fig, cartella, "qualita")
 
     # 8. confronto metodi settori
