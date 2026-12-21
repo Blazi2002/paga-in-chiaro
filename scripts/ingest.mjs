@@ -15,6 +15,8 @@ import { applicaTetto } from './tetto.mjs';
 import { esitoControllato, firmaCifra } from '../src/coerenza.js';
 import { dettaglioErrore } from './rete.mjs';
 import { pulisciDescrizione } from '../src/settori-ai.js';
+import { pulisciDatiPersonali } from '../src/normalizza.js';
+import { entita } from '../src/extract.js';
 import { aggiorna429 } from './regola429.mjs';
 import { caricaRegistro, salvaRegistro, voceRegistro, caricaDecisioni, fonteAmmessa, spenta, violazioni, soloFatti, soloFattiAnnuncio } from './registro.mjs';
 
@@ -171,6 +173,12 @@ const scarti = {};
 const controllate = existsSync(join(root, 'data/cifre-controllate.json')) ? leggi('data/cifre-controllate.json') : {};
 const sospesi = [];
 const descrizioni = new Map();
+const ingressiLuogo = new Map();
+// testo come lo vede la scelta del luogo (telefoni e nomi già tolti da pulisciDatiPersonali), meno link e righe con referenti; tiene gli a capo, che la scelta del luogo usa
+const pulisciPerLuogo = (t) => String(t || '')
+  .replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, ' ').replace(/https?:\/\/\S+|www\.\S+/g, ' ')
+  .replace(/[^\n.]*(?:referente|recruiter|contatt|per informazioni|inviare (?:il )?cv|send (?:your )?cv|contact person|hiring manager:)[^\n.]*[.\n]?/gi, ' ')
+  .replace(/[ \t]+/g, ' ').slice(0, 30000);
 // da quando un annuncio è sospeso (per l'elenco del lunedì dei sospesi da più di 7 giorni, decisione del 21/12)
 const daGuardarePrima = existsSync(join(root, 'data/da-guardare.json')) ? leggi('data/da-guardare.json') : { annunci: [] };
 const SOSPESI_PRIMA = new Map((daGuardarePrima.annunci || []).map((x) => [x.id, x.sospesoDal || String(daGuardarePrima.aggiornato || oggiCache).slice(0, 10)]));
@@ -210,6 +218,9 @@ for (const g of grezzi) {
   // inizio della descrizione, ripulito da dati personali: resta nella cache privata del giro (non nel repository)
   // e serve solo alla classificazione del settore (sistema misto del 20/12)
   descrizioni.set(r.annuncio.id, pulisciDescrizione(g.testo));
+  // ingressi della scelta del luogo (campo della fonte, testo ripulito, indirizzo, sede unica): cache privata,
+  // servono a rimisurare il metodo dei luoghi sul set di riferimento senza rileggere le fonti (decisione del 21/12)
+  ingressiLuogo.set(r.annuncio.id, { c: g.luogo || '', d: pulisciPerLuogo(pulisciDatiPersonali(entita(String(g.testo || '')))), u: g.url || '', s: SEDI.has(g._az) ? SEDI.get(g._az) : '' });
   // per le agenzie conta l'azienda cliente, se dichiarata: così l'annuncio dell'agenzia e quello dell'azienda coincidono
   const chiave = `${r.annuncio.cliente || r.annuncio.azienda}|${r.annuncio.titolo}|${r.annuncio.citta}`.toLowerCase().replace(/[^a-z0-9|]+/g, '');
   const base = soloFatti(registro, g._az) ? soloFattiAnnuncio(r.annuncio) : r.annuncio;
@@ -315,6 +326,7 @@ if (prec && !prec.esempio && precTotale >= 200 && totaleSenzaTetto < precTotale 
 writeFileSync(fileStorico, JSON.stringify(storico) + '\n');
 // file compatto: un annuncio per riga, senza campi vuoti (il sito tratta assente come vuoto)
 const compatto = (o) => JSON.stringify(o, (k, v) => (v === null || v === false ? undefined : v));
+writeFileSync(join(root, 'data-cache/luoghi-ingressi.json'), JSON.stringify(Object.fromEntries(annunci.map((a) => [a.id, ingressiLuogo.get(a.id)]).filter(([, v]) => v))));
 writeFileSync(join(root, 'data-cache/descrizioni.json'), JSON.stringify(Object.fromEntries(annunci.map((a) => [a.id, { t: a.titolo, d: descrizioni.get(a.id) || '' }]))));
 writeFileSync(join(root, 'data/jobs.json'), `{"aggiornato":${JSON.stringify(oggi)},"esempio":false,"totaleSenzaTetto":${totaleSenzaTetto},"annunci":[\n${annunci.map(compatto).join(',\n')}\n]}\n`);
 scriviDatiSito({ aggiornato: oggi, esempio: false, annunci });
