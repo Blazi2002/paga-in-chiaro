@@ -78,6 +78,130 @@ Le condizioni d'uso di pwc.com, che valgono anche per il sito carriere, vietano 
 > Christian – Paga in chiaro
 > pagainchiaro.contatti@gmail.com
 
+## Permessi alle aziende (bozze del 22/12, decide Christian quando mandarle)
+
+Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, insieme all'indirizzo del sito.
+
+### OVS
+
+**A:** corporate@pec.ovs.it (Affari Legali e Societari; è una PEC ma riceve anche email normali, come scrive OVS nei suoi avvisi agli azionisti)
+**Oggetto:** Richiesta di consenso scritto: i vostri annunci di lavoro su Paga in chiaro
+
+> Buongiorno,
+>
+> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+>
+> Oggi il sito rimanda a 292 annunci di OVS S.p.A. pubblicati su careers-ovsgroup.ovs.it. Di ognuno riportiamo solo i fatti: ruolo, luogo, stipendio e link. Non copiamo il testo, e per candidarsi si passa sempre dal vostro annuncio. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
+>
+> Le vostre condizioni d'uso (https://www.ovscorporate.it/note-legali) chiedono un consenso scritto per usare i contenuti del sito. Per questo vi chiediamo: **ci autorizzate a mostrare questi dati con il link ai vostri annunci?** Basta una risposta a questa email. Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrarla.
+>
+> Se preferite di no, togliamo i vostri annunci entro 48 ore dalla risposta.
+>
+> Grazie per l'attenzione,
+> Christian
+> Paga in chiaro
+> pagainchiaro.contatti@gmail.com
+
+### Aldi Italia
+
+**A:** aldi.srl@pec.it (è l'unico indirizzo scritto sulla pagina contatti del sito carriere; è una PEC e può rifiutare le email normali: in quel caso usa il modulo su aldi.it)
+**Oggetto:** Richiesta di consenso scritto: i vostri annunci di lavoro su Paga in chiaro
+
+> Buongiorno,
+>
+> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+>
+> Oggi il sito rimanda a 116 annunci di ALDI S.r.l. pubblicati su carriera.aldi.it. Di ognuno riportiamo solo i fatti: ruolo, luogo, stipendio e link. Non copiamo il testo, e per candidarsi si passa sempre dal vostro annuncio. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
+>
+> Le vostre condizioni d'uso (https://www.aldi.it/servizi-aldi/servizio-clienti/condizioni-duso) chiedono un consenso scritto per usare i contenuti del sito. Per questo vi chiediamo: **ci autorizzate a mostrare questi dati con il link ai vostri annunci?** Basta una risposta a questa email. Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrarla.
+>
+> Se preferite di no, togliamo i vostri annunci entro 48 ore dalla risposta.
+>
+> Grazie per l'attenzione,
+> Christian
+> Paga in chiaro
+> pagainchiaro.contatti@gmail.com
+
+### Intesa Sanpaolo
+
+**A:** recruit@intesasanpaolo.com (contatto indicato nella pagina Careers del gruppo)
+**Oggetto:** Richiesta di consenso scritto: i vostri annunci di lavoro su Paga in chiaro
+
+> Buongiorno,
+>
+> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+>
+> Oggi il sito rimanda a 69 annunci di Intesa Sanpaolo pubblicati su jobs.intesasanpaolo.com. Di ognuno riportiamo solo i fatti: ruolo, luogo, stipendio e link. Non copiamo il testo, e per candidarsi si passa sempre dal vostro annuncio. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
+>
+> Le vostre condizioni d'uso (https://group.intesasanpaolo.com/it/pagine-footer/disclaimer) chiedono un consenso scritto per usare i contenuti del sito. Per questo vi chiediamo: **ci autorizzate a mostrare questi dati con il link ai vostri annunci?** Basta una risposta a questa email. Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrarla.
+>
+> Se preferite di no, togliamo i vostri annunci entro 48 ore dalla risposta.
+>
+> Grazie per l'attenzione,
+> Christian
+> Paga in chiaro
+> pagainchiaro.contatti@gmail.com
+
+### Burger King Italia
+
+**A:** legal@burgerking.it (ufficio legale, indicato nelle condizioni del sito)
+**Oggetto:** Richiesta di consenso scritto: i vostri annunci di lavoro su Paga in chiaro
+
+> Buongiorno,
+>
+> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+>
+> Oggi il sito rimanda a 59 annunci di Burger King Restaurants Italia S.p.A. pubblicati su careers.qsrp.com. Di ognuno riportiamo solo i fatti: ruolo, luogo, stipendio e link. Non copiamo il testo, e per candidarsi si passa sempre dal vostro annuncio. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
+>
+> Le vostre condizioni d'uso (https://www.burgerking.it/terms-and-conditions) chiedono un consenso scritto per usare i contenuti del sito. Per questo vi chiediamo: **ci autorizzate a mostrare questi dati con il link ai vostri annunci?** Basta una risposta a questa email. Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrarla.
+>
+> Se preferite di no, togliamo i vostri annunci entro 48 ore dalla risposta.
+>
+> Grazie per l'attenzione,
+> Christian
+> Paga in chiaro
+> pagainchiaro.contatti@gmail.com
+
+### Webuild
+
+**A:** info@webuildgroup.com (contatto generale, indicato nel disclaimer del sito)
+**Oggetto:** Richiesta di consenso scritto: i vostri annunci di lavoro su Paga in chiaro
+
+> Buongiorno,
+>
+> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+>
+> Oggi il sito rimanda a 57 annunci di Webuild S.p.A. pubblicati su jobs.webuildgroup.com. Di ognuno riportiamo solo i fatti: ruolo, luogo, stipendio e link. Non copiamo il testo, e per candidarsi si passa sempre dal vostro annuncio. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
+>
+> Le vostre condizioni d'uso (https://www.webuildgroup.com/it/disclaimer/) chiedono un consenso scritto per usare i contenuti del sito. Per questo vi chiediamo: **ci autorizzate a mostrare questi dati con il link ai vostri annunci?** Basta una risposta a questa email. Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrarla.
+>
+> Se preferite di no, togliamo i vostri annunci entro 48 ore dalla risposta.
+>
+> Grazie per l'attenzione,
+> Christian
+> Paga in chiaro
+> pagainchiaro.contatti@gmail.com
+
+### MediaWorld
+
+**A:** servizioclientimediaworld@mediaworld.it (contatto per richieste generiche; non c'è un indirizzo dell'ufficio legale o del personale. In alternativa la PEC servizioclienti.mw@mediamarket.telecompost.it)
+**Oggetto:** Richiesta di consenso scritto: i vostri annunci di lavoro su Paga in chiaro
+
+> Buongiorno,
+>
+> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+>
+> Oggi il sito rimanda a 52 annunci di Mediamarket S.p.A. pubblicati su careers.mediamarktsaturn.com. Di ognuno riportiamo solo i fatti: ruolo, luogo, stipendio e link. Non copiamo il testo, e per candidarsi si passa sempre dal vostro annuncio. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
+>
+> Le vostre condizioni d'uso (https://www.ceconomy-mms.com/de/article/nutzungsbedingungen) chiedono un consenso scritto per usare i contenuti del sito. Per questo vi chiediamo: **ci autorizzate a mostrare questi dati con il link ai vostri annunci?** Basta una risposta a questa email. Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrarla.
+>
+> Se preferite di no, togliamo i vostri annunci entro 48 ore dalla risposta.
+>
+> Grazie per l'attenzione,
+> Christian
+> Paga in chiaro
+> pagainchiaro.contatti@gmail.com
+
 ---
 
 ## 5. Workable: accesso alla bacheca pubblica (jobs.workable.com)

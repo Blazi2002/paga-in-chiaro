@@ -1,0 +1,72 @@
+{
+ "nota": "Difesa e aerospazio, richiesta di Christian del 22/12/2026 (punto 5). Thales Alenia Space e' su Workday (thales) e segue la decisione su Workday.",
+ "difesa": [
+  {
+   "nome": "MBDA",
+   "partenza": [
+    "https://www.mbda-systems.com/careers",
+    "https://www.mbda-careers.it/"
+   ]
+  },
+  {
+   "nome": "Fincantieri",
+   "partenza": [
+    "https://www.fincantieri.com/it/persone/lavora-con-noi/posizioni-aperte",
+    "https://www.fincantieri.com/",
+    "https://careers.fincantieri.com/"
+   ]
+  },
+  {
+   "nome": "Elettronica (ELT Group)",
+   "partenza": [
+    "https://www.eltgroup.net/people-careers/join-us/",
+    "https://www.eltgroup.net/"
+   ]
+  },
+  {
+   "nome": "Iveco Defence Vehicles",
+   "partenza": [
+    "https://www.idvgroup.com/",
+    "https://www.idvgroup.com/careers",
+    "https://www.ivecogroup.com/careers"
+   ]
+  },
+  {
+   "nome": "Rheinmetall Italia",
+   "partenza": [
+    "https://www.rheinmetall-italia.com/",
+    "https://www.rheinmetall.com/en/career",
+    "https://www.rheinmetall.com/en/career/vacancies"
+   ]
+  },
+  {
+   "nome": "OHB Italia",
+   "partenza": [
+    "https://www.ohb-italia.it/careers/",
+    "https://www.ohb-italia.it/"
+   ]
+  },
+  {
+   "nome": "Sitael",
+   "partenza": [
+    "https://www.sitael.com/careers/",
+    "https://www.sitael.com/"
+   ]
+  },
+  {
+   "nome": "Argotec",
+   "partenza": [
+    "https://www.argotecgroup.com/careers",
+    "https://www.argotecgroup.com/",
+    "https://www.argotecgroup.com/terms-of-use"
+   ]
+  },
+  {
+   "nome": "D-Orbit",
+   "partenza": [
+    "https://www.dorbit.space/",
+    "https://www.dorbit.space/careers"
+   ]
+  }
+ ]
+}
