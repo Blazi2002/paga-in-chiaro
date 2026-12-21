@@ -3,6 +3,10 @@
 // Il campione è stratificato per motivo (almeno MIN per motivo, se ci sono), dentro il motivo a turno tra le fonti.
 // Uso: node scripts/verifica/sospesi.mjs [N] [seme]
 // Scrive data/verifica/sospesi-<data>.json (conteggi) e sources/verifica/campione-sospesi-<data>.json (campione).
+// Il controllo a mano va in sources/verifica/decisioni-sospesi-<data>.json, letto dal report:
+//   { "data": "AAAA-MM-GG", "campione": "<file del campione>",
+//     "decisioni": { "<n>": { "pagina": "<paga fissa lorda scritta prima di guardare la cifra sospesa, o 'non pubblicabile'>", "giusto": true|false, "motivo": "..." } },
+//     "riepilogo": { "controllati": 50, "giusti": <quanti erano giusti da pubblicare>, "pesato": <quota pesata sui motivi, 0–1>, "conclusione": "<una frase>" } }
 import { readFileSync, writeFileSync } from 'node:fs';
 
 export const MOTIVI = {
