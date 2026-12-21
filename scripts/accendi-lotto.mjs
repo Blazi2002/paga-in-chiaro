@@ -10,16 +10,18 @@ import { caricaRegistro, salvaRegistro, voceRegistro } from './registro.mjs';
 
 const lotto = JSON.parse(readFileSync(process.argv[2], 'utf8'));
 const oggi = lotto.data || new Date().toISOString().slice(0, 10);
-const trova = (reg, x) => reg.find((v) => v.endpoint === x.slug && v.ats === x.ats) || voceRegistro(reg, x.slug);
+const trova = (reg, x) => (x.slug && reg.find((v) => v.endpoint === x.slug && v.ats === x.ats)) || voceRegistro(reg, x.nome) || voceRegistro(reg, x.slug);
 
 // 1. spente: una decisione manuale ciascuna, prima di tutto il resto
 for (const x of lotto.spente || []) {
   const reg = caricaRegistro();
-  const v = trova(reg, x);
-  if (!v) { console.error(`?? ${x.slug}: voce non trovata`); continue; }
+  let v = x.slug ? trova(reg, x) : voceRegistro(reg, x.nome);
+  if (!v && x.nuova) { v = { azienda: x.nome, ats: x.ats || '', endpoint: '' }; reg.push(v); }
+  if (!v) { console.error(`?? ${x.slug || x.nome}: voce non trovata`); continue; }
+  if (/\|\s*spenta\s*\|/.test(v.decisione_manuale || '')) { console.log(`già spenta: ${v.azienda}`); continue; }
   v.tos_url = x.tos_url; v.tos_esito = 'vietata'; v.tos_estratto = x.estratto;
   salvaRegistro(reg, { manuale: [v.azienda] });
-  execFileSync('node', ['scripts/decisione.mjs', v.azienda, 'spenta', 'vietata_tos', x.motivo], { stdio: 'inherit', env: { ...process.env, DATA_DECISIONE: oggi } });
+  execFileSync('node', ['scripts/decisione.mjs', v.azienda, 'spenta', x.stato || 'vietata_tos', x.motivo], { stdio: 'inherit', env: { ...process.env, DATA_DECISIONE: oggi } });
 }
 
 const reg = caricaRegistro();
@@ -41,10 +43,16 @@ for (const x of lotto.accese || []) {
     tos_url: x.tos_url, tos_esito: 'consentito', tos_estratto: x.estratto,
     stato: 'collegata', annunci_italia: x.annunci, tasso_ral: '',
     verifica_manuale: `${oggi}, ${x.verifica}`,
-    note: `Accesa il ${oggi} (Common Crawl, condizioni d'uso lette a mano dai file di scarica-tos). Identità: ${x.identita}`,
+    note: x.note || `Accesa il ${oggi} (Common Crawl, condizioni d'uso lette a mano dai file di scarica-tos). Identità: ${x.identita}`,
+    ...(x.ats ? { ats: x.ats } : {}), ...(x.endpoint ? { endpoint: x.endpoint } : {}), ...(x.tos_esito ? { tos_esito: x.tos_esito } : {}), ...(x.sito ? { sito_carriere: x.sito } : {}), ...(x.settore ? { settore: x.settore } : {}),
+    ...(x.nuova ? { tipo_fonte: 'azienda', categoria: 'Grandi aziende (richiesta del 21/12)' } : {}),
   });
   if (x.soloFatti) { v.solo_fatti = true; v.decisione_manuale = `${oggi} | accesa | ${x.motivoSoloFatti}`; }
-  if (!giaInLista(x)) lista.push({ nome: x.nome, ats: x.ats, slug: x.slug, ...(x.eu ? { eu: true } : {}), ...(x.agenzia ? { agenzia: true } : {}) });
+  if (x.dove === 'agenzie') {
+    // siti letti con il lettore di elenchi/sitemap: stanno in sources/agenzie.json
+    const f = JSON.parse(readFileSync('sources/agenzie.json', 'utf8'));
+    if (!f.agenzie.some((a) => a.nome === x.nome)) { f.agenzie.push({ nome: x.nome, ...x.config }); writeFileSync('sources/agenzie.json', JSON.stringify(f, null, 2) + '\n'); }
+  } else if (!giaInLista(x)) lista.push({ nome: x.nome, ats: x.ats, ...(x.slug ? { slug: x.slug } : {}), ...(x.config || {}), ...(x.eu ? { eu: true } : {}), ...(x.agenzia ? { agenzia: true } : {}) });
   console.log(`accesa: ${x.nome} (${x.ats}/${x.slug})${x.soloFatti ? ' solo_fatti' : ''}${x.agenzia ? ' agenzia' : ''}`);
 }
 

@@ -362,7 +362,7 @@
   {
    "nome": "JYSK",
    "lettore": "sitemap",
-   "fonte": "sito",
+   "fonte": "diretto",
    "elenchi": [
     "https://lavoro.jysk.it/offerte-di-lavoro"
    ],
@@ -370,6 +370,15 @@
    "senzaQuery": true,
    "salarioRe": "Salary\\s*:\\s*EUR\\s*(?<da>[\\d.,]+)(?:\\s*-\\s*EUR\\s*(?<a>[\\d.,]+))?\\s*-\\s*(?<periodo>yearly|monthly|hourly)",
    "orarioDaDati": true
+  },
+  {
+   "nome": "Apleona Italy",
+   "lettore": "sitemap",
+   "fonte": "diretto",
+   "elenchi": [
+    "https://jobs.apleona.com/it/search"
+   ],
+   "filtro": "jobs\\.apleona\\.com/it/offer-redirect/\\?offerApiId="
   }
  ],
  "giro4": [

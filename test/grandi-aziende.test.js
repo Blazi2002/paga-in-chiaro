@@ -1,0 +1,148 @@
+// Casi chiesti da Christian il 21/12/2026 per le grandi aziende (Ferrari, Banco BPM, Leonardo, TIM, JYSK, BIP) e
+// quelli trovati leggendo le pagine vere (Enel, Bauli, Avio, S2E, Schnell, Sintesia, Croce Rossa). I testi sono frasi brevi ricostruite.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { normalizza } from '../src/normalizza.js';
+import { periodoAmbiguo } from '../src/coerenza.js';
+import { retribuzione, retribuzioneIntervieweb, paginaIntervieweb, vociAvature, daPaginaAnnuncio, urlItaliano, inrecruiting } from '../scripts/fonti.mjs';
+import { delGruppoEscluso, impronta } from '../src/gruppo-escluso.js';
+import { trovaContratto, trovaModalita, tempoParziale } from '../src/extract.js';
+import { scaduto } from '../src/scadenze.js';
+import { trovaLuogo, scegliLuogo } from '../src/geo.js';
+
+const leggi = (testo, x = {}) => normalizza({ fonte: 'diretto', idEsterno: '1', titolo: 'Impiegato', azienda: 'Azienda', url: 'https://azienda.it/job/impiegato/1', luogo: 'Milano', testo, ...x });
+
+test('Ferrari: il pacchetto totale con la parte variabile non è la RAL', () => {
+  for (const t of [
+    'Compensation Package: The total compensation package, including gross annual salary, company and/or individual variable components, will be in a range between € 56.000 and € 60.000 with 13 monthly payments.',
+    'Il pacchetto retributivo complessivo, comprensivo di retribuzione annua lorda e componenti variabili aziendali e individuali, sarà compreso tra 53.000 € e 56.000 € su 13 mensilità.',
+  ]) assert.match(leggi(t).annuncio.sospeso, /pacchetto totale|variabile/i, t);
+  // la RAL dichiarata a parte si pubblica, con l'etichetta del variabile
+  const ok = leggi('Pacchetto retributivo: RAL 35.000 € - 45.000 € lordi annui, più bonus variabile annuale.').annuncio;
+  assert.equal(ok.sospeso, undefined);
+  assert.equal(ok.ral.da, 35000);
+});
+
+test('Banco BPM: 32.233 € "al mese" si sospende, a meno che la pagina dica che è la RAL', () => {
+  assert.match(leggi('Retribuzione: 32.233 € al mese. CCNL Credito.').annuncio.sospeso, /al mese/);
+  assert.match(leggi('Ottimo ambiente.', { retribuzione: retribuzioneIntervieweb('32.233,00 EUR al mese') }).annuncio.sospeso, /al mese/);
+  const a = leggi('Retribuzione annua lorda (RAL): €32.233; apprendistato.').annuncio;
+  assert.equal(a.sospeso, undefined);
+  assert.deepEqual([a.ral.da, a.ral.periodo, a.ral.tipo], [32233, 'anno', 'lordo']);
+  // S2E: campo "38.000-45.000 EUR al mese", testo "RAL indicativa 38.000 – 45.000 €" → annua, dichiarata
+  const s = leggi('Contratto a tempo indeterminato. RAL indicativa: 38.000 – 45.000 €', { retribuzione: retribuzioneIntervieweb('Intervallo 38.000,00-45.000,00 EUR al mese') }).annuncio;
+  assert.equal(s.sospeso, undefined);
+  assert.deepEqual([s.ral.da, s.ral.a, s.ral.periodo], [38000, 45000, 'anno']);
+  // "erogata su quattordici mensilità" non è "al mese"
+  assert.equal(leggi('La retribuzione annua lorda, erogata su quattordici mensilità, è compresa tra € 17.634,71 ed € 22.724,57.').annuncio.sospeso, undefined);
+  assert.equal(periodoAmbiguo('RAL 30.000 €', { da: 30000, a: 30000, periodo: 'anno' }), null);
+  // campo arrotondato (32.300) e testo preciso (32.233): vale il testo
+  assert.equal(leggi('Retribuzione annua lorda (RAL): €32.233;', { retribuzione: retribuzioneIntervieweb("32.300,00 EUR all'anno") }).annuncio.ral.da, 32233);
+});
+
+test('Leonardo: campo stipendio a 0 con la fascia vera nel testo', () => {
+  assert.equal(retribuzione(0, 0, 'anno', 'EUR'), null);
+  assert.equal(retribuzione(0, 30000, 'anno', 'EUR'), null);
+  const jp = (min, max) => `<script type="application/ld+json">${JSON.stringify({ '@type': 'JobPosting', title: 'Systems Engineer', description: 'Retribuzione annua lorda compresa tra 38.000 € e 48.000 €.', jobLocation: { address: { addressLocality: 'Roma', addressCountry: 'IT' } }, baseSalary: { currency: 'EUR', value: { minValue: min, maxValue: max, unitText: 'YEAR' } } })}</script>`;
+  const g = daPaginaAnnuncio(jp(0, 0), 'https://azienda.it/job/systems-engineer/2', { nome: 'Azienda', fonte: 'diretto' });
+  assert.equal(g.retribuzione, null);
+  const a = normalizza(g).annuncio;
+  assert.deepEqual([a.ral.da, a.ral.a, a.ral.periodo, a.sospeso], [38000, 48000, 'anno', undefined]);
+});
+
+test('TIM e JYSK: cifre legate alle ore part-time', () => {
+  const tim = leggi('Contratto: part-time, tempo determinato. Turni: 24 ore/settimana, 6 giorni su 7. Retribuzione: Da €13 700 a €25 200 lordi/anno, con incentivi legati alle vendite.').annuncio;
+  assert.equal(tim.partTime, true);
+  assert.deepEqual([tim.ral.da, tim.ral.a], [13700, 25200]);
+  assert.ok(!tim.ral.tempoPieno);
+  const t = 'Inquadramento e RAL IV livello del CCNL Commercio e Servizi pari 25.047,40 euro lordi annui (da riproporzionare in caso di part-time)';
+  const jysk = leggi(t, { titolo: 'Sales Assistant 24h - Appiano Gentile', tempoParziale: true }).annuncio;
+  assert.equal(jysk.partTime, true);
+  assert.equal(jysk.ral.tempoPieno, true); // in scheda: "riferita al tempo pieno (il posto è part-time)"
+  assert.equal(leggi(t, { titolo: 'Sales Assistant 40h - Olbia', tempoParziale: true }).annuncio.partTime, false);
+  assert.equal(leggi(t, { titolo: 'Vice Store Manager - Bolzano', tempoParziale: false }).annuncio.partTime, false);
+  // una cifra già ridotta alle ore non diventa "riferita al tempo pieno"
+  assert.ok(!leggi('Part time 24 ore settimanali, RAL 14.500 € già proporzionata alle ore').annuncio.ral.tempoPieno);
+});
+
+test('JYSK: stipendio nel campo della pagina e orario dai dati della fonte', () => {
+  const az = { nome: 'JYSK', fonte: 'diretto', orarioDaDati: true, salarioRe: 'Salary\\s*:\\s*EUR\\s*(?<da>[\\d.,]+)(?:\\s*-\\s*EUR\\s*(?<a>[\\d.,]+))?\\s*-\\s*(?<periodo>yearly|monthly|hourly)' };
+  const h = `<script type="application/ld+json">${JSON.stringify({ '@type': 'JobPosting', title: 'HR Business Partner', description: 'Lavoro in ufficio.', employmentType: 'FULL_TIME', jobLocation: { address: { addressLocality: 'Milano', addressCountry: 'Italy' } } })}</script><div>Salary : EUR 50.000 - EUR 55.000 - yearly</div>`;
+  const g = daPaginaAnnuncio(h, 'https://lavoro.jysk.it/offerte-di-lavoro/x', az);
+  assert.deepEqual([g.retribuzione.da, g.retribuzione.a, g.retribuzione.periodo, g.tempoParziale], [50000, 55000, 'anno', false]);
+});
+
+const pagina = ({ titolo = 'Tecnico', voci = {}, corpo = '', jp = null }) => `${jp ? `<script type="application/ld+json">${JSON.stringify({ '@type': 'JobPosting', ...jp })}</script>` : ''}
+<h2 id="description__vacancy-title">${titolo}</h2><div id="description__subtitle">${Object.entries(voci).map(([k, v]) => `<span class="subtitle__informations" title="${k}"> <i class="mi"></i> <span class="sr-only">${k}</span> ${v} </span>`).join(' ')}</div>
+<div id="description__info"><div id="description__body"><h3>Posizione</h3><div>${corpo}</div></div></div><div id="description__apply-button">Candidati</div><div id="vacancy__form">Nome Cognome</div>`;
+
+test('Intervieweb: annunci senza dati strutturati, campo Retribuzione, testo completo, modalità dal campo', () => {
+  const g = paginaIntervieweb(pagina({ titolo: 'Project Planner', voci: { Azienda: 'Azienda Spa', Sede: 'Colleferro, Italia', 'Tipo di sede di lavoro': 'Ibrido', Retribuzione: "Intervallo 36.000,00-42.000,00 EUR all'anno" }, corpo: 'Pianificazione dei progetti.' }));
+  assert.equal(g.titolo, 'Project Planner');
+  assert.equal(g.luogo, 'Colleferro, Italia');
+  assert.equal(g.modalitaCampo, 'Ibrido');
+  assert.deepEqual([g.retribuzione.da, g.retribuzione.a, g.retribuzione.periodo], [36000, 42000, 'anno']);
+  assert.ok(!/Nome Cognome/.test(g.testo));
+  // con i dati strutturati il testo è comunque quello completo della pagina (la RAL sta in "Altre informazioni")
+  const j = paginaIntervieweb(pagina({ corpo: 'Descrizione. Altre informazioni RAL compresa tra 30.000 € e 39.000 €', jp: { title: 'Progettista', description: 'Descrizione.', jobLocation: { address: { addressLocality: 'Pesaro', addressRegion: 'PU', addressCountry: 'IT' } } } }));
+  assert.match(j.testo, /39\.000/);
+  assert.equal(j.titolo, 'Progettista');
+  assert.equal(paginaIntervieweb('<html><h1>Accedi</h1></html>'), null);
+  assert.deepEqual(retribuzioneIntervieweb('800,00-1.000,00 EUR al mese'), { da: 800, a: 1000, periodo: 'mese', valuta: 'EUR', origine: 'campo pagina' });
+  assert.equal(retribuzioneIntervieweb('Fino a 40.000,00 EUR all\'anno'), null);
+  assert.equal(retribuzioneIntervieweb('30.000 CHF all\'anno'), null);
+  assert.equal(trovaModalita('smart working e flessibilità. Sede di lavoro: Milano, onsite', { campo: 'In sede' }), 'In sede');
+});
+
+test('Enel: elenco "JobOpenings" con titolo, indirizzo e luogo', () => {
+  const h = '<div class="article article--result"><h3><a href="https://jobs.enel.com/it_IT/careers/JobDetail/1?team=ICT"> Cyber Analyst </a></h3><span class="article__header__text__subtitle--location"> Lazio, Italy </span></div><div class="article article--result"><a href="https://jobs.enel.com/it_IT/careers/JobDetail/2"> Beca </a><span class="article__header__text__subtitle--location">Canary Islands, Spain</span></div>';
+  assert.deepEqual(vociAvature(h), [{ titolo: 'Cyber Analyst', url: 'https://jobs.enel.com/it_IT/careers/JobDetail/1', luogo: 'Lazio, Italy' }, { titolo: 'Beca', url: 'https://jobs.enel.com/it_IT/careers/JobDetail/2', luogo: 'Canary Islands, Spain' }]);
+  // più sedi nel testo che comprendono quella del campo: vale il campo, anche oltre i primi 60 caratteri
+  assert.equal(scegliLuogo({ luogo: 'Firenze, Toscana, Italy', testo: 'Sede: Torino, Milano, Brescia, Mestre, Udine, Verona, Bologna, Firenze, Bari, Palermo\nAltro' }).comune, 'Firenze');
+});
+
+test('gruppo escluso per conflitto di interessi: coperto anche su Intervieweb, senza scriverne il nome', async () => {
+  const nomi = ['ZW5hdg==', 'dGVjaG5vIHNreQ==', 'dGVjaG5vc2t5', 'aWRzIGFpcm5hdg==', 'ZC1mbGlnaHQ='].map((b) => Buffer.from(b, 'base64').toString());
+  for (const n of nomi) {
+    const slug = n.replace(/\W+/g, '');
+    assert.ok(delGruppoEscluso(n) && delGruppoEscluso(n.toUpperCase() + ' S.p.A.'), 'nome');
+    assert.ok(delGruppoEscluso(`https://${slug}.intervieweb.it/it/career`) && delGruppoEscluso(`https://zinrec.intervieweb.it/${slug}/jobs/tecnico-1/it/`), 'indirizzo');
+    // annuncio ospitato sul loro indirizzo ma con un altro nome in scheda, e nome citato in fondo a un testo lungo
+    assert.equal(leggi('RAL 40.000 €', { azienda: 'Altro', url: `https://${slug}.intervieweb.it/jobs/tecnico-1/it/` }).scarto, 'azienda esclusa');
+    assert.equal(leggi(`RAL 40.000 €. ${'Testo dell\'annuncio. '.repeat(200)} Società del gruppo ${n}.`).scarto, 'azienda esclusa');
+    assert.equal(leggi('RAL 40.000 €', { datore: n }).scarto, 'azienda esclusa');
+    // il lettore non apre nemmeno l'elenco (nessuna richiesta di rete)
+    assert.deepEqual(await inrecruiting({ nome: 'X', slug }), []);
+    assert.deepEqual(await inrecruiting({ nome: 'X', elenco: `https://${slug}.intervieweb.it/it/career` }), []);
+  }
+  for (const n of ['Enel', 'Eni', 'Navigazione', 'Technogym', 'Sky Italia', 'Flight attendant', 'Air Dolomiti', 'Avio']) assert.ok(!delGruppoEscluso(n), n);
+  assert.equal(impronta('abc'), impronta('abc'));
+});
+
+test('correzioni trovate leggendo le pagine del 21/12', () => {
+  // scadenze: "entro 3 settimane" non è il 3 settembre
+  assert.equal(scaduto({ titolo: 'Consulente', testo: 'Ti contatteremo entro 3 settimane.', oggi: '2026-12-21', pubblicato: '2026-06-10' }), null);
+  assert.ok(scaduto({ titolo: 'Consulente', testo: 'Candidature entro il 3 settembre.', oggi: '2026-12-21', pubblicato: '2026-08-10' }));
+  // contratto: esperienza in stage, freelance rifiutati, partita IVA dell'azienda in fondo alla pagina
+  assert.equal(trovaContratto('Breve esperienza in Stage in contesti similari.'), null);
+  assert.equal(trovaContratto('Contratto a tempo indeterminato. Non consideriamo proposte di collaborazione con freelance.'), 'Indeterminato');
+  assert.equal(trovaContratto('Contratto a tempo determinato. P.IVA 02895590962'), 'Determinato');
+  assert.equal(trovaContratto('Collaborazione in partita IVA'), 'Partita IVA');
+  assert.equal(trovaContratto('Offriamo uno stage di 6 mesi'), 'Stage');
+  // turni da 8 ore al giorno: non è un part-time
+  assert.equal(tempoParziale('Operatore', 'Turni a rotazione da 8 ore, 5 giorni a settimana'), false);
+  assert.equal(tempoParziale('Operatore', 'Contratto da 24 ore'), true);
+  assert.equal(trovaModalita('Lavoro da remoto. Non consideriamo proposte 100% remote.'), 'Ibrido');
+  // luoghi
+  assert.equal(trovaLuogo('S. Giuliano Milanese, Italy').comune, 'San Giuliano Milanese');
+  assert.equal(scegliLuogo({ luogo: 'Verona, VR, IT', testo: "La sede di lavoro è Castel d’Azzano (Verona) , ma farai parte di una realtà internazionale" }).comune, "Castel d'Azzano");
+  assert.ok(urlItaliano('https://jobs.ferrari.com/job/Maranello-Cost-Engineering-Analyst/1374092355/'));
+  assert.ok(!urlItaliano('https://jobs.ferrari.com/job/New-York-Client-Advisor/1379103855/'));
+  // fascia "da un valore minimo di euro … ad un valore massimo di euro …" (Avio)
+  const a = leggi('Fascia retributiva compresa tra un valore minimo di euro 40.000 ad un valore massimo di euro 45.000 lordi.').annuncio;
+  assert.deepEqual([a.ral.da, a.ral.a], [40000, 45000]);
+  // apprendista: la cifra a regime non è la paga di partenza (Croce Rossa)
+  assert.match(leggi('Apprendistato 36 mesi. RAL euro lordi 22.523,93 come da CCNL: dal 1° al 12° mese: 80% della posizione economica').annuncio.sospeso, /regime/);
+  // rimborso spese mensile nel campo: è uno stage anche senza la parola nel titolo (S2E)
+  assert.equal(leggi('Inserimento in Stage. Rimborso spese mensile: 600 – 1000 €', { titolo: 'Neodiplomati IT', retribuzione: retribuzioneIntervieweb('Intervallo 600,00-1.000,00 EUR al mese') }).annuncio.stage, true);
+});

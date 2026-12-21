@@ -110,7 +110,9 @@ function esitoPosto(testo, p, ral) {
   const attornoExtra = attorno.replace(/(?:importo|retribuzione|compenso|orario) variabile|variabil[ei] in base (?:a|al|alle|agli)\b/gi, ' ');
   if (!EXTRA.test(attornoExtra)) return null;
   // "Total compensation 50.000 (incl. bonus)": il totale sta prima della cifra o subito dopo
-  if (DENTRO.test(prima.split(/[.;\n]\s/).at(-1)) || DENTRO.test(dopo.split(/[.;\n]\s/)[0].slice(0, 40))) return { sospeso: 'bonus o variabile dentro la cifra' };
+  // "Pacchetto retributivo: RAL 35.000 €, più bonus": la cifra è dichiarata RAL, il pacchetto è il titolo della sezione
+  const eRal = /\b(?:ral|r\.a\.l\.?|base salary|fiss[oa])\s*:?\s*(?:di|da|tra|compresa tra|between|from)?\s*(?:€|eur|euro)?\s*$/i.test(prima);
+  if ((!eRal && DENTRO.test(prima.split(/[.;\n]\s/).at(-1))) || DENTRO.test(dopo.split(/[.;\n]\s/)[0].slice(0, 40))) return { sospeso: 'bonus o variabile dentro la cifra' };
   // bonus/variabile subito prima della cifra ("bonus 5.000", "variabile di 3.000") e dopo l'ultima parola da RAL: la cifra è il bonus
   const ultima = (re) => Math.max(-1, ...[...prima.matchAll(new RegExp(re.source, 'gi'))].map((m) => m.index));
   const ultimaExtra = ultima(EXTRA) > -1 && EXTRA.test(attornoExtra) ? ultima(EXTRA) : -1;

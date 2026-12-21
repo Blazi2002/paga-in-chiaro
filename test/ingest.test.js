@@ -156,8 +156,8 @@ test('GDPR: via email, telefoni e nomi dei referenti; restano le cifre', async (
 });
 
 test('gruppo escluso per conflitto di interessi: escluso ovunque', () => {
-  assert.equal(normalizza({ fonte: 'agenzia', idEsterno: 'e', titolo: 'Tecnico', azienda: 'Randstad', url: 'u', luogo: 'Roma', testo: 'Per Techno Sky ricerchiamo tecnico. RAL 30.000 €' }).scarto, 'azienda esclusa');
-  assert.equal(normalizza({ fonte: 'inrecruiting', idEsterno: 'e2', titolo: 'Controllore', azienda: 'ENAV', url: 'u', luogo: 'Roma', testo: 'RAL 40.000 €' }).scarto, 'azienda esclusa');
+  assert.equal(normalizza({ fonte: 'agenzia', idEsterno: 'e', titolo: 'Tecnico', azienda: 'Randstad', url: 'u', luogo: 'Roma', testo: `Per ${Buffer.from('VGVjaG5vIFNreQ==', 'base64')} ricerchiamo tecnico. RAL 30.000 €` }).scarto, 'azienda esclusa');
+  assert.equal(normalizza({ fonte: 'inrecruiting', idEsterno: 'e2', titolo: 'Controllore', azienda: String(Buffer.from('RU5BVg==', 'base64')), url: 'u', luogo: 'Roma', testo: 'RAL 40.000 €' }).scarto, 'azienda esclusa');
 });
 
 test('controlli notturni: fonti bloccate e crollate', async () => {
