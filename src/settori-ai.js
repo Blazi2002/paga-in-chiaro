@@ -76,13 +76,17 @@ Per ogni annuncio rispondi con il settore e la confidenza:
 Rispondi solo con lo strumento "classifica".`;
 }
 
+export const STRUMENTO_OBBLIGATO = (modello) => /haiku/.test(modello);
+
 export function richiesta(definizioni, voci, modello = MODELLO) {
   return {
     model: modello,
-    max_tokens: 60 + 40 * voci.length,
+    // senza strumento obbligato il modello può ragionare prima di rispondere: più spazio (si paga solo quello usato)
+    max_tokens: STRUMENTO_OBBLIGATO(modello) ? 60 + 40 * voci.length : 8000,
     system: [{ type: 'text', text: istruzioni(definizioni), cache_control: { type: 'ephemeral' } }],
     tools: [STRUMENTO],
-    tool_choice: { type: 'tool', name: 'classifica' },
+    // Sonnet e Opus 5.5 rifiutano lo strumento obbligato (errore 400): lì "auto", e le istruzioni chiedono di rispondere solo con lo strumento
+    tool_choice: STRUMENTO_OBBLIGATO(modello) ? { type: 'tool', name: 'classifica' } : { type: 'auto' },
     messages: [{ role: 'user', content: voci.map((v, i) => `${i + 1}. Titolo: ${v.titolo}\nDescrizione: ${v.descrizione || '(non disponibile)'}`).join('\n\n') }],
   };
 }

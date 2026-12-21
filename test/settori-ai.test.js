@@ -39,3 +39,10 @@ test('sistema misto: titolo non ancora classificato dall\'AI → valgono le rego
   assert.equal(settoreMisto({ regole: 'Tech e IT' }).settore, 'Tech e IT');
   assert.equal(settoreMisto({ ai: { settore: 'Tech e IT', confidenza: 'bassa' }, regole: 'Tech e IT' }).settore, 'Altro');
 });
+
+test('Sonnet e Opus non accettano lo strumento obbligato: per loro tool_choice è "auto"', async () => {
+  const { richiesta } = await import('../src/settori-ai.js');
+  assert.deepEqual(richiesta('d', [{ titolo: 'x' }], 'claude-haiku-5-5').tool_choice, { type: 'tool', name: 'classifica' });
+  assert.deepEqual(richiesta('d', [{ titolo: 'x' }], 'claude-sonnet-5-5').tool_choice, { type: 'auto' });
+  assert.deepEqual(richiesta('d', [{ titolo: 'x' }], 'claude-opus-5-5').tool_choice, { type: 'auto' });
+});
