@@ -122,6 +122,14 @@ def main():
     elif conf.exists():
         pass
 
+    sq = RADICE / "data/qualita/soglie.json"
+    st = RADICE / "data/qualita/stato.json"
+    if sq.exists() and st.exists():
+        soglie = json.loads(sq.read_text())["soglie"]
+        ris = json.loads(st.read_text())["risultato"]
+        out.append("- Cancello di qualità del giro (tasso grezzo sui set di riferimento, soglia a cricchetto): "
+                   + "; ".join(f"{k} {pc(r['tasso'])} (soglia {pc(soglie.get(k, r['tasso']))})" for k, r in ris.items() if r.get("tasso") is not None) + ".")
+
     # checklist e obiettivi
     sud = sum(1 for a in annunci if a.get("regione") in SUD)
     q = sum(1 for a in annunci if a.get("area") in qual)

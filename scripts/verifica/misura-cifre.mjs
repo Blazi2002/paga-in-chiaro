@@ -12,16 +12,6 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 
-const arg = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : null; };
-const rifFile = arg('--rif') || 'test/dati/cifre-riferimento.json';
-const parte = arg('--parte') || 'tutto';
-const rif = JSON.parse(readFileSync(rifFile, 'utf8'));
-const camp = JSON.parse(readFileSync(rif.campione, 'utf8'));
-// il pubblicato del giorno del campione (dal commit indicato nel riferimento), non quello di oggi
-const oggi = arg('--pubblicato') === 'oggi';
-const jobs = JSON.parse(rif.commit && !oggi ? execFileSync('git', ['show', `${rif.commit}:data/jobs.json`], { encoding: 'utf8', maxBuffer: 1 << 30 }) : readFileSync('data/jobs.json', 'utf8'));
-const perId = new Map(jobs.annunci.map((a) => [a.id, a]));
-
 const vicino = (x, y) => x != null && y != null && Math.abs(x - y) / Math.max(x, y) <= 0.01;
 // errori (contano tutti nel tasso): cifra, periodo, da_non_pubblicare, e l'etichetta lordo/netto sbagliata:
 //   netto_come_lordo, lordo_non_detto (pubblicato "lordo" ma la pagina non dice RAL, lordo o gross),
@@ -48,6 +38,15 @@ export function confronta(pub, e) {
 }
 
 if (process.argv[1]?.endsWith('misura-cifre.mjs')) {
+  const arg = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : null; };
+  const rifFile = arg('--rif') || 'test/dati/cifre-riferimento.json';
+  const parte = arg('--parte') || 'tutto';
+  const rif = JSON.parse(readFileSync(rifFile, 'utf8'));
+  const camp = JSON.parse(readFileSync(rif.campione, 'utf8'));
+  // il pubblicato del giorno del campione (dal commit indicato nel riferimento), non quello di oggi
+  const oggi = arg('--pubblicato') === 'oggi';
+  const jobs = JSON.parse(rif.commit && !oggi ? execFileSync('git', ['show', `${rif.commit}:data/jobs.json`], { encoding: 'utf8', maxBuffer: 1 << 30 }) : readFileSync('data/jobs.json', 'utf8'));
+  const perId = new Map(jobs.annunci.map((a) => [a.id, a]));
   const campN = new Map(camp.campione.map((a) => [a.n, a]));
   const righe = [];
   for (const e of rif.etichette) {

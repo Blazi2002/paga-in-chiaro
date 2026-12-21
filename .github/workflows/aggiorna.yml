@@ -100,6 +100,17 @@ jobs:
       - name: Applica il metodo dei settori scelto (sources/regole.json → metodoSettori)
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         run: node scripts/applica-settori.mjs
+      - name: Cancello di qualità (la qualità può solo salire; se un indicatore peggiora il giro non salva e non pubblica)
+        id: qualita
+        if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
+        run: node scripts/controlla-qualita.mjs
+      - name: Segnala la pubblicazione bloccata dal cancello di qualità
+        if: failure() && steps.qualita.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Pubblicazione bloccata: un indicatore di qualità è peggiorato ($(date -u +%F))" \
+            --body "Il cancello di qualità (scripts/controlla-qualita.mjs) ha bloccato il giro: il sito resta quello del giorno prima. Dettagli nel riepilogo del giro: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
       - name: Salva la cache delle agenzie (anche se il giro fallisce)
         if: always() && (hashFiles('data-cache/agenzie.json') != '' || hashFiles('data-cache/descrizioni.json') != '')
         uses: actions/cache/save@v4

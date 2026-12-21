@@ -64,6 +64,44 @@ Aggiornati il 21/12 alle 18:00. **Tutti gli obiettivi si contano sugli annunci c
 
 Deciso il 21/12 alle 18:00. Il cancello di qualità vale più di qualsiasi obiettivo numerico. Se per avvicinarsi a un obiettivo bisognerebbe allentare un controllo, il controllo non si allenta e si avvisa Christian.
 
+## La qualità può solo salire, mai scendere (regola permanente)
+
+Decisa da Christian il 21/12/2026 alle 19:43.
+
+- **Soglie a cricchetto.** L'ultimo tasso d'errore misurato alla cieca diventa la nuova soglia massima per cifre, settori, luoghi e modalità. Le soglie si possono solo stringere, mai allargare.
+- **Misura prima della produzione.** Ogni modifica a lettori, regole, definizioni o modello AI si misura sui set di riferimento prima di andare in produzione. Se peggiora anche un solo indicatore, non va in produzione.
+- **Test.** I test non si cancellano né si indeboliscono mai: si aggiungono soltanto.
+- **Controlli spostati da Claude a GitHub.** Sono consentiti solo se il controllo resta identico o diventa più severo.
+
+**Come è applicata (21/12):**
+
+1. **Cancello del giro notturno** (`scripts/controlla-qualita.mjs`, passo "Cancello di qualità" di aggiorna.yml).
+   - Dopo la lettura e la classificazione, e prima di salvare, il giro confronta il pubblicato con i set di riferimento etichettati alla cieca:
+     - cifre: 98 annunci;
+     - settori: 576 annunci;
+     - luoghi: 300 annunci;
+     - modalità: 96 annunci.
+   - Un annuncio del set che quella notte non è pubblicato tiene il suo ultimo esito, così il set resta fisso.
+   - Se un tasso supera la sua soglia, il giro non salva e non pubblica: il sito resta quello del giorno prima. Si apre una segnalazione con gli annunci peggiorati.
+   - Se nessun tasso supera la soglia, le soglie scendono ai tassi della notte.
+   - Ogni modifica al codice passa da qui prima di arrivare al sito: è la misura prima della produzione. Le modifiche all'AI e alle definizioni si misurano anche prima, con i confronti sui set di riferimento.
+2. **Soglie** in `data/qualita/soglie.json`.
+   - Le scrive solo il giro, e solo verso il basso.
+   - Punto di partenza, il pubblicato del 21/12 (tasso grezzo):
+     - cifre 14,3%;
+     - settori 17,4%;
+     - luoghi 8,7%;
+     - modalità 0%.
+   - Le soglie del lancio (cifre 2%, settori e luoghi 5%) restano gli obiettivi da raggiungere. Il cricchetto impedisce di tornare indietro.
+3. **Test che bloccano ogni passo indietro** (`test/cricchetto.test.js`):
+   - un aumento di una soglia nella cronologia;
+   - un calo del numero di test o di controlli sotto `test/minimi.json` (che a sua volta può solo salire);
+   - la logica del cricchetto stessa.
+
+Il giro notturno parte solo se tutti i test passano.
+
+**Eccezione: le rimozioni su richiesta** (`rimuovi.yml`) si pubblicano sempre, per l'impegno delle 48 ore. Togliere un annuncio non peggiora i tassi, perché l'annuncio tiene il suo ultimo esito.
+
 ## 7. Budget
 
 Fino a **100 € al mese** in tutto, tra licenze, AI e dominio. Ogni spesa nuova la approva Christian prima.

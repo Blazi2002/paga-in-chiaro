@@ -305,3 +305,7 @@ Chi ha un clone vecchio del repository deve rifarlo da zero.
 - Report: checklist del lancio (0 criteri su 5 veri) e obiettivi al 15 gennaio (3.022/6.000 annunci, Sud 7,0%/15%, qualificati 45,5%/50%).
 - Report della sera automatico alle 20:43 (python3 report/sera.py).
 - 18:00: Christian approva il tetto nuovo, **attivo dal giro del 22/12** (sources/regole.json: quotaQualificati 0.05, quotaAgenzie 0.15, quotaAgenzieTotale 0.10). Dentro il tetto: prima chi dichiara l'azienda cliente, poi chi dichiara solo il settore del cliente. Obiettivi contati sugli annunci con il tetto nuovo; obiettivo ambizioso 10.000 accanto a quello base 6.000.
+
+## 21/12 sera: la qualità può solo salire
+
+- Regola permanente in docs/decisioni-operative.md. Cancello di qualità nel giro notturno (scripts/controlla-qualita.mjs): se un indicatore supera la sua soglia a cricchetto il giro non salva e non pubblica e apre una segnalazione. Soglie iniziali (pubblicato del 21/12, grezzo): cifre 14,3%, settori 17,4%, luoghi 8,7%, modalità 0%. Test: test/cricchetto.test.js, minimi in test/minimi.json (203 test, 770 controlli).
