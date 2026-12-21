@@ -3549,10 +3549,11 @@
   endpoint: "https://gruppobancobpm.intervieweb.it/access/it/career"
   robots_ok: true
   robots_controllato_il: "2026-12-17"
-  tos_url: "https://gruppo.bancobpm.it/disclaimer/"
-  tos_esito: "consentito"
-  tos_estratto: "Condizioni d'uso lette il 2026-12-17: nessun divieto di lettura automatica o di estrazione. Annunci letti dal canale pubblico dell'ATS."
-  stato: "collegata"
+  tos_url: "https://gruppo.bancobpm.it/en/disclaimer/"
+  tos_esito: "vietata"
+  tos_estratto: "\"forbidden to reproduce, use, copy or publish even only part of the contents for commercial purposes\" senza autorizzazione"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-21 | spenta | decisione di Christian del 21/12: disclaimer, niente riuso commerciale senza autorizzazione scritta"
   annunci_italia: 6
   tasso_ral: 0.5
   verifica_manuale: "2026-12-17, 3/3 cifre trovate sulla pagina originale"

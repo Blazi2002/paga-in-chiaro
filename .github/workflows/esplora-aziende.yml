@@ -7,7 +7,7 @@ on:
       comando:
         description: Cosa fare
         type: choice
-        options: [esplora, pause-robots, prova-lettori]
+        options: [esplora, pause-robots, prova-lettori, ricontrollo-tos]
         default: esplora
       elenco:
         description: File con l'elenco
@@ -21,7 +21,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: esplora-aziende
+  group: esplora-aziende-${{ inputs.comando }}-${{ inputs.quali }}
   cancel-in-progress: false
 jobs:
   esplora:
@@ -47,6 +47,7 @@ jobs:
         run: |
           case "$COMANDO" in
             esplora) node scripts/esplora-aziende.mjs "$ELENCO" "$QUALI" "$PAGINE" ;;
+            ricontrollo-tos) node scripts/ricontrollo-tos.mjs "$ELENCO" "$QUALI" 100 ;;
             pause-robots) node scripts/pause-robots.mjs ;;
             prova-lettori) SALVA_PAGINE=privato/prove/pagine node scripts/prova-lettori.mjs "$ELENCO" "$QUALI" ;;
           esac

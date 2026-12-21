@@ -145,6 +145,7 @@ Verificate il 21/12 sulle pagine ufficiali (copie nel repository privato, aziend
 | Primadonna | vieta la riproduzione, anche con un link | "vietata la riproduzione totale o parziale del Sito, anche tramite link ipertestuale" | https://www.primadonnacollection.com/terms.html |
 | ISS Italia | solo uso personale, niente link diretti | "solo per uso personale e non commerciale" | https://www.it.issworld.com/disclaimer |
 | Rocco Forte Hotels | il sito risponde 403 al nostro bot (un solo tentativo) | – | https://www.roccofortehotels.com |
+| Banco BPM (spenta il 21/12, decisione di Christian; 8 annunci con RAL) | niente uso commerciale senza autorizzazione | "It is also forbidden to reproduce, use, copy or publish even only part of the contents for commercial purposes" | https://gruppo.bancobpm.it/en/disclaimer/ |
 | Leonardo | bloccata: annunci solo su Workday, che non si legge | – | registro |
 | NTT Data | bloccata: robots.txt vieta la lettura | – | registro |
 | Iliad | bloccata: robots.txt vieta la lettura | – | registro |
