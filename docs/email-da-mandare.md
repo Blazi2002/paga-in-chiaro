@@ -9,7 +9,7 @@ Mittente e indirizzo per le risposte: pagainchiaro.contatti@gmail.com (deciso il
 
 > Hello Adzuna team,
 >
-> I'm Christian La Rosa, founder of Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), a job search site for Italy that only lists jobs with a stated gross salary. It's open source and free today. We plan to monetise it in the future, so we treat our use as commercial.
+> I'm Christian, founder of Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), a job search site for Italy that only lists jobs with a stated gross salary. It's open source and free today. We plan to monetise it in the future, so we treat our use as commercial.
 >
 > We would like to show Adzuna listings for Italy that include an advertised salary (not predicted salaries), with full attribution as required by your API terms. That means the Adzuna logo on every listing, linked to adzuna.it, and the "Apply" button going to the Adzuna redirect URL.
 >
@@ -20,7 +20,7 @@ Mittente e indirizzo per le risposte: pagainchiaro.contatti@gmail.com (deciso il
 > We are also open to a partnership: for example, sending traffic to Adzuna Italy in exchange for a feed of salary-transparent jobs.
 >
 > Thank you,
-> Christian La Rosa – Paga in chiaro
+> Christian – Paga in chiaro
 > pagainchiaro.contatti@gmail.com
 
 Prima di mandarla: **rigenera la chiave API** (quella vecchia è finita in un commit pubblico il 17/12).
@@ -39,7 +39,7 @@ Prima di mandarla: **rigenera la chiave API** (quella vecchia è finita in un co
 > Could you also confirm the attribution and usage rules for showing Jooble listings on our site?
 >
 > Thank you,
-> Christian La Rosa – Paga in chiaro
+> Christian – Paga in chiaro
 > pagainchiaro.contatti@gmail.com
 
 ## 3. Funzione Pubblica: feed dei bandi inPA
@@ -49,7 +49,7 @@ Prima di mandarla: **rigenera la chiave API** (quella vecchia è finita in un co
 
 > Gentile Dipartimento della Funzione Pubblica,
 >
-> sono Christian La Rosa e curo Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca di lavoro gratuito e open source che mostra solo offerte con la retribuzione indicata.
+> sono Christian e curo Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca di lavoro gratuito e open source che mostra solo offerte con la retribuzione indicata.
 >
 > Vorremmo segnalare anche i concorsi e gli avvisi pubblicati su inPA, in particolare i profili tecnici, economici e giuridici, con il salario indicato nel bando. Il link porterebbe sempre alla pagina ufficiale del bando su inPA e la fonte sarebbe citata, come prevedono le note legali del portale.
 >
@@ -58,7 +58,7 @@ Prima di mandarla: **rigenera la chiave API** (quella vecchia è finita in un co
 > In assenza di un canale dedicato, vi chiedo se la consultazione automatica delle pagine pubbliche dei bandi è consentita. La faremmo con una richiesta al secondo, un bot dichiarato e il rispetto del robots.txt.
 >
 > Grazie per l'attenzione,
-> Christian La Rosa – Paga in chiaro
+> Christian – Paga in chiaro
 > pagainchiaro.contatti@gmail.com
 
 ## 4. (Facoltativa) PwC Italia: permesso o feed
@@ -70,12 +70,12 @@ Le condizioni d'uso di pwc.com, che valgono anche per il sito carriere, vietano 
 
 > Buongiorno,
 >
-> sono Christian La Rosa e curo Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un sito gratuito che mostra solo annunci di lavoro con la retribuzione scritta. I vostri annunci italiani indicano quasi sempre la RAL e sarebbero un ottimo esempio per chi cerca lavoro.
+> sono Christian e curo Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un sito gratuito che mostra solo annunci di lavoro con la retribuzione scritta. I vostri annunci italiani indicano quasi sempre la RAL e sarebbero un ottimo esempio per chi cerca lavoro.
 >
 > Le vostre condizioni d'uso non permettono la lettura automatica del sito, quindi vi chiedo se potete darci un feed degli annunci aperti in Italia oppure un permesso scritto. Mostreremmo solo ruolo, sede, RAL e la frase dove è indicata, con il link "Candidati" al vostro sito.
 >
 > Grazie,
-> Christian La Rosa – Paga in chiaro
+> Christian – Paga in chiaro
 > pagainchiaro.contatti@gmail.com
 
 ---
@@ -142,5 +142,5 @@ Queste aziende pubblicano annunci con la RAL, ma le loro condizioni d'uso non pe
 > Le vostre condizioni d'uso chiedono un consenso scritto, quindi vi scriviamo prima di farlo. Ci autorizzate? Se preferite, possiamo usare un vostro feed ufficiale (XML, JSON o RSS).
 >
 > Grazie,
-> Christian La Rosa, Paga in chiaro
+> Christian, Paga in chiaro
 > pagainchiaro.contatti@gmail.com
