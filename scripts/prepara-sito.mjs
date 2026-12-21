@@ -1,5 +1,5 @@
 // Prepara la cartella pubblicata (_site) con SOLO i file del sito: pagine, codice del browser e dati pubblici.
-// Restano fuori le pagine originali salvate per le verifiche (data/verifica), le condizioni d'uso scaricate (data/tos),
+// Restano fuori le fonti, i documenti e gli script (le copie di pagine di terzi sono solo nel repository privato),
 // le fonti, i documenti e gli script: il sito non deve servire copie di pagine di terzi (note legali, 21/12).
 import { cpSync, existsSync, mkdirSync, rmSync, readdirSync } from 'node:fs';
 

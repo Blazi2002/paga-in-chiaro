@@ -1,0 +1,3 @@
+#!/bin/sh
+# blocca il commit di copie integrali di pagine di terzi (attivare con: git config core.hooksPath .githooks)
+exec node scripts/controlla-copie.mjs --staged

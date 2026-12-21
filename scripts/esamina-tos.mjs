@@ -1,7 +1,8 @@
-// Legge i file scaricati da scarica-tos (data/tos/<ats>-<slug>/) senza aprire nessun sito e prepara,
+// Legge i file scaricati da scarica-tos (privato/tos/<ats>-<slug>/) senza aprire nessun sito e prepara,
 // per ogni azienda, il materiale per decidere: identità, clausole delle condizioni d'uso, cifre verificate.
 // Stampa una riga "ESAME {...}" per azienda. Uso: node scripts/esamina-tos.mjs [slug1,slug2]
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { CARTELLA_TOS } from './privato.mjs';
 import { join } from 'node:path';
 
 const solo = process.argv[2] ? new Set(process.argv[2].split(',')) : null;
@@ -20,8 +21,8 @@ function frasi(t, re, conDivieto) {
   return out;
 }
 const leggi = (p) => (existsSync(p) ? readFileSync(p, 'utf8') : '');
-for (const dir of readdirSync('data/tos').sort()) {
-  const cartella = join('data/tos', dir);
+for (const dir of readdirSync(CARTELLA_TOS).sort()) {
+  const cartella = join(CARTELLA_TOS, dir);
   if (!existsSync(join(cartella, 'meta.json'))) continue;
   const meta = JSON.parse(leggi(join(cartella, 'meta.json')));
   if (solo && !solo.has(meta.slug)) continue;

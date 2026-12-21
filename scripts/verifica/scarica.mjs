@@ -1,4 +1,5 @@
-// Verifica indipendente: salva la pagina originale di ogni annuncio del campione, come testo, in data/verifica/<data>/.
+// Verifica indipendente: salva la pagina originale di ogni annuncio del campione, come testo, in privato/verifica/<data>/
+// (repository privato: le copie integrali di pagine di terzi non vanno mai nel repository pubblico).
 // Stesse regole del giro notturno (robots.txt, User-Agent dichiarato, 1 richiesta al secondo per dominio, 403 = stop,
 // 429 = rallenta e non riprovare). Per le pagine che si costruiscono in JavaScript (testo quasi vuoto) si usa la
 // fonte ufficiale dell'ATS: API di Greenhouse e Ashby, oppure il lettore della fonte per l'azienda.
@@ -7,13 +8,13 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { richiesta } from '../rete.mjs';
 import { htmlInTesto } from '../../src/extract.js';
 import { LETTORI } from '../fonti.mjs';
+import { cartellaDelCampione } from '../privato.mjs';
 
 const file = process.argv[2];
 const { campione } = JSON.parse(readFileSync(file, 'utf8'));
 const giorno = file.match(/(\d{4}-\d{2}-\d{2})/)[1];
-// cartella: data/verifica/<data>, oppure <data>-<nome> per i campioni con un nome nuovo (dal 20/12 pomeriggio)
-const nomeCampione = (file.match(/campione-([a-z]+)-\d{4}/) || [])[1];
-const dir = `data/verifica/${giorno}${nomeCampione && !['settori', 'seifonti', 'csv'].includes(nomeCampione) ? `-${nomeCampione}` : ''}`;
+// cartella: privato/verifica/<data>, oppure <data>-<nome> per i campioni con un nome nuovo (dal 20/12 pomeriggio)
+const dir = cartellaDelCampione(file);
 mkdirSync(dir, { recursive: true });
 const aziende = JSON.parse(readFileSync('sources/aziende.json', 'utf8')).aziende;
 const CHIUSA = /no longer (?:available|accepting|open)|position (?:has been )?(?:filled|closed)|job (?:is )?(?:closed|expired)|annuncio (?:non è più|scadut)|posizione (?:chiusa|non più disponibile)|offerta (?:scaduta|non più disponibile)|this job has expired|page not found|pagina non trovata|404/i;

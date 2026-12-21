@@ -1,5 +1,5 @@
 // Scarica, per le aziende scoperte con Common Crawl, tutto quello che serve a decidere se collegarle,
-// così le pagine si leggono dai file e non aprendo i siti dalla chat. Per ogni azienda, in data/tos/<slug>/:
+// così le pagine si leggono dai file e non aprendo i siti dalla chat. Per ogni azienda, in privato/tos/<slug>/:
 //   - ats.txt: la pagina dell'azienda sull'ATS (identità: nome, sito, sede);
 //   - home.txt e carriere.txt: home e pagina carriere del sito dell'azienda;
 //   - legale-N.txt: pagine legali (termini, condizioni d'uso, note legali, legal, terms, privacy)
@@ -10,6 +10,7 @@
 // al primo 403/429/verifica anti-bot su un dominio ci fermiamo su quel dominio e lo segnaliamo.
 // Uso: node scripts/scarica-tos.mjs <file elenco .json> [quante=60] [minuti=150]
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { CARTELLA_TOS } from './privato.mjs';
 import { join } from 'node:path';
 import { LETTORI } from './fonti.mjs';
 import { richiesta, contesto, BLOCCHI, robotsConsente, ROBOTS } from './rete.mjs';
@@ -68,7 +69,7 @@ function paginaBacheca(c) {
 const riepilogo = [];
 for (const c of elenco) {
   if (Date.now() > FINE) { console.log('tempo finito: le altre al prossimo giro'); break; }
-  const cartella = join('data/tos', slugFile(`${c.ats}-${c.slug}`));
+  const cartella = join(CARTELLA_TOS, slugFile(`${c.ats}-${c.slug}`));
   if (existsSync(join(cartella, 'meta.json')) && !process.env.RIFAI) continue;
   mkdirSync(cartella, { recursive: true });
   const note = { nome: c.nome, ats: c.ats, slug: c.slug, sito: c.sito || '', blocchi: {}, robots: [], legali: [], carriere: '', ats_pagina: '', annunci: [] };

@@ -1,13 +1,11 @@
-// Testi delle pagine originali salvate dalle verifiche (data/verifica/<cartella>/NNN.txt), per id dell'annuncio.
+// Testi delle pagine originali salvate dalle verifiche (privato/verifica/<cartella>/NNN.txt, repository privato), per id dell'annuncio.
 // Servono alla ripubblicazione senza rileggere le fonti: sono pagine già scaricate per i controlli.
 // Attenzione: contengono anche menu e cookie del sito, quindi non vanno usate per il settore (che guarda l'inizio del testo).
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { cartellaDelCampione } from '../privato.mjs';
 
-export function cartellaDi(file) {
-  const giorno = file.match(/(\d{4}-\d{2}-\d{2})/)[1];
-  const nome = (file.match(/campione-([a-z]+)-\d{4}/) || [])[1];
-  return `data/verifica/${giorno}${nome && !['settori', 'seifonti', 'csv'].includes(nome) ? `-${nome}` : ''}`;
-}
+// senza la cartella privata (clone del repository privato) non ci sono pagine: la ripubblicazione va avanti senza
+export const cartellaDi = cartellaDelCampione;
 
 export function caricaPagine() {
   const pagine = new Map();

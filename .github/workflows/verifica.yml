@@ -1,5 +1,6 @@
 name: Verifica a campione (pagine originali)
-# Manuale. Salva come testo la pagina originale degli annunci del campione (data/verifica/<data>/),
+# Manuale. Salva come testo la pagina originale degli annunci del campione (privato/verifica/<data>/, nel
+# repository PRIVATO Blazi2002/paga-in-chiaro-privato: mai copie integrali di pagine di terzi nel repository pubblico),
 # per il confronto indipendente con il pubblicato. Regole di sempre: robots.txt, User-Agent dichiarato,
 # 1 richiesta al secondo per dominio, 403 = stop, 429 = rallenta e non riprovare.
 on:
@@ -24,15 +25,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Repository privato delle copie di pagine di terzi
+        uses: actions/checkout@v4
+        with:
+          repository: Blazi2002/paga-in-chiaro-privato
+          token: ${{ secrets.PRIVATO_TOKEN }}
+          path: privato
       - run: node scripts/verifica/scarica.mjs "${{ inputs.campione }}"
         env:
           MINUTI: '150'
-      - name: Salva le pagine
+      - name: Salva le pagine (nel repository privato)
         if: always()
         run: |
+          cd privato
           git config user.name "paga-in-chiaro-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/verifica
+          git add -A
           git diff --cached --quiet && exit 0
           git commit -m "Verifica a campione: pagine originali salvate"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
