@@ -522,17 +522,19 @@ export function paginaIntervieweb(html) {
   const retribuzioneCampo = retribuzioneIntervieweb(voce('Retribuzione'));
   const jp = jobPostingDa(h);
   const datore = voce('Azienda') || htmlInTesto(jp?.hiringOrganization?.name || '').trim();
-  const comuni = { datore, ...(/remoto|da casa/i.test(voce('Tipo di sede di lavoro')) ? { remoto: true } : {}), ...(/ibrido/i.test(voce('Tipo di sede di lavoro')) ? { ibrido: true } : {}) };
-  if (jp) {
-    return { ...comuni, titolo: htmlInTesto(jp.title), luogo: luogoJsonLd(jp) || voce('Sede') || 'Italia', testo: htmlInTesto(jp.description), pubblicato: jp.datePosted, retribuzione: salarioJsonLd(jp) || retribuzioneCampo };
-  }
-  const titolo = htmlInTesto((h.match(/id="description__vacancy-title"[^>]*>([\s\S]*?)<\/h\d>/i) || [])[1] || '').trim();
+  const comuni = { datore, ...(/remoto|da casa/i.test(voce('Tipo di sede di lavoro')) ? { remoto: true } : {}), ...(/ibrido/i.test(voce('Tipo di sede di lavoro')) ? { ibrido: true } : {}), ...(/in presenza/i.test(voce('Tipo di sede di lavoro')) ? { inSede: true } : {}) };
+  // il testo della pagina è completo: nei dati strutturati manca la sezione "Altre informazioni", dove spesso c'è la RAL
   const i = h.search(/id="description__body"/i);
-  if (!titolo || i < 0) return null;
-  let corpo = h.slice(h.indexOf('>', i) + 1);
+  let corpo = i < 0 ? '' : h.slice(h.indexOf('>', i) + 1);
   const fine = corpo.search(/id="description__apply-button"|id="vacancy__form"/i);
   if (fine > 0) corpo = corpo.slice(0, fine).replace(/<[^<>]*$/, '');
-  return { ...comuni, titolo, luogo: voce('Sede') || 'Italia', testo: htmlInTesto(corpo.replace(/<(script|style|template)[\s\S]*?<\/\1>/gi, ' ')).slice(0, 15000), pubblicato: null, retribuzione: retribuzioneCampo };
+  const testoPagina = htmlInTesto(corpo.replace(/<(script|style|template)[\s\S]*?<\/\1>/gi, ' ')).slice(0, 15000);
+  if (jp) {
+    return { ...comuni, titolo: htmlInTesto(jp.title), luogo: luogoJsonLd(jp) || voce('Sede') || 'Italia', testo: testoPagina.trim() || htmlInTesto(jp.description), pubblicato: jp.datePosted, retribuzione: salarioJsonLd(jp) || retribuzioneCampo };
+  }
+  const titolo = htmlInTesto((h.match(/id="description__vacancy-title"[^>]*>([\s\S]*?)<\/h\d>/i) || [])[1] || '').trim();
+  if (!titolo || !testoPagina.trim()) return null;
+  return { ...comuni, titolo, luogo: voce('Sede') || 'Italia', testo: testoPagina, pubblicato: null, retribuzione: retribuzioneCampo };
 }
 // "Intervallo 30.000,00-37.000,00 EUR all'anno" · "A partire da 25.000,00 EUR all'anno" · "800,00-1.000,00 EUR al mese"
 export function retribuzioneIntervieweb(riga) {
@@ -649,12 +651,18 @@ export async function avature(az, { maxDettagli = 150 } = {}) {
     let testo = '';
     let luogo = '';
     let retr = null;
+    let extra = {};
     try {
       const html = await getTesto(v.url);
       const jp = jobPostingDa(html);
       if (jp) {
         testo = htmlInTesto(jp.description);
-        luogo = luogoJsonLd(jp);
+        const campoPagina = (nome) => (htmlInTesto(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')).match(new RegExp(`(?:^|\\n)\\s*(?:${nome})\\s*\\n\\s*([^\\n]{2,60})`)) || [])[1]?.trim() || '';
+        // Enel: nei dati strutturati il luogo è vuoto, sta nei campi della pagina (Città, Regione) e nell'elenco
+        const citta = campoPagina('Città|City');
+        luogo = [luogoJsonLd(jp) || citta, v.luogo].filter(Boolean).join(', ');
+        const modo = campoPagina('Modalità di lavoro|Work mode');
+        extra = { ...(/ibrid|hybrid/i.test(modo) ? { ibrido: true } : /presenza|on.?site/i.test(modo) ? { inSede: true } : {}) };
         retr = salarioJsonLd(jp);
       } else {
         const corpo = html.replace(/<(script|style|nav|header|footer)[\s\S]*?<\/\1>/gi, ' ');
@@ -664,7 +672,7 @@ export async function avature(az, { maxDettagli = 150 } = {}) {
     } catch {
       // saltiamo il dettaglio
     }
-    out.push({ fonte: 'avature', idEsterno: v.url, titolo: v.titolo, azienda: az.nome, luogo, testo, url: v.url, pubblicato: v.data ? new Date(v.data).toISOString() : null, retribuzione: retr });
+    out.push({ fonte: 'avature', idEsterno: v.url, titolo: v.titolo, azienda: az.nome, luogo: luogo || v.luogo || '', testo, url: v.url, pubblicato: v.data ? new Date(v.data).toISOString() : null, retribuzione: retr, ...extra });
     await pausa(300);
   }
   return out;
@@ -745,7 +753,8 @@ const CAPOLUOGHI = new RegExp(`(^|[^a-z])(${[...new Set(Object.values(PROVINCE).
 export function urlItaliano(url) {
   let p = url;
   try { p = decodeURIComponent(new URL(url).pathname); } catch {}
-  return CAPOLUOGHI.test(p.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')) || /-IT\/\d+\/?$/.test(p);
+  // sedi che non sono capoluoghi ('/job/Maranello-Cost-Engineering-Analyst…'): comune italiano all'inizio dell'indirizzo
+  return CAPOLUOGHI.test(p.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')) || /-IT\/\d+\/?$/.test(p) || Boolean(cittaDaUrlSf(url));
 }
 
 export async function sitemap(az, ctx = {}) {
@@ -907,6 +916,8 @@ export function daPaginaAnnuncio(html, url, az) {
       fonte, idEsterno: url, titolo: htmlInTesto(jp.title), azienda: az.nome,
       luogo: [remotoJsonLd(jp), luogoJsonLd(jp)].filter(Boolean).join(' | ') || luogoDaRegex(html, az) || az.luogoPredefinito || (az.paese === 'estero' ? '' : 'Italia'), testo: htmlInTesto(jp.description), url,
       ...(remotoJsonLd(jp) ? { remoto: true } : {}),
+      // az.orarioDaDati: il sito indica bene tempo pieno/parziale nei dati strutturati (JYSK)
+      ...(az.orarioDaDati && /^(?:FULL|PART)_TIME$/.test([jp.employmentType].flat().join()) ? { tempoParziale: [jp.employmentType].flat().join() === 'PART_TIME' } : {}),
       pubblicato: jp.datePosted, scade: isoOppure(jp.validThrough), retribuzione: salarioJsonLd(jp) || salarioDaPagina(html, az),
       reparto: reparto([jp.occupationalCategory].flat(), [jp.industry].flat()),
     };

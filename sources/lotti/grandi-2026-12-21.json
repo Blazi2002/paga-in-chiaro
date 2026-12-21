@@ -369,17 +369,8 @@
    ],
    "filtro": "lavoro\\.jysk\\.it/offerte-di-lavoro/[a-z0-9]",
    "senzaQuery": true,
-   "salarioRe": "Salary\\s*:\\s*EUR\\s*(?<da>[\\d.,]+)(?:\\s*-\\s*EUR\\s*(?<a>[\\d.,]+))?\\s*-\\s*(?<periodo>yearly|monthly|hourly)"
-  },
-  {
-   "nome": "BayWa r.e.",
-   "lettore": "sitemap",
-   "fonte": "sito",
-   "sitemaps": [
-    "https://careers.baywa-re.com/__sitemap__/jobs.xml"
-   ],
-   "filtro": "/en/find-your-job/",
-   "maxNuovi": 80
+   "salarioRe": "Salary\\s*:\\s*EUR\\s*(?<da>[\\d.,]+)(?:\\s*-\\s*EUR\\s*(?<a>[\\d.,]+))?\\s*-\\s*(?<periodo>yearly|monthly|hourly)",
+   "orarioDaDati": true
   }
  ]
 }

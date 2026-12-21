@@ -123,11 +123,18 @@ function luogo(nome, sigla) {
   return { comune: de && norm(de) === norm(it) ? it : nome, sigla, provincia, regione };
 }
 
+// "s. giuliano milanese" → "san giuliano milanese", se esiste un comune con quel nome
+function santoEsteso(k) {
+  const m = !PER_NOME.has(k) && k.match(/^s(?:\.\s*|\s+)([a-z'].+)$/);
+  return (m && ['san ', 'santa ', 'santo ', "sant'", 'santi '].map((p) => p + m[1]).find((x) => PER_NOME.has(x))) || k;
+}
 // il testo è esattamente il nome di un comune (o di una frazione nota): per i campi strutturati e gli indirizzi
 export function comuneEsatto(nome, sigla = null) {
   // "SAN DONA' DI PIAVE", "CANTU'": l'apostrofo al posto dell'accento
   let k = norm(nome).replace(/([aeiou])'(?= |$)/g, '$1');
   k = ALIAS[k] || k;
+  // "S. Giuliano Milanese" → San Giuliano Milanese (JYSK, 21/12)
+  k = santoEsteso(k);
   const trovati = PER_NOME.get(k);
   if (!trovati) return null;
   const c = (sigla && trovati.find((x) => x[1] === sigla)) || trovati.find((x) => CAPOLUOGHI.includes(x)) || trovati[0];
@@ -161,7 +168,7 @@ export function trovaLuogo(...testi) {
     // "Città di Castello" è il nome del comune: il prefisso "città di" si toglie solo se il nome intero non è un comune
     let k = norm(parte);
     if (!PER_NOME.has(ALIAS[k] || k)) k = k.replace(/^(?:sede di |comune di |citta di )/, '');
-    k = ALIAS[k] || k;
+    k = santoEsteso(ALIAS[k] || k);
     const trovati = PER_NOME.get(k);
     if (!trovati) continue;
     if (AMBIGUI.has(k) && !italiano) continue; // "Ne", "Cologne", "Pau" da soli: non bastano

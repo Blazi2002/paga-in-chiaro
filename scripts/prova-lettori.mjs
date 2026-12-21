@@ -14,6 +14,7 @@ const slug = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,
 mkdirSync(join(PRIVATO, 'prove'), { recursive: true });
 
 if (quali === 'rinvii') {
+  delete process.env.SALVA_PAGINE;
   const jobs = JSON.parse(readFileSync('data/jobs.json', 'utf8')).annunci;
   const perHost = new Map();
   for (const a of jobs) { try { const h = new URL(a.url).host; if (!perHost.has(h)) perHost.set(h, []); if (perHost.get(h).length < 2) perHost.get(h).push(a); } catch { /* niente */ } }

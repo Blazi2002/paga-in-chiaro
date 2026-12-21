@@ -36,6 +36,8 @@ const IBRIDO_GIORNI = /mostly remote|partly remote|partially remote|meeting in t
 export const SEDE_FISICA = new Set(['Ristorazione e turismo', 'Negozi e supermercati', 'Sanità e assistenza', 'Logistica e magazzino', 'Produzione e operai', 'Tecnici ed edilizia', 'Pulizie e servizi']);
 export function trovaModalita(testo, extra = {}, opz = {}) {
   const t = String(testo || '').toLowerCase();
+  // campo della pagina "Tipo di sede di lavoro: In presenza" (Intervieweb): vince sulle frasi generiche sullo smart working
+  if (extra.inSede === true && !/full[\s-]?remote/.test(t)) return 'In sede';
   if (REMOTO_ESPLICITO.test(t)) return 'Da remoto';
   // il campo luogo dell'ATS dice "Remote" ("Bologna or Remote"): conta, ma mai per un ruolo con sede fisica
   if (extra.remotoNelLuogo && !opz.sedeFisica) return 'Da remoto';

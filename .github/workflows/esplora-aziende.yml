@@ -48,7 +48,7 @@ jobs:
           case "$COMANDO" in
             esplora) node scripts/esplora-aziende.mjs "$ELENCO" "$QUALI" "$PAGINE" ;;
             pause-robots) node scripts/pause-robots.mjs ;;
-            prova-lettori) node scripts/prova-lettori.mjs "$ELENCO" "$QUALI" ;;
+            prova-lettori) SALVA_PAGINE=privato/prove/pagine node scripts/prova-lettori.mjs "$ELENCO" "$QUALI" ;;
           esac
       - name: Salva le copie nel repository privato
         if: always()

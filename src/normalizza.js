@@ -147,6 +147,12 @@ export function normalizza(grezzo) {
     // e una cifra solo netta non si pubblica (misura cifre 21/12, n. 18)
     const tt = `${g.titolo}\n${testo}`;
     if (posizioniCifra(tt, r).some((p) => /^\s*(?:€|euro|eur)?\s*(?:nett[oia]|net\b)/i.test(tt.slice(p.end, p.end + 20)))) return { scarto: 'solo netto' };
+    // campo della pagina arrotondato rispetto al testo (Banco BPM: campo 32.300, testo "RAL €32.233"): vale la cifra del testo
+    const vicine = (x, y) => x != null && y != null && x !== y && Math.abs(x - y) / Math.max(x, y) <= 0.03;
+    if (origine === 'campo pagina' && a.cifra?.tipo === 'lordo' && a.cifra.periodo === r.periodo && r.da === r.a && (a.cifra.a ?? a.cifra.da) === a.cifra.da && vicine(a.cifra.da, r.da)) {
+      ral = { da: a.cifra.da, a: a.cifra.a, periodo: a.cifra.periodo, tipo: a.cifra.tipo, mensilita: a.cifra.mensilita, dichiarata: 'testo dell’annuncio' };
+      dove = estratto(`${g.titolo}\n${testo}`, a.cifra.start, a.cifra.end);
+    }
     // dati strutturati JobPosting e testo dell'annuncio in disaccordo: vince il testo, la scheda va guardata a mano
     if (origine === 'jsonld' && a.cifra && a.cifra.tipo !== 'netto') {
       const campo = annuo(r.da ?? r.a, r.periodo, 13);
@@ -206,11 +212,11 @@ export function normalizza(grezzo) {
       provincia: posto?.sigla ?? null,
       regione: posto?.regione ?? null,
       luogo: remoto && !posto?.comune ? 'Italia (remoto)' : g.luogo,
-      modalita: remoto && !SEDE_FISICA.has(settore) ? 'Da remoto' : trovaModalita(tutto, { remoto: g.remoto, ibrido: g.ibrido }, { sedeFisica: SEDE_FISICA.has(settore) }),
+      modalita: remoto && !SEDE_FISICA.has(settore) ? 'Da remoto' : trovaModalita(tutto, { remoto: g.remoto, ibrido: g.ibrido, inSede: g.inSede }, { sedeFisica: SEDE_FISICA.has(settore) }),
       contratto: trovaContratto(tutto),
-      partTime: tempoParziale(g.titolo, testo, a.orario),
+      partTime: typeof g.tempoParziale === 'boolean' ? g.tempoParziale : tempoParziale(g.titolo, testo, a.orario),
       // stage e tirocini: mostrati a parte, con il rimborso mensile, e fuori dalle mediane degli stipendi
-      stage: /\b(stage|stagista|stagiaire|tirocin\w*|tirocinante|internship|intern)\b/i.test(g.titolo) || (ral.periodo === 'mese' && /rimborso spese/i.test(dove || '')),
+      stage: /\b(stage|stagista|stagiaire|tirocin\w*|tirocinante|internship|intern)\b/i.test(g.titolo) || (ral.periodo === 'mese' && /rimborso spese/i.test(dove || (posizioniCifra(tutto, ral)[0] ? tutto.slice(Math.max(0, posizioniCifra(tutto, ral)[0].start - 60), posizioniCifra(tutto, ral)[0].end) : ''))),
       area: settore,
       // per il confronto con il CV: cosa chiede l'annuncio
       comp: trovaCompetenze(testo, { titolo: g.titolo }),

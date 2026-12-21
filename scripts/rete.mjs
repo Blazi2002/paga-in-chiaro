@@ -9,6 +9,8 @@
 // - errori di rete o 5xx: riproviamo con attese crescenti (backoff), al massimo 2 volte.
 
 import { AsyncLocalStorage } from 'node:async_hooks';
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
 
 // Quale fonte sta leggendo: serve a sapere chi è stato bloccato o fermato da robots.txt
 export const contesto = new AsyncLocalStorage();
@@ -217,6 +219,12 @@ export async function richiesta(url, opzioni = {}) {
   }
 }
 
+// Prova dei lettori: copia della pagina letta, per la verifica a mano (SALVA_PAGINE = cartella nel repository privato)
+function salvaPagina(url, testo) {
+  mkdirSync(process.env.SALVA_PAGINE, { recursive: true });
+  writeFileSync(join(process.env.SALVA_PAGINE, `${url.replace(/^https?:\/\//, '').replace(/[^a-z0-9.-]+/gi, '_').slice(0, 150)}.html`), `<!-- ${url} -->\n${testo.slice(0, 800000)}`);
+}
+
 // Testo della risposta, con controllo della pagina di verifica anti-bot
 export async function leggiTesto(url, opzioni = {}) {
   const res = await richiesta(url, opzioni);
@@ -227,6 +235,7 @@ export async function leggiTesto(url, opzioni = {}) {
     throw new Bloccata(new URL(url).host, 'verifica anti-bot');
   }
   if (!res.ok) throw new Error(`HTTP ${res.status} su ${senzaSegreti(url)}`);
+  if (process.env.SALVA_PAGINE) salvaPagina(url, testo);
   return testo;
 }
 
