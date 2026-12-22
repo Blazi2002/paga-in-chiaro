@@ -1,14 +1,18 @@
 // Un comando per rimettere online la pagina di prima (Christian, 22/12/2026, 21:58):
-//   npm run torna-indietro            → la pagina com'era prima del nuovo aspetto (ricerca nuova, stile vecchio)
-//   npm run torna-indietro -- pagina-prima-del-22-12   → quella ancora prima, senza la ricerca nuova
+//   npm run torna-indietro            → la versione precedente (la prima di VERSIONI)
+//   npm run torna-indietro -- NOME    → una più vecchia
 //   npm run torna-indietro -- nuova   → di nuovo quella nuova
 // Cambia solo quale pagina si pubblica: annunci, fonti e giro della notte restano come sono.
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';
 
-export const PRIMA = 'pagina-prima-del-nuovo-aspetto';
-// versioni a cui si può tornare: nome (è anche un ramo su GitHub) → commit esatto, così il ramo non può spostare la pagina
-export const VERSIONI = { [PRIMA]: '61784f3e669c139dcf46dd5b3f74612c4c7e6e3f', 'pagina-prima-del-22-12': '023358e6775e9debaa90d76d7495d0f189a9508d' };
+// versioni a cui si può tornare, dalla più recente: nome (è anche un ramo su GitHub) → commit esatto, così il ramo non può spostare la pagina
+export const VERSIONI = {
+  'pagina-prima-della-versione-netta': '4d084302f27989db58143d49060e92fc551703e2',
+  'pagina-prima-del-nuovo-aspetto': '61784f3e669c139dcf46dd5b3f74612c4c7e6e3f',
+  'pagina-prima-del-22-12': '023358e6775e9debaa90d76d7495d0f189a9508d',
+};
+export const PRIMA = Object.keys(VERSIONI)[0]; // la più recente: ci si torna senza scrivere il nome
 const FILE = 'sources/pagina.json';
 export const versioneScelta = () => JSON.parse(readFileSync(FILE, 'utf8')).versione;
 const git = (...a) => execFileSync('git', a, { encoding: 'utf8', maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'pipe'] });

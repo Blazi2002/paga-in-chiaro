@@ -24,9 +24,9 @@ test('la scheda dice chi pubblica solo quando è un\'agenzia', () => {
 });
 test('prima schermata: titolo, una riga, tre campi, poi il CV in una riga; gli altri filtri stanno dietro il pulsante', () => {
   const pos = (x) => { const i = html.indexOf(x); assert.ok(i > 0, x); return i; };
-  const ordine = ['<h1>', 'id="contatore"', 'id="q"', 'id="f-dove"', 'id="f-min"', '>Cerca</button>', 'id="cv-vuoto"', 'id="f-settore"', 'id="filtri"', 'id="risultati"'].map(pos);
+  const ordine = ['<h1>', 'id="contatore"', 'id="q"', 'id="f-dove"', 'id="f-min"', '>Cerca</button>', 'id="cv-vuoto"', 'id="f-settore"', 'id="apri-filtri"', 'id="filtri"', 'id="risultati"'].map(pos);
   assert.deepEqual(ordine, [...ordine].sort((a, b) => a - b));
-  const filtri = html.slice(pos('id="filtri"'), pos('class="res-head"')); for (const id of ['f-tipo', 'f-modalita', 'f-benefit', 'f-protette', 'f-dirette', 'f-vecchi', 'azzera', 'mostra-annunci']) assert.ok(filtri.includes(`id="${id}"`), id);
+  const filtri = html.slice(pos('id="filtri"'), pos('id="risultati"')); for (const id of ['f-tipo', 'f-modalita', 'f-benefit', 'f-protette', 'f-dirette', 'f-vecchi', 'azzera', 'mostra-annunci']) assert.ok(filtri.includes(`id="${id}"`), id);
   assert.ok(/<details id="cv-vuoto"/.test(html)); assert.ok(html.includes('non lo inviamo a nessuno'));
 });
 test('il numero sul pulsante Filtri conta solo quello che sta lì dentro', () => {
@@ -49,11 +49,11 @@ test('si torna alla pagina di prima con un comando: cambia la pagina, non i dati
   assert.equal(readFileSync(join(nuovo, 'index.html'), 'utf8'), html); assert.ok(existsSync(join(nuovo, 'src/ricerca.js')));
   // il checkout di GitHub ha solo l'ultimo commit e i test non devono dipendere dalla rete: la prova completa si fa dove la versione c'è
   for (const [nome, sha] of Object.entries(VERSIONI)) assert.match(sha, /^[0-9a-f]{40}$/, nome);
-  assert.ok(VERSIONI[PRIMA]); assert.throws(() => mettiPagina(nuovo, 'inventata'), /sconosciuta/);
-  for (const [nome, segno, ricerca] of [['pagina-prima-del-22-12', 'id="f-regione"', false], ['pagina-prima-del-nuovo-aspetto', 'id="f-dove"', true]]) {
+  assert.ok(VERSIONI[PRIMA]); assert.equal(PRIMA, Object.keys(VERSIONI)[0]); assert.throws(() => mettiPagina(nuovo, 'inventata'), /sconosciuta/);
+  for (const [nome, segno, ricerca] of [['pagina-prima-del-22-12', 'id="f-regione"', false], ['pagina-prima-del-nuovo-aspetto', 'id="f-dove"', true], ['pagina-prima-della-versione-netta', 'Lavori con lo stipendio scritto</h1>', true]]) {
     if (!haVersione(nome)) { t.diagnostic(`${nome}: versione non presente qui`); continue; }
     const prima = mkdtempSync(join(tmpdir(), 'prima-')); preparaSito(prima, nome); const h = readFileSync(join(prima, 'index.html'), 'utf8');
-    assert.ok(h.includes(segno), nome); assert.ok(!h.includes('class="ev"') && !h.includes('.ev::before'), nome); assert.equal(existsSync(join(prima, 'src/ricerca.js')), ricerca, nome);
+    assert.ok(h.includes(segno), nome); assert.ok(!h.includes('class="ev tit"'), nome); assert.equal(existsSync(join(prima, 'src/ricerca.js')), ricerca, nome);
     assert.equal(readFileSync(join(prima, 'data/elenco.json'), 'utf8'), readFileSync(join(nuovo, 'data/elenco.json'), 'utf8'));
   }
 });
@@ -61,7 +61,7 @@ test('il giallo è solo dell\'evidenziatore e l\'evidenziatore solo sugli stipen
   const css = html.slice(html.indexOf('<style>'), html.indexOf('</style>'));
   const righe = css.split('}').filter((x) => /var\(--ev\)/.test(x)); assert.ok(righe.length >= 1); for (const x of righe) assert.ok(/\.ev::before|\.excerpt mark/.test(x), x);
   assert.ok(!/gradient|backdrop-filter|box-shadow:(?!none)|purple|#7c3aed/.test(css), 'niente sfumature, vetro, ombre');
-  assert.equal((html.match(/class="[^"]*\bev\b/g) || []).length, 0, 'nella pagina fissa non c\'è nessun evidenziatore: arriva solo con le cifre');
+  assert.equal((html.match(/class="[^"]*\bev\b/g) || []).length, 1, 'nella pagina fissa un evidenziatore solo, quello del titolo'); assert.ok(html.includes('<mark class="ev tit">stipendio scritto</mark>'));
   const s = scheda(annuncio); assert.equal((s.match(/class="ev"/g) || []).length, 1); assert.match(s, /<mark class="ev">30–35K<\/mark>/);
 });
 test('i colori si leggono: contrasto di almeno 4,5 in chiaro e in scuro', () => {

@@ -86,7 +86,7 @@ export function scheda(a, conSettore = false) {
   const badge = m ? `<p class="match ${m.p >= 75 ? 'alto' : m.p >= 50 ? 'medio' : 'basso'}" title="Quanto l’annuncio fa per te"><b>${m.p}%</b><span>match</span></p>` : '';
   return `<article class="job${aperto ? ' open' : ''}${m ? ' con-match' : ''}" data-id="${esc(a.id)}">
     ${badge}
-    <p class="ral"><mark class="ev">${esc(c.testo)}</mark>${a.extra ? ' <span class="extra" title="Oltre alla cifra fissa l’annuncio prevede un bonus o una parte variabile">+ variabile</span>' : ''}</p>
+    <p class="ral${c.testo.length > 10 ? ' lunga' : ''}"><mark class="ev">${esc(c.testo)}</mark>${a.extra ? ' <span class="extra" title="Oltre alla cifra fissa l’annuncio prevede un bonus o una parte variabile">+ variabile</span>' : ''}</p>
     <p class="ral-sub">${esc(c.sotto)}</p>
     ${conSettore && a.area ? `<p class="set-tag">${esc(a.area)}</p>` : ''}
     <h3>${esc(a.titolo)}</h3>
@@ -171,8 +171,8 @@ function filtra(conSettore = true, scelto = statoOra(), o = capito(scelto.q)) {
     lista.sort((x, y) => y._match.p - x._match.p || vicino(y) - vicino(x) || (y.ralAnnua.da + y.ralAnnua.a) - (x.ralAnnua.da + x.ralAnnua.a));
   } else if (STATO.ordine === 'ral') lista.sort((x, y) => (y.ralAnnua.da + y.ralAnnua.a) - (x.ralAnnua.da + x.ralAnnua.a));
   else if (LIVELLI && ordineOra(scelto, o) === 'adatti') {
-    // "Più adatti", l'ordine di partenza quando si cerca un ruolo: prima il titolo uguale a quello cercato; a parità, prima gli annunci recenti
-    const R = ricerca(); const punti = new Map(lista.map((a) => [a, pertinenza(R.indice.get(a), o, LIVELLI.get(a)) + (a.vecchio ? 0.5 : 0)]));
+    // "Più adatti", l'ordine di partenza quando si cerca un ruolo: prima il titolo uguale a quello cercato. Quelli aperti da più di 3 mesi in fondo al loro gruppo, ma sempre prima degli altri nomi del ruolo
+    const R = ricerca(); const punti = new Map(lista.map((a) => [a, pertinenza(R.indice.get(a), o, LIVELLI.get(a)) + (a.vecchio ? 3.5 : 0)]));
     return lavoriPrima(lista.sort((x, y) => punti.get(x) - punti.get(y)));
   }
   // "più recenti": gli annunci sono già in quest'ordine da initCerca, e i filtri non lo cambiano
@@ -204,7 +204,7 @@ function disegnaSettori(base) {
   for (const a of contati) conta[a.area] = (conta[a.area] || 0) + 1;
   const voce = (val, nome, n) => `<button type="button" class="set" data-settore="${esc(val)}" aria-pressed="${STATO.area === val}"${n || STATO.area === val || presenti.has(val) ? '' : ' disabled'}><span>${esc(nome)}</span><b>${numero(n)}</b></button>`;
   $('settori').hidden = presenti.size < 2 && !STATO.area; // un settore solo: niente da scegliere
-  $('f-settore').innerHTML = voce('', 'Tutti i settori', contati.length) + ORDINE_SETTORI.filter((s) => presenti.has(s) || STATO.area === s).map((s) => voce(s, s, conta[s] || 0)).join('');
+  $('f-settore').innerHTML = voce('', 'Tutti', contati.length) + ORDINE_SETTORI.filter((s) => presenti.has(s) || STATO.area === s).sort((x, y) => Number(y === STATO.area) - Number(x === STATO.area)).map((s) => voce(s, s, conta[s] || 0)).join('');
 }
 
 function gruppo(nome, lista, concorsi = false) {
@@ -593,14 +593,16 @@ export function initCerca(dati, stats) {
   $('f-dove').addEventListener('change', () => { if (LUOGO_IGNOTO || $('f-dove').value !== dove(STATO)) { clearTimeout(attesaQ); STATO.q = $('q').value; scegliDove($('f-dove').value); sincronizza(); nuovaRicerca(); } });
   $('f-min').addEventListener('change', () => { STATO.min = Number($('f-min').value); nuovaRicerca(); });
   // filtri a tutto schermo sul telefono
-  const mostraFiltri = (si) => { $('filtri').classList.toggle('aperti', si); document.body.classList.toggle('fermo', si); $('apri-filtri').setAttribute('aria-expanded', si); $(si ? 'chiudi-filtri' : 'apri-filtri').focus({ preventScroll: true }); };
+  const mostraFiltri = (si) => { $('filtri').classList.toggle('aperti', si); document.body.classList.toggle('fermo', si && telefono()); $('apri-filtri').setAttribute('aria-expanded', si); if (telefono()) $(si ? 'chiudi-filtri' : 'apri-filtri').focus({ preventScroll: true }); };
   // il tasto "indietro" del telefono chiude i filtri, non il sito
   let dopo = null; const chiudiFiltri = (poi = null) => { dopo = poi; history.back(); };
-  $('apri-filtri').addEventListener('click', () => { history.pushState({ filtri: true }, ''); mostraFiltri(true); });
+  // su computer il pulsante apre e chiude un pannello nella pagina; su telefono i filtri sono a tutto schermo
+  $('apri-filtri').addEventListener('click', () => { if (!telefono()) { mostraFiltri(!$('filtri').classList.contains('aperti')); return; } history.pushState({ filtri: true }, ''); mostraFiltri(true); });
+  $('apri-settori').addEventListener('click', () => { const riga = $('apri-settori').parentElement; const si = riga.classList.toggle('aperti'); $('apri-settori').setAttribute('aria-expanded', si); $('apri-settori').textContent = si ? 'Chiudi' : 'Tutti i settori'; });
   window.addEventListener('popstate', () => { if (!$('filtri').classList.contains('aperti')) return; mostraFiltri(false); scriviIndirizzo(); if (dopo) setTimeout(dopo, 60); dopo = null; });
   $('chiudi-filtri').addEventListener('click', () => chiudiFiltri());
   $('mostra-annunci').addEventListener('click', () => chiudiFiltri(aiRisultati));
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && $('filtri').classList.contains('aperti')) chiudiFiltri(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && $('filtri').classList.contains('aperti')) { if (telefono()) chiudiFiltri(); else mostraFiltri(false); } });
   $('f-vecchi').addEventListener('change', () => { STATO.escludiVecchi = $('f-vecchi').checked; opzioniLuoghi(); nuovaRicerca(); });
   $('f-dirette').addEventListener('change', () => { STATO.soloDirette = $('f-dirette').checked; opzioniLuoghi(); nuovaRicerca(); });
   $('f-settore').addEventListener('click', (e) => {
