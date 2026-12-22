@@ -111,7 +111,7 @@ Regole nuove sul luogo: vale la sede scritta nel bando; se manca, per province e
 
 | Annuncio | Errore | Causa | Correzione |
 |---|---|---|---|
-| Comune di Padova, educatore | "Sempre aperto" invece di 31/7/2029 | oltre un anno la scadenza non si mostrava | si nascondono solo le date oltre 5 anni (2040, 2926) |
+| Comune di Padova, educatore | "Sempre aperto" invece di 31/7/2029 | oltre un anno la scadenza non si mostrava | si mostra sempre la data scritta, anche il 2040; un anno impossibile (2926) diventa "Scadenza da bando" |
 | Provincia di Lodi, funzionario tecnico | "Sede da bando" invece di Casalmaiocco | titolo scritto con i trattini bassi | i trattini bassi diventano spazi |
 | Residenza Sterni, operatori socio sanitari | "Sede da bando" invece di Auronzo di Cadore | "presso la residenza… di" non era tra le forme lette | aggiunte residenze, ospedali, presìdi e simili |
 
@@ -123,10 +123,21 @@ Le correzioni toccano anche la cifra: ora si legge lo stipendio scritto nel test
 
 Regola sul luogo dal 22/12, 15:28: tutte le sedi scritte nel bando; se la sede non è chiara "Sede da bando", con la regione o la provincia indicata, mai il capoluogo.
 
+## Terzo controllo (23/12): come si fa
+
+Il metro è in docs/decisioni-operative.md, "Concorsi pubblici". Qui le scelte pratiche, scritte il 22/12 prima del sorteggio.
+
+- **Mai visti**: fuori ogni annuncio dei campioni e ogni annuncio stampato mentre si scrivevano le regole, con tutti gli altri annunci dello stesso ente. Il 22/12 ne restano 151 di 130 enti: 25 part-time, 34 al Sud, 13 con la cifra scritta dall'ente, 7 di enti che non sono un Comune.
+- **Sede difficile**: ente che non è un Comune (la sede va cercata nel testo o manca) oppure Comune che nomina altre sedi. Quelli mai visti sono pochi: si aggiungono i bandi usciti tra il 22 e il 23/12.
+- **Cifra letta dal testo**: la cifra scritta dall'ente sulla pagina, nel campo "Corrispettivo" o nella descrizione. Nella descrizione oggi ce n'è una sola su un ente mai controllato, che entra di diritto.
+- **Mancante** si conta solo se la pagina riporta l'informazione. Il nome dell'ente non è una sede di lavoro.
+- **Gruppi** per l'accensione parziale, uno solo per annuncio, assegnati dal programma (`gruppoConcorso`): Comune che assume per sé; altro ente con una sede scritta; più sedi; sede da bando. Non si inventano altri gruppi dopo aver visto gli errori.
+- Regole congelate prima del sorteggio, etichette scritte dalle pagine originali prima del confronto.
+
 ## Cosa manca per accendere
 
-1. Un nuovo controllo alla cieca su 60 annunci mai visti, con al massimo 2 errori.
-2. L'ok di Christian.
+1. Il terzo controllo alla cieca, con il metro del 22/12, 15:54.
+2. L'ok di Christian: già dato, se il controllo passa.
 3. Voce nel registro delle fonti e `attiva: true` in sources/pa/concorsi.json.
 4. In note-legali.html, sotto "Da dove vengono i dati", questo paragrafo (tolto finché i concorsi non sono online):
 

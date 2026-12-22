@@ -10,6 +10,7 @@ import { paginaInpa, annuncioDaBando, concorsoScaduto, adessoRoma } from '../../
 import { applicaEsclusioni } from '../../src/esclusioni.js';
 import { delGruppoEscluso } from '../../src/gruppo-escluso.js';
 import { VERSIONE_PA } from '../../src/contratti-pubblici.js';
+import { gruppoConcorso } from '../../src/concorsi.js';
 
 const leggi = (f, vuoto) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : vuoto);
 export const idConcorso = (url) => (String(url).match(/concorso_id=([a-z0-9-]+)/i) || [])[1] || null;
@@ -40,7 +41,9 @@ export async function aggiorna({ config, stato, oggi, adesso, leggiPagina, esclu
     const id = idConcorso(u);
     try {
       const { annuncio, motivo } = annuncioDaBando({ url: u, ...paginaInpa(await leggiPagina(u)) }, oggi); letti++;
-      if (annuncio && !delGruppoEscluso(annuncio.azienda, annuncio.titolo)) nuovi.set(id, { id, ...annuncio }); else scartati[id] = motivo || 'escluso';
+      // "gruppi" nella configurazione: online solo quelli accesi; senza, tutti
+      const spento = annuncio && config.gruppi && !config.gruppi.includes(gruppoConcorso(annuncio));
+      if (annuncio && !spento && !delGruppoEscluso(annuncio.azienda, annuncio.titolo)) nuovi.set(id, { id, ...annuncio }); else scartati[id] = motivo || (spento ? `gruppo spento: ${gruppoConcorso(annuncio)}` : 'escluso');
     } catch (e) {
       if (e.bloccata || e.robots) throw Object.assign(new Error(dettaglioErrore(e)), { bloccata: true });
       errori++; if (e.rallentata || errori > 30) { fermata = dettaglioErrore(e); break; }
@@ -48,7 +51,7 @@ export async function aggiorna({ config, stato, oggi, adesso, leggiPagina, esclu
   }
   // non riletti stanotte (errore di rete, giro fermato): restano come ieri finché sono nella lista e non scaduti
   for (const [id, a] of prima) if (!nuovi.has(id) && !(id in scartati) && vivi.has(id)) nuovi.set(id, a);
-  let annunci = [...nuovi.values()].filter((a) => !concorsoScaduto(a.pubblico.scade, a.pubblico.ora, adesso));
+  let annunci = [...nuovi.values()].filter((a) => !config.gruppi || config.gruppi.includes(gruppoConcorso(a))).filter((a) => !concorsoScaduto(a.pubblico.scade, a.pubblico.ora, adesso));
   annunci = applicaEsclusioni(annunci, esclusioni).tenuti;
   annunci.sort((x, y) => String(y.pubblicato).localeCompare(String(x.pubblicato)) || x.id.localeCompare(y.id));
   log(`inPA: ${urls.length} bandi nella lista, ${letti} letti, ${errori} errori${fermata ? `, fermato (${fermata})` : ''}, ${annunci.length} concorsi online`);

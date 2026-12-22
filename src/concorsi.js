@@ -22,7 +22,7 @@ export function cifraConcorso(a) {
 }
 
 export function scadenzaConcorso(p, oggi = adessoRoma().slice(0, 10)) {
-  if (!p.scade) return { testo: 'Sempre aperto', vicina: false };
+  if (!p.scade) return { testo: 'Scadenza da bando', vicina: false };
   const giorni = Math.round((Date.parse(p.scade) - Date.parse(oggi)) / 86400000); const ora = p.ora ? ` alle ${p.ora}` : '';
   if (giorni <= 0) return { testo: `Scade oggi${ora}`, vicina: true };
   if (giorni === 1) return { testo: `Scade domani${ora}`, vicina: true };
@@ -32,6 +32,10 @@ export function scadenzaConcorso(p, oggi = adessoRoma().slice(0, 10)) {
 // Tutte le sedi scritte nel bando; se la sede di lavoro non è chiara lo diciamo, con la zona indicata da inPA. Mai il capoluogo al suo posto.
 const sede = (l) => (l.comune ? `${l.comune} (${l.sigla})` : `provincia di ${PROVINCE[l.sigla][0]}`);
 const elenco = (v) => (v.length > 1 ? `${v.slice(0, -1).join(', ')} e ${v.at(-1)}` : v[0]);
+// Gruppi per l'accensione a pezzi, uno solo per annuncio, fissati prima del terzo controllo (22/12, 15:54):
+// un Comune che assume per sé (la sede viene dal campo "Ente di riferimento"), una sede scritta nel testo, più sedi, sede da bando
+export const GRUPPI = { comune: 'Comune che assume per sé, una sola sede', 'sede-scritta': 'altro ente, una sede scritta nel bando', 'piu-sedi': 'più sedi', 'sede-da-bando': 'sede da bando' };
+export const gruppoConcorso = (a) => (a.sedi?.length ? 'piu-sedi' : a.sedeDaBando ? 'sede-da-bando' : /^comune di /i.test(a.azienda) ? 'comune' : 'sede-scritta');
 export function dove(a) {
   if (a.sedi?.length) return `${a.sedi.length} sedi: ${elenco(a.sedi.map(sede))}`;
   if (!a.sedeDaBando) return sede({ comune: a.citta, sigla: a.provincia });

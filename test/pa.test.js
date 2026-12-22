@@ -4,7 +4,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { paginaInpa, tipoBando, contrattoDellEnte, areaDelBando, ruoloDelBando, luogoDelBando, giornoBando, annuncioDaBando, orarioDelBando, contrattoDelBando, nomeEnte, settoreDelBando, contrattoCerto } from '../src/pa.js';
 import { pagaDaTabella, voceDiTabella, versionePa } from '../src/contratti-pubblici.js';
 import { concorsoScaduto } from '../src/scadenza-concorsi.js';
-import { preparaConcorsi, passaConcorsi, lavoriPrima, schedaConcorso, scadenzaConcorso, cifraConcorso, inRegione, inCitta } from '../src/concorsi.js';
+import { gruppoConcorso, preparaConcorsi, passaConcorsi, lavoriPrima, schedaConcorso, scadenzaConcorso, cifraConcorso, inRegione, inCitta } from '../src/concorsi.js';
 import { mediana, scheda } from '../src/cerca.js';
 import { aggiorna, daLeggere, indirizzi, numeri } from '../scripts/pa/aggiorna-concorsi.mjs';
 
@@ -74,7 +74,7 @@ test('PA: senza cifra, luogo o scadenza futura niente annuncio; la cifra dichiar
   assert.equal(annuncioDaBando(b({ 'Corrispettivo minimo annuo': '26.726€' }), '2026-12-22').annuncio.pubblico.cifra, 'bando');
   assert.equal(annuncioDaBando(b(), '2027-01-17').annuncio, null);
   assert.equal(annuncioDaBando(b({}, 'CONCORSO PER N. 1 DIRIGENTE TECNICO'), '2026-12-22').motivo, 'senza cifra');
-  assert.equal(annuncioDaBando(b({ 'Data chiusura candidature': '31 Dicembre 2040 23:59' }), '2026-12-22').annuncio.pubblico.scade, null);
+  assert.equal(annuncioDaBando(b({ 'Data chiusura candidature': '31 Dicembre 2040 23:59' }), '2026-12-22').annuncio.pubblico.scade, '2040-12-31'); // regola cambiata da Christian il 22/12, 15:54: "Sempre aperto" con una scadenza scritta è un errore
 });
 
 const bando = (campi = {}, titolo = 'CONCORSO PUBBLICO PER N. 1 POSTO DI ISTRUTTORE TECNICO A TEMPO PIENO E INDETERMINATO', descrizione = '') => ({ url: 'https://www.inpa.gov.it/x?concorso_id=1', titolo, descrizione, campi: { Stato: 'Aperto', 'Data chiusura candidature': '16 Gennaio 2027 12:00', 'Data apertura candidature': '10 Dicembre 2026 00:00', 'Area geografica': 'Veneto', 'Ente di riferimento': 'Comune di Malo', 'Numero di posti': '2', ...campi } });
@@ -210,16 +210,40 @@ test('PA: errori del secondo controllo alla cieca del 22/12', () => {
   assert.equal(nomi('Comune di Parabiago', 'ELENCHI DI IDONEI NEI COMUNI DI PARABIAGO, ARLUNO, BAREGGIO, BUSTO GAROLFO, CASOREZZO, DAIRAGO, PREGNANA MILANESE, SAN GIORGIO SU LEGNANO, VILLA CORTESE.', 'Lombardia').split('+').length, 9);
   assert.equal(nomi('Terre Regionali Toscane', 'CON SEDE DI LAVORO PRESSO LA TENUTA DI CESA – COMUNE DI MARCIANO DELLA CHIANA (AREZZO)', 'Toscana'), 'Marciano della Chiana');
   assert.equal(nomi('AZIENDA SPECIALE SERVIZI PUBBLICI', 'FARMACISTA', 'Lombardia', 'ASSP – Azienda Speciale Servizi Pubblici di Cardano al Campo (VA) indice una selezione'), 'Cardano al Campo');
+  assert.equal(nomi('Casa di Riposo Guizzo Marseille I.P.A.B', 'CONCORSO PER OPERATORE', 'Veneto', 'CASA DI RIPOSO “GUIZZO MARSEILLE” IPAB – VOLPAGO DEL MONTELLO (TV) CONCORSO PUBBLICO'), 'Volpago del Montello');
+  assert.equal(nomi('Consiglio Nazionale delle Ricerche', 'SELEZIONE', 'Campania', 'presso l’Istituto per i Polimeri, Compositi e Biomateriali-Pozzuoli (NA). Il bando è altresì'), 'Pozzuoli');
+  assert.equal(nomi('Consiglio Nazionale delle Ricerche', 'SELEZIONE', 'Toscana', 'Istituto di Scienza e Tecnologie dell’Informazione “A. Faedo” del CNR (Pisa). Il bando'), 'Pisa');
   // il nome della provincia non è il Comune dove si lavora
   assert.equal(nomi('Agenzia per la formazione, l’orientamento e il lavoro di Monza e Brianza', 'SELEZIONE DI DIRETTORE', 'Lombardia', 'La sede di lavoro è presso AFOL Monza Brianza, Via Tre Venezie'), 'sede da bando');
   assert.equal(nomi('Provincia di Monza e Brianza', 'ISTRUTTORE', 'Lombardia', 'La sede di lavoro è presso il Comune di Monza'), 'Monza');
-  // una scadenza lontana ma vera si mostra; il 2040 e il 2926 no
+  // la scadenza scritta si mostra sempre; solo un anno impossibile diventa "Scadenza da bando"
+  assert.equal(scadenzaConcorso({ scade: null }).testo, 'Scadenza da bando');
   assert.equal(annuncioDaBando(bando({ 'Data chiusura candidature': '31 Luglio 2029 23:59' }), '2026-12-22').annuncio.pubblico.scade, '2029-07-31');
   assert.equal(annuncioDaBando(bando({ 'Data chiusura candidature': '18 Novembre 2926 23:59' }), '2026-12-22').annuncio.pubblico.scade, null);
+  assert.equal(annuncioDaBando(bando({ 'Data chiusura candidature': '31 Dicembre 2040 23:59' }), '2026-12-22').annuncio.pubblico.scade, '2040-12-31');
   assert.equal(areaDelBando('locali', '“ISTRUTTORE DIRETTIVO TECNICO” AREA DEI FUNZIONARI EQ').area, 'funzionari');
   const a = conc({}, 'CONCORSO PER N. 4 OPERATORI SOCIO SANITARI AREA DEGLI OPERATORI ESPERTI A TEMPO DETERMINATO', 'il trattamento economico a tempo pieno è di € 21.945,59 annui lordi, oltre alla tredicesima');
   assert.deepEqual([a.ral.da, a.pubblico.cifra, a.pubblico.senzaTredicesima], [21945, 'bando', true]);
   // la stessa cifra in un bando per istruttori è di un'altra area: si usa la tabella
   const i = conc({}, 'CONCORSO PER N. 1 POSTO DI ISTRUTTORE TECNICO A TEMPO PIENO E DETERMINATO', 'il trattamento economico a tempo pieno è di € 21.945,59 annui lordi, oltre alla tredicesima');
   assert.deepEqual([i.ral.da, i.pubblico.cifra], [26255, 'tabella']);
+});
+
+test('PA: si possono accendere solo i gruppi che superano il controllo (Christian, 22/12, 15:54)', async () => {
+  const g = (ente, titolo) => gruppoConcorso(conc({ 'Ente di riferimento': ente }, titolo));
+  assert.equal(g('Comune di Malo'), 'comune');
+  assert.equal(g('Provincia di Vicenza', 'CONCORSO PER N. 1 POSTO DI ISTRUTTORE TECNICO A TEMPO INDETERMINATO PER IL COMUNE DI MALO'), 'sede-scritta');
+  assert.equal(g('Provincia di Vicenza', 'CONCORSO PER N. 2 POSTI DI ISTRUTTORE TECNICO A TEMPO INDETERMINATO PER I COMUNI DI MALO E SCHIO'), 'piu-sedi');
+  assert.equal(g('Provincia di Vicenza'), 'sede-da-bando');
+  const u = (id) => `https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=${id}`;
+  const pagina = (ente) => '<h1 class="h5">CONCORSO PER N. 1 POSTO DI ISTRUTTORE TECNICO A TEMPO INDETERMINATO</h1>' + Object.entries({ ...bando().campi, 'Ente di riferimento': ente }).map(([k, v]) => `<span class="concorso-label">${k}: </span><span class="concorso-content">${v}</span>`).join('') + '<!-- .entry-content -->';
+  const leggiPagina = async (x) => (x === 'S' ? `<loc>${u('a1')}</loc><loc>${u('b2')}</loc>` : pagina(x === u('a1') ? 'Comune di Malo' : 'Provincia di Vicenza'));
+  const base = { oggi: '2026-12-24', adesso: '2026-12-24 03:30', leggiPagina, log: () => {}, stato: { annunci: [], scartati: {} } };
+  const solo = await aggiorna({ ...base, config: { sitemap: 'S', gruppi: ['comune'] } });
+  assert.deepEqual([solo.annunci.map((a) => a.id), solo.scartati], [['a1'], { b2: 'gruppo spento: sede-da-bando' }]);
+  assert.equal((await aggiorna({ ...base, config: { sitemap: 'S' } })).annunci.length, 2);
+  // un gruppo spento dopo l'accensione esce anche se la pagina quella notte non si legge
+  const tutti = await aggiorna({ ...base, config: { sitemap: 'S' } });
+  const poi = await aggiorna({ ...base, config: { sitemap: 'S', gruppi: ['comune'] }, stato: tutti, leggiPagina: async (x) => { if (x === 'S') return leggiPagina(x); throw new Error('rete'); } });
+  assert.deepEqual(poi.annunci.map((a) => a.id), ['a1']);
 });

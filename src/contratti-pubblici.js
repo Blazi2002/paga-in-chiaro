@@ -35,5 +35,5 @@ export function voceDiTabella(cifra, quota = 1, solo = null) {
 
 // Si alza quando cambiano le tabelle o le regole di src/pa.js: il giro della notte rilegge tutti i bandi.
 // La data finale fa cambiare versione da sola quando scatta una colonna nuova (1° gennaio 2027).
-export const versionePa = (oggi) => `2026-12-22.3/${[...new Set(Object.values(CONTRATTI_PUBBLICI).flatMap((c) => c.dal))].filter((d) => d <= oggi).sort().pop()}`;
+export const versionePa = (oggi) => `2026-12-22.4/${[...new Set(Object.values(CONTRATTI_PUBBLICI).flatMap((c) => c.dal))].filter((d) => d <= oggi).sort().pop()}`;
 export const VERSIONE_PA = versionePa(new Date().toISOString().slice(0, 10));

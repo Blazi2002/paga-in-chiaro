@@ -166,11 +166,16 @@ const FRASE_SEDE = [
   /\bsed[ei]\b(?!\s+(?:di |d['’])?(?:prov[ae]|esam|svolgimento|concors|legal|istituzional|disagiat|competent|colloqui|valutazion|dedicat|d['’ ]esam))/gi,
   /\b(?:presso|per|nei|nel|destin\w*|assegn\w*|assunzion\w*|copertura|posto|posti|territorio|convenzion\w*|ent[ei])\b[^.;|]{0,40}?\bcomun[ei]\s+di\b/gi,
   /\b(?:presso|per) (?:la |il |lo |l['’]|i |le )?(?:residenza|casa di riposo|centro residenziale|rsa|ospedale|presidio|stabilimento|distretto|tenuta|farmacia|scuola|asilo|biblioteca|museo|polo)\b/gi,
-  /\bdestinazione funzionale\b/gi, /\bassegnazione (?:alla|presso)\b/gi, /\bC(?:entro|ENTRO) (?:di|DI) (?:ricerca|RICERCA)\b/g, /\b(?:istituto|osservatorio|laboratori\w*)\b[^.;|(]{0,90}\((?=[A-ZÀ-Ù])/gi,
+  /\bdestinazione funzionale\b/gi, /\bassegnazione (?:alla|presso)\b/gi, /\bC(?:entro|ENTRO) (?:di|DI) (?:ricerca|RICERCA)\b/g, /\b(?:istituto|osservatorio|laboratori\w*)\b(?:[^.;|(]|\b[A-Z]\.){0,90}\((?=[A-ZÀ-Ù])/gi,
 ];
 const NON_SEDE = /(?:\bin|\bcon|\bla data, l['’]orario e la|\bsita? presso la)\s*$/i;
 const siglaOk = (x) => Boolean(PROVINCE[x]);
 function comuniNella(frase, ok) {
+  const v = comuniIn(frase, ok); if (v.length !== 1 || v[0].comune) return v;
+  // "Biomateriali-Pozzuoli (NA)": il comune attaccato alla parola prima con un trattino
+  const w = comuniIn(frase.replace(/(\p{Ll}{3})-(?=\p{Lu}[\p{L}’' ]+\([A-Z]{2}\))/gu, '$1 – '), ok); return w.some((l) => l.comune) ? w : v;
+}
+function comuniIn(frase, ok) {
   const trovate = []; const parole = [...frase.matchAll(/[\p{L}’'.-]+|\([A-Z]{2}\)/gu)].map((m) => ({ t: m[0].replace(/[.-]+$/, ''), i: m.index, f: m.index + m[0].length }));
   for (let a = 0; a < parole.length; a++) {
     const prima = parole.slice(Math.max(0, a - 2), a).map((x) => x.t.toLowerCase()).join(' ');
@@ -233,6 +238,8 @@ export function luogoDelBando(ente, titolo, area, descrizione = '') {
   // un'unione o una provincia che nomina un Comune nel titolo assume per quel Comune; un'azienda speciale sta nel Comune scritto con la sigla accanto
   if (!sedi.length) sedi = sediDelBando(t, ok, [/\bcomun[ei]\s+di\b/gi]);
   if (!sedi.length && /\bazienda speciale\b/i.test(e)) sedi = sediDelBando(accenti(String(descrizione).slice(0, 250)), ok, [/\bdi (?=[^.;|()]{3,40}\([A-Z]{2}\))/g]);
+  // una casa di riposo sta nel Comune scritto accanto al suo nome: "CASA DI RIPOSO … – VOLPAGO DEL MONTELLO (TV)", "sita in Via S. Zeno, 51 – Cerea (VR)"
+  if (!sedi.length && /\b(?:casa di riposo|residenza per anziani|(?:istituto|casa) (?:per )?anziani)\b/i.test(e)) sedi = sediDelBando(accenti(String(descrizione).slice(0, 700)), ok, [/[–-]\s(?=[A-ZÀ-Ù][^.;|(),–]{2,40}\([A-Z]{2}\))/g]);
   if (sedi.length) return con(sedi);
   if (nazionale) return { sedi: [], provincia: null, regioni: [], daBando: true };
   const zona = { sedi: [], provincia: null, regioni, daBando: true };
@@ -349,14 +356,15 @@ export function annuncioDaBando(b, oggi) {
   if (!daBando && !t) return no(piena && !orario.quota ? 'part-time senza ore' : a && !certo ? 'contratto non certo' : 'senza cifra');
   const ruolo = ruoloDelBando(b.titolo, b.descrizione, a?.area); if (!ruolo) return no('ruolo');
   const l = luogoDelBando(ente, b.titolo, c['Area geografica'], b.descrizione); if (!l) return no('luogo');
-  // graduatorie sempre aperte (31/12/2040) o anni sbagliati (2926): non è una scadenza da mostrare, e il numero dei posti è indicativo
-  const sempre = Number(scade.slice(0, 4)) - Number(oggi.slice(0, 4)) > 5;
+  // si mostra sempre la data scritta, anche lontana (31/12/2040); solo un anno impossibile (2926) diventa "scadenza da bando" (Christian, 22/12, 15:54).
+  // Nelle graduatorie aperte per anni il numero dei posti è indicativo e non si mostra
+  const anni = Number(scade.slice(0, 4)) - Number(oggi.slice(0, 4)); const impossibile = anni > 30;
   return { motivo: null, annuncio: {
     titolo: ruolo, azienda: /^comune di /i.test(ente) && l.sedi[0]?.comune ? `Comune di ${l.sedi[0].comune.replace(/'/g, '’')}` : nomeEnte(ente),
     citta: l.sedi.length === 1 ? l.sedi[0].comune : null, provincia: l.sedi.length === 1 ? l.sedi[0].sigla : l.provincia, regione: l.regioni.length === 1 ? l.regioni[0] : null,
     ...(l.sedi.length > 1 ? { sedi: l.sedi } : {}), ...(l.regioni.length > 1 ? { regioni: l.regioni } : {}), ...(l.daBando ? { sedeDaBando: true } : {}), area: settoreDelBando(ruolo), contratto: contrattoDelBando(b.titolo, b.descrizione), partTime: orario.partTime,
     ral: { ...(daBando || { da: t.min, a: null }), periodo: 'anno', tipo: 'lordo' },
     pubblico: { cifra: daBando ? 'bando' : 'tabella', ...(daBando && base === 'senza tredicesima' ? { senzaTredicesima: true } : {}), contratto: certo ? piena?.contratto || null : null, area: certo ? a.area : null,
-      scade: sempre ? null : scade, ora: sempre ? null : ora, posti: sempre ? null : Number(c['Numero di posti']) || null },
+      scade: impossibile ? null : scade, ora: impossibile ? null : ora, posti: anni > 5 ? null : Number(c['Numero di posti']) || null },
     protette: categorieProtette(b.titolo, ''), pubblicato: giornoBando(c['Data apertura candidature']), url: b.url, fonte: 'inpa' } };
 }

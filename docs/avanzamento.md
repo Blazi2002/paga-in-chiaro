@@ -57,3 +57,4 @@
 51. **Workday** (22/12, 14:43): 429 alla prima richiesta, controllo fermato. Un solo nuovo tentativo il 23/12 alle 10:17.
 52. **Concorsi pubblici fermi** (22/12, 15:00): 4 annunci con un errore su 60 controllati alla cieca, limite 2. Cause corrette, scheda e filtro pronti, lettura della notte pronta ma spenta (sources/pa/concorsi.json). Serve un nuovo controllo su annunci mai visti e l'ok di Christian.
 53. **Concorsi, secondo controllo** (22/12): 3 errori su 60, nessuno sulla cifra, limite 2. Resta spenta; cause corrette con prove.
+54. **Concorsi, terzo controllo** (22/12): metro fissato da Christian prima del sorteggio, accensione per gruppi pronta e provata. La scadenza scritta si mostra sempre. Il controllo è il 23/12 alle 17:23.
