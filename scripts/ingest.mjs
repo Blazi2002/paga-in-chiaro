@@ -12,6 +12,7 @@ import { normalizza, idDi } from '../src/normalizza.js';
 import { causaUscita, riepilogoUsciti } from './usciti.mjs';
 import { contesto, ROBOTS, senzaSegreti, impostaIntervallo, intervalloDi } from './rete.mjs';
 import { createHash } from 'node:crypto';
+import { settoreDefinitivo } from './settore-definitivo.mjs';
 import { applicaTetto, applicaTettoConTotale } from './tetto.mjs';
 import { esitoControllato, firmaCifra } from '../src/coerenza.js';
 import { dettaglioErrore } from './rete.mjs';
@@ -280,6 +281,11 @@ for (let i = annunci.length - 1; i >= 0; i--) {
 // Dentro ogni gruppo alterniamo le agenzie e preferiamo gli annunci più recenti.
 const regole = existsSync(join(root, 'sources/regole.json')) ? leggi('sources/regole.json') : {};
 const QUOTA = Number(process.env.QUOTA_AGENZIE ?? regole.quotaAgenzie ?? 1);
+// il tetto si calcola sul settore che andrà online: quello letto dall'AI, dove c'è già una risposta (22/12)
+{
+  const ai = existsSync(join(root, 'data/settori-ai.json')) ? leggi('data/settori-ai.json') : {};
+  for (const a of annunci) a.area = settoreDefinitivo(a, { metodo: regole.metodoSettori, ai }).settore || a.area;
+}
 const totaleSenzaTetto = annunci.length;
 const primaDelTetto = new Set(annunci.map((a) => a.id));
 // nei settori qualificati il tetto è più basso (15%): lì le agenzie riempirebbero il posto delle aziende dirette

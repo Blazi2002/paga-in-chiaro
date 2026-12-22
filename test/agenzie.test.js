@@ -183,3 +183,22 @@ test('tetto del 21/12: 5% nei qualificati, 15% negli altri, massimo 10% sul tota
   assert.equal(ag('Negozi e supermercati').filter((a) => a.cliente).length, 5); // le dichiarate restano
   assert.equal(e.agenziePubblicate, 40);
 });
+
+test('tetto: vale sul settore che va online, anche quando l\'AI lo cambia dopo (22/12: Produzione al 38% invece del 15%)', async () => {
+  const { settoreDefinitivo, tettoSulPubblicato } = await import('../scripts/settore-definitivo.mjs');
+  const regole = { settoriQualificati: ['Tech e IT'], quotaQualificati: 0.05, quotaAgenzie: 0.15, quotaAgenzieTotale: 0.1 };
+  const lista = [];
+  for (let i = 0; i < 300; i++) lista.push({ id: `t${i}`, area: 'Tech e IT', titolo: 'Sviluppatore', azienda: 'X', pubblicato: '2026-12-01', ral: {} });
+  for (let i = 0; i < 30; i++) lista.push({ id: `p${i}`, area: 'Produzione e operai', titolo: 'Operaio', azienda: 'Y', pubblicato: '2026-12-01', ral: {} });
+  for (let i = 0; i < 18; i++) lista.push({ id: `a${i}`, area: 'Produzione e operai', titolo: 'Operaio', azienda: 'Agenzia', tramite: 'Agenzia', settoreCliente: 'meccanica', pubblicato: '2026-12-01', ral: {} });
+  const { tolti } = tettoSulPubblicato(lista, regole);
+  const prod = lista.filter((a) => a.area === 'Produzione e operai'); const ag = prod.filter((a) => a.tramite).length;
+  assert.equal(tolti.length, 13);
+  assert.ok(ag / prod.length <= 0.15);
+  assert.equal(lista.filter((a) => !a.tramite).length, 330); // le aziende dirette non si toccano mai
+  assert.equal(tettoSulPubblicato(lista, regole).tolti.length, 0); // rifarlo non toglie altro
+  // il settore usato dal tetto è lo stesso che va online
+  const a = { titolo: 'Addetto qualità linea', area: 'Altro', azienda: 'Z' };
+  assert.equal(settoreDefinitivo(a, { metodo: 'regole' }).settore, 'Altro');
+  assert.equal(settoreDefinitivo(a, { metodo: 'misto', ai: {} }).settore, 'Altro');
+});
