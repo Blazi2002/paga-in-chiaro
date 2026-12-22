@@ -36,7 +36,7 @@ Professionisti di 25–35 anni, lavori qualificati, grandi città. Il sito resta
   - portali e agenzie già spenti.
 - Ogni fonte che entra o rientra passa dal cancello di qualità (punto 4).
 - **Chi ci scrive** esce entro 48 ore e non rientra.
-- **Riaperte** con questa versione, dopo il cancello: Intesa Sanpaolo, Chiesi, ATM, Pirelli, OTB, Siemens Healthineers, Tetra Pak, Kampaay, Acea, TIM e Zurich. Le email di permesso a queste aziende restano in bozza: Christian per ora non le manda.
+- **Riaperte** con questa versione, dopo il cancello: Intesa Sanpaolo, ATM, Pirelli, OTB, Siemens Healthineers, Kampaay, Acea, TIM e Zurich. **Chiesi e Tetra Pak**: ammesse dalla regola, ma alla prima lettura avevano 2 o più errori su 10 (Chiesi il lavoro "da remoto", Tetra Pak il part-time). La causa è corretta; restano spente finché Christian non decide se rifare il cancello. Le email di permesso a queste aziende restano in bozza: Christian per ora non le manda.
 - **Workday**: si legge dove il robots.txt permette e non c'è un divieto espresso, comprese le "non chiaro" e le clausole generiche. Ci si ferma al primo 429.
 - La regola vale anche per gli annunci di **TheirStack**, che resta fermo (vedi 07:13).
 - Un divieto scritto su un sito diverso da quello delle offerte non basta a spegnere la fonte: restano accese con solo fatti e link Accor, Groupama, Cassa Centrale Banca, Dolce & Gabbana, WPP Media, Moneyfarm, Nebuly, Lavazza, Netgear, AXA, Airbnb, ESW, Sanofi Italia e Objectway.

@@ -87,6 +87,8 @@ export const titoloEstero = (t) => !/\bital(?:y|ia)\b/i.test(String(t || '')) &&
 
 // Alcuni siti (Engie, SuccessFactors) mettono nel titolo il segnaposto del modello ("${translations[locale].headerString}"):
 // il titolo si ricava dall'indirizzo, "/job/Sassari-Manutentore-Elettrico-46346/1380944355/" → "Manutentore Elettrico"
+// acquisti e pianificazione stanno in "Logistica e magazzino" ma sono lavori d'ufficio: lo smart working scritto vale (OTB, 22/12)
+const RUOLO_UFFICIO = /\bpurchas|\bbuyer\b|\bprocurement\b|\bacquist|\bdemand plann|\bsupply plann/i;
 // "Site Manager (Senigallia (AN), AN, IT, 60019)" (Acea, SuccessFactors): la coda con sigla, IT e CAP è l'indirizzo, non il titolo
 export const senzaCodaIndirizzo = (t) => String(t || '').replace(/\s*\([^()]*(?:\([A-Z]{2}\))?,\s*[A-Z]{2},\s*IT(?:,\s*\d{5})?\)\s*$/, '') || t;
 export function titoloDaSegnaposto(titolo, link) {
@@ -238,7 +240,7 @@ export function normalizza(grezzo) {
       provincia: posto?.sigla ?? null,
       regione: posto?.regione ?? null,
       luogo: remoto && !posto?.comune ? 'Italia (remoto)' : g.luogo,
-      modalita: remoto && !SEDE_FISICA.has(settore) ? 'Da remoto' : trovaModalita(tutto, { remotoNelLuogo: /\(\s*(?:remote|remoto|da remoto)\s*\)/i.test(String(g.luogo || '')), remoto: g.remoto, ibrido: g.ibrido, campo: g.modalitaCampo }, { sedeFisica: SEDE_FISICA.has(settore) }),
+      modalita: remoto && !SEDE_FISICA.has(settore) ? 'Da remoto' : trovaModalita(tutto, { remotoNelLuogo: /\(\s*(?:remote|remoto|da remoto)\s*\)/i.test(String(g.luogo || '')), remoto: g.remoto, ibrido: g.ibrido, campo: g.modalitaCampo }, { sedeFisica: SEDE_FISICA.has(settore) && !RUOLO_UFFICIO.test(g.titolo) }),
       contratto: trovaContratto(tutto, { stage, campo: g.contrattoCampo }),
       partTime,
       stage,

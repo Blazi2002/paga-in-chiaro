@@ -638,6 +638,16 @@
       "nome": "brumbrum",
       "ats": "teamtailor",
       "slug": "brumbrumspa"
+    },
+    {
+      "nome": "Kampaay",
+      "ats": "teamtailor",
+      "url": "https://careers.kampaay.com"
+    },
+    {
+      "nome": "Acea",
+      "ats": "successfactors",
+      "url": "https://jobs.acea.it"
     }
   ]
 }

@@ -360,3 +360,7 @@ Chi ha un clone vecchio del repository deve rifarlo da zero.
 - 20:43: canonical, sitemap e dati strutturati tornano su blazi2002.github.io/paga-in-chiaro (sources/sito.json); passaggio a pagainchiaro.it pronto in scripts/passa-al-dominio.mjs e .github/workflows/dominio.yml (si ferma se DNS o HTTPS non sono pronti). Pagine per Google in parallelo, prime pronte entro il 3/1.
 - 20:50: calo 3.318 → 3.022 del 21/12 spiegato (395 usciti: Capgemini bloccata 183, sospesi dalla prima notte del controllo cifre 152, agenzie tetto o scadute 32, scaduti o scartati 28; 99 nuovi). Da stanotte il giro registra la causa di ogni uscita (scripts/usciti.mjs → data/usciti.json); report della sera con "Usciti oggi" e proiezione al 18/1.
 - 21:00: passaggio al dominio con controllo HTTPS (DNS only fino al certificato, Enforce HTTPS, niente rinvii infiniti); sito di rinvio dei vecchi indirizzi (scripts/prepara-rinvio.mjs) per il repo Blazi2002/blazi2002.github.io; pagine per Google sull'indirizzo attuale se il 3/1 il dominio non è attivo; Capgemini bloccata senza altri tentativi se ancora 403.
+
+## 22/12 mattina: regola finale sulle fonti
+
+Vedi docs/avanzamento.md, punti 38-41. Lotto: sources/lotti/riaperte-2026-12-22.json. Rientro nei set di riferimento: scripts/riammetti-nel-riferimento.mjs.

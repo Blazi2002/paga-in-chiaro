@@ -530,6 +530,73 @@
       "filtro": "factorial\\.it/job_posting/[a-z0-9]",
       "senzaQuery": true,
       "luogoRe": "(?:Hybrid|On-?site|Remote)?\\s*\\(([^()]{3,60}, (?:Italy|Portugal))\\)"
+    },
+    {
+      "nome": "Intesa Sanpaolo",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.intesasanpaolo.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "ATM Milano",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://carriere.atm.it/sitemap.xml"
+      ],
+      "filtro": "/job/"
+    },
+    {
+      "nome": "Pirelli",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.pirelli.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "OTB",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.otb.net/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Siemens Healthineers Italia",
+      "fonte": "diretto",
+      "sitemaps": [
+        "https://careers.siemens-healthineers.com/varian/global/en/sitemap.xml",
+        "https://careers.siemens-healthineers.com/global/fr/sitemap1.xml",
+        "https://careers.siemens-healthineers.com/global/fr/sitemap2.xml",
+        "https://careers.siemens-healthineers.com/global/en/sitemap1.xml",
+        "https://careers.siemens-healthineers.com/global/en/sitemap2.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "TIM",
+      "fonte": "diretto",
+      "elenchi": [
+        "https://timretailrecruiting.gruppotim.it/",
+        "https://timrecruiting.gruppotim.it/"
+      ],
+      "filtro": "jobs/job-details\\?JobID=",
+      "soloItalia": true
+    },
+    {
+      "nome": "Zurich Italia",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://www.careers.zurich.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
     }
   ]
 }

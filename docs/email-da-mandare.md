@@ -80,6 +80,8 @@ Le condizioni d'uso di pwc.com, che valgono anche per il sito carriere, vietano 
 
 ## Permessi alle aziende (bozze del 22/12, decide Christian quando mandarle)
 
+> **Aggiornamento del 22/12, 08:00.** Le bozze per Intesa Sanpaolo, Chiesi, ATM e Pirelli restano qui ma **non si mandano ora**: con la regola finale queste aziende non hanno un divieto espresso. Se un giorno si mandano, va riscritta la frase "Oggi non mostriamo i vostri annunci". Lo stesso vale per OTB, Siemens Healthineers, Tetra Pak, Kampaay, Acea, TIM e Zurich nella tabella.
+
 Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, insieme all'indirizzo del sito.
 
 ### OVS

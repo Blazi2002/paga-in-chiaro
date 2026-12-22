@@ -1,0 +1,162 @@
+{
+ "data": "2026-12-22",
+ "nota": "Fonti riaperte con la regola finale di Christian del 22/12 (08:00). Annunci letti a mano dalle pagine salvate nel repository privato (prove/). Chiesi e Tetra Pak Italia non hanno passato il cancello alla prima lettura (2 o più errori su 10): restano spente finché Christian non decide.",
+ "riaccese": [
+  {
+   "nome": "Intesa Sanpaolo",
+   "tos_url": "https://group.intesasanpaolo.com/it/pagine-footer/disclaimer",
+   "annunci": 71,
+   "verifica": "71 annunci su 71 letti a mano: 1 errore di settore, corretto con una regola e una prova, rifatto: 0 errori",
+   "estratto": "divieto generico di distribuire o usare i contenuti altrove senza consenso",
+   "config": {
+    "fonte": "successfactors",
+    "sitemaps": [
+     "https://jobs.intesasanpaolo.com/sitemap.xml"
+    ],
+    "filtro": "/job/",
+    "soloItalia": true
+   },
+   "dove": "agenzie",
+   "motivo": "regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "ATM Milano",
+   "tos_url": "https://www.atm.it/it/Pagine/CondizioniDUso.aspx",
+   "annunci": 33,
+   "verifica": "33 su 33 letti a mano: 2 errori in tutto (una cifra e un contratto, entrambi scritti spezzati nella pagina), meno di 1 ogni 10; corretti con due regole e una prova, rifatto: 0 errori",
+   "estratto": "divieto generico di pubblicare o distribuire i contenuti",
+   "config": {
+    "fonte": "successfactors",
+    "sitemaps": [
+     "https://carriere.atm.it/sitemap.xml"
+    ],
+    "filtro": "/job/"
+   },
+   "dove": "agenzie",
+   "motivo": "regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "Pirelli",
+   "tos_url": "https://www.pirelli.com/global/en-ww/utility/legal-info-54321/",
+   "annunci": 20,
+   "verifica": "20 su 20 letti a mano: 2 volte la stessa voce dei vantaggi letta come tutto da remoto (1 ogni 10); corretta con una regola e una prova, rifatto: 0 errori",
+   "estratto": "divieto generico di pubblicare o distribuire i contenuti senza permesso scritto",
+   "config": {
+    "fonte": "successfactors",
+    "sitemaps": [
+     "https://jobs.pirelli.com/sitemap.xml"
+    ],
+    "filtro": "/job/",
+    "soloItalia": true
+   },
+   "dove": "agenzie",
+   "motivo": "regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "OTB",
+   "tos_url": "https://www.otb.net/it/termini-legali",
+   "annunci": 23,
+   "verifica": "28 su 28 letti a mano (5 restano sospesi): 1 errore di modalità, corretto con una regola e una prova, rifatto: 0 errori",
+   "estratto": "divieto generico di distribuire o pubblicare i materiali",
+   "config": {
+    "fonte": "successfactors",
+    "sitemaps": [
+     "https://careers.otb.net/sitemap.xml"
+    ],
+    "filtro": "/job/",
+    "soloItalia": true
+   },
+   "dove": "agenzie",
+   "motivo": "regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "Siemens Healthineers Italia",
+   "tos_url": "https://www.siemens-healthineers.com/corporate/terms-of-use",
+   "annunci": 9,
+   "verifica": "9 su 9 letti a mano: 0 errori",
+   "estratto": "divieto generico di copiare i contenuti o renderli disponibili a terzi",
+   "config": {
+    "fonte": "diretto",
+    "sitemaps": [
+     "https://careers.siemens-healthineers.com/varian/global/en/sitemap.xml",
+     "https://careers.siemens-healthineers.com/global/fr/sitemap1.xml",
+     "https://careers.siemens-healthineers.com/global/fr/sitemap2.xml",
+     "https://careers.siemens-healthineers.com/global/en/sitemap1.xml",
+     "https://careers.siemens-healthineers.com/global/en/sitemap2.xml"
+    ],
+    "filtro": "/job/",
+    "soloItalia": true
+   },
+   "dove": "agenzie",
+   "motivo": "regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "Kampaay",
+   "tos_url": "https://www.kampaay.com/termini-e-condizioni",
+   "annunci": 3,
+   "verifica": "3 su 3 letti a mano (tutti stage): 0 errori",
+   "estratto": "divieto generico di riprodurre o distribuire i contenuti senza accordo scritto",
+   "config": {
+    "ats": "teamtailor",
+    "url": "https://careers.kampaay.com"
+   },
+   "motivo": "regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "Acea",
+   "tos_url": "https://www.acea.it/note-legali",
+   "annunci": 3,
+   "verifica": "3 su 3 letti a mano: 0 errori sui dati; tolto l'indirizzo in coda a due titoli",
+   "estratto": "divieto generico di ripubblicare o ridistribuire i contenuti senza consenso scritto; titolo e link ammessi",
+   "config": {
+    "ats": "successfactors",
+    "url": "https://jobs.acea.it"
+   },
+   "motivo": "regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "TIM",
+   "tos_url": "https://www.gruppotim.it/it/footer/note-legali.html",
+   "annunci": 3,
+   "verifica": "3 su 3 letti a mano: 0 errori",
+   "estratto": "divieto generico di copiare, riprodurre o distribuire i contenuti senza permesso scritto",
+   "config": {
+    "fonte": "diretto",
+    "elenchi": [
+     "https://timretailrecruiting.gruppotim.it/",
+     "https://timrecruiting.gruppotim.it/"
+    ],
+    "filtro": "jobs/job-details\\?JobID=",
+    "soloItalia": true
+   },
+   "dove": "agenzie",
+   "motivo": "regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "Zurich Italia",
+   "tos_url": "https://www.zurich.it/copyright",
+   "annunci": 6,
+   "verifica": "6 su 6 letti a mano: 0 errori",
+   "estratto": "divieto generico di riprodurre o copiare le pagine",
+   "config": {
+    "fonte": "successfactors",
+    "sitemaps": [
+     "https://www.careers.zurich.com/sitemap.xml"
+    ],
+    "filtro": "/job/",
+    "soloItalia": true
+   },
+   "dove": "agenzie",
+   "motivo": "regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti"
+  }
+ ]
+}

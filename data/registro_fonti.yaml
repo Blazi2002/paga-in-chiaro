@@ -611,18 +611,18 @@
   ats: "successfactors"
   endpoint: "https://jobs.acea.it/sitemap.xml"
   robots_ok: true
-  robots_controllato_il: "2026-12-17"
+  robots_controllato_il: "2026-12-22"
   tos_url: "https://www.acea.it/note-legali"
   tos_esito: "silente"
-  tos_estratto: "chiviati, trasmessi o comunque utilizzati in qualsiasi forma o con qualsiasi mezzo e modo, senza la previa autorizzazione scritta da parte di Acea SpA. Se non espressamente previsto, non è consentito copiare, modificare, caricare, scaricare, trasmettere, ripubblicare, fare display per la ridistribuzione a terzi per scopi commerciali, se non con richiesta preliminare di consenso scritto ad Acea SpA"
-  stato: "vietata_tos"
-  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietato ripubblicare o ridistribuire i contenuti senza consenso scritto; le offerte sono su un sottodominio dell'azienda"
+  tos_estratto: "divieto generico di ripubblicare o ridistribuire i contenuti senza consenso scritto; titolo e link ammessi"
+  stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 3
   tasso_ral: ""
-  verifica_manuale: ""
-  note: "fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 3 | condizioni d'uso: clausola generica sulla riproduzione dei contenuti"
+  verifica_manuale: "2026-12-22, 3 su 3 letti a mano: 0 errori sui dati; tolto l'indirizzo in coda a due titoli"
+  note: ""
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Openjobmetis"
@@ -751,18 +751,18 @@
   ats: "successfactors"
   endpoint: "https://carriere.atm.it/sitemap.xml"
   robots_ok: true
-  robots_controllato_il: "2026-12-17"
+  robots_controllato_il: "2026-12-22"
   tos_url: "https://www.atm.it/it/Pagine/CondizioniDUso.aspx"
   tos_esito: "silente"
-  tos_estratto: ""
-  stato: "vietata_tos"
-  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietato pubblicare o distribuire i contenuti; le offerte sono su un sottodominio dell'azienda"
+  tos_estratto: "divieto generico di pubblicare o distribuire i contenuti"
+  stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link"
   solo_fatti: true
   condizioni: "limiti"
-  annunci_italia: 34
+  annunci_italia: 33
   tasso_ral: ""
-  verifica_manuale: ""
-  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.atm.it/it/Pagine/CondizioniDUso.aspx): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 34"
+  verifica_manuale: "2026-12-22, 33 su 33 letti a mano: 2 errori in tutto (una cifra e un contratto, entrambi scritti spezzati nella pagina), meno di 1 ogni 10; corretti con due regole e una prova, rifatto: 0 errori"
+  note: ""
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Humanitas"
@@ -945,18 +945,18 @@
   ats: "successfactors"
   endpoint: "https://jobs.intesasanpaolo.com/sitemap.xml"
   robots_ok: true
-  robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  robots_controllato_il: "2026-12-22"
+  tos_url: "https://group.intesasanpaolo.com/it/pagine-footer/disclaimer"
   tos_esito: "silente"
-  tos_estratto: ""
-  stato: "vietata_tos"
-  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietato riprodurre, distribuire o usare i contenuti su altri siti senza consenso; le offerte sono su un sottodominio dell'azienda"
+  tos_estratto: "divieto generico di distribuire o usare i contenuti altrove senza consenso"
+  stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link"
   solo_fatti: true
   condizioni: "limiti"
-  annunci_italia: 56
+  annunci_italia: 71
   tasso_ral: ""
-  verifica_manuale: ""
-  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 56"
+  verifica_manuale: "2026-12-22, 71 annunci su 71 letti a mano: 1 errore di settore, corretto con una regola e una prova, rifatto: 0 errori"
+  note: ""
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "IKEA"
@@ -1316,18 +1316,18 @@
   ats: "successfactors"
   endpoint: "https://jobs.pirelli.com/sitemap.xml"
   robots_ok: true
-  robots_controllato_il: "2026-12-17"
-  tos_url: ""
+  robots_controllato_il: "2026-12-22"
+  tos_url: "https://www.pirelli.com/global/en-ww/utility/legal-info-54321/"
   tos_esito: "silente"
-  tos_estratto: ""
-  stato: "vietata_tos"
-  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietato pubblicare o distribuire i contenuti senza permesso scritto; le offerte sono su un sottodominio dell'azienda"
+  tos_estratto: "divieto generico di pubblicare o distribuire i contenuti senza permesso scritto"
+  stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link"
   solo_fatti: true
   condizioni: "limiti"
-  annunci_italia: 17
+  annunci_italia: 20
   tasso_ral: ""
-  verifica_manuale: ""
-  note: "Condizioni d'uso NON lette il 2026-12-17 (pagina legale non raggiungibile dal bot): da controllare a mano. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 17"
+  verifica_manuale: "2026-12-22, 20 su 20 letti a mano: 2 volte la stessa voce dei vantaggi letta come tutto da remoto (1 ogni 10); corretta con una regola e una prova, rifatto: 0 errori"
+  note: ""
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "NTT Data"
@@ -3036,16 +3036,16 @@
   endpoint: "https://timretailrecruiting.gruppotim.it/"
   robots_ok: true
   robots_controllato_il: "2026-12-22"
-  tos_url: "https://www.gruppotim.it/en/footer/legal-notes.html"
+  tos_url: "https://www.gruppotim.it/it/footer/note-legali.html"
   tos_esito: "silente"
   tos_estratto: "divieto generico di copiare, riprodurre o distribuire i contenuti senza permesso scritto"
-  stato: "vietata_tos"
-  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:24): divieto espresso di pubblicazione senza permesso scritto; le condizioni di gruppotim.it non escludono il sito delle offerte (stesso dominio): spenta finché non è chiarito"
+  stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 3
   tasso_ral: 0
-  verifica_manuale: "2026-12-22, 3 annunci su 3 controllati a mano: 0 errori"
+  verifica_manuale: "2026-12-22, 3 su 3 letti a mano: 0 errori"
   note: ""
   tipo_fonte: "azienda"
   categoria: "Tech, IT e digitale"
@@ -4029,14 +4029,14 @@
   robots_controllato_il: "2026-12-22"
   tos_url: "https://www.zurich.it/copyright"
   tos_esito: "silente"
-  tos_estratto: "divieto generico di riprodurre o copiare le pagine; uso personale non commerciale"
-  stato: "vietata_tos"
-  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:24): divieto espresso di pubblicazione senza permesso scritto; le condizioni di zurich.com non escludono il sito delle offerte (careers.zurich.com): spenta finché non è chiarito"
+  tos_estratto: "divieto generico di riprodurre o copiare le pagine"
+  stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 6
   tasso_ral: 0
-  verifica_manuale: "2026-12-22, 6 annunci con cifra su 6 controllati a mano (4 lavori, 2 stage): 0 errori"
+  verifica_manuale: "2026-12-22, 6 su 6 letti a mano: 0 errori"
   note: ""
   tipo_fonte: "azienda"
   categoria: "Banche, finanza e assicurazioni"
@@ -6241,18 +6241,18 @@
   ats: "diretto"
   endpoint: "https://careers.siemens-healthineers.com/varian/global/en/sitemap.xml"
   robots_ok: true
-  robots_controllato_il: "2026-12-17"
+  robots_controllato_il: "2026-12-22"
   tos_url: "https://www.siemens-healthineers.com/corporate/terms-of-use"
   tos_esito: "silente"
-  tos_estratto: "withstanding the provisions of section 4 of these Terms of Use, any brand names and other Siemens Healthineers Contents made available on the Siemens Healthineers Website may not be modified, copied, reproduced, sold, rented, supplemented or used in any other way without the prior written permission of Siemens Healthineers. 5.2 These Terms of Use shall not confer any rights in copyrights or other "
-  stato: "vietata_tos"
-  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietato distribuire i contenuti o renderli disponibili a terzi; le offerte sono su un sottodominio dell'azienda"
+  tos_estratto: "divieto generico di copiare i contenuti o renderli disponibili a terzi"
+  stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link"
   solo_fatti: true
   condizioni: "limiti"
-  annunci_italia: 13
+  annunci_italia: 9
   tasso_ral: 0.62
-  verifica_manuale: "2026-12-17, 5/5 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore avature: fetch failed | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  verifica_manuale: "2026-12-22, 9 su 9 letti a mano: 0 errori"
+  note: ""
   tipo_fonte: "azienda"
   categoria: "Farmaceutica, sanità e biomedicale"
 - azienda: "Illy"
@@ -6882,18 +6882,18 @@
   ats: "successfactors"
   endpoint: "https://careers.otb.net/sitemap.xml"
   robots_ok: true
-  robots_controllato_il: "2026-12-17"
+  robots_controllato_il: "2026-12-22"
   tos_url: "https://www.otb.net/it/termini-legali"
   tos_esito: "silente"
-  tos_estratto: "ificare - in tutto o in parte - o vendere alcun materiale contenuto in questo Sito. Nessun diritto o altra pretesa possono essere considerati come conferiti all'utente in seguito al download e/o alla copia dei materiali sopra menzionati. Tutti i segni, i modelli, i disegni, i marchi, i loghi visualizzati nel Sito sono protetti e, pertanto, è vietata la riproduzione, la distribuzione, la pubblicazi"
-  stato: "vietata_tos"
-  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietate distribuzione e pubblicazione dei materiali; le offerte sono su un sottodominio dell'azienda"
+  tos_estratto: "divieto generico di distribuire o pubblicare i materiali"
+  stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link"
   solo_fatti: true
   condizioni: "limiti"
-  annunci_italia: 11
+  annunci_italia: 23
   tasso_ral: 1
-  verifica_manuale: "2026-12-17, 10/10 cifre trovate sulla pagina originale"
-  note: "ACCESA in fase 2 (lettore sitemap, filtro /job/, solo URL italiani). lettore successfactors: robots.txt vieta https://careers.otb.net/services/rss/job/?locale=it_IT&keywords= | condizioni d'uso: clausola generica sulla riproduzione dei contenuti (noi mostriamo solo cifra, ruolo, luogo e una frase, con link all'originale)"
+  verifica_manuale: "2026-12-22, 28 su 28 letti a mano (5 restano sospesi): 1 errore di modalità, corretto con una regola e una prova, rifatto: 0 errori"
+  note: ""
   tipo_fonte: "azienda"
   categoria: "Alimentare, beni di consumo e lusso"
 - azienda: "Valentino"
@@ -23054,18 +23054,18 @@
   ats: "teamtailor"
   endpoint: "https://careers.kampaay.com"
   robots_ok: true
-  robots_controllato_il: "2026-12-17"
+  robots_controllato_il: "2026-12-22"
   tos_url: "https://www.kampaay.com/termini-e-condizioni"
-  tos_esito: "consentito"
-  tos_estratto: "Termini e condizioni letti il 2026-12-17: nessun divieto di lettura automatica o di estrazione."
-  stato: "vietata_tos"
-  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietate riproduzione, distribuzione e trasmissione dei contenuti senza accordo scritto; le offerte sono su un sottodominio dell'azienda"
+  tos_esito: "silente"
+  tos_estratto: "divieto generico di riprodurre o distribuire i contenuti senza accordo scritto"
+  stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link"
   solo_fatti: true
   condizioni: "limiti"
-  annunci_italia: 6
+  annunci_italia: 3
   tasso_ral: 0.83
-  verifica_manuale: "2026-12-17, 5 cifre controllate: corrette (2 scritte come 50-70k€ OTE)"
-  note: "Collegata il 2026-12-17 (registro PMI/startup innovative)."
+  verifica_manuale: "2026-12-22, 3 su 3 letti a mano (tutti stage): 0 errori"
+  note: ""
   tipo_fonte: "azienda"
   categoria: "Registro PMI innovative (InfoCamere 16/12/2026): almeno 10 addetti, settori qualificati"
 - azienda: "Way"

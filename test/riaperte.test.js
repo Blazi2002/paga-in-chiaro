@@ -2,8 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { trovaModalita, trovaContratto, tempoParziale } from '../src/extract.js';
+import { settoreForzato } from '../src/settori.js';
 import { analizza } from '../src/analyzer.js';
-import { senzaCodaIndirizzo } from '../src/normalizza.js';
+import { senzaCodaIndirizzo, normalizza } from '../src/normalizza.js';
 
 const VANTAGGI = 'Additionally, we offer flexible working arrangements, remote work options, and tax assistance services for foreign colleagues';
 test('le frasi aziendali sui vantaggi non fanno un lavoro da remoto (Chiesi)', () => {
@@ -30,4 +31,12 @@ test('cifra e parola spezzate nella pagina (ATM)', () => {
 test('indirizzo in coda al titolo tolto (Acea)', () => {
   assert.equal(senzaCodaIndirizzo('Site Manager (Senigallia (AN), AN, IT, 60019)'), 'Site Manager');
   assert.equal(senzaCodaIndirizzo('Elettricista (Milano)'), 'Elettricista (Milano)');
+});
+test('acquisti è un lavoro d\'ufficio: vale lo smart working scritto (OTB)', () => {
+  const g = (titolo) => normalizza({ titolo, url: `https://careers.otb.net/job/${encodeURIComponent(titolo)}/1/`, azienda: 'OTB', luogo: 'Breganze, IT', fonte: 'successfactors', testo: 'Range economico (lordo annuo): €25.000 - €27.000\nFlessibilità oraria e possibilità di smart working' }).annuncio;
+  assert.equal(g('Purchasing Hard Materials Specialist').modalita, 'Ibrido');
+  assert.equal(g('Warehouse Associate').modalita, 'In sede');
+});
+test('ESG steering in banca è finanza (Intesa Sanpaolo)', () => {
+  assert.equal(settoreForzato('ESG Steering Senior Specialist'), 'Finanza e amministrazione');
 });

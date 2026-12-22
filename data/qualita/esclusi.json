@@ -13,15 +13,8 @@
   "Tripadvisor": "2026-12-22",
   "Docker": "2026-12-22",
   "Burger King Italia": "2026-12-22",
-  "Intesa Sanpaolo": "2026-12-22",
   "Chiesi": "2026-12-22",
-  "ATM Milano": "2026-12-22",
-  "Pirelli": "2026-12-22",
-  "OTB": "2026-12-22",
-  "Siemens Healthineers Italia": "2026-12-22",
-  "Tetra Pak Italia": "2026-12-22",
-  "Kampaay": "2026-12-22",
-  "Acea": "2026-12-22"
+  "Tetra Pak Italia": "2026-12-22"
  },
  "annunci": {
   "cifre": {
@@ -85,32 +78,8 @@
     "fonte": "Burger King Italia",
     "ok": true
    },
-   "1n9j114": {
-    "fonte": "Pirelli",
-    "ok": true
-   },
-   "1w52dh2": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": true
-   },
-   "abdcpo": {
-    "fonte": "Siemens Healthineers Italia",
-    "ok": true
-   },
    "c9hy1s": {
     "fonte": "Chiesi",
-    "ok": true
-   },
-   "1364w8g": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": true
-   },
-   "1xuzg0g": {
-    "fonte": "Siemens Healthineers Italia",
-    "ok": true
-   },
-   "1dch91a": {
-    "fonte": "ATM Milano",
     "ok": true
    }
   },
@@ -419,132 +388,20 @@
     "fonte": "Umana",
     "ok": false
    },
-   "etqaww": {
-    "fonte": "OTB",
-    "ok": true
-   },
-   "1eiwvmo": {
-    "fonte": "OTB",
-    "ok": false
-   },
-   "4a0uvg": {
-    "fonte": "OTB",
-    "ok": true
-   },
-   "ontb6c": {
-    "fonte": "Pirelli",
-    "ok": true
-   },
-   "1i66kyy": {
-    "fonte": "ATM Milano",
-    "ok": true
-   },
    "1iw0hk6": {
     "fonte": "Chiesi",
-    "ok": false
-   },
-   "1wn1xma": {
-    "fonte": "Pirelli",
-    "ok": true
-   },
-   "rmwhew": {
-    "fonte": "ATM Milano",
-    "ok": true
-   },
-   "gdpop6": {
-    "fonte": "Intesa Sanpaolo",
     "ok": false
    },
    "ef1h10": {
     "fonte": "Chiesi",
     "ok": true
    },
-   "3nj67q": {
-    "fonte": "ATM Milano",
-    "ok": false
-   },
-   "1kfvkui": {
-    "fonte": "Pirelli",
-    "ok": true
-   },
-   "1qsxwzk": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": true
-   },
    "eld55s": {
     "fonte": "Chiesi",
     "ok": false
    },
-   "1j2w6le": {
-    "fonte": "Kampaay",
-    "ok": false
-   },
-   "gp1jn6": {
-    "fonte": "ATM Milano",
-    "ok": false
-   },
-   "15ddbgo": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": false
-   },
-   "9b51cu": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": false
-   },
-   "1h210rk": {
-    "fonte": "Pirelli",
-    "ok": false
-   },
    "iez3rc": {
     "fonte": "Chiesi",
-    "ok": true
-   },
-   "m20r3s": {
-    "fonte": "ATM Milano",
-    "ok": false
-   },
-   "pn35q0": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": false
-   },
-   "r3fzt8": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": false
-   },
-   "6m07es": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": false
-   },
-   "qu43s0": {
-    "fonte": "ATM Milano",
-    "ok": false
-   },
-   "1rk49d2": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": true
-   },
-   "8ki96k": {
-    "fonte": "OTB",
-    "ok": true
-   },
-   "1q2lvx2": {
-    "fonte": "OTB",
-    "ok": true
-   },
-   "1fghz68": {
-    "fonte": "OTB",
-    "ok": true
-   },
-   "o2iezs": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": true
-   },
-   "18rs6ao": {
-    "fonte": "ATM Milano",
-    "ok": true
-   },
-   "2w013k": {
-    "fonte": "Pirelli",
     "ok": true
    },
    "p452x8": {
@@ -555,10 +412,6 @@
     "fonte": "Chiesi",
     "ok": true
    },
-   "1t51dwk": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": true
-   },
    "1kjaz9c": {
     "fonte": "Tetra Pak Italia",
     "ok": true
@@ -567,32 +420,8 @@
     "fonte": "Chiesi",
     "ok": true
    },
-   "1txhr50": {
-    "fonte": "ATM Milano",
-    "ok": true
-   },
-   "y90yki": {
-    "fonte": "Pirelli",
-    "ok": true
-   },
-   "1made94": {
-    "fonte": "OTB",
-    "ok": true
-   },
    "fgl2y": {
     "fonte": "Chiesi",
-    "ok": false
-   },
-   "1k4jc6g": {
-    "fonte": "ATM Milano",
-    "ok": true
-   },
-   "11mz0ok": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": false
-   },
-   "3h1y00": {
-    "fonte": "ATM Milano",
     "ok": false
    }
   },
@@ -801,44 +630,12 @@
     "fonte": "Umana",
     "ok": false
    },
-   "upsfk0": {
-    "fonte": "Pirelli",
-    "ok": true
-   },
-   "xvyusg": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": true
-   },
-   "1lufl5c": {
-    "fonte": "Pirelli",
-    "ok": true
-   },
-   "glwgw2": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": true
-   },
    "1w3iwbk": {
     "fonte": "Chiesi",
     "ok": true
    },
    "188z4w": {
     "fonte": "Tetra Pak Italia",
-    "ok": true
-   },
-   "13fquqo": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": true
-   },
-   "b972v6": {
-    "fonte": "Pirelli",
-    "ok": true
-   },
-   "4egl4o": {
-    "fonte": "Acea",
-    "ok": true
-   },
-   "rc5bva": {
-    "fonte": "OTB",
     "ok": true
    }
   },
@@ -887,20 +684,8 @@
     "fonte": "Databricks",
     "ok": true
    },
-   "1okhoc6": {
-    "fonte": "ATM Milano",
-    "ok": true
-   },
    "10ycocw": {
     "fonte": "Chiesi",
-    "ok": true
-   },
-   "1o1x2hg": {
-    "fonte": "Intesa Sanpaolo",
-    "ok": true
-   },
-   "1kircw": {
-    "fonte": "Pirelli",
     "ok": true
    },
    "1octgjk": {
@@ -911,20 +696,8 @@
     "fonte": "Tetra Pak Italia",
     "ok": true
    },
-   "1wu387q": {
-    "fonte": "ATM Milano",
-    "ok": true
-   },
    "17fiy38": {
     "fonte": "Chiesi",
-    "ok": true
-   },
-   "12q8e8k": {
-    "fonte": "ATM Milano",
-    "ok": true
-   },
-   "1d4pyeo": {
-    "fonte": "Intesa Sanpaolo",
     "ok": true
    }
   }
