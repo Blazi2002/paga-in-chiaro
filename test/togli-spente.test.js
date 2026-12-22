@@ -13,3 +13,17 @@ test('gli annunci delle fonti spente non si pubblicano, anche con i dati di ieri
 test('la pubblicazione passa sempre da togliSpente', () => {
   assert.match(readFileSync('scripts/prepara-sito.mjs', 'utf8'), /togliSpente\(\)/);
 });
+
+test('giro fallito: il job di rimedio ripubblica senza le fonti spente (richiesta di Christian del 22/12)', () => {
+  const w = readFileSync('.github/workflows/aggiorna.yml', 'utf8');
+  const job = w.slice(w.indexOf('\n  rimedio:'));
+  assert.match(job, /needs: aggiorna/);
+  assert.match(job, /always\(\) && \(needs\.aggiorna\.result == 'failure' \|\| needs\.aggiorna\.result == 'cancelled'\)/);
+  assert.match(job, /bash scripts\/rimedio\.sh _site/);
+  assert.match(job, /deploy-pages/);
+  const r = readFileSync('scripts/rimedio.sh', 'utf8');
+  // se i test non passano: codice dell'ultima pubblicazione riuscita, registro e decisioni di oggi
+  assert.match(r, /data\/registro_fonti\.yaml data\/decisioni_manuali\.json/);
+  assert.match(r, /prepara-sito\.mjs/);
+  assert.doesNotMatch(r, /ingest\.mjs/);
+});

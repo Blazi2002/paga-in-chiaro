@@ -15,6 +15,10 @@ on:
         description: Rifai il giro anche se i dati di oggi ci sono già
         type: boolean
         default: false
+      prova_guasto:
+        description: Prova - finge un giro fallito, per controllare che le fonti spente escano lo stesso dal sito
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -42,6 +46,9 @@ jobs:
         with:
           node-version: 22
       - run: npm test
+      - name: Prova di guasto (solo a mano)
+        if: inputs.prova_guasto == true
+        run: echo "Giro fallito di proposito, vedi il job rimedio" && exit 1
       - name: Già aggiornato oggi?
         id: oggi
         run: |
@@ -153,6 +160,39 @@ jobs:
           node-version: 22
       - name: Solo i file del sito (niente pagine di terzi salvate per le verifiche)
         run: node scripts/prepara-sito.mjs _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  # Il giro è fallito (o i test non passano): gli annunci delle fonti spente escono lo stesso (richiesta di Christian del 22/12).
+  # Si ripubblicano i dati già online, senza leggere nessuna fonte: scripts/rimedio.sh sceglie il codice e aggiorna il registro.
+  rimedio:
+    needs: aggiorna
+    if: ${{ always() && (needs.aggiorna.result == 'failure' || needs.aggiorna.result == 'cancelled') }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+      deployments: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Sito con i dati di prima, senza le fonti spente
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/rimedio.sh _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
