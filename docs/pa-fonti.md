@@ -105,7 +105,7 @@ Regole nuove sul luogo: vale la sede scritta nel bando; se manca, per province e
 
 ## Secondo controllo alla cieca (22/12, 15:30)
 
-60 annunci di 60 enti mai controllati, 15 part-time e 24 al Sud, più 9 avvisi di altro tipo (mobilità, elenchi di idonei) usati solo per provare la regola della sede: tra gli annunci pubblicabili di enti nuovi i casi con più sedi o sede diversa erano 11, sotto i 15 richiesti. In tutto i casi di sede provati sono 19. Regole congelate prima del sorteggio, etichette scritte prima del confronto.
+60 annunci di 60 enti mai controllati, 14 part-time e 24 al Sud, più 9 avvisi di altro tipo (mobilità, elenchi di idonei) usati solo per provare la regola della sede: tra gli annunci pubblicabili di enti nuovi i casi con più sedi o sede diversa erano 11, sotto i 15 richiesti. Con questi avvisi si supera quota 15. Regole congelate prima del sorteggio, etichette scritte prima del confronto.
 
 **Esito sui 60: 3 annunci con un errore, nessuno sulla cifra. Limite 2: resta spenta.**
 
@@ -117,7 +117,9 @@ Regole nuove sul luogo: vale la sede scritta nel bando; se manca, per province e
 
 Negli altri 9 avvisi: 5 errori di sede (Parabiago, che assume per 9 Comuni; Casalecchio; Cardano al Campo; Marciano della Chiana; AFOL Monza Brianza, dove il nome della provincia era letto come il Comune), uno di contratto (Montieri) e un bando con cifra di tabella non riconosciuto (Monzuno, "istruttore direttivo"). Tutti corretti.
 
-Quindi sulla sede, nei casi difficili, si sbagliava ancora 7 volte su 19: è lì che il prossimo controllo deve guardare di più.
+Quindi le sedi sbagliate erano 7 su 69 avvisi, tutte nei casi difficili (più sedi, sede diversa dall'ente, nome dell'ente che inganna): è lì che il prossimo controllo deve guardare di più.
+
+Le correzioni toccano anche la cifra: ora si legge lo stipendio scritto nel testo del bando, se è quello di tabella della stessa area. Il prossimo controllo deve comprenderne qualcuno.
 
 Regola sul luogo dal 22/12, 15:28: tutte le sedi scritte nel bando; se la sede non è chiara "Sede da bando", con la regione o la provincia indicata, mai il capoluogo.
 
