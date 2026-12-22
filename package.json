@@ -15,7 +15,8 @@
     "start": "npx --yes serve@14.2.4 .",
     "report": "python3 report/genera.py",
     "report-sera": "python3 report/sera.py",
-    "passa-al-dominio": "node scripts/passa-al-dominio.mjs"
+    "passa-al-dominio": "node scripts/passa-al-dominio.mjs",
+    "torna-indietro": "node scripts/torna-indietro.mjs"
   },
   "engines": {
     "node": ">=20"

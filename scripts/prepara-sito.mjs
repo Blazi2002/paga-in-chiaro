@@ -2,6 +2,7 @@
 // Restano fuori le fonti, i documenti e gli script (le copie di pagine di terzi sono solo nel repository privato),
 // le fonti, i documenti e gli script: il sito non deve servire copie di pagine di terzi (note legali, 21/12).
 import { scriviArrivi } from './arrivi.mjs';
+import { mettiPagina, versioneScelta } from './torna-indietro.mjs';
 import { cpSync, existsSync, mkdirSync, rmSync, readdirSync, writeFileSync, readFileSync } from 'node:fs';
 
 export const FILE_SITO = ['index.html', 'privacy.html', 'note-legali.html', 'robots.txt', 'favicon.ico', 'assets', 'src', 'data/elenco.json', 'data/stats.json', 'data/dettagli', 'data/concorsi-sito.json'];
@@ -15,7 +16,7 @@ export function sitemap(pagine = PAGINE, oggi = new Date().toISOString().slice(0
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pagine.map((p) => `  <url><loc>${INDIRIZZO}${p}</loc><lastmod>${oggi}</lastmod></url>`).join('\n')}\n</urlset>\n`;
 }
 
-export function preparaSito(dest = '_site') {
+export function preparaSito(dest = '_site', versione = versioneScelta()) {
   rmSync(dest, { recursive: true, force: true });
   mkdirSync(`${dest}/data`, { recursive: true });
   const copiati = [];
@@ -24,6 +25,7 @@ export function preparaSito(dest = '_site') {
     cpSync(f, `${dest}/${f}`, { recursive: true });
     copiati.push(f);
   }
+  if (versione !== 'nuova') mettiPagina(dest, versione); // npm run torna-indietro
   writeFileSync(`${dest}/sitemap.xml`, sitemap());
   scriviArrivi(dest); // indirizzi brevi /da/reddit…: fuori dalla sitemap
   // dominio attivo: file CNAME per GitHub Pages (con deploy da Actions il dominio va anche impostato nelle impostazioni Pages)

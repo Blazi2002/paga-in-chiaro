@@ -1,7 +1,11 @@
 // Prima schermata, filtri e schede (Christian, 22/12/2026, 21:37)
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync, mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { preparaSito } from '../scripts/prepara-sito.mjs';
+import { PRIMA, VERSIONI, versioneScelta, mettiPagina, haVersione } from '../scripts/torna-indietro.mjs';
 import { numero, euro, quanto } from '../src/ui.js';
 import { scheda, contaFiltri, conLuogo, inBlocchi, bloccoDi } from '../src/cerca.js';
 
@@ -39,3 +43,14 @@ test('prima il ruolo nel titolo, poi i ruoli vicini, poi chi lo cita; in ogni bl
   assert.deepEqual(inBlocchi(l, (a) => bloccoDi(a.l)).map((a) => a.id), [3, 5, 2, 4, 1, 6]);
 });
 test('la data sulla scheda è corta', () => { assert.equal(quanto('2025-12-24'), '24 dic 2025'); });
+test('si torna alla pagina di prima con un comando: cambia la pagina, non i dati', (t) => {
+  assert.ok(['nuova', PRIMA].includes(versioneScelta()));
+  const nuovo = mkdtempSync(join(tmpdir(), 'nuovo-')); preparaSito(nuovo, 'nuova');
+  assert.equal(readFileSync(join(nuovo, 'index.html'), 'utf8'), html); assert.ok(existsSync(join(nuovo, 'src/ricerca.js')));
+  // il checkout di GitHub ha solo l'ultimo commit e i test non devono dipendere dalla rete: la prova completa si fa dove la versione c'è
+  assert.match(VERSIONI[PRIMA], /^[0-9a-f]{40}$/); assert.throws(() => mettiPagina(nuovo, 'inventata'), /sconosciuta/);
+  if (!haVersione(PRIMA)) { t.diagnostic('versione di prima non presente qui'); return; }
+  const prima = mkdtempSync(join(tmpdir(), 'prima-')); preparaSito(prima, PRIMA);
+  assert.ok(readFileSync(join(prima, 'index.html'), 'utf8').includes('id="f-regione"')); assert.ok(!existsSync(join(prima, 'src/ricerca.js')));
+  assert.equal(readFileSync(join(prima, 'data/elenco.json'), 'utf8'), readFileSync(join(nuovo, 'data/elenco.json'), 'utf8'));
+});

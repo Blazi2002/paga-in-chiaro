@@ -1,0 +1,4 @@
+{
+  "nota": "Quale pagina va online: \"nuova\" = quella nel repository; altrimenti il nome della versione (scripts/torna-indietro.mjs) da cui prendere index.html e src/. Si cambia con: npm run torna-indietro (e npm run torna-indietro -- nuova). I dati restano sempre quelli di oggi.",
+  "versione": "nuova"
+}
