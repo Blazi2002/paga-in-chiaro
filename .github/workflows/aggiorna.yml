@@ -152,7 +152,6 @@ jobs:
   pubblica:
     needs: aggiorna
     runs-on: ubuntu-latest
-    continue-on-error: true   # se Pages non è attivo, l'aggiornamento dei dati resta valido
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -169,8 +168,29 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # GitHub a volte non trova ancora il pacchetto appena caricato (22/12, 23:45: due pubblicazioni fallite in silenzio): si riprova due volte
       - id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+      - id: secondo
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.secondo.outcome == 'failure'
+        run: sleep 240
+      - id: terzo
+        if: steps.secondo.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+      # mai più un sito fermo senza che si veda: il giro diventa rosso e si apre una segnalazione
+      - name: Segnala la pubblicazione non riuscita
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Pubblicazione non riuscita ($(date -u +%F)): online resta la versione di prima" \
+            --body "I dati sono salvati, ma GitHub Pages non li ha pubblicati dopo tre tentativi: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Basta rilanciare il giro: se i dati di oggi ci sono già, ripubblica soltanto." || true
 
   # Il giro è fallito (o i test non passano): gli annunci delle fonti spente escono lo stesso (richiesta di Christian del 22/12).
   # Si ripubblicano i dati già online, senza leggere nessuna fonte: scripts/rimedio.sh sceglie il codice e aggiorna il registro.
@@ -202,5 +222,18 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # GitHub a volte non trova ancora il pacchetto appena caricato (22/12, 23:45: due pubblicazioni fallite in silenzio): si riprova due volte
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+      - id: secondo
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.secondo.outcome == 'failure'
+        run: sleep 240
+      - id: terzo
+        if: steps.secondo.outcome == 'failure'
         uses: actions/deploy-pages@v4
