@@ -1,0 +1,36 @@
+{
+ "pagine": [
+  {
+   "nome": "inpa-sitemap-bandi",
+   "url": "https://www.inpa.gov.it/sitemap-bandi.xml"
+  },
+  {
+   "nome": "inpa-js-bandi",
+   "url": "https://www.inpa.gov.it/wp-content/plugins/dro-dashboard/assets/js/dro-bandi-functions.js?ver=7.1.2"
+  },
+  {
+   "nome": "inpa-js-cerca",
+   "url": "https://www.inpa.gov.it/wp-content/plugins/dro-dashboard/modules/dro-cerca-bandi/assets/js/dro-cerca-bandi.js?ver=7.1.2"
+  },
+  {
+   "nome": "inpa-js-form",
+   "url": "https://www.inpa.gov.it/wp-content/plugins/dro-dashboard/modules/dro-form-bandi/assets/js/dro-form-bandi.js?ver=7.1.2"
+  },
+  {
+   "nome": "inpa-js-helper",
+   "url": "https://www.inpa.gov.it/wp-content/plugins/dro-dashboard/assets/js/dro-helper-scripts.js?ver=7.1.2"
+  },
+  {
+   "nome": "gu-rss-s4",
+   "url": "https://www.gazzettaufficiale.it/rss/S4"
+  },
+  {
+   "nome": "gu-numero",
+   "url": "https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-18&numeroGazzetta=97"
+  },
+  {
+   "nome": "gu-privacy",
+   "url": "https://www.gazzettaufficiale.it/caricaHtml?nomeTiles=privacySito"
+  }
+ ]
+}
