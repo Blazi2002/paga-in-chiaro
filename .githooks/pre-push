@@ -1,0 +1,3 @@
+#!/bin/sh
+# niente push se un test fallisce (22/12/2026: un commit con una prova fallita era arrivato su main; il sito era rimasto protetto dal controllo su GitHub)
+npm test >/tmp/prova-push.log 2>&1 || { grep -E "^not ok|^# fail" /tmp/prova-push.log; echo "Push fermato: un test fallisce."; exit 1; }
