@@ -1,6 +1,7 @@
 // Prepara la cartella pubblicata (_site) con SOLO i file del sito: pagine, codice del browser e dati pubblici.
 // Restano fuori le fonti, i documenti e gli script (le copie di pagine di terzi sono solo nel repository privato),
 // le fonti, i documenti e gli script: il sito non deve servire copie di pagine di terzi (note legali, 21/12).
+import { scriviArrivi } from './arrivi.mjs';
 import { cpSync, existsSync, mkdirSync, rmSync, readdirSync, writeFileSync, readFileSync } from 'node:fs';
 
 export const FILE_SITO = ['index.html', 'privacy.html', 'note-legali.html', 'robots.txt', 'favicon.ico', 'assets', 'src', 'data/elenco.json', 'data/stats.json', 'data/dettagli', 'data/concorsi-sito.json'];
@@ -24,6 +25,7 @@ export function preparaSito(dest = '_site') {
     copiati.push(f);
   }
   writeFileSync(`${dest}/sitemap.xml`, sitemap());
+  scriviArrivi(dest); // indirizzi brevi /da/reddit…: fuori dalla sitemap
   // dominio attivo: file CNAME per GitHub Pages (con deploy da Actions il dominio va anche impostato nelle impostazioni Pages)
   if (SITO.dominioAttivo) writeFileSync(`${dest}/CNAME`, new URL(SITO.dominio).hostname + '\n');
   copiati.push('sitemap.xml');

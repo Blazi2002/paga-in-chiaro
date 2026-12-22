@@ -183,3 +183,29 @@ test('controllo dopo il proxy di Cloudflare: vede script inseriti, pagina cambia
   assert.equal(p.length, 5, p.join('; '));
   assert.match(esito({ servito: nostro, nostro, aperto: '<script src="/cdn-cgi/challenge-platform/scripts/jsd/main.js"></script>' })[0], /cdn-cgi/);
 });
+
+test('indirizzi brevi /da/…: stessa anteprima della home, canonical verso la home, fuori dalla sitemap, rinvio senza JavaScript (Christian, 22/12, 21:25)', async () => {
+  const { canali, paginaArrivo } = await import('../scripts/arrivi.mjs');
+  const { preparaSito, sitemap } = await import('../scripts/prepara-sito.mjs');
+  const { mkdtempSync, writeFileSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const dir = mkdtempSync(join(tmpdir(), 'arrivi-')); preparaSito(dir);
+  const home = readFileSync('index.html', 'utf8');
+  const prendi = (h, re) => (h.match(re) || [])[1];
+  for (const c of ['reddit', 'linkedin', 'whatsapp']) assert.ok(canali().includes(c), c);
+  for (const c of canali()) {
+    const h = readFileSync(join(dir, 'da', `${c}.html`), 'utf8');
+    for (const re of [/<title>([^<]+)/, /<meta name="description" content="([^"]+)/, /og:title" content="([^"]+)/, /og:description" content="([^"]+)/, /og:image" content="([^"]+)/, /og:image:width" content="([^"]+)/, /og:url" content="([^"]+)/, /twitter:card" content="([^"]+)/]) { assert.ok(prendi(home, re), String(re)); assert.equal(prendi(h, re), prendi(home, re), `${c} ${re}`); }
+    assert.match(h, /<link rel="canonical" href="https:\/\/pagainchiaro\.it\/">/);
+    assert.match(h, /<meta http-equiv="refresh" content="0; url=\/">/);
+    assert.doesNotMatch(h, /<script|noindex/);
+    assert.ok(h.indexOf('og:image') < 5000);
+  }
+  assert.doesNotMatch(readFileSync(join(dir, 'sitemap.xml'), 'utf8') + sitemap(), /\/da\//);
+  // chi prepara le anteprime deve poter leggere le pagine
+  assert.doesNotMatch(readFileSync('robots.txt', 'utf8'), /Disallow: \/da|User-agent: (?:LinkedInBot|facebookexternalhit|WhatsApp|redditbot|Twitterbot)/i);
+  // un canale nuovo è una riga; un nome sbagliato si ferma subito
+  const f = join(dir, 'a.json'); writeFileSync(f, JSON.stringify({ canali: ['corriere-della-sera'] })); assert.deepEqual(canali(f), ['corriere-della-sera']);
+  writeFileSync(f, JSON.stringify({ canali: ['Il Sole 24 Ore'] })); assert.throws(() => canali(f), /non va bene/);
+  assert.ok(paginaArrivo(home).includes('Vai a Paga in chiaro'));
+});

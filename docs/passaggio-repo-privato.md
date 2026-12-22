@@ -50,19 +50,21 @@ I nomi dei menu si ricontrollano quel giorno.
 - **Pagine più visitate**: non nel pannello. Con l'API di Cloudflare i percorsi risultano leggibili anche nel piano gratuito, per 30 giorni (da confermare all'attivazione).
 - **Siti di provenienza**: no. Il campo è rifiutato nel piano gratuito.
 
-**Proposta per la provenienza (in attesa del sì di Christian): un indirizzo breve per canale.**
+**Provenienza: un indirizzo breve per canale** (sì di Christian, 22/12, 21:25). Online dal 22/12: pagainchiaro.it/da/reddit, /da/linkedin, /da/whatsapp.
 
-| Canale | Indirizzo |
-|---|---|
-| Reddit | pagainchiaro.it/da/reddit |
-| LinkedIn | pagainchiaro.it/da/linkedin |
-| Giornali | pagainchiaro.it/da/ più il nome della testata |
+- **Uno nuovo** (per esempio un giornale): una riga in `sources/arrivi.json`. La pagina si crea alla pubblicazione.
+- Stesso titolo, descrizione e immagine della home, canonical verso la home, fuori dalla sitemap, rinvio immediato anche senza JavaScript. C'è un test.
+- È uguale per tutti quelli che arrivano da quel canale: nessun codice personale, nessun cookie.
+- **Il conteggio parte con Cloudflare**: oggi GitHub Pages non dà numeri. Si contano le richieste a quell'indirizzo, togliendo i bot che si dichiarano (aprono il link per l'anteprima). È una stima.
 
-- L'indirizzo rimanda subito alla home (302, senza cache), quindi chi copia il link dalla barra copia quello pulito.
-- È uguale per tutti quelli che arrivano da quel canale: nessun codice personale, nessun cookie, nessun dato in più.
-- Si contano le richieste a quell'indirizzo, togliendo i bot che si dichiarano (LinkedIn e Reddit aprono il link per l'anteprima). È una stima: chi arriva senza usare il link non si conta.
-- Serve un token di Cloudflare con la sola lettura delle statistiche, creato da Christian e messo nei secret come `CLOUDFLARE_ANALYTICS_TOKEN`. Il report della sera aggiunge una riga.
-- Sitemap e robots.txt: gli indirizzi /da/ restano fuori.
+## Token di Cloudflare per leggere le statistiche (lo crea Christian al passaggio)
+
+1. dash.cloudflare.com → icona del profilo → **My Profile → API Tokens → Create Token → Create Custom Token**.
+2. Nome `paga-in-chiaro statistiche`. Permesso uno solo: **Zone → Analytics → Read**. Zone Resources: **Include → Specific zone → pagainchiaro.it**.
+3. **Continue to summary → Create Token** e copia il codice: si vede una volta sola.
+4. GitHub → repo paga-in-chiaro → **Settings → Secrets and variables → Actions → New repository secret**. Nome `CLOUDFLARE_ANALYTICS_TOKEN`, valore il codice → **Add secret**.
+
+Il token non va mai in chat né nel codice. I nomi dei menu si ricontrollano quel giorno. Poi Claude prova la lettura, conferma se i percorsi si vedono nel piano gratuito e aggiunge una riga al report.
 
 ## Testo per la pagina privacy (si pubblica nel momento in cui si accende Cloudflare, non prima)
 
@@ -73,7 +75,7 @@ Oggi il sito sta su GitHub Pages e non ha statistiche: la pagina attuale è vera
 >
 > **Conteggio delle visite.** Il sito è distribuito da Cloudflare, che per consegnare le pagine e proteggerle riceve, come ogni server, l'indirizzo IP, la pagina richiesta, l'ora e il tipo di browser. Noi usiamo solo i totali: quante richieste e quanti visitatori, da quali paesi e quali pagine. Alcuni link che pubblichiamo (per esempio pagainchiaro.it/da/reddit) servono a contare quante persone arrivano da un canale: sono uguali per tutti e non identificano nessuno. Cloudflare conserva questi dati per circa 31 giorni. Nella parte dedicata alla sicurezza può mostrarci anche l'indirizzo IP di una richiesta: lo guardiamo solo in caso di attacco, non lo salviamo e non lo colleghiamo ad altro.
 
-La frase sui link va tolta se la proposta non passa. Prima di pubblicare si confronta il testo con quello che il pannello mostra davvero.
+Prima di pubblicare si confronta il testo con quello che il pannello mostra davvero.
 
 ## Controllo finale
 

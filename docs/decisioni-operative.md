@@ -401,3 +401,4 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - **Niente proiezioni** finché non ci sono 7 giorni di dati stabili: solo lavori oggi, quanti ne mancano, quanti al giorno servono.
 - **Soglie del cancello**: valore misurato nell'ultimo giro riuscito, più il margine di 2 annunci. Vale anche per la modalità, con soglia 0.
 - **Concorsi inPA**: la decisione è già presa. Il 23/12 alle 17:23 si applica il metro fissato: si accende tutto, solo i gruppi puliti o niente. Non serve un altro ok.
+- **Indirizzi brevi** (22/12, 21:25): pagainchiaro.it/da/<canale>, stessa anteprima della home, canonical verso la home, fuori dalla sitemap, rinvio senza JavaScript. Dettagli in docs/passaggio-repo-privato.md.

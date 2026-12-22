@@ -11,4 +11,3 @@ Lo legge il report della sera. Solo cose aperte oggi, al massimo cinque righe pe
 ## Aspetta te
 
 - **KPMG**: incolla la richiesta di permesso nel modulo del loro sito.
-- **Indirizzi brevi** per contare gli arrivi da Reddit, LinkedIn e giornali: sì o no.

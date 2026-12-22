@@ -23,7 +23,8 @@ Aggiornato a mano da Claude il 22/12/2026, 21:15. Solo voci ancora valide: quell
 
 - **Dominio** attivo dal 22/12: pagainchiaro.it in HTTPS, vecchio indirizzo rimandato, Search Console verificata, sitemap inviata.
 - **Nessuna richiesta esterna**: carattere, lettore PDF e icone sul sito; il browser rifiuta il resto; test su ogni pagina.
-- **Statistiche**: solo quelle del server di Cloudflare. Pronti il controllo dopo l'accensione, il testo per la privacy e la proposta degli indirizzi brevi.
+- **Statistiche**: solo quelle del server di Cloudflare. Pronti il controllo dopo l'accensione, il testo per la privacy e i passi per il token.
+- **Indirizzi brevi** per contare gli arrivi: /da/reddit, /da/linkedin, /da/whatsapp. Uno nuovo è una riga in sources/arrivi.json. Il conteggio parte con Cloudflare.
 - **Annunci oltre 3 mesi**: in fondo, con etichetta e filtro, solo se la pagina risulta aperta nella notte.
 - **Categorie protette**: etichetta, filtro e ordine. Le schede scrivono "da" per le cifre minime e "+ variabile" quando c'è.
 - **Icona e immagine per le condivisioni** online.
