@@ -31,7 +31,7 @@ test('una richiesta al secondo per dominio, UA dichiarato, 403 = bloccata subito
     await Promise.all([1, 2, 3].map((n) => richiesta(`https://lento.example/p${n}`)));
     assert.ok(tempi[1] - tempi[0] >= 950 && tempi[2] - tempi[1] >= 950, String(tempi.map((t) => t - tempi[0])));
     assert.equal(ua, UA);
-    assert.match(UA, /^PagaInChiaroBot\/1\.0 \(\+https:\/\/blazi2002\.github\.io\/paga-in-chiaro\/; contatto: /);
+    assert.match(UA, /^PagaInChiaroBot\/1\.0 \(\+https:\/\/pagainchiaro\.it\/; contatto: /);
     await assert.rejects(richiesta('https://chiuso.example/troppo'), (e) => e.bloccata);
     assert.ok(BLOCCHI.has('chiuso.example'));
     const prima = tempi.length;

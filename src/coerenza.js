@@ -124,6 +124,10 @@ export function fissoAParte(testo, p) {
   return PIU_VARIABILE.test(dopo) && !TOTALE_PRIMA.test(prima);
 }
 const TOTALE_NON_SPIEGATO = /(?:\b(?:retribuzione|compenso|stipendio)\s+(?:annu\w+\s+|lord\w+\s+)*(?:complessiv[ao]|globale)(?:\s+(?:annu\w+|lord\w+|indicativ\w+))*|\bpacchetto (?:retributivo|economico)|\b(?:compensation|remuneration|salary) package)\s*:?\s*(?:(?:is|è|di|da|tra|fra|between|from|of|compres[ao]|in|un|range|pari|a|ranging)\s+)*(?:€|eur\b|euro\b)?\s*$/i;
+// "gross TTC annual salary range of 67 000€ and 73 000€" (TheFork, 22/12): TTC/TCC e "total target cash" sono fisso più variabile
+const TOTALE_CON_VARIABILE = /\b(?:TTC|TCC)\b|\btotal target (?:cash|compensation|earnings|pay)\b|\btotal cash\b/i;
+// "EUR 44,000 - 47,00": la seconda cifra della fascia è scritta male (G-P, 22/12); mostrare solo la prima la farebbe sembrare esatta
+const FASCIA_ROTTA = /^\s*(?:€|eur\b|euro\b)?\s*(?:-|–|—|a|to|e|and)\s*(?:€|eur\b|euro\b)?\s*\d{2,3}[.,]\d{1,2}(?![\d.,]|\s*(?:k\b|€|euro?\b|%))/i;
 const OBIETTIVI_RAGGIUNTI = /(?:assuming|based on|upon|with|at)\s+(?:a\s+|the\s+)?100\s*%\s*(?:of\s+)?(?:the\s+)?(?:target|achievement|objective|goal)|(?:al|con il|ipotizzando il)\s+(?:raggiungimento del\s+)?100\s*%\s*(?:degli|dei|di)\s+(?:obiettiv|target)/i;
 // voce diversa dallo stipendio a cui si riferisce "fino a"
 const ALTRA_VOCE_PRIMA = /(?:bonus|variabil\w*|variable|premi\w*|\bmbo\b|incentiv\w*|welfare|ticket|buon[io] past\w*|rimbors\w*|commission\w*|provvigion\w*|benefit\w*)[^.;\n]{0,30}$/i;
@@ -172,6 +176,8 @@ function esitoPosto(testo, p, ral) {
   // "retribuzione complessiva compresa tra…", "Pacchetto retributivo: 85.000-95.000": non si sa se comprende il variabile, quindi si sospende
   // (Christian, 22/12, 19:33: Humanitas, Var Group, Enpal, Revolv Space)
   if (TOTALE_NON_SPIEGATO.test(frase) && !/^\s*(?:€|euro?)?\s*(?:di |lordi |mensili )*rimborso/i.test(testo.slice(p.end, p.end + 40))) return { sospeso: 'cifra complessiva o a pacchetto: non dice se comprende il variabile' };
+  if (TOTALE_CON_VARIABILE.test(frase) && !/\b(?:ral|fiss[oa]|base)\b[^,]{0,40}$/i.test(frase)) return { sospeso: 'cifra totale con il variabile (TTC), non RAL' };
+  if (ral?.da >= 1000 && (ral.a == null || ral.a === ral.da) && FASCIA_ROTTA.test(testo.slice(p.end, p.end + 30))) return { sospeso: 'la seconda cifra della fascia è scritta male' };
   if (/\bOTE\b|on[- ]target earnings?/i.test(frase) && !aParte) return { sospeso: '"ote" nella frase della cifra' };
   const fino = finoA(testo, p, ral);
   if (fino) return { sospeso: `"${fino.toLowerCase()}" vicino alla cifra` };

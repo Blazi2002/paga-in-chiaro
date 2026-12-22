@@ -362,8 +362,12 @@ const campo = (xml, tag) => {
 
 // <tt:locations> contiene altri tag: se ne prendono solo i testi (prima finiva nel luogo anche "<tt:location>")
 export function luogoTeamtailor(it) {
+  const pulito = (x) => htmlInTesto(String(x || '').replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
+  // la sede si chiama "Varese" ma il posto è a Ispra, "Udine" ma il negozio è a Martignacco: la città dichiarata va prima del nome (WSP, 22/12)
+  const sedi = [...it.matchAll(/<tt:location>([\s\S]*?)<\/tt:location>/g)].map((m) => { const v = (k) => pulito((m[1].match(new RegExp(`<tt:${k}[^>]*>([^<]*)<`)) || [])[1]); return { nome: v('name'), citta: v('city') }; });
+  const prima = sedi.length === 1 && sedi[0].citta && sedi[0].nome !== sedi[0].citta && comuneEsatto(sedi[0].nome) && comuneEsatto(sedi[0].citta) ? [sedi[0].citta] : [];
   const luoghi = [...it.matchAll(/<tt:(?:city|country|name|address)[^>]*>([^<]*)<\/tt:[a-z]+>/g)].map((m) => m[1]);
-  return [...new Set((luoghi.length ? luoghi : [campo(it, 'tt:location')]).map((x) => htmlInTesto(x.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim()).filter(Boolean))].join(' | ');
+  return [...new Set([...prima, ...(luoghi.length ? luoghi : [campo(it, 'tt:location')]).map(pulito)].filter(Boolean))].join(' | ');
 }
 
 // titolo con il segnaposto del modello (Engie): ora lo corregge normalizza() per tutte le fonti

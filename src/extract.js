@@ -45,7 +45,7 @@ const NIENTE_REMOTO = /\b(?:no|senza|non (?:è|e'|sono) (?:previst\w*|disponibil
 // ibrido detto di un prodotto o di un impianto informatico, non del lavoro: "heat pumps, hybrids", "piattaforme on-premise e ibride"
 const IBRIDO_PRODOTTO = /\bhybrids\b|\bhybrid (?:heat|vehicle|car|electric|engine|powertrain|cloud|infrastructure|architecture|platform|network|system|integration)\w*|\b(?:mild|plug-in|full)[\s-]hybrid\b|\bcloud (?:ibrid\w*|hybrid)|\bon[\s-]?premises?,? (?:e|o|and|or|\/) (?:ibrid\w*|hybrid)|\b(?:piattaforme|infrastruttur[ae]|architettur[ae]|soluzioni|veicoli|vetture|motori|reti|sistemi|ambienti(?: cloud)?|pompe di calore) ibrid\w*/g;
 // ibrido detto di quel posto: vince su "remote" scritto altrove ("Remote - Italy" nel titolo, "full-remote" d'estate)
-const IBRIDO_FORTE = /#li-hybrid|\bthis is a hybrid\b|\bhybrid (?:role|position)\b|\bsmart hybrid work\b|\d+\s?%\s*(?:office|in office|remote)\s*\/\s*\d+\s?%|\boccasional(?:ly)? (?:remote|work(?:ing)? from home)|\bwork(?:ing)? from home policy\b|\boption to work from home\b|\battend the office\b[^.\n]{0,40}\d(?:\s*[-–]\s*\d)?\s*days|\b(?:workplace type|work(?:ing)? mode)\s*:?\s*hybrid/;
+const IBRIDO_FORTE = /#li-hybrid|\b\d(?:\s*[-–]\s*\d)?\s*days?(?: of)? (?:home[- ]office|work(?:ing)? from home|remote work(?:ing)?) (?:per|a|\/) ?week|\bthis is a hybrid\b|\bhybrid (?:role|position)\b|\bsmart hybrid work\b|\d+\s?%\s*(?:office|in office|remote)\s*\/\s*\d+\s?%|\boccasional(?:ly)? (?:remote|work(?:ing)? from home)|\bwork(?:ing)? from home policy\b|\boption to work from home\b|\battend the office\b[^.\n]{0,40}\d(?:\s*[-–]\s*\d)?\s*days|\b(?:workplace type|work(?:ing)? mode)\s*:?\s*hybrid/;
 // il luogo dell'ATS dice "Remote - Italy" ma il testo dice che il posto è ibrido (Zscaler, Axelera AI: misura del 22/12)
 export function ibridoDichiarato(testo) {
   const t = String(testo || '').toLowerCase().replace(REMOTO_VANTAGGIO, ' ').replace(IBRIDO_PRODOTTO, ' ');
@@ -59,6 +59,8 @@ export function trovaModalita(testo, extra = {}, opz = {}) {
   // "is not a fully remote position" (D-Orbit, 22/12): idem in inglese
   if (/\bnon\b[^.\n]{0,80}(?:100\s*%|full|totalmente)[\s-]*(?:da )?remot[eo]|\bnot (?:a |an )?(?:100\s*%|fully|full|entirely|completely)[\s-]*remote\b/.test(t)) return /remot|ibrid|hybrid|smart[\s-]?working/.test(t) ? 'Ibrido' : 'In sede';
   if (NIENTE_REMOTO.test(t)) return 'In sede';
+  // "Please note this role is based in-office in Milan" con il campo dell'ATS su "remote" (Dandy, 22/12): vince la frase su quel posto
+  if (/\bth(?:is|e) (?:role|position|job) is (?:fully |100% )?(?:based )?(?:in[- ]office|on[- ]?site)\b/.test(t) && !/\bhybrid\b/.test(t)) return 'In sede';
   if (IBRIDO_FORTE.test(t)) return 'Ibrido';
   if (/#li-remote\b/.test(t) || REMOTO_ESPLICITO.test(t)) return 'Da remoto';
   // il campo luogo dell'ATS dice "Remote" ("Bologna or Remote"): conta, ma mai per un ruolo con sede fisica
@@ -153,13 +155,15 @@ export function trovaContratto(testo, { stage, campo } = {}) {
     // "breve esperienza in stage", "non consideriamo collaborazioni con freelance": non è il contratto offerto (21/12)
     .replace(/esperienz\w*[^.;:\n]{0,30}?\b(?:stage|tirocini\w*|internship)\b/g, ' ')
     .replace(/\bnon\s+(?:consider|accett|valut|cerch|si (?:consider|accett|valut))\w*[^.;\n]{0,60}?(?:freelance|partit[ae] iva|p\.?\s?iva)\b/g, ' ')
+    // "5+ years of structural design at a consultancy, as a freelance engineer or at a contractor" (ZURU, 22/12): è l'esperienza richiesta
+    .replace(/\bas an? freelance\b[^.;\n]{0,40}|\b(?:years?|experience)\b[^.;\n]{0,120}\bfreelance\w*/g, ' ')
     // "assicurazione sanitaria, una volta ottenuto un contratto a tempo indeterminato": è un benefit futuro (OVS, sede: 22/12)
     .replace(/una volta (?:ottenut|raggiunt|firmat|conferm)[^.;\n]{0,50}\bindeterminato/g, ' ')
     // il banco di un bar e l'attività dell'agenzia non sono un contratto (Finiper, Synergie: 22/12)
     .replace(/banco (?:di )?somministrazione|somministrazione (?:di|e vendita|al pubblico)\s*(?:di\s+)?(?:alimenti|bevande|cib|farmac|terapi|past)?\w*|somministrazione, (?:ricerca|selezione)/g, (m) => (/somministrazione di (?!alimenti|bevande|cib|farmac|terapi|past)/.test(m) ? m : ' '));
   if (campo) { const v = String(campo).toLowerCase().replace(/_/g, ' '); const c = contrattoIn(` contract type: ${v} `) || contrattoIn(`contratto ${v}`); if (c) return c; }
   const riga = t.match(/(?:tipologia (?:di )?(?:contratt\w*|offerta)|tipo (?:di )?contratto|contract type|tipo di impiego|contratto(?: di lavoro)?)\s*:\s*([^\n]{3,160})/);
-  if (riga) { const c = contrattoIn(`contratto ${riga[1]}`); if (c) return c; }
+  if (riga) { const c = contrattoIn(`contratto ${riga[1]}`) || (/\bpermanent\b/.test(riga[1]) && !/\bnon[- ]permanent|determinato/.test(riga[1]) ? 'Indeterminato' : null); if (c) return c; }
   if (stage === undefined && !/apprendistato/.test(t) && /tirocinio|\bstage\b|internship|\bintern\b/.test(t)) return 'Stage';
   // "Clinical Supply Manager - Temporary": lo dice solo il titolo, che è la prima riga (Chiesi, 22/12)
   return contrattoIn(t) || (/^[^\n]{3,120}[-–(]\s*temporary\)?\s*(?:\n|$)/.test(t) ? 'Determinato' : null);
