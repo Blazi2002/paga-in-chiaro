@@ -1,0 +1,44 @@
+{
+ "pagine": [
+  {
+   "nome": "inpa-bando-0",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=30e9b6cc19fe45e8b530a86807859438"
+  },
+  {
+   "nome": "inpa-bando-300",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=aa429a4ecbe346e59932cf0b2f4fd1cb"
+  },
+  {
+   "nome": "inpa-bando-800",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2d1cb08c149e49eda5d9a8e16bad2dd1"
+  },
+  {
+   "nome": "inpa-bando-1500",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7bc3034f1d6045e5abce9365535ad7d8"
+  },
+  {
+   "nome": "inpa-sitemap-posts",
+   "url": "https://www.inpa.gov.it/sitemap-posts.xml"
+  },
+  {
+   "nome": "inpa-feed",
+   "url": "https://www.inpa.gov.it/feed/"
+  },
+  {
+   "nome": "datigov-inpa",
+   "url": "https://www.dati.gov.it/opendata/api/3/action/package_search?q=inpa+concorsi&rows=20"
+  },
+  {
+   "nome": "datigov-concorsi",
+   "url": "https://www.dati.gov.it/opendata/api/3/action/package_search?q=bandi+di+concorso&rows=50"
+  },
+  {
+   "nome": "gu-atto",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26E06971/S4"
+  },
+  {
+   "nome": "gu-note",
+   "url": "https://www.gazzettaufficiale.it/caricaHtml?nomeTiles=note_legali"
+  }
+ ]
+}
