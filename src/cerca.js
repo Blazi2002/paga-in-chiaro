@@ -204,6 +204,7 @@ function disegna() {
   const totale = !concorsi ? annunci(lista.length) : misti ? `${annunci(lavori.length)} e ${quanti}` : quanti;
   // lavori e concorsi insieme: i concorsi stanno in fondo, e una riga in cima lo dice
   const nota = misti ? `<div class="nota-concorsi"><p>${concorsi === 1 ? 'C’è anche' : 'Ci sono anche'} <b>${quanti}</b>, dopo i lavori delle aziende.</p><button type="button" class="btn" data-concorsi="solo">Vedi solo i concorsi</button><button type="button" class="btn ghost" data-concorsi="escludi">Escludili</button></div>` : '';
+  if ($('nota-inpa')) $('nota-inpa').hidden = !DATI.annunci.some((a) => a.pubblico);
   $('b-concorsi').hidden = STATO.tipo === 'stage' || !DATI.annunci.some((a) => a.pubblico);
   const raggruppa = !STATO.area && !STATO.q.trim() && !(PROFILO && STATO.ordine === 'match');
   $('tutti-settori').hidden = !STATO.area;

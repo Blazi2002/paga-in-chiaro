@@ -108,6 +108,11 @@ Regole nuove sul luogo: vale la sede scritta nel bando; se manca, per province e
 1. Un nuovo controllo alla cieca su 60 annunci mai visti, con al massimo 2 errori.
 2. L'ok di Christian.
 3. Voce nel registro delle fonti e `attiva: true` in sources/pa/concorsi.json.
+4. In note-legali.html, sotto "Da dove vengono i dati", questo paragrafo (tolto finché i concorsi non sono online):
+
+```html
+  <p>I concorsi pubblici vengono dalle pagine dei bandi di <a href="https://www.inpa.gov.it">inPA</a>, il Portale del reclutamento della pubblica amministrazione, che pubblica i suoi contenuti con licenza <a href="https://creativecommons.org/licenses/by/3.0/it/">CC-BY 3.0</a>. Li rielaboriamo e colleghiamo sempre il bando originale. Quando il bando non scrive lo stipendio, la cifra è il minimo della tabella del contratto pubblico indicato, senza indennità, e lo scriviamo sotto la cifra.</p>
+```
 
 Già pronti e provati: lettura della notte (scripts/pa/aggiorna-concorsi.mjs), scheda, filtro, uscita alla scadenza, conteggi separati.
 
