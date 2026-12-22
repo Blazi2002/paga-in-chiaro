@@ -1,0 +1,870 @@
+{
+ "creato": "2026-12-22",
+ "nota": "Etichette scritte leggendo solo la pagina originale (privato/verifica/2026-12-22-sospdir), PRIMA di scrivere la regola nuova. da/a: paga fissa lorda annua; variabile: true se la pagina aggiunge una parte variabile; null = non conta. nonPubblicabile: nessuna cifra fissa certa in Italia.",
+ "annunci": [
+  {
+   "n": 1,
+   "id": "1jvhsgj",
+   "azienda": "Deliveroo",
+   "titolo": "Business Development Manager - Bologna (12 months)",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8236405",
+   "fisso": {
+    "da": 17200,
+    "a": 26000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 2,
+   "id": "j6okqv",
+   "azienda": "Deliveroo",
+   "titolo": "Business Development Manager - Parma/Modena  (12 months)",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8382643",
+   "fisso": {
+    "da": 17200,
+    "a": 26000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 3,
+   "id": "12ypcib",
+   "azienda": "Deliveroo",
+   "titolo": "Corporate Account Manager",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8476112",
+   "fisso": {
+    "da": 31320,
+    "a": 39150,
+    "variabile": true
+   }
+  },
+  {
+   "n": 4,
+   "id": "iifh08",
+   "azienda": "Doctolib",
+   "titolo": "Inside Sales Partner - Milano (x/f/m)",
+   "url": "https://jobs.ashbyhq.com/doctolib/e13ffb2b-f056-45a5-b392-313d1b5df48e",
+   "nonPubblicabile": "bonus incluso"
+  },
+  {
+   "n": 5,
+   "id": "119zjkm",
+   "azienda": "Doctolib",
+   "titolo": "Senior Product Manager - Patient Relationship Management (x/f/m)",
+   "url": "https://jobs.ashbyhq.com/doctolib/a95b48e1-1b55-4975-ac42-17bb8cd00cdc",
+   "nonPubblicabile": "bonus incluso"
+  },
+  {
+   "n": 6,
+   "id": "1d4x170",
+   "azienda": "Doctolib",
+   "titolo": "Field Sales Partner - Reggio Emilia (x/f/m)",
+   "url": "https://jobs.ashbyhq.com/doctolib/34d60631-67eb-4dae-abb8-74c6e6ab264e",
+   "nonPubblicabile": "bonus incluso"
+  },
+  {
+   "n": 7,
+   "id": "1q93ltf",
+   "azienda": "Datadog",
+   "titolo": "Strategic Account Executive (Italy)",
+   "url": "https://careers.datadoghq.com/detail/5742916/?gh_jid=5742916",
+   "fisso": {
+    "da": 89500,
+    "a": 121000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 8,
+   "id": "u6shqs",
+   "azienda": "Ali Professional",
+   "titolo": "Project manager - impianti industriali",
+   "url": "https://apply.workable.com/aliprofessional/j/0952344395/",
+   "nonPubblicabile": "solo un massimo"
+  },
+  {
+   "n": 9,
+   "id": "e33qa5",
+   "azienda": "Digital Pills",
+   "titolo": "Account Executive (SMB Full Cycle o Mid-Market) | Levels",
+   "url": "https://recruiting.welyk.tech/jobs/8800907-account-executive-smb-full-cycle-o-mid-market-levels",
+   "fisso": {
+    "da": 30000,
+    "a": 45000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 10,
+   "id": "188bstm",
+   "azienda": "Digital Pills",
+   "titolo": "BDR (Business Development Representative) | Levels",
+   "url": "https://recruiting.welyk.tech/jobs/8800534-bdr-business-development-representative-levels",
+   "fisso": {
+    "da": 28000,
+    "a": 30000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 11,
+   "id": "1y074hv",
+   "azienda": "Leaf Space",
+   "titolo": "RF Engineer – Satellite Communications",
+   "url": "https://leafspace.teamtailor.com/jobs/8473583-rf-engineer-satellite-communications",
+   "fisso": {
+    "da": 35000,
+    "a": 40000,
+    "variabile": false
+   }
+  },
+  {
+   "n": 12,
+   "id": "180fyid",
+   "azienda": "Leaf Space",
+   "titolo": "Software Engineer",
+   "url": "https://leafspace.teamtailor.com/jobs/8333153-software-engineer",
+   "fisso": {
+    "da": 32000,
+    "a": 35000,
+    "variabile": false
+   }
+  },
+  {
+   "n": 13,
+   "id": "1xm7og0",
+   "azienda": "Mia-Platform",
+   "titolo": "Product Engineer",
+   "url": "https://miaplatform.recruitee.com/o/product-engineer-1",
+   "nonPubblicabile": "pacchetto totale con variabile"
+  },
+  {
+   "n": 14,
+   "id": "1ww1vw4",
+   "azienda": "Mia-Platform",
+   "titolo": "Customer Success Manager",
+   "url": "https://miaplatform.recruitee.com/o/customer-success-manager-2",
+   "nonPubblicabile": "pacchetto totale con variabile"
+  },
+  {
+   "n": 15,
+   "id": "z1f7lh",
+   "azienda": "Mia-Platform",
+   "titolo": "Product Marketing Manager",
+   "url": "https://miaplatform.recruitee.com/o/product-marketing-manager",
+   "nonPubblicabile": "pacchetto totale con variabile"
+  },
+  {
+   "n": 16,
+   "id": "1ieq3ue",
+   "azienda": "Mia-Platform",
+   "titolo": "Software Engineer",
+   "url": "https://miaplatform.recruitee.com/o/software-engineer-4",
+   "nonPubblicabile": "pacchetto totale con variabile"
+  },
+  {
+   "n": 17,
+   "id": "g9t48d",
+   "azienda": "TrueLayer",
+   "titolo": "Engineering Manager",
+   "url": "https://jobs.ashbyhq.com/truelayer/e4d0c6ad-7a01-4c5d-aef5-d4b75292c48a",
+   "nonPubblicabile": "solo un massimo, più azioni"
+  },
+  {
+   "n": 18,
+   "id": "1pr6yya",
+   "azienda": "Enpal",
+   "titolo": "Revenue Operations Analyst",
+   "url": "https://jobs.ashbyhq.com/enpal/52b330a1-a78d-4c06-a9c6-99b9351ffe12",
+   "nonPubblicabile": "bonus incluso"
+  },
+  {
+   "n": 19,
+   "id": "4zz1x4",
+   "azienda": "Objectway",
+   "titolo": "IT Buyer",
+   "url": "https://jobs.eu.lever.co/objectway/cd26b888-b57e-43dc-9b5d-97842a71bfc8",
+   "fisso": {
+    "da": 45000,
+    "a": 55000,
+    "variabile": false
+   }
+  },
+  {
+   "n": 20,
+   "id": "nhgsk0",
+   "azienda": "Objectway",
+   "titolo": "Talent Acquisition Specialist",
+   "url": "https://jobs.eu.lever.co/objectway/64e5ce4f-c06e-4350-b978-2dadbf6f8030",
+   "fisso": {
+    "da": 30000,
+    "a": 35000,
+    "variabile": false
+   }
+  },
+  {
+   "n": 21,
+   "id": "a3pd40",
+   "azienda": "Objectway",
+   "titolo": "Value Creation Manager",
+   "url": "https://jobs.eu.lever.co/objectway/de9d45db-cac9-4c30-bf09-7f19c3298acb",
+   "fisso": {
+    "da": 70000,
+    "a": 90000,
+    "variabile": false
+   }
+  },
+  {
+   "n": 22,
+   "id": "1h955c7",
+   "azienda": "Ingeteam",
+   "titolo": "Drives & Automation - Sales Area Manager",
+   "url": "https://ingeteam.teamtailor.com/jobs/8380517-drives-automation-sales-area-manager",
+   "fisso": {
+    "da": 65000,
+    "a": 80000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 23,
+   "id": "d8ddvs",
+   "azienda": "Tailor&Fox",
+   "titolo": "JUNIOR CONSULTANT – Accounting & Compliance",
+   "url": "https://tailorfox.teamtailor.com/jobs/8809249-junior-consultant-accounting-compliance",
+   "fisso": {
+    "da": 25000,
+    "a": 30000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 24,
+   "id": "1wn9mw2",
+   "azienda": "Tailor&Fox",
+   "titolo": "Responsabile Commerciale BU - Tecnologie per l'Edilizia",
+   "url": "https://tailorfox.teamtailor.com/jobs/8579157-responsabile-commerciale-bu-tecnologie-per-l-edilizia",
+   "fisso": {
+    "da": 50000,
+    "a": 60000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 25,
+   "id": "1szqs1e",
+   "azienda": "Tailor&Fox",
+   "titolo": "PMO COORDINATOR / SENIOR PROJECT MANAGER Settore Valvole",
+   "url": "https://tailorfox.teamtailor.com/jobs/8484220-pmo-coordinator-senior-project-manager-settore-valvole",
+   "fisso": {
+    "da": 45000,
+    "a": 65000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 26,
+   "id": "rzbdc0",
+   "azienda": "Tailor&Fox",
+   "titolo": "CONSULTANT – CONTROLLO DI GESTIONE Planning, Budgeting & Control",
+   "url": "https://tailorfox.teamtailor.com/jobs/8384362-consultant-controllo-di-gestione-planning-budgeting-control",
+   "fisso": {
+    "da": 25000,
+    "a": 35000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 27,
+   "id": "1ha4h6",
+   "azienda": "Tailor&Fox",
+   "titolo": "JUNIOR BUSINESS CONSULTANT",
+   "url": "https://tailorfox.teamtailor.com/jobs/8383778-junior-business-consultant",
+   "fisso": {
+    "da": 25000,
+    "a": 35000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 28,
+   "id": "19nvub3",
+   "azienda": "Tailor&Fox",
+   "titolo": "MANUTENTORE ELETTRICO",
+   "url": "https://tailorfox.teamtailor.com/jobs/7049092-manutentore-elettrico",
+   "fisso": {
+    "da": 35000,
+    "a": 40000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 29,
+   "id": "3ukunn",
+   "azienda": "Jensen Hughes",
+   "titolo": "Junior Prevenzione Incendi (Associate Fire Protection Engineer)",
+   "url": "https://job-boards.greenhouse.io/jensenhughes/jobs/5172766008",
+   "fisso": {
+    "da": 28000,
+    "a": 32000,
+    "variabile": null
+   }
+  },
+  {
+   "n": 30,
+   "id": "1imnaz9",
+   "azienda": "Obicà Mozzarella Bar",
+   "titolo": "Sales&Events Manager",
+   "url": "https://obicamozzarellabar.teamtailor.com/jobs/8866603-sales-events-manager",
+   "fisso": {
+    "da": 25000,
+    "a": 27000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 31,
+   "id": "7u62pa",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "titolo": "Addetto/a servizi di supporto operativo L.68/99 - art. 14",
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/a3d3d9b095bf01-addetto-a-servizi-di-supporto-operativo-l-68-99-art-14",
+   "fisso": {
+    "da": 9572,
+    "a": 9572,
+    "variabile": false
+   }
+  },
+  {
+   "n": 32,
+   "id": "heflyu",
+   "azienda": "Target Italia",
+   "titolo": "National Marketing Training Specialist – Home Appliances",
+   "url": "https://targetitalia.teamtailor.com/jobs/8799709-national-marketing-training-specialist-home-appliances",
+   "fisso": {
+    "da": 26000,
+    "a": 26000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 33,
+   "id": "1q4x4f0",
+   "azienda": "Croce Rossa Italiana",
+   "titolo": "Junior Application Support - Apprendistato",
+   "url": "https://cri.intervieweb.it/jobs/junior-application-support-apprendistato-345077/it/",
+   "nonPubblicabile": "cifra a regime di un apprendistato"
+  },
+  {
+   "n": 34,
+   "id": "1yxz70d",
+   "azienda": "brumbrum",
+   "titolo": "Head of Logistics",
+   "url": "https://brumbrumspa.teamtailor.com/jobs/8477106-head-of-logistics",
+   "nonPubblicabile": "solo un massimo"
+  },
+  {
+   "n": 35,
+   "id": "3vid4l",
+   "azienda": "brumbrum",
+   "titolo": "Production Manager",
+   "url": "https://brumbrumspa.teamtailor.com/jobs/8465585-production-manager",
+   "nonPubblicabile": "solo un massimo"
+  },
+  {
+   "n": 36,
+   "id": "1tzsefg",
+   "azienda": "Humanitas",
+   "titolo": "OSS",
+   "url": "https://jobs.humanitas.it/job/Bergamo-OSS-BG-24125/1380409057/",
+   "nonPubblicabile": "solo un massimo del totale"
+  },
+  {
+   "n": 37,
+   "id": "18ogl6s",
+   "azienda": "Humanitas",
+   "titolo": "Tecnico di Laboratorio Analisi",
+   "url": "https://jobs.humanitas.it/job/Bergamo-Tecnico-di-Laboratorio-Analisi-BG-24125/1371355957/",
+   "fisso": {
+    "da": 26650,
+    "a": 26650,
+    "variabile": true
+   }
+  },
+  {
+   "n": 38,
+   "id": "1mmdtmo",
+   "azienda": "Humanitas",
+   "titolo": "OSS",
+   "url": "https://jobs.humanitas.it/job/Castellanza-OSS-VA-21053/1362834857/",
+   "nonPubblicabile": "solo un massimo del totale"
+  },
+  {
+   "n": 39,
+   "id": "tebge8",
+   "azienda": "Humanitas",
+   "titolo": "Infermiera/e di Ricerca",
+   "url": "https://jobs.humanitas.it/job/Rozzano-Infermierae-di-Ricerca-Mila-20089/1374175857/",
+   "fisso": {
+    "da": 30000,
+    "a": 30000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 40,
+   "id": "nbr00g",
+   "azienda": "Humanitas",
+   "titolo": "Infermiere/a | Terapia Intensiva",
+   "url": "https://jobs.humanitas.it/job/Rozzano-Infermierea-Terapia-Intensiva-Mila-20089/1358950057/",
+   "fisso": {
+    "da": 28400,
+    "a": 28400,
+    "variabile": true
+   }
+  },
+  {
+   "n": 41,
+   "id": "1mmqq4m",
+   "azienda": "Humanitas",
+   "titolo": "Infermiere/a | Pronto Soccorso",
+   "url": "https://jobs.humanitas.it/job/Rozzano-Infermierea-Pronto-Soccorso-Mila-20089/1358948457/",
+   "fisso": {
+    "da": 28400,
+    "a": 28400,
+    "variabile": true
+   }
+  },
+  {
+   "n": 42,
+   "id": "1z0rtb6",
+   "azienda": "Humanitas",
+   "titolo": "Infermiera/e Degenza",
+   "url": "https://jobs.humanitas.it/job/Bergamo-Infermierae-Degenza-BG-24125/1363388157/",
+   "fisso": {
+    "da": 27075,
+    "a": 27075,
+    "variabile": true
+   }
+  },
+  {
+   "n": 43,
+   "id": "g7q99k",
+   "azienda": "Humanitas",
+   "titolo": "Infermiere/a | Degenza",
+   "url": "https://jobs.humanitas.it/job/Rozzano-Infermierea-Degenza-Mila-20089/1358836957/",
+   "fisso": {
+    "da": 27800,
+    "a": 27800,
+    "variabile": true
+   }
+  },
+  {
+   "n": 44,
+   "id": "3zs9zc",
+   "azienda": "Humanitas",
+   "titolo": "Infermiere/a Strumentista | Blocco Operatorio",
+   "url": "https://jobs.humanitas.it/job/Rozzano-Infermierea-Strumentista-Blocco-Operatorio-Mila-20089/1358694857/",
+   "fisso": {
+    "da": 29500,
+    "a": 29500,
+    "variabile": true
+   }
+  },
+  {
+   "n": 45,
+   "id": "smjysg",
+   "azienda": "Humanitas",
+   "titolo": "Infermiere/a | Endoscopia",
+   "url": "https://jobs.humanitas.it/job/Rozzano-Infermierea-Endoscopia-Mila-20089/1362652557/",
+   "fisso": {
+    "da": 28400,
+    "a": 28400,
+    "variabile": true
+   }
+  },
+  {
+   "n": 46,
+   "id": "1nud8o4",
+   "azienda": "Ferrari",
+   "titolo": "CRM & Client Data Specialist (Maranello)",
+   "url": "https://jobs.ferrari.com/job/Maranello-CRM-&-Client-Data-Specialist-%28Maranello%29/1381538955/",
+   "nonPubblicabile": "pacchetto totale con variabile"
+  },
+  {
+   "n": 47,
+   "id": "t825se",
+   "azienda": "Ferrari",
+   "titolo": "Cost Engineering Analyst - Hybrid Systems (Maranello)",
+   "url": "https://jobs.ferrari.com/job/Maranello-Cost-Engineering-Analyst-Hybrid-Systems-%28Maranello%29/1374092255/",
+   "nonPubblicabile": "pacchetto totale con variabile"
+  },
+  {
+   "n": 48,
+   "id": "1nev8bs",
+   "azienda": "Ferrari",
+   "titolo": "Cost Engineering Analyst - Hybrid Systems (Maranello)",
+   "url": "https://jobs.ferrari.com/job/Maranello-Cost-Engineering-Analyst-Hybrid-Systems-%28Maranello%29/1374092355/",
+   "nonPubblicabile": "pacchetto totale con variabile"
+  },
+  {
+   "n": 49,
+   "id": "z523t4",
+   "azienda": "CNH",
+   "titolo": "Ingénieur/Concepteur de systèmes d'installation moteur",
+   "url": "https://join.cnh.com/job/Modena-Ing%C3%A9nieurConcepteur-de-syst%C3%A8mes-d&apos;installation-moteur/1373798055/",
+   "fisso": {
+    "da": 39000,
+    "a": 47000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 50,
+   "id": "18ashgm",
+   "azienda": "CNH",
+   "titolo": "PMO Achats P&S Monde",
+   "url": "https://join.cnh.com/job/Torino-PMO-Achats-P&S-Monde/1380973155/",
+   "fisso": {
+    "da": 60000,
+    "a": 92000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 51,
+   "id": "q3rm8i",
+   "azienda": "CNH",
+   "titolo": "Ingénieur principal - Équipe Châssis et Fixations",
+   "url": "https://join.cnh.com/job/Modena-Ing%C3%A9nieur-principal-%C3%89quipe-Ch%C3%A2ssis-et-Fixations/1373372955/",
+   "fisso": {
+    "da": 39000,
+    "a": 47000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 52,
+   "id": "188qiqc",
+   "azienda": "CNH",
+   "titolo": "Spécialiste junior de la trésorerie",
+   "url": "https://join.cnh.com/job/Torino-Sp%C3%A9cialiste-junior-de-la-tr%C3%A9sorerie/1374624255/",
+   "fisso": {
+    "da": 34125,
+    "a": 52325,
+    "variabile": true
+   }
+  },
+  {
+   "n": 53,
+   "id": "9mnfz4",
+   "azienda": "CNH",
+   "titolo": "Spécialiste en conformité commerciale",
+   "url": "https://join.cnh.com/job/Torino-Sp%C3%A9cialiste-en-conformit%C3%A9-commerciale/1375114155/",
+   "fisso": {
+    "da": 39000,
+    "a": 59800,
+    "variabile": true
+   }
+  },
+  {
+   "n": 54,
+   "id": "t698r8",
+   "azienda": "CNH",
+   "titolo": "BUSINESS INTELLIGENCE & PREISGESTALTUNG",
+   "url": "https://join.cnh.com/job/Torino-BUSINESS-INTELLIGENCE-&-PREISGESTALTUNG/1372795755/",
+   "fisso": {
+    "da": 55000,
+    "a": 65000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 55,
+   "id": "176w53y",
+   "azienda": "CNH",
+   "titolo": "Ingénieur système senior",
+   "url": "https://join.cnh.com/job/Torino-Ing%C3%A9nieur-syst%C3%A8me-senior/1351487755/",
+   "fisso": {
+    "da": 49000,
+    "a": 60000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 56,
+   "id": "mo6rr8",
+   "azienda": "OVS",
+   "titolo": "Assistant Store Manager OVS KIDS La Farga",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8697-assistant-store-manager-ovs-kids-la-farga-hospitalet-de-llobregat-l&language=it",
+   "nonPubblicabile": "lavoro in Spagna"
+  },
+  {
+   "n": 57,
+   "id": "g576oa",
+   "azienda": "Webuild",
+   "titolo": "Civil Marine Engineer",
+   "url": "https://jobs.webuildgroup.com/job/Rome-Civil-Marine-Engineer/1264715001/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 58,
+   "id": "1m5ebig",
+   "azienda": "Webuild",
+   "titolo": "Buyer",
+   "url": "https://jobs.webuildgroup.com/job/Messina-Buyer/1220601701/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 59,
+   "id": "3r7yse",
+   "azienda": "Webuild",
+   "titolo": "Responsabile Amministrazione del Personale",
+   "url": "https://jobs.webuildgroup.com/job/Messina-Responsabile-Amministrazione-del-Personale/1283327701/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 60,
+   "id": "ina5ee",
+   "azienda": "Webuild",
+   "titolo": "Ingegnere Meccanico Junior - Impianti e Macchine",
+   "url": "https://jobs.webuildgroup.com/job/Messina-Ingegnere-Meccanico-Junior-Impianti-e-Macchine/1262442801/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 61,
+   "id": "k0dxfk",
+   "azienda": "Webuild",
+   "titolo": "Planner",
+   "url": "https://jobs.webuildgroup.com/job/Messina-Planner/1261554801/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 62,
+   "id": "gap3i8",
+   "azienda": "Webuild",
+   "titolo": "Assistente di Cantiere",
+   "url": "https://jobs.webuildgroup.com/job/Messina-Assistente-di-Cantiere/1261569101/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 63,
+   "id": "11b0a7k",
+   "azienda": "Webuild",
+   "titolo": "Ispettore Controllo Ambientale",
+   "url": "https://jobs.webuildgroup.com/job/Messina-Ispettore-Controllo-Ambientale/1261551401/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 64,
+   "id": "14gn8he",
+   "azienda": "Webuild",
+   "titolo": "ASPP",
+   "url": "https://jobs.webuildgroup.com/job/Messina-ASPP/1261534301/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 65,
+   "id": "z97x5c",
+   "azienda": "Webuild",
+   "titolo": "Ispettore Controllo Qualità",
+   "url": "https://jobs.webuildgroup.com/job/Messina-Ispettore-Controllo-Qualit%C3%A0/1261543801/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 66,
+   "id": "10ps5sw",
+   "azienda": "Webuild",
+   "titolo": "Ingegnere Elettrico Junior - Impianti e Macchine",
+   "url": "https://jobs.webuildgroup.com/job/Messina-Ingegnere-Elettrico-Junior-Impianti-e-Macchine/1262224001/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 67,
+   "id": "1g71bfa",
+   "azienda": "Webuild",
+   "titolo": "Responsabile Planning",
+   "url": "https://jobs.webuildgroup.com/job/Roma-Responsabile-Planning/1266129201/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 68,
+   "id": "1uhbvbk",
+   "azienda": "Webuild",
+   "titolo": "Ingegnere Civile Marittimo",
+   "url": "https://jobs.webuildgroup.com/job/Roma-Ingegnere-Civile-Marittimo/1264714901/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 69,
+   "id": "9336jm",
+   "azienda": "Webuild",
+   "titolo": "Responsabile IT",
+   "url": "https://jobs.webuildgroup.com/job/Roma-Responsabile-IT/1268956601/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 70,
+   "id": "cu6p5g",
+   "azienda": "Webuild",
+   "titolo": "RSPP",
+   "url": "https://jobs.webuildgroup.com/job/Roma-RSPP/1274702301/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 71,
+   "id": "htw4m4",
+   "azienda": "Webuild",
+   "titolo": "Internal Audit Analyst",
+   "url": "https://jobs.webuildgroup.com/job/Roma-Internal-Audit-Analyst/1261636701/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 72,
+   "id": "84qas4",
+   "azienda": "Webuild",
+   "titolo": "Compliance Analyst",
+   "url": "https://jobs.webuildgroup.com/job/Roma-Compliance-Analyst/1261642801/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 73,
+   "id": "1h5w93k",
+   "azienda": "Webuild",
+   "titolo": "Responsabile Finanza e Assicurazioni",
+   "url": "https://jobs.webuildgroup.com/job/Roma-Responsabile-Finanza-e-Assicurazioni/1252564901/",
+   "nonPubblicabile": "comprende le componenti variabili"
+  },
+  {
+   "n": 74,
+   "id": "1xa8nn6",
+   "azienda": "EssilorLuxottica",
+   "titolo": "AFA Designer",
+   "url": "https://careers.essilorluxottica.com/job/Milano-AFA-Designer/1461110833/",
+   "fisso": {
+    "da": 43000,
+    "a": 55000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 75,
+   "id": "1ovpd0o",
+   "azienda": "EssilorLuxottica",
+   "titolo": "E-Commerce Merchandise Manager",
+   "url": "https://careers.essilorluxottica.com/job/Milano-E-Commerce-Merchandise-Manager/1445708933/",
+   "fisso": {
+    "da": 50000,
+    "a": 55000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 76,
+   "id": "1tbiv40",
+   "azienda": "EssilorLuxottica",
+   "titolo": "EHS Wearable - Electric, Electronics, Equipment, Products Manager",
+   "url": "https://careers.essilorluxottica.com/job/Milano-EHS-Wearable-Electric%2C-Electronics%2C-Equipment%2C-Products-Manager/1420212033/",
+   "fisso": {
+    "da": 52000,
+    "a": 68000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 77,
+   "id": "1xd8xk0",
+   "azienda": "EssilorLuxottica",
+   "titolo": "Commercial Strategy Coordinator",
+   "url": "https://careers.essilorluxottica.com/job/Milano-Commercial-Strategy-Coordinator/1444712733/",
+   "fisso": {
+    "da": 40000,
+    "a": 50000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 78,
+   "id": "14ki3ce",
+   "azienda": "EssilorLuxottica",
+   "titolo": "Data Scientist - Generative AI",
+   "url": "https://careers.essilorluxottica.com/job/Milano-Data-Scientist-Generative-AI/1462320533/",
+   "fisso": {
+    "da": 35000,
+    "a": 45000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 79,
+   "id": "phwqks",
+   "azienda": "EssilorLuxottica",
+   "titolo": "Data Engineer - AI Products",
+   "url": "https://careers.essilorluxottica.com/job/Milano-Data-Engineer-AI-Products/1462319333/",
+   "fisso": {
+    "da": 40000,
+    "a": 50000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 80,
+   "id": "ml6mxg",
+   "azienda": "EssilorLuxottica",
+   "titolo": "Signal Processing Manager",
+   "url": "https://careers.essilorluxottica.com/job/Milano-Signal-Processing-Manager/1409993533/",
+   "fisso": {
+    "da": 67000,
+    "a": 100000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 81,
+   "id": "1h9on70",
+   "azienda": "EssilorLuxottica",
+   "titolo": "Mechanical Design Leader Automation IT",
+   "url": "https://careers.essilorluxottica.com/job/Agordo-Mechanical-Design-Leader-Automation-IT/1437421933/",
+   "fisso": {
+    "da": 45000,
+    "a": 55000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 82,
+   "id": "1se3p2u",
+   "azienda": "EssilorLuxottica",
+   "titolo": "EMEA Quality Manager",
+   "url": "https://careers.essilorluxottica.com/job/Agordo-EMEA-Quality-Manager/1462727933/",
+   "fisso": {
+    "da": 65000,
+    "a": 80000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 83,
+   "id": "c3l1aa",
+   "azienda": "EssilorLuxottica",
+   "titolo": "Head of Logistics Automation",
+   "url": "https://careers.essilorluxottica.com/job/Sedico-Head-of-Logistics-Automation/1440169833/",
+   "fisso": {
+    "da": 70000,
+    "a": 85000,
+    "variabile": true
+   }
+  },
+  {
+   "n": 84,
+   "id": "1fderis",
+   "azienda": "Dolce & Gabbana",
+   "titolo": "Senior Client Advisor",
+   "url": "https://jobs.dolcegabbana.com/job/Milano-Senior-Client-Advisor-MI/1249403401/",
+   "fisso": {
+    "da": 32000,
+    "a": null,
+    "variabile": true
+   }
+  }
+ ]
+}
