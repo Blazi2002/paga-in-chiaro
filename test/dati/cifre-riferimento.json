@@ -1,5 +1,5 @@
 {
- "nota": "Set di riferimento delle cifre: 100 annunci nuovi (sources/verifica/campione-cifre-2026-12-21.json, stratificati per origine della cifra e periodo), etichettati a mano alla cieca il 21/12/2026 leggendo la pagina originale salvata nel repository privato (verifica/2026-12-21-cifre), senza guardare la cifra pubblicata. cifre = valori accettabili (basta uno); tipo: lordo (la pagina dice RAL, lordo o gross), netto, non detto. Parte sviluppo = n dispari, prova = n pari. Misura una tantum: le misure successive usano 100 annunci nuovi, quindi dopo la misura del 21/12 si guardano gli errori di entrambe le parti per correggere le regole.",
+ "nota": "Set di riferimento delle cifre: 100 annunci nuovi (sources/verifica/campione-cifre-2026-12-21.json, stratificati per origine della cifra e periodo), etichettati a mano alla cieca il 21/12/2026 leggendo la pagina originale salvata nel repository privato (verifica/2026-12-21-cifre), senza guardare la cifra pubblicata. cifre = valori accettabili (basta uno); tipo: lordo (la pagina dice RAL, lordo o gross), netto, non detto. Parte sviluppo = n dispari, prova = n pari. Misura una tantum: le misure successive usano 100 annunci nuovi, quindi dopo la misura del 21/12 si guardano gli errori di entrambe le parti per correggere le regole. Dal 22/12 (Christian, 09:06) un minimo si scrive con a: null e un massimo con da: null; mostrarli come cifra esatta è un errore. Tredici etichette aggiornate rileggendo la pagina salvata.",
  "creato": "2026-12-21",
  "campione": "sources/verifica/campione-cifre-2026-12-21.json",
  "commit": "7e713ff",
@@ -46,7 +46,7 @@
    "cifre": [
     {
      "da": 40000,
-     "a": 40000,
+     "a": null,
      "periodo": "anno"
     }
    ],
@@ -99,7 +99,7 @@
    "cifre": [
     {
      "da": 45000,
-     "a": 45000,
+     "a": null,
      "periodo": "anno"
     }
    ],
@@ -257,7 +257,7 @@
     },
     {
      "da": 28000,
-     "a": 28000,
+     "a": null,
      "periodo": "anno"
     }
    ],
@@ -480,7 +480,7 @@
    "cifre": [
     {
      "da": 60000,
-     "a": 60000,
+     "a": null,
      "periodo": "anno"
     }
    ],
@@ -492,7 +492,7 @@
    "cifre": [
     {
      "da": 35650,
-     "a": 35650,
+     "a": null,
      "periodo": "anno"
     }
    ],
@@ -540,7 +540,7 @@
    "cifre": [
     {
      "da": 1800,
-     "a": 1800,
+     "a": null,
      "periodo": "mese"
     }
    ],
@@ -762,7 +762,7 @@
    "cifre": [
     {
      "da": 13944,
-     "a": 13944,
+     "a": null,
      "periodo": "anno"
     }
    ],
@@ -834,7 +834,7 @@
    "cifre": [
     {
      "da": 27768.52,
-     "a": 27768.52,
+     "a": null,
      "periodo": "anno"
     }
    ],
@@ -896,7 +896,7 @@
    "cifre": [
     {
      "da": 30580.62,
-     "a": 30580.62,
+     "a": null,
      "periodo": "anno"
     }
    ],
@@ -987,7 +987,7 @@
    "cifre": [
     {
      "da": 900,
-     "a": 900,
+     "a": null,
      "periodo": "mese"
     }
    ],
@@ -1054,7 +1054,7 @@
    "cifre": [
     {
      "da": 41000,
-     "a": 41000,
+     "a": null,
      "periodo": "anno"
     }
    ],
@@ -1191,7 +1191,7 @@
    "cifre": [
     {
      "da": 9.75,
-     "a": 9.75,
+     "a": null,
      "periodo": "ora"
     }
    ],
@@ -1240,7 +1240,7 @@
    "cifre": [
     {
      "da": 38000,
-     "a": 38000,
+     "a": null,
      "periodo": "anno"
     }
    ],

@@ -1,0 +1,643 @@
+{
+ "creato": "2026-12-22",
+ "nota": "Cifre minime e massime (Christian, 22/12 09:06): annunci in cui la pagina dà un minimo (a: null), un massimo (da: null) o una fascia che la scheda mostrava come cifra esatta. Etichette lette sulla pagina. Sono casi scelti perché difficili: servono a non tornare indietro, non a stimare l'errore del sito.",
+ "annunci": [
+  {
+   "id": "vm452y",
+   "azienda": "CNH",
+   "titolo": "Globales P&S Einkauf-PMO",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 60000,
+     "a": 92000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "id": "1isiqq8",
+   "azienda": "CNH",
+   "titolo": "INTELLIGENCE D'AFFAIRES ET TARIFICATION",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 55000,
+     "a": 65000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "id": "mac85w",
+   "azienda": "CNH",
+   "titolo": "Ingeniero sénior de sistemas",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 49000,
+     "a": 60000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "id": "utgx6c",
+   "azienda": "Itinera",
+   "titolo": "Contract Manager",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 70000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "1leg3go",
+   "azienda": "IMA",
+   "titolo": "Tecnico di Montaggio e Processo_ Trasfer",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 26000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "1y1waj",
+   "azienda": "Amazon",
+   "titolo": "Data Center Engineering Operations Senio",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 34800,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "co0bdk",
+   "azienda": "Amazon",
+   "titolo": "Data Center Engineering Operations Techn",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 30900,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "dssaaq",
+   "azienda": "EssilorLuxottica",
+   "titolo": "Junior Mechanical Design & Digital Innov",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 30000,
+     "a": 40000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "69zna8",
+   "azienda": "Barilla",
+   "titolo": "IT Manufacturing & Purchasing Associate",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 40000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "1ldvv4m",
+   "azienda": "Amazon",
+   "titolo": "Graduate Area/Shift Manager - Pisa",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 38200,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "m0pkh8",
+   "azienda": "Club del Sole",
+   "titolo": "RESPONSABILE SPIAGGIA",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1500,
+     "a": 2000,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "id": "aktt0g",
+   "azienda": "Webuild",
+   "titolo": "Expert Commercial Italy",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": null,
+     "a": 55000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "ta6fzg",
+   "azienda": "Club del Sole",
+   "titolo": "ADDETTO/A SPIAGGIA",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1200,
+     "a": 2000,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "id": "3x2uv5",
+   "azienda": "Club del Sole",
+   "titolo": "RESPONSABILE SPIAGGIA",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 2000,
+     "a": 2500,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "id": "1inehdq",
+   "azienda": "Barilla",
+   "titolo": "Plant Senior Technologist",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 50000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "o9ardk",
+   "azienda": "EssilorLuxottica",
+   "titolo": "Advanced Manufacturing Engineering - Har",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 30000,
+     "a": 45000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "7uv5cw",
+   "azienda": "Dolce & Gabbana",
+   "titolo": "Deputy Store Director BOH",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 45000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "vu8rh8",
+   "azienda": "Barilla",
+   "titolo": "Mill Engineering and Technology Speciali",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 34000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "13vttly",
+   "azienda": "EssilorLuxottica",
+   "titolo": "Maintenance Engineer",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 40000,
+     "a": 55000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "vafsq0",
+   "azienda": "EssilorLuxottica",
+   "titolo": "Maintenance Engineer",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 35000,
+     "a": 50000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "187znrb",
+   "azienda": "Amazon",
+   "titolo": "Operations Human Resources Partner Inter",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1800,
+     "a": null,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "10zy2ao",
+   "azienda": "Technoprobe",
+   "titolo": "System Engineer",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 35000,
+     "a": 45000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "id": "2qsjm9",
+   "azienda": "Amazon",
+   "titolo": "Graduate Area/Shift Manager Cagliari",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 3183.33,
+     "a": null,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "dbx80p",
+   "azienda": "Amazon",
+   "titolo": "Operations Human Resources Partner Inter",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1800,
+     "a": null,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "4j9ai7",
+   "azienda": "Camunda",
+   "titolo": "Senior Sales Engineer - Italy",
+   "pubblicabile": false,
+   "nota": "1.000 € è un programma di benessere; per l'Italia la pagina non dà nessuna paga"
+  },
+  {
+   "id": "2tbwig",
+   "azienda": "Avio",
+   "titolo": "Responsabile Qualità Propulsione a Solid",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 55000,
+     "a": 60000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "wttkby",
+   "azienda": "Unipol",
+   "titolo": "Revenue Manager",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": null,
+     "a": 45000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "1lufl5c",
+   "azienda": "Pirelli",
+   "titolo": "Salesforce Developer",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 29500,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "1l6loqm",
+   "azienda": "Pirelli",
+   "titolo": "Vehicle Dynamic Test Driver",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 32000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "1m83vzk",
+   "azienda": "Pirelli",
+   "titolo": "Plant HSE Manager - RSPP",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 40000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "1w6cxsa",
+   "azienda": "Chiesi",
+   "titolo": "Upstream Biological Process, Lead Scientist",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 62000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "id": "34hiqa",
+   "azienda": "Chiesi",
+   "titolo": "R&D GRAPS Affiliate and Partnership Oversight Unit Head",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 62000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "id": "sx76xg",
+   "azienda": "Chiesi",
+   "titolo": "Global Supplier Quality Head",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 74000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "id": "1s1075i",
+   "azienda": "Synergie",
+   "titolo": "ADDETTA/O ALLE PULIZIE PART TIME - AVIANO (PN)",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 7.74,
+     "a": null,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "220iz6",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO / ADDETTA CERNITA L. 68/99 - VICINANZE VERZUOLO",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1534.52,
+     "a": null,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "kpge62",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A AL MAGAZZINO",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1674.9,
+     "a": null,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "ezsh02",
+   "azienda": "Synergie",
+   "titolo": "CARRELLISTA ESPERTO/A",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1956.4,
+     "a": null,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "q0pa2u",
+   "azienda": "Synergie",
+   "titolo": "IMPIEGATO/A LOGISTICO CON LINGUA INGLESE",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 25000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "1ff0mu2",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A AL MAGAZZINO",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1784,
+     "a": null,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "uwa2im",
+   "azienda": "Synergie",
+   "titolo": "ADDETTI/E MENSA PART-TIME – 18 ORE SETTIMANALI",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 8.67,
+     "a": null,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "dkqsbm",
+   "azienda": "Synergie",
+   "titolo": "EDUCATORE/EDUCATRICE SOCIO-PEDAGOGICO/A – CASTELFRANCO EMILIA (MO)",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 23325.71,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "x11ek2",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A FAST FOOD - PART TIME 24 ORE",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 8.81,
+     "a": null,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "1aqzjs2",
+   "azienda": "Synergie",
+   "titolo": "ADDETTI/E ALL'INVENTARIO | ROMA E GUIDONIA",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 9.75,
+     "a": null,
+     "periodo": "ora"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "yidu76",
+   "azienda": "Synergie",
+   "titolo": "PANETTIERE FORNAIO",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1671.42,
+     "a": null,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "rv417m",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A GDO - Supermercato",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1000,
+     "a": null,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "id": "1llp8iw",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A VENDITA",
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1691.7,
+     "a": null,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  }
+ ]
+}

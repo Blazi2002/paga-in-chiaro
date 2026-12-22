@@ -2,6 +2,7 @@
 // Confronta la cifra pubblicata con l'etichetta scritta a mano leggendo la pagina originale, senza guardare il
 // pubblicato (test/dati/cifre-riferimento.json). Errore = una qualsiasi di queste:
 //   cifra   — minimo o massimo diversi di oltre l'1% da tutte le cifre accettabili della pagina;
+//   estremo — la pagina dà un minimo o un massimo e la scheda mostra una cifra esatta, o il contrario (dal 22/12);
 //   periodo — anno, mese o ora sbagliato;
 //   netto_come_lordo — pubblicato lordo ma la pagina dice netto;
 //   da_non_pubblicare — la pagina non ha una paga fissa pubblicabile (solo OTE, solo provvigioni, solo netto...).
@@ -27,6 +28,11 @@ export function confronta(pub, e) {
     if (e.cifre.some((c) => stessaCifra(c))) errori.push('periodo');
     else if (e.cifre.some((c) => c.periodo === periodo)) errori.push('cifra');
     else errori.push('cifra', 'periodo');
+  }
+  // minimo o massimo mostrato come cifra esatta, o il contrario: errore (decisione di Christian del 22/12, 09:06)
+  if (!errori.length) {
+    const forma = (x) => (x.da == null ? 'massimo' : x.a == null ? 'minimo' : 'esatta o fascia');
+    if (!e.cifre.some((c) => c.periodo === periodo && stessaCifra(c) && forma(c) === forma(r))) errori.push('estremo');
   }
   // etichetta lordo/netto: conta come errore (decisione di Christian del 21/12, ore 16)
   // il tipo può dipendere dalla cifra: una cifra accettabile può avere il suo (es. annua senza "lordo", mensile "lorda")

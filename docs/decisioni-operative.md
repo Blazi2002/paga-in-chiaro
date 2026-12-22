@@ -189,7 +189,7 @@ Decisa da Christian il 21/12/2026 alle 19:43.
 
 1. **Cancello del giro notturno** (`scripts/controlla-qualita.mjs`, passo "Cancello di qualità" di aggiorna.yml).
    - Dopo la lettura e la classificazione, e prima di salvare, il giro confronta il pubblicato con i set di riferimento etichettati alla cieca:
-     - cifre: 98 annunci;
+     - cifre: 98 annunci, più 46 casi di minimi, massimi e fasce (dal 22/12). Un minimo o un massimo mostrato come cifra esatta è un errore (Christian, 22/12, 09:06);
      - settori: 576 annunci;
      - luoghi: 300 annunci;
      - modalità: 96 annunci;

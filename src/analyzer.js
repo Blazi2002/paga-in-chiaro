@@ -72,6 +72,8 @@ function eCifraDiStipendio(t, testo) {
   if (ESTERO.test(primaTutta)) return false;
   // OTE (on-target earnings) = fisso + variabile a obiettivo: non è la RAL
   if (/\bote\b|on[- ]target[- ]earning|target earning|guadagno a target/.test(primaTutta.slice(-40))) return false;
+  // "The Live Well program … scales to €1,000 annually", "Professional Growth: Up to €1,000 per year": un beneficio (Camunda, 22/12)
+  if (/(?:\bprogram\w*|professional growth|self-driven|learning budget)[^.\n]{0,45}(?:scales? to|up to)[^\d.\n]{0,8}$/.test(primaTutta)) return false;
   const prima = primaTutta.slice(-45);
   const dopo = testo.slice(t.end, t.end + 25).toLowerCase();
   const valuta = /(€|euro|eur)\s*$/.test(prima) || /^\s*(€|euro\b|eur\b)/.test(dopo);
@@ -121,7 +123,13 @@ function raggruppa(token, testo) {
     if (b) {
       const gap = testo.slice(a.end, b.start);
       // anche con "lordi"/"gross" tra cifra e legame: "between EUR 100.000 gross and EUR 125.000 gross" (misura cifre 21/12, n. 22)
-      if (gap.length <= 24 && /^\s*(?:€|euro|eur)?\s*(?:(?:lord[oia]|gross)\s+)?(?:-|–|—|\/|a|e|ed|fino a|fino ad|e i|e gli|ai|agli|to|and|et|à|und|bis)\s*(?:€|euro|eur)?\s*$/i.test(gap)) {
+      if (gap.length <= 24 && /^\s*(?:€|euro|eur)?\s*(?:(?:lord[oia]|gross)\s+)?(?:-|–|—|\/|a|ad|e|ed|fino a|fino ad|e i|e gli|ai|agli|to|and|et|à|y|und|bis)\s*(?:€|euro|eur)?\s*$/i.test(gap)) {
+        gruppi.push({ start: a.start, end: b.end, valori: [a.valore, b.valore] });
+        i++;
+        continue;
+      }
+      // "Retribuzione annua: 35.000€ 45.000€": il trattino manca, ma sono i due estremi (Technoprobe, 22/12)
+      if (/^\s*€\s{1,3}$/.test(gap) && /^\s*€/.test(testo.slice(b.end, b.end + 3)) && b.valore > a.valore && b.valore <= a.valore * 2 && a.valore >= 10000) {
         gruppi.push({ start: a.start, end: b.end, valori: [a.valore, b.valore] });
         i++;
         continue;
@@ -138,7 +146,14 @@ function raggruppa(token, testo) {
   return gruppi;
 }
 
-const SOLO_MINIMO = /(?:a partire da|minimum salary(?: for this (?:role|position))?(?: is)?|retribuzione minima per quest\w+ (?:posizione|ruolo) è (?:di|pari a)|no(?:t)? less than|start(?:s|ing)?\s+(?:at|from)|minim\w*(?:\s+(?:garantit\w*|annu\w*|lord\w*|previst\w*|d['i]\s?ingresso|di partenza))*(?:\s+(?:di|è|pari a))?|\b(?:di |d')(?:partenza|ingresso)|\bda|\bfrom|almeno|at least|oltre|non inferiore a)(?:\s*\([^)]{0,30}\))?[\s:–—-]*(?:(?:€|euro|eur|circa|ca\.?)\s*)*$/;
+const SOLO_MINIMO = /(?:(?:superiore|maggiore) (?:a|di)|più di|more than|a partire da(?:i|gli|lle|ll')?|minimum salary(?: for this (?:role|position))?(?: is)?|retribuzione minima per quest\w+ (?:posizione|ruolo) è (?:di|pari a)|no(?:t)? (?:be )?(?:less|lower) than|upwards of|non meno di|non (?:sarà |è |potrà essere |può essere )?inferiore a(?:d)?|starting from an? (?:annual )?gross (?:annual )?salary of|\bab\b|mindestens|à partir de|au moins|a partir de|al menos|desde|start(?:s|ing)?\s+(?:at|from)|minim\w*(?:\s+(?:garantit\w*|annu\w*|lord\w*|previst\w*|d['i]\s?ingresso|di partenza))*(?:\s+(?:di|è|pari a))?|\b(?:di |d')(?:partenza|ingresso)|\bda|\bfrom|almeno|at least|oltre|non inferiore a)(?:\s*\([^)]{0,30}\))?[\s:–—-]*(?:(?:€|euro|eur|circa|ca\.?)\s*)*$/;
+
+// "The minimum gross base salary for this position: Milan, ITA - 44,900.00 EUR" (Amazon), "La retribuzione annua lorda minima sarà di € 26.000" (IMA):
+// tra la parola e la cifra può esserci un luogo o un verbo, mai un'altra cifra (controllo del 22/12 su tutte le fonti)
+const MINIMO_FRASE = /(?:minimum (?:(?:gross|annual|base|yearly|monthly|starting) )*(?:salary|pay|compensation)|(?:retribuzione|ral|stipendio|compenso)(?: (?:annu\w+|lord\w+|mensile|base|fiss\w+))* minim[ao])[^\d€]{0,90}(?:€|euro|eur)?\s*$/;
+// "The minimum gross annual base salary for this position is listed below. […] Italy - 47,100 EUR gross annually": lo dice una volta per tutto l'annuncio
+const MINIMO_SOTTO = /minimum (?:(?:gross|annual|base) )*salary for this (?:position|role) is listed below|retribuzione (?:(?:annua|lorda|base) )*minima per questa posizione è indicata di seguito/i;
+const MASSIMO = /(?:fino a|fino ad|up to|massim\w*(?: di)?|max\.?|tetto di|non (?:superiore|oltre) a?i?|maximum(?: of)?|no(?:t)? more than|not exceeding|bis zu|jusqu'à|hasta)\s*(?:€|euro|eur)?\s*$/;
 
 function descriviGruppo(g, testo) {
   const prima = testo.slice(Math.max(0, g.start - 90), g.start).toLowerCase();
@@ -174,10 +189,10 @@ function descriviGruppo(g, testo) {
   let da = min;
   let a = g.valori.length > 1 ? max : min;
   if (g.valori.length === 1) {
-    if (/(?:fino a|fino ad|up to|massim\w*(?: di)?|max\.?|tetto di)\s*(?:€|euro)?\s*$/.test(prima)) da = null;
+    if (MASSIMO.test(prima)) da = null;
     // "a partire da: 39.000€", "RAL a partire da - 32.000 €", "starting from: 45.000€", "at least EUR 54.000", "RAL di partenza: € 29.685":
     // è un minimo e in scheda si legge "da" (Recordati, Reale Mutua, BCG, Diasorin: decisione di Christian del 21/12)
-    else if (SOLO_MINIMO.test(prima)) a = null;
+    else if (SOLO_MINIMO.test(prima) || MINIMO_FRASE.test(testo.slice(Math.max(0, g.start - 190), g.start).toLowerCase()) || MINIMO_SOTTO.test(testo)) a = null;
     // "40K+", "30.000 € in su", "35.000 € e oltre"; non "35.000 € + bonus"
     else if (/^\+(?!\s*(?:bonus|variab|benefit|mbo|premi|incentiv|welfare|auto|ticket|buoni|provvig))(?=[\s.,;)]|$)|^\s*(?:€|euro|eur)?\s*(?:lord\w*\s*)?(?:annu\w*\s*)?(?:in su\b|a salire\b|e oltre\b|minim[oi]\b)/.test(dopo)) a = null;
   }
@@ -237,7 +252,7 @@ function trovaOrario(testo) {
 
 export function analizza(testoGrezzo) {
   // sostituzioni a parità di lunghezza: le posizioni restano valide sul testo originale
-  const testo = String(testoGrezzo || '').replace(/ /g, ' ').replace(/[’‘`´]/g, "'").replace(/€\./g, '€ ').replace(/\b(\d{1,2}), (\d{2}) ?(€|euro)/gi, '$1,$2 $3').replace(/\b(\d{1,3}\.\d{3})0(?=\s*(?:€|euro|eur\b|-|–|—))/gi, '$1 ').replace(/\b(\d{1,3})'(\d{3})\b/g, '$1.$2').replace(/\b(\d{1,3}) \.(\d{3})(?=\s*(?:€|euro\b|-|–|—))/gi, '$1.$2 ').replace(/\b(\d{1,3}) mila\b/gi, (m, n) => `${n}k`.padEnd(m.length, ' '))
+  const testo = String(testoGrezzo || '').replace(/ /g, ' ').replace(/[’‘`´]/g, "'").replace(/€\./g, '€ ').replace(/\b(\d{1,2}), (\d{2}) ?(€|euro)/gi, '$1,$2 $3').replace(/\b(\d{1,3}\.\d{3})0(?=\s*(?:€|euro|eur\b|-|–|—))/gi, '$1 ').replace(/\b(\d{1,3})'(\d{3})\b/g, '$1.$2').replace(/\b(\d{1,3}) \.(\d{3})(?=\s*(?:€|eur\b|euro\b|-|–|—))/gi, '$1.$2 ').replace(/\b(\d{1,3}) mila\b/gi, (m, n) => `${n}k`.padEnd(m.length, ' '))
     // indirizzi web ed email: i numeri dentro ("…/rs/503-FAP-074/…") non sono cifre
     .replace(/\bhttps?:\/\/\S+|\bwww\.\S+|\S+@\S+\.\w+/gi, (m) => ' '.repeat(m.length));
   const motivi = [];
@@ -253,7 +268,7 @@ export function analizza(testoGrezzo) {
   for (let i = 0; i < tutti.length - 1; i++) {
     const gap = testo.slice(tutti[i].end, tutti[i + 1].start);
     const valutaEstera = (t) => /[$£]\s*$/.test(testo.slice(Math.max(0, t.start - 3), t.start)) || /^\s*(?:usd|gbp|chf|\$)/i.test(testo.slice(t.end, t.end + 6));
-    if (ok[i] !== ok[i + 1] && !valutaEstera(tutti[i]) && !valutaEstera(tutti[i + 1]) && /^\s*(?:€|euro)?\s*(?:-|–|—|\/|a|e)\s*(?:€|euro)?\s*$/i.test(gap)) {
+    if (ok[i] !== ok[i + 1] && !valutaEstera(tutti[i]) && !valutaEstera(tutti[i + 1]) && /^\s*(?:€|euro)?\s*(?:-|–|—|\/|a|e|e i|e gli|y|und)\s*(?:€|euro)?\s*$/i.test(gap)) {
       const [x, y] = [tutti[i].valore, tutti[i + 1].valore];
       if (Math.max(x, y) / Math.min(x, y) < 3) ok[i] = ok[i + 1] = true;
     }

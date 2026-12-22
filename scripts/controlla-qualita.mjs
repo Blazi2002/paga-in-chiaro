@@ -3,7 +3,7 @@
 //
 // Per ogni indicatore (cifre, settori, luoghi, modalità, contratto) confronta il pubblicato di stanotte con i set di
 // riferimento etichettati a mano alla cieca:
-//   cifre    — test/dati/cifre-riferimento.json (cifra, periodo, etichetta lordo/netto, da non pubblicare);
+//   cifre    — test/dati/cifre-riferimento.json e test/dati/cifre-minimi-riferimento.json (cifra, periodo, etichetta lordo/netto, da non pubblicare);
 //   settori  — test/dati/settori-riferimento.json + settori-riferimento-2.json;
 //   luoghi   — test/dati/luoghi-riferimento.json;
 //   modalità — sources/verifica/decisioni-cieco-2026-12-21.json (campo modalita) e test/dati/modalita-orario-riferimento.json;
@@ -51,6 +51,12 @@ export function setDiRiferimento() {
   for (const e of rc.etichette) {
     if (e.escluso) continue;
     sets.cifre.push({ id: cc.get(e.n), giudica: (a) => { const r = confrontaCifra(a, e); return r.errori.length ? { ok: false, tipo: r.errori.join('+') } : { ok: true }; } });
+  }
+  // minimi, massimi e fasce mostrati come cifra esatta (Christian, 22/12 09:06)
+  const giaCifre = new Set(sets.cifre.map((v) => v.id));
+  for (const e of leggi('test/dati/cifre-minimi-riferimento.json').annunci) {
+    if (giaCifre.has(e.id)) continue;
+    sets.cifre.push({ id: e.id, giudica: (a) => { const r = confrontaCifra(a, e); return r.errori.length ? { ok: false, tipo: r.errori.join('+') } : { ok: true }; } });
   }
   // settori: i due set (se un annuncio è in entrambi vale l'etichetta più recente)
   const visti = new Map();

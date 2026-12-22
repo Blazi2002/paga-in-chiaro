@@ -36,7 +36,8 @@ export function retribuzione(da, a, periodo, valuta) {
   const min = Number(da) || null;
   const max = Number(a) || null;
   if (!min && !max) return null;
-  return { da: min ?? max, a: max ?? min, periodo, valuta: 'EUR' };
+  // un estremo solo nel campo: è un minimo o un massimo, non una cifra esatta (Christian, 22/12 09:06)
+  return { da: min, a: max, periodo, valuta: 'EUR' };
 }
 
 // errori di rete gestiti dentro un lettore (che poi restituisce 0 annunci): finiscono nel riepilogo della fonte
@@ -476,6 +477,13 @@ export function luogoJsonLd(jp) {
 }
 // la pagina in cache ha un luogo senza comune ("Puglia, BA, IT"): la rileggiamo una volta con il lettore nuovo
 export const luogoDaRileggere = (c) => Boolean(c?.grezzo && !c.rl && /^[^,|]+,\s*[A-Z]{2},\s*IT$/.test(String(c.grezzo.luogo || '').trim()) && !comuneEsatto(String(c.grezzo.luogo).split(',')[0]));
+// "Retribuzione Lorda Minimo 9.75 all'ora" (Synergie): nei dati strutturati c'è solo un valore, la pagina dice che è un minimo
+export function estremoDaPagina(html, r) {
+  if (!r || r.da == null || r.da !== r.a) return r;
+  const t = htmlInTesto(String(html).replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')).replace(/\s+/g, ' ');
+  const v = (t.match(/Retribuzione Lorda\s*:?\s*(Minim[oa]|Massim[oa])\s+\d/i) || [])[1];
+  return !v ? r : /^min/i.test(v) ? { ...r, a: null } : { ...r, da: null };
+}
 function salarioJsonLd(jp) {
   const b = jp.baseSalary;
   if (!b) return null;
@@ -875,7 +883,8 @@ export async function sitemap(az, ctx = {}) {
     const superata = c && c.v !== VERSIONE_LETTORE && !(c.grezzo && 'scade' in c.grezzo);
     const rileggiLuogo = luogoDaRileggere(c);
     // si rilegge solo questa fonte quando il lettore impara un campo nuovo della sua pagina (Campari e CNH: modalità, 22/12)
-    const rileggiCampi = Boolean(c && az.versioneCampi && c.vc !== az.versioneCampi);
+    // (az.rileggiEsatte: solo le pagine con una cifra sola; Synergie, 22/12)
+    const rileggiCampi = Boolean(c && az.versioneCampi && c.vc !== az.versioneCampi && (!az.rileggiEsatte || (c.grezzo?.retribuzione && c.grezzo.retribuzione.da === c.grezzo.retribuzione.a)));
     if (!c || superata || rileggiLuogo || rileggiCampi || (lastmod && c.lastmod !== lastmod)) {
       if (nuovi >= max || Date.now() > fine || erroriDiFila >= 15 || bloccato) {
         if (c?.grezzo) out.push(c.grezzo); // vecchia versione, ancora nel sitemap: la aggiorniamo la notte dopo
@@ -924,7 +933,7 @@ export function salarioDaPagina(html, az) {
   const g = htmlInTesto(String(html).replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')).replace(/\s+/g, ' ').match(new RegExp(az.salarioRe, 'i'))?.groups;
   if (!g?.da) return null;
   const num = (x) => (x ? Number(x.replace(/[.\s](?=\d{3}(?!\d))/g, '').replace(',', '.')) : null);
-  const r = retribuzione(num(g.da), num(g.a), /year|ann/i.test(g.periodo || '') ? 'anno' : /month|mes|mens/i.test(g.periodo || '') ? 'mese' : /hour|or[ae]/i.test(g.periodo || '') ? 'ora' : 'anno', 'EUR');
+  const r = retribuzione(num(g.da), num(g.a ?? g.da), /year|ann/i.test(g.periodo || '') ? 'anno' : /month|mes|mens/i.test(g.periodo || '') ? 'mese' : /hour|or[ae]/i.test(g.periodo || '') ? 'ora' : 'anno', 'EUR');
   return r && { ...r, origine: 'campo pagina' };
 }
 
@@ -957,7 +966,7 @@ export function daPaginaAnnuncio(html, url, az) {
       ...(remotoJsonLd(jp) ? { remoto: true } : {}),
       // az.orarioDaDati: il sito indica bene tempo pieno/parziale nei dati strutturati (JYSK)
       ...(az.orarioDaDati && /^(?:FULL|PART)_TIME$/.test([jp.employmentType].flat().join()) ? { tempoParziale: [jp.employmentType].flat().join() === 'PART_TIME' } : {}),
-      pubblicato: jp.datePosted, scade: isoOppure(jp.validThrough), retribuzione: salarioJsonLd(jp) || salarioDaPagina(html, az),
+      pubblicato: jp.datePosted, scade: isoOppure(jp.validThrough), retribuzione: estremoDaPagina(html, salarioJsonLd(jp) || salarioDaPagina(html, az)),
       reparto: reparto([jp.occupationalCategory].flat(), [jp.industry].flat()),
       contrattoCampo: contrattoDaPagina(html) || (/\bpermanent\b/i.test([jp.employmentType].flat().join(' ')) ? 'permanent' : null),
       ...(modalitaDaPagina(html) ? { modalitaCampo: modalitaDaPagina(html) } : {}),

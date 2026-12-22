@@ -6,7 +6,9 @@
       "sitemaps": [
         "https://www.synergie-italia.it/sitemap-jobs.xml"
       ],
-      "filtro": "/offerte-di-lavoro/.+-\\d+$"
+      "filtro": "/offerte-di-lavoro/.+-\\d+$",
+      "versioneCampi": 1,
+      "rileggiEsatte": true
     },
     {
       "nome": "Openjobmetis",
