@@ -1,0 +1,654 @@
+{
+ "creato": "2026-12-22",
+ "nota": "Non è un campione di misura: annunci con una cifra sola presa dal campo della pagina, riletti per vedere se il campo dice \"Minimo\" (Christian, 22/12 09:06).",
+ "campione": [
+  {
+   "n": 1,
+   "id": "14l0gm",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A ASSEMBLAGGIO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-assemblaggio-370743"
+  },
+  {
+   "n": 2,
+   "id": "17bq3gy",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "OPERAIO /A ASSEMBLAGGIO MECCANICO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/operaio-a-assemblaggio-meccanico-370742"
+  },
+  {
+   "n": 3,
+   "id": "1i2kaii",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A ALLE PULIZIE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-alle-pulizie-370683"
+  },
+  {
+   "n": 4,
+   "id": "1s1075i",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTA/O ALLE PULIZIE PART TIME - AVIANO (PN)",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettao-alle-pulizie-part-time-aviano-pn-370674"
+  },
+  {
+   "n": 5,
+   "id": "1at0fgs",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/ADDETTA MENSA PART TIME",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoaddetta-mensa-part-time-370662"
+  },
+  {
+   "n": 6,
+   "id": "220iz6",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO / ADDETTA CERNITA L. 68/99 - VICINANZE VERZUOLO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addetto-addetta-cernita-l-6899-vicinanze-verzuolo-370659"
+  },
+  {
+   "n": 7,
+   "id": "1gvxlz2",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTI/E ALLE PULIZIE INDUSTRIALI - VICINANZE DI GOVONE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettie-alle-pulizie-industriali-vicinanze-di-govone-370656"
+  },
+  {
+   "n": 8,
+   "id": "12zywq2",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTI/E PULIZIE - 25 ORE - IMOLA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettie-pulizie-25-ore-imola-370654"
+  },
+  {
+   "n": 9,
+   "id": "16ccnam",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "MAGAZZINIERE/A MULETTISTA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/magazzinierea-mulettista-370644"
+  },
+  {
+   "n": 10,
+   "id": "kpge62",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A AL MAGAZZINO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-magazzino-370638"
+  },
+  {
+   "n": 11,
+   "id": "1a7q2c4",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTI/E ALL'INVENTARIO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettie-allinventario-370637"
+  },
+  {
+   "n": 12,
+   "id": "1bqruzy",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A AL PICKING",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-picking-370615"
+  },
+  {
+   "n": 13,
+   "id": "18wdki2",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A REPARTO ORTOFRUTTA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-reparto-ortofrutta-370608"
+  },
+  {
+   "n": 14,
+   "id": "5d71jk",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A ALLESTIMENTO SCAFFALI E CASSE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-allestimento-scaffali-e-casse-370605"
+  },
+  {
+   "n": 15,
+   "id": "3a8heo",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A ALLESTIMENTO SCAFFALI E CASSE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-allestimento-scaffali-e-casse-370601"
+  },
+  {
+   "n": 16,
+   "id": "1qx4j52",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "GASTRONOMO/A",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/gastronomoa-370599"
+  },
+  {
+   "n": 17,
+   "id": "hs5o1q",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "GASTRONOMO/A",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/gastronomoa-370595"
+  },
+  {
+   "n": 18,
+   "id": "1o5iypq",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "NEOLAUREATO/A IN INGEGNERIA GESTIONALE - STAGE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/neolaureatoa-in-ingegneria-gestionale-stage-370587"
+  },
+  {
+   "n": 19,
+   "id": "pbuhug",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "AUTISTA CONSEGNATARIO/A PATENTE B",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/autista-consegnatarioa-patente-b-370576"
+  },
+  {
+   "n": 20,
+   "id": "1dzz9xu",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "RESPONSABILE DI SALA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/responsabile-di-sala-370571"
+  },
+  {
+   "n": 21,
+   "id": "ezsh02",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "CARRELLISTA ESPERTO/A",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/carrellista-espertoa-370569"
+  },
+  {
+   "n": 22,
+   "id": "q0pa2u",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "IMPIEGATO/A LOGISTICO CON LINGUA INGLESE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/impiegatoa-logistico-con-lingua-inglese-370535"
+  },
+  {
+   "n": 23,
+   "id": "1ff0mu2",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A AL MAGAZZINO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-magazzino-370531"
+  },
+  {
+   "n": 24,
+   "id": "1qvsjr6",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTI/ADDETTE MENSA SCOLASTICA - ROMA EST",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettiaddette-mensa-scolastica-roma-est-370494"
+  },
+  {
+   "n": 25,
+   "id": "t47lyq",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "MAGAZZINIERE/A MULETTISTA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/magazzinierea-mulettista-370466"
+  },
+  {
+   "n": 26,
+   "id": "ysoyoy",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "MAGAZZINIERE/A | UTILIZZO MULETTO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/magazzinierea-utilizzo-muletto-370463"
+  },
+  {
+   "n": 27,
+   "id": "p8rzao",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "UN/UNA STORE MANAGER - PRATO (PO)",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/ununa-store-manager-prato-po-370434"
+  },
+  {
+   "n": 28,
+   "id": "1ula3zs",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A REPARTO GASTRONOMIA - PART TIME",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-reparto-gastronomia-part-time-370291"
+  },
+  {
+   "n": 29,
+   "id": "uwa2im",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTI/E MENSA PART-TIME – 18 ORE SETTIMANALI",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettie-mensa-parttime-18-ore-settimanali-370261"
+  },
+  {
+   "n": 30,
+   "id": "qosjy2",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "STORE MANAGER",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/store-manager-370240"
+  },
+  {
+   "n": 31,
+   "id": "r3r316",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "SCAFFALISTA GDO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/scaffalista-gdo-370198"
+  },
+  {
+   "n": 32,
+   "id": "wudr4a",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A SUPPORTO INFORMATICO – HELP DESK",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-supporto-informatico-help-desk-370184"
+  },
+  {
+   "n": 33,
+   "id": "1l726yi",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A VENDITA - CAT. PROT. L.68/99",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-cat-prot-l6899-370142"
+  },
+  {
+   "n": 34,
+   "id": "dkqsbm",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "EDUCATORE/EDUCATRICE SOCIO-PEDAGOGICO/A – CASTELFRANCO EMILIA (MO)",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/educatoreeducatrice-sociopedagogicoa-castelfranco-emilia-mo-370129"
+  },
+  {
+   "n": 35,
+   "id": "1un3nyq",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "Addetto Mensa / Addetta Mensa",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addetto-mensa-addetta-mensa-370085"
+  },
+  {
+   "n": 36,
+   "id": "cnkckm",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "5 ADDETTI/E VENDITA - PRATO (PO)",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/5-addettie-vendita-prato-po-370064"
+  },
+  {
+   "n": 37,
+   "id": "1v2q2e6",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "Addetto/a mensa",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-mensa-370010"
+  },
+  {
+   "n": 38,
+   "id": "1bpg3xe",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "UN/UNA AIUTO CUOCO/A DI OSPEDALE - CAMAIORE (LUCCA)",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/ununa-aiuto-cuocoa-di-ospedale-camaiore-lucca-369956"
+  },
+  {
+   "n": 39,
+   "id": "i483s",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "CAPO REPARTO- SETTORE GDO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/capo-reparto-settore-gdo-369952"
+  },
+  {
+   "n": 40,
+   "id": "1332bhu",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTI/E INVENTARIO - CITTA' DI CASTELLO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettie-inventario-citta-di-castello-369923"
+  },
+  {
+   "n": 41,
+   "id": "1ofysye",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A MONTAGGIO SCAFFALI",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-montaggio-scaffali-369920"
+  },
+  {
+   "n": 42,
+   "id": "142b2mq",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTI/E INVENTARIO - SANSEPOLCRO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettie-inventario-sansepolcro-369919"
+  },
+  {
+   "n": 43,
+   "id": "vqtg9i",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "INFORMATICO - SVILUPPO SOFTWARE E APPLICAZIONI - FROSINONE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/informatico-sviluppo-software-e-applicazioni-frosinone-369901"
+  },
+  {
+   "n": 44,
+   "id": "x11ek2",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A FAST FOOD - PART TIME 24 ORE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-fast-food-part-time-24-ore-369897"
+  },
+  {
+   "n": 45,
+   "id": "imcvzm",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "TECNICO SANITARIO DI LABORATORIO BIOMEDICO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/tecnico-sanitario-di-laboratorio-biomedico-369874"
+  },
+  {
+   "n": 46,
+   "id": "15iyd9e",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "OSTETRICA/O",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/ostetricao-369869"
+  },
+  {
+   "n": 47,
+   "id": "ekdc9u",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A ALLESTIMENTO ORDINI PART-TIME",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-allestimento-ordini-parttime-369778"
+  },
+  {
+   "n": 48,
+   "id": "17tx0tm",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A CAFFETTERIA E SERVIZIO BAR PER PUNTO RISTORO ALL'INTERNO DI UN SUPERMERCATO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-caffetteria-e-servizio-bar-per-punto-ristoro-allinterno-di-un-supermercato-369027"
+  },
+  {
+   "n": 49,
+   "id": "edd2wk",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "TECNICO DI COMMESSA SENIOR",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/tecnico-di-commessa-senior-369587"
+  },
+  {
+   "n": 50,
+   "id": "1aqzjs2",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTI/E ALL'INVENTARIO | ROMA E GUIDONIA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettie-allinventario-roma-e-guidonia-369578"
+  },
+  {
+   "n": 51,
+   "id": "mdg3f4",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "CAMERIERE/ CAMERIERA AI PIANI",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/cameriere-cameriera-ai-piani-369500"
+  },
+  {
+   "n": 52,
+   "id": "1ugkei0",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A VENDITE SETTORE PROFUMERIA- CATEGORIE PROTETTE L.68/99",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendite-settore-profumeria-categorie-protette-l6899-369402"
+  },
+  {
+   "n": 53,
+   "id": "1rrk164",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "VICE STORE MANAGER",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/vice-store-manager-369392"
+  },
+  {
+   "n": 54,
+   "id": "rb4xuq",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "STORE MANAGER",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/store-manager-369384"
+  },
+  {
+   "n": 55,
+   "id": "1irqy9k",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "AIUTO CUOCO/A - PART TIME 30H",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/aiuto-cuocoa-part-time-30h-369349"
+  },
+  {
+   "n": 56,
+   "id": "1ogxykg",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A MENSA OSPEDALIERA - PART TIME 20H",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-mensa-ospedaliera-part-time-20h-369344"
+  },
+  {
+   "n": 57,
+   "id": "yidu76",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "PANETTIERE FORNAIO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/panettiere-fornaio-369279"
+  },
+  {
+   "n": 58,
+   "id": "cekztu",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "Addetto/a Vendita – Nuova Apertura Napoli",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-alle-vendite-369225"
+  },
+  {
+   "n": 59,
+   "id": "xzw3f6",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "TIROCINANTE ADDETTO/A ALLE VENDITE PART TIME - TRENTO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/tirocinante-addettoa-alle-vendite-part-time-trento-368967"
+  },
+  {
+   "n": 60,
+   "id": "rv417m",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A GDO - Supermercato",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-gdo-supermercato-368951"
+  },
+  {
+   "n": 61,
+   "id": "ob3f8i",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "Addetto/a controllo accesso musei Firenze centro",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-controllo-accesso-musei-firenze-centro-368923"
+  },
+  {
+   "n": 62,
+   "id": "1yarmry",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "RECEPTIONIST - CONOSCENZA INGLESE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/receptionist-conoscenza-inglese-368641"
+  },
+  {
+   "n": 63,
+   "id": "i3ufnw",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A BANCO BAR - ROMA CENTRO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-banco-bar-roma-centro-368583"
+  },
+  {
+   "n": 64,
+   "id": "1llp8iw",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A VENDITA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-368468"
+  },
+  {
+   "n": 65,
+   "id": "75i3o0",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A VENDITA - categoria protetta l. 68/99 art. 18 | Milano",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-categoria-protetta-l-6899-art-18-milano-368375"
+  },
+  {
+   "n": 66,
+   "id": "1wqfcu",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A VENDITA - categoria protetta l. 68/99 art. 1 | Milano",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-categoria-protetta-l-6899-art-1-milano-368373"
+  },
+  {
+   "n": 67,
+   "id": "1yh59n0",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "TIROCINIO ADDETTO/A BANCO GASTRONOMIA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/tirocinio-addettoa-banco-gastronomia-368138"
+  },
+  {
+   "n": 68,
+   "id": "klv2n6",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A VENDITE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendite-368085"
+  },
+  {
+   "n": 69,
+   "id": "upphgk",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A VENDITA - categoria protetta l. 68/99 art. 18 | Pesaro",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-categoria-protetta-l-6899-art-18-pesaro-368018"
+  },
+  {
+   "n": 70,
+   "id": "7sffge",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A VENDITA - categoria protetta l. 68/99 art. 1 | Piacenza",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-categoria-protetta-l-6899-art-1-piacenza-368008"
+  },
+  {
+   "n": 71,
+   "id": "g02h1q",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "Addetti/e Vendita GDO - DOMENICALE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettie-vendita-gdo-domenicale-367956"
+  },
+  {
+   "n": 72,
+   "id": "vns5do",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "Addetti/e Vendita GDO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettie-vendita-gdo-367954"
+  },
+  {
+   "n": 73,
+   "id": "4aqnb2",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A ALLE VENDITE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-alle-vendite-367806"
+  },
+  {
+   "n": 74,
+   "id": "1bvi8xq",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A VENDITA L.68/99 Art 1",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-l6899-art-1-367636"
+  },
+  {
+   "n": 75,
+   "id": "1dhvae4",
+   "fonte": "inrecruiting",
+   "azienda": "Avio",
+   "titolo": "Structural Analysis & Optimization Engineer - Intern",
+   "url": "https://zinrec.intervieweb.it/avio/jobs/structural-analysis-optimization-engineer-intern-159796/it/"
+  },
+  {
+   "n": 76,
+   "id": "q445d6",
+   "fonte": "lever",
+   "azienda": "Foresea Technologies",
+   "titolo": "Account Executive - Italy (Milano)",
+   "url": "https://jobs.lever.co/foresea-technologies/d8b2b1f5-0dd2-46e7-a43f-f7fbb7ffce66"
+  },
+  {
+   "n": 77,
+   "id": "v83yl6",
+   "fonte": "inrecruiting",
+   "azienda": "Avio",
+   "titolo": "Stage AI Engineer – Generative AI e Large Language Models",
+   "url": "https://zinrec.intervieweb.it/avio/jobs/stage-area-ingegneria-di-sistema-sviluppo-ai-sistemi-rag-e-agenti-128515/it/"
+  },
+  {
+   "n": 78,
+   "id": "12fa4x2",
+   "fonte": "lever",
+   "azienda": "Elty",
+   "titolo": "Finance & Administration Intern",
+   "url": "https://jobs.lever.co/elty/fab6bf8d-0cdb-48c5-ab3f-9c972fa44f4b"
+  },
+  {
+   "n": 79,
+   "id": "wofic3",
+   "fonte": "lever",
+   "azienda": "Prima",
+   "titolo": "Claims Handler - Riservato iscritti ART.1 L. 68/99",
+   "url": "https://jobs.eu.lever.co/prima/42e96432-b766-4cc8-9576-4837822e70fa"
+  },
+  {
+   "n": 80,
+   "id": "9kbhk7",
+   "fonte": "lever",
+   "azienda": "Prima",
+   "titolo": "Junior Claims Handler - Academy",
+   "url": "https://jobs.eu.lever.co/prima/0cb63ae3-9dde-4c19-97ae-695da9f9a306"
+  },
+  {
+   "n": 81,
+   "id": "1lug6cv",
+   "fonte": "lever",
+   "azienda": "Prima",
+   "titolo": "Claims Handler",
+   "url": "https://jobs.eu.lever.co/prima/69f53091-2c7c-4ec1-9d4b-4e0e3cd5fd1a"
+  }
+ ]
+}
