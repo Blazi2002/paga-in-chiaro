@@ -14,18 +14,21 @@
 /* carattere Archivo (licenza OFL) servito dal sito: nessuna richiesta a Google */
 @font-face{font-family:Archivo;src:url(assets/font/archivo-latin-ext-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:Archivo;src:url(assets/font/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#000,#f2f2f2);--grey:light-dark(#666,#9a9a9a);--rule:light-dark(#000,#f2f2f2)}
+@font-face{font-family:Stix;src:url(assets/font/stix-latin-600.woff2) format("woff2");font-weight:600 800;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121417);--ink:light-dark(#14161a,#eceef0);--grey:light-dark(#5c6168,#a3a9b1)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
-main{max-width:720px;margin:0 auto;padding:clamp(24px,5vw,64px) max(5vw,16px)}
-h1{font-variation-settings:"wdth" 112;font-weight:800;font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0 0 8px;border-top:6px solid var(--rule);padding-top:16px}
-h2{font-variation-settings:"wdth" 112;font-weight:800;font-size:22px;line-height:1.2;margin:32px 0 8px}
+main{max-width:720px;margin:0 auto;padding:clamp(20px,4vw,48px) max(5vw,16px)}
+h1,h2{font-family:Stix,"Times New Roman",Times,serif;font-weight:600;letter-spacing:-.012em}
+h1{font-size:clamp(33px,6vw,50px);line-height:1.04;margin:20px 0 10px;border-top:1px solid var(--ink);padding-top:20px}
+h2{font-size:25px;line-height:1.15;margin:34px 0 6px}
 p,li{max-width:66ch}
-.small{color:var(--grey);font-size:14px}
-a{color:inherit}
-footer{max-width:720px;margin:0 auto;padding:0 max(5vw,16px) 48px;font-size:14px;color:var(--grey)}
-footer p{border-top:2px solid var(--rule);padding-top:12px;margin:0}
+.small{color:var(--grey);font-size:14.5px}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+footer{max-width:720px;margin:0 auto;padding:0 max(5vw,16px) 48px;font-size:14.5px;color:var(--grey)}
+footer p{border-top:1px solid var(--ink);padding-top:12px;margin:0}
 </style>
 <link rel="canonical" href="https://pagainchiaro.it/privacy.html">
 <meta property="og:url" content="https://pagainchiaro.it/privacy.html">

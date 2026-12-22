@@ -34,6 +34,7 @@ Retribuzione in linea con il CCNL, possibilità di straordinari.`,
   },
 ];
 
+const DICE = { verde: 'Sì', giallo: 'In parte', rosso: 'No' }; // la paga è scritta?
 const TITOLI = { verde: 'Dice quanto paga', giallo: 'Lo dice a metà', rosso: 'Non dice quanto paga' };
 const PERIODI = { anno: 'all’anno', mese: 'al mese', ora: 'all’ora', giorno: 'al giorno' };
 
@@ -60,7 +61,7 @@ function bloccoCifra(r, testo) {
   }
   const tipo = c.tipo === 'non indicato' ? 'non dice se lordo o netto' : c.tipo;
   const mens = c.mensilita ? `, su ${c.mensilita} mensilità` : '';
-  return blocco('La cifra', `<span class="num">${cifraTesto(c)}</span><span class="sub">${PERIODI[c.periodo]}, ${tipo}${mens}</span><p class="excerpt">${estratto(testo, c)}</p>`);
+  return blocco('La cifra', `<mark class="num ev">${cifraTesto(c)}</mark><span class="sub">${PERIODI[c.periodo]}, ${tipo}${mens}</span><p class="excerpt">${estratto(testo, c)}</p>`);
 }
 
 function barre(offerta, minimo, sotto) {
@@ -118,7 +119,7 @@ function mostra() {
   }
   out.innerHTML = `
     <div class="verdict">
-      <div class="disc ${r.bollino}">${r.bollino[0].toUpperCase() + r.bollino.slice(1)}</div>
+      <div class="disc ${r.bollino}">${r.sottoMinimo ? 'Attenzione' : DICE[r.bollino]}</div>
       <div><h2>${r.sottoMinimo ? 'Cifra sotto il minimo della tabella' : TITOLI[r.bollino]}</h2><ul>${r.motivi.map((m) => `<li>${esc(m)}</li>`).join('')}</ul></div>
     </div>
     ${bloccoCifra(r, testo)}${bloccoContratto(r)}${bloccoNote(r)}${bloccoMail(r, testo)}`;

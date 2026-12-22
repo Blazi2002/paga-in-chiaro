@@ -54,7 +54,7 @@ export function schedaConcorso(a, { conSettore = false, aperto = false, match = 
   return `<article class="job concorso${aperto ? ' open' : ''}${match ? ' con-match' : ''}" data-id="${esc(a.id)}">
     ${match ? `<p class="match ${match.p >= 75 ? 'alto' : match.p >= 50 ? 'medio' : 'basso'}" title="Quanto l’annuncio fa per te"><b>${match.p}%</b><span>match</span></p>` : ''}
     <p class="tipo-concorso">Concorso pubblico</p>
-    <p class="ral lunga">${esc(c.testo)}</p>
+    <p class="ral lunga"><mark class="ev">${esc(c.testo)}</mark></p>
     <p class="ral-sub">${esc(c.sotto)}</p>
     ${conSettore && a.area ? `<p class="set-tag">${esc(a.area)}</p>` : ''}
     <h3>${esc(a.titolo)}</h3>

@@ -86,7 +86,7 @@ export function scheda(a, conSettore = false) {
   const badge = m ? `<p class="match ${m.p >= 75 ? 'alto' : m.p >= 50 ? 'medio' : 'basso'}" title="Quanto l’annuncio fa per te"><b>${m.p}%</b><span>match</span></p>` : '';
   return `<article class="job${aperto ? ' open' : ''}${m ? ' con-match' : ''}" data-id="${esc(a.id)}">
     ${badge}
-    <p class="ral">${esc(c.testo)}${a.extra ? ' <span class="extra" title="Oltre alla cifra fissa l’annuncio prevede un bonus o una parte variabile">+ variabile</span>' : ''}</p>
+    <p class="ral"><mark class="ev">${esc(c.testo)}</mark>${a.extra ? ' <span class="extra" title="Oltre alla cifra fissa l’annuncio prevede un bonus o una parte variabile">+ variabile</span>' : ''}</p>
     <p class="ral-sub">${esc(c.sotto)}</p>
     ${conSettore && a.area ? `<p class="set-tag">${esc(a.area)}</p>` : ''}
     <h3>${esc(a.titolo)}</h3>
@@ -200,8 +200,8 @@ function disegnaSettori(base) {
 }
 
 function gruppo(nome, lista, concorsi = false) {
-  // due annunci di aziende diverse, per dare un'idea del settore
-  const anteprima = anteprimaDi(lista);
+  // due o tre annunci (quante sono le colonne) di aziende diverse, per dare un'idea del settore
+  const anteprima = anteprimaDi(lista, window.matchMedia?.('(min-width: 1021px)').matches ? 3 : 2);
   return `<section class="gruppo" aria-label="${esc(nome)}">
     <div class="g-head">
       <div><h2>${esc(nome)}</h2><p>${concorsi ? `${lista.length === 1 ? '1 concorso' : `${numero(lista.length)} concorsi`}${nome === 'Concorsi pubblici' ? ', con la scadenza e i posti' : ''}` : `${annunci(lista.length)}, ${cercaStage() ? `rimborso mediano ${euro(medianaMese(lista))} al mese` : `RAL mediana ${kappa(mediana(lista))}`}`}</p></div>
@@ -531,7 +531,7 @@ function sincronizza() {
 
 function intestazione(stats) {
   // in apertura un numero solo, quello dei lavori
-  $('contatore').innerHTML = `<b>${numero(composizione(DATI.annunci).lavori)}</b> lavori dai siti delle aziende, tutti con la cifra${telefono() ? '' : ' scritta. Senza registrarsi'}.`;
+  $('contatore').innerHTML = `<b>${numero(composizione(DATI.annunci).lavori)}</b> lavori dai siti delle aziende, tutti con la cifra${telefono() ? '' : ' scritta'}.`;
   $('aggiornato').textContent = DATI.aggiornato ? `Aggiornato il ${dataLunga(DATI.aggiornato)}.` : '';
   if (DATI.esempio) {
     $('avviso').hidden = false;
@@ -554,7 +554,7 @@ export function initCerca(dati, stats) {
   for (const a of ann) for (const b of a.benefit) freq[b] = (freq[b] || 0) + 1;
   const benefit = Object.entries(freq).sort((a, b) => b[1] - a[1]).slice(0, 9).map(([b]) => b);
 
-  $('f-min').innerHTML = `<option value="0">${telefono() ? 'RAL minima' : 'Qualsiasi'}</option>` + SOGLIE.map((k) => `<option value="${k}">${telefono() ? 'da ' : ''}${euro(k * 1000)}</option>`).join('');
+  $('f-min').innerHTML = `<option value="0">Qualsiasi</option>` + SOGLIE.map((k) => `<option value="${k}">${euro(k * 1000)}</option>`).join('');
   $('f-benefit').innerHTML = benefit.map((b) => `<button type="button" class="chip" data-b="${esc(b)}" aria-pressed="false">${esc(b)}</button>`).join('');
 
   const daLink = leggiIndirizzo();
