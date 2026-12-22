@@ -29,6 +29,17 @@ data_it = grafici.data_it
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
 
 
+import subprocess as _sp
+
+
+def ora_dati():
+    """Ora italiana dell'ultimo salvataggio dei dati fatto dal giro notturno, dalla cronologia (non scritta a mano)."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    t = _sp.run(["git", "log", "-1", "--author=paga-in-chiaro-bot", "--grep=^Annunci aggiornati", "--format=%cI", "--", "data/jobs.json"], capture_output=True, text=True, cwd=RADICE).stdout.strip()
+    return datetime.fromisoformat(t).astimezone(ZoneInfo("Europe/Rome")).strftime("%-H:%M") if t else "ora non registrata"
+
+
 def n(x):
     return f"{x:,.0f}".replace(",", ".")
 
@@ -228,7 +239,7 @@ delle aziende e li rende confrontabili.</p>
 </div>
 <h3>Stato al {oggi}</h3>
 <ul>
-  <li><b>Il sito funziona</b> ed è aggiornato ogni notte in automatico (avvio esterno alle 3:07; il {oggi} dati pubblicati alle 3:55).</li>
+  <li><b>Il sito funziona</b> ed è aggiornato ogni notte in automatico (avvio esterno alle 3:07; il {oggi} dati pubblicati alle {ora_dati()}).</li>
   <li><b>Settori:</b> il metodo con l'AI (reparto dichiarato + modello Sonnet + regole) sbaglia il {pc(son[0])} sul set di riferimento nuovo, alla cieca,
       contro il {pc(regole_nuovo[0])} delle sole regole. È in produzione dal giro della notte del 22 dicembre.</li>
   <li><b>Luoghi:</b> {pc(luoghi.get('pesato', 0))} di errori sul set di riferimento di 300 annunci (dati pubblicati il {oggi}): <b>sopra l'obiettivo del 5%</b>.

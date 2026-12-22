@@ -1,0 +1,288 @@
+{
+ "data": "2026-12-22",
+ "campione": "sources/verifica/campione-sospesi-2026-12-22.json",
+ "decisioni": {
+  "1": {
+   "pagina": "25.000 lordi l’anno",
+   "giusto": true,
+   "motivo": "11,5–12 € all’ora per 40 ore valgono circa 25.000: campo e testo concordano"
+  },
+  "2": {
+   "pagina": "da 32.000 lordi l’anno, più provvigioni",
+   "giusto": true,
+   "motivo": "le provvigioni sono a parte"
+  },
+  "3": {
+   "pagina": "17.200–26.000 lordi l’anno",
+   "giusto": true,
+   "motivo": "il campo è la base, il testo riporta anche il totale con variabile"
+  },
+  "4": {
+   "pagina": "89.500–121.000 lordi l’anno",
+   "giusto": true,
+   "motivo": "esclusi bonus e commissioni, lo dice la pagina"
+  },
+  "5": {
+   "pagina": "fino a 35.000 lordi l’anno",
+   "giusto": false,
+   "motivo": "solo un massimo, mostrato come cifra fissa"
+  },
+  "6": {
+   "pagina": "28.000–32.000 lordi l’anno",
+   "giusto": true,
+   "motivo": "\"818\" è il numero di una legge"
+  },
+  "7": {
+   "pagina": "26.000 lordi l’anno",
+   "giusto": true,
+   "motivo": "\"fino a\" riguarda il bonus"
+  },
+  "8": {
+   "pagina": "non pubblicabile",
+   "giusto": false,
+   "motivo": "cifra con bonus incluso"
+  },
+  "9": {
+   "pagina": "non pubblicabile",
+   "giusto": false,
+   "motivo": "campo 45.000 l’anno, testo 3.500 al mese più trasferte"
+  },
+  "10": {
+   "pagina": "non pubblicabile",
+   "giusto": false,
+   "motivo": "solo netto, campo sbagliato"
+  },
+  "11": {
+   "pagina": "non pubblicabile",
+   "giusto": false,
+   "motivo": "cifra a regime: l’apprendista parte dall’80%"
+  },
+  "12": {
+   "pagina": "24.000–28.000 lordi l’anno",
+   "giusto": false,
+   "motivo": "il campo (1.300 al mese) è sbagliato"
+  },
+  "13": {
+   "pagina": "non pubblicabile",
+   "giusto": false,
+   "motivo": "1.600 al mese a tempo pieno, campo diverso"
+  },
+  "14": {
+   "pagina": "23.000–25.000 lordi l’anno",
+   "giusto": true,
+   "motivo": "\"25.000K\" è un refuso"
+  },
+  "15": {
+   "pagina": "30.000–35.000 lordi l’anno",
+   "giusto": true,
+   "motivo": "il premio del 5% è a parte"
+  },
+  "16": {
+   "pagina": "26.000–28.000 lordi l’anno",
+   "giusto": true,
+   "motivo": "campo e testo concordano"
+  },
+  "17": {
+   "pagina": "1.595–1.656 lordi al mese",
+   "giusto": false,
+   "motivo": "il campo dice 1.560"
+  },
+  "18": {
+   "pagina": "non pubblicabile",
+   "giusto": false,
+   "motivo": "9–10 € l’ora e 1.292,82 al mese: ore non dette"
+  },
+  "19": {
+   "pagina": "26.000–30.000 lordi l’anno, più provvigioni",
+   "giusto": true,
+   "motivo": "le provvigioni sono a parte"
+  },
+  "20": {
+   "pagina": "30.000–35.000 lordi l’anno",
+   "giusto": true,
+   "motivo": "stesso massimo nel campo e nel testo"
+  },
+  "21": {
+   "pagina": "fino a 50.000 lordi l’anno",
+   "giusto": false,
+   "motivo": "solo un massimo"
+  },
+  "22": {
+   "pagina": "1.689,63 lordi al mese per 14 mensilità",
+   "giusto": true,
+   "motivo": "sono 23.655 l’anno, dentro la fascia del campo"
+  },
+  "23": {
+   "pagina": "25.000 lordi l’anno, più provvigioni",
+   "giusto": true,
+   "motivo": "le provvigioni sono a parte"
+  },
+  "24": {
+   "pagina": "25.000–27.000 lordi l’anno, più commissioni",
+   "giusto": true,
+   "motivo": "le commissioni sono a parte"
+  },
+  "25": {
+   "pagina": "24.000–26.000 lordi l’anno",
+   "giusto": true,
+   "motivo": "\"variabile tra\" indica la fascia"
+  },
+  "26": {
+   "pagina": "49.000–60.000 lordi l’anno",
+   "giusto": false,
+   "motivo": "si leggeva solo il minimo"
+  },
+  "27": {
+   "pagina": "non pubblicabile",
+   "giusto": false,
+   "motivo": "cifra con bonus incluso"
+  },
+  "28": {
+   "pagina": "9.572 lordi l’anno, part-time",
+   "giusto": true,
+   "motivo": "cifra giusta per un part-time"
+  },
+  "29": {
+   "pagina": "non pubblicabile",
+   "giusto": false,
+   "motivo": "lavoro in Spagna"
+  },
+  "30": {
+   "pagina": "31.320–39.150 lordi l’anno",
+   "giusto": false,
+   "motivo": "la cifra letta comprende il variabile"
+  },
+  "31": {
+   "pagina": "30.000–45.000 lordi l’anno",
+   "giusto": true,
+   "motivo": "il testo separa fisso e variabile"
+  },
+  "32": {
+   "pagina": "da 25.731,81 lordi l’anno",
+   "giusto": true,
+   "motivo": "il testo è chiaro, il campo dice \"minimo 1.500 al mese\""
+  },
+  "33": {
+   "pagina": "25.000–30.000 lordi l’anno, più variabile",
+   "giusto": true,
+   "motivo": "il variabile è a parte"
+  },
+  "34": {
+   "pagina": "32.000–35.000 lordi l’anno",
+   "giusto": true,
+   "motivo": "\"up to 2\" sono i giorni da casa"
+  },
+  "35": {
+   "pagina": "17.200–26.000 lordi l’anno",
+   "giusto": true,
+   "motivo": "il campo è la base"
+  },
+  "36": {
+   "pagina": "45.000–55.000 lordi l’anno",
+   "giusto": false,
+   "motivo": "si leggeva solo il minimo"
+  },
+  "37": {
+   "pagina": "25.000–26.000 lordi l’anno, più provvigioni",
+   "giusto": true,
+   "motivo": "le provvigioni sono a parte"
+  },
+  "38": {
+   "pagina": "fino a 60.000 lordi l’anno",
+   "giusto": false,
+   "motivo": "solo un massimo"
+  },
+  "39": {
+   "pagina": "28.000–35.000 lordi l’anno",
+   "giusto": false,
+   "motivo": "il campo (1.600 al mese) è sbagliato"
+  },
+  "40": {
+   "pagina": "28.400 lordi l’anno",
+   "giusto": true,
+   "motivo": "\"fino a\" riguarda i compensi variabili"
+  },
+  "41": {
+   "pagina": "non pubblicabile",
+   "giusto": false,
+   "motivo": "cifra con variabile incluso"
+  },
+  "42": {
+   "pagina": "25.000–30.000 lordi l’anno, più provvigioni",
+   "giusto": true,
+   "motivo": "le provvigioni sono a parte"
+  },
+  "43": {
+   "pagina": "30.000–33.000 lordi l’anno",
+   "giusto": true,
+   "motivo": "stesso massimo nel campo e nel testo"
+  },
+  "44": {
+   "pagina": "30.000–35.000 lordi l’anno, più variabile",
+   "giusto": true,
+   "motivo": "il variabile è a parte"
+  },
+  "45": {
+   "pagina": "27.000–30.000 lordi l’anno",
+   "giusto": false,
+   "motivo": "il campo (1.600–1.900 al mese) non torna"
+  },
+  "46": {
+   "pagina": "27.000–32.000 lordi l’anno",
+   "giusto": false,
+   "motivo": "si leggeva solo il massimo"
+  },
+  "47": {
+   "pagina": "non pubblicabile",
+   "giusto": false,
+   "motivo": "pacchetto totale con variabile"
+  },
+  "48": {
+   "pagina": "28.000–30.000 lordi l’anno",
+   "giusto": true,
+   "motivo": "il testo separa fisso e variabile"
+  },
+  "49": {
+   "pagina": "65.000–80.000 lordi l’anno, più variabile",
+   "giusto": true,
+   "motivo": "il variabile è a parte"
+  },
+  "50": {
+   "pagina": "1.824,08 lordi al mese",
+   "giusto": true,
+   "motivo": "sono 23.713 l’anno, dentro la fascia del campo"
+  }
+ },
+ "riepilogo": {
+  "controllati": 50,
+  "giusti": 29,
+  "pesato": 0.413,
+  "perGruppo": {
+   "agenzie": {
+    "controllati": 25,
+    "giusti": 15,
+    "pesato": 0.418
+   },
+   "dirette": {
+    "controllati": 25,
+    "giusti": 14,
+    "pesato": 0.384,
+    "fonti": [
+     "Datadog",
+     "Deliveroo",
+     "Digital Pills",
+     "Dolce & Gabbana",
+     "Humanitas",
+     "Il Gabbiano Cooperativa Sociale",
+     "Ingeteam",
+     "Jensen Hughes",
+     "Leaf Space",
+     "Obicà Mozzarella Bar",
+     "Tailor&Fox",
+     "Target Italia"
+    ]
+   }
+  },
+  "conclusione": "Circa quattro sospesi su dieci avevano la cifra giusta: il controllo è troppo severo quando il variabile è scritto a parte, quando \"fino a\" riguarda un'altra voce e quando campo e testo dicono la stessa paga con periodi diversi."
+ }
+}
