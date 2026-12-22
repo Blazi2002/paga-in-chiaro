@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { analizza } from '../src/analyzer.js';
-import { controllaCoerenza, fissoScritto, esitoControllato, firmaCifra } from '../src/coerenza.js';
+import { controllaCoerenza, fissoScritto, orarioCorto, esitoControllato, firmaCifra } from '../src/coerenza.js';
 
 // come in normalizza(): cifra dal testo, oppure dal campo strutturato
 const dalTesto = (testo) => {
@@ -136,4 +136,12 @@ test('sospesi: se la cifra comprende il variabile ma la pagina scrive il fisso, 
   assert.deepEqual((({ da, a }) => ({ da, a }))(fissoScritto('retribuzione totale fino a €27.100 lordi annui composta da: - una retribuzione fissa di 26.650 euro lordi annui; - compensi variabili')), { da: 26650, a: 26650 });
   assert.deepEqual((({ da, a }) => ({ da, a }))(fissoScritto('OTE: €36,000 – €45,000 gross per year, of which base salary is €31,320 – €39,150.')), { da: 31320, a: 39150 });
   assert.equal(fissoScritto('RAL 30.000'), null);
+});
+
+test('sospesi, caso 3: con un turno corto la paga mensile piena resta sospesa (addetto mensa, 22/12)', () => {
+  const t = 'ADDETTO/A MENSA\nCCNL Turismo: 6° livello (retribuzione oraria lorda 8,60 euro) - Orario di lavoro: dal lunedì al venerdì, turni indicativi: 11:30-15:00 - Luogo: Roma';
+  const campo = { da: 1390, a: 1490, periodo: 'mese' };
+  assert.match(controllaCoerenza({ testo: t, ral: campo, campo, scritto: analizza(t).cifra })?.sospeso, /orario ridotto/);
+  assert.equal(orarioCorto('Orario di lavoro: 08.00-12.00 e 14.00-18.00'), false);
+  assert.equal(orarioCorto('Orario di lavoro: full time 3 turni (6-14, 14-22, 22-6)'), false);
 });

@@ -47,7 +47,7 @@ if (arg('--solo')) { const ids = new Set(JSON.parse(readFileSync(arg('--solo'), 
 const daFare = new Map();
 let confermati = 0; // risposte con definizioni vecchie ma settore non toccato: restano valide
 for (const a of target) {
-  if (!tutti && (settoreForzato(a.titolo) || settoreDaReparto(repartoUtile(a)))) continue;
+  if (!tutti && settoreForzato(a.titolo)) continue; // anche gli annunci col reparto: il titolo può valere di più (22/12)
   const k = chiaveCache(a, descr[a.id]?.d || '');
   if (!k || daFare.has(k)) continue;
   // in cache e valido: stesso modello, e definizioni uguali o cambiate solo in settori diversi dal suo

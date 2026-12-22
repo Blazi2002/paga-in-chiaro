@@ -75,6 +75,16 @@ function stessaPaga(x, y) {
   return my.some((f) => yd * f >= da * 0.99 && ya * f <= a * 1.01);
 }
 
+// orario di lavoro con una sola fascia di al massimo 5 ore
+export function orarioCorto(testo) {
+  const m = String(testo || '').match(/orari[oa]?(?: di lavoro)?\b[^.\n]{0,15}[\s\S]{0,140}/i);
+  if (!m || /full[\s-]?time|tempo pieno|\b(?:3[6-9]|40)\s*(?:h\b|ore)/i.test(testo)) return false;
+  const fasce = [...m[0].matchAll(/\b([01]?\d|2[0-4])[:.,]?([0-5]\d)?\s*(?:-|–|\/|alle(?: ore)?|a)\s*([01]?\d|2[0-4])[:.,]([0-5]\d)\b/g)];
+  if (fasce.length !== 1) return false;
+  const ore = (+fasce[0][3] + (+fasce[0][4] || 0) / 60) - (+fasce[0][1] + (+fasce[0][2] || 0) / 60);
+  return ore > 0 && ore <= 5;
+}
+
 const descrivi = (r) => `${r.da ?? ''}${r.a != null && r.a !== r.da ? `–${r.a}` : ''} ${r.periodo || ''}`.trim();
 
 // Regola scelta da Christian il 20/12 (opzione A, "sospendi solo se ambiguo"):
@@ -180,6 +190,11 @@ function esitoPosto(testo, p, ral) {
  */
 export function controllaCoerenza({ testo, ral, campo = null, scritto = null }) {
   const t = String(testo || '');
+  // un turno solo e corto ("dal lunedì al venerdì: 11:30-15:00", mensa): la paga mensile scritta è quella a tempo pieno, non torna con l'orario
+  // (30 annunci di agenzia controllati alla cieca il 22/12)
+  if (campo && scritto && campo.periodo !== scritto.periodo && orarioCorto(t)) {
+    return { sospeso: 'orario ridotto: la paga mensile sembra a tempo pieno', estratto: estratto(t, scritto.start, scritto.end) };
+  }
   // "818/84" è il numero di una legge, non una paga (Jensen Hughes)
   if (campo && scritto && /^\/\d{2,4}\b/.test(t.slice(scritto.end, scritto.end + 5)) && (scritto.a ?? scritto.da) < 1000) scritto = null;
   // il campo è il fisso e il testo riporta anche il totale con il variabile ("OTE 35.200–44.000, of which the base salary range is 17.200–26.000")

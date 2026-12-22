@@ -30,7 +30,12 @@ test('risposta del modello: settori fuori elenco o mancanti diventano Altro con 
 
 test('sistema misto: regola forzata, poi reparto, poi AI; confidenza bassa → la sua risposta, da guardare (22/12)', () => {
   assert.equal(settoreMisto({ forzato: 'Ristorazione e turismo', daReparto: 'Finanza e amministrazione', ai: { settore: 'Tech e IT', confidenza: 'alta' } }).settore, 'Ristorazione e turismo');
-  assert.equal(settoreMisto({ daReparto: 'Finanza e amministrazione', ai: { settore: 'Tech e IT', confidenza: 'alta' } }).settore, 'Finanza e amministrazione');
+  // dal 22/12 il titolo letto dal modello vale più del reparto, se il modello è sicuro
+  assert.equal(settoreMisto({ daReparto: 'Finanza e amministrazione', ai: { settore: 'Tech e IT', confidenza: 'alta' } }).settore, 'Tech e IT');
+  assert.equal(settoreMisto({ daReparto: 'Pulizie e servizi', ai: { settore: 'Finanza e amministrazione', confidenza: 'media' } }).metodo, 'ai-titolo');
+  assert.equal(settoreMisto({ daReparto: 'Finanza e amministrazione', ai: { settore: 'Tech e IT', confidenza: 'bassa' } }).settore, 'Finanza e amministrazione');
+  assert.equal(settoreMisto({ daReparto: 'Finanza e amministrazione', ai: { settore: 'Altro', confidenza: 'alta' } }).settore, 'Finanza e amministrazione');
+  assert.equal(settoreMisto({ daReparto: 'Finanza e amministrazione' }).settore, 'Finanza e amministrazione');
   assert.equal(settoreMisto({ ai: { settore: 'Tech e IT', confidenza: 'media' } }).settore, 'Tech e IT');
   assert.deepEqual(settoreMisto({ ai: { settore: 'Tech e IT', confidenza: 'bassa' } }), { settore: 'Tech e IT', metodo: 'ai-bassa', daGuardare: true });
   assert.equal(settoreMisto({ ai: { settore: 'Altro', confidenza: 'bassa' } }).settore, 'Altro');
@@ -125,4 +130,12 @@ test('stabilità dei settori (21/12): temperatura 0 in ogni richiesta, stessa ch
   assert.equal(corpi.length, 2);
   assert.ok(!('temperature' in corpi[1]));
   assert.ok(avvisiStabilita.some((x) => /temperature/.test(x)));
+});
+
+test('titolo contro reparto: sui 65 casi etichettati alla cieca il 22/12 il metodo in produzione non sbaglia', async () => {
+  const { readFileSync } = await import('node:fs');
+  const { annunci } = JSON.parse(readFileSync('sources/verifica/settori-titolo-reparto-2026-12-22.json', 'utf8'));
+  assert.ok(annunci.reduce((n, a) => n + a.annunci, 0) >= 50);
+  const sbagliati = annunci.filter((a) => !a.giusti.includes(settoreMisto({ daReparto: a.reparto, ai: { settore: a.modello, confidenza: a.confidenza } }).settore));
+  assert.deepEqual(sbagliati.map((a) => a.titolo), []);
 });

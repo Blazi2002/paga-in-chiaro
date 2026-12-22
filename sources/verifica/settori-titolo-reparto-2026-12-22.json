@@ -1,0 +1,578 @@
+{
+ "nota": "Titolo contro reparto (modifica B, Christian 22/12 08:00): 42 ruoli, 65 annunci in cui il settore dal reparto e quello dal titolo (regole o modello) non coincidono. Etichette scritte leggendo titolo, azienda e competenze, prima di vedere reparto e risposte.",
+ "annunci": [
+  {
+   "id": "1yak6g6",
+   "titolo": "Addetta/o alla Logistica",
+   "azienda": "Brico Center",
+   "annunci": 5,
+   "giusti": [
+    "Logistica e magazzino"
+   ],
+   "reparto": "Negozi e supermercati",
+   "titoloRegole": "Logistica e magazzino",
+   "modello": "Logistica e magazzino",
+   "confidenza": "alta"
+  },
+  {
+   "id": "corhq0",
+   "titolo": "Addetto/a reparto impasti settore alimentare",
+   "azienda": "Cigierre",
+   "annunci": 1,
+   "giusti": [
+    "Produzione e operai",
+    "Ristorazione e turismo"
+   ],
+   "reparto": "Ingegneria e R&D",
+   "titoloRegole": "Produzione e operai",
+   "modello": "Produzione e operai",
+   "confidenza": "media"
+  },
+  {
+   "id": "1pznylr",
+   "titolo": "Business Data Analyst",
+   "azienda": "Prima",
+   "annunci": 1,
+   "giusti": [
+    "Tech e IT"
+   ],
+   "reparto": "Vendite e business",
+   "titoloRegole": "Tech e IT",
+   "modello": "Tech e IT",
+   "confidenza": "media"
+  },
+  {
+   "id": "7cco4v",
+   "titolo": "Addetto/a al magazzino",
+   "azienda": "Leroy Merlin",
+   "annunci": 9,
+   "giusti": [
+    "Logistica e magazzino"
+   ],
+   "reparto": "Negozi e supermercati",
+   "titoloRegole": "Logistica e magazzino",
+   "modello": "Logistica e magazzino",
+   "confidenza": "alta"
+  },
+  {
+   "id": "r1rtpp",
+   "titolo": "Procurement Specialist (f/m/d)",
+   "azienda": "Axpo Italia",
+   "annunci": 1,
+   "giusti": [
+    "Logistica e magazzino"
+   ],
+   "reparto": "Assistenza clienti",
+   "titoloRegole": "Logistica e magazzino",
+   "modello": "Logistica e magazzino",
+   "confidenza": "alta"
+  },
+  {
+   "id": "4ew7k9",
+   "titolo": "Assistente Accoglienza Cliente",
+   "azienda": "Brico Center",
+   "annunci": 2,
+   "giusti": [
+    "Negozi e supermercati",
+    "Assistenza clienti"
+   ],
+   "reparto": "Negozi e supermercati",
+   "titoloRegole": "HR, legale e uffici",
+   "modello": "Negozi e supermercati",
+   "confidenza": "media"
+  },
+  {
+   "id": "14vw6hf",
+   "titolo": "ADDETTO/A ACCOGLIENZA",
+   "azienda": "Club del Sole",
+   "annunci": 5,
+   "giusti": [
+    "Ristorazione e turismo"
+   ],
+   "reparto": "Ristorazione e turismo",
+   "titoloRegole": "HR, legale e uffici",
+   "modello": "Ristorazione e turismo",
+   "confidenza": "alta"
+  },
+  {
+   "id": "w0nz50",
+   "titolo": "GUARDIANO/A NOTTURNO",
+   "azienda": "Club del Sole",
+   "annunci": 4,
+   "giusti": [
+    "Pulizie e servizi",
+    "Ristorazione e turismo"
+   ],
+   "reparto": "Ristorazione e turismo",
+   "titoloRegole": "Altro",
+   "modello": "Pulizie e servizi",
+   "confidenza": "alta"
+  },
+  {
+   "id": "1psn479",
+   "titolo": "AMMINISTRATIVO/A VILLAGGIO",
+   "azienda": "Club del Sole",
+   "annunci": 2,
+   "giusti": [
+    "HR, legale e uffici",
+    "Finanza e amministrazione"
+   ],
+   "reparto": "Ristorazione e turismo",
+   "titoloRegole": "Finanza e amministrazione",
+   "modello": "Finanza e amministrazione",
+   "confidenza": "media"
+  },
+  {
+   "id": "10vg3cd",
+   "titolo": "Venditore/Venditrice - Porte e Finestre",
+   "azienda": "Leroy Merlin",
+   "annunci": 1,
+   "giusti": [
+    "Negozi e supermercati"
+   ],
+   "reparto": "Negozi e supermercati",
+   "titoloRegole": "Vendite e business",
+   "modello": "Negozi e supermercati",
+   "confidenza": "alta"
+  },
+  {
+   "id": "9a8mds",
+   "titolo": "Contabile Specialista Fondi",
+   "azienda": "Objectway",
+   "annunci": 1,
+   "giusti": [
+    "Finanza e amministrazione"
+   ],
+   "reparto": "Pulizie e servizi",
+   "titoloRegole": "Finanza e amministrazione",
+   "modello": "Finanza e amministrazione",
+   "confidenza": "alta"
+  },
+  {
+   "id": "19jhte4",
+   "titolo": "Esperto in contabilità e fiscalità societaria e fiscalità titoli",
+   "azienda": "Objectway",
+   "annunci": 1,
+   "giusti": [
+    "Finanza e amministrazione"
+   ],
+   "reparto": "Pulizie e servizi",
+   "titoloRegole": "Finanza e amministrazione",
+   "modello": "Finanza e amministrazione",
+   "confidenza": "alta"
+  },
+  {
+   "id": "1e0zx4b",
+   "titolo": "H&S Expert",
+   "azienda": "Prima",
+   "annunci": 1,
+   "giusti": [
+    "Ingegneria e R&D"
+   ],
+   "reparto": "Finanza e amministrazione",
+   "titoloRegole": "Altro",
+   "modello": "Ingegneria e R&D",
+   "confidenza": "media"
+  },
+  {
+   "id": "8q5fsy",
+   "titolo": "Venditore/Venditrice",
+   "azienda": "Leroy Merlin",
+   "annunci": 1,
+   "giusti": [
+    "Negozi e supermercati"
+   ],
+   "reparto": "Negozi e supermercati",
+   "titoloRegole": "Vendite e business",
+   "modello": "Negozi e supermercati",
+   "confidenza": "alta"
+  },
+  {
+   "id": "1pxe83",
+   "titolo": "Addetto alle pulizie appartenente alle Categorie Protette (Legge 68/99) Monza",
+   "azienda": "Equalis Cooperativa Sociale",
+   "annunci": 1,
+   "giusti": [
+    "Pulizie e servizi"
+   ],
+   "reparto": "HR, legale e uffici",
+   "titoloRegole": "Pulizie e servizi",
+   "modello": "Pulizie e servizi",
+   "confidenza": "alta"
+  },
+  {
+   "id": "111b2zi",
+   "titolo": "Marketplace Operations Intern (x/f/m)",
+   "azienda": "Doctolib",
+   "annunci": 1,
+   "giusti": [
+    "Vendite e business",
+    "Marketing e design",
+    "Altro",
+    "Assistenza clienti"
+   ],
+   "reparto": "Assistenza clienti",
+   "titoloRegole": "Altro",
+   "modello": "Vendite e business",
+   "confidenza": "media"
+  },
+  {
+   "id": "meuzew",
+   "titolo": "Venditore/Venditrice- Comfort e Smart Home",
+   "azienda": "Leroy Merlin",
+   "annunci": 1,
+   "giusti": [
+    "Negozi e supermercati"
+   ],
+   "reparto": "Negozi e supermercati",
+   "titoloRegole": "Vendite e business",
+   "modello": "Negozi e supermercati",
+   "confidenza": "alta"
+  },
+  {
+   "id": "nbahsc",
+   "titolo": "Senior Electrical Engineer - AI Accelerator Boards",
+   "azienda": "Axelera AI",
+   "annunci": 1,
+   "giusti": [
+    "Ingegneria e R&D"
+   ],
+   "reparto": "Tech e IT",
+   "titoloRegole": "Tech e IT",
+   "modello": "Ingegneria e R&D",
+   "confidenza": "alta"
+  },
+  {
+   "id": "1qvxyh4",
+   "titolo": "Growth Tech Lead",
+   "azienda": "Satispay",
+   "annunci": 1,
+   "giusti": [
+    "Tech e IT",
+    "Marketing e design",
+    "Consulenza e progetti"
+   ],
+   "reparto": "Marketing e design",
+   "titoloRegole": "Altro",
+   "modello": "Tech e IT",
+   "confidenza": "media"
+  },
+  {
+   "id": "gal45g",
+   "titolo": "Mixed Signal Modeling and Verification Engineer",
+   "azienda": "Cirrus Logic",
+   "annunci": 1,
+   "giusti": [
+    "Ingegneria e R&D"
+   ],
+   "reparto": "Tech e IT",
+   "titoloRegole": "Ingegneria e R&D",
+   "modello": "Ingegneria e R&D",
+   "confidenza": "alta"
+  },
+  {
+   "id": "17idv3v",
+   "titolo": "AML Specialist - Idealista Mediazione Creditizia",
+   "azienda": "Idealista",
+   "annunci": 1,
+   "giusti": [
+    "Finanza e amministrazione",
+    "HR, legale e uffici"
+   ],
+   "reparto": "HR, legale e uffici",
+   "titoloRegole": "Finanza e amministrazione",
+   "modello": "Finanza e amministrazione",
+   "confidenza": "media"
+  },
+  {
+   "id": "gxxmju",
+   "titolo": "Stage Risorse Umane Negozio",
+   "azienda": "Leroy Merlin",
+   "annunci": 2,
+   "giusti": [
+    "HR, legale e uffici"
+   ],
+   "reparto": "Negozi e supermercati",
+   "titoloRegole": "Negozi e supermercati",
+   "modello": "HR, legale e uffici",
+   "confidenza": "alta"
+  },
+  {
+   "id": "vv7pzj",
+   "titolo": "Junior Events & Communication Specialist (Categorie Protette L. 68/99) - Remote",
+   "azienda": "Agile Lab",
+   "annunci": 1,
+   "giusti": [
+    "Marketing e design"
+   ],
+   "reparto": "HR, legale e uffici",
+   "titoloRegole": "Marketing e design",
+   "modello": "Marketing e design",
+   "confidenza": "alta"
+  },
+  {
+   "id": "pviwo8",
+   "titolo": "Integration & Solution Specialist - Welfare",
+   "azienda": "Satispay",
+   "annunci": 1,
+   "giusti": [
+    "Tech e IT",
+    "Consulenza e progetti"
+   ],
+   "reparto": "Vendite e business",
+   "titoloRegole": "Altro",
+   "modello": "Tech e IT",
+   "confidenza": "media"
+  },
+  {
+   "id": "55d9js",
+   "titolo": "Analista Organizzativo",
+   "azienda": "Objectway",
+   "annunci": 1,
+   "giusti": [
+    "Consulenza e progetti",
+    "HR, legale e uffici"
+   ],
+   "reparto": "Pulizie e servizi",
+   "titoloRegole": "Altro",
+   "modello": "Consulenza e progetti",
+   "confidenza": "media"
+  },
+  {
+   "id": "wogdgi",
+   "titolo": "Design Verification Engineer",
+   "azienda": "Cirrus Logic",
+   "annunci": 1,
+   "giusti": [
+    "Ingegneria e R&D"
+   ],
+   "reparto": "Tech e IT",
+   "titoloRegole": "Ingegneria e R&D",
+   "modello": "Ingegneria e R&D",
+   "confidenza": "alta"
+  },
+  {
+   "id": "tqhbge",
+   "titolo": "Digital Design Engineer",
+   "azienda": "Cirrus Logic",
+   "annunci": 1,
+   "giusti": [
+    "Ingegneria e R&D"
+   ],
+   "reparto": "Tech e IT",
+   "titoloRegole": "Ingegneria e R&D",
+   "modello": "Ingegneria e R&D",
+   "confidenza": "alta"
+  },
+  {
+   "id": "hvfcu8",
+   "titolo": "Physical Design Engineer",
+   "azienda": "Cirrus Logic",
+   "annunci": 1,
+   "giusti": [
+    "Ingegneria e R&D"
+   ],
+   "reparto": "Tech e IT",
+   "titoloRegole": "Ingegneria e R&D",
+   "modello": "Ingegneria e R&D",
+   "confidenza": "alta"
+  },
+  {
+   "id": "zjyyub",
+   "titolo": "Data Scientist",
+   "azienda": "Prima",
+   "annunci": 2,
+   "giusti": [
+    "Tech e IT"
+   ],
+   "reparto": "Finanza e amministrazione",
+   "titoloRegole": "Tech e IT",
+   "modello": "Tech e IT",
+   "confidenza": "alta"
+  },
+  {
+   "id": "nymd71",
+   "titolo": "Specialista Amministrazione del Personale",
+   "azienda": "Octopus Energy Italia",
+   "annunci": 1,
+   "giusti": [
+    "HR, legale e uffici"
+   ],
+   "reparto": "HR, legale e uffici",
+   "titoloRegole": "Finanza e amministrazione",
+   "modello": "HR, legale e uffici",
+   "confidenza": "alta"
+  },
+  {
+   "id": "vtzz7",
+   "titolo": "Senior System Engineer",
+   "azienda": "Mainstreaming",
+   "annunci": 1,
+   "giusti": [
+    "Tech e IT"
+   ],
+   "reparto": "Tech e IT",
+   "titoloRegole": "Ingegneria e R&D",
+   "modello": "Tech e IT",
+   "confidenza": "media"
+  },
+  {
+   "id": "1fo8aa6",
+   "titolo": "Electronic AIT (Assembly, Integration & Testing) Technician",
+   "azienda": "Revolv Space",
+   "annunci": 1,
+   "giusti": [
+    "Ingegneria e R&D",
+    "Tecnici ed edilizia",
+    "Produzione e operai"
+   ],
+   "reparto": "Produzione e operai",
+   "titoloRegole": "Tecnici ed edilizia",
+   "modello": "Produzione e operai",
+   "confidenza": "media"
+  },
+  {
+   "id": "elghak",
+   "titolo": "Mechanical AIT (Assembly, Integration & Testing) Technician",
+   "azienda": "Revolv Space",
+   "annunci": 1,
+   "giusti": [
+    "Ingegneria e R&D",
+    "Tecnici ed edilizia",
+    "Produzione e operai"
+   ],
+   "reparto": "Produzione e operai",
+   "titoloRegole": "Tecnici ed edilizia",
+   "modello": "Produzione e operai",
+   "confidenza": "media"
+  },
+  {
+   "id": "15kzd48",
+   "titolo": "Auditor Settore Beauty - ALSENO ( PC)",
+   "azienda": "Praesidium",
+   "annunci": 1,
+   "giusti": [
+    "Vendite e business",
+    "Marketing e design",
+    "Negozi e supermercati"
+   ],
+   "reparto": "Negozi e supermercati",
+   "titoloRegole": "Finanza e amministrazione",
+   "modello": "Negozi e supermercati",
+   "confidenza": "bassa"
+  },
+  {
+   "id": "scxm92",
+   "titolo": "Sales Advisor",
+   "azienda": "Var Group",
+   "annunci": 1,
+   "giusti": [
+    "Vendite e business"
+   ],
+   "reparto": "Vendite e business",
+   "titoloRegole": "Negozi e supermercati",
+   "modello": "Vendite e business",
+   "confidenza": "alta"
+  },
+  {
+   "id": "bfxho3",
+   "titolo": "Math, Physics & Engineering Graduates",
+   "azienda": "Prima",
+   "annunci": 1,
+   "giusti": [
+    "Tech e IT",
+    "Finanza e amministrazione"
+   ],
+   "reparto": "Finanza e amministrazione",
+   "titoloRegole": "Ingegneria e R&D",
+   "modello": "Finanza e amministrazione",
+   "confidenza": "media"
+  },
+  {
+   "id": "ox3ejn",
+   "titolo": "Quantitative Analyst (Math, Physics & Engineering degrees)",
+   "azienda": "Prima",
+   "annunci": 1,
+   "giusti": [
+    "Tech e IT",
+    "Finanza e amministrazione"
+   ],
+   "reparto": "Finanza e amministrazione",
+   "titoloRegole": "Ingegneria e R&D",
+   "modello": "Finanza e amministrazione",
+   "confidenza": "alta"
+  },
+  {
+   "id": "3rbhvs",
+   "titolo": "DORA Governance & TPRM Specialist",
+   "azienda": "Capco",
+   "annunci": 1,
+   "giusti": [
+    "Consulenza e progetti",
+    "Tech e IT",
+    "HR, legale e uffici",
+    "Finanza e amministrazione"
+   ],
+   "reparto": "Consulenza e progetti",
+   "titoloRegole": "Altro",
+   "modello": "Finanza e amministrazione",
+   "confidenza": "media"
+  },
+  {
+   "id": "18dnvz8",
+   "titolo": "ICT Risk Analyst",
+   "azienda": "Capco",
+   "annunci": 1,
+   "giusti": [
+    "Tech e IT",
+    "Consulenza e progetti",
+    "Finanza e amministrazione"
+   ],
+   "reparto": "Consulenza e progetti",
+   "titoloRegole": "Tech e IT",
+   "modello": "Finanza e amministrazione",
+   "confidenza": "media"
+  },
+  {
+   "id": "19f9ow5",
+   "titolo": "Customer Success Specialist",
+   "azienda": "Agile Lab",
+   "annunci": 1,
+   "giusti": [
+    "Assistenza clienti",
+    "Vendite e business",
+    "Consulenza e progetti"
+   ],
+   "reparto": "Vendite e business",
+   "titoloRegole": "Assistenza clienti",
+   "modello": "Assistenza clienti",
+   "confidenza": "media"
+  },
+  {
+   "id": "kc1gdh",
+   "titolo": "Capo Settore Supply Chain",
+   "azienda": "Brico Center",
+   "annunci": 1,
+   "giusti": [
+    "Logistica e magazzino"
+   ],
+   "reparto": "Negozi e supermercati",
+   "titoloRegole": "Negozi e supermercati",
+   "modello": "Logistica e magazzino",
+   "confidenza": "alta"
+  },
+  {
+   "id": "6ibxvs",
+   "titolo": "Project Manager - Financial Services",
+   "azienda": "Capco",
+   "annunci": 1,
+   "giusti": [
+    "Consulenza e progetti"
+   ],
+   "reparto": "Consulenza e progetti",
+   "titoloRegole": "Finanza e amministrazione",
+   "modello": "Consulenza e progetti",
+   "confidenza": "media"
+  }
+ ]
+}

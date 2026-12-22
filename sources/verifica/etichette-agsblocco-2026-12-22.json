@@ -1,0 +1,246 @@
+{
+ "nota": "30 annunci di agenzia sbloccati, letti sulla pagina originale (privato/verifica/2026-12-22-agsblocco) il 22/12. giusto: la cifra mostrata è quella della pagina e torna con contratto e orario.",
+ "annunci": [
+  {
+   "n": 1,
+   "id": "ezahii",
+   "titolo": "ADDETTO/A AI BOTTALI",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-ai-bottali-370027",
+   "mostrata": "1750-1750/mese",
+   "giusto": true
+  },
+  {
+   "n": 2,
+   "id": "1lq7xju",
+   "titolo": "ADDETTO/ADDETTA AL MAGAZZINO 3 TURNI - CONSELVE (PD)",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoaddetta-al-magazzino-3-turni-conselve-pd-369021",
+   "mostrata": "24500-27000/anno",
+   "giusto": true
+  },
+  {
+   "n": 3,
+   "id": "1ct1nqq",
+   "titolo": "Junior Execution Performance Engineer- Settore Aerospace",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/junior-execution-performance-engineer-settore-aerospace-366977",
+   "mostrata": "36751-40000/anno",
+   "giusto": true
+  },
+  {
+   "n": 4,
+   "id": "gbqhlo",
+   "titolo": "ADDETTO/A SALDOCARPENTERIA JUNIOR",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-saldocarpenteria-junior-366943",
+   "mostrata": "24000-26000/anno",
+   "giusto": true
+  },
+  {
+   "n": 5,
+   "id": "1ohdfrm",
+   "titolo": "TECNICO/A DELLA PRODUZIONE E DELLA MANUTENZIONE - ZONA POMEZIA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/tecnicoa-della-produzione-e-della-manutenzione-zona-pomezia-368899",
+   "mostrata": "1905.04-1905.04/mese",
+   "giusto": true
+  },
+  {
+   "n": 6,
+   "id": "dc5wxu",
+   "titolo": "OPERAI-E CON E SENZA ESPERIENZA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/operaie-con-e-senza-esperienza-368291",
+   "mostrata": "23000-27000/anno",
+   "giusto": true
+  },
+  {
+   "n": 7,
+   "id": "xdzzoi",
+   "titolo": "ADDETTO/A ALLE LINEE DI TAGLIO E GRATTUGIA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-alle-linee-di-taglio-e-grattugia-364181",
+   "mostrata": "1500-1700/mese",
+   "giusto": true
+  },
+  {
+   "n": 8,
+   "id": "lcyrh6",
+   "titolo": "OPERATORI/TRICI SOCIO SANITARI/E RSA - MILANO CITTA'",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/operatoritrici-socio-sanitarie-rsa-milano-citta-367496",
+   "mostrata": "1419-1419/mese",
+   "giusto": true
+  },
+  {
+   "n": 9,
+   "id": "1j8gez6",
+   "titolo": "AUTISTA CE - BILICO CISTERNA | MANSUÈ",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/autista-ce-bilico-cisterna-mansue-369281",
+   "mostrata": "28000-29000/anno",
+   "giusto": true
+  },
+  {
+   "n": 10,
+   "id": "sanlhq",
+   "titolo": "IMPIEGATO/A AMMINISTRATIVO/A - Sostituzione Maternità",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/impiegatoa-amministrativoa-sostituzione-maternita-369020",
+   "mostrata": "26000-28000/anno",
+   "giusto": true
+  },
+  {
+   "n": 11,
+   "id": "75d5u",
+   "titolo": "INFERMIERE/INFERMIERA PER RSA IN PROVINCIA DI NOVARA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/infermiereinfermiera-per-rsa-in-provincia-di-novara-366673",
+   "mostrata": "20000-25000/anno",
+   "giusto": true
+  },
+  {
+   "n": 12,
+   "id": "1cumfd6",
+   "titolo": "ADDETTO/ADDETTA RIFORNIMENTO DISTRIBUTORI AUTOMATICI",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoaddetta-rifornimento-distributori-automatici-366538",
+   "mostrata": "1650-1750/mese",
+   "giusto": true
+  },
+  {
+   "n": 13,
+   "id": "1jzgwn6",
+   "titolo": "Addetto/A al Montaggio Meccanico",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-montaggio-meccanico-368684",
+   "mostrata": "1700-2000/mese",
+   "giusto": true
+  },
+  {
+   "n": 14,
+   "id": "3skcbg",
+   "titolo": "ADDETTO/A TORNI CNC",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-torni-cnc-369948",
+   "mostrata": "10.3-10.3/ora",
+   "giusto": true
+  },
+  {
+   "n": 15,
+   "id": "owd5a6",
+   "titolo": "OPERATORE/OPERATRICE SOCIO-SANITARIO/A PER RSA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/operatoreoperatrice-sociosanitarioa-per-rsa-368591",
+   "mostrata": "1500-1700/mese",
+   "giusto": true
+  },
+  {
+   "n": 16,
+   "id": "1jjt252",
+   "titolo": "UN/UNA OPERAIO /OPERAIA STAMPAGGIO PLASTICA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/ununa-operaio-operaia-stampaggio-plastica-369531",
+   "mostrata": "1800-2000/mese",
+   "giusto": true
+  },
+  {
+   "n": 17,
+   "id": "ur8esc",
+   "titolo": "Junior Industrial Planning Engineer | Space Sector",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/junior-industrial-planning-engineer-space-sector-368542",
+   "mostrata": "36751-40000/anno",
+   "giusto": true
+  },
+  {
+   "n": 18,
+   "id": "1p1hbbk",
+   "titolo": "VERNICIATORE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/verniciatore-367758",
+   "mostrata": "1800-2000/mese",
+   "giusto": true
+  },
+  {
+   "n": 19,
+   "id": "xhd2ns",
+   "titolo": "Pianificatore/Pianificatrice della produzione",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/pianificatorepianificatrice-della-produzione-366512",
+   "mostrata": "2000-2500/mese",
+   "giusto": true
+  },
+  {
+   "n": 20,
+   "id": "14mvqby",
+   "titolo": "ADDETTO/A ALLA SALDATURA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-alla-saldatura-369905",
+   "mostrata": "1784.9-1784.9/mese",
+   "giusto": true
+  },
+  {
+   "n": 21,
+   "id": "89t1em",
+   "titolo": "ADDETTO/A AL MAGAZZINO E ALLA LOGISTICA - CODROIPO (UD)",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-magazzino-e-alla-logistica-codroipo-ud-370514",
+   "mostrata": "27000-27000/anno",
+   "giusto": true
+  },
+  {
+   "n": 22,
+   "id": "rdq8ke",
+   "titolo": "OPERATORE/TRICE SOCIOSANITARIO/A PER COMUNITA'",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/operatoretrice-sociosanitarioa-per-comunita-365787",
+   "mostrata": "1591.06-1700/mese",
+   "giusto": true
+  },
+  {
+   "n": 23,
+   "id": "okst42",
+   "titolo": "ADDETTO/A MENSA | ROMA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-mensa-roma-367814",
+   "mostrata": "1390-1490/mese",
+   "giusto": false,
+   "motivo": "orario 11:30-15:00: 1.390-1.490 al mese è la paga a tempo pieno, la persona ne prende circa la metà"
+  },
+  {
+   "n": 24,
+   "id": "1k7425i",
+   "titolo": "ADDETTI/E VENDITA FULL TIME MILANO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettie-vendita-full-time-milano-367159",
+   "mostrata": "1650-1650/mese",
+   "giusto": true
+  },
+  {
+   "n": 25,
+   "id": "1fih5re",
+   "titolo": "ADDETTO/A CNC",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addetto-cnc-368861",
+   "mostrata": "10.3-10.3/ora",
+   "giusto": true
+  },
+  {
+   "n": 26,
+   "id": "p39zp6",
+   "titolo": "MAGAZZINIERE/A - PORTO RECANATI",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/magazzinierea-porto-recanati-an-370665",
+   "mostrata": "24000-26000/anno",
+   "giusto": true
+  },
+  {
+   "n": 27,
+   "id": "c7mqd2",
+   "titolo": "ADDETTO/A MAGAZZINO - SETTORE PELLI",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-magazzino-settore-pelli-368994",
+   "mostrata": "1750-1750/mese",
+   "giusto": true
+  },
+  {
+   "n": 28,
+   "id": "1y0yjvw",
+   "titolo": "SVILUPPATORE/TRICE FRONTEND - UX/UI DESIGNER",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/sviluppatoretrice-frontend-uxui-designer-370399",
+   "mostrata": "2000-2300/mese",
+   "giusto": true
+  },
+  {
+   "n": 29,
+   "id": "1usqzqq",
+   "titolo": "ADDETTO/A AL MAGAZZINO E ALL'INVENTARIO - SETTORE PELLI",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-magazzino-e-allinventario-settore-pelli-367217",
+   "mostrata": "1750-1750/mese",
+   "giusto": true
+  },
+  {
+   "n": 30,
+   "id": "1dsb7si",
+   "titolo": "CARRELLISTA MAGAZZINIERE/A CON PATENTE MULETTO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/carrellista-magazzinierea-con-patente-muletto-370489",
+   "mostrata": "11.42-11.42/ora",
+   "giusto": true
+  }
+ ]
+}

@@ -238,10 +238,14 @@ export function costo(uso = {}, modello = MODELLO) {
 // non del lavoro (Tailor&Fox mette un data analyst sotto "Supply Chain") — decisione di Christian del 21/12
 export const repartoUtile = (a) => (a.tramite ? null : a.reparto);
 
-// settore finale col sistema misto: forzato → reparto → AI (con confidenza bassa: da guardare)
+// settore finale col sistema misto: forzato → titolo letto dal modello, se è sicuro → reparto → AI (con confidenza bassa: da guardare)
 // Se il titolo non è ancora stato classificato dall'AI (API ferma, credito finito) valgono le regole.
 export function settoreMisto({ forzato, daReparto, ai, regole = null }) {
   if (forzato) return { settore: forzato, metodo: 'regola' };
+  // modifica B (Christian, 22/12 08:00): se il titolo dice chiaramente il mestiere vale più del reparto scritto dall'azienda
+  // ("Contabile" nel reparto "Security Services"). Il titolo lo legge il modello, non le regole a parole: su 65 casi
+  // discordanti etichettati alla cieca le regole creavano 17 errori nuovi, il modello nessuno. Con confidenza bassa vale il reparto.
+  if (daReparto && ai && ai.confidenza !== 'bassa' && ai.settore !== 'Altro' && ai.settore !== daReparto) return { settore: ai.settore, metodo: 'ai-titolo' };
   if (daReparto) return { settore: daReparto, metodo: 'reparto' };
   if (ai && ai.confidenza !== 'bassa') return { settore: ai.settore, metodo: 'ai' };
   // modifica A (Christian, 22/12 08:00): se il modello è incerto si usa comunque la sua risposta, non "Altro"; resta nella lista da guardare
