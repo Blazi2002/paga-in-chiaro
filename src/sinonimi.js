@@ -147,6 +147,9 @@ export const MAI = {
   'Direttore lavori': /multi[- ]?site|procurement|reliability|fpga|warehouse|logistic/i,
   'Consulente SAP': /impiegat|addett|magazzin|logistica con sap|operator/i,
   Cameriere: /\bpiani\b/i,
+  // "commessa" è anche l'ordine di lavoro in fabbrica
+  'Addetto vendite': /\b(?:tecnic\w*|cap\w+(?:\/\w)?|responsabil\w+|gestor\w+|assistente|controller|manager|ingegner\w*) (?:di )?commess|\bdi commess[ae]\b/i,
+  Commerciale: /sales assistant|shop assistant|store|addett\S*(?: alla)? vendit|negozio|punto vendita|commess[oa]\b/i,
 };
 // competenze che sono anche parole comuni ("react" = reagire): valgono solo negli annunci di informatica
 export const COMPETENZE_SOLO_IT = new Set(['react', 'angular', 'vue', 'spring', 'docker', 'kubernetes', 'node', 'nodejs', 'git', 'rust', 'swift', 'go']);

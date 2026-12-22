@@ -209,7 +209,8 @@ export const fraseNelTitolo = (parole, f) => vicinanza(parole, f) > 0;
 export const FUORI_TITOLO = 3;
 function livelloDi(i, c) {
   const p = c.parole; const v = vicinanza(i.parole, p, c.ruolo ? nessunSinonimo : conSinonimi);
-  if (v === 2) return 0;
+  // una parola sola può essere un falso amico ("tecnico di commessa"); due o più, scritte così, no
+  if (v === 2 && !(c.ruolo && p.length === 1 && c.ruoli.every((r) => r.mai?.test(i.testo)))) return 0;
   if (c.ruolo) {
     // le parole attaccate fanno il ruolo; con una parola in mezzo è un mestiere vicino ("Cloud Security Engineer" non è un "cloud engineer")
     const buoni = c.ruoli.filter((r) => !r.mai?.test(i.testo)); let vicino = v > 0 && buoni.length > 0;
