@@ -111,7 +111,8 @@
    "tasso": 0.0824,
    "tipo": "pesato",
    "fonte": "data/verifica/misura-cifre-2026-12-22-nuovo-tutto-pubblicato-2026-12-22.json (con le regole valide dal giro del 23/12: 3 su 68)",
-   "nota_data": "22/12 sera, campione nuovo"
+   "nota_data": "22/12 sera, campione nuovo",
+   "etichetta": "22/12 mai visti"
   }
  ]
 }

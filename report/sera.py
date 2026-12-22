@@ -14,6 +14,10 @@ from pathlib import Path
 
 import yaml
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from misure import composizione, due_misure, stato_dominio  # noqa: E402
+
 RADICE = Path(__file__).resolve().parent.parent
 SUD = {"Abruzzo", "Molise", "Campania", "Puglia", "Basilicata", "Calabria", "Sicilia", "Sardegna"}
 
@@ -135,6 +139,8 @@ def main():
     av = RADICE / "docs/avanzamento.md"
     if av.exists():
         out.append(av.read_text(encoding="utf-8").strip() + "\n")
+    k = composizione(annunci)
+    out.append(f"Sul sito: {n(k['visibili'])} visibili in apertura, {n(k['vecchi'])} aperti da più di 3 mesi (nascosti in partenza), {n(k['stage'])} stage.\n")
     out.append(f"**{n(len(annunci))} annunci pubblicati**, {n(len(nuovi))} nuovi rispetto al {ieri['aggiornato'][8:]}/{ieri['aggiornato'][5:7] if ieri else '–'}"
                + (f" ({n(len(ieri['annunci']))} il giorno prima)." if ieri else "."))
     fu = RADICE / "data/usciti.json"
@@ -223,7 +229,10 @@ def main():
         if not cifre:
             continue
         m = max((json.loads(Path(f).read_text()) for f in cifre), key=lambda x: (x["data"], x["campione"]))
-        out.append(f"- Cifre, {nome}: {pc(m['pesato'])} pesato ({m['errori']} su {m['annunci']}, pubblicato del {m['data']}); soglia 2%.")
+        out.append(f"- Cifre, {nome}: {pc(m['pesato'])} pesato ({m['errori']} su {m['annunci']}, pubblicato del {m['data']}); limite 2%.")
+        dm = due_misure(m)
+        out.append(f"  - cifra sbagliata (numero, periodo, minimo o massimo, variabile compreso): {pc(dm['cifra']['pesato'])} pesato, {dm['cifra']['errori']} su {m['annunci']};")
+        out.append(f"  - etichetta lordo sbagliata: {pc(dm['etichetta']['pesato'])} pesato, {dm['etichetta']['errori']} su {m['annunci']}. Il limite vale sulle due insieme.")
     luoghi = sorted(glob.glob(str(RADICE / "data/verifica/misura-luoghi-*tutto*.json")))
     if luoghi:
         m = json.loads(Path(luoghi[-1]).read_text())
@@ -263,7 +272,7 @@ def main():
     out.append("\n## Checklist del lancio\n")
     out.append(f"- [{'x' if tot >= 4000 else ' '}] Almeno 4.000 annunci verificati ({n(tot)}, {come})")
     out.append("- [ ] Qualità sotto le soglie alla cieca (cifre 2%, settori, luoghi, contratto, modalità e orario 5%): vedi sopra")
-    out.append("- [ ] Cloudflare Pages, dominio e statistiche attivi: **in corso** (pagainchiaro.it comprato, in attesa di attivazione su Aruba, già su Cloudflare)")
+    out.append(f"- [ ] Cloudflare Pages, dominio e statistiche attivi: **in corso** ({stato_dominio()})")
     out.append("- [ ] Controllo indipendente su 30 annunci")
     out.append("- [ ] Giro da utente di Christian")
     al_lancio = (date(2027, 1, 18) - date.fromisoformat(oggi)).days

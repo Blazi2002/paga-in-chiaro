@@ -4,12 +4,17 @@ Ogni numero del report viene da qui: file del repository (data/, sources/, docs/
 Le misure di qualità fatte a mano finora sono in report/misure-qualita.json, con la fonte di ciascuna.
 """
 import json
+import re
 import subprocess
+import sys
 import statistics
 from collections import Counter, defaultdict
 from pathlib import Path
 
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from misure import composizione  # noqa: E402
 
 RADICE = Path(__file__).resolve().parent.parent
 
@@ -48,6 +53,8 @@ def raccogli():
     qualificati = regole.get("settoriQualificati", [])
     d["aggiornato"] = jobs["aggiornato"]
     d["totale"] = len(annunci)
+    d["composizione"] = composizione(annunci)
+    d["per_settore_visibili"] = Counter(a["area"] for a in annunci if not a.get("stage") and not a.get("vecchio"))
     usa("data/jobs.json", f"annunci pubblicati il {jobs['aggiornato']} ({len(annunci)}): settori, regioni, agenzie, RAL, aziende")
     usa("sources/regole.json", "settori qualificati, tetti alle agenzie, modello AI, credito AI")
 
@@ -181,6 +188,10 @@ def raccogli():
     for f in sorted((RADICE / "data/verifica").glob("misura-luoghi-*.json")):
         luoghi[f.name] = json.loads(f.read_text(encoding="utf-8"))
     d["misure_luoghi"] = luoghi
+    # la misura più recente sul pubblicato (non i ricalcoli e le prove di regole)
+    ultima = lambda parte: next((luoghi[k] | {"file": k} for k in sorted(luoghi, reverse=True) if re.fullmatch(rf"misura-luoghi-[\d-]+-{parte}-pubblicato\.json", k)), {})
+    d["luoghi_ultima"] = ultima("tutto")
+    d["luoghi_ultima_prova"] = ultima("prova")
     usa("data/verifica/misura-luoghi-*.json", "misura dei luoghi sul set di 300 annunci")
 
     # cifre: misura alla cieca su 100 annunci nuovi (la più recente)
@@ -250,7 +261,7 @@ def raccogli():
     # --- progetto ---
     d["n_file_test"] = sum(1 for _ in (RADICE / "test").glob("*.test.js"))
     esito = subprocess.run(["npm", "test", "--silent"], cwd=RADICE, capture_output=True, text=True).stdout
-    import re
+
     m = re.search(r"^# pass (\d+)", esito, re.M)
     f = re.search(r"^# fail (\d+)", esito, re.M)
     d["n_test"] = int(m.group(1)) if m else None

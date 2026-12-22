@@ -23,6 +23,7 @@ sys.path.insert(0, str(QUI))
 import dati as modulo_dati  # noqa: E402
 import diagrammi  # noqa: E402
 import grafici  # noqa: E402
+from misure import due_misure, stato_dominio  # noqa: E402
 
 data_it = grafici.data_it
 
@@ -78,8 +79,16 @@ def costruisci(d, cartella, figure):
     tot = d["totale"]
     q_ag = d["n_agenzie"] / tot
     med, n_med = d["ral_mediana_tutti"]
-    luoghi = d["misure_luoghi"].get("misura-luoghi-2026-12-21-tutto-prima-pubblicato.json", {})
-    luoghi_prova = d["misure_luoghi"].get("misura-luoghi-2026-12-21-prova-prima-pubblicato.json", {})
+    luoghi_prima = d["misure_luoghi"].get("misura-luoghi-2026-12-21-tutto-prima-pubblicato.json", {})
+    luoghi = d["luoghi_ultima"] or luoghi_prima
+    luoghi_prova = d["luoghi_ultima_prova"]
+    comp = d["composizione"]
+    oltre = [(r[0], r[2] / (r[1] + r[2])) for r in d["dirette_agenzie"] if r[1] + r[2] and r[2] / (r[1] + r[2]) > (d["tetti"]["qualificati"] if r[0] in d["qualificati"] else d["tetti"]["agenzie"]) + 0.0005]
+    nota_tetto = ("" if not oltre else "<p class='nota'>Oltre il tetto: " + e(", ".join(f"{s} {pc(q, 0)}" for s, q in sorted(oltre, key=lambda x: -x[1])))
+                  + ". Il tetto si calcolava prima che l'AI correggesse il settore degli annunci. Dal giro del 23/12 si calcola sul settore che va online e si ricontrolla alla fine.</p>")
+    def misure_cifre(m):
+        x = due_misure(m)
+        return (f"cifra sbagliata {pc(x['cifra']['pesato'])} ({x['cifra']['errori']} su {m['annunci']}), etichetta lordo sbagliata {pc(x['etichetta']['pesato'])} ({x['etichetta']['errori']} su {m['annunci']})")
     conf = d["confronti_settori"]
     cieco = {}
     for _, es in conf[:3]:
@@ -155,9 +164,9 @@ def costruisci(d, cartella, figure):
     bo = d["base_obiettivi"]
     qual_ok = all(x is not None for x in (cifre_err, luoghi_err, settori_err)) and cifre_err < 0.02 and luoghi_err < 0.05 and settori_err < 0.05
     criteri = [
-        ("Qualità sotto le soglie, alla cieca", f"cifre {pc(cifre_err) if cifre_err is not None else 'non disponibile'} (soglia 2%); settori {pc(settori_err) if settori_err is not None else 'non disponibile'} (5%, set di riferimento, metodo in produzione dal 22/12); luoghi {pc(luoghi_err) if luoghi_err is not None else 'non disponibile'} (5%, prima delle correzioni del 22/12)", stato(qual_ok)),
+        ("Qualità sotto le soglie, alla cieca", f"cifre {pc(cifre_err) if cifre_err is not None else 'non disponibile'} (soglia 2%); settori {pc(settori_err) if settori_err is not None else 'non disponibile'} (5%, set di riferimento, metodo in produzione dal 22/12); luoghi {pc(luoghi_err) if luoghi_err is not None else 'non disponibile'} (5%)", stato(qual_ok)),
         ("Almeno 4.000 annunci verificati", f"{n(bo['totale'])} {bo['come']}", stato(bo["totale"] >= 4000)),
-        ("Cloudflare Pages, dominio e statistiche attivi", "dominio pagainchiaro.it comprato, in attesa di attivazione su Aruba, già su Cloudflare; Cloudflare Pages e statistiche entro il 12/1", ATT),
+        ("Cloudflare Pages, dominio e statistiche attivi", stato_dominio(), ATT),
         ("Controllo indipendente su 30 annunci", "15–16/1 (quello del 20/12 era prima delle correzioni)", NO),
         ("Giro da utente di Christian", "15–16/1", NO),
     ]
@@ -243,9 +252,9 @@ delle aziende e li rende confrontabili.</p>
   <li><b>Il sito funziona</b> ed è aggiornato ogni notte in automatico (avvio esterno alle 3:07; il {oggi} dati pubblicati alle {ora_dati()}).</li>
   <li><b>Settori:</b> il metodo con l'AI (reparto dichiarato + modello Sonnet + regole) sbaglia il {pc(son[0])} sul set di riferimento nuovo, alla cieca,
       contro il {pc(regole_nuovo[0])} delle sole regole. È in produzione dal giro della notte del 22 dicembre.</li>
-  <li><b>Luoghi:</b> {pc(luoghi.get('pesato', 0))} di errori sul set di riferimento di 300 annunci (dati pubblicati il {oggi}): <b>sopra l'obiettivo del 5%</b>.
-      Le cause trovate sono corrette; la misura “dopo”, alla cieca, è fissata per il 22 dicembre.</li>
-  <li><b>Cifre:</b> {('su annunci mai visti di aziende diverse ' + pc(d['misura_cifre_nuovo']['pesato']) + ' di errori pesati (' + str(d['misura_cifre_nuovo']['errori']) + ' su ' + str(d['misura_cifre_nuovo']['annunci']) + '), obiettivo 2%; sul gruppo di riferimento ' + pc(d['misura_cifre_dopo']['pesato']) + ' (' + str(d['misura_cifre_dopo']['errori']) + ' su ' + str(d['misura_cifre_dopo']['annunci']) + '), contro ' + pc(mc.get('pesato', 0)) + ' il 21/12.') if d.get('misura_cifre_nuovo') and d.get('misura_cifre_dopo') else (pc(mc.get('pesato', 0)) + ' di errori pesati (' + str(mc.get('errori', 0)) + ' su ' + str(mc.get('annunci', 0)) + ') alla cieca, obiettivo 2%.')}
+  <li><b>Luoghi:</b> {pc(luoghi.get('pesato', 0))} di errori pesati sul set di riferimento ({luoghi.get('errori', 0)} su {luoghi.get('annunci', 0)}), contro {pc(luoghi_prima.get('pesato', 0))} il 21/12: <b>{"sotto" if luoghi.get('pesato', 1) < 0.05 else "sopra"} il limite del 5%</b>.
+      Sulla metà di prova, mai usata per correggere: {pc(luoghi_prova.get('pesato', 0))}.</li>
+  <li><b>Cifre:</b> {('su annunci mai visti di aziende diverse ' + pc(d['misura_cifre_nuovo']['pesato']) + ' di errori pesati (' + str(d['misura_cifre_nuovo']['errori']) + ' su ' + str(d['misura_cifre_nuovo']['annunci']) + '), obiettivo 2%; sul gruppo di riferimento ' + pc(d['misura_cifre_dopo']['pesato']) + ' (' + str(d['misura_cifre_dopo']['errori']) + ' su ' + str(d['misura_cifre_dopo']['annunci']) + '), contro ' + pc(mc.get('pesato', 0)) + ' il 21/12. Sugli annunci mai visti, le due misure separate: ' + misure_cifre(d['misura_cifre_nuovo']) + '. Il limite vale sulle due insieme.') if d.get('misura_cifre_nuovo') and d.get('misura_cifre_dopo') else (pc(mc.get('pesato', 0)) + ' di errori pesati (' + str(mc.get('errori', 0)) + ' su ' + str(mc.get('annunci', 0)) + ') alla cieca, obiettivo 2%.')}
   Sospesi dal controllo delle cifre: {n(ult.get('totale', 0))} il {e(data_it(ult['data'])) if ult else '–'}, quasi tutti “campo e testo diversi”.</li>
   <li><b>Costi:</b> l'unica spesa è il credito prepagato per l'AI ({eur(d['credito'].get('caricato', 0), 0)}); finora spesi {eur(d['ai_totale'])}.</li>
 </ul>
@@ -269,7 +278,7 @@ La cifra è in grande; sotto, se è lorda annua, part-time o riferita al tempo p
 la confronta con il minimo della tabella del contratto. Se la cifra manca, propone un testo per chiederla.</p>
 </div>
 </div>
-{figura('cerca', classe='schermo', didascalia='Cerca lavoro: filtri a sinistra, annunci per settore con la RAL in evidenza (sito costruito in locale con i dati del ' + oggi + ').')}
+{figura('cerca', classe='schermo', didascalia='Cerca lavoro: filtri a sinistra, annunci per settore con la RAL in evidenza (sito costruito in locale con i dati del ' + oggi + '). In apertura si vedono ' + n(comp['visibili']) + ' annunci su ' + n(comp['totale']) + ': gli altri sono ' + n(comp['vecchi']) + ' aperti da più di 3 mesi, che si mostrano con un clic, e ' + n(comp['stage']) + ' stage, che si cercano a parte.')}
 {figura('controlla', classe='schermo', didascalia='Controlla un annuncio: l’esempio “Sotto il minimo” (annuncio inventato, incluso nel sito).')}
 <h3>Match col CV</h3>
 <p>Chi carica il CV vede gli annunci ordinati per affinità: il sito legge competenze, anni di esperienza, titolo di studio e città, che si possono correggere a mano.
@@ -306,8 +315,7 @@ Tutto gira su GitHub Actions; il codice è pubblico, mentre le copie di pagine d
   <tr><td>sospesi dal controllo della cifra</td><td class="num">{n(giro['sospesi'] or 0)}</td></tr>
   <tr class="tot"><td>Pubblicati</td><td class="num">{n(tot)}</td></tr>
 </table>
-<p class="nota">Il {oggi} era la prima notte del controllo di coerenza: 1.209 sospesi erano falsi allarmi, corretti con test, e tornano dal giro successivo
-(docs/stato-lavori.md). Gli annunci di agenzia oltre il tetto non entrano tra i pubblicati.</p>
+<p class="nota">I sospesi aspettano perché la cifra è ambigua (campo e testo diversi, bonus dentro la cifra): non sono online finché non si chiarisce. Gli annunci di agenzia oltre il tetto non entrano tra i pubblicati.</p>
 </div>
 </div>
 <h3>Il giro notturno</h3>
@@ -361,6 +369,7 @@ Tra questi {n(d['n_stage'])} stage o tirocini e {n(d['n_parttime'])} part-time. 
 {figura('regioni')}
 <p>La Lombardia da sola ha il {pc(dict(d['regioni'])['Lombardia'] / tot, 0)} degli annunci. Sud e isole (Abruzzo, Molise, Campania, Puglia, Basilicata, Calabria, Sicilia, Sardegna) insieme ne hanno {n(sud)}, il {pc(sud / tot, 0)}: è il vuoto più grande da colmare con nuove fonti.</p>
 {figura('agenzie')}
+{nota_tetto}
 {figura('ral')}
 <p>La RAL è il punto medio della fascia lorda annua (le cifre mensili e orarie sono riportate all'anno). Stage e part-time sono esclusi perché non confrontabili con uno stipendio pieno.</p>
 {figura('aziende')}
@@ -391,12 +400,12 @@ tetto alle agenzie (dal 18/12), controllo di coerenza delle cifre (dal 21/12) e 
 </table>
 </div>
 <div>
-<p>{mc.get('annunci', 0) + mc.get('esclusi', 0)} annunci nuovi del {oggi}, stratificati per origine della cifra (campo o testo) e periodo, etichettati sulla pagina originale senza guardare il pubblicato
+<p>Tabella: {mc.get('annunci', 0) + mc.get('esclusi', 0)} annunci del 21/12, allora nuovi, stratificati per origine della cifra (campo o testo) e periodo, etichettati sulla pagina originale senza guardare il pubblicato
 ({mc.get('esclusi', 0)} pagine salvate senza testo, fuori dalla misura). Obiettivo: sotto il 2%. Conta come errore anche l'etichetta lordo/netto sbagliata.</p>
 <p>Errori: {mc.get('perTipo', {}).get('lordo_non_detto', 0)} “lordo” mostrato senza che la pagina dica RAL, lordo o gross (quasi tutti campi strutturati), un “800 € netti” pubblicato come lordo,
 una fascia “100.000 gross and 125.000 gross” letta come 100.000. Tutti corretti con regole e test dal giro del 22/12.
 {('Stessi annunci sul pubblicato del ' + data_it(mcd['data']) + ': <b>' + pc(mcd['pesato']) + ' pesato</b> (' + str(mcd['errori']) + ' su ' + str(mcd['annunci']) + ').') if mcd else 'La misura “dopo” sugli stessi annunci si fa sul pubblicato del 22/12.'}</p>
-{('<p>Annunci mai visti, di aziende tutte diverse, pubblicato del ' + data_it(d['misura_cifre_nuovo']['data']) + ': <b>' + pc(d['misura_cifre_nuovo']['pesato']) + ' pesato</b> (' + str(d['misura_cifre_nuovo']['errori']) + ' su ' + str(d['misura_cifre_nuovo']['annunci']) + '). È la misura che conta per il lancio.</p>') if d.get('misura_cifre_nuovo') else ''}
+{('<p>Annunci mai visti, di aziende tutte diverse, pubblicato del ' + data_it(d['misura_cifre_nuovo']['data']) + ': <b>' + pc(d['misura_cifre_nuovo']['pesato']) + ' pesato</b> (' + str(d['misura_cifre_nuovo']['errori']) + ' su ' + str(d['misura_cifre_nuovo']['annunci']) + '). È la misura che conta per il lancio. Le due misure separate: ' + misure_cifre(d['misura_cifre_nuovo']) + '. Il limite del 2% vale sulle due insieme. “Cifra sbagliata” comprende numero, periodo, minimo o massimo mostrato come esatto e variabile compreso.</p>') if d.get('misura_cifre_nuovo') else ''}
 <p>{testo_lordo}</p>
 </div>
 </div>
@@ -423,15 +432,15 @@ Dopo la revisione di 6 etichette, fatta su tutti i disaccordi e con il motivo le
 <div class="due">
 <div>
 <table class="piccola">
-  <thead><tr><th>Tipo di errore (set di 300, pubblicato del {oggi})</th><th class="num">Annunci</th></tr></thead>
+  <thead><tr><th>Tipo di errore (set di riferimento, pubblicato del {oggi})</th><th class="num">Annunci</th></tr></thead>
   <tbody>{righe_luoghi}</tbody>
   <tfoot><tr><td>Totale ({pc(luoghi.get('grezzo', 0))} grezzo, {pc(luoghi.get('pesato', 0))} pesato)</td><td class="num">{luoghi.get('errori', 0)}</td></tr></tfoot>
 </table>
 </div>
 <div>
 <p>Nessun annuncio estero e nessun omonimo tra gli errori. Le cause principali: campo della fonte con la sede legale o il capoluogo invece del posto di lavoro,
-“provincia di …” letta come capoluogo, città scritta in un campo diverso. Sono corrette con regole e test e valgono dal giro del 22/12.
-Metà prova, prima delle correzioni: {pc(luoghi_prova.get('pesato', 0))} pesato.</p>
+“provincia di …” letta come capoluogo, città scritta in un campo diverso. Il 21/12 gli errori erano {luoghi_prima.get('errori', 0)} su {luoghi_prima.get('annunci', 0)}: corretti con regole e test dal giro del 22/12.
+Metà di prova, mai usata per correggere: {pc(luoghi_prova.get('pesato', 0))} pesato ({luoghi_prova.get('errori', 0)} su {luoghi_prova.get('annunci', 0)}).</p>
 </div>
 </div>
 </section>
@@ -465,7 +474,7 @@ La spesa AI è calcolata dai token restituiti dall'API (data/settori-ai-uso.json
       (20 e 21 dicembre) e circa il {pc(quota_ai, 0)} che passa dall'AI: <b>da {eur(stima[0])} a {eur(stima[-1])} al mese</b>. Stima: dipende da quante fonti nuove si collegano.</li>
   <li><b>Una tantum</b>: riclassificare con Sonnet i {n(d['ai_titoli_cache'])} titoli già classificati con Haiku costa circa {eur(arretrato)}, diviso in più notti (tetto di 1 $ a notte).</li>
   <li><b>Modifiche alle definizioni dei settori</b>: si rifanno solo i titoli dei settori toccati; nel caso peggiore (tutti) circa {eur(arretrato)}.</li>
-  <li><b>Hosting prima del lancio</b>: Cloudflare Pages e Web Analytics hanno un piano gratuito; serve un dominio proprio (costo annuo da verificare all'acquisto).</li>
+  <li><b>Hosting prima del lancio</b>: Cloudflare Pages e Web Analytics hanno un piano gratuito. Il dominio pagainchiaro.it è già comprato.</li>
   <li>Avviso automatico quando la spesa supera {eur(d['credito'].get('avvisoOltre', 7), 0)} su {eur(d['credito'].get('caricato', 10), 0)}; se il credito finisce il giro continua con le risposte già salvate e con le regole.</li>
 </ul>
 </section>
@@ -475,7 +484,7 @@ La spesa AI è calcolata dai token restituiti dall'API (data/settori-ai-uso.json
 <table class="rischi">
   <thead><tr><th>Rischio</th><th>Probabilità</th><th>Impatto</th><th>Mitigazione</th></tr></thead>
   <tbody>
-  <tr><td>Errori di lettura sopra il 5% (oggi i luoghi)</td><td>Alta</td><td>Alto</td><td>Misure alla cieca, ogni errore una regola e un test; lancio bloccato finché non si scende; AI sui luoghi già approvata se le regole non bastano.</td></tr>
+  <tr><td>Errori di lettura sopra i limiti (oggi le cifre)</td><td>Alta</td><td>Alto</td><td>Misure alla cieca, ogni errore una regola e un test; lancio bloccato finché non si scende; AI sui luoghi già approvata se le regole non bastano.</td></tr>
   <tr><td>Una fonte cambia formato o ci blocca (es. Capgemini, 403 il 21/12)</td><td>Media</td><td>Medio</td><td>Nessun nuovo tentativo senza ok; protezione contro i crolli; riepilogo notturno; molte fonti piccole invece di poche grandi.</td></tr>
   <tr><td>Richieste di rimozione o condizioni d'uso che cambiano</td><td>Media</td><td>Medio</td><td>Lettura delle condizioni prima di collegare, solo_fatti, rimozione entro 48 ore, testi solo fattuali, note legali.</td></tr>
   <tr><td>Limiti di GitHub Pages (uso non commerciale, banda indicativa di 100 GB al mese)</td><td>Media dopo il lancio</td><td>Alto</td><td>Passaggio a Cloudflare Pages prima del lancio (piano pronto, approvato).</td></tr>

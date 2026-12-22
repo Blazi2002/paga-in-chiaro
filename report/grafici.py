@@ -78,7 +78,7 @@ def genera(d, cartella):
     va = [n for _, n in d["settori"]]
     barre_orizzontali(ax, et, va, [BLU if s in d["qualificati"] else BLU_CHIARO for s in et])
     ax.set_xlabel("annunci pubblicati")
-    cornice(fig, "Annunci per settore", f"Numero di annunci, {giorno}. Blu scuro: i 7 settori qualificati ({migliaia(d['n_qualificati'])} annunci).", fonte_jobs)
+    cornice(fig, "Annunci per settore", f"Tutti gli annunci, compresi stage e aperti da più di 3 mesi, {giorno}. Blu scuro: i 7 settori qualificati ({migliaia(d['n_qualificati'])} annunci).", fonte_jobs)
     out["settori"] = salva(fig, cartella, "settori")
 
     # 2. annunci per regione
@@ -172,6 +172,9 @@ def genera(d, cartella):
     luoghi = d["misure_luoghi"].get("misura-luoghi-2026-12-21-tutto-prima-pubblicato.json")
     if luoghi:
         misure.append({"data": "2026-12-21b", "dimensione": "luoghi", "tasso": luoghi["pesato"], "tipo": "pesato", "annunci": luoghi["annunci"]})
+    ul = d.get("luoghi_ultima")
+    if ul:
+        misure.append({"data": ul["il"][:10], "etichetta": f"{ul['il'][8:10]}/{ul['il'][5:7]}", "set": "riferimento", "dimensione": "luoghi", "tasso": ul["pesato"], "tipo": "pesato", "annunci": ul["annunci"]})
     finale = d["confronti_settori"][2][1] if len(d["confronti_settori"]) > 2 else {}
     son = next((v for k, v in finale.items() if "sonnet" in k), None)
     if son:

@@ -342,3 +342,11 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
   - (17:00) Dopo il controllo si procede senza chiedere conferma: accendere tutto, solo i gruppi puliti o niente.
   - Se passa: inPA si accende dal giro del 24/12. Se non passa: si accendono solo i gruppi che nel controllo hanno zero errori e almeno 20 annunci; gli altri restano fuori, con le cause a Christian.
   - Dopo l'accensione, per la prima settimana 20 concorsi nuovi al giorno controllati alla cieca.
+
+## Sito, cifre e tetto: decisioni del 22/12, 19:09
+
+- **Conteggi.** Un criterio solo ovunque (src/filtri.js): totale = lavori visibili + aperti da più di 3 mesi (nascosti in partenza) + stage. Il sito dice cosa resta fuori e come vederlo. Il 22/12: 2.737 = 2.147 + 443 + 147. Nessun raggruppamento di annunci simili.
+- **Categorie protette (L. 68/99).** Filtro "Tutti / Solo categorie protette / Escludi". Nell'ordine normale vengono dopo gli altri annunci dello stesso giorno e non sono mai tra le prime schede in apertura, se c'è altro. L'etichetta resta.
+- **Cifre, due misure separate nei report**: "cifra sbagliata" (numero, periodo, minimo o massimo, variabile compreso) ed "etichetta lordo sbagliata". Il limite del 2% vale sulle due insieme.
+- **Variabile dentro la cifra.** Ogni notte tutti i testi passano un controllo che elenca le cifre che potrebbero comprendere premi, bonus, variabile o indennità (data/variabile-da-leggere.json); si leggono a mano.
+- **Tetto alle agenzie** calcolato sul settore che va online e ricontrollato dopo l'ultima correzione dei settori.

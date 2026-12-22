@@ -60,3 +60,6 @@
 54. **Concorsi, terzo controllo** (22/12): metro fissato da Christian prima del sorteggio, accensione per gruppi pronta e provata. La scadenza scritta si mostra sempre. Il controllo è il 23/12 alle 17:23.
 55. **Dominio** (22/12): guida pronta in docs/dominio-collegamento.md, controllo di sola lettura scripts/controlla-dominio.mjs. I nameserver Cloudflare rispondono; mancano TXT, record A e www.
 56. **Rimisura delle cifre** (22/12 sera): gruppo di riferimento 2 errori su 70; 68 annunci mai visti di aziende diverse 5 su 68. Cause corrette, online dal 23/12. Serve un nuovo campione mai visto per la conferma.
+57. **Conteggi del sito** (22/12 sera): spiegata la differenza 2.737 / 2.147 (443 aperti da più di 3 mesi, 147 stage); ora il sito la scrive. Filtro e ordine per le categorie protette.
+58. **Tetto agenzie** (22/12 sera): superato in 8 settori perché l'AI cambiava il settore dopo il calcolo. Corretto; sui dati di oggi uscirebbero 33 annunci di agenzia. Dal giro del 23/12.
+59. **Variabile dentro la cifra** (22/12 sera): cercato nelle 1.352 pagine salvate, 123 fonti su 138. Oltre a Deliveroo un solo caso certo, Easyfairs. Da stanotte il controllo passa tutti i testi.
