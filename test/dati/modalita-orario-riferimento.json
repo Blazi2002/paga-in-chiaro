@@ -1,0 +1,830 @@
+{
+ "creato": "2026-12-22",
+ "nota": "Etichette alla cieca di modalità e orario (Christian, 22/12 08:27), scritte sulla pagina originale prima di guardare il valore del sito. Definizioni: Da remoto = tutto da remoto, o si può scegliere; Ibrido = una parte da remoto dichiarata, anche come vantaggio (smart working); In sede = lo dice la pagina, o la pagina non dice niente. Orario: part-time solo se il contratto offerto è part-time; se offre part-time o tempo pieno a scelta, o non dice niente, tempo pieno. 'anche' = accettabile perché la pagina si contraddice o lascia scegliere.",
+ "annunci": [
+  {
+   "n": 1,
+   "id": "15pya2q",
+   "azienda": "Nearform",
+   "titolo": "Senior Data Engineer",
+   "modalita": "Da remoto",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 2,
+   "id": "m3ldkh",
+   "azienda": "Studio Santagostino",
+   "titolo": "REGULATORY AFFAIRS & QHSE SPECIALIST",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 3,
+   "id": "z1pq29",
+   "azienda": "Studio Santagostino",
+   "titolo": "LOGISTIC SPECIALIST",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 4,
+   "id": "z2etqw",
+   "azienda": "EssilorLuxottica",
+   "titolo": "CAD/PDM Specialist",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 5,
+   "id": "buszhw",
+   "azienda": "Campari",
+   "titolo": "CA - HSE SPECIALIST",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 6,
+   "id": "1vgppt0",
+   "azienda": "Capco",
+   "titolo": "Business Analyst - Financial Services",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 7,
+   "id": "2nrrrh",
+   "azienda": "Sibill",
+   "titolo": "Revenue Operations Specialist",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 8,
+   "id": "43ktb1",
+   "azienda": "Dpway",
+   "titolo": "PKI & Cryptography Specialist",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 9,
+   "id": "1s203tg",
+   "azienda": "Zscaler",
+   "titolo": "Senior Sales Engineer - Italy",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 10,
+   "id": "1bwtyqi",
+   "azienda": "Brembo",
+   "titolo": "Mechanical Maintenance Supervisor",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 11,
+   "id": "q445d6",
+   "azienda": "Foresea Technologies",
+   "titolo": "Account Executive - Italy (Milano)",
+   "modalita": "In sede",
+   "anche": [
+    "Ibrido"
+   ],
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 12,
+   "id": "yxfi4o",
+   "azienda": "Esselunga",
+   "titolo": "Addetto/a alla Vendita (cat. protette L. 68/99) Part Time - Casale Monferrato (AL)",
+   "modalita": "In sede",
+   "orario": "part-time"
+  },
+  {
+   "n": 13,
+   "id": "1at0fgs",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/ADDETTA MENSA PART TIME",
+   "modalita": "In sede",
+   "orario": "part-time"
+  },
+  {
+   "n": 14,
+   "id": "szn85a",
+   "azienda": "Anas",
+   "titolo": "Profili Amministrativi_CATEGORIE PROTETTE ex Art. 18 L.68/99",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 15,
+   "id": "1154njq",
+   "azienda": "Satispay",
+   "titolo": "Senior Manager - Indirect Sales Channel",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 16,
+   "id": "rubc7c",
+   "azienda": "Revolv Space",
+   "titolo": "Electronics Design Engineer",
+   "modalita": "Ibrido",
+   "anche": [
+    "In sede"
+   ],
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 17,
+   "id": "1o5iypq",
+   "azienda": "Synergie",
+   "titolo": "NEOLAUREATO/A IN INGEGNERIA GESTIONALE - STAGE",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 18,
+   "id": "g8gyb2",
+   "azienda": "Brico Center",
+   "titolo": "Addetta/o alla Vendita",
+   "modalita": "In sede",
+   "orario": "part-time"
+  },
+  {
+   "n": 19,
+   "id": "k8m4uu",
+   "azienda": "D-Orbit",
+   "titolo": "Specialist AIV Systems Engineer",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 20,
+   "id": "11een57",
+   "azienda": "Eoliann",
+   "titolo": "Software Engineer",
+   "modalita": "Da remoto",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 21,
+   "id": "1ylm3ch",
+   "azienda": "Gruppo Montenegro",
+   "titolo": "HSE Specialist",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 22,
+   "id": "1cl1t7s",
+   "azienda": "Humanitas",
+   "titolo": "Team Member Front Office Intern",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 23,
+   "id": "8c2x6y",
+   "azienda": "Groupama Italia",
+   "titolo": "Buyer Junior Sost. Maternità",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 24,
+   "id": "f88iec",
+   "azienda": "JYSK",
+   "titolo": "Vice Store Manager - Brunico",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 25,
+   "id": "7b0z9k",
+   "azienda": "Unipol",
+   "titolo": "Software Analyst",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 26,
+   "id": "1c9i5hm",
+   "azienda": "Deerns",
+   "titolo": "BIM Coordinator",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 27,
+   "id": "xa1si5",
+   "azienda": "AGSM AIM",
+   "titolo": "SPECIALISTA SVILUPPO DEL BUSINESS - SERVIZI SMART",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 28,
+   "id": "nrzlhy",
+   "azienda": "Agile Lab",
+   "titolo": "Business & Technology Strategy Manager (Remote)",
+   "modalita": "Da remoto",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 29,
+   "id": "lz8u8e",
+   "azienda": "BCG",
+   "titolo": "Senior AI Tech Architect - Milan | BCG Platinion",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 30,
+   "id": "evy7r5",
+   "azienda": "Octopus Energy Italia",
+   "titolo": "Digital Energy Specialist",
+   "modalita": "Da remoto",
+   "anche": [
+    "Ibrido"
+   ],
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 31,
+   "id": "8jwatz",
+   "azienda": "Leaf Space",
+   "titolo": "Mission Analysis & Flight Dynamics Engineer",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 32,
+   "id": "1wv36kf",
+   "azienda": "Nebuly",
+   "titolo": "Product Manager",
+   "modalita": "Da remoto",
+   "anche": [
+    "Ibrido"
+   ],
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 33,
+   "id": "1nt6nr7",
+   "azienda": "Dpway",
+   "titolo": "PL/SQL Developer",
+   "modalita": "Da remoto",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 34,
+   "id": "10a7cck",
+   "azienda": "EY",
+   "titolo": "Senior Consultant Team Deal Management - EY Parthenon",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 35,
+   "id": "1o09xdo",
+   "azienda": "Rina",
+   "titolo": "Integrated Logistics Support Consultant (ILS Engineer)",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 36,
+   "id": "5rzhao",
+   "azienda": "CNH",
+   "titolo": "Konstruktionsleiter",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 37,
+   "id": "zvtixw",
+   "azienda": "One Express Italia",
+   "titolo": "HSE & Facility Coordinator",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 38,
+   "id": "1c99mkn",
+   "azienda": "Amazon",
+   "titolo": "Senior Delivery Consultant - Migration and Modernization, EMEA IT SDT",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 39,
+   "id": "9msspq",
+   "azienda": "Amazon",
+   "titolo": "Tecnico/a Sicurezza sul Lavoro, WHS",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 40,
+   "id": "92ac9g",
+   "azienda": "Var Group",
+   "titolo": "Sistemista",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 41,
+   "id": "q7z900",
+   "azienda": "MediaWorld",
+   "titolo": "Addetti/e Vendita Vanzaghello (Busto Arsizio)",
+   "modalita": "In sede",
+   "orario": "part-time"
+  },
+  {
+   "n": 42,
+   "id": "1sq7zcu",
+   "azienda": "McDonald's Italia",
+   "titolo": "Crew Member",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 43,
+   "id": "1x8bfoy",
+   "azienda": "Cirrus Logic",
+   "titolo": "Analog Design Engineer",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 44,
+   "id": "1d4njby",
+   "azienda": "Esselunga",
+   "titolo": "Allievo/a Responsabile - Milano",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 45,
+   "id": "12zbuzi",
+   "azienda": "Club del Sole",
+   "titolo": "ADDETTI ALLE PULIZIE",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 46,
+   "id": "vv7pzj",
+   "azienda": "Agile Lab",
+   "titolo": "Junior Events & Communication Specialist (Categorie Protette L. 68/99) - Remote",
+   "modalita": "Da remoto",
+   "orario": "part-time"
+  },
+  {
+   "n": 47,
+   "id": "ue766b",
+   "azienda": "Prima",
+   "titolo": "Cyber Security Governance Specialist",
+   "modalita": "Da remoto",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 48,
+   "id": "1jjw8cw",
+   "azienda": "Unipol",
+   "titolo": "Commis di Sala (part-time 30 h) - UNA Hotels Bologna San Lazzaro",
+   "modalita": "In sede",
+   "orario": "part-time"
+  },
+  {
+   "n": 49,
+   "id": "4j9ai7",
+   "azienda": "Camunda",
+   "titolo": "Senior Sales Engineer - Italy",
+   "modalita": "Da remoto",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 50,
+   "id": "1j8s8ga",
+   "azienda": "Marsh McLennan",
+   "titolo": "Oliver Wyman – Data & Analytics - Analyst - Italy",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 51,
+   "id": "z96vsu",
+   "azienda": "Reale Mutua",
+   "titolo": "Junior Business Analyst",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 52,
+   "id": "x82exv",
+   "azienda": "Jensen Hughes",
+   "titolo": "Business Development Specialist – Fire Engineering, Milan",
+   "modalita": "Da remoto",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 53,
+   "id": "gxb3tg",
+   "azienda": "OHB Italia",
+   "titolo": "Ground System Engineer & Architect Ref. Ground Sys_2026",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 54,
+   "id": "wuaq50",
+   "azienda": "Webuild",
+   "titolo": "QUANTITY SURVEYOR",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 55,
+   "id": "xlcl60",
+   "azienda": "Sintesia e KanbanBOX",
+   "titolo": "Consulente Lean Junior",
+   "modalita": "Ibrido",
+   "anche": [
+    "In sede"
+   ],
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 56,
+   "id": "3eeu8b",
+   "azienda": "Sibill",
+   "titolo": "Software Engineer",
+   "modalita": "Da remoto",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 57,
+   "id": "z5xxpw",
+   "azienda": "Avio",
+   "titolo": "Mechanical AIV Engineer - Vega C",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 58,
+   "id": "64ig6x",
+   "azienda": "Dpway",
+   "titolo": "Java Developer",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 59,
+   "id": "4y7336",
+   "azienda": "Everai",
+   "titolo": "Mid/Senior Talent Acquisition Specialist (Remote - Italy)",
+   "modalita": "Da remoto",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 60,
+   "id": "13uv84g",
+   "azienda": "Humanitas",
+   "titolo": "Team Member Contact Center",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 61,
+   "id": "obsyot",
+   "azienda": "OLIVER",
+   "titolo": "Social Content Creator (50%/Part-Time)",
+   "modalita": "Ibrido",
+   "orario": "part-time"
+  },
+  {
+   "n": 62,
+   "id": "1i6lnt8",
+   "azienda": "Axelera AI",
+   "titolo": "Public Funding Finance Manager",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 63,
+   "id": "185ddbo",
+   "azienda": "Banco BPM",
+   "titolo": "Consulente Clientela Rete Commerciale - Chiavari",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 64,
+   "id": "pps5cs",
+   "azienda": "Bauli",
+   "titolo": "SHIFT LEADER (CAPOTURNO PRODUZIONE)",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 65,
+   "id": "1if9bu2",
+   "azienda": "Enpal",
+   "titolo": "Sales Operations & Pricing Intern",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 66,
+   "id": "1xvurik",
+   "azienda": "Aldi Italia",
+   "titolo": "Digital Media Specialist (m/f/x) - Verona (VR)",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 67,
+   "id": "bxfpaj",
+   "azienda": "Obicà Mozzarella Bar",
+   "titolo": "Cameriere/a di Sala - part-time 24h",
+   "modalita": "In sede",
+   "orario": "part-time",
+   "ancheOrario": [
+    "tempo pieno"
+   ]
+  },
+  {
+   "n": 68,
+   "id": "1pn3xo0",
+   "azienda": "Brembo",
+   "titolo": "Process Engineer",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 69,
+   "id": "frki66",
+   "azienda": "IMA",
+   "titolo": "Addetto/a Documentazione e Manualistica",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 70,
+   "id": "1hxu1a0",
+   "azienda": "OVS",
+   "titolo": "Sales Assistant BLUKIDS (Lodi)",
+   "modalita": "In sede",
+   "orario": "part-time"
+  },
+  {
+   "n": 71,
+   "id": "13kdjsh",
+   "azienda": "Mia-Platform",
+   "titolo": "Product Owner",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 72,
+   "id": "9xjrch",
+   "azienda": "Equalis Cooperativa Sociale",
+   "titolo": "Addetto/a alle Pulizie – Categorie Protette (L.68/99)",
+   "modalita": "In sede",
+   "orario": "part-time"
+  },
+  {
+   "n": 73,
+   "id": "6tajr0",
+   "azienda": "Ariston Group",
+   "titolo": "CRM MANAGEMENT - SALES & MARKETING",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 74,
+   "id": "o9ardk",
+   "azienda": "EssilorLuxottica",
+   "titolo": "Advanced Manufacturing Engineering - Hardware",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 75,
+   "id": "1t53xgs",
+   "azienda": "S2E",
+   "titolo": "Data Engineer | Microsoft Data Platform",
+   "modalita": "Da remoto",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 76,
+   "id": "24o8db",
+   "azienda": "Cigierre",
+   "titolo": "Camerieri/e Wiener Haus - Opportunità a Arese",
+   "modalita": "In sede",
+   "orario": "part-time"
+  },
+  {
+   "n": 77,
+   "id": "1b03mx0",
+   "azienda": "Accor Italia",
+   "titolo": "Housekeeping Supervisor - Part time (F/M/X)",
+   "modalita": "In sede",
+   "orario": "part-time"
+  },
+  {
+   "n": 78,
+   "id": "1pmimoo",
+   "azienda": "Gruppo FS Italiane",
+   "titolo": "Regolatore della Circolazione (Capo Stazione) - Sede Cagliari",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 79,
+   "id": "ntkrfo",
+   "azienda": "S2E",
+   "titolo": "Junior Network Operations Engineer (NOC)",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 80,
+   "id": "1opfnhs",
+   "azienda": "Technoprobe",
+   "titolo": "Customer Quality Engineer",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 81,
+   "id": "1ku7uqj",
+   "azienda": "Praesidium",
+   "titolo": "Promoter settore Informatico Venezia",
+   "modalita": "In sede",
+   "orario": "part-time"
+  },
+  {
+   "n": 82,
+   "id": "1ujuvoc",
+   "azienda": "Webuild",
+   "titolo": "Underground Structures Engineering Manager",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 83,
+   "id": "1nlzxys",
+   "azienda": "Schnell Group",
+   "titolo": "SOFTWARE ENGINEER UFFICIO AUTOMAZIONE INDUSTRIALE",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 84,
+   "id": "166vj3l",
+   "azienda": "Musixmatch",
+   "titolo": "Product Manager, Royalties (AI-first)",
+   "modalita": "Da remoto",
+   "anche": [
+    "Ibrido"
+   ],
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 85,
+   "id": "1j5be16",
+   "azienda": "Unipol",
+   "titolo": "Fullstack Software Engineer | Piattaforma Telematica",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 86,
+   "id": "1agm7t3",
+   "azienda": "Var Group",
+   "titolo": "Help Desk h.24",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 87,
+   "id": "7isket",
+   "azienda": "Compri",
+   "titolo": "Business Development Representative Intern",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 88,
+   "id": "1kdze0i",
+   "azienda": "Aeroporti di Roma",
+   "titolo": "SENIOR DESIGN PROJECT MANAGER - ELECTROMECHANICAL SYSTEMS",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 89,
+   "id": "11gf0v4",
+   "azienda": "EY",
+   "titolo": "Senior Consultant - Supply Chain & Operations - Milano",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 90,
+   "id": "4c42dc",
+   "azienda": "Aldi Italia",
+   "titolo": "Addetto Vendite (m/f/x) - Pogliano Milanese (MI)",
+   "modalita": "In sede",
+   "orario": "part-time"
+  },
+  {
+   "n": 91,
+   "id": "1w98cty",
+   "azienda": "InterSystems",
+   "titolo": "Application Anaylst Pharmacist",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 92,
+   "id": "1hkg70w",
+   "azienda": "Diasorin",
+   "titolo": "Corporate Reporting Manager",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 93,
+   "id": "1cqc61c",
+   "azienda": "Aeroporti di Roma",
+   "titolo": "PERSONALE PER I SERVIZI DI PULIZIA",
+   "modalita": "In sede",
+   "orario": "part-time"
+  },
+  {
+   "n": 94,
+   "id": "kmxhyr",
+   "azienda": "I.M.C. Interactive Marketing Company",
+   "titolo": "Operatore/Operatrice Telesales Energia — Adattiva Gas e Luce",
+   "modalita": "Ibrido",
+   "anche": [
+    "Da remoto"
+   ],
+   "orario": "part-time"
+  },
+  {
+   "n": 95,
+   "id": "1sm89r2",
+   "azienda": "Leroy Merlin",
+   "titolo": "Addetto/a Vendite Weekend",
+   "modalita": "In sede",
+   "orario": "part-time"
+  },
+  {
+   "n": 96,
+   "id": "1qhncro",
+   "azienda": "Finiper",
+   "titolo": "Addetto/a Pizza/Banco - Rom'Antica Parma - Part Time 24h",
+   "modalita": "In sede",
+   "orario": "part-time"
+  },
+  {
+   "n": 97,
+   "id": "10e12hi",
+   "azienda": "OVS",
+   "titolo": "Digital Merchandising Intern (stage curricolare)",
+   "modalita": "In sede",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 98,
+   "id": "1axrto5",
+   "azienda": "WPP Media",
+   "titolo": "Senior Associate, Activation Digital Planning, Italy",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 99,
+   "id": "2vtivm",
+   "azienda": "Synergie",
+   "titolo": "SISTEMISTI IT SENIOR E JUNIOR - DA REMOTO",
+   "modalita": "Da remoto",
+   "orario": "tempo pieno"
+  },
+  {
+   "n": 100,
+   "id": "jvbmas",
+   "azienda": "Var Group",
+   "titolo": "Infrastructure Solution Architect",
+   "modalita": "Ibrido",
+   "orario": "tempo pieno"
+  }
+ ]
+}
