@@ -14,8 +14,9 @@ const server = createServer(async (req, res) => {
   const p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
   try {
     const f = join(sito, p.endsWith('/') ? `${p}index.html` : p);
+    const corpo = await readFile(f); // prima si legge: un file che manca (concorsi spenti) deve dare 404, non fermare il report
     res.writeHead(200, { 'content-type': TIPI[extname(f)] || 'application/octet-stream' });
-    res.end(await readFile(f));
+    res.end(corpo);
   } catch { res.writeHead(404); res.end(); }
 }).listen(0);
 const base = `http://127.0.0.1:${server.address().port}/`;

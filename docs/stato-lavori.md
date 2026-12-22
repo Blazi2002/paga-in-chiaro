@@ -385,7 +385,7 @@ Il giro del 22/12 era stato pubblicato: 2.737 annunci. Due misure separate per l
 | Modalità (cancello) | – | 0 su 75 | – |
 | Contratto (cancello) | – | 4 su 214 (1,9%) | – |
 
-**Il campione nuovo va molto peggio del gruppo di riferimento:** le regole si erano adattate agli annunci già visti. Per il lancio conta il campione nuovo.
+**Il campione nuovo va molto peggio del gruppo di riferimento:** probabilmente le regole si sono adattate agli annunci già visti. Pesa anche il metodo: qui ogni azienda conta una volta sola. Per il lancio conta il campione nuovo.
 
 I 5 errori: Deliveroo (mostrato l'OTE 35.200–44.000 invece della base 17.200–26.000), OHB e McDonald's ("lordo" scritto lontano dalla cifra, non mostrato), MainStreaming ("lordo" mostrato ma non scritto), Amazon (un minimo mostrato come cifra esatta). Gli ultimi due erano già corretti dalle regole del mattino. Gli altri tre sono corretti stasera, con prove: nessun effetto indesiderato su 2.248 pagine salvate (22 cambi, tutti giusti). Tutto va online con il giro del 23/12.
 
