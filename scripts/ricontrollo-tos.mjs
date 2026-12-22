@@ -80,7 +80,9 @@ async function azienda(az) {
   if (!meta.pagine.some((p) => /^legale/.test(p.file || ''))) for (const x of PERCORSI) { const b = az.partenza.find((u) => !/pdf/.test(u)); if (b && presi < 1) await prendi(new URL(x, b).href, 'percorso comune'); }
   for (const p of meta.pagine) { const h = new URL(p.finale || p.url).host; if (!meta.robots[h]) { const r = await ROBOTS.get(h); if (r) { meta.robots[h] = { stato: r.stato, ms: r.pausaMs || 0 }; writeFileSync(join(dir, `robots-${h}.txt`), r.testo || `(stato ${r.stato})`); } } }
   writeFileSync(join(dir, 'meta.json'), JSON.stringify(meta, null, 1) + '\n');
-  console.log(`TOS ${az.nome}: ${meta.pagine.length} pagine, legali ${meta.pagine.filter((p) => /^legale/.test(p.file || '')).length}, stati ${JSON.stringify(meta.pagine.reduce((m, p) => ((m[p.stato] = (m[p.stato] || 0) + 1), m), {}))}`);
+  // i log dei workflow sono pubblici: con un elenco riservato (nel repository privato) niente nomi
+  const nomeLog = dati.riservato ? `azienda ${lista.indexOf(az) + 1}` : az.nome;
+  console.log(`TOS ${nomeLog}: ${meta.pagine.length} pagine, legali ${meta.pagine.filter((p) => /^legale/.test(p.file || '')).length}, stati ${JSON.stringify(meta.pagine.reduce((m, p) => ((m[p.stato] = (m[p.stato] || 0) + 1), m), {}))}`);
 }
 
 let i = 0;
