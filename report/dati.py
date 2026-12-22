@@ -201,7 +201,13 @@ def raccogli():
     d["cambi_lordo"] = json.loads(cl[-1].read_text(encoding="utf-8")) if cl else None
     if cl:
         usa(f"data/verifica/{cl[-1].name}", "annunci che cambiano etichetta lordo/netto con la regola del 21/12, per fonte")
-    dopo = sorted((RADICE / "data/verifica").glob("misura-cifre-*-tutto-pubblicato-*.json"))
+    tutte = sorted((RADICE / "data/verifica").glob("misura-cifre-*-tutto-pubblicato-*.json"))
+    dopo = [f for f in tutte if "-nuovo-" not in f.name]
+    # campione nuovo: annunci mai visti, sempre separato dal gruppo di riferimento (Christian, 22/12, 09:06)
+    nuovo = [f for f in tutte if "-nuovo-" in f.name]
+    d["misura_cifre_nuovo"] = json.loads(nuovo[-1].read_text(encoding="utf-8")) if nuovo else None
+    if nuovo:
+        usa(f"data/verifica/{nuovo[-1].name}", "misura delle cifre su annunci mai visti, di aziende diverse")
     d["misura_cifre_dopo"] = json.loads(dopo[-1].read_text(encoding="utf-8")) if dopo else None
     if d["misura_cifre_dopo"]:
         m = d["misura_cifre_dopo"]

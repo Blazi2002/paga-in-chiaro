@@ -218,10 +218,12 @@ def main():
 
     # tassi d'errore: le misure più recenti
     out.append("\n## Tassi d'errore (alla cieca, ultime misure)\n")
-    cifre = sorted(glob.glob(str(RADICE / "data/verifica/misura-cifre-*.json")))
-    if cifre:
-        m = json.loads(Path(cifre[-1]).read_text())
-        out.append(f"- Cifre: {pc(m['pesato'])} pesato ({m['errori']} su {m['annunci']}, pubblicato del {m['data']}); soglia 2%.")
+    tutte = sorted(glob.glob(str(RADICE / "data/verifica/misura-cifre-*.json")))
+    for nome, cifre in (("gruppo di riferimento", [f for f in tutte if "-nuovo-" not in f]), ("annunci mai visti, aziende diverse", [f for f in tutte if "-nuovo-" in f])):
+        if not cifre:
+            continue
+        m = max((json.loads(Path(f).read_text()) for f in cifre), key=lambda x: (x["data"], x["campione"]))
+        out.append(f"- Cifre, {nome}: {pc(m['pesato'])} pesato ({m['errori']} su {m['annunci']}, pubblicato del {m['data']}); soglia 2%.")
     luoghi = sorted(glob.glob(str(RADICE / "data/verifica/misura-luoghi-*tutto*.json")))
     if luoghi:
         m = json.loads(Path(luoghi[-1]).read_text())

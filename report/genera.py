@@ -144,7 +144,8 @@ def costruisci(d, cartella, figure):
         testo_controllo = ("Controllo a mano di 50 sospesi sulla pagina originale (25 di agenzie, 25 di aziende dirette): dopo il giro del 22/12, "
                            "<b>non disponibile</b> in questa versione.")
     # --- checklist del lancio e obiettivi (docs/decisioni-operative.md) ---
-    mcd_ = d.get("misura_cifre_dopo") or mc
+    # per il lancio vale la misura sugli annunci mai visti, non quella sul gruppo di riferimento
+    mcd_ = d.get("misura_cifre_nuovo") or d.get("misura_cifre_dopo") or mc
     cifre_err = mcd_.get("pesato") if mcd_ else None
     luoghi_err = luoghi.get("pesato")
     settori_err = son[0] if son else None
@@ -244,8 +245,8 @@ delle aziende e li rende confrontabili.</p>
       contro il {pc(regole_nuovo[0])} delle sole regole. È in produzione dal giro della notte del 22 dicembre.</li>
   <li><b>Luoghi:</b> {pc(luoghi.get('pesato', 0))} di errori sul set di riferimento di 300 annunci (dati pubblicati il {oggi}): <b>sopra l'obiettivo del 5%</b>.
       Le cause trovate sono corrette; la misura “dopo”, alla cieca, è fissata per il 22 dicembre.</li>
-  <li><b>Cifre:</b> {pc(mc.get('pesato', 0))} di errori pesati ({mc.get('errori', 0)} su {mc.get('annunci', 0)}) alla cieca su annunci nuovi, contando anche l'etichetta lordo/netto (obiettivo 2%);
-      {mc.get('perTipo', {}).get('lordo_non_detto', 0)} errori su {mc.get('errori', 0)} sono “lordo” non scritto sulla pagina: da stanotte la scheda dice “lordo o netto non indicato”. Sospesi dal controllo delle cifre: {n(ult.get('totale', 0))} il {e(data_it(ult['data'])) if ult else '–'}, quasi tutti “campo e testo diversi”.</li>
+  <li><b>Cifre:</b> {('su annunci mai visti di aziende diverse ' + pc(d['misura_cifre_nuovo']['pesato']) + ' di errori pesati (' + str(d['misura_cifre_nuovo']['errori']) + ' su ' + str(d['misura_cifre_nuovo']['annunci']) + '), obiettivo 2%; sul gruppo di riferimento ' + pc(d['misura_cifre_dopo']['pesato']) + ' (' + str(d['misura_cifre_dopo']['errori']) + ' su ' + str(d['misura_cifre_dopo']['annunci']) + '), contro ' + pc(mc.get('pesato', 0)) + ' il 21/12.') if d.get('misura_cifre_nuovo') and d.get('misura_cifre_dopo') else (pc(mc.get('pesato', 0)) + ' di errori pesati (' + str(mc.get('errori', 0)) + ' su ' + str(mc.get('annunci', 0)) + ') alla cieca, obiettivo 2%.')}
+  Sospesi dal controllo delle cifre: {n(ult.get('totale', 0))} il {e(data_it(ult['data'])) if ult else '–'}, quasi tutti “campo e testo diversi”.</li>
   <li><b>Costi:</b> l'unica spesa è il credito prepagato per l'AI ({eur(d['credito'].get('caricato', 0), 0)}); finora spesi {eur(d['ai_totale'])}.</li>
 </ul>
 <h3>Cosa manca al lancio</h3>
@@ -395,6 +396,7 @@ tetto alle agenzie (dal 18/12), controllo di coerenza delle cifre (dal 21/12) e 
 <p>Errori: {mc.get('perTipo', {}).get('lordo_non_detto', 0)} “lordo” mostrato senza che la pagina dica RAL, lordo o gross (quasi tutti campi strutturati), un “800 € netti” pubblicato come lordo,
 una fascia “100.000 gross and 125.000 gross” letta come 100.000. Tutti corretti con regole e test dal giro del 22/12.
 {('Stessi annunci sul pubblicato del ' + data_it(mcd['data']) + ': <b>' + pc(mcd['pesato']) + ' pesato</b> (' + str(mcd['errori']) + ' su ' + str(mcd['annunci']) + ').') if mcd else 'La misura “dopo” sugli stessi annunci si fa sul pubblicato del 22/12.'}</p>
+{('<p>Annunci mai visti, di aziende tutte diverse, pubblicato del ' + data_it(d['misura_cifre_nuovo']['data']) + ': <b>' + pc(d['misura_cifre_nuovo']['pesato']) + ' pesato</b> (' + str(d['misura_cifre_nuovo']['errori']) + ' su ' + str(d['misura_cifre_nuovo']['annunci']) + '). È la misura che conta per il lancio.</p>') if d.get('misura_cifre_nuovo') else ''}
 <p>{testo_lordo}</p>
 </div>
 </div>
