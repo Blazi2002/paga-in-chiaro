@@ -8,6 +8,6 @@ export const cartellaPagine = (giorno, nome) => `${PRIVATO}/verifica/${giorno}${
 // cartella delle pagine di un campione (sources/verifica/campione-[nome-]AAAA-MM-GG.json)
 export function cartellaDelCampione(file) {
   const giorno = file.match(/(\d{4}-\d{2}-\d{2})/)[1];
-  const nome = (file.match(/campione-([a-z]+)-\d{4}/) || [])[1];
+  const nome = (file.match(/campione-([a-z][a-z0-9]*)-\d{4}/) || [])[1];
   return cartellaPagine(giorno, nome);
 }
