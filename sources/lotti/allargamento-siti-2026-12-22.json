@@ -31,5 +31,179 @@
     "https://careers.cbre.com/en_US/careers"
    ]
   }
+ ],
+ "piattaforme": [
+  {
+   "nome": "porta WeRoad",
+   "partenza": [
+    "https://weroad.teamtailor.com/",
+    "https://weroad.teamtailor.com/jobs/8108952-staff-data-engineer",
+    "https://www.weroad.it/legal/termini-e-condizioni"
+   ]
+  },
+  {
+   "nome": "porta TheFork",
+   "partenza": [
+    "https://job-boards.greenhouse.io/thefork",
+    "https://job-boards.greenhouse.io/thefork/jobs/8239314"
+   ]
+  },
+  {
+   "nome": "porta Lexroom",
+   "partenza": [
+    "https://jobs.ashbyhq.com/lexroom",
+    "https://jobs.ashbyhq.com/lexroom/d63f1f94-3832-463f-907d-c258933ced01"
+   ]
+  },
+  {
+   "nome": "porta dandy",
+   "partenza": [
+    "https://jobs.ashbyhq.com/dandy",
+    "https://jobs.ashbyhq.com/dandy/15f2a24c-05d8-4aa2-afb4-2ea9ba06b0d3"
+   ]
+  },
+  {
+   "nome": "porta illumio",
+   "partenza": [
+    "https://jobs.ashbyhq.com/illumio",
+    "https://jobs.ashbyhq.com/illumio/6a00beee-6e99-49b7-a2cb-bf78ca827257"
+   ]
+  },
+  {
+   "nome": "porta anicuraglobal",
+   "partenza": [
+    "https://anicuraglobal.teamtailor.com/",
+    "https://jobs.anicura.it/jobs/8861133-tecnico-di-laboratorio-va"
+   ]
+  },
+  {
+   "nome": "porta wspitaly",
+   "partenza": [
+    "https://wspitaly.teamtailor.com/",
+    "https://wspitaly.teamtailor.com/jobs/8879712-civil-hydraulic-engineer"
+   ]
+  },
+  {
+   "nome": "porta G-P",
+   "partenza": [
+    "https://job-boards.greenhouse.io/globalizationpartners",
+    "https://job-boards.greenhouse.io/globalizationpartners/jobs/8199302003",
+    "https://www.globalization-partners.com/terms-conditions/"
+   ]
+  },
+  {
+   "nome": "porta unobravointernational",
+   "partenza": [
+    "https://unobravointernational.teamtailor.com/",
+    "https://unobravointernational.teamtailor.com/jobs/8783953-strategic-finance-associate",
+    "https://www.unobravo.com/terms-conditions"
+   ]
+  },
+  {
+   "nome": "porta AutoScout24",
+   "partenza": [
+    "https://job-boards.greenhouse.io/autoscout24",
+    "https://job-boards.greenhouse.io/autoscout24/jobs/8206794003",
+    "https://www.autoscout24.it/azienda/condizioni-generali/"
+   ]
+  },
+  {
+   "nome": "porta Landor",
+   "partenza": [
+    "https://job-boards.greenhouse.io/landor",
+    "https://job-boards.greenhouse.io/landor/jobs/8508710",
+    "https://landor.com/en/terms-of-use/"
+   ]
+  },
+  {
+   "nome": "porta hawkeyeinnovations",
+   "partenza": [
+    "https://jobs.ashbyhq.com/hawkeyeinnovations",
+    "https://jobs.ashbyhq.com/hawkeyeinnovations/dca0e834-c1a6-4290-91ad-7e7081e6615f"
+   ]
+  },
+  {
+   "nome": "porta tsgitalia",
+   "partenza": [
+    "https://tsgitalia.teamtailor.com/",
+    "https://tsgitalia.teamtailor.com/jobs/8896327-impiantista-idraulico-a-industriale",
+    "https://www.tsg-solutions.com/legal-notice/"
+   ]
+  },
+  {
+   "nome": "porta belenergiaspa-1732013934",
+   "partenza": [
+    "https://belenergiaspa-1732013934.teamtailor.com/",
+    "https://belenergiaspa-1732013934.teamtailor.com/jobs/8762335-ingegnere-ambientale-impianti-di-compostaggio-produzione-css"
+   ]
+  },
+  {
+   "nome": "porta CentralReach",
+   "partenza": [
+    "https://job-boards.greenhouse.io/centralreach",
+    "https://job-boards.greenhouse.io/centralreach/jobs/4530485009",
+    "https://centralreach.com/legal/website-terms-of-use/"
+   ]
+  },
+  {
+   "nome": "porta zuru",
+   "partenza": [
+    "https://jobs.ashbyhq.com/zuru",
+    "https://jobs.ashbyhq.com/zuru/c1fc81f7-e6a5-4197-a5e0-90a44db73e0b"
+   ]
+  },
+  {
+   "nome": "porta epackpro",
+   "partenza": [
+    "https://jobs.ashbyhq.com/epackpro",
+    "https://jobs.ashbyhq.com/epackpro/d45dde84-abf1-4b9c-b7d7-0ee2051bf17b",
+    "https://epackpro.com/legal-notices/"
+   ]
+  },
+  {
+   "nome": "porta Flipp",
+   "partenza": [
+    "https://job-boards.greenhouse.io/flipp",
+    "https://job-boards.greenhouse.io/flipp/jobs/8353451",
+    "https://corp.flipp.com/terms-of-use"
+   ]
+  },
+  {
+   "nome": "porta Shopfully",
+   "partenza": [
+    "https://job-boards.greenhouse.io/shopfully",
+    "https://job-boards.greenhouse.io/shopfully/jobs/8464655",
+    "https://www.shopfully.com/terms-and-conditions/"
+   ]
+  },
+  {
+   "nome": "porta yokohama",
+   "partenza": [
+    "https://yokohama.teamtailor.com/",
+    "https://yokohama.teamtailor.com/jobs/8790520-ict-operations-manager-europe",
+    "https://yokohama.it/disclaimer/"
+   ]
+  },
+  {
+   "nome": "porta tuidi-1737646222",
+   "partenza": [
+    "https://tuidi-1737646222.teamtailor.com/",
+    "https://tuidi-1737646222.teamtailor.com/jobs/8644288-business-development-representative-bdr"
+   ]
+  },
+  {
+   "nome": "porta lungarnocollection",
+   "partenza": [
+    "https://lungarnocollection.teamtailor.com/",
+    "https://lungarnocollection.teamtailor.com/jobs/8824314-head-of-evening-dining-service-ristorante-10_11"
+   ]
+  },
+  {
+   "nome": "porta Meat Crew",
+   "partenza": [
+    "https://meatcrew.teamtailor.com/",
+    "https://meatcrew.teamtailor.com/jobs/7684094-crew-member-cucina-cassa-full-time"
+   ]
+  }
  ]
 }
