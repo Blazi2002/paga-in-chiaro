@@ -22,7 +22,7 @@ export function cambiaIndirizzo(html, da, a) {
   // solo gli indirizzi completi del sito (canonical, og:url, JSON-LD), non altri link a github.io
   return html.split(da).join(a);
 }
-const IP_PAGES = ['185.199.108.153', '185.199.109.153', '185.199.110.153', '185.199.111.153'];
+export const IP_PAGES = ['185.199.108.153', '185.199.109.153', '185.199.110.153', '185.199.111.153'];
 // indirizzi del proxy di Cloudflare (nuvola arancione): https://www.cloudflare.com/ips/
 const RETI_CLOUDFLARE = ['104.16.', '104.17.', '104.18.', '104.19.', '104.20.', '104.21.', '104.22.', '104.23.', '104.24.', '104.25.', '104.26.', '104.27.', '172.64.', '172.65.', '172.66.', '172.67.', '188.114.', '162.158.', '141.101.', '108.162.', '190.93.', '197.234.', '198.41.', '173.245.', '103.21.', '103.22.', '103.31.', '131.0.'];
 export const dietroCloudflare = (ips) => ips.some((x) => RETI_CLOUDFLARE.some((r) => x.startsWith(r)));

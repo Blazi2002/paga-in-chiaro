@@ -113,3 +113,18 @@ test('passaggio al dominio: si ferma con il proxy Cloudflare acceso finché HTTP
   assert.match(esitoDns(['104.21.3.4'], [], true).perche, /Full \(strict\)/);
   assert.equal(esitoDns(['1.2.3.4'], []).ok, false);
 });
+
+test('dominio: il controllo di sola lettura dice il passo che manca', async () => {
+  const { passiMancanti } = await import('../scripts/controlla-dominio.mjs'); const { IP_PAGES } = await import('../scripts/passa-al-dominio.mjs');
+  const ok = { ns: ['asa.ns.cloudflare.com.', 'wesley.ns.cloudflare.com.'], a: [...IP_PAGES], aaaa: [], www: ['Blazi2002.github.io.'], wwwA: [], txt: ['"x"'], caa: [], sito: true, httpsImposto: true };
+  assert.deepEqual(passiMancanti(ok), []);
+  const primo = (x) => passiMancanti({ ...ok, ...x })[0] || '';
+  assert.match(primo({ ns: ['dns.technorail.com.'] }), /^0\./);
+  assert.match(primo({ txt: [] }), /^1\./);
+  assert.match(primo({ a: ['104.21.3.4'] }), /nuvola arancione/);
+  assert.match(primo({ a: [...IP_PAGES, '62.149.128.40'] }), /solo i quattro/); // il vecchio record di Aruba rimasto
+  assert.match(primo({ www: [] }), /www/);
+  assert.match(primo({ caa: ['0 issue "digicert.com"'] }), /CAA/);
+  assert.match(primo({ sito: false }), /^3\. GitHub/);
+  assert.match(primo({ httpsImposto: false }), /Enforce HTTPS/);
+});
