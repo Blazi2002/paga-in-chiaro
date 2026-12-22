@@ -7,7 +7,7 @@ import { trovaBenefit, trovaModalita, trovaContratto, eStage, titoloStage, inIta
 import { trovaSettore } from './settori.js';
 import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from './competenze.js';
 import { trovaLuogo, luogoDalTesto, scegliLuogo } from './geo.js';
-import { controllaCoerenza, periodoAmbiguo, posizioniCifra } from './coerenza.js';
+import { controllaCoerenza, periodoAmbiguo, posizioniCifra, fissoScritto } from './coerenza.js';
 import { scaduto } from './scadenze.js';
 import { delGruppoEscluso } from './gruppo-escluso.js';
 
@@ -180,8 +180,8 @@ export function normalizza(grezzo) {
   if (ral.periodo === 'ora' && Math.max(ral.da || 0, ral.a || 0) > 50) return { scarto: 'cifra non plausibile' };
 
   const mens = ral.mensilita || (a.ccnl?.id ? CCNL[a.ccnl.id].mensilita : 13);
-  const annuaDa = annuo(ral.da ?? ral.a, ral.periodo, mens);
-  const annuaA = annuo(ral.a ?? ral.da, ral.periodo, mens);
+  let annuaDa = annuo(ral.da ?? ral.a, ral.periodo, mens);
+  let annuaA = annuo(ral.a ?? ral.da, ral.periodo, mens);
   if (!annuaDa || annuaDa < 6000 || annuaA > 500000) return { scarto: 'cifra non plausibile' };
   if (titoloStage(g.titolo) && annuaDa > 40000) return { scarto: 'cifra non plausibile' };
   // Sopra i 150.000 € teniamo la cifra solo per ruoli di vertice: sotto, è quasi sempre un errore
@@ -192,7 +192,15 @@ export function normalizza(grezzo) {
   const tutto = `${g.titolo}\n${testo}`;
   // controllo di coerenza sulla cifra (20/12): se è ambigua l'annuncio resta sospeso finché non lo guardiamo a mano
   const campoStip = g.retribuzione ? { da: g.retribuzione.da, a: g.retribuzione.a, periodo: g.retribuzione.periodo } : null;
-  const coerenza = periodoAmbiguo(tutto, ral, a.cifra) || controllaCoerenza({ testo: tutto, ral, campo: campoStip, scritto: a.cifra });
+  let coerenza = periodoAmbiguo(tutto, ral, a.cifra) || controllaCoerenza({ testo: tutto, ral, campo: campoStip, scritto: a.cifra });
+  // la cifra letta comprende il variabile ma la pagina scrive anche il fisso: si mostra solo il fisso, "+ variabile"
+  const fisso = coerenza?.sospeso && ral.periodo === 'anno' ? fissoScritto(tutto) : null;
+  if (fisso && fisso.a <= (ral.a ?? ral.da) && fisso.da >= 12000) {
+    ral = { da: fisso.da, a: fisso.a, periodo: 'anno', tipo: 'lordo', dichiarata: 'testo dell’annuncio' };
+    dove = estratto(tutto, fisso.start, fisso.end);
+    coerenza = { extra: true, estratto: dove };
+    annuaDa = fisso.da; annuaA = fisso.a;
+  }
   const settore = trovaSettore(g.titolo, testo);
   // cifra di un part-time riferita al tempo pieno ("(AL 100%)"), scritta accanto alla cifra
   if (dove && RIFERITA_TEMPO_PIENO.test(dove)) ral = { ...ral, tempoPieno: true };

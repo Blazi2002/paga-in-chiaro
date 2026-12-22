@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { analizza } from '../src/analyzer.js';
-import { controllaCoerenza, esitoControllato, firmaCifra } from '../src/coerenza.js';
+import { controllaCoerenza, fissoScritto, esitoControllato, firmaCifra } from '../src/coerenza.js';
 
 // come in normalizza(): cifra dal testo, oppure dal campo strutturato
 const dalTesto = (testo) => {
@@ -15,8 +15,9 @@ const dalCampo = (testo, campo) => {
 
 test('coerenza cifre (20/12): OTE, on target, commissioni, provvigioni sospendono sempre', () => {
   assert.match(dalCampo('Annual Salary Range: €40.000 - 65.000 OTE (uncapped)', { da: 40000, a: 65000, periodo: 'anno' })?.sospeso, /ote/);
-  assert.match(dalTesto('Retribuzione: fisso 28-30k + variabile senza tetto, OTE 37-43k')?.sospeso, /ote/);
-  assert.match(dalTesto('RAL 30.000 € più provvigioni sulle vendite')?.sospeso, /provvigion/);
+  // casi sbloccati da Christian il 22/12: il fisso è scritto e il variabile è a parte
+  assert.equal(dalTesto('Retribuzione: fisso 28-30k + variabile senza tetto, OTE 37-43k')?.extra, true);
+  assert.equal(dalTesto('RAL 30.000 € più provvigioni sulle vendite')?.extra, true);
   assert.match(dalTesto('Compenso 2.000 € al mese + commissioni')?.sospeso, /commission/);
 });
 
@@ -83,4 +84,53 @@ test('"Orario di lavoro" dopo la cifra non la rende oraria; "lordi orari" sì', 
   assert.equal(analizza('RAL 21K- 23K Orario di lavoro: su tre turni').cifra.periodo, 'anno');
   assert.equal(analizza('Retribuzione: 25.000 € Orario: full time').cifra.periodo, 'anno');
   assert.equal(analizza('Paga: 9,75 € lordi orari').cifra.periodo, 'ora');
+});
+
+// --- 22/12, 07:13: i tre casi approvati da Christian e, accanto, quelli che restano sospesi ---
+test('sospesi, caso 1: fisso scritto e variabile a parte → si pubblica il fisso con "+ variabile"', () => {
+  for (const t of [
+    'RAL: 25.000 - 27.000 euro + commissioni su eventi procacciati',
+    'Gross Annual Salary starting from €32,000 + sales commissions',
+    'Retribuzione: RAL base compresa tra € 25.000 e i € 26.000, come da CCNL del Commercio, più provvigioni sul venduto',
+    'Range retributivo annuo lordo previsto: € 65.000 – € 80.000, con sistema premiante variabile e bonus annuale',
+    'range retributivo lordo indicativo da € 50.000 a € 60.000, commisurato all\'esperienza maturata e una parte variabile del 30%',
+    'range retributivo indicativo compreso € 25.000 – € 35.000 + variabile e benefit aziendali',
+    'Le salaire annuel pour ce poste est de 39 000,00 € à 47 000,00 € EUR, plus tout bonus applicable',
+    'Das Jahresgehalt für diese Position beträgt 55.000 - 65.000 EUR zuzüglich eines etwaigen Bonus',
+    'Salary Package: - Annual Gross Salary: 43.000 Eur – 55.000 Eur - Performance Bonus: An additional MBO bonus',
+  ]) { const r = dalTesto(t); assert.equal(r?.extra, true, t); assert.equal(r?.sospeso, undefined, t); }
+});
+
+test('sospesi: ciò che comprende il variabile o è solo un massimo resta sospeso', () => {
+  for (const t of [
+    'Retribuzione globale da 30.000€ a 36.000€ comprensivo di bonus',
+    'Pacchetto totale: €40.000 - €48.000 annui lordi (incluso bonus legato alla performance) - Bonus senza tetto',
+    'Total Package: between €45.000 and €60.000 (comprising base salary and performance-based variable bonuses)',
+    'Range di retribuzione lorda annua comprensiva delle componenti complementari e/o variabili: 45.000 € – 65.000 €',
+    'The total compensation package, including gross annual salary, company and/or individual variable components, will be in a range between € 56.000 and € 60.000',
+    'RAL 35.000 € comprensiva di provvigioni',
+    'RAL fino a 60.000 € + MBO 10%',
+  ]) assert.ok(dalTesto(t)?.sospeso, t);
+});
+
+test('sospesi, caso 2: "fino a" di un\'altra voce non sospende lo stipendio', () => {
+  assert.equal(dalTesto('RAL 26.000€ in 14 mensilità. - Bonus variabile fino a 7.000 € annui')?.extra, true);
+  assert.equal(dalTesto('retribuzione annua lorda di 28.400 euro; - compensi variabili fino a 1.800 euro lordi annui')?.extra, true);
+  assert.equal(dalTesto('Lomazzo (up to 2 remote working days per week) - Salary range: €32,000-35,000 gross annual salary'), null);
+});
+
+test('sospesi, caso 3: campo e testo con periodi diversi ma stessa paga', () => {
+  const c = (t, campo, scrittoDaCampo = campo) => { const tt = `Titolo\n${t}`; return controllaCoerenza({ testo: tt, ral: scrittoDaCampo, campo, scritto: analizza(tt).cifra }); };
+  assert.equal(c('RAL di 25.000 euro', { da: 11.5, a: 12, periodo: 'ora' })?.sospeso, undefined);
+  assert.equal(c('Retribuzione lorda mensile: € 1.689,63 su 14 mensilità', { da: 23000, a: 25000, periodo: 'anno' })?.sospeso, undefined);
+  // non tornano: restano sospesi
+  assert.ok(c('- RAL: 24.000/28.000 €, commisurata all\'esperienza', { da: 1300, a: 1300, periodo: 'mese' })?.sospeso);
+  assert.ok(c('RAL: 27k - 30k', { da: 1600, a: 1900, periodo: 'mese' })?.sospeso);
+  assert.ok(c('Retribuzione mensile lorda: da 1595 a 1656 euro', { da: 1560, a: 1560, periodo: 'mese' })?.sospeso);
+});
+
+test('sospesi: se la cifra comprende il variabile ma la pagina scrive il fisso, vale il fisso', () => {
+  assert.deepEqual((({ da, a }) => ({ da, a }))(fissoScritto('retribuzione totale fino a €27.100 lordi annui composta da: - una retribuzione fissa di 26.650 euro lordi annui; - compensi variabili')), { da: 26650, a: 26650 });
+  assert.deepEqual((({ da, a }) => ({ da, a }))(fissoScritto('OTE: €36,000 – €45,000 gross per year, of which base salary is €31,320 – €39,150.')), { da: 31320, a: 39150 });
+  assert.equal(fissoScritto('RAL 30.000'), null);
 });

@@ -7,7 +7,7 @@ on:
       comando:
         description: Cosa fare
         type: choice
-        options: [esplora, pause-robots, prova-lettori, ricontrollo-tos, cc-candidati]
+        options: [esplora, pause-robots, prova-lettori, ricontrollo-tos, cc-candidati, prova-sospesi]
         default: esplora
       elenco:
         description: File con l'elenco
@@ -38,6 +38,13 @@ jobs:
           repository: Blazi2002/paga-in-chiaro-privato
           token: ${{ secrets.PRIVATO_TOKEN }}
           path: privato
+      - name: Cache del giro notturno (solo per la prova dei sospesi; non si salva)
+        if: inputs.comando == 'prova-sospesi'
+        uses: actions/cache/restore@v4
+        with:
+          path: data-cache
+          key: agenzie-${{ github.run_id }}
+          restore-keys: agenzie-
       - name: Esegui
         env:
           COMANDO: ${{ inputs.comando }}
@@ -49,6 +56,7 @@ jobs:
             esplora) node scripts/esplora-aziende.mjs "$ELENCO" "$QUALI" "$PAGINE" ;;
             ricontrollo-tos) node scripts/ricontrollo-tos.mjs "$ELENCO" "$QUALI" 100 ;;
             cc-candidati) node scripts/cc-candidati.mjs 80 > /tmp/cand.txt; mkdir -p privato/cc; grep '^CAND\|^FINE' /tmp/cand.txt > privato/cc/candidati-$(date -u +%F).txt; tail -1 /tmp/cand.txt ;;
+            prova-sospesi) node scripts/prova-sospesi.mjs ;;
             pause-robots) node scripts/pause-robots.mjs ;;
             prova-lettori) SALVA_PAGINE=privato/prove/pagine node scripts/prova-lettori.mjs "$ELENCO" "$QUALI" ;;
           esac
