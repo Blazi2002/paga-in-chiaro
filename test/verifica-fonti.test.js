@@ -22,3 +22,11 @@ test('verifica del 19/12: nomi e agenzie corretti (Cigierre, Digital Pills/Welyk
   assert.ok(!aziende.some((a) => a.nome === 'Old Wild West'));
   assert.equal(aziende.find((a) => a.nome === 'Digital Pills').agenzia, true);
 });
+
+test('verifica: ogni campione ha la sua cartella, anche con un trattino nel nome (22/12: lette le pagine di un altro campione)', async () => {
+  const { cartellaDelCampione } = await import('../scripts/privato.mjs');
+  const c = (n) => cartellaDelCampione(`sources/verifica/campione-${n}2026-12-22.json`);
+  assert.match(c('cifre-nuovo-'), /2026-12-22-cifre-nuovo$/);
+  assert.match(c('cifre-'), /2026-12-22-cifre$/);
+  assert.notEqual(c('cifre-nuovo-'), c(''));
+});

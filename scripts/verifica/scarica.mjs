@@ -63,7 +63,7 @@ async function daApi(a) {
 const indice = existsSync(`${dir}/indice.json`) ? JSON.parse(readFileSync(`${dir}/indice.json`, 'utf8')) : {};
 const t0 = Date.now();
 for (const a of campione) {
-  if (indice[a.n]?.ok) continue;
+  if (indice[a.n]?.ok && indice[a.n].url === a.url) continue; // stessa posizione ma altro annuncio: la cartella è di un altro campione
   if (Date.now() - t0 > Number(process.env.MINUTI || 150) * 60000) break;
   const r = { n: a.n, url: a.url, quando: new Date().toISOString() };
   try {
