@@ -1,0 +1,88 @@
+{
+ "pagine": [
+  {
+   "nome": "aran-fl-2025",
+   "url": "https://www.aranagenzia.it/wp-content/uploads/2026/10/CCNL-comparto-FL-25-27-_-firmato-1.pdf"
+  },
+  {
+   "nome": "aran-fc-2025",
+   "url": "https://www.aranagenzia.it/wp-content/uploads/2026/08/2026_10_14_CCNL_CFC_2025-2027.pdf"
+  },
+  {
+   "nome": "aran-note",
+   "url": "https://www.aranagenzia.it/note-legali/"
+  },
+  {
+   "nome": "sanita-2022",
+   "url": "https://docs.univr.it/documenti/Documento/allegati/allegati481489.pdf"
+  },
+  {
+   "nome": "ir-2025",
+   "url": "https://www.uniroma4.it/wp-content/uploads/2026/07/CCNL-Contratto-Collettivo-Nazionale-di-Lavoro-2025-2027.pdf"
+  },
+  {
+   "nome": "mur-home",
+   "url": "https://bandi.mur.gov.it/"
+  },
+  {
+   "nome": "mur-jobs",
+   "url": "https://bandi.mur.gov.it/jobs.php/public/cercaJobs"
+  },
+  {
+   "nome": "mur-ricercatori",
+   "url": "https://bandi.mur.gov.it/ricercatori.php/public/cercaFellowship"
+  },
+  {
+   "nome": "mur-note",
+   "url": "https://www.mur.gov.it/it/note-legali"
+  },
+  {
+   "nome": "euraxess-robots",
+   "url": "https://euraxess.ec.europa.eu/jobs/search?f%5B0%5D=job_country%3A761"
+  },
+  {
+   "nome": "euraxess-legal",
+   "url": "https://commission.europa.eu/legal-notice_en"
+  },
+  {
+   "nome": "cnr-selezioni",
+   "url": "https://selezionionline.cnr.it/jconon/home"
+  },
+  {
+   "nome": "cnr-lavora",
+   "url": "https://www.cnr.it/it/lavora-con-noi"
+  },
+  {
+   "nome": "infn-lavora",
+   "url": "https://jobs.dsi.infn.it/"
+  },
+  {
+   "nome": "inaf-lavora",
+   "url": "https://www.inaf.it/it/lavora-con-noi"
+  },
+  {
+   "nome": "istat-concorsi",
+   "url": "https://www.istat.it/amministrazione-trasparente/bandi-di-concorso/"
+  },
+  {
+   "nome": "bi-rss",
+   "url": "https://www.bancaditalia.it/util/index.rss.html"
+  },
+  {
+   "nome": "consob",
+   "url": "https://www.consob.it/web/area-pubblica/concorsi"
+  },
+  {
+   "nome": "ivass",
+   "url": "https://www.ivass.it/chi-siamo/lavorare-in-ivass/index.html"
+  },
+  {
+   "nome": "concorsismart",
+   "url": "https://www.concorsismart.it/"
+  },
+  {
+   "nome": "iss",
+   "url": "https://www.iss.it/bandi-di-concorso"
+  }
+ ]
+}
