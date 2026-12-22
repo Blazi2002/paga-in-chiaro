@@ -1,6 +1,6 @@
 // Classificazione del settore con un modello AI (sistema misto deciso da Christian il 20/12).
-// Ordine nel giro: regole forzate (casi noti) → reparto dichiarato dall'ATS → AI → se la confidenza è bassa, "Altro"
-// e lista da guardare a mano. Al modello arrivano SOLO il titolo e le prime 500 battute della descrizione
+// Ordine nel giro: regole forzate (casi noti) → reparto dichiarato dall'ATS → AI; se la confidenza è bassa vale
+// comunque la sua risposta (dal 22/12) e l'annuncio va nella lista da guardare a mano. Al modello arrivano SOLO il titolo e le prime 500 battute della descrizione
 // dell'annuncio, ripulite da email, telefoni, indirizzi web e nomi di referenti: nessun dato personale.
 // La chiave sta solo nei secret di GitHub (ANTHROPIC_API_KEY). Ogni titolo normalizzato si classifica una volta (cache).
 
@@ -238,13 +238,14 @@ export function costo(uso = {}, modello = MODELLO) {
 // non del lavoro (Tailor&Fox mette un data analyst sotto "Supply Chain") — decisione di Christian del 21/12
 export const repartoUtile = (a) => (a.tramite ? null : a.reparto);
 
-// settore finale col sistema misto: forzato → reparto → AI (confidenza alta/media) → Altro (da guardare)
-// Se il titolo non è ancora stato classificato dall'AI (API ferma, credito finito) valgono le regole: "Altro" solo per confidenza bassa.
+// settore finale col sistema misto: forzato → reparto → AI (con confidenza bassa: da guardare)
+// Se il titolo non è ancora stato classificato dall'AI (API ferma, credito finito) valgono le regole.
 export function settoreMisto({ forzato, daReparto, ai, regole = null }) {
   if (forzato) return { settore: forzato, metodo: 'regola' };
   if (daReparto) return { settore: daReparto, metodo: 'reparto' };
   if (ai && ai.confidenza !== 'bassa') return { settore: ai.settore, metodo: 'ai' };
-  if (ai) return { settore: 'Altro', metodo: 'ai-bassa', daGuardare: true };
+  // modifica A (Christian, 22/12 08:00): se il modello è incerto si usa comunque la sua risposta, non "Altro"; resta nella lista da guardare
+  if (ai) return { settore: ai.settore, metodo: 'ai-bassa', daGuardare: true };
   if (regole) return { settore: regole, metodo: 'regole', daGuardare: true };
   return { settore: 'Altro', metodo: 'nessuno', daGuardare: true };
 }

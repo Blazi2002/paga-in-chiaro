@@ -24,26 +24,25 @@ Professionisti di 25–35 anni, lavori qualificati, grandi città. Il sito resta
   **Il 21/12 alle 18:00 Christian ha approvato il tetto: attivo dal giro del 22/12.**
 - Aggregatori solo con licenza. Dai loro annunci si escludono quelli d'agenzia e gli stipendi stimati.
 
-**Regola definitiva sulle fonti (decisione di Christian del 22/12, 01:03; sostituisce ogni regola precedente sulle condizioni d'uso):**
+**Regola sulle fonti (versione finale: Christian, 22/12, 08:00; sostituisce quelle delle 01:03, 01:24 e 01:40). Non cambia più fino al lancio.**
 
-- **DENTRO, sempre e solo fatti e link** (modalità solo_fatti, nessuna frase copiata), le aziende:
-  - senza condizioni d'uso trovate;
-  - con condizioni non chiare;
-  - con solo una clausola generica su riproduzione, uso personale o uso commerciale.
-- **FUORI** le aziende:
-  - con un divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci;
-  - che ci bloccano con robots.txt, 403 o verifiche anti-bot. Nessun aggiramento, nessuna strada alternativa.
-- Ogni fonte che rientra passa dal cancello di qualità (punto 4).
-- **Workday**: si legge dove il robots.txt permette e non c'è un divieto espresso, comprese le "non chiaro". Ci si ferma al primo 429.
-- La regola vale anche per gli annunci di **TheirStack**. TheirStack resta una prova interna: non si pubblica e non si compra niente finché non decide Christian.
+- **DENTRO, sempre e solo fatti e link, mai i loro testi** (modalità solo_fatti), le aziende:
+  - senza condizioni d'uso trovate, o con condizioni non chiare;
+  - con solo clausole generiche sui contenuti. Per esempio: "non possono essere pubblicati, distribuiti o riprodotti senza consenso", uso personale, uso commerciale. **Non sono un divieto espresso**, nemmeno se le offerte stanno sullo stesso sito.
+- **FUORI**:
+  - chi vieta espressamente bot, estrazione, banche dati o link;
+  - chi ha un avviso scritto apposta per il sito delle offerte (come Indra);
+  - chi ci blocca con robots.txt, 403 o verifiche anti-bot. Nessun aggiramento, nessuna strada alternativa;
+  - portali e agenzie già spenti.
+- Ogni fonte che entra o rientra passa dal cancello di qualità (punto 4).
 - **Chi ci scrive** esce entro 48 ore e non rientra.
-- Le 12 fonti con un divieto scritto su un sito diverso da quello delle offerte restano accese con solo fatti e link (scelta di Christian del 22/12): Accor, Groupama, Cassa Centrale Banca, Dolce & Gabbana, WPP Media, Moneyfarm, Nebuly, Lavazza, Netgear, AXA, Airbnb, ESW.
-- **Pubblicazione** (metro di Christian del 22/12, 01:24 e 01:40): un divieto di pubblicare o distribuire i contenuti senza permesso è un divieto espresso se copre il sito delle offerte, cioè se le offerte stanno sullo stesso sito o su un sottodominio dell'azienda.
-  - Resta dentro chi lo vieta solo a scopo commerciale, e chi ha le offerte su un'altra piattaforma o un altro dominio.
-- **La regola è chiusa** (Christian, 22/12, 01:40): si applica così anche ai casi nuovi, senza chiedere uno per uno. Il report della sera elenca chi è entrato, chi è uscito e perché.
-- Sanofi Italia e Objectway restano accese con solo fatti e link, come le 12.
+- **Riaperte** con questa versione, dopo il cancello: Intesa Sanpaolo, Chiesi, ATM, Pirelli, OTB, Siemens Healthineers, Tetra Pak, Kampaay, Acea, TIM e Zurich. Le email di permesso a queste aziende restano in bozza: Christian per ora non le manda.
+- **Workday**: si legge dove il robots.txt permette e non c'è un divieto espresso, comprese le "non chiaro" e le clausole generiche. Ci si ferma al primo 429.
+- La regola vale anche per gli annunci di **TheirStack**, che resta fermo (vedi 07:13).
+- Un divieto scritto su un sito diverso da quello delle offerte non basta a spegnere la fonte: restano accese con solo fatti e link Accor, Groupama, Cassa Centrale Banca, Dolce & Gabbana, WPP Media, Moneyfarm, Nebuly, Lavazza, Netgear, AXA, Airbnb, ESW, Sanofi Italia e Objectway.
 - Rocco Forte Hotels, AstraZeneca, Mastercard, Lungarno Collection e Goodman restano fuori: niente strade alternative.
 - Tuidi resta chiusa finché Christian non ha letto le condizioni.
+- Si applica così anche ai casi nuovi, senza chiedere uno per uno. Il report della sera elenca chi è entrato, chi è uscito e perché.
 - Il parere legale si fa dopo il lancio.
 - **⚠️ Prima di qualsiasi guadagno** (pubblicità, abbonamenti, affiliazioni, annunci a pagamento, vendita di dati) **questa regola va rivista con Christian.** Vale come blocco: niente che porti soldi si costruisce o si accende prima.
 
@@ -54,6 +53,7 @@ Professionisti di 25–35 anni, lavori qualificati, grandi città. Il sito resta
 - **Annunci nuovi dalle piattaforme:** nessuno va online senza cifra, luogo e azienda verificati sulla pagina originale.
 - **Sospesi:** si pubblicano tre casi, mostrando solo il fisso con "+ variabile" quando c'è: fisso scritto e variabile a parte; "fino a" riferito a un'altra voce; campo e testo con la stessa paga in periodi diversi. Resta sospeso ciò che comprende il variabile, è solo un massimo o si contraddice.
 - **Fonte spenta da noi:** i suoi annunci escono dal sito anche quando il giro fallisce (job "rimedio" di aggiorna.yml).
+- **Settori (08:00):** se il modello è incerto si usa comunque la sua risposta, non "Altro" (dal giro del 23/12). "Il titolo vale più del reparto" si applica solo se la misura alla cieca su almeno 50 casi migliora e non crea errori nuovi.
 - **28/12:** tabella con annunci di oggi, aggiunti da pubblica amministrazione, da piattaforme e da aziende singole, e proiezione al 18/1.
 
 **Stage e internship (decisione di Christian del 22/12, 01:03; pronta entro il 10/1):**

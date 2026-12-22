@@ -14,6 +14,10 @@ export const DIVIETI = {
   link: vicino(String.raw`(?:creare|inserire|realizzare|stabilire|includere)[^.]{0,30}(?:collegament|link)|deep[\s-]?link|(?:establish|create|place|post)\w*[^.]{0,20}\blinks?\b|\blinks? (?:to|verso|al|alla) |link ipertestual|collegament\w* ipertestual`),
   pubblicazione: vicino(String.raw`\b(?:ri)?pubblica(?:re|rli|zione|ti|ta|te|to)\b|\b(?:re)?publish(?:ed|ing)?\b|publicly display|comunicaci(?:ó|&oacute;)n p(?:ú|&uacute;)blica`),
 };
+// Regola finale di Christian (22/12, 08:00): il divieto di pubblicare o distribuire i contenuti senza consenso è una clausola
+// generica, si segnala ma non spegne la fonte. Spengono solo bot, estrazione, banche dati e link.
+export const GENERICHE = ['pubblicazione'];
+export const divietiEspressi = (testo) => Object.keys(clausole(testo)).filter((t) => !GENERICHE.includes(t));
 export function clausole(testo) {
   const t = String(testo || '').replace(/\s+/g, ' ');
   const esito = {};

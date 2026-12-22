@@ -28,16 +28,17 @@ test('risposta del modello: settori fuori elenco o mancanti diventano Altro con 
   assert.deepEqual(risultati, [{ settore: 'Tech e IT', confidenza: 'alta' }, { settore: 'Altro', confidenza: 'bassa' }, { settore: 'Altro', confidenza: 'bassa' }]);
 });
 
-test('sistema misto: regola forzata, poi reparto, poi AI; confidenza bassa → Altro da guardare', () => {
+test('sistema misto: regola forzata, poi reparto, poi AI; confidenza bassa → la sua risposta, da guardare (22/12)', () => {
   assert.equal(settoreMisto({ forzato: 'Ristorazione e turismo', daReparto: 'Finanza e amministrazione', ai: { settore: 'Tech e IT', confidenza: 'alta' } }).settore, 'Ristorazione e turismo');
   assert.equal(settoreMisto({ daReparto: 'Finanza e amministrazione', ai: { settore: 'Tech e IT', confidenza: 'alta' } }).settore, 'Finanza e amministrazione');
   assert.equal(settoreMisto({ ai: { settore: 'Tech e IT', confidenza: 'media' } }).settore, 'Tech e IT');
-  assert.deepEqual(settoreMisto({ ai: { settore: 'Tech e IT', confidenza: 'bassa' } }), { settore: 'Altro', metodo: 'ai-bassa', daGuardare: true });
+  assert.deepEqual(settoreMisto({ ai: { settore: 'Tech e IT', confidenza: 'bassa' } }), { settore: 'Tech e IT', metodo: 'ai-bassa', daGuardare: true });
+  assert.equal(settoreMisto({ ai: { settore: 'Altro', confidenza: 'bassa' } }).settore, 'Altro');
 });
 
 test('sistema misto: titolo non ancora classificato dall\'AI → valgono le regole (non Altro)', () => {
   assert.equal(settoreMisto({ regole: 'Tech e IT' }).settore, 'Tech e IT');
-  assert.equal(settoreMisto({ ai: { settore: 'Tech e IT', confidenza: 'bassa' }, regole: 'Tech e IT' }).settore, 'Altro');
+  assert.equal(settoreMisto({ ai: { settore: 'Tech e IT', confidenza: 'bassa' }, regole: 'Altro' }).settore, 'Tech e IT');
 });
 
 test('Sonnet e Opus non accettano lo strumento obbligato: per loro tool_choice è "auto"', async () => {
