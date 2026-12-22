@@ -20,6 +20,7 @@ import { applicaEsclusioni } from '../src/esclusioni.js';
 import { pulisciDatiPersonali } from '../src/normalizza.js';
 import { entita } from '../src/extract.js';
 import { aggiorna429 } from './regola429.mjs';
+import { crollo } from './crollo.mjs';
 import { caricaRegistro, salvaRegistro, voceRegistro, caricaDecisioni, fonteAmmessa, spenta, violazioni, soloFatti, soloFattiAnnuncio } from './registro.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -340,11 +341,15 @@ mkdirSync(join(root, 'data'), { recursive: true });
 // teniamo i dati di ieri e facciamo fallire il giro, così GitHub manda un avviso.
 const filePrec = join(root, 'data/jobs.json');
 const prec = existsSync(filePrec) ? JSON.parse(readFileSync(filePrec, 'utf8')) : null;
-// (si confronta il totale prima del tetto alle agenzie: il tetto non è un crollo)
-const precTotale = prec?.totaleSenzaTetto || prec?.annunci?.length || 0;
-if (prec && !prec.esempio && precTotale >= 200 && totaleSenzaTetto < precTotale * 0.5 && !process.env.FORZA) {
-  console.error(`Annunci scesi da ${precTotale} a ${totaleSenzaTetto}: tengo i dati precedenti. Fonti:`, perFonte.filter((f) => f.errore || !f.letti));
-  process.exit(1);
+// Solo tra le fonti ancora accese: scripts/crollo.mjs
+if (prec && !prec.esempio && !process.env.FORZA) {
+  const statsIeri = existsSync(join(root, 'data/stats.json')) ? JSON.parse(readFileSync(join(root, 'data/stats.json'), 'utf8')) : {};
+  const registroOra = caricaRegistro();
+  const motivo = crollo({ fontiIeri: statsIeri.fonti || [], fontiOggi: perFonte, annunciIeri: prec.annunci || [], pubblicatiOggi: annunci.length, spenta: (n) => spenta(voceRegistro(registroOra, n), decisioni) });
+  if (motivo) {
+    console.error(`Annunci crollati (${motivo}): tengo i dati precedenti. Fonti:`, perFonte.filter((f) => f.errore || !f.letti));
+    process.exit(1);
+  }
 }
 writeFileSync(fileStorico, JSON.stringify(storico) + '\n');
 // file compatto: un annuncio per riga, senza campi vuoti (il sito tratta assente come vuoto)
