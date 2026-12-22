@@ -83,6 +83,18 @@
   {
    "nome": "iss",
    "url": "https://www.iss.it/bandi-di-concorso"
+  },
+  {
+   "nome": "area-sanita-2022",
+   "url": "https://www.ats-brescia.it/system/files/field_allegati_trasparenza/allegati/1588/paragrafi/25746/CCNL%20Area%20Sanit%C3%A0_27.02.2026.pdf"
+  },
+  {
+   "nome": "area-sanita-fp",
+   "url": "https://www.fpcgil.it/wp-content/uploads/2022/02/2026.02.27-CCNL-Area-sanita-2022-2024-3.pdf"
+  },
+  {
+   "nome": "aran-sanita-news",
+   "url": "https://www.aranagenzia.it/contrattazione/comparti/comparto-della-sanita/contratti/"
   }
  ]
 }

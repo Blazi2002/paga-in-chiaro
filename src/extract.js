@@ -197,7 +197,7 @@ export function inItalia(...testi) {
   return /\bital(?:y|ia|ie|ien)\b/i.test(t) || /\bIT\b/.test(t) || trovaLuogo(t) !== null;
 }
 
-const ENTITA = { lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', amp: '&', euro: '€', ndash: '–', mdash: '—', rsquo: '’', lsquo: '‘', ldquo: '“', rdquo: '”', hellip: '…', laquo: '«', raquo: '»', middot: '·', bull: '•', agrave: 'à', egrave: 'è', eacute: 'é', igrave: 'ì', ograve: 'ò', ugrave: 'ù', Agrave: 'À', Egrave: 'È', Eacute: 'É' };
+const ENTITA = { lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', amp: '&', euro: '€', ndash: '–', mdash: '—', rsquo: '’', lsquo: '‘', ldquo: '“', rdquo: '”', hellip: '…', laquo: '«', raquo: '»', middot: '·', bull: '•', agrave: 'à', egrave: 'è', eacute: 'é', igrave: 'ì', ograve: 'ò', ugrave: 'ù', Agrave: 'À', Egrave: 'È', Eacute: 'É', aacute: 'á', iacute: 'í', oacute: 'ó', uacute: 'ú', Aacute: 'Á', Igrave: 'Ì', Ograve: 'Ò', Ugrave: 'Ù', deg: '°', ordm: 'º', ordf: 'ª', uuml: 'ü', ouml: 'ö', auml: 'ä' };
 export function entita(t) {
   // due passaggi: alcune fonti codificano due volte (&amp;#8211;)
   for (let i = 0; i < 2; i++) {
