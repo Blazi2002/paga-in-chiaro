@@ -15,6 +15,10 @@ test('modalità: "this role is based in-office" vince sul campo remoto della pia
   assert.equal(trovaModalita('Please note this role is based in-office in Milan.', { remoto: true }), 'In sede');
   assert.equal(trovaModalita('This role is based on-site in Milan with a hybrid policy of 2 days.', { remoto: true }), 'Ibrido');
 });
+test('modalità: "LOCATION: Hybrid (Milan)" è ibrido, qualunque sia il settore (WeRoad)', () => {
+  assert.equal(trovaModalita('JOB TITLE: Sales Assistant LOCATION: Hybrid (Office) TYPE OF CONTRACT: Internship', {}, { sedeFisica: true }), 'Ibrido');
+  assert.equal(trovaModalita('LOCATION: Full Remote or Hybrid (Milan).'), 'Da remoto');
+});
 test('contratto: un\'esperienza da freelance non è un contratto a partita IVA; "Full-time, permanent" è indeterminato (ZURU)', () => {
   const t = '5+ years of structural design at an engineering consultancy, as a freelance engineer or at a design-and-build contractor.\nContract type: Full-time, 40 hours per week, permanent\n';
   assert.equal(trovaContratto(t), 'Indeterminato');
