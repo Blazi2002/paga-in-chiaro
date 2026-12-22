@@ -331,3 +331,4 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - Le cifre da tabella restano fuori dalle RAL mediane e dalle pagine "Stipendi" (i concorsi stanno in data/concorsi.json, mai in data/jobs.json).
 - Report: tre numeri separati, aziende, concorsi con cifra dal bando, concorsi con cifra da tabella (data/concorsi-stats.json).
 - Workday: un solo tentativo il 23/12 alle 10:17. Con un altro 429, fermi fino a dopo il lancio.
+- **Secondo controllo** (22/12, 15:28): massimo 2 errori in tutto e nessuno sulla cifra; almeno 15 casi con più sedi o sede diversa e 10 part-time. Con più sedi si mostrano tutte; se la sede non è chiara "sede da bando", mai il capoluogo. **Esito: 3 errori su 60, nessuno sulla cifra: resta spenta.**

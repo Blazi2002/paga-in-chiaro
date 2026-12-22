@@ -103,6 +103,22 @@ Pagine: [CISL FP, funzioni locali](https://cislfp.it/2026/10/28/ccnl-enti-locali
 
 Regole nuove sul luogo: vale la sede scritta nel bando; se manca, per province e aziende sanitarie si dice "provincia di…" e non il capoluogo; con più sedi in regioni diverse l'annuncio non esce.
 
+## Secondo controllo alla cieca (22/12, 15:30)
+
+60 annunci di 60 enti mai controllati, 15 part-time e 24 al Sud, più 9 avvisi di altro tipo (mobilità, elenchi di idonei) usati solo per provare la regola della sede: tra gli annunci pubblicabili di enti nuovi i casi con più sedi o sede diversa erano 11, sotto i 15 richiesti. In tutto i casi di sede provati sono 19. Regole congelate prima del sorteggio, etichette scritte prima del confronto.
+
+**Esito sui 60: 3 annunci con un errore, nessuno sulla cifra. Limite 2: resta spenta.**
+
+| Annuncio | Errore | Causa | Correzione |
+|---|---|---|---|
+| Comune di Padova, educatore | "Sempre aperto" invece di 31/7/2029 | oltre un anno la scadenza non si mostrava | si nascondono solo le date oltre 5 anni (2040, 2926) |
+| Provincia di Lodi, funzionario tecnico | "Sede da bando" invece di Casalmaiocco | titolo scritto con i trattini bassi | i trattini bassi diventano spazi |
+| Residenza Sterni, operatori socio sanitari | "Sede da bando" invece di Auronzo di Cadore | "presso la residenza… di" non era tra le forme lette | aggiunte residenze, ospedali, presìdi e simili |
+
+Negli altri 9 avvisi: 4 errori di sede (Parabiago, che assume per 9 Comuni; Casalecchio; Cardano al Campo; Marciano della Chiana) e uno di contratto, tutti corretti con una prova.
+
+Regola sul luogo dal 22/12, 15:28: tutte le sedi scritte nel bando; se la sede non è chiara "Sede da bando", con la regione o la provincia indicata, mai il capoluogo.
+
 ## Cosa manca per accendere
 
 1. Un nuovo controllo alla cieca su 60 annunci mai visti, con al massimo 2 errori.

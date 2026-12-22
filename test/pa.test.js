@@ -200,3 +200,20 @@ test('PA: errori del controllo alla cieca del 22/12 (60 annunci)', () => {
   const due = { ...conc(), citta: null, provincia: null, sedi: [{ comune: 'Voghera', sigla: 'PV', regione: 'Lombardia' }, { comune: 'Novara', sigla: 'NO', regione: 'Piemonte' }], regione: null, regioni: ['Lombardia', 'Piemonte'] };
   assert.match(schedaConcorso(due), /2 sedi: Voghera \(PV\) e Novara \(NO\)/); assert.ok(inRegione(due, 'Piemonte') && inCitta(due, 'Voghera') && !inRegione(due, 'Lazio'));
 });
+
+test('PA: errori del secondo controllo alla cieca del 22/12', () => {
+  const nomi = (e, t, r, d) => { const x = luogoDelBando(e, t, r, d); return x.daBando ? 'sede da bando' : x.sedi.map((s) => s.comune || s.sigla).join('+'); };
+  const lodi = annuncioDaBando(bando({ 'Ente di riferimento': 'Provincia di Lodi', 'Area geografica': 'Lombardia' }, 'PROV_LODI_CONCORSO PUBBLICO PER N.1 POSTO DI FUNZIONARIO_TECNICO_AREA_DEI FUNZIONARI_PER_IL_COMUNE_DI_CASALMAIOCCO'), '2026-12-22').annuncio;
+  assert.deepEqual([lodi.citta, lodi.titolo], ['Casalmaiocco', 'Funzionario tecnico']);
+  assert.equal(nomi('Residenza per Anziani Beata Gaetana Sterni', 'N. 4 OPERATORI SOCIO SANITARI PRESSO LA RESIDENZA PER ANZIANI BEATA GAETANA STERNI DI AURONZO DI CADORE', 'Veneto'), 'Auronzo di Cadore');
+  assert.equal(nomi('Unione dei Comuni Valli del Reno, Lavino e Samoggia', 'ISTRUTTORE – SERVIZIO TRIBUTI COMUNE DI CASALECCHIO DI RENO (BO)', 'Emilia Romagna'), 'Casalecchio di Reno');
+  assert.equal(nomi('Comune di Parabiago', 'ELENCHI DI IDONEI NEI COMUNI DI PARABIAGO, ARLUNO, BAREGGIO, BUSTO GAROLFO, CASOREZZO, DAIRAGO, PREGNANA MILANESE, SAN GIORGIO SU LEGNANO, VILLA CORTESE.', 'Lombardia').split('+').length, 9);
+  assert.equal(nomi('Terre Regionali Toscane', 'CON SEDE DI LAVORO PRESSO LA TENUTA DI CESA – COMUNE DI MARCIANO DELLA CHIANA (AREZZO)', 'Toscana'), 'Marciano della Chiana');
+  assert.equal(nomi('AZIENDA SPECIALE SERVIZI PUBBLICI', 'FARMACISTA', 'Lombardia', 'ASSP – Azienda Speciale Servizi Pubblici di Cardano al Campo (VA) indice una selezione'), 'Cardano al Campo');
+  // una scadenza lontana ma vera si mostra; il 2040 e il 2926 no
+  assert.equal(annuncioDaBando(bando({ 'Data chiusura candidature': '31 Luglio 2029 23:59' }), '2026-12-22').annuncio.pubblico.scade, '2029-07-31');
+  assert.equal(annuncioDaBando(bando({ 'Data chiusura candidature': '18 Novembre 2926 23:59' }), '2026-12-22').annuncio.pubblico.scade, null);
+  assert.equal(areaDelBando('locali', '“ISTRUTTORE DIRETTIVO TECNICO” AREA DEI FUNZIONARI EQ').area, 'funzionari');
+  const a = conc({}, 'N. 4 OPERATORI SOCIO SANITARI AREA DEGLI OPERATORI ESPERTI A TEMPO DETERMINATO', 'il trattamento economico a tempo pieno è di € 21.945,59 annui lordi, oltre alla tredicesima');
+  assert.deepEqual([a.ral.da, a.pubblico.cifra, a.pubblico.senzaTredicesima], [21945, 'bando', true]);
+});

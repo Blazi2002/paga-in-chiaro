@@ -56,3 +56,4 @@
 50. **Pubblica amministrazione, studio** (22/12): inPA dà 557 annunci completi su 1.559 avvisi, 158 al Sud e 290 qualificati. Riuso permesso citando la fonte. Regole, tabelle dei contratti pubblici e prove pronte, niente acceso: serve l'ok di Christian. Dettagli in docs/pa-fonti.md.
 51. **Workday** (22/12, 14:43): 429 alla prima richiesta, controllo fermato. Un solo nuovo tentativo il 23/12 alle 10:17.
 52. **Concorsi pubblici fermi** (22/12, 15:00): 4 annunci con un errore su 60 controllati alla cieca, limite 2. Cause corrette, scheda e filtro pronti, lettura della notte pronta ma spenta (sources/pa/concorsi.json). Serve un nuovo controllo su annunci mai visti e l'ok di Christian.
+53. **Concorsi, secondo controllo** (22/12): 3 errori su 60, nessuno sulla cifra, limite 2. Resta spenta; cause corrette con prove.

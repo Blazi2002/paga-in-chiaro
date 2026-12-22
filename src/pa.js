@@ -1,6 +1,6 @@
 // Bandi della pubblica amministrazione: lettura della pagina di inPA (studio del 22/12, niente è acceso)
 import { htmlInTesto, categorieProtette } from './extract.js';
-import { comuneEsatto, trovaLuogo, AMBIGUI } from './geo.js';
+import { comuneEsatto, trovaLuogo, AMBIGUI, capoluogo } from './geo.js';
 import { PROVINCE } from './geo-dati.js';
 import { pagaDaTabella, voceDiTabella } from './contratti-pubblici.js';
 import { trovaSettore } from './settori.js';
@@ -103,6 +103,7 @@ export function areaDelBando(contratto, titolo, descrizione = '') {
   if (dirig.test(titolo)) return null;
   let v = trova(titolo); if (!v.length) v = trova(String(descrizione).slice(0, 1500));
   if (contratto === 'sanita' && /elevata qualificazione/i.test(titolo)) v = ['elevata qualificazione'];
+  if (contratto === 'locali' && v.includes('funzionari') && v.includes('istruttori') && /istruttore direttivo/i.test(titolo) && !/\barea (?:degli )?istruttori\b/i.test(titolo)) v = v.filter((k) => k !== 'istruttori');
   if (contratto === 'locali' && v.length > 1 && v.includes('operatori')) v = v.filter((k) => k !== 'operatori');
   return v.length === 1 ? { contratto, area: v[0] } : null;
 }
@@ -163,7 +164,8 @@ const REGIONI = [...new Set(Object.values(PROVINCE).map((p) => p[1]))];
 // "destinazione funzionale presso la SC Urologia Voghera". Si prendono tutte (Christian, 22/12, 15:28), mai la città dell'ente.
 const FRASE_SEDE = [
   /\bsed[ei]\b(?!\s+(?:di |d['’])?(?:prov[ae]|esam|svolgimento|concors|legal|istituzional|disagiat|competent|colloqui|valutazion|dedicat|d['’ ]esam))/gi,
-  /\b(?:presso|per|destin\w*|assegn\w*|assunzion\w*|copertura|posto|posti|territorio|convenzion\w*|ent[ei])\b[^.;|]{0,40}?\bcomun[ei]\s+di\b/gi,
+  /\b(?:presso|per|nei|nel|destin\w*|assegn\w*|assunzion\w*|copertura|posto|posti|territorio|convenzion\w*|ent[ei])\b[^.;|]{0,40}?\bcomun[ei]\s+di\b/gi,
+  /\b(?:presso|per) (?:la |il |lo |l['’]|i |le )?(?:residenza|casa di riposo|centro residenziale|rsa|ospedale|presidio|stabilimento|distretto|tenuta|farmacia|scuola|asilo|biblioteca|museo|polo)\b/gi,
   /\bdestinazione funzionale\b/gi, /\bassegnazione (?:alla|presso)\b/gi, /\bC(?:entro|ENTRO) (?:di|DI) (?:ricerca|RICERCA)\b/g, /\b(?:istituto|osservatorio|laboratori\w*)\b[^.;|(]{0,90}\((?=[A-ZÀ-Ù])/gi,
 ];
 const NON_SEDE = /(?:\bin|\bcon|\bla data, l['’]orario e la|\bsita? presso la)\s*$/i;
@@ -185,6 +187,8 @@ function comuniNella(frase, ok) {
     }
     if (preso) { trovate.push({ ...preso.c, i: parole[a].i, f: parole[a + preso.n - 1].f }); a += preso.n - 1; }
   }
+  // "Marciano della Chiana (Arezzo)": tra parentesi dopo un comune c'è la provincia, non un'altra sede
+  for (let k = trovate.length - 1; k > 0; k--) if (/^[\s,–-]*\($/.test(frase.slice(trovate[k - 1].f, trovate[k].i)) && capoluogo(trovate[k]) && trovate[k].sigla === trovate[k - 1].sigla) trovate.splice(k, 1);
   // "(NO)" senza un comune davanti: almeno la provincia
   for (const m of frase.matchAll(/\(([A-Z]{2})\)/g)) if (siglaOk(m[1]) && !trovate.some((x) => x.f <= m.index && m.index - x.f <= 3)) { const l = { comune: null, sigla: m[1], regione: PROVINCE[m[1]][1] }; if (ok(l)) trovate.push({ ...l, i: m.index, f: m.index + 4 }); }
   return trovate.sort((x, y) => x.i - y.i);
@@ -193,7 +197,7 @@ export function sediDelBando(testo, ok, frasi = FRASE_SEDE) {
   const out = new Map(); const t = String(testo).replace(/\s+/g, ' ');
   for (const re of frasi) for (const m of t.matchAll(re)) {
     if (re === FRASE_SEDE[0] && NON_SEDE.test(t.slice(Math.max(0, m.index - 40), m.index)) && !/^\s*(?:di (?:servizio|lavoro)|a\b)/i.test(t.slice(m.index + m[0].length))) continue;
-    let f = t.slice(m.index, m.index + m[0].length + 170);
+    let f = t.slice(m.index, m.index + m[0].length + (/comuni\s+di$/i.test(m[0]) ? 420 : 170));
     // fine della frase: un punto che non segue un'iniziale ("O.A. Cagliari")
     for (const e of f.matchAll(/[.;|]\s/g)) if (e.index > 3 && !/\b[A-Z]$/.test(f.slice(Math.max(0, e.index - 2), e.index)) ) { f = f.slice(0, e.index); break; }
     f = f.replace(/\b(?:il bando|per informazioni|per ogni|codice|cup\b|nell['’]ambito|finalizzat|per lo svolgimento|per l['’]ammission|per le attivit|di cui\b).*$/i, '');
@@ -223,7 +227,10 @@ export function luogoDelBando(ente, titolo, area, descrizione = '') {
   const testo = `${t} | ${accenti(String(descrizione).slice(0, 3000))}`;
   // "sede di lavoro" e "sede di servizio" valgono più di ogni altra sede nominata nel testo
   const lavoro = sediDelBando(testo, ok, [/\bsed[ei] di (?:lavoro|servizio)\b/gi]);
-  const sedi = lavoro.length ? lavoro : sediDelBando(testo, ok);
+  let sedi = lavoro.length ? lavoro : sediDelBando(testo, ok);
+  // un'unione o una provincia che nomina un Comune nel titolo assume per quel Comune; un'azienda speciale sta nel Comune scritto con la sigla accanto
+  if (!sedi.length) sedi = sediDelBando(t, ok, [/\bcomun[ei]\s+di\b/gi]);
+  if (!sedi.length && /\bazienda speciale\b/i.test(e)) sedi = sediDelBando(accenti(String(descrizione).slice(0, 250)), ok, [/\bdi (?=[^.;|()]{3,40}\([A-Z]{2}\))/g]);
   if (sedi.length) return con(sedi);
   if (nazionale) return { sedi: [], provincia: null, regioni: [], daBando: true };
   const zona = { sedi: [], provincia: null, regioni, daBando: true };
@@ -273,7 +280,7 @@ export function orarioDelBando(titolo, descrizione = '') {
 // Tempo determinato o indeterminato: dal titolo, se no dalle prime righe. Tutti e due nello stesso bando → non lo diciamo.
 export function contrattoDelBando(titolo, descrizione = '') {
   for (const x of [titolo, String(descrizione).slice(0, 700)]) {
-    const t = accenti(x).replace(/(?:trasform\w+|in attesa)[^.]{0,60}indeterminato/gi, ' ');
+    const t = accenti(x).replace(/(?:trasform\w+|in attesa)[^.]{0,60}indeterminato/gi, ' ').replace(/(?:stabilizzazione|precari\w*)[^.]{0,30}personale a tempo determinato/gi, ' ');
     const ind = /\bindet(?:erm(?:inato|\b)|\b)|\bt\.?\s?i\.(?=\s|$)/i.test(t);
     const det = /\bdeterminato\b|\btempo det\.|\bcontratto a termine\b|\bformazione e lavoro\b|\bart(?:\.|icolo)?\s*(?:110|90)\b/i.test(t);
     if (ind && det) return null;
@@ -305,8 +312,16 @@ export function settoreDelBando(ruolo) {
 export const oraBando = (t) => { const m = String(t || '').match(/(\d{1,2}):(\d{2})/); return m && !((m[1] === '23' && m[2] >= '30') || (m[1] === '00' && m[2] === '00')) ? `${m[1].padStart(2, '0')}:${m[2]}` : null; };
 export { concorsoScaduto, adessoRoma } from './scadenza-concorsi.js';
 
+// "il trattamento economico a tempo pieno è di € 21.945,59 annui lordi": vale come cifra dell'ente solo se è uno stipendio base di tabella,
+// altrimenti può essere un massimo o comprendere voci accessorie
+function cifraNelTesto(t, quota) {
+  for (const m of String(t).matchAll(/(?:trattamento economico|stipendio|retribu\w+)[^€]{0,120}?€\s*(\d{2}\.\d{3})(?:,\d{2})?/gi)) { const n = Number(m[1].replace('.', '')); if (voceDiTabella(n, quota)) return n; }
+  return null;
+}
+
 // Dalla pagina di inPA all'annuncio. null con il motivo se manca uno dei dati che promettiamo: cifra, luogo, ente, scadenza futura.
 export function annuncioDaBando(b, oggi) {
+  b = { ...b, titolo: String(b.titolo || '').replace(/_/g, ' ') }; // "FUNZIONARIO_TECNICO_PER_IL_COMUNE_DI_CASALMAIOCCO"
   const c = b.campi || {}; const no = (motivo) => ({ annuncio: null, motivo });
   if (c.Stato !== 'Aperto') return no('chiuso');
   const scade = giornoBando(c['Data chiusura candidature']); const ora = oraBando(c['Data chiusura candidature']);
@@ -322,7 +337,8 @@ export function annuncioDaBando(b, oggi) {
   const t = piena && orario.quota ? { ...piena, min: Math.floor(piena.min * orario.quota) } : null;
   const min = cifraCampo(c['Corrispettivo minimo annuo']); const max = cifraCampo(c['Corrispettivo massimo annuo']);
   // sotto i 12.000 € (gettoni, compensi) o sopra i 200.000 il campo non è uno stipendio; un part-time può stare sotto
-  let daBando = min && min >= (orario.partTime ? 6000 : 12000) && min <= 200000 ? { da: Math.floor(min), a: max && max >= min && max <= 200000 ? Math.floor(max) : null } : null;
+  const scritta = !min && cifraNelTesto(tutto, orario.quota || 1);
+  let daBando = scritta ? { da: scritta, a: null } : min && min >= (orario.partTime ? 6000 : 12000) && min <= 200000 ? { da: Math.floor(min), a: max && max >= min && max <= 200000 ? Math.floor(max) : null } : null;
   // posto part-time con la cifra del tempo pieno scritta nel bando: sarebbe più alta della paga vera
   if (daBando && orario.partTime && (!piena || daBando.da > piena.min * (orario.quota ?? 0) * 1.1)) daBando = null;
   // l'ente scrive spesso lo stipendio base, in "minimo" e in "massimo": è un minimo, e a volte senza la tredicesima
@@ -332,7 +348,7 @@ export function annuncioDaBando(b, oggi) {
   const ruolo = ruoloDelBando(b.titolo, b.descrizione, a?.area); if (!ruolo) return no('ruolo');
   const l = luogoDelBando(ente, b.titolo, c['Area geografica'], b.descrizione); if (!l) return no('luogo');
   // graduatorie sempre aperte (31/12/2040) o anni sbagliati (2926): non è una scadenza da mostrare, e il numero dei posti è indicativo
-  const sempre = Number(scade.slice(0, 4)) - Number(oggi.slice(0, 4)) > 1;
+  const sempre = Number(scade.slice(0, 4)) - Number(oggi.slice(0, 4)) > 5;
   return { motivo: null, annuncio: {
     titolo: ruolo, azienda: /^comune di /i.test(ente) && l.sedi[0]?.comune ? `Comune di ${l.sedi[0].comune.replace(/'/g, '’')}` : nomeEnte(ente),
     citta: l.sedi.length === 1 ? l.sedi[0].comune : null, provincia: l.sedi.length === 1 ? l.sedi[0].sigla : l.provincia, regione: l.regioni.length === 1 ? l.regioni[0] : null,
