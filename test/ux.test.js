@@ -70,3 +70,10 @@ test('i colori si leggono: contrasto di almeno 4,5 in chiaro e in scuro', () => 
   const L = (c) => 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; const contrasto = (a, b) => { const [x, y] = [L(a), L(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
   for (const k of [0, 1]) for (const [a, b] of [['ink', 'bg'], ['grey', 'bg'], ['av', 'bg'], ['su-ev', 'ev'], ['grey', 'soft']]) assert.ok(contrasto(v(a, k), v(b, k)) >= 4.5, `${a} su ${b}, ${k ? 'scuro' : 'chiaro'}`);
 });
+test('una pubblicazione fallita si ripete e, se non riesce, si vede (22/12: due fallite in silenzio)', () => {
+  const y = readFileSync('.github/workflows/aggiorna.yml', 'utf8'); const i = y.indexOf('\n  pubblica:'); const j = y.indexOf('\n  rimedio:'); assert.ok(i > 0 && j > i);
+  const pubblica = y.slice(i, j); const rimedio = y.slice(j);
+  assert.ok(!/^    continue-on-error/m.test(pubblica), 'il job di pubblicazione non deve nascondere i fallimenti');
+  for (const [nome, job] of [['pubblica', pubblica], ['rimedio', rimedio]]) { assert.equal((job.match(/uses: actions\/deploy-pages@/g) || []).length, 3, nome); assert.ok(!/continue-on-error/.test(job.slice(job.indexOf('id: terzo'))), `${nome}: l'ultimo tentativo deve poter fallire`); }
+  assert.match(pubblica, /if: failure\(\)[\s\S]*gh issue create/);
+});
