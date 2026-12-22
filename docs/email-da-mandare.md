@@ -9,7 +9,7 @@ Mittente e indirizzo per le risposte: pagainchiaro.contatti@gmail.com (deciso il
 
 > Hello Adzuna team,
 >
-> I'm Christian, founder of Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), a job search site for Italy that only lists jobs with a stated gross salary. It's open source and free today. We plan to monetise it in the future, so we treat our use as commercial.
+> I'm Christian, founder of Paga in chiaro (https://pagainchiaro.it/), a job search site for Italy that only lists jobs with a stated gross salary. It's open source and free today. We plan to monetise it in the future, so we treat our use as commercial.
 >
 > We would like to show Adzuna listings for Italy that include an advertised salary (not predicted salaries), with full attribution as required by your API terms. That means the Adzuna logo on every listing, linked to adzuna.it, and the "Apply" button going to the Adzuna redirect URL.
 >
@@ -32,7 +32,7 @@ Prima di mandarla: **rigenera la chiave API** (quella vecchia è finita in un co
 
 > Hello Jooble team,
 >
-> We have a Jooble API key for Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), a free, open-source job search site for Italy that only lists jobs with a stated salary. Our requests to the Italian endpoint (it.jooble.org) currently return HTTP 403.
+> We have a Jooble API key for Paga in chiaro (https://pagainchiaro.it/), a free, open-source job search site for Italy that only lists jobs with a stated salary. Our requests to the Italian endpoint (it.jooble.org) currently return HTTP 403.
 >
 > Could you enable our key for Italy? We would show only listings with a salary, link every "Apply" to the Jooble URL, and credit Jooble as the source on every listing. We make at most one request per second and about 80 calls per night.
 >
@@ -49,7 +49,7 @@ Prima di mandarla: **rigenera la chiave API** (quella vecchia è finita in un co
 
 > Gentile Dipartimento della Funzione Pubblica,
 >
-> sono Christian e curo Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca di lavoro gratuito e open source che mostra solo offerte con la retribuzione indicata.
+> sono Christian e curo Paga in chiaro (https://pagainchiaro.it/), un motore di ricerca di lavoro gratuito e open source che mostra solo offerte con la retribuzione indicata.
 >
 > Vorremmo segnalare anche i concorsi e gli avvisi pubblicati su inPA, in particolare i profili tecnici, economici e giuridici, con il salario indicato nel bando. Il link porterebbe sempre alla pagina ufficiale del bando su inPA e la fonte sarebbe citata, come prevedono le note legali del portale.
 >
@@ -70,7 +70,7 @@ Le condizioni d'uso di pwc.com, che valgono anche per il sito carriere, vietano 
 
 > Buongiorno,
 >
-> sono Christian e curo Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un sito gratuito che mostra solo annunci di lavoro con la retribuzione scritta. I vostri annunci italiani indicano quasi sempre la RAL e sarebbero un ottimo esempio per chi cerca lavoro.
+> sono Christian e curo Paga in chiaro (https://pagainchiaro.it/), un sito gratuito che mostra solo annunci di lavoro con la retribuzione scritta. I vostri annunci italiani indicano quasi sempre la RAL e sarebbero un ottimo esempio per chi cerca lavoro.
 >
 > Le vostre condizioni d'uso non permettono la lettura automatica del sito, quindi vi chiedo se potete darci un feed degli annunci aperti in Italia oppure un permesso scritto. Mostreremmo solo ruolo, sede, RAL e la frase dove è indicata, con il link "Candidati" al vostro sito.
 >
@@ -84,6 +84,26 @@ Le condizioni d'uso di pwc.com, che valgono anche per il sito carriere, vietano 
 
 Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, insieme all'indirizzo del sito.
 
+### KPMG (bozza del 22/12, 20:23: si può mandare)
+
+**A:** modulo **Contattaci** di KPMG Italia, https://kpmg.com/it/it/misc/generic-contact-nav-page.html, motivo "Careers". È il canale che la loro pagina legale indica per chiedere il consenso scritto. Non c'è un'email pubblica per questo: IT-FMDIGITALMKTG@KPMG.IT serve solo se il modulo non funziona.
+**Oggetto (se il modulo lo chiede):** Richiesta di permesso scritto: i vostri annunci di lavoro su Paga in chiaro
+
+> Buongiorno,
+>
+> mi chiamo Christian e curo Paga in chiaro (https://pagainchiaro.it/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. Molti dei vostri annunci in Italia lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+>
+> Oggi non mostriamo i vostri annunci. Le condizioni d'uso di kpmg.com vietano la lettura automatica e la pagina legale italiana chiede un consenso scritto per riutilizzare i contenuti. Vi chiediamo quindi: **ci autorizzate per iscritto a leggere gli annunci pubblicati su careers.kpmg.it e a mostrarli sul nostro sito?** Se preferite, va bene anche un feed.
+>
+> Di ognuno riporteremmo solo i fatti: ruolo, luogo, stipendio e link. Non copieremmo il testo, e per candidarsi si passerebbe sempre dal vostro sito. Leggeremmo le pagine una volta al giorno, una richiesta al secondo. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
+>
+> Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrare il messaggio. Se preferite di no, ci basta saperlo.
+>
+> Grazie per l'attenzione,
+> Christian
+> Paga in chiaro
+> pagainchiaro.contatti@gmail.com
+
 ### OVS
 
 **A:** corporate@pec.ovs.it (Affari Legali e Societari; è una PEC ma riceve anche email normali, come scrive OVS nei suoi avvisi agli azionisti)
@@ -91,7 +111,7 @@ Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, in
 
 > Buongiorno,
 >
-> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+> scrivo da Paga in chiaro (https://pagainchiaro.it/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
 >
 > Oggi il sito rimanda a 292 annunci di OVS S.p.A. pubblicati su careers-ovsgroup.ovs.it. Di ognuno riportiamo solo i fatti: ruolo, luogo, stipendio e link. Non copiamo il testo, e per candidarsi si passa sempre dal vostro annuncio. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
 >
@@ -111,7 +131,7 @@ Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, in
 
 > Buongiorno,
 >
-> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+> scrivo da Paga in chiaro (https://pagainchiaro.it/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
 >
 > Oggi il sito rimanda a 116 annunci di ALDI S.r.l. pubblicati su carriera.aldi.it. Di ognuno riportiamo solo i fatti: ruolo, luogo, stipendio e link. Non copiamo il testo, e per candidarsi si passa sempre dal vostro annuncio. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
 >
@@ -131,7 +151,7 @@ Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, in
 
 > Buongiorno,
 >
-> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+> scrivo da Paga in chiaro (https://pagainchiaro.it/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
 >
 > Oggi non mostriamo i vostri annunci: le vostre condizioni d'uso (https://group.intesasanpaolo.com/it/pagine-footer/disclaimer) non permettono di distribuirne i contenuti o di usarli su altri siti senza il vostro consenso. Vi chiediamo quindi: **ci autorizzate per iscritto a leggere gli annunci pubblicati su jobs.intesasanpaolo.com e a mostrarli sul nostro sito?**
 >
@@ -151,7 +171,7 @@ Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, in
 
 > Buongiorno,
 >
-> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+> scrivo da Paga in chiaro (https://pagainchiaro.it/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
 >
 > Oggi non mostriamo i vostri annunci: le vostre condizioni d'uso (https://www.chiesi.com/it/termini-di-utilizzo-sito-web.html) non permettono di pubblicarne i contenuti senza il vostro consenso. Vi chiediamo quindi: **ci autorizzate per iscritto a leggere gli annunci pubblicati su careers.chiesi.com e a mostrarli sul nostro sito?**
 >
@@ -171,7 +191,7 @@ Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, in
 
 > Buongiorno,
 >
-> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+> scrivo da Paga in chiaro (https://pagainchiaro.it/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
 >
 > Oggi non mostriamo i vostri annunci: le vostre condizioni d'uso (https://www.atm.it/it/Pagine/CondizioniDUso.aspx) non permettono di pubblicarne o distribuirne i contenuti. Vi chiediamo quindi: **ci autorizzate per iscritto a leggere gli annunci pubblicati su carriere.atm.it e a mostrarli sul nostro sito?**
 >
@@ -191,7 +211,7 @@ Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, in
 
 > Buongiorno,
 >
-> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+> scrivo da Paga in chiaro (https://pagainchiaro.it/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
 >
 > Oggi non mostriamo i vostri annunci: le vostre condizioni d'uso (https://www.pirelli.com/global/en-ww/utility/legal-info-54321/) non permettono di pubblicarne o distribuirne i contenuti senza il vostro permesso scritto. Vi chiediamo quindi: **ci autorizzate per iscritto a leggere gli annunci pubblicati su jobs.pirelli.com e a mostrarli sul nostro sito?**
 >
@@ -211,7 +231,7 @@ Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, in
 
 > Buongiorno,
 >
-> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+> scrivo da Paga in chiaro (https://pagainchiaro.it/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
 >
 > Oggi non mostriamo i vostri annunci: le vostre condizioni d'uso (https://www.burgerking.it/terms-and-conditions) non permettono di leggerli con sistemi automatici senza autorizzazione. Vi chiediamo quindi: **ci autorizzate per iscritto a leggere gli annunci pubblicati su careers.qsrp.com e a mostrarli sul nostro sito?**
 >
@@ -231,7 +251,7 @@ Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, in
 
 > Buongiorno,
 >
-> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+> scrivo da Paga in chiaro (https://pagainchiaro.it/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
 >
 > Oggi il sito rimanda a 57 annunci di Webuild S.p.A. pubblicati su jobs.webuildgroup.com. Di ognuno riportiamo solo i fatti: ruolo, luogo, stipendio e link. Non copiamo il testo, e per candidarsi si passa sempre dal vostro annuncio. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
 >
@@ -251,7 +271,7 @@ Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, in
 
 > Buongiorno,
 >
-> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+> scrivo da Paga in chiaro (https://pagainchiaro.it/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
 >
 > Oggi il sito rimanda a 52 annunci di Mediamarket S.p.A. pubblicati su careers.mediamarktsaturn.com. Di ognuno riportiamo solo i fatti: ruolo, luogo, stipendio e link. Non copiamo il testo, e per candidarsi si passa sempre dal vostro annuncio. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
 >
@@ -271,7 +291,7 @@ Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, in
 
 > Buongiorno,
 >
-> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. Molti dei vostri annunci in Italia lo indicano, e per chi cerca lavoro nell'ospitalità è un'informazione preziosa.
+> scrivo da Paga in chiaro (https://pagainchiaro.it/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. Molti dei vostri annunci in Italia lo indicano, e per chi cerca lavoro nell'ospitalità è un'informazione preziosa.
 >
 > Oggi non li mostriamo: il vostro sito blocca le letture automatiche e noi rispettiamo il blocco. Vi chiediamo quindi: **ci autorizzate per iscritto a leggere gli annunci pubblicati su careers.roccofortehotels.com e a mostrarli sul nostro sito?**
 >
@@ -293,7 +313,7 @@ Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, in
 
 Buongiorno,
 
-sono Christian, e gestisco Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/): un motore di ricerca gratuito che in Italia mostra solo gli annunci con la retribuzione scritta, come chiede il D.Lgs. 96/2026 sulla trasparenza retributiva. Il codice è pubblico: https://github.com/Blazi2002/paga-in-chiaro
+sono Christian, e gestisco Paga in chiaro (https://pagainchiaro.it/): un motore di ricerca gratuito che in Italia mostra solo gli annunci con la retribuzione scritta, come chiede il D.Lgs. 96/2026 sulla trasparenza retributiva. Il codice è pubblico: https://github.com/Blazi2002/paga-in-chiaro
 
 Molte aziende italiane che usano Workable indicano la RAL nei loro annunci. Il pulsante "Candidati" di ogni scheda porterebbe sempre all'annuncio originale su Workable: per voi e per le aziende sarebbe traffico qualificato, non un'alternativa.
 
@@ -315,7 +335,7 @@ pagainchiaro.contatti@gmail.com
 
 > Buongiorno,
 >
-> sono Christian e gestisco Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che in Italia mostra solo gli annunci con la retribuzione scritta.
+> sono Christian e gestisco Paga in chiaro (https://pagainchiaro.it/), un motore di ricerca gratuito che in Italia mostra solo gli annunci con la retribuzione scritta.
 >
 > Nei vostri annunci la retribuzione c'è, e fino al 20 dicembre ne mostravamo quasi 200. Dal 21 dicembre il servizio da cui li leggevamo non ci risponde più. Ci siamo fermati e non insistiamo.
 >
@@ -384,7 +404,7 @@ Verificate il 21/12 sulle pagine ufficiali (copie nel repository privato, aziend
 >
 > Buongiorno,
 >
-> sono Christian e curo **Paga in chiaro** (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca che mostra solo annunci di lavoro in Italia con la retribuzione lorda scritta.
+> sono Christian e curo **Paga in chiaro** (https://pagainchiaro.it/), un motore di ricerca che mostra solo annunci di lavoro in Italia con la retribuzione lorda scritta.
 >
 > I vostri annunci pubblicano la RAL, come chiede la legge sulla trasparenza retributiva, e ci piacerebbe includerli. Mostreremmo solo dati di fatto (ruolo, sede, cifra, tipo di contratto) e il link all'annuncio sul vostro sito, dove le persone si candidano. Non copieremmo testi, loghi o immagini.
 >

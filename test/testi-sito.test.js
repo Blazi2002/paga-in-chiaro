@@ -131,3 +131,24 @@ test('dominio: il controllo di sola lettura dice il passo che manca', async () =
   assert.match(primo({ sito: false }), /^3\. GitHub/);
   assert.match(primo({ httpsImposto: false }), /Enforce HTTPS/);
 });
+
+test('nessuna richiesta verso server esterni: carattere, pdf.js e icone stanno sul sito (Christian, 22/12, 20:23)', async () => {
+  const { readdirSync, existsSync, statSync } = await import('node:fs');
+  const { FILE_SITO } = await import('../scripts/prepara-sito.mjs');
+  for (const f of ['index.html', 'privacy.html', 'note-legali.html']) {
+    const h = readFileSync(f, 'utf8');
+    // risorse caricate dalla pagina: link (tranne canonical), script, immagini, url() e @import dei fogli di stile
+    const risorse = [...h.matchAll(/<link\b(?![^>]*rel="canonical")[^>]*href="([^"]+)"/g), ...h.matchAll(/<(?:script|img|iframe|source|video|audio)\b[^>]*\ssrc="([^"]+)"/g), ...h.matchAll(/url\(["']?([^"')]+)/g), ...h.matchAll(/@import\s+["']([^"']+)/g)].map((m) => m[1]);
+    assert.ok(risorse.length >= 6, f);
+    for (const r of risorse) { assert.doesNotMatch(r, /^(?:https?:)?\/\//, `${f}: ${r}`); if (!r.startsWith('data:')) assert.ok(existsSync(r.replace(/[?#].*$/, '')), `${f}: manca ${r}`); }
+    assert.match(h, /<meta property="og:image" content="https:\/\/pagainchiaro\.it\/assets\/condivisione\.png">/);
+  }
+  // nei file del sito gli indirizzi esterni sono solo link da cliccare o fonti citate, mai script, fetch o import
+  const { sep } = await import('node:path');
+  for (const f of readdirSync('src', { recursive: true }).map(String).filter((x) => x.endsWith('.js') && !x.includes(`settori-ai`)).map((x) => `src${sep}${x}`)) {
+    assert.doesNotMatch(readFileSync(f, 'utf8'), /cdnjs|jsdelivr|unpkg|googleapis|gstatic|(?:fetch|import|caricaScript)\(\s*['"`]https?:/, f);
+  }
+  for (const f of ['favicon.ico', 'assets']) assert.ok(FILE_SITO.includes(f));
+  assert.ok(statSync('assets/condivisione.png').size < 300000);
+  assert.ok(existsSync('assets/font/LICENZA-Archivo-OFL.txt') && existsSync('assets/pdfjs/LICENZA-pdfjs-Apache-2.0.txt'));
+});

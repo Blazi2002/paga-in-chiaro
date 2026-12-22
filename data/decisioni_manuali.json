@@ -1596,6 +1596,27 @@
    "azione": "esclusa",
    "stato": "esclusa",
    "motivo": "doppione della voce Tuidi (stessa pagina delle offerte)"
+  },
+  {
+   "azienda": "WeRoad",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "sì di Christian del 22/12 (20:23), regola sulle fonti allargata (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Teamtailor) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "zuru",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "sì di Christian del 22/12 (20:23), regola sulle fonti allargata (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Ashby) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "dandy",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "sì di Christian del 22/12 (20:23), regola sulle fonti allargata (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Ashby) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
   }
  ]
 }

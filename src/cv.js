@@ -3,7 +3,8 @@
 import { $, esc, salva, carica } from './ui.js';
 import { COMPETENZE, nomeCompetenza } from './competenze.js';
 
-const PDFJS = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
+// pdf.js 3.11.174 (Apache 2.0) servito dal sito: caricare un CV non fa partire nessuna richiesta verso altri server
+const PDFJS = new URL('../assets/pdfjs/', import.meta.url).href;
 
 function caricaScript(src) {
   return new Promise((ok, no) => {

@@ -379,4 +379,15 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - chi ci scrive esce entro 48 ore e non rientra; risposta pronta in docs/risposta-a-chi-chiede-di-uscire.md;
 - report della sera: una riga sola sulla crescita (data/crescita.json).
 
+**Precisazioni di Christian del 22/12, 20:23:**
+- **KPMG** resta fuori: il sito delle offerte collega la pagina legale. Si chiede il permesso (bozza in docs/email-da-mandare.md).
+- **WeRoad, ZURU e Dandy** accese dal giro del 23/12, dopo la seconda lettura con zero errori.
+- **Dompé, Valentino, Dana ed Engie** (feed vietato da robots.txt): si leggono le pagine normali solo se robots.txt le permette, e senza ricostruire in altro modo l'elenco vietato. In pratica: solo le pagine che vede un visitatore, seguendo i loro link; niente numeri provati a caso, chiamate interne, indici di altri. Se non basta, restano fuori.
+
 **Ordine**: dominio, inPA, rivalutazione delle escluse, piattaforme, aziende "da fare". Le misure di qualità restano quelle già programmate, senza aggiungerne altre.
+
+## Sito: decisioni del 22/12, 20:23
+
+- **Nessuna richiesta verso server esterni.** Carattere, lettore PDF e icone stanno sul sito. C'è un test che lo controlla.
+- **Icona e immagine per le condivisioni** nello stile del sito (`scripts/immagini/genera.py`).
+- **Repo privato**: l'elenco di cosa cambia è in docs/passaggio-repo-privato.md. "Segnala la tua azienda" passa all'email.

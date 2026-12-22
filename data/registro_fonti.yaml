@@ -10114,18 +10114,20 @@
   settore: ""
   sito_carriere: ""
   ats: "teamtailor"
-  endpoint: "teamtailor:weroad"
-  robots_ok: false
-  robots_controllato_il: "2026-12-17"
+  endpoint: "weroad"
+  robots_ok: true
+  robots_controllato_il: "2026-12-22"
   tos_url: "https://www.weroad.it/legal/termini-e-condizioni"
-  tos_esito: "vietato"
-  tos_estratto: "L'utilizzo di robot, spider, crawler o altri strumenti automatizzati per accedere o raccogliere contenuti del Sito è vietato, salvo che l'accesso avvenga per finalità di indicizzazione da parte di motori di ricerca o answer engine, o di recupero di singole pagine..."
-  stato: "vietata_tos"
-  decisione_manuale: "2026-12-17 | spenta | condizioni d'uso di weroad.it: vietano robot, spider e crawler"
-  annunci_italia: 18
+  tos_esito: "silente"
+  tos_estratto: "vietati robot, spider e crawler sul sito dove sono resi disponibili i servizi WeRoad"
+  stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | sì di Christian del 22/12 (20:23), regola sulle fonti allargata (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Teamtailor) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  solo_fatti: true
+  condizioni: "limiti"
+  annunci_italia: 4
   tasso_ral: 0.39
-  verifica_manuale: "2026-12-17, 5/5 cifre controllate sulla pagina originale e lette a mano"
-  note: "SPENTA il 17/12: le condizioni di weroad.it vietano strumenti automatizzati. Leggevamo il loro sito carriere su Teamtailor, ma per prudenza resta spenta finché WeRoad non dà un permesso."
+  verifica_manuale: "2026-12-22, 4 annunci qualificati con stipendio riletti a mano su 4 dopo le correzioni (cifra, luogo, settore, contratto, modalità): 0 errori; alla prima lettura più di un errore, accesa con il sì di Christian (22/12, 20:23)"
+  note: "Entrata con la regola allargata: online solo i settori qualificati."
   tipo_fonte: "azienda"
   categoria: "Remoto e internazionali (leva 2)"
 - azienda: "Wolt"
@@ -37563,13 +37565,21 @@
   note: "Scoperta con Common Crawl il 2026-12-17: 1 annunci in Italia oggi, 0 con cifra (API ufficiale breezy, slug \"handsome-brook-farms\"). Da fare: condizioni d'uso, robots.txt, campione, verifica a mano. Esempi: Don't see your perfect job? We still want to hear from you!"
   tipo_fonte: "azienda"
   categoria: "Scoperta Common Crawl"
-- azienda: "dandy"
+- azienda: "Dandy"
   ats: "ashby"
   endpoint: "dandy"
-  stato: "vietata_tos"
-  decisione_manuale: "2026-12-17 | spenta | condizioni d'uso di meetdandy.com (terms-of-use, punto 2 Site Rules): vietato 'copying, distributing, or disclosing any part of the Site in any medium, including without limitation by any automated or non-automated scraping; using any automated system…'"
-  annunci_italia: 9
-  note: "Scoperta con Common Crawl il 2026-12-17: 9 annunci in Italia oggi, 3 con cifra (API ufficiale ashby, slug \"dandy\"). Da fare: condizioni d'uso, robots.txt, campione, verifica a mano. Esempi: Commercial Account Executive SMB | Business Development Representative - Italy | Account Executive (ENT) - Italy"
+  robots_ok: true
+  robots_controllato_il: "2026-12-22"
+  tos_url: "https://www.meetdandy.com (terms of use, punto 2)"
+  tos_esito: "silente"
+  tos_estratto: "vietato lo scraping del sito meetdandy.com"
+  stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | sì di Christian del 22/12 (20:23), regola sulle fonti allargata (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Ashby) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  solo_fatti: true
+  condizioni: "limiti"
+  annunci_italia: 3
+  verifica_manuale: "2026-12-22, 3 annunci qualificati con stipendio riletti a mano su 3 dopo le correzioni (cifra, luogo, settore, contratto, modalità): 0 errori; alla prima lettura più di un errore, accesa con il sì di Christian (22/12, 20:23)"
+  note: "Entrata con la regola allargata: online solo i settori qualificati."
   tipo_fonte: "azienda"
   categoria: "Scoperta Common Crawl"
 - azienda: "dentons-europe"
@@ -42017,16 +42027,21 @@
   note: "Scoperta con Common Crawl il 2026-12-17: 2 annunci in Italia oggi, 0 con cifra (API ufficiale ashby, slug \"unicornpro\"). Da fare: condizioni d'uso, robots.txt, campione, verifica a mano. Esempi: Talent Pool 🦄 | Senior Performance Marketer | Home Services"
   tipo_fonte: "azienda"
   categoria: "Scoperta Common Crawl"
-- azienda: "zuru"
+- azienda: "ZURU"
   ats: "ashby"
   endpoint: "zuru"
-  tos_url: "https://zuru.com/terms-of-use/ (testo su policies.termageddon.com)"
-  tos_esito: "vietata"
-  tos_estratto: "\"any robot, spider or other similar automatic technology, process or means to access or use the Website for any purpose\""
-  stato: "vietata_tos"
-  decisione_manuale: "2026-12-17 | spenta | ZURU: condizioni d'uso vietano robot e spider"
-  annunci_italia: 1
-  note: "Scoperta con Common Crawl il 2026-12-17: 1 annunci in Italia oggi, 1 con cifra (API ufficiale ashby, slug \"zuru\"). Da fare: condizioni d'uso, robots.txt, campione, verifica a mano. Esempi: Housing | Openings & Envelope System Lead"
+  robots_ok: true
+  robots_controllato_il: "2026-12-22"
+  tos_url: "https://zuru.com/terms-of-use/"
+  tos_esito: "silente"
+  tos_estratto: "vietati robot e spider sul sito zuru.com"
+  stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | sì di Christian del 22/12 (20:23), regola sulle fonti allargata (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Ashby) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  solo_fatti: true
+  condizioni: "limiti"
+  annunci_italia: 5
+  verifica_manuale: "2026-12-22, 5 annunci qualificati con stipendio riletti a mano su 5 dopo le correzioni (cifra, luogo, settore, contratto, modalità): 0 errori; alla prima lettura più di un errore, accesa con il sì di Christian (22/12, 20:23)"
+  note: "Entrata con la regola allargata: online solo i settori qualificati."
   tipo_fonte: "azienda"
   categoria: "Scoperta Common Crawl"
 - azienda: "GOAL Honduras"

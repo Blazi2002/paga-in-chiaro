@@ -1,0 +1,59 @@
+{
+ "data": "2026-12-22",
+ "nota": "Le tre fonti della regola allargata accese con il sì di Christian (22/12, 20:23): più di un errore alla prima lettura, corretti con regole e test, zero errori alla seconda.",
+ "riaccese": [
+  {
+   "nome": "WeRoad",
+   "ats": "teamtailor",
+   "endpoint": "weroad",
+   "tos_url": "https://www.weroad.it/legal/termini-e-condizioni",
+   "estratto": "vietati robot, spider e crawler sul sito dove sono resi disponibili i servizi WeRoad",
+   "annunci": 4,
+   "verifica": "4 annunci qualificati con stipendio riletti a mano su 4 dopo le correzioni (cifra, luogo, settore, contratto, modalità): 0 errori; alla prima lettura più di un errore, accesa con il sì di Christian (22/12, 20:23)",
+   "motivo": "sì di Christian del 22/12 (20:23), regola sulle fonti allargata (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Teamtailor) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "teamtailor",
+    "slug": "weroad",
+    "soloQualificati": true
+   }
+  },
+  {
+   "nome": "zuru",
+   "mostra": "ZURU",
+   "ats": "ashby",
+   "endpoint": "zuru",
+   "tos_url": "https://zuru.com/terms-of-use/",
+   "estratto": "vietati robot e spider sul sito zuru.com",
+   "annunci": 5,
+   "verifica": "5 annunci qualificati con stipendio riletti a mano su 5 dopo le correzioni (cifra, luogo, settore, contratto, modalità): 0 errori; alla prima lettura più di un errore, accesa con il sì di Christian (22/12, 20:23)",
+   "motivo": "sì di Christian del 22/12 (20:23), regola sulle fonti allargata (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Ashby) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "ashby",
+    "slug": "zuru",
+    "soloQualificati": true
+   }
+  },
+  {
+   "nome": "dandy",
+   "mostra": "Dandy",
+   "ats": "ashby",
+   "endpoint": "dandy",
+   "tos_url": "https://www.meetdandy.com (terms of use, punto 2)",
+   "estratto": "vietato lo scraping del sito meetdandy.com",
+   "annunci": 3,
+   "verifica": "3 annunci qualificati con stipendio riletti a mano su 3 dopo le correzioni (cifra, luogo, settore, contratto, modalità): 0 errori; alla prima lettura più di un errore, accesa con il sì di Christian (22/12, 20:23)",
+   "motivo": "sì di Christian del 22/12 (20:23), regola sulle fonti allargata (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Ashby) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "ashby",
+    "slug": "dandy",
+    "soloQualificati": true
+   }
+  }
+ ]
+}

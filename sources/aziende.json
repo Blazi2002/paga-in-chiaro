@@ -727,6 +727,18 @@
       "ats": "ashby",
       "slug": "illumio",
       "soloQualificati": true
+    },
+    {
+      "nome": "ZURU",
+      "ats": "ashby",
+      "slug": "zuru",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Dandy",
+      "ats": "ashby",
+      "slug": "dandy",
+      "soloQualificati": true
     }
   ]
 }

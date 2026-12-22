@@ -3,7 +3,7 @@
 // le fonti, i documenti e gli script: il sito non deve servire copie di pagine di terzi (note legali, 21/12).
 import { cpSync, existsSync, mkdirSync, rmSync, readdirSync, writeFileSync, readFileSync } from 'node:fs';
 
-export const FILE_SITO = ['index.html', 'privacy.html', 'note-legali.html', 'robots.txt', 'src', 'data/elenco.json', 'data/stats.json', 'data/dettagli', 'data/concorsi-sito.json'];
+export const FILE_SITO = ['index.html', 'privacy.html', 'note-legali.html', 'robots.txt', 'favicon.ico', 'assets', 'src', 'data/elenco.json', 'data/stats.json', 'data/dettagli', 'data/concorsi-sito.json'];
 // indirizzo pubblico (sources/sito.json): GitHub Pages finché pagainchiaro.it non risponde, poi il dominio
 // (npm run passa-al-dominio). Canonical, sitemap e dati strutturati usano questo.
 const SITO = JSON.parse(readFileSync(new URL('../sources/sito.json', import.meta.url), 'utf8'));
