@@ -404,6 +404,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "bloccata"
+  decisione_manuale: "2026-12-22 | spenta | un solo tentativo del 22/12 alle 10:25, autorizzato da Christian: robots.txt permette, ma l'API non ha risposto entro 25 secondi (il 21/12 dava HTTP 403). Resta bloccata: nessun altro tentativo senza l'ok di Christian"
   annunci_italia: 198
   tasso_ral: ""
   verifica_manuale: ""

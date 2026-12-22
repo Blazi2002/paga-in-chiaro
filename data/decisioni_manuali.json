@@ -1484,6 +1484,13 @@
    "azione": "accesa",
    "stato": "collegata",
    "motivo": "regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Accensione approvata da Christian il 22/12 alle 09:06, dopo la seconda lettura con zero errori"
+  },
+  {
+   "azienda": "Capgemini",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "bloccata",
+   "motivo": "un solo tentativo del 22/12 alle 10:25, autorizzato da Christian: robots.txt permette, ma l'API non ha risposto entro 25 secondi (il 21/12 dava HTTP 403). Resta bloccata: nessun altro tentativo senza l'ok di Christian"
   }
  ]
 }

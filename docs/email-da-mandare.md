@@ -308,7 +308,29 @@ Christian
 Paga in chiaro
 pagainchiaro.contatti@gmail.com
 
+## 6. Capgemini: accesso agli annunci in Italia (bozza del 22/12, dopo il lancio)
+
+**A:** nessuna email verificata: va cercato il contatto giusto prima di mandarla (ufficio stampa o recruiting di Capgemini Italia)
+**Oggetto:** Richiesta di accesso agli annunci in Italia per un motore di ricerca con retribuzione
+
+> Buongiorno,
+>
+> sono Christian e gestisco Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che in Italia mostra solo gli annunci con la retribuzione scritta.
+>
+> Nei vostri annunci la retribuzione c'è, e fino al 20 dicembre ne mostravamo quasi 200. Dal 21 dicembre il servizio da cui li leggevamo non ci risponde più. Ci siamo fermati e non insistiamo.
+>
+> Vi chiediamo se possiamo leggere gli annunci italiani una volta al giorno, al ritmo che decidete voi, oppure se avete un feed per i motori di ricerca. Mostriamo solo titolo, sede, retribuzione e il link: chi vuole candidarsi arriva sempre sul vostro sito.
+>
+> Se preferite di no, ci basta saperlo.
+>
+> Grazie,
+> Christian
+> Paga in chiaro
+> pagainchiaro.contatti@gmail.com
+
 ## Da contattare dopo il lancio (decisione del 17/12/2026)
+
+- **Capgemini** (198 annunci il 20/12): il 21/12 HTTP 403, il 22/12 nessuna risposta. Bozza al punto 6.
 
 Queste aziende pubblicano annunci con la RAL, ma le loro condizioni d'uso non permettono di usarli senza consenso. Sono **spente** nel registro con una `decisione_manuale`: si riaccendono solo con un permesso scritto, tramite `scripts/decisione.mjs`.
 
