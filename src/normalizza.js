@@ -3,7 +3,7 @@
 
 import { analizza } from './analyzer.js';
 import { CCNL } from './ccnl.js';
-import { trovaBenefit, trovaModalita, trovaContratto, eStage, titoloStage, inItalia, annuo, entita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO, categorieProtette, minimoDelContratto } from './extract.js';
+import { trovaBenefit, trovaModalita, ibridoDichiarato, trovaContratto, eStage, titoloStage, inItalia, annuo, entita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO, categorieProtette, minimoDelContratto } from './extract.js';
 import { trovaSettore } from './settori.js';
 import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from './competenze.js';
 import { trovaLuogo, luogoDalTesto, scegliLuogo } from './geo.js';
@@ -240,7 +240,7 @@ export function normalizza(grezzo) {
       provincia: posto?.sigla ?? null,
       regione: posto?.regione ?? null,
       luogo: remoto && !posto?.comune ? 'Italia (remoto)' : g.luogo,
-      modalita: remoto && !SEDE_FISICA.has(settore) ? 'Da remoto' : trovaModalita(tutto, { remotoNelLuogo: /\(\s*(?:remote|remoto|da remoto)\s*\)/i.test(String(g.luogo || '')), remoto: g.remoto, ibrido: g.ibrido, campo: g.modalitaCampo }, { sedeFisica: SEDE_FISICA.has(settore) && !RUOLO_UFFICIO.test(g.titolo) }),
+      modalita: remoto && !SEDE_FISICA.has(settore) && !g.modalitaCampo && !ibridoDichiarato(tutto) ? 'Da remoto' : trovaModalita(tutto, { remotoNelLuogo: /\(\s*(?:remote|remoto|da remoto)\s*\)/i.test(String(g.luogo || '')), remoto: g.remoto, ibrido: g.ibrido, campo: g.modalitaCampo }, { sedeFisica: SEDE_FISICA.has(settore) && !RUOLO_UFFICIO.test(g.titolo) }),
       contratto: trovaContratto(tutto, { stage, campo: g.contrattoCampo }),
       partTime,
       stage,

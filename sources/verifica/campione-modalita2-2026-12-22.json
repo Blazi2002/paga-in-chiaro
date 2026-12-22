@@ -1,0 +1,630 @@
+{
+ "creato": "2026-12-22",
+ "nota": "Modalità e orario: annunci online mai etichettati per modalità e orario, da etichettare alla cieca sulla pagina originale (Christian, 22/12 08:27).",
+ "campione": [
+  {
+   "n": 1,
+   "id": "1igu4uq",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTI COLAZIONE E PRANZO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addetti-colazioni-e-pranzo-370078"
+  },
+  {
+   "n": 2,
+   "id": "z68osp",
+   "fonte": "greenhouse",
+   "azienda": "WPP Media",
+   "titolo": "Senior Associate, Content Analytics, Italy",
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5495257008"
+  },
+  {
+   "n": 3,
+   "id": "wri9ob",
+   "fonte": "teamtailor",
+   "azienda": "Var Group",
+   "titolo": "Network & Security Resident Specialist",
+   "url": "https://www.careers.vargroup.com/jobs/8030965-network-security-resident-specialist"
+  },
+  {
+   "n": 4,
+   "id": "17qdjs2",
+   "fonte": "successfactors",
+   "azienda": "EY",
+   "titolo": "Junior Consultant Cyber IAM",
+   "url": "https://careers.ey.com/ey/job/Roma-Junior-Consultant-Cyber-IAM-00187/1417928033/"
+  },
+  {
+   "n": 5,
+   "id": "11g7z7c",
+   "fonte": "diretto",
+   "azienda": "JYSK",
+   "titolo": "Vice Store Manager - Cassola",
+   "url": "https://lavoro.jysk.it/offerte-di-lavoro/vice-store-manager-cassola"
+  },
+  {
+   "n": 6,
+   "id": "12fpa44",
+   "fonte": "amazon",
+   "azienda": "Amazon",
+   "titolo": "Operations & Logistics Internship FCO2-Colleferro",
+   "url": "https://www.amazon.jobs/it/jobs/10589682/operations-logistics-internship-fco2-colleferro"
+  },
+  {
+   "n": 7,
+   "id": "1j18nxa",
+   "fonte": "successfactors",
+   "azienda": "Finiper",
+   "titolo": "Crew multifunzione pizzaiolo/a / banconista - Rom'antica Monza",
+   "url": "https://lavoraconnoi.finiper.it/job/Crew-multifunzione-pizzaioloa-banconista-Rom&apos;antica-Monza/1468310933/"
+  },
+  {
+   "n": 8,
+   "id": "1x0jgw8",
+   "fonte": "successfactors",
+   "azienda": "Webuild",
+   "titolo": "Responsabile Amministrativo",
+   "url": "https://jobs.webuildgroup.com/job/Genova-Responsabile-Amministrativo/1437583333/"
+  },
+  {
+   "n": 9,
+   "id": "xr5y98",
+   "fonte": "diretto",
+   "azienda": "JYSK",
+   "titolo": "Vice Store Manager - Bolzano",
+   "url": "https://lavoro.jysk.it/offerte-di-lavoro/vice-store-manager-bolzano"
+  },
+  {
+   "n": 10,
+   "id": "pjalju",
+   "fonte": "diretto",
+   "azienda": "OVS",
+   "titolo": "Sales Assistant OVS SpA (Barletta-Andria-Trani) - Appartenente Categorie protette Art. 1 L. 68-99",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9137-sales-assistant-ovs-spa-barletta-andria-trani-appartenente-categorie-protette-art-1-l-68-99-barletta-andria-trani&language=it"
+  },
+  {
+   "n": 11,
+   "id": "1ehpyzo",
+   "fonte": "successfactors",
+   "azienda": "Esselunga",
+   "titolo": "Allievo/a Responsabile - Brescia",
+   "url": "https://esselungajob.it/job/Lombardia-Allievoa-Responsabile-Brescia/1290663301/"
+  },
+  {
+   "n": 12,
+   "id": "e6dybm",
+   "fonte": "inrecruiting",
+   "azienda": "S2E",
+   "titolo": "Technical Pre-Sales Engineer-AI Infrastructure & Enterprise Solutions",
+   "url": "https://s2e.intervieweb.it/jobs/technical-presales-engineerai-infrastructure-enterprise-solutions-125379/it/"
+  },
+  {
+   "n": 13,
+   "id": "11a78ho",
+   "fonte": "inrecruiting",
+   "azienda": "S2E",
+   "titolo": "Enterprise Network Engineer",
+   "url": "https://s2e.intervieweb.it/jobs/ccna-network-engineer-8947/it/"
+  },
+  {
+   "n": 14,
+   "id": "1v3o6re",
+   "fonte": "teamtailor",
+   "azienda": "Obicà Mozzarella Bar",
+   "titolo": "Pizzaiolo/a -PART-TIME 35h",
+   "url": "https://obicamozzarellabar.teamtailor.com/jobs/8879770-pizzaiolo-a-part-time-35h"
+  },
+  {
+   "n": 15,
+   "id": "1xjl740",
+   "fonte": "successfactors",
+   "azienda": "MediaWorld",
+   "titolo": "Addetti/e Vendita Mantova",
+   "url": "https://careers.mediamarktsaturn.com/MediaWorld/job/Mantova-Addettie-Vendita-Mantova-46100/965736701/"
+  },
+  {
+   "n": 16,
+   "id": "1uf7z5c",
+   "fonte": "successfactors",
+   "azienda": "Technoprobe",
+   "titolo": "Senior Account",
+   "url": "https://career.technoprobe.com/job/Cernusco-Lombardone-Senior-Account-LC/1381797155/"
+  },
+  {
+   "n": 17,
+   "id": "eo9kad",
+   "fonte": "teamtailor",
+   "azienda": "Praesidium",
+   "titolo": "Field Marketing Support",
+   "url": "https://praesidium.teamtailor.com/jobs/8454233-field-marketing-support"
+  },
+  {
+   "n": 18,
+   "id": "1n82ty0",
+   "fonte": "teamtailor",
+   "azienda": "Leroy Merlin",
+   "titolo": "Venditore/Venditrice - Reparto Illuminazione",
+   "url": "https://lavoro.leroymerlin.it/jobs/8096674-venditore-venditrice-reparto-illuminazione"
+  },
+  {
+   "n": 19,
+   "id": "mjn05s",
+   "fonte": "successfactors",
+   "azienda": "Humanitas",
+   "titolo": "Administration & Accounting Sr. Specialist",
+   "url": "https://jobs.humanitas.it/job/Assago-Administration-&-Accounting-Sr_-Specialist-Mila-20057/1368557857/"
+  },
+  {
+   "n": 20,
+   "id": "d4jc1g",
+   "fonte": "successfactors",
+   "azienda": "Humanitas",
+   "titolo": "Team Member Front Office Fisico",
+   "url": "https://jobs.humanitas.it/job/Milano-Team-Member-Front-Office-Fisico-Mila-20123/1368565257/"
+  },
+  {
+   "n": 21,
+   "id": "169j11q",
+   "fonte": "phenom",
+   "azienda": "BCG",
+   "titolo": "Associate, Generalist, Italy",
+   "url": "https://careers.bcg.com/global/en/job/65461/Associate-Generalist-Italy"
+  },
+  {
+   "n": 22,
+   "id": "1aggf4d",
+   "fonte": "teamtailor",
+   "azienda": "Easyfairs Italia",
+   "titolo": "HR Generalist (m/f/d) – German, English, Italian",
+   "url": "https://easyfairsitaly.teamtailor.com/jobs/8813400-hr-generalist-m-f-d-german-english-italian"
+  },
+  {
+   "n": 23,
+   "id": "ur4vv8",
+   "fonte": "successfactors",
+   "azienda": "Alfasigma",
+   "titolo": "Sr Associate, Quality Assurance Temporary Contract 1 Year",
+   "url": "https://jobs.alfasigma.com/job/Alanno-Sr-Associate%2C-Quality-Assurance-Temporary-Contract-1-Year/1462148533/"
+  },
+  {
+   "n": 24,
+   "id": "1pxe83",
+   "fonte": "teamtailor",
+   "azienda": "Equalis Cooperativa Sociale",
+   "titolo": "Addetto alle pulizie appartenente alle Categorie Protette (Legge 68/99) Monza",
+   "url": "https://equalissocietacooperativasociale.teamtailor.com/jobs/8869001-addetto-alle-pulizie-appartenente-alle-categorie-protette-legge-68-99-monza"
+  },
+  {
+   "n": 25,
+   "id": "13e9nc4",
+   "fonte": "ashby",
+   "azienda": "Everai",
+   "titolo": "Affiliate Manager (Remote - Italy)",
+   "url": "https://jobs.ashbyhq.com/everai/a0d09969-556e-4c3b-97ab-e272f78ad41f"
+  },
+  {
+   "n": 26,
+   "id": "ozs4xu",
+   "fonte": "greenhouse",
+   "azienda": "Nearform",
+   "titolo": "Forward Deployed Engineer",
+   "url": "https://job-boards.greenhouse.io/nearform/jobs/7795871003"
+  },
+  {
+   "n": 27,
+   "id": "xzi2a8",
+   "fonte": "greenhouse",
+   "azienda": "Capco",
+   "titolo": "Business Analyst - Insurance",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/6528708"
+  },
+  {
+   "n": 28,
+   "id": "1xidhor",
+   "fonte": "teamtailor",
+   "azienda": "Leroy Merlin",
+   "titolo": "Addetto/a Vendita",
+   "url": "https://lavoro.leroymerlin.it/jobs/8832367-addetto-a-vendita"
+  },
+  {
+   "n": 29,
+   "id": "1dsprk4",
+   "fonte": "successfactors",
+   "azienda": "Esselunga",
+   "titolo": "Addetto/a alla Vendita Part Time - Biella",
+   "url": "https://esselungajob.it/job/BIELLA-Addettoa-alla-Vendita-Part-Time-Biella-13900/1392204533/"
+  },
+  {
+   "n": 30,
+   "id": "1vlkq28",
+   "fonte": "successfactors",
+   "azienda": "Aldi Italia",
+   "titolo": "Assistant Store Manager (m/f/x)",
+   "url": "https://carriera.aldi.it/job/1466767133"
+  },
+  {
+   "n": 31,
+   "id": "10e4hay",
+   "fonte": "amazon",
+   "azienda": "Amazon",
+   "titolo": "Deployment Execution Engineer , Robotics Deployment Packaging and Innovation - First Deployment Execution",
+   "url": "https://www.amazon.jobs/it/jobs/10441617/deployment-execution-engineer-robotics-deployment-packaging-and-innovation-first-deployment-execution"
+  },
+  {
+   "n": 32,
+   "id": "13ju1bi",
+   "fonte": "teamtailor",
+   "azienda": "Dpway",
+   "titolo": "Sistemista Applicativo",
+   "url": "https://lavoro.dpway.it/jobs/8101947-sistemista-applicativo"
+  },
+  {
+   "n": 33,
+   "id": "q7jece",
+   "fonte": "ashby",
+   "azienda": "Enpal",
+   "titolo": "Categorie Protette (L. 68/99) – Customer Operations | Milano",
+   "url": "https://jobs.ashbyhq.com/enpal/9f756928-1c6a-4a8e-94f4-74716d9fbef5"
+  },
+  {
+   "n": 34,
+   "id": "jhkivw",
+   "fonte": "successfactors",
+   "azienda": "Boehringer Ingelheim Italia",
+   "titolo": "Packaging Operatore/Operatrice",
+   "url": "https://jobs.boehringer-ingelheim.com/job/Noventa-Padovana-Packaging-OperatoreOperatrice-Ital/1462192233/"
+  },
+  {
+   "n": 35,
+   "id": "15akewg",
+   "fonte": "diretto",
+   "azienda": "OHB Italia",
+   "titolo": "Procurement / Subcontractor Manager Ref. Proc_2027",
+   "url": "https://www.ohb-italia.it/jobs/procurement-subcontractor-manager-ref-proc_2027/"
+  },
+  {
+   "n": 36,
+   "id": "dv18mi",
+   "fonte": "oracle",
+   "azienda": "Unipol",
+   "titolo": "Commis di Sala (part-time 30 h) - Palace Catania | UNA ESPERIENZE",
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3114"
+  },
+  {
+   "n": 37,
+   "id": "1v2h9fe",
+   "fonte": "oracle",
+   "azienda": "Unipol",
+   "titolo": "Operations Data Analyst",
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3280"
+  },
+  {
+   "n": 38,
+   "id": "p9hb5a",
+   "fonte": "oracle",
+   "azienda": "Reale Mutua",
+   "titolo": "Backend Developer (Java)",
+   "url": "https://hcqt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/145"
+  },
+  {
+   "n": 39,
+   "id": "5d280g",
+   "fonte": "diretto",
+   "azienda": "Ducati",
+   "titolo": "IT/OT SECURITY & PRODUCT SECURITY DESIGN",
+   "url": "https://careers.ducati.com/job/view-job.php?id=533-it-ot-security-product-security-design-bologna&language=it"
+  },
+  {
+   "n": 40,
+   "id": "1mdd19u",
+   "fonte": "diretto",
+   "azienda": "McDonald's Italia",
+   "titolo": "Crew Member",
+   "url": "https://careers.mcdonalds.it/crew-member/job/P8-412013-2"
+  },
+  {
+   "n": 41,
+   "id": "erezjk",
+   "fonte": "successfactors",
+   "azienda": "Aldi Italia",
+   "titolo": "Assistant Store Manager (m/f/x) - Tolmezzo (UD)",
+   "url": "https://carriera.aldi.it/job/1449667533"
+  },
+  {
+   "n": 42,
+   "id": "paj1i",
+   "fonte": "phenom",
+   "azienda": "Marsh McLennan",
+   "titolo": "Oliver Wyman – Data & Analytics - Senior Analyst - Italy",
+   "url": "https://careers.marsh.com/eu/en/job/R_355418/Oliver-Wyman-Data-Analytics-Senior-Analyst-Italy"
+  },
+  {
+   "n": 43,
+   "id": "1dhvae4",
+   "fonte": "inrecruiting",
+   "azienda": "Avio",
+   "titolo": "Structural Analysis & Optimization Engineer - Intern",
+   "url": "https://zinrec.intervieweb.it/avio/jobs/structural-analysis-optimization-engineer-intern-159796/it/"
+  },
+  {
+   "n": 44,
+   "id": "82z68s",
+   "fonte": "successfactors",
+   "azienda": "IMA",
+   "titolo": "Maintenance Operations Officer",
+   "url": "https://careers.imagroup.com/job/Ozzano-dell&apos;Emilia-Maintenance-Operations-Officer-BO-40064/1380528257/"
+  },
+  {
+   "n": 45,
+   "id": "14htcen",
+   "fonte": "greenhouse",
+   "azienda": "Adyen",
+   "titolo": "Partnership Manager Milan",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8376508"
+  },
+  {
+   "n": 46,
+   "id": "12gb465",
+   "fonte": "ashby",
+   "azienda": "Sibill",
+   "titolo": "AI Engineer",
+   "url": "https://jobs.ashbyhq.com/sibill/e6fd50ec-8163-4a32-8fda-27e65b7b2888"
+  },
+  {
+   "n": 47,
+   "id": "1y56yws",
+   "fonte": "diretto",
+   "azienda": "D-Orbit",
+   "titolo": "Space Systems Engineer (FDIR and Autonomy)",
+   "url": "https://dorbit-space.factorial.it/job_posting/space-systems-engineer-fdir-and-autonomy-331713"
+  },
+  {
+   "n": 48,
+   "id": "1lxpdda",
+   "fonte": "diretto",
+   "azienda": "McDonald's Italia",
+   "titolo": "Guest Experience Leader",
+   "url": "https://careers.mcdonalds.it/guest-experience-leader/job/P8-411070-1"
+  },
+  {
+   "n": 49,
+   "id": "7y66s8",
+   "fonte": "successfactors",
+   "azienda": "Alfasigma",
+   "titolo": "Stage, Product Steward",
+   "url": "https://jobs.alfasigma.com/job/Alanno-Stage%2C-Product-Steward/1463507133/"
+  },
+  {
+   "n": 50,
+   "id": "i7hp88",
+   "fonte": "diretto",
+   "azienda": "OVS",
+   "titolo": "Social Media Specialist",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8986-social-media-specialist-milano&language=it"
+  },
+  {
+   "n": 51,
+   "id": "1xa140y",
+   "fonte": "oracle",
+   "azienda": "Unipol",
+   "titolo": "Commis di Sala Breakfast (part-time 24h) - UNA HOTELS Bologna Fiera",
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3257"
+  },
+  {
+   "n": 52,
+   "id": "1akz03a",
+   "fonte": "lever",
+   "azienda": "Cirrus Logic",
+   "titolo": "Mixed Signal IC Layout Designer",
+   "url": "https://jobs.eu.lever.co/cirrus/7dd4ba4e-97c6-4ad9-add0-d843bc2926cf"
+  },
+  {
+   "n": 53,
+   "id": "3k29ho",
+   "fonte": "successfactors",
+   "azienda": "MediaWorld",
+   "titolo": "Addetti/e Vendita Roma",
+   "url": "https://careers.mediamarktsaturn.com/MediaWorld/job/Roma-Addettie-Vendita-Roma-172/965659401/"
+  },
+  {
+   "n": 54,
+   "id": "1u948g0",
+   "fonte": "successfactors",
+   "azienda": "Aldi Italia",
+   "titolo": "Assistant Store Manager (m/f/x) - Cles (TN)",
+   "url": "https://carriera.aldi.it/job/1272564801"
+  },
+  {
+   "n": 55,
+   "id": "xaq4bq",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A REPARTO PESCHERIA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-reparto-pescheria-369173"
+  },
+  {
+   "n": 56,
+   "id": "7zfrh2",
+   "fonte": "successfactors",
+   "azienda": "Webuild",
+   "titolo": "Financial and Sustainability Audit Intern",
+   "url": "https://jobs.webuildgroup.com/job/Milano-Financial-and-Sustainability-Audit-Intern/1434977333/"
+  },
+  {
+   "n": 57,
+   "id": "2ix3i8",
+   "fonte": "diretto",
+   "azienda": "JYSK",
+   "titolo": "Referente Logistico e Sales Assistant - Sarzana",
+   "url": "https://lavoro.jysk.it/offerte-di-lavoro/referente-logistico-e-sales-assistant-sarzana"
+  },
+  {
+   "n": 58,
+   "id": "dm0fg6",
+   "fonte": "diretto",
+   "azienda": "OVS",
+   "titolo": "Sales Assistant OVS SpA (Ferrara) - Appartenente Categorie protette Art. 1 L. 68-99",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9094-sales-assistant-ovs-spa-ferrara-appartenente-categorie-protette-art-1-l-68-99-ferrara&language=it"
+  },
+  {
+   "n": 59,
+   "id": "48ppog",
+   "fonte": "successfactors",
+   "azienda": "EssilorLuxottica",
+   "titolo": "Customer Intelligence Internship",
+   "url": "https://careers.essilorluxottica.com/job/Milano-Customer-Intelligence-Internship/1468201433/"
+  },
+  {
+   "n": 60,
+   "id": "y5t4mg",
+   "fonte": "successfactors",
+   "azienda": "CNH",
+   "titolo": "Gerente Ingeniería Diseño",
+   "url": "https://join.cnh.com/job/Modena-Gerente-Ingenier%C3%ADa-Dise%C3%B1o/1375059555/"
+  },
+  {
+   "n": 61,
+   "id": "1xv254v",
+   "fonte": "lever",
+   "azienda": "Prima",
+   "titolo": "Senior Data Scientist GenAI",
+   "url": "https://jobs.eu.lever.co/prima/7012c267-754d-4677-91b8-7aae0d19daa7"
+  },
+  {
+   "n": 62,
+   "id": "wh0jhu",
+   "fonte": "diretto",
+   "azienda": "McDonald's Italia",
+   "titolo": "Crew Member",
+   "url": "https://careers.mcdonalds.it/crew-member/job/P8-411064-1"
+  },
+  {
+   "n": 63,
+   "id": "zpilex",
+   "fonte": "teamtailor",
+   "azienda": "Tailor&Fox",
+   "titolo": "SUPPLIER & PRODUCT QUALITY ENGINEER - AUDITOR",
+   "url": "https://tailorfox.teamtailor.com/jobs/8549699-supplier-product-quality-engineer-auditor"
+  },
+  {
+   "n": 64,
+   "id": "1978y9c",
+   "fonte": "successfactors",
+   "azienda": "Esselunga",
+   "titolo": "Addetto/a alla Vendita Part Time - Varese",
+   "url": "https://esselungajob.it/job/Lombardia-Addettoa-alla-Vendita-Part-Time-Varese/1392284633/"
+  },
+  {
+   "n": 65,
+   "id": "q7mig3",
+   "fonte": "teamtailor",
+   "azienda": "Cigierre",
+   "titolo": "Shift Manager Smashie - Parma",
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8919609-shift-manager-smashie-parma"
+  },
+  {
+   "n": 66,
+   "id": "1mfgyaq",
+   "fonte": "diretto",
+   "azienda": "Accor Italia",
+   "titolo": "Night Auditor (M/F/NB) PART TIME",
+   "url": "https://careers.accor.com/global/en/job/night-auditor-m-f-nb-part-time-in-mama-shelter-lake-como-como-italy-jid-120472"
+  },
+  {
+   "n": 67,
+   "id": "1gwm23g",
+   "fonte": "inrecruiting",
+   "azienda": "Avio",
+   "titolo": "Specialista balistica interna e architettura sistemi propulsivi a solido",
+   "url": "https://zinrec.intervieweb.it/avio/jobs/specialista-balistica-interna-e-architettura-sistemi-propulsivi-a-solido-134452/it/"
+  },
+  {
+   "n": 68,
+   "id": "18hfeya",
+   "fonte": "amazon",
+   "azienda": "Amazon",
+   "titolo": "IT Support Technician",
+   "url": "https://www.amazon.jobs/it/jobs/10620803/it-support-technician"
+  },
+  {
+   "n": 69,
+   "id": "11eczl4",
+   "fonte": "teamtailor",
+   "azienda": "Cigierre",
+   "titolo": "Responsabile di sala Old Wild West - Opportunità a Tradate",
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8925068-responsabile-di-sala-old-wild-west-opportunita-a-tradate"
+  },
+  {
+   "n": 70,
+   "id": "1pvxlg4",
+   "fonte": "phenom",
+   "azienda": "Cisco",
+   "titolo": "Inside Account Executive Italy",
+   "url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2034265EXTERNALENGLOBAL/Inside-Account-Executive-Italy"
+  },
+  {
+   "n": 71,
+   "id": "ufub8k",
+   "fonte": "successfactors",
+   "azienda": "Anas",
+   "titolo": "Profili Tecnici_CATEGORIE PROTETTE ex Art. 18 L.68/99",
+   "url": "https://careers.stradeanas.it/job/Gallicano-nel-Lazio-Profili-Tecnici_CATEGORIE-PROTETTE-ex-Art_-18-L_6899-Lazi/1360075355/"
+  },
+  {
+   "n": 72,
+   "id": "pli70u",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "CAPO REPARTO LATTICINI E SURGELATI CON ESPERIENZA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/capo-reparto-latticini-e-surgelati-con-esperienza-370215"
+  },
+  {
+   "n": 73,
+   "id": "1gwhq0m",
+   "fonte": "oracle",
+   "azienda": "Aeroporti di Roma",
+   "titolo": "CSP",
+   "url": "https://iacrgs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/214"
+  },
+  {
+   "n": 74,
+   "id": "bkhb02",
+   "fonte": "teamtailor",
+   "azienda": "Leroy Merlin",
+   "titolo": "Addetto/a Vendita",
+   "url": "https://lavoro.leroymerlin.it/jobs/8706215-addetto-a-vendita"
+  },
+  {
+   "n": 75,
+   "id": "iog6ag",
+   "fonte": "teamtailor",
+   "azienda": "Brico Center",
+   "titolo": "Assistente Accoglienza Cliente",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8467752-assistente-accoglienza-cliente"
+  },
+  {
+   "n": 76,
+   "id": "3mi22l",
+   "fonte": "teamtailor",
+   "azienda": "Praesidium",
+   "titolo": "Promoter settore Informatico - MANTOVA",
+   "url": "https://praesidium.teamtailor.com/jobs/7081143-promoter-settore-informatico-mantova"
+  },
+  {
+   "n": 77,
+   "id": "1icrsc1",
+   "fonte": "teamtailor",
+   "azienda": "Var Group",
+   "titolo": "SOC L3 - Cyber Security Incident Responder",
+   "url": "https://www.careers.vargroup.com/jobs/7469205-soc-l3-cyber-security-incident-responder"
+  },
+  {
+   "n": 78,
+   "id": "b4dnj4",
+   "fonte": "successfactors",
+   "azienda": "Tod's",
+   "titolo": "OPEX / CAPEX Controller",
+   "url": "https://jobs.todsgroup.com/job/SANT&apos;ELPIDIO-A-MARE-OPEX-CAPEX-Controller-FM/1380684455/"
+  }
+ ]
+}

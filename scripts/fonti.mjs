@@ -920,6 +920,14 @@ export function contrattoDaPagina(html) {
   return (t.match(/(?:contract type|tipologia (?:di )?contratt(?:o|uale)|tipo (?:di )?contratto)\s*:?\s*((?:tempo |a tempo |contratto (?:a tempo )?)?(?:indeterminato|determinato|permanent|fixed[- ]term|temporary contract|apprendistato|somministrazione)\b[^.;|]{0,60})/i) || [])[1] || null;
 }
 
+// modalità scritta in un campo della pagina, fuori dal testo dell'annuncio: "Workplace Type: Hybrid" (Campari),
+// "Working Mode for Job Posting: Hybrid" (CNH). Misura alla cieca del 22/12
+export function modalitaDaPagina(html) {
+  const t = htmlInTesto(String(html).replace(/<(script|style|nav|footer)[\s\S]*?<\/\1>/gi, ' ')).replace(/\s+/g, ' ');
+  const v = (t.match(/(?:workplace type|work(?:ing)? mode(?: for job posting)?|tipo di sede di lavoro)\s*:?\s*(hybrid|ibrid[oa]|on-?\s?site|in presenza|in sede|remote|da remoto)\b/i) || [])[1];
+  return !v ? null : /ibrid|hybrid/i.test(v) ? 'Ibrido' : /remot/i.test(v) ? 'Da remoto' : 'In sede';
+}
+
 export function daPaginaAnnuncio(html, url, az) {
   const fonte = az.fonte || 'agenzia';
   const jp = jobPostingDa(html);
@@ -938,6 +946,7 @@ export function daPaginaAnnuncio(html, url, az) {
       pubblicato: jp.datePosted, scade: isoOppure(jp.validThrough), retribuzione: salarioJsonLd(jp) || salarioDaPagina(html, az),
       reparto: reparto([jp.occupationalCategory].flat(), [jp.industry].flat()),
       contrattoCampo: contrattoDaPagina(html) || (/\bpermanent\b/i.test([jp.employmentType].flat().join(' ')) ? 'permanent' : null),
+      ...(modalitaDaPagina(html) ? { modalitaCampo: modalitaDaPagina(html) } : {}),
     };
   }
   const md = microdatiJobPosting(html);
@@ -945,7 +954,7 @@ export function daPaginaAnnuncio(html, url, az) {
     if (!md.luogo && az.soloItalia) md.luogo = `${decodeURIComponent(url).replace(/^.*\/job\//, '').replace(/[-_/]+/g, ' ').slice(0, 80)}, Italia`;
     if (!md.luogo) md.luogo = luogoDaRegex(html, az);
     if (!md.luogo && az.luogoPredefinito) md.luogo = az.luogoPredefinito;
-    return { fonte, idEsterno: url, azienda: az.nome, url, ...md, contrattoCampo: contrattoDaPagina(html) };
+    return { fonte, idEsterno: url, azienda: az.nome, url, ...md, contrattoCampo: contrattoDaPagina(html), ...(modalitaDaPagina(html) ? { modalitaCampo: modalitaDaPagina(html) } : {}) };
   }
   // niente dati strutturati: titolo e testo della pagina
   let titolo = htmlInTesto((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || html.match(/<meta property="og:title" content="([^"]+)"/i) || [])[1] || '');

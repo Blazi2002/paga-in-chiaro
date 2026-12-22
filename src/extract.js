@@ -30,7 +30,7 @@ export function trovaBenefit(testo) {
 //    o se lo dice il campo dell'ATS;
 //  - un ruolo con sede fisica (hotel, negozio, cantiere, ospedale, magazzino, produzione) è da remoto solo se il testo
 //    dice esplicitamente full remote / 100% da remoto: il campo dell'ATS e le menzioni generiche non bastano.
-const REMOTO_ESPLICITO = /(?:location|sede)\s*:\s*(?:full[\s-]?)?remote\b|\bor remote\b|\bremote or hybrid\b|\bremote (?:across|anywhere in|from anywhere in) (?:europe|italy|italia|the eu)|full[\s-]?remote|100\s?% (?:remote|da remoto|in remoto)|completamente (?:da|in) remoto|interamente (?:da|in) remoto|fully remote|remote[- ]only|solo da remoto/;
+const REMOTO_ESPLICITO = /(?:location|sede)\s*:\s*(?:full[\s-]?)?remote\b|\bor remote\b(?! (?:training|session|support|sensing|monitor|assist|diagnos|team|site))|\bremote or hybrid\b|\bremote (?:across|anywhere in|from anywhere in) (?:europe|italy|italia|the eu)|full[\s-]?remote|100\s?% (?:remote|da remoto|in remoto)|completamente (?:da|in) remoto|interamente (?:da|in) remoto|fully remote|remote[- ]only|solo da remoto/;
 const REMOTO_MODALITA = /\b(?:remote|remoto) (?:work|working|position|role|job|contract|opportunity|first|friendly|setup)\b|\bremote-first\b|\bwork(?:ing)? (?:from home|remotely)\b|\blavoro (?:da|in) remoto\b|\b(?:posizione|ruolo|contratto|attivit[aà]) (?:da|in) remoto\b|(?:location|sede|luogo di lavoro|modalit[aà](?: di lavoro)?)\s*:\s*(?:full[\s-]?)?(?:remote|remoto|da remoto)\b|\blocation\s*:?\s*europe\s*[-–]\s*remote\b|\(remote\)|\bremote,? (?:italy|italia|eu|europe|emea)\b/;
 const IBRIDO_GIORNI = /mostly remote|partly remote|partially remote|meeting in the office|remote (?:and|\/|or) (?:office|on-?site)|in (?:the )?office \d|\d\s*(?:giorn[oi]|days?)[^.\n]{0,25}(?:da|in) remoto|(?:da|in) remoto[^.\n]{0,25}\d\s*(?:giorn[oi]|days?)/;
 export const SEDE_FISICA = new Set(['Ristorazione e turismo', 'Negozi e supermercati', 'Sanità e assistenza', 'Logistica e magazzino', 'Produzione e operai', 'Tecnici ed edilizia', 'Pulizie e servizi']);
@@ -40,21 +40,34 @@ const REMOTO_VANTAGGIO = /flexible working (?:arrangements|approach),? remote wo
 // "combining on-site presence with remote work", "remote working is possible with regular presence", "weekly presence required"
 // "*Flexible working hours. *Remote Working." nell'elenco dei vantaggi (Pirelli): come lo smart working, non tutto da casa
 const PRESENZA_E_REMOTO = /flexible working hours[\W_]{1,8}remote working\b|on.?site presence with remote|remote working is possible with (?:regular )?presence|\b(?:weekly|regular) presence (?:is )?required/;
+// dalla misura alla cieca del 22/12 (100 annunci): "non è prevista possibilità di smart working", "NO SMART WORKING"
+const NIENTE_REMOTO = /\b(?:no|senza|non (?:è|e'|sono) (?:previst\w*|disponibil\w*|possibil\w*|consentit\w*)(?: (?:la |il |lo )?(?:possibilit[aà] (?:di|del|dello) )?)?)\s*(?:il |lo )?(?:smart[\s-]?working|lavoro (?:da|in) remoto|lavoro agile)\b|\bno remote work\b|\bremote work(?:ing)? is not (?:available|possible)/;
+// ibrido detto di un prodotto o di un impianto informatico, non del lavoro: "heat pumps, hybrids", "piattaforme on-premise e ibride"
+const IBRIDO_PRODOTTO = /\bhybrids\b|\bhybrid (?:heat|vehicle|car|electric|engine|powertrain|cloud|infrastructure|architecture|platform|network|system|integration)\w*|\b(?:mild|plug-in|full)[\s-]hybrid\b|\bcloud (?:ibrid\w*|hybrid)|\bon[\s-]?premises?,? (?:e|o|and|or|\/) (?:ibrid\w*|hybrid)|\b(?:piattaforme|infrastruttur[ae]|architettur[ae]|soluzioni|veicoli|vetture|motori|reti|sistemi|ambienti(?: cloud)?|pompe di calore) ibrid\w*/g;
+// ibrido detto di quel posto: vince su "remote" scritto altrove ("Remote - Italy" nel titolo, "full-remote" d'estate)
+const IBRIDO_FORTE = /#li-hybrid|\bthis is a hybrid\b|\bhybrid (?:role|position)\b|\bsmart hybrid work\b|\d+\s?%\s*(?:office|in office|remote)\s*\/\s*\d+\s?%|\boccasional(?:ly)? (?:remote|work(?:ing)? from home)|\bwork(?:ing)? from home policy\b|\battend the office\b[^.\n]{0,40}\d(?:\s*[-–]\s*\d)?\s*days|\b(?:workplace type|work(?:ing)? mode)\s*:?\s*hybrid/;
+// il luogo dell'ATS dice "Remote - Italy" ma il testo dice che il posto è ibrido (Zscaler, Axelera AI: misura del 22/12)
+export function ibridoDichiarato(testo) {
+  const t = String(testo || '').toLowerCase().replace(REMOTO_VANTAGGIO, ' ').replace(IBRIDO_PRODOTTO, ' ');
+  return IBRIDO_FORTE.test(t) || (/\bhybrid work(?:ing)?\b|\bmodalit[aà] (?:di lavoro )?ibrid|\blavoro ibrido\b/.test(t) && !REMOTO_ESPLICITO.test(t) && !REMOTO_MODALITA.test(t));
+}
 export function trovaModalita(testo, extra = {}, opz = {}) {
-  const t = String(testo || '').toLowerCase().replace(REMOTO_VANTAGGIO, ' ');
+  const t = String(testo || '').toLowerCase().replace(REMOTO_VANTAGGIO, ' ').replace(IBRIDO_PRODOTTO, ' ');
   // campo della pagina "Tipo di sede di lavoro: In presenza" (Intervieweb): vince sulle frasi generiche sullo smart working
   if (extra.campo) return extra.campo;
   // "non consideriamo proposte di collaborazione 100% remote" (Sintesia): non è un lavoro da remoto
   // "is not a fully remote position" (D-Orbit, 22/12): idem in inglese
   if (/\bnon\b[^.\n]{0,80}(?:100\s*%|full|totalmente)[\s-]*(?:da )?remot[eo]|\bnot (?:a |an )?(?:100\s*%|fully|full|entirely|completely)[\s-]*remote\b/.test(t)) return /remot|ibrid|hybrid|smart[\s-]?working/.test(t) ? 'Ibrido' : 'In sede';
-  if (REMOTO_ESPLICITO.test(t)) return 'Da remoto';
+  if (NIENTE_REMOTO.test(t)) return 'In sede';
+  if (IBRIDO_FORTE.test(t)) return 'Ibrido';
+  if (/#li-remote\b/.test(t) || REMOTO_ESPLICITO.test(t)) return 'Da remoto';
   // il campo luogo dell'ATS dice "Remote" ("Bologna or Remote"): conta, ma mai per un ruolo con sede fisica
   if (extra.remotoNelLuogo && !opz.sedeFisica) return 'Da remoto';
   // modalità dichiarata in sede ("Sede di lavoro: Di persona", "Modalità: in presenza") vince sulle frasi generiche
   if (/(?:sede di lavoro|modalit[aà](?: di lavoro)?|workplace(?: type)?|tipo di lavoro)\s*:?\s*(?:di persona|in presenza|in sede|on-?site)\b/.test(t)) return 'In sede';
   // ruoli con sede fisica (ristorante, negozio, ospedale…): ibrido solo se è detto come modalità di quel lavoro,
   // non per la frase aziendale "crediamo in un modello di lavoro flessibile e ibrido" (Burger King, controllo del 20/12)
-  if (opz.sedeFisica) return /(?:modalit[aà](?: di lavoro)?|workplace(?: type)?|work model|tipo di lavoro)\s*:?\s*(?:ibrid|hybrid)|smart working (?:di |per )?\d|\d\s*giorn[oi] (?:di |in )?(?:smart|remoto)/.test(t) ? 'Ibrido' : 'In sede';
+  if (opz.sedeFisica) return /(?:modalit[aà](?: di lavoro)?|workplace(?: type)?|work model|tipo di lavoro)\s*:?\s*(?:ibrid|hybrid)|smart working (?:di |per )?\d|\boppure (?:in )?smart[\s-]?working|\d\s*giorn[oi] (?:di |in )?(?:smart|remoto)/.test(t) ? 'Ibrido' : 'In sede';
   if (extra.ibrido === true || /\bibrid|hybrid|smart[\s-]?working|lavoro agile/.test(t) || IBRIDO_GIORNI.test(t) || PRESENZA_E_REMOTO.test(t)) return 'Ibrido';
   if (extra.remoto === true || REMOTO_MODALITA.test(t)) return 'Da remoto';
   return 'In sede';
@@ -67,18 +80,22 @@ export function trovaModalita(testo, extra = {}, opz = {}) {
 //  4. il campo strutturato ("Part time / Tempo pieno: Part time") o il contratto ("Offriamo contratto Part-Time") → sì;
 //  5. "part-time" nel testo senza nessun full-time. Le frasi che riferiscono la cifra al tempo pieno
 //     ("the base salary corresponds to a full-time basis. For part-time hours…") non contano né per l'uno né per l'altro.
-const RIF_TEMPO_PIENO = /(?:su base|on a|riferit[ao] a(?:d)? (?:un )?(?:impiego|contratto)?|corresponds to working on a|for a|based on a)\s*(?:full[\s-]?time|tempo pieno)(?: basis)?|for part[\s-]?time (?:hours|or alternative schedules)|(?:pro-?rated|riproporzionat\w*|riparametrat\w*|proporzionat\w*|da riproporzionare)[^.\n]{0,40}(?:part[\s-]?time|tempo parziale|orario)|(?:in the case of|nel caso di|per (?:un )?(?:impiego|rapport\w*)(?: di lavoro)? a) (?:part[\s-]?time|tempo parziale)|full or part time all/gi;
+const RIF_TEMPO_PIENO = /(?:su base|on a|riferit[ao] a(?:d)? (?:un )?(?:impiego|contratto)?|corresponds to working on a|for a|based on a)\s*(?:full[\s-]?time|tempo pieno)(?: basis)?|for part[\s-]?time (?:hours|or alternative schedules)|(?:pro-?rated|riproporzionat\w*|riparametrat\w*|proporzionat\w*|da riproporzionare)[^.\n]{0,40}(?:part[\s-]?time|tempo parziale|orario)|(?:in the case of|nel caso di|per (?:un )?(?:impiego|rapport\w*)(?: di lavoro)? a) (?:part[\s-]?time|tempo parziale)|full or part time all|(?:da |ri|to be )?(?:pro-?rated|(?:ri)?proporzion\w+|(?:ri)?parametrat\w+)[^.\n]{0,40}part[\s-]?time\w*|(?:in the case of|in case of|in caso di|for|per(?: (?:il|i|un))?(?: rapport\w*| contratt\w*)?) part[\s-]?time(?:work)?(?: arrangements)?,? (?:la retribuzione|the salary|pay will|based on)|\b(?:in the case of|in case of|in caso di) part[\s-]?time\w*|contratt\w* da full[\s-]?time a part[\s-]?time|\bpart[\s-]?time jobs\b|type of employe?ment\s*:\s*full[\s-]?time\s*\/\s*part[\s-]?time|(?:anche|even) part[\s-]?time/gi;
 export function tempoParziale(titolo = '', testo = '', orario = null) {
   const ti = String(titolo || '').toLowerCase();
   const t = String(testo || '').toLowerCase().replace(RIF_TEMPO_PIENO, ' ');
   const pt = /part[\s-]?time|\btempo parziale\b/;
   const pieno = /full[\s-]?time|tempo pieno/;
   if (pt.test(ti)) return !pieno.test(ti);
+  const oreTitolo = ti.match(/\b(\d{2})(?:\s*[-\/]\s*\d{2})?\s*(?:h\b|ore\b)/);
+  if (oreTitolo && +oreTitolo[1] >= 8 && +oreTitolo[1] < 36) return true; // "Sales Assistant 24-30 h" (JYSK)
   if (pieno.test(ti) || /\b(?:3[6-9]|40)\s*(?:h\b|ore\b)/.test(ti)) return false;
   const campo = t.match(/part[\s-]?time\s*\/\s*tempo pieno\s*:\s*(part[\s-]?time|tempo pieno)/);
   const resto = t.replace(/part[\s-]?time\s*\/\s*tempo pieno\s*:\s*(?:part[\s-]?time|tempo pieno)/g, ' ');
-  if (/part[\s-]?time,? (?:o|e|\/|or|and|oppure) full[\s-]?time|full[\s-]?time,? (?:o|e|\/|or|and|oppure) part[\s-]?time|(?:part[\s-]?time|full[\s-]?time) (?:o|e) (?:a )?tempo (?:pieno|parziale)/.test(resto)) return false;
-  if (orario?.partTime) return true;
+  if (/part[\s-]?time,? (?:o|e|\/|or|and|oppure) full[\s-]?time|full[\s-]?time,? (?:o|e|\/|or|and|oppure) part[\s-]?time|(?:part[\s-]?time|full[\s-]?time) (?:o|e) (?:a )?tempo (?:pieno|parziale)|sia (?:in )?(?:full|part)[\s-]?time (?:che|sia) (?:in )?(?:full|part)[\s-]?time|(?:full|part)[\s-]?time,? \d{2}\s*(?:h|ore)(?: settimanali)?,? o(?:ppure)? (?:full|part)[\s-]?time/.test(resto)) return false;
+  // non si usa orario.partTime dell'analizzatore: basta la parola "part-time" o "38 ore" ovunque nel testo, e segnava part-time
+  // gli annunci a tempo pieno di Amazon, FS, AGSM AIM (misura alla cieca del 22/12)
+  if (/part[\s-]?time\s*:?\s*(?:a |di |da )?\d{2}\s*(?:h\b|ore\b)/.test(resto) && !pieno.test(resto)) return true;
   const ore = [...resto.matchAll(/\b(\d{1,2}(?:[.,]\d)?)\s*(?:h|ore)\b(\s*(?:settimanali|a settimana|alla settimana|per settimana|\/\s*week|per week|weekly|\/\s*sett))?/g)]
     .filter((m) => m[2] || /(?:\bsu|\bda|part[\s-]?time|tipologia oraria|monte ore(?: pari a)?|orario(?: di lavoro)?)\s*:?\s*$/.test(resto.slice(Math.max(0, m.index - 22), m.index)))
     // "turni da 8 ore": sono le ore al giorno, non alla settimana (Bauli, 21/12)
@@ -87,7 +104,7 @@ export function tempoParziale(titolo = '', testo = '', orario = null) {
   if (ore.some((n) => n >= 8 && n < 36)) return true;
   if (ore.some((n) => n >= 36 && n <= 48)) return false;
   if (campo) return /part/.test(campo[1]);
-  if (/(?:contratto|offriamo|orario(?: di lavoro)?|tipo(?:logia)? (?:di )?(?:occupazione|contratto|orario))\s*:?\s*(?:\S+\s){0,3}?part[\s-]?time|part[\s-]?time (?:verticale|orizzontale|misto|\d)|tempo parziale/.test(resto)) return true;
+  if (/(?:contratto|offriamo|orario(?: di lavoro)?|tipo(?:logia)? (?:di )?(?:occupazione|contratto|orario|oraria))\s*:?\s*(?:\S+\s){0,3}?part[\s-]?time|part[\s-]?time (?:verticale|orizzontale|misto|\d)|tempo parziale/.test(resto)) return true;
   return pt.test(resto) && !pieno.test(resto);
 }
 
