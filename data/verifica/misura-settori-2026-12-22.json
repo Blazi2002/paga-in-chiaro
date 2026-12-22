@@ -1,5 +1,5 @@
 {
- "il": "2026-12-22T07:03:16.566Z",
+ "il": "2026-12-22T07:12:21.937Z",
  "regoleRicalcolate": true,
  "esito": {
   "regole attuali": {
@@ -88,23 +88,14 @@
    ]
   },
   "reparto + AI + regole [settori-ai.json]": {
-   "errori": 13,
+   "errori": 4,
    "annunci": 206,
-   "grezzo": 0.06310679611650485,
-   "pesato": 0.060265813862034966,
+   "grezzo": 0.019417475728155338,
+   "pesato": 0.015107973691407066,
    "elenco": [
     "15. Retail Merchandiser HLATAM — EssilorLuxottica: \"Negozi e supermercati\" (giusto: Marketing e design / Vendite e business)",
     "80. JUNIOR DATA ANALYST – CATEGORIA PROTETTA L.68/99 — Tailor&Fox: \"Logistica e magazzino\" (giusto: Tech e IT)",
     "103. IT Manufacturing & Purchasing Associate Manager — Barilla: \"Logistica e magazzino\" (giusto: Tech e IT)",
-    "139. Contract Administrator — Webuild: \"Altro\" (giusto: HR, legale e uffici / Finanza e amministrazione / Consulenza e progetti)",
-    "172. Addetto/a alla Contabilità generale appartenente alle categorie protette — Equalis Cooperativa Sociale: \"HR, legale e uffici\" (giusto: Finanza e amministrazione)",
-    "182. Digital Compliance Senior Consultant - Risk Consulting — EY: \"Altro\" (giusto: Consulenza e progetti / Finanza e amministrazione)",
-    "215. Project Manager – ESA/EU/ASI Space Projects — Leaf Space: \"Vendite e business\" (giusto: Consulenza e progetti / Ingegneria e R&D)",
-    "217. Business Strategy Associate — Prima: \"Vendite e business\" (giusto: Consulenza e progetti)",
-    "228. Specialista Impianti Meccanici — Humanitas: \"Altro\" (giusto: Ingegneria e R&D / Tecnici ed edilizia)",
-    "251. INTELIGÊNCIA DE NEGÓCIOS E PRECIFICAÇÃO — CNH: \"Altro\" (giusto: Tech e IT / Finanza e amministrazione / Vendite e business)",
-    "260. Sr. Analyst , Global Operational Excellence — Amazon: \"Altro\" (giusto: Logistica e magazzino / Consulenza e progetti)",
-    "296. Digital Sales & Customer Experience Specialist — Unipol: \"Altro\" (giusto: Vendite e business / Marketing e design / Assistenza clienti)",
     "297. FTC Sr. Customer Experience Manager, Amazon Shipping — Amazon: \"Vendite e business\" (giusto: Assistenza clienti / Logistica e magazzino)"
    ]
   }
