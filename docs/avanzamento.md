@@ -59,3 +59,4 @@
 53. **Concorsi, secondo controllo** (22/12): 3 errori su 60, nessuno sulla cifra, limite 2. Resta spenta; cause corrette con prove.
 54. **Concorsi, terzo controllo** (22/12): metro fissato da Christian prima del sorteggio, accensione per gruppi pronta e provata. La scadenza scritta si mostra sempre. Il controllo è il 23/12 alle 17:23.
 55. **Dominio** (22/12): guida pronta in docs/dominio-collegamento.md, controllo di sola lettura scripts/controlla-dominio.mjs. I nameserver Cloudflare rispondono; mancano TXT, record A e www.
+56. **Rimisura delle cifre** (22/12 sera): gruppo di riferimento 2 errori su 70; 68 annunci mai visti di aziende diverse 5 su 68. Cause corrette, online dal 23/12. Serve un nuovo campione mai visto per la conferma.

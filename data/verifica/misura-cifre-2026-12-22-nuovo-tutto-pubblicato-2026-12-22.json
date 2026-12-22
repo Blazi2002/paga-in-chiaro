@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-22",
+ "campione": "2026-12-22-nuovo",
+ "parte": "tutto",
+ "annunci": 68,
+ "esclusi": 0,
+ "errori": 5,
+ "grezzo": 0.0735,
+ "pesato": 0.0824,
+ "perTipo": {
+  "lordo_non_mostrato": 2,
+  "lordo_non_detto": 1,
+  "cifra": 1,
+  "estremo": 1
+ },
+ "perStrato": {
+  "testo-anno": {
+   "annunci": 56,
+   "errori": 4
+  },
+  "campo-anno": {
+   "annunci": 7,
+   "errori": 0
+  },
+  "campo-mese": {
+   "annunci": 1,
+   "errori": 0
+  },
+  "testo-mese": {
+   "annunci": 4,
+   "errori": 1
+  }
+ },
+ "lordoNonDetto": 0,
+ "errati": [
+  {
+   "n": 11,
+   "errori": [
+    "lordo_non_mostrato"
+   ]
+  },
+  {
+   "n": 27,
+   "errori": [
+    "lordo_non_detto"
+   ]
+  },
+  {
+   "n": 51,
+   "errori": [
+    "cifra"
+   ]
+  },
+  {
+   "n": 56,
+   "errori": [
+    "lordo_non_mostrato"
+   ]
+  },
+  {
+   "n": 65,
+   "errori": [
+    "estremo"
+   ]
+  }
+ ]
+}

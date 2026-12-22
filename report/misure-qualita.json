@@ -101,6 +101,17 @@
    "tasso": 0.0,
    "tipo": "grezzo",
    "fonte": "docs/stato-lavori.md, sezione 21/12 9:41"
+  },
+  {
+   "data": "2026-12-22",
+   "campione": "68 annunci mai visti, aziende tutte diverse, alla cieca",
+   "dimensione": "cifre",
+   "errori": 5,
+   "annunci": 68,
+   "tasso": 0.0824,
+   "tipo": "pesato",
+   "fonte": "data/verifica/misura-cifre-2026-12-22-nuovo-tutto-pubblicato-2026-12-22.json (con le regole valide dal giro del 23/12: 3 su 68)",
+   "nota_data": "22/12 sera, campione nuovo"
   }
  ]
 }

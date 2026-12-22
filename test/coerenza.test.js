@@ -145,3 +145,19 @@ test('sospesi, caso 3: con un turno corto la paga mensile piena resta sospesa (a
   assert.equal(orarioCorto('Orario di lavoro: 08.00-12.00 e 14.00-18.00'), false);
   assert.equal(orarioCorto('Orario di lavoro: full time 3 turni (6-14, 14-22, 22-6)'), false);
 });
+
+test('cifre: errori della misura del 22/12 su annunci mai visti', async () => {
+  const { analizza } = await import('../src/analyzer.js'); const { normalizza } = await import('../src/normalizza.js');
+  const cifra = (t) => analizza(`Ruolo\n${t}`).cifra;
+  // "gross" lontano dalla cifra, nella stessa frase o in quella prima
+  assert.equal(cifra('Pay range: For this position, the initial gross monthly full-time pay (14 monthly payments) is expected to range indicatively between € 1580,09 and € 1580,09 , to be pro-rated').tipo, 'lordo');
+  const ohb = 'The gross annual remuneration package will be determined based on the degree of alignment between the candidate’s profile and the requirements of the role, as well as the level of professional experience acquired. The salary range is therefore as follows: €30,000–€60,000';
+  assert.equal(cifra(ohb).tipo, 'lordo');
+  // ma non quando "lordo" è di un'altra cifra, è in un'altra frase, o si parla di netto
+  assert.notEqual(cifra('Premio di 500 euro lordi per i primi mesi di lavoro in azienda e nei punti vendita della rete italiana, poi retribuzione di 30.000 €').tipo, 'lordo');
+  assert.notEqual(cifra('We pay gross bonuses to all our people around the world, in every single country and team. Our compensation for this role in the Milan office: € 30.000').tipo, 'lordo');
+  assert.notEqual(cifra('The gross to net difference depends on many personal factors that we will explain during the interview, compensation for this role € 30.000').tipo, 'lordo');
+  // OTE nella stessa frase: si mostra la base, con "+ variabile"
+  const a = normalizza({ fonte: 'x', idEsterno: '1', azienda: 'Esempio', titolo: 'Business Development Manager', url: 'https://esempio.it/lavoro/123', luogo: 'Parma', testo: 'The total target compensation (OTE (On-Target Earnings, ovvero la retribuzione totale prevista al raggiungimento del 100% degli obiettivi) for this role is €35,200 – €44,000 gross per year, of which the base salary range is €17,200 – €26,000. The pay range depends on skills.' }).annuncio;
+  assert.deepEqual([a.ral.da, a.ral.a, a.extra, a.sospeso], [17200, 26000, true, undefined]);
+});

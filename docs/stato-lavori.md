@@ -370,3 +370,25 @@ Chi ha un clone vecchio del repository deve rifarlo da zero.
 ## 22/12 mattina: regola finale sulle fonti
 
 Vedi docs/avanzamento.md, punti 38-41. Lotto: sources/lotti/riaperte-2026-12-22.json. Rientro nei set di riferimento: scripts/riammetti-nel-riferimento.mjs.
+
+## 22/12 sera: rimisura alla cieca sul pubblicato di oggi
+
+Il giro del 22/12 era stato pubblicato: 2.737 annunci. Due misure separate per le cifre (Christian, 22/12, 09:06).
+
+| Indicatore | 21/12 | 22/12 | Limite del lancio |
+|---|---|---|---|
+| Cifre, gruppo di riferimento | 14 su 98 (14,3%; pesato 9,9%) | 2 su 70 (2,9%; pesato 1,3%) | 2% |
+| Cifre, 68 annunci mai visti di 68 aziende | – | 5 su 68 (7,4%; pesato 8,2%) | 2% |
+| Settori (cancello) | 100 su 576 (17,4%) | 37 su 456 (8,1%) | 5% |
+| Luoghi | 8,7% (pesato 8,9%) | 5 su 217 (2,3%; pesato 3,2%) | 5% |
+| Luoghi, parte di prova | 6,0% (pesato 6,3%) | 2 su 100 (2,0%; pesato 3,1%) | 5% |
+| Modalità (cancello) | – | 0 su 75 | – |
+| Contratto (cancello) | – | 4 su 214 (1,9%) | – |
+
+**Il campione nuovo va molto peggio del gruppo di riferimento:** le regole si erano adattate agli annunci già visti. Per il lancio conta il campione nuovo.
+
+I 5 errori: Deliveroo (mostrato l'OTE 35.200–44.000 invece della base 17.200–26.000), OHB e McDonald's ("lordo" scritto lontano dalla cifra, non mostrato), MainStreaming ("lordo" mostrato ma non scritto), Amazon (un minimo mostrato come cifra esatta). Gli ultimi due erano già corretti dalle regole del mattino. Gli altri tre sono corretti stasera, con prove: nessun effetto indesiderato su 2.248 pagine salvate (22 cambi, tutti giusti). Tutto va online con il giro del 23/12.
+
+Sugli stessi 68 annunci non restano errori, ma non è una misura: serve un altro campione mai visto.
+
+Errore di metodo trovato e corretto: il nome del campione con un trattino faceva leggere le pagine di un altro campione. Ora ogni campione ha la sua cartella e vale solo la pagina con lo stesso indirizzo (prova in test).

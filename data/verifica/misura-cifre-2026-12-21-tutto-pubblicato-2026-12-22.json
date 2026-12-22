@@ -4,14 +4,16 @@
  "parte": "tutto",
  "annunci": 70,
  "esclusi": 2,
- "errori": 0,
- "grezzo": 0,
- "pesato": 0,
- "perTipo": {},
+ "errori": 2,
+ "grezzo": 0.0286,
+ "pesato": 0.0128,
+ "perTipo": {
+  "estremo": 2
+ },
  "perStrato": {
   "testo-mese": {
    "annunci": 10,
-   "errori": 0
+   "errori": 1
   },
   "testo-anno": {
    "annunci": 31,
@@ -31,9 +33,22 @@
   },
   "campo-ora": {
    "annunci": 5,
-   "errori": 0
+   "errori": 1
   }
  },
  "lordoNonDetto": 0,
- "errati": []
+ "errati": [
+  {
+   "n": 43,
+   "errori": [
+    "estremo"
+   ]
+  },
+  {
+   "n": 95,
+   "errori": [
+    "estremo"
+   ]
+  }
+ ]
 }

@@ -162,6 +162,9 @@ function esitoPosto(testo, p, ral) {
   const aParte = fissoAParte(testo, p);
   const sempre = attorno.match(SEMPRE);
   if (sempre && !aParte) return { sospeso: `"${sempre[0].toLowerCase()}" vicino alla cifra` };
+  // "The total target compensation (OTE (On-Target Earnings, ovvero …) for this role is €35,200 – €44,000": OTE è lontano, ma nella stessa frase
+  // (Deliveroo, misura del 22/12)
+  if (/\bOTE\b|on[- ]target earnings?/i.test(frase) && !aParte) return { sospeso: '"ote" nella frase della cifra' };
   const fino = finoA(testo, p, ral);
   if (fino) return { sospeso: `"${fino.toLowerCase()}" vicino alla cifra` };
   // "importo variabile in base alle ore": non è un extra, è la paga che cambia con l'orario

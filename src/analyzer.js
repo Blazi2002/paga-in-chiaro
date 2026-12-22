@@ -186,6 +186,22 @@ function descriviGruppo(g, testo) {
   else if (/nett/.test(finestra) || (/nett/.test(lontano) && !/lord|\bral\b/.test(finestra))) tipo = 'netto';
   else if (/lord|\bral\b|r\.a\.l|gross|brut/.test(lontano)) tipo = 'lordo';
 
+  // "initial gross monthly full-time pay (14 monthly payments) is expected to range between € 1.580": "gross" è nella stessa frase ma lontano
+  // dalla cifra; "The gross annual remuneration package… The salary range is therefore as follows:" è nella frase prima (misura del 22/12, McDonald's e OHB).
+  // Vale solo se in mezzo non c'è un'altra cifra e nessuno dice "netto".
+  if (tipo === 'non indicato' && !/\bnett?[oaie]?\b/i.test(lontano)) {
+    const lungo = testo.slice(Math.max(0, g.start - 480), g.start);
+    const frase = lungo.slice(-240).split(/[.;!?]\s+(?=[A-ZÀ-Ú])|\n/).at(-1);
+    const altraCifra = /[€$£]\s*\d|\d[\d.,]{2,}/;
+    const dopoLordo = (x) => x.slice(x.toLowerCase().search(/\bgross\b|\blord[oaie]\b/));
+    const diUnaltra = /\d[\d.,]*\s*(?:k\b)?\s*(?:€|euro?\b)?\s*(?:gross|lord[oaie])\b/i; // "500 euro lordi": è di quella cifra
+    if (/\bgross\b|\blord[oaie]\b/i.test(frase) && !/\bnett?[oaie]?\b/i.test(frase) && !diUnaltra.test(frase) && !altraCifra.test(dopoLordo(frase))) tipo = 'lordo';
+    else if (/\b(?:salary|pay) range is (?:therefore )?as follows\s*:?\s*(?:€|eur|euro)?\s*$/i.test(lungo)) {
+      const m = lungo.match(/\bgross annual (?:remuneration|salary|compensation)\b[^]*$/i);
+      if (m && !altraCifra.test(m[0]) && !/\bnett?[oaie]?\b/i.test(m[0])) tipo = 'lordo';
+    }
+  }
+
   let da = min;
   let a = g.valori.length > 1 ? max : min;
   if (g.valori.length === 1) {
