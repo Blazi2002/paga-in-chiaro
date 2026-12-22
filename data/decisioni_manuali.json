@@ -1001,6 +1001,279 @@
    "azione": "spenta",
    "stato": "vietata_tos",
    "motivo": "decisione di Christian del 22/12 (01:03): le condizioni vietano di estrarre contenuti con sistemi automatizzati"
+  },
+  {
+   "azienda": "Banco BPM",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link"
+  },
+  {
+   "azienda": "sibill",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link"
+  },
+  {
+   "azienda": "cirrus",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link"
+  },
+  {
+   "azienda": "Capco",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link"
+  },
+  {
+   "azienda": "InterSystems",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link"
+  },
+  {
+   "azienda": "meatcrew",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link"
+  },
+  {
+   "azienda": "Mainstreaming",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link"
+  },
+  {
+   "azienda": "brumbrumspa",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link"
+  },
+  {
+   "azienda": "Zurich Italia",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link"
+  },
+  {
+   "azienda": "TIM",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link"
+  },
+  {
+   "azienda": "Indra Group",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link"
+  },
+  {
+   "azienda": "Sibill",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica; solo fatti e link"
+  },
+  {
+   "azienda": "Cirrus Logic",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica; solo fatti e link"
+  },
+  {
+   "azienda": "Meat Crew",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica; solo fatti e link"
+  },
+  {
+   "azienda": "brumbrum",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica; solo fatti e link"
+  },
+  {
+   "azienda": "Primark",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "regola definitiva del 22/12, riletta il 22/12: resta fuori per un divieto espresso: le condizioni permettono solo il link alla home page"
+  },
+  {
+   "azienda": "Argotec",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "regola definitiva del 22/12, riletta il 22/12: resta fuori per un divieto espresso: il link al sito vuole il permesso preventivo"
+  },
+  {
+   "azienda": "Ebury",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "regola definitiva del 22/12, riletta il 22/12: resta fuori per un divieto espresso: le condizioni permettono solo il link alla home page"
+  },
+  {
+   "azienda": "Lovable",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "regola definitiva del 22/12, riletta il 22/12: resta fuori per un divieto espresso: vietati i collegamenti al sito senza autorizzazione scritta"
+  },
+  {
+   "azienda": "Howden",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "regola definitiva del 22/12, riletta il 22/12: resta fuori per un divieto espresso: le condizioni permettono solo il link alla home page"
+  },
+  {
+   "azienda": "Lindt",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "regola definitiva del 22/12, riletta il 22/12: resta fuori per un divieto espresso: vietato il deep linking"
+  },
+  {
+   "azienda": "Primadonna",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "regola definitiva del 22/12, riletta il 22/12: resta fuori per un divieto espresso: vietata la riproduzione anche tramite link ipertestuale"
+  },
+  {
+   "azienda": "tsgitalia",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "regola definitiva del 22/12, riletta il 22/12: resta fuori per un divieto espresso: link solo alla home page senza consenso scritto"
+  },
+  {
+   "azienda": "illumio",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "regola definitiva del 22/12, riletta il 22/12: resta fuori per un divieto espresso: le condizioni permettono solo il link alla home page"
+  },
+  {
+   "azienda": "hawkeyeinnovations",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "regola definitiva del 22/12, riletta il 22/12: resta fuori per un divieto espresso: vietati robot, data mining e deep link"
+  },
+  {
+   "azienda": "epackpro",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "regola definitiva del 22/12, riletta il 22/12: resta fuori per un divieto espresso: vietato il link senza consenso"
+  },
+  {
+   "azienda": "Hourglass Cosmetics",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "regola definitiva del 22/12, riletta il 22/12: resta fuori per un divieto espresso: vietati robot, scraper e data mining"
+  },
+  {
+   "azienda": "unobravointernational",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "regola definitiva del 22/12, riletta il 22/12: resta fuori per un divieto espresso: vietati robot, spider e mezzi automatici"
+  },
+  {
+   "azienda": "Unobravo",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "regola definitiva del 22/12, riletta il 22/12: resta fuori per un divieto espresso: stessa azienda di unobravointernational: vietati robot e mezzi automatici"
+  },
+  {
+   "azienda": "G-P",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "regola definitiva del 22/12, riletta il 22/12: resta fuori per un divieto espresso: vietato accedere ai contenuti con una tecnologia diversa dal sito"
+  },
+  {
+   "azienda": "wspitaly",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "bloccata",
+   "motivo": "regola definitiva del 22/12: il sito aziendale blocca il nostro bot (errore di accesso negato), nessun altro tentativo"
+  },
+  {
+   "azienda": "Netskope",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "in_attesa",
+   "motivo": "regola definitiva del 22/12: le condizioni permettono (solo clausola generica), ma l'unico annuncio in Italia mostra una fascia OTE, non la RAL"
+  },
+  {
+   "azienda": "belenergiaspa-1732013934",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "in_attesa",
+   "motivo": "regola definitiva del 22/12: le condizioni permettono (solo clausola generica), ma il cancello ha trovato 2 errori sul luogo: la sede indicata e' quella aziendale, il lavoro e' in Sicilia, Campania, Piemonte o Abruzzo"
+  },
+  {
+   "azienda": "delinea",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "in_attesa",
+   "motivo": "regola definitiva del 22/12: le condizioni permettono (solo clausola generica), ma oggi nessun annuncio in Italia con lo stipendio"
+  },
+  {
+   "azienda": "candidhealth",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "in_attesa",
+   "motivo": "regola definitiva del 22/12: le condizioni permettono (solo clausola generica), ma oggi nessun annuncio in Italia"
+  },
+  {
+   "azienda": "Appian Corporation ",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "in_attesa",
+   "motivo": "regola definitiva del 22/12: le condizioni permettono (solo clausola generica), ma i 2 annunci in Italia hanno una cifra con le commissioni"
+  },
+  {
+   "azienda": "Indra Italia",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "in_attesa",
+   "motivo": "coperta dalla fonte Indra Group, riaccesa il 22/12"
+  },
+  {
+   "azienda": "GE Vernova",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "in_attesa",
+   "motivo": "regola definitiva del 22/12: le condizioni permettono (solo clausola generica), ma gli annunci sono su Workday: si leggono solo se il robots.txt lo permette (lettura del 22/12)"
+  },
+  {
+   "azienda": "Ayvens",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "in_attesa",
+   "motivo": "regola definitiva del 22/12: le condizioni permettono (solo clausola generica), ma gli annunci sono su Workday: si leggono solo se il robots.txt lo permette (lettura del 22/12)"
   }
  ]
 }

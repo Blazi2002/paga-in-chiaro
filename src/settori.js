@@ -15,6 +15,8 @@ export const SETTORI = [
   ['Logistica e magazzino', /\barea\/shift manager|production planning|\bportual[ei]\b|stock manager|\bacheteu(?:r|se)\b/i],
   ['Ristorazione e turismo', /^\s*(?:trainee |junior )?shift (?:manager|leader)\b/i],
   ['Ingegneria e R&D', /\btest driver\b/i],
+  // "Mixed Signal IC Layout Designer" disegna circuiti, non grafica (Cirrus Logic, cancello del 22/12)
+  ['Ingegneria e R&D', /\b(?:ic|asic|pcb|vlsi|rtl|analog(?:ue)?|mixed[- ]signal)\b[^|]*\b(?:layout|design(?:er)?)\b/i],
   ['Marketing e design', /graphic design/i],
   ['Produzione e operai', /\bcapo impianto\b/i],
   ['Consulenza e progetti', /\breengineering\b/i],

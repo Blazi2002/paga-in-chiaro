@@ -24,6 +24,23 @@ for (const x of lotto.spente || []) {
   execFileSync('node', ['scripts/decisione.mjs', v.azienda, 'spenta', x.stato || 'vietata_tos', x.motivo], { stdio: 'inherit', env: { ...process.env, DATA_DECISIONE: oggi } });
 }
 
+// 1b. riaccese: fonti spente a mano che rientrano per una nuova regola di Christian. Serve la decisione scritta (x.motivo)
+// e passano da scripts/decisione.mjs come ogni altra fonte protetta; il cancello di qualità sta in x.verifica.
+for (const x of lotto.riaccese || []) {
+  if (delGruppoEscluso(x.nome, x.slug, JSON.stringify(x.config || {}))) { console.error('!! azienda esclusa: non si collega'); continue; }
+  if (!x.motivo || !x.verifica || !x.tos_url) { console.error(`!! ${x.nome}: mancano motivo, verifica o condizioni`); continue; }
+  const r = caricaRegistro();
+  const v = voceRegistro(r, x.nome);
+  if (!v) { console.error(`?? ${x.nome}: voce non trovata`); continue; }
+  if (v.stato === 'collegata') { console.log(`già collegata: ${v.azienda}`); continue; }
+  Object.assign(v, { robots_ok: true, robots_controllato_il: oggi, tos_url: x.tos_url, tos_esito: 'silente', condizioni: x.condizioni || 'limiti', solo_fatti: true, annunci_italia: x.annunci, verifica_manuale: `${oggi}, ${x.verifica}`, note: x.note || '', ...(x.ats ? { ats: x.ats } : {}), ...(x.endpoint ? { endpoint: x.endpoint } : {}), ...(x.estratto ? { tos_estratto: x.estratto } : {}) });
+  salvaRegistro(r, { manuale: [v.azienda] });
+  execFileSync('node', ['scripts/decisione.mjs', v.azienda, 'accesa', 'collegata', x.motivo], { stdio: 'inherit', env: { ...process.env, DATA_DECISIONE: oggi } });
+  const [file, campo] = x.dove === 'agenzie' ? ['sources/agenzie.json', 'agenzie'] : ['sources/aziende.json', 'aziende'];
+  const f = JSON.parse(readFileSync(file, 'utf8'));
+  if (!f[campo].some((a) => a.nome === v.azienda)) { f[campo].push({ nome: v.azienda, ...x.config }); writeFileSync(file, JSON.stringify(f, null, 2) + '\n'); }
+}
+
 const reg = caricaRegistro();
 const aziende = JSON.parse(readFileSync('sources/aziende.json', 'utf8'));
 const lista = aziende.aziende || aziende.fonti || aziende;

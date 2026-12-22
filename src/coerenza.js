@@ -66,6 +66,9 @@ const descrivi = (r) => `${r.da ?? ''}${r.a != null && r.a !== r.da ? `–${r.a}
 //  - variabile/bonus → sospeso solo se la cifra non è dichiarata come RAL/fisso/base, o se il bonus è dentro la cifra;
 //    altrimenti si pubblica con l'etichetta "+ bonus/variabile" (extra: true).
 const SEMPRE = /\bOTE\b|on[- ]target|commission[ei]?\b|commissions?\b|provvigion[ei]/i;
+// "the posted salary range is the On Target Earnings (OTE) range": la fascia comprende le commissioni anche se la cifra
+// sta più in basso nella pagina (Netskope, cancello del 22/12)
+const FASCIA_OTE = /\b(?:range|salary|compensation|retribuzione|fascia)\b[^.\n]{0,40}\b(?:is|are|represents?|reflects?|rappresenta|corrisponde a)\b[^.\n]{0,40}(?:on[- ]target earnings?|\bOTE\b)/i;
 const MESI = 'gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic|jan|may|jun|jul|aug|sep|oct|dec|gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre|january|february|march|april|may|june|july|august|september|october|november|december';
 const FINO_A = new RegExp(`\\b(?:fino a|up to)\\s*:?\\s*(?:€|eur\\b|euro)?\\s*\\d[\\d.,]*(?:\\s*k\\b)?(?!\\s*(?:${MESI}|anni|mesi|giorni|settimane|ore\\b|%|persone|dipendenti|km|years|months|days|hours)|[/.-](?:\\d|[a-z]{3}\\b)|\\d)`, 'gi');
 const EXTRA = /variabil[ei]|\bvariable\b|\bbonus\b/i;
@@ -134,6 +137,8 @@ export function controllaCoerenza({ testo, ral, campo = null, scritto = null }) 
   if (campo && scritto && diverse(campo, scritto)) {
     return { sospeso: `campo stipendio (${descrivi(campo)}) e testo (${descrivi(scritto)}) diversi`, estratto: estratto(t, scritto.start, scritto.end) };
   }
+  const ote = t.match(FASCIA_OTE);
+  if (ote) return { sospeso: 'la fascia pubblicata è OTE (fisso più commissioni)', estratto: estratto(t, ote.index, ote.index + ote[0].length) };
   const posti = scritto && !campo ? [{ start: scritto.start, end: scritto.end }] : posizioniCifra(t, ral);
   let extra = null;
   for (const p of posti) {

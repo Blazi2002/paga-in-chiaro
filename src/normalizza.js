@@ -223,7 +223,7 @@ export function normalizza(grezzo) {
       provincia: posto?.sigla ?? null,
       regione: posto?.regione ?? null,
       luogo: remoto && !posto?.comune ? 'Italia (remoto)' : g.luogo,
-      modalita: remoto && !SEDE_FISICA.has(settore) ? 'Da remoto' : trovaModalita(tutto, { remoto: g.remoto, ibrido: g.ibrido, campo: g.modalitaCampo }, { sedeFisica: SEDE_FISICA.has(settore) }),
+      modalita: remoto && !SEDE_FISICA.has(settore) ? 'Da remoto' : trovaModalita(tutto, { remotoNelLuogo: /\(\s*(?:remote|remoto|da remoto)\s*\)/i.test(String(g.luogo || '')), remoto: g.remoto, ibrido: g.ibrido, campo: g.modalitaCampo }, { sedeFisica: SEDE_FISICA.has(settore) }),
       contratto: trovaContratto(tutto, { stage }),
       partTime,
       stage,

@@ -587,6 +587,34 @@
       "filtro": "factorial\\.it/job_posting/[a-z0-9]",
       "senzaQuery": true,
       "luogoRe": "(?:Hybrid|On-?site|Remote)?\\s*\\(([^()]{3,60}, (?:Italy|Portugal))\\)"
+    },
+    {
+      "nome": "Zurich Italia",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://www.careers.zurich.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "TIM",
+      "fonte": "diretto",
+      "elenchi": [
+        "https://timretailrecruiting.gruppotim.it/",
+        "https://timrecruiting.gruppotim.it/"
+      ],
+      "filtro": "jobs/job-details\\?JobID=",
+      "soloItalia": true
+    },
+    {
+      "nome": "Indra Group",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.indragroup.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
     }
   ]
 }

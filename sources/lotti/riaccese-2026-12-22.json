@@ -1,0 +1,172 @@
+{
+ "data": "2026-12-22",
+ "nota": "Fonti che rientrano con la regola definitiva. Annunci letti a mano dalle pagine salvate nel repository privato (prove/).",
+ "riaccese": [
+  {
+   "nome": "Banco BPM",
+   "tos_url": "https://gruppo.bancobpm.it/en/disclaimer/",
+   "annunci": 8,
+   "verifica": "8 annunci con stipendio su 8 controllati a mano: 0 errori",
+   "estratto": "divieto generico di riprodurre o usare i contenuti a fini commerciali senza autorizzazione",
+   "config": {
+    "ats": "inrecruiting",
+    "elenco": "https://gruppobancobpm.intervieweb.it/access/it/career"
+   },
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "sibill",
+   "tos_url": "https://sibill.com/note-legali/",
+   "annunci": 14,
+   "verifica": "8 annunci con stipendio su 8 controllati a mano: 0 errori",
+   "estratto": "divieto generico di riprodurre, modificare o usare i contenuti senza consenso",
+   "config": {
+    "ats": "ashby",
+    "slug": "sibill"
+   },
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "cirrus",
+   "tos_url": "https://www.cirrus.com/legal/terms",
+   "annunci": 6,
+   "verifica": "6 annunci con stipendio su 6 controllati a mano: 1 errore di settore corretto con una regola e una prova, rifatto: 0 errori",
+   "estratto": "divieto generico di riprodurre o distribuire i materiali senza consenso scritto",
+   "config": {
+    "ats": "lever",
+    "slug": "cirrus",
+    "eu": true
+   },
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "Capco",
+   "tos_url": "https://www.capco.com/Terms-of-use",
+   "annunci": 10,
+   "verifica": "10 annunci su 10 controllati a mano: 1 errore di contratto (Stage) corretto con una regola e una prova, rifatto: 0 errori",
+   "estratto": "divieto generico di riproduzione; uso personale non commerciale",
+   "config": {
+    "ats": "greenhouse",
+    "slug": "capco"
+   },
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "InterSystems",
+   "tos_url": "https://www.intersystems.com/notices-terms-conditions/",
+   "annunci": 4,
+   "verifica": "4 annunci con stipendio su 4 controllati a mano: 1 errore di modalità corretto con una regola e una prova, rifatto: 0 errori",
+   "estratto": "divieto generico di copiare o usare i contenuti",
+   "config": {
+    "ats": "greenhouse",
+    "slug": "intersystems"
+   },
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "meatcrew",
+   "tos_url": "https://www.meatcrew.it/it/condizioni-generali-duso",
+   "annunci": 4,
+   "verifica": "4 annunci con stipendio su 4 controllati a mano: 0 errori",
+   "estratto": "uso personale e non commerciale; niente copia senza autorizzazione",
+   "config": {
+    "ats": "teamtailor",
+    "slug": "meatcrew"
+   },
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "Mainstreaming",
+   "tos_url": "https://mainstreaming.com/term-of-use",
+   "annunci": 5,
+   "verifica": "3 annunci con stipendio su 3 controllati a mano: 0 errori",
+   "estratto": "divieto generico di usare o riprodurre i contenuti senza consenso scritto",
+   "config": {
+    "ats": "breezy",
+    "slug": "mainstreaming-spa"
+   },
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "brumbrumspa",
+   "tos_url": "https://www.brumbrum.it/condizioni-utilizzo",
+   "annunci": 4,
+   "verifica": "2 annunci aperti su 2 controllati a mano: cifre \"fino a\", restano sospese come da regola; 0 errori",
+   "estratto": "divieto generico di riproduzione a uso commerciale",
+   "config": {
+    "ats": "teamtailor",
+    "slug": "brumbrumspa"
+   },
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "Zurich Italia",
+   "tos_url": "https://www.zurich.it/copyright",
+   "annunci": 6,
+   "verifica": "6 annunci con cifra su 6 controllati a mano (4 lavori, 2 stage): 0 errori",
+   "estratto": "divieto generico di riprodurre o copiare le pagine; uso personale non commerciale",
+   "config": {
+    "fonte": "successfactors",
+    "sitemaps": [
+     "https://www.careers.zurich.com/sitemap.xml"
+    ],
+    "filtro": "/job/",
+    "soloItalia": true
+   },
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link",
+   "condizioni": "limiti",
+   "dove": "agenzie",
+   "ats": "successfactors",
+   "endpoint": "https://www.careers.zurich.com/sitemap.xml"
+  },
+  {
+   "nome": "TIM",
+   "tos_url": "https://www.gruppotim.it/en/footer/legal-notes.html",
+   "annunci": 3,
+   "verifica": "3 annunci su 3 controllati a mano: 0 errori",
+   "estratto": "divieto generico di copiare, riprodurre o distribuire i contenuti senza permesso scritto",
+   "config": {
+    "fonte": "diretto",
+    "elenchi": [
+     "https://timretailrecruiting.gruppotim.it/",
+     "https://timrecruiting.gruppotim.it/"
+    ],
+    "filtro": "jobs/job-details\\?JobID=",
+    "soloItalia": true
+   },
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link",
+   "condizioni": "limiti",
+   "dove": "agenzie",
+   "ats": "diretto",
+   "endpoint": "https://timretailrecruiting.gruppotim.it/"
+  },
+  {
+   "nome": "Indra Group",
+   "tos_url": "https://careers.indragroup.com/content/Aviso-legal_ES/?locale=es_ES",
+   "annunci": 1,
+   "verifica": "1 annuncio in Italia con stipendio su 1 controllato a mano: 0 errori",
+   "estratto": "divieto generico di uso commerciale o distribuzione",
+   "config": {
+    "fonte": "successfactors",
+    "sitemaps": [
+     "https://careers.indragroup.com/sitemap.xml"
+    ],
+    "filtro": "/job/",
+    "soloItalia": true
+   },
+   "motivo": "regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link",
+   "condizioni": "limiti",
+   "dove": "agenzie",
+   "ats": "successfactors",
+   "endpoint": "https://careers.indragroup.com/sitemap.xml"
+  }
+ ]
+}

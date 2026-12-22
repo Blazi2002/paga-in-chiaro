@@ -617,6 +617,47 @@
       "nome": "Omnishopper",
       "ats": "teamtailor",
       "slug": "omnishopper"
+    },
+    {
+      "nome": "Banco BPM",
+      "ats": "inrecruiting",
+      "elenco": "https://gruppobancobpm.intervieweb.it/access/it/career"
+    },
+    {
+      "nome": "Sibill",
+      "ats": "ashby",
+      "slug": "sibill"
+    },
+    {
+      "nome": "Cirrus Logic",
+      "ats": "lever",
+      "slug": "cirrus",
+      "eu": true
+    },
+    {
+      "nome": "Capco",
+      "ats": "greenhouse",
+      "slug": "capco"
+    },
+    {
+      "nome": "InterSystems",
+      "ats": "greenhouse",
+      "slug": "intersystems"
+    },
+    {
+      "nome": "Meat Crew",
+      "ats": "teamtailor",
+      "slug": "meatcrew"
+    },
+    {
+      "nome": "Mainstreaming",
+      "ats": "breezy",
+      "slug": "mainstreaming-spa"
+    },
+    {
+      "nome": "brumbrum",
+      "ats": "teamtailor",
+      "slug": "brumbrumspa"
     }
   ]
 }
