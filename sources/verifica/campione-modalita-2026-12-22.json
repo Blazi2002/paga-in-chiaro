@@ -1,0 +1,614 @@
+{
+ "creato": "2026-12-22",
+ "nota": "Modalità e orario: annunci online mai etichettati, da etichettare alla cieca sulla pagina originale (Christian, 22/12 08:27).",
+ "campione": [
+  {
+   "n": 1,
+   "id": "1jhvooy",
+   "fonte": "greenhouse",
+   "azienda": "InterSystems",
+   "titolo": "Junior Product Specialist",
+   "url": "https://job-boards.greenhouse.io/intersystems/jobs/8182235003"
+  },
+  {
+   "n": 2,
+   "id": "1rxs1lb",
+   "fonte": "greenhouse",
+   "azienda": "Deliveroo",
+   "titolo": "Senior Business Development Manager",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8476620"
+  },
+  {
+   "n": 3,
+   "id": "1j18nxa",
+   "fonte": "successfactors",
+   "azienda": "Finiper",
+   "titolo": "Crew multifunzione pizzaiolo/a / banconista - Rom'antica Monza",
+   "url": "https://lavoraconnoi.finiper.it/job/Crew-multifunzione-pizzaioloa-banconista-Rom&apos;antica-Monza/1468310933/"
+  },
+  {
+   "n": 4,
+   "id": "1vrcgp8",
+   "fonte": "oracle",
+   "azienda": "Brembo",
+   "titolo": "Manutentore Meccanico - Fonderia Ghisa",
+   "url": "https://fa-eonj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1001/job/1466"
+  },
+  {
+   "n": 5,
+   "id": "18gwp5e",
+   "fonte": "phenom",
+   "azienda": "BCG",
+   "titolo": "Senior Forward Deployed AI Scientist, Operations & Large Capex, Italy - BCG X",
+   "url": "https://careers.bcg.com/global/en/job/61021/Senior-Forward-Deployed-AI-Scientist-Operations-Large-Capex-Italy-BCG-X"
+  },
+  {
+   "n": 6,
+   "id": "1ydh8cl",
+   "fonte": "ashby",
+   "azienda": "Sibill",
+   "titolo": "Senior Product Manager",
+   "url": "https://jobs.ashbyhq.com/sibill/12911f2e-0d57-4752-998b-7b8210d0b4e3"
+  },
+  {
+   "n": 7,
+   "id": "v49kz2",
+   "fonte": "inrecruiting",
+   "azienda": "S2E",
+   "titolo": "Partner Operations Intern",
+   "url": "https://s2e.intervieweb.it/jobs/partner-operations-intern-164756/it/"
+  },
+  {
+   "n": 8,
+   "id": "1omsyj2",
+   "fonte": "teamtailor",
+   "azienda": "Leroy Merlin",
+   "titolo": "Addetto/a Vendite Weekend",
+   "url": "https://lavoro.leroymerlin.it/jobs/8786146-addetto-a-vendite-weekend"
+  },
+  {
+   "n": 9,
+   "id": "126m7ph",
+   "fonte": "ashby",
+   "azienda": "Sibill",
+   "titolo": "Senior Software Engineer",
+   "url": "https://jobs.ashbyhq.com/sibill/ef46fcfc-370e-4525-a79e-e90355ed67ae"
+  },
+  {
+   "n": 10,
+   "id": "lyqt0i",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "ADDETTI BANCO MACELLERIA E RIFORNIMENTO SCAFFALI GDO - Portogruaro",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addetti-banco-macelleria-e-rifornimento-scaffali-gdo-portogruaro-368984"
+  },
+  {
+   "n": 11,
+   "id": "140rmdg",
+   "fonte": "successfactors",
+   "azienda": "Campari",
+   "titolo": "Bottling Performance & Process Engineer",
+   "url": "https://careers.camparigroup.com/job/Novi-Ligure-Bottling-Performance-&-Process-Engineer-AL-15067/1462203833/"
+  },
+  {
+   "n": 12,
+   "id": "1oweqgs",
+   "fonte": "diretto",
+   "azienda": "JYSK",
+   "titolo": "Customer Service Manager - Sicilia",
+   "url": "https://lavoro.jysk.it/offerte-di-lavoro/customer-service-manager-sicilia"
+  },
+  {
+   "n": 13,
+   "id": "4x036o",
+   "fonte": "successfactors",
+   "azienda": "IMA",
+   "titolo": "Mechanical Engineer",
+   "url": "https://careers.imagroup.com/job/Calenzano-Mechanical-Engineer-FI-50041/1377457857/"
+  },
+  {
+   "n": 14,
+   "id": "z68osp",
+   "fonte": "greenhouse",
+   "azienda": "WPP Media",
+   "titolo": "Senior Associate, Content Analytics, Italy",
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5495257008"
+  },
+  {
+   "n": 15,
+   "id": "19w64xa",
+   "fonte": "diretto",
+   "azienda": "McDonald's Italia",
+   "titolo": "Crew Member",
+   "url": "https://careers.mcdonalds.it/crew-member/job/P8-409779-1"
+  },
+  {
+   "n": 16,
+   "id": "mv4ddo",
+   "fonte": "agenzia",
+   "azienda": "Synergie",
+   "titolo": "IMPIEGATO/A CONTABILE JUNIOR - CATEGORIA PROTETTA (L.68/99)",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/impiegatoa-contabile-junior-categoria-protetta-l6899-370710"
+  },
+  {
+   "n": 17,
+   "id": "1cpk3b",
+   "fonte": "amazon",
+   "azienda": "Amazon",
+   "titolo": "Health & Safety Manager, Data Center Health and Safety , Data Center Health and Safety",
+   "url": "https://www.amazon.jobs/it/jobs/10590979/health-safety-manager-data-center-health-and-safety-data-center-health-and-safety"
+  },
+  {
+   "n": 18,
+   "id": "q445d6",
+   "fonte": "lever",
+   "azienda": "Foresea Technologies",
+   "titolo": "Account Executive - Italy (Milano)",
+   "url": "https://jobs.lever.co/foresea-technologies/d8b2b1f5-0dd2-46e7-a43f-f7fbb7ffce66"
+  },
+  {
+   "n": 19,
+   "id": "11k8am2",
+   "fonte": "ashby",
+   "azienda": "Enpal",
+   "titolo": "Cloud Security Engineer (Azure, AKS)",
+   "url": "https://jobs.ashbyhq.com/enpal/abbcab4b-509a-4491-94cb-2757264804f0"
+  },
+  {
+   "n": 20,
+   "id": "1cbu9so",
+   "fonte": "teamtailor",
+   "azienda": "Omnishopper",
+   "titolo": "Digital Advertising Intern",
+   "url": "https://omnishopper.teamtailor.com/jobs/8864956-digital-advertising-intern"
+  },
+  {
+   "n": 21,
+   "id": "c6w0d8",
+   "fonte": "successfactors",
+   "azienda": "Technoprobe",
+   "titolo": "Process Kaizen Engineer Board Unit",
+   "url": "https://career.technoprobe.com/job/Cernusco-Lombardone-Process-Kaizen-Engineer-Board-Unit-LC/1351374755/"
+  },
+  {
+   "n": 22,
+   "id": "1r8a3so",
+   "fonte": "oracle",
+   "azienda": "Brembo",
+   "titolo": "System Engineer",
+   "url": "https://fa-eonj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1001/job/2229"
+  },
+  {
+   "n": 23,
+   "id": "1qvu1mf",
+   "fonte": "lever",
+   "azienda": "Prima",
+   "titolo": "Product Management - Business Analyst",
+   "url": "https://jobs.eu.lever.co/prima/f56f4940-e1d6-4278-9dad-7c1f3268a618"
+  },
+  {
+   "n": 24,
+   "id": "151o3ts",
+   "fonte": "successfactors",
+   "azienda": "Alfasigma",
+   "titolo": "Sr. Associate, Scheduling Temporary contract",
+   "url": "https://jobs.alfasigma.com/job/Alanno-Sr_-Associate%2C-Scheduling-Temporary-contract/1462936633/"
+  },
+  {
+   "n": 25,
+   "id": "i7hp88",
+   "fonte": "diretto",
+   "azienda": "OVS",
+   "titolo": "Social Media Specialist",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8986-social-media-specialist-milano&language=it"
+  },
+  {
+   "n": 26,
+   "id": "ur4vv8",
+   "fonte": "successfactors",
+   "azienda": "Alfasigma",
+   "titolo": "Sr Associate, Quality Assurance Temporary Contract 1 Year",
+   "url": "https://jobs.alfasigma.com/job/Alanno-Sr-Associate%2C-Quality-Assurance-Temporary-Contract-1-Year/1462148533/"
+  },
+  {
+   "n": 27,
+   "id": "1pvxlg4",
+   "fonte": "phenom",
+   "azienda": "Cisco",
+   "titolo": "Inside Account Executive Italy",
+   "url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2034265EXTERNALENGLOBAL/Inside-Account-Executive-Italy"
+  },
+  {
+   "n": 28,
+   "id": "1gwhq0m",
+   "fonte": "oracle",
+   "azienda": "Aeroporti di Roma",
+   "titolo": "CSP",
+   "url": "https://iacrgs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/214"
+  },
+  {
+   "n": 29,
+   "id": "1w2eqka",
+   "fonte": "inrecruiting",
+   "azienda": "Schnell Group",
+   "titolo": "Installation, Commissioning & Product Quality Coordinator",
+   "url": "https://zinrec.intervieweb.it/schnell/jobs/installation-commissioning-product-quality-coordinator-151293/it/"
+  },
+  {
+   "n": 30,
+   "id": "1ytzvyy",
+   "fonte": "inrecruiting",
+   "azienda": "Sintesia e KanbanBOX",
+   "titolo": "Lean Consultant",
+   "url": "https://inrecruiting.intervieweb.it/Sintesia/jobs/lean-consultant-740347/it/"
+  },
+  {
+   "n": 31,
+   "id": "1q97dzo",
+   "fonte": "successfactors",
+   "azienda": "Webuild",
+   "titolo": "Corporate BIM Specialist",
+   "url": "https://jobs.webuildgroup.com/job/Milano-Corporate-BIM-Specialist/1434531533/"
+  },
+  {
+   "n": 32,
+   "id": "1ch6a8g",
+   "fonte": "successfactors",
+   "azienda": "Aldi Italia",
+   "titolo": "Market & Consumer Insights Analyst (m/f/x) - Verona (VR)",
+   "url": "https://carriera.aldi.it/job/1434709133"
+  },
+  {
+   "n": 33,
+   "id": "5xni2w",
+   "fonte": "teamtailor",
+   "azienda": "Brico Center",
+   "titolo": "Buyer Acquisti Indiretti",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8807164-buyer-acquisti-indiretti"
+  },
+  {
+   "n": 34,
+   "id": "ic9fk2",
+   "fonte": "diretto",
+   "azienda": "D-Orbit",
+   "titolo": "Senior Flight Software Engineer",
+   "url": "https://dorbit-space.factorial.it/job_posting/senior-flight-software-engineer-286744"
+  },
+  {
+   "n": 35,
+   "id": "1utq4xv",
+   "fonte": "teamtailor",
+   "azienda": "Obicà Mozzarella Bar",
+   "titolo": "Trainer operativo (Sala)",
+   "url": "https://obicamozzarellabar.teamtailor.com/jobs/8086776-trainer-operativo-sala"
+  },
+  {
+   "n": 36,
+   "id": "bv5p8w",
+   "fonte": "successfactors",
+   "azienda": "EssilorLuxottica",
+   "titolo": "QARA Laboratory Engineer",
+   "url": "https://careers.essilorluxottica.com/job/Agordo-QARA-Laboratory-Engineer/1433043633/"
+  },
+  {
+   "n": 37,
+   "id": "lsw6oo",
+   "fonte": "successfactors",
+   "azienda": "CNH",
+   "titolo": "Gerente Negócios TIC",
+   "url": "https://join.cnh.com/job/Modena-Gerente-Neg%C3%B3cios-TIC/1379071055/"
+  },
+  {
+   "n": 38,
+   "id": "1o09xdo",
+   "fonte": "successfactors",
+   "azienda": "Rina",
+   "titolo": "Integrated Logistics Support Consultant (ILS Engineer)",
+   "url": "https://careers.rina.org/job/La-Spezia-Integrated-Logistics-Support-Consultant-%28ILS-Engineer%29-19124/1355097255/"
+  },
+  {
+   "n": 39,
+   "id": "p2iwng",
+   "fonte": "successfactors",
+   "azienda": "MediaWorld",
+   "titolo": "Addetti/e Vendita Ravenna",
+   "url": "https://careers.mediamarktsaturn.com/MediaWorld/job/Ravenna-Addettie-Vendita-Ravenna-48124/965790301/"
+  },
+  {
+   "n": 40,
+   "id": "b4dnj4",
+   "fonte": "successfactors",
+   "azienda": "Tod's",
+   "titolo": "OPEX / CAPEX Controller",
+   "url": "https://jobs.todsgroup.com/job/SANT&apos;ELPIDIO-A-MARE-OPEX-CAPEX-Controller-FM/1380684455/"
+  },
+  {
+   "n": 41,
+   "id": "1thok4o",
+   "fonte": "successfactors",
+   "azienda": "EY",
+   "titolo": "Manager Sustainability Consultant - EY Roma",
+   "url": "https://careers.ey.com/ey/job/Roma-Manager-Sustainability-Consultant-EY-Roma-RM-00187/1448191333/"
+  },
+  {
+   "n": 42,
+   "id": "1kh2zii",
+   "fonte": "successfactors",
+   "azienda": "MediaWorld",
+   "titolo": "Addetti/e Vendita Romagnano Sesia",
+   "url": "https://careers.mediamarktsaturn.com/MediaWorld/job/Romagnano-Sesia-Addettie-Vendita-Romagnano-Sesia-28078/1181849501/"
+  },
+  {
+   "n": 43,
+   "id": "11eczl4",
+   "fonte": "teamtailor",
+   "azienda": "Cigierre",
+   "titolo": "Responsabile di sala Old Wild West - Opportunità a Tradate",
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8925068-responsabile-di-sala-old-wild-west-opportunita-a-tradate"
+  },
+  {
+   "n": 44,
+   "id": "jcveeo",
+   "fonte": "greenhouse",
+   "azienda": "Capco",
+   "titolo": "Forward Deployed Engineer - Back-End / Full-Stack focus",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8506414"
+  },
+  {
+   "n": 45,
+   "id": "e6dybm",
+   "fonte": "inrecruiting",
+   "azienda": "S2E",
+   "titolo": "Technical Pre-Sales Engineer-AI Infrastructure & Enterprise Solutions",
+   "url": "https://s2e.intervieweb.it/jobs/technical-presales-engineerai-infrastructure-enterprise-solutions-125379/it/"
+  },
+  {
+   "n": 46,
+   "id": "7xppwa",
+   "fonte": "successfactors",
+   "azienda": "EY",
+   "titolo": "EY Parthenon - Deal Execution - Manager - Milano",
+   "url": "https://careers.ey.com/ey/job/Milano-EY-Parthenon-Deal-Execution-Manager-Milano-MI-20144/1417168533/"
+  },
+  {
+   "n": 47,
+   "id": "v46kkg",
+   "fonte": "teamtailor",
+   "azienda": "Dpway",
+   "titolo": "Cyber Security Incident Response Analyst",
+   "url": "https://lavoro.dpway.it/jobs/8874731-cyber-security-incident-response-analyst"
+  },
+  {
+   "n": 48,
+   "id": "1v2h9fe",
+   "fonte": "oracle",
+   "azienda": "Unipol",
+   "titolo": "Operations Data Analyst",
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3280"
+  },
+  {
+   "n": 49,
+   "id": "1lxpdda",
+   "fonte": "diretto",
+   "azienda": "McDonald's Italia",
+   "titolo": "Guest Experience Leader",
+   "url": "https://careers.mcdonalds.it/guest-experience-leader/job/P8-411070-1"
+  },
+  {
+   "n": 50,
+   "id": "33bu1i",
+   "fonte": "breezy",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "titolo": "Educatore/Educatrice - R.S.A. \" Fondazione Richiedei\"",
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/76dccb5cfa7e01-educatore-educatrice-r-s-a-fondazione-richiedei"
+  },
+  {
+   "n": 51,
+   "id": "paj1i",
+   "fonte": "phenom",
+   "azienda": "Marsh McLennan",
+   "titolo": "Oliver Wyman – Data & Analytics - Senior Analyst - Italy",
+   "url": "https://careers.marsh.com/eu/en/job/R_355418/Oliver-Wyman-Data-Analytics-Senior-Analyst-Italy"
+  },
+  {
+   "n": 52,
+   "id": "fk37oa",
+   "fonte": "diretto",
+   "azienda": "OVS",
+   "titolo": "Sales Assistant OVS SpA (Imperia) - Appartenente Categorie protette Art. 1 L. 68-99",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9087-sales-assistant-ovs-spa-imperia-appartenente-categorie-protette-art-1-l-68-99-imperia&language=it"
+  },
+  {
+   "n": 53,
+   "id": "1ja07rk",
+   "fonte": "teamtailor",
+   "azienda": "Leroy Merlin",
+   "titolo": "Addetto/a Vendite Weekend",
+   "url": "https://lavoro.leroymerlin.it/jobs/8743462-addetto-a-vendite-weekend"
+  },
+  {
+   "n": 54,
+   "id": "1978y9c",
+   "fonte": "successfactors",
+   "azienda": "Esselunga",
+   "titolo": "Addetto/a alla Vendita Part Time - Varese",
+   "url": "https://esselungajob.it/job/Lombardia-Addettoa-alla-Vendita-Part-Time-Varese/1392284633/"
+  },
+  {
+   "n": 55,
+   "id": "qjkev3",
+   "fonte": "avature",
+   "azienda": "Enel",
+   "titolo": "Ethical Hacking e Security Assurance Analyst (persone con disabilità - art.1 Legge 68/99)",
+   "url": "https://jobs.enel.com/it_IT/careers/JobDetail/24893"
+  },
+  {
+   "n": 56,
+   "id": "gkud4o",
+   "fonte": "successfactors",
+   "azienda": "Ariston Group",
+   "titolo": "ICT DIGITAL WORKPLACE SERVICE & GOVERNANCE",
+   "url": "https://careers.aristongroup.com/job/Fabriano-ICT-DIGITAL-WORKPLACE-SERVICE-&-GOVERNANCE-Fabr-60044/1462948733/"
+  },
+  {
+   "n": 57,
+   "id": "1627026",
+   "fonte": "recruitee",
+   "azienda": "Deerns",
+   "titolo": "Senior Site Electrical Engineer",
+   "url": "https://jobs.deerns.com/o/senior-site-electrical-engineer"
+  },
+  {
+   "n": 58,
+   "id": "1dsprk4",
+   "fonte": "successfactors",
+   "azienda": "Esselunga",
+   "titolo": "Addetto/a alla Vendita Part Time - Biella",
+   "url": "https://esselungajob.it/job/BIELLA-Addettoa-alla-Vendita-Part-Time-Biella-13900/1392204533/"
+  },
+  {
+   "n": 59,
+   "id": "u5h0yw",
+   "fonte": "successfactors",
+   "azienda": "Aldi Italia",
+   "titolo": "Operatore di Filiale (m/f/x) - Busnago (MB)",
+   "url": "https://carriera.aldi.it/job/1390321533"
+  },
+  {
+   "n": 60,
+   "id": "11sz0xq",
+   "fonte": "oracle",
+   "azienda": "Reale Mutua",
+   "titolo": "PEGA Developer",
+   "url": "https://hcqt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/437"
+  },
+  {
+   "n": 61,
+   "id": "12tsnj2",
+   "fonte": "teamtailor",
+   "azienda": "Var Group",
+   "titolo": "Sales Account Executive PA",
+   "url": "https://www.careers.vargroup.com/jobs/8511918-sales-account-executive-pa"
+  },
+  {
+   "n": 62,
+   "id": "1jxraqk",
+   "fonte": "inrecruiting",
+   "azienda": "Sintesia e KanbanBOX",
+   "titolo": "LEAN CONSULTANT STAGE",
+   "url": "https://inrecruiting.intervieweb.it/Sintesia/jobs/lean_consultant_junior__stage_208297/it/"
+  },
+  {
+   "n": 63,
+   "id": "11eoh04",
+   "fonte": "diretto",
+   "azienda": "OHB Italia",
+   "titolo": "AIT Manager m/f Ref. AIT_2026",
+   "url": "https://www.ohb-italia.it/jobs/ait-manager-m-f-ref-ait_2025/"
+  },
+  {
+   "n": 64,
+   "id": "n5ge0l",
+   "fonte": "amazon",
+   "azienda": "Amazon",
+   "titolo": "HR Business Partner, PXT",
+   "url": "https://www.amazon.jobs/it/jobs/10558099/hr-business-partner-pxt"
+  },
+  {
+   "n": 65,
+   "id": "3acrb6",
+   "fonte": "successfactors",
+   "azienda": "Webuild",
+   "titolo": "MEP DESIGN MANAGER",
+   "url": "https://jobs.webuildgroup.com/job/Milan-MEP-DESIGN-MANAGER/1275072301/"
+  },
+  {
+   "n": 66,
+   "id": "53hydi",
+   "fonte": "inrecruiting",
+   "azienda": "Avio",
+   "titolo": "Launch Vehicle System Engineer",
+   "url": "https://zinrec.intervieweb.it/avio/jobs/launcher-system-manageravio-france-56448/it/"
+  },
+  {
+   "n": 67,
+   "id": "zpilex",
+   "fonte": "teamtailor",
+   "azienda": "Tailor&Fox",
+   "titolo": "SUPPLIER & PRODUCT QUALITY ENGINEER - AUDITOR",
+   "url": "https://tailorfox.teamtailor.com/jobs/8549699-supplier-product-quality-engineer-auditor"
+  },
+  {
+   "n": 68,
+   "id": "dkvx3y",
+   "fonte": "diretto",
+   "azienda": "JYSK",
+   "titolo": "Sales Assistant 21h - San Giuliano Milanese (MI) - Categorie Protette L.68/99",
+   "url": "https://lavoro.jysk.it/offerte-di-lavoro/sales-assistant-21h-san-giuliano-milanese-mi-categorie-protette-l6899"
+  },
+  {
+   "n": 69,
+   "id": "trjnwc",
+   "fonte": "inrecruiting",
+   "azienda": "Bauli",
+   "titolo": "MANUTENTORE MECCANICO SENIOR",
+   "url": "https://inrecruiting.intervieweb.it/bauli/jobs/manutentore-meccanico-695004/it/"
+  },
+  {
+   "n": 70,
+   "id": "q7mig3",
+   "fonte": "teamtailor",
+   "azienda": "Cigierre",
+   "titolo": "Shift Manager Smashie - Parma",
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8919609-shift-manager-smashie-parma"
+  },
+  {
+   "n": 71,
+   "id": "1xa140y",
+   "fonte": "oracle",
+   "azienda": "Unipol",
+   "titolo": "Commis di Sala Breakfast (part-time 24h) - UNA HOTELS Bologna Fiera",
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3257"
+  },
+  {
+   "n": 72,
+   "id": "1akz03a",
+   "fonte": "lever",
+   "azienda": "Cirrus Logic",
+   "titolo": "Mixed Signal IC Layout Designer",
+   "url": "https://jobs.eu.lever.co/cirrus/7dd4ba4e-97c6-4ad9-add0-d843bc2926cf"
+  },
+  {
+   "n": 73,
+   "id": "162uyak",
+   "fonte": "inrecruiting",
+   "azienda": "AWM SRL",
+   "titolo": "SOFTWARE ENGINEER",
+   "url": "https://zinrec.intervieweb.it/schnell/jobs/software-engineer-19774/it/"
+  },
+  {
+   "n": 74,
+   "id": "1xv254v",
+   "fonte": "lever",
+   "azienda": "Prima",
+   "titolo": "Senior Data Scientist GenAI",
+   "url": "https://jobs.eu.lever.co/prima/7012c267-754d-4677-91b8-7aae0d19daa7"
+  },
+  {
+   "n": 75,
+   "id": "aa6vfk",
+   "fonte": "successfactors",
+   "azienda": "Humanitas",
+   "titolo": "Digital & Campaign Manager",
+   "url": "https://jobs.humanitas.it/job/Rozzano-Digital-&-Campaign-Manager-Mila-20089/1377702757/"
+  },
+  {
+   "n": 76,
+   "id": "2080nw",
+   "fonte": "inrecruiting",
+   "azienda": "Croce Rossa Italiana",
+   "titolo": "Project Officer",
+   "url": "https://cri.intervieweb.it/jobs/project-officer-345099/it/"
+  }
+ ]
+}
