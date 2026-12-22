@@ -38,8 +38,10 @@ Professionisti di 25–35 anni, lavori qualificati, grandi città. Il sito resta
 - La regola vale anche per gli annunci di **TheirStack**. TheirStack resta una prova interna: non si pubblica e non si compra niente finché non decide Christian.
 - **Chi ci scrive** esce entro 48 ore e non rientra.
 - Le 12 fonti con un divieto scritto su un sito diverso da quello delle offerte restano accese con solo fatti e link (scelta di Christian del 22/12): Accor, Groupama, Cassa Centrale Banca, Dolce & Gabbana, WPP Media, Moneyfarm, Nebuly, Lavazza, Netgear, AXA, Airbnb, ESW.
-- **Pubblicazione senza permesso scritto** (metro di Christian del 22/12, 01:24): se la clausola riguarda gli annunci o i contenuti del sito delle offerte è un divieto espresso. Se non è chiaro, la fonte resta spenta finché non lo si chiarisce.
-- Sanofi Italia resta accesa con solo fatti e link, come le 12.
+- **Pubblicazione** (metro di Christian del 22/12, 01:24 e 01:40): un divieto di pubblicare o distribuire i contenuti senza permesso è un divieto espresso se copre il sito delle offerte, cioè se le offerte stanno sullo stesso sito o su un sottodominio dell'azienda.
+  - Resta dentro chi lo vieta solo a scopo commerciale, e chi ha le offerte su un'altra piattaforma o un altro dominio.
+- **La regola è chiusa** (Christian, 22/12, 01:40): si applica così anche ai casi nuovi, senza chiedere uno per uno. Il report della sera elenca chi è entrato, chi è uscito e perché.
+- Sanofi Italia e Objectway restano accese con solo fatti e link, come le 12.
 - Rocco Forte Hotels, AstraZeneca, Mastercard, Lungarno Collection e Goodman restano fuori: niente strade alternative.
 - Tuidi resta chiusa finché Christian non ha letto le condizioni.
 - Il parere legale si fa dopo il lancio.

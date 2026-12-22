@@ -1337,6 +1337,76 @@
    "azione": "spenta",
    "stato": "in_attesa",
    "motivo": "decisione di Christian del 22/12 (01:24): le condizioni le legge lui, per ora resta chiusa"
+  },
+  {
+   "azienda": "Intesa Sanpaolo",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "metro di Christian del 22/12 (01:40): vietato riprodurre, distribuire o usare i contenuti su altri siti senza consenso; le offerte sono su un sottodominio dell'azienda"
+  },
+  {
+   "azienda": "Chiesi",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "metro di Christian del 22/12 (01:40): vietata qualsiasi pubblicazione dei contenuti senza consenso; le offerte sono su un sottodominio dell'azienda"
+  },
+  {
+   "azienda": "ATM Milano",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "metro di Christian del 22/12 (01:40): vietato pubblicare o distribuire i contenuti; le offerte sono su un sottodominio dell'azienda"
+  },
+  {
+   "azienda": "Pirelli",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "metro di Christian del 22/12 (01:40): vietato pubblicare o distribuire i contenuti senza permesso scritto; le offerte sono su un sottodominio dell'azienda"
+  },
+  {
+   "azienda": "OTB",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "metro di Christian del 22/12 (01:40): vietate distribuzione e pubblicazione dei materiali; le offerte sono su un sottodominio dell'azienda"
+  },
+  {
+   "azienda": "Siemens Healthineers Italia",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "metro di Christian del 22/12 (01:40): vietato distribuire i contenuti o renderli disponibili a terzi; le offerte sono su un sottodominio dell'azienda"
+  },
+  {
+   "azienda": "Tetra Pak Italia",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "metro di Christian del 22/12 (01:40): vietato ripubblicare o distribuire i contenuti senza permesso scritto; le offerte sono su un sottodominio dell'azienda"
+  },
+  {
+   "azienda": "Kampaay",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "metro di Christian del 22/12 (01:40): vietate riproduzione, distribuzione e trasmissione dei contenuti senza accordo scritto; le offerte sono su un sottodominio dell'azienda"
+  },
+  {
+   "azienda": "Acea",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "metro di Christian del 22/12 (01:40): vietato ripubblicare o ridistribuire i contenuti senza consenso scritto; le offerte sono su un sottodominio dell'azienda"
+  },
+  {
+   "azienda": "Objectway",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "decisione di Christian del 22/12 (01:40): divieto scritto sul sito aziendale, offerte su un'altra piattaforma; resta accesa solo con fatti e link, come le altre 12"
   }
  ]
 }

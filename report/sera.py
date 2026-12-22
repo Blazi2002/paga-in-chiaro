@@ -7,6 +7,7 @@ Uso: python3 report/sera.py   → stampa il report e lo salva in report/out/sera
 """
 import glob
 import json
+import re
 import subprocess
 from collections import Counter
 from pathlib import Path
@@ -62,6 +63,40 @@ def tabella(titolo, oggi_c, nuovi_c, limite=12):
     return "\n".join(righe)
 
 
+def motivo_fonte(voce):
+    """Il motivo scritto nel registro, senza data, azione e riferimento alla decisione."""
+    m = (voce.get("decisione_manuale") or "").split("|")[-1].strip() or (voce.get("verifica_manuale") or "") or "motivo non scritto nel registro"
+    m = re.sub(r"^(?:decisione|metro|richiesta|regola definitiva)\b[^:]*22/12(?: \([\d:]+\))?(?:, riletta il 22/12)?(?: \([^)]*\))?:\s*", "", m)
+    m = re.sub(r"^\d{4}-\d\d-\d\d,\s*", "", m)
+    return m[:1].upper() + m[1:200]
+
+
+def confronta_fonti(prima, dopo):
+    """(entrate, uscite): [(azienda, motivo)] confrontando lo stato 'collegata' nei due registri."""
+    a = {v["azienda"] for v in prima if v.get("stato") == "collegata"}
+    d = {v["azienda"]: v for v in dopo}
+    entrate = sorted((n_, motivo_fonte(v)) for n_, v in d.items() if v.get("stato") == "collegata" and n_ not in a)
+    uscite = sorted((n_, motivo_fonte(d[n_]) if n_ in d else "tolta dal registro") for n_ in a if d.get(n_, {}).get("stato") != "collegata")
+    return entrate, uscite
+
+
+def fonti_cambiate():
+    from datetime import datetime, timedelta
+    from zoneinfo import ZoneInfo
+    # dal report di ieri sera (20:43) ad adesso, anche se il giro della notte è stato bloccato
+    ieri_sera = (datetime.now(ZoneInfo("Europe/Rome")) - timedelta(days=1)).replace(hour=20, minute=43, second=0, microsecond=0).isoformat()
+    sha = git("log", "-1", "--format=%H", f"--before={ieri_sera}", "--", "data/registro_fonti.yaml").strip()
+    if not sha:
+        return "\n**Fonti entrate e uscite:** confronto non disponibile."
+    prima = yaml.safe_load(git("show", f"{sha}:data/registro_fonti.yaml"))
+    dopo = yaml.safe_load((RADICE / "data/registro_fonti.yaml").read_text(encoding="utf-8"))
+    entrate, uscite = confronta_fonti(prima, dopo)
+    if not entrate and not uscite:
+        return "\n**Fonti:** nessuna entrata e nessuna uscita da ieri sera."
+    righe = lambda xs: "\n".join(f"- {a}: {m}" for a, m in xs) or "- nessuna"
+    return f"\n**Fonti entrate da ieri sera: {len(entrate)}**\n\n{righe(entrate)}\n\n**Fonti uscite da ieri sera: {len(uscite)}**\n\n{righe(uscite)}"
+
+
 def main():
     jobs = leggi("data/jobs.json")
     oggi = jobs["aggiornato"]
@@ -109,6 +144,10 @@ def main():
                    + (f" ({us['ricostruito'].split(':')[0]}.)" if us.get("ricostruito") else ""))
     else:
         out.append("\n**Usciti oggi:** non disponibile (il giro di oggi non ha scritto data/usciti.json).")
+
+    # fonti entrate e uscite rispetto al report di ieri, con il motivo (richiesta di Christian del 22/12, 01:40:
+    # la regola sulle fonti è chiusa, si applica senza chiedere e qui si mette solo l'elenco)
+    out.append(fonti_cambiate())
 
     # annunci sicuri e a rischio secondo le condizioni d'uso lette (campo "condizioni" del registro; richiesta del 22/12)
     reg_c = yaml.safe_load((RADICE / "data/registro_fonti.yaml").read_text(encoding="utf-8"))

@@ -615,8 +615,8 @@
   tos_url: "https://www.acea.it/note-legali"
   tos_esito: "silente"
   tos_estratto: "chiviati, trasmessi o comunque utilizzati in qualsiasi forma o con qualsiasi mezzo e modo, senza la previa autorizzazione scritta da parte di Acea SpA. Se non espressamente previsto, non è consentito copiare, modificare, caricare, scaricare, trasmettere, ripubblicare, fare display per la ridistribuzione a terzi per scopi commerciali, se non con richiesta preliminare di consenso scritto ad Acea SpA"
-  stato: "collegata"
-  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietato ripubblicare o ridistribuire i contenuti senza consenso scritto; le offerte sono su un sottodominio dell'azienda"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 3
@@ -755,8 +755,8 @@
   tos_url: "https://www.atm.it/it/Pagine/CondizioniDUso.aspx"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "collegata"
-  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietato pubblicare o distribuire i contenuti; le offerte sono su un sottodominio dell'azienda"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 34
@@ -949,8 +949,8 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "collegata"
-  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietato riprodurre, distribuire o usare i contenuti su altri siti senza consenso; le offerte sono su un sottodominio dell'azienda"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 56
@@ -1207,8 +1207,8 @@
   tos_url: "https://www.chiesi.com/it/termini-di-utilizzo-sito-web.html"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "collegata"
-  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietata qualsiasi pubblicazione dei contenuti senza consenso; le offerte sono su un sottodominio dell'azienda"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 45
@@ -1320,8 +1320,8 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "collegata"
-  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietato pubblicare o distribuire i contenuti senza permesso scritto; le offerte sono su un sottodominio dell'azienda"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 17
@@ -5491,8 +5491,8 @@
   tos_url: "https://www.tetrapak.com/about-tetra-pak/legal-information/code-of-business-conduct"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "collegata"
-  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietato ripubblicare o distribuire i contenuti senza permesso scritto; le offerte sono su un sottodominio dell'azienda"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 7
@@ -6245,8 +6245,8 @@
   tos_url: "https://www.siemens-healthineers.com/corporate/terms-of-use"
   tos_esito: "silente"
   tos_estratto: "withstanding the provisions of section 4 of these Terms of Use, any brand names and other Siemens Healthineers Contents made available on the Siemens Healthineers Website may not be modified, copied, reproduced, sold, rented, supplemented or used in any other way without the prior written permission of Siemens Healthineers. 5.2 These Terms of Use shall not confer any rights in copyrights or other "
-  stato: "collegata"
-  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietato distribuire i contenuti o renderli disponibili a terzi; le offerte sono su un sottodominio dell'azienda"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 13
@@ -6886,8 +6886,8 @@
   tos_url: "https://www.otb.net/it/termini-legali"
   tos_esito: "silente"
   tos_estratto: "ificare - in tutto o in parte - o vendere alcun materiale contenuto in questo Sito. Nessun diritto o altra pretesa possono essere considerati come conferiti all'utente in seguito al download e/o alla copia dei materiali sopra menzionati. Tutti i segni, i modelli, i disegni, i marchi, i loghi visualizzati nel Sito sono protetti e, pertanto, è vietata la riproduzione, la distribuzione, la pubblicazi"
-  stato: "collegata"
-  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietate distribuzione e pubblicazione dei materiali; le offerte sono su un sottodominio dell'azienda"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 11
@@ -23058,8 +23058,8 @@
   tos_url: "https://www.kampaay.com/termini-e-condizioni"
   tos_esito: "consentito"
   tos_estratto: "Termini e condizioni letti il 2026-12-17: nessun divieto di lettura automatica o di estrazione."
-  stato: "collegata"
-  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietate riproduzione, distribuzione e trasmissione dei contenuti senza accordo scritto; le offerte sono su un sottodominio dell'azienda"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 6
@@ -37817,7 +37817,7 @@
   tos_esito: "consentito_solo_fatti"
   tos_estratto: "\"It is, therefore, forbidden to copy, reproduce, edit, update, mail, transmit or duplicate such Objectway Content in any way, shape or form\""
   stato: "collegata"
-  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12: resta accesa solo con fatti e link, nessuna frase copiata; parere legale dopo il lancio"
+  decisione_manuale: "2026-12-22 | accesa | decisione di Christian del 22/12 (01:40): divieto scritto sul sito aziendale, offerte su un'altra piattaforma; resta accesa solo con fatti e link, come le altre 12"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 11

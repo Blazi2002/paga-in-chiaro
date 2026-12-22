@@ -131,11 +131,71 @@ Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, in
 >
 > scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
 >
-> Oggi il sito rimanda a 69 annunci di Intesa Sanpaolo pubblicati su jobs.intesasanpaolo.com. Di ognuno riportiamo solo i fatti: ruolo, luogo, stipendio e link. Non copiamo il testo, e per candidarsi si passa sempre dal vostro annuncio. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
+> Oggi non mostriamo i vostri annunci: le vostre condizioni d'uso (https://group.intesasanpaolo.com/it/pagine-footer/disclaimer) non permettono di distribuirne i contenuti o di usarli su altri siti senza il vostro consenso. Vi chiediamo quindi: **ci autorizzate per iscritto a leggere gli annunci pubblicati su jobs.intesasanpaolo.com e a mostrarli sul nostro sito?**
 >
-> Le vostre condizioni d'uso (https://group.intesasanpaolo.com/it/pagine-footer/disclaimer) chiedono un consenso scritto per usare i contenuti del sito. Per questo vi chiediamo: **ci autorizzate a mostrare questi dati con il link ai vostri annunci?** Basta una risposta a questa email. Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrarla.
+> Di ognuno riporteremmo solo i fatti: ruolo, luogo, stipendio e link. Non copieremmo il testo, e per candidarsi si passerebbe sempre dal vostro annuncio. Leggeremmo le pagine una volta al giorno, una richiesta al secondo. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
 >
-> Se preferite di no, togliamo i vostri annunci entro 48 ore dalla risposta.
+> Basta una risposta a questo messaggio. Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrarlo.
+>
+> Grazie per l'attenzione,
+> Christian
+> Paga in chiaro
+> pagainchiaro.contatti@gmail.com
+
+### Chiesi
+
+**A:** info@pec.chiesi.com (indirizzo scritto da Chiesi nei suoi documenti ufficiali; è una PEC e può rifiutare le email normali: in quel caso usa il modulo contatti su chiesi.com)
+**Oggetto:** Richiesta di consenso scritto: i vostri annunci di lavoro su Paga in chiaro
+
+> Buongiorno,
+>
+> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+>
+> Oggi non mostriamo i vostri annunci: le vostre condizioni d'uso (https://www.chiesi.com/it/termini-di-utilizzo-sito-web.html) non permettono di pubblicarne i contenuti senza il vostro consenso. Vi chiediamo quindi: **ci autorizzate per iscritto a leggere gli annunci pubblicati su careers.chiesi.com e a mostrarli sul nostro sito?**
+>
+> Di ognuno riporteremmo solo i fatti: ruolo, luogo, stipendio e link. Non copieremmo il testo, e per candidarsi si passerebbe sempre dal vostro annuncio. Leggeremmo le pagine una volta al giorno, una richiesta al secondo. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
+>
+> Basta una risposta a questo messaggio. Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrarlo.
+>
+> Grazie per l'attenzione,
+> Christian
+> Paga in chiaro
+> pagainchiaro.contatti@gmail.com
+
+### ATM Milano
+
+**A:** nessun indirizzo adatto trovato (quelli pubblici sono di acquisti e privacy): usa il modulo contatti su https://www.atm.it/
+**Oggetto:** Richiesta di consenso scritto: i vostri annunci di lavoro su Paga in chiaro
+
+> Buongiorno,
+>
+> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+>
+> Oggi non mostriamo i vostri annunci: le vostre condizioni d'uso (https://www.atm.it/it/Pagine/CondizioniDUso.aspx) non permettono di pubblicarne o distribuirne i contenuti. Vi chiediamo quindi: **ci autorizzate per iscritto a leggere gli annunci pubblicati su carriere.atm.it e a mostrarli sul nostro sito?**
+>
+> Di ognuno riporteremmo solo i fatti: ruolo, luogo, stipendio e link. Non copieremmo il testo, e per candidarsi si passerebbe sempre dal vostro annuncio. Leggeremmo le pagine una volta al giorno, una richiesta al secondo. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
+>
+> Basta una risposta a questo messaggio. Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrarlo.
+>
+> Grazie per l'attenzione,
+> Christian
+> Paga in chiaro
+> pagainchiaro.contatti@gmail.com
+
+### Pirelli
+
+**A:** nessuna email pubblica: usa il modulo per le richieste aziendali su https://corporate.pirelli.com/corporate/en-ww/sustainability/contact-us (area "Company")
+**Oggetto:** Richiesta di consenso scritto: i vostri annunci di lavoro su Paga in chiaro
+
+> Buongiorno,
+>
+> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
+>
+> Oggi non mostriamo i vostri annunci: le vostre condizioni d'uso (https://www.pirelli.com/global/en-ww/utility/legal-info-54321/) non permettono di pubblicarne o distribuirne i contenuti senza il vostro permesso scritto. Vi chiediamo quindi: **ci autorizzate per iscritto a leggere gli annunci pubblicati su jobs.pirelli.com e a mostrarli sul nostro sito?**
+>
+> Di ognuno riporteremmo solo i fatti: ruolo, luogo, stipendio e link. Non copieremmo il testo, e per candidarsi si passerebbe sempre dal vostro annuncio. Leggeremmo le pagine una volta al giorno, una richiesta al secondo. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
+>
+> Basta una risposta a questo messaggio. Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrarlo.
 >
 > Grazie per l'attenzione,
 > Christian
@@ -353,3 +413,12 @@ Indra Group e Unobravo erano ancora accese sotto un secondo nome: spente il 21/1
 | AstraZeneca Italia | non contati | il sito aziendale ci blocca (403) | https://www.astrazeneca.it/ |
 | Mastercard | non contati | il sito aziendale ci blocca (403) | https://careers.mastercard.com/us/en/ |
 | Goodman | non contati | il sito aziendale ci blocca (403) | bacheca Greenhouse "goodman" |
+| Intesa Sanpaolo | 69 | vietato distribuire o usare i contenuti su altri siti senza consenso | https://group.intesasanpaolo.com/it/pagine-footer/disclaimer |
+| Chiesi | 41 | vietata la pubblicazione senza consenso | https://www.chiesi.com/it/termini-di-utilizzo-sito-web.html |
+| ATM Milano | 33 | vietato pubblicare o distribuire i contenuti | https://www.atm.it/it/Pagine/CondizioniDUso.aspx |
+| Pirelli | 17 | vietato pubblicare o distribuire i contenuti senza permesso scritto | https://www.pirelli.com/global/en-ww/utility/legal-info-54321/ |
+| OTB | 12 | vietate distribuzione e pubblicazione | https://www.otb.net/it/termini-legali |
+| Siemens Healthineers Italia | 8 | vietato distribuire i contenuti o renderli disponibili a terzi | https://www.siemens-healthineers.com/corporate/terms-of-use |
+| Tetra Pak Italia | 4 | vietato ripubblicare o distribuire senza permesso scritto | https://www.tetrapak.com/about-tetra-pak/legal-information |
+| Kampaay | 3 | vietate riproduzione e distribuzione senza accordo scritto | https://www.kampaay.com/termini-e-condizioni |
+| Acea | 2 | vietato ripubblicare o ridistribuire senza consenso scritto | https://www.acea.it/note-legali |

@@ -62,14 +62,6 @@
       "soloItalia": true
     },
     {
-      "nome": "ATM Milano",
-      "fonte": "successfactors",
-      "sitemaps": [
-        "https://carriere.atm.it/sitemap.xml"
-      ],
-      "filtro": "/job/"
-    },
-    {
       "nome": "Humanitas",
       "fonte": "successfactors",
       "sitemaps": [
@@ -112,15 +104,6 @@
       "titoloRe": "Titolo:\\s*(.+?)\\s+(?:La selezione|Data Scadenza|Abstract)"
     },
     {
-      "nome": "Intesa Sanpaolo",
-      "fonte": "successfactors",
-      "sitemaps": [
-        "https://jobs.intesasanpaolo.com/sitemap.xml"
-      ],
-      "filtro": "/job/",
-      "soloItalia": true
-    },
-    {
       "nome": "Barilla",
       "fonte": "successfactors",
       "sitemaps": [
@@ -134,15 +117,6 @@
       "fonte": "successfactors",
       "sitemaps": [
         "https://careers.camparigroup.com/sitemap.xml"
-      ],
-      "filtro": "/job/",
-      "soloItalia": true
-    },
-    {
-      "nome": "Chiesi",
-      "fonte": "successfactors",
-      "sitemaps": [
-        "https://careers.chiesi.com/sitemap.xml"
       ],
       "filtro": "/job/",
       "soloItalia": true
@@ -173,15 +147,6 @@
       ],
       "filtro": "/job/",
       "luogoPredefinito": "Italia"
-    },
-    {
-      "nome": "Pirelli",
-      "fonte": "successfactors",
-      "sitemaps": [
-        "https://jobs.pirelli.com/sitemap.xml"
-      ],
-      "filtro": "/job/",
-      "soloItalia": true
     },
     {
       "nome": "Prada",
@@ -323,15 +288,6 @@
       "soloItalia": true
     },
     {
-      "nome": "OTB",
-      "fonte": "successfactors",
-      "sitemaps": [
-        "https://careers.otb.net/sitemap.xml"
-      ],
-      "filtro": "/job/",
-      "soloItalia": true
-    },
-    {
       "nome": "Marsh McLennan",
       "fonte": "phenom",
       "sitemaps": [
@@ -361,19 +317,6 @@
         "https://jobs.cassacentrale.it/sitemap.xml"
       ],
       "filtro": "/job/"
-    },
-    {
-      "nome": "Siemens Healthineers Italia",
-      "fonte": "diretto",
-      "sitemaps": [
-        "https://careers.siemens-healthineers.com/varian/global/en/sitemap.xml",
-        "https://careers.siemens-healthineers.com/global/fr/sitemap1.xml",
-        "https://careers.siemens-healthineers.com/global/fr/sitemap2.xml",
-        "https://careers.siemens-healthineers.com/global/en/sitemap1.xml",
-        "https://careers.siemens-healthineers.com/global/en/sitemap2.xml"
-      ],
-      "filtro": "/job/",
-      "soloItalia": true
     },
     {
       "nome": "Anas",

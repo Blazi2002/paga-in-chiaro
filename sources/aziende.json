@@ -135,11 +135,6 @@
       "ats": "amazon"
     },
     {
-      "nome": "Acea",
-      "ats": "successfactors",
-      "url": "https://jobs.acea.it"
-    },
-    {
       "nome": "Capgemini",
       "ats": "capgemini"
     },
@@ -201,11 +196,6 @@
       "ats": "oracle",
       "host": "fa-ewci-saasfaprod1.fa.ocs.oraclecloud.com",
       "site": "CX_1"
-    },
-    {
-      "nome": "Tetra Pak Italia",
-      "ats": "successfactors",
-      "url": "https://jobs.tetrapak.com"
     },
     {
       "nome": "Brembo",
@@ -273,11 +263,6 @@
       "nome": "Irideos",
       "ats": "teamtailor",
       "url": "https://careers.retelit.it"
-    },
-    {
-      "nome": "Kampaay",
-      "ats": "teamtailor",
-      "url": "https://careers.kampaay.com"
     },
     {
       "nome": "Lexroom",

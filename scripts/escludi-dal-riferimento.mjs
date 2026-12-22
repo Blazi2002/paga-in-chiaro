@@ -14,6 +14,7 @@ const F = 'data/qualita/esclusi.json';
 const f = existsSync(F) ? leggi(F) : { nota: 'Annunci tolti dai set di riferimento perché la fonte è stata spenta. Scritto da scripts/escludi-dal-riferimento.mjs; ok = ultimo esito misurato.', fonti: {}, annunci: {} };
 const azienda = {};
 for (const x of ['test/dati/settori-riferimento.json', 'test/dati/settori-riferimento-2.json', 'test/dati/luoghi-riferimento.json']) for (const a of leggi(x).annunci) azienda[a.id] = a.azienda;
+for (const a of leggi('test/dati/contratto-riferimento.json').annunci) azienda[a.id] ??= a.azienda;
 for (const x of [leggi('test/dati/cifre-riferimento.json').campione, 'sources/verifica/campione-cieco-2026-12-21.json']) for (const a of leggi(x).campione) azienda[a.id] ??= a.azienda;
 for (const a of leggi('data/jobs.json').annunci) azienda[a.id] ??= a.azienda;
 const stato = leggi('data/qualita/stato.json').esiti;
