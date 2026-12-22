@@ -1,14 +1,94 @@
 {
- "data": "2026-12-21",
- "ricostruito": "Ricostruito il 21/12 sera dai dati del giro (data/jobs.json del 20 e 21/12, data/da-guardare.json, data/stats.json): il giro del 21/12 non registrava ancora le cause. Agenzie: tetto o scadute insieme (non separabili a posteriori); altro: scaduti alla fonte o scartati da una regola.",
- "prima": 3318,
- "ora": 3022,
- "nuovi": 99,
- "usciti": 395,
+ "data": "2026-12-22",
+ "prima": 3022,
+ "ora": 2738,
+ "nuovi": 537,
+ "usciti": 821,
  "perCausa": {
-  "fonte bloccata (403, verifica anti-bot o CAPTCHA): Capgemini": 183,
-  "sospeso dal controllo delle cifre (prima notte del controllo)": 152,
-  "agenzie: tetto alle agenzie o scaduti": 32,
-  "non più alla fonte o scartato da una regola": 28
- }
+  "fonte non letta stanotte": 648,
+  "non più alla fonte (scaduto o chiuso dall'azienda)": 67,
+  "tetto alle agenzie": 65,
+  "fonte in errore stanotte": 25,
+  "doppione di un annuncio da una fonte migliore": 11,
+  "sospeso dal controllo delle cifre": 2,
+  "scartato: solo netto": 2,
+  "scartato: fuori Italia (lo dice il titolo)": 1
+ },
+ "principaliPerFonte": [
+  {
+   "causa": "fonte non letta stanotte",
+   "fonte": "Randstad",
+   "n": 175
+  },
+  {
+   "causa": "fonte non letta stanotte",
+   "fonte": "Manpower",
+   "n": 172
+  },
+  {
+   "causa": "fonte non letta stanotte",
+   "fonte": "Intesa Sanpaolo",
+   "n": 69
+  },
+  {
+   "causa": "fonte non letta stanotte",
+   "fonte": "Burger King Italia",
+   "n": 59
+  },
+  {
+   "causa": "tetto alle agenzie",
+   "fonte": "Synergie",
+   "n": 48
+  },
+  {
+   "causa": "fonte non letta stanotte",
+   "fonte": "Chiesi",
+   "n": 41
+  },
+  {
+   "causa": "fonte non letta stanotte",
+   "fonte": "ATM Milano",
+   "n": 33
+  },
+  {
+   "causa": "fonte in errore stanotte",
+   "fonte": "Ferrero",
+   "n": 24
+  },
+  {
+   "causa": "fonte non letta stanotte",
+   "fonte": "Umana",
+   "n": 21
+  },
+  {
+   "causa": "fonte non letta stanotte",
+   "fonte": "Pirelli",
+   "n": 17
+  },
+  {
+   "causa": "fonte non letta stanotte",
+   "fonte": "Kering",
+   "n": 13
+  },
+  {
+   "causa": "fonte non letta stanotte",
+   "fonte": "OTB",
+   "n": 12
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "Cigierre",
+   "n": 9
+  },
+  {
+   "causa": "tetto alle agenzie",
+   "fonte": "Tailor&Fox",
+   "n": 9
+  },
+  {
+   "causa": "fonte non letta stanotte",
+   "fonte": "Siemens Healthineers Italia",
+   "n": 8
+  }
+ ]
 }
