@@ -16,7 +16,7 @@ import yaml
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from misure import composizione, due_misure, stato_dominio  # noqa: E402
+from misure import composizione, due_misure, riga_crescita, stato_dominio  # noqa: E402
 
 RADICE = Path(__file__).resolve().parent.parent
 SUD = {"Abruzzo", "Molise", "Campania", "Puglia", "Basilicata", "Calabria", "Sicilia", "Sardegna"}
@@ -139,8 +139,9 @@ def main():
     av = RADICE / "docs/avanzamento.md"
     if av.exists():
         out.append(av.read_text(encoding="utf-8").strip() + "\n")
-    k = composizione(annunci)
-    out.append(f"Sul sito: {n(k['visibili'])} visibili in apertura, {n(k['vecchi'])} aperti da più di 3 mesi (nascosti in partenza), {n(k['stage'])} stage.\n")
+    k = composizione(annunci, qual)
+    out.append(riga_crescita(oggi, k["lavori"], giorni, n) + "\n")
+    out.append(f"**Lavori {n(k['lavori'])}** (di cui {n(k['vecchi'])} aperti da più di 3 mesi); qualificati {n(k['qualificati'])}; concorsi {n(k['concorsi'])}; stage {n(k['stage'])}. L'obiettivo conta solo i lavori.\n")
     out.append(f"**{n(len(annunci))} annunci pubblicati**, {n(len(nuovi))} nuovi rispetto al {ieri['aggiornato'][8:]}/{ieri['aggiornato'][5:7] if ieri else '–'}"
                + (f" ({n(len(ieri['annunci']))} il giorno prima)." if ieri else "."))
     fu = RADICE / "data/usciti.json"
@@ -261,9 +262,10 @@ def main():
             out.append(f"- Annunci del set di riferimento cambiati alla fonte, fuori dalla misura finché non si rietichettano: {len(cam)}.")
 
     # checklist e obiettivi
-    sud = sum(1 for a in annunci if a.get("regione") in SUD)
-    q = sum(1 for a in annunci if a.get("area") in qual)
-    tot, q_sud, q_q, come = len(annunci), sud / len(annunci), q / len(annunci), "pubblicato"
+    lavori = [a for a in annunci if not a.get("stage")]
+    sud = sum(1 for a in lavori if a.get("regione") in SUD)
+    q = sum(1 for a in lavori if a.get("area") in qual)
+    tot, q_sud, q_q, come = len(lavori), sud / len(lavori), q / len(lavori), "solo lavori, senza stage"
     # obiettivi contati sugli annunci con il tetto nuovo alle agenzie (decisione del 21/12): prima che sia attivo, la simulazione
     sim = RADICE / f"data/verifica/simula-tetto-{oggi}.json"
     if regole.get("tettoNuovoDal") and oggi < regole["tettoNuovoDal"] and sim.exists():

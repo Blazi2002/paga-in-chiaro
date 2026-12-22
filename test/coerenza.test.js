@@ -178,3 +178,10 @@ test('cifra che comprende premi o variabile: formule trovate il 22/12 in tutte l
   const base = 'Gross annual salary starting from €80,000. Annual performance bonus starting from 15% of the salary at 100% target';
   assert.equal(controllaCoerenza({ testo: base, ral: { da: 80000, a: null, periodo: 'anno' }, scritto: analizza(base).cifra })?.sospeso, undefined);
 });
+
+test('cifra complessiva o a pacchetto senza spiegazione: sospesa (Christian, 22/12, 19:33)', () => {
+  const esito = (t, da, a, periodo = 'anno') => controllaCoerenza({ testo: t, ral: { da, a, periodo }, scritto: analizza(t).cifra })?.sospeso || null;
+  for (const [t, da, a] of [['Per questa posizione è prevista una retribuzione complessiva compresa in un range tra €35.000 - €45.000 lordi annui.', 35000, 45000], ['Contratto: CCNL Commercio. Pacchetto retributivo: 85.000-95.000 + welfare aziendale', 85000, 95000], ['Retribuzione globale indicativa tra 30.000 e 35.000 euro, commisurata', 30000, 35000], ['What we offer: Compensation package between EUR 60.000-70.000 , according to experience', 60000, 70000]]) assert.match(String(esito(t, da, a)), /complessiva o a pacchetto/, t);
+  // la cifra è dichiarata: resta online
+  for (const [t, da, a, p] of [['Pacchetto retributivo: RAL €37.000 - €45.000 | welfare aziendale', 37000, 45000], ['Salary Package: Annual Gross Salary: 55.000 Eur – 75.000 Eur', 55000, 75000], ['Pacchetto retributivo: 600 euro di rimborso mensili | welfare', 600, 600, 'mese'], ['Retribuzione annua lorda compresa tra 30.000 € e 35.000 €', 30000, 35000]]) assert.equal(esito(t, da, a, p), null, t);
+});

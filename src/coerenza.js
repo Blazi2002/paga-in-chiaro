@@ -123,6 +123,7 @@ export function fissoAParte(testo, p) {
   if (FISSO_SUBITO.test(prima) || ESCLUSO_PRIMA.test(prima)) return true;
   return PIU_VARIABILE.test(dopo) && !TOTALE_PRIMA.test(prima);
 }
+const TOTALE_NON_SPIEGATO = /(?:\b(?:retribuzione|compenso|stipendio)\s+(?:annu\w+\s+|lord\w+\s+)*(?:complessiv[ao]|globale)(?:\s+(?:annu\w+|lord\w+|indicativ\w+))*|\bpacchetto (?:retributivo|economico)|\b(?:compensation|remuneration|salary) package)\s*:?\s*(?:(?:is|è|di|da|tra|fra|between|from|of|compres[ao]|in|un|range|pari|a|ranging)\s+)*(?:€|eur\b|euro\b)?\s*$/i;
 const OBIETTIVI_RAGGIUNTI = /(?:assuming|based on|upon|with|at)\s+(?:a\s+|the\s+)?100\s*%\s*(?:of\s+)?(?:the\s+)?(?:target|achievement|objective|goal)|(?:al|con il|ipotizzando il)\s+(?:raggiungimento del\s+)?100\s*%\s*(?:degli|dei|di)\s+(?:obiettiv|target)/i;
 // voce diversa dallo stipendio a cui si riferisce "fino a"
 const ALTRA_VOCE_PRIMA = /(?:bonus|variabil\w*|variable|premi\w*|\bmbo\b|incentiv\w*|welfare|ticket|buon[io] past\w*|rimbors\w*|commission\w*|provvigion\w*|benefit\w*)[^.;\n]{0,30}$/i;
@@ -168,6 +169,9 @@ function esitoPosto(testo, p, ral) {
   // "RAL ranges from €38,000 to €45,000, paid in 14 monthly salaries, …, assuming 100% target achievement" (Easyfairs): è l'OTE con un altro nome
   const resto = testo.slice(p.end, p.end + 240).split(/[.;!?]\s+(?=[A-ZÀ-Ú])|\n/)[0];
   if (OBIETTIVI_RAGGIUNTI.test(resto) || OBIETTIVI_RAGGIUNTI.test(frase)) return { sospeso: 'la cifra vale con gli obiettivi raggiunti' };
+  // "retribuzione complessiva compresa tra…", "Pacchetto retributivo: 85.000-95.000": non si sa se comprende il variabile, quindi si sospende
+  // (Christian, 22/12, 19:33: Humanitas, Var Group, Enpal, Revolv Space)
+  if (TOTALE_NON_SPIEGATO.test(frase) && !/^\s*(?:€|euro?)?\s*(?:di |lordi |mensili )*rimborso/i.test(testo.slice(p.end, p.end + 40))) return { sospeso: 'cifra complessiva o a pacchetto: non dice se comprende il variabile' };
   if (/\bOTE\b|on[- ]target earnings?/i.test(frase) && !aParte) return { sospeso: '"ote" nella frase della cifra' };
   const fino = finoA(testo, p, ral);
   if (fino) return { sospeso: `"${fino.toLowerCase()}" vicino alla cifra` };

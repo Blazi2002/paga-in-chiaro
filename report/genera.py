@@ -249,6 +249,7 @@ delle aziende e li rende confrontabili.</p>
 </div>
 <h3>Stato al {oggi}</h3>
 <ul>
+  <li><b>Conteggio:</b> lavori {n(comp['lavori'])}, di cui qualificati {n(comp['qualificati'])}; concorsi {n(comp['concorsi'])}; stage {n(comp['stage'])}. L'obiettivo dei 4.000 conta solo i lavori.</li>
   <li><b>Il sito funziona</b> ed è aggiornato ogni notte in automatico (avvio esterno alle 3:07; il {oggi} dati pubblicati alle {ora_dati()}).</li>
   <li><b>Settori:</b> il metodo con l'AI (reparto dichiarato + modello Sonnet + regole) sbaglia il {pc(son[0])} sul set di riferimento nuovo, alla cieca,
       contro il {pc(regole_nuovo[0])} delle sole regole. È in produzione dal giro della notte del 22 dicembre.</li>
@@ -278,7 +279,7 @@ La cifra è in grande; sotto, se è lorda annua, part-time o riferita al tempo p
 la confronta con il minimo della tabella del contratto. Se la cifra manca, propone un testo per chiederla.</p>
 </div>
 </div>
-{figura('cerca', classe='schermo', didascalia='Cerca lavoro: filtri a sinistra, annunci per settore con la RAL in evidenza (sito costruito in locale con i dati del ' + oggi + '). In apertura si vedono ' + n(comp['visibili']) + ' annunci su ' + n(comp['totale']) + ': gli altri sono ' + n(comp['vecchi']) + ' aperti da più di 3 mesi, che si mostrano con un clic, e ' + n(comp['stage']) + ' stage, che si cercano a parte.')}
+{figura('cerca', classe='schermo', didascalia='Cerca lavoro: filtri a sinistra, annunci per settore con la RAL in evidenza (sito costruito in locale con i dati del ' + oggi + '). In apertura si vedono i ' + n(comp['lavori']) + ' lavori; i ' + n(comp['vecchi']) + ' aperti da più di 3 mesi stanno in fondo. Gli stage (' + n(comp['stage']) + ') si cercano a parte.')}
 {figura('controlla', classe='schermo', didascalia='Controlla un annuncio: l’esempio “Sotto il minimo” (annuncio inventato, incluso nel sito).')}
 <h3>Match col CV</h3>
 <p>Chi carica il CV vede gli annunci ordinati per affinità: il sito legge competenze, anni di esperienza, titolo di studio e città, che si possono correggere a mano.

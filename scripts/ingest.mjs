@@ -5,7 +5,7 @@
 import { appendFileSync, readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LETTORI, adzuna, workableBacheca, linkAperto, jooble, AVVISI_LETTURA } from './fonti.mjs';
+import { LETTORI, adzuna, workableBacheca, linkAperto, statoLink, jooble, AVVISI_LETTURA } from './fonti.mjs';
 import { scriviDatiSito } from './dati-sito.mjs';
 import { scriviControlli } from './controlli.mjs';
 import { normalizza, idDi } from '../src/normalizza.js';
@@ -17,6 +17,7 @@ import { applicaTetto, applicaTettoConTotale } from './tetto.mjs';
 import { esitoControllato, firmaCifra, sospettoVariabile } from '../src/coerenza.js';
 import { dettaglioErrore } from './rete.mjs';
 import { pulisciDescrizione } from '../src/settori-ai.js';
+import { linguaTesto, linguaTitolo, versioniTradotte } from '../src/lingua.js';
 import { applicaEsclusioni } from '../src/esclusioni.js';
 import { pulisciDatiPersonali } from '../src/normalizza.js';
 import { entita } from '../src/extract.js';
@@ -228,6 +229,7 @@ for (const g of grezzi) {
   delete r.annuncio.sospeso;
   delete r.annuncio.estrattoSospeso;
   { const v = sospettoVariabile(entita(`${g.titolo}\n${g.testo || ''}`), r.annuncio.ral); if (v) sospettiVariabile.set(r.annuncio.id, v); }
+  { const l = linguaTesto(entita(g.testo || '')) || linguaTitolo(g.titolo); if (l) r.annuncio.lingua = l; }
   // inizio della descrizione, ripulito da dati personali: resta nella cache privata del giro (non nel repository)
   // e serve solo alla classificazione del settore (sistema misto del 20/12)
   descrizioni.set(r.annuncio.id, pulisciDescrizione(g.testo));
@@ -276,6 +278,27 @@ for (let i = annunci.length - 1; i >= 0; i--) {
   if (tolti.length) console.log(`Esclusi su richiesta: ${tolti.length} annunci`);
   for (const t of tolti) motivoUscita.set(t.id ?? t.a?.id ?? t.annuncio?.id, 'escluso su richiesta');
   annunci.splice(0, annunci.length, ...tenuti);
+}
+
+// Lo stesso posto pubblicato in più lingue conta una volta (Christian, 22/12, 19:33): resta l'italiano, poi l'inglese
+{
+  const doppi = versioniTradotte(annunci); const via = new Set(doppi.map((x) => x.annuncio.id));
+  if (via.size) console.log(`Stesso posto in altre lingue: ${via.size} schede tolte`);
+  for (const id of via) motivoUscita.set(id, 'stesso posto già pubblicato in un\'altra lingua');
+  for (let i = annunci.length - 1; i >= 0; i--) if (via.has(annunci[i].id)) annunci.splice(i, 1);
+}
+
+// Annunci aperti da più di 3 mesi: online solo se stanotte la pagina risulta ancora aperta (Christian, 22/12, 19:33). Le fonti che danno
+// l'elenco degli annunci aperti (API) lo dicono da sole; per quelle lette da sitemap o pagine si apre il link. Nel dubbio non si mostrano.
+{
+  const API_APERTI = new Set(['ashby', 'greenhouse', 'lever', 'recruitee', 'workable', 'smartrecruiters', 'oracle', 'amazon', 'personio']);
+  const st = existsSync(join(root, 'data/storico.json')) ? leggi('data/storico.json') : {}; const limite = Date.now() - 90 * 86400000;
+  const vecchi = annunci.filter((a) => { const i = [a.pubblicato, st[a.id]?.p].filter(Boolean).sort()[0]; return i && Date.parse(i) < limite && !API_APERTI.has(a.fonte); });
+  const fine = Date.now() + Number(process.env.VECCHI_MINUTI || 20) * 60000; const via = new Map(); let k = 0;
+  await Promise.all(Array.from({ length: 12 }, async () => { while (k < vecchi.length) { const a = vecchi[k++]; const s = Date.now() < fine ? await statoLink(a.url) : 'incerto'; if (s !== 'aperto') via.set(a.id, s); } }));
+  for (const [id, s] of via) motivoUscita.set(id, s === 'chiuso' ? 'link chiuso' : 'aperto da più di 3 mesi e pagina non verificata stanotte');
+  for (let i = annunci.length - 1; i >= 0; i--) if (via.has(annunci[i].id)) annunci.splice(i, 1);
+  if (vecchi.length) console.log(`Aperti da più di 3 mesi, pagine controllate: ${vecchi.length}; chiuse o non verificate: ${via.size}`);
 }
 
 // Tetto alle agenzie per il lavoro (sources/regole.json; dal 22/12: 5% qualificati, 15% altri, 10% sul totale).

@@ -39,8 +39,20 @@ def stato_dominio():
     return "pagainchiaro.it attivo su Cloudflare e verificato su GitHub; collegamento al sito in corso; Cloudflare Pages e statistiche entro il 12/1"
 
 
-def composizione(annunci):
-    """Come src/filtri.js: visibili in apertura + aperti da più di 3 mesi + stage = totale."""
-    stage = sum(1 for a in annunci if a.get("stage"))
-    vecchi = sum(1 for a in annunci if not a.get("stage") and a.get("vecchio"))
-    return {"totale": len(annunci), "visibili": len(annunci) - stage - vecchi, "vecchi": vecchi, "stage": stage}
+def composizione(annunci, qualificati=()):
+    """Come src/filtri.js. L'obiettivo dei 4.000 conta solo i lavori, senza stage (Christian, 22/12, 19:33); i concorsi sono a parte."""
+    lavori = [a for a in annunci if not a.get("stage")]
+    f = RADICE / "data/concorsi-stats.json"
+    c = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    return {"totale": len(annunci), "lavori": len(lavori), "vecchi": sum(1 for a in lavori if a.get("vecchio")), "stage": len(annunci) - len(lavori),
+            "qualificati": sum(1 for a in lavori if a.get("area") in set(qualificati)), "concorsi": c.get("totale") or c.get("pubblicati") or 0}
+
+
+def riga_crescita(oggi, lavori, giorni, n):
+    """Una riga sola (Christian, 22/12, 19:33): aziende controllate, collegate, annunci aggiunti, quanti al giorno ne servono per 4.000 il 18/1."""
+    f = RADICE / "data/crescita.json"
+    g = next((x for x in json.loads(f.read_text(encoding="utf-8"))["giorni"] if x["data"] == oggi), None) if f.exists() else None
+    fatti = (f"{n(g['controllate'])} aziende controllate, {n(g['collegate'])} collegate, {n(g['annunci'])} annunci aggiunti ({n(g['qualificati'])} qualificati)" if g
+             else "nessuna azienda nuova oggi")
+    serve = max(0, -(-(4000 - lavori) // max(1, giorni)))
+    return f"**Crescita:** {fatti}; per arrivare a 4.000 lavori il 18/1 ne servono {n(serve)} netti al giorno."

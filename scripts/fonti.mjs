@@ -301,20 +301,24 @@ export function rimandaAllaHome(originale, finale) {
     return false;
   }
 }
-export async function linkAperto(url) {
+// 'aperto', 'chiuso' oppure 'incerto' (errore di rete o risposta che non dice niente)
+export async function statoLink(url) {
   try {
     const res = await richiesta(url, { ms: 12000, accetta: 'text/html,*/*' });
-    if (res.status === 404 || res.status === 410) return false;
-    if (rimandaAllaHome(url, res.url)) return false;
+    if (res.status === 404 || res.status === 410) return 'chiuso';
+    if (rimandaAllaHome(url, res.url)) return 'chiuso';
     if (res.ok) {
       const t = (await res.text()).slice(0, 200000).toLowerCase();
-      if (/(annuncio|offerta|posizione) (non è più disponibile|scadut|chius)|job (is )?no longer available|this job has expired|position (has been )?(filled|closed)/.test(t)) return false;
+      if (/(annuncio|offerta|posizione) (non è più disponibile|scadut|chius)|job (is )?no longer available|this job has expired|position (has been )?(filled|closed)/.test(t)) return 'chiuso';
+      return 'aperto';
     }
-    return true;
+    return 'incerto';
   } catch {
-    return true; // nel dubbio lo teniamo: un errore di rete non vuol dire chiuso
+    return 'incerto';
   }
 }
+// nel dubbio lo teniamo: un errore di rete non vuol dire chiuso
+export const linkAperto = async (url) => (await statoLink(url)) !== 'chiuso';
 
 // --- Bacheca pubblica di Workable: tutti gli annunci in Italia di tutte le aziende che usano Workable
 export async function workableBacheca({ pagineMax = 200 } = {}) {

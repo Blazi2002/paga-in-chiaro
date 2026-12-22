@@ -53,7 +53,7 @@ def raccogli():
     qualificati = regole.get("settoriQualificati", [])
     d["aggiornato"] = jobs["aggiornato"]
     d["totale"] = len(annunci)
-    d["composizione"] = composizione(annunci)
+    d["composizione"] = composizione(annunci, qualificati)
     d["per_settore_visibili"] = Counter(a["area"] for a in annunci if not a.get("stage") and not a.get("vecchio"))
     usa("data/jobs.json", f"annunci pubblicati il {jobs['aggiornato']} ({len(annunci)}): settori, regioni, agenzie, RAL, aziende")
     usa("sources/regole.json", "settori qualificati, tetti alle agenzie, modello AI, credito AI")
@@ -85,8 +85,10 @@ def raccogli():
         d["base_obiettivi"] = {"totale": tt["dopo"], "sud": tt["sud"]["dopo"], "quota_sud": tt["sud"]["quotaDopo"], "quota_q": tt["qualificati"]["quotaDopo"],
                                "come": f"con il tetto nuovo alle agenzie simulato sul pubblicato del {jobs['aggiornato'][8:]}/{jobs['aggiornato'][5:7]} (attivo dal giro del {regole['tettoNuovoDal'][8:]}/{regole['tettoNuovoDal'][5:7]})"}
     else:
-        d["base_obiettivi"] = {"totale": d["totale"], "sud": d["n_sud"], "quota_sud": d["n_sud"] / d["totale"] if d["totale"] else 0,
-                               "quota_q": d["n_qualificati"] / d["totale"] if d["totale"] else 0, "come": "sul pubblicato, con il tetto alle agenzie attivo"}
+        lav = [x for x in annunci if not x.get("stage")]
+        sud_l = sum(1 for x in lav if x.get("regione") in SUD)
+        d["base_obiettivi"] = {"totale": len(lav), "sud": sud_l, "quota_sud": sud_l / max(1, len(lav)),
+                               "quota_q": d["composizione"]["qualificati"] / max(1, len(lav)), "come": "sui lavori pubblicati, senza stage, con il tetto alle agenzie attivo"}
 
     agenzie = [a for a in annunci if a.get("tramite")]
     d["n_agenzie"] = len(agenzie)

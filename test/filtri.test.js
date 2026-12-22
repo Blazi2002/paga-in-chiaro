@@ -1,21 +1,25 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { passaFondo, passaProtette, perData, anteprimaDi, composizione } from '../src/filtri.js';
+import { passaFondo, passaProtette, perData, anteprimaDi, composizione, vecchiInFondo } from '../src/filtri.js';
 
-const base = { tipo: 'lavoro', nascondiVecchi: true, soloDirette: false, concorsi: 'insieme', protette: '' };
+const base = { tipo: 'lavoro', escludiVecchi: false, soloDirette: false, concorsi: 'insieme', protette: '' };
 
-test('conteggi: lavori visibili, aperti da più di 3 mesi e stage sommati danno il totale (Christian, 22/12, 19:09)', () => {
-  const l = [{}, {}, { vecchio: true }, { stage: true }, { stage: true, vecchio: true }, { pubblico: {} }];
+test('conteggi: lavori e stage sommati danno il totale; gli aperti da più di 3 mesi si vedono, in fondo (Christian, 22/12, 19:09 e 19:33)', () => {
+  const l = [{ id: 1 }, { id: 2, vecchio: true }, { id: 3 }, { stage: true }, { stage: true, vecchio: true }, { pubblico: {} }];
   const k = composizione(l);
-  assert.deepEqual(k, { totale: 5, visibili: 2, vecchi: 1, stage: 2 });
-  assert.equal(k.visibili + k.vecchi + k.stage, k.totale);
+  assert.deepEqual(k, { totale: 5, lavori: 3, recenti: 2, vecchi: 1, stage: 2 });
+  assert.equal(k.lavori + k.stage, k.totale);
   // l'elenco in apertura e la composizione usano la stessa regola
-  assert.equal(l.filter((a) => !a.pubblico && passaFondo(a, base)).length, k.visibili);
+  assert.equal(l.filter((a) => !a.pubblico && passaFondo(a, base)).length, k.lavori);
+  assert.equal(l.filter((a) => !a.pubblico && passaFondo(a, { ...base, escludiVecchi: true })).length, k.recenti);
+  assert.deepEqual(vecchiInFondo(l.slice(0, 3)).map((a) => a.id), [1, 3, 2]);
   // sui dati veri
   const veri = JSON.parse(readFileSync('data/jobs.json', 'utf8')).annunci; const v = composizione(veri);
-  assert.equal(v.visibili + v.vecchi + v.stage, veri.length);
-  assert.equal(veri.filter((a) => passaFondo(a, base)).length, v.visibili);
+  assert.equal(v.lavori + v.stage, veri.length);
+  assert.equal(veri.filter((a) => passaFondo(a, base)).length, v.lavori);
+  const o = { id: 'o', azienda: 'O', vecchio: true };
+  assert.deepEqual(anteprimaDi([o, { id: 'n', azienda: 'N' }, { id: 'p', azienda: 'P', protette: true }]).map((a) => a.id), ['n', 'p']);
 });
 
 test('categorie protette: filtro, ordine nello stesso giorno, mai prime in apertura se c’è altro', () => {
