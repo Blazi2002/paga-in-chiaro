@@ -1,7 +1,8 @@
 // Sezione "Cerca lavoro": elenco filtrabile di annunci, tutti con la RAL.
 import { $, esc, euro, kappa, quanto, dataLunga, salva, carica } from './ui.js';
 import { ORDINE_SETTORI } from './settori.js';
-import { passaConcorsi, lavoriPrima, senzaConcorsi, schedaConcorso, inRegione, inCitta } from './concorsi.js';
+import { passaFondo, perData, anteprimaDi, composizione } from './filtri.js';
+import { lavoriPrima, senzaConcorsi, schedaConcorso, inRegione, inCitta } from './concorsi.js';
 import { preparaIndice, leggiProfilo, calcolaMatch, parole } from './match.js';
 import { nomeCompetenza } from './competenze.js';
 import { leggiFileCv, disegnaPannello, ricordaProfilo, profiloRicordato, profiloDaSalvato, idDaNome } from './cv.js';
@@ -10,9 +11,9 @@ const REPO = 'https://github.com/Blazi2002/paga-in-chiaro';
 const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
 let DATI = { annunci: [] };
-let STATO = { tipo: 'lavoro', q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', nascondiVecchi: true, soloDirette: false, concorsi: 'insieme' };
+let STATO = { tipo: 'lavoro', q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', nascondiVecchi: true, soloDirette: false, concorsi: 'insieme', protette: '' };
 // "Solo aziende dirette": fuori gli annunci pubblicati tramite un'agenzia per il lavoro o di selezione
-export const passaDirette = (a, stato) => !(stato.soloDirette && a.tramite);
+export { passaDirette } from './filtri.js';
 const aperti = new Set();
 let PROFILO = null;
 let INDICE = null;
@@ -125,13 +126,11 @@ async function caricaDettagli(a) {
   a.dettagliCaricati = true;
 }
 
-function filtra(conSettore = true) {
+const statoOra = () => STATO;
+function filtra(conSettore = true, STATO = statoOra()) {
   const parole = norm(STATO.q).split(/\s+/).filter(Boolean);
   const lista = DATI.annunci.filter((a) => {
-    // stage e lavori non si mescolano: si sceglie cosa cercare
-    if ((STATO.tipo === 'stage') !== Boolean(a.stage)) return false;
-    if (STATO.nascondiVecchi && a.vecchio) return false;
-    if (!passaDirette(a, STATO) || !passaConcorsi(a, STATO)) return false;
+    if (!passaFondo(a, STATO)) return false;
     if (STATO.regione && !inRegione(a, STATO.regione)) return false;
     if (STATO.citta && !inCitta(a, STATO.citta)) return false;
     if (conSettore && STATO.area && a.area !== STATO.area) return false;
@@ -152,7 +151,7 @@ function filtra(conSettore = true) {
     const vicino = (a) => (a.citta && a.citta === PROFILO.citta ? 2 : a.regione && a.regione === PROFILO.regione ? 1 : 0);
     lista.sort((x, y) => y._match.p - x._match.p || vicino(y) - vicino(x) || (y.ralAnnua.da + y.ralAnnua.a) - (x.ralAnnua.da + x.ralAnnua.a));
   } else if (STATO.ordine === 'ral') lista.sort((x, y) => (y.ralAnnua.da + y.ralAnnua.a) - (x.ralAnnua.da + x.ralAnnua.a));
-  else lista.sort((x, y) => String(y.pubblicato).localeCompare(String(x.pubblicato)));
+  else lista.sort(perData);
   return lavoriPrima(lista); // i concorsi non coprono i lavori delle aziende (Christian, 22/12)
 }
 
@@ -180,12 +179,7 @@ function disegnaSettori(base) {
 
 function gruppo(nome, lista, concorsi = false) {
   // due annunci di aziende diverse, per dare un'idea del settore
-  const anteprima = [];
-  for (const a of lista) {
-    if (!anteprima.some((x) => x.azienda === a.azienda)) anteprima.push(a);
-    if (anteprima.length === 2) break;
-  }
-  if (anteprima.length < 2 && lista.length > 1) anteprima.push(lista.find((a) => !anteprima.includes(a)));
+  const anteprima = anteprimaDi(lista);
   return `<section class="gruppo" aria-label="${esc(nome)}">
     <div class="g-head">
       <div><h2>${esc(nome)}</h2><p>${concorsi ? `${lista.length === 1 ? '1 concorso' : `${lista.length.toLocaleString('it-IT')} concorsi`}${nome === 'Concorsi pubblici' ? ', con la scadenza e i posti' : ''}` : `${annunci(lista.length)}, ${STATO.tipo === 'stage' ? `rimborso mediano ${euro(medianaMese(lista))} al mese` : `RAL mediana ${kappa(mediana(lista))}`}`}</p></div>
@@ -193,6 +187,17 @@ function gruppo(nome, lista, concorsi = false) {
     </div>
     <div class="g-grid">${anteprima.map((a) => scheda(a)).join('')}</div>
   </section>`;
+}
+
+// Cosa resta fuori dal conteggio con i filtri di adesso, e come vederlo (Christian, 22/12, 19:09)
+function disegnaNascosti() {
+  const vecchi = STATO.nascondiVecchi ? senzaConcorsi(filtra(true, { ...STATO, nascondiVecchi: false })).filter((a) => a.vecchio).length : 0;
+  const stage = STATO.tipo === 'stage' ? 0 : filtra(true, { ...STATO, tipo: 'stage', nascondiVecchi: false }).length;
+  const voci = [];
+  if (vecchi) voci.push(`<button type="button" class="link" data-mostra="vecchi">${vecchi.toLocaleString('it-IT')} apert${vecchi === 1 ? 'o' : 'i'} da più di 3 mesi</button>`);
+  if (stage) voci.push(`<button type="button" class="link" data-mostra="stage">${stage.toLocaleString('it-IT')} stage</button>`);
+  $('nascosti').hidden = !voci.length;
+  $('nascosti').innerHTML = voci.length ? `Non contati qui: ${voci.join(' e ')}.` : '';
 }
 
 function disegna() {
@@ -208,6 +213,7 @@ function disegna() {
   $('b-concorsi').hidden = STATO.tipo === 'stage' || !DATI.annunci.some((a) => a.pubblico);
   const raggruppa = !STATO.area && !STATO.q.trim() && !(PROFILO && STATO.ordine === 'match');
   $('tutti-settori').hidden = !STATO.area;
+  disegnaNascosti();
   if (!lista.length) {
     $('conteggio').textContent = 'Nessun annuncio';
     $('risultati').innerHTML = '<div class="vuoto"><p>Nessun annuncio con questi filtri.</p><button type="button" class="btn" id="azzera2">Azzera i filtri</button></div>';
@@ -228,13 +234,14 @@ function disegna() {
   for (const b of document.querySelectorAll('#f-benefit button')) b.setAttribute('aria-pressed', STATO.benefit.includes(b.dataset.b));
   for (const b of document.querySelectorAll('#f-modalita button')) b.setAttribute('aria-pressed', b.dataset.m === STATO.modalita);
   for (const b of document.querySelectorAll('#f-concorsi button')) b.setAttribute('aria-pressed', b.dataset.c === STATO.concorsi);
+  for (const b of document.querySelectorAll('#f-protette button')) b.setAttribute('aria-pressed', b.dataset.p === STATO.protette);
   for (const b of document.querySelectorAll('#f-tipo button')) b.setAttribute('aria-pressed', b.dataset.t === STATO.tipo);
   salva('filtri', STATO);
   scriviIndirizzo();
 }
 
 // Filtri principali nell'indirizzo, così una ricerca si può condividere (es. ?settore=Tech e IT&citta=Milano)
-const PARAM = { settore: 'area', regione: 'regione', citta: 'citta', q: 'q', tipo: 'tipo', concorsi: 'concorsi' };
+const PARAM = { settore: 'area', regione: 'regione', citta: 'citta', q: 'q', tipo: 'tipo', concorsi: 'concorsi', protette: 'protette' };
 function scriviIndirizzo() {
   try {
     const u = new URL(location.href);
@@ -252,6 +259,7 @@ function leggiIndirizzo() {
     const o = Object.fromEntries(Object.entries(PARAM).map(([p, k]) => [k, sp.get(p) || '']));
     o.tipo = o.tipo === 'stage' ? 'stage' : 'lavoro';
     o.concorsi = ['solo', 'escludi'].includes(o.concorsi) ? o.concorsi : 'insieme';
+    o.protette = ['solo', 'escludi'].includes(o.protette) ? o.protette : '';
     return o;
   } catch {
     return null;
@@ -358,6 +366,7 @@ function initCv() {
 
 function scegliConcorsi(v) {
   STATO.concorsi = v;
+  opzioniLuoghi();
   nuovaRicerca();
   const testa = document.querySelector('.res-head');
   if (testa && testa.getBoundingClientRect().top < 0) testa.scrollIntoView({ block: 'start' });
@@ -375,24 +384,33 @@ function nuovaRicerca() {
 }
 
 function azzera() {
-  STATO = { tipo: STATO.tipo, q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', nascondiVecchi: true, soloDirette: false, concorsi: 'insieme' };
+  STATO = { tipo: STATO.tipo, q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', nascondiVecchi: true, soloDirette: false, concorsi: 'insieme', protette: '' };
   sincronizza();
   nuovaRicerca();
 }
 
+// I numeri accanto a regioni e città seguono gli stessi filtri di fondo dell'elenco
+let REGIONI = [];
+function opzioniLuoghi() {
+  const conta = {};
+  for (const a of DATI.annunci) if (passaFondo(a, STATO)) for (const x of a.regioni || (a.regione ? [a.regione] : [])) conta[x] = (conta[x] || 0) + 1;
+  $('f-regione').innerHTML = '<option value="">Tutta Italia</option>' + REGIONI.map((x) => `<option value="${esc(x)}">${esc(x)} (${conta[x] || 0})</option>`).join('');
+  $('f-regione').value = STATO.regione;
+  opzioniCitta();
+  $('f-citta').value = STATO.citta;
+}
+
 function opzioniCitta() {
   const conteggi = {};
-  for (const a of DATI.annunci) for (const c of a.sedi ? a.sedi.filter((l) => l.comune && (!STATO.regione || l.regione === STATO.regione)).map((l) => l.comune) : a.citta && (!STATO.regione || a.regione === STATO.regione) ? [a.citta] : []) conteggi[c] = (conteggi[c] || 0) + 1;
+  for (const a of DATI.annunci) if (passaFondo(a, STATO)) for (const c of a.sedi ? a.sedi.filter((l) => l.comune && (!STATO.regione || l.regione === STATO.regione)).map((l) => l.comune) : a.citta && (!STATO.regione || a.regione === STATO.regione) ? [a.citta] : []) conteggi[c] = (conteggi[c] || 0) + 1;
   const lista = Object.entries(conteggi).sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0], 'it'));
   $('f-citta').innerHTML = `<option value="">${STATO.regione ? `Tutta la regione` : 'Tutte le città'}</option>` + lista.map(([c, n]) => `<option value="${esc(c)}">${esc(c)} (${n})</option>`).join('');
-  if (STATO.citta && !conteggi[STATO.citta]) STATO.citta = '';
+  if (STATO.citta && !conteggi[STATO.citta]) $('f-citta').insertAdjacentHTML('beforeend', `<option value="${esc(STATO.citta)}">${esc(STATO.citta)} (0)</option>`);
 }
 
 function sincronizza() {
   $('q').value = STATO.q;
-  $('f-regione').value = STATO.regione;
-  opzioniCitta();
-  $('f-citta').value = STATO.citta;
+  opzioniLuoghi();
   $('f-vecchi').checked = !STATO.nascondiVecchi;
   $('f-dirette').checked = Boolean(STATO.soloDirette);
   $('f-min').value = STATO.min;
@@ -400,9 +418,9 @@ function sincronizza() {
 }
 
 function intestazione(stats) {
-  const n = senzaConcorsi(DATI.annunci).length; const c = DATI.annunci.length - n;
+  const k = composizione(DATI.annunci); const n = k.totale; const c = DATI.annunci.length - n; const it = (x) => x.toLocaleString('it-IT');
   const agg = DATI.aggiornato ? `Aggiornato il ${dataLunga(DATI.aggiornato)}.` : '';
-  $('contatore').textContent = `${n.toLocaleString('it-IT')} annunci, tutti con la retribuzione scritta${c ? `, e ${c.toLocaleString('it-IT')} concorsi pubblici` : ''}. ${agg}`;
+  $('contatore').textContent = `${n.toLocaleString('it-IT')} annunci, tutti con la retribuzione scritta: ${it(k.visibili)} lavori${k.vecchi ? `, ${it(k.vecchi)} aperti da più di 3 mesi (nascosti in partenza)` : ''}${k.stage ? ` e ${it(k.stage)} stage` : ''}.${c ? ` Più ${it(c)} concorsi pubblici.` : ''} ${agg}`;
   if (DATI.esempio) {
     $('avviso').hidden = false;
   }
@@ -416,16 +434,15 @@ function intestazione(stats) {
 export function initCerca(dati, stats) {
   DATI = dati;
   const ann = DATI.annunci;
-  const contaReg = {};
-  for (const a of ann) for (const x of a.regioni || (a.regione ? [a.regione] : [])) contaReg[x] = (contaReg[x] || 0) + 1;
-  const regioni = Object.keys(contaReg).sort((a, b) => a.localeCompare(b, 'it'));
+
+  const regioni = [...new Set(ann.flatMap((a) => a.regioni || (a.regione ? [a.regione] : [])))].sort((a, b) => a.localeCompare(b, 'it'));
   const citta = [...new Set(ann.flatMap((a) => (a.sedi ? a.sedi.map((l) => l.comune) : [a.citta])).filter(Boolean))];
   const freq = {};
   for (const a of ann) for (const b of a.benefit) freq[b] = (freq[b] || 0) + 1;
   const benefit = Object.entries(freq).sort((a, b) => b[1] - a[1]).slice(0, 9).map(([b]) => b);
   const maxK = Math.max(60, Math.ceil(Math.max(0, ...ann.map((a) => a.ralAnnua.da)) / 5000) * 5);
 
-  $('f-regione').innerHTML = '<option value="">Tutta Italia</option>' + regioni.map((r) => `<option value="${esc(r)}">${esc(r)} (${contaReg[r]})</option>`).join('');
+  REGIONI = regioni;
   $('f-min').max = maxK;
   $('f-benefit').innerHTML = benefit.map((b) => `<button type="button" class="chip" data-b="${esc(b)}" aria-pressed="false">${esc(b)}</button>`).join('');
 
@@ -437,6 +454,7 @@ export function initCerca(dati, stats) {
     if (STATO.regione && !regioni.includes(STATO.regione)) STATO.regione = '';
     if (STATO.area && !ORDINE_SETTORI.includes(STATO.area)) STATO.area = '';
     if (!['insieme', 'solo', 'escludi'].includes(STATO.concorsi) || !ann.some((a) => a.pubblico)) STATO.concorsi = 'insieme';
+    if (!['solo', 'escludi'].includes(STATO.protette)) STATO.protette = '';
   }
   sincronizza();
 
@@ -444,8 +462,8 @@ export function initCerca(dati, stats) {
   $('q').addEventListener('input', () => { STATO.q = $('q').value; nuovaRicerca(); });
   $('f-citta').addEventListener('change', () => { STATO.citta = $('f-citta').value; nuovaRicerca(); });
   $('f-regione').addEventListener('change', () => { STATO.regione = $('f-regione').value; STATO.citta = ''; opzioniCitta(); nuovaRicerca(); });
-  $('f-vecchi').addEventListener('change', () => { STATO.nascondiVecchi = !$('f-vecchi').checked; nuovaRicerca(); });
-  $('f-dirette').addEventListener('change', () => { STATO.soloDirette = $('f-dirette').checked; nuovaRicerca(); });
+  $('f-vecchi').addEventListener('change', () => { STATO.nascondiVecchi = !$('f-vecchi').checked; opzioniLuoghi(); nuovaRicerca(); });
+  $('f-dirette').addEventListener('change', () => { STATO.soloDirette = $('f-dirette').checked; opzioniLuoghi(); nuovaRicerca(); });
   $('f-settore').addEventListener('click', (e) => {
     const b = e.target.closest('button[data-settore]');
     if (b && !b.disabled) scegliSettore(b.dataset.settore);
@@ -457,6 +475,7 @@ export function initCerca(dati, stats) {
     const b = e.target.closest('button[data-t]');
     if (!b) return;
     STATO.tipo = b.dataset.t;
+    opzioniLuoghi();
     nuovaRicerca();
   });
   $('f-modalita').addEventListener('click', (e) => {
@@ -473,6 +492,12 @@ export function initCerca(dati, stats) {
     nuovaRicerca();
   });
   $('azzera').addEventListener('click', azzera);
+  $('f-protette').addEventListener('click', (e) => { const b = e.target.closest('button[data-p]'); if (b) { STATO.protette = b.dataset.p; opzioniLuoghi(); nuovaRicerca(); } });
+  $('nascosti').addEventListener('click', (e) => {
+    const cosa = e.target.closest('button[data-mostra]')?.dataset.mostra;
+    if (cosa === 'vecchi') { STATO.nascondiVecchi = false; $('f-vecchi').checked = true; } else if (cosa === 'stage') { STATO.tipo = 'stage'; STATO.nascondiVecchi = false; $('f-vecchi').checked = true; } else return;
+    opzioniLuoghi(); nuovaRicerca();
+  });
   $('f-concorsi').addEventListener('click', (e) => { const b = e.target.closest('button[data-c]'); if (b) scegliConcorsi(b.dataset.c); });
   $('risultati').addEventListener('click', async (e) => {
     const con = e.target.closest('button[data-concorsi]');
