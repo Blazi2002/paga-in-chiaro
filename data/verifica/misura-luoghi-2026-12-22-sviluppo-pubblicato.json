@@ -1,0 +1,13 @@
+{
+ "il": "2026-12-22T07:47:04.600Z",
+ "parte": "sviluppo",
+ "ricalcolato": false,
+ "annunci": 117,
+ "errori": 3,
+ "grezzo": 0.02564102564102564,
+ "pesato": 0.02389749693671262,
+ "perTipo": {
+  "comune sbagliato": 2,
+  "area presa come comune": 1
+ }
+}
