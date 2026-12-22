@@ -1,0 +1,246 @@
+{
+ "creato": "2026-12-22",
+ "nota": "30 annunci di agenzia sbloccati dai tre casi, a caso tra quelli mai etichettati (Christian, 22/12 08:00): etichette alla cieca prima di pubblicarli.",
+ "campione": [
+  {
+   "n": 1,
+   "id": "ezahii",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A AI BOTTALI",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-ai-bottali-370027"
+  },
+  {
+   "n": 2,
+   "id": "1lq7xju",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/ADDETTA AL MAGAZZINO 3 TURNI - CONSELVE (PD)",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoaddetta-al-magazzino-3-turni-conselve-pd-369021"
+  },
+  {
+   "n": 3,
+   "id": "1ct1nqq",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "Junior Execution Performance Engineer- Settore Aerospace",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/junior-execution-performance-engineer-settore-aerospace-366977"
+  },
+  {
+   "n": 4,
+   "id": "gbqhlo",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A SALDOCARPENTERIA JUNIOR",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-saldocarpenteria-junior-366943"
+  },
+  {
+   "n": 5,
+   "id": "1ohdfrm",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "TECNICO/A DELLA PRODUZIONE E DELLA MANUTENZIONE - ZONA POMEZIA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/tecnicoa-della-produzione-e-della-manutenzione-zona-pomezia-368899"
+  },
+  {
+   "n": 6,
+   "id": "dc5wxu",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "OPERAI-E CON E SENZA ESPERIENZA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/operaie-con-e-senza-esperienza-368291"
+  },
+  {
+   "n": 7,
+   "id": "xdzzoi",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A ALLE LINEE DI TAGLIO E GRATTUGIA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-alle-linee-di-taglio-e-grattugia-364181"
+  },
+  {
+   "n": 8,
+   "id": "lcyrh6",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "OPERATORI/TRICI SOCIO SANITARI/E RSA - MILANO CITTA'",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/operatoritrici-socio-sanitarie-rsa-milano-citta-367496"
+  },
+  {
+   "n": 9,
+   "id": "1j8gez6",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "AUTISTA CE - BILICO CISTERNA | MANSUÈ",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/autista-ce-bilico-cisterna-mansue-369281"
+  },
+  {
+   "n": 10,
+   "id": "sanlhq",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "IMPIEGATO/A AMMINISTRATIVO/A - Sostituzione Maternità",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/impiegatoa-amministrativoa-sostituzione-maternita-369020"
+  },
+  {
+   "n": 11,
+   "id": "75d5u",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "INFERMIERE/INFERMIERA PER RSA IN PROVINCIA DI NOVARA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/infermiereinfermiera-per-rsa-in-provincia-di-novara-366673"
+  },
+  {
+   "n": 12,
+   "id": "1cumfd6",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/ADDETTA RIFORNIMENTO DISTRIBUTORI AUTOMATICI",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoaddetta-rifornimento-distributori-automatici-366538"
+  },
+  {
+   "n": 13,
+   "id": "1jzgwn6",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "Addetto/A al Montaggio Meccanico",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-montaggio-meccanico-368684"
+  },
+  {
+   "n": 14,
+   "id": "3skcbg",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A TORNI CNC",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-torni-cnc-369948"
+  },
+  {
+   "n": 15,
+   "id": "owd5a6",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "OPERATORE/OPERATRICE SOCIO-SANITARIO/A PER RSA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/operatoreoperatrice-sociosanitarioa-per-rsa-368591"
+  },
+  {
+   "n": 16,
+   "id": "1jjt252",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "UN/UNA OPERAIO /OPERAIA STAMPAGGIO PLASTICA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/ununa-operaio-operaia-stampaggio-plastica-369531"
+  },
+  {
+   "n": 17,
+   "id": "ur8esc",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "Junior Industrial Planning Engineer | Space Sector",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/junior-industrial-planning-engineer-space-sector-368542"
+  },
+  {
+   "n": 18,
+   "id": "1p1hbbk",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "VERNICIATORE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/verniciatore-367758"
+  },
+  {
+   "n": 19,
+   "id": "xhd2ns",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "Pianificatore/Pianificatrice della produzione",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/pianificatorepianificatrice-della-produzione-366512"
+  },
+  {
+   "n": 20,
+   "id": "14mvqby",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A ALLA SALDATURA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-alla-saldatura-369905"
+  },
+  {
+   "n": 21,
+   "id": "89t1em",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A AL MAGAZZINO E ALLA LOGISTICA - CODROIPO (UD)",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-magazzino-e-alla-logistica-codroipo-ud-370514"
+  },
+  {
+   "n": 22,
+   "id": "rdq8ke",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "OPERATORE/TRICE SOCIOSANITARIO/A PER COMUNITA'",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/operatoretrice-sociosanitarioa-per-comunita-365787"
+  },
+  {
+   "n": 23,
+   "id": "okst42",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A MENSA | ROMA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-mensa-roma-367814"
+  },
+  {
+   "n": 24,
+   "id": "1k7425i",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTI/E VENDITA FULL TIME MILANO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettie-vendita-full-time-milano-367159"
+  },
+  {
+   "n": 25,
+   "id": "1fih5re",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A CNC",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addetto-cnc-368861"
+  },
+  {
+   "n": 26,
+   "id": "p39zp6",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "MAGAZZINIERE/A - PORTO RECANATI",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/magazzinierea-porto-recanati-an-370665"
+  },
+  {
+   "n": 27,
+   "id": "c7mqd2",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A MAGAZZINO - SETTORE PELLI",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-magazzino-settore-pelli-368994"
+  },
+  {
+   "n": 28,
+   "id": "1y0yjvw",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "SVILUPPATORE/TRICE FRONTEND - UX/UI DESIGNER",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/sviluppatoretrice-frontend-uxui-designer-370399"
+  },
+  {
+   "n": 29,
+   "id": "1usqzqq",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A AL MAGAZZINO E ALL'INVENTARIO - SETTORE PELLI",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-magazzino-e-allinventario-settore-pelli-367217"
+  },
+  {
+   "n": 30,
+   "id": "1dsb7si",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "CARRELLISTA MAGAZZINIERE/A CON PATENTE MULETTO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/carrellista-magazzinierea-con-patente-muletto-370489"
+  }
+ ]
+}
