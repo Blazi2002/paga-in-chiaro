@@ -4,7 +4,7 @@ Richiesta di Christian del 22/12/2026, 17:10. Un passo alla volta: si va avanti 
 
 Controllo di sola lettura dopo ogni passo (lo lancia Claude): workflow "Sonda fonti", comando `node scripts/controlla-dominio.mjs`. Dice il primo passo che manca.
 
-**Stato il 22/12 alle 17:15.** I nameserver di Cloudflare rispondono già. DNSSEC spento. Cloudflare ha importato i record di Aruba: `A @ 62.149.128.40`, `CNAME www → pagainchiaro.it`, `MX mx.pagainchiaro.it`. I primi due vanno sostituiti al passo 2.
+**Stato il 22/12 alle 18:35.** Cloudflare "Active" (confermato da Christian). Nameserver giusti, DNSSEC spento, nessun record pubblicato: i vecchi record di Aruba visti alle 17:15 non rispondono più. Si parte dal passo 1.
 
 ## Passo 0. Conferma di Cloudflare
 
@@ -23,7 +23,7 @@ Il record TXT resta per sempre: se si toglie, il dominio non è più verificato.
 
 Solo dopo il passo 1. In **DNS → Records**:
 
-1. **Elimina** `A @ 62.149.128.40` (il parcheggio di Aruba) e `CNAME www → pagainchiaro.it`. Non toccare gli altri: MX e TXT non danno fastidio.
+1. Se nell'elenco ci sono ancora record `A`, `AAAA` o `CNAME` con nome `@`, `pagainchiaro.it` o `www`, **eliminali** (sono i vecchi di Aruba). Non toccare TXT e MX.
 2. **Aggiungi** questi cinque, tutti con **Proxy status: DNS only** (nuvola grigia) e TTL Auto:
 
 | Type | Name | Contenuto |
