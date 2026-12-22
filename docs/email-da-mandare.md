@@ -346,3 +346,10 @@ Indra Group e Unobravo erano ancora accese sotto un secondo nome: spente il 21/1
 | Tripadvisor | 0 | vietati robot e deep link | https://tripadvisor.mediaroom.com/us-terms-of-use |
 | Docker | 0 | vietati strumenti automatici | https://www.docker.com/legal/docker-terms-use/ |
 | Burger King Italia | 59 | vietato estrarre contenuti con sistemi automatizzati | https://www.burgerking.it/terms-and-conditions |
+| TIM | 3 | vietato pubblicare o distribuire i contenuti senza consenso scritto | https://www.gruppotim.it/it/footer/note-legali.html |
+| Zurich Italia | 4 | vietato pubblicare o distribuire le pagine senza consenso scritto | https://www.zurich.it/copyright |
+| Indra | 1 | vietate distribuzione e comunicazione pubblica (avviso del sito carriere) | https://careers.indragroup.com/content/Aviso-legal_ES/?locale=es_ES |
+| Meat Crew | 4 | vietato creare un collegamento senza autorizzazione scritta | https://www.meatcrew.it/it/condizioni-generali-duso |
+| AstraZeneca Italia | non contati | il sito aziendale ci blocca (403) | https://www.astrazeneca.it/ |
+| Mastercard | non contati | il sito aziendale ci blocca (403) | https://www.mastercard.it/ |
+| Goodman | non contati | il sito aziendale ci blocca (403) | https://www.goodman.com/ |

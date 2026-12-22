@@ -3039,8 +3039,8 @@
   tos_url: "https://www.gruppotim.it/en/footer/legal-notes.html"
   tos_esito: "silente"
   tos_estratto: "divieto generico di copiare, riprodurre o distribuire i contenuti senza permesso scritto"
-  stato: "collegata"
-  decisione_manuale: "2026-12-22 | accesa | regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:24): divieto espresso di pubblicazione senza permesso scritto; le condizioni di gruppotim.it non escludono il sito delle offerte (stesso dominio): spenta finché non è chiarito"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 3
@@ -4030,8 +4030,8 @@
   tos_url: "https://www.zurich.it/copyright"
   tos_esito: "silente"
   tos_estratto: "divieto generico di riprodurre o copiare le pagine; uso personale non commerciale"
-  stato: "collegata"
-  decisione_manuale: "2026-12-22 | accesa | regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:24): divieto espresso di pubblicazione senza permesso scritto; le condizioni di zurich.com non escludono il sito delle offerte (careers.zurich.com): spenta finché non è chiarito"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 6
@@ -5824,6 +5824,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "bloccata"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12 (01:24): il sito aziendale ci blocca (403), resta fuori, niente strade alternative; da contattare dopo il lancio"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
@@ -8907,8 +8908,8 @@
   tos_url: "https://careers.indragroup.com/content/Aviso-legal_ES/?locale=es_ES"
   tos_esito: "silente"
   tos_estratto: "divieto generico di uso commerciale o distribuzione"
-  stato: "collegata"
-  decisione_manuale: "2026-12-22 | accesa | regola definitiva di Christian del 22/12 (01:03): solo una clausola generica, nessun divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci; solo fatti e link"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:24): divieto espresso di pubblicazione senza permesso scritto; l'avviso legale è del sito delle offerte e vieta distribuzione e comunicazione pubblica"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 1
@@ -13284,6 +13285,7 @@
   tos_esito: "silente"
   tos_estratto: ""
   stato: "bloccata"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12 (01:24): il sito aziendale ci blocca (403), resta fuori, niente strade alternative; da contattare dopo il lancio"
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
@@ -43292,6 +43294,7 @@
   ats: "teamtailor"
   endpoint: "tuidi-1737646222"
   stato: "in_attesa"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12 (01:24): le condizioni le legge lui, per ora resta chiusa"
   annunci_italia: 4
   note: "22/12: 5 annunci, 4 con stipendio; condizioni su iubenda.com, che vieta la lettura automatica: servono lette a mano"
   tipo_fonte: "azienda"
@@ -43429,7 +43432,8 @@
 - azienda: "lungarnocollection"
   ats: "teamtailor"
   endpoint: "lungarnocollection"
-  stato: "in_attesa"
+  stato: "bloccata"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12 (01:24): il sito aziendale ci blocca (403), resta fuori, niente strade alternative; da contattare dopo il lancio"
   annunci_italia: 28
   note: "22/12: 28 annunci su Teamtailor, 17 con stipendio, ma lungarnocollection.com risponde 403 e le condizioni d'uso non si leggono: servono lette a mano"
   tipo_fonte: "azienda"
@@ -43442,8 +43446,8 @@
   tos_url: "https://www.meatcrew.it/it/condizioni-generali-duso"
   tos_esito: "silente"
   tos_estratto: "uso personale e non commerciale; niente copia senza autorizzazione"
-  stato: "collegata"
-  decisione_manuale: "2026-12-22 | accesa | regola definitiva di Christian del 22/12 (01:03): solo una clausola generica; solo fatti e link"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | vietato creare un collegamento con il sito senza autorizzazione scritta: clausola sui link sfuggita alla rilettura del 22/12"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 4
@@ -43551,6 +43555,7 @@
   ats: "greenhouse"
   endpoint: "goodman"
   stato: "bloccata"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12 (01:24): il sito aziendale ci blocca (403), resta fuori, niente strade alternative; da contattare dopo il lancio"
   annunci_italia: 2
   note: "22/12: sito 403, condizioni non leggibili"
   tipo_fonte: "azienda"

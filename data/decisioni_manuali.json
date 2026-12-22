@@ -1274,6 +1274,69 @@
    "azione": "spenta",
    "stato": "in_attesa",
    "motivo": "regola definitiva del 22/12: le condizioni permettono (solo clausola generica), ma gli annunci sono su Workday: si leggono solo se il robots.txt lo permette (lettura del 22/12)"
+  },
+  {
+   "azienda": "TIM",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "metro di Christian del 22/12 (01:24): divieto espresso di pubblicazione senza permesso scritto; le condizioni di gruppotim.it non escludono il sito delle offerte (stesso dominio): spenta finché non è chiarito"
+  },
+  {
+   "azienda": "Zurich Italia",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "metro di Christian del 22/12 (01:24): divieto espresso di pubblicazione senza permesso scritto; le condizioni di zurich.com non escludono il sito delle offerte (careers.zurich.com): spenta finché non è chiarito"
+  },
+  {
+   "azienda": "Indra Group",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "metro di Christian del 22/12 (01:24): divieto espresso di pubblicazione senza permesso scritto; l'avviso legale è del sito delle offerte e vieta distribuzione e comunicazione pubblica"
+  },
+  {
+   "azienda": "Meat Crew",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "vietato creare un collegamento con il sito senza autorizzazione scritta: clausola sui link sfuggita alla rilettura del 22/12"
+  },
+  {
+   "azienda": "AstraZeneca Italia",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "bloccata",
+   "motivo": "decisione di Christian del 22/12 (01:24): il sito aziendale ci blocca (403), resta fuori, niente strade alternative; da contattare dopo il lancio"
+  },
+  {
+   "azienda": "Mastercard",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "bloccata",
+   "motivo": "decisione di Christian del 22/12 (01:24): il sito aziendale ci blocca (403), resta fuori, niente strade alternative; da contattare dopo il lancio"
+  },
+  {
+   "azienda": "lungarnocollection",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "bloccata",
+   "motivo": "decisione di Christian del 22/12 (01:24): il sito aziendale ci blocca (403), resta fuori, niente strade alternative; da contattare dopo il lancio"
+  },
+  {
+   "azienda": "Goodman",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "bloccata",
+   "motivo": "decisione di Christian del 22/12 (01:24): il sito aziendale ci blocca (403), resta fuori, niente strade alternative; da contattare dopo il lancio"
+  },
+  {
+   "azienda": "tuidi-1737646222",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "in_attesa",
+   "motivo": "decisione di Christian del 22/12 (01:24): le condizioni le legge lui, per ora resta chiusa"
   }
  ]
 }
