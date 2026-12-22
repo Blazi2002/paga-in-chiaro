@@ -1,0 +1,2048 @@
+{
+ "nota": "Set di riferimento per il tipo di contratto (richiesta di Christian del 22/12/2026). 250 annunci pubblicati il 21/12, estratti a caso tra quelli con la pagina salvata, etichettati alla cieca leggendo la pagina originale, senza vedere il valore del sito. Vale il contratto offerto all'inizio: 'determinato con prospettiva di indeterminato' è Determinato; stagionale, somministrazione a termine, a chiamata a termine e sostituzione sono Determinato. 'non indicato' se la pagina non lo dice. 'anche' = altre risposte accettate quando la pagina offre due contratti o non è chiara. n da 1 a 140: prima parte, usata per correggere le regole; n da 201 a 310: seconda parte, estratta ed etichettata dopo le correzioni, serve a misurare il \"dopo\" alla cieca (3 errori su 110 = 2,7%).",
+ "il": "2026-12-22",
+ "annunci": [
+  {
+   "n": 1,
+   "id": "111b2zi",
+   "titolo": "Marketplace Operations Intern (x/f/m)",
+   "azienda": "Doctolib",
+   "url": "https://jobs.ashbyhq.com/doctolib/c2ef8ded-5efb-44d2-b289-3efd69aeee3d",
+   "contratto": "Stage"
+  },
+  {
+   "n": 2,
+   "id": "xyz9o0",
+   "titolo": "Project Manager ambito Credito",
+   "azienda": "Cassa Centrale Banca",
+   "url": "https://jobs.cassacentrale.it/job/Trento-Project-Manager-ambito-Credito-38100/1405965433/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 3,
+   "id": "1e0zx4b",
+   "titolo": "H&S Expert",
+   "azienda": "Prima",
+   "url": "https://jobs.eu.lever.co/prima/fe2d6cab-4bd8-467a-8bae-c2850b083fbb",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 4,
+   "id": "yxfi4o",
+   "titolo": "Addetto/a alla Vendita (cat. protette L. 68/99) Part Time - Casale Monferrato (AL)",
+   "azienda": "Esselunga",
+   "url": "https://esselungajob.it/job/Piemonte-Addettoa-alla-Vendita-%28cat_-protette-L_-6899%29-Part-Time-Casale-Monferrato-%28AL%29/1445091733/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 5,
+   "id": "nkt7lt",
+   "titolo": "Tecnico Sicurezza sul Lavoro",
+   "azienda": "Amazon",
+   "url": "https://www.amazon.jobs/it/jobs/10502078/tecnico-sicurezza-sul-lavoro",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 6,
+   "id": "10oelon",
+   "titolo": "Addetto/a pizza Pizzikotto - Opportunità a Parma Torelli",
+   "azienda": "Cigierre",
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8872558-addetto-a-pizza-pizzikotto-opportunita-a-parma-torelli",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 7,
+   "id": "1jo2t6s",
+   "titolo": "Software Engineer III, Backend - Core Domain",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/cdbd208a-2e6f-46ab-ae46-f9edc5f1d4c1",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 8,
+   "id": "19pw57l",
+   "titolo": "Key Account Manager - Indoor Coverage Solutions (Area Centro Sud)",
+   "azienda": "INWIT",
+   "url": "https://fa-euqw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_2001/job/103",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 9,
+   "id": "gp1jn6",
+   "titolo": "MANUTENZIONE IMPIANTI TRASPORTO VERTICALE",
+   "azienda": "ATM Milano",
+   "url": "https://carriere.atm.it/job/Milano-MANUTENZIONE-IMPIANTI-TRASPORTO-VERTICALE/1349282157/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 10,
+   "id": "1qwu281",
+   "titolo": "Addetto/a Vendita appartenente alle categorie protette L.68/99",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8859275-addetto-a-vendita-appartenente-alle-categorie-protette-l-68-99",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 11,
+   "id": "1ccpo8",
+   "titolo": "Addetti/e cucina Old Wild West - Opportunità a Genova Porto Antico",
+   "azienda": "Cigierre",
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8821096-addetti-e-cucina-old-wild-west-opportunita-a-genova-porto-antico",
+   "contratto": "Apprendistato"
+  },
+  {
+   "n": 12,
+   "id": "tzo22i",
+   "titolo": "SISTEMISTA ELETTRICO",
+   "azienda": "ATM Milano",
+   "url": "https://carriere.atm.it/job/Milano-SISTEMISTA-ELETTRICO/819835602/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 13,
+   "id": "yiju92",
+   "titolo": "Business Analyst Auto",
+   "azienda": "Groupama Italia",
+   "url": "https://eocd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1001/job/346",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 14,
+   "id": "1jca9i8",
+   "titolo": "Nuova apertura UPIM - Team di vendita (Bressanone)",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8786-nuova-apertura-upim-team-di-vendita-bressanone-bressanone&language=it",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 15,
+   "id": "4nm9x6",
+   "titolo": "Senior Consultant/Manager – Business Resilience & Digital Risk - Rome",
+   "azienda": "Marsh McLennan",
+   "url": "https://careers.marsh.com/eu/en/job/R_366263/Senior-Consultant-Manager-Business-Resilience-Digital-Risk-Rome",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 16,
+   "id": "jm4h0",
+   "titolo": "Fashion Design - Ambito Grafico",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8834-fashion-design-ambito-grafico-mestre&language=it",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 17,
+   "id": "p4lfx0",
+   "titolo": "Sales Assistant UPIM (Bolzano)",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8975-sales-assistant-upim-bolzano-bolzano&language=it",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 18,
+   "id": "n2bnmc",
+   "titolo": "LLM Engineer — Post-Training (Remote - Italy)",
+   "azienda": "Everai",
+   "url": "https://jobs.ashbyhq.com/everai/ca50c750-55c2-465f-8057-270cb8d9f08f",
+   "contratto": "Partita IVA",
+   "anche": [
+    "non indicato"
+   ]
+  },
+  {
+   "n": 19,
+   "id": "rvsdyg",
+   "titolo": "Addetto Vendite (m/f/x) - Brunico (BZ)",
+   "azienda": "Aldi Italia",
+   "url": "https://carriera.aldi.it/job/1455993033",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 20,
+   "id": "3umem7",
+   "titolo": "MAGAZZINIERE ESPERTO",
+   "azienda": "Tailor&Fox",
+   "url": "https://tailorfox.teamtailor.com/jobs/8696082-magazziniere-esperto",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 21,
+   "id": "yfvae0",
+   "titolo": "Addetta/o alla Vendita reparto Idraulica, elettricità, falegnameria e giardino",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8755581-addetta-o-alla-vendita-reparto-idraulica-elettricita-falegnameria-e-giardino",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 22,
+   "id": "183g7l0",
+   "titolo": "SITE ENGINEER",
+   "azienda": "Webuild",
+   "url": "https://jobs.webuildgroup.com/job/Milan-SITE-ENGINEER/1275083001/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 23,
+   "id": "24drq0",
+   "titolo": "MAGAZZINIERE TUTTO FARE",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8902578-magazziniere-tutto-fare",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 24,
+   "id": "1l55b5c",
+   "titolo": "Design Planner",
+   "azienda": "Technoprobe",
+   "url": "https://career.technoprobe.com/job/Vimercate-Design-Planner-MB/1329840755/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 25,
+   "id": "1ogxykg",
+   "titolo": "ADDETTO/A MENSA OSPEDALIERA - PART TIME 20H",
+   "azienda": "Synergie",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-mensa-ospedaliera-part-time-20h-369344",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 26,
+   "id": "1gqxyn2",
+   "titolo": "Business Developer, Mid-market",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/8025c526-5d37-49b5-99d5-075f8990b012",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 27,
+   "id": "19jspie",
+   "titolo": "Camerieri/e Old Wild West - Opportunità a Novara",
+   "azienda": "Cigierre",
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8815463-camerieri-e-old-wild-west-opportunita-a-novara",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 28,
+   "id": "yd5ftm",
+   "titolo": "Stage Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8884698-stage-addetta-o-alla-vendita",
+   "contratto": "Stage"
+  },
+  {
+   "n": 29,
+   "id": "1tmveq8",
+   "titolo": "Medical Graduate (Sanofi Italy Graduate Skills Accelerator Programme)",
+   "azienda": "Sanofi Italia",
+   "url": "https://jobs.sanofi.com/en/job/milan/medical-graduate-sanofi-italy-graduate-skills-accelerator-programme/2649/47624450368",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 30,
+   "id": "p1dbom",
+   "titolo": "Lead AI Engineer",
+   "azienda": "Dos Design",
+   "url": "https://careers.dos.design/jobs/8082393-lead-ai-engineer",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 31,
+   "id": "11r0qj4",
+   "titolo": "Addetto Vendite (m/f/x) - Thiene (VI)",
+   "azienda": "Aldi Italia",
+   "url": "https://carriera.aldi.it/job/1437261933",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 32,
+   "id": "maxqwj",
+   "titolo": "BUYER - COMPONENTISTICA INDUSTRIALE",
+   "azienda": "Studio Santagostino",
+   "url": "https://studiosantagostino-1746448557.teamtailor.com/jobs/8666787-buyer-componentistica-industriale",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 33,
+   "id": "6rvuo",
+   "titolo": "Shift Maintenance Leader Fresystem - Caivano Plant",
+   "azienda": "Ferrero",
+   "url": "https://jobs.ferrero.com/job/Caivano-Shift-Maintenance-Leader-Fresystem-Caivano-Plant-NA/1447740233/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 34,
+   "id": "4ew7k9",
+   "titolo": "Assistente Accoglienza Cliente",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8913501-assistente-accoglienza-cliente",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 35,
+   "id": "2qxwm4",
+   "titolo": "Junior Accountant - Accounting Compliance & Reporting | Milano",
+   "azienda": "EY",
+   "url": "https://careers.ey.com/ey/job/Milano-Junior-Accountant-Accounting-Compliance-&-Reporting-Milano-20123/1429706633/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 36,
+   "id": "j8rtxo",
+   "titolo": "Addetto/a Casse",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8877863-addetto-a-casse",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 37,
+   "id": "ttdzb4",
+   "titolo": "Contabile Amministrativo",
+   "azienda": "Webuild",
+   "url": "https://jobs.webuildgroup.com/job/Bolzano-%28Bozen%29-Contabile-Amministrativo/1407537033/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 38,
+   "id": "c2jhcg",
+   "titolo": "Progettista Impianti Tecnologici | Roma o Milano",
+   "azienda": "Synergie",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/progettista-impianti-tecnologici-roma-o-milano-370300",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 39,
+   "id": "paks3q",
+   "titolo": "AUTOMATION SYSTEMS ASSET OPERATION & MAINTENANCE ANALYST",
+   "azienda": "Aeroporti di Roma",
+   "url": "https://iacrgs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/187",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 40,
+   "id": "1nlkopy",
+   "titolo": "Beauty Sales Specialist SHAKA (Mantova) - Appartenente Categorie protette Art. 1 L. 68-99",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9190-beauty-sales-specialist-shaka-mantova-appartenente-categorie-protette-art-1-l-68-99-mantova&language=it",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 41,
+   "id": "1er6p4",
+   "titolo": "Addett* vendite - VG Milano V.le Belisario",
+   "azienda": "Finiper",
+   "url": "https://lavoraconnoi.finiper.it/job/Addett-vendite-VG-Milano-V_le-Belisario/1465392033/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 42,
+   "id": "ky0uay",
+   "titolo": "First Deployment Technical Program Manager, Robotics Delivery & Packaging Innovation",
+   "azienda": "Amazon",
+   "url": "https://www.amazon.jobs/it/jobs/10450181/first-deployment-technical-program-manager-robotics-delivery-packaging-innovation",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 43,
+   "id": "sgd4k9",
+   "titolo": "Specialista recupero crediti",
+   "azienda": "Octopus Energy Italia",
+   "url": "https://jobs.lever.co/octoenergy/96703d10-e2ac-463a-ab72-537a7c0e111f",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 44,
+   "id": "izw37",
+   "titolo": "MANUTENTORE STAMPI - SETTORE GOMMA PLASTICA",
+   "azienda": "Tailor&Fox",
+   "url": "https://tailorfox.teamtailor.com/jobs/8868774-manutentore-stampi-settore-gomma-plastica",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 45,
+   "id": "xa1si5",
+   "titolo": "SPECIALISTA SVILUPPO DEL BUSINESS - SERVIZI SMART",
+   "azienda": "AGSM AIM",
+   "url": "https://fa-ewci-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/180",
+   "contratto": "Indeterminato",
+   "anche": [
+    "Apprendistato"
+   ]
+  },
+  {
+   "n": 46,
+   "id": "149kl4q",
+   "titolo": "Engenheiro Aplicação Sênior",
+   "azienda": "CNH",
+   "url": "https://join.cnh.com/job/Modena-Engenheiro-Aplica%C3%A7%C3%A3o-S%C3%AAnior/1380913555/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 47,
+   "id": "1kcnut8",
+   "titolo": "Junior Pianificazione e Coordinamento - IT e Security",
+   "azienda": "Cassa Centrale Banca",
+   "url": "https://jobs.cassacentrale.it/job/Trento-Junior-Pianificazione-e-Coordinamento-IT-e-Security-38122/1467742633/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 48,
+   "id": "1umg1s0",
+   "titolo": "Customer Planner",
+   "azienda": "Technoprobe",
+   "url": "https://career.technoprobe.com/job/Cernusco-Lombardone-Customer-Planner-LC/1381338155/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 49,
+   "id": "fo6i16",
+   "titolo": "Addetto/a Casse",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8796513-addetto-a-casse",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 50,
+   "id": "1qb2jhw",
+   "titolo": "Promoter Pet Food Monza",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7667737-promoter-pet-food-monza",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 51,
+   "id": "19jw2ns",
+   "titolo": "Junior Engineer - Categorie Protette (L. 68/99)",
+   "azienda": "Terna",
+   "url": "https://jobs.terna.it/job/Junior-Engineer-Categorie-Protette-%28L_-6899%29/824350502/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 52,
+   "id": "9gtxk0",
+   "titolo": "Addetto/a alla Vendita (cat. protette L. 68/99) Part Time - Bolzano",
+   "azienda": "Esselunga",
+   "url": "https://esselungajob.it/job/Trentino-Alto-Adige-Addettoa-alla-Vendita-%28cat_-protette-L_-6899%29-Part-Time-Bolzano/1274845401/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 53,
+   "id": "rlv6b3",
+   "titolo": "EXPORT AREA MANAGER",
+   "azienda": "Studio Santagostino",
+   "url": "https://studiosantagostino-1746448557.teamtailor.com/jobs/8436764-export-area-manager",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 54,
+   "id": "bbsp98",
+   "titolo": "Clinical Engineering Senior Specialist",
+   "azienda": "Humanitas",
+   "url": "https://jobs.humanitas.it/job/Rozzano-Clinical-Engineering-Senior-Specialist-Mila-20089/1367085057/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 55,
+   "id": "1jt6z4g",
+   "titolo": "Corporate Quality Auditing Senior Specialist",
+   "azienda": "Chiesi",
+   "url": "https://careers.chiesi.com/job/Parma-Corporate-Quality-Auditing-Senior-Specialist/1377754957/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 56,
+   "id": "eo362",
+   "titolo": "Legal Specialist",
+   "azienda": "Kampaay",
+   "url": "https://careers.kampaay.com/jobs/8859898-legal-specialist",
+   "contratto": "Stage"
+  },
+  {
+   "n": 57,
+   "id": "1hh4h9i",
+   "titolo": "Promoter PETFOOD - OSNAGO",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7571835-promoter-petfood-osnago",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 58,
+   "id": "pviwo8",
+   "titolo": "Integration & Solution Specialist - Welfare",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/d3d85586-ec5d-4611-83b7-7ea41265dfa3",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 59,
+   "id": "swbz5f",
+   "titolo": "Camerieri/e Old Wild West - Opportunità a Pavia",
+   "azienda": "Cigierre",
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8787682-camerieri-e-old-wild-west-opportunita-a-pavia",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 60,
+   "id": "1ai0asg",
+   "titolo": "Magazziniere - Categorie protette l.68/99",
+   "azienda": "Ali Professional",
+   "url": "https://apply.workable.com/aliprofessional/j/BB9CFD87BE/",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 61,
+   "id": "mhd5wo",
+   "titolo": "Senior AI Tech Consultant Enterprise Solutions - Milan | BCG Platinion",
+   "azienda": "BCG",
+   "url": "https://careers.bcg.com/global/en/job/52330/Senior-AI-Tech-Consultant-Enterprise-Solutions-Milan-BCG-Platinion",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 62,
+   "id": "9k0ntw",
+   "titolo": "Chief Technology Officer (CTO)",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/c055743f-1113-4fad-950a-f02b1bd556af",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 63,
+   "id": "14mjets",
+   "titolo": "Promoter PETFOOD - LONATE POZZOLO (VA)",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7289403-promoter-petfood-lonate-pozzolo-va",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 64,
+   "id": "du8npy",
+   "titolo": "PROFESSIONAL UFFICIO TECNICO IMPIANTI",
+   "azienda": "Aeroporti di Roma",
+   "url": "https://iacrgs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/69",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 65,
+   "id": "1pxe83",
+   "titolo": "Addetto alle pulizie appartenente alle Categorie Protette (Legge 68/99) Monza",
+   "azienda": "Equalis Cooperativa Sociale",
+   "url": "https://equalissocietacooperativasociale.teamtailor.com/jobs/8869001-addetto-alle-pulizie-appartenente-alle-categorie-protette-legge-68-99-monza",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 66,
+   "id": "1ujswda",
+   "titolo": "RESPONSABILE OPERATIONS",
+   "azienda": "Studio Santagostino",
+   "url": "https://studiosantagostino-1746448557.teamtailor.com/jobs/8674042-responsabile-operations",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 67,
+   "id": "q3yz88",
+   "titolo": "Addetti/e Vendita Bologna (Casalecchio di Reno)",
+   "azienda": "MediaWorld",
+   "url": "https://careers.mediamarktsaturn.com/MediaWorld/job/Casalecchio-Di-Reno-Addettie-Vendita-Bologna-%28Casalecchio-di-Reno%29-40033/965779901/",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 68,
+   "id": "1q2lvx2",
+   "titolo": "Stock Keeper - Corso Garibaldi Milano [New Store Opening]",
+   "azienda": "OTB",
+   "url": "https://careers.otb.net/job/Milano-Stock-Keeper-Corso-Garibaldi-Milano-New-Store-Opening/1380548957/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 69,
+   "id": "1b60phc",
+   "titolo": "Addetto/a alla Vendita Full Time - Bolzano",
+   "azienda": "Esselunga",
+   "url": "https://esselungajob.it/job/Trentino-Alto-Adige-Addettoa-alla-Vendita-Full-Time-Bolzano/1282861101/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 70,
+   "id": "1plak5x",
+   "titolo": "Senior Associate, Activation Programmatic, Italy",
+   "azienda": "WPP Media",
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5474375008",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 71,
+   "id": "qq7t0v",
+   "titolo": "Promoter PETFOOD - VINCI",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7510244-promoter-petfood-vinci",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 72,
+   "id": "6f6gwa",
+   "titolo": "Board Developer",
+   "azienda": "Méthode",
+   "url": "https://methode.breezy.hr/p/e37c3c72da8701-board-developer",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 73,
+   "id": "lv1cit",
+   "titolo": "Tecnico Sicurezza sul Lavoro",
+   "azienda": "Amazon",
+   "url": "https://www.amazon.jobs/it/jobs/10529794/tecnico-sicurezza-sul-lavoro",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 74,
+   "id": "a488hm",
+   "titolo": "MANUTENTORE E ADDETTO/A AL VERDE",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8897305-manutentore-e-addetto-a-al-verde",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 75,
+   "id": "14k9nfq",
+   "titolo": "Operatore/Operatrice",
+   "azienda": "Technoprobe",
+   "url": "https://career.technoprobe.com/job/Cernusco-Lombardone-OperatoreOperatrice-LC/994683255/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 76,
+   "id": "eld55s",
+   "titolo": "Global Sterility Assurance Lead",
+   "azienda": "Chiesi",
+   "url": "https://careers.chiesi.com/job/Parma-Global-Sterility-Assurance-Lead/1377610857/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 77,
+   "id": "1nomoe1",
+   "titolo": "Addetta/o alla Vendita reparto Decorazione, Illuminazione e Vernici",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8884768-addetta-o-alla-vendita-reparto-decorazione-illuminazione-e-vernici",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 78,
+   "id": "a0291v",
+   "titolo": "Promoter Pet food Zola Pedrosa",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8351340-promoter-pet-food-zola-pedrosa",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 79,
+   "id": "r7t61b",
+   "titolo": "Fire & Life Safety Plan Reviewer (Remote)",
+   "azienda": "Jensen Hughes",
+   "url": "https://job-boards.greenhouse.io/jensenhughes/jobs/5507766008",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 80,
+   "id": "1j1jxgw",
+   "titolo": "Manager, Legal Distributors & Emerging Markets",
+   "azienda": "Alfasigma",
+   "url": "https://jobs.alfasigma.com/job/Milano-Manager%2C-Legal-Distributors-&-Emerging-Markets/1458027233/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 81,
+   "id": "eors76",
+   "titolo": "REFERENTE REPARTO MACELLERIA - SETTORE GDO - NUOVA APERTURA TRIESTE",
+   "azienda": "Synergie",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/referente-reparto-macelleria-settore-gdo-nuova-apertura-trieste-369638",
+   "contratto": "Determinato",
+   "anche": [
+    "non indicato"
+   ]
+  },
+  {
+   "n": 82,
+   "id": "1jseaxg",
+   "titolo": "Beauty Sales Specialist SHAKA (Milano)",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8791-beauty-sales-specialist-shaka-milano-milano&language=it",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 83,
+   "id": "1i9aco4",
+   "titolo": "Addetto Pulizie (m/f/x) - Villorba (TV)",
+   "azienda": "Aldi Italia",
+   "url": "https://carriera.aldi.it/job/1445163533",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 84,
+   "id": "asw7p4",
+   "titolo": "Lead Global SME PV&LCM",
+   "azienda": "Chiesi",
+   "url": "https://careers.chiesi.com/job/Parma-Lead-Global-SME-PV&LCM/1377622957/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 85,
+   "id": "13j945k",
+   "titolo": "Media Advisor",
+   "azienda": "Digitouch",
+   "url": "https://careers.gruppodigitouch.it/jobs/8181579-media-advisor",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 86,
+   "id": "e6khss",
+   "titolo": "INTELIGÊNCIA DE NEGÓCIOS E PRECIFICAÇÃO",
+   "azienda": "CNH",
+   "url": "https://join.cnh.com/job/Torino-INTELIG%C3%8ANCIA-DE-NEG%C3%93CIOS-E-PRECIFICA%C3%87%C3%83O/1372795655/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 87,
+   "id": "1s203tg",
+   "titolo": "Senior Sales Engineer - Italy",
+   "azienda": "Zscaler",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279598007",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 88,
+   "id": "14htcen",
+   "titolo": "Partnership Manager Milan",
+   "azienda": "Adyen",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8376508",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 89,
+   "id": "1bmsiko",
+   "titolo": "Customer Service Engineer Molecular Imaging -Siciliy, Italy (m/f/d)",
+   "azienda": "Siemens Healthineers Italia",
+   "url": "https://careers.siemens-healthineers.com/global/en/job/P-102147/Customer-Service-Engineer-Molecular-Imaging-Siciliy-Italy-m-f-d",
+   "contratto": "Indeterminato",
+   "anche": [
+    "non indicato"
+   ]
+  },
+  {
+   "n": 90,
+   "id": "1al7p1c",
+   "titolo": "Lavapiatti (Categoria Protetta ex. art.1 L 68/99) - UNA HOTELS Vittoria",
+   "azienda": "Unipol",
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3195",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 91,
+   "id": "12tszd8",
+   "titolo": "Addetti/e Vendita Torino (Corso Giulio Cesare)",
+   "azienda": "MediaWorld",
+   "url": "https://careers.mediamarktsaturn.com/MediaWorld/job/Torino-Addettie-Vendita-Torino-%28Corso-Giulio-Cesare%29-10154/965680701/",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 92,
+   "id": "1qjrs8a",
+   "titolo": "It Specialist Service Desk",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8340140-it-specialist-service-desk",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 93,
+   "id": "1krc5rm",
+   "titolo": "ACCOUNTING SPECIALIST",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8539740-accounting-specialist",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 94,
+   "id": "7aigdi",
+   "titolo": "SAP Manager",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/6022eee9-feb3-4158-b65f-fb8449437cbe",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 95,
+   "id": "19ccr8r",
+   "titolo": "Jr Cloud Engineer",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8197628-jr-cloud-engineer",
+   "contratto": "Stage"
+  },
+  {
+   "n": 96,
+   "id": "iquy5y",
+   "titolo": "IT Support Technician, Ops Tech Sol Delivery, Ops Tech Sol Delivery",
+   "azienda": "Amazon",
+   "url": "https://www.amazon.jobs/it/jobs/10615908/it-support-technician-ops-tech-sol-delivery-ops-tech-sol-delivery",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 97,
+   "id": "1b4tngu",
+   "titolo": "Sales Enablement Intern (x/f/m) - Milan",
+   "azienda": "Doctolib",
+   "url": "https://jobs.ashbyhq.com/doctolib/062257db-d287-47d5-a27a-aa1ccae2dd47",
+   "contratto": "Stage"
+  },
+  {
+   "n": 98,
+   "id": "kc1gdh",
+   "titolo": "Capo Settore Supply Chain",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/6146157-capo-settore-supply-chain",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 99,
+   "id": "1cdtb3p",
+   "titolo": "SOC Analyst L1 H24",
+   "azienda": "Dpway",
+   "url": "https://lavoro.dpway.it/jobs/8890053-soc-analyst-l1-h24",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 100,
+   "id": "16wqcvy",
+   "titolo": "Growth Engineer (Milan)",
+   "azienda": "Eight Sleep",
+   "url": "https://jobs.ashbyhq.com/eightsleep/da0f9483-e9a5-4fb9-8867-1da6d03bf90c",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 101,
+   "id": "92ac9g",
+   "titolo": "Sistemista",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8570017-sistemista",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 102,
+   "id": "1jlca90",
+   "titolo": "Cost Controller",
+   "azienda": "Webuild",
+   "url": "https://jobs.webuildgroup.com/job/Bolzano-%28Bozen%29-Cost-Controller/1466878033/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 103,
+   "id": "19usehy",
+   "titolo": "GUARDIANO/A NOTTURNO",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8895331-guardiano-a-notturno",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 104,
+   "id": "isj8zj",
+   "titolo": "Process Improvement Specialist Intern - 2027",
+   "azienda": "Amazon",
+   "url": "https://www.amazon.jobs/it/jobs/10559019/process-improvement-specialist-intern-2027",
+   "contratto": "Stage"
+  },
+  {
+   "n": 105,
+   "id": "4li46q",
+   "titolo": "Addetto/a al magazzino",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8293114-addetto-a-al-magazzino",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 106,
+   "id": "gxxmju",
+   "titolo": "Stage Risorse Umane Negozio",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8747630-stage-risorse-umane-negozio",
+   "contratto": "Stage"
+  },
+  {
+   "n": 107,
+   "id": "10djdae",
+   "titolo": "Addetto/a Vendite Weekend",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8892920-addetto-a-vendite-weekend",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 108,
+   "id": "yf91oq",
+   "titolo": "Principal Tech For Financial Institutions - Milan | BCG Platinion",
+   "azienda": "BCG",
+   "url": "https://careers.bcg.com/global/en/job/58819/Principal-Tech-For-Financial-Institutions-Milan-BCG-Platinion",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 109,
+   "id": "1oohi45",
+   "titolo": "Senior Associate, Activation Search & Social, Italy",
+   "azienda": "WPP Media",
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5469670008",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 110,
+   "id": "15edc82",
+   "titolo": "Business Consultant - Riservavo cat. protette L.68/99 (Art. 1 e Art. 18)",
+   "azienda": "Lipari Consulting",
+   "url": "https://lipariconsulting.teamtailor.com/jobs/8436410-business-consultant-riservavo-cat-protette-l-68-99-art-1-e-art-18",
+   "contratto": "Indeterminato",
+   "anche": [
+    "non indicato"
+   ]
+  },
+  {
+   "n": 111,
+   "id": "36cbw8",
+   "titolo": "Addetto Vendite (m/f/x) - Rovereto, Via del Brennero (TN)",
+   "azienda": "Aldi Italia",
+   "url": "https://carriera.aldi.it/job/1465841933",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 112,
+   "id": "r83vqy",
+   "titolo": "EDUCATORE/EDUCATRICE",
+   "azienda": "Synergie",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/educatoreeducatrice-369891",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 113,
+   "id": "1ldgaf8",
+   "titolo": "Montatore elettrico trasfertista 1",
+   "azienda": "IMA",
+   "url": "https://careers.imagroup.com/job/Rimini-Montatore-elettrico-trasfertista-1-45-47923/1371421457/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 114,
+   "id": "1awqras",
+   "titolo": "Store Manager - Rom'antica - Vicenza",
+   "azienda": "Finiper",
+   "url": "https://lavoraconnoi.finiper.it/job/Store-Manager-Rom&apos;antica-Vicenza/1406915133/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 115,
+   "id": "rehqi0",
+   "titolo": "Layout Designer",
+   "azienda": "Technoprobe",
+   "url": "https://career.technoprobe.com/job/Vimercate-Layout-Designer-MB/1376300655/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 116,
+   "id": "35oigy",
+   "titolo": "Sales Assistant CROFF (Cortina)",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8813-sales-assistant-croff-cortina-cortina-d-ampezzo&language=it",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 117,
+   "id": "8l1dx8",
+   "titolo": "Addetto Vendite (m/f/x) - Milano, Via Valtellina (MI)",
+   "azienda": "Aldi Italia",
+   "url": "https://carriera.aldi.it/job/1452782033",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 118,
+   "id": "1b6ikm8",
+   "titolo": "Assistant Store Manager Rom'antica Novara",
+   "azienda": "Finiper",
+   "url": "https://lavoraconnoi.finiper.it/job/Assistant-Store-Manager-Rom&apos;antica-Novara/1447966133/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 119,
+   "id": "1fyh4gs",
+   "titolo": "Specialista Impianti Meccanici",
+   "azienda": "Humanitas",
+   "url": "https://jobs.humanitas.it/job/Rozzano-Specialista-Impianti-Meccanici-Mila-20089/1377183457/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 120,
+   "id": "hw0t0g",
+   "titolo": "Addetti/e Vendita Milano Carugate",
+   "azienda": "MediaWorld",
+   "url": "https://careers.mediamarktsaturn.com/MediaWorld/job/Carugate-Addettie-Vendita-Milano-Carugate-20061/1098496001/",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 121,
+   "id": "ic6yvz",
+   "titolo": "OPERATORE / OPERATRICE DI PRODUZIONE - PERITO MECCANICO",
+   "azienda": "Studio Santagostino",
+   "url": "https://studiosantagostino-1746448557.teamtailor.com/jobs/8802590-operatore-operatrice-di-produzione-perito-meccanico",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 122,
+   "id": "1lufl5c",
+   "titolo": "Salesforce Developer",
+   "azienda": "Pirelli",
+   "url": "https://jobs.pirelli.com/Italy-062b8d1/job/Bari-Salesforce-Developer/1456981333/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 123,
+   "id": "1kp8r0u",
+   "titolo": "Sales Assistant CROFF (Crema)",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9210-sales-assistant-croff-crema-crema&language=it",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 124,
+   "id": "1arl3e",
+   "titolo": "CREATIVE & DIGITAL STRATEGY LEAD – HEALTHCARE & PHARMA",
+   "azienda": "Studio Santagostino",
+   "url": "https://studiosantagostino-1746448557.teamtailor.com/jobs/8638307-creative-digital-strategy-lead-healthcare-pharma",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 125,
+   "id": "oabg5d",
+   "titolo": "Ambasciatore Octopus Energy",
+   "azienda": "Octopus Energy Italia",
+   "url": "https://jobs.lever.co/octoenergy/a7a4c598-621b-42f2-b6db-f405fbf10e34",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 126,
+   "id": "12g2cz2",
+   "titolo": "TERMOIDRAULICO/A",
+   "azienda": "Synergie",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/termoidraulicoa-370544",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 127,
+   "id": "97gwus",
+   "titolo": "Assistente Facility Management (m/f/x) - Oppeano (VR) - Sostituzione Maternità",
+   "azienda": "Aldi Italia",
+   "url": "https://carriera.aldi.it/job/1466616433",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 128,
+   "id": "1nua22g",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8681268-merchandiser-elettronica-di-consumo",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 129,
+   "id": "1jcd9ed",
+   "titolo": "Restaurant Manager",
+   "azienda": "Obicà Mozzarella Bar",
+   "url": "https://obicamozzarellabar.teamtailor.com/jobs/8338363-restaurant-manager",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 130,
+   "id": "1n9j114",
+   "titolo": "Data Engineer",
+   "azienda": "Pirelli",
+   "url": "https://jobs.pirelli.com/Italy-062b8d1/job/Milano-Data-Engineer/1466778333/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 131,
+   "id": "63bad4",
+   "titolo": "AI Solution Specialist",
+   "azienda": "Ferrero",
+   "url": "https://jobs.ferrero.com/job/Alba-AI-Solution-Specialist-CN/1461951233/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 132,
+   "id": "geniwq",
+   "titolo": "Guest Experience Leader",
+   "azienda": "McDonald's Italia",
+   "url": "https://careers.mcdonalds.it/guest-experience-leader/job/P8-411067-1",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 133,
+   "id": "1e8ob7m",
+   "titolo": "ADDETTO GASTRONOMIA / ADDETTA GASTRONOMIA – PART TIME 24 ORE – UDINE",
+   "azienda": "Synergie",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addetto-gastronomia-addetta-gastronomia-part-time-24-ore-udine-363146",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 134,
+   "id": "im0jrm",
+   "titolo": "HR Business Partner Intern",
+   "azienda": "Humanitas",
+   "url": "https://jobs.humanitas.it/job/Milano-HR-Business-Partner-Intern-Mila-20159/1367089657/",
+   "contratto": "Stage"
+  },
+  {
+   "n": 135,
+   "id": "mx39jt",
+   "titolo": "Senior Accountant",
+   "azienda": "Octopus Energy Italia",
+   "url": "https://jobs.lever.co/octoenergy/c1e549d5-cb3e-41ef-87c5-a2838309c1d0",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 136,
+   "id": "1q9nz29",
+   "titolo": "Specialista Junior in Salute e Sicurezza sul Lavoro - Gesta srl",
+   "azienda": "Strategic Management Partners",
+   "url": "https://strategicmanagementpartners.teamtailor.com/jobs/8766242-specialista-junior-in-salute-e-sicurezza-sul-lavoro-gesta-srl",
+   "contratto": "Indeterminato",
+   "anche": [
+    "Apprendistato"
+   ]
+  },
+  {
+   "n": 137,
+   "id": "1njdnnk",
+   "titolo": "ADDETTO/A VENDITE SETTORE ARREDAMENTO",
+   "azienda": "Synergie",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendite-settore-arredamento-369438",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 138,
+   "id": "14n07nm",
+   "titolo": "1 IMPIEGATO / IMPIEGATA AMBITO AMMINISTRAZIONE E CONTABILITÀ – POZZOLEONE (VI)",
+   "azienda": "Synergie",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/1-impiegato-impiegata-ambito-amministrazione-e-contabilita-pozzoleone-vi-370552",
+   "contratto": "Determinato",
+   "anche": [
+    "non indicato"
+   ]
+  },
+  {
+   "n": 139,
+   "id": "v6p9fo",
+   "titolo": "Area Underwriter | PMI, Professionisti ed Enti Pubblici – Lombardia Est e Triveneto Ovest",
+   "azienda": "Unipol",
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3311",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 140,
+   "id": "q17ogk",
+   "titolo": "CHEF DE RANG - EXTRA E DI SURROGA (M/F/NB)",
+   "azienda": "Accor Italia",
+   "url": "https://careers.accor.com/global/en/job/chef-de-rang-extra-e-di-surroga-m-f-nb-in-mama-shelter-lake-como-como-italy-jid-116581",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 201,
+   "id": "1ds5uea",
+   "titolo": "Responsabile di sala Old Wild West - Opportunità a Outlet Vicolungo",
+   "azienda": "Cigierre",
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8837723-responsabile-di-sala-old-wild-west-opportunita-a-outlet-vicolungo",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 202,
+   "id": "o2iezs",
+   "titolo": "Senior SAS Platform Administrator",
+   "azienda": "Intesa Sanpaolo",
+   "url": "https://jobs.intesasanpaolo.com/job/Torino-Senior-SAS-Platform-Administrator/1458815033/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 203,
+   "id": "17byul6",
+   "titolo": "IT Support Technician",
+   "azienda": "Amazon",
+   "url": "https://www.amazon.jobs/it/jobs/10611395/it-support-technician",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 204,
+   "id": "wmflo4",
+   "titolo": "Systemingenieur I",
+   "azienda": "CNH",
+   "url": "https://join.cnh.com/job/Modena-Systemingenieur-I/1381541255/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 205,
+   "id": "1fgprxc",
+   "titolo": "MANUTENZIONE ELETTRICA/ELETTROMECCANICA VEICOLI",
+   "azienda": "ATM Milano",
+   "url": "https://carriere.atm.it/job/Milano-MANUTENZIONE-ELETTRICAELETTROMECCANICA-VEICOLI/1349279657/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 206,
+   "id": "vi8fg4",
+   "titolo": "Back Office- Assistenza Tecnica",
+   "azienda": "Ali Professional",
+   "url": "https://apply.workable.com/aliprofessional/j/1544EB66D5/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 207,
+   "id": "9ejorv",
+   "titolo": "Financial Analyst Intern 2027",
+   "azienda": "Amazon",
+   "url": "https://www.amazon.jobs/it/jobs/10554505/financial-analyst-intern-2027",
+   "contratto": "Stage"
+  },
+  {
+   "n": 208,
+   "id": "1qaeahu",
+   "titolo": "Magazziniere OVS (Torino Nord)",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8971-magazziniere-ovs-torino-nord-torino&language=it",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 209,
+   "id": "zz69ji",
+   "titolo": "Senior Account Executive, Corporate Welfare",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/8f8cc48c-a4cd-42d3-83a7-e664e2af7186",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 210,
+   "id": "126tfy1",
+   "titolo": "Operations Human Resources Partner Intern (6 Months) - 2027",
+   "azienda": "Amazon",
+   "url": "https://www.amazon.jobs/it/jobs/10561398/operations-human-resources-partner-intern-6-months-2027",
+   "contratto": "Stage"
+  },
+  {
+   "n": 211,
+   "id": "1xwyx2q",
+   "titolo": "Direttore/trice di ristorante Pizzikotto - Opportunità a Casalecchio di Reno",
+   "azienda": "Cigierre",
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8890905-direttore-trice-di-ristorante-pizzikotto-opportunita-a-casalecchio-di-reno",
+   "contratto": "Determinato",
+   "anche": [
+    "Indeterminato"
+   ]
+  },
+  {
+   "n": 212,
+   "id": "1yg7q64",
+   "titolo": "Medico Cardiologo",
+   "azienda": "Humanitas",
+   "url": "https://jobs.humanitas.it/job/Torino-Medico-Cardiologo-Tori-10100/1360108457/",
+   "contratto": "non indicato",
+   "anche": [
+    "Partita IVA"
+   ]
+  },
+  {
+   "n": 213,
+   "id": "t1llka",
+   "titolo": "IT Governance Specialist",
+   "azienda": "Unipol",
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3273",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 214,
+   "id": "prd6i8",
+   "titolo": "COMMERCIALE ITALIA ED ESTERO",
+   "azienda": "Synergie",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/commerciale-italia-ed-estero-370497",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 215,
+   "id": "1pas9rj",
+   "titolo": "Responsabile di cucina Pizzikotto - Nuova Apertura Pizzikotto Modena Lido Park",
+   "azienda": "Cigierre",
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8912905-responsabile-di-cucina-pizzikotto-nuova-apertura-pizzikotto-modena-lido-park",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 216,
+   "id": "m8vb34",
+   "titolo": "Camerieri/e Old Wild West - Opportunità a Siena Toselli",
+   "azienda": "Cigierre",
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8821504-camerieri-e-old-wild-west-opportunita-a-siena-toselli",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 217,
+   "id": "f3eqhy",
+   "titolo": "Data Center Manager",
+   "azienda": "Amazon",
+   "url": "https://www.amazon.jobs/it/jobs/10500732/data-center-manager",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 218,
+   "id": "t4fue6",
+   "titolo": "Senior Consultant Digital Finance Transformation / Progetti SAP - FAAS Milano",
+   "azienda": "EY",
+   "url": "https://careers.ey.com/ey/job/Milano-Senior-Consultant-Digital-Finance-Transformation-Progetti-SAP-FAAS-Milano-20123/1444429933/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 219,
+   "id": "fchlh8",
+   "titolo": "Senior Full Stack Developer Blockchain & Digital Asset",
+   "azienda": "EY",
+   "url": "https://careers.ey.com/ey/job/Milano-Senior-Full-Stack-Developer-Blockchain-&-Digital-Asset-20123/1449887333/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 220,
+   "id": "89nczq",
+   "titolo": "Graduate Area/Shift Manager - Torino",
+   "azienda": "Amazon",
+   "url": "https://www.amazon.jobs/it/jobs/10589837/graduate-area-shift-manager-torino",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 221,
+   "id": "1fqkivq",
+   "titolo": "Product Specialist CARDIO-PED Palermo",
+   "azienda": "Recordati",
+   "url": "https://careers.recordati.com/job/Milano-Product-Specialist-CARDIO-PED-Palermo/1371163255/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 222,
+   "id": "dpzfx4",
+   "titolo": "Addetti/e Vendita Lecce",
+   "azienda": "MediaWorld",
+   "url": "https://careers.mediamarktsaturn.com/MediaWorld/job/Lecce-Addettie-Vendita-Lecce-73010/966033201/",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 223,
+   "id": "iex2dk",
+   "titolo": "Store Manager (m/f/x) - Merano (BZ)",
+   "azienda": "Aldi Italia",
+   "url": "https://carriera.aldi.it/job/1435310733",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 224,
+   "id": "1ur5fig",
+   "titolo": "Product Engineer Automatic Assembly Machine",
+   "azienda": "Technoprobe",
+   "url": "https://career.technoprobe.com/job/Cernusco-Lombardone-Product-Engineer-Automatic-Assembly-Machine-LC/1375494055/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 225,
+   "id": "wudr4a",
+   "titolo": "ADDETTO/A SUPPORTO INFORMATICO – HELP DESK",
+   "azienda": "Synergie",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-supporto-informatico-help-desk-370184",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 226,
+   "id": "inprwk",
+   "titolo": "Fresystem Warehouse Spare Parts Management Referent",
+   "azienda": "Ferrero",
+   "url": "https://jobs.ferrero.com/job/Caivano-Fresystem-Warehouse-Spare-Parts-Management-Referent-NA/1448644133/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 227,
+   "id": "10e0zx2",
+   "titolo": "Project Manager – Settore Metalmeccanico",
+   "azienda": "Synergie",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/project-manager-settore-metalmeccanico-367017",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 228,
+   "id": "18vjcc",
+   "titolo": "Sales Assistant OVS SpA (Pescara) - Appartenente Categorie protette Art. 1 L. 68-99",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9127-sales-assistant-ovs-spa-pescara-appartenente-categorie-protette-art-1-l-68-99-pescara&language=it",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 229,
+   "id": "hpw7n0",
+   "titolo": "Promoter Pet food Appiano Gentile",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8180253-promoter-pet-food-appiano-gentile",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 230,
+   "id": "mvmjys",
+   "titolo": "Tecnico Elettrico",
+   "azienda": "Ali Professional",
+   "url": "https://apply.workable.com/aliprofessional/j/B1C51A1A7D/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 231,
+   "id": "696dmo",
+   "titolo": "Junior Credit Management Analyst - fixed term",
+   "azienda": "Barilla",
+   "url": "https://jobs.barillagroup.com/job/Parma-Junior-Credit-Management-Analyst-fixed-term-Parm-Parma/1461831433/",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 232,
+   "id": "x936qo",
+   "titolo": "Addetto Vendite (m/f/x) - Gravellona Toce (VB)",
+   "azienda": "Aldi Italia",
+   "url": "https://carriera.aldi.it/job/1460627233",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 233,
+   "id": "189zk2e",
+   "titolo": "Senior Digital Signal Processing Engineer (Space Communications)",
+   "azienda": "Leaf Space",
+   "url": "https://leafspace.teamtailor.com/jobs/8167181-senior-digital-signal-processing-engineer-space-communications",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 234,
+   "id": "1k4jc6g",
+   "titolo": "CONDUCENTI CON PATENTE D E CQC PERSONE - MONZA E TREZZO",
+   "azienda": "ATM Milano",
+   "url": "https://carriere.atm.it/job/Monza-Brianza-CONDUCENTI-CON-PATENTE-D-E-CQC-PERSONE-MONZA-E-TREZZO/1349587857/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 235,
+   "id": "7co76c",
+   "titolo": "Stage Assistant Product Manager",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8820-stage-assistant-product-manager-mestre&language=it",
+   "contratto": "Stage"
+  },
+  {
+   "n": 236,
+   "id": "n2vd14",
+   "titolo": "Senior Data Scientist - Technology Consulting",
+   "azienda": "EY",
+   "url": "https://careers.ey.com/ey/job/Roma-Senior-Data-Scientist-Technology-Consulting-RM-00187/1467431233/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 237,
+   "id": "1tag4dc",
+   "titolo": "Addetto Vendite (m/f/x) - Udine (UD) - Categorie Protette (Legge 68/99)",
+   "azienda": "Aldi Italia",
+   "url": "https://carriera.aldi.it/job/1435113933",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 238,
+   "id": "8ki96k",
+   "titolo": "Team Leader - Corso Garibaldi Milano [New Store Opening]",
+   "azienda": "OTB",
+   "url": "https://careers.otb.net/job/Milano-Team-Leader-Corso-Garibaldi-Milano-New-Store-Opening/1377515157/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 239,
+   "id": "tcohxy",
+   "titolo": "Stage Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8474966-stage-addetta-o-alla-vendita",
+   "contratto": "Stage"
+  },
+  {
+   "n": 240,
+   "id": "131xpf5",
+   "titolo": "IT Support Technician, OpsTech Solution",
+   "azienda": "Amazon",
+   "url": "https://www.amazon.jobs/it/jobs/10612868/it-support-technician-opstech-solution",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 241,
+   "id": "loo2l0",
+   "titolo": "Field Service Engineer - Impianti Trattamento Acque",
+   "azienda": "Ali Professional",
+   "url": "https://apply.workable.com/aliprofessional/j/C53EEB309C/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 242,
+   "id": "in0dnt",
+   "titolo": "Senior Software Engineer - Kubernetes",
+   "azienda": "Kong",
+   "url": "https://jobs.ashbyhq.com/kong/5b396e19-e312-401b-97f3-018ea6d15980",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 243,
+   "id": "15kzd48",
+   "titolo": "Auditor Settore Beauty - ALSENO ( PC)",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8228224-auditor-settore-beauty-alseno-pc",
+   "contratto": "Determinato",
+   "anche": [
+    "non indicato"
+   ]
+  },
+  {
+   "n": 244,
+   "id": "18pf7c8",
+   "titolo": "Advertising Media Specialist",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9020-advertising-media-specialist-mestre&language=it",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 245,
+   "id": "vlkk8g",
+   "titolo": "TECNICO POSACAVI FIBRA OTTICA e PANNELLI FOTOVOLTAICI e COLONNINE ELETTRICHE - LAIVES",
+   "azienda": "Synergie",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/tecnicoa-posacavi-fibra-ottica-e-pannelli-fotovoltaici-e-colonnine-elettriche-laives-369717",
+   "contratto": "non indicato",
+   "anche": [
+    "Apprendistato"
+   ]
+  },
+  {
+   "n": 246,
+   "id": "15396jf",
+   "titolo": "Senior Python Software Engineer",
+   "azienda": "Prima",
+   "url": "https://jobs.eu.lever.co/prima/77dc9214-4ed8-470e-93b0-4de8bbb1ccc4",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 247,
+   "id": "l3n6fu",
+   "titolo": "DevSecOps e AI Security Specialist",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9187-devsecops-e-ai-security-specialist-bari&language=it",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 248,
+   "id": "1mdb5n0",
+   "titolo": "Addetti/e Vendita Bologna",
+   "azienda": "MediaWorld",
+   "url": "https://careers.mediamarktsaturn.com/MediaWorld/job/Bologna-Addettie-Vendita-Bologna-40127/965784501/",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 249,
+   "id": "3ln2w",
+   "titolo": "Software Engineer III, Backend - Business Domain",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/45744663-4768-48d1-81c9-218eb54a2027",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 250,
+   "id": "1fghz68",
+   "titolo": "Store Manager - Corso Garibaldi Milano [New Store Opening]",
+   "azienda": "OTB",
+   "url": "https://careers.otb.net/job/Milano-Store-Manager-Corso-Garibaldi-Milano-New-Store-Opening/1377513457/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 251,
+   "id": "1xeb4up",
+   "titolo": "STAGE CURRICULARE",
+   "azienda": "AGSM AIM",
+   "url": "https://fa-ewci-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/146",
+   "contratto": "Stage"
+  },
+  {
+   "n": 252,
+   "id": "1amvvr2",
+   "titolo": "Addetto/a Amministrativo/a – Ufficio Acquisti",
+   "azienda": "Nieddittas",
+   "url": "https://nieddittascpasocietacooperativa-1750148704.teamtailor.com/jobs/8656697-addetto-a-amministrativo-a-ufficio-acquisti",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 253,
+   "id": "1j2m8",
+   "titolo": "Addetto Pulizie (m/f/x) - Bibbiano (RE)",
+   "azienda": "Aldi Italia",
+   "url": "https://carriera.aldi.it/job/1461642933",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 254,
+   "id": "1ondq14",
+   "titolo": "DIS Business Operations & Program Manager",
+   "azienda": "Technoprobe",
+   "url": "https://career.technoprobe.com/job/Vimercate-DIS-Business-Operations-&-Program-Manager-MB/1376489255/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 255,
+   "id": "whc2va",
+   "titolo": "Finance Operations Specialist",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/3ba8a02f-61cb-4888-959e-44d5bbbc90e1",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 256,
+   "id": "he7kt0",
+   "titolo": "Pastry Chef de Partie (M/F/NB)",
+   "azienda": "Accor Italia",
+   "url": "https://careers.accor.com/global/en/job/pastry-chef-de-partie-m-f-nb-in-mama-shelter-lake-como-como-italy-jid-117674",
+   "contratto": "Determinato",
+   "anche": [
+    "Indeterminato"
+   ]
+  },
+  {
+   "n": 257,
+   "id": "1iz9igz",
+   "titolo": "Data Scientist (Delivery)",
+   "azienda": "Nebuly",
+   "url": "https://jobs.ashbyhq.com/nebuly/0bdde4ea-6c31-46d0-a014-1a3fac5f65d2",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 258,
+   "id": "1cos5ww",
+   "titolo": "IMPIEGATO / IMPIEGATA PROGRAMMAZIONE PRODUZIONE JUNIOR",
+   "azienda": "Synergie",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/impiegato-impiegata-programmazione-produzione-junior-370556",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 259,
+   "id": "1amy92q",
+   "titolo": "Crew multifunzione Pizzaiolo/a - Banconista - Rom'antica Ancona - PT",
+   "azienda": "Finiper",
+   "url": "https://lavoraconnoi.finiper.it/job/Crew-multifunzione-Pizzaioloa-Banconista-Rom&apos;antica-Ancona-PT/1464629233/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 260,
+   "id": "182cpfy",
+   "titolo": "Facility Manager",
+   "azienda": "Reale Mutua",
+   "url": "https://hcqt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/443",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 261,
+   "id": "17n3x2r",
+   "titolo": "Junior Prevenzione Incendi (Associate Fire Protection Engineer)",
+   "azienda": "Jensen Hughes",
+   "url": "https://job-boards.greenhouse.io/jensenhughes/jobs/5172768008",
+   "contratto": "Apprendistato"
+  },
+  {
+   "n": 262,
+   "id": "1ovl43k",
+   "titolo": "Graduate Area/Shift Manager - Veneto",
+   "azienda": "Amazon",
+   "url": "https://www.amazon.jobs/it/jobs/10589787/graduate-area-shift-manager-veneto",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 263,
+   "id": "e0jtm2",
+   "titolo": "SAP FI Specialist",
+   "azienda": "Recordati",
+   "url": "https://careers.recordati.com/job/Milano-SAP-FI-Specialist/1360653355/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 264,
+   "id": "qffci8",
+   "titolo": "LAVAPIATTI",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8902606-lavapiatti",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 265,
+   "id": "6kpyry",
+   "titolo": "Senior IT Support Specialist / IT Site Lead – Milano",
+   "azienda": "Enpal",
+   "url": "https://jobs.ashbyhq.com/enpal/4b211b2b-1788-499e-8a72-db65e25920ef",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 266,
+   "id": "1s8jae6",
+   "titolo": "Area Manager Nord Italia - Quadri elettrici Media Tensione Secondaria",
+   "azienda": "IMESA",
+   "url": "https://imesaspa.teamtailor.com/jobs/8836655-area-manager-nord-italia-quadri-elettrici-media-tensione-secondaria",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 267,
+   "id": "8eyw48",
+   "titolo": "A.S.A.- R.S.A.  \"Fondazione Richiedei\"",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/c5357298ef6201-a-s-a-r-s-a--fondazione-richiedei",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 268,
+   "id": "9knces",
+   "titolo": "Addetto Pulizie (m/f/x) - Piossasco (TO)",
+   "azienda": "Aldi Italia",
+   "url": "https://carriera.aldi.it/job/1463783133",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 269,
+   "id": "1tq18ny",
+   "titolo": "Senior Backend Software Engineer - Consumer Wealth",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/9e4676f6-b6d0-40c0-9108-a25c3f6205d3",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 270,
+   "id": "i8a350",
+   "titolo": "Senior Cyber Security Engineer",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9011-senior-cyber-security-engineer-mestre&language=it",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 271,
+   "id": "1v3o6re",
+   "titolo": "Pizzaiolo/a -PART-TIME 35h",
+   "azienda": "Obicà Mozzarella Bar",
+   "url": "https://obicamozzarellabar.teamtailor.com/jobs/8879770-pizzaiolo-a-part-time-35h",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 272,
+   "id": "qsmvvq",
+   "titolo": "Senior Consultant - Supply Chain - Procurement - Milano",
+   "azienda": "EY",
+   "url": "https://careers.ey.com/ey/job/Milano-Senior-Consultant-Supply-Chain-Procurement-Milano-20123/1432337533/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 273,
+   "id": "1x8yp97",
+   "titolo": "People & Culture Officer",
+   "azienda": "Deerns",
+   "url": "https://jobs.deerns.com/o/people-culture-officer",
+   "contratto": "non indicato",
+   "anche": [
+    "Indeterminato"
+   ]
+  },
+  {
+   "n": 274,
+   "id": "1xuzg0g",
+   "titolo": "Product Sales Expert – Hematology & Hemostasis (m/f/d) Central-Southern Italy",
+   "azienda": "Siemens Healthineers Italia",
+   "url": "https://careers.siemens-healthineers.com/global/en/job/P-101966/Product-Sales-Expert-Hematology-Hemostasis-m-f-d-Central-Southern-Italy",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 275,
+   "id": "1cw60hk",
+   "titolo": "Sales Assistant OVS (Cantù)",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9184-sales-assistant-ovs-cant%C3%B9-cantu&language=it",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 276,
+   "id": "1okl58s",
+   "titolo": "Addetto Pulizie (m/f/x) - Trieste (TS)",
+   "azienda": "Aldi Italia",
+   "url": "https://carriera.aldi.it/job/1443919433",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 277,
+   "id": "10dh9f7",
+   "titolo": "Amazon Key – Founding GTM engineer / B2B Growth marketer, Amazon Key, Amazon Key",
+   "azienda": "Amazon",
+   "url": "https://www.amazon.jobs/it/jobs/10605813/amazon-key-founding-gtm-engineer-b2b-growth-marketer-amazon-key-amazon-key",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 278,
+   "id": "kl98zx",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8910217-merchandiser-elettronica-di-consumo",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 279,
+   "id": "9ehll2",
+   "titolo": "Manager Cyber Security - Milan | BCG Platinion",
+   "azienda": "BCG",
+   "url": "https://careers.bcg.com/global/en/job/52329/Manager-Cyber-Security-Milan-BCG-Platinion",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 280,
+   "id": "1wy6ahc",
+   "titolo": "Addetti/e Vendita Napoli",
+   "azienda": "MediaWorld",
+   "url": "https://careers.mediamarktsaturn.com/MediaWorld/job/Napoli-Addettie-Vendita-Napoli-80026/1438066433/",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 281,
+   "id": "ghahtx",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8710116-merchandiser-elettronica-di-consumo",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 282,
+   "id": "h12kui",
+   "titolo": "Mechanical Designer",
+   "azienda": "Technoprobe",
+   "url": "https://career.technoprobe.com/job/Osnago-Mechanical-Designer-LC/1342597555/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 283,
+   "id": "1xy51bk",
+   "titolo": "Junior Security (Stage curricolare)",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9103-junior-security-stage-curricolare-mestre&language=it",
+   "contratto": "Stage"
+  },
+  {
+   "n": 284,
+   "id": "8xj3xo",
+   "titolo": "Supplier Development Engineer",
+   "azienda": "FAAC Technologies",
+   "url": "https://faac-group.breezy.hr/p/a86ed565505501-supplier-development-engineer",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 285,
+   "id": "58dj10",
+   "titolo": "Jr Database Administrator",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8197272-jr-database-administrator",
+   "contratto": "Stage"
+  },
+  {
+   "n": 286,
+   "id": "1twe5e",
+   "titolo": "Senior Engineering Manager - Consumer Domain",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/bbe0dade-c817-4fae-9acb-558b5b3910f3",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 287,
+   "id": "1phj698",
+   "titolo": "R&D Senior Product Owner Data Governance and Semantics",
+   "azienda": "Chiesi",
+   "url": "https://careers.chiesi.com/job/Parma-R&D-Senior-Product-Owner-Data-Governance-and-Semantics/1372972957/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 288,
+   "id": "1oi3jfi",
+   "titolo": "Store Manager Trainee OVS SpA (Trentino-Alto Adige)",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9199-store-manager-trainee-ovs-spa-trentino-alto-adige-bolzano&language=it",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 289,
+   "id": "10nfz3y",
+   "titolo": "Sales Assistant OVS SpA (Lonato del Garda) - Appartenente Categorie protette Art. 1 L. 68-99",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9191-sales-assistant-ovs-spa-lonato-del-garda-appartenente-categorie-protette-art-1-l-68-99-lonato&language=it",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 290,
+   "id": "1t51dwk",
+   "titolo": "Data Governance Project Management Specialist",
+   "azienda": "Intesa Sanpaolo",
+   "url": "https://jobs.intesasanpaolo.com/job/Torino-Data-Governance-Project-Management-Specialist/1464585233/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 291,
+   "id": "1oih5u4",
+   "titolo": "Business Analyst (Stage curriculare)",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8981-business-analyst-stage-curriculare-mestre&language=it",
+   "contratto": "Stage"
+  },
+  {
+   "n": 292,
+   "id": "1b1mdbd",
+   "titolo": "Enterprise Account Executive Italy",
+   "azienda": "Kong",
+   "url": "https://jobs.ashbyhq.com/kong/66429990-999a-416f-9765-12be0bc15768",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 293,
+   "id": "aqh915",
+   "titolo": "Solution Specialist",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8643260-solution-specialist",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 294,
+   "id": "zxa496",
+   "titolo": "Solution Consultant Teamcenter",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8726703-solution-consultant-teamcenter",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 295,
+   "id": "p7qg86",
+   "titolo": "Front Desk Agent",
+   "azienda": "Accor Italia",
+   "url": "https://careers.accor.com/global/en/job/front-desk-agent-in-novotel-milano-linate-aeroporto-milan-italy-jid-121149",
+   "contratto": "Indeterminato",
+   "anche": [
+    "non indicato"
+   ]
+  },
+  {
+   "n": 296,
+   "id": "lefre4",
+   "titolo": "Addetto/a Vendite Weekend",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8502856-addetto-a-vendite-weekend",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 297,
+   "id": "1b7sr4w",
+   "titolo": "Industrial Supply Chain Manager Balvano - Warehouse & Logistics",
+   "azienda": "Ferrero",
+   "url": "https://jobs.ferrero.com/job/Balvano-Industrial-Supply-Chain-Manager-Balvano-Warehouse-&-Logistics-PZ/1461897833/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 298,
+   "id": "1gop4nk",
+   "titolo": "Infermiere di Sala Operatoria",
+   "azienda": "Humanitas",
+   "url": "https://jobs.humanitas.it/job/Torino-Infermiere-di-Sala-Operatoria-Tori-10100/1358932657/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 299,
+   "id": "1n8fhl0",
+   "titolo": "Specialist Impianti_DG",
+   "azienda": "Anas",
+   "url": "https://careers.stradeanas.it/job/Gallicano-nel-Lazio-Specialist-Impianti_DG-Lazi/1380595655/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 300,
+   "id": "1wu387q",
+   "titolo": "MANUTENZIONE IMPIANTI TRAZIONE - RAIL DIAGNOSTICS",
+   "azienda": "ATM Milano",
+   "url": "https://carriere.atm.it/job/Milano-MANUTENZIONE-IMPIANTI-TRAZIONE-RAIL-DIAGNOSTICS/1349282757/",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 301,
+   "id": "zx9qpc",
+   "titolo": "Addetto/a al Ricevimento Merci Centro di Distribuzione - Biandrate (NO)",
+   "azienda": "Esselunga",
+   "url": "https://esselungajob.it/job/Piemonte-Addettoa-al-Ricevimento-Merci-Centro-di-Distribuzione-Biandrate-%28NO%29/1464741833/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 302,
+   "id": "rmqcg4",
+   "titolo": "AUTOMATION ENGINEER",
+   "azienda": "Studio Santagostino",
+   "url": "https://studiosantagostino-1746448557.teamtailor.com/jobs/8360651-automation-engineer",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 303,
+   "id": "17xgtmy",
+   "titolo": "Clinical Engineering Supervisor",
+   "azienda": "Humanitas",
+   "url": "https://jobs.humanitas.it/job/Rozzano-Clinical-Engineering-Supervisor-Mila-20089/1373480257/",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 304,
+   "id": "12khtkg",
+   "titolo": "Senior Microsoft System Engineer",
+   "azienda": "Objectway",
+   "url": "https://jobs.eu.lever.co/objectway/ff7d6e8e-0ade-4d19-a270-49177b3b2854",
+   "contratto": "Indeterminato"
+  },
+  {
+   "n": 305,
+   "id": "17tx0tm",
+   "titolo": "ADDETTO/A CAFFETTERIA E SERVIZIO BAR PER PUNTO RISTORO ALL'INTERNO DI UN SUPERMERCATO",
+   "azienda": "Synergie",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-caffetteria-e-servizio-bar-per-punto-ristoro-allinterno-di-un-supermercato-369027",
+   "contratto": "Determinato"
+  },
+  {
+   "n": 306,
+   "id": "jt2mq6",
+   "titolo": "Client Advisor - Corso Garibaldi Milano [New Store Opening]",
+   "azienda": "OTB",
+   "url": "https://careers.otb.net/job/Milano-Client-Advisor-Corso-Garibaldi-Milano-New-Store-Opening/1379896857/",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 307,
+   "id": "wkn0cs",
+   "titolo": "Stage Contabilità",
+   "azienda": "OVS",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8827-stage-contabilit%C3%A0-mestre&language=it",
+   "contratto": "Stage"
+  },
+  {
+   "n": 308,
+   "id": "1x5styl",
+   "titolo": "Sistemista Microsoft Azure",
+   "azienda": "Dpway",
+   "url": "https://lavoro.dpway.it/jobs/8318036-sistemista-microsoft-azure",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 309,
+   "id": "pclif9",
+   "titolo": "Site Procurement Manager, Global Procurement Organization",
+   "azienda": "Amazon",
+   "url": "https://www.amazon.jobs/it/jobs/10486078/site-procurement-manager-global-procurement-organization",
+   "contratto": "non indicato"
+  },
+  {
+   "n": 310,
+   "id": "i7al4f",
+   "titolo": "Sales Team Lead - Central Italy",
+   "azienda": "Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8305796",
+   "contratto": "non indicato"
+  }
+ ]
+}

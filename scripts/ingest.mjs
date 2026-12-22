@@ -193,6 +193,7 @@ const motivoUscita = new Map();
 // Stesso annuncio da più fonti: teniamo una sola scheda.
 // Priorità: ATS ufficiale (0) > sito dell'azienda, JobPosting o sitemap (1) > agenzia (2) > aggregatore (3).
 const ATS_UFFICIALI = new Set(['greenhouse', 'lever', 'ashby', 'workable', 'recruitee', 'smartrecruiters', 'teamtailor', 'personio', 'breezy', 'inrecruiting', 'oracle', 'successfactors', 'avature', 'amazon', 'capgemini', 'jibe']);
+const scartiStage = [];
 const priorita = (a) => (['adzuna', 'jooble'].includes(a.fonte) ? 3 : a.tramite ? 2 : ATS_UFFICIALI.has(a.fonte) ? 0 : 1);
 for (const g of grezzi) {
   let r;
@@ -204,6 +205,8 @@ for (const g of grezzi) {
   }
   if (r.scarto) {
     scarti[r.scarto] = (scarti[r.scarto] || 0) + 1;
+    // annunci con parole da stage nel titolo scartati per la cifra: si rileggono a mano (richiesta di Christian del 22/12)
+    if (/\b(?:stage|tirocin\w*|internship|intern)\b/i.test(g.titolo || '') && /plausibile|netto/.test(r.scarto)) scartiStage.push({ titolo: String(g.titolo).slice(0, 120), fonte: g._az || g.azienda || g.fonte, motivo: r.scarto, url: g.url });
     motivoUscita.set(idDi(g), `scartato: ${r.scarto}`);
     continue;
   }
@@ -395,6 +398,7 @@ writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
   robotsCambiati,
   vecchi: annunci.filter((a) => a.vecchio).length,
   scarti,
+  scartiStage,
   sospesi: sospesi.length,
   sospesiPerFonte,
   conExtra: conExtra.length,

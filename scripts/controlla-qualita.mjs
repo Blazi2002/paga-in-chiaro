@@ -1,12 +1,13 @@
 // Cancello di qualità del giro notturno (regola di Christian del 21/12/2026: "la qualità può solo salire, mai scendere";
 // docs/decisioni-operative.md). Gira dopo la lettura e la classificazione, prima di salvare e pubblicare.
 //
-// Per ogni indicatore (cifre, settori, luoghi, modalità) confronta il pubblicato di stanotte con i set di
+// Per ogni indicatore (cifre, settori, luoghi, modalità, contratto) confronta il pubblicato di stanotte con i set di
 // riferimento etichettati a mano alla cieca:
 //   cifre    — test/dati/cifre-riferimento.json (cifra, periodo, etichetta lordo/netto, da non pubblicare);
 //   settori  — test/dati/settori-riferimento.json + settori-riferimento-2.json;
 //   luoghi   — test/dati/luoghi-riferimento.json;
-//   modalità — sources/verifica/decisioni-cieco-2026-12-21.json (campo modalita).
+//   modalità — sources/verifica/decisioni-cieco-2026-12-21.json (campo modalita);
+//   contratto — test/dati/contratto-riferimento.json (richiesta di Christian del 22/12).
 // Un annuncio del set che stanotte non è pubblicato (scaduto, tolto dal tetto…) tiene il suo ultimo esito misurato
 // (data/qualita/stato.json): così il set resta fisso e il tasso si confronta con quello della notte prima.
 // Tasso = annunci sbagliati / annunci con un esito (grezzo, non pesato).
@@ -36,13 +37,13 @@ const prova = process.argv.includes('--prova');
 const FILE_SOGLIE = 'data/qualita/soglie.json';
 const FILE_STATO = 'data/qualita/stato.json';
 const FILE_ESCLUSI = 'data/qualita/esclusi.json';
-const NOMI = { cifre: 'cifre', settori: 'settori', luoghi: 'luoghi', modalita: 'modalità' };
+const NOMI = { cifre: 'cifre', settori: 'settori', luoghi: 'luoghi', modalita: 'modalità', contratto: 'contratto' };
 
 const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
 // ogni set: elenco di { id, giudica(annuncio) → { ok, tipo? } }
 export function setDiRiferimento() {
-  const sets = { cifre: [], settori: [], luoghi: [], modalita: [] };
+  const sets = { cifre: [], settori: [], luoghi: [], modalita: [], contratto: [] };
   // cifre
   const rc = leggi('test/dati/cifre-riferimento.json');
   const cc = new Map(leggi(rc.campione).campione.map((a) => [a.n, a.id]));
@@ -70,6 +71,11 @@ export function setDiRiferimento() {
     if (!d.modalita?.length || !camp.get(n)) continue;
     const giuste = d.modalita.map(norm);
     sets.modalita.push({ id: camp.get(n), giudica: (a) => (giuste.includes(norm(a.modalita)) ? { ok: true } : { ok: false, tipo: `${a.modalita || 'vuota'} invece di ${d.modalita[0]}` }) });
+  }
+  // tipo di contratto: "non indicato" quando il sito non lo mostra
+  for (const e of leggi('test/dati/contratto-riferimento.json').annunci) {
+    const giusti = [e.contratto, ...(e.anche || [])];
+    sets.contratto.push({ id: e.id, giudica: (a) => { const v = a.contratto || 'non indicato'; return giusti.includes(v) ? { ok: true } : { ok: false, tipo: `${v} invece di ${e.contratto}` }; } });
   }
   return sets;
 }

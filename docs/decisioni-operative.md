@@ -181,7 +181,8 @@ Decisa da Christian il 21/12/2026 alle 19:43.
      - cifre: 98 annunci;
      - settori: 576 annunci;
      - luoghi: 300 annunci;
-     - modalità: 96 annunci.
+     - modalità: 96 annunci;
+     - contratto: 250 annunci (dal 22/12, quinto indicatore: indeterminato, determinato, apprendistato, stage, partita IVA, non indicato).
    - Un annuncio del set che quella notte non è pubblicato tiene il suo ultimo esito, così il set resta fisso.
    - Se un tasso supera la sua soglia, il giro non salva e non pubblica: il sito resta quello del giorno prima. Si apre una segnalazione con gli annunci peggiorati.
    - Se nessun tasso supera la soglia, le soglie scendono ai tassi della notte.
@@ -193,7 +194,8 @@ Decisa da Christian il 21/12/2026 alle 19:43.
      - settori 17,4%;
      - luoghi 8,7%;
      - modalità 0%.
-   - Le soglie del lancio (cifre 2%, settori e luoghi 5%) restano gli obiettivi da raggiungere. Il cricchetto impedisce di tornare indietro.
+   - Contratto (22/12): soglia di partenza 5%, poi scende al primo tasso misurato. Prima delle correzioni il pubblicato sbagliava il 16% (40 su 250); dopo, 3 errori su 110 annunci mai visti (2,7%).
+   - Le soglie del lancio (cifre 2%, settori, luoghi e contratto 5%) restano gli obiettivi da raggiungere. Il cricchetto impedisce di tornare indietro.
 3. **Test che bloccano ogni passo indietro** (`test/cricchetto.test.js`):
    - un aumento di una soglia nella cronologia;
    - un calo del numero di test o di controlli sotto `test/minimi.json` (che a sua volta può solo salire);

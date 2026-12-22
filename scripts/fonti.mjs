@@ -85,6 +85,7 @@ export async function lever(az) {
       pubblicato: j.createdAt ? new Date(j.createdAt).toISOString() : null,
       retribuzione: s ? retribuzione(s.min, s.max, periodoDa(s.interval), s.currency) : null,
       remoto: j.workplaceType === 'remote',
+      contrattoCampo: j.categories?.commitment || null,
       ibrido: j.workplaceType === 'hybrid',
       reparto: reparto(j.categories?.department, j.categories?.team),
     };
@@ -185,6 +186,7 @@ export async function recruitee(az) {
     remoto: j.remote === true,
     ibrido: j.hybrid === true,
     reparto: reparto(j.department, j.category_code),
+    contrattoCampo: j.employment_type_code || null,
   }));
 }
 
@@ -912,6 +914,12 @@ export function salarioDaPagina(html, az) {
   return r && { ...r, origine: 'campo pagina' };
 }
 
+// "Contract Type: Permanent" scritto nella testata della pagina, fuori dalla descrizione (Chiesi, 41 annunci: 22/12)
+export function contrattoDaPagina(html) {
+  const t = htmlInTesto(String(html).replace(/<(script|style|nav|footer)[\s\S]*?<\/\1>/gi, ' ')).replace(/\s+/g, ' ');
+  return (t.match(/(?:contract type|tipologia (?:di )?contratt(?:o|uale)|tipo (?:di )?contratto)\s*:?\s*((?:tempo |a tempo |contratto (?:a tempo )?)?(?:indeterminato|determinato|permanent|fixed[- ]term|temporary contract|apprendistato|somministrazione)\b[^.;|]{0,60})/i) || [])[1] || null;
+}
+
 export function daPaginaAnnuncio(html, url, az) {
   const fonte = az.fonte || 'agenzia';
   const jp = jobPostingDa(html);
@@ -929,6 +937,7 @@ export function daPaginaAnnuncio(html, url, az) {
       ...(az.orarioDaDati && /^(?:FULL|PART)_TIME$/.test([jp.employmentType].flat().join()) ? { tempoParziale: [jp.employmentType].flat().join() === 'PART_TIME' } : {}),
       pubblicato: jp.datePosted, scade: isoOppure(jp.validThrough), retribuzione: salarioJsonLd(jp) || salarioDaPagina(html, az),
       reparto: reparto([jp.occupationalCategory].flat(), [jp.industry].flat()),
+      contrattoCampo: contrattoDaPagina(html) || (/\bpermanent\b/i.test([jp.employmentType].flat().join(' ')) ? 'permanent' : null),
     };
   }
   const md = microdatiJobPosting(html);
@@ -936,7 +945,7 @@ export function daPaginaAnnuncio(html, url, az) {
     if (!md.luogo && az.soloItalia) md.luogo = `${decodeURIComponent(url).replace(/^.*\/job\//, '').replace(/[-_/]+/g, ' ').slice(0, 80)}, Italia`;
     if (!md.luogo) md.luogo = luogoDaRegex(html, az);
     if (!md.luogo && az.luogoPredefinito) md.luogo = az.luogoPredefinito;
-    return { fonte, idEsterno: url, azienda: az.nome, url, ...md };
+    return { fonte, idEsterno: url, azienda: az.nome, url, ...md, contrattoCampo: contrattoDaPagina(html) };
   }
   // niente dati strutturati: titolo e testo della pagina
   let titolo = htmlInTesto((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || html.match(/<meta property="og:title" content="([^"]+)"/i) || [])[1] || '');

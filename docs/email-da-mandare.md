@@ -351,5 +351,5 @@ Indra Group e Unobravo erano ancora accese sotto un secondo nome: spente il 21/1
 | Indra | 1 | vietate distribuzione e comunicazione pubblica (avviso del sito carriere) | https://careers.indragroup.com/content/Aviso-legal_ES/?locale=es_ES |
 | Meat Crew | 4 | vietato creare un collegamento senza autorizzazione scritta | https://www.meatcrew.it/it/condizioni-generali-duso |
 | AstraZeneca Italia | non contati | il sito aziendale ci blocca (403) | https://www.astrazeneca.it/ |
-| Mastercard | non contati | il sito aziendale ci blocca (403) | https://www.mastercard.it/ |
-| Goodman | non contati | il sito aziendale ci blocca (403) | https://www.goodman.com/ |
+| Mastercard | non contati | il sito aziendale ci blocca (403) | https://careers.mastercard.com/us/en/ |
+| Goodman | non contati | il sito aziendale ci blocca (403) | bacheca Greenhouse "goodman" |

@@ -221,7 +221,7 @@ def main():
         tot, q_sud, q_q, come = t["dopo"], t["sud"]["quotaDopo"], t["qualificati"]["quotaDopo"], "con il tetto nuovo simulato"
     out.append("\n## Checklist del lancio\n")
     out.append(f"- [{'x' if tot >= 4000 else ' '}] Almeno 4.000 annunci verificati ({n(tot)}, {come})")
-    out.append("- [ ] Qualità sotto le soglie alla cieca (cifre 2%, settori e luoghi 5%): vedi sopra")
+    out.append("- [ ] Qualità sotto le soglie alla cieca (cifre 2%, settori, luoghi e contratto 5%): vedi sopra")
     out.append("- [ ] Cloudflare Pages, dominio e statistiche attivi: **in corso** (pagainchiaro.it comprato, in attesa di attivazione su Aruba, già su Cloudflare)")
     out.append("- [ ] Controllo indipendente su 30 annunci")
     out.append("- [ ] Giro da utente di Christian")

@@ -91,10 +91,12 @@ export const RIFERITA_TEMPO_PIENO = /\b(?:al|a|at)\s*100\s*%|full[\s-]?time equi
 // Stage o lavoro? Conta il titolo, o un rimborso basso legato a uno stage. Una frase come "programmi di internship" o
 // "anche dopo uno stage" in fondo a un annuncio di lavoro non basta (Pirelli, Chiesi, Capco: regola del 22/12).
 const PAROLA_STAGE = /\b(?:stage|stagista|stagiaire|tirocin\w*|internship|intern)\b/i;
+// "Early-Stage Sales", "Stage Manager", "Internship Program Manager": lavori veri, non stage
+export const titoloStage = (t) => PAROLA_STAGE.test(String(t || '').replace(/\b(?:early|late|mid|growth|seed|pre|post|multi|next)[- ]stage\b|\bstage[- ](?:manager|gate|technician|hand)\b|\b(?:internship|intern|stage|tirocini) (?:program(?:me|s)? )?(?:manager|coordinator|recruiter|tutor|lead)\b/gi, ' '));
 export function eStage(titolo, testo, ral = {}, { partTime = false, contesto = '' } = {}) {
   const alto = ral.a ?? ral.da ?? 0;
   // "Candidatura spontanea Stage & Entry Level" con una RAL annua: la cifra è del lavoro, non dello stage (EY)
-  if (PAROLA_STAGE.test(titolo)) return !(ral.periodo === 'anno' && alto >= 18000 && /entry[\s-]?level|apprendist/i.test(titolo));
+  if (titoloStage(titolo)) return !(ral.periodo === 'anno' && alto >= 18000 && /entry[\s-]?level|apprendist/i.test(titolo));
   if (partTime) return false;
   const basso = (ral.periodo === 'mese' && alto <= 1000) || (ral.periodo === 'anno' && alto <= 12000);
   if (ral.periodo === 'mese' && alto <= 1500 && /rimborso|indennità (?:di (?:stage|tirocinio|partecipazione))/i.test(contesto) && PAROLA_STAGE.test(`${testo} ${contesto}`)) return true;
@@ -102,19 +104,39 @@ export function eStage(titolo, testo, ral = {}, { partTime = false, contesto = '
   return basso && PAROLA_STAGE.test(t) && !/\b(?:livello|ccnl|1[34] mensilit)/i.test(contesto);
 }
 
-export function trovaContratto(testo, { stage } = {}) {
+// Tipo di contratto (indicatore del cancello dal 22/12). In ordine: stage riconosciuto; campo della fonte; riga dichiarata
+// ("Tipologia contrattuale: …"); testo. Vale il contratto offerto all'inizio: "a tempo determinato di 6 mesi, con prospettiva
+// di inserimento a tempo indeterminato" è Determinato (Aldi, 62 annunci sbagliati fino al 21/12).
+const FUTURO = /(?:prospettiv|finalizzat|possibilit|scop[oi]|obiettiv|opportunit|eventual|successiv|trasform|stabilizzazion|conferma|consolidament|passaggio|volt[oa] |mirat)(?:(?!\bdeterminato)[^.;\n]){0,90}?\bindeterminato/g;
+const DET = /(?:tempo|contratto|lavoro) determinato|determinato (?:intermittente|di \d|\(?\d)|\bfixed[- ]term|\btemporary (?:worker|contract|position|employment)|job type\W{0,4}temporary|\bsomministrazione\b|(?:contratto|inseriment\w+|assunzion\w+|lavoro|rapporto|figur\w+) stagional|\bstagionale (?:da|dal)\b|sostituzione (?:di |per )?maternit/;
+const IND = /(?:tempo|contratto) indeterminato|\bpermanent (?:contract|position|role|employment|basis|job|full)|on a permanent|full[-_ ]?time,?[-_ /]{0,3}permanent|permanent\W{0,3}full[- ]time|\bcontract(?: type)?\W{1,4}permanent|\bjob type\W{0,6}permanent|\bpermanent opportunity|staff leasing/;
+// la partita IVA dell'azienda in fondo alla pagina non è un contratto: serve una parola che la leghi al lavoro offerto
+const PIVA = /(?:\b(?:in|con|titolar\w+ di|possesso di|apertura (?:di |della )?|apri\w* (?:la )?|regime|collaborazion\w*(?: in| con| a)?|contratto(?: in| con| a|:)?|oppure|o|anche)\s+(?:partita iva|p\.?\s?iva\b))|\bfreelance|\bprefer b2b\b|\bb2b contract/;
+function contrattoIn(pezzo) {
+  let t = pezzo;
+  if (DET.test(t)) t = t.replace(FUTURO, ' ');
+  if (/apprendistato/.test(t)) return 'Apprendistato';
+  if (PIVA.test(t)) return 'Partita IVA';
+  if (/somministrazione (?:a tempo )?indeterminat/.test(t)) return 'Indeterminato';
+  const d = t.search(DET); const i = t.search(IND);
+  if (d >= 0 && (i < 0 || d < i)) return 'Determinato';
+  return i >= 0 ? 'Indeterminato' : null;
+}
+export function trovaContratto(testo, { stage, campo } = {}) {
+  if (stage === true) return 'Stage';
   const t = String(testo || '').toLowerCase()
     // "breve esperienza in stage", "non consideriamo collaborazioni con freelance": non è il contratto offerto (21/12)
     .replace(/esperienz\w*[^.;:\n]{0,30}?\b(?:stage|tirocini\w*|internship)\b/g, ' ')
-    .replace(/\bnon\s+(?:consider|accett|valut|cerch|si (?:consider|accett|valut))\w*[^.;\n]{0,60}?(?:freelance|partit[ae] iva|p\.?\s?iva)\b/g, ' ');
-  if (stage === true) return 'Stage';
-  if (/apprendistato/.test(t)) return 'Apprendistato';
-  if (stage === undefined && /tirocinio|\bstage\b|internship|\bintern\b/.test(t)) return 'Stage';
-  // "P.IVA 02895590962" in fondo alla pagina è la partita IVA dell'azienda, non il contratto
-  if (/(?:partita iva|\bp\.?\s?iva\b)(?!\s*[.:]?\s*(?:n\.?\s*)?(?:it\s*)?\d)|freelance/.test(t)) return 'Partita IVA';
-  if (/(?:tempo|contratto) indeterminato|\bpermanent\b|full[- ]time permanent/.test(t)) return 'Indeterminato';
-  if (/(?:tempo|contratto) determinato|fixed[- ]term|somministrazione/.test(t)) return 'Determinato';
-  return null;
+    .replace(/\bnon\s+(?:consider|accett|valut|cerch|si (?:consider|accett|valut))\w*[^.;\n]{0,60}?(?:freelance|partit[ae] iva|p\.?\s?iva)\b/g, ' ')
+    // "assicurazione sanitaria, una volta ottenuto un contratto a tempo indeterminato": è un benefit futuro (OVS, sede: 22/12)
+    .replace(/una volta (?:ottenut|raggiunt|firmat|conferm)[^.;\n]{0,50}\bindeterminato/g, ' ')
+    // il banco di un bar e l'attività dell'agenzia non sono un contratto (Finiper, Synergie: 22/12)
+    .replace(/banco (?:di )?somministrazione|somministrazione (?:di|e vendita|al pubblico)\s*(?:di\s+)?(?:alimenti|bevande|cib|farmac|terapi|past)?\w*|somministrazione, (?:ricerca|selezione)/g, (m) => (/somministrazione di (?!alimenti|bevande|cib|farmac|terapi|past)/.test(m) ? m : ' '));
+  if (campo) { const v = String(campo).toLowerCase().replace(/_/g, ' '); const c = contrattoIn(` contract type: ${v} `) || contrattoIn(`contratto ${v}`); if (c) return c; }
+  const riga = t.match(/(?:tipologia (?:di )?(?:contratt\w*|offerta)|tipo (?:di )?contratto|contract type|tipo di impiego|contratto(?: di lavoro)?)\s*:\s*([^\n]{3,160})/);
+  if (riga) { const c = contrattoIn(`contratto ${riga[1]}`); if (c) return c; }
+  if (stage === undefined && !/apprendistato/.test(t) && /tirocinio|\bstage\b|internship|\bintern\b/.test(t)) return 'Stage';
+  return contrattoIn(t);
 }
 
 const AREE = [

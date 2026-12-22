@@ -33,3 +33,14 @@ test('"Stage & Entry Level" con una RAL annua: la cifra è del lavoro, non dello
   assert.equal(a.stage, false);
   assert.equal(a.contratto, 'Apprendistato');
 });
+
+test('lavori con "stage" in inglese o che gestiscono stage non sono stage; il posto in Francia si scarta', () => {
+  const testo = 'Retribuzione annua lorda: 50.000 €. Contratto a tempo indeterminato.';
+  for (const t of ['Account Executive Early-Stage Startups', 'Internship Program Manager', 'Stage Manager']) {
+    const a = leggi(t, testo);
+    assert.ok(a, t);
+    assert.equal(a.stage, false, t);
+  }
+  assert.equal(normalizza({ ...base, titolo: 'Stage Marketing', testo }).scarto, 'cifra non plausibile');
+  assert.equal(normalizza({ ...base, titolo: 'Chef de cuisine - Giverny (Francia) + alloggio', testo }).scarto, 'fuori Italia (lo dice il titolo)');
+});

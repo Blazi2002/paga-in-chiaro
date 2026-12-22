@@ -3,7 +3,7 @@
 
 import { analizza } from './analyzer.js';
 import { CCNL } from './ccnl.js';
-import { trovaBenefit, trovaModalita, trovaContratto, eStage, inItalia, annuo, entita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO, categorieProtette, minimoDelContratto } from './extract.js';
+import { trovaBenefit, trovaModalita, trovaContratto, eStage, titoloStage, inItalia, annuo, entita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO, categorieProtette, minimoDelContratto } from './extract.js';
 import { trovaSettore } from './settori.js';
 import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from './competenze.js';
 import { trovaLuogo, luogoDalTesto, scegliLuogo } from './geo.js';
@@ -77,6 +77,8 @@ const TITOLO_ESTERO = [
   new RegExp(`(?:remote|based in|located in)\\s*[-–:,]?\\s*(?:${PAESI_TITOLO})\\b`, 'i'),
   /españa|deutschland|österreich|sverige|nederland|polska|türkiye/i,
   // città estera tra parentesi in fondo al titolo: "BDR | Italian Market (Barcelona)" (verifica del 19/12)
+  // paese tra parentesi: "Chef de cuisine - Obicà Giverny (Francia)" (22/12)
+  /\((?:francia|france|spagna|spain|germania|germany|svizzera|switzerland|austria|belgio|belgium|olanda|paesi bassi|regno unito|uk|portogallo|portugal|grecia|greece|croazia|slovenia|lussemburgo|irlanda|ireland)\)/i,
   /\((?:barcelona|madrid|paris|london|berlin|lisbon|lisboa|dublin|amsterdam|munich|münchen|zurich|zürich|vienna|wien|warsaw|prague|praha)\)\s*$/i,
 ];
 // "Solutions Consultant - Spain (Remote)", "Visual Merchandiser Zona Suroeste España": il posto è all'estero.
@@ -181,7 +183,7 @@ export function normalizza(grezzo) {
   const annuaDa = annuo(ral.da ?? ral.a, ral.periodo, mens);
   const annuaA = annuo(ral.a ?? ral.da, ral.periodo, mens);
   if (!annuaDa || annuaDa < 6000 || annuaA > 500000) return { scarto: 'cifra non plausibile' };
-  if (/\b(stage|tirocini[oa]|internship|intern)\b/i.test(g.titolo) && annuaDa > 40000) return { scarto: 'cifra non plausibile' };
+  if (titoloStage(g.titolo) && annuaDa > 40000) return { scarto: 'cifra non plausibile' };
   // Sopra i 150.000 € teniamo la cifra solo per ruoli di vertice: sotto, è quasi sempre un errore
   // (30.000 moltiplicato per 12, un range in dollari, uno zero di troppo).
   // vale per tutte le fonti: anche i siti delle agenzie a volte sbagliano uno zero (es. 250.000 € per un autista)
@@ -224,7 +226,7 @@ export function normalizza(grezzo) {
       regione: posto?.regione ?? null,
       luogo: remoto && !posto?.comune ? 'Italia (remoto)' : g.luogo,
       modalita: remoto && !SEDE_FISICA.has(settore) ? 'Da remoto' : trovaModalita(tutto, { remotoNelLuogo: /\(\s*(?:remote|remoto|da remoto)\s*\)/i.test(String(g.luogo || '')), remoto: g.remoto, ibrido: g.ibrido, campo: g.modalitaCampo }, { sedeFisica: SEDE_FISICA.has(settore) }),
-      contratto: trovaContratto(tutto, { stage }),
+      contratto: trovaContratto(tutto, { stage, campo: g.contrattoCampo }),
       partTime,
       stage,
       ...(categorieProtette(g.titolo, testo) ? { protette: true } : {}),
