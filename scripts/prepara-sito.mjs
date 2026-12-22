@@ -31,6 +31,9 @@ export function preparaSito(dest = '_site') {
 }
 
 if (process.argv[1]?.endsWith('prepara-sito.mjs')) {
+  const { togliSpente } = await import('./togli-spente.mjs');
+  const tolti = togliSpente();
+  if (tolti) console.log(`tolti ${tolti} annunci di fonti spente`);
   const c = preparaSito(process.argv[2] || '_site');
   const n = (d) => readdirSync(d, { recursive: true }).length;
   console.log(`sito pronto in ${process.argv[2] || '_site'}: ${c.join(', ')} (${n(process.argv[2] || '_site')} voci)`);
