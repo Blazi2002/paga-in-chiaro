@@ -24,9 +24,56 @@ Da fare insieme a Cloudflare Pages, entro il 12/1. Richiesta di Christian del 22
 - **Vecchi indirizzi github.io**: rinvio con scripts/prepara-rinvio.mjs, già pronto.
 - **Minuti di Actions, segreti, token, cron-job.org**: vedi docs/piano-traffico-e-statistiche.md e docs/decisioni-operative.md.
 
-## Da decidere
+## Cloudflare: cosa spegnere quando si accende
 
-- **Cloudflare Web Analytics** (approvato il 21/12) aggiunge alle pagine uno script di Cloudflare: è una richiesta verso un server esterno, contro la regola del 22/12, 20:23. Alternativa: solo le statistiche del server di Cloudflare, senza script. Decide Christian prima dell'attivazione.
+Deciso da Christian il 22/12, 20:50: solo le statistiche del server, nessuno script. Fino all'attivazione il proxy è spento e Cloudflare non tocca il sito (controllato il 22/12: risponde GitHub, nessuno script).
+
+| Funzione | Stato di partenza | Cosa fare |
+|---|---|---|
+| Web Analytics (script beacon.min.js) | accesa da sola sui domini gratuiti con il proxy; di solito esclude i visitatori UE | Web Analytics → Manage site → **Disable**. Nel progetto Pages, scheda Metrics: non premere mai Enable |
+| Network Error Logging (il browser manda a Cloudflare gli errori di rete) | accesa nei piani gratuiti | Network → Network Error Logging → spento |
+| Email Address Obfuscation (script email-decode) | accesa da sola | Security → Settings → spento |
+| Bot Fight Mode (script di rilevamento, non disattivabile se la funzione è accesa) | spento | lasciarlo spento |
+| Rocket Loader, Zaraz | spenti | lasciarli spenti |
+
+I nomi dei menu si ricontrollano quel giorno.
+
+**Difese già attive** (22/12): ogni pagina ha una regola (Content-Security-Policy) con cui il browser rifiuta tutto ciò che non sta sul sito, anche uno script aggiunto da Cloudflare. Un test controlla ogni pagina pubblicata.
+
+**Controllo subito dopo l'accensione e il giorno dopo**: workflow "Sonda fonti", comando `node scripts/controlla-cloudflare.mjs`. Confronta la pagina servita con quella pubblicata, la apre in Chrome e segnala script inseriti, errori di rete e cookie. Finché non dice "tutto pulito" il passaggio non è finito. Parte dagli Stati Uniti, dove lo script verrebbe inserito.
+
+**Da verificare con Cloudflare Pages:** /privacy.html e /note-legali.html potrebbero rimandare agli indirizzi senza ".html": in quel caso si aggiornano canonical, sitemap e link.
+
+## Statistiche: cosa si vede nel piano gratuito
+
+- **Pannello**: richieste, traffico, visitatori unici, primi cinque paesi. Contano anche bot e minacce.
+- **Pagine più visitate**: non nel pannello. Con l'API di Cloudflare i percorsi risultano leggibili anche nel piano gratuito, per 30 giorni (da confermare all'attivazione).
+- **Siti di provenienza**: no. Il campo è rifiutato nel piano gratuito.
+
+**Proposta per la provenienza (in attesa del sì di Christian): un indirizzo breve per canale.**
+
+| Canale | Indirizzo |
+|---|---|
+| Reddit | pagainchiaro.it/da/reddit |
+| LinkedIn | pagainchiaro.it/da/linkedin |
+| Giornali | pagainchiaro.it/da/ più il nome della testata |
+
+- L'indirizzo rimanda subito alla home (302, senza cache), quindi chi copia il link dalla barra copia quello pulito.
+- È uguale per tutti quelli che arrivano da quel canale: nessun codice personale, nessun cookie, nessun dato in più.
+- Si contano le richieste a quell'indirizzo, togliendo i bot che si dichiarano (LinkedIn e Reddit aprono il link per l'anteprima). È una stima: chi arriva senza usare il link non si conta.
+- Serve un token di Cloudflare con la sola lettura delle statistiche, creato da Christian e messo nei secret come `CLOUDFLARE_ANALYTICS_TOKEN`. Il report della sera aggiunge una riga.
+- Sitemap e robots.txt: gli indirizzi /da/ restano fuori.
+
+## Testo per la pagina privacy (si pubblica nel momento in cui si accende Cloudflare, non prima)
+
+Oggi il sito sta su GitHub Pages e non ha statistiche: la pagina attuale è vera e resta così. All'accensione il primo punto diventa:
+
+> **Niente account, niente tracciamento**
+> Per usare Paga in chiaro non serve registrarsi. Il sito non usa cookie e non mette strumenti di statistica nelle pagine: non caricano nulla da altri servizi.
+>
+> **Conteggio delle visite.** Il sito è distribuito da Cloudflare, che per consegnare le pagine e proteggerle riceve, come ogni server, l'indirizzo IP, la pagina richiesta, l'ora e il tipo di browser. Noi usiamo solo i totali: quante richieste e quanti visitatori, da quali paesi e quali pagine. Alcuni link che pubblichiamo (per esempio pagainchiaro.it/da/reddit) servono a contare quante persone arrivano da un canale: sono uguali per tutti e non identificano nessuno. Cloudflare conserva questi dati per circa 31 giorni. Nella parte dedicata alla sicurezza può mostrarci anche l'indirizzo IP di una richiesta: lo guardiamo solo in caso di attacco, non lo salviamo e non lo colleghiamo ad altro.
+
+La frase sui link va tolta se la proposta non passa. Prima di pubblicare si confronta il testo con quello che il pannello mostra davvero.
 
 ## Controllo finale
 

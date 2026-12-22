@@ -50,6 +50,8 @@ Preparato il 21/12/2026. **Approvato da Christian il 21/12: Cloudflare Pages + C
 
 ## Statistiche delle visite (senza cookie, senza banner)
 
+> **Deciso da Christian il 22/12/2026, 20:50:** solo le statistiche del server di Cloudflare, nessuno script. Questa sezione resta come storia. Vale docs/passaggio-repo-privato.md.
+
 | | Cloudflare Web Analytics | GoatCounter | Plausible |
 |---|---|---|---|
 | Costo | Gratis, senza limite di traffico | Gratis per uso non commerciale e traffico "ragionevole"; uso commerciale a pagamento (prezzo da verificare sul sito al momento dell'attivazione) | Nessun piano gratuito: 9 $ al mese fino a 10.000 pagine viste, 19 $ fino a 100.000 |

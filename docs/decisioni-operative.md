@@ -391,3 +391,5 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - **Nessuna richiesta verso server esterni.** Carattere, lettore PDF e icone stanno sul sito. C'è un test che lo controlla.
 - **Icona e immagine per le condivisioni** nello stile del sito (`scripts/immagini/genera.py`).
 - **Repo privato**: l'elenco di cosa cambia è in docs/passaggio-repo-privato.md. "Segnala la tua azienda" passa all'email.
+- **Statistiche** (22/12, 20:50): solo quelle del server di Cloudflare, senza script. All'accensione del proxy si spengono gli script che Cloudflare inserisce da solo e si controlla il sito servito. La pagina privacy cambia in quel momento, con quello che si raccoglie davvero.
+- **Google Search Console** verificata e sitemap inviata il 22/12: il passaggio al dominio è chiuso.

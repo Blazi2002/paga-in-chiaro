@@ -152,3 +152,34 @@ test('nessuna richiesta verso server esterni: carattere, pdf.js e icone stanno s
   assert.ok(statSync('assets/condivisione.png').size < 300000);
   assert.ok(existsSync('assets/font/LICENZA-Archivo-OFL.txt') && existsSync('assets/pdfjs/LICENZA-pdfjs-Apache-2.0.txt'));
 });
+
+test('nessuna pagina del sito può caricare qualcosa da un server esterno (Christian, 22/12, 20:50): vale per ogni pagina, anche futura', async () => {
+  const { preparaSito } = await import('../scripts/prepara-sito.mjs');
+  const { mkdtempSync, readdirSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { esterniIn, politica } = await import('../scripts/esterni.mjs');
+  const dir = mkdtempSync(join(tmpdir(), 'sito-')); preparaSito(dir);
+  const tutti = readdirSync(dir, { recursive: true }).map(String);
+  const pagine = tutti.filter((f) => f.endsWith('.html')); assert.ok(pagine.length >= 3);
+  for (const f of pagine) {
+    const h = readFileSync(join(dir, f), 'utf8');
+    assert.deepEqual(esterniIn(h), [], f);
+    // la regola scritta nella pagina: il browser stesso rifiuta tutto ciò che non sta sul sito, anche uno script aggiunto da altri
+    const p = politica(h); assert.ok(p, `${f}: manca la Content-Security-Policy`);
+    assert.equal(p['default-src'], "'self'", f);
+    for (const [k, v] of Object.entries(p)) assert.match(v, /^(?:'self'|'none')(?: 'unsafe-inline'| data:)*$/, `${f}: ${k} ${v}`);
+  }
+  for (const f of tutti.filter((x) => x.endsWith('.css') || x.endsWith('.svg'))) assert.deepEqual(esterniIn(readFileSync(join(dir, f), 'utf8')), [], f);
+  // il controllo vede davvero i casi vietati
+  for (const x of ['<script src="https://static.cloudflareinsights.com/beacon.min.js"></script>', "<script defer src='//cdn.esempio.it/a.js'></script>", '<link rel="preconnect" href="https://fonts.gstatic.com">', '<img src=https://esempio.it/p.gif>', '<style>@import "https://esempio.it/a.css";</style>', '<style>a{background:url(//esempio.it/a.png)}</style>', '<img srcset="https://esempio.it/a.png 2x">', '<iframe src="https://esempio.it"></iframe>']) assert.equal(esterniIn(x).length, 1, x);
+  assert.deepEqual(esterniIn('<a href="https://www.inpa.gov.it">inPA</a><link rel="canonical" href="https://pagainchiaro.it/">'), []); // un link da cliccare non carica niente
+});
+
+test('controllo dopo il proxy di Cloudflare: vede script inseriti, pagina cambiata, segnalazione degli errori di rete e cookie', async () => {
+  const { esito } = await import('../scripts/controlla-cloudflare.mjs');
+  const nostro = '<html><body><p>Ciao</p></body></html>';
+  assert.deepEqual(esito({ servito: nostro, nostro, intestazioni: { server: 'cloudflare' } }), []);
+  const p = esito({ servito: nostro.replace('</body>', '<script defer src="https://static.cloudflareinsights.com/beacon.min.js"></script></body>'), nostro, intestazioni: { nel: '{"report_to":"cf-nel"}', 'set-cookie': '__cf_bm=x' } });
+  assert.equal(p.length, 5, p.join('; '));
+  assert.match(esito({ servito: nostro, nostro, aperto: '<script src="/cdn-cgi/challenge-platform/scripts/jsd/main.js"></script>' })[0], /cdn-cgi/);
+});
