@@ -6,7 +6,7 @@ import { nomeCompetenza, COMPETENZE } from './competenze.js';
 
 // parole scritte unite, staccate o con il trattino
 const COMPOSTE = [[/\bfull ?stack\b/g, 'fullstack'], [/\bback ?end\b/g, 'backend'], [/\bfront ?end\b/g, 'frontend'], [/\bcyber ?security\b/g, 'cybersecurity'], [/\bhelp ?desk\b/g, 'helpdesk'], [/\be ?commerce\b/g, 'ecommerce'], [/\bdev ?ops\b/g, 'devops'],
-  [/\bsys ?admin\b/g, 'sysadmin'], [/\bpre ?sales\b/g, 'presales'], [/\bpart ?time\b/g, 'parttime'], [/\bfull ?time\b/g, 'fulltime'], [/\bpen ?test(er|ing)?\b/g, 'pentest$1'], [/\bnode ?js\b/g, 'nodejs'], [/\bfoto ?voltaic/g, 'fotovoltaic'], [/\bsmart ?working\b/g, 'smartworking']];
+  [/\bsys ?admin\b/g, 'sysadmin'], [/\bpre ?sales\b/g, 'presales'], [/\bpart ?time\b/g, 'parttime'], [/\bfull ?time\b/g, 'fulltime'], [/\bpen ?test(er|ing)?\b/g, 'pentest$1'], [/\bnode ?js\b/g, 'nodejs'], [/\bbusiness develop(?:er|ment)\b/g, 'business bizdev'], [/\bfoto ?voltaic/g, 'fotovoltaic'], [/\bsmart ?working\b/g, 'smartworking']];
 // abbreviazioni comuni nei titoli e in chi cerca
 const ABBREVIAZIONI = { ing: 'ingegnere', eng: 'engineer', resp: 'responsabile', amm: 'amministrativo', mgr: 'manager', sr: 'senior', jr: 'junior', dev: 'developer', spec: 'specialist', prog: 'progettista', comm: 'commerciale', hs: 'hse', ehs: 'hse', 'magazz': 'magazziniere' };
 // "AI" è l'intelligenza artificiale, "ai" nelle frasi italiane no ("addetto ai banchi"): nei titoli decide la maiuscola, in chi cerca vale sempre
@@ -139,6 +139,7 @@ export function interpreta(q, R) {
     if (R.citta.has(f)) o.citta = R.citta.get(f); else if (R.regioni.has(f)) o.regione = R.regioni.get(f); else continue;
     parole.splice(i, n); break luogo;
   }
+  o.senzaLuogo = parole.join(' ').replace(/genai/g, 'AI').replace(/cplusplus/g, 'C++').replace(/csharp/g, 'C#').replace(/dotnet/g, '.NET').replace(/rnd/g, 'R&D');
   let w = parole.filter((x) => !VUOTE.has(x)).map((x) => ABBREVIAZIONI[x] || x);
   // parole sconosciute: inizio di una parola che si sta scrivendo, poi errore di battitura (anche nel nome di una città)
   w = w.map((x, i) => {
