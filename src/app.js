@@ -16,11 +16,12 @@ async function caricaDati() {
   return { dati: { ...d, annunci: [...d.annunci, ...preparaConcorsi(c)] }, stats: s };
 }
 
+// una vista per indirizzo: #controlla, e le sezioni che hanno la loro parte nella pagina
 function vista() {
-  const controlla = location.hash === '#controlla';
-  $('vista-cerca').hidden = controlla;
-  $('vista-controlla').hidden = !controlla;
-  for (const a of document.querySelectorAll('nav a')) a.setAttribute('aria-current', (a.getAttribute('href') === '#controlla') === controlla ? 'page' : 'false');
+  const v = location.hash.slice(1); const ora = $(`vista-${v}`) ? v : 'cerca';
+  for (const x of document.querySelectorAll('[id^="vista-"]')) x.hidden = x.id !== `vista-${ora}`;
+  for (const a of document.querySelectorAll('nav a')) a.setAttribute('aria-current', a.getAttribute('href').slice(1) === (ora === 'cerca' ? '' : ora) ? 'page' : 'false');
+  document.dispatchEvent(new CustomEvent('vista', { detail: ora }));
 }
 
 async function avvia() {

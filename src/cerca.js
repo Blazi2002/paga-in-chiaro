@@ -1,6 +1,6 @@
 // Sezione "Cerca lavoro": elenco filtrabile di annunci, tutti con la RAL.
 import { $, esc, euro, kappa, quanto, dataLunga, salva, carica, numero } from './ui.js';
-import { preparaRicerca, interpreta, cerca, ruoliSimili, senzaIgnote, leggiLuogo, FUORI_TITOLO } from './ricerca.js';
+import { preparaRicerca, interpreta, cerca, ruoliSimili, senzaIgnote, leggiLuogo, pertinenza, FUORI_TITOLO } from './ricerca.js';
 import { ORDINE_SETTORI } from './settori.js';
 import { passaFondo, perData, anteprimaDi, composizione, vecchiInFondo } from './filtri.js';
 import { lavoriPrima, senzaConcorsi, schedaConcorso, inRegione, inCitta } from './concorsi.js';
@@ -11,7 +11,7 @@ import { leggiFileCv, disegnaPannello, ricordaProfilo, profiloRicordato, profilo
 const REPO = 'https://github.com/Blazi2002/paga-in-chiaro';
 
 let DATI = { annunci: [] };
-let STATO = { tipo: 'lavoro', q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: 'recenti', escludiVecchi: false, soloDirette: false, concorsi: 'insieme', protette: '' };
+let STATO = { tipo: 'lavoro', q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: '', escludiVecchi: false, soloDirette: false, concorsi: 'insieme', protette: '' };
 // "Solo aziende dirette": fuori gli annunci pubblicati tramite un'agenzia per il lavoro o di selezione
 export { passaDirette } from './filtri.js';
 const aperti = new Set();
@@ -86,7 +86,7 @@ export function scheda(a, conSettore = false) {
   const badge = m ? `<p class="match ${m.p >= 75 ? 'alto' : m.p >= 50 ? 'medio' : 'basso'}" title="Quanto l’annuncio fa per te"><b>${m.p}%</b><span>match</span></p>` : '';
   return `<article class="job${aperto ? ' open' : ''}${m ? ' con-match' : ''}" data-id="${esc(a.id)}">
     ${badge}
-    <p class="ral"><mark class="ev">${esc(c.testo)}</mark>${a.extra ? ' <span class="extra" title="Oltre alla cifra fissa l’annuncio prevede un bonus o una parte variabile">+ variabile</span>' : ''}</p>
+    <p class="ral${c.testo.length > 10 ? ' lunga' : ''}"><mark class="ev">${esc(c.testo)}</mark>${a.extra ? ' <span class="extra" title="Oltre alla cifra fissa l’annuncio prevede un bonus o una parte variabile">+ variabile</span>' : ''}</p>
     <p class="ral-sub">${esc(c.sotto)}</p>
     ${conSettore && a.area ? `<p class="set-tag">${esc(a.area)}</p>` : ''}
     <h3>${esc(a.titolo)}</h3>
@@ -140,9 +140,12 @@ export function conLuogo(stato, o) {
   if (o.citta) { s.citta = o.citta; s.regione = ''; } else if (o.regione) { s.regione = o.regione; s.citta = ''; }
   if (o.modalita) s.modalita = o.modalita;
   if (o.stage) s.tipo = 'stage';
+  if (o.min) s.min = o.min;
   return s;
 }
 const statoOra = () => STATO;
+// Ordine: quello scelto; se non si è scelto niente, "Più adatti" quando si cerca un ruolo o una parola, altrimenti "Più recenti"
+export const ordineOra = (s, o) => (['match', 'ral', 'recenti'].includes(s.ordine) ? s.ordine : o?.condizioni.length ? 'adatti' : 'recenti');
 const cercaStage = () => conLuogo(STATO, capito(STATO.q)).tipo === 'stage'; // scelto nei filtri o scritto nella ricerca ("stage marketing")
 let LIVELLI = null; // annuncio → quanto risponde alla ricerca; null senza parole da cercare
 function filtra(conSettore = true, scelto = statoOra(), o = capito(scelto.q)) {
@@ -167,6 +170,11 @@ function filtra(conSettore = true, scelto = statoOra(), o = capito(scelto.q)) {
     const vicino = (a) => (a.citta && a.citta === PROFILO.citta ? 2 : a.regione && a.regione === PROFILO.regione ? 1 : 0);
     lista.sort((x, y) => y._match.p - x._match.p || vicino(y) - vicino(x) || (y.ralAnnua.da + y.ralAnnua.a) - (x.ralAnnua.da + x.ralAnnua.a));
   } else if (STATO.ordine === 'ral') lista.sort((x, y) => (y.ralAnnua.da + y.ralAnnua.a) - (x.ralAnnua.da + x.ralAnnua.a));
+  else if (LIVELLI && ordineOra(scelto, o) === 'adatti') {
+    // "Più adatti", l'ordine di partenza quando si cerca un ruolo: prima il titolo uguale a quello cercato. Quelli aperti da più di 3 mesi in fondo al loro gruppo, ma sempre prima degli altri nomi del ruolo
+    const R = ricerca(); const punti = new Map(lista.map((a) => [a, pertinenza(R.indice.get(a), o, LIVELLI.get(a)) + (a.vecchio ? 3.5 : 0)]));
+    return lavoriPrima(lista.sort((x, y) => punti.get(x) - punti.get(y)));
+  }
   // "più recenti": gli annunci sono già in quest'ordine da initCerca, e i filtri non lo cambiano
   // prima chi ha il ruolo nel titolo, poi i ruoli vicini, poi chi lo cita soltanto; dentro ogni blocco gli annunci aperti da più di 3 mesi in fondo.
   // I concorsi non coprono i lavori delle aziende (Christian, 22/12)
@@ -196,7 +204,7 @@ function disegnaSettori(base) {
   for (const a of contati) conta[a.area] = (conta[a.area] || 0) + 1;
   const voce = (val, nome, n) => `<button type="button" class="set" data-settore="${esc(val)}" aria-pressed="${STATO.area === val}"${n || STATO.area === val || presenti.has(val) ? '' : ' disabled'}><span>${esc(nome)}</span><b>${numero(n)}</b></button>`;
   $('settori').hidden = presenti.size < 2 && !STATO.area; // un settore solo: niente da scegliere
-  $('f-settore').innerHTML = voce('', 'Tutti i settori', contati.length) + ORDINE_SETTORI.filter((s) => presenti.has(s) || STATO.area === s).map((s) => voce(s, s, conta[s] || 0)).join('');
+  $('f-settore').innerHTML = voce('', 'Tutti', contati.length) + ORDINE_SETTORI.filter((s) => presenti.has(s) || STATO.area === s).sort((x, y) => Number(y === STATO.area) - Number(x === STATO.area)).map((s) => voce(s, s, conta[s] || 0)).join('');
 }
 
 function gruppo(nome, lista, concorsi = false) {
@@ -216,7 +224,7 @@ function disegnaNascosti(lista) {
   const vecchi = senzaConcorsi(lista).filter((a) => a.vecchio).length;
   const stage = cercaStage() ? 0 : filtra(true, { ...STATO, tipo: 'stage' }).length;
   const voci = [];
-  if (vecchi) voci.push(`${numero(vecchi)} ${vecchi === 1 ? 'è aperto' : 'sono aperti'} da più di 3 mesi, in fondo: <button type="button" class="link" data-mostra="recenti">${vecchi === 1 ? 'escludilo' : 'escludili'}</button>.`);
+  if (vecchi) voci.push(`${numero(vecchi)} ${vecchi === 1 ? 'è aperto' : 'sono aperti'} da più di 3 mesi${ordineOra(STATO, capito(STATO.q)) === 'adatti' ? '' : ', in fondo'}: <button type="button" class="link" data-mostra="recenti">${vecchi === 1 ? 'escludilo' : 'escludili'}</button>.`);
   if (stage) voci.push(`Non contati qui: <button type="button" class="link" data-mostra="stage">${numero(stage)} stage</button>.`);
   $('nascosti').hidden = !voci.length || inApertura();
   $('nascosti').innerHTML = voci.join(' ');
@@ -236,6 +244,7 @@ function disegnaCapito(o, tolte = []) {
   for (const [da, a] of o?.correzioni || []) voci.push(`Abbiamo letto “${esc(da)}” come <b>${esc(a)}</b>.`);
   const l = o ? nelLuogo({ citta: o.citta, regione: o.regione, modalita: o.modalita }) : '';
   if (l) voci.push(`Cerchiamo <b>${esc(l)}</b>.`);
+  if (o?.min) voci.push(`RAL minima <b>${euro(o.min * 1000)}</b>.`);
   if (tolte.length) voci.push(`Nessun annuncio dice “${esc(tolte.join(' '))}”: ecco i risultati senza.`);
   if (LUOGO_IGNOTO) voci.push(`Non conosciamo il posto “${esc(LUOGO_IGNOTO)}”: cerchiamo in tutta Italia.`);
   $('capito').hidden = !voci.length;
@@ -252,6 +261,7 @@ function altrove(o) {
     if (n) bottoni.push(`<button type="button" class="btn" data-altrove="italia">${ora.citta || ora.regione ? 'In tutta Italia' : 'Anche non da remoto'}: ${annunci(n)}</button>`);
   }
   if (STATO.area) { const n = quanti({ ...STATO, area: '' }, o); if (n) bottoni.push(`<button type="button" class="btn" data-altrove="settori">In tutti i settori: ${annunci(n)}</button>`); }
+  if (o?.min) { const senza = { ...o, min: undefined }; const n = quanti(STATO, senza); if (n) bottoni.push(`<button type="button" class="btn" data-altrove="ralq">Con qualsiasi RAL: ${annunci(n)}</button>`); }
   if (STATO.min) { const n = quanti({ ...STATO, min: 0 }, o); if (n) bottoni.push(`<button type="button" class="btn" data-altrove="ral">Con qualsiasi RAL: ${annunci(n)}</button>`); }
   if (filtriAttivi()) { const n = quanti({ ...STATO, ...SENZA_FILTRI, modalita: dove(STATO) === STATO.modalita ? STATO.modalita : '' }, o); if (n) bottoni.push(`<button type="button" class="btn" data-altrove="filtri">Senza filtri: ${annunci(n)}</button>`); }
   return bottoni;
@@ -324,6 +334,7 @@ function disegna() {
   $('azzera2')?.addEventListener('click', azzera);
   const nf = filtriAttivi();
   document.body.classList.toggle('inizio', inApertura());
+  $('o-adatti').hidden = !o?.condizioni.length; $('f-ordine').value = ordineOra(STATO, o);
   $('apri-filtri').textContent = nf ? `Filtri (${nf})` : 'Filtri';
   $('mostra-annunci').textContent = lista.length ? `Mostra ${totale}` : 'Nessun annuncio';
   for (const b of document.querySelectorAll('#f-benefit button')) b.setAttribute('aria-pressed', STATO.benefit.includes(b.dataset.b));
@@ -390,7 +401,7 @@ function togliProfilo() {
   for (const a of DATI.annunci) delete a._match;
   disegnaPannello(null);
   $('o-match').hidden = true;
-  if (STATO.ordine === 'match') { STATO.ordine = 'recenti'; $('f-ordine').value = 'recenti'; }
+  if (STATO.ordine === 'match') STATO.ordine = '';
   $('cv-stato').textContent = 'Profilo cancellato da questo dispositivo.';
   nuovaRicerca();
 }
@@ -484,7 +495,7 @@ function nuovaRicerca() {
 }
 
 function azzera() {
-  STATO = { ...STATO, ...SENZA_FILTRI, q: '', regione: '', citta: '', area: '', min: 0, ordine: 'recenti' };
+  STATO = { ...STATO, ...SENZA_FILTRI, q: '', regione: '', citta: '', area: '', min: 0, ordine: '' };
   LUOGO_IGNOTO = '';
   sincronizza();
   nuovaRicerca();
@@ -566,6 +577,7 @@ export function initCerca(dati, stats) {
     if (STATO.area && !ORDINE_SETTORI.includes(STATO.area)) STATO.area = '';
     if (!['insieme', 'solo', 'escludi'].includes(STATO.concorsi) || !ann.some((a) => a.pubblico)) STATO.concorsi = 'insieme';
     if (!['solo', 'escludi'].includes(STATO.protette)) STATO.protette = '';
+    if (STATO.ordine !== 'ral') STATO.ordine = STATO.ordine === 'match' ? 'match' : ''; // prima "recenti" era solo il valore di partenza
   }
   sincronizza();
 
@@ -581,14 +593,16 @@ export function initCerca(dati, stats) {
   $('f-dove').addEventListener('change', () => { if (LUOGO_IGNOTO || $('f-dove').value !== dove(STATO)) { clearTimeout(attesaQ); STATO.q = $('q').value; scegliDove($('f-dove').value); sincronizza(); nuovaRicerca(); } });
   $('f-min').addEventListener('change', () => { STATO.min = Number($('f-min').value); nuovaRicerca(); });
   // filtri a tutto schermo sul telefono
-  const mostraFiltri = (si) => { $('filtri').classList.toggle('aperti', si); document.body.classList.toggle('fermo', si); $('apri-filtri').setAttribute('aria-expanded', si); $(si ? 'chiudi-filtri' : 'apri-filtri').focus({ preventScroll: true }); };
+  const mostraFiltri = (si) => { $('filtri').classList.toggle('aperti', si); document.body.classList.toggle('fermo', si && telefono()); $('apri-filtri').setAttribute('aria-expanded', si); if (telefono()) $(si ? 'chiudi-filtri' : 'apri-filtri').focus({ preventScroll: true }); };
   // il tasto "indietro" del telefono chiude i filtri, non il sito
   let dopo = null; const chiudiFiltri = (poi = null) => { dopo = poi; history.back(); };
-  $('apri-filtri').addEventListener('click', () => { history.pushState({ filtri: true }, ''); mostraFiltri(true); });
+  // su computer il pulsante apre e chiude un pannello nella pagina; su telefono i filtri sono a tutto schermo
+  $('apri-filtri').addEventListener('click', () => { if (!telefono()) { mostraFiltri(!$('filtri').classList.contains('aperti')); return; } history.pushState({ filtri: true }, ''); mostraFiltri(true); });
+  $('apri-settori').addEventListener('click', () => { const riga = $('apri-settori').parentElement; const si = riga.classList.toggle('aperti'); $('apri-settori').setAttribute('aria-expanded', si); $('apri-settori').textContent = si ? 'Chiudi' : 'Tutti i settori'; });
   window.addEventListener('popstate', () => { if (!$('filtri').classList.contains('aperti')) return; mostraFiltri(false); scriviIndirizzo(); if (dopo) setTimeout(dopo, 60); dopo = null; });
   $('chiudi-filtri').addEventListener('click', () => chiudiFiltri());
   $('mostra-annunci').addEventListener('click', () => chiudiFiltri(aiRisultati));
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && $('filtri').classList.contains('aperti')) chiudiFiltri(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && $('filtri').classList.contains('aperti')) { if (telefono()) chiudiFiltri(); else mostraFiltri(false); } });
   $('f-vecchi').addEventListener('change', () => { STATO.escludiVecchi = $('f-vecchi').checked; opzioniLuoghi(); nuovaRicerca(); });
   $('f-dirette').addEventListener('change', () => { STATO.soloDirette = $('f-dirette').checked; opzioniLuoghi(); nuovaRicerca(); });
   $('f-settore').addEventListener('click', (e) => {
@@ -596,7 +610,7 @@ export function initCerca(dati, stats) {
     if (b && !b.disabled) scegliSettore(b.dataset.settore);
   });
   $('tutti-settori').addEventListener('click', () => scegliSettore(''));
-  $('f-ordine').addEventListener('change', () => { STATO.ordine = $('f-ordine').value; nuovaRicerca(); });
+  $('f-ordine').addEventListener('change', () => { STATO.ordine = $('f-ordine').value === 'adatti' ? '' : $('f-ordine').value; nuovaRicerca(); });
   $('f-tipo').addEventListener('click', (e) => {
     const b = e.target.closest('button[data-t]');
     if (!b) return;
@@ -631,6 +645,7 @@ export function initCerca(dati, stats) {
       const o = capito(STATO.q);
       if (via === 'italia' || (ruolo && 'italia' in ruolo.dataset)) { STATO.citta = ''; STATO.regione = ''; STATO.modalita = ''; if (via && o && (o.citta || o.regione || o.modalita)) STATO.q = o.senzaLuogo; } else if (ruolo && o) { const s = conLuogo(STATO, o); STATO.citta = s.citta; STATO.regione = s.regione; STATO.modalita = s.modalita; }
       if (ruolo && o?.stage) STATO.tipo = 'stage';
+      if (via === 'ralq') STATO.q = STATO.q.replace(/\b(?:da |almeno |ral )*\d{2,3}(?:\s?k\b|\s?mila\b|[.\s]?000\b)(?:\s*(?:€|euro))?/i, '').replace(/\s+/g, ' ').trim();
       if (via === 'settori') STATO.area = ''; else if (via === 'ral') STATO.min = 0; else if (via === 'filtri') { const m = dove(STATO) === STATO.modalita ? STATO.modalita : ''; Object.assign(STATO, SENZA_FILTRI, { modalita: m }); }
       if (ruolo) { STATO.q = ruolo.dataset.ruolo; STATO.area = ''; }
       sincronizza(); nuovaRicerca(); aiRisultati(); return;
@@ -662,8 +677,7 @@ export function initCerca(dati, stats) {
 
   intestazione(stats);
   initCv();
-  if (!PROFILO && STATO.ordine === 'match') STATO.ordine = 'recenti';
-  $('f-ordine').value = STATO.ordine;
+  if (!PROFILO && STATO.ordine === 'match') STATO.ordine = '';
   disegna();
   // l'indice della ricerca è pronto prima che si cominci a scrivere
   (window.requestIdleCallback || ((f) => setTimeout(f, 300)))(() => ricerca());
