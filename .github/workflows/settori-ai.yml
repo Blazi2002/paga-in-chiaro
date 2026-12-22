@@ -7,6 +7,9 @@ on:
       solo:
         description: Solo gli annunci di questo campione (vuoto = tutti i pubblicati)
         default: ''
+      prove:
+        description: Fonti lette per prova (slug separati da virgola, in privato/prove) da classificare prima di accenderle
+        default: ''
       tutti:
         description: Chiedi all'AI anche quando regola o reparto decidono già (per la misura)
         type: boolean
@@ -27,6 +30,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Repository privato (solo per le fonti lette per prova)
+        if: inputs.prove != ''
+        uses: actions/checkout@v4
+        with:
+          repository: Blazi2002/paga-in-chiaro-privato
+          token: ${{ secrets.PRIVATO_TOKEN }}
+          path: privato
       - name: Descrizioni del giro notturno (cache privata)
         uses: actions/cache/restore@v4
         with:
@@ -36,7 +46,8 @@ jobs:
       - name: Classifica
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: node scripts/settori-ai.mjs ${{ inputs.solo && format('--solo {0}', inputs.solo) || '' }} ${{ inputs.tutti && '--tutti' || '' }}
+          PROVE: ${{ inputs.prove }}
+        run: node scripts/settori-ai.mjs ${PROVE:+--prove privato/prove --fonti "$PROVE"} ${{ inputs.solo && format('--solo {0}', inputs.solo) || '' }} ${{ inputs.tutti && '--tutti' || '' }}
       - name: Misura dei tre metodi sul set di riferimento
         run: node scripts/verifica/misura-settori.mjs --errori --salva
       - name: Salva i settori (solo titoli e settore)

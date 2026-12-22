@@ -4,12 +4,14 @@
 //   --cache    file dei risultati (per confrontare modelli senza toccare quello in produzione)
 //   --solo   solo gli annunci di quel campione (per la misura sul set di riferimento)
 //   --spesa  tetto di spesa del giro in dollari (si ferma quando lo supera; i titoli mai classificati vanno per primi)
+//   --prove   privato/prove: classifica gli annunci letti per prova delle fonti da accendere (cancello di qualità), non quelli online
 //   --tutti  classifica con l'AI anche quando regola o reparto decidono già (per confrontare i metodi)
 // Legge: data/jobs.json, data-cache/descrizioni.json (cache privata del giro), docs/settori-definizioni.md.
 // Scrive: data/settori-ai.json = { "<titolo normalizzato>": { settore, confidenza, modello, il } } (solo titoli, pubblici).
 // Senza ANTHROPIC_API_KEY non fa niente. La chiave sta solo nei secret di GitHub.
 import { readFileSync, writeFileSync, existsSync, appendFileSync } from 'node:fs';
 import { riepilogoSpesa, chiaveCache, pulisciDescrizione, classificaGruppo, avvisiStabilita, costo, MODELLO, versioneDefinizioni, repartoUtile, blocchiDefinizioni, daRifare } from '../src/settori-ai.js';
+import { normalizza } from '../src/normalizza.js';
 import { settoreForzato } from '../src/settori.js';
 import { settoreDaReparto } from '../src/reparti.js';
 
@@ -35,8 +37,17 @@ const versioni = existsSync(FILE_VERSIONI) ? JSON.parse(readFileSync(FILE_VERSIO
 if (!versioni[VERSIONE]) { versioni[VERSIONE] = blocchiDefinizioni(definizioni); writeFileSync(FILE_VERSIONI, JSON.stringify(versioni) + '\n'); }
 const regole = JSON.parse(readFileSync('sources/regole.json', 'utf8'));
 const modello = arg('--modello') || regole.modelloSettori || MODELLO;
-const { annunci } = JSON.parse(readFileSync('data/jobs.json', 'utf8'));
-const descr = existsSync('data-cache/descrizioni.json') ? JSON.parse(readFileSync('data-cache/descrizioni.json', 'utf8')) : {};
+let { annunci } = JSON.parse(readFileSync('data/jobs.json', 'utf8'));
+let descr = existsSync('data-cache/descrizioni.json') ? JSON.parse(readFileSync('data-cache/descrizioni.json', 'utf8')) : {};
+if (arg('--prove')) {
+  annunci = []; descr = {};
+  for (const slug of (arg('--fonti') || '').split(',').filter(Boolean)) {
+    for (const x of JSON.parse(readFileSync(`${arg('--prove')}/${slug}.json`, 'utf8')).annunci) {
+      const { annuncio } = normalizza(x.grezzo);
+      if (annuncio) { annunci.push(annuncio); descr[annuncio.id] = { d: annuncio.descrizione || x.grezzo.testo || '' }; }
+    }
+  }
+}
 const FILE = arg('--cache') || 'data/settori-ai.json';
 const cache = existsSync(FILE) ? JSON.parse(readFileSync(FILE, 'utf8')) : {};
 const tutti = process.argv.includes('--tutti');
