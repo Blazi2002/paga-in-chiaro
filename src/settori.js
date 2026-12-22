@@ -11,6 +11,7 @@ export const SETTORI = [
   // "Security Assurance" come revisione contabile (Enel), stesso ruolo di banca in due settori (Banco BPM), sicurezza fisica (Amazon)
   ['Produzione e operai', /capo ?turno (?:di )?produzione|(?:production|produzione) shift (?:leader|manager)/i],
   ['Tech e IT', /ethical hack|cyber ?security analyst/i],
+  ['Ingegneria e R&D', /quality audit/i], // revisione della qualità in produzione, non contabile (Chiesi, 22/12)
   ['Finanza e amministrazione', /consulente clientela|\besg steering\b/i],
   ['Pulizie e servizi', /physical\)? security|(?<!cyber )data center security/i],
   // controllo settimanale del 21/12 (100 annunci nuovi): titoli trascinati altrove da una parola sola

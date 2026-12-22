@@ -8,7 +8,7 @@
 // Usiamo solo pagine e API pubbliche che gli ATS mettono a disposizione
 // proprio per mostrare gli annunci altrove. Niente scraping di bacheche.
 
-import { htmlInTesto, inItalia } from '../src/extract.js';
+import { htmlInTesto, inItalia, tempoParziale } from '../src/extract.js';
 import { PROVINCE } from '../src/geo-dati.js';
 import { comuneEsatto, luogoDalTitolo } from '../src/geo.js';
 import { delGruppoEscluso } from '../src/gruppo-escluso.js';
@@ -368,7 +368,19 @@ export { titoloDaSegnaposto as titoloSuccessFactors } from '../src/normalizza.js
 export const oteNelTesto = (t) => /\d[\d.,]*\s*(?:k|€)?\s*(?:€\s*)?[(\-–—]?\s*\bOTE\b|\bOTE\b\s*:?\s*(?:€|eur)?\s*\d|on[- ]target earnings?\D{0,20}\d/i.test(String(t || ''));
 
 // --- Teamtailor (feed RSS pubblico della pagina carriere)
+// "Tipo di occupazione: Part-time" sta solo nella pagina, non nel feed (Leroy Merlin, misura del 22/12): si legge quando il
+// testo nomina il part-time senza dire se il posto lo è ("Per i contratti part-time, la retribuzione sarà proporzionata")
+export const partTimeDaPagina = (html) => /(?:tipo di occupazione|tipo di impiego|employment type)\s*:?\s*part[\s-]?time/i.test(htmlInTesto(String(html).replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')).replace(/\s+/g, ' '));
 export async function teamtailor(az) {
+  const lista = await feedTeamtailor(az);
+  for (const g of lista) {
+    if (!g.url || !/part[\s-]?time/i.test(g.testo) || !CIFRA_PAGA.test(g.testo) || tempoParziale(g.titolo, g.testo) || !inItalia(g.luogo)) continue;
+    try { if (partTimeDaPagina(await getTesto(g.url))) g.tempoParziale = true; } catch (e) { if (e.bloccata || e.rallentata) break; }
+  }
+  return lista;
+}
+const CIFRA_PAGA = /€|\beuro?\b/i;
+async function feedTeamtailor(az) {
   const base = az.url || `https://${az.slug}.teamtailor.com`;
   const xml = await getTesto(`${base.replace(/\/$/, '')}/jobs.rss`);
   return blocchi(xml, 'item').map((it) => {
@@ -862,7 +874,9 @@ export async function sitemap(az, ctx = {}) {
     // le pagine lette dai dati strutturati (hanno 'scade') non cambiano con la versione del lettore di testo
     const superata = c && c.v !== VERSIONE_LETTORE && !(c.grezzo && 'scade' in c.grezzo);
     const rileggiLuogo = luogoDaRileggere(c);
-    if (!c || superata || rileggiLuogo || (lastmod && c.lastmod !== lastmod)) {
+    // si rilegge solo questa fonte quando il lettore impara un campo nuovo della sua pagina (Campari e CNH: modalità, 22/12)
+    const rileggiCampi = Boolean(c && az.versioneCampi && c.vc !== az.versioneCampi);
+    if (!c || superata || rileggiLuogo || rileggiCampi || (lastmod && c.lastmod !== lastmod)) {
       if (nuovi >= max || Date.now() > fine || erroriDiFila >= 15 || bloccato) {
         if (c?.grezzo) out.push(c.grezzo); // vecchia versione, ancora nel sitemap: la aggiorniamo la notte dopo
         continue;
@@ -887,7 +901,7 @@ export async function sitemap(az, ctx = {}) {
       }
       protezioniDiFila = 0;
       if (html) grezzo = daPaginaAnnuncio(html, url, az);
-      c = { lastmod, grezzo, v: VERSIONE_LETTORE, ...(rileggiLuogo ? { rl: 1 } : {}) };
+      c = { lastmod, grezzo, v: VERSIONE_LETTORE, ...(az.versioneCampi ? { vc: az.versioneCampi } : {}), ...(rileggiLuogo ? { rl: 1 } : {}) };
       cache.set(url, c);
       await pausa(Number(process.env.AGENZIE_PAUSA_MS || 0));
     }
@@ -924,8 +938,8 @@ export function contrattoDaPagina(html) {
 // "Working Mode for Job Posting: Hybrid" (CNH). Misura alla cieca del 22/12
 export function modalitaDaPagina(html) {
   const t = htmlInTesto(String(html).replace(/<(script|style|nav|footer)[\s\S]*?<\/\1>/gi, ' ')).replace(/\s+/g, ' ');
-  const v = (t.match(/(?:workplace type|work(?:ing)? mode(?: for job posting)?|tipo di sede di lavoro)\s*:?\s*(hybrid|ibrid[oa]|on-?\s?site|in presenza|in sede|remote|da remoto)\b/i) || [])[1];
-  return !v ? null : /ibrid|hybrid/i.test(v) ? 'Ibrido' : /remot/i.test(v) ? 'Da remoto' : 'In sede';
+  const v = (t.match(/(?:workplace type|work(?:ing)? mode(?: for job posting)?|tipo di sede di lavoro)\s*:?\s*(hybrid|ibrid[oa]|h[ií]brido|on-?\s?site|in presenza|in sede|remote|da remoto)(?![a-z])/i) || [])[1];
+  return !v ? null : /ibrid|hybrid|h[ií]brid/i.test(v) ? 'Ibrido' : /remot/i.test(v) ? 'Da remoto' : 'In sede';
 }
 
 export function daPaginaAnnuncio(html, url, az) {

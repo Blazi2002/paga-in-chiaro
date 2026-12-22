@@ -36,16 +36,16 @@ const IBRIDO_GIORNI = /mostly remote|partly remote|partially remote|meeting in t
 export const SEDE_FISICA = new Set(['Ristorazione e turismo', 'Negozi e supermercati', 'Sanità e assistenza', 'Logistica e magazzino', 'Produzione e operai', 'Tecnici ed edilizia', 'Pulizie e servizi']);
 // frasi aziendali sui vantaggi, uguali in ogni annuncio ("we offer flexible working arrangements, remote work options,
 // and tax assistance", "opzioni di lavoro da remoto"): non dicono la modalità di quel posto (Chiesi, 22/12)
-const REMOTO_VANTAGGIO = /flexible working (?:arrangements|approach),? remote work(?:ing)?(?: options)?|(?:\be )?opzioni di lavoro da remoto|remote work(?:ing)? options/g;
+const REMOTO_VANTAGGIO = /\bno full[\s-]?remote\b|flexible working (?:arrangements|approach),? remote work(?:ing)?(?: options)?|(?:\be )?opzioni di lavoro da remoto|remote work(?:ing)? options/g;
 // "combining on-site presence with remote work", "remote working is possible with regular presence", "weekly presence required"
 // "*Flexible working hours. *Remote Working." nell'elenco dei vantaggi (Pirelli): come lo smart working, non tutto da casa
 const PRESENZA_E_REMOTO = /flexible working hours[\W_]{1,8}remote working\b|on.?site presence with remote|remote working is possible with (?:regular )?presence|\b(?:weekly|regular) presence (?:is )?required/;
 // dalla misura alla cieca del 22/12 (100 annunci): "non è prevista possibilità di smart working", "NO SMART WORKING"
-const NIENTE_REMOTO = /\b(?:no|senza|non (?:è|e'|sono) (?:previst\w*|disponibil\w*|possibil\w*|consentit\w*)(?: (?:la |il |lo )?(?:possibilit[aà] (?:di|del|dello) )?)?)\s*(?:il |lo )?(?:smart[\s-]?working|lavoro (?:da|in) remoto|lavoro agile)\b|\bno remote work\b|\bremote work(?:ing)? is not (?:available|possible)/;
+const NIENTE_REMOTO = /\b(?:no|senza|non (?:è|e'|sono) (?:previst\w*|disponibil\w*|possibil\w*|consentit\w*)(?: (?:la |il |lo )?(?:possibilit[aà] (?:di|del|dello) )?)?)\s*(?:il |lo )?(?:smart[\s-]?working|lavoro (?:da|in) remoto|lavoro agile)\b|\bno remote work\b|\b(?:not|don't) offer (?:fully )?remote[- ]only|\bremote work(?:ing)? is not (?:available|possible)/;
 // ibrido detto di un prodotto o di un impianto informatico, non del lavoro: "heat pumps, hybrids", "piattaforme on-premise e ibride"
 const IBRIDO_PRODOTTO = /\bhybrids\b|\bhybrid (?:heat|vehicle|car|electric|engine|powertrain|cloud|infrastructure|architecture|platform|network|system|integration)\w*|\b(?:mild|plug-in|full)[\s-]hybrid\b|\bcloud (?:ibrid\w*|hybrid)|\bon[\s-]?premises?,? (?:e|o|and|or|\/) (?:ibrid\w*|hybrid)|\b(?:piattaforme|infrastruttur[ae]|architettur[ae]|soluzioni|veicoli|vetture|motori|reti|sistemi|ambienti(?: cloud)?|pompe di calore) ibrid\w*/g;
 // ibrido detto di quel posto: vince su "remote" scritto altrove ("Remote - Italy" nel titolo, "full-remote" d'estate)
-const IBRIDO_FORTE = /#li-hybrid|\bthis is a hybrid\b|\bhybrid (?:role|position)\b|\bsmart hybrid work\b|\d+\s?%\s*(?:office|in office|remote)\s*\/\s*\d+\s?%|\boccasional(?:ly)? (?:remote|work(?:ing)? from home)|\bwork(?:ing)? from home policy\b|\battend the office\b[^.\n]{0,40}\d(?:\s*[-–]\s*\d)?\s*days|\b(?:workplace type|work(?:ing)? mode)\s*:?\s*hybrid/;
+const IBRIDO_FORTE = /#li-hybrid|\bthis is a hybrid\b|\bhybrid (?:role|position)\b|\bsmart hybrid work\b|\d+\s?%\s*(?:office|in office|remote)\s*\/\s*\d+\s?%|\boccasional(?:ly)? (?:remote|work(?:ing)? from home)|\bwork(?:ing)? from home policy\b|\boption to work from home\b|\battend the office\b[^.\n]{0,40}\d(?:\s*[-–]\s*\d)?\s*days|\b(?:workplace type|work(?:ing)? mode)\s*:?\s*hybrid/;
 // il luogo dell'ATS dice "Remote - Italy" ma il testo dice che il posto è ibrido (Zscaler, Axelera AI: misura del 22/12)
 export function ibridoDichiarato(testo) {
   const t = String(testo || '').toLowerCase().replace(REMOTO_VANTAGGIO, ' ').replace(IBRIDO_PRODOTTO, ' ');
@@ -161,7 +161,8 @@ export function trovaContratto(testo, { stage, campo } = {}) {
   const riga = t.match(/(?:tipologia (?:di )?(?:contratt\w*|offerta)|tipo (?:di )?contratto|contract type|tipo di impiego|contratto(?: di lavoro)?)\s*:\s*([^\n]{3,160})/);
   if (riga) { const c = contrattoIn(`contratto ${riga[1]}`); if (c) return c; }
   if (stage === undefined && !/apprendistato/.test(t) && /tirocinio|\bstage\b|internship|\bintern\b/.test(t)) return 'Stage';
-  return contrattoIn(t);
+  // "Clinical Supply Manager - Temporary": lo dice solo il titolo, che è la prima riga (Chiesi, 22/12)
+  return contrattoIn(t) || (/^[^\n]{3,120}[-–(]\s*temporary\)?\s*(?:\n|$)/.test(t) ? 'Determinato' : null);
 }
 
 const AREE = [

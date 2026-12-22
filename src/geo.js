@@ -328,6 +328,13 @@ export function scegliLuogo({ luogo: campo = '', testo = '', titolo = '', url = 
   // ("Promoter PETFOOD SAN DONA' DI PIAVE" con campo "Treviso", "Merchandiser Tech - Viadana" con "Mantua"): vale il titolo
   const dalTitolo = luogoDalTitolo(titolo);
   if (dalCampo?.comune && dalTitolo?.comune && dalTitolo.comune !== dalCampo.comune && dalTitolo.regione === dalCampo.regione && capoluogo(dalCampo) && !capoluogo(dalTitolo)) return dalTitolo;
+  // campo "Milano, IT", ma il paragrafo "Location" dice "Nerviano (MI)" o "Nerviano, Milano" (Chiesi, 22/12): vale il comune scritto,
+  // solo se sta nella stessa provincia e non è il capoluogo
+  if (dalCampo?.comune && capoluogo(dalCampo)) {
+    const m = String(testo || '').match(/(?:^|\n)\s*(?:Location|Località)\s*:?\s*\n?\s*([A-ZÀ-Ü][A-Za-zÀ-ÿ'’ ]{2,30}?)\s*(?:\([A-Z]{2}\)|,\s*[A-Z][a-zà-ü]+)/);
+    const p = m && trovaLuogo(`${m[1]}, Italia`);
+    if (p?.comune && p.sigla === dalCampo.sigla && p.comune !== dalCampo.comune && !capoluogo(p)) return p;
+  }
   if (dalCampo?.comune) return dalCampo;
   // senza comune nel campo: indirizzo → titolo → testo → sede unica dell'azienda (ordine deciso da Christian il 21/12)
   const candidati = [luogoDaUrl(url), luogoDalTitolo(titolo), luogoDalTesto(testo), sede ? trovaLuogo(sede) : null];

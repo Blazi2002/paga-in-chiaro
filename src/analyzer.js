@@ -138,7 +138,7 @@ function raggruppa(token, testo) {
   return gruppi;
 }
 
-const SOLO_MINIMO = /(?:a partire da|start(?:s|ing)?\s+(?:at|from)|minim\w*(?:\s+(?:garantit\w*|annu\w*|lord\w*|previst\w*|d['i]\s?ingresso|di partenza))*(?:\s+(?:di|è|pari a))?|\b(?:di |d')(?:partenza|ingresso)|\bda|\bfrom|almeno|at least|oltre|non inferiore a)(?:\s*\([^)]{0,30}\))?[\s:–—-]*(?:(?:€|euro|eur|circa|ca\.?)\s*)*$/;
+const SOLO_MINIMO = /(?:a partire da|minimum salary(?: for this (?:role|position))?(?: is)?|retribuzione minima per quest\w+ (?:posizione|ruolo) è (?:di|pari a)|no(?:t)? less than|start(?:s|ing)?\s+(?:at|from)|minim\w*(?:\s+(?:garantit\w*|annu\w*|lord\w*|previst\w*|d['i]\s?ingresso|di partenza))*(?:\s+(?:di|è|pari a))?|\b(?:di |d')(?:partenza|ingresso)|\bda|\bfrom|almeno|at least|oltre|non inferiore a)(?:\s*\([^)]{0,30}\))?[\s:–—-]*(?:(?:€|euro|eur|circa|ca\.?)\s*)*$/;
 
 function descriviGruppo(g, testo) {
   const prima = testo.slice(Math.max(0, g.start - 90), g.start).toLowerCase();

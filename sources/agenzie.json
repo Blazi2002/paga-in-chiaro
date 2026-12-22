@@ -119,7 +119,8 @@
         "https://careers.camparigroup.com/sitemap.xml"
       ],
       "filtro": "/job/",
-      "soloItalia": true
+      "soloItalia": true,
+      "versioneCampi": 1
     },
     {
       "nome": "EssilorLuxottica",
@@ -233,7 +234,8 @@
         "https://join.cnh.com/sitemap.xml"
       ],
       "filtro": "/job/",
-      "soloItalia": true
+      "soloItalia": true,
+      "versioneCampi": 1
     },
     {
       "nome": "Technoprobe",

@@ -6,7 +6,8 @@
 //   cifre    — test/dati/cifre-riferimento.json (cifra, periodo, etichetta lordo/netto, da non pubblicare);
 //   settori  — test/dati/settori-riferimento.json + settori-riferimento-2.json;
 //   luoghi   — test/dati/luoghi-riferimento.json;
-//   modalità — sources/verifica/decisioni-cieco-2026-12-21.json (campo modalita);
+//   modalità — sources/verifica/decisioni-cieco-2026-12-21.json (campo modalita) e test/dati/modalita-orario-riferimento.json;
+//   orario — test/dati/modalita-orario-riferimento.json (part-time o tempo pieno, sesto indicatore dal 22/12);
 //   contratto — test/dati/contratto-riferimento.json (richiesta di Christian del 22/12).
 // Un annuncio del set che stanotte non è pubblicato (scaduto, tolto dal tetto…) tiene il suo ultimo esito misurato
 // (data/qualita/stato.json): così il set resta fisso e il tasso si confronta con quello della notte prima.
@@ -37,13 +38,13 @@ const prova = process.argv.includes('--prova');
 const FILE_SOGLIE = 'data/qualita/soglie.json';
 const FILE_STATO = 'data/qualita/stato.json';
 const FILE_ESCLUSI = 'data/qualita/esclusi.json';
-const NOMI = { cifre: 'cifre', settori: 'settori', luoghi: 'luoghi', modalita: 'modalità', contratto: 'contratto' };
+const NOMI = { cifre: 'cifre', settori: 'settori', luoghi: 'luoghi', modalita: 'modalità', contratto: 'contratto', orario: 'orario' };
 
 const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
 // ogni set: elenco di { id, giudica(annuncio) → { ok, tipo? } }
 export function setDiRiferimento() {
-  const sets = { cifre: [], settori: [], luoghi: [], modalita: [], contratto: [] };
+  const sets = { cifre: [], settori: [], luoghi: [], modalita: [], contratto: [], orario: [] };
   // cifre
   const rc = leggi('test/dati/cifre-riferimento.json');
   const cc = new Map(leggi(rc.campione).campione.map((a) => [a.n, a.id]));
@@ -71,6 +72,15 @@ export function setDiRiferimento() {
     if (!d.modalita?.length || !camp.get(n)) continue;
     const giuste = d.modalita.map(norm);
     sets.modalita.push({ id: camp.get(n), giudica: (a) => (giuste.includes(norm(a.modalita)) ? { ok: true } : { ok: false, tipo: `${a.modalita || 'vuota'} invece di ${d.modalita[0]}` }) });
+  }
+  // modalità e orario: 178 annunci etichettati alla cieca il 22/12 (Christian, 08:27). Il set di prima aveva pochi "Da remoto"
+  // e non vedeva gli errori; l'orario (part-time o tempo pieno) è il sesto indicatore
+  const gia = new Set(sets.modalita.map((v) => v.id));
+  for (const e of leggi('test/dati/modalita-orario-riferimento.json').annunci) {
+    const giuste = [e.modalita, ...(e.anche || [])];
+    if (!gia.has(e.id)) sets.modalita.push({ id: e.id, giudica: (a) => (giuste.includes(a.modalita) ? { ok: true } : { ok: false, tipo: `${a.modalita || 'vuota'} invece di ${e.modalita}` }) });
+    const orari = [e.orario, ...(e.ancheOrario || [])];
+    sets.orario.push({ id: e.id, giudica: (a) => { const v = a.partTime ? 'part-time' : 'tempo pieno'; return orari.includes(v) ? { ok: true } : { ok: false, tipo: `${v} invece di ${e.orario}` }; } });
   }
   // tipo di contratto: "non indicato" quando il sito non lo mostra
   for (const e of leggi('test/dati/contratto-riferimento.json').annunci) {
