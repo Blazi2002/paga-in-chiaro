@@ -36,7 +36,7 @@ Professionisti di 25–35 anni, lavori qualificati, grandi città. Il sito resta
   - portali e agenzie già spenti.
 - Ogni fonte che entra o rientra passa dal cancello di qualità (punto 4).
 - **Chi ci scrive** esce entro 48 ore e non rientra.
-- **Riaperte** con questa versione, dopo il cancello: Intesa Sanpaolo, ATM, Pirelli, OTB, Siemens Healthineers, Kampaay, Acea, TIM e Zurich. **Chiesi e Tetra Pak**: ammesse dalla regola, ma alla prima lettura avevano 2 o più errori su 10 (Chiesi il lavoro "da remoto", Tetra Pak il part-time). La causa è corretta; restano spente finché Christian non decide se rifare il cancello. Le email di permesso a queste aziende restano in bozza: Christian per ora non le manda.
+- **Riaperte** con questa versione, dopo il cancello: Intesa Sanpaolo, ATM, Pirelli, OTB, Siemens Healthineers, Kampaay, Acea, TIM e Zurich. **Chiesi e Tetra Pak**: ammesse dalla regola, ma alla prima lettura avevano 2 o più errori su 10 (Chiesi il lavoro "da remoto", Tetra Pak il part-time). La causa è corretta; Christian (22/12, 08:27): si riaccendono solo con zero errori su una lettura nuova. La lettura nuova delle 08:28 ne aveva ancora (part-time di Tetra Pak, comune, contratto e cifra minima di Chiesi): corretti, restano spente finché Christian non dà l'ok. Le email di permesso a queste aziende restano in bozza: Christian per ora non le manda.
 - **Workday**: si legge dove il robots.txt permette e non c'è un divieto espresso, comprese le "non chiaro" e le clausole generiche. Ci si ferma al primo 429.
 - La regola vale anche per gli annunci di **TheirStack**, che resta fermo (vedi 07:13).
 - Un divieto scritto su un sito diverso da quello delle offerte non basta a spegnere la fonte: restano accese con solo fatti e link Accor, Groupama, Cassa Centrale Banca, Dolce & Gabbana, WPP Media, Moneyfarm, Nebuly, Lavazza, Netgear, AXA, Airbnb, ESW, Sanofi Italia e Objectway.
@@ -193,7 +193,8 @@ Decisa da Christian il 21/12/2026 alle 19:43.
      - settori: 576 annunci;
      - luoghi: 300 annunci;
      - modalità: 96 annunci;
-     - contratto: 250 annunci (dal 22/12, quinto indicatore: indeterminato, determinato, apprendistato, stage, partita IVA, non indicato).
+     - contratto: 250 annunci (dal 22/12, quinto indicatore: indeterminato, determinato, apprendistato, stage, partita IVA, non indicato);
+     - orario: 178 annunci (dal 22/12, sesto indicatore: part-time o tempo pieno; obiettivo di lancio sotto il 5%, Christian 08:27). Gli stessi 178 si aggiungono alla modalità, che ora ne ha 274.
    - Un annuncio del set che quella notte non è pubblicato tiene il suo ultimo esito, così il set resta fisso.
    - Se un tasso supera la sua soglia, il giro non salva e non pubblica: il sito resta quello del giorno prima. Si apre una segnalazione con gli annunci peggiorati.
    - Se nessun tasso supera la soglia, le soglie scendono ai tassi della notte.

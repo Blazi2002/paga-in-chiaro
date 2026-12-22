@@ -1,5 +1,5 @@
 {
-"nota": "Decisioni a mano dal titolo e dalla pagina, prima di guardare il pubblicato (21/12). comune '' = vuoto accettato. Correzioni dopo il confronto solo con motivo scritto, basate sulla pagina (59, 10, 11, 60).",
+"nota": "Modalità dei numeri 57 e 68 (CNH) corretta il 22/12 in Ibrido: la pagina lo dice in un campo fuori dal testo. Decisioni a mano dal titolo e dalla pagina, prima di guardare il pubblicato (21/12). comune '' = vuoto accettato. Correzioni dopo il confronto solo con motivo scritto, basate sulla pagina (59, 10, 11, 60).",
 "decisioni": {
 "39": {
 "settore": [
@@ -549,7 +549,7 @@
 "TO"
 ],
 "modalita": [
-"In sede"
+"Ibrido"
 ]
 },
 "33": {
@@ -930,7 +930,7 @@
 "MO"
 ],
 "modalita": [
-"In sede"
+"Ibrido"
 ]
 },
 "37": {
