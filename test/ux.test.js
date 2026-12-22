@@ -44,13 +44,29 @@ test('prima il ruolo nel titolo, poi i ruoli vicini, poi chi lo cita; in ogni bl
 });
 test('la data sulla scheda è corta', () => { assert.equal(quanto('2025-12-24'), '24 dic 2025'); });
 test('si torna alla pagina di prima con un comando: cambia la pagina, non i dati', (t) => {
-  assert.ok(['nuova', PRIMA].includes(versioneScelta()));
+  assert.ok(['nuova', ...Object.keys(VERSIONI)].includes(versioneScelta()));
   const nuovo = mkdtempSync(join(tmpdir(), 'nuovo-')); preparaSito(nuovo, 'nuova');
   assert.equal(readFileSync(join(nuovo, 'index.html'), 'utf8'), html); assert.ok(existsSync(join(nuovo, 'src/ricerca.js')));
   // il checkout di GitHub ha solo l'ultimo commit e i test non devono dipendere dalla rete: la prova completa si fa dove la versione c'è
-  assert.match(VERSIONI[PRIMA], /^[0-9a-f]{40}$/); assert.throws(() => mettiPagina(nuovo, 'inventata'), /sconosciuta/);
-  if (!haVersione(PRIMA)) { t.diagnostic('versione di prima non presente qui'); return; }
-  const prima = mkdtempSync(join(tmpdir(), 'prima-')); preparaSito(prima, PRIMA);
-  assert.ok(readFileSync(join(prima, 'index.html'), 'utf8').includes('id="f-regione"')); assert.ok(!existsSync(join(prima, 'src/ricerca.js')));
-  assert.equal(readFileSync(join(prima, 'data/elenco.json'), 'utf8'), readFileSync(join(nuovo, 'data/elenco.json'), 'utf8'));
+  for (const [nome, sha] of Object.entries(VERSIONI)) assert.match(sha, /^[0-9a-f]{40}$/, nome);
+  assert.ok(VERSIONI[PRIMA]); assert.throws(() => mettiPagina(nuovo, 'inventata'), /sconosciuta/);
+  for (const [nome, segno, ricerca] of [['pagina-prima-del-22-12', 'id="f-regione"', false], ['pagina-prima-del-nuovo-aspetto', 'id="f-dove"', true]]) {
+    if (!haVersione(nome)) { t.diagnostic(`${nome}: versione non presente qui`); continue; }
+    const prima = mkdtempSync(join(tmpdir(), 'prima-')); preparaSito(prima, nome); const h = readFileSync(join(prima, 'index.html'), 'utf8');
+    assert.ok(h.includes(segno), nome); assert.ok(!h.includes('class="ev"') && !h.includes('.ev::before'), nome); assert.equal(existsSync(join(prima, 'src/ricerca.js')), ricerca, nome);
+    assert.equal(readFileSync(join(prima, 'data/elenco.json'), 'utf8'), readFileSync(join(nuovo, 'data/elenco.json'), 'utf8'));
+  }
+});
+test('il giallo è solo dell\'evidenziatore e l\'evidenziatore solo sugli stipendi', () => {
+  const css = html.slice(html.indexOf('<style>'), html.indexOf('</style>'));
+  const righe = css.split('}').filter((x) => /var\(--ev\)/.test(x)); assert.ok(righe.length >= 1); for (const x of righe) assert.ok(/\.ev::before|\.excerpt mark/.test(x), x);
+  assert.ok(!/gradient|backdrop-filter|box-shadow:(?!none)|purple|#7c3aed/.test(css), 'niente sfumature, vetro, ombre');
+  assert.equal((html.match(/class="[^"]*\bev\b/g) || []).length, 0, 'nella pagina fissa non c\'è nessun evidenziatore: arriva solo con le cifre');
+  const s = scheda(annuncio); assert.equal((s.match(/class="ev"/g) || []).length, 1); assert.match(s, /<mark class="ev">30–35K<\/mark>/);
+});
+test('i colori si leggono: contrasto di almeno 4,5 in chiaro e in scuro', () => {
+  const css = html.slice(html.indexOf('<style>'), html.indexOf('</style>'));
+  const v = (nome, k) => { const c = css.match(new RegExp(`--${nome}:light-dark\\((#[0-9a-f]+),(#[0-9a-f]+)\\)`))[k + 1].slice(1); return (c.length === 3 ? [...c].map((x) => x + x) : c.match(/../g)).map((x) => parseInt(x, 16) / 255).map((x) => (x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4)); };
+  const L = (c) => 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; const contrasto = (a, b) => { const [x, y] = [L(a), L(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
+  for (const k of [0, 1]) for (const [a, b] of [['ink', 'bg'], ['grey', 'bg'], ['av', 'bg'], ['su-ev', 'ev'], ['grey', 'soft']]) assert.ok(contrasto(v(a, k), v(b, k)) >= 4.5, `${a} su ${b}, ${k ? 'scuro' : 'chiaro'}`);
 });

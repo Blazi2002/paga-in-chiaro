@@ -62,6 +62,7 @@ for (const tel of [true, false]) {
   });
   await prova('pagine', async () => { for (const p of ['/privacy.html', '/note-legali.html']) { const r = await pg.goto(BASE + p); dico(`pagina ${p}`, r.status() === 200 && (await t('body')).length > 800 && await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth), await pg.title()); } });
   for (const x of ['reddit', 'linkedin', 'whatsapp']) await prova(`/da/${x}`, async () => { const r = await pg.goto(`${BASE}/da/${x}`); await pg.waitForSelector('.job', { timeout: 20000 }); dico(`/da/${x}`, r.status() === 200 && new URL(pg.url()).pathname === '/', `porta a ${pg.url()}`); });
+  await prova('evidenziatore', async () => { await apri('/'); dico('cifra evidenziata in ogni scheda', await pg.$$eval('.job', (l) => l.length > 0 && l.every((x) => x.querySelector('.ral .ev')?.textContent.trim())) && await pg.evaluate(() => [...document.fonts].some((f) => /Stix/.test(f.family) && f.status === 'loaded'))); });
   dico('nessuna richiesta fuori dal sito', !fuori.length, fuori.slice(0, 3).join(', ')); dico('nessun errore nella pagina', !errori.length, errori.slice(0, 3).join(' / '));
   await c.close();
 }
