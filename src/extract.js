@@ -62,6 +62,8 @@ export function trovaModalita(testo, extra = {}, opz = {}) {
   // "Please note this role is based in-office in Milan" con il campo dell'ATS su "remote" (Dandy, 22/12): vince la frase su quel posto
   if (/\bth(?:is|e) (?:role|position|job) is (?:fully |100% )?(?:based )?(?:in[- ]office|on[- ]?site)\b/.test(t) && !/\bhybrid\b/.test(t)) return 'In sede';
   if (IBRIDO_FORTE.test(t)) return 'Ibrido';
+  // la fonte elenca sia "Italy (remote)" sia "Milan (on-site)" (Axelera AI, 22/12): si può fare in tutti e due i modi, non è tutto da casa
+  if (extra.remotoESede && !opz.sedeFisica) return 'Ibrido';
   if (/#li-remote\b/.test(t) || REMOTO_ESPLICITO.test(t)) return 'Da remoto';
   // il campo luogo dell'ATS dice "Remote" ("Bologna or Remote"): conta, ma mai per un ruolo con sede fisica
   if (extra.remotoNelLuogo && !opz.sedeFisica) return 'Da remoto';

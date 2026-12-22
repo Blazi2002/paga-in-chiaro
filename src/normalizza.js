@@ -124,6 +124,7 @@ export function campoLordo(g, r, a) {
 }
 
 const LUOGO_ESTERO = /\bLuogo di lavoro\s*:\s*(?:Spagna|Francia|Germania|Portogallo|Svizzera|Austria|Regno Unito|Belgio|Paesi Bassi|Grecia|Croazia|Slovenia|Serbia|Romania|Polonia|Cina|India|Stati Uniti|Messico|Brasile|Emirati Arabi Uniti)\s*(?:,|\n|$)/;
+const REMOTO_E_SEDE = (l) => /\(\s*(?:remote|remoto|da remoto)\s*\)/i.test(String(l || '')) && /\(\s*(?:on-?site|in sede|in presenza|hybrid|ibrido)\s*\)/i.test(String(l || ''));
 export function normalizza(grezzo) {
   // il testo può arrivare dalla cache con entità HTML non ancora decodificate
   const g = { ...grezzo, titolo: grezzo.titolo && senzaCodaIndirizzo(titoloDaSegnaposto(entita(String(grezzo.titolo)), grezzo.url)) };
@@ -240,7 +241,7 @@ export function normalizza(grezzo) {
       provincia: posto?.sigla ?? null,
       regione: posto?.regione ?? null,
       luogo: remoto && !posto?.comune ? 'Italia (remoto)' : g.luogo,
-      modalita: remoto && !SEDE_FISICA.has(settore) && !g.modalitaCampo && !ibridoDichiarato(tutto) ? 'Da remoto' : trovaModalita(tutto, { remotoNelLuogo: /\(\s*(?:remote|remoto|da remoto)\s*\)/i.test(String(g.luogo || '')), remoto: g.remoto, ibrido: g.ibrido, campo: g.modalitaCampo }, { sedeFisica: SEDE_FISICA.has(settore) && !RUOLO_UFFICIO.test(g.titolo) }),
+      modalita: remoto && !SEDE_FISICA.has(settore) && !g.modalitaCampo && !REMOTO_E_SEDE(g.luogo) && !ibridoDichiarato(tutto) ? 'Da remoto' : trovaModalita(tutto, { remotoESede: REMOTO_E_SEDE(g.luogo), remotoNelLuogo: /\(\s*(?:remote|remoto|da remoto)\s*\)/i.test(String(g.luogo || '')), remoto: g.remoto, ibrido: g.ibrido, campo: g.modalitaCampo }, { sedeFisica: SEDE_FISICA.has(settore) && !RUOLO_UFFICIO.test(g.titolo) }),
       contratto: trovaContratto(tutto, { stage, campo: g.contrattoCampo }),
       partTime,
       stage,

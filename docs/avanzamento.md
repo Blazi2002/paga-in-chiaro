@@ -1,73 +1,51 @@
-## Avanzamento dei punti (aggiornato a mano da Claude)
+# Avanzamento
 
-1. **Cancello di qualità robusto** (21/12): margine di 2 annunci, ⚠️ per 1; annunci cambiati alla fonte fuori dalla misura; avviso dopo due notti di blocco; settori AI a temperatura 0 con cache. Campione nuovo alla cieca ogni mese: programmato (primo il 4/1).
-2. **Lancio 18/1/2027**: in decisioni, checklist e conto alla rovescia.
-3. **Modello** (niente account, dati personali, pagamenti; solo traffico e notorietà): scritto nelle decisioni.
-4. **Crescita**:
-   - a) Pubblica amministrazione: report entro il 24/12 (inPA, Gazzetta Ufficiale, poi ASL, aziende ospedaliere, università, enti di ricerca).
-   - b) Aziende "da fare" e "in attesa" ordinate per annunci con RAL stimati, poi Sud, poi qualificati: da fare dopo il punto a).
-   - c) Pagine per Google, in parallelo ad a) e b): le prime pronte entro il 3/1, aggiornate a ogni giro, pubblicate appena il dominio è attivo.
-   - d) Mappa delle fonti: dopo a) e b).
-5. **Dominio pagainchiaro.it**: per ora canonical e sitemap sull'indirizzo attuale; passaggio pronto con un solo comando (workflow "Passa al dominio"); lista dei passi per Christian entro il 5/1.
-6. **Report della sera** (21/12, 20:50): riga fissa "Usciti oggi, per causa" (il giro registra le cause da stanotte: data/usciti.json); proiezione al 18/1 (ritmo netto e, da domani, ritmo organico) e annunci al giorno che servono per 4.000; dominio "in corso" nella checklist.
-7. **Rimisura del 22/12 sera** sul pubblicato del primo giro con Sonnet, etichetta "lordo" e correzioni dei luoghi: programmata alle 18:37, confronto con le misure del 21/12.
-8. **Dominio, aggiunte del 21/12 alle 21:00**: il workflow "Passa al dominio" controlla anche HTTPS (record in "DNS only" finché GitHub non emette il certificato, Enforce HTTPS, niente rinvii infiniti); sito di rinvio dei vecchi indirizzi pronto (scripts/prepara-rinvio.mjs) nel repository Blazi2002/blazi2002.github.io, cartella paga-in-chiaro/ (approvato il 21/12 alle 21:04), da attivare quando il repo principale diventa privato.
-9. **Capgemini**: se domattina risponde ancora 403 resta bloccata, senza altri tentativi, e va nella lista "Da contattare dopo il lancio".
-10. **Sospesi**: nel controllo dei 50 di domattina, quanti annunci buoni erano bloccati per errore e da quale regola; correzioni solo senza far passare casi ambigui.
-11. **Grandi aziende** (richiesta del 21/12, 21:29): 27 aziende confrontate. Collegate 9 nuove dal giro del 22/12 (Enel, JYSK, Bauli, S2E, Schnell, Croce Rossa Italiana, Apleona Italy, Sintesia e KanbanBOX, Base.com); lettore migliorato per Banco BPM, Avio e Ferrari; 10 spente (più Leonardo, NTT Data e Iliad già bloccate) nella lista "Da contattare dopo il lancio"; Menarini e BayWa r.e. in attesa. Banco BPM spenta (decisione di Christian, 21/12 22:21). Esiti: sources/lotti/grandi-esiti-2026-12-21.json.
-12. **Grandi aziende, gruppo 3** (richiesta del 21/12, 22:21): fuori da Workday nessuna fonte nuova collegabile (FinecoBank, Zurich, Sopra Steria e GE Vernova vietano l'uso; BNL e ALTEN rispondono 403; Credem ha le note legali dietro una verifica anti-bot; Reale, Recordati, Acea e Terna erano già collegate). Le 18 aziende su Workday aspettano la decisione di Christian.
-13. **Workday** (superato dal punto 22): risposta data il 21/12 (non chiaro); seconda lettura dei robots.txt programmata per il 22/12 alle 14:41, poi decide Christian. La regola non cambia fino ad allora.
-14. **Ricontrollo delle condizioni d'uso**: elenco mandato a Christian il 21/12 (foglio privato); decide lui fonte per fonte. Spente solo Indra Group e Unobravo, doppioni di aziende già spente il 17/12.
-15. **Schede**: "da" per le cifre minime, minimo del contratto collettivo dichiarato, solo la fascia per l'Italia negli annunci con più paesi, etichetta per le categorie protette. Dal giro del 22/12.
-16. **TheirStack** (22/12, solo prova interna): conteggi fatti (3.034 annunci aperti, 843 aziende), campione di 134 annunci in corso; report entro la sera del 22/12.
-17. **Randstad e Manpower** spente dal giro del 22/12; i loro annunci sono fuori dai set di riferimento, a parità di errori ammessi.
-18. **Condizioni d'uso** (superato dal punto 22): 43 fonti con soli limiti a uso commerciale o riproduzione in solo_fatti; lista delle fonti con divieto di robot, estrazione o link mandata a Christian.
-19. **Difesa e aerospazio**: collegate OHB Italia e D-Orbit; MBDA, Fincantieri, ELT Group, Thales Alenia Space e Sitael bloccate; Argotec non permessa; Iveco Defence Vehicles senza portale; Rheinmetall Italia da finire entro il 24/12.
-20. **Email di permesso**: bozze pronte per OVS, Aldi, Intesa Sanpaolo, Chiesi, ATM, Pirelli, Burger King, Webuild, MediaWorld e Rocco Forte Hotels (docs/email-da-mandare.md).
-21. **Piattaforme in blocco**: primo passaggio fatto sulle aziende già trovate con Common Crawl; collegata Omnishopper. Resto entro il 28/12.
-22. **Regola definitiva sulle fonti** (22/12, 01:03): scritta nelle decisioni. Spente le 9 fonti con divieto espresso sul sito delle offerte e Burger King. Rientrate dopo il cancello: Banco BPM, Sibill, Cirrus Logic, Capco, InterSystems, Mainstreaming, brumbrum. Zurich Italia, TIM, Indra Group e Meat Crew erano rientrate ma sono state spente alle 01:25, prima di andare online (divieti di pubblicazione o di link). Restano fuori per un divieto espresso, soprattutto sui link: Primark, Lindt, Howden, Primadonna, Argotec, Ebury, Lovable, TSG Italia e altre. Ogni fonte mostra solo fatti e link. Workday: lettura del 22/12 alle 14:41 con la regola nuova.
-23. **Contratto "Stage" sbagliato** (22/12): un annuncio di lavoro che citava gli stage nel testo risultava "Stage". Corretto con una regola e quattro prove: 227 pagine su 1.827 salvate cambiano, tutte verso il contratto giusto o vuoto.
-24. **Stage e internship**: al conteggio delle 01:20 85 annunci in settori qualificati con rimborso scritto (120 in tutti i settori). Sezione separata entro il 10/1.
-25. **Velocità**: misura e limiti nei test entro il 5/1.
-26. **Contratto, quinto indicatore** (22/12): 250 annunci etichettati alla cieca (test/dati/contratto-riferimento.json). Prima 40 sbagliati (16%); dopo le correzioni 3 su 110 mai visti (2,7%). Soglia nel cancello 5%, poi scende. La misura vera arriva con il giro del 22/12.
-27. **Lavori nascosti tra gli stage** (22/12): 4 recuperati (candidature EY con RAL annua); un quinto, in Francia, si scarta. Nessun annuncio veniva scartato per il contratto "Stage"; dal giro del 22/12 gli annunci con parole da stage scartati per la cifra sono elencati in data/stats.json (scartiStage).
-28. **Regola sulle fonti chiusa** (22/12, 01:40): spente anche Intesa Sanpaolo, Chiesi, ATM Milano, Pirelli, OTB, Siemens Healthineers, Tetra Pak, Kampaay e Acea (189 annunci), fuori dai set di riferimento a parità di errori ammessi. Bozze di permesso pronte per Intesa Sanpaolo, Chiesi, ATM e Pirelli. Dai report della sera: elenco delle fonti entrate e uscite con il motivo.
-29. **Giro delle 03:07 del 22/12 fermato** dalla protezione contro i crolli: contava come crollo le fonti spente apposta. Ora confronta solo le fonti ancora accese (scripts/crollo.mjs) e ogni pubblicazione toglie gli annunci delle fonti spente anche se il giro si ferma (scripts/togli-spente.mjs). Giro ripartito alle 05:09.
-30. **TheirStack** (22/12): verificati 118 annunci a caso; report e tabella nel repository privato. Niente comprato, niente pubblicato: decide Christian.
-31. **Piattaforme JOIN e Welcome to the Jungle** fuori per la regola sulle fonti: la prima vieta accessi automatici ed estrazione, la seconda blocca il bot (403).
-32. **Giro del 22/12 riuscito** (05:09-06:05): 2.738 annunci, 537 nuovi, 821 usciti (648 di fonti spente). Cancello passato: cifre 1 errore su 76, settori 37 su 456, luoghi 8 su 239, modalità 0 su 75, contratto 4 su 214 (1,9%). Nove settori corretti a mano sulle fonti nuove, con regole e test.
-33. **Sospesi** (22/12): 604. Dei 50 controllati a mano, 29 avevano la cifra giusta (41% pesato): proposta di correzione da approvare, niente applicato. "Lordo" diventa "non indicato" su 99 annunci. Tra i 25 annunci con parole da stage scartati per la cifra non c'è nessun lavoro vero.
-34. **Fonti spente e giro fallito** (22/12): se il giro fallisce, un job di rimedio ripubblica senza gli annunci delle fonti spente, anche quando i test non passano. Provato dal vero con un giro fallito apposta.
-35. **Sospesi, tre casi approvati** (22/12): 84 sospesi delle aziende dirette etichettati alla cieca prima di scrivere la regola. Ne tornano 42, tutti giusti; un quarantatreesimo era in Spagna ed è stato escluso con una regola. Più circa 100 di agenzia, soggetti al tetto. Online dal giro del 23/12.
-36. **Settori** (22/12): dei 37 errori, 11 venivano da risposte del modello vecchio: riclassificati i 591 titoli rimasti. Stima dal prossimo giro 26 su 456 (5,7%). Proposta per scendere sotto il 5% mandata a Christian.
-37. **Precedenza nuova**: pubblica amministrazione, poi piattaforme in blocco (dal 23/12). Velocità spostata al 27/12, scadenza 5/1. TheirStack: se ne riparla il 28/12.
-38. **Regola finale sulle fonti** (22/12, 08:00): una clausola generica sui contenuti non è un divieto espresso. Riaperte dal giro del 23/12, dopo aver letto a mano tutti gli annunci: Intesa Sanpaolo, ATM, Pirelli, OTB, Siemens Healthineers, Kampaay, Acea, TIM e Zurich (165 offerte di lavoro e 6 stage). I loro annunci sono di nuovo nei set di riferimento. Chiesi e Tetra Pak (43 annunci) non hanno passato il cancello: decide Christian. Rilette con lo stesso metro le altre circa 100 escluse: nessun'altra rientra con annunci validi.
-39. **Settori** (22/12): modifica A (con il modello incerto vale la sua risposta) e modifica B (il titolo letto dal modello vale più del reparto) attive dal giro del 23/12. B misurata su 65 annunci discordanti: da 36 errori a 0, nessuno nuovo. Stima sul riferimento: circa 3%. Conferma su 100 annunci nuovi il 28/12.
-40. **Sospesi di agenzia** (22/12): 30 controllati alla cieca, 1 errore (mensa di tre ore e mezza con la paga del tempo pieno), corretto con una regola. Si pubblicano, dentro il tetto alle agenzie.
-41. **Errori trovati rileggendo le fonti riaperte**, corretti per tutti: "da remoto" preso da frasi sui vantaggi, part-time preso da una nota, cifre e parole spezzate nella pagina, indirizzo in coda al titolo.
-42. **Modalità e orario** (22/12): 178 annunci etichettati alla cieca in due campioni. Online erano sbagliate 20 modalità e circa 25 orari. Cause: "part-time" preso da qualunque frase o da "38 ore", ibrido detto di un prodotto, smart working negato, campi della pagina non letti (CNH, Campari, Leroy Merlin). Regole scritte sul primo campione e provate sul secondo, mai visto: 3 modalità e 1 orario sbagliati su 78, poi corretti. Orario sesto indicatore, soglia 5%. Dal giro del 23/12.
-43. **Cifre minime** (22/12): "no less than", "minimum salary for this role is" si leggono "da" (Pirelli, Barilla, Chiesi).
-44. **Luoghi** (misura del 22/12 dopo il giro): metà alla cieca 2 errori su 100 (3,1% pesato), prima 6,0%. Resta l'ordine attuale delle fonti (ordine rigido: 4 su 100). Sotto il 5%: niente AI sui luoghi.
-45. **Chiesi e Tetra Pak** accese dal giro del 23/12 con l'ok di Christian (22/12, 09:06): 43 annunci.
-46. **Cifre minime e massime** (22/12, tutte le fonti): controllate le 808 cifre mostrate come esatte. Cambiano 167 annunci: 152 erano minimi (Amazon 127, Synergie 13, Barilla 9, Itinera, IMA, Dolce & Gabbana 1), 15 erano fasce tagliate a un estremo (EssilorLuxottica 8, CNH 3, Club del Sole 3, Technoprobe 1). Uno esce (Camunda: la cifra era un programma di benessere). Nessun massimo sbagliato. Dal giro del 23/12.
-47. **Errore "estremo"** nella misura delle cifre: un minimo o un massimo mostrato come cifra esatta conta come errore. 46 annunci in più nel riferimento (test/dati/cifre-minimi-riferimento.json) e 13 etichette vecchie aggiornate.
-48. **Rimisura delle cifre del 22/12, 18:37** (Christian, 09:06): almeno 50 annunci mai visti, di aziende diverse, etichettati alla cieca; risultato separato da quello del gruppo di riferimento. Si misura sia la scheda online sia la cifra ricalcolata con le regole nuove, che va online il 23/12. Viene dopo la pubblica amministrazione.
-49. **Capgemini** (22/12, 10:25): l'unico tentativo autorizzato è fallito. robots.txt permette, l'API non risponde entro 25 secondi (il 21/12 dava 403). Resta spenta; bozza di email pronta per dopo il lancio.
-50. **Pubblica amministrazione, studio** (22/12): inPA dà 557 annunci completi su 1.559 avvisi, 158 al Sud e 290 qualificati. Riuso permesso citando la fonte. Regole, tabelle dei contratti pubblici e prove pronte, niente acceso: serve l'ok di Christian. Dettagli in docs/pa-fonti.md.
-51. **Workday** (22/12, 14:43): 429 alla prima richiesta, controllo fermato. Un solo nuovo tentativo il 23/12 alle 10:17.
-52. **Concorsi pubblici fermi** (22/12, 15:00): 4 annunci con un errore su 60 controllati alla cieca, limite 2. Cause corrette, scheda e filtro pronti, lettura della notte pronta ma spenta (sources/pa/concorsi.json). Serve un nuovo controllo su annunci mai visti e l'ok di Christian.
-53. **Concorsi, secondo controllo** (22/12): 3 errori su 60, nessuno sulla cifra, limite 2. Resta spenta; cause corrette con prove.
-54. **Concorsi, terzo controllo** (22/12): metro fissato da Christian prima del sorteggio, accensione per gruppi pronta e provata. La scadenza scritta si mostra sempre. Il controllo è il 23/12 alle 17:23.
-55. **Dominio** (22/12): guida pronta in docs/dominio-collegamento.md, controllo di sola lettura scripts/controlla-dominio.mjs. I nameserver Cloudflare rispondono; mancano TXT, record A e www.
-56. **Rimisura delle cifre** (22/12 sera): gruppo di riferimento 2 errori su 70; 68 annunci mai visti di aziende diverse 5 su 68. Cause corrette, online dal 23/12. Serve un nuovo campione mai visto per la conferma.
-57. **Conteggi del sito** (22/12 sera): spiegata la differenza 2.737 / 2.147 (443 aperti da più di 3 mesi, 147 stage); ora il sito la scrive. Filtro e ordine per le categorie protette.
-58. **Tetto agenzie** (22/12 sera): superato in 8 settori perché l'AI cambiava il settore dopo il calcolo. Corretto; sui dati di oggi uscirebbero 33 annunci di agenzia. Dal giro del 23/12.
-59. **Variabile dentro la cifra** (22/12 sera): cercato nelle 1.352 pagine salvate, 123 fonti su 138. Oltre a Deliveroo un solo caso certo, Easyfairs. Da stanotte il controllo passa tutti i testi.
-60. **Dominio attivo** (22/12, 19:48): https://pagainchiaro.it è l'indirizzo del sito, con HTTPS imposto; il vecchio indirizzo rimanda al nuovo. Google Search Console verificata e sitemap inviata.
-61. **Annunci oltre 3 mesi** (22/12 sera): si vedono in fondo, con etichetta e filtro, solo se la pagina risulta aperta nella notte. Obiettivo dei 4.000 contato sui soli lavori: 2.590.
-62. **Traduzioni dello stesso posto** (22/12 sera): CNH pubblicava ogni posto in 5-6 lingue. Dal 23/12 conta una volta sola: circa 50 schede in meno.
-63. **Fonti escluse rivalutate con la regola allargata** (22/12 sera): 55 aziende controllate, 14 collegate, 54 lavori qualificati in più dal 23/12 (più 2 stage). Letti a mano tutti gli annunci qualificati. Gli errori trovati sono diventati regole con test: "TTC" è fisso più variabile, fascia con la seconda cifra rotta, "Location: Hybrid", "based in-office", esperienza da freelance, città dichiarata diversa dal nome della sede. Elenco e motivi in sources/lotti/allargamento-2026-12-22.json.
-64. **Fuori o in attesa** (22/12 sera): KPMG (164 annunci) resta fuori: bozza di permesso pronta. WeRoad, ZURU e Dandy (11 lavori e 1 stage) accese dal 23/12 con il sì di Christian. Dompé, Valentino, Dana ed Engie: il feed è vietato da robots.txt, serve leggere gli annunci dal sito, si fa con le piattaforme.
-65. **Sito senza richieste esterne** (22/12 sera): Archivo e il lettore PDF stanno sul sito, prima arrivavano da Google e da cdnjs. Icona del sito e immagine per le condivisioni. Pagina privacy aggiornata.
-66. **Elenco per il repo privato** (22/12 sera): docs/passaggio-repo-privato.md.
-67. **Statistiche e Cloudflare** (22/12, 21:00): solo dati del server, senza script. Ogni pagina ora fa rifiutare al browser qualsiasi risorsa esterna, con un test su tutte le pagine pubblicate. Pronti il controllo dopo l'accensione del proxy, il testo per la privacy e la proposta degli indirizzi brevi (docs/passaggio-repo-privato.md).
+Aggiornato a mano da Claude il 22/12/2026, 21:15. Solo voci ancora valide: quelle superate sono state tolte (restano nella cronologia di git). Non entra nel report della sera. Le cose aperte che bloccano o aspettano Christian stanno in docs/in-sospeso.md.
+
+## Con una data
+
+| Quando | Cosa |
+|---|---|
+| 23/12, 03:07 | Giro con tutte le correzioni del 22/12: settori, modalità, orario, cifre minime, tetto alle agenzie, traduzioni, annunci oltre 3 mesi |
+| 23/12 | Rheinmetall Italia (entro il 24/12), Workday alle 10:17, pagine per Google, piattaforme in blocco, prime 150 aziende "da fare", concorsi alle 17:23 |
+| 24/12 | Conferma delle cifre su annunci mai visti |
+| 24–30/12 | Se i concorsi sono accesi: 20 nuovi al giorno controllati alla cieca |
+| 27/12 | Velocità del sito (scadenza 5/1) |
+| 28/12 | Settori su 100 annunci nuovi; tabella per canale; si riparla di TheirStack |
+| 29/12 | Sezione stage (scadenza 10/1) |
+| 3/1 | Prime pagine per Google pronte |
+| 4/1 | Primo campione nuovo alla cieca del mese |
+| entro il 12/1 | Cloudflare Pages, statistiche del server, repo privato (docs/passaggio-repo-privato.md) |
+| 15/1 | Da qui solo correzioni |
+| 18/1 | Lancio, se tutti i criteri sono veri |
+
+## Sito
+
+- **Dominio** attivo dal 22/12: pagainchiaro.it in HTTPS, vecchio indirizzo rimandato, Search Console verificata, sitemap inviata.
+- **Nessuna richiesta esterna**: carattere, lettore PDF e icone sul sito; il browser rifiuta il resto; test su ogni pagina.
+- **Statistiche**: solo quelle del server di Cloudflare. Pronti il controllo dopo l'accensione, il testo per la privacy e la proposta degli indirizzi brevi.
+- **Annunci oltre 3 mesi**: in fondo, con etichetta e filtro, solo se la pagina risulta aperta nella notte.
+- **Categorie protette**: etichetta, filtro e ordine. Le schede scrivono "da" per le cifre minime e "+ variabile" quando c'è.
+- **Icona e immagine per le condivisioni** online.
+
+## Qualità
+
+- **Cancello**: sei indicatori. La soglia è il valore misurato nell'ultimo giro; bloccano 2 annunci sbagliati in più.
+- **Settori**: 8,1% sul sito del 22/12. Dal 23/12 valgono le due modifiche approvate; sugli stessi annunci restano 8 errori su 416 (1,9%). Conferma su annunci nuovi il 28/12.
+- **Modalità e orario**: 178 annunci etichettati in più. Sul sito del 22/12 erano sbagliate 22 modalità su 253 e 25 orari su 178; corretti dal giro del 23/12.
+- **Cifre minime e massime**: 167 annunci corretti dal giro del 23/12. Un minimo o un massimo mostrato come cifra esatta è un errore.
+- **Cifra con dentro il variabile**, a pacchetto o scritta male: annuncio sospeso.
+- **Tetto alle agenzie** calcolato sul settore definitivo, dal 23/12.
+- **Stesso posto in più lingue** (CNH, IMA): conta una volta, dal 23/12.
+- **Fonti spente**: i loro annunci escono anche se il giro fallisce.
+
+## Fonti
+
+- **Regola**: quella finale del 22/12 (08:00), allargata alle 19:33 per i settori qualificati. In docs/decisioni-operative.md.
+- **Dal giro del 23/12**: le nove riaperte (Intesa Sanpaolo, ATM, Pirelli, OTB, Siemens Healthineers, Kampaay, Acea, TIM, Zurich), Chiesi, Tetra Pak e le 17 rientrate con la regola allargata (65 lavori qualificati).
+- **Fuori**: KPMG (si chiede il permesso), Capgemini (non risponde), le aziende con divieto sul sito delle offerte. JOIN e Welcome to the Jungle fuori.
+- **Da provare**: Dompé, Valentino, Dana ed Engie, solo dalle pagine normali.
+- **Da fare**: 816 aziende, almeno 150 al giorno dal 23/12.
+- **Concorsi inPA**: lettura, schede e tabelle dei contratti pubblici pronte; metro fissato (docs/pa-fonti.md).
+- **TheirStack**: niente comprato, niente pubblicato.
+- **Email di permesso**: bozze in docs/email-da-mandare.md.

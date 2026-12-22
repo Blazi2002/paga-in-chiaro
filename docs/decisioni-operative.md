@@ -393,3 +393,11 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - **Repo privato**: l'elenco di cosa cambia è in docs/passaggio-repo-privato.md. "Segnala la tua azienda" passa all'email.
 - **Statistiche** (22/12, 20:50): solo quelle del server di Cloudflare, senza script. All'accensione del proxy si spengono gli script che Cloudflare inserisce da solo e si controlla il sito servito. La pagina privacy cambia in quel momento, con quello che si raccoglie davvero.
 - **Google Search Console** verificata e sitemap inviata il 22/12: il passaggio al dominio è chiuso.
+
+## Report, soglie e concorsi: decisioni del 22/12, 21:02
+
+- **Report della sera di una pagina**: lavori, entrati e usciti per causa, qualità, cosa è bloccato, cosa aspetta Christian. L'avanzamento sta in un file a parte, senza le voci superate.
+- **Un solo numero per indicatore**, quello del cancello: errori su ciò che è andato online.
+- **Niente proiezioni** finché non ci sono 7 giorni di dati stabili: solo lavori oggi, quanti ne mancano, quanti al giorno servono.
+- **Soglie del cancello**: valore misurato nell'ultimo giro riuscito, più il margine di 2 annunci. Vale anche per la modalità, con soglia 0.
+- **Concorsi inPA**: la decisione è già presa. Il 23/12 alle 17:23 si applica il metro fissato: si accende tutto, solo i gruppi puliti o niente. Non serve un altro ok.

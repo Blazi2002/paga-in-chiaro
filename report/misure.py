@@ -47,12 +47,3 @@ def composizione(annunci, qualificati=()):
     return {"totale": len(annunci), "lavori": len(lavori), "vecchi": sum(1 for a in lavori if a.get("vecchio")), "stage": len(annunci) - len(lavori),
             "qualificati": sum(1 for a in lavori if a.get("area") in set(qualificati)), "concorsi": c.get("totale") or c.get("pubblicati") or 0}
 
-
-def riga_crescita(oggi, lavori, giorni, n):
-    """Una riga sola (Christian, 22/12, 19:33): aziende controllate, collegate, annunci aggiunti, quanti al giorno ne servono per 4.000 il 18/1."""
-    f = RADICE / "data/crescita.json"
-    g = next((x for x in json.loads(f.read_text(encoding="utf-8"))["giorni"] if x["data"] == oggi), None) if f.exists() else None
-    fatti = (f"{n(g['controllate'])} aziende controllate, {n(g['collegate'])} collegate, {n(g['annunci'])} annunci aggiunti ({n(g['qualificati'])} qualificati)" if g
-             else "nessuna azienda nuova oggi")
-    serve = max(0, -(-(4000 - lavori) // max(1, giorni)))
-    return f"**Crescita:** {fatti}; per arrivare a 4.000 lavori il 18/1 ne servono {n(serve)} netti al giorno."

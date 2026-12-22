@@ -39,3 +39,7 @@ test('luogo Teamtailor: la sede si chiama "Varese" ma la città dichiarata è Is
   assert.equal(luogoTeamtailor(it('Sede centrale', 'Ispra')).split(' | ')[0], 'Sede centrale');
   assert.equal(luogoTeamtailor(it('Milano', 'Milan')).split(' | ')[0], 'Milan');
 });
+test('modalità: luogo "Italy (remote) | Milan (on-site)" è ibrido, non da remoto (Axelera AI)', () => {
+  assert.equal(annuncio('Annual gross salary: 47.000 € - 53.000 €', { luogo: 'Italy (remote) | Florence (on-site) | Milan (on-site) | Italy', remoto: true }).annuncio.modalita, 'Ibrido');
+  assert.equal(annuncio('Annual gross salary: 47.000 € - 53.000 €', { luogo: 'Milan (remote)', remoto: true }).annuncio.modalita, 'Da remoto');
+});
