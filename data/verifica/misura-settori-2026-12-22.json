@@ -1,12 +1,12 @@
 {
- "il": "2026-12-22T06:21:04.365Z",
+ "il": "2026-12-22T07:03:16.566Z",
  "regoleRicalcolate": true,
  "esito": {
   "regole attuali": {
    "errori": 36,
    "annunci": 206,
    "grezzo": 0.17475728155339806,
-   "pesato": 0.1804192890908951,
+   "pesato": 0.18045199285347516,
    "elenco": [
     "7. Sales Advisor — Var Group: \"Negozi e supermercati\" (giusto: Vendite e business)",
     "13. Project Manager | Service Model Retail — Unipol: \"Negozi e supermercati\" (giusto: Consulenza e progetti)",
@@ -50,7 +50,7 @@
    "errori": 33,
    "annunci": 206,
    "grezzo": 0.16019417475728157,
-   "pesato": 0.16206773502505528,
+   "pesato": 0.1620937337989376,
    "elenco": [
     "13. Project Manager | Service Model Retail — Unipol: \"Negozi e supermercati\" (giusto: Consulenza e progetti)",
     "15. Retail Merchandiser HLATAM — EssilorLuxottica: \"Negozi e supermercati\" (giusto: Marketing e design / Vendite e business)",
@@ -91,7 +91,7 @@
    "errori": 13,
    "annunci": 206,
    "grezzo": 0.06310679611650485,
-   "pesato": 0.060243802973115296,
+   "pesato": 0.060265813862034966,
    "elenco": [
     "15. Retail Merchandiser HLATAM — EssilorLuxottica: \"Negozi e supermercati\" (giusto: Marketing e design / Vendite e business)",
     "80. JUNIOR DATA ANALYST – CATEGORIA PROTETTA L.68/99 — Tailor&Fox: \"Logistica e magazzino\" (giusto: Tech e IT)",
