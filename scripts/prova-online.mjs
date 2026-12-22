@@ -1,0 +1,63 @@
+// Prova del sito online come lo usa una persona, su telefono e su computer (Christian, 22/12/2026, 21:58). Sola lettura.
+//   npm i --no-save playwright-core && node scripts/prova-online.mjs [indirizzo]
+// Le pagine delle aziende non si caricano: "Candidati" si prova guardando quale indirizzo si apre, senza caricare la pagina dell'azienda.
+import { readFileSync, existsSync } from 'node:fs';
+import { chromium } from 'playwright-core';
+
+const BASE = (process.argv[2] || JSON.parse(readFileSync('sources/sito.json', 'utf8')).dominio).replace(/\/$/, '');
+const CV = 'Data Analyst\nEsperienza professionale\nData Analyst presso Azienda Alfa, Milano, 2019 - 2025. Analisi dati con SQL, Python, Excel, Power BI, Tableau, reporting e dashboard per il controllo di gestione.\nIstruzione: Laurea in Statistica, Milano 2018. Lingue: inglese C1.';
+const CHROME = ['/usr/bin/google-chrome', '/usr/bin/chromium'].find(existsSync);
+let male = 0; let dove = '';
+const dico = (cosa, bene, nota = '') => { if (!bene) male++; console.log(`STATO ${bene ? 'ok' : 'NO'} | ${dove} | ${cosa}${nota === '' ? '' : ` | ${nota}`}`); };
+const b = await chromium.launch({ executablePath: CHROME, args: ['--no-sandbox'] });
+for (const tel of [true, false]) {
+  dove = tel ? 'telefono' : 'computer';
+  const c = await b.newContext({ ...(tel ? { viewport: { width: 390, height: 760 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 } : { viewport: { width: 1280, height: 900 } }), locale: 'it-IT' });
+  const errori = []; const fuori = [];
+  await c.route((u) => u.origin !== new URL(BASE).origin && u.protocol.startsWith('http'), (r) => { fuori.push(r.request().url()); r.fulfill({ status: 200, body: 'fermato' }); });
+  const pg = await c.newPage(); pg.on('pageerror', (e) => errori.push(e.message));
+  const apri = async (via) => { await pg.goto(BASE + via); await pg.waitForSelector('.job, .vuoto', { timeout: 20000 }); await pg.waitForTimeout(300); };
+  const t = (s) => pg.innerText(s); const n = async () => Number(((await t('#conteggio')).match(/[\d.]+/) || ['0'])[0].replace(/\./g, ''));
+  const cerca = async (q, d = '') => { await pg.fill('#q', q); await pg.fill('#f-dove', d); await pg.press('#q', 'Enter'); await pg.waitForTimeout(900); };
+  const prova = async (cosa, f) => { try { await f(); } catch (e) { dico(cosa, false, e.message.split('\n')[0]); } };
+
+  await prova('apertura', async () => { await apri('/'); const y = await pg.evaluate(() => Math.round(document.querySelector('.job').getBoundingClientRect().top)); dico('apertura: primo annuncio', y < (tel ? 700 : 900), `a ${y} pixel; ${await t('#contatore')}`); dico('niente scorrimento di lato', await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth)); });
+  await prova('ricerca', async () => {
+    await cerca('sviluppatore'); const a = await n(); await cerca('programmatore'); dico('sinonimi: sviluppatore = programmatore', a > 5 && a === await n(), `${a} annunci`);
+    dico('dopo la ricerca si vedono i risultati', !tel || await pg.evaluate(() => Math.abs(document.querySelector('.res-head').getBoundingClientRect().top) < 60));
+    await cerca('svilupatore milano'); dico('errore di battitura e città nella ricerca', /sviluppatore.*Milano/s.test(await t('#capito')) && await n() > 0, `${await n()} annunci`);
+    await cerca('contabile', 'Milano'); dico('campo Dove', (await pg.$$eval('.job .meta', (l) => l.every((x) => /Milano/.test(x.textContent)))) && await n() > 0, `${await n()} annunci`);
+    await pg.selectOption('#f-min', '40'); await pg.waitForTimeout(300); const m = await n(); await pg.selectOption('#f-min', '0'); await pg.waitForTimeout(300); dico('RAL minima', m < await n(), `da 40.000 €: ${m}, senza: ${await n()}`);
+    await cerca('qwzkjx'); dico('nessun risultato: messaggio', /nessun annuncio/i.test(await t('#risultati')));
+  });
+  await prova('filtri', async () => {
+    await cerca('commessa'); const prima = await n(); if (tel) await pg.click('#apri-filtri'); await pg.click('#f-protette [data-p=escludi]'); await pg.click('#f-vecchi'); await pg.waitForTimeout(300);
+    if (tel) { await pg.click('#mostra-annunci'); await pg.waitForTimeout(700); dico('pulsante Filtri col numero', (await t('#apri-filtri')) === 'Filtri (2)' && !(await pg.isVisible('#fil-tit')), await t('#apri-filtri')); }
+    dico('filtri: categorie protette e 3 mesi', await n() < prima && await n() > 0, `da ${prima} a ${await n()}`);
+    if (tel) { await pg.click('#apri-filtri'); await pg.goBack(); await pg.waitForTimeout(300); dico('il tasto indietro chiude i filtri', !(await pg.isVisible('#fil-tit')) && pg.url().startsWith(BASE)); await pg.click('#apri-filtri'); }
+    await pg.click('#azzera'); if (tel) await pg.click('#chiudi-filtri'); await pg.waitForTimeout(300); dico('azzera tutto', (await pg.inputValue('#q')) === '' && (await t('#apri-filtri').catch(() => 'Filtri')).trim().replace(/^$/, 'Filtri') === 'Filtri');
+  });
+  await prova('Candidati', async () => {
+    await cerca('infermiere'); const link = await pg.$$eval('.job a.btn.primary', (l) => l.map((x) => [x.href, x.target, x.rel])); dico('Candidati: ogni scheda ha il link all’annuncio', link.length > 0 && link.every(([h, tg, r]) => /^https?:\/\/[^/]+\/.+/.test(h) && !h.startsWith(BASE) && tg === '_blank' && /noopener/.test(r)), `${link.length} schede`);
+    const [nuova] = await Promise.all([c.waitForEvent('page'), pg.click('.job a.btn.primary')]); await nuova.waitForLoadState(); dico('Candidati: apre l’annuncio originale in un’altra scheda', nuova.url() === link[0][0], new URL(nuova.url()).hostname); await nuova.close(); fuori.length = 0;
+    await pg.click('.job button.toggle'); await pg.waitForTimeout(900); dico('Dettagli', await pg.isVisible('.job .det') && !/Carico i dettagli/.test(await t('.job .det')));
+  });
+  await prova('stage', async () => { await cerca('stage marketing'); dico('stage dalla ricerca', await n() > 0 && (await pg.$$eval('.job .segnali', (l) => l.every((x) => /Stage/.test(x.textContent)))), `${await n()} annunci`); await apri('/?tipo=stage'); dico('stage dai filtri: niente RAL mediana', await n() > 0 && !/RAL mediana/.test(await t('#risultati')), `${await n()} stage`); });
+  await prova('CV', async () => {
+    await pg.evaluate(() => localStorage.clear()); await apri('/'); await pg.click('#cv-vuoto summary'); await pg.click('#cv-incolla-apri'); await pg.fill('#cv-testo', CV); const chieste = []; const spia = (r) => chieste.push(`${r.method()} ${new URL(r.url()).pathname}`); pg.on('request', spia);
+    await pg.click('#cv-analizza'); await pg.waitForTimeout(1200); pg.off('request', spia); dico('match col CV', /^\d+%/.test((await t('.job .match')).trim()) && /Match attivo/.test(await t('#cv-profilo summary')), `${await n()} annunci, il primo ${(await t('.job .match b')).trim()}`);
+    dico('il CV non parte dal dispositivo', chieste.every((x) => x.startsWith('GET ')), chieste.join(', ') || 'nessuna richiesta');
+    await pg.click('#cv-profilo summary'); await pg.click('#cv-dimentica'); await pg.waitForTimeout(400); dico('dimentica il CV', await pg.isVisible('#cv-vuoto') && !(await pg.$('.match')));
+  });
+  await prova('Controlla un annuncio', async () => {
+    await pg.click('nav a[href="#controlla"]'); await pg.fill('#vista-controlla textarea', 'Contabile, Milano. CCNL Commercio, 3° livello, tempo indeterminato. RAL 28.000 - 32.000 € lordi annui, buoni pasto.'); await pg.locator('#vista-controlla button[type=submit], #vista-controlla .actions .primary').first().click(); await pg.waitForTimeout(500);
+    dico('Controlla un annuncio', (await t('#esito')).length > 40 && /28\.000/.test(await t('#esito')), (await t('#esito h2')).replace(/\s+/g, ' ')); await pg.click(tel ? 'nav a[href="#"]' : 'nav a[href="#"]'); await pg.waitForTimeout(200); dico('ritorno a Cerca lavoro', await pg.isVisible('#q'));
+  });
+  await prova('pagine', async () => { for (const p of ['/privacy.html', '/note-legali.html']) { const r = await pg.goto(BASE + p); dico(`pagina ${p}`, r.status() === 200 && (await t('body')).length > 800 && await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth), await pg.title()); } });
+  for (const x of ['reddit', 'linkedin', 'whatsapp']) await prova(`/da/${x}`, async () => { const r = await pg.goto(`${BASE}/da/${x}`); await pg.waitForSelector('.job', { timeout: 20000 }); dico(`/da/${x}`, r.status() === 200 && new URL(pg.url()).pathname === '/', `porta a ${pg.url()}`); });
+  dico('nessuna richiesta fuori dal sito', !fuori.length, fuori.slice(0, 3).join(', ')); dico('nessun errore nella pagina', !errori.length, errori.slice(0, 3).join(' / '));
+  await c.close();
+}
+await b.close();
+console.log(male ? `STATO NO | in tutto ${male} prove non riuscite` : 'STATO ok | tutte le prove riuscite');
+process.exit(male ? 1 : 0);
