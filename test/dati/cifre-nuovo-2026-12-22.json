@@ -1,0 +1,846 @@
+{
+ "nota": "Campione nuovo delle cifre (Christian, 22/12, 09:06): annunci mai visti, aziende tutte diverse. Etichette scritte alla cieca il 22/12 leggendo le pagine salvate nel privato (verifica/2026-12-22-cifre-nuovo) e salvate prima del confronto. Stesse regole di cifre-riferimento.json: un minimo ha a: null, un massimo da: null.",
+ "creato": "2026-12-22-nuovo",
+ "campione": "sources/verifica/campione-cifre-nuovo-2026-12-22.json",
+ "unaVolta": true,
+ "etichette": [
+  {
+   "n": 1,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 29800,
+     "a": 29800,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 2,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 50000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "la pagina segna anche il posto come occupato, ma il testo con la cifra c'è"
+  },
+  {
+   "n": 3,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 27000,
+     "a": 28000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 4,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 38000,
+     "a": 38000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "più 2K di bonus, fuori dalla cifra"
+  },
+  {
+   "n": 5,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 24000,
+     "a": 30000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 6,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 36000,
+     "a": 42000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 7,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 30000,
+     "a": 35000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 8,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 50000,
+     "a": 50000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 9,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 33253.29,
+     "a": 38145.86,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 10,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 800,
+     "a": 1000,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 11,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 30000,
+     "a": 60000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 12,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 21500,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 13,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 30000,
+     "a": 45000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 14,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 33000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 15,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 34500,
+     "a": 48000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 16,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 32233,
+     "a": 32233,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 17,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 45000,
+     "a": 55000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 18,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 39000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 19,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 85000,
+     "a": 120000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 20,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 40000,
+     "a": 50000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 21,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 39000,
+     "a": 59800,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 22,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 28625,
+     "a": 28625,
+     "periodo": "anno"
+    },
+    {
+     "da": 28625,
+     "a": 29082,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "due livelli: 28.625 nei primi 24 mesi, 29.082 dal 25° mese"
+  },
+  {
+   "n": 23,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 25000,
+     "a": 35000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 24,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 64000,
+     "a": 94000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 25,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 34000,
+     "a": 34000,
+     "periodo": "anno"
+    },
+    {
+     "da": 34000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "\"will be 34,000, with the possibility of an increase\": valgono cifra esatta e minimo"
+  },
+  {
+   "n": 26,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 35000,
+     "a": 42500,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 27,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 28000,
+     "a": 33000,
+     "periodo": "anno"
+    },
+    {
+     "da": 28000,
+     "a": 35000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto",
+   "nota": "la pagina si contraddice: 28–33 nel campo, 28–35 nel testo"
+  },
+  {
+   "n": 28,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 36000,
+     "a": 46000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 29,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 40000,
+     "a": 45000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 30,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 650,
+     "a": 680,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 31,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 40000,
+     "a": 55000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 32,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 22000,
+     "a": 25000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 33,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 80000,
+     "a": 100000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 34,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 29529,
+     "a": 29529,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 35,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 50000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 36,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 13267.38,
+     "a": 13267.38,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 37,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 28000,
+     "a": 32000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 38,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 23300,
+     "a": 23300,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "\"circa 23.300\", tempo pieno"
+  },
+  {
+   "n": 39,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 42000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 40,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 44000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 41,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 25000,
+     "a": 27000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 42,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 38000,
+     "a": 43000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 43,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 30000,
+     "a": 35000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 44,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 35000,
+     "a": 45000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 45,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 33000,
+     "a": 40000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 46,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 26829,
+     "a": 35000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 47,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 26123,
+     "a": 27255,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 48,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 47000,
+     "a": 55000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 49,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 35638,
+     "a": 35638,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 50,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 36621.44,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 51,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 17200,
+     "a": 26000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo",
+   "nota": "la base; 35.200–44.000 è l'OTE e non vale"
+  },
+  {
+   "n": 52,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1600,
+     "a": 1800,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 53,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 26000,
+     "a": 30000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 54,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 35000,
+     "a": 35000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 55,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 31879.38,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 56,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 1580.09,
+     "a": 1580.09,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 57,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 85000,
+     "a": 95000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 58,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 34000,
+     "a": 44000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 59,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 40000,
+     "a": 45000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 60,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 37575,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 61,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 800,
+     "a": 800,
+     "periodo": "mese"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 62,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 23000,
+     "a": 29000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "non detto"
+  },
+  {
+   "n": 63,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 13320,
+     "a": 14100,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 64,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 42500,
+     "a": 46000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 65,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 46000,
+     "a": null,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 66,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 25462.5,
+     "a": 25592.56,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 67,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 26000,
+     "a": 30000,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  },
+  {
+   "n": 68,
+   "pubblicabile": true,
+   "cifre": [
+    {
+     "da": 25047.4,
+     "a": 25047.4,
+     "periodo": "anno"
+    }
+   ],
+   "tipo": "lordo"
+  }
+ ]
+}
