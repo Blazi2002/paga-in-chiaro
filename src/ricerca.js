@@ -1,7 +1,7 @@
 // Ricerca degli annunci (Christian, 22/12/2026, 21:37): sinonimi italiano/inglese, maiuscole, accenti, trattini, plurale e genere ignorati,
 // piccoli errori di battitura, città e "remoto" letti come filtri, prima i risultati con il ruolo nel titolo.
 // Nessuna dipendenza dal browser: si prova con i test (test/ricerca.test.js).
-import { PAROLE, RUOLI, LUOGHI, LUOGHI_AMBIGUI } from './sinonimi.js';
+import { PAROLE, RUOLI, LUOGHI, LUOGHI_AMBIGUI, MAI, COMPETENZE_SOLO_IT } from './sinonimi.js';
 import { nomeCompetenza, COMPETENZE } from './competenze.js';
 
 // parole scritte unite, staccate o con il trattino
@@ -48,20 +48,21 @@ const CERCATA = { cercata: true };
 // --- sinonimi pronti all'uso
 const GRUPPO = new Map(); // radice → insieme di radici equivalenti
 for (const g of PAROLE) { const r = [...new Set(g.split(' ').map(radice))]; for (const x of r) { const s = GRUPPO.get(x) || new Set(); for (const y of r) s.add(y); GRUPPO.set(x, s); } }
-const RUOLI_PRONTI = RUOLI.map((r) => ({ ...r, chiavi: r.cerca.map((f) => radici(f, CERCATA)).filter((f) => f.length), titoli: r.cerca.map((f) => radici(f, CERCATA)).filter((f) => f.length), vicini: r.anche.map((f) => radici(f, CERCATA)).filter((f) => f.length) }));
+const RUOLI_PRONTI = RUOLI.map((r) => ({ ...r, mai: MAI[r.nome] || null, chiavi: r.cerca.map((f) => radici(f, CERCATA)).filter((f) => f.length), titoli: r.cerca.map((f) => radici(f, CERCATA)).filter((f) => f.length), vicini: r.anche.map((f) => radici(f, CERCATA)).filter((f) => f.length) }));
 const COMPETENZA = new Set(COMPETENZE.map((c) => radici(c.nome).sort().join(' ')));
 const PER_FRASE = new Map(); // "analist data" (radici in ordine alfabetico) → ruoli
 let LUNGA = 1;
 for (const r of RUOLI_PRONTI) for (const c of r.chiavi) { const k = [...c].sort().join(' '); if (!PER_FRASE.has(k)) PER_FRASE.set(k, []); if (!PER_FRASE.get(k).includes(r)) PER_FRASE.get(k).push(r); LUNGA = Math.max(LUNGA, c.length); }
 
 // --- indice degli annunci
+const INFORMATICA = new Set(['Tech e IT', 'Marketing e design', 'Consulenza e progetti', 'Ingegneria e R&D']);
 export function indicizza(a) {
   // trattini, barre verticali e parentesi separano: "Network Specialist – Data Center" non è un "data specialist"
   const parole = String(a.titolo || '').split(/\s[-–—]+\s|[-–—]\s|\s*[|(){}[\]•:]\s*/).flatMap((x, i) => (i ? ['|', ...radici(x)] : radici(x)));
   const titolo = new Set(radici(a.titolo));
   const azienda = new Set(radici(`${a.azienda} ${a.cliente || ''} ${a.tramite || ''}`));
-  const altro = new Set(radici(`${(a.comp || []).map((c) => `${c} ${nomeCompetenza(c)}`).join(' ')} ${(a.benefit || []).join(' ')} ${a.contratto || ''} ${a.partTime ? 'part time' : ''} ${a.protette ? 'categorie protette legge l 68 99' : ''}${a.pubblico ? ' concorso concorsi pubblico pubblici' : ''}`));
-  return { parole, titolo, azienda, altro, area: new Set(radici(a.area)) };
+  const altro = new Set(radici(`${(a.comp || []).filter((c) => !COMPETENZE_SOLO_IT.has(c) || INFORMATICA.has(a.area)).map((c) => `${c} ${nomeCompetenza(c)}`).join(' ')} ${(a.benefit || []).join(' ')} ${a.contratto || ''} ${a.partTime ? 'part time' : ''} ${a.protette ? 'categorie protette legge l 68 99' : ''}${a.pubblico ? ' concorso concorsi pubblico pubblici' : ''}`));
+  return { testo: String(a.titolo || ''), parole, titolo, azienda, altro, area: new Set(radici(a.area)) };
 }
 export function preparaRicerca(annunci) {
   const indice = new Map(); const voc = new Map(); // parola intera → quante volte
@@ -135,6 +136,9 @@ export function interpreta(q, R) {
   if (!t.trim()) return o;
   if (REMOTO.test(t)) { o.modalita = 'Da remoto'; t = t.replace(REMOTO, ' '); } else if (IBRIDO.test(t)) { o.modalita = 'Ibrido'; t = t.replace(IBRIDO, ' '); }
   if (/ (?:stage|tirocinio|tirocini|internship|stagista|tirocinante) /.test(t)) { o.stage = true; t = t.replace(/ (?:stage|tirocinio|tirocini|internship|stagista|tirocinante) /, ' '); }
+  // "50k", "devops 50k", "contabile 35.000 euro", "ral 40": la RAL minima
+  t = t.replace(/ (?:ral |da |almeno |minimo |sopra (?:i )?)*(\d{2,3})(?: ?k| ?mila| ?000)(?: euro| eur| lordi| ral)*(?= )/, (m, n) => { if (n < 10 || n > 300) return m; o.min = Number(n); return ' '; });
+  if (!o.min) t = t.replace(/ ral (\d{2,3})(?= )/, (m, n) => { o.min = Number(n); return ' '; });
   // luoghi: prima i nomi più lunghi ("reggio emilia"), al massimo quattro parole
   const parole = t.trim().split(' ').filter(Boolean);
   luogo: for (let n = Math.min(4, parole.length); n >= 1; n--) for (let i = parole.length - n; i >= 0; i--) {
@@ -143,7 +147,7 @@ export function interpreta(q, R) {
     if (R.citta.has(f)) o.citta = R.citta.get(f); else if (R.regioni.has(f)) o.regione = R.regioni.get(f); else continue;
     parole.splice(i, n); break luogo;
   }
-  o.senzaLuogo = parole.join(' ').replace(/genai/g, 'AI').replace(/cplusplus/g, 'C++').replace(/csharp/g, 'C#').replace(/dotnet/g, '.NET').replace(/rnd/g, 'R&D');
+  o.senzaLuogo = [...parole, ...(o.min ? [`${o.min}k`] : [])].join(' ').replace(/genai/g, 'AI').replace(/cplusplus/g, 'C++').replace(/csharp/g, 'C#').replace(/dotnet/g, '.NET').replace(/rnd/g, 'R&D');
   let w = parole.filter((x) => !VUOTE.has(x)).map((x) => ABBREVIAZIONI[x] || x);
   // parole sconosciute: inizio di una parola che si sta scrivendo, poi errore di battitura (anche nel nome di una città)
   w = w.map((x, i) => {
@@ -163,7 +167,7 @@ export function interpreta(q, R) {
       const ruoli = PER_FRASE.get(r.slice(i, i + n).sort().join(' '));
       if (!ruoli) continue;
       const pezzo = r.slice(i, i + n);
-      o.condizioni.push({ frasi: ruoli.flatMap((x) => x.titoli), vicini: ruoli.flatMap((x) => x.vicini), parole: pezzo, ruolo: true, competenza: COMPETENZA.has([...pezzo].sort().join(' ')) }); o.ruoli.push(...ruoli); preso = n; break;
+      o.condizioni.push({ ruoli, frasi: ruoli.flatMap((x) => x.titoli), vicini: ruoli.flatMap((x) => x.vicini), parole: pezzo, ruolo: true, competenza: COMPETENZA.has([...pezzo].sort().join(' ')) }); o.ruoli.push(...ruoli); preso = n; break;
     }
     if (!preso) { if (!RUMORE.has(w[i])) o.condizioni.push({ frasi: [], vicini: [], parole: [r[i]] }); preso = 1; }  // "cerco lavoro" non restringe niente
     i += preso;
@@ -203,20 +207,41 @@ export const fraseNelTitolo = (parole, f) => vicinanza(parole, f) > 0;
 // quanto un annuncio risponde alla ricerca. Nel titolo: 0 = le parole scritte da chi cerca, 1 = un altro nome dello stesso ruolo, 2 = un ruolo molto vicino.
 // Fuori dal titolo: 3 = nome dell'azienda, 4 = competenze o benefit, 5 = solo il settore. -1 = no
 export const FUORI_TITOLO = 3;
+function livelloDi(i, c) {
+  const p = c.parole; const v = vicinanza(i.parole, p, c.ruolo ? nessunSinonimo : conSinonimi);
+  if (v === 2) return 0;
+  if (c.ruolo) {
+    // le parole attaccate fanno il ruolo; con una parola in mezzo è un mestiere vicino ("Cloud Security Engineer" non è un "cloud engineer")
+    const buoni = c.ruoli.filter((r) => !r.mai?.test(i.testo)); let vicino = v > 0 && buoni.length > 0;
+    for (const r of buoni) for (const f of r.titoli) { const x = vicinanza(i.parole, f); if (x === 2) return 1; if (x) vicino = true; }
+    if (vicino || buoni.some((r) => r.vicini.some((f) => vicinanza(i.parole, f)))) return 2;
+    if (!buoni.length) return -1;
+  } else if (v) return 1;
+  if (p.every((w) => haEsatta(i.azienda, w) || (w.endsWith('*') && ha(i.azienda, w)) || (!c.ruolo && haEsatta(i.titolo, w)))) return 3;
+  if ((!c.ruolo || c.competenza) && p.every((w) => ha(i.titolo, w) || ha(i.altro, w))) return 4;
+  if (!c.ruolo && p.every((w) => ha(i.area, w))) return 5;
+  return -1;
+}
+// con un ruolo nella ricerca il livello è quello del ruolo; le altre parole ("linux" in "sistemista linux") devono esserci, nel titolo o tra le competenze
 export function livello(i, o) {
-  let peggio = 0;
-  for (const c of o.condizioni) {
-    let l = -1; const p = c.parole; const v = vicinanza(i.parole, p, c.ruolo ? nessunSinonimo : conSinonimi);
-    if (v === 2) l = 0;
-    else if (v || c.frasi.some((f) => fraseNelTitolo(i.parole, f))) l = 1;
-    else if (c.vicini.some((f) => fraseNelTitolo(i.parole, f))) l = 2;
-    else if (p.every((w) => haEsatta(i.azienda, w) || (w.endsWith('*') && ha(i.azienda, w)) || haEsatta(i.titolo, w))) l = 3;
-    else if ((!c.ruolo || c.competenza) && p.every((w) => ha(i.titolo, w) || ha(i.altro, w))) l = 4;
-    else if (!c.ruolo && p.every((w) => ha(i.area, w))) l = 5;
-    if (l < 0) return -1;
-    peggio = Math.max(peggio, l);
-  }
-  return peggio;
+  let ruolo = -1; let altro = 0; const conRuolo = o.condizioni.some((c) => c.ruolo);
+  for (const c of o.condizioni) { const l = livelloDi(i, c); if (l < 0 || (l === 5 && conRuolo)) return -1; if (c.ruolo) ruolo = Math.max(ruolo, l); else altro = Math.max(altro, l); }
+  return conRuolo ? ruolo : altro;
+}
+// "Più adatti": più è basso, più il titolo è quello cercato. Prima il titolo uguale, poi quello che comincia così, poi quello che lo contiene, poi gli altri nomi del ruolo
+const CONTORNO = new Set(radici('senior junior jr sr lead m f d x w div mid middle sede milano roma torino bologna remote remoto ibrido hybrid full time part tempo indeterminato determinato italia italy categoria categorie protette appartenente legge l 68 99 stage i ii iii iv'));
+export function pertinenza(i, o, l) {
+  if (!o.condizioni.length) return 0;
+  const taglio = i.parole.indexOf('|'); const primo = (taglio > 0 ? i.parole.slice(0, taglio) : i.parole.filter((w) => w !== '|')).filter((w) => !CONTORNO.has(w));
+  const c = o.condizioni.find((x) => x.ruolo) || o.condizioni[0]; const extra = o.condizioni.filter((x) => x !== c);
+  const posto = (f) => { const n = f.length; for (let k = 0; k + n <= primo.length; k++) if (f.every((w) => primo.slice(k, k + n).includes(w))) return primo.length === n ? 0 : k === 0 ? 1 : 2; return 3; };
+  let p = l * 10;
+  if (l === 0) p += posto(c.parole); else if (l === 1 && c.ruolo) p += Math.min(...c.ruoli.flatMap((r) => r.titoli).map(posto));
+  // tra i mestieri vicini, prima quelli che sono quasi il ruolo ("System Electronic Engineer" per "ingegnere elettronico")
+  else if (l === 2 && c.ruolo) p += c.ruoli.some((r) => r.titoli.some((f) => vicinanza(i.parole, f))) ? 0 : 5 + Math.min(3, ...c.ruoli.flatMap((r) => r.vicini).map(posto));
+  // le altre parole scritte contano più della forma del titolo: "sistemista linux" vuole prima chi ha Linux nel titolo
+  for (const x of extra) { const v = vicinanza(i.parole, x.parole, conSinonimi); p += v ? 0 : 4; }
+  return p;
 }
 // livello di ogni annuncio della lista. Il settore da solo conta se non c'è altro; per un ruolo, le competenze contano solo se nessun titolo va bene
 const LIVELLI = new WeakMap();
@@ -226,6 +251,7 @@ export function cerca(lista, o, R) {
   let noti = LIVELLI.get(o.condizioni); if (!noti) LIVELLI.set(o.condizioni, noti = new Map());
   for (const a of lista) { let l = noti.get(a); if (l === undefined) noti.set(a, l = o.condizioni.length ? livello(R.indice.get(a), o) : 0); if (l >= 0) { m.set(a, l); if (l < meglio) meglio = l; } }
   const soloRuoli = o.condizioni.length && o.condizioni.every((c) => c.ruolo);
+  // un ruolo chiesto insieme a una competenza: i ruoli solo vicini restano, il resto no
   for (const [a, l] of m) if ((l === 5 && meglio < 5) || (l === 4 && soloRuoli && meglio < FUORI_TITOLO)) m.delete(a);
   return m;
 }

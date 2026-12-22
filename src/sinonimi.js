@@ -29,14 +29,16 @@ export const RUOLI = [
   ['Sicurezza informatica', T, 'sicurezza informatica, cybersecurity, cyber, sicurezza it, it security, information security, esperto cybersecurity, sicurezza dei dati', 'soc analyst, security engineer, security analyst, security architect, security consultant, offensive security, incident responder, penetration tester, network security, application security, cloud security, cyber defense, security specialist, devsecops, ethical hacker, iam'],
   ['Penetration tester', T, 'penetration tester, pen tester, pentester, ethical hacker, hacker etico', 'offensive security, red team'],
   ['Analista dati', T, 'analista dati, data analyst, analista di dati, business intelligence, bi analyst, analisi dati, data analysis', 'data analytics, bi developer, bi specialist, power bi, data specialist, reporting analyst, insights analyst'],
-  ['Data scientist', T, 'data scientist, scienziato dei dati, data science, machine learning, machine learning engineer, intelligenza artificiale, artificial intelligence, ai engineer, ml engineer, ai', 'generative'],
+  ['Data scientist', T, 'data scientist, scienziato dei dati, data science', 'machine learning, machine learning engineer, ml engineer, ai engineer, ai scientist, genai engineer, generative'],
+  ['Machine learning e AI engineer', T, 'machine learning, machine learning engineer, ml engineer, ai engineer, artificial intelligence engineer, genai engineer, generative ai engineer, ingegnere intelligenza artificiale, ai developer, ml platform, applied scientist', 'data scientist, ai scientist, ai specialist, ai architect, ai consultant, ai solution, generative, mlops'],
+  ['Intelligenza artificiale', T, 'intelligenza artificiale, artificial intelligence, ai', 'machine learning, ml engineer, data scientist, generative'],
   ['Data engineer', T, 'data engineer, ingegnere dei dati, ingegnere dati', 'data platform, big data, data architect, etl'],
-  ['Sistemista', T, 'sistemista, system administrator, amministratore di sistema, sysadmin, systems administrator, sistemista linux, sistemista windows, it administrator, amministratore di rete, network administrator', 'system engineer, systems engineer, infrastructure engineer, network engineer, infrastruttura it, it infrastructure, cloud engineer, server, sistemi informativi'],
+  ['Sistemista', T, 'sistemista, system administrator, amministratore di sistema, amministratore di sistemi, sysadmin, systems administrator, it administrator, amministratore di rete, network administrator', 'infrastructure engineer, network engineer, infrastruttura it, it infrastructure, it system engineer, cloud engineer, server, sistemi informativi, it systems'],
   ['Reti e networking', T, 'network engineer, ingegnere di rete, tecnico di rete, specialista reti', 'networking'],
-  ['DevOps', T, 'devops, sre, site reliability engineer, cloud engineer, platform engineer', 'devsecops, cloud architect, cloud specialist, infrastructure engineer, kubernetes'],
+  ['DevOps', T, 'devops, sre, site reliability engineer, platform engineer, devops engineer', 'devsecops, cloud engineer, cloud architect, cloud specialist, infrastructure engineer, kubernetes, cloud infrastructure'],
   ['Help desk', T, 'helpdesk, assistenza informatica, supporto it, it support, tecnico informatico, service desk, assistenza tecnica it, tecnico hardware', 'it technician, support technician, field engineer, desktop support, supporto informatico, workplace'],
   ['Tester software', T, 'tester software, software tester, qa engineer, test engineer software, quality assurance software, qa tester', 'test automation, qa, software test'],
-  ['Consulente SAP', T, 'consulente sap, sap consultant, sap', 'sap specialist, sap analyst, erp'],
+  ['Consulente SAP', T, 'consulente sap, sap consultant, sap specialist, sap analyst, sap business analyst, sap functional, consulente funzionale sap, sap developer, sviluppatore sap, sap manager, sap architect, sap consulting, sap fi, sap mm, sap sd, sap ewm, sap pp, sap controlling, sap finance, sap data migration, abap', 'sap, consulente erp, erp consultant'],
   ['Consulente ERP e CRM', T, 'erp, crm, salesforce, consulente erp, consulente crm', 'microsoft dynamics, applicativo'],
   ['Product manager', T, 'product manager, product owner, responsabile di prodotto, responsabile prodotto', 'product lead, head product'],
   ['Architetto IT', T, 'solution architect, architetto software, software architect, enterprise architect, it architect, architetto it', 'cloud architect, data architect, technical architect'],
@@ -50,14 +52,14 @@ export const RUOLI = [
   ['Ingegnere civile', I, 'ingegnere civile, civil engineer, ingegnere edile, ingegnere strutturista, strutturista, structural engineer', 'progettista strutturale, bridge engineer, concrete, bim, geotecnico, geotechnical'],
   ['Ingegnere gestionale', I, 'ingegnere gestionale, management engineer, industrial engineer, industrial engineering', 'process engineer, industrializzazione, industrialization, lean, continuous improvement, supply chain, manufacturing engineer'],
   ['Ingegnere chimico', I, 'ingegnere chimico, chemical engineer, chimico, chemist', 'process engineer, formulatore'],
-  ['Ingegnere aerospaziale', I, 'ingegnere aerospaziale, ingegnere aeronautico, aerospace engineer, aerospaziale, spazio, space', 'avionics, avionica, satellite, propulsion, flight, spacecraft, space systems'],
+  ['Ingegnere aerospaziale', I, 'ingegnere aerospaziale, ingegnere aeronautico, aerospace engineer, aeronautical engineer, space engineer, space systems engineer, spacecraft engineer, avionics engineer, avionics systems engineer, satellite engineer, propulsion engineer, flight dynamics engineer, flight software engineer, launch vehicle', 'avionics, avionica, satellite, propulsione, propulsion, spacecraft, space systems, space mission, space projects, space communication, aerospaziale, ground system, mission control, orbital'],
   ['Ingegnere di processo', I, 'ingegnere di processo, process engineer, tecnico di processo, tecnologo', 'manufacturing engineer, process technician, processi produttivi'],
   ['Automazione e PLC', I, 'automazione, automation engineer, plc, programmatore plc, ingegnere automazione, automazione industriale, plc programmer', 'scada, robotics engineer, controls engineer, softwarista, automation'],
   ['Qualità', I, 'controllo qualita, quality control, quality engineer, ingegnere qualita, addetto qualita, tecnico qualita, responsabile qualita, quality manager', 'quality assurance, quality specialist, quality'],
   ['Sicurezza sul lavoro', I, 'hse, sicurezza sul lavoro, rspp, health and safety, hse manager, hse specialist, responsabile sicurezza, tecnico della sicurezza, aspp', 'safety engineer, safety specialist, h&s, prevenzione, fire safety, health safety'],
   ['Disegnatore CAD', I, 'disegnatore cad, disegnatore, cad designer, cad, progettista cad, draftsman', 'bim, cad specialist, progettista'],
   ['Ricerca e sviluppo', I, 'ricerca e sviluppo, r&d, research and development, ricercatore, researcher', 'r&d engineer, scientist'],
-  ['Direttore lavori', I, 'direttore lavori, site manager, direttore di cantiere, capo cantiere, construction manager, responsabile di cantiere', 'site engineer, site supervisor'],
+  ['Direttore lavori', I, 'direttore lavori, site manager, direttore di cantiere, capo cantiere, construction manager, responsabile di cantiere, capocantiere, construction site manager', 'site supervisor, construction project manager, assistente di cantiere, tecnico di cantiere, geometra di cantiere, direzione lavori, assistenza cantiere'],
   ['Ingegnere energetico', I, 'ingegnere energetico, energy engineer, energy manager, fotovoltaico, rinnovabili, renewable energy', 'energy specialist, solar, wind, energia'],
   ['Affari regolatori', I, 'affari regolatori, regulatory affairs', 'regulatory'],
 
@@ -134,8 +136,20 @@ export const RUOLI = [
   ['Geometra', 'Tecnici ed edilizia', 'geometra, tecnico di cantiere, surveyor', 'cantiere, topografo, contabile lavori'],
   ['Addetto pulizie', 'Pulizie e servizi', 'pulizie, addetto pulizie, addetta alle pulizie, cleaner, impresa di pulizie', 'cameriere ai piani, housekeeping'],
   ['Call center', 'Assistenza clienti', 'call center, assistenza clienti, customer service, customer care, operatore telefonico, servizio clienti, operatore call center, customer support', 'contact center, teleselling, telesales, client service'],
+  ['Primo impiego', null, 'primo impiego, prima esperienza, neolaureato, neolaureati, neodiplomato, neodiplomati, graduate, graduate program, entry level, senza esperienza, primo lavoro', 'junior, trainee, academy'],
   ['Stage', null, 'stage, tirocinio, internship, stagista, intern, tirocinante', ''],
 ].map(([nome, area, cerca, anche]) => ({ nome, area, cerca: cerca.split(',').map((x) => x.trim()).filter(Boolean), anche: anche.split(',').map((x) => x.trim()).filter(Boolean) }));
+
+// Falsi amici: titoli che contengono le parole di un ruolo ma sono un altro mestiere (Christian, 23/12/2026, 00:16)
+export const MAI = {
+  'Ingegnere aerospaziale': /\b(?:space (?:allocation|planning|planner)|workspace|retail space)\b/i,
+  'Primo impiego': /castano primo|\bmedic[oa]\b|dirigente/i,
+  'Direttore lavori': /multi[- ]?site|procurement|reliability|fpga|warehouse|logistic/i,
+  'Consulente SAP': /impiegat|addett|magazzin|logistica con sap|operator/i,
+  Cameriere: /\bpiani\b/i,
+};
+// competenze che sono anche parole comuni ("react" = reagire): valgono solo negli annunci di informatica
+export const COMPETENZE_SOLO_IT = new Set(['react', 'angular', 'vue', 'spring', 'docker', 'kubernetes', 'node', 'nodejs', 'git', 'rust', 'swift', 'go']);
 
 // Nomi di luoghi scritti in un altro modo
 export const LUOGHI = {
@@ -144,4 +158,4 @@ export const LUOGHI = {
   lombardy: 'Lombardia', tuscany: 'Toscana', piedmont: 'Piemonte', sicily: 'Sicilia', sardinia: 'Sardegna', apulia: 'Puglia', emilia: 'Emilia-Romagna', romagna: 'Emilia-Romagna', friuli: 'Friuli-Venezia Giulia', trentino: 'Trentino-Alto Adige', 'alto adige': 'Trentino-Alto Adige', 'valle d aosta': "Valle d'Aosta",
 };
 // comuni che sono anche parole comuni: valgono come luogo solo nel campo "Dove"
-export const LUOGHI_AMBIGUI = new Set(['fondi', 'sale', 'bra', 'este', 'massa', 'potenza', 'prato', 'monte', 'porto', 'costa', 'cassa', 'data', 'lead', 'campo', 'ala', 'ora', 'nave', 'ponte', 'vita', 'mira', 'canale', 'corte', 'latina', 'patti', 'marino', 'pero', 'rho', 'noci', 'sesto', 'terme', 'villa', 'borgo', 'colle', 'aprile', 'moda', 'oro', 'vendita', 'terni', 'lodi'].filter((x) => !['terni', 'lodi', 'latina', 'potenza', 'prato', 'rho', 'marino'].includes(x)));
+export const LUOGHI_AMBIGUI = new Set(['primo', 'castano', 'fondi', 'sale', 'bra', 'este', 'massa', 'potenza', 'prato', 'monte', 'porto', 'costa', 'cassa', 'data', 'lead', 'campo', 'ala', 'ora', 'nave', 'ponte', 'vita', 'mira', 'canale', 'corte', 'latina', 'patti', 'marino', 'pero', 'rho', 'noci', 'sesto', 'terme', 'villa', 'borgo', 'colle', 'aprile', 'moda', 'oro', 'vendita', 'terni', 'lodi'].filter((x) => !['terni', 'lodi', 'latina', 'potenza', 'prato', 'rho', 'marino'].includes(x)));

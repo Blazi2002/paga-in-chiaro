@@ -2,14 +2,16 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { preparaRicerca, interpreta, cerca, leggiLuogo, radice, normalizza, distanza, ruoliSimili, senzaIgnote, fraseNelTitolo, radici, indicizza, FUORI_TITOLO } from '../src/ricerca.js';
+import { preparaRicerca, interpreta, cerca, leggiLuogo, radice, normalizza, distanza, ruoliSimili, senzaIgnote, pertinenza, fraseNelTitolo, radici, indicizza, FUORI_TITOLO } from '../src/ricerca.js';
 
 const annunci = JSON.parse(readFileSync('test/dati/ricerca-annunci.json', 'utf8')).righe.map(([titolo, azienda, cliente, citta, regione, modalita, area, comp, stage]) => ({ titolo, azienda, cliente, citta, regione, modalita, area, comp: comp ? comp.split(' ') : [], stage: Boolean(stage), benefit: [] }));
 const R = preparaRicerca(annunci);
 const nelLuogo = (o) => annunci.filter((a) => a.stage === Boolean(o.stage) && (!o.citta || a.citta === o.citta) && (!o.regione || a.regione === o.regione) && (!o.modalita || a.modalita === o.modalita));
 export function prova(q) {
   const o = interpreta(q, R); const lista = nelLuogo(o); const m = cerca(lista, o, R);
-  return { o, lista, trovati: [...m].sort((x, y) => x[1] - y[1]).map(([a, livello]) => ({ titolo: a.titolo, livello, a })) };
+  // l'ordine della pagina quando si cerca un ruolo: "Più adatti" (Christian, 23/12/2026, 00:16)
+  const punti = new Map([...m].map(([a, l]) => [a, pertinenza(R.indice.get(a), o, l)]));
+  return { o, lista, trovati: [...m].sort((x, y) => punti.get(x[0]) - punti.get(y[0])).map(([a, livello]) => ({ titolo: a.titolo, livello, a })) };
 }
 
 // [ricerca, titoli adatti (scritti a mano, senza guardare i sinonimi), luogo atteso]
@@ -94,4 +96,31 @@ test('titoli e parole strane non bloccano la ricerca (il giro della notte può p
   for (const q of ['constructor', '__proto__', 'toString', 'valueOf roma', 'hasOwnProperty', '保育士', '%%%', '<b>', 'c++', '.net', "l'aquila", '     ', '*', 'a']) { const o = interpreta(q, R2); assert.ok(cerca(R2.annunci, o, R2) instanceof Map, q); ruoliSimili(R2.annunci, o, R2); }
   assert.equal(cerca(R2.annunci, interpreta('constructor', R2), R2).size, 1);
   assert.equal(interpreta("l'aquila", R2).citta, 'L’Aquila');
+});
+// casi di Christian del 23/12/2026, 00:16: i primi 5 risultati
+const PRIMI5 = [
+  ['devops', /devops|site reliability|\bsre\b/i, 4], ['data scientist milano', /data scientist/i, 3], ['machine learning', /machine learning/i, 4], ['sistemista linux', /sistemist/i, 5],
+  ['devops 50k', /devops|site reliability|kubernetes/i, 1], ['ingegnere aerospaziale', /space systems|avionics|flight|launch vehicle|spacecraft|satellite/i, 5], ['primo impiego', /graduate|neolaureat|neodiplomat|entry[- ]level/i, 5],
+  ['capo cantiere', /cantiere|construction manager|direzione lavori|construction project/i, 2], ['react', /frontend|full ?stack|software|developer|engineer/i, 2], ['consulente sap', /\bsap\b/i, 5],
+  ['sviluppatore', /developer|software engineer|sviluppator|programmator/i, 5], ['contabile', /contabil|account/i, 5], ['infermiere', /infermier|nurse/i, 5], ['project manager', /project manager/i, 5], ['buyer', /buyer|acquisti|procurement|purchasing/i, 5],
+];
+test(`${PRIMI5.length} ricerche: i primi 5 risultati sono del ruolo cercato`, () => {
+  const male = [];
+  for (const [q, giusto, almeno] of PRIMI5) { const p = prova(q).trovati.slice(0, 5); const n = p.filter((x) => giusto.test(x.titolo)).length; if (n < almeno) male.push(`"${q}": ${n} giusti su ${p.length}: ${p.map((x) => x.titolo).join(' | ')}`); }
+  assert.deepEqual(male, []);
+});
+test('il titolo uguale a quello cercato viene prima di tutti', () => {
+  const con = (titoli) => { const l = titoli.map((titolo) => ({ titolo, azienda: 'Alfa', area: 'Tech e IT', citta: 'Milano', regione: 'Lombardia', comp: [], benefit: [] })); const R2 = preparaRicerca([...annunci, ...l]); return (q) => { const o = interpreta(q, R2); const m = cerca(l, o, R2); return [...m].sort((x, y) => pertinenza(R2.indice.get(x[0]), o, x[1]) - pertinenza(R2.indice.get(y[0]), o, y[1])).map(([a]) => a.titolo); }; };
+  const f = con(['Cloud Security Engineer (Azure, AKS)', 'Sistemista DevOps', 'Site Reliability Engineer', 'Senior DevOps - Milano', 'Data & AI Engineer', 'Full Stack Data Scientist', 'Data Scientist (Junior)', 'Data Engineer | AI & Machine Learning', 'Machine Learning Engineer', 'Sistemista', 'Sistemista Linux Senior']);
+  assert.equal(f('devops')[0], 'Senior DevOps - Milano'); assert.equal(f('devops')[1], 'Sistemista DevOps'); assert.equal(f('data scientist')[0], 'Data Scientist (Junior)'); assert.equal(f('machine learning')[0], 'Machine Learning Engineer'); assert.equal(f('sistemista linux')[0], 'Sistemista Linux Senior'); assert.equal(f('sistemista linux').length, 1);
+});
+test('falsi amici: non escono, nemmeno in fondo', () => {
+  const l = [['Space Allocation Specialist', 'ingegnere aerospaziale'], ['Sales Assistant OVS (Castano Primo)', 'primo impiego'], ['Dirigente medico', 'primo impiego'], ['Multi Site Manager', 'capo cantiere'], ['Maintenance Operator', 'react'], ['IMPIEGATO/A UFFICIO LOGISTICA CON SAP - BASSA VALSUGANA', 'consulente sap'], ['Senior Site Reliability Engineer', 'capo cantiere']]
+    .map(([titolo, q]) => ({ q, titolo, azienda: 'Alfa', area: 'Produzione e operai', citta: 'Castano Primo', regione: 'Lombardia', comp: ['react', 'sap'], benefit: [] }));
+  const R2 = preparaRicerca([...annunci, ...l]);
+  for (const a of l) { const o = interpreta(a.q, R2); assert.ok(!cerca(R2.annunci, o, R2).has(a), `"${a.q}" → ${a.titolo}`); }
+});
+test('la cifra scritta nella ricerca è la RAL minima', () => {
+  for (const [q, min, resto] of [['50k', 50, 0], ['devops 50k', 50, 1], ['contabile 35.000 euro', 35, 1], ['contabile 35000', 35, 1], ['ral 40', 40, 0], ['da 45 mila milano', 45, 0], ['sviluppatore 60 k roma', 60, 1], ['java 17', undefined, 2]]) { const o = interpreta(q, R); assert.equal(o.min, min, q); assert.equal(o.condizioni.length, resto, q); }
+  assert.equal(interpreta('devops 50k roma', R).citta, 'Roma');
 });
