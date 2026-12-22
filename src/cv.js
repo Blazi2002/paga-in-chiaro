@@ -1,6 +1,6 @@
 // Il CV nel browser: lettura di PDF, Word (.docx) e testo, e pannello del profilo.
 // Il file non viene mai inviato: lo leggiamo qui e teniamo solo il profilo che ne ricaviamo.
-import { $, esc, salva, carica } from './ui.js';
+import { $, esc, salva, carica, numero } from './ui.js';
 import { COMPETENZE, nomeCompetenza } from './competenze.js';
 
 // pdf.js 3.11.174 (Apache 2.0) servito dal sito: caricare un CV non fa partire nessuna richiesta verso altri server
@@ -106,16 +106,17 @@ function suggerimentoRuolo(p) {
   return r ? `es. ${r.replace(/\s+(presso|at|c\/o)\s.*$/i, '').replace(/,.*$/, '')}` : 'es. magazziniere, data analyst';
 }
 
-// Pannello: CV non caricato / profilo
+// Una riga sotto la ricerca: senza CV invita a caricarlo, con il CV dice che il match è attivo; il profilo si apre da lì
 export function disegnaPannello(p, stat) {
   $('cv-vuoto').hidden = Boolean(p);
   $('cv-profilo').hidden = !p;
   if (!p) return;
   const chip = [...p.comp].map((id) => `<li><span>${esc(nomeCompetenza(id))}</span><button type="button" class="x" data-togli="${esc(id)}" aria-label="Togli ${esc(nomeCompetenza(id))}">×</button></li>`).join('');
   $('cv-profilo').innerHTML = `
+    <summary>${stat ? `Match attivo: ${numero(stat.sopra70)} ${stat.sopra70 === 1 ? 'annuncio' : 'annunci'} sopra il 70%. ${p.ruolo ? 'Vedi il profilo' : 'Controlla il profilo'}` : 'Il tuo profilo'}</summary>
+    <div class="cv-dentro">
     <div class="cv-testa">
-      <h2>Il tuo profilo</h2>
-      <p>${stat ? `<b>${stat.sopra70.toLocaleString('it-IT')}</b> annunci${stat.dove ? ` in ${esc(stat.dove)} e da remoto` : ''} con match sopra il 70%, <b>${stat.sopra50.toLocaleString('it-IT')}</b> sopra il 50%.` : ''} Correggi qui sotto se abbiamo letto male: il match si aggiorna subito.</p>
+      <p>${stat ? `<b>${numero(stat.sopra70)}</b> annunci${stat.dove ? ` in ${esc(stat.dove)} e da remoto` : ''} con match sopra il 70%, <b>${numero(stat.sopra50)}</b> sopra il 50%.` : ''} Correggi qui sotto se abbiamo letto male: il match si aggiorna subito.</p>
       <div class="cv-bottoni"><label class="btn" for="cv-file2">Cambia CV</label><input type="file" id="cv-file2" accept=".pdf,.docx,.txt,.md" hidden><button type="button" class="btn ghost" id="cv-dimentica">Dimentica il CV</button></div>
     </div>
     <div class="cv-campi">
@@ -129,6 +130,7 @@ export function disegnaPannello(p, stat) {
       <span class="lbl">Competenze trovate nel CV</span>
       <ul class="tags">${chip || '<li class="vuota">Nessuna: aggiungile tu</li>'}</ul>
       <div class="cv-aggiungi"><label class="sr" for="cv-nuova">Aggiungi una competenza</label><input id="cv-nuova" list="cv-elenco" placeholder="Aggiungi una competenza" autocomplete="off"><datalist id="cv-elenco">${tutteLeCompetenze().map((n) => `<option value="${esc(n)}"></option>`).join('')}</datalist></div>
+    </div>
     </div>`;
 }
 

@@ -1,5 +1,5 @@
 // Concorsi pubblici sul sito: caricati a parte (data/concorsi-sito.json), sempre riconoscibili e mai mescolati alle mediane.
-import { esc, euro, quanto, dataLunga } from './ui.js';
+import { esc, euro, quanto, dataLunga, numero } from './ui.js';
 import { PROVINCE } from './province.js';
 import { concorsoScaduto, adessoRoma } from './scadenza-concorsi.js';
 
@@ -59,7 +59,7 @@ export function schedaConcorso(a, { conSettore = false, aperto = false, match = 
     ${conSettore && a.area ? `<p class="set-tag">${esc(a.area)}</p>` : ''}
     <h3>${esc(a.titolo)}</h3>
     <p class="az">${esc(a.azienda)}</p>
-    <p class="meta">${esc([luogo, a.contratto ? `tempo ${a.contratto.toLowerCase()}` : null, p.posti ? (p.posti === 1 ? '1 posto' : `${p.posti.toLocaleString('it-IT')} posti`) : null].filter(Boolean).join(', '))}</p>
+    <p class="meta">${esc([luogo, a.contratto ? `tempo ${a.contratto.toLowerCase()}` : null, p.posti ? (p.posti === 1 ? '1 posto' : `${numero(p.posti)} posti`) : null].filter(Boolean).join(', '))}</p>
     <p class="scade${s.vicina ? ' vicina' : ''}">${esc(s.testo)}</p>
     ${segnali ? `<p class="segnali">${segnali}</p>` : ''}
     <div class="det" ${aperto ? '' : 'hidden'}>
