@@ -228,7 +228,7 @@ export function normalizza(grezzo) {
       // reparto o team dichiarato dall'ATS: non si mostra, serve a scegliere il settore
       ...(g.reparto ? { reparto: String(g.reparto).slice(0, 120) } : {}),
       ...(coerenza?.sospeso ? { sospeso: coerenza.sospeso, estrattoSospeso: coerenza.estratto } : {}),
-      // bonus o variabile oltre alla RAL fissa: sul sito l'etichetta "+ bonus/variabile"
+      // bonus o variabile oltre alla RAL fissa: sul sito l'etichetta "+ variabile"
       ...(coerenza?.extra ? { extra: true } : {}),
       cliente: agenziaDi(g) ? clienteDichiarato(testo, g.titolo, agenziaDi(g)) : null,
       ...(agenziaDi(g) && settoreClienteDichiarato(testo) ? { settoreCliente: settoreClienteDichiarato(testo) } : {}),

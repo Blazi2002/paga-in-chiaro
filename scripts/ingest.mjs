@@ -384,7 +384,7 @@ const sospesiPerFonte = Object.entries(sospesi.reduce((m, x) => ((m[x.fonte] = (
   .map(([nome, n]) => ({ nome, sospesi: n, totale: passatiPerFonte[nome] || n, quota: Math.round((n / (passatiPerFonte[nome] || n)) * 1000) / 10 }))
   .sort((x, y) => y.sospesi - x.sospesi);
 writeFileSync(join(root, 'data/da-guardare.json'), JSON.stringify({ aggiornato: oggi, nota: 'Annunci con cifra ambigua, non pubblicati. Per sbloccarli: data/cifre-controllate.json', perFonte: sospesiPerFonte, annunci: sospesi }, null, 1) + '\n');
-// per i primi 7 giorni (fino al 27/12): 20 annunci a caso tra quelli passati con "+ bonus/variabile", da controllare a mano
+// per i primi 7 giorni (fino al 27/12): 20 annunci a caso tra quelli passati con "+ variabile", da controllare a mano
 const conExtra = annunci.filter((a) => a.extra);
 const seme = [...oggi].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 const campioneExtra = oggi <= (regole.campioneExtraFinoAl || '') ? conExtra.map((a, i) => ({ a, k: ((i + 1) * 2654435761 + seme) >>> 0 })).sort((x, y) => x.k - y.k).slice(0, 20).map(({ a }) => ({ azienda: a.tramite && a.cliente ? a.cliente : a.azienda, titolo: a.titolo, cifra: firmaCifra(a.ral), dove: a.dove, url: a.url })) : [];

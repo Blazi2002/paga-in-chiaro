@@ -260,7 +260,7 @@ Obiettivi al 15 gennaio, contati con il tetto nuovo alle agenzie: {n(tot_bo)} an
 <div>
 <h3>Cerca lavoro</h3>
 <p>Annunci divisi in 16 settori, con filtri per regione, città, modalità (in sede, ibrido, da remoto), RAL minima, benefit e “solo aziende dirette”.
-La cifra è in grande; sotto, se è lorda annua, part-time o riferita al tempo pieno. Le etichette dicono fatti: “+ bonus/variabile”, “Fascia ampia”, “Aperto da più di 3 mesi”.</p>
+La cifra è in grande; sotto, se è lorda annua, part-time o riferita al tempo pieno. Le etichette dicono fatti: “+ variabile”, “Fascia ampia”, “Aperto da più di 3 mesi”.</p>
 </div>
 <div>
 <h3>Controlla un annuncio</h3>

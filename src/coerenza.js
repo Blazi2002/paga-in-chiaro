@@ -81,7 +81,7 @@ const descrivi = (r) => `${r.da ?? ''}${r.a != null && r.a !== r.da ? `–${r.a}
 //  - OTE, on target, commissioni, provvigioni vicino alla cifra → sempre sospeso;
 //  - "fino a"/"up to" seguito da una cifra → sospeso (non le date: "valido fino a: 31 dicembre"; non la fascia "da 30.000 fino a 35.000");
 //  - variabile/bonus → sospeso solo se la cifra non è dichiarata come RAL/fisso/base, o se il bonus è dentro la cifra;
-//    altrimenti si pubblica con l'etichetta "+ bonus/variabile" (extra: true).
+//    altrimenti si pubblica con l'etichetta "+ variabile" (extra: true).
 const SEMPRE = /\bOTE\b|on[- ]target|commission[ei]?\b|commissions?\b|provvigion[ei]/i;
 // "the posted salary range is the On Target Earnings (OTE) range": la fascia comprende le commissioni anche se la cifra
 // sta più in basso nella pagina (Netskope, cancello del 22/12)
@@ -175,7 +175,7 @@ function esitoPosto(testo, p, ral) {
  * testo: titolo + testo dell'annuncio (le posizioni di "scritto" si riferiscono a questo testo);
  * ral: la cifra che pubblicheremmo; campo: la cifra del campo strutturato (se c'è);
  * scritto: la cifra migliore trovata nel testo ({da,a,periodo,start,end}), se c'è.
- * Ritorna null (tutto coerente), { extra: true, estratto } (si pubblica con "+ bonus/variabile")
+ * Ritorna null (tutto coerente), { extra: true, estratto } (si pubblica con "+ variabile")
  * oppure { sospeso: motivo, estratto }.
  */
 export function controllaCoerenza({ testo, ral, campo = null, scritto = null }) {

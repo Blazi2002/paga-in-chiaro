@@ -81,7 +81,7 @@ export function scheda(a, conSettore = false) {
   const badge = m ? `<p class="match ${m.p >= 75 ? 'alto' : m.p >= 50 ? 'medio' : 'basso'}" title="Quanto l’annuncio fa per te"><b>${m.p}%</b><span>match</span></p>` : '';
   return `<article class="job${aperto ? ' open' : ''}${m ? ' con-match' : ''}" data-id="${esc(a.id)}">
     ${badge}
-    <p class="ral">${esc(c.testo)}${a.extra ? ' <span class="extra" title="Oltre alla cifra fissa l’annuncio prevede un bonus o una parte variabile">+ bonus/variabile</span>' : ''}</p>
+    <p class="ral">${esc(c.testo)}${a.extra ? ' <span class="extra" title="Oltre alla cifra fissa l’annuncio prevede un bonus o una parte variabile">+ variabile</span>' : ''}</p>
     <p class="ral-sub">${esc(c.sotto)}</p>
     ${conSettore && a.area ? `<p class="set-tag">${esc(a.area)}</p>` : ''}
     <h3>${esc(a.titolo)}</h3>

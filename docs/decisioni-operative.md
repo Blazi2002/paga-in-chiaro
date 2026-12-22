@@ -47,6 +47,15 @@ Professionisti di 25–35 anni, lavori qualificati, grandi città. Il sito resta
 - Il parere legale si fa dopo il lancio.
 - **⚠️ Prima di qualsiasi guadagno** (pubblicità, abbonamenti, affiliazioni, annunci a pagamento, vendita di dati) **questa regola va rivista con Christian.** Vale come blocco: niente che porti soldi si costruisce o si accende prima.
 
+**Decisioni di Christian del 22/12, 07:13:**
+
+- **TheirStack:** per ora non si compra. I nomi del campione non si usano, nemmeno per cercare aziende da collegare. Se ne riparla il 28/12 con i numeri delle strade gratuite.
+- **Precedenza:** pubblica amministrazione, poi subito le piattaforme in blocco (tutte le aziende con annunci in Italia trovate con Common Crawl, partendo da tech, ingegneria, finanza, difesa ed energia), poi il resto.
+- **Annunci nuovi dalle piattaforme:** nessuno va online senza cifra, luogo e azienda verificati sulla pagina originale.
+- **Sospesi:** si pubblicano tre casi, mostrando solo il fisso con "+ variabile" quando c'è: fisso scritto e variabile a parte; "fino a" riferito a un'altra voce; campo e testo con la stessa paga in periodi diversi. Resta sospeso ciò che comprende il variabile, è solo un massimo o si contraddice.
+- **Fonte spenta da noi:** i suoi annunci escono dal sito anche quando il giro fallisce (job "rimedio" di aggiorna.yml).
+- **28/12:** tabella con annunci di oggi, aggiunti da pubblica amministrazione, da piattaforme e da aziende singole, e proiezione al 18/1.
+
 **Stage e internship (decisione di Christian del 22/12, 01:03; pronta entro il 10/1):**
 
 - Sezione separata, solo settori qualificati e solo con rimborso scritto, mostrato com'è ("800 € al mese"), mai convertito in RAL.

@@ -84,7 +84,7 @@ export function scriviControlli(annunci, prec, extra = {}) {
     'Lista completa in data/da-guardare.json; si sbloccano con data/cifre-controllate.json.',
     ...r.sospesi.perFonte.map((f) => `- ${f.quota > 10 ? '⚠️ ' : ''}${f.nome}: ${f.sospesi} su ${f.totale} (${String(f.quota).replace('.', ',')}%)`),
     '',
-    `### Pubblicati con "+ bonus/variabile" (${r.conExtra ?? '—'})`,
+    `### Pubblicati con "+ variabile" (${r.conExtra ?? '—'})`,
     ...(r.campioneExtra.length ? ['20 a caso da controllare a mano (fino al 27/12):', ...r.campioneExtra.map((x) => `- ${x.azienda}: ${x.titolo} (${x.cifra}) ${x.url}${x.dove ? `\n  “${x.dove}”` : ''}`)] : []),
     '',
     `### Aziende che calano di colpo (${r.cali.length})`,
