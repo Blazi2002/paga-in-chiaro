@@ -328,6 +328,19 @@ function cifraNelTesto(t, quota, a) {
   return null;
 }
 
+// Il campo "Corrispettivo" è una paga annua da dipendente, o il compenso di un incarico? (Christian, 22/12, 17:00)
+// Con la tabella: la cifra sta vicino allo stipendio base di quell'area (nei bandi veri da 0,92, senza tredicesima, a 1,04).
+// Senza tabella: serve un contratto da dipendente scritto nel bando, di almeno un anno (più breve potrebbe essere il totale del periodo).
+const COMPENSO = /\blavoro autonomo\b|\bpartita iva\b|\bco\.?\s?co\.?\s?co\b|\bcollaborazion[ei] (?:coordinat|occasional|autonom|professional)|\blibero[- ]professional|\bprestazion[ei] (?:d['’ ]opera|occasional)|\bcompenso (?:complessiv|total|onnicomprensiv|orari|forfet|massim|lord)|\bonnicomprensiv|(?:€|\beuro)\s*[\d.,]+\s*(?:lordi |lorde |netti )?(?:\/\s*h\b|\/\s*or[ae]\b|(?:per ogni|all['’]|l['’])\s*ora\b|orari\b)|\bcorrispettivo (?:complessiv|total|orari)/i;
+const MESI_LETTERE = { un: 1, due: 2, tre: 3, quattro: 4, cinque: 5, sei: 6, sette: 7, otto: 8, nove: 9, dieci: 10, undici: 11 };
+export function pagaDaDipendente(cifra, testo, base = null) {
+  if (COMPENSO.test(testo)) return false;
+  if (base) return cifra >= base * 0.9 && cifra <= base * 1.6;
+  if (!contrattoDelBando('', testo)) return false;
+  const brevi = [...String(testo).matchAll(/\b(\d{1,2}|un|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici)\s*(?:\([^)]{1,12}\)\s*)?mes[ei]\b/gi)].map((m) => Number(m[1]) || MESI_LETTERE[m[1].toLowerCase()]);
+  return !(contrattoDelBando('', testo) === 'Determinato' && brevi.length && Math.max(...brevi) < 12);
+}
+
 // Dalla pagina di inPA all'annuncio. null con il motivo se manca uno dei dati che promettiamo: cifra, luogo, ente, scadenza futura.
 export function annuncioDaBando(b, oggi) {
   b = { ...b, titolo: String(b.titolo || '').replace(/_/g, ' ') }; // "FUNZIONARIO_TECNICO_PER_IL_COMUNE_DI_CASALMAIOCCO"
@@ -348,6 +361,13 @@ export function annuncioDaBando(b, oggi) {
   // sotto i 12.000 € (gettoni, compensi) o sopra i 200.000 il campo non è uno stipendio; un part-time può stare sotto
   const scritta = !min && certo && cifraNelTesto(tutto, orario.quota || 1, a);
   let daBando = scritta ? { da: scritta, a: null } : min && min >= (orario.partTime ? 6000 : 12000) && min <= 200000 ? { da: Math.floor(min), a: max && max >= min && max <= 200000 ? Math.floor(max) : null } : null;
+  // l'ente scrive meno dello stipendio base, o il compenso di un incarico: con la tabella mostreremmo più della paga vera, quindi l'annuncio non esce.
+  // Una paga mensile (1.900 €) coerente con la tabella va bene; una cifra troppo alta si ignora e resta il minimo di tabella
+  if (min && !pagaDaDipendente(min, tutto, t?.min)) {
+    const mensile = t && [12, 13].some((m) => pagaDaDipendente(min * m, tutto, t.min)); const alta = t && min > t.min && !COMPENSO.test(tutto);
+    if (!mensile && !alta) return no('corrispettivo incerto');
+    daBando = null;
+  }
   // posto part-time con la cifra del tempo pieno scritta nel bando: sarebbe più alta della paga vera
   if (daBando && orario.partTime && (!piena || daBando.da > piena.min * (orario.quota ?? 0) * 1.1)) daBando = null;
   // l'ente scrive spesso lo stipendio base, in "minimo" e in "massimo": è un minimo, e a volte senza la tredicesima

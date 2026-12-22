@@ -127,9 +127,10 @@ Regola sul luogo dal 22/12, 15:28: tutte le sedi scritte nel bando; se la sede n
 
 Il metro è in docs/decisioni-operative.md, "Concorsi pubblici". Qui le scelte pratiche, scritte il 22/12 prima del sorteggio.
 
-- **Mai visti**: fuori ogni annuncio dei campioni e ogni annuncio stampato mentre si scrivevano le regole, con tutti gli altri annunci dello stesso ente. Il 22/12 ne restano 151 di 130 enti: 25 part-time, 34 al Sud, 13 con la cifra scritta dall'ente, 7 di enti che non sono un Comune.
+- **Mai visti**: fuori ogni annuncio dei campioni e ogni annuncio stampato mentre si scrivevano le regole, con tutti gli altri annunci dello stesso ente. Il 22/12 ne restano circa 150 di 130 enti: 24 part-time, 33 al Sud, 12 con la cifra scritta dall'ente, 7 di enti che non sono un Comune.
 - **Sede difficile**: ente che non è un Comune (la sede va cercata nel testo o manca) oppure Comune che nomina altre sedi. Quelli mai visti sono pochi: si aggiungono i bandi usciti tra il 22 e il 23/12.
 - **Cifra letta dal testo**: la cifra scritta dall'ente sulla pagina, nel campo "Corrispettivo" o nella descrizione. Nella descrizione oggi ce n'è una sola su un ente mai controllato, che entra di diritto.
+- **Corrispettivo**: vale come paga solo se sta vicino allo stipendio base dell'area (nei bandi veri da 0,92 a 1,04 volte) e il bando non parla di lavoro autonomo, compensi totali o orari. Senza tabella serve un contratto da dipendente di almeno un anno. Se l'ente scrive meno dello stipendio base l'annuncio non esce, perché la tabella mostrerebbe più della paga vera (Aci Sant'Antonio, 22/12: 15.997 € contro 18.997).
 - **Mancante** si conta solo se la pagina riporta l'informazione. Il nome dell'ente non è una sede di lavoro.
 - **Gruppi** per l'accensione parziale, uno solo per annuncio, assegnati dal programma (`gruppoConcorso`): Comune che assume per sé; altro ente con una sede scritta; più sedi; sede da bando. Non si inventano altri gruppi dopo aver visto gli errori.
 - Regole congelate prima del sorteggio, etichette scritte dalle pagine originali prima del confronto.

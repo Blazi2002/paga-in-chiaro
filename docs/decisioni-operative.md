@@ -337,5 +337,8 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
   - **Informazione mancante** = "sede da bando", scadenza o contratto non indicati quando la pagina li riporta. Non è un errore, ma al massimo 6 annunci su 60: oltre, resta spenta.
   - "Sempre aperto" su un bando che ha una scadenza è un errore.
   - Campione: almeno 15 con sede difficile, 10 part-time, 10 con cifra letta dal testo, 20 al Sud.
+  - (17:00) Tra le 10 cifre vale anche il campo "Corrispettivo", se è una paga annua o mensile da dipendente e non il compenso totale o orario di un incarico: si verifica annuncio per annuncio.
+  - (17:00) Se i casi di sede difficile sono meno di 15 si usano tutti, si va avanti e si scrive quanti erano. Il metro sugli errori non cambia.
+  - (17:00) Dopo il controllo si procede senza chiedere conferma: accendere tutto, solo i gruppi puliti o niente.
   - Se passa: inPA si accende dal giro del 24/12. Se non passa: si accendono solo i gruppi che nel controllo hanno zero errori e almeno 20 annunci; gli altri restano fuori, con le cause a Christian.
   - Dopo l'accensione, per la prima settimana 20 concorsi nuovi al giorno controllati alla cieca.

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
-import { paginaInpa, tipoBando, contrattoDellEnte, areaDelBando, ruoloDelBando, luogoDelBando, giornoBando, annuncioDaBando, orarioDelBando, contrattoDelBando, nomeEnte, settoreDelBando, contrattoCerto } from '../src/pa.js';
+import { pagaDaDipendente, paginaInpa, tipoBando, contrattoDellEnte, areaDelBando, ruoloDelBando, luogoDelBando, giornoBando, annuncioDaBando, orarioDelBando, contrattoDelBando, nomeEnte, settoreDelBando, contrattoCerto } from '../src/pa.js';
 import { pagaDaTabella, voceDiTabella, versionePa } from '../src/contratti-pubblici.js';
 import { concorsoScaduto } from '../src/scadenza-concorsi.js';
 import { gruppoConcorso, preparaConcorsi, passaConcorsi, lavoriPrima, schedaConcorso, scadenzaConcorso, cifraConcorso, inRegione, inCitta } from '../src/concorsi.js';
@@ -246,4 +246,20 @@ test('PA: si possono accendere solo i gruppi che superano il controllo (Christia
   const tutti = await aggiorna({ ...base, config: { sitemap: 'S' } });
   const poi = await aggiorna({ ...base, config: { sitemap: 'S', gruppi: ['comune'] }, stato: tutti, leggiPagina: async (x) => { if (x === 'S') return leggiPagina(x); throw new Error('rete'); } });
   assert.deepEqual(poi.annunci.map((a) => a.id), ['a1']);
+});
+
+test('PA: il "Corrispettivo" vale solo se è la paga annua di un dipendente (Christian, 22/12, 17:00)', () => {
+  const t = 'CONCORSO PER N. 1 POSTO DI ISTRUTTORE TECNICO A TEMPO PIENO E DETERMINATO'; const c = (min, max, d = '', titolo = t) => conc({ 'Corrispettivo minimo annuo': min, 'Corrispettivo massimo annuo': max }, titolo, d);
+  assert.deepEqual([c('24.670€', '').ral.da, c('24.670€', '').pubblico.cifra], [24670, 'bando']);
+  // troppo alta o mensile: si torna al minimo di tabella
+  for (const v of ['54.000€', '1.950€']) assert.deepEqual([c(v, v).ral.da, c(v, v).pubblico.cifra], [26255, 'tabella'], v);
+  // più bassa dello stipendio base (totale di pochi mesi, gettone): la tabella sarebbe più alta della paga vera, l'annuncio non esce
+  const no = (min, d = '') => annuncioDaBando(bando({ 'Corrispettivo minimo annuo': min }, t, d), '2026-12-22').motivo;
+  for (const v of ['13.000€', '6.000€', '26€']) assert.equal(no(v), 'corrispettivo incerto', v);
+  for (const d of ['compenso complessivo lordo di € 25.000', 'compenso orario lordo', 'incarico di lavoro autonomo', 'euro 25,00 all’ora']) assert.equal(no('25.000€', d), 'corrispettivo incerto', d);
+  // senza tabella: contratto da dipendente scritto, di almeno un anno
+  assert.equal(pagaDaDipendente(23000, 'OPERATORE DI UFFICIO a tempo determinato'), true);
+  assert.equal(pagaDaDipendente(23000, 'a tempo determinato per 9 (nove) mesi'), false);
+  assert.equal(pagaDaDipendente(23000, 'a tempo determinato per 6 mesi, prorogabile fino a 36 mesi'), true);
+  assert.equal(pagaDaDipendente(23000, 'selezione di un esperto'), false);
 });
