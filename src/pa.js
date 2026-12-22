@@ -201,6 +201,8 @@ export function sediDelBando(testo, ok, frasi = FRASE_SEDE) {
     // fine della frase: un punto che non segue un'iniziale ("O.A. Cagliari")
     for (const e of f.matchAll(/[.;|]\s/g)) if (e.index > 3 && !/\b[A-Z]$/.test(f.slice(Math.max(0, e.index - 2), e.index)) ) { f = f.slice(0, e.index); break; }
     f = f.replace(/\b(?:il bando|per informazioni|per ogni|codice|cup\b|nell['’]ambito|finalizzat|per lo svolgimento|per l['’]ammission|per le attivit|di cui\b).*$/i, '');
+    // "AFOL Monza Brianza", "ASL Barletta Andria Trani": è il nome della provincia, non il Comune dove si lavora
+    f = f.replace(/(?<!comune di )\b(?:monza\s*(?:-|e della|e|della)?\s*brianza|barletta\s*[-,]?\s*andria\s*[-,]?\s*trani|massa\s*[-e]?\s*carrara)\b/gi, ' ');
     for (const l of comuniNella(f, ok)) out.set(`${l.comune || ''}/${l.sigla}`, { comune: l.comune, sigla: l.sigla, regione: l.regione });
   }
   // una provincia sola non serve se c'è già un suo comune

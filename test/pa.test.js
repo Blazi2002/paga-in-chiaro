@@ -210,6 +210,9 @@ test('PA: errori del secondo controllo alla cieca del 22/12', () => {
   assert.equal(nomi('Comune di Parabiago', 'ELENCHI DI IDONEI NEI COMUNI DI PARABIAGO, ARLUNO, BAREGGIO, BUSTO GAROLFO, CASOREZZO, DAIRAGO, PREGNANA MILANESE, SAN GIORGIO SU LEGNANO, VILLA CORTESE.', 'Lombardia').split('+').length, 9);
   assert.equal(nomi('Terre Regionali Toscane', 'CON SEDE DI LAVORO PRESSO LA TENUTA DI CESA – COMUNE DI MARCIANO DELLA CHIANA (AREZZO)', 'Toscana'), 'Marciano della Chiana');
   assert.equal(nomi('AZIENDA SPECIALE SERVIZI PUBBLICI', 'FARMACISTA', 'Lombardia', 'ASSP – Azienda Speciale Servizi Pubblici di Cardano al Campo (VA) indice una selezione'), 'Cardano al Campo');
+  // il nome della provincia non è il Comune dove si lavora
+  assert.equal(nomi('Agenzia per la formazione, l’orientamento e il lavoro di Monza e Brianza', 'SELEZIONE DI DIRETTORE', 'Lombardia', 'La sede di lavoro è presso AFOL Monza Brianza, Via Tre Venezie'), 'sede da bando');
+  assert.equal(nomi('Provincia di Monza e Brianza', 'ISTRUTTORE', 'Lombardia', 'La sede di lavoro è presso il Comune di Monza'), 'Monza');
   // una scadenza lontana ma vera si mostra; il 2040 e il 2926 no
   assert.equal(annuncioDaBando(bando({ 'Data chiusura candidature': '31 Luglio 2029 23:59' }), '2026-12-22').annuncio.pubblico.scade, '2029-07-31');
   assert.equal(annuncioDaBando(bando({ 'Data chiusura candidature': '18 Novembre 2926 23:59' }), '2026-12-22').annuncio.pubblico.scade, null);

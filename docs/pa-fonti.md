@@ -115,7 +115,9 @@ Regole nuove sul luogo: vale la sede scritta nel bando; se manca, per province e
 | Provincia di Lodi, funzionario tecnico | "Sede da bando" invece di Casalmaiocco | titolo scritto con i trattini bassi | i trattini bassi diventano spazi |
 | Residenza Sterni, operatori socio sanitari | "Sede da bando" invece di Auronzo di Cadore | "presso la residenza… di" non era tra le forme lette | aggiunte residenze, ospedali, presìdi e simili |
 
-Negli altri 9 avvisi: 4 errori di sede (Parabiago, che assume per 9 Comuni; Casalecchio; Cardano al Campo; Marciano della Chiana) e uno di contratto, tutti corretti con una prova.
+Negli altri 9 avvisi: 5 errori di sede (Parabiago, che assume per 9 Comuni; Casalecchio; Cardano al Campo; Marciano della Chiana; AFOL Monza Brianza, dove il nome della provincia era letto come il Comune), uno di contratto (Montieri) e un bando con cifra di tabella non riconosciuto (Monzuno, "istruttore direttivo"). Tutti corretti.
+
+Quindi sulla sede, nei casi difficili, si sbagliava ancora 7 volte su 19: è lì che il prossimo controllo deve guardare di più.
 
 Regola sul luogo dal 22/12, 15:28: tutte le sedi scritte nel bando; se la sede non è chiara "Sede da bando", con la regione o la provincia indicata, mai il capoluogo.
 
