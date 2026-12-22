@@ -71,7 +71,9 @@ test('passaggio al dominio con un solo comando: cambia tutti gli indirizzi del s
   const { cambiaIndirizzo, PAGINE_HTML } = await import('../scripts/passa-al-dominio.mjs');
   const sito = JSON.parse(readFileSync('sources/sito.json', 'utf8'));
   for (const f of PAGINE_HTML) {
-    const prima = readFileSync(f, 'utf8');
+    // la prova vale anche dopo il passaggio, quando le pagine hanno già l'indirizzo nuovo (22/12: aveva fermato "Passa al dominio")
+    const prima = cambiaIndirizzo(readFileSync(f, 'utf8'), sito.dominio, sito.attuale);
+    assert.ok(prima.includes(sito.attuale), f);
     const dopo = cambiaIndirizzo(prima, sito.attuale, sito.dominio);
     assert.ok(!dopo.includes(sito.attuale), f);
     assert.match(dopo, /<link rel="canonical" href="https:\/\/pagainchiaro\.it\//, f);

@@ -12,7 +12,7 @@ import { normalizza, idDi } from '../src/normalizza.js';
 import { causaUscita, riepilogoUsciti } from './usciti.mjs';
 import { contesto, ROBOTS, senzaSegreti, impostaIntervallo, intervalloDi } from './rete.mjs';
 import { createHash } from 'node:crypto';
-import { settoreDefinitivo } from './settore-definitivo.mjs';
+import { settoreDefinitivo, fontiSoloQualificati, togliNonQualificati } from './settore-definitivo.mjs';
 import { applicaTetto, applicaTettoConTotale } from './tetto.mjs';
 import { esitoControllato, firmaCifra, sospettoVariabile } from '../src/coerenza.js';
 import { dettaglioErrore } from './rete.mjs';
@@ -310,6 +310,7 @@ const QUOTA = Number(process.env.QUOTA_AGENZIE ?? regole.quotaAgenzie ?? 1);
 {
   const ai = existsSync(join(root, 'data/settori-ai.json')) ? leggi('data/settori-ai.json') : {};
   for (const a of annunci) a.area = settoreDefinitivo(a, { metodo: regole.metodoSettori, ai }).settore || a.area;
+  for (const a of togliNonQualificati(annunci, fontiSoloQualificati(leggi), regole.settoriQualificati || [])) motivoUscita.set(a.id, 'fonte entrata solo per i settori qualificati');
 }
 const totaleSenzaTetto = annunci.length;
 const primaDelTetto = new Set(annunci.map((a) => a.id));

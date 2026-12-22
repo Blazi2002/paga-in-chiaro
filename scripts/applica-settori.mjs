@@ -5,7 +5,7 @@
 // Si passa a "reparto" o "misto" solo se la misura sul set di riferimento sta sotto il 5% (scripts/verifica/misura-settori.mjs).
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
-import { settoreDefinitivo, tettoSulPubblicato } from './settore-definitivo.mjs';
+import { settoreDefinitivo, tettoSulPubblicato, fontiSoloQualificati, togliNonQualificati } from './settore-definitivo.mjs';
 import { scriviDatiSito } from './dati-sito.mjs';
 
 const regole = JSON.parse(readFileSync('sources/regole.json', 'utf8'));
@@ -24,7 +24,9 @@ for (const a of dati.annunci) {
   if (s !== a.area) { a.area = s; cambiati++; }
 }
 // gli annunci hanno cambiato settore: il tetto alle agenzie si ricontrolla sul settore che va online
-const { esito, tolti } = tettoSulPubblicato(dati.annunci, regole);
+const nonQualificati = togliNonQualificati(dati.annunci, fontiSoloQualificati(), regole.settoriQualificati || []);
+if (nonQualificati.length) console.log(`fonti solo per i settori qualificati: tolti ${nonQualificati.length}`);
+const { esito, tolti } = tettoSulPubblicato(dati.annunci, regole); tolti.push(...nonQualificati);
 if (tolti.length) {
   console.log(`tetto agenzie ricontrollato dopo i settori: tolti ${tolti.length}`);
   if (existsSync('data/stats.json')) {

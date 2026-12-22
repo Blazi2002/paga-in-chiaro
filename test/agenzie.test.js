@@ -202,3 +202,12 @@ test('tetto: vale sul settore che va online, anche quando l\'AI lo cambia dopo (
   assert.equal(settoreDefinitivo(a, { metodo: 'regole' }).settore, 'Altro');
   assert.equal(settoreDefinitivo(a, { metodo: 'misto', ai: {} }).settore, 'Altro');
 });
+
+test('fonti entrate con la regola allargata: online solo i settori qualificati (Christian, 22/12, 19:33)', async () => {
+  const { togliNonQualificati, fontiSoloQualificati } = await import('../scripts/settore-definitivo.mjs');
+  const nomi = fontiSoloQualificati((f) => (/aziende/.test(f) ? { aziende: [{ nome: 'Nuova', soloQualificati: true }, { nome: 'Vecchia' }] } : { agenzie: [] }));
+  assert.deepEqual([...nomi], ['Nuova']);
+  const l = [{ azienda: 'Nuova', area: 'Tech e IT' }, { azienda: 'Nuova', area: 'Negozi e supermercati' }, { azienda: 'Vecchia', area: 'Negozi e supermercati' }];
+  assert.equal(togliNonQualificati(l, nomi, ['Tech e IT']).length, 1);
+  assert.deepEqual(l.map((a) => a.azienda + a.area), ['NuovaTech e IT', 'VecchiaNegozi e supermercati']);
+});

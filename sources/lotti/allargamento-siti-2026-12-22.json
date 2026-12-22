@@ -1,0 +1,35 @@
+{
+ "nota": "Siti offerte su piattaforma separata dal sito aziendale: si legge se il sito delle offerte riporta il divieto (regola allargata del 22/12, 19:33).",
+ "siti": [
+  {
+   "nome": "KPMG offerte",
+   "partenza": [
+    "https://careers.kpmg.it/"
+   ]
+  },
+  {
+   "nome": "Dompe offerte",
+   "partenza": [
+    "https://careers.dompe.com/"
+   ]
+  },
+  {
+   "nome": "Valentino offerte",
+   "partenza": [
+    "https://jobs.valentino.com/"
+   ]
+  },
+  {
+   "nome": "Dana offerte",
+   "partenza": [
+    "https://jobs.dana.com/"
+   ]
+  },
+  {
+   "nome": "CBRE offerte",
+   "partenza": [
+    "https://careers.cbre.com/en_US/careers"
+   ]
+  }
+ ]
+}
