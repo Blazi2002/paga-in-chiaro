@@ -309,8 +309,9 @@ const QUOTA = Number(process.env.QUOTA_AGENZIE ?? regole.quotaAgenzie ?? 1);
 // il tetto si calcola sul settore che andrà online: quello letto dall'AI, dove c'è già una risposta (22/12)
 {
   const ai = existsSync(join(root, 'data/settori-ai.json')) ? leggi('data/settori-ai.json') : {};
-  for (const a of annunci) a.area = settoreDefinitivo(a, { metodo: regole.metodoSettori, ai }).settore || a.area;
-  for (const a of togliNonQualificati(annunci, fontiSoloQualificati(leggi), regole.settoriQualificati || [])) motivoUscita.set(a.id, 'fonte entrata solo per i settori qualificati');
+  const daClassificare = new Set(); // titoli nuovi: il settore vero lo dice l'AI fra poco, e applica-settori toglie i non qualificati dopo
+  for (const a of annunci) { const r = settoreDefinitivo(a, { metodo: regole.metodoSettori, ai }); a.area = r.settore || a.area; if (r.metodo === 'regole') daClassificare.add(a.id); }
+  for (const a of togliNonQualificati(annunci, fontiSoloQualificati(leggi), regole.settoriQualificati || [], daClassificare)) motivoUscita.set(a.id, 'fonte entrata solo per i settori qualificati');
 }
 const totaleSenzaTetto = annunci.length;
 const primaDelTetto = new Set(annunci.map((a) => a.id));

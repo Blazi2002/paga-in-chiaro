@@ -245,6 +245,21 @@
    "nome": "Goodman",
    "ats": "greenhouse",
    "slug": "goodman"
+  },
+  {
+   "nome": "Dompe",
+   "ats": "successfactors",
+   "url": "https://careers.dompe.com"
+  },
+  {
+   "nome": "Valentino",
+   "ats": "successfactors",
+   "url": "https://jobs.valentino.com"
+  },
+  {
+   "nome": "Dana",
+   "ats": "successfactors",
+   "url": "https://jobs.dana.com"
   }
  ]
 }

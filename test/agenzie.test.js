@@ -210,4 +210,8 @@ test('fonti entrate con la regola allargata: online solo i settori qualificati (
   const l = [{ azienda: 'Nuova', area: 'Tech e IT' }, { azienda: 'Nuova', area: 'Negozi e supermercati' }, { azienda: 'Vecchia', area: 'Negozi e supermercati' }];
   assert.equal(togliNonQualificati(l, nomi, ['Tech e IT']).length, 1);
   assert.deepEqual(l.map((a) => a.azienda + a.area), ['NuovaTech e IT', 'VecchiaNegozi e supermercati']);
+  // un titolo che l'AI non ha ancora letto resta fino ad applica-settori: le regole a parole possono averlo messo nel settore sbagliato
+  const m = [{ id: 'x', azienda: 'Nuova', area: 'Tecnici ed edilizia' }];
+  assert.equal(togliNonQualificati(m, nomi, ['Tech e IT'], new Set(['x'])).length, 0);
+  assert.equal(togliNonQualificati(m, nomi, ['Tech e IT']).length, 1);
 });

@@ -27,8 +27,8 @@ export function tettoSulPubblicato(annunci, regole) {
 export function fontiSoloQualificati(leggi = (f) => JSON.parse(readFileSync(f, 'utf8'))) {
   return new Set([...leggi('sources/aziende.json').aziende, ...leggi('sources/agenzie.json').agenzie].filter((x) => x.soloQualificati).map((x) => x.nome));
 }
-export function togliNonQualificati(annunci, nomi, qualificati) {
+export function togliNonQualificati(annunci, nomi, qualificati, daClassificare = new Set()) {
   const q = new Set(qualificati); const tolti = [];
-  for (let i = annunci.length - 1; i >= 0; i--) { const a = annunci[i]; if ((nomi.has(a.azienda) || nomi.has(a.tramite)) && !q.has(a.area)) { tolti.push(a); annunci.splice(i, 1); } }
+  for (let i = annunci.length - 1; i >= 0; i--) { const a = annunci[i]; if ((nomi.has(a.azienda) || nomi.has(a.tramite)) && !q.has(a.area) && !daClassificare.has(a.id)) { tolti.push(a); annunci.splice(i, 1); } }
   return tolti;
 }
