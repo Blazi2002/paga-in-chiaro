@@ -7,7 +7,7 @@ on:
       comando:
         description: Cosa fare
         type: choice
-        options: [esplora, pause-robots, prova-lettori, ricontrollo-tos, cc-candidati, prova-sospesi]
+        options: [esplora, pause-robots, prova-lettori, ricontrollo-tos, cc-candidati, prova-sospesi, modalita-orario]
         default: esplora
       elenco:
         description: File con l'elenco
@@ -39,7 +39,7 @@ jobs:
           token: ${{ secrets.PRIVATO_TOKEN }}
           path: privato
       - name: Cache del giro notturno (solo per la prova dei sospesi; non si salva)
-        if: inputs.comando == 'prova-sospesi'
+        if: inputs.comando == 'prova-sospesi' || inputs.comando == 'modalita-orario'
         uses: actions/cache/restore@v4
         with:
           path: data-cache
@@ -57,6 +57,7 @@ jobs:
             ricontrollo-tos) node scripts/ricontrollo-tos.mjs "$ELENCO" "$QUALI" 100 ;;
             cc-candidati) node scripts/cc-candidati.mjs 80 > /tmp/cand.txt; mkdir -p privato/cc; grep '^CAND\|^FINE' /tmp/cand.txt > privato/cc/candidati-$(date -u +%F).txt; tail -1 /tmp/cand.txt ;;
             prova-sospesi) node scripts/prova-sospesi.mjs $([ "$QUALI" = sospesi ] || printf -- '--fonti %s' "$QUALI") ;;
+            modalita-orario) git fetch -q --depth 1 origin "$QUALI" && git worktree add -q --detach /tmp/prima FETCH_HEAD && node scripts/verifica/modalita-orario.mjs /tmp/prima ;;
             pause-robots) node scripts/pause-robots.mjs ;;
             prova-lettori) SALVA_PAGINE=privato/prove/pagine node scripts/prova-lettori.mjs "$ELENCO" "$QUALI" ;;
           esac
