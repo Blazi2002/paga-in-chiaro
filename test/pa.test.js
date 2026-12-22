@@ -31,6 +31,7 @@ test('PA: area solo se è una sola; cifra dalla tabella firmata, tredicesima com
   assert.equal(areaDelBando('locali', 'N. 4 UNITA’ – AREA ISTRUTTORI, ISTRUTTORE E N. 2 UNITA’ FUNZIONARI'), null);
   assert.equal(areaDelBando('locali', 'N. 1 DIRIGENTE TECNICO'), null);
   assert.deepEqual(areaDelBando('sanita', 'N. 2 DIRIGENTI MEDICI DISCIPLINA CARDIOLOGIA'), { contratto: 'dirigentiSanita', area: 'dirigente' });
+  assert.equal(areaDelBando('sanita', 'N. 1 POSTO DI COLLABORATORE AMMINISTRATIVO PROFESSIONALE DI ELEVATA QUALIFICAZIONE').area, 'elevata qualificazione');
   assert.equal(pagaDaTabella('locali', 'istruttori', '2026-12-22').min, 26255);
   assert.equal(pagaDaTabella('locali', 'istruttori', '2027-01-02').min, 26726);
   assert.equal(pagaDaTabella('dirigentiSanita', 'dirigente', '2026-12-22').min, 50005);

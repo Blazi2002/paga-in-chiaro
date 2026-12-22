@@ -88,12 +88,13 @@ export function areaDelBando(contratto, titolo, descrizione = '') {
   if (contratto === 'sanita') { if (/\bdirigent[ei] (?:medic|veterinari|farmacist|biolog|psicolog|chimic|fisic|sanitari|odontoiatr|delle professioni|ingegner)|\bdirigenza (?:medica|sanitaria)|\bdisciplina\b/i.test(titolo) && !/ingegner|amministrativ|avvocat|analist/i.test(titolo)) return { contratto: 'dirigentiSanita', area: 'dirigente' }; }
   if (dirig.test(titolo)) return null;
   let v = trova(titolo); if (!v.length) v = trova(String(descrizione).slice(0, 1500));
+  if (contratto === 'sanita' && /elevata qualificazione/i.test(titolo)) v = ['elevata qualificazione'];
   if (contratto === 'locali' && v.length > 1 && v.includes('operatori')) v = v.filter((k) => k !== 'operatori');
   return v.length === 1 ? { contratto, area: v[0] } : null;
 }
 
 // Il ruolo messo a bando, preso dal titolo (o dalle prime righe): i titoli dei bandi sono frasi lunghe, la scheda ha bisogno del ruolo.
-const FINE = String.raw`(?=\s*(?:["“”»]|,|;|:|\(|\)|\.(?:\s|$)|\n| [–-] | [–-]|\/(?=[A-Z])|\b(?:a tempo|a t\.|tempo (?:pieno|parziale|indet|det)|full[ -]time|part[ -]time|a part|cat\.|categoria\b|ex cat|area\b|dell['’ ]area|nell['’ ]area|appartenent|d[ae] (?:inquadr|assegn|destin|inserir|adibir|impieg|assum)|inquadrat|presso\b|con\b|di cui\b|mediante\b|ai sensi|per\b|indetto|nel (?:comune|settore|ruolo|comparto)|del (?:c\.?c\.?n|comparto|comune)|dei ruoli|e contestual|settore\b|riservat|c\.?c\.?n\.?l|(?:primo|secondo|terzo|[IV]+) liv|livello|codice|cod\.|[–-]?\s*bando\b|di (?:primo|secondo|terzo) livello)|$))`;
+const FINE = String.raw`(?=\s*(?:["“”»]|,|;|:|\(|\)|\.(?:\s|$)|\n| [–-] | [–-]|\/(?=[A-Z])|\b(?:a tempo|a t\.|tempo (?:pieno|parziale|indet|det)|full[ -]time|part[ -]time|a part|cat\.|categoria\b|ex cat|area\b|dell['’ ]area|nell['’ ]area|appartenent|d[ae] (?:inquadr|assegn|destin|inserir|adibir|impieg|assum)|inquadrat|presso\b|con\b|di cui\b|mediante\b|ai sensi|per\b|indetto|nel (?:comune|settore|ruolo|comparto)|del (?:c\.?c\.?n|comparto|comune)|dei ruoli|e contestual|settore\b|riservat|c\.?c\.?n\.?l|(?:primo|secondo|terzo|[IV]+) liv|nel profilo\b|di elevata qualif|livello|codice|cod\.|[–-]?\s*bando\b|di (?:primo|secondo|terzo) livello)|$))`;
 const N = String.raw`(?:n(?:\.|°|º|r\.|um\.|umero)?\s*)?(?:\d+|un|uno|una|due|tre|quattro|cinque|sei)\s*(?:\((?:\w+)\)\s*)?`;
 const RUOLO = [
   String.raw`\bprofil[oi](?: professional[ei]| prof(?:\.le|\.)?)?\s*(?:di\s*|del\s*|:\s*|–\s*|-\s*)?\s*["“”«']\s*([^"“”»]{4,90}?)\s*["“”»]`,
