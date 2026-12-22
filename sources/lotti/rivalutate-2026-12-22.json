@@ -1,0 +1,263 @@
+{
+ "nota": "Fonti escluse da rivalutare con la regola definitiva di Christian del 22/12/2026 (01:03). Dentro: nessuna condizione, condizioni non chiare o solo clausola generica (riproduzione, uso personale, uso commerciale). Fuori: divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci, e chi blocca.",
+ "rivalutate": [
+  {
+   "nome": "Primark",
+   "partenza": [
+    "https://www.primark.com/en/terms-of-use",
+    "https://careers.primark.com/en"
+   ]
+  },
+  {
+   "nome": "Indra Italia",
+   "partenza": [
+    "https://careers.indragroup.com/content/Aviso-legal_ES/?locale=es_ES"
+   ]
+  },
+  {
+   "nome": "Mainstreaming",
+   "partenza": [
+    "https://mainstreaming.com/term-of-use"
+   ]
+  },
+  {
+   "nome": "Argotec",
+   "partenza": [
+    "https://www.argotecgroup.com/terms-of-use",
+    "https://www.argotecgroup.com/careers"
+   ]
+  },
+  {
+   "nome": "Capco",
+   "partenza": [
+    "https://www.capco.com/Terms-of-use"
+   ]
+  },
+  {
+   "nome": "Appian",
+   "partenza": [
+    "https://appian.com/legal/terms-of-use"
+   ]
+  },
+  {
+   "nome": "InterSystems",
+   "partenza": [
+    "https://www.intersystems.com/notices-terms-conditions/"
+   ]
+  },
+  {
+   "nome": "Lovable",
+   "partenza": [
+    "https://www.lovable.it/pages/termini-e-condizioni-duso"
+   ]
+  },
+  {
+   "nome": "G-P",
+   "partenza": [
+    "https://www.globalization-partners.com/terms-conditions/"
+   ]
+  },
+  {
+   "nome": "WSP Italia",
+   "partenza": [
+    "https://www.wsp.com/en-gl/legal/terms-of-use"
+   ]
+  },
+  {
+   "nome": "Meatcrew",
+   "partenza": [
+    "https://www.meatcrew.it/it/condizioni-generali-duso"
+   ]
+  },
+  {
+   "nome": "Ebury",
+   "partenza": [
+    "https://ebury.com/it-it/compliance-legal/legal/terms-of-use"
+   ]
+  },
+  {
+   "nome": "brumbrum",
+   "partenza": [
+    "https://www.brumbrum.it/condizioni-utilizzo"
+   ]
+  },
+  {
+   "nome": "Sibill",
+   "partenza": [
+    "https://sibill.com/note-legali/"
+   ]
+  },
+  {
+   "nome": "cirrus",
+   "partenza": [
+    "https://www.cirrus.com/legal/terms"
+   ]
+  },
+  {
+   "nome": "Candid Health",
+   "partenza": [
+    "https://candidhealth.com/terms-of-use"
+   ]
+  },
+  {
+   "nome": "Delinea",
+   "partenza": [
+    "https://delinea.com/terms-of-use"
+   ]
+  },
+  {
+   "nome": "Netskope",
+   "partenza": [
+    "https://www.netskope.com/terms-of-use"
+   ]
+  },
+  {
+   "nome": "Belenergia",
+   "partenza": [
+    "https://www.belenergia.com/it/legal-notice"
+   ]
+  },
+  {
+   "nome": "Primadonna",
+   "partenza": [
+    "https://www.primadonnacollection.com/terms.html"
+   ]
+  }
+ ],
+ "letture": [
+  {
+   "nome": "Banco BPM",
+   "ats": "inrecruiting",
+   "elenco": "https://gruppobancobpm.intervieweb.it/access/it/career"
+  },
+  {
+   "nome": "Primark",
+   "fonte": "radancy",
+   "lettore": "radancy",
+   "sitemaps": [
+    "https://careers.primark.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "Indra Group",
+   "fonte": "successfactors",
+   "lettore": "successfactors",
+   "sitemaps": [
+    "https://careers.indragroup.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "brumbrum",
+   "ats": "teamtailor",
+   "slug": "brumbrumspa"
+  },
+  {
+   "nome": "Belenergia",
+   "ats": "teamtailor",
+   "slug": "belenergiaspa-1732013934"
+  },
+  {
+   "nome": "WSP Italia",
+   "ats": "teamtailor",
+   "slug": "wspitaly"
+  },
+  {
+   "nome": "meatcrew",
+   "ats": "teamtailor",
+   "slug": "meatcrew"
+  },
+  {
+   "nome": "Mainstreaming",
+   "ats": "breezy",
+   "slug": "mainstreaming"
+  },
+  {
+   "nome": "cirrus",
+   "ats": "lever",
+   "slug": "cirrus",
+   "eu": true
+  },
+  {
+   "nome": "Sibill",
+   "ats": "ashby",
+   "slug": "sibill"
+  },
+  {
+   "nome": "Candid Health",
+   "ats": "ashby",
+   "slug": "candidhealth"
+  },
+  {
+   "nome": "Delinea",
+   "ats": "ashby",
+   "slug": "delinea"
+  },
+  {
+   "nome": "Capco",
+   "ats": "greenhouse",
+   "slug": "capco"
+  },
+  {
+   "nome": "Appian",
+   "ats": "greenhouse",
+   "slug": "appian"
+  },
+  {
+   "nome": "InterSystems",
+   "ats": "greenhouse",
+   "slug": "intersystems"
+  },
+  {
+   "nome": "Netskope",
+   "ats": "greenhouse",
+   "slug": "netskope"
+  },
+  {
+   "nome": "Lovable",
+   "ats": "greenhouse",
+   "slug": "lovable"
+  },
+  {
+   "nome": "G-P",
+   "ats": "greenhouse",
+   "slug": "globalizationpartners"
+  },
+  {
+   "nome": "Ebury",
+   "ats": "greenhouse",
+   "slug": "ebury"
+  }
+ ],
+ "portali": [
+  {
+   "nome": "Zurich Italia",
+   "partenza": [
+    "https://www.zurich.it/gruppo-zurich/lavora-con-noi/posizioni-aperte",
+    "https://www.careers.zurich.com/"
+   ]
+  },
+  {
+   "nome": "Argotec",
+   "partenza": [
+    "https://www.argotecgroup.com/careers"
+   ]
+  },
+  {
+   "nome": "TIM",
+   "partenza": [
+    "https://timretailrecruiting.gruppotim.it/",
+    "https://timrecruiting.gruppotim.it/"
+   ]
+  },
+  {
+   "nome": "Primadonna",
+   "partenza": [
+    "https://www.primadonnacollection.com/primadonna-lavora-con-noi.html"
+   ]
+  }
+ ]
+}
