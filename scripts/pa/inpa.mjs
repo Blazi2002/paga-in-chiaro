@@ -1,26 +1,26 @@
-// Studio inPA: elenco dei bandi aperti dalla ricerca pubblica del portale (la stessa chiamata che fa la pagina "Bandi e avvisi",
-// senza accesso), 100 per pagina, una richiesta al secondo, robots.txt prima di tutto. Contenuti CC-BY 3.0: si cita la fonte.
-// Salva solo nel repository privato: pa/<data>/inpa-aperti.json. Uso: node scripts/pa/inpa.mjs
+// Studio inPA: legge i bandi aperti dalle pagine pubbliche elencate nella sitemap di www.inpa.gov.it (robots.txt le permette).
+// Il servizio dati portale.inpa.gov.it vieta tutto in robots.txt ("Disallow: /"): non si legge, e nemmeno gli allegati PDF, che stanno lì.
+// Contenuti CC-BY 3.0 (note legali): si cita la fonte e si collega la pagina originale.
+// Salva solo nel repository privato: pa/<data>/inpa-aperti.json.gz. Uso: node scripts/pa/inpa.mjs [massimo]
 import { writeFileSync, mkdirSync } from 'node:fs';
+import { gzipSync } from 'node:zlib';
 import { PRIVATO } from '../privato.mjs';
-import { richiesta, robotsConsente, ROBOTS, dettaglioErrore } from '../rete.mjs';
+import { leggiTesto, dettaglioErrore } from '../rete.mjs';
+import { paginaInpa } from '../../src/pa.js';
 
 const dir = `${PRIVATO}/pa/${new Date().toISOString().slice(0, 10)}`; mkdirSync(dir, { recursive: true });
-const base = 'https://portale.inpa.gov.it/concorsi-smart/api/concorso-public-area/search-better';
-const corpo = { text: '', categoriaId: null, regioneId: null, status: ['OPEN'], settoreId: null, provinciaCodice: null, dateFrom: null, dateTo: null, livelliAnzianitaIds: null, tipoImpiegoId: null, salaryMin: null, salaryMax: null, enteRiferimentoName: '', searchOnDataPubblicazione: true };
-const tutti = []; let totale = null;
-try {
-  const ok = await robotsConsente(`${base}?page=0&size=100`);
-  const r = await ROBOTS.get('portale.inpa.gov.it');
-  console.log(`ESITO robots portale.inpa.gov.it: stato ${r.stato}, permesso ${ok}, testo: ${r.testo.replace(/\s+/g, ' ').slice(0, 200)}`);
-  if (!ok) process.exit(0);
-  for (let p = 0; p < 60; p++) {
-    const res = await richiesta(`${base}?page=${p}&size=100`, { metodo: 'POST', corpo: JSON.stringify(corpo), intestazioni: { 'Content-Type': 'application/json' }, accetta: 'application/json', tentativi: 1, ms: 40000 });
-    if (!res.ok) { console.log(`ESITO pagina ${p}: HTTP ${res.status}`); break; }
-    const d = await res.json(); totale = d.totalElements; tutti.push(...(d.content || []));
-    if (d.last || !(d.content || []).length) break;
+const max = Number(process.argv[2]) || 5000; const fine = Date.now() + 150 * 60e3;
+const xml = await leggiTesto('https://www.inpa.gov.it/sitemap-bandi.xml');
+const url = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1].replace(/&amp;/g, '&').replace('://inpa.gov.it', '://www.inpa.gov.it'));
+const bandi = []; let errori = 0;
+for (const u of url.slice(0, max)) {
+  if (Date.now() > fine) break;
+  try { bandi.push({ url: u, ...paginaInpa(await leggiTesto(u, { ms: 40000 })) }); } catch (e) {
+    errori++; if (errori <= 5) console.log(`ESITO errore: ${dettaglioErrore(e)}`);
+    if (e.bloccata || e.rallentata || errori > 30) break;
   }
-} catch (e) { console.log(`ESITO errore: ${dettaglioErrore(e)}`); }
-writeFileSync(`${dir}/inpa-aperti.json`, JSON.stringify({ il: new Date().toISOString(), totale, bandi: tutti }));
-console.log(`ESITO bandi aperti dichiarati ${totale}, letti ${tutti.length}, campi: ${Object.keys(tutti[0] || {}).join(',')}`);
+}
+writeFileSync(`${dir}/inpa-aperti.json.gz`, gzipSync(JSON.stringify({ il: new Date().toISOString(), nellaSitemap: url.length, bandi })));
+const etichette = {}; for (const b of bandi) for (const k of Object.keys(b.campi)) etichette[k] = (etichette[k] || 0) + 1;
+console.log(`ESITO nella sitemap ${url.length}, letti ${bandi.length}, errori ${errori}, campi ${JSON.stringify(etichette)}`);
 process.exit(0);
