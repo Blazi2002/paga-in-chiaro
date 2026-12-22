@@ -7,6 +7,12 @@ export const SETTORI = [
   ['Tecnici ed edilizia', /customer service (?:technician|engineer)|field service|site operations/i],
   ['Tech e IT', /\bsystem analyst|application (?:maintenance|specialist)|\boss architect|\bmoc\b|\bsql server/i],
   ['HR, legale e uffici', /costo del lavoro/i],
+  // controllo a mano delle fonti nuove, giro del 22/12: capoturno di produzione letto come turno in un ristorante (Bauli),
+  // "Security Assurance" come revisione contabile (Enel), stesso ruolo di banca in due settori (Banco BPM), sicurezza fisica (Amazon)
+  ['Produzione e operai', /capo ?turno (?:di )?produzione|(?:production|produzione) shift (?:leader|manager)/i],
+  ['Tech e IT', /ethical hack|cyber ?security analyst/i],
+  ['Finanza e amministrazione', /consulente clientela/i],
+  ['Pulizie e servizi', /physical\)? security|(?<!cyber )data center security/i],
   // controllo settimanale del 21/12 (100 annunci nuovi): titoli trascinati altrove da una parola sola
   // ("PLC", "Lavorazioni", "Control Room", "Production", "Shift Manager" letto come negozio)
   ['Tecnici ed edilizia', /\bmanutentor[ei]|diagnostica e monitoraggio impianti/i],

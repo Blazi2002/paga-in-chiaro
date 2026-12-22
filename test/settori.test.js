@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { trovaSettore, SETTORI, ORDINE_SETTORI } from '../src/settori.js';
+import { trovaSettore, settoreForzato, SETTORI, ORDINE_SETTORI } from '../src/settori.js';
 
 test('ogni settore ha un posto nell\'ordine di visualizzazione', () => {
   for (const [nome] of SETTORI) assert.ok(ORDINE_SETTORI.includes(nome), nome);
@@ -185,4 +185,20 @@ test('controllo settimanale del 21/12: titoli del campione nel settore giusto', 
   assert.equal(trovaSettore('Addetto Gestione Parcheggi e Control Room'), 'Pulizie e servizi');
   assert.equal(trovaSettore('Production Manager'), 'Produzione e operai');
   assert.equal(trovaSettore('Area Europe Demand Planning Analyst'), 'Logistica e magazzino');
+});
+
+test('fonti nuove del 22/12: capoturno di produzione, sicurezza informatica e fisica, consulenti di banca', () => {
+  const casi = {
+    'SHIFT LEADER (Capoturno produzione)': 'Produzione e operai',
+    'SHIFT LEADER (CAPOTURNO PRODUZIONE)': 'Produzione e operai',
+    'Ethical Hacking e Security Assurance Analyst (persone con disabilità)': 'Tech e IT',
+    'Consulente Clientela Rete Commerciale - Regione Piemonte': 'Finanza e amministrazione',
+    'Physical Security Manager - Data Center': 'Pulizie e servizi',
+    'Data Center Security Specialist, DC Security': 'Pulizie e servizi',
+  };
+  for (const [titolo, atteso] of Object.entries(casi)) assert.equal(settoreForzato(titolo), atteso, titolo);
+  // titoli vicini che restano dove erano
+  assert.equal(settoreForzato('Shift Manager'), 'Ristorazione e turismo');
+  assert.equal(settoreForzato('Senior Manager - Assurance'), 'Finanza e amministrazione');
+  assert.equal(settoreForzato('Cyber Security Analyst'), 'Tech e IT');
 });
