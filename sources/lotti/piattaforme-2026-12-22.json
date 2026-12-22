@@ -1,0 +1,62 @@
+{
+ "nota": "Condizioni d'uso di altre piattaforme di annunci, da leggere prima di qualsiasi lettura (22/12/2026).",
+ "piattaforme": [
+  {
+   "nome": "JOIN",
+   "partenza": [
+    "https://join.com/terms-and-conditions",
+    "https://join.com/legal",
+    "https://join.com/"
+   ]
+  },
+  {
+   "nome": "Welcome to the Jungle",
+   "partenza": [
+    "https://www.welcometothejungle.com/en/pages/terms",
+    "https://www.welcometothejungle.com/"
+   ]
+  },
+  {
+   "nome": "Zoho Recruit",
+   "partenza": [
+    "https://www.zoho.com/terms.html",
+    "https://www.zoho.com/recruit/"
+   ]
+  },
+  {
+   "nome": "Flatchr",
+   "partenza": [
+    "https://careers.flatchr.io/",
+    "https://www.flatchr.io/"
+   ]
+  },
+  {
+   "nome": "Eightfold",
+   "partenza": [
+    "https://eightfold.ai/terms-of-use/",
+    "https://eightfold.ai/"
+   ]
+  },
+  {
+   "nome": "ClearCompany",
+   "partenza": [
+    "https://www.clearcompany.com/terms-of-use/",
+    "https://www.clearcompany.com/"
+   ]
+  },
+  {
+   "nome": "Gem",
+   "partenza": [
+    "https://www.gem.com/terms",
+    "https://www.gem.com/"
+   ]
+  },
+  {
+   "nome": "Pinpoint",
+   "partenza": [
+    "https://www.pinpointhq.com/terms/",
+    "https://www.pinpointhq.com/"
+   ]
+  }
+ ]
+}

@@ -88,6 +88,8 @@ for (const a of campione) {
   delete r.testo;
   indice[a.n] = r;
   writeFileSync(`${dir}/indice.json`, JSON.stringify(indice, null, 1) + '\n');
-  console.log(`${a.n} ${a.fonte} ${a.azienda}: ${r.origine || r.errore} ${r.chiusa ? 'CHIUSA' : ''}`);
+  // i log dei workflow sono pubblici: dei campioni interni si scrive solo il numero, senza nomi né indirizzi
+  if (a.azienda === 'campione') console.log(`${a.n}: ${r.http ?? '-'} ${r.errore ? 'errore' : 'letta'}`);
+  else console.log(`${a.n} ${a.fonte} ${a.azienda}: ${r.origine || r.errore} ${r.chiusa ? 'CHIUSA' : ''}`);
 }
 console.log('fatte', Object.values(indice).filter((x) => x.ok).length, 'su', campione.length);
