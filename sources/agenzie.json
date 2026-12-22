@@ -9,13 +9,6 @@
       "filtro": "/offerte-di-lavoro/.+-\\d+$"
     },
     {
-      "nome": "Umana",
-      "sitemaps": [
-        "https://www.umana.it/jobs-sitemap.xml"
-      ],
-      "filtro": "/offerte-di-lavoro/.+/\\d+/?$"
-    },
-    {
       "nome": "Openjobmetis",
       "attiva": false,
       "motivo": "dal 16/12/2026 il sito risponde con una protezione anti-bot: non la aggiriamo; da riattivare solo con un accordo o un feed",
@@ -107,15 +100,6 @@
         "https://jobs.lavazza.com/sitemap.xml"
       ],
       "filtro": "/job/",
-      "soloItalia": true
-    },
-    {
-      "nome": "IKEA",
-      "fonte": "radancy",
-      "sitemaps": [
-        "https://jobs.ikea.com/it/sitemap.xml"
-      ],
-      "filtro": "/it/lavoro/",
       "soloItalia": true
     },
     {
@@ -293,15 +277,6 @@
         "https://career.technoprobe.com/sitemap.xml"
       ],
       "filtro": "/job/"
-    },
-    {
-      "nome": "Burger King Italia",
-      "fonte": "successfactors",
-      "sitemaps": [
-        "https://careers.qsrp.com/sitemap.xml"
-      ],
-      "filtro": "/job/",
-      "soloItalia": true
     },
     {
       "nome": "Engie Italia",
@@ -538,15 +513,6 @@
       "soloItalia": true
     },
     {
-      "nome": "Kering",
-      "fonte": "diretto",
-      "sitemaps": [
-        "https://www.kering.com/it/sitemap.xml"
-      ],
-      "filtro": "/offert",
-      "soloItalia": true
-    },
-    {
       "nome": "Engineering",
       "fonte": "diretto",
       "sitemaps": [
@@ -561,16 +527,6 @@
       "sitemaps": [
         "https://jobs.sanofi.com/sitemap.xml",
         "https://jobs.sanofi.com/sitemap-jobs.xml"
-      ],
-      "filtro": "/job/",
-      "soloItalia": true
-    },
-    {
-      "nome": "Club Med",
-      "fonte": "diretto",
-      "sitemaps": [
-        "https://www.clubmedjobs.com/sitemap.xml",
-        "https://www.clubmedjobs.com/sitemap-jobs.xml"
       ],
       "filtro": "/job/",
       "soloItalia": true

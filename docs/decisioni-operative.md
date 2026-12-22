@@ -24,14 +24,23 @@ Professionisti di 25–35 anni, lavori qualificati, grandi città. Il sito resta
   **Il 21/12 alle 18:00 Christian ha approvato il tetto: attivo dal giro del 22/12.**
 - Aggregatori solo con licenza. Dai loro annunci si escludono quelli d'agenzia e gli stipendi stimati.
 
-**Condizioni d'uso delle fonti (decisione del 22/12):**
-- Divieto di robot, estrazione o link, sul sito delle offerte o che lo copre chiaramente: Christian vede la lista, poi la fonte si spegne. Randstad e Manpower spente dal giro del 22/12.
-- Solo limiti all'uso commerciale o alla riproduzione: la fonte resta accesa in modalità solo_fatti (nessuna frase copiata, solo fatti e link).
-- Banco BPM resta spenta.
-- **Se un'azienda ci scrive**, la fonte si spegne subito e i suoi annunci escono entro 48 ore.
-- **Il parere legale si fa dopo il lancio.**
-- Workday: si aprono solo le aziende con robots.txt che permette e nessun divieto trovato nelle condizioni. Le "non chiaro" restano chiuse.
-- TheirStack: solo prova interna. Non si pubblica e non si compra niente finché non decide Christian.
+**Regola definitiva sulle fonti (decisione di Christian del 22/12, 01:03; sostituisce ogni regola precedente sulle condizioni d'uso):**
+
+- **DENTRO, sempre e solo fatti e link** (modalità solo_fatti, nessuna frase copiata), le aziende:
+  - senza condizioni d'uso trovate;
+  - con condizioni non chiare;
+  - con solo una clausola generica su riproduzione, uso personale o uso commerciale.
+- **FUORI** le aziende:
+  - con un divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci;
+  - che ci bloccano con robots.txt, 403 o verifiche anti-bot. Nessun aggiramento, nessuna strada alternativa.
+- Ogni fonte che rientra passa dal cancello di qualità (punto 4).
+- **Workday**: si legge dove il robots.txt permette e non c'è un divieto espresso, comprese le "non chiaro". Ci si ferma al primo 429.
+- La regola vale anche per gli annunci di **TheirStack**. TheirStack resta una prova interna: non si pubblica e non si compra niente finché non decide Christian.
+- **Chi ci scrive** esce entro 48 ore e non rientra.
+- Le 12 fonti con un divieto scritto su un sito diverso da quello delle offerte restano accese con solo fatti e link (scelta di Christian del 22/12): Accor, Groupama, Cassa Centrale Banca, Dolce & Gabbana, WPP Media, Moneyfarm, Nebuly, Lavazza, Netgear, AXA, Airbnb, ESW.
+- Rocco Forte Hotels resta spenta: niente strade alternative.
+- Il parere legale si fa dopo il lancio.
+- **⚠️ Prima di qualsiasi guadagno** (pubblicità, abbonamenti, affiliazioni, annunci a pagamento, vendita di dati) **questa regola va rivista con Christian.** Vale come blocco: niente che porti soldi si costruisce o si accende prima.
 
 ## 4. Cancello di qualità per ogni fonte nuova
 

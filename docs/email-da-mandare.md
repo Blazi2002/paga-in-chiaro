@@ -151,11 +151,11 @@ Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, in
 >
 > scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. I vostri lo indicano, e per chi cerca lavoro è un'informazione preziosa.
 >
-> Oggi il sito rimanda a 59 annunci di Burger King Restaurants Italia S.p.A. pubblicati su careers.qsrp.com. Di ognuno riportiamo solo i fatti: ruolo, luogo, stipendio e link. Non copiamo il testo, e per candidarsi si passa sempre dal vostro annuncio. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
+> Oggi non mostriamo i vostri annunci: le vostre condizioni d'uso (https://www.burgerking.it/terms-and-conditions) non permettono di leggerli con sistemi automatici senza autorizzazione. Vi chiediamo quindi: **ci autorizzate per iscritto a leggere gli annunci pubblicati su careers.qsrp.com e a mostrarli sul nostro sito?**
 >
-> Le vostre condizioni d'uso (https://www.burgerking.it/terms-and-conditions) chiedono un consenso scritto per usare i contenuti del sito. Per questo vi chiediamo: **ci autorizzate a mostrare questi dati con il link ai vostri annunci?** Basta una risposta a questa email. Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrarla.
+> Di ognuno riporteremmo solo i fatti: ruolo, luogo, stipendio e link. Non copieremmo il testo, e per candidarsi si passerebbe sempre dal vostro annuncio. Leggeremmo le pagine una volta al giorno, una richiesta al secondo. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
 >
-> Se preferite di no, togliamo i vostri annunci entro 48 ore dalla risposta.
+> Basta una risposta a questa email. Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrarla.
 >
 > Grazie per l'attenzione,
 > Christian
@@ -196,6 +196,26 @@ Il numero di annunci è quello del 21/12: va aggiornato il giorno dell'invio, in
 > Le vostre condizioni d'uso (https://www.ceconomy-mms.com/de/article/nutzungsbedingungen) chiedono un consenso scritto per usare i contenuti del sito. Per questo vi chiediamo: **ci autorizzate a mostrare questi dati con il link ai vostri annunci?** Basta una risposta a questa email. Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrarla.
 >
 > Se preferite di no, togliamo i vostri annunci entro 48 ore dalla risposta.
+>
+> Grazie per l'attenzione,
+> Christian
+> Paga in chiaro
+> pagainchiaro.contatti@gmail.com
+
+### Rocco Forte Hotels
+
+**A:** nessun indirizzo ufficiale trovato per il personale: usare il modulo contatti del sito (https://www.roccofortehotels.com/) o quello del sito carriere (https://careers.roccofortehotels.com/)
+**Oggetto:** Richiesta di consenso scritto: i vostri annunci di lavoro in Italia su Paga in chiaro
+
+> Buongiorno,
+>
+> scrivo da Paga in chiaro (https://blazi2002.github.io/paga-in-chiaro/), un motore di ricerca gratuito che mostra solo annunci di lavoro con lo stipendio scritto. Molti dei vostri annunci in Italia lo indicano, e per chi cerca lavoro nell'ospitalità è un'informazione preziosa.
+>
+> Oggi non li mostriamo: il vostro sito blocca le letture automatiche e noi rispettiamo il blocco. Vi chiediamo quindi: **ci autorizzate per iscritto a leggere gli annunci pubblicati su careers.roccofortehotels.com e a mostrarli sul nostro sito?**
+>
+> Di ognuno riporteremmo solo i fatti: ruolo, luogo, stipendio e link. Non copieremmo il testo, e per candidarsi si passerebbe sempre dal vostro annuncio. Leggeremmo le pagine una volta al giorno, una richiesta al secondo. Non raccogliamo dati dei candidati e non chiediamo compensi, né a voi né a loro.
+>
+> Basta una risposta a questa email. Se la decisione spetta a un altro ufficio, vi saremmo grati se poteste inoltrarla.
 >
 > Grazie per l'attenzione,
 > Christian
@@ -316,3 +336,13 @@ Indra Group e Unobravo erano ancora accese sotto un secondo nome: spente il 21/1
 | Landor | 2 | vietati i link a pagine diverse dalla home | https://landor.com/en/terms-of-use/ |
 | Lungarno Collection | 17 | sito 403, condizioni non leggibili dal nostro lettore | https://www.lungarnocollection.com/ |
 | MBDA | – | sito 403 | https://www.mbda-systems.com/careers |
+| Umana | 21 | vietata l'estrazione con qualsiasi mezzo, anche automatico | https://www.umana.it/condizioni-d-uso-del-sito/ |
+| Kering | 13 | vietati robot, crawler e link a pagine interne | https://www.kering.com/it/note-legali/ |
+| Club Med | 7 | vietate estrazione e sfruttamento | https://www.clubmedjobs.com/it/note-legali |
+| IKEA | 7 | vietati robot e link diversi dalla home | https://jobs.ikea.com/en/terms |
+| Databricks | 2 | vietati robot, scraper e deep link | https://www.databricks.com/legal/terms-of-use |
+| MongoDB | 1 | vietati robot e data mining | https://www.mongodb.com/legal/terms-of-use |
+| MioDottore | 1 | vietato estrarre e pubblicare | https://www.miodottore.it/termini-e-condizioni |
+| Tripadvisor | 0 | vietati robot e deep link | https://tripadvisor.mediaroom.com/us-terms-of-use |
+| Docker | 0 | vietati strumenti automatici | https://www.docker.com/legal/docker-terms-use/ |
+| Burger King Italia | 59 | vietato estrarre contenuti con sistemi automatizzati | https://www.burgerking.it/terms-and-conditions |

@@ -33,11 +33,6 @@
       "slug": "esw"
     },
     {
-      "nome": "Tripadvisor",
-      "ats": "greenhouse",
-      "slug": "tripadvisor"
-    },
-    {
       "nome": "Unispace",
       "ats": "greenhouse",
       "slug": "unispace"
@@ -115,11 +110,6 @@
       "slug": "doctolib"
     },
     {
-      "nome": "MioDottore",
-      "ats": "ashby",
-      "slug": "miodottore"
-    },
-    {
       "nome": "Avio",
       "ats": "inrecruiting",
       "slug": "avio"
@@ -170,11 +160,6 @@
       "url": "https://careers.axa.com"
     },
     {
-      "nome": "Databricks",
-      "ats": "greenhouse",
-      "slug": "databricks"
-    },
-    {
       "nome": "Datadog",
       "ats": "greenhouse",
       "slug": "datadog"
@@ -183,11 +168,6 @@
       "nome": "Adyen",
       "ats": "greenhouse",
       "slug": "adyen"
-    },
-    {
-      "nome": "MongoDB",
-      "ats": "greenhouse",
-      "slug": "mongodb"
     },
     {
       "nome": "Var Group",
@@ -267,11 +247,6 @@
       "nome": "WeRoad",
       "ats": "teamtailor",
       "slug": "weroad"
-    },
-    {
-      "nome": "Docker",
-      "ats": "ashby",
-      "slug": "docker"
     },
     {
       "nome": "Hostinger",

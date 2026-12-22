@@ -187,7 +187,8 @@
   tos_url: "https://developers.greenhouse.io/job-board.html ; https://www.greenhouse.com/guidance/ta-guide-to-legal-security"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "collegata"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano robot e deep link"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 0
@@ -574,7 +575,8 @@
   tos_url: "https://developers.ashbyhq.com/docs/public-job-posting-api ; https://www.ashbyhq.com/resources/terms-and-policies"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "collegata"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano estrazione e pubblicazione, su ogni sito gestito dall'azienda"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 13
@@ -926,7 +928,8 @@
   tos_url: "https://www.umana.it/condizioni-d-uso-del-sito/"
   tos_esito: "silente"
   tos_estratto: "attraverso il Sito, e non può essere venduto e/o ceduto e/o altrimenti distribuito a titolo oneroso o gratuito senza l’espressa autorizzazione scritta di Umana. È altresì vietato il trasferimento, la copia, la riproduzione, la trasformazione, la pubblicazione, la distribuzione, la memorizzazione o l’estrazione con qualsiasi mezzo, anche automatico, lo sfruttamento economico di parte o di tutto il "
-  stato: "collegata"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano estrazione anche automatica"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 1179
@@ -967,7 +970,8 @@
   tos_url: ""
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "collegata"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano robot e link a pagine interne"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 8
@@ -2302,7 +2306,8 @@
   tos_url: "https://developers.greenhouse.io/job-board.html ; https://www.databricks.com/legal/terms-of-use"
   tos_esito: "silente"
   tos_estratto: "yright, patent and trademark laws, and various other intellectual property rights and unfair competition laws, and Databricks reserves and retains all rights in and to such Content. Any reproduction, redistribution or other use or exploitation of Software in violation of any applicable Software License or in violation of any license granted under these Terms or, if applicable, under a Services Agr"
-  stato: "collegata"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano robot, scraper e deep link"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 6
@@ -2522,7 +2527,8 @@
   tos_url: "https://developers.greenhouse.io/job-board.html ; https://www.mongodb.com/legal?locale_fallback=it-it"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "collegata"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano robot e data mining"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 3
@@ -7747,7 +7753,8 @@
   tos_url: "https://www.burgerking.it/terms-and-conditions"
   tos_esito: "silente"
   tos_estratto: "ng Corporation con sede in 5505 Blue Lagoon Drive, Miami, Florida 33126 (USA) e/o di altre societ&agrave; appartenenti al gruppo societario Burger King. &Egrave; fatto espresso divieto agli utenti di copiare, modificare, decodificare, duplicare, distribuire le Propriet&agrave; Burger King nonch&eacute; di creare opere derivate da o basate sulle Propriet&agrave; Burger King nonch&eacute; derivate d"
-  stato: "collegata"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12 (01:03): le condizioni vietano di estrarre contenuti con sistemi automatizzati"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 96
@@ -8706,7 +8713,8 @@
   tos_url: "https://www.clubmed.it/l/informazioni-legali"
   tos_esito: "consentito"
   tos_estratto: "Condizioni d'uso lette il 2026-12-17: nessun divieto di lettura automatica o di estrazione."
-  stato: "collegata"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano estrazione e sfruttamento dei contenuti"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 14
@@ -10515,7 +10523,8 @@
   tos_url: "https://developers.ashbyhq.com/docs/public-job-posting-api"
   tos_esito: "consentito"
   tos_estratto: "Public Job Posting API documentata."
-  stato: "collegata"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano strumenti automatici"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 7
@@ -10750,7 +10759,8 @@
   tos_url: "https://www.kering.com/it/note-legali/"
   tos_esito: "silente"
   tos_estratto: ""
-  stato: "collegata"
+  stato: "vietata_tos"
+  decisione_manuale: "2026-12-22 | spenta | decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano robot, crawler e link a pagine interne"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 0

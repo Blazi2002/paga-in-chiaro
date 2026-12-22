@@ -931,6 +931,76 @@
    "azione": "spenta",
    "stato": "vietata_tos",
    "motivo": "richiesta di Christian del 22/12 (piattaforme: collega solo quelle permesse): vietati i link diretti"
+  },
+  {
+   "azienda": "Umana",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano estrazione anche automatica"
+  },
+  {
+   "azienda": "Kering",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano robot, crawler e link a pagine interne"
+  },
+  {
+   "azienda": "Club Med",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano estrazione e sfruttamento dei contenuti"
+  },
+  {
+   "azienda": "IKEA",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano robot e link a pagine interne"
+  },
+  {
+   "azienda": "Databricks",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano robot, scraper e deep link"
+  },
+  {
+   "azienda": "MongoDB",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano robot e data mining"
+  },
+  {
+   "azienda": "MioDottore",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano estrazione e pubblicazione, su ogni sito gestito dall'azienda"
+  },
+  {
+   "azienda": "Tripadvisor",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano robot e deep link"
+  },
+  {
+   "azienda": "Docker",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian del 22/12 (01:03): le condizioni d'uso del sito delle offerte vietano strumenti automatici"
+  },
+  {
+   "azienda": "Burger King Italia",
+   "data": "2026-12-22",
+   "azione": "spenta",
+   "stato": "vietata_tos",
+   "motivo": "decisione di Christian del 22/12 (01:03): le condizioni vietano di estrarre contenuti con sistemi automatizzati"
   }
  ]
 }

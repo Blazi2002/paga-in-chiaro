@@ -2,7 +2,17 @@
  "nota": "Annunci tolti dai set di riferimento perché la fonte è stata spenta. Scritto da scripts/escludi-dal-riferimento.mjs; ok = ultimo esito misurato.",
  "fonti": {
   "Randstad": "2026-12-22",
-  "Manpower": "2026-12-22"
+  "Manpower": "2026-12-22",
+  "Umana": "2026-12-22",
+  "Kering": "2026-12-22",
+  "Club Med": "2026-12-22",
+  "IKEA": "2026-12-22",
+  "Databricks": "2026-12-22",
+  "MongoDB": "2026-12-22",
+  "MioDottore": "2026-12-22",
+  "Tripadvisor": "2026-12-22",
+  "Docker": "2026-12-22",
+  "Burger King Italia": "2026-12-22"
  },
  "annunci": {
   "cifre": {
@@ -56,6 +66,14 @@
    },
    "103zs6i": {
     "fonte": "Manpower",
+    "ok": true
+   },
+   "1puvr0e": {
+    "fonte": "Umana",
+    "ok": true
+   },
+   "114quto": {
+    "fonte": "Burger King Italia",
     "ok": true
    }
   },
@@ -275,6 +293,94 @@
    "e3ew14": {
     "fonte": "Manpower",
     "ok": true
+   },
+   "1rg5sb7": {
+    "fonte": "IKEA",
+    "ok": true
+   },
+   "14s5psx": {
+    "fonte": "IKEA",
+    "ok": true
+   },
+   "12gb7k4": {
+    "fonte": "Kering",
+    "ok": true
+   },
+   "lvyttg": {
+    "fonte": "Kering",
+    "ok": true
+   },
+   "wai8i": {
+    "fonte": "Club Med",
+    "ok": true
+   },
+   "1en4ak2": {
+    "fonte": "Burger King Italia",
+    "ok": true
+   },
+   "1nvtigk": {
+    "fonte": "Club Med",
+    "ok": true
+   },
+   "wrpofx": {
+    "fonte": "MongoDB",
+    "ok": false
+   },
+   "13xddes": {
+    "fonte": "Kering",
+    "ok": true
+   },
+   "1j4lpjo": {
+    "fonte": "Kering",
+    "ok": true
+   },
+   "14t7lxg": {
+    "fonte": "Kering",
+    "ok": true
+   },
+   "3z1kg": {
+    "fonte": "Kering",
+    "ok": true
+   },
+   "81j9v4": {
+    "fonte": "Kering",
+    "ok": true
+   },
+   "1a16z2s": {
+    "fonte": "Kering",
+    "ok": true
+   },
+   "1ozs40k": {
+    "fonte": "Kering",
+    "ok": true
+   },
+   "q6kya": {
+    "fonte": "Umana",
+    "ok": true
+   },
+   "f3b8a4": {
+    "fonte": "Burger King Italia",
+    "ok": true
+   },
+   "lnf4k8": {
+    "fonte": "Burger King Italia",
+    "ok": true
+   },
+   "3ri3l8": {
+    "fonte": "Burger King Italia",
+    "ok": true
+   },
+   "zlk8x6": {
+    "fonte": "Umana",
+    "ok": true
+   },
+   "cjd68i": {
+    "fonte": "Umana",
+    "ok": true
+   },
+   "1ql1zjk": {
+    "fonte": "Umana",
+    "ok": false
    }
   },
   "luoghi": {
@@ -441,6 +547,46 @@
    "1juhqry": {
     "fonte": "Manpower",
     "ok": false
+   },
+   "1fjb0v4": {
+    "fonte": "Kering",
+    "ok": true
+   },
+   "rla92c": {
+    "fonte": "Kering",
+    "ok": true
+   },
+   "kph5qy": {
+    "fonte": "Umana",
+    "ok": false
+   },
+   "1716db4": {
+    "fonte": "Burger King Italia",
+    "ok": false
+   },
+   "1wd8nqa": {
+    "fonte": "Burger King Italia",
+    "ok": true
+   },
+   "kd10j4": {
+    "fonte": "Burger King Italia",
+    "ok": true
+   },
+   "1mmp9ar": {
+    "fonte": "IKEA",
+    "ok": true
+   },
+   "1hqu8i8": {
+    "fonte": "Umana",
+    "ok": true
+   },
+   "18msjds": {
+    "fonte": "Umana",
+    "ok": true
+   },
+   "27t0n6": {
+    "fonte": "Umana",
+    "ok": false
    }
   },
   "modalita": {
@@ -470,6 +616,22 @@
    },
    "1vd6ti": {
     "fonte": "Manpower",
+    "ok": true
+   },
+   "mjsks2": {
+    "fonte": "Kering",
+    "ok": true
+   },
+   "18wn04i": {
+    "fonte": "Umana",
+    "ok": true
+   },
+   "qzyxhg": {
+    "fonte": "Club Med",
+    "ok": true
+   },
+   "14m6rb7": {
+    "fonte": "Databricks",
     "ok": true
    }
   }
