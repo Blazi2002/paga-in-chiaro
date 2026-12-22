@@ -4,7 +4,7 @@
 
 ## In breve
 
-- **inPA** è la fonte che conta: 1.559 avvisi aperti in una lista pubblica, riuso permesso citando la fonte (CC-BY 3.0). Di questi, **557** diventano annunci completi di cifra, luogo, ente e scadenza.
+- **inPA** è la fonte che conta: 1.559 avvisi aperti in una lista pubblica, riuso permesso citando la fonte (CC-BY 3.0). Di questi, **537** diventano annunci completi di cifra, luogo, ente e scadenza (557 nella prima misura, prima delle correzioni descritte sotto; le tabelle per ente sono di quella misura).
 - **Gazzetta Ufficiale concorsi**: riuso permesso citando la fonte, elenco RSS ufficiale il martedì e il venerdì. Non dice quasi mai lo stipendio: utile come controllo, non come fonte.
 - **ASL, università ed enti di ricerca**: chi pubblica su inPA è già dentro. I portali comuni (MUR, Euraxess) bloccano il nostro lettore: fuori.
 
@@ -67,7 +67,7 @@ Quando sono diverse, quasi sempre l'ente scrive **meno** di noi (fino all'8%), n
 | Valori del 2027, più alti dei nostri del 2026 | Bernareggio 29.008 €, Portogruaro 26.726 € | +2% |
 | Base più indennità | Provincia di Macerata 24.176 € | +4% |
 
-Correzioni fatte: se l'ente scrive una cifra vale quella, con "tredicesima esclusa" quando la riconosciamo; per un part-time la tabella si riduce alle ore scritte, e senza ore non c'è cifra; la tabella si usa solo quando il contratto è certo. Errore vero trovato: prima mostravamo la cifra del tempo pieno anche per 60 posti part-time.
+Correzioni fatte: se l'ente scrive una cifra vale quella, con "tredicesima esclusa" quando la riconosciamo; per un part-time la tabella si riduce alle ore scritte, e senza ore non c'è cifra; la tabella si usa solo quando il contratto è certo. Errore trovato nella prima versione, mai andata online: per circa 60 posti part-time c'era la cifra del tempo pieno.
 
 ### Confronto delle tabelle (Funzioni locali e centrali)
 
