@@ -1,5 +1,8 @@
 // Bandi della pubblica amministrazione: lettura della pagina di inPA (studio del 22/12, niente è acceso)
-import { htmlInTesto } from './extract.js';
+import { htmlInTesto, categorieProtette } from './extract.js';
+import { comuneEsatto, trovaLuogo } from './geo.js';
+import { PROVINCE } from './geo-dati.js';
+import { pagaDaTabella } from './contratti-pubblici.js';
 
 // una pagina di bando di www.inpa.gov.it: titolo, descrizione e campi "Etichetta: valore"
 export function paginaInpa(html) {
@@ -19,11 +22,12 @@ export function paginaInpa(html) {
 // "CITTA'", "MOBILITA'", "MOBILITÁ" → con l'accento giusto, così le regole hanno una forma sola
 export const accenti = (t) => String(t || '').replace(/([aeiou])['’](?=[\s.,;:)\-–"]|$)/gi, (m, v) => ({ a: 'à', e: 'è', i: 'ì', o: 'ò', u: 'ù', A: 'À', E: 'È', I: 'Ì', O: 'Ò', U: 'Ù' })[v]).replace(/Á/g, 'À').replace(/á/g, 'à');
 const TIPI = [
-  ['mobilita', /\bmobilit[àa]'?(?! (?:sostenibile|urbana|elettrica|manager))|\bart(?:\.|icolo)?\s*30\b[^.]{0,60}\b165|\bcomando\b|\bassegnazione temporanea\b|\bdistacco\b/i],
+  ['annullato', /\bannullat[oa]\b|\brevocat[oa]\b|\brevoca\b/i],
+  ['mobilita', /\bpassaggio diretto\b|\bmobilit[àa]'?(?! (?:sostenibile|urbana|elettrica|manager))|\bart(?:\.|icolo)?\s*30\b[^.]{0,60}\b165|\bcomando\b|\bassegnazione temporanea\b|\bdistacco\b/i],
   ['scuola', /\binterpell[oi]\b|\bgraduatori[ae] (?:provincial|permanent|d['’ ]istituto|di circolo|ad esaurimento|24 mesi)|\bpersonale ATA\b|\b24 mesi\b|\bGPS\b|\bmessa a disposizione\b|\bsupplen[zt]|\bclass[ei] di concorso\b|\bconcorso (?:ordinario |straordinario )?(?:secondaria|infanzia|primaria|PNRR)|\bcommission[ei] (?:di concorso|esaminatric|giudicatric)|\bdocent[ei] (?:di (?:prima|seconda) fascia|a tempo)|\bAFAM\s?\d{2,3}|\bpersonale docente\b|\bcontratti d.insegnamento/i],
   ['militari', /\baccademia\b|\ballievi\b|\bmarescialli\b|\bVFI\b|\bVFP\b|\bvolontari in ferma\b|\bcorpo sanitario militare\b/i],
-  ['interno', /\bprogression[ei]\b|\briservat[oa] (?:al|ai)\b[^.]{0,40}\b(?:personale (?:interno|dipendente|di ruolo)|dipendenti)|\bselezione interna\b|\bstabilizzazion[ei]\b/i],
-  ['idonei', /\b(?:utilizzo|scorrimento|acquisizione)\b[^.]{0,60}\bgraduatori[ae]\b|\bmanifestazion[ei] di interesse\b[^.]{0,120}\bidone[io]\b|\bidone[io]\b[^.]{0,60}\bgraduatori[ae]\b[^.]{0,40}\baltri enti\b/i],
+  ['interno', /\briservat[oa] al personale in possesso|\bprogression[ei]\b|\briservat[oa] (?:al|ai)\b[^.]{0,40}\b(?:personale (?:interno|dipendente|di ruolo)|dipendenti)|\bselezione interna\b|\bstabilizzazion[ei]\b/i],
+  ['idonei', /\b(?:utilizzo|scorrimento|acquisizione)\b[^.]{0,60}\bgraduatori[ae]\b|\bmanifestazion[ei] di interesse\b[^.]{0,120}\bidone[io]\b|\bidone[io]\b[^.]{0,60}\bgradua\w*\b[^.]{0,60}\baltr[ie] (?:ent|amm)|\belenc(?:o|hi)\b[^.]{0,40}\bidone[io]\b|\bart(?:\.|icolo)?\s*3[- ]?bis\b/i],
   ['incarico', /\bincaric(?:o|hi)\b[^.]{0,80}\b(?:libero[- ]professional|professional[ei]|lavoro autonomo|collaborazione|occasional|consulen|a esterni|ad esperti|revisore|nucleo di valutazione|OIV|DPO|RSPP|medico competente)|\blibero[- ]professional|\blavoro autonomo\b|\bco\.?co\.?co\b|\bcollaborazion[ei] (?:coordinat|occasional|professional|estern)|\bprestazion[ei] (?:d['’ ]opera|occasional|professional)|\bpartita IVA\b|\belenco di (?:esperti|professionisti|avvocati)|\bdocent[ei] a contratto\b|\bnucleo di valutazione\b|\borganismo indipendente\b|\brevisor[ei]\b|\bcomponent[ei]\b[^.]{0,30}\b(?:commission|collegi|nucleo|comitat|consigli)|\bsumaist|\bmedicina generale\b|\bspecialist[aio]+ ambulatorial|\bcontinuit[àa] assistenziale\b|\bpediatri di libera scelta\b/i],
   ['borsa', /\bbors[ae]\b|\bassegn[oi] di ricerca\b|\bincaric(?:o|hi) (?:di ricerca|post[- ]?doc)|\btirocin|\bdottorat/i],
   ['nomina', /\bdirettor[ei] (?:generale|sanitario|amministrativo)\b|\bnomina\b|\bpresident[ei]\b|\brappresentant[ei]\b|\bgarante\b/i],
@@ -86,4 +90,93 @@ export function areaDelBando(contratto, titolo, descrizione = '') {
   let v = trova(titolo); if (!v.length) v = trova(String(descrizione).slice(0, 1500));
   if (contratto === 'locali' && v.length > 1 && v.includes('operatori')) v = v.filter((k) => k !== 'operatori');
   return v.length === 1 ? { contratto, area: v[0] } : null;
+}
+
+// Il ruolo messo a bando, preso dal titolo (o dalle prime righe): i titoli dei bandi sono frasi lunghe, la scheda ha bisogno del ruolo.
+const FINE = String.raw`(?=\s*(?:["“”»]|,|;|:|\(|\)|\.(?:\s|$)|\n| [–-] | [–-]|\/(?=[A-Z])|\b(?:a tempo|a t\.|tempo (?:pieno|parziale|indet|det)|full[ -]time|part[ -]time|a part|cat\.|categoria\b|ex cat|area\b|dell['’ ]area|nell['’ ]area|appartenent|d[ae] (?:inquadr|assegn|destin|inserir|adibir|impieg|assum)|inquadrat|presso\b|con\b|di cui\b|mediante\b|ai sensi|per\b|indetto|nel (?:comune|settore|ruolo|comparto)|del (?:c\.?c\.?n|comparto|comune)|dei ruoli|e contestual|settore\b|riservat|c\.?c\.?n\.?l|(?:primo|secondo|terzo|[IV]+) liv|livello|codice|cod\.|[–-]?\s*bando\b|di (?:primo|secondo|terzo) livello)|$))`;
+const N = String.raw`(?:n(?:\.|°|º|r\.|um\.|umero)?\s*)?(?:\d+|un|uno|una|due|tre|quattro|cinque|sei)\s*(?:\((?:\w+)\)\s*)?`;
+const RUOLO = [
+  String.raw`\bprofil[oi](?: professional[ei]| prof(?:\.le|\.)?)?\s*(?:di\s*|del\s*|:\s*|–\s*|-\s*)?\s*["“”«']\s*([^"“”»]{4,90}?)\s*["“”»]`,
+  String.raw`\bprofil[oi](?: professional[ei]| prof(?:\.le|\.)?)\s*(?:di\s+|:\s*|–\s*|-\s*)?(?:un[ao]?\s+)?([^"“”\n]{4,90}?)${FINE}`,
+  String.raw`\bprofilo (?:di\s+|:\s*)["“]?([^"“”\n]{4,90}?)${FINE}`,
+  String.raw`\bpost[oi](?: vacant[ei]| disponibil[ei])?(?:,? a tempo (?:pieno e |parziale e |indeterminato e |determinato e |indeterminato|determinato|pieno|parziale)+[^,]{0,25}?,?)?\s*(?:di|per|quale|nel ruolo di|da)\s+["“]?([^"“”\n]{4,90}?)${FINE}`,
+  String.raw`\b(?:qualifica|ruolo|figura(?: professionale)?|mansion[ei]|posizione)\s+(?:di\s+|:\s*)["“]?([^"“”\n]{4,90}?)${FINE}`,
+  String.raw`\b(?:assunzione|reclutamento|copertura|selezione|concorso|inserimento)\b[^\n]{0,90}?\b${N}(?:unità (?:di personale )?(?:nel|con|di|–|-)?\s*(?:profilo )?(?:di )?)?["“]?((?:funzionar|istruttor|operator|operai|agent|assistent|infermier|dirigent|tecnic|collaborator|specialist|educator|ingegner|architett|autist|cuoc|avvocat|medic|farmacist|psicolog|bibliotecar|agronom|insegnant|ausiliar|ostetric|fisioterapist|tecnolog|ricercator|geometr|informatic|cantonier|necrofor|vigil|messo|giornalist|ragionier|esecutor|muratore|elettricist|giardinier|marinai)[^"“”\n]{0,80}?)${FINE}`,
+  String.raw`\b((?:funzionari[oa]?|istruttor[ei]|operator[ei]|agent[ei] di polizia|assistent[ei]|infermier[eia]|dirigent[ei] (?:medic|veterinari|psicolog|biolog|farmacist|chimic|fisic)[oiae]|tecnologo|ricercatore|collaborator[ei]|specialista|educator[ei]|avvocato|geologo|autista|cuoco)\b[^"“”\n]{0,70}?)${FINE}`,
+].map((r) => new RegExp(r, 'i'));
+const MINUSCOLE = /^(?:di|a|da|in|con|su|per|tra|e|ed|o|od|del|della|dello|dei|degli|delle|al|alla|allo|ai|agli|alle|nel|nella|nei|negli|nelle|il|la|lo|i|gli|le|un|una)$/i;
+const SIGLE = /^(?:eq|e\.q\.|ced|oss|o\.s\.s\.|ict|it|cps|suap|urp|ata|lis|gis|sit|c\.p\.s\.|cter|pnrr|suape|ente|i{1,3}|iv|vi{0,3})$/i;
+export function frase(t) {
+  const urla = (t.match(/[A-ZÀÈÉÌÒÙ]/g) || []).length > (t.match(/[a-zàèéìòù]/g) || []).length;
+  const s = urla ? t.toLowerCase().split(' ').map((w) => (SIGLE.test(w) && !MINUSCOLE.test(w) ? w.toUpperCase() : w)).join(' ') : t;
+  return s.charAt(0).toUpperCase() + s.slice(1);
+}
+const DI_AREA = { funzionari: 'Funzionario', istruttori: 'Istruttore', assistenti: 'Assistente', collaboratori: 'Collaboratore', 'operatori esperti': 'Operatore esperto', operatori: 'Operatore', 'elevate professionalità': 'Elevata professionalità', 'III livello': 'Ricercatore o tecnologo' };
+const DA_COMPLETARE = /^(?:tecnic[oi]|amministrativ[oi]|contabil[ei]|informatic[oi]|vigilanza|culturale|sociale)\b(?! (?:di|della|sanitari|ambiental|social|radiolog))/i;
+export function ruoloDelBando(titolo, descrizione = '', area = null) {
+  for (const t of [accenti(titolo), accenti(String(descrizione).slice(0, 600))]) {
+    const u = t.replace(/\s+/g, ' ');
+    const med = u.match(/\bdirigent[ei]\s+(medic[oi]|veterinari[oi]|psicolog[oia]+|biolog[oi]|farmacist[ai]|chimic[oi]|fisic[oi]|odontoiatr[ai])\b(?:.{0,120}?\bdisciplina\s*(?:di\s+|:\s*|–\s*|-\s*)?["“]?([^"“”(,;.–-]{4,60}?)(?=\s*(?:["”(,;.–-]|$|\b(?:da|per|presso|a tempo|area|e contestual)\b)))?/i);
+    if (med) return frase(`Dirigente ${med[1].toLowerCase().replace(/i$/, 'o').replace(/farmacisto/, 'farmacista').replace(/odontoiatro/, 'odontoiatra')}`) + (med[2] ? ` – ${frase(med[2].trim()).toLowerCase()}` : '');
+    for (const re of RUOLO) {
+      const m = u.match(re); if (!m) continue;
+      if (/\barea (?:dei|degli|delle|di|professionale)?\s*$/i.test(u.slice(0, m.index + m[0].indexOf(m[1])))) continue;
+      let r = m[1].replace(/\s+\d+ posti$|(?:\s+(?:di|da|a|per|in|con|e|del|dei|degli))+\s*$/gi, '').replace(/^(?:n\.?\s*\d+\s*|di |del |un[ao]? |"|“|’|')+/i, '').replace(/[\s–:,.-]+$/, '').trim();
+      if (r.length >= 5 && r.split(' ').length <= 10 && !/^(?:professional|personale|area|ruol|cui|unit|categoria|posto|elevata|lavoro|servizi)\w*\b/i.test(r)) {
+        // "funzion.", "amm.vo": parola tagliata, si prova la regola dopo
+        if (/\.$/.test(m[1]) || (r.length < 9 && u[m.index + m[0].length] === '.' && /\w/.test(u[m.index + m[0].length + 1] || ' '))) continue;
+        if (DA_COMPLETARE.test(r) && DI_AREA[area]) r = `${DI_AREA[area]} ${r.toLowerCase()}`;
+        return frase(r);
+      }
+    }
+  }
+  const settore = accenti(`${titolo} ${descrizione}`).replace(/\s+/g, ' ').match(/\bsettore (?:professionale )?["“]?((?:amministrativ|tecnic|scientific|contabil|bibliotec|delle bibliotec|informatic)[^"“”,(.;–]{3,60}?)(?=\s*(?:["”,(.;–]|$|\b(?:con|per|a tempo|presso|di cui|da|dell)\b))/i);
+  return DI_AREA[area] ? DI_AREA[area] + (settore ? `, settore ${settore[1].toLowerCase().trim()}` : '') : null;
+}
+
+const MESI = { gennaio: '01', febbraio: '02', marzo: '03', aprile: '04', maggio: '05', giugno: '06', luglio: '07', agosto: '08', settembre: '09', ottobre: '10', novembre: '11', dicembre: '12' };
+export const giornoBando = (t) => { const m = String(t || '').match(/(\d{1,2}) ([a-z]+) (\d{4})/i); const mm = m && MESI[m[2].toLowerCase()]; return mm ? `${m[3]}-${mm}-${m[1].padStart(2, '0')}` : null; };
+const cifraCampo = (t) => { const n = Number(String(t || '').replace(/[^\d,]/g, '').replace(',', '.')); return Number.isFinite(n) && n > 0 ? n : null; };
+const regioneNorm = (t) => String(t || '').toLowerCase().replace(/[^a-zàèéìòù]+/g, ' ').replace(/ (?:sudtirol|südtirol|valle d aoste)$/, '').trim();
+
+const REGIONI = [...new Set(Object.values(PROVINCE).map((p) => p[1]))];
+// Il luogo: il comune scritto nel nome dell'ente (o nel titolo) solo se sta nella regione indicata da inPA; altrimenti solo la regione, se è una.
+export function luogoDelBando(ente, titolo, area) {
+  const regioni = String(area || '').split(',').map((x) => x.trim()).filter(Boolean);
+  const ok = (l) => l?.regione && regioni.some((r) => regioneNorm(l.regione).split(' ')[0] === regioneNorm(r).split(' ')[0]);
+  const e = accenti(ente).replace(/\s+[–-]\s.*$/, '');
+  const nazionale = regioni.length !== 1 || /nazionale/i.test(regioni[0]);
+  const com = e.match(/^comune di (.+)$/i);
+  // inPA scrive "Nazionale" anche per il bando di un Comune: il nome dell'ente basta se quel Comune esiste
+  if (com && nazionale) { const l = comuneEsatto(com[1]); if (l) return l; } const prov = e.match(/^(?:provincia|città metropolitana)(?: di| dell[a'’]| del)?\s+(.+)$/i);
+  if (com) { for (const sigla of [null, ...Object.keys(PROVINCE)]) { const l = comuneEsatto(com[1], sigla); if (ok(l)) return l; if (!l) break; } }
+  if (prov) { const l = comuneEsatto(prov[1]); if (ok(l)) return l; }
+  if (!/\bregione\b|regionale|nazional|\bCNR\b|CREA|\bunione\b|comunità montana|consorzio/i.test(e)) { const l = trovaLuogo(e.replace(/\b(?:aldo moro|carlo bo|san martino|san matteo|santa maria|sant'andrea)\b/gi, ' ')); if (ok(l) && l.comune) return l; }
+  return nazionale ? null : { comune: null, sigla: null, regione: REGIONI.find((r) => regioneNorm(r).split(' ')[0] === regioneNorm(regioni[0]).split(' ')[0]) || null };
+}
+
+// Dalla pagina di inPA all'annuncio. null con il motivo se manca uno dei dati che promettiamo: cifra, luogo, ente, scadenza futura.
+export function annuncioDaBando(b, oggi) {
+  const c = b.campi || {}; const no = (motivo) => ({ annuncio: null, motivo });
+  if (c.Stato !== 'Aperto') return no('chiuso');
+  const scade = giornoBando(c['Data chiusura candidature']); if (!scade || scade < oggi) return no('scaduto o senza scadenza');
+  const tipo = tipoBando(b.titolo, b.descrizione); if (tipo !== 'concorso') return no(tipo);
+  const ente = String(c['Ente di riferimento'] || '').trim(); if (!ente) return no('ente');
+  const tutto = accenti(`${b.titolo}\n${b.descrizione}`);
+  const k = contrattoDellEnte(ente, tutto, c['Area geografica']); const a = k && areaDelBando(k, b.titolo, b.descrizione); const t = a && pagaDaTabella(a.contratto, a.area, oggi);
+  const min = cifraCampo(c['Corrispettivo minimo annuo']); const max = cifraCampo(c['Corrispettivo massimo annuo']);
+  // sotto i 12.000 € (gettoni, compensi) o sopra i 200.000 il campo non è uno stipendio
+  const daBando = min && min >= 12000 && min <= 200000 ? { da: Math.floor(min), a: max && max > min && max <= 200000 ? Math.floor(max) : null } : null;
+  if (!daBando && !t) return no('senza cifra');
+  const ruolo = ruoloDelBando(b.titolo, b.descrizione, a?.area); if (!ruolo) return no('ruolo');
+  const l = luogoDelBando(ente, b.titolo, c['Area geografica']); if (!l) return no('luogo');
+  const partTime = /\bpart[ -]?time\b|\btempo parziale\b|\bparziale\b/i.test(b.titolo) && !/\btempo pieno (?:e|o|\/) ?(?:a tempo )?parziale\b|pieno\/parziale/i.test(b.titolo);
+  const det = /\btempo (?:pieno e |parziale e |pieno ed |parziale ed )?determinato\b|\bcontratto (?:a termine|di formazione)|\bdeterminato\b|\bart(?:\.|icolo)?\s*110\b/i.test(b.titolo); const ind = /\bindet(?:erminato|\.)/i.test(b.titolo);
+  return { motivo: null, annuncio: {
+    titolo: ruolo, azienda: frase(ente), citta: l.comune, provincia: l.sigla, regione: l.regione, contratto: ind ? 'Indeterminato' : det ? 'Determinato' : null, partTime,
+    ral: { ...(daBando || { da: t.min, a: null }), periodo: 'anno', tipo: 'lordo', tempoPieno: partTime && !daBando },
+    pubblico: { cifra: daBando ? 'dal bando' : 'dalla tabella del contratto pubblico', contratto: t?.contratto || null, area: a?.area || null,
+      // graduatorie sempre aperte (31/12/2040) o anni sbagliati (2926): non è una scadenza da mostrare
+      scade: Number(scade.slice(0, 4)) - Number(oggi.slice(0, 4)) > 1 ? null : scade, posti: Number(c['Numero di posti']) || null },
+    protette: categorieProtette(b.titolo, ''), pubblicato: giornoBando(c['Data apertura candidature']), url: b.url, fonte: 'inpa' } };
 }

@@ -3,7 +3,7 @@
 // "dal" = date da cui vale ogni colonna. Un contratto non ancora firmato in via definitiva non entra.
 // Aree e livelli: lo stipendio d'ingresso, senza differenziali di anzianità.
 export const CONTRATTI_PUBBLICI = {
-  locali: { nome: 'Funzioni locali', firma: '2026-10-28', dal: ['2026-01-01', '2027-01-01'], aree: { funzionari: [26304.27, 26776.35], istruttori: [24235.55, 24670.31], 'operatori esperti': [21559.19, 21945.59], operatori: [20690.52, 21060.48] } },
+  locali: { nome: 'Funzioni locali', firma: '2026-10-28', dal: ['2026-01-01', '2027-01-01'], aree: { funzionari: [26304.27, 26776.35], istruttori: [24235.55, 24670.31], 'operatori esperti': [21559.19, 21945.59], operatori: [20690.51, 21060.47] } },
   centrali: { nome: 'Funzioni centrali', firma: '2026-08-06', dal: ['2026-01-01', '2027-01-01'], aree: { 'elevate professionalità': [36508.89, 37286.49], funzionari: [26735.93, 27304.73], assistenti: [22014.77, 22482.77], operatori: [20921.64, 21366.84] } },
   sanita: { nome: 'Sanità', firma: '2025-10-27', dal: ['2024-01-01'], aree: { funzionari: [24918.93], assistenti: [22961.79], operatori: [21545.34], supporto: [20419.05], 'ricercatore sanitario': [26744.35] } },
   universita: { nome: 'Istruzione e ricerca (università)', firma: '2026-07-01', dal: ['2026-01-01', '2027-01-01'], aree: { 'elevate professionalità': [30030.69, 30589.89], funzionari: [26694.39, 27191.31], collaboratori: [23399.88, 23835.6], operatori: [22299.67, 22714.87] } },
