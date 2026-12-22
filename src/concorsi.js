@@ -1,5 +1,6 @@
 // Concorsi pubblici sul sito: caricati a parte (data/concorsi-sito.json), sempre riconoscibili e mai mescolati alle mediane.
 import { esc, euro, quanto, dataLunga } from './ui.js';
+import { PROVINCE } from './province.js';
 import { concorsoScaduto, adessoRoma } from './scadenza-concorsi.js';
 
 // dal file del sito agli oggetti usati dalla ricerca; quelli scaduti escono da soli, anche se il giro della notte non è passato
@@ -30,7 +31,7 @@ export function scadenzaConcorso(p, oggi = adessoRoma().slice(0, 10)) {
 
 export function schedaConcorso(a, { conSettore = false, aperto = false, match = null } = {}) {
   const p = a.pubblico; const c = cifraConcorso(a); const s = scadenzaConcorso(p);
-  const dove = a.citta ? `${a.citta}${a.provincia ? ` (${a.provincia})` : ''}` : a.regione;
+  const dove = a.citta ? `${a.citta}${a.provincia ? ` (${a.provincia})` : ''}` : a.provincia && PROVINCE[a.provincia] ? `provincia di ${PROVINCE[a.provincia][0]}` : a.regione;
   const segnali = [a.partTime ? '<span class="pt">Part-time</span>' : '', a.protette ? '<span class="pt">Categorie protette (L. 68/99)</span>' : ''].join('');
   const tabella = p.contratto ? `<p><b>Contratto:</b> ${esc(p.contratto)}${p.area ? `, ${esc(/livello|dirigente|ricercatore/.test(p.area) ? p.area : `area ${p.area}`)}` : ''}.${p.cifra === 'tabella' ? ' La cifra è lo stipendio base con la tredicesima: le indennità si aggiungono.' : ''}${/^Sanità 2022-2024/.test(p.contratto) ? ' Il rinnovo 2025-2027 non è ancora firmato.' : ''}</p>` : '';
   return `<article class="job concorso${aperto ? ' open' : ''}${match ? ' con-match' : ''}" data-id="${esc(a.id)}">

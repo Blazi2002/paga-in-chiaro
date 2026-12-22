@@ -69,6 +69,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const config = leggi('sources/pa/concorsi.json'); const i = process.argv.indexOf('--prova'); const dir = i > 0 ? process.argv[i + 1] : 'data';
   const adesso = adessoRoma(); const oggi = adesso.slice(0, 10); const stato = leggi(`${dir}/concorsi.json`, { annunci: [], scartati: {} });
   const riepilogo = (t) => { console.log(t); if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, `\n### Concorsi pubblici (inPA)\n${t}\n`); };
+  if (i < 0 && config.attiva !== true) { riepilogo(`Fermi: ${config.perche}`); process.exit(0); }
   if (i < 0 && oggi < config.dal) { riepilogo(`Accesi dal ${config.dal}: stanotte non si legge niente.`); process.exit(0); }
   const vuoto = { aggiornato: oggi, versione: VERSIONE_PA, annunci: [], scartati: {} };
   if (i < 0 && !fonteAmmessa(caricaRegistro(), config.fonte, caricaDecisioni()).ok) { scrivi(dir, vuoto, stato.annunci); riepilogo('⚠️ Fonte spenta nel registro: nessun concorso online.'); process.exit(0); }

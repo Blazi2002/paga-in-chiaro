@@ -134,6 +134,11 @@ jobs:
         with:
           path: data-cache
           key: agenzie-${{ github.run_id }}
+      - name: Concorsi pubblici da inPA (dati a parte; se non riesce restano quelli di ieri e il resto del giro va avanti)
+        if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
+        continue-on-error: true
+        timeout-minutes: 90
+        run: node scripts/pa/aggiorna-concorsi.mjs
       - name: Salva i dati aggiornati
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         run: |

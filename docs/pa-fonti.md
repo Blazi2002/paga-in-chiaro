@@ -1,6 +1,6 @@
 # Pubblica amministrazione: fonti (studio del 22/12/2026)
 
-Niente è acceso. Prima di accendere serve l'ok di Christian. Condizioni d'uso, robots.txt e pagine lette stanno nel repository privato (`pa/2026-12-22/`).
+**Ferma.** Christian ha detto sì il 22/12 alle 14:46, con un limite: più di 2 errori su 60 annunci controllati alla cieca e ci si ferma. Ne abbiamo trovati 4 (vedi "Controllo alla cieca"). Condizioni d'uso, robots.txt e pagine lette stanno nel repository privato (`pa/2026-12-22/`).
 
 ## In breve
 
@@ -56,18 +56,60 @@ I 557 per tipo di ente:
 - **Controllo**: in 24 bandi abbiamo sia la cifra dell'ente sia la nostra. In 23 combaciano (differenze dal -8% al +4%, dovute a tredicesima, anno della tabella o indennità); nell'altro l'ente indica la paga del part-time.
 - Niente cifra dove il contratto nazionale non vale: Trento, Bolzano, enti locali di Friuli Venezia Giulia e Valle d'Aosta, Regione Siciliana e Regione Sardegna.
 
-## Cancello di qualità
+### Perché la cifra dell'ente e la nostra sono diverse
 
-- Identità, robots.txt e condizioni salvati.
-- 14 annunci sorteggiati, enti diversi, confrontati a mano con la pagina ufficiale: cifra, luogo, ente e scadenza giusti in tutti e 14.
-- Un bando letto per intero sul sito dell'ente (Comune di Como) riporta la stessa tabella che usiamo.
-- Errore trovato e corretto prima del sorteggio: "elevata qualificazione" della sanità è un'area a parte, con paga più alta.
+Quando sono diverse, quasi sempre l'ente scrive **meno** di noi (fino all'8%), non di più. La paga vera non è più bassa: cambia che cosa si conta.
+
+| Cosa scrive l'ente | Esempio | Differenza |
+|---|---|---|
+| Stipendio base senza la tredicesima | Pandino 21.560 €, Perugia 21.945 €, Pavia 26.776 € | da -6% a -8% |
+| Part-time in proporzione | Val di Bisenzio 26.107 € = 90% di 29.008 € | -8% |
+| Valori del 2027, più alti dei nostri del 2026 | Bernareggio 29.008 €, Portogruaro 26.726 € | +2% |
+| Base più indennità | Provincia di Macerata 24.176 € | +4% |
+
+Correzioni fatte: se l'ente scrive una cifra vale quella, con "tredicesima esclusa" quando la riconosciamo; per un part-time la tabella si riduce alle ore scritte, e senza ore non c'è cifra; la tabella si usa solo quando il contratto è certo. Errore vero trovato: prima mostravamo la cifra del tempo pieno anche per 60 posti part-time.
+
+### Confronto delle tabelle (Funzioni locali e centrali)
+
+Valori annui per 12 mensilità, dal 1/1/2026 e dal 1/1/2027. Tutte le fonti coincidono al centesimo o, dove la fonte dà il valore mensile, all'arrotondamento.
+
+| Contratto | Area | 2026 | 2027 | Fonti |
+|---|---|---|---|---|
+| Funzioni locali | Funzionari ed EQ | 26.304,27 | 26.776,35 | Ticonsiglio, LeggeInChiaro, CISL FP (2027), bandi degli enti |
+| | Istruttori | 24.235,55 | 24.670,31 | come sopra, più il bando del Comune di Como, che cita la Tabella B del contratto |
+| | Operatori esperti | 21.559,19 | 21.945,59 | come sopra |
+| | Operatori | 20.690,51 | 21.060,47 | Ticonsiglio, LeggeInChiaro, CISL FP (2027) |
+| Funzioni centrali | Elevate professionalità | 36.508,89 | 37.286,49 | CISL FP, FISCOeTASSE, Sindacato.it, LeggeInChiaro |
+| | Funzionari | 26.735,93 | 27.304,73 | come sopra |
+| | Assistenti | 22.014,77 | 22.482,77 | come sopra |
+| | Operatori | 20.921,64 | 21.366,84 | come sopra |
+
+Pagine: [CISL FP, funzioni locali](https://cislfp.it/2026/10/28/ccnl-enti-locali-2025-2027-firma-definitiva/), [Ticonsiglio](https://www.ticonsiglio.com/ccnl-funzioni-locali-2025-2027/), [LeggeInChiaro, locali](https://leggeinchiaro.it/ccnl-funzioni-locali-stipendio-tabellare-indennita/), [CISL FP, funzioni centrali](https://cislfp.it/2026/08/06/guida-al-ccnl-funzioni-centrali-2025-2027-aumenti-arretrati-fondi-e-nuovi-diritti/), [FISCOeTASSE](https://www.fiscoetasse.com/new-rassegna-stampa/4109-ccnl-aran-ecco-il-rinnovo-per-ministeri-agenzie-ed-enti-pubblici.html), [Sindacato.it](https://www.sindacato.it/ccnl/pubblico-funzioni-centrali), [LeggeInChiaro, centrali](https://leggeinchiaro.it/ccnl-funzioni-centrali-stipendio-tabellare-2026/).
+
+**Sanità:** contratto del comparto 2022-2024, firmato il 27/10/2025; per medici e dirigenti sanitari area Sanità 2022-2024, firmata il 27/2/2026. Il rinnovo del comparto 2025-2027 è un'ipotesi: la tabella si aggiorna alla firma.
+
+## Controllo alla cieca (22/12, 60 annunci mai visti)
+
+57 enti, 7 tipi di contratto, 26 annunci al Sud, 5 part-time. Etichette scritte leggendo solo la pagina originale riletta quel pomeriggio, prima di guardare il nostro risultato.
+
+| Campo | Errori | Quali |
+|---|---|---|
+| Cifra | 1 | Asp Azalea: presa per azienda sanitaria, contratto sbagliato |
+| Luogo | 3 | Provincia di Sondrio (il posto è a Valdisotto), ASST di Pavia (Vigevano), Navigazione Laghi (tre sedi, mostravamo solo Como) |
+| Scadenza | 0 | due orari delle 23:00 non mostrati, giorno giusto |
+| Tipo di contratto | 0 | uno non mostrato (ASL Alessandria), il bando lo scrive |
+
+**4 annunci con un errore su 60 (6,7%), limite 2: accensione fermata.** Le cause sono corrette e ogni errore è una prova in test/pa.test.js. Con le correzioni gli stessi 60 non hanno più errori, ma non vale come conferma: serve un nuovo campione mai visto.
+
+Regole nuove sul luogo: vale la sede scritta nel bando; se manca, per province e aziende sanitarie si dice "provincia di…" e non il capoluogo; con più sedi in regioni diverse l'annuncio non esce.
 
 ## Cosa manca per accendere
 
-1. L'ok di Christian.
-2. Lettura di ogni notte: solo i bandi nuovi (circa 50 al giorno), più il controllo di quelli in scadenza.
-3. Sulla scheda: etichetta "Concorso pubblico", data di scadenza, "dal bando" o "dalla tabella del contratto pubblico", fonte inPA con licenza.
+1. Un nuovo controllo alla cieca su 60 annunci mai visti, con al massimo 2 errori.
+2. L'ok di Christian.
+3. Voce nel registro delle fonti e `attiva: true` in sources/pa/concorsi.json.
+
+Già pronti e provati: lettura della notte (scripts/pa/aggiorna-concorsi.mjs), scheda, filtro, uscita alla scadenza, conteggi separati.
 
 ## Punti legali da tenere d'occhio
 

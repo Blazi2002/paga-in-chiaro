@@ -159,9 +159,29 @@ test('PA: il giro legge solo www.inpa.gov.it, solo i bandi nuovi e quelli online
   await assert.rejects(aggiorna({ ...base, stato: r1, leggiPagina: async (x) => { if (x === 'S') return `<loc>${u('a1')}</loc>`; throw Object.assign(new Error('403'), { bloccata: true, host: 'www.inpa.gov.it' }); } }), (e) => e.bloccata === true);
 });
 
-test('PA: accesa solo dal giro del 24/12, e le tabelle cambiano versione il 1° gennaio', () => {
+test('PA: si accende solo con l’ok, e le tabelle cambiano versione il 1° gennaio', () => {
   const c = JSON.parse(readFileSync('sources/pa/concorsi.json', 'utf8'));
-  assert.equal(c.dal, '2026-12-24'); assert.equal(c.host, 'www.inpa.gov.it'); assert.ok(!c.sitemap.includes('portale.'));
+  assert.ok(c.dal >= '2026-12-24'); assert.ok(c.attiva === true || c.perche);
+  // finché è ferma, nessun concorso nei file del sito
+  if (c.attiva !== true) assert.ok(!existsSync('data/concorsi-sito.json') || !JSON.parse(readFileSync('data/concorsi-sito.json', 'utf8')).annunci.length);
+  assert.equal(c.host, 'www.inpa.gov.it'); assert.ok(!c.sitemap.includes('portale.'));
   assert.notEqual(versionePa('2026-12-31'), versionePa('2027-01-01'));
   if (existsSync('data/concorsi-sito.json')) for (const a of JSON.parse(readFileSync('data/concorsi-sito.json', 'utf8')).annunci) assert.ok(a.url.startsWith('https://www.inpa.gov.it/') && a.ral.da && a.regione && ['bando', 'tabella'].includes(a.pubblico.cifra), a.id);
+});
+
+test('PA: errori del controllo alla cieca del 22/12 (60 annunci)', () => {
+  // la sede scritta nel bando vale più della città dell'ente
+  assert.equal(luogoDelBando('Provincia di Sondrio', 'ISTRUTTORE AMMINISTRATIVO – destinato al COMUNE DI VALDISOTTO (SO)', 'Lombardia').comune, 'Valdisotto');
+  // un'azienda sanitaria lavora su tutta la provincia: senza la sede si dice la provincia
+  assert.deepEqual(luogoDelBando('Azienda Socio Sanitaria Territoriale di Pavia', 'DIRIGENTE FARMACISTA', 'Lombardia'), { comune: null, sigla: 'PV', regione: 'Lombardia' });
+  // più sedi in più regioni: nessun luogo solo
+  assert.equal(luogoDelBando('Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como', 'OPERATORE GENERICO', 'Lombardia, Piemonte, Veneto'), null);
+  // ASP: azienda di servizi alla persona, non azienda sanitaria provinciale
+  assert.equal(contrattoDellEnte('Asp Azalea Azienda di Servizi alla Persona del Distretto di Ponente', '', 'Emilia Romagna'), 'locali');
+  assert.equal(contrattoCerto('locali', 'Asp Azalea Azienda di Servizi alla Persona del Distretto di Ponente', 'assistente sociale'), false);
+  assert.equal(contrattoDellEnte('Azienda Sanitaria Provinciale di Trapani', '', 'Sicilia'), 'sanita');
+  assert.equal(contrattoDellEnte('Casa per Anziani Umberto I', 'C.C.N.L. COMPARTO SANITÀ PUBBLICA', 'Friuli Venezia Giulia'), 'sanita');
+  assert.equal(contrattoDelBando('INCARICO A TEMPO DETERMINATO DI N. 21 POSTI, IN ATTESA DI ASSUNZIONE A TEMPO INDETERMINATO'), 'Determinato');
+  assert.equal(annuncioDaBando(bando({ 'Data chiusura candidature': '28 Dicembre 2026 23:00' }), '2026-12-22').annuncio.pubblico.ora, '23:00');
+  assert.match(schedaConcorso({ ...conc(), citta: null, provincia: 'PV', regione: 'Lombardia' }), /provincia di Pavia/);
 });

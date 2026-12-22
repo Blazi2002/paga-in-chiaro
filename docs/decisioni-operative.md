@@ -321,3 +321,13 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
   - tassi d'errore;
   - checklist del lancio;
   - distanza dagli obiettivi.
+
+## Concorsi pubblici (Christian, 22/12/2026, 14:46)
+
+- inPA: solo pagine pubbliche permesse. Prima della pubblicazione 60 annunci controllati alla cieca, enti e contratti diversi, almeno 20 al Sud: con più di 2 errori ci si ferma e si avvisa. **22/12: 4 errori, ferma.**
+- Scheda: "Concorso pubblico", ente, scadenza ben visibile, posti, fonte inPA con link. Sotto la cifra "dal bando" oppure "dalla tabella del contratto pubblico, minimo senza indennità". Alla scadenza l'annuncio esce da solo.
+- Filtro "Concorsi pubblici" con la possibilità di escluderli; nella ricerca normale stanno dopo i lavori delle aziende.
+- Il minimo non supera mai la paga vera. Per la sanità si scrive quale contratto si usa; la tabella si aggiorna alla firma del rinnovo.
+- Le cifre da tabella restano fuori dalle RAL mediane e dalle pagine "Stipendi" (i concorsi stanno in data/concorsi.json, mai in data/jobs.json).
+- Report: tre numeri separati, aziende, concorsi con cifra dal bando, concorsi con cifra da tabella (data/concorsi-stats.json).
+- Workday: un solo tentativo il 23/12 alle 10:17. Con un altro 429, fermi fino a dopo il lancio.

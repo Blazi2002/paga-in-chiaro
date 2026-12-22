@@ -1,5 +1,7 @@
 {
  "nota": "Concorsi pubblici da inPA. Accesi con l'ok di Christian del 22/12/2026 (14:46) dal giro del 24/12. Si leggono solo le pagine di www.inpa.gov.it elencate nella sitemap: mai portale.inpa.gov.it (robots.txt lo vieta).",
+ "attiva": false,
+ "perche": "Ferma dal 22/12/2026: il controllo alla cieca su 60 annunci ha trovato 4 annunci con un errore, sopra il limite di 2 deciso da Christian. Si riaccende solo con il suo ok, dopo un nuovo controllo su annunci mai visti.",
  "fonte": "inPA (concorsi pubblici)",
  "dal": "2026-12-24",
  "sitemap": "https://www.inpa.gov.it/sitemap-bandi.xml",

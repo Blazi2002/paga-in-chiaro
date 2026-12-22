@@ -44,7 +44,9 @@ export function tipoBando(titolo, descrizione = '') {
 }
 
 // Contratto pubblico dell'ente (dal nome dell'ente) e area scritta nel bando. Senza tutti e due non c'è cifra.
-const SANITA_UNIVERSITARIA = /azienda (?:sanitaria|ospedalier[ao]|socio)[^,]{0,30}universitari|salute|governo della sanità|\bazienda zero\b/i;
+const SANITA_UNIVERSITARIA = /azienda (?:sanitaria|ospedalier[ao]|socio)[^,]{0,30}universitari|(?:regionale della|tutela della) salute|governo della sanità|\bazienda zero\b/i;
+// "ASP" è l'azienda sanitaria in Sicilia e Calabria, ma altrove è l'azienda di servizi alla persona: contratto diverso (ASP Azalea, 22/12)
+const SERVIZI_PERSONA = /serviz\w* (?:pubblic\w* )?alla persona|\bAPSP\b|\bI\.?P\.?A\.?B\b|casa (?:di riposo|per anziani)|residenza per anziani|società della salute/i;
 const ENTI = [
   ['universita', /\buniversit|\bpolitecnico\b|\bateneo\b|\bscuola (?:normale|superiore|internazionale)|\bSISSA\b|\bIUSS\b|\bGSSI\b/i],
   ['ricerca', /\bCNR\b|consiglio nazionale delle ricerche|consiglio per la ricerca|\bINFN\b|istituto nazionale di (?:fisica nucleare|astrofisica|geofisica|statistica|ricerca metrologica|oceanografia)|\bINAF\b|\bINGV\b|\bISTAT\b|\bENEA\b|\bCREA\b|\bISPRA\b|istituto superiore di sanit|\bINAPP\b|\bINRIM\b|\bINVALSI\b|\bINDIRE\b|\bOGS\b|agenzia spaziale|area di ricerca|stazione zoologica|museo storico della fisica/i],
@@ -70,6 +72,7 @@ function trovaContrattoEnte(ente, testo) {
   if (/conservatorio|belle arti|studi musicali|arte drammatica|politecnico delle arti|ufficio scolastic/i.test(ente)) return null;
   const detto = [['locali', /funzioni locali|regioni[ -]+(?:ed |e )?autonomie locali/i], ['centrali', /funzioni centrali/i], ['sanita', /c\.?c\.?n\.?l\.?[^.\n]{0,60}(?:comparto )?sanit[àa]/i]].filter(([, re]) => re.test(testo)).map(([k]) => k);
   if (detto.length === 1) return detto[0];
+  if (SERVIZI_PERSONA.test(ente) || (/^asp\b/i.test(ente) && !/sanitari/i.test(ente))) return 'locali';
   for (const [k, re] of ENTI) if (re.test(ente)) return k;
   return null;
 }
@@ -156,18 +159,41 @@ const regioneNorm = (t) => String(t || '').toLowerCase().replace(/[^a-zàèéì�
 
 const REGIONI = [...new Set(Object.values(PROVINCE).map((p) => p[1]))];
 // Il luogo: il comune scritto nel nome dell'ente (o nel titolo) solo se sta nella regione indicata da inPA; altrimenti solo la regione, se è una.
-export function luogoDelBando(ente, titolo, area) {
+// Se il bando scrive la sede ("sede di Vigevano", "destinato al Comune di Valdisotto") vale quella, non la città dell'ente (22/12).
+const NOME = String.raw`([A-ZÀ-Ù][\p{L}’'.-]*(?:\s+(?:(?:di|del|della|dei|degli|delle|al|alla|sul|sulla|in|con|e|a|d[’']|l[’'])\s*)?[A-ZÀ-Ù][\p{L}’'-]*){0,4})`;
+const SEDE = [String.raw`(?:sede|sedi)(?: di (?:servizio|lavoro))?(?: (?:di|a|in)|:)\s+${NOME}`, String.raw`(?:destinat[oaie]|assegnat[oaie]|assegnare|presso|per)(?: a| al| il| i| ai)?\s+comun[ei] di\s+${NOME}`, String.raw`\b(?:CREA|istituto|centro di ricerca)[^.;|]{0,90}? di\s+${NOME}`].map((x) => new RegExp(x, 'giu'));
+function sediScritte(testo, ok) {
+  const trovate = new Map();
+  for (const re of SEDE) for (const m of testo.matchAll(re)) {
+    // il nome può trascinarsi dietro altre parole: si accorcia da destra finché è un comune della regione giusta
+    const p = m[1].replace(/[–(,;].*$/, '').replace(/[-.\s]+$/, '').trim().split(/\s+/);
+    for (let n = p.length; n > 0; n--) { const nome = p.slice(0, n).join(' '); let l = null; for (const sigla of [null, ...Object.keys(PROVINCE)]) { const c = comuneEsatto(nome, sigla); if (!c) break; if (ok(c)) { l = c; break; } } if (l) { trovate.set(`${l.comune}/${l.sigla}`, l); break; } }
+  }
+  return [...trovate.values()];
+}
+// enti che lavorano su tutta una provincia: senza una sede scritta si dice la provincia, non il capoluogo
+const PROVINCIALE = /^(?:provincia|città metropolitana|libero consorzio)\b|\bA\.?S\.?L\.?\b|\bASST\b|\bAUSL\b|\bAULSS\b|\bULSS\b|azienda (?:sanitari|socio|unit|usl)|\bordine\b|camera di commercio/i;
+export function luogoDelBando(ente, titolo, area, descrizione = '') {
   const regioni = String(area || '').split(',').map((x) => x.trim()).filter(Boolean);
-  const ok = (l) => l?.regione && regioni.some((r) => regioneNorm(l.regione).split(' ')[0] === regioneNorm(r).split(' ')[0]);
+  const nazionale = !regioni.length || /nazionale/i.test(regioni[0]);
+  const stessa = (l) => regioni.some((r) => regioneNorm(l.regione).split(' ')[0] === regioneNorm(r).split(' ')[0]);
+  const ok = (l) => Boolean(l?.regione && (nazionale || stessa(l)));
   const e = accenti(ente).replace(/\s+[–-]\s.*$/, '');
-  const nazionale = regioni.length !== 1 || /nazionale/i.test(regioni[0]);
+  const scritte = sediScritte(`${accenti(titolo)} | ${accenti(String(descrizione).slice(0, 900))}`, ok);
   const com = e.match(/^comune di (.+)$/i);
-  // inPA scrive "Nazionale" anche per il bando di un Comune: il nome dell'ente basta se quel Comune esiste
-  if (com && nazionale) { const l = comuneEsatto(com[1]); if (l) return l; } const prov = e.match(/^(?:provincia|città metropolitana)(?: di| dell[a'’]| del)?\s+(.+)$/i);
-  if (com) { for (const sigla of [null, ...Object.keys(PROVINCE)]) { const l = comuneEsatto(com[1], sigla); if (ok(l)) return l; if (!l) break; } }
-  if (prov) { const l = comuneEsatto(prov[1]); if (ok(l)) return l; }
-  if (!/\bregione\b|regionale|nazional|\bCNR\b|CREA|\bunione\b|comunità montana|consorzio/i.test(e)) { const l = trovaLuogo(e.replace(/\b(?:aldo moro|carlo bo|san martino|san matteo|santa maria|sant'andrea)\b/gi, ' ')); if (ok(l) && l.comune) return l; }
-  return nazionale ? null : { comune: null, sigla: null, regione: REGIONI.find((r) => regioneNorm(r).split(' ')[0] === regioneNorm(regioni[0]).split(' ')[0]) || null };
+  if (com) for (const sigla of [null, ...Object.keys(PROVINCE)]) { const l = comuneEsatto(com[1], sigla); if (!l) break; if (ok(l)) return l; }
+  if (scritte.length === 1) return scritte[0];
+  // più regioni o più sedi: un luogo solo sarebbe sbagliato
+  if (nazionale || regioni.length > 1) return null;
+  const regione = REGIONI.find((r) => stessa({ regione: r })) || null;
+  const solo = { comune: null, sigla: null, regione };
+  if (scritte.length > 1) { const s = new Set(scritte.map((l) => l.sigla)); return s.size === 1 ? { ...solo, sigla: scritte[0].sigla } : solo; }
+  const prov = e.match(/^(?:provincia|città metropolitana|libero consorzio comunale)(?: di| dell[a'’]| del)?\s+(.+)$/i);
+  if (prov) { const l = comuneEsatto(prov[1].replace(/\s+capitale$/i, '')) || trovaLuogo(prov[1]); return ok(l) ? { ...solo, sigla: l.sigla } : solo; }
+  if (/\bregione\b|regionale|nazional|\bCNR\b|CREA|ricerca in agricoltura|\bunione\b|comunità montana|consorzio/i.test(e)) return solo;
+  const l = trovaLuogo(e.replace(/\b(?:aldo moro|carlo bo|san martino|san matteo|santa maria|sant'andrea)\b/gi, ' '));
+  if (!ok(l) || !l.comune) return solo;
+  return PROVINCIALE.test(e) ? { ...solo, sigla: l.sigla } : l;
 }
 
 // "Universita' degli Studi", "COMUNE DI MILANO", "Citta'", "Comune di X – Servizio risorse umane" → nome leggibile dell'ente
@@ -208,7 +234,7 @@ export function orarioDelBando(titolo, descrizione = '') {
 // Tempo determinato o indeterminato: dal titolo, se no dalle prime righe. Tutti e due nello stesso bando → non lo diciamo.
 export function contrattoDelBando(titolo, descrizione = '') {
   for (const x of [titolo, String(descrizione).slice(0, 700)]) {
-    const t = accenti(x).replace(/trasform\w+[^.]{0,60}indeterminato/gi, ' ');
+    const t = accenti(x).replace(/(?:trasform\w+|in attesa)[^.]{0,60}indeterminato/gi, ' ');
     const ind = /\bindet(?:erminato|\b)|\bt\.?\s?i\.(?=\s|$)/i.test(t);
     const det = /\bdeterminato\b|\btempo det\.|\bcontratto a termine\b|\bformazione e lavoro\b|\bart(?:\.|icolo)?\s*(?:110|90)\b/i.test(t);
     if (ind && det) return null;
@@ -237,7 +263,7 @@ export function settoreDelBando(ruolo) {
 }
 
 // Ora di chiusura, quando non è fine giornata ("16 Gennaio 2027 12:00")
-export const oraBando = (t) => { const m = String(t || '').match(/(\d{1,2}):(\d{2})/); return m && !(m[1] === '23' || (m[1] === '00' && m[2] === '00')) ? `${m[1].padStart(2, '0')}:${m[2]}` : null; };
+export const oraBando = (t) => { const m = String(t || '').match(/(\d{1,2}):(\d{2})/); return m && !((m[1] === '23' && m[2] >= '30') || (m[1] === '00' && m[2] === '00')) ? `${m[1].padStart(2, '0')}:${m[2]}` : null; };
 export { concorsoScaduto, adessoRoma } from './scadenza-concorsi.js';
 
 // Dalla pagina di inPA all'annuncio. null con il motivo se manca uno dei dati che promettiamo: cifra, luogo, ente, scadenza futura.
@@ -265,7 +291,7 @@ export function annuncioDaBando(b, oggi) {
   if (daBando && base && (daBando.a === daBando.da || daBando.a === null)) daBando.a = null;
   if (!daBando && !t) return no(piena && !orario.quota ? 'part-time senza ore' : a && !certo ? 'contratto non certo' : 'senza cifra');
   const ruolo = ruoloDelBando(b.titolo, b.descrizione, a?.area); if (!ruolo) return no('ruolo');
-  const l = luogoDelBando(ente, b.titolo, c['Area geografica']); if (!l) return no('luogo');
+  const l = luogoDelBando(ente, b.titolo, c['Area geografica'], b.descrizione); if (!l) return no('luogo');
   // graduatorie sempre aperte (31/12/2040) o anni sbagliati (2926): non è una scadenza da mostrare, e il numero dei posti è indicativo
   const sempre = Number(scade.slice(0, 4)) - Number(oggi.slice(0, 4)) > 1;
   return { motivo: null, annuncio: {
