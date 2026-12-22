@@ -37,6 +37,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          # la prova vera: https mostra il sito e http porta a https (Enforce HTTPS acceso). Se passa non serve leggere lo stato del certificato,
+          # che il token del workflow potrebbe non vedere
+          if HTTPS_PAGES_PRONTO=1 node scripts/passa-al-dominio.mjs --solo-controlli; then echo "HTTPS già attivo e imposto"; exit 0; fi
           for i in $(seq 1 60); do
             STATO=$(gh api "repos/${{ github.repository }}/pages" --jq '.https_certificate.state // "nessuno"')
             echo "certificato: $STATO"
