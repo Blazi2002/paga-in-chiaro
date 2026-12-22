@@ -350,3 +350,33 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - **Cifre, due misure separate nei report**: "cifra sbagliata" (numero, periodo, minimo o massimo, variabile compreso) ed "etichetta lordo sbagliata". Il limite del 2% vale sulle due insieme.
 - **Variabile dentro la cifra.** Ogni notte tutti i testi passano un controllo che elenca le cifre che potrebbero comprendere premi, bonus, variabile o indennità (data/variabile-da-leggere.json); si leggono a mano.
 - **Tetto alle agenzie** calcolato sul settore che va online e ricontrollato dopo l'ultima correzione dei settori.
+
+## Decisioni del 22/12, 19:33
+
+- **Annunci aperti da più di 3 mesi**: non si nascondono più. Vengono dopo tutti gli altri, con l'etichetta "Aperto da più di 3 mesi", e solo se nel giro della notte la pagina risulta ancora aperta (se non si riesce a verificare, quella notte non si mostrano). Un filtro li esclude. Sostituisce la regola delle 19:09.
+- **Obiettivo dei 4.000**: conta solo i lavori, senza stage. Nei report: lavori totali, qualificati, concorsi, stage.
+- **Cifra "complessiva", "globale" o "a pacchetto"** che non dice se comprende il variabile: annuncio sospeso.
+- **Stesso posto in più lingue** (CNH, IMA): si conta e si mostra una volta, in italiano se c'è, poi in inglese.
+
+### Regola sulle fonti allargata, per i 7 settori qualificati
+
+**Decisione e rischio di Christian** ("Il rischio lo prendo io"). Vale sopra la regola delle 08:00 del 22/12, solo per i settori qualificati: dalle fonti che entrano grazie a questo allargamento si pubblicano solo annunci dei settori qualificati. Sempre solo fatti e link.
+
+**Entrano:**
+- condizioni non chiare, non trovate o non leggibili in automatico;
+- divieto scritto solo sul sito aziendale, quando le offerte sono su un'altra piattaforma che non lo riporta;
+- sito aziendale che ci blocca, se la piattaforma ufficiale degli annunci è pubblica e il suo robots.txt permette la lettura (per esempio AstraZeneca, Mastercard, Goodman, Tuidi);
+- clausole generiche su riproduzione, uso personale o commerciale.
+
+**Restano fuori, senza eccezioni:**
+- divieto espresso di bot, estrazione, banche dati, link o pubblicazione degli annunci, che vale per il sito delle offerte;
+- sito delle offerte che ci blocca con robots.txt, 403, 429 ripetuti o verifiche anti-bot;
+- portali, agenzie già spente e gruppo escluso.
+
+**Come si lavora:**
+- subito le escluse e le "in attesa" con annunci qualificati; dal 23/12 le "da fare", almeno 150 al giorno: prima settori qualificati e quelle con più annunci, poi Sud. Non si chiede azienda per azienda;
+- ogni fonte passa la verifica a mano di cifra, luogo, settore, contratto e modalità prima di andare online;
+- chi ci scrive esce entro 48 ore e non rientra; risposta pronta in docs/risposta-a-chi-chiede-di-uscire.md;
+- report della sera: una riga sola sulla crescita (data/crescita.json).
+
+**Ordine**: dominio, inPA, rivalutazione delle escluse, piattaforme, aziende "da fare". Le misure di qualità restano quelle già programmate, senza aggiungerne altre.

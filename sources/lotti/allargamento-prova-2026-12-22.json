@@ -1,0 +1,250 @@
+{
+ "nota": "Rivalutazione con la regola allargata di Christian del 22/12 (19:33): offerte su una piattaforma ufficiale che non riporta il divieto, o sito aziendale che ci blocca. Prova di lettura, niente si accende.",
+ "letture": [
+  {
+   "nome": "Tripadvisor",
+   "ats": "greenhouse",
+   "slug": "tripadvisor"
+  },
+  {
+   "nome": "Iliad",
+   "ats": "teamtailor",
+   "slug": "iliad"
+  },
+  {
+   "nome": "Revolut",
+   "ats": "personio",
+   "slug": "revolut"
+  },
+  {
+   "nome": "Elastic",
+   "ats": "greenhouse",
+   "slug": "elastic"
+  },
+  {
+   "nome": "Databricks",
+   "ats": "greenhouse",
+   "slug": "databricks"
+  },
+  {
+   "nome": "Cloudflare",
+   "ats": "greenhouse",
+   "slug": "cloudflare"
+  },
+  {
+   "nome": "MongoDB",
+   "ats": "greenhouse",
+   "slug": "mongodb"
+  },
+  {
+   "nome": "WeRoad",
+   "ats": "teamtailor",
+   "slug": "weroad"
+  },
+  {
+   "nome": "Docker",
+   "ats": "ashby",
+   "slug": "docker"
+  },
+  {
+   "nome": "Olympus",
+   "ats": "ashby",
+   "slug": "olympus"
+  },
+  {
+   "nome": "TheFork",
+   "ats": "greenhouse",
+   "slug": "thefork"
+  },
+  {
+   "nome": "Airworks",
+   "ats": "recruitee",
+   "slug": "airworks"
+  },
+  {
+   "nome": "Lexroom",
+   "ats": "ashby",
+   "slug": "lexroom"
+  },
+  {
+   "nome": "Flexport",
+   "ats": "greenhouse",
+   "slug": "flexport"
+  },
+  {
+   "nome": "dandy",
+   "ats": "ashby",
+   "slug": "dandy"
+  },
+  {
+   "nome": "illumio",
+   "ats": "ashby",
+   "slug": "illumio"
+  },
+  {
+   "nome": "Planet",
+   "ats": "greenhouse",
+   "slug": "planetlabs"
+  },
+  {
+   "nome": "Fever",
+   "ats": "greenhouse",
+   "slug": "feverup"
+  },
+  {
+   "nome": "anicuraglobal",
+   "ats": "teamtailor",
+   "slug": "anicuraglobal"
+  },
+  {
+   "nome": "candidhealth",
+   "ats": "ashby",
+   "slug": "candidhealth"
+  },
+  {
+   "nome": "Appian Corporation ",
+   "ats": "greenhouse",
+   "slug": "appian"
+  },
+  {
+   "nome": "OpenTable",
+   "ats": "greenhouse",
+   "slug": "opentable"
+  },
+  {
+   "nome": "deaa6ad2-d184-436b-b69e-17f761da1d94",
+   "ats": "ashby",
+   "slug": "deaa6ad2-d184-436b-b69e-17f761da1d94"
+  },
+  {
+   "nome": "Hudl",
+   "ats": "greenhouse",
+   "slug": "hudl"
+  },
+  {
+   "nome": "wspitaly",
+   "ats": "teamtailor",
+   "slug": "wspitaly"
+  },
+  {
+   "nome": "delinea",
+   "ats": "ashby",
+   "slug": "delinea"
+  },
+  {
+   "nome": "G-P",
+   "ats": "greenhouse",
+   "slug": "globalizationpartners"
+  },
+  {
+   "nome": "unobravointernational",
+   "ats": "teamtailor",
+   "slug": "unobravointernational"
+  },
+  {
+   "nome": "AutoScout24",
+   "ats": "greenhouse",
+   "slug": "autoscout24"
+  },
+  {
+   "nome": "Landor",
+   "ats": "greenhouse",
+   "slug": "landor"
+  },
+  {
+   "nome": "hawkeyeinnovations",
+   "ats": "ashby",
+   "slug": "hawkeyeinnovations"
+  },
+  {
+   "nome": "tsgitalia",
+   "ats": "teamtailor",
+   "slug": "tsgitalia"
+  },
+  {
+   "nome": "belenergiaspa-1732013934",
+   "ats": "teamtailor",
+   "slug": "belenergiaspa-1732013934"
+  },
+  {
+   "nome": "Lovable",
+   "ats": "greenhouse",
+   "slug": "lovable"
+  },
+  {
+   "nome": "stickermule",
+   "ats": "ashby",
+   "slug": "stickermule"
+  },
+  {
+   "nome": "CentralReach",
+   "ats": "greenhouse",
+   "slug": "centralreach"
+  },
+  {
+   "nome": "zuru",
+   "ats": "ashby",
+   "slug": "zuru"
+  },
+  {
+   "nome": "epackpro",
+   "ats": "ashby",
+   "slug": "epackpro"
+  },
+  {
+   "nome": "Ebury",
+   "ats": "greenhouse",
+   "slug": "ebury"
+  },
+  {
+   "nome": "SentinelOne",
+   "ats": "greenhouse",
+   "slug": "sentinellabs"
+  },
+  {
+   "nome": "Netskope",
+   "ats": "greenhouse",
+   "slug": "netskope"
+  },
+  {
+   "nome": "Flipp",
+   "ats": "greenhouse",
+   "slug": "flipp"
+  },
+  {
+   "nome": "Shopfully",
+   "ats": "greenhouse",
+   "slug": "shopfully"
+  },
+  {
+   "nome": "Hourglass Cosmetics",
+   "ats": "greenhouse",
+   "slug": "hourglasscosmetics"
+  },
+  {
+   "nome": "yokohama",
+   "ats": "teamtailor",
+   "slug": "yokohama"
+  },
+  {
+   "nome": "tuidi-1737646222",
+   "ats": "teamtailor",
+   "slug": "tuidi-1737646222"
+  },
+  {
+   "nome": "lungarnocollection",
+   "ats": "teamtailor",
+   "slug": "lungarnocollection"
+  },
+  {
+   "nome": "Meat Crew",
+   "ats": "teamtailor",
+   "slug": "meatcrew"
+  },
+  {
+   "nome": "Goodman",
+   "ats": "greenhouse",
+   "slug": "goodman"
+  }
+ ]
+}
