@@ -1,0 +1,2372 @@
+{
+ "creato": "2026-12-22",
+ "nota": "Annunci il cui settore viene dal reparto scritto dall'azienda: si chiede anche al modello, per misurare la modifica B (Christian, 22/12 08:00).",
+ "campione": [
+  {
+   "n": 1,
+   "id": "eck5p0",
+   "titolo": "Senior Payment Partenership Manager",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/5dc5551d-eaf6-4d02-a03a-315489a8fb96"
+  },
+  {
+   "n": 2,
+   "id": "7ptk22",
+   "titolo": "Addetto/a Vendita Mondo Elettrico, Cantiere e Smarthome",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8918683-addetto-a-vendita-mondo-elettrico-cantiere-e-smarthome"
+  },
+  {
+   "n": 3,
+   "id": "1sh9ti5",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8918425-addetto-a-vendita"
+  },
+  {
+   "n": 4,
+   "id": "1yak6g6",
+   "titolo": "Addetta/o alla Logistica",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8924659-addetta-o-alla-logistica"
+  },
+  {
+   "n": 5,
+   "id": "corhq0",
+   "titolo": "Addetto/a reparto impasti settore alimentare",
+   "azienda": "Cigierre",
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8927451-addetto-a-reparto-impasti-settore-alimentare"
+  },
+  {
+   "n": 6,
+   "id": "uik75x",
+   "titolo": "People Assistant Intern",
+   "azienda": "Obicà Mozzarella Bar",
+   "url": "https://obicamozzarellabar.teamtailor.com/jobs/8926091-people-assistant-intern"
+  },
+  {
+   "n": 7,
+   "id": "4vdbsw",
+   "titolo": "Merchandiser Elettronica di consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8928990-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 8,
+   "id": "1u2dhn5",
+   "titolo": "Merchandiser intermittente | Consumabili",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8928971-merchandiser-intermittente-consumabili"
+  },
+  {
+   "n": 9,
+   "id": "1oskl9a",
+   "titolo": "Merchandiser intermittente | Elettronica di consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8928947-merchandiser-intermittente-elettronica-di-consumo"
+  },
+  {
+   "n": 10,
+   "id": "1hycwh9",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8928734-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 11,
+   "id": "1whpxq7",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8919549-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 12,
+   "id": "12ge03j",
+   "titolo": "Merchandiser elettronica",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8919286-merchandiser-elettronica"
+  },
+  {
+   "n": 13,
+   "id": "nj8bsg",
+   "titolo": "Data & AI Engineer",
+   "azienda": "Capco",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8506344"
+  },
+  {
+   "n": 14,
+   "id": "1pznylr",
+   "titolo": "Business Data Analyst",
+   "azienda": "Prima",
+   "url": "https://jobs.eu.lever.co/prima/e63ae1fe-6a15-4884-97bc-5cea76358635"
+  },
+  {
+   "n": 15,
+   "id": "vb6web",
+   "titolo": "Business Strategy Associate",
+   "azienda": "Prima",
+   "url": "https://jobs.eu.lever.co/prima/c4998bcf-acfe-442a-be9d-5bae7d2a0a9c"
+  },
+  {
+   "n": 16,
+   "id": "7cco4v",
+   "titolo": "Addetto/a al magazzino",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8913478-addetto-a-al-magazzino"
+  },
+  {
+   "n": 17,
+   "id": "hqr7me",
+   "titolo": "Addetto/a al magazzino",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8909559-addetto-a-al-magazzino"
+  },
+  {
+   "n": 18,
+   "id": "r1rtpp",
+   "titolo": "Procurement Specialist (f/m/d)",
+   "azienda": "Axpo Italia",
+   "url": "https://careers.axpo.com/jobs/8912879-procurement-specialist-f-m-d"
+  },
+  {
+   "n": 19,
+   "id": "4ew7k9",
+   "titolo": "Assistente Accoglienza Cliente",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8913501-assistente-accoglienza-cliente"
+  },
+  {
+   "n": 20,
+   "id": "hgdkih",
+   "titolo": "Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8913291-addetta-o-alla-vendita"
+  },
+  {
+   "n": 21,
+   "id": "g8gyb2",
+   "titolo": "Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8913252-addetta-o-alla-vendita"
+  },
+  {
+   "n": 22,
+   "id": "3idj69",
+   "titolo": "Business Controller",
+   "azienda": "Gruppo Montenegro",
+   "url": "https://gruppomontenegro.teamtailor.com/jobs/8913305-business-controller"
+  },
+  {
+   "n": 23,
+   "id": "haaya4",
+   "titolo": "Financial Accounting Specialist - Maternity Leave",
+   "azienda": "Gruppo Montenegro",
+   "url": "https://gruppomontenegro.teamtailor.com/jobs/8913064-financial-accounting-specialist-maternity-leave"
+  },
+  {
+   "n": 24,
+   "id": "pou5r",
+   "titolo": "PIZZAIOLO",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8912915-pizzaiolo"
+  },
+  {
+   "n": 25,
+   "id": "1kguaw3",
+   "titolo": "LAVAPIATTI",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8912902-lavapiatti"
+  },
+  {
+   "n": 26,
+   "id": "1v15bih",
+   "titolo": "CHEF",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8912860-chef"
+  },
+  {
+   "n": 27,
+   "id": "14vw6hf",
+   "titolo": "ADDETTO/A ACCOGLIENZA",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8912799-addetto-a-accoglienza"
+  },
+  {
+   "n": 28,
+   "id": "yd64fs",
+   "titolo": "PIZZAIOLO",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8910210-pizzaiolo"
+  },
+  {
+   "n": 29,
+   "id": "1d9073y",
+   "titolo": "CHEF",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8910202-chef"
+  },
+  {
+   "n": 30,
+   "id": "w0nz50",
+   "titolo": "GUARDIANO/A NOTTURNO",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8910145-guardiano-a-notturno"
+  },
+  {
+   "n": 31,
+   "id": "109hag9",
+   "titolo": "ADDETTO/A ACCOGLIENZA",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8910135-addetto-a-accoglienza"
+  },
+  {
+   "n": 32,
+   "id": "1josdsi",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8911481-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 33,
+   "id": "eayv06",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8910791-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 34,
+   "id": "1krf9sj",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8910663-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 35,
+   "id": "16uqayq",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8910454-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 36,
+   "id": "1raju9v",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8910368-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 37,
+   "id": "kl98zx",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8910217-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 38,
+   "id": "187gxmr",
+   "titolo": "Addetto/a Vendita part time",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8905064-addetto-a-vendita-part-time"
+  },
+  {
+   "n": 39,
+   "id": "xmkqk1",
+   "titolo": "Manager Vendite",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8905875-manager-vendite"
+  },
+  {
+   "n": 40,
+   "id": "1oxv938",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8901439-addetto-a-vendita"
+  },
+  {
+   "n": 41,
+   "id": "16j77gh",
+   "titolo": "Addetto/a Vendita Giardino",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8900575-addetto-a-vendita-giardino"
+  },
+  {
+   "n": 42,
+   "id": "gzf1g1",
+   "titolo": "Coordinatore sedi e servizi generali",
+   "azienda": "Octopus Energy Italia",
+   "url": "https://jobs.lever.co/octoenergy/7163c9ab-3408-4af6-901c-c237d733cffb"
+  },
+  {
+   "n": 43,
+   "id": "1bter5j",
+   "titolo": "Business Developer Representative",
+   "azienda": "Compri",
+   "url": "https://compriai.teamtailor.com/jobs/8906815-business-developer-representative"
+  },
+  {
+   "n": 44,
+   "id": "7isket",
+   "titolo": "Business Development Representative Intern",
+   "azienda": "Compri",
+   "url": "https://compriai.teamtailor.com/jobs/8906664-business-development-representative-intern"
+  },
+  {
+   "n": 45,
+   "id": "1ab26gl",
+   "titolo": "CHEF",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8902615-chef"
+  },
+  {
+   "n": 46,
+   "id": "4vc2no",
+   "titolo": "PIZZAIOLO",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8902608-pizzaiolo"
+  },
+  {
+   "n": 47,
+   "id": "qffci8",
+   "titolo": "LAVAPIATTI",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8902606-lavapiatti"
+  },
+  {
+   "n": 48,
+   "id": "d0q9xw",
+   "titolo": "Addetto/a al magazzino",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8897118-addetto-a-al-magazzino"
+  },
+  {
+   "n": 49,
+   "id": "swmu8m",
+   "titolo": "Addetto/a Vendita Mondi Tecnici",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8892842-addetto-a-vendita-mondi-tecnici"
+  },
+  {
+   "n": 50,
+   "id": "8a28p5",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8894690-addetto-a-vendita"
+  },
+  {
+   "n": 51,
+   "id": "fu4tt4",
+   "titolo": "Senior/Staff Software Engineer - Heterogeneous Computing",
+   "azienda": "Axelera AI",
+   "url": "https://jobs.ashbyhq.com/axelera/30ac7ecf-c645-445c-8706-8242f704f806"
+  },
+  {
+   "n": 52,
+   "id": "1k7k298",
+   "titolo": "GUARDIANO/A NOTTURNO",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8897976-guardiano-a-notturno"
+  },
+  {
+   "n": 53,
+   "id": "128pgqw",
+   "titolo": "ADDETTO/A ACCOGLIENZA",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8897929-addetto-a-accoglienza"
+  },
+  {
+   "n": 54,
+   "id": "1qjjzsn",
+   "titolo": "GUARDIANO/A NOTTURNO",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8895338-guardiano-a-notturno"
+  },
+  {
+   "n": 55,
+   "id": "19usehy",
+   "titolo": "GUARDIANO/A NOTTURNO",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8895331-guardiano-a-notturno"
+  },
+  {
+   "n": 56,
+   "id": "10jabd1",
+   "titolo": "ADDETTO/A ACCOGLIENZA",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8895318-addetto-a-accoglienza"
+  },
+  {
+   "n": 57,
+   "id": "1vxjy57",
+   "titolo": "ADDETTO/A ACCOGLIENZA",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8895308-addetto-a-accoglienza"
+  },
+  {
+   "n": 58,
+   "id": "5a08qw",
+   "titolo": "ADDETTO/A ACCOGLIENZA",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8895303-addetto-a-accoglienza"
+  },
+  {
+   "n": 59,
+   "id": "1psn479",
+   "titolo": "AMMINISTRATIVO/A VILLAGGIO",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8895268-amministrativo-a-villaggio"
+  },
+  {
+   "n": 60,
+   "id": "197jydq",
+   "titolo": "AMMINISTRATIVO/A VILLAGGIO",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8895256-amministrativo-a-villaggio"
+  },
+  {
+   "n": 61,
+   "id": "ur14dm",
+   "titolo": "PIZZAIOLO",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8895077-pizzaiolo"
+  },
+  {
+   "n": 62,
+   "id": "melg1h",
+   "titolo": "LAVAPIATTI",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8895067-lavapiatti"
+  },
+  {
+   "n": 63,
+   "id": "1mr5w7b",
+   "titolo": "ADDETTO PASTICCERIA",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8895043-addetto-pasticceria"
+  },
+  {
+   "n": 64,
+   "id": "fs4227",
+   "titolo": "PIZZAIOLO",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8894623-pizzaiolo"
+  },
+  {
+   "n": 65,
+   "id": "l6tit1",
+   "titolo": "PIZZAIOLO",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8894618-pizzaiolo"
+  },
+  {
+   "n": 66,
+   "id": "s3e0ev",
+   "titolo": "LAVAPIATTI",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8894616-lavapiatti"
+  },
+  {
+   "n": 67,
+   "id": "8c3207",
+   "titolo": "LAVAPIATTI",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8894610-lavapiatti"
+  },
+  {
+   "n": 68,
+   "id": "o70f9c",
+   "titolo": "LAVAPIATTI",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8894477-lavapiatti"
+  },
+  {
+   "n": 69,
+   "id": "imvokw",
+   "titolo": "ADDETTO PASTICCERIA",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8893834-addetto-pasticceria"
+  },
+  {
+   "n": 70,
+   "id": "1h83ihc",
+   "titolo": "ADDETTO PASTICCERIA",
+   "azienda": "Club del Sole",
+   "url": "https://clubdelsolesrl.teamtailor.com/jobs/8893684-addetto-pasticceria"
+  },
+  {
+   "n": 71,
+   "id": "1b4tngu",
+   "titolo": "Sales Enablement Intern (x/f/m) - Milan",
+   "azienda": "Doctolib",
+   "url": "https://jobs.ashbyhq.com/doctolib/062257db-d287-47d5-a27a-aa1ccae2dd47"
+  },
+  {
+   "n": 72,
+   "id": "1mq35q",
+   "titolo": "Direttrice/Direttore di Negozio",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8891158-direttrice-direttore-di-negozio"
+  },
+  {
+   "n": 73,
+   "id": "1qjmppw",
+   "titolo": "Senior CPU Design Engineer",
+   "azienda": "Axelera AI",
+   "url": "https://jobs.ashbyhq.com/axelera/14e5eef8-375c-49dc-b46a-33d60b1ce2ae"
+  },
+  {
+   "n": 74,
+   "id": "1wkt31y",
+   "titolo": "Sales Team Lead Assistant Intern I Lavoro full-time in sede a Milano (f/m/x)",
+   "azienda": "Enpal",
+   "url": "https://jobs.ashbyhq.com/enpal/0083d70f-3fa1-4bf9-9f34-01625202c9ef"
+  },
+  {
+   "n": 75,
+   "id": "1de41jh",
+   "titolo": "Contabile junior - Apprendistato",
+   "azienda": "Obicà Mozzarella Bar",
+   "url": "https://obicamozzarellabar.teamtailor.com/jobs/8891203-contabile-junior-apprendistato"
+  },
+  {
+   "n": 76,
+   "id": "uwsjft",
+   "titolo": "Promoter settore pet food VENEZIA sponsorizzato",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8891108-promoter-settore-pet-food-venezia-sponsorizzato"
+  },
+  {
+   "n": 77,
+   "id": "mkw774",
+   "titolo": "Promoter settore Pet food Padova sponsorizzato",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8891085-promoter-settore-pet-food-padova-sponsorizzato"
+  },
+  {
+   "n": 78,
+   "id": "f1egwk",
+   "titolo": "Merchandiser intermittente - Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8890136-merchandiser-intermittente-elettronica-di-consumo"
+  },
+  {
+   "n": 79,
+   "id": "1w0bvol",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8889214-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 80,
+   "id": "1ebgnp7",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8888408-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 81,
+   "id": "exeidb",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8888057-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 82,
+   "id": "10h01v0",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8887489-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 83,
+   "id": "64awi",
+   "titolo": "Merchandiser Elettronica di consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8887292-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 84,
+   "id": "1odo8u6",
+   "titolo": "Inside Business Developer B2B - Napoli",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/2afa9f84-613e-4088-a367-cf109d8d87c4"
+  },
+  {
+   "n": 85,
+   "id": "mk7j5q",
+   "titolo": "Addetto/a Vendite Stagionale Giardino - Milano, Monza e Brianza",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8882906-addetto-a-vendite-stagionale-giardino-milano-monza-e-brianza"
+  },
+  {
+   "n": 86,
+   "id": "nctemi",
+   "titolo": "Addetto/a Vendite Stagionale Giardino Milano",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8881652-addetto-a-vendite-stagionale-giardino-milano"
+  },
+  {
+   "n": 87,
+   "id": "10vg3cd",
+   "titolo": "Venditore/Venditrice - Porte e Finestre",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8883191-venditore-venditrice-porte-e-finestre"
+  },
+  {
+   "n": 88,
+   "id": "yd5ftm",
+   "titolo": "Stage Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8884698-stage-addetta-o-alla-vendita"
+  },
+  {
+   "n": 89,
+   "id": "1nomoe1",
+   "titolo": "Addetta/o alla Vendita reparto Decorazione, Illuminazione e Vernici",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8884768-addetta-o-alla-vendita-reparto-decorazione-illuminazione-e-vernici"
+  },
+  {
+   "n": 90,
+   "id": "1jh8fvc",
+   "titolo": "Addetta/o alla Vendita reparto Idraulica, elettricità, ferramenta e utensileria",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8884758-addetta-o-alla-vendita-reparto-idraulica-elettricita-ferramenta-e-utensileria"
+  },
+  {
+   "n": 91,
+   "id": "1ae7e2a",
+   "titolo": "Addetta/o alla Vendita Soluzioni: arredo bagno, porte e suolo",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8878942-addetta-o-alla-vendita-soluzioni-arredo-bagno-porte-e-suolo"
+  },
+  {
+   "n": 92,
+   "id": "13e9nc4",
+   "titolo": "Affiliate Manager (Remote - Italy)",
+   "azienda": "Everai",
+   "url": "https://jobs.ashbyhq.com/everai/a0d09969-556e-4c3b-97ab-e272f78ad41f"
+  },
+  {
+   "n": 93,
+   "id": "9a8mds",
+   "titolo": "Contabile Specialista Fondi",
+   "azienda": "Objectway",
+   "url": "https://jobs.eu.lever.co/objectway/14e0ccfd-de6e-4ff3-b64c-918b4432aec0"
+  },
+  {
+   "n": 94,
+   "id": "19jhte4",
+   "titolo": "Esperto in contabilità e fiscalità societaria e fiscalità titoli",
+   "azienda": "Objectway",
+   "url": "https://jobs.eu.lever.co/objectway/4520afd0-1895-4f8c-a10f-35e071abac23"
+  },
+  {
+   "n": 95,
+   "id": "1lby39d",
+   "titolo": "Promoter settore Informatico CASALECCHIO DI RENO",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8884909-promoter-settore-informatico-casalecchio-di-reno"
+  },
+  {
+   "n": 96,
+   "id": "j8rtxo",
+   "titolo": "Addetto/a Casse",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8877863-addetto-a-casse"
+  },
+  {
+   "n": 97,
+   "id": "161w75k",
+   "titolo": "Addetto/a Vendite Stagionale Giardino",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8875464-addetto-a-vendite-stagionale-giardino"
+  },
+  {
+   "n": 98,
+   "id": "1os08pn",
+   "titolo": "Addetta/o alla Logistica",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8874636-addetta-o-alla-logistica"
+  },
+  {
+   "n": 99,
+   "id": "1e0zx4b",
+   "titolo": "H&S Expert",
+   "azienda": "Prima",
+   "url": "https://jobs.eu.lever.co/prima/fe2d6cab-4bd8-467a-8bae-c2850b083fbb"
+  },
+  {
+   "n": 100,
+   "id": "dl1ndv",
+   "titolo": "Talent Manager - 12-month contract",
+   "azienda": "Prima",
+   "url": "https://jobs.eu.lever.co/prima/a2bc322e-46df-4355-aa96-5675acd4c823"
+  },
+  {
+   "n": 101,
+   "id": "8q5fsy",
+   "titolo": "Venditore/Venditrice",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8869280-venditore-venditrice"
+  },
+  {
+   "n": 102,
+   "id": "1b1mdbd",
+   "titolo": "Enterprise Account Executive Italy",
+   "azienda": "Kong",
+   "url": "https://jobs.ashbyhq.com/kong/66429990-999a-416f-9765-12be0bc15768"
+  },
+  {
+   "n": 103,
+   "id": "of0ng3",
+   "titolo": "Treasury & Insurance Risk Expert",
+   "azienda": "Gruppo Montenegro",
+   "url": "https://gruppomontenegro.teamtailor.com/jobs/8866907-treasury-insurance-risk-expert"
+  },
+  {
+   "n": 104,
+   "id": "1pxe83",
+   "titolo": "Addetto alle pulizie appartenente alle Categorie Protette (Legge 68/99) Monza",
+   "azienda": "Equalis Cooperativa Sociale",
+   "url": "https://equalissocietacooperativasociale.teamtailor.com/jobs/8869001-addetto-alle-pulizie-appartenente-alle-categorie-protette-legge-68-99-monza"
+  },
+  {
+   "n": 105,
+   "id": "1xlro35",
+   "titolo": "Merchandiser allestitore bevande energetiche - ROMA (RM)",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8866577-merchandiser-allestitore-bevande-energetiche-roma-rm"
+  },
+  {
+   "n": 106,
+   "id": "1uz32tr",
+   "titolo": "Office Manager & Executive Assistant",
+   "azienda": "Sibill",
+   "url": "https://jobs.ashbyhq.com/sibill/1fe60999-1a60-4fda-9cbc-2738f0ccbe84"
+  },
+  {
+   "n": 107,
+   "id": "14velbw",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8861013-addetto-a-vendita"
+  },
+  {
+   "n": 108,
+   "id": "1qwu281",
+   "titolo": "Addetto/a Vendita appartenente alle categorie protette L.68/99",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8859275-addetto-a-vendita-appartenente-alle-categorie-protette-l-68-99"
+  },
+  {
+   "n": 109,
+   "id": "14sjebe",
+   "titolo": "Sales Advisor Public Sector",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8863447-sales-advisor-public-sector"
+  },
+  {
+   "n": 110,
+   "id": "epyy03",
+   "titolo": "Sales Advisor",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8863442-sales-advisor"
+  },
+  {
+   "n": 111,
+   "id": "1x4vbmm",
+   "titolo": "Merchandiser allestitore bevande energetiche - ACIREALE (CT)",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8861333-merchandiser-allestitore-bevande-energetiche-acireale-ct"
+  },
+  {
+   "n": 112,
+   "id": "nvfdry",
+   "titolo": "Addetto/a Vendita full-time",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8853121-addetto-a-vendita-full-time"
+  },
+  {
+   "n": 113,
+   "id": "odelr5",
+   "titolo": "AI Engineer",
+   "azienda": "Musixmatch",
+   "url": "https://jobs.lever.co/musixmatch/36fa6d33-47c8-4a2f-9d4f-129c0f02bef8"
+  },
+  {
+   "n": 114,
+   "id": "1xt9rzq",
+   "titolo": "Addetto/a al magazzino",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8850702-addetto-a-al-magazzino"
+  },
+  {
+   "n": 115,
+   "id": "99wdd",
+   "titolo": "Addetto/a al magazzino",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8848560-addetto-a-al-magazzino"
+  },
+  {
+   "n": 116,
+   "id": "111b2zi",
+   "titolo": "Marketplace Operations Intern (x/f/m)",
+   "azienda": "Doctolib",
+   "url": "https://jobs.ashbyhq.com/doctolib/c2ef8ded-5efb-44d2-b289-3efd69aeee3d"
+  },
+  {
+   "n": 117,
+   "id": "15hs79i",
+   "titolo": "Addetto/a Casse",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8835305-addetto-a-casse"
+  },
+  {
+   "n": 118,
+   "id": "5xmbr8",
+   "titolo": "Tirocinio in Database Administration (L.68/99)",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8836385-tirocinio-in-database-administration-l-68-99"
+  },
+  {
+   "n": 119,
+   "id": "1ldi4wd",
+   "titolo": "Stage Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8835709-stage-addetta-o-alla-vendita"
+  },
+  {
+   "n": 120,
+   "id": "1un2ugu",
+   "titolo": "Addetta/o alla Logistica",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8839019-addetta-o-alla-logistica"
+  },
+  {
+   "n": 121,
+   "id": "dfif7p",
+   "titolo": "Addetta/o alla Logistica",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8838755-addetta-o-alla-logistica"
+  },
+  {
+   "n": 122,
+   "id": "1xidhor",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8832367-addetto-a-vendita"
+  },
+  {
+   "n": 123,
+   "id": "meuzew",
+   "titolo": "Venditore/Venditrice- Comfort e Smart Home",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8819643-venditore-venditrice-comfort-e-smart-home"
+  },
+  {
+   "n": 124,
+   "id": "15zumjw",
+   "titolo": "Manager Vendite",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8822393-manager-vendite"
+  },
+  {
+   "n": 125,
+   "id": "e1i6xl",
+   "titolo": "Addetta/o alla Vendita Soluzioni: arredo bagno, porte e suolo",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8822290-addetta-o-alla-vendita-soluzioni-arredo-bagno-porte-e-suolo"
+  },
+  {
+   "n": 126,
+   "id": "1ynf1m2",
+   "titolo": "Sr. Territory Account Manager, Enterprise Sales - Italy",
+   "azienda": "Netgear",
+   "url": "https://jobs.ashbyhq.com/netgear/2938590e-f9d5-434e-9e35-b74640a8d2df"
+  },
+  {
+   "n": 127,
+   "id": "nbahsc",
+   "titolo": "Senior Electrical Engineer - AI Accelerator Boards",
+   "azienda": "Axelera AI",
+   "url": "https://jobs.ashbyhq.com/axelera/bfe152b3-9086-4e39-b229-e04d0fadad7c"
+  },
+  {
+   "n": 128,
+   "id": "1r1n4ow",
+   "titolo": "People Experience & Development Intern",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/dfa1807b-5dd2-47c1-a83c-8316c2082e29"
+  },
+  {
+   "n": 129,
+   "id": "l8ghml",
+   "titolo": "Merchandiser intermittente - Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8802255-merchandiser-intermittente-elettronica-di-consumo"
+  },
+  {
+   "n": 130,
+   "id": "fo6i16",
+   "titolo": "Addetto/a Casse",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8796513-addetto-a-casse"
+  },
+  {
+   "n": 131,
+   "id": "1qvxyh4",
+   "titolo": "Growth Tech Lead",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/0173e666-b35a-42da-88d4-1c5e7984c2c1"
+  },
+  {
+   "n": 132,
+   "id": "rpozlq",
+   "titolo": "Addetto/a al magazzino",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8786520-addetto-a-al-magazzino"
+  },
+  {
+   "n": 133,
+   "id": "1crrwos",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8790267-addetto-a-vendita"
+  },
+  {
+   "n": 134,
+   "id": "1jzyhjz",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8789430-addetto-a-vendita"
+  },
+  {
+   "n": 135,
+   "id": "ro04ny",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8788703-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 136,
+   "id": "18r1q3l",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8788262-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 137,
+   "id": "b7dp9g",
+   "titolo": "Merchandiser elettronica di consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8786791-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 138,
+   "id": "1gqxyn2",
+   "titolo": "Business Developer, Mid-market",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/8025c526-5d37-49b5-99d5-075f8990b012"
+  },
+  {
+   "n": 139,
+   "id": "gal45g",
+   "titolo": "Mixed Signal Modeling and Verification Engineer",
+   "azienda": "Cirrus Logic",
+   "url": "https://jobs.eu.lever.co/cirrus/cf9b77e4-dcbb-428c-abc9-315814b32588"
+  },
+  {
+   "n": 140,
+   "id": "1j66oj",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8777877-addetto-a-vendita"
+  },
+  {
+   "n": 141,
+   "id": "42l04c",
+   "titolo": "HR Operations Specialist",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/10c786c6-e87d-4522-b789-d2922cbba5a5"
+  },
+  {
+   "n": 142,
+   "id": "17idv3v",
+   "titolo": "AML Specialist - Idealista Mediazione Creditizia",
+   "azienda": "Idealista",
+   "url": "https://careers.idealista.com/jobs/8775224-aml-specialist-idealista-mediazione-creditizia"
+  },
+  {
+   "n": 143,
+   "id": "43ppmj",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8775955-addetto-a-vendita"
+  },
+  {
+   "n": 144,
+   "id": "zua8q7",
+   "titolo": "Addetta/o alla Logistica",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8777305-addetta-o-alla-logistica"
+  },
+  {
+   "n": 145,
+   "id": "10f2fnt",
+   "titolo": "Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8776014-addetta-o-alla-vendita"
+  },
+  {
+   "n": 146,
+   "id": "z516ul",
+   "titolo": "Senior Manager, Strategy, Italy",
+   "azienda": "WPP Media",
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5490810008"
+  },
+  {
+   "n": 147,
+   "id": "mmbk2v",
+   "titolo": "Promoter settore Informatico Firenze",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8776962-promoter-settore-informatico-firenze"
+  },
+  {
+   "n": 148,
+   "id": "2fi181",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8775293-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 149,
+   "id": "1gez0ie",
+   "titolo": "People Experience & Development Specialist",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/40968d65-4071-4d14-8ead-f3c625130a54"
+  },
+  {
+   "n": 150,
+   "id": "1154njq",
+   "titolo": "Senior Manager - Indirect Sales Channel",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/07892b08-7040-4c2a-8a87-fed6baa7b878"
+  },
+  {
+   "n": 151,
+   "id": "nkn3pk",
+   "titolo": "Addetto/a Vendita Cantiere e Comfort",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8763273-addetto-a-vendita-cantiere-e-comfort"
+  },
+  {
+   "n": 152,
+   "id": "1st0do0",
+   "titolo": "Addetto/a Casse",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8759481-addetto-a-casse"
+  },
+  {
+   "n": 153,
+   "id": "1d2thrd",
+   "titolo": "Capo Settore Commercio",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8762014-capo-settore-commercio"
+  },
+  {
+   "n": 154,
+   "id": "kzlwkd",
+   "titolo": "Capo Settore Commercio",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8761993-capo-settore-commercio"
+  },
+  {
+   "n": 155,
+   "id": "10ytw4w",
+   "titolo": "Field Business Developer - Milan",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/74fd92af-66df-4729-ad75-0832bf7502ec"
+  },
+  {
+   "n": 156,
+   "id": "1vbs5ds",
+   "titolo": "Field Business Developer - Turin",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/3b0eeee3-a6df-431e-8cf9-3ae65799be5b"
+  },
+  {
+   "n": 157,
+   "id": "drzsi3",
+   "titolo": "Website & CRO Manager",
+   "azienda": "Moneyfarm",
+   "url": "https://apply.workable.com/moneyfarm/j/EAF8239980/"
+  },
+  {
+   "n": 158,
+   "id": "yfvae0",
+   "titolo": "Addetta/o alla Vendita reparto Idraulica, elettricità, falegnameria e giardino",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8755581-addetta-o-alla-vendita-reparto-idraulica-elettricita-falegnameria-e-giardino"
+  },
+  {
+   "n": 159,
+   "id": "gxxmju",
+   "titolo": "Stage Risorse Umane Negozio",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8747630-stage-risorse-umane-negozio"
+  },
+  {
+   "n": 160,
+   "id": "1wcmiuk",
+   "titolo": "Addetto/a alla Contabilità generale appartenente alle categorie protette",
+   "azienda": "Equalis Cooperativa Sociale",
+   "url": "https://equalissocietacooperativasociale.teamtailor.com/jobs/8750307-addetto-a-alla-contabilita-generale-appartenente-alle-categorie-protette"
+  },
+  {
+   "n": 161,
+   "id": "vv7pzj",
+   "titolo": "Junior Events & Communication Specialist (Categorie Protette L. 68/99) - Remote",
+   "azienda": "Agile Lab",
+   "url": "https://careers.agilelab.it/jobs/8742482-junior-events-communication-specialist-categorie-protette-l-68-99-remote"
+  },
+  {
+   "n": 162,
+   "id": "uepoaw",
+   "titolo": "Promoter settore informatico Milano Certosa",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8730645-promoter-settore-informatico-milano-certosa"
+  },
+  {
+   "n": 163,
+   "id": "pviwo8",
+   "titolo": "Integration & Solution Specialist - Welfare",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/d3d85586-ec5d-4611-83b7-7ea41265dfa3"
+  },
+  {
+   "n": 164,
+   "id": "s322qx",
+   "titolo": "Merchandiser",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8710406-merchandiser"
+  },
+  {
+   "n": 165,
+   "id": "ghahtx",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8710116-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 166,
+   "id": "puzwh9",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8709943-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 167,
+   "id": "1731jf2",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8709658-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 168,
+   "id": "1xulqzt",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8709472-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 169,
+   "id": "1wkn3ml",
+   "titolo": "Merchandiser elettronica di consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8709406-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 170,
+   "id": "aofvau",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8708638-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 171,
+   "id": "bkhb02",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8706215-addetto-a-vendita"
+  },
+  {
+   "n": 172,
+   "id": "1aziymk",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8704377-addetto-a-vendita"
+  },
+  {
+   "n": 173,
+   "id": "14htcen",
+   "titolo": "Partnership Manager Milan",
+   "azienda": "Adyen",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8376508"
+  },
+  {
+   "n": 174,
+   "id": "15au4ex",
+   "titolo": "Workplace Operations Coordinator",
+   "azienda": "Octopus Energy Italia",
+   "url": "https://jobs.lever.co/octoenergy/17e30055-b917-45f7-bfb5-e5ee6c1235e8"
+  },
+  {
+   "n": 175,
+   "id": "1i6lnt8",
+   "titolo": "Public Funding Finance Manager",
+   "azienda": "Axelera AI",
+   "url": "https://jobs.ashbyhq.com/axelera/277e7aed-8dc8-4135-af68-c0e309346d92"
+  },
+  {
+   "n": 176,
+   "id": "4y7336",
+   "titolo": "Mid/Senior Talent Acquisition Specialist (Remote - Italy)",
+   "azienda": "Everai",
+   "url": "https://jobs.ashbyhq.com/everai/35f3962d-8ed1-4ddd-ab56-c976376aa085"
+  },
+  {
+   "n": 177,
+   "id": "ee9rr6",
+   "titolo": "Addetto/a al magazzino",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8687246-addetto-a-al-magazzino"
+  },
+  {
+   "n": 178,
+   "id": "18nh1x",
+   "titolo": "Stage Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8686645-stage-addetta-o-alla-vendita"
+  },
+  {
+   "n": 179,
+   "id": "55d9js",
+   "titolo": "Analista Organizzativo",
+   "azienda": "Objectway",
+   "url": "https://jobs.eu.lever.co/objectway/963e04db-aff3-4be1-a6ad-971052ae90de"
+  },
+  {
+   "n": 180,
+   "id": "1mbzzo",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8681300-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 181,
+   "id": "1nua22g",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8681268-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 182,
+   "id": "c1c3t1",
+   "titolo": "Stage Risorse Umane Negozio",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8672913-stage-risorse-umane-negozio"
+  },
+  {
+   "n": 183,
+   "id": "s5sd8w",
+   "titolo": "Addetto/a Casse",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8671179-addetto-a-casse"
+  },
+  {
+   "n": 184,
+   "id": "wogdgi",
+   "titolo": "Design Verification Engineer",
+   "azienda": "Cirrus Logic",
+   "url": "https://jobs.eu.lever.co/cirrus/0dd4c467-9875-4696-91f7-a9d233c81417"
+  },
+  {
+   "n": 185,
+   "id": "tqhbge",
+   "titolo": "Digital Design Engineer",
+   "azienda": "Cirrus Logic",
+   "url": "https://jobs.eu.lever.co/cirrus/b5414a06-4694-4d4b-9a79-e2779fd7d547"
+  },
+  {
+   "n": 186,
+   "id": "n8gwcm",
+   "titolo": "Promoter Settore informatico Mediaworld Fiumicino",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8668110-promoter-settore-informatico-mediaworld-fiumicino"
+  },
+  {
+   "n": 187,
+   "id": "k42mqz",
+   "titolo": "Product Marketing Manager",
+   "azienda": "Sibill",
+   "url": "https://jobs.ashbyhq.com/sibill/f19c7320-cd1f-4caa-864b-9e7281242ff4"
+  },
+  {
+   "n": 188,
+   "id": "hvfcu8",
+   "titolo": "Physical Design Engineer",
+   "azienda": "Cirrus Logic",
+   "url": "https://jobs.eu.lever.co/cirrus/be0fa74a-c1df-4cbb-aae1-7f8d54d3cd83"
+  },
+  {
+   "n": 189,
+   "id": "1pb5j56",
+   "titolo": "Stage Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8658602-stage-addetta-o-alla-vendita"
+  },
+  {
+   "n": 190,
+   "id": "1s203tg",
+   "titolo": "Senior Sales Engineer - Italy",
+   "azienda": "Zscaler",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279598007"
+  },
+  {
+   "n": 191,
+   "id": "1cxgpx0",
+   "titolo": "Country Manager - Merchant",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/d5165e4a-9e7d-4ddc-92ec-9a8fa464d7b5"
+  },
+  {
+   "n": 192,
+   "id": "hkg868",
+   "titolo": "MarTech Lead",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/2d697361-7ee7-4c92-b643-49eb25916416"
+  },
+  {
+   "n": 193,
+   "id": "t9vz1o",
+   "titolo": "Stage Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8652446-stage-addetta-o-alla-vendita"
+  },
+  {
+   "n": 194,
+   "id": "1tksh6i",
+   "titolo": "CRM Manager B2C",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/e1ddeef9-ad2f-4e35-8b9a-a9553f75fb48"
+  },
+  {
+   "n": 195,
+   "id": "zjyyub",
+   "titolo": "Data Scientist",
+   "azienda": "Prima",
+   "url": "https://jobs.eu.lever.co/prima/5df3ae85-e2db-4e2a-b868-16e57d193a47"
+  },
+  {
+   "n": 196,
+   "id": "vd2wkp",
+   "titolo": "Life Sciences Vertical Lead",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8645121-life-sciences-vertical-lead"
+  },
+  {
+   "n": 197,
+   "id": "14u7pjg",
+   "titolo": "Talent Acquisition Partner",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/cbaea0f1-baf1-4cfd-8942-6580a75c527c"
+  },
+  {
+   "n": 198,
+   "id": "15ioukt",
+   "titolo": "Project Manager – ESA/EU/ASI Space Projects",
+   "azienda": "Leaf Space",
+   "url": "https://leafspace.teamtailor.com/jobs/8638002-project-manager-esa-eu-asi-space-projects"
+  },
+  {
+   "n": 199,
+   "id": "4j9ai7",
+   "titolo": "Senior Sales Engineer - Italy",
+   "azienda": "Camunda",
+   "url": "https://jobs.ashbyhq.com/camunda/5fb90857-bd85-49c6-8685-b6894b18bc0b"
+  },
+  {
+   "n": 200,
+   "id": "kjrzov",
+   "titolo": "Merchandiser intermittente - Elettronica di consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8635580-merchandiser-intermittente-elettronica-di-consumo"
+  },
+  {
+   "n": 201,
+   "id": "ge0awp",
+   "titolo": "Admin & Accounting Internship",
+   "azienda": "Joivy",
+   "url": "https://career.joivy.com/o/admin-accounting-internship-1"
+  },
+  {
+   "n": 202,
+   "id": "ozc82",
+   "titolo": "Stage Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8632677-stage-addetta-o-alla-vendita"
+  },
+  {
+   "n": 203,
+   "id": "a6cyoz",
+   "titolo": "Addetta/o alla Logistica",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8628009-addetta-o-alla-logistica"
+  },
+  {
+   "n": 204,
+   "id": "1omo42w",
+   "titolo": "Senior Network Engineer",
+   "azienda": "Objectway",
+   "url": "https://jobs.eu.lever.co/objectway/d588e956-03a5-45e0-84b1-c08c4fccf6bf"
+  },
+  {
+   "n": 205,
+   "id": "127fdv1",
+   "titolo": "Addetta/o alla Vendita - Categorie Protette legge 68/99",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8626495-addetta-o-alla-vendita-categorie-protette-legge-68-99"
+  },
+  {
+   "n": 206,
+   "id": "zi79n5",
+   "titolo": "TECNOLOGO ALIMENTARE - regolarmente iscritto ad ordine o collegio professionale",
+   "azienda": "Nieddittas",
+   "url": "https://nieddittascpasocietacooperativa-1750148704.teamtailor.com/jobs/8623792-tecnologo-alimentare-regolarmente-iscritto-ad-ordine-o-collegio-professionale"
+  },
+  {
+   "n": 207,
+   "id": "t2nk96",
+   "titolo": "Addetto/a Vendita Edilizia",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8619046-addetto-a-vendita-edilizia"
+  },
+  {
+   "n": 208,
+   "id": "re4zth",
+   "titolo": "Promoter settore Informatico ALBIGNASEGO",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8619172-promoter-settore-informatico-albignasego"
+  },
+  {
+   "n": 209,
+   "id": "1iykpgm",
+   "titolo": "Promoter settore informatico Castelletto Sopra Ticino",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8619242-promoter-settore-informatico-castelletto-sopra-ticino"
+  },
+  {
+   "n": 210,
+   "id": "17s0m15",
+   "titolo": "Promoter settore informatico CHIETI",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8619207-promoter-settore-informatico-chieti"
+  },
+  {
+   "n": 211,
+   "id": "1if9bu2",
+   "titolo": "Sales Operations & Pricing Intern",
+   "azienda": "Enpal",
+   "url": "https://jobs.ashbyhq.com/enpal/ac25e91c-5050-4f43-ac73-e2da942b1df0"
+  },
+  {
+   "n": 212,
+   "id": "i8be3b",
+   "titolo": "Manager Vendite",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8571581-manager-vendite"
+  },
+  {
+   "n": 213,
+   "id": "asr6m3",
+   "titolo": "Manager Vendite",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8571505-manager-vendite"
+  },
+  {
+   "n": 214,
+   "id": "nymd71",
+   "titolo": "Specialista Amministrazione del Personale",
+   "azienda": "Octopus Energy Italia",
+   "url": "https://jobs.lever.co/octoenergy/67ac26a7-4db0-4793-9600-0eb82027f2fa"
+  },
+  {
+   "n": 215,
+   "id": "1379jjq",
+   "titolo": "Promoter settore informatico Cesano Boscone",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8547390-promoter-settore-informatico-cesano-boscone"
+  },
+  {
+   "n": 216,
+   "id": "vtzz7",
+   "titolo": "Senior System Engineer",
+   "azienda": "Mainstreaming",
+   "url": "https://mainstreaming-spa.breezy.hr/p/476297b2c6bc01-senior-system-engineer"
+  },
+  {
+   "n": 217,
+   "id": "ij99o7",
+   "titolo": "Addetto/a Vendita Giardino",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8527896-addetto-a-vendita-giardino"
+  },
+  {
+   "n": 218,
+   "id": "1t50yfb",
+   "titolo": "Addetto/a Casse",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8527793-addetto-a-casse"
+  },
+  {
+   "n": 219,
+   "id": "uuis6k",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8525884-addetto-a-vendita"
+  },
+  {
+   "n": 220,
+   "id": "4d4v5l",
+   "titolo": "Addetta/o alla Vendita - Categorie Protette legge 68/99",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8483162-addetta-o-alla-vendita-categorie-protette-legge-68-99"
+  },
+  {
+   "n": 221,
+   "id": "x82exv",
+   "titolo": "Business Development Specialist – Fire Engineering, Milan",
+   "azienda": "Jensen Hughes",
+   "url": "https://job-boards.greenhouse.io/jensenhughes/jobs/5437826008"
+  },
+  {
+   "n": 222,
+   "id": "1yyskyc",
+   "titolo": "Account Executive, Italy",
+   "azienda": "OneStream",
+   "url": "https://job-boards.greenhouse.io/onestream/jobs/4425326009"
+  },
+  {
+   "n": 223,
+   "id": "tcohxy",
+   "titolo": "Stage Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8474966-stage-addetta-o-alla-vendita"
+  },
+  {
+   "n": 224,
+   "id": "1ggyj76",
+   "titolo": "Merchandiser Tech - Viadana",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8470369-merchandiser-tech-viadana"
+  },
+  {
+   "n": 225,
+   "id": "iog6ag",
+   "titolo": "Assistente Accoglienza Cliente",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8467752-assistente-accoglienza-cliente"
+  },
+  {
+   "n": 226,
+   "id": "1fo8aa6",
+   "titolo": "Electronic AIT (Assembly, Integration & Testing) Technician",
+   "azienda": "Revolv Space",
+   "url": "https://careers.revolvspace.com/jobs/8460691-electronic-ait-assembly-integration-testing-technician"
+  },
+  {
+   "n": 227,
+   "id": "elghak",
+   "titolo": "Mechanical AIT (Assembly, Integration & Testing) Technician",
+   "azienda": "Revolv Space",
+   "url": "https://careers.revolvspace.com/jobs/8460688-mechanical-ait-assembly-integration-testing-technician"
+  },
+  {
+   "n": 228,
+   "id": "11zth2v",
+   "titolo": "Merchandiser elettronica di consumo",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8454718-merchandiser-elettronica-di-consumo"
+  },
+  {
+   "n": 229,
+   "id": "11qb37q",
+   "titolo": "Sales Development Representative Welfare, Napoli (L.68/99)",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/e7882edd-6243-4951-a9a5-56abce22cd86"
+  },
+  {
+   "n": 230,
+   "id": "1bvhddi",
+   "titolo": "Inside Sales - Categoria Protetta L. 68/99",
+   "azienda": "Enpal",
+   "url": "https://jobs.ashbyhq.com/enpal/2bc6d4a3-0729-411f-9a0f-c487c142c4f6"
+  },
+  {
+   "n": 231,
+   "id": "15edc82",
+   "titolo": "Business Consultant - Riservavo cat. protette L.68/99 (Art. 1 e Art. 18)",
+   "azienda": "Lipari Consulting",
+   "url": "https://lipariconsulting.teamtailor.com/jobs/8436410-business-consultant-riservavo-cat-protette-l-68-99-art-1-e-art-18"
+  },
+  {
+   "n": 232,
+   "id": "1cgvet8",
+   "titolo": "Promoter Pet Food Rubano",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8426707-promoter-pet-food-rubano"
+  },
+  {
+   "n": 233,
+   "id": "1gv803f",
+   "titolo": "Lead Generation Support Intern",
+   "azienda": "Omnishopper",
+   "url": "https://omnishopper.teamtailor.com/jobs/8429929-lead-generation-support-intern"
+  },
+  {
+   "n": 234,
+   "id": "g0220k",
+   "titolo": "Sales Advisor",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8407922-sales-advisor"
+  },
+  {
+   "n": 235,
+   "id": "dk33mw",
+   "titolo": "Junior Customer Care Representative (L.68/99)",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/45484473-f8e0-4457-983e-ae0ddadbfec1"
+  },
+  {
+   "n": 236,
+   "id": "1rvi6i0",
+   "titolo": "Contabile Middle Fondi Alternative",
+   "azienda": "Objectway",
+   "url": "https://jobs.eu.lever.co/objectway/bc3ffe2a-8ca9-4567-9488-c5670eb43929"
+  },
+  {
+   "n": 237,
+   "id": "y3czm0",
+   "titolo": "Promoter Pet food San Martino Siccomario",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8358747-promoter-pet-food-san-martino-siccomario"
+  },
+  {
+   "n": 238,
+   "id": "6v68xt",
+   "titolo": "Promoter Pet Food Lissone",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8352109-promoter-pet-food-lissone"
+  },
+  {
+   "n": 239,
+   "id": "a0291v",
+   "titolo": "Promoter Pet food Zola Pedrosa",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8351340-promoter-pet-food-zola-pedrosa"
+  },
+  {
+   "n": 240,
+   "id": "mx39jt",
+   "titolo": "Senior Accountant",
+   "azienda": "Octopus Energy Italia",
+   "url": "https://jobs.lever.co/octoenergy/c1e549d5-cb3e-41ef-87c5-a2838309c1d0"
+  },
+  {
+   "n": 241,
+   "id": "1hnpnxi",
+   "titolo": "Head of Marketing",
+   "azienda": "Enpal",
+   "url": "https://jobs.ashbyhq.com/enpal/864f3f44-48c2-4bf1-9cd2-a0069c8efab7"
+  },
+  {
+   "n": 242,
+   "id": "1159kvt",
+   "titolo": "Merchandiser elettronica Cammarata",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8310499-merchandiser-elettronica-cammarata"
+  },
+  {
+   "n": 243,
+   "id": "4li46q",
+   "titolo": "Addetto/a al magazzino",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8293114-addetto-a-al-magazzino"
+  },
+  {
+   "n": 244,
+   "id": "14xt0ks",
+   "titolo": "Stage Addetta/o alla Vendita",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8290786-stage-addetta-o-alla-vendita"
+  },
+  {
+   "n": 245,
+   "id": "w9oumw",
+   "titolo": "Head of Accounting",
+   "azienda": "Obicà Mozzarella Bar",
+   "url": "https://obicamozzarellabar.teamtailor.com/jobs/8292560-head-of-accounting"
+  },
+  {
+   "n": 246,
+   "id": "kpq9s7",
+   "titolo": "Addetto/a Vendita",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8278557-addetto-a-vendita"
+  },
+  {
+   "n": 247,
+   "id": "1ld2n98",
+   "titolo": "Addetto/a al magazzino",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8259084-addetto-a-al-magazzino"
+  },
+  {
+   "n": 248,
+   "id": "1ftmltd",
+   "titolo": "Promoter Pet Food UDINE",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8231325-promoter-pet-food-udine"
+  },
+  {
+   "n": 249,
+   "id": "1l3w6r6",
+   "titolo": "Promoter Pet Food - Misano Adriatico",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8231681-promoter-pet-food-misano-adriatico"
+  },
+  {
+   "n": 250,
+   "id": "v474fp",
+   "titolo": "Promoter Pet Food - Buccinasco",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8231662-promoter-pet-food-buccinasco"
+  },
+  {
+   "n": 251,
+   "id": "658x5g",
+   "titolo": "Promoter Pet Food Cagliari",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8231303-promoter-pet-food-cagliari"
+  },
+  {
+   "n": 252,
+   "id": "15kzd48",
+   "titolo": "Auditor Settore Beauty - ALSENO ( PC)",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8228224-auditor-settore-beauty-alseno-pc"
+  },
+  {
+   "n": 253,
+   "id": "169q3dq",
+   "titolo": "Addetto/a Vendita - Comfort Tiburtina",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8212957-addetto-a-vendita-comfort-tiburtina"
+  },
+  {
+   "n": 254,
+   "id": "1n5k6sa",
+   "titolo": "Stage addetta/o alla Vendita e all'Accoglienza Cliente",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8206117-stage-addetta-o-alla-vendita-e-all-accoglienza-cliente"
+  },
+  {
+   "n": 255,
+   "id": "19ccr8r",
+   "titolo": "Jr Cloud Engineer",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8197628-jr-cloud-engineer"
+  },
+  {
+   "n": 256,
+   "id": "58dj10",
+   "titolo": "Jr Database Administrator",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8197272-jr-database-administrator"
+  },
+  {
+   "n": 257,
+   "id": "1h07fuh",
+   "titolo": "People Operations Specialist",
+   "azienda": "Octopus Energy Italia",
+   "url": "https://jobs.lever.co/octoenergy/643bf1a9-f777-4402-aac1-c6ad0f4bcb47"
+  },
+  {
+   "n": 258,
+   "id": "6rcacu",
+   "titolo": "Promoter Informatico TRENTO",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8183209-promoter-informatico-trento"
+  },
+  {
+   "n": 259,
+   "id": "hpw7n0",
+   "titolo": "Promoter Pet food Appiano Gentile",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8180253-promoter-pet-food-appiano-gentile"
+  },
+  {
+   "n": 260,
+   "id": "fjttmg",
+   "titolo": "Data Architect – Databricks",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8162836-data-architect-databricks"
+  },
+  {
+   "n": 261,
+   "id": "1mc4lfn",
+   "titolo": "Merchandiser elettronica",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8156637-merchandiser-elettronica"
+  },
+  {
+   "n": 262,
+   "id": "1lqapxr",
+   "titolo": "Merchandiser elettronica",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8156358-merchandiser-elettronica"
+  },
+  {
+   "n": 263,
+   "id": "h71vl2",
+   "titolo": "Merchandiser elettronica",
+   "azienda": "Target Italia",
+   "url": "https://targetitalia.teamtailor.com/jobs/8156135-merchandiser-elettronica"
+  },
+  {
+   "n": 264,
+   "id": "1733cfs",
+   "titolo": "Manager Vendite - TORINO",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8110492-manager-vendite-torino"
+  },
+  {
+   "n": 265,
+   "id": "1s256fg",
+   "titolo": "Promoter PETFOOD - GENOVA",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8107081-promoter-petfood-genova"
+  },
+  {
+   "n": 266,
+   "id": "18ovewa",
+   "titolo": "Junior Sales Executive",
+   "azienda": "InterSystems",
+   "url": "https://job-boards.greenhouse.io/intersystems/jobs/7812887003"
+  },
+  {
+   "n": 267,
+   "id": "hjhlxg",
+   "titolo": "Junior Customer Care Representative",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/72246089-bf9d-4ff2-a54d-75ace4594856"
+  },
+  {
+   "n": 268,
+   "id": "1n82ty0",
+   "titolo": "Venditore/Venditrice - Reparto Illuminazione",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/8096674-venditore-venditrice-reparto-illuminazione"
+  },
+  {
+   "n": 269,
+   "id": "scxm92",
+   "titolo": "Sales Advisor",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8095040-sales-advisor"
+  },
+  {
+   "n": 270,
+   "id": "16wqcvy",
+   "titolo": "Growth Engineer (Milan)",
+   "azienda": "Eight Sleep",
+   "url": "https://jobs.ashbyhq.com/eightsleep/da0f9483-e9a5-4fb9-8867-1da6d03bf90c"
+  },
+  {
+   "n": 271,
+   "id": "1kua8x1",
+   "titolo": "SQL Database Administrator",
+   "azienda": "Var Group",
+   "url": "https://www.careers.vargroup.com/jobs/8033135-sql-database-administrator"
+  },
+  {
+   "n": 272,
+   "id": "p130l4",
+   "titolo": "Capo Settore Commercio",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/8030762-capo-settore-commercio"
+  },
+  {
+   "n": 273,
+   "id": "rksed",
+   "titolo": "Promoter Pet Food Padova",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8019215-promoter-pet-food-padova"
+  },
+  {
+   "n": 274,
+   "id": "r62y4z",
+   "titolo": "Promoter Pet food Galliate",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8019303-promoter-pet-food-galliate"
+  },
+  {
+   "n": 275,
+   "id": "apnjwh",
+   "titolo": "Promoter Pet food Castelletto",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/8019280-promoter-pet-food-castelletto"
+  },
+  {
+   "n": 276,
+   "id": "bwwgiu",
+   "titolo": "Account Director",
+   "azienda": "RTB House",
+   "url": "https://job-boards.eu.greenhouse.io/rtbhouse/jobs/4906366101"
+  },
+  {
+   "n": 277,
+   "id": "nfwf0v",
+   "titolo": "Data Scientist",
+   "azienda": "Prima",
+   "url": "https://jobs.eu.lever.co/prima/1b650a6c-4649-43f4-854b-a3decfb9a006"
+  },
+  {
+   "n": 278,
+   "id": "bfxho3",
+   "titolo": "Math, Physics & Engineering Graduates",
+   "azienda": "Prima",
+   "url": "https://jobs.eu.lever.co/prima/d341a739-5627-4eec-9680-1812cf2fa9f9"
+  },
+  {
+   "n": 279,
+   "id": "ox3ejn",
+   "titolo": "Quantitative Analyst (Math, Physics & Engineering degrees)",
+   "azienda": "Prima",
+   "url": "https://jobs.eu.lever.co/prima/35172e3e-2472-45c3-86c9-b0dd86fb2bf7"
+  },
+  {
+   "n": 280,
+   "id": "n74qwc",
+   "titolo": "Market Development Partner - Welfare (L.68/99)",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/64c940b5-4dc6-4e3b-a26b-28ec7c2af0ab"
+  },
+  {
+   "n": 281,
+   "id": "1d6iguy",
+   "titolo": "Manager Vendite",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/7941928-manager-vendite"
+  },
+  {
+   "n": 282,
+   "id": "pqkrf0",
+   "titolo": "Allieva/o Capo Settore 🎓 - Italia",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/7934836-allieva-o-capo-settore-italia"
+  },
+  {
+   "n": 283,
+   "id": "y6l8mt",
+   "titolo": "Allieva/o Capo Settore con esperienza⭐- Italia",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/7934827-allieva-o-capo-settore-con-esperienza-italia"
+  },
+  {
+   "n": 284,
+   "id": "186nsyw",
+   "titolo": "Addetto/a al magazzino",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/7933341-addetto-a-al-magazzino"
+  },
+  {
+   "n": 285,
+   "id": "15s4n4g",
+   "titolo": "Manager Vendite - Solbiate Arno (VA)",
+   "azienda": "Leroy Merlin",
+   "url": "https://lavoro.leroymerlin.it/jobs/7930904-manager-vendite-solbiate-arno-va"
+  },
+  {
+   "n": 286,
+   "id": "18ml76g",
+   "titolo": "Inside Business Developer B2B - Milano",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/5ee73f71-9077-47bd-9674-d9b94c7f8808"
+  },
+  {
+   "n": 287,
+   "id": "fe2x",
+   "titolo": "MONTATORE/ASSEMBLATORE",
+   "azienda": "Colnago",
+   "url": "https://colnago-ernesto-e-c-srl.breezy.hr/p/36605821964e01-montatore-assemblatore"
+  },
+  {
+   "n": 288,
+   "id": "zz69ji",
+   "titolo": "Senior Account Executive, Corporate Welfare",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/8f8cc48c-a4cd-42d3-83a7-e664e2af7186"
+  },
+  {
+   "n": 289,
+   "id": "vx10ty",
+   "titolo": "Promoter Pet food Venezia",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7846746-promoter-pet-food-venezia"
+  },
+  {
+   "n": 290,
+   "id": "tpgdlt",
+   "titolo": "Promoter Pet food Torri di Quartesolo",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7846904-promoter-pet-food-torri-di-quartesolo"
+  },
+  {
+   "n": 291,
+   "id": "vll9p0",
+   "titolo": "Promoter Pet food Vicenza",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7846769-promoter-pet-food-vicenza"
+  },
+  {
+   "n": 292,
+   "id": "9u5z3q",
+   "titolo": "Sales Development Representative - Welfare, Napoli",
+   "azienda": "Satispay",
+   "url": "https://jobs.ashbyhq.com/satispay/f4949d38-65a1-43e6-9c8d-bc93dd333d1e"
+  },
+  {
+   "n": 293,
+   "id": "i8wctm",
+   "titolo": "Promoter Pet food Gallarate",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7755727-promoter-pet-food-gallarate"
+  },
+  {
+   "n": 294,
+   "id": "lwzd31",
+   "titolo": "Promoter Pet food Opera",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7755564-promoter-pet-food-opera"
+  },
+  {
+   "n": 295,
+   "id": "12svuca",
+   "titolo": "Promoter Pet food Varese",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7755717-promoter-pet-food-varese"
+  },
+  {
+   "n": 296,
+   "id": "2qf9j2",
+   "titolo": "Promoter Pet food Montecchio Maggiore",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7755660-promoter-pet-food-montecchio-maggiore"
+  },
+  {
+   "n": 297,
+   "id": "1v9j6v9",
+   "titolo": "Promoter Pet food Trezzano S/Naviglio",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7755624-promoter-pet-food-trezzano-s-naviglio"
+  },
+  {
+   "n": 298,
+   "id": "npphnz",
+   "titolo": "Promoter Pet food Abbiategrasso",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7755617-promoter-pet-food-abbiategrasso"
+  },
+  {
+   "n": 299,
+   "id": "qu28vt",
+   "titolo": "Promoter Pet food Vigevano",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7755515-promoter-pet-food-vigevano"
+  },
+  {
+   "n": 300,
+   "id": "1wlxq7",
+   "titolo": "Promoter Pet food Firenze",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7688024-promoter-pet-food-firenze"
+  },
+  {
+   "n": 301,
+   "id": "11i50u3",
+   "titolo": "Promoter Pet food Rozzano",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7688100-promoter-pet-food-rozzano"
+  },
+  {
+   "n": 302,
+   "id": "1iw6xd0",
+   "titolo": "Promoter Pet Food Milano Certosa",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7667713-promoter-pet-food-milano-certosa"
+  },
+  {
+   "n": 303,
+   "id": "1qb2jhw",
+   "titolo": "Promoter Pet Food Monza",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7667737-promoter-pet-food-monza"
+  },
+  {
+   "n": 304,
+   "id": "1hh4h9i",
+   "titolo": "Promoter PETFOOD - OSNAGO",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7571835-promoter-petfood-osnago"
+  },
+  {
+   "n": 305,
+   "id": "zn62p4",
+   "titolo": "Promoter PETFOOD - COMO",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7571811-promoter-petfood-como"
+  },
+  {
+   "n": 306,
+   "id": "29y76y",
+   "titolo": "Promoter PET FOOD - ROMA",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7545754-promoter-pet-food-roma"
+  },
+  {
+   "n": 307,
+   "id": "1g31cmi",
+   "titolo": "Inside Sales | Energia Rinnovabile | Sede a Milano (m/f/d)",
+   "azienda": "Enpal",
+   "url": "https://jobs.ashbyhq.com/enpal/dab972c5-93c3-4923-8995-d5bf551e3d72"
+  },
+  {
+   "n": 308,
+   "id": "qq7t0v",
+   "titolo": "Promoter PETFOOD - VINCI",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7510244-promoter-petfood-vinci"
+  },
+  {
+   "n": 309,
+   "id": "1tt8sx3",
+   "titolo": "Promoter PETFOOD ROVERETO",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7508209-promoter-petfood-rovereto"
+  },
+  {
+   "n": 310,
+   "id": "c4fdws",
+   "titolo": "Promoter PETFOOD SAN DONA' DI PIAVE",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7459657-promoter-petfood-san-dona-di-piave"
+  },
+  {
+   "n": 311,
+   "id": "j086wj",
+   "titolo": "Promoter PETFOOD - SANTA MARIA DI SALA",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7437199-promoter-petfood-santa-maria-di-sala"
+  },
+  {
+   "n": 312,
+   "id": "3rbhvs",
+   "titolo": "DORA Governance & TPRM Specialist",
+   "azienda": "Capco",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7731268"
+  },
+  {
+   "n": 313,
+   "id": "18dnvz8",
+   "titolo": "ICT Risk Analyst",
+   "azienda": "Capco",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7731298"
+  },
+  {
+   "n": 314,
+   "id": "c0x8zh",
+   "titolo": "Promoter PETFOOD - SAN GIULIANO MILANESE",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7356880-promoter-petfood-san-giuliano-milanese"
+  },
+  {
+   "n": 315,
+   "id": "1nw2ao6",
+   "titolo": "Promoter PETFOOD CITTADELLA (PD)",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7356883-promoter-petfood-cittadella-pd"
+  },
+  {
+   "n": 316,
+   "id": "ra4soy",
+   "titolo": "Promoter PETFOOD - SAN GIOVANNI LUPATOTO (VR)",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7337056-promoter-petfood-san-giovanni-lupatoto-vr"
+  },
+  {
+   "n": 317,
+   "id": "19jgmmh",
+   "titolo": "Promoter PETFOOD - LEGNAGO (VR)",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7337025-promoter-petfood-legnago-vr"
+  },
+  {
+   "n": 318,
+   "id": "43a77a",
+   "titolo": "Promoter PETFOOD - LONATO DEL GARDA (BS)",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7307884-promoter-petfood-lonato-del-garda-bs"
+  },
+  {
+   "n": 319,
+   "id": "14mjets",
+   "titolo": "Promoter PETFOOD - LONATE POZZOLO (VA)",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7289403-promoter-petfood-lonate-pozzolo-va"
+  },
+  {
+   "n": 320,
+   "id": "15123ss",
+   "titolo": "Promoter PETFOOD CAMPOSAMPIERO (PD)",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7288924-promoter-petfood-camposampiero-pd"
+  },
+  {
+   "n": 321,
+   "id": "1tggak",
+   "titolo": "Promoter settore PETFOOD BOLZANO",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7288647-promoter-settore-petfood-bolzano"
+  },
+  {
+   "n": 322,
+   "id": "19f9ow5",
+   "titolo": "Customer Success Specialist",
+   "azienda": "Agile Lab",
+   "url": "https://careers.agilelab.it/jobs/7257373-customer-success-specialist"
+  },
+  {
+   "n": 323,
+   "id": "3tndpr",
+   "titolo": "Customer Success Manager",
+   "azienda": "Agile Lab",
+   "url": "https://careers.agilelab.it/jobs/7212163-customer-success-manager"
+  },
+  {
+   "n": 324,
+   "id": "1g3d5se",
+   "titolo": "Business Consultant",
+   "azienda": "Lipari Consulting",
+   "url": "https://lipariconsulting.teamtailor.com/jobs/7152566-business-consultant"
+  },
+  {
+   "n": 325,
+   "id": "1hf9e4u",
+   "titolo": "Junior Business Consultant",
+   "azienda": "Lipari Consulting",
+   "url": "https://lipariconsulting.teamtailor.com/jobs/7124015-junior-business-consultant"
+  },
+  {
+   "n": 326,
+   "id": "3mi22l",
+   "titolo": "Promoter settore Informatico - MANTOVA",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/7081143-promoter-settore-informatico-mantova"
+  },
+  {
+   "n": 327,
+   "id": "1344jdg",
+   "titolo": "ICT Project Manager",
+   "azienda": "Objectway",
+   "url": "https://jobs.eu.lever.co/objectway/f3f6f666-b858-4c3e-a306-861b51c4efb7"
+  },
+  {
+   "n": 328,
+   "id": "1ku7uqj",
+   "titolo": "Promoter settore Informatico Venezia",
+   "azienda": "Praesidium",
+   "url": "https://praesidium.teamtailor.com/jobs/6865029-promoter-settore-informatico-venezia"
+  },
+  {
+   "n": 329,
+   "id": "j3x1vf",
+   "titolo": "Talent Acquisition Partner",
+   "azienda": "Prima",
+   "url": "https://jobs.eu.lever.co/prima/a4a516bf-3bfe-4e59-96e3-60d877736a70"
+  },
+  {
+   "n": 330,
+   "id": "kc1gdh",
+   "titolo": "Capo Settore Supply Chain",
+   "azienda": "Brico Center",
+   "url": "https://lavoraconnoi.bricocenter.it/jobs/6146157-capo-settore-supply-chain"
+  },
+  {
+   "n": 331,
+   "id": "15pya2q",
+   "titolo": "Senior Data Engineer",
+   "azienda": "Nearform",
+   "url": "https://job-boards.greenhouse.io/nearform/jobs/6536162003"
+  },
+  {
+   "n": 332,
+   "id": "1q0vt50",
+   "titolo": "Project Manager - Insurance",
+   "azienda": "Capco",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/6528877"
+  },
+  {
+   "n": 333,
+   "id": "wofic3",
+   "titolo": "Claims Handler - Riservato iscritti ART.1 L. 68/99",
+   "azienda": "Prima",
+   "url": "https://jobs.eu.lever.co/prima/42e96432-b766-4cc8-9576-4837822e70fa"
+  },
+  {
+   "n": 334,
+   "id": "1bxw4jv",
+   "titolo": "Liquidatore Sinistri - Riservato iscritti ART.1 L. 68/99",
+   "azienda": "Prima",
+   "url": "https://jobs.eu.lever.co/prima/f9f596ff-91f8-4185-8e2c-2f9a7d04049d"
+  },
+  {
+   "n": 335,
+   "id": "9kbhk7",
+   "titolo": "Junior Claims Handler - Academy",
+   "azienda": "Prima",
+   "url": "https://jobs.eu.lever.co/prima/0cb63ae3-9dde-4c19-97ae-695da9f9a306"
+  },
+  {
+   "n": 336,
+   "id": "1lug6cv",
+   "titolo": "Claims Handler",
+   "azienda": "Prima",
+   "url": "https://jobs.eu.lever.co/prima/69f53091-2c7c-4ec1-9d4b-4e0e3cd5fd1a"
+  },
+  {
+   "n": 337,
+   "id": "6ibxvs",
+   "titolo": "Project Manager - Financial Services",
+   "azienda": "Capco",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/5886850"
+  },
+  {
+   "n": 338,
+   "id": "1g1c8y0",
+   "titolo": "Generative AI Engineer",
+   "azienda": "Capco",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/5884293"
+  }
+ ]
+}
