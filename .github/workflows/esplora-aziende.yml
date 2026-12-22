@@ -56,7 +56,7 @@ jobs:
             esplora) node scripts/esplora-aziende.mjs "$ELENCO" "$QUALI" "$PAGINE" ;;
             ricontrollo-tos) node scripts/ricontrollo-tos.mjs "$ELENCO" "$QUALI" 100 ;;
             cc-candidati) node scripts/cc-candidati.mjs 80 > /tmp/cand.txt; mkdir -p privato/cc; grep '^CAND\|^FINE' /tmp/cand.txt > privato/cc/candidati-$(date -u +%F).txt; tail -1 /tmp/cand.txt ;;
-            prova-sospesi) node scripts/prova-sospesi.mjs ;;
+            prova-sospesi) node scripts/prova-sospesi.mjs $([ "$QUALI" = sospesi ] || printf -- '--fonti %s' "$QUALI") ;;
             pause-robots) node scripts/pause-robots.mjs ;;
             prova-lettori) SALVA_PAGINE=privato/prove/pagine node scripts/prova-lettori.mjs "$ELENCO" "$QUALI" ;;
           esac

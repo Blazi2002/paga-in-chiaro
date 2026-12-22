@@ -63,6 +63,7 @@ function diverseAnnue(campo, scritto) {
 // Le mensilità e le ore non sono sempre dette: 13 o 14 mesi, 2.080 ore (40 a settimana) o 13 mesi da 168.
 function stessaPaga(x, y) {
   if (!x.periodo || !y.periodo || x.periodo === y.periodo) return false;
+  if (x.tipo === 'netto' || y.tipo === 'netto') return false; // 8 € l'ora e "1.300 € netti": non sono la stessa cosa
   const FATT = { anno: [1], mese: [13, 14], ora: [2080, 13 * 168] };
   if (!FATT[x.periodo] || !FATT[y.periodo]) return false;
   const [xd, xa] = [x.da ?? x.a, x.a ?? x.da]; const [yd, ya] = [y.da ?? y.a, y.a ?? y.da];
@@ -97,11 +98,11 @@ const BASE_DOPO = /^\s*(?:€|eur\b|euro)?\s*(?:\)|,)?\s*(?:lord[ia]|gross|annu[
 //  2) "fino a" riguarda un'altra voce ("RAL 26.000 €. Bonus variabile fino a 7.000 €", "up to 2 remote days");
 //  3) campo e testo dicono la stessa paga con periodi diversi (11,5–12 € l'ora e RAL 25.000).
 // Resta sospeso tutto ciò che comprende il variabile o si contraddice.
-const VAR = String.raw`(?:variabil|variable|bonus|provvig|commission|mbo\b|incentiv|premi(?:o|ante))`;
+const VAR = String.raw`(?:variabil|variable|bonus|provvig|commission|mbo\b|incentiv|premi(?:o|ante)|\bprime\b|\bboni\b)`;
 // parola da paga fissa attaccata alla cifra
 const FISSO_SUBITO = /(?:\bral\b|r\.a\.l\.?|\bfiss[oa]\b|\bbase\b|\bbase salary(?: range)?|retribuzione (?:annua lorda|lorda annua|annuale lorda)|(?:annual gross|gross annual|gross) salary)\s*(?:\(ral\)|(?:indicativa|iniziale|base|annua|lorda|range|intervallo|minim[ao])\s*)*\s*(?:is|è|:|di|da|tra|fra|compres[ao] tra|between|from|starting from|a partire da|\s)*\s*(?:€|eur\b|euro\b|i\b)?\s*$/i;
 // "+ provvigioni", "oltre a componente variabile", "plus tout bonus", "zuzüglich eines Bonus" subito dopo la cifra
-const PIU_VARIABILE = new RegExp(String.raw`^\s*(?:(?:€|eur|euro|k|lord[ie]|annu[aei]|gross|all'anno|per year|ral)\b\s*|€\s*|\s)*,?\s*(?:commisurat[oa][^,+.;]{0,45}?)?(?:\+|\bpi[uù]\b|\bplus\b|\boltre a(?:d|l|lla|lle|i|gli)?\b|\ben plus\b|\bzuz[uü]glich\b|\bin addition to\b|\bcon (?:un )?sistema premiante\b|\be una parte\b)[^.;\n]{0,45}?${VAR}`, 'i');
+const PIU_VARIABILE = new RegExp(String.raw`^\s*(?:(?:€|eur|euro|k|lord[ie]|annu[aei]|gross|all'anno|per year|ral)\b\s*|€\s*|\s)*,?\s*(?:commisurat[oa][^,+.;]{0,45}?)?(?:\+|\bpi[uù]\b|\bplus\b|\boltre a(?:d|l|lla|lle|i|gli)?\b|\ben plus\b|\bzuz[uü]glich\b|\bzzgl\b\.?|\bin addition to\b|\bcon (?:un )?sistema premiante\b|\be una parte\b)[^.;\n]{0,45}?${VAR}`, 'i');
 const ESCLUSO_PRIMA = new RegExp(String.raw`(?:exclusive of|excluding|esclus[oaie])\b[^.;\n]{0,90}${VAR}[^.;\n]{0,70}$`, 'i');
 const DENTRO_DOPO = new RegExp(String.raw`^[^.;\n]{0,45}(?:comprensiv\w*|inclus\w*|including|compres[oaie]|di cui|of which)[^.;\n]{0,40}${VAR}`, 'i');
 const TOTALE_PRIMA = /(?:\bOTE\b|on[- ]target|\btotal[ei]?\b|complessiv\w*|\bpackage\b|\bpacchetto\b|\bglobale\b|comprensiv\w*|inclus\w*|including)[^.;\n]{0,80}$/i;
@@ -155,7 +156,7 @@ function esitoPosto(testo, p, ral) {
   if (fino) return { sospeso: `"${fino.toLowerCase()}" vicino alla cifra` };
   // "importo variabile in base alle ore": non è un extra, è la paga che cambia con l'orario
   const attornoExtra = attorno.replace(/(?:importo|retribuzione|compenso|orario) variabile|variabil[ei] in base (?:a|al|alle|agli)\b/gi, ' ');
-  if (aParte && (sempre || EXTRA.test(attornoExtra))) return { extra: true };
+  if (aParte && (sempre || EXTRA.test(attornoExtra) || PIU_VARIABILE.test(testo.slice(p.end, p.end + 130)))) return { extra: true };
   if (!EXTRA.test(attornoExtra)) return null;
   // "Total compensation 50.000 (incl. bonus)": il totale sta prima della cifra o subito dopo
   // "Pacchetto retributivo: RAL 35.000 €, più bonus": la cifra è dichiarata RAL, il pacchetto è il titolo della sezione

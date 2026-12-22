@@ -1,0 +1,777 @@
+{
+ "nota": "74 titoli a bassa confidenza, etichettati leggendo titolo, azienda e competenze prima di vedere la risposta del modello (22/12).",
+ "annunci": [
+  {
+   "id": "vdv6d8",
+   "titolo": "Officer Prevenzione e Promozione Salute",
+   "azienda": "Croce Rossa Italiana",
+   "giusti": [
+    "Sanità e assistenza"
+   ],
+   "ai": "Sanità e assistenza"
+  },
+  {
+   "id": "raleh8",
+   "titolo": "Founder's Associate Intern (Strategic Operations)",
+   "azienda": "S2E",
+   "giusti": [
+    "Consulenza e progetti",
+    "Vendite e business",
+    "Altro"
+   ],
+   "ai": "Consulenza e progetti"
+  },
+  {
+   "id": "v49kz2",
+   "titolo": "Partner Operations Intern",
+   "azienda": "S2E",
+   "giusti": [
+    "Vendite e business",
+    "Consulenza e progetti",
+    "Altro"
+   ],
+   "ai": "Consulenza e progetti"
+  },
+  {
+   "id": "1ionf9k",
+   "titolo": "Specialista Area Staff - Categorie Protette (L. 68/99)",
+   "azienda": "Terna",
+   "giusti": [
+    "HR, legale e uffici",
+    "Altro"
+   ],
+   "ai": "HR, legale e uffici"
+  },
+  {
+   "id": "1rfjo3o",
+   "titolo": "Senior Application Engineer",
+   "azienda": "CNH",
+   "giusti": [
+    "Ingegneria e R&D",
+    "Tech e IT"
+   ],
+   "ai": "Tech e IT"
+  },
+  {
+   "id": "1rdmc4o",
+   "titolo": "INTELIGENCIA EMPRESARIAL Y PRECIOS",
+   "azienda": "CNH",
+   "giusti": [
+    "Vendite e business",
+    "Tech e IT",
+    "Finanza e amministrazione"
+   ],
+   "ai": "Tech e IT"
+  },
+  {
+   "id": "1urj6v4",
+   "titolo": "BUSINESS INTELLIGENCE E PRICING",
+   "azienda": "CNH",
+   "giusti": [
+    "Vendite e business",
+    "Tech e IT",
+    "Finanza e amministrazione"
+   ],
+   "ai": "Tech e IT"
+  },
+  {
+   "id": "1isiqq8",
+   "titolo": "INTELLIGENCE D'AFFAIRES ET TARIFICATION",
+   "azienda": "CNH",
+   "giusti": [
+    "Vendite e business",
+    "Tech e IT",
+    "Finanza e amministrazione"
+   ],
+   "ai": "Tech e IT"
+  },
+  {
+   "id": "bq1q38",
+   "titolo": "BUSINESS INTELLIGENCE & PRICING",
+   "azienda": "CNH",
+   "giusti": [
+    "Vendite e business",
+    "Tech e IT",
+    "Finanza e amministrazione"
+   ],
+   "ai": "Tech e IT"
+  },
+  {
+   "id": "3ymfns",
+   "titolo": "Senior Systems Engineer",
+   "azienda": "CNH",
+   "giusti": [
+    "Ingegneria e R&D",
+    "Tech e IT"
+   ],
+   "ai": "Ingegneria e R&D"
+  },
+  {
+   "id": "1fow3yc",
+   "titolo": "International Manufacturing Capability & Workforce Manager",
+   "azienda": "D-Orbit",
+   "giusti": [
+    "Produzione e operai",
+    "Ingegneria e R&D",
+    "HR, legale e uffici",
+    "Logistica e magazzino"
+   ],
+   "ai": "Produzione e operai"
+  },
+  {
+   "id": "5gqe2w",
+   "titolo": "MARKET STEERING – SOST. MATERNITA'",
+   "azienda": "Ducati",
+   "giusti": [
+    "Marketing e design",
+    "Vendite e business"
+   ],
+   "ai": "Vendite e business"
+  },
+  {
+   "id": "1m33ld0",
+   "titolo": "Junior Retail Operations Specialist",
+   "azienda": "OVS",
+   "giusti": [
+    "Negozi e supermercati",
+    "Vendite e business"
+   ],
+   "ai": "Negozi e supermercati"
+  },
+  {
+   "id": "1xy51bk",
+   "titolo": "Junior Security (Stage curricolare)",
+   "azienda": "OVS",
+   "giusti": [
+    "Tech e IT",
+    "Altro"
+   ],
+   "ai": "Pulizie e servizi"
+  },
+  {
+   "id": "1j6akse",
+   "titolo": "Showroom Assistant (Stage curriculare)",
+   "azienda": "OVS",
+   "giusti": [
+    "Vendite e business",
+    "Marketing e design",
+    "Negozi e supermercati"
+   ],
+   "ai": "Marketing e design"
+  },
+  {
+   "id": "1g4h6d0",
+   "titolo": "OVS Internship Program",
+   "azienda": "OVS",
+   "giusti": [
+    "Altro",
+    "Negozi e supermercati"
+   ],
+   "ai": "Altro"
+  },
+  {
+   "id": "mb140o",
+   "titolo": "Modellista",
+   "azienda": "OVS",
+   "giusti": [
+    "Marketing e design",
+    "Ingegneria e R&D",
+    "Produzione e operai"
+   ],
+   "ai": "Marketing e design"
+  },
+  {
+   "id": "zup1ys",
+   "titolo": "Search and Evaluation Manager",
+   "azienda": "Recordati",
+   "giusti": [
+    "Vendite e business",
+    "Ingegneria e R&D",
+    "Consulenza e progetti"
+   ],
+   "ai": "Consulenza e progetti"
+  },
+  {
+   "id": "6ttzmc",
+   "titolo": "Junior After Sales Specialist",
+   "azienda": "Ali Professional",
+   "giusti": [
+    "Assistenza clienti",
+    "Vendite e business",
+    "Tecnici ed edilizia"
+   ],
+   "ai": "Tecnici ed edilizia"
+  },
+  {
+   "id": "anfxlc",
+   "titolo": "Junior Proposal Specialist - Deal Activation Area",
+   "azienda": "EY",
+   "giusti": [
+    "Vendite e business",
+    "Consulenza e progetti"
+   ],
+   "ai": "Vendite e business"
+  },
+  {
+   "id": "1kcnut8",
+   "titolo": "Junior Pianificazione e Coordinamento - IT e Security",
+   "azienda": "Cassa Centrale Banca",
+   "giusti": [
+    "Consulenza e progetti",
+    "Tech e IT"
+   ],
+   "ai": "Tech e IT"
+  },
+  {
+   "id": "aktt0g",
+   "titolo": "Expert Commercial Italy",
+   "azienda": "Webuild",
+   "giusti": [
+    "Vendite e business"
+   ],
+   "ai": "Vendite e business"
+  },
+  {
+   "id": "1332bhu",
+   "titolo": "ADDETTI/E INVENTARIO - CITTA' DI CASTELLO",
+   "azienda": "Synergie",
+   "giusti": [
+    "Logistica e magazzino",
+    "Negozi e supermercati"
+   ],
+   "ai": "Negozi e supermercati"
+  },
+  {
+   "id": "142b2mq",
+   "titolo": "ADDETTI/E INVENTARIO - SANSEPOLCRO",
+   "azienda": "Synergie",
+   "giusti": [
+    "Logistica e magazzino",
+    "Negozi e supermercati"
+   ],
+   "ai": "Negozi e supermercati"
+  },
+  {
+   "id": "5r4ujw",
+   "titolo": "Bottega dei Mestieri",
+   "azienda": "Tod's",
+   "giusti": [
+    "Produzione e operai",
+    "Altro"
+   ],
+   "ai": "Produzione e operai"
+  },
+  {
+   "id": "frki66",
+   "titolo": "Addetto/a Documentazione e Manualistica",
+   "azienda": "IMA",
+   "giusti": [
+    "Ingegneria e R&D"
+   ],
+   "ai": "Ingegneria e R&D"
+  },
+  {
+   "id": "alfdj4",
+   "titolo": "Documentation and Manuals Specialist",
+   "azienda": "IMA",
+   "giusti": [
+    "Ingegneria e R&D"
+   ],
+   "ai": "Ingegneria e R&D"
+  },
+  {
+   "id": "1fa08c6",
+   "titolo": "Tax & Law - Candidatura Spontanea Stage & Entry Level 1",
+   "azienda": "EY",
+   "giusti": [
+    "Finanza e amministrazione",
+    "HR, legale e uffici"
+   ],
+   "ai": "Altro"
+  },
+  {
+   "id": "9kf40a",
+   "titolo": "Specialist di Sala Operativa Territoriale-Colle di Tenda (Piemonte)_CON FRANCESE _TEMPO DETERMINATO",
+   "azienda": "Anas",
+   "giusti": [
+    "Tecnici ed edilizia",
+    "Logistica e magazzino",
+    "Altro"
+   ],
+   "ai": "Logistica e magazzino"
+  },
+  {
+   "id": "1skdpug",
+   "titolo": "International Prequalification Manager.",
+   "azienda": "Webuild",
+   "giusti": [
+    "Vendite e business",
+    "Consulenza e progetti"
+   ],
+   "ai": "Vendite e business"
+  },
+  {
+   "id": "7x3osw",
+   "titolo": "Digital Product Data Management Internship",
+   "azienda": "EssilorLuxottica",
+   "giusti": [
+    "Tech e IT",
+    "Ingegneria e R&D",
+    "Marketing e design"
+   ],
+   "ai": "Marketing e design"
+  },
+  {
+   "id": "cvcz88",
+   "titolo": "AI Transformation Manager",
+   "azienda": "Satispay",
+   "giusti": [
+    "Tech e IT",
+    "Consulenza e progetti"
+   ],
+   "ai": "Consulenza e progetti"
+  },
+  {
+   "id": "1tepmsk",
+   "titolo": "Patient Experience Intern",
+   "azienda": "Humanitas",
+   "giusti": [
+    "Sanità e assistenza",
+    "Assistenza clienti",
+    "Marketing e design"
+   ],
+   "ai": "Altro"
+  },
+  {
+   "id": "gsxbu8",
+   "titolo": "Proposal Manager",
+   "azienda": "Webuild",
+   "giusti": [
+    "Vendite e business",
+    "Consulenza e progetti"
+   ],
+   "ai": "Vendite e business"
+  },
+  {
+   "id": "196uimp",
+   "titolo": "Digital Energy Specialist",
+   "azienda": "Octopus Energy Italia",
+   "giusti": [
+    "Assistenza clienti",
+    "Vendite e business"
+   ],
+   "ai": "Vendite e business"
+  },
+  {
+   "id": "l52ea0",
+   "titolo": "Projects Development Manager",
+   "azienda": "Humanitas",
+   "giusti": [
+    "Consulenza e progetti",
+    "Sanità e assistenza",
+    "Vendite e business"
+   ],
+   "ai": "Consulenza e progetti"
+  },
+  {
+   "id": "e6y4wy",
+   "titolo": "Planning Analyst - Bid Services",
+   "azienda": "Webuild",
+   "giusti": [
+    "Vendite e business",
+    "Consulenza e progetti",
+    "Finanza e amministrazione"
+   ],
+   "ai": "Consulenza e progetti"
+  },
+  {
+   "id": "8lwh8u",
+   "titolo": "People Data & AI Transformation - Roma/Milano",
+   "azienda": "EY",
+   "giusti": [
+    "Consulenza e progetti",
+    "Tech e IT",
+    "HR, legale e uffici"
+   ],
+   "ai": "Consulenza e progetti"
+  },
+  {
+   "id": "1uhz9mm",
+   "titolo": "ICT Risk & Governance Senior Manager - Digital Risk",
+   "azienda": "EY",
+   "giusti": [
+    "Tech e IT",
+    "Consulenza e progetti",
+    "Finanza e amministrazione"
+   ],
+   "ai": "Finanza e amministrazione"
+  },
+  {
+   "id": "7y66s8",
+   "titolo": "Stage, Product Steward",
+   "azienda": "Alfasigma",
+   "giusti": [
+    "Ingegneria e R&D",
+    "Sanità e assistenza"
+   ],
+   "ai": "Ingegneria e R&D"
+  },
+  {
+   "id": "1vkem4o",
+   "titolo": "Associate, Production Support",
+   "azienda": "Alfasigma",
+   "giusti": [
+    "Produzione e operai",
+    "Ingegneria e R&D"
+   ],
+   "ai": "Produzione e operai"
+  },
+  {
+   "id": "1adcc1v",
+   "titolo": "Multi Site Manager",
+   "azienda": "Deliveroo",
+   "giusti": [
+    "Vendite e business",
+    "Negozi e supermercati",
+    "Logistica e magazzino"
+   ],
+   "ai": "Logistica e magazzino"
+  },
+  {
+   "id": "1qb9191",
+   "titolo": "Responsabile Tecnico di Area - Lombardia",
+   "azienda": "Brico Center",
+   "giusti": [
+    "Tecnici ed edilizia",
+    "Negozi e supermercati"
+   ],
+   "ai": "Tecnici ed edilizia"
+  },
+  {
+   "id": "j7pzoc",
+   "titolo": "Customer Support & Operations Engineer",
+   "azienda": "Mainstreaming",
+   "giusti": [
+    "Assistenza clienti",
+    "Tech e IT"
+   ],
+   "ai": "Tech e IT"
+  },
+  {
+   "id": "ufub8k",
+   "titolo": "Profili Tecnici_CATEGORIE PROTETTE ex Art. 18 L.68/99",
+   "azienda": "Anas",
+   "giusti": [
+    "Tecnici ed edilizia",
+    "Ingegneria e R&D"
+   ],
+   "ai": "Altro"
+  },
+  {
+   "id": "9dz68c",
+   "titolo": "Design Admin Internship",
+   "azienda": "EssilorLuxottica",
+   "giusti": [
+    "Marketing e design",
+    "HR, legale e uffici"
+   ],
+   "ai": "Marketing e design"
+  },
+  {
+   "id": "1rxcbv6",
+   "titolo": "Sr. Associate, Production Support",
+   "azienda": "Alfasigma",
+   "giusti": [
+    "Produzione e operai",
+    "Ingegneria e R&D"
+   ],
+   "ai": "Produzione e operai"
+  },
+  {
+   "id": "pox2k8",
+   "titolo": "SENIOR PLANNER",
+   "azienda": "Webuild",
+   "giusti": [
+    "Consulenza e progetti",
+    "Ingegneria e R&D",
+    "Tecnici ed edilizia"
+   ],
+   "ai": "Consulenza e progetti"
+  },
+  {
+   "id": "162hjkp",
+   "titolo": "Tenders & Project Specialist",
+   "azienda": "FAAC Technologies",
+   "giusti": [
+    "Vendite e business",
+    "Consulenza e progetti"
+   ],
+   "ai": "Vendite e business"
+  },
+  {
+   "id": "5k56a0",
+   "titolo": "Risk Analytics & Data Science Senior Consultant - Risk Consulting",
+   "azienda": "EY",
+   "giusti": [
+    "Tech e IT",
+    "Finanza e amministrazione",
+    "Consulenza e progetti"
+   ],
+   "ai": "Consulenza e progetti"
+  },
+  {
+   "id": "318dw8",
+   "titolo": "Operations sustainability Internship",
+   "azienda": "EssilorLuxottica",
+   "giusti": [
+    "Logistica e magazzino",
+    "Ingegneria e R&D",
+    "Consulenza e progetti"
+   ],
+   "ai": "Ingegneria e R&D"
+  },
+  {
+   "id": "1qb1jro",
+   "titolo": "Financial Services - Candidatura Spontanea Stage & Entry Level",
+   "azienda": "EY",
+   "giusti": [
+    "Finanza e amministrazione",
+    "Consulenza e progetti"
+   ],
+   "ai": "Altro"
+  },
+  {
+   "id": "1i3lf20",
+   "titolo": "RSM Space Allocation Specialist",
+   "azienda": "EssilorLuxottica",
+   "giusti": [
+    "Negozi e supermercati",
+    "Marketing e design",
+    "Vendite e business"
+   ],
+   "ai": "Negozi e supermercati"
+  },
+  {
+   "id": "f4tbx8",
+   "titolo": "Product Development Specialist (Woman)",
+   "azienda": "Dolce & Gabbana",
+   "giusti": [
+    "Marketing e design",
+    "Ingegneria e R&D"
+   ],
+   "ai": "Ingegneria e R&D"
+  },
+  {
+   "id": "vngp6d",
+   "titolo": "Site Search & Acquisition Specialist",
+   "azienda": "INWIT",
+   "giusti": [
+    "Tecnici ed edilizia",
+    "Vendite e business",
+    "HR, legale e uffici"
+   ],
+   "ai": "Vendite e business"
+  },
+  {
+   "id": "hnsaqx",
+   "titolo": "Operations Director",
+   "azienda": "Octopus Energy Italia",
+   "giusti": [
+    "Altro",
+    "Assistenza clienti",
+    "Vendite e business",
+    "Consulenza e progetti"
+   ],
+   "ai": "Altro"
+  },
+  {
+   "id": "as3whe",
+   "titolo": "Fleet Service Performance Specialist",
+   "azienda": "Unipol",
+   "giusti": [
+    "Logistica e magazzino",
+    "Assistenza clienti",
+    "Finanza e amministrazione"
+   ],
+   "ai": "Logistica e magazzino"
+  },
+  {
+   "id": "1h71ppm",
+   "titolo": "Fleet Service Authority Specialist",
+   "azienda": "Unipol",
+   "giusti": [
+    "Logistica e magazzino",
+    "Assistenza clienti",
+    "Finanza e amministrazione"
+   ],
+   "ai": "Logistica e magazzino"
+  },
+  {
+   "id": "1n16cpi",
+   "titolo": "Fleet Allocation & BI Specialist",
+   "azienda": "Unipol",
+   "giusti": [
+    "Logistica e magazzino",
+    "Tech e IT",
+    "Finanza e amministrazione"
+   ],
+   "ai": "Tech e IT"
+  },
+  {
+   "id": "2nrrrh",
+   "titolo": "Revenue Operations Specialist",
+   "azienda": "Sibill",
+   "giusti": [
+    "Vendite e business",
+    "Finanza e amministrazione"
+   ],
+   "ai": "Vendite e business"
+  },
+  {
+   "id": "kiwrv4",
+   "titolo": "Network Service Manager (Bologna) - UnipolService",
+   "azienda": "Unipol",
+   "giusti": [
+    "Logistica e magazzino",
+    "Assistenza clienti",
+    "Vendite e business",
+    "Consulenza e progetti"
+   ],
+   "ai": "Finanza e amministrazione"
+  },
+  {
+   "id": "1mq9jom",
+   "titolo": "Responsabile Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "giusti": [
+    "Sanità e assistenza",
+    "HR, legale e uffici"
+   ],
+   "ai": "Sanità e assistenza"
+  },
+  {
+   "id": "1mfld0m",
+   "titolo": "OPERATIONS & BUSINESS PROCESS MANAGER",
+   "azienda": "Studio Santagostino",
+   "giusti": [
+    "Consulenza e progetti"
+   ],
+   "ai": "Consulenza e progetti"
+  },
+  {
+   "id": "oa9g5h",
+   "titolo": "IT Senior Real Estate Transactions Manager, EU Real Estate",
+   "azienda": "Amazon",
+   "giusti": [
+    "HR, legale e uffici",
+    "Finanza e amministrazione",
+    "Tecnici ed edilizia",
+    "Logistica e magazzino"
+   ],
+   "ai": "Altro"
+  },
+  {
+   "id": "1w2eqka",
+   "titolo": "Installation, Commissioning & Product Quality Coordinator",
+   "azienda": "Schnell Group",
+   "giusti": [
+    "Tecnici ed edilizia",
+    "Ingegneria e R&D"
+   ],
+   "ai": "Ingegneria e R&D"
+  },
+  {
+   "id": "n4vbeg",
+   "titolo": "Stage Assistente Site Manager - Sesto San Giovanni",
+   "azienda": "Apleona Italy",
+   "giusti": [
+    "Tecnici ed edilizia",
+    "Pulizie e servizi"
+   ],
+   "ai": "HR, legale e uffici"
+  },
+  {
+   "id": "s82s33",
+   "titolo": "Data Centre Facility Manager (Engineering Operations)",
+   "azienda": "Amazon",
+   "giusti": [
+    "Tecnici ed edilizia",
+    "Ingegneria e R&D"
+   ],
+   "ai": "HR, legale e uffici"
+  },
+  {
+   "id": "vabewl",
+   "titolo": "Contract Renegotiation",
+   "azienda": "INWIT",
+   "giusti": [
+    "HR, legale e uffici",
+    "Vendite e business",
+    "Finanza e amministrazione"
+   ],
+   "ai": "HR, legale e uffici"
+  },
+  {
+   "id": "u7t36d",
+   "titolo": "Energy Specialist",
+   "azienda": "Octopus Energy Italia",
+   "giusti": [
+    "Assistenza clienti",
+    "Vendite e business"
+   ],
+   "ai": "Vendite e business"
+  },
+  {
+   "id": "1u3posw",
+   "titolo": "ICT Compliance Specialist",
+   "azienda": "Unipol",
+   "giusti": [
+    "Tech e IT",
+    "HR, legale e uffici",
+    "Finanza e amministrazione"
+   ],
+   "ai": "Tech e IT"
+  },
+  {
+   "id": "tiiuk2",
+   "titolo": "Senior Technical Success Manager",
+   "azienda": "Agile Lab",
+   "giusti": [
+    "Tech e IT",
+    "Assistenza clienti",
+    "Consulenza e progetti"
+   ],
+   "ai": "Tech e IT"
+  },
+  {
+   "id": "1xeb4up",
+   "titolo": "STAGE CURRICULARE",
+   "azienda": "AGSM AIM",
+   "giusti": [
+    "Altro"
+   ],
+   "ai": "Altro"
+  },
+  {
+   "id": "unrjaa",
+   "titolo": "Ground Operations Manager Ref.GOM_2026",
+   "azienda": "OHB Italia",
+   "giusti": [
+    "Ingegneria e R&D"
+   ],
+   "ai": "Ingegneria e R&D"
+  },
+  {
+   "id": "1sxqpwz",
+   "titolo": "Technical Planner (categorie protette)",
+   "azienda": "Var Group",
+   "giusti": [
+    "Tecnici ed edilizia",
+    "Ingegneria e R&D",
+    "Tech e IT",
+    "Assistenza clienti"
+   ],
+   "ai": "Tech e IT"
+  }
+ ]
+}

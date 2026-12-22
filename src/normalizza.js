@@ -119,6 +119,7 @@ export function campoLordo(g, r, a) {
   return 'non indicato';
 }
 
+const LUOGO_ESTERO = /\bLuogo di lavoro\s*:\s*(?:Spagna|Francia|Germania|Portogallo|Svizzera|Austria|Regno Unito|Belgio|Paesi Bassi|Grecia|Croazia|Slovenia|Serbia|Romania|Polonia|Cina|India|Stati Uniti|Messico|Brasile|Emirati Arabi Uniti)\s*(?:,|\n|$)/;
 export function normalizza(grezzo) {
   // il testo può arrivare dalla cache con entità HTML non ancora decodificate
   const g = { ...grezzo, titolo: grezzo.titolo && titoloDaSegnaposto(entita(String(grezzo.titolo)), grezzo.url) };
@@ -130,6 +131,8 @@ export function normalizza(grezzo) {
   if (!inItalia(g.luogo) && !remoto) return { scarto: 'fuori Italia' };
   // il titolo dice che il posto è all'estero anche se l'ATS lo mette "in Italy": "Spain (Remote)", "Zona Suroeste España"
   if (titoloEstero(g.titolo)) return { scarto: 'fuori Italia (lo dice il titolo)' };
+  // il sito mette tutti gli annunci "in Italia", ma la scheda dice "Luogo di lavoro: Spagna, Catalogna" (OVS, 22/12)
+  if (LUOGO_ESTERO.test(testo)) return { scarto: 'fuori Italia' };
   // nomi di città italiane che sono anche città estere (Nicosia, Cipro): servono altri indizi d'Italia
   if (/^\s*nicosia\s*$/i.test(String(g.luogo || '')) && !/ital|sicilia|enna/i.test(testo.slice(0, 3000))) return { scarto: 'fuori Italia' };
   // gruppo escluso per conflitto di interessi: nome, titolo, indirizzo (Intervieweb ospita anche lui), luogo e tutto il testo

@@ -96,6 +96,8 @@ test('sospesi, caso 1: fisso scritto e variabile a parte → si pubblica il fiss
     'range retributivo lordo indicativo da € 50.000 a € 60.000, commisurato all\'esperienza maturata e una parte variabile del 30%',
     'range retributivo indicativo compreso € 25.000 – € 35.000 + variabile e benefit aziendali',
     'Le salaire annuel pour ce poste est de 39 000,00 € à 47 000,00 € EUR, plus tout bonus applicable',
+    'Le salaire annuel pour ce poste est de 55 000 à 65 000 EUR, plus toute prime applicable',
+    'Das Jahresgehalt liegt zwischen 60.000,00 € und 92.000,00 € zzgl. etwaiger Boni',
     'Das Jahresgehalt für diese Position beträgt 55.000 - 65.000 EUR zuzüglich eines etwaigen Bonus',
     'Salary Package: - Annual Gross Salary: 43.000 Eur – 55.000 Eur - Performance Bonus: An additional MBO bonus',
   ]) { const r = dalTesto(t); assert.equal(r?.extra, true, t); assert.equal(r?.sospeso, undefined, t); }
@@ -124,6 +126,7 @@ test('sospesi, caso 3: campo e testo con periodi diversi ma stessa paga', () => 
   assert.equal(c('RAL di 25.000 euro', { da: 11.5, a: 12, periodo: 'ora' })?.sospeso, undefined);
   assert.equal(c('Retribuzione lorda mensile: € 1.689,63 su 14 mensilità', { da: 23000, a: 25000, periodo: 'anno' })?.sospeso, undefined);
   // non tornano: restano sospesi
+  assert.ok(c('Retribuzione a partire da 1300€ netti al mese', { da: 8, a: 8, periodo: 'ora' })?.sospeso);
   assert.ok(c('- RAL: 24.000/28.000 €, commisurata all\'esperienza', { da: 1300, a: 1300, periodo: 'mese' })?.sospeso);
   assert.ok(c('RAL: 27k - 30k', { da: 1600, a: 1900, periodo: 'mese' })?.sospeso);
   assert.ok(c('Retribuzione mensile lorda: da 1595 a 1656 euro', { da: 1560, a: 1560, periodo: 'mese' })?.sospeso);

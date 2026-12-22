@@ -1,1 +1,1 @@
-{"nota": "Minimi dei test (test/cricchetto.test.js): numero di test e di controlli assert in test/*.test.js. Si alzano quando si aggiungono test, non si abbassano mai (regola del 21/12/2026).", "test": 262, "assert": 1030}
+{"nota": "Minimi dei test (test/cricchetto.test.js): numero di test e di controlli assert in test/*.test.js. Si alzano quando si aggiungono test, non si abbassano mai (regola del 21/12/2026).", "test": 263, "assert": 1033}
