@@ -214,6 +214,9 @@ test('PA: errori del secondo controllo alla cieca del 22/12', () => {
   assert.equal(annuncioDaBando(bando({ 'Data chiusura candidature': '31 Luglio 2029 23:59' }), '2026-12-22').annuncio.pubblico.scade, '2029-07-31');
   assert.equal(annuncioDaBando(bando({ 'Data chiusura candidature': '18 Novembre 2926 23:59' }), '2026-12-22').annuncio.pubblico.scade, null);
   assert.equal(areaDelBando('locali', '“ISTRUTTORE DIRETTIVO TECNICO” AREA DEI FUNZIONARI EQ').area, 'funzionari');
-  const a = conc({}, 'N. 4 OPERATORI SOCIO SANITARI AREA DEGLI OPERATORI ESPERTI A TEMPO DETERMINATO', 'il trattamento economico a tempo pieno è di € 21.945,59 annui lordi, oltre alla tredicesima');
+  const a = conc({}, 'CONCORSO PER N. 4 OPERATORI SOCIO SANITARI AREA DEGLI OPERATORI ESPERTI A TEMPO DETERMINATO', 'il trattamento economico a tempo pieno è di € 21.945,59 annui lordi, oltre alla tredicesima');
   assert.deepEqual([a.ral.da, a.pubblico.cifra, a.pubblico.senzaTredicesima], [21945, 'bando', true]);
+  // la stessa cifra in un bando per istruttori è di un'altra area: si usa la tabella
+  const i = conc({}, 'CONCORSO PER N. 1 POSTO DI ISTRUTTORE TECNICO A TEMPO PIENO E DETERMINATO', 'il trattamento economico a tempo pieno è di € 21.945,59 annui lordi, oltre alla tredicesima');
+  assert.deepEqual([i.ral.da, i.pubblico.cifra], [26255, 'tabella']);
 });

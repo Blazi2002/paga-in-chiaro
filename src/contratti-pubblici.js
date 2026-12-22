@@ -22,8 +22,10 @@ export function pagaDaTabella(contratto, area, oggi = new Date().toISOString().s
 
 // La cifra scritta dall'ente è uno stipendio base di tabella? 'senza tredicesima', 'con tredicesima' o null.
 // Si guardano tutte le colonne, anche quelle dell'anno dopo: molti enti scrivono già i valori del 2027 (22/12).
-export function voceDiTabella(cifra, quota = 1) {
-  for (const c of Object.values(CONTRATTI_PUBBLICI)) for (const v of Object.values(c.aree).flat()) {
+// Con "solo" = { contratto, area } vale soltanto lo stipendio di quell'area.
+export function voceDiTabella(cifra, quota = 1, solo = null) {
+  const voci = solo ? [CONTRATTI_PUBBLICI[solo.contratto]].filter(Boolean).map((c) => [c, c.aree[solo.area] || []]) : Object.values(CONTRATTI_PUBBLICI).map((c) => [c, Object.values(c.aree).flat()]);
+  for (const [c, aree] of voci) for (const v of aree) {
     const senza = c.conTredicesima ? v * 12 / 13 : v; const con = c.conTredicesima ? v : v * 13 / 12;
     if (Math.abs(cifra - senza * quota) <= 2) return 'senza tredicesima';
     if (Math.abs(cifra - con * quota) <= 2) return 'con tredicesima';
@@ -33,5 +35,5 @@ export function voceDiTabella(cifra, quota = 1) {
 
 // Si alza quando cambiano le tabelle o le regole di src/pa.js: il giro della notte rilegge tutti i bandi.
 // La data finale fa cambiare versione da sola quando scatta una colonna nuova (1° gennaio 2027).
-export const versionePa = (oggi) => `2026-12-22.1/${[...new Set(Object.values(CONTRATTI_PUBBLICI).flatMap((c) => c.dal))].filter((d) => d <= oggi).sort().pop()}`;
+export const versionePa = (oggi) => `2026-12-22.2/${[...new Set(Object.values(CONTRATTI_PUBBLICI).flatMap((c) => c.dal))].filter((d) => d <= oggi).sort().pop()}`;
 export const VERSIONE_PA = versionePa(new Date().toISOString().slice(0, 10));

@@ -312,10 +312,10 @@ export function settoreDelBando(ruolo) {
 export const oraBando = (t) => { const m = String(t || '').match(/(\d{1,2}):(\d{2})/); return m && !((m[1] === '23' && m[2] >= '30') || (m[1] === '00' && m[2] === '00')) ? `${m[1].padStart(2, '0')}:${m[2]}` : null; };
 export { concorsoScaduto, adessoRoma } from './scadenza-concorsi.js';
 
-// "il trattamento economico a tempo pieno è di € 21.945,59 annui lordi": vale come cifra dell'ente solo se è uno stipendio base di tabella,
+// "il trattamento economico a tempo pieno è di € 21.945,59 annui lordi": vale come cifra dell'ente solo se è lo stipendio base di quell'area,
 // altrimenti può essere un massimo o comprendere voci accessorie
-function cifraNelTesto(t, quota) {
-  for (const m of String(t).matchAll(/(?:trattamento economico|stipendio|retribu\w+)[^€]{0,120}?€\s*(\d{2}\.\d{3})(?:,\d{2})?/gi)) { const n = Number(m[1].replace('.', '')); if (voceDiTabella(n, quota)) return n; }
+function cifraNelTesto(t, quota, a) {
+  for (const m of String(t).matchAll(/(?:trattamento economico|stipendio|retribu\w+)[^€]{0,120}?€\s*(\d{2}\.\d{3})(?:,\d{2})?/gi)) { const n = Number(m[1].replace('.', '')); if (voceDiTabella(n, quota, a)) return n; }
   return null;
 }
 
@@ -337,7 +337,7 @@ export function annuncioDaBando(b, oggi) {
   const t = piena && orario.quota ? { ...piena, min: Math.floor(piena.min * orario.quota) } : null;
   const min = cifraCampo(c['Corrispettivo minimo annuo']); const max = cifraCampo(c['Corrispettivo massimo annuo']);
   // sotto i 12.000 € (gettoni, compensi) o sopra i 200.000 il campo non è uno stipendio; un part-time può stare sotto
-  const scritta = !min && cifraNelTesto(tutto, orario.quota || 1);
+  const scritta = !min && certo && cifraNelTesto(tutto, orario.quota || 1, a);
   let daBando = scritta ? { da: scritta, a: null } : min && min >= (orario.partTime ? 6000 : 12000) && min <= 200000 ? { da: Math.floor(min), a: max && max >= min && max <= 200000 ? Math.floor(max) : null } : null;
   // posto part-time con la cifra del tempo pieno scritta nel bando: sarebbe più alta della paga vera
   if (daBando && orario.partTime && (!piena || daBando.da > piena.min * (orario.quota ?? 0) * 1.1)) daBando = null;
