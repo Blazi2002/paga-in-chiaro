@@ -1,0 +1,53 @@
+{
+ "nota": "Condizioni d'uso, robots.txt e pagine di prova: inPA, Gazzetta Ufficiale, Istat, Banca d'Italia",
+ "pagine": [
+  {
+   "nome": "inpa-note-legali",
+   "url": "https://www.inpa.gov.it/note-legali/"
+  },
+  {
+   "nome": "inpa-privacy",
+   "url": "https://www.inpa.gov.it/privacy-policy/"
+  },
+  {
+   "nome": "inpa-bandi",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/"
+  },
+  {
+   "nome": "inpa-sitemap",
+   "url": "https://www.inpa.gov.it/sitemap.xml"
+  },
+  {
+   "nome": "inpa-dettaglio",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3c60eb2"
+  },
+  {
+   "nome": "gu-home",
+   "url": "https://www.gazzettaufficiale.it/"
+  },
+  {
+   "nome": "gu-faq",
+   "url": "https://www.gazzettaufficiale.it/caricaHtml?nomeTiles=faq"
+  },
+  {
+   "nome": "gu-note-legali",
+   "url": "https://www.gazzettaufficiale.it/caricaHtml?nomeTiles=noteLegali"
+  },
+  {
+   "nome": "gu-concorsi-30giorni",
+   "url": "https://www.gazzettaufficiale.it/30giorni/concorsi"
+  },
+  {
+   "nome": "istat-lavora",
+   "url": "https://www.istat.it/informazioni-sullistituto/lavora-con-noi/"
+  },
+  {
+   "nome": "bancaditalia-note",
+   "url": "https://www.bancaditalia.it/footer/copyright/index.html"
+  },
+  {
+   "nome": "bancaditalia-lavora",
+   "url": "https://www.bancaditalia.it/chi-siamo/lavorare-bi/informazioni-concorsi/index.html"
+  }
+ ]
+}
