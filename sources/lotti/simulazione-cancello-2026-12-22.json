@@ -1,0 +1,46 @@
+{
+ "nota": "Rilettura delle fonti con un dubbio nella simulazione del cancello (22/12, sera): i campi della pagina non sono nella copia locale.",
+ "letture": [
+  {
+   "nome": "Avio",
+   "ats": "inrecruiting",
+   "slug": "avio"
+  },
+  {
+   "nome": "Leroy Merlin",
+   "ats": "teamtailor",
+   "url": "https://lavoro.leroymerlin.it"
+  },
+  {
+   "nome": "Var Group",
+   "ats": "teamtailor",
+   "url": "https://www.careers.vargroup.com"
+  },
+  {
+   "nome": "Agile Lab",
+   "ats": "teamtailor",
+   "url": "https://careers.agilelab.it"
+  },
+  {
+   "nome": "Axelera AI",
+   "ats": "ashby",
+   "slug": "axelera"
+  },
+  {
+   "nome": "Objectway",
+   "ats": "lever",
+   "slug": "objectway",
+   "eu": true
+  },
+  {
+   "nome": "Target Italia",
+   "ats": "teamtailor",
+   "slug": "targetitalia"
+  },
+  {
+   "nome": "FAAC Technologies",
+   "ats": "breezy",
+   "slug": "faac-group"
+  }
+ ]
+}

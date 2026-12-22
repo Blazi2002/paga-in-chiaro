@@ -104,3 +104,22 @@ test('fonte spenta (Randstad, Manpower): i suoi annunci escono dal set, gli erro
   const m = misura([], stato, { esclusi: e.annunci });
   for (const [ind, ids] of Object.entries(e.annunci)) for (const id of Object.keys(ids)) assert.ok(!(id in m.stato[ind]));
 });
+
+test('soglia = valore misurato più 2 annunci, senza residui di annunci usciti dal set (Christian, 22/12, 21:02)', async () => {
+  const { congela, consolida } = await import('../scripts/controlla-qualita.mjs');
+  // il 22/12 la soglia mostrata era 13,2% con 1 errore su 76: gli errori ammessi erano ancora quelli del set intero
+  assert.deepEqual(congela({ cifre: { a: { ok: false, contato: true }, b: { ok: true, contato: true } } }), {});
+  const esclusi = { cifre: { a: { ok: false }, b: { ok: true } } }; const f = congela(esclusi);
+  const nuove = { cifre: 0.05 };
+  assert.deepEqual(consolida(nuove, { cifre: { errori: 1, annunci: 76, tasso: 0.0132 } }, f, esclusi), ['cifre']);
+  assert.equal(nuove.cifre, 0.0132); assert.deepEqual(congela(esclusi), {});
+  const alto = { cifre: 0.01 }; assert.deepEqual(consolida(alto, { cifre: { errori: 1, annunci: 76, tasso: 0.0132 } }, { cifre: { annunci: 1, errori: 0 } }, { cifre: { c: { ok: true } } }), []); assert.equal(alto.cifre, 0.01); // non sale mai
+  // le soglie di stanotte: 1 errore in più segnala, 2 in più bloccano
+  const s = { cifre: 0.0132, settori: 0.0811, luoghi: 0.0335, modalita: 0 };
+  const r = (n) => ({ cifre: { errori: 1 + n, annunci: 76, tasso: (1 + n) / 76 }, settori: { errori: 37 + n, annunci: 456, tasso: (37 + n) / 456 }, luoghi: { errori: 8 + n, annunci: 239, tasso: (8 + n) / 239 }, modalita: { errori: n, annunci: 75, tasso: n / 75 } });
+  assert.deepEqual(decidi(s, r(0)).sopra, []); assert.deepEqual(decidi(s, r(0)).attenzione, []);
+  assert.deepEqual(decidi(s, r(1)).attenzione.sort(), ['cifre', 'luoghi', 'modalita', 'settori']);
+  assert.deepEqual(decidi(s, r(2)).sopra.sort(), ['cifre', 'luoghi', 'modalita', 'settori']);
+  const ora = JSON.parse(readFileSync('data/qualita/soglie.json', 'utf8')).soglie;
+  for (const [k, x] of Object.entries(s)) assert.ok(ora[k] <= x, `${k}: ${ora[k]}`);
+});

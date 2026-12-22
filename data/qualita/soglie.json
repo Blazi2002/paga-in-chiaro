@@ -1,10 +1,10 @@
 {
- "nota": "Soglie a cricchetto del cancello di qualità (scripts/controlla-qualita.mjs; regola di Christian del 21/12/2026, docs/decisioni-operative.md): tasso d'errore grezzo massimo sui set di riferimento alla cieca. Possono solo scendere: le scrive solo il giro notturno, al tasso misurato se è più basso; test/cricchetto.test.js blocca ogni aumento.",
+ "nota": "Soglie del cancello di qualità (scripts/controlla-qualita.mjs; regola di Christian del 21/12/2026). Dal 22/12 (21:02): tasso misurato nell'ultimo giro riuscito, sul set di riferimento di quel giro. Blocca da 2 annunci sbagliati in più. Possono solo scendere: le scrive il giro notturno; test/cricchetto.test.js blocca ogni aumento.",
  "aggiornate": "2026-12-22",
  "soglie": {
-  "cifre": 0.051,
-  "settori": 0.1094,
-  "luoghi": 0.0533,
+  "cifre": 0.0132,
+  "settori": 0.0811,
+  "luoghi": 0.0335,
   "modalita": 0,
   "contratto": 0.0187,
   "orario": 0.05

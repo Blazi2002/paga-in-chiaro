@@ -139,7 +139,8 @@ export function misura(annunci, statoPrima = {}, { impronte = {}, improntePrima 
 export const MARGINE = 2; // annunci sbagliati in più rispetto alla soglia per bloccare
 // congelati: per ogni indicatore, gli annunci esclusi dal set e quanti erano sbagliati nell'ultima misura
 export function congela(esclusi = {}) {
-  return Object.fromEntries(Object.entries(esclusi).map(([ind, ids]) => [ind, { annunci: Object.keys(ids).length, errori: Object.values(ids).filter((x) => !x.ok).length }]));
+  // "contato": usciti prima dell'ultima soglia, che è già il tasso sugli annunci rimasti (Christian, 22/12, 21:02)
+  return Object.fromEntries(Object.entries(esclusi).map(([ind, ids]) => { const v = Object.values(ids).filter((x) => !x.contato); return [ind, { annunci: v.length, errori: v.filter((x) => !x.ok).length }]; }).filter(([, f]) => f.annunci));
 }
 export function decidi(soglie, risultato, congelati = {}) {
   const sopra = []; const attenzione = []; const nuove = { ...soglie };
@@ -154,6 +155,16 @@ export function decidi(soglie, risultato, congelati = {}) {
     else nuove[ind] = Math.min(soglie[ind], f.annunci ? +((r.errori + f.errori) / (r.annunci + f.annunci)).toFixed(4) : r.tasso);
   }
   return { sopra, attenzione, nuove: sopra.length ? { ...soglie } : nuove };
+}
+
+// dopo un giro riuscito: per gli indicatori con annunci usciti dal set, la soglia passa al tasso sugli annunci rimasti, se è più basso
+export function consolida(nuove, risultato, congelati, esclusi) {
+  const fatte = [];
+  for (const [ind, r] of Object.entries(risultato)) {
+    if (!congelati[ind]?.annunci || r.tasso == null || r.tasso > nuove[ind]) continue;
+    nuove[ind] = r.tasso; for (const x of Object.values(esclusi[ind] || {})) x.contato = true; fatte.push(ind);
+  }
+  return fatte;
 }
 
 if (process.argv[1]?.endsWith('controlla-qualita.mjs')) {
@@ -202,6 +213,9 @@ if (process.argv[1]?.endsWith('controlla-qualita.mjs')) {
     process.exit(1);
   }
   if (!prova) {
+    // la soglia diventa il tasso misurato stanotte sul set di stanotte; gli annunci usciti dal set non contano più nei conti
+    const datiEsclusi = existsSync(FILE_ESCLUSI) ? leggi(FILE_ESCLUSI) : null;
+    if (datiEsclusi) { const cambiate = consolida(nuove, risultato, congelati, datiEsclusi.annunci); if (cambiate.length) writeFileSync(FILE_ESCLUSI, JSON.stringify(datiEsclusi, null, 1) + '\n'); }
     writeFileSync(FILE_SOGLIE, JSON.stringify({ nota: soglie.nota, aggiornate: jobs.aggiornato, soglie: nuove }, null, 1) + '\n');
     writeFileSync(FILE_STATO, JSON.stringify({ aggiornato: jobs.aggiornato, risultato, attenzione, esiti: stato, impronte: { ...(prima.impronte || {}), ...impronte }, cambiati }) + '\n');
     const storico = existsSync('data/qualita/storico.json') ? leggi('data/qualita/storico.json') : [];
