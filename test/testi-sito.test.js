@@ -124,6 +124,7 @@ test('dominio: il controllo di sola lettura dice il passo che manca', async () =
   assert.match(primo({ a: ['104.21.3.4'] }), /nuvola arancione/);
   assert.match(primo({ a: [...IP_PAGES, '62.149.128.40'] }), /solo i quattro/); // il vecchio record di Aruba rimasto
   assert.match(primo({ www: [] }), /www/);
+  assert.match(primo({ jolly: ['62.149.128.40'] }), /jolly/);
   assert.match(primo({ caa: ['0 issue "digicert.com"'] }), /CAA/);
   assert.match(primo({ sito: false }), /^3\. GitHub/);
   assert.match(primo({ httpsImposto: false }), /Enforce HTTPS/);

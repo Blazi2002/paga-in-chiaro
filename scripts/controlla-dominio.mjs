@@ -14,6 +14,7 @@ export function passiMancanti(d) {
   if (d.aaaa.some((x) => !/^2606:50c0:800[0-3]::153$/.test(x))) v.push(`2. c'è un record AAAA che non è di GitHub: ${d.aaaa.join(', ')}`);
   if (senzaPunto(d.www[0] || '') !== 'blazi2002.github.io') v.push(`2. www deve essere un CNAME verso blazi2002.github.io (ora: ${d.www.join(', ') || 'nessuno'})`);
   if (d.caa.length && !d.caa.some((x) => /letsencrypt\.org/.test(x))) v.push(`2. un record CAA impedisce il certificato di GitHub: ${d.caa.join(', ')}`);
+  if (d.jolly?.length) v.push('2. c\'è un record jolly (*): va tolto, GitHub lo sconsiglia anche con il dominio verificato');
   if (!v.length && !d.sito) v.push('3. GitHub non serve ancora il sito in HTTPS su questo dominio (Custom domain da impostare, o certificato in arrivo)');
   else if (!v.length && !d.httpsImposto) v.push('3. manca "Enforce HTTPS"');
   return v;
@@ -27,7 +28,7 @@ if (process.argv[1]?.endsWith('controlla-dominio.mjs')) {
     const j = await r.json(); if (j.Status) console.log(`   ${nome} ${tipo}: risposta ${{ 2: 'SERVFAIL', 3: 'NXDOMAIN (non esiste)' }[j.Status] || j.Status}`);
     return (j.Answer || []).filter((x) => x.type === TIPI[tipo]).map((x) => x.data);
   };
-  const d = { ns: await chiedi(host, 'NS'), a: await chiedi(host, 'A'), aaaa: await chiedi(host, 'AAAA'), www: await chiedi(`www.${host}`, 'CNAME'), wwwA: await chiedi(`www.${host}`, 'A'), txt: await chiedi(`_github-pages-challenge-Blazi2002.${host}`, 'TXT'), caa: await chiedi(host, 'CAA'), ds: await chiedi(host, 'DS'), mx: await chiedi(host, 'MX') };
+  const d = { ns: await chiedi(host, 'NS'), a: await chiedi(host, 'A'), aaaa: await chiedi(host, 'AAAA'), www: await chiedi(`www.${host}`, 'CNAME'), wwwA: await chiedi(`www.${host}`, 'A'), txt: await chiedi(`_github-pages-challenge-Blazi2002.${host}`, 'TXT'), caa: await chiedi(host, 'CAA'), ds: await chiedi(host, 'DS'), mx: await chiedi(host, 'MX'), jolly: await chiedi(`nome-a-caso-7391.${host}`, 'A') };
   // il valore della verifica non si stampa: il log è pubblico
   for (const [k, v] of Object.entries(d)) console.log(`${k.padEnd(5)} ${k === 'txt' ? (v.length ? 'presente' : '–') : v.join(', ') || '–'}`);
   const prova = async (u) => { try { const r = await fetch(u, { redirect: 'manual', headers: { 'user-agent': 'PagaInChiaroBot/1.0' }, signal: AbortSignal.timeout(20000) }); const t = r.status === 200 ? await r.text() : ''; return { stato: r.status, verso: r.headers.get('location') || '', sito: /Paga in chiaro/.test(t) }; } catch (e) { return { stato: `non risponde (${e.cause?.code || e.message})`, verso: '', sito: false }; } };
