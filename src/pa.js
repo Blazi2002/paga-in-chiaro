@@ -2,7 +2,8 @@
 import { htmlInTesto, categorieProtette } from './extract.js';
 import { comuneEsatto, trovaLuogo } from './geo.js';
 import { PROVINCE } from './geo-dati.js';
-import { pagaDaTabella } from './contratti-pubblici.js';
+import { pagaDaTabella, voceDiTabella } from './contratti-pubblici.js';
+import { trovaSettore } from './settori.js';
 
 // una pagina di bando di www.inpa.gov.it: titolo, descrizione e campi "Etichetta: valore"
 export function paginaInpa(html) {
@@ -73,6 +74,16 @@ function trovaContrattoEnte(ente, testo) {
   return null;
 }
 
+// La tabella vale solo se il contratto è certo: ente che applica sempre quel contratto, oppure contratto o area del contratto scritti nel bando.
+// IPAB, aziende di servizi, consorzi, parchi e ordini possono applicare contratti privati: lì senza una di quelle parole niente cifra.
+const ENTE_CERTO = {
+  locali: /\bcomune di\b|^comune\b|\bprovincia\b|^regione\b|\bregione (?!.*(?:azienda|agenzia))|città metropolitana|\bunion[ei] (?:di |dei |del|montana|comunale)|\bunione\b|roma capitale|camera di commercio|comunità montana/i,
+  centrali: /\bministero\b|agenzia delle (?:entrate|dogane)|\bINPS\b|\bINAIL\b|autorit[àa] di bacino distrettuale|parco nazionale/i,
+  sanita: /./, universita: /./, ricerca: /./,
+};
+const CONTRATTO_SCRITTO = /funzioni (?:locali|centrali)|area (?:degli |dei |delle )?(?:istruttori|operatori esperti|funzionari (?:e|ed) (?:dell['’ ]|della |delle )?(?:elevat|e\.?\s?q))|c\.?c\.?n\.?l\.?[^.\n]{0,40}(?:sanit|enti locali|autonomie)|professionisti della salute/i;
+export const contrattoCerto = (contratto, ente, testo) => Boolean(ENTE_CERTO[contratto]?.test(accenti(ente)) && !(contratto === 'sanita' && /fondazione|\bRSA\b|s\.?r\.?l|s\.?p\.?a\b/i.test(ente))) || CONTRATTO_SCRITTO.test(testo);
+
 const AREE = {
   locali: [['funzionari', /\bfunzionar[io]\b|elevata qualificazione|\bcat(?:egoria|\.)?\s*["“”']?D\d?\b|\bspecialist[ai]\b|\bistruttore direttivo\b/i], ['operatori esperti', /\boperator[ei] espert[io]\b|\bcat(?:egoria|\.)?\s*["“”']?B\d?\b|\bcollaborator[ei] (?:amministrativ|tecnic|professional)/i], ['istruttori', /\bistruttor[ei]\b|\bcat(?:egoria|\.)?\s*["“”']?C\d?\b|\bagent[ei] di polizia/i], ['operatori', /\barea (?:degli )?operatori\b|\bcat(?:egoria|\.)?\s*["“”']?A\d?\b/i]],
   centrali: [['elevate professionalità', /elevate professionalit/i], ['funzionari', /\bfunzionar[io]\b|\barea C\b|\bposizione economica C\d/i], ['assistenti', /\bassistent[ei]\b|\barea B\b|\bposizione economica B\d/i], ['operatori', /\barea (?:degli )?operatori\b/i]],
@@ -108,22 +119,25 @@ const RUOLO = [
 const MINUSCOLE = /^(?:di|a|da|in|con|su|per|tra|e|ed|o|od|del|della|dello|dei|degli|delle|al|alla|allo|ai|agli|alle|nel|nella|nei|negli|nelle|il|la|lo|i|gli|le|un|una)$/i;
 const SIGLE = /^(?:eq|e\.q\.|ced|oss|o\.s\.s\.|ict|it|cps|suap|urp|ata|lis|gis|sit|c\.p\.s\.|cter|pnrr|suape|ente|i{1,3}|iv|vi{0,3})$/i;
 export function frase(t) {
-  const urla = (t.match(/[A-ZÀÈÉÌÒÙ]/g) || []).length > (t.match(/[a-zàèéìòù]/g) || []).length;
-  const s = urla ? t.toLowerCase().split(' ').map((w) => (SIGLE.test(w) && !MINUSCOLE.test(w) ? w.toUpperCase() : w)).join(' ') : t;
+  // sempre "Funzionario amministrativo", mai "Funzionario Amministrativo" o "FUNZIONARIO": le sigle restano
+  const s = t.toLowerCase().replace(/(['’]) /g, '$1').split(' ').map((w) => (SIGLE.test(w) && !MINUSCOLE.test(w) ? w.toUpperCase() : w)).join(' ');
   return s.charAt(0).toUpperCase() + s.slice(1);
 }
+// il ruolo deve cominciare con un mestiere o un profilo: "riferimento", "la durata di 33 mesi" non lo sono
+const MESTIERE = /^(?:funzionar|istruttor|operator|operai|agent|assistent|infermier|dirigent|tecnic|collaborator|specialist|educator|ingegner|architett|autist|cuoc|aiuto|avvocat|medic|farmacist|psicolog|bibliotecar|agronom|insegnant|ausiliar|ostetric|fisioterapist|logopedist|dietist|tecnolog|ricercator|geometr|informatic|cantonier|necrofor|vigil|messo|giornalist|ragionier|esecutor|murator|elettricist|giardinier|marinai|animator|conduttor|coordinator|conservator|archivist|restaurator|addett|analist|programmator|energy|project|manutentor|idraulic|falegnam|usciere|portier|custod|centralinist|segretar|comandant|commissari|vice|responsabil|assistente|veterinari|biolog|chimic|fisic|geolog|statistic|economist|interpret|mediator|orientator|formator|docent|artier|parrucchier|barbier|podolog|igienist|ortottist|cps|c\.p\.s|oss\b|terapist|perit|disegnator|guardi|bidell|magazzinier|social|community|digital|data|capo|direttor|elevata professionalit)/i;
 const DI_AREA = { funzionari: 'Funzionario', istruttori: 'Istruttore', assistenti: 'Assistente', collaboratori: 'Collaboratore', 'operatori esperti': 'Operatore esperto', operatori: 'Operatore', 'elevate professionalità': 'Elevata professionalità', 'III livello': 'Ricercatore o tecnologo' };
 const DA_COMPLETARE = /^(?:tecnic[oi]|amministrativ[oi]|contabil[ei]|informatic[oi]|vigilanza|culturale|sociale)\b(?! (?:di|della|sanitari|ambiental|social|radiolog))/i;
 export function ruoloDelBando(titolo, descrizione = '', area = null) {
   for (const t of [accenti(titolo), accenti(String(descrizione).slice(0, 600))]) {
     const u = t.replace(/\s+/g, ' ');
     const med = u.match(/\bdirigent[ei]\s+(medic[oi]|veterinari[oi]|psicolog[oia]+|biolog[oi]|farmacist[ai]|chimic[oi]|fisic[oi]|odontoiatr[ai])\b(?:.{0,120}?\bdisciplina\s*(?:di\s+|:\s*|–\s*|-\s*)?["“]?([^"“”(,;.–-]{4,60}?)(?=\s*(?:["”(,;.–-]|$|\b(?:da|per|presso|a tempo|area|e contestual)\b)))?/i);
-    if (med) return frase(`Dirigente ${med[1].toLowerCase().replace(/i$/, 'o').replace(/farmacisto/, 'farmacista').replace(/odontoiatro/, 'odontoiatra')}`) + (med[2] ? ` – ${frase(med[2].trim()).toLowerCase()}` : '');
+    if (med) return frase(`Dirigente ${med[1].toLowerCase().replace(/i$/, 'o').replace(/farmacisto/, 'farmacista').replace(/odontoiatro/, 'odontoiatra')}`) + (med[2] ? ` – ${frase(med[2].trim()).toLowerCase().replace(/ o disciplina (?:equipollente|affine).*$/, '')}` : '');
     for (const re of RUOLO) {
       const m = u.match(re); if (!m) continue;
       if (/\barea (?:dei|degli|delle|di|professionale)?\s*$/i.test(u.slice(0, m.index + m[0].indexOf(m[1])))) continue;
       let r = m[1].replace(/\s+\d+ posti$|(?:\s+(?:di|da|a|per|in|con|e|del|dei|degli))+\s*$/gi, '').replace(/^(?:n\.?\s*\d+\s*|di |del |un[ao]? |"|“|’|')+/i, '').replace(/[\s–:,.-]+$/, '').trim();
-      if (r.length >= 5 && r.split(' ').length <= 10 && !/^(?:professional|personale|area|ruol|cui|unit|categoria|posto|elevata|lavoro|servizi)\w*\b/i.test(r)) {
+      r = r.replace(/_/g, ' ').replace(/ammn?is?trativ/gi, 'amministrativ').replace(/- /g, '-').replace(/^[«»"“”‘’']+/, '').replace(/ (?:a cui|cui|di cui|e l['’]altr\w*|da coprire|area (?:dei|degli|delle)|della citt[àa]|del comune|per il comune)(?: .*)?$/i, '').replace(/^specialista nei rapporti$/i, 'Specialista nei rapporti con i media').replace(/\/-\w+$/, '').replace(/ o disciplina (?:equipollente|affine).*$/i, '').trim();
+      if (r.length >= 5 && MESTIERE.test(r) && r.split(' ').length <= 10 && !/^(?:professional|personale|area|ruol|cui|unit|categoria|posto|elevata|lavoro|servizi)\w*\b/i.test(r)) {
         // "funzion.", "amm.vo": parola tagliata, si prova la regola dopo
         if (/\.$/.test(m[1]) || (r.length < 9 && u[m.index + m[0].length] === '.' && /\w/.test(u[m.index + m[0].length + 1] || ' '))) continue;
         if (DA_COMPLETARE.test(r) && DI_AREA[area]) r = `${DI_AREA[area]} ${r.toLowerCase()}`;
@@ -132,7 +146,7 @@ export function ruoloDelBando(titolo, descrizione = '', area = null) {
     }
   }
   const settore = accenti(`${titolo} ${descrizione}`).replace(/\s+/g, ' ').match(/\bsettore (?:professionale )?["“]?((?:amministrativ|tecnic|scientific|contabil|bibliotec|delle bibliotec|informatic)[^"“”,(.;–]{3,60}?)(?=\s*(?:["”,(.;–]|$|\b(?:con|per|a tempo|presso|di cui|da|dell)\b))/i);
-  return DI_AREA[area] ? DI_AREA[area] + (settore ? `, settore ${settore[1].toLowerCase().trim()}` : '') : null;
+  return DI_AREA[area] ? DI_AREA[area] + (settore ? `, settore ${settore[1].toLowerCase().replace(/ (?:di cui|e l['’]altr|selezione).*$/, '').trim()}` : '') : null;
 }
 
 const MESI = { gennaio: '01', febbraio: '02', marzo: '03', aprile: '04', maggio: '05', giugno: '06', luglio: '07', agosto: '08', settembre: '09', ottobre: '10', novembre: '11', dicembre: '12' };
@@ -156,28 +170,108 @@ export function luogoDelBando(ente, titolo, area) {
   return nazionale ? null : { comune: null, sigla: null, regione: REGIONI.find((r) => regioneNorm(r).split(' ')[0] === regioneNorm(regioni[0]).split(' ')[0]) || null };
 }
 
+// "Universita' degli Studi", "COMUNE DI MILANO", "Citta'", "Comune di X – Servizio risorse umane" → nome leggibile dell'ente
+const PICCOLE = /^(?:di|a|da|in|con|su|per|tra|e|ed|o|del|dello|della|dei|degli|delle|al|alla|allo|ai|agli|alle|nel|nella|sul|sulla)$/i;
+const SIGLE_ENTE = /^\(?(?:cnr|inaf|infn|ingv|ogs|inapp|crea|ats|asst|asl|ausl|aulss|ulss|asp|apsp|ipab|i\.p\.a\.b\.?|irccs|inps|inail|istat|aci|arpa|arpae|arpal|aou|aoor|ersu|a\.di\.s\.u\.r\.c\.|erdis|estar|a\.s\.c\.|asc|i{1,3}|iv|vi{0,3})\)?$/i;
+export function nomeEnte(t) {
+  let s = String(t || '').replace(/[‘’`´]/g, "'").replace(/_/g, ' ').replace(/\s+/g, ' ').trim()
+    .replace(/((?:universit|citt|comunit|autorit|societ|unit|qualit|libert)a)'/gi, (_, w) => w.slice(0, -1) + (w.endsWith('A') ? 'À' : 'à'))
+    .replace(/\b(dell|nell|sull|all|d|l)\s*'\s*/gi, "$1'");
+  s = s.replace(/^((?:comune|provincia) d[^–]*?) [–-] .*$/i, '$1');
+  const lettere = s.replace(/[^\p{L}]/gu, ''); const urla = lettere.replace(/[^\p{Lu}]/gu, '').length > lettere.length * 0.7;
+  const cap = (w) => w.replace(/^([("'\[]*)(\p{L})/u, (_, p, c) => p + c.toUpperCase()).replace(/([.-])(\p{L})/gu, (_, p, c) => p + c.toUpperCase()).replace(/^(D|L|Dell|Nell|Sull|All|Sant)'(\p{L})/u, (_, p, c) => `${p}'${c.toUpperCase()}`);
+  const parole = s.split(' ');
+  s = parole.map((w, i) => {
+    if (/^i$/i.test(w) && i && i < parole.length - 1) return 'i';
+    if (SIGLE_ENTE.test(w) && (urla || w === w.toUpperCase())) return w.toUpperCase();
+    if (PICCOLE.test(w) && i) return w.toLowerCase();
+    const x = urla ? cap(w.toLowerCase()) : w;
+    return i ? x.replace(/^(Dell|Nell|Sull|All|D|L)'(?=\p{Lu})/u, (m) => m.toLowerCase()) : x;
+  }).join(' ');
+  return (s.charAt(0).toUpperCase() + s.slice(1)).replace(/(^| )'([^']+)'(?= |$)/g, '$1$2').replace(/'/g, '’');
+}
+
+// Part-time: { partTime, quota }. La cifra della tabella è per 36 ore: per un part-time si riduce alle ore scritte,
+// altrimenti il "minimo" sarebbe più alto della paga vera. Senza ore scritte la quota è null e dalla tabella non esce nessuna cifra.
+export function orarioDelBando(titolo, descrizione = '') {
+  const PT = /\bpart[ -]?time\b|\bparzial[ei]\b/i; const PIENO = /\b(?:tempo )?pieno\b|\bfull[ -]?time\b|\b36 ore\b/i;
+  const t = accenti(titolo); const d = accenti(String(descrizione).slice(0, 1500));
+  const dove = PT.test(t) ? t : PIENO.test(t) ? '' : PT.test(d) ? d : '';
+  if (!dove) return { partTime: false, quota: 1 };
+  // posti pieni e parziali nello stesso bando, o "pieno/parziale": non sappiamo quale tocca
+  if (PIENO.test(dove)) return { partTime: false, quota: null };
+  const quote = [...dove.matchAll(/(\d{1,2})(?:[.,](\d{1,2}))?\s*(?:h\b|ore\b)|(\d{2})(?:[.,](\d{1,2}))?\s*%/gi)].map((m) => (m[1] ? Number(`${m[1]}.${m[2] || 0}`) / 36 : Number(`${m[3]}.${m[4] || 0}`) / 100)).filter((q) => q >= 0.2 && q < 1);
+  const unica = [...new Set(quote.map((q) => q.toFixed(2)))];
+  return { partTime: true, quota: unica.length && Math.max(...quote) - Math.min(...quote) < 0.02 ? Math.min(...quote) : null };
+}
+
+// Tempo determinato o indeterminato: dal titolo, se no dalle prime righe. Tutti e due nello stesso bando → non lo diciamo.
+export function contrattoDelBando(titolo, descrizione = '') {
+  for (const x of [titolo, String(descrizione).slice(0, 700)]) {
+    const t = accenti(x).replace(/trasform\w+[^.]{0,60}indeterminato/gi, ' ');
+    const ind = /\bindet(?:erminato|\b)|\bt\.?\s?i\.(?=\s|$)/i.test(t);
+    const det = /\bdeterminato\b|\btempo det\.|\bcontratto a termine\b|\bformazione e lavoro\b|\bart(?:\.|icolo)?\s*(?:110|90)\b/i.test(t);
+    if (ind && det) return null;
+    if (ind || det) return ind ? 'Indeterminato' : 'Determinato';
+  }
+  return null;
+}
+
+// Settore dei ruoli pubblici: i nomi dei profili ("istruttore", "collaboratore", "operatore esperto") sono dei contratti, non dei mestieri
+const SETTORI_PA = [
+  ['Sanità e assistenza', /medic[oi]|infermier|ostetric|fisioterap|logoped|sanitari|socio|assistent[ei] social|psicolog|educator|farmacist|radiolog|laboratorio biomedico|riabilitazione|veterinari|dietist|asilo nido|pedagogic|\bCPS\b/i],
+  ['Tech e IT', /informatic|programmator|\bCED\b|digital|sistemi|\bICT\b|\bdati\b|software/i],
+  ['HR, legale e uffici', /avvocat|legal|risorse umane|personale|segreteria|messi|\bmesso\b|archivist|bibliotec|demografic|protocollo/i],
+  ['Marketing e design', /comunicazione|giornalist|social media|ufficio stampa|promozione|turis/i],
+  ['Logistica e magazzino', /autist|conducent|conduttor|scuolabus|magazzin/i],
+  ['Ristorazione e turismo', /cuoc|cucina|mensa/i],
+  ['Finanza e amministrazione', /amministrativ|amministrazione|contabil|ragionier|economic|finanziari|tribut|gestionale/i],
+  ['Ingegneria e R&D', /ingegner|architett|ricercator|tecnolog|enti di ricerca|\bCTER\b|scientific|geolog|agronom|chimic|biolog|fisic|energy/i],
+  ['Tecnici ed edilizia', /tecnic|geometr|cantonier|manutent|elettricist|idraulic|murator|giardinier|ambiental|stradal/i],
+  ['Produzione e operai', /operai|fabbro|falegnam|macchine operatrici/i],
+];
+export function settoreDelBando(ruolo) {
+  if (/polizia|vigilanza|vigile/i.test(ruolo)) return 'Altro';
+  for (const [nome, re] of SETTORI_PA) if (re.test(ruolo)) return nome;
+  return /^(?:funzionari|istruttor|operator|collaborator|specialist|assistent)/i.test(ruolo) ? 'Altro' : trovaSettore(ruolo);
+}
+
+// Ora di chiusura, quando non è fine giornata ("16 Gennaio 2027 12:00")
+export const oraBando = (t) => { const m = String(t || '').match(/(\d{1,2}):(\d{2})/); return m && !(m[1] === '23' || (m[1] === '00' && m[2] === '00')) ? `${m[1].padStart(2, '0')}:${m[2]}` : null; };
+export { concorsoScaduto, adessoRoma } from './scadenza-concorsi.js';
+
 // Dalla pagina di inPA all'annuncio. null con il motivo se manca uno dei dati che promettiamo: cifra, luogo, ente, scadenza futura.
 export function annuncioDaBando(b, oggi) {
   const c = b.campi || {}; const no = (motivo) => ({ annuncio: null, motivo });
   if (c.Stato !== 'Aperto') return no('chiuso');
-  const scade = giornoBando(c['Data chiusura candidature']); if (!scade || scade < oggi) return no('scaduto o senza scadenza');
+  const scade = giornoBando(c['Data chiusura candidature']); const ora = oraBando(c['Data chiusura candidature']);
+  if (!scade || scade < oggi) return no('scaduto o senza scadenza');
   const tipo = tipoBando(b.titolo, b.descrizione); if (tipo !== 'concorso') return no(tipo);
   const ente = String(c['Ente di riferimento'] || '').trim(); if (!ente) return no('ente');
   const tutto = accenti(`${b.titolo}\n${b.descrizione}`);
-  const k = contrattoDellEnte(ente, tutto, c['Area geografica']); const a = k && areaDelBando(k, b.titolo, b.descrizione); const t = a && pagaDaTabella(a.contratto, a.area, oggi);
+  const orario = orarioDelBando(b.titolo, b.descrizione);
+  const k = contrattoDellEnte(ente, tutto, c['Area geografica']); const a = k && areaDelBando(k, b.titolo, b.descrizione);
+  const certo = a && contrattoCerto(k, ente, tutto);
+  const piena = certo ? pagaDaTabella(a.contratto, a.area, oggi) : null;
+  // part-time: dalla tabella solo in proporzione alle ore, mai la cifra del tempo pieno
+  const t = piena && orario.quota ? { ...piena, min: Math.floor(piena.min * orario.quota) } : null;
   const min = cifraCampo(c['Corrispettivo minimo annuo']); const max = cifraCampo(c['Corrispettivo massimo annuo']);
-  // sotto i 12.000 € (gettoni, compensi) o sopra i 200.000 il campo non è uno stipendio
-  const daBando = min && min >= 12000 && min <= 200000 ? { da: Math.floor(min), a: max && max > min && max <= 200000 ? Math.floor(max) : null } : null;
-  if (!daBando && !t) return no('senza cifra');
+  // sotto i 12.000 € (gettoni, compensi) o sopra i 200.000 il campo non è uno stipendio; un part-time può stare sotto
+  let daBando = min && min >= (orario.partTime ? 6000 : 12000) && min <= 200000 ? { da: Math.floor(min), a: max && max >= min && max <= 200000 ? Math.floor(max) : null } : null;
+  // posto part-time con la cifra del tempo pieno scritta nel bando: sarebbe più alta della paga vera
+  if (daBando && orario.partTime && (!piena || daBando.da > piena.min * (orario.quota ?? 0) * 1.1)) daBando = null;
+  // l'ente scrive spesso lo stipendio base, in "minimo" e in "massimo": è un minimo, e a volte senza la tredicesima
+  const base = daBando && voceDiTabella(daBando.da, orario.quota || 1);
+  if (daBando && base && (daBando.a === daBando.da || daBando.a === null)) daBando.a = null;
+  if (!daBando && !t) return no(piena && !orario.quota ? 'part-time senza ore' : a && !certo ? 'contratto non certo' : 'senza cifra');
   const ruolo = ruoloDelBando(b.titolo, b.descrizione, a?.area); if (!ruolo) return no('ruolo');
   const l = luogoDelBando(ente, b.titolo, c['Area geografica']); if (!l) return no('luogo');
-  const partTime = /\bpart[ -]?time\b|\btempo parziale\b|\bparziale\b/i.test(b.titolo) && !/\btempo pieno (?:e|o|\/) ?(?:a tempo )?parziale\b|pieno\/parziale/i.test(b.titolo);
-  const det = /\btempo (?:pieno e |parziale e |pieno ed |parziale ed )?determinato\b|\bcontratto (?:a termine|di formazione)|\bdeterminato\b|\bart(?:\.|icolo)?\s*110\b/i.test(b.titolo); const ind = /\bindet(?:erminato|\.)/i.test(b.titolo);
+  // graduatorie sempre aperte (31/12/2040) o anni sbagliati (2926): non è una scadenza da mostrare, e il numero dei posti è indicativo
+  const sempre = Number(scade.slice(0, 4)) - Number(oggi.slice(0, 4)) > 1;
   return { motivo: null, annuncio: {
-    titolo: ruolo, azienda: frase(ente), citta: l.comune, provincia: l.sigla, regione: l.regione, contratto: ind ? 'Indeterminato' : det ? 'Determinato' : null, partTime,
-    ral: { ...(daBando || { da: t.min, a: null }), periodo: 'anno', tipo: 'lordo', tempoPieno: partTime && !daBando },
-    pubblico: { cifra: daBando ? 'dal bando' : 'dalla tabella del contratto pubblico', contratto: t?.contratto || null, area: a?.area || null,
-      // graduatorie sempre aperte (31/12/2040) o anni sbagliati (2926): non è una scadenza da mostrare
-      scade: Number(scade.slice(0, 4)) - Number(oggi.slice(0, 4)) > 1 ? null : scade, posti: Number(c['Numero di posti']) || null },
+    titolo: ruolo, azienda: /^comune di /i.test(ente) && l.comune ? `Comune di ${l.comune.replace(/'/g, '’')}` : nomeEnte(ente), citta: l.comune, provincia: l.sigla, regione: l.regione, area: settoreDelBando(ruolo), contratto: contrattoDelBando(b.titolo, b.descrizione), partTime: orario.partTime,
+    ral: { ...(daBando || { da: t.min, a: null }), periodo: 'anno', tipo: 'lordo' },
+    pubblico: { cifra: daBando ? 'bando' : 'tabella', ...(daBando && base === 'senza tredicesima' ? { senzaTredicesima: true } : {}), contratto: certo ? piena?.contratto || null : null, area: certo ? a.area : null,
+      scade: sempre ? null : scade, ora: sempre ? null : ora, posti: sempre ? null : Number(c['Numero di posti']) || null },
     protette: categorieProtette(b.titolo, ''), pubblicato: giornoBando(c['Data apertura candidature']), url: b.url, fonte: 'inpa' } };
 }

@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { caricaRegistro, caricaDecisioni, voceRegistro, spenta } from './registro.mjs';
 import { scriviDatiSito } from './dati-sito.mjs';
+import { applicaEsclusioni } from '../src/esclusioni.js';
 
 export function senzaSpente(annunci, registro, decisioni) {
   const memo = new Map();
@@ -25,4 +26,16 @@ export function togliSpente() {
     writeFileSync('data/stats.json', JSON.stringify(s, null, 1) + '\n');
   }
   return tolti;
+}
+
+// Concorsi pubblici: se inPA è spenta nel registro, escono tutti anche senza il giro della notte. Lo stesso per le esclusioni su richiesta.
+export function togliConcorsi() {
+  const file = 'data/concorsi-sito.json'; if (!existsSync(file)) return 0;
+  const dati = JSON.parse(readFileSync(file, 'utf8')); const { fonte } = JSON.parse(readFileSync('sources/pa/concorsi.json', 'utf8'));
+  const off = spenta(voceRegistro(caricaRegistro(), fonte), caricaDecisioni());
+  const escl = existsSync('sources/esclusioni.json') ? JSON.parse(readFileSync('sources/esclusioni.json', 'utf8')).esclusioni : [];
+  const restano = off ? [] : applicaEsclusioni(dati.annunci, escl).tenuti;
+  if (restano.length === dati.annunci.length) return 0;
+  writeFileSync(file, JSON.stringify({ ...dati, annunci: restano }) + '\n');
+  return dati.annunci.length - restano.length;
 }

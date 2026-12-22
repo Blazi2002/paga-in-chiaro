@@ -3,7 +3,7 @@
 // le fonti, i documenti e gli script: il sito non deve servire copie di pagine di terzi (note legali, 21/12).
 import { cpSync, existsSync, mkdirSync, rmSync, readdirSync, writeFileSync, readFileSync } from 'node:fs';
 
-export const FILE_SITO = ['index.html', 'privacy.html', 'note-legali.html', 'robots.txt', 'src', 'data/elenco.json', 'data/stats.json', 'data/dettagli'];
+export const FILE_SITO = ['index.html', 'privacy.html', 'note-legali.html', 'robots.txt', 'src', 'data/elenco.json', 'data/stats.json', 'data/dettagli', 'data/concorsi-sito.json'];
 // indirizzo pubblico (sources/sito.json): GitHub Pages finché pagainchiaro.it non risponde, poi il dominio
 // (npm run passa-al-dominio). Canonical, sitemap e dati strutturati usano questo.
 const SITO = JSON.parse(readFileSync(new URL('../sources/sito.json', import.meta.url), 'utf8'));
@@ -31,7 +31,8 @@ export function preparaSito(dest = '_site') {
 }
 
 if (process.argv[1]?.endsWith('prepara-sito.mjs')) {
-  const { togliSpente } = await import('./togli-spente.mjs');
+  const { togliSpente, togliConcorsi } = await import('./togli-spente.mjs');
+  if (togliConcorsi()) console.log('inPA spenta: concorsi tolti dal sito');
   const tolti = togliSpente();
   if (tolti) console.log(`tolti ${tolti} annunci di fonti spente`);
   const c = preparaSito(process.argv[2] || '_site');

@@ -141,6 +141,11 @@ input[type=range]{width:100%;accent-color:var(--red);border:0;height:32px}
 .ben{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .ben li{font-size:13px;padding:3px 8px;background:var(--soft)}
 .ben li.piu{background:transparent;color:var(--grey)}
+.job .ral.lunga{font-size:clamp(30px,3.2vw,38px)}
+.tipo-concorso{align-self:flex-start;margin:0 0 10px;padding:4px 9px;background:var(--ink);color:var(--bg);font-size:14px;font-weight:700;line-height:1.3}
+.scade{margin:0 0 10px;padding:7px 10px;background:var(--soft);font-weight:700;font-size:16px}
+.scade.vicina{color:var(--red)}
+.nota-concorsi{grid-column:1/-1;display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;background:var(--soft);padding:10px 14px}.nota-concorsi p{margin:0 auto 0 0}
 .segnali{margin:0 0 10px;display:flex;gap:10px;flex-wrap:wrap;font-size:13px;font-weight:700}
 .segnali .ok{color:var(--green)}.segnali .ok::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--green);margin-right:6px}
 .segnali .warn{color:var(--amber)}
@@ -273,6 +278,14 @@ footer p{margin:0 0 8px}
             <button type="button" class="chip" data-t="stage">Stage e tirocini</button>
           </div>
         </div>
+        <div id="b-concorsi" hidden>
+          <span class="lbl" id="l-con">Concorsi pubblici</span>
+          <div class="seg" id="f-concorsi" role="group" aria-labelledby="l-con">
+            <button type="button" class="chip" data-c="insieme">Dopo i lavori</button>
+            <button type="button" class="chip" data-c="solo">Solo concorsi</button>
+            <button type="button" class="chip" data-c="escludi">Escludi</button>
+          </div>
+        </div>
         <div>
           <label for="q">Cerca</label>
           <input id="q" type="search" placeholder="Ruolo, azienda, benefit" autocomplete="off">
@@ -381,7 +394,8 @@ footer p{margin:0 0 8px}
     <div>
       <h3>Come scegliamo gli annunci</h3>
       <p>Solo annunci in Italia con una cifra lorda, presa dal campo stipendio dell’annuncio o letta nel testo. Le cifre nette e le stime non entrano. Ordiniamo per data o per RAL, mai a pagamento.</p>
-      <p>Fonti: pagine carriere pubbliche delle aziende e delle agenzie per il lavoro.</p>
+      <p>I concorsi pubblici vengono da <a href="https://www.inpa.gov.it">inPA</a> (CC-BY 3.0) e sono sempre segnalati. Se il bando non scrive lo stipendio, mostriamo il minimo del contratto pubblico e lo diciamo sotto la cifra. Non entrano nelle RAL mediane.</p>
+      <p>Fonti: pagine carriere pubbliche delle aziende e delle agenzie per il lavoro, inPA per i concorsi.</p>
     </div>
     <div>
       <h3>Limiti</h3>
