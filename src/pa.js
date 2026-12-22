@@ -1,6 +1,6 @@
 // Bandi della pubblica amministrazione: lettura della pagina di inPA (studio del 22/12, niente è acceso)
 import { htmlInTesto, categorieProtette } from './extract.js';
-import { comuneEsatto, trovaLuogo } from './geo.js';
+import { comuneEsatto, trovaLuogo, AMBIGUI } from './geo.js';
 import { PROVINCE } from './geo-dati.js';
 import { pagaDaTabella, voceDiTabella } from './contratti-pubblici.js';
 import { trovaSettore } from './settori.js';
@@ -159,41 +159,80 @@ const regioneNorm = (t) => String(t || '').toLowerCase().replace(/[^a-zàèéì�
 
 const REGIONI = [...new Set(Object.values(PROVINCE).map((p) => p[1]))];
 // Il luogo: il comune scritto nel nome dell'ente (o nel titolo) solo se sta nella regione indicata da inPA; altrimenti solo la regione, se è una.
-// Se il bando scrive la sede ("sede di Vigevano", "destinato al Comune di Valdisotto") vale quella, non la città dell'ente (22/12).
-const NOME = String.raw`([A-ZÀ-Ù][\p{L}’'.-]*(?:\s+(?:(?:di|del|della|dei|degli|delle|al|alla|sul|sulla|in|con|e|a|d[’']|l[’'])\s*)?[A-ZÀ-Ù][\p{L}’'-]*){0,4})`;
-const SEDE = [String.raw`(?:sede|sedi)(?: di (?:servizio|lavoro))?(?: (?:di|a|in)|:)\s+${NOME}`, String.raw`(?:destinat[oaie]|assegnat[oaie]|assegnare|presso|per)(?: a| al| il| i| ai)?\s+comun[ei] di\s+${NOME}`, String.raw`\b(?:CREA|istituto|centro di ricerca)[^.;|]{0,90}? di\s+${NOME}`].map((x) => new RegExp(x, 'giu'));
-function sediScritte(testo, ok) {
-  const trovate = new Map();
-  for (const re of SEDE) for (const m of testo.matchAll(re)) {
-    // il nome può trascinarsi dietro altre parole: si accorcia da destra finché è un comune della regione giusta
-    const p = m[1].replace(/[–(,;].*$/, '').replace(/[-.\s]+$/, '').trim().split(/\s+/);
-    for (let n = p.length; n > 0; n--) { const nome = p.slice(0, n).join(' '); let l = null; for (const sigla of [null, ...Object.keys(PROVINCE)]) { const c = comuneEsatto(nome, sigla); if (!c) break; if (ok(c)) { l = c; break; } } if (l) { trovate.set(`${l.comune}/${l.sigla}`, l); break; } }
+// Le sedi di lavoro scritte nel bando: "sede di Vigevano", "sede di lavoro: Sezione di Bari", "per i Comuni di Bientina e Calcinaia",
+// "destinazione funzionale presso la SC Urologia Voghera". Si prendono tutte (Christian, 22/12, 15:28), mai la città dell'ente.
+const FRASE_SEDE = [
+  /\bsed[ei]\b(?!\s+(?:di |d['’])?(?:prov[ae]|esam|svolgimento|concors|legal|istituzional|disagiat|competent|colloqui|valutazion|dedicat|d['’ ]esam))/gi,
+  /\b(?:presso|per|destin\w*|assegn\w*|assunzion\w*|copertura|posto|posti|territorio|convenzion\w*|ent[ei])\b[^.;|]{0,40}?\bcomun[ei]\s+di\b/gi,
+  /\bdestinazione funzionale\b/gi, /\bassegnazione (?:alla|presso)\b/gi, /\bC(?:entro|ENTRO) (?:di|DI) (?:ricerca|RICERCA)\b/g, /\b(?:istituto|osservatorio|laboratori\w*)\b[^.;|(]{0,90}\((?=[A-ZÀ-Ù])/gi,
+];
+const NON_SEDE = /(?:\bin|\bcon|\bla data, l['’]orario e la|\bsita? presso la)\s*$/i;
+const siglaOk = (x) => Boolean(PROVINCE[x]);
+function comuniNella(frase, ok) {
+  const trovate = []; const parole = [...frase.matchAll(/[\p{L}’'.-]+|\([A-Z]{2}\)/gu)].map((m) => ({ t: m[0].replace(/[.-]+$/, ''), i: m.index, f: m.index + m[0].length }));
+  for (let a = 0; a < parole.length; a++) {
+    const prima = parole.slice(Math.max(0, a - 2), a).map((x) => x.t.toLowerCase()).join(' ');
+    if (!/^[A-ZÀ-Ù]/.test(parole[a].t) || /\b(?:via|viale|piazza|corso|largo|vicolo|prof|dott|san|lago)(?: di| del| della)?$/.test(prima)) continue;
+    let preso = null;
+    for (let n = Math.min(6, parole.length - a); n > 0 && !preso; n--) {
+      const nome = frase.slice(parole[a].i, parole[a + n - 1].f).replace(/[.-]+$/, '').replace(/\s+/g, ' ');
+      if (/[,;()|:]/.test(nome) || (n === 1 && (nome.length < 4 || AMBIGUI.has(nome.toLowerCase())))) continue;
+      const sigla = (frase.slice(parole[a + n - 1].f).match(/^[\s,–-]*\(([A-Z]{2})\)/) || [])[1];
+      let c = comuneEsatto(nome, siglaOk(sigla) ? sigla : null);
+      if (c && siglaOk(sigla) && c.sigla !== sigla) c = null;
+      if (c && !ok(c)) c = Object.keys(PROVINCE).map((x) => comuneEsatto(nome, x)).find((x) => ok(x)) || null;
+      if (c) preso = { c, n };
+    }
+    if (preso) { trovate.push({ ...preso.c, i: parole[a].i, f: parole[a + preso.n - 1].f }); a += preso.n - 1; }
   }
-  return [...trovate.values()];
+  // "(NO)" senza un comune davanti: almeno la provincia
+  for (const m of frase.matchAll(/\(([A-Z]{2})\)/g)) if (siglaOk(m[1]) && !trovate.some((x) => x.f <= m.index && m.index - x.f <= 3)) { const l = { comune: null, sigla: m[1], regione: PROVINCE[m[1]][1] }; if (ok(l)) trovate.push({ ...l, i: m.index, f: m.index + 4 }); }
+  return trovate.sort((x, y) => x.i - y.i);
 }
-// enti che lavorano su tutta una provincia: senza una sede scritta si dice la provincia, non il capoluogo
-const PROVINCIALE = /^(?:provincia|città metropolitana|libero consorzio)\b|\bA\.?S\.?L\.?\b|\bASST\b|\bAUSL\b|\bAULSS\b|\bULSS\b|azienda (?:sanitari|socio|unit|usl)|\bordine\b|camera di commercio/i;
+export function sediDelBando(testo, ok, frasi = FRASE_SEDE) {
+  const out = new Map(); const t = String(testo).replace(/\s+/g, ' ');
+  for (const re of frasi) for (const m of t.matchAll(re)) {
+    if (re === FRASE_SEDE[0] && NON_SEDE.test(t.slice(Math.max(0, m.index - 40), m.index)) && !/^\s*(?:di (?:servizio|lavoro)|a\b)/i.test(t.slice(m.index + m[0].length))) continue;
+    let f = t.slice(m.index, m.index + m[0].length + 170);
+    // fine della frase: un punto che non segue un'iniziale ("O.A. Cagliari")
+    for (const e of f.matchAll(/[.;|]\s/g)) if (e.index > 3 && !/\b[A-Z]$/.test(f.slice(Math.max(0, e.index - 2), e.index)) ) { f = f.slice(0, e.index); break; }
+    f = f.replace(/\b(?:il bando|per informazioni|per ogni|codice|cup\b|nell['’]ambito|finalizzat|per lo svolgimento|per l['’]ammission|per le attivit|di cui\b).*$/i, '');
+    for (const l of comuniNella(f, ok)) out.set(`${l.comune || ''}/${l.sigla}`, { comune: l.comune, sigla: l.sigla, regione: l.regione });
+  }
+  // una provincia sola non serve se c'è già un suo comune
+  const v = [...out.values()]; return v.filter((l) => l.comune || !v.some((x) => x.comune && x.sigla === l.sigla));
+}
+// enti che lavorano su una provincia intera: si può dire la provincia
+const PROVINCIALE = /^(?:provincia|città metropolitana|libero consorzio)\b|\bA\.?S\.?L\.?\b|\bASST\b|\bAUSL\b|\bAULSS\b|\bULSS\b|azienda (?:sanitari|socio|unit|usl)|camera di commercio/i;
+// { sedi, provincia, regioni, daBando }. sedi: tutte quelle scritte; daBando: la sede di lavoro non è chiara, si dice solo la zona scritta da inPA.
 export function luogoDelBando(ente, titolo, area, descrizione = '') {
-  const regioni = String(area || '').split(',').map((x) => x.trim()).filter(Boolean);
-  const nazionale = !regioni.length || /nazionale/i.test(regioni[0]);
-  const stessa = (l) => regioni.some((r) => regioneNorm(l.regione).split(' ')[0] === regioneNorm(r).split(' ')[0]);
+  const scritte = String(area || '').split(',').map((x) => x.trim()).filter(Boolean);
+  const nazionale = !scritte.length || /nazionale/i.test(scritte[0]);
+  const stessa = (l) => scritte.some((r) => regioneNorm(l.regione).split(' ')[0] === regioneNorm(r).split(' ')[0]);
   const ok = (l) => Boolean(l?.regione && (nazionale || stessa(l)));
-  const e = accenti(ente).replace(/\s+[–-]\s.*$/, '');
-  const scritte = sediScritte(`${accenti(titolo)} | ${accenti(String(descrizione).slice(0, 900))}`, ok);
+  const regioni = nazionale ? [] : REGIONI.filter((r) => stessa({ regione: r }));
+  const con = (sedi) => ({ sedi, provincia: null, regioni: [...new Set(sedi.map((l) => l.regione))], daBando: false });
+  const e = accenti(ente).replace(/\s+[–-]\s.*$/, ''); const t = accenti(titolo).replace(/[–-]\s*$/, '');
   const com = e.match(/^comune di (.+)$/i);
-  if (com) for (const sigla of [null, ...Object.keys(PROVINCE)]) { const l = comuneEsatto(com[1], sigla); if (!l) break; if (ok(l)) return l; }
-  if (scritte.length === 1) return scritte[0];
-  // più regioni o più sedi: un luogo solo sarebbe sbagliato
-  if (nazionale || regioni.length > 1) return null;
-  const regione = REGIONI.find((r) => stessa({ regione: r })) || null;
-  const solo = { comune: null, sigla: null, regione };
-  if (scritte.length > 1) { const s = new Set(scritte.map((l) => l.sigla)); return s.size === 1 ? { ...solo, sigla: scritte[0].sigla } : solo; }
+  if (com) {
+    let suo = null; for (const sigla of [null, ...Object.keys(PROVINCE)]) { const l = comuneEsatto(com[1], sigla); if (!l) break; if (ok(l)) { suo = { comune: l.comune, sigla: l.sigla, regione: l.regione }; break; } }
+    // un Comune assume per sé; se il titolo nomina altri Comuni ("da destinare ai Comuni di X e di Y") valgono tutti
+    const altri = sediDelBando(t, ok, [FRASE_SEDE[1]]).filter((l) => l.comune);
+    if (suo) return con(altri.some((l) => l.comune !== suo.comune) ? [suo, ...altri.filter((l) => l.comune !== suo.comune)] : [suo]);
+  }
+  const testo = `${t} | ${accenti(String(descrizione).slice(0, 3000))}`;
+  // "sede di lavoro" e "sede di servizio" valgono più di ogni altra sede nominata nel testo
+  const lavoro = sediDelBando(testo, ok, [/\bsed[ei] di (?:lavoro|servizio)\b/gi]);
+  const sedi = lavoro.length ? lavoro : sediDelBando(testo, ok);
+  if (sedi.length) return con(sedi);
+  if (nazionale) return { sedi: [], provincia: null, regioni: [], daBando: true };
+  const zona = { sedi: [], provincia: null, regioni, daBando: true };
+  if (regioni.length !== 1) return regioni.length ? zona : null;
   const prov = e.match(/^(?:provincia|città metropolitana|libero consorzio comunale)(?: di| dell[a'’]| del)?\s+(.+)$/i);
-  if (prov) { const l = comuneEsatto(prov[1].replace(/\s+capitale$/i, '')) || trovaLuogo(prov[1]); return ok(l) ? { ...solo, sigla: l.sigla } : solo; }
-  if (/\bregione\b|regionale|nazional|\bCNR\b|CREA|ricerca in agricoltura|\bunione\b|comunità montana|consorzio/i.test(e)) return solo;
-  const l = trovaLuogo(e.replace(/\b(?:aldo moro|carlo bo|san martino|san matteo|santa maria|sant'andrea)\b/gi, ' '));
-  if (!ok(l) || !l.comune) return solo;
-  return PROVINCIALE.test(e) ? { ...solo, sigla: l.sigla } : l;
+  // concorso unico per più aziende della regione: nemmeno la provincia è certa
+  const piuEnti = /\bunico regionale\b|\bunificat|\baggregat|\bcongiunt|\baziende (?:del|sanitarie|della)|(?:azienda|asl|asst|asp)\b[^.]{0,120}\be? ?per (?:l['’]|la )(?:azienda|asl|asst|asp)\b/i.test(testo);
+  const l = PROVINCIALE.test(e) && !piuEnti ? (prov && comuneEsatto(prov[1].replace(/\s+capitale$/i, ''))) || trovaLuogo(prov ? prov[1] : e) : null;
+  return ok(l) ? { ...zona, provincia: l.sigla } : zona;
 }
 
 // "Universita' degli Studi", "COMUNE DI MILANO", "Citta'", "Comune di X – Servizio risorse umane" → nome leggibile dell'ente
@@ -235,7 +274,7 @@ export function orarioDelBando(titolo, descrizione = '') {
 export function contrattoDelBando(titolo, descrizione = '') {
   for (const x of [titolo, String(descrizione).slice(0, 700)]) {
     const t = accenti(x).replace(/(?:trasform\w+|in attesa)[^.]{0,60}indeterminato/gi, ' ');
-    const ind = /\bindet(?:erminato|\b)|\bt\.?\s?i\.(?=\s|$)/i.test(t);
+    const ind = /\bindet(?:erm(?:inato|\b)|\b)|\bt\.?\s?i\.(?=\s|$)/i.test(t);
     const det = /\bdeterminato\b|\btempo det\.|\bcontratto a termine\b|\bformazione e lavoro\b|\bart(?:\.|icolo)?\s*(?:110|90)\b/i.test(t);
     if (ind && det) return null;
     if (ind || det) return ind ? 'Indeterminato' : 'Determinato';
@@ -295,7 +334,9 @@ export function annuncioDaBando(b, oggi) {
   // graduatorie sempre aperte (31/12/2040) o anni sbagliati (2926): non è una scadenza da mostrare, e il numero dei posti è indicativo
   const sempre = Number(scade.slice(0, 4)) - Number(oggi.slice(0, 4)) > 1;
   return { motivo: null, annuncio: {
-    titolo: ruolo, azienda: /^comune di /i.test(ente) && l.comune ? `Comune di ${l.comune.replace(/'/g, '’')}` : nomeEnte(ente), citta: l.comune, provincia: l.sigla, regione: l.regione, area: settoreDelBando(ruolo), contratto: contrattoDelBando(b.titolo, b.descrizione), partTime: orario.partTime,
+    titolo: ruolo, azienda: /^comune di /i.test(ente) && l.sedi[0]?.comune ? `Comune di ${l.sedi[0].comune.replace(/'/g, '’')}` : nomeEnte(ente),
+    citta: l.sedi.length === 1 ? l.sedi[0].comune : null, provincia: l.sedi.length === 1 ? l.sedi[0].sigla : l.provincia, regione: l.regioni.length === 1 ? l.regioni[0] : null,
+    ...(l.sedi.length > 1 ? { sedi: l.sedi } : {}), ...(l.regioni.length > 1 ? { regioni: l.regioni } : {}), ...(l.daBando ? { sedeDaBando: true } : {}), area: settoreDelBando(ruolo), contratto: contrattoDelBando(b.titolo, b.descrizione), partTime: orario.partTime,
     ral: { ...(daBando || { da: t.min, a: null }), periodo: 'anno', tipo: 'lordo' },
     pubblico: { cifra: daBando ? 'bando' : 'tabella', ...(daBando && base === 'senza tredicesima' ? { senzaTredicesima: true } : {}), contratto: certo ? piena?.contratto || null : null, area: certo ? a.area : null,
       scade: sempre ? null : scade, ora: sempre ? null : ora, posti: sempre ? null : Number(c['Numero di posti']) || null },

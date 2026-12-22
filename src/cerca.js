@@ -1,7 +1,7 @@
 // Sezione "Cerca lavoro": elenco filtrabile di annunci, tutti con la RAL.
 import { $, esc, euro, kappa, quanto, dataLunga, salva, carica } from './ui.js';
 import { ORDINE_SETTORI } from './settori.js';
-import { passaConcorsi, lavoriPrima, senzaConcorsi, schedaConcorso } from './concorsi.js';
+import { passaConcorsi, lavoriPrima, senzaConcorsi, schedaConcorso, inRegione, inCitta } from './concorsi.js';
 import { preparaIndice, leggiProfilo, calcolaMatch, parole } from './match.js';
 import { nomeCompetenza } from './competenze.js';
 import { leggiFileCv, disegnaPannello, ricordaProfilo, profiloRicordato, profiloDaSalvato, idDaNome } from './cv.js';
@@ -132,18 +132,18 @@ function filtra(conSettore = true) {
     if ((STATO.tipo === 'stage') !== Boolean(a.stage)) return false;
     if (STATO.nascondiVecchi && a.vecchio) return false;
     if (!passaDirette(a, STATO) || !passaConcorsi(a, STATO)) return false;
-    if (STATO.regione && a.regione !== STATO.regione) return false;
-    if (STATO.citta && a.citta !== STATO.citta) return false;
+    if (STATO.regione && !inRegione(a, STATO.regione)) return false;
+    if (STATO.citta && !inCitta(a, STATO.citta)) return false;
     if (conSettore && STATO.area && a.area !== STATO.area) return false;
     if (STATO.modalita && a.modalita !== STATO.modalita) return false;
     if (STATO.min && (a.ralAnnua.da ?? 0) < STATO.min * 1000) return false;
     if (STATO.benefit.some((b) => !a.benefit.includes(b))) return false;
     if (PROFILO) {
       if (PROFILO.minimo && (a._match?.p ?? 0) < PROFILO.minimo) return false;
-      if (PROFILO.soloZona && PROFILO.regione && a.regione !== PROFILO.regione && a.modalita !== 'Da remoto') return false;
+      if (PROFILO.soloZona && PROFILO.regione && !inRegione(a, PROFILO.regione) && a.modalita !== 'Da remoto') return false;
     }
     if (parole.length) {
-      const t = norm(`${a.titolo} ${a.azienda} ${a.cliente || ''} ${a.area} ${a.citta} ${a.regione} ${a.benefit.join(' ')}${a.pubblico ? ' concorso pubblico concorsi pubblici' : ''}`);
+      const t = norm(`${a.titolo} ${a.azienda} ${a.cliente || ''} ${a.area} ${a.citta} ${a.regione} ${a.sedi?.map((l) => l.comune).join(' ') || ''} ${a.benefit.join(' ')}${a.pubblico ? ' concorso pubblico concorsi pubblici' : ''}`);
       if (!parole.every((p) => t.includes(p))) return false;
     }
     return true;
@@ -382,7 +382,7 @@ function azzera() {
 
 function opzioniCitta() {
   const conteggi = {};
-  for (const a of DATI.annunci) if (a.citta && (!STATO.regione || a.regione === STATO.regione)) conteggi[a.citta] = (conteggi[a.citta] || 0) + 1;
+  for (const a of DATI.annunci) for (const c of a.sedi ? a.sedi.filter((l) => l.comune && (!STATO.regione || l.regione === STATO.regione)).map((l) => l.comune) : a.citta && (!STATO.regione || a.regione === STATO.regione) ? [a.citta] : []) conteggi[c] = (conteggi[c] || 0) + 1;
   const lista = Object.entries(conteggi).sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0], 'it'));
   $('f-citta').innerHTML = `<option value="">${STATO.regione ? `Tutta la regione` : 'Tutte le città'}</option>` + lista.map(([c, n]) => `<option value="${esc(c)}">${esc(c)} (${n})</option>`).join('');
   if (STATO.citta && !conteggi[STATO.citta]) STATO.citta = '';
@@ -417,9 +417,9 @@ export function initCerca(dati, stats) {
   DATI = dati;
   const ann = DATI.annunci;
   const contaReg = {};
-  for (const a of ann) if (a.regione) contaReg[a.regione] = (contaReg[a.regione] || 0) + 1;
+  for (const a of ann) for (const x of a.regioni || (a.regione ? [a.regione] : [])) contaReg[x] = (contaReg[x] || 0) + 1;
   const regioni = Object.keys(contaReg).sort((a, b) => a.localeCompare(b, 'it'));
-  const citta = [...new Set(ann.map((a) => a.citta).filter(Boolean))];
+  const citta = [...new Set(ann.flatMap((a) => (a.sedi ? a.sedi.map((l) => l.comune) : [a.citta])).filter(Boolean))];
   const freq = {};
   for (const a of ann) for (const b of a.benefit) freq[b] = (freq[b] || 0) + 1;
   const benefit = Object.entries(freq).sort((a, b) => b[1] - a[1]).slice(0, 9).map(([b]) => b);

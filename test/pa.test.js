@@ -4,7 +4,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { paginaInpa, tipoBando, contrattoDellEnte, areaDelBando, ruoloDelBando, luogoDelBando, giornoBando, annuncioDaBando, orarioDelBando, contrattoDelBando, nomeEnte, settoreDelBando, contrattoCerto } from '../src/pa.js';
 import { pagaDaTabella, voceDiTabella, versionePa } from '../src/contratti-pubblici.js';
 import { concorsoScaduto } from '../src/scadenza-concorsi.js';
-import { preparaConcorsi, passaConcorsi, lavoriPrima, schedaConcorso, scadenzaConcorso, cifraConcorso } from '../src/concorsi.js';
+import { preparaConcorsi, passaConcorsi, lavoriPrima, schedaConcorso, scadenzaConcorso, cifraConcorso, inRegione, inCitta } from '../src/concorsi.js';
 import { mediana, scheda } from '../src/cerca.js';
 import { aggiorna, daLeggere, indirizzi, numeri } from '../scripts/pa/aggiorna-concorsi.mjs';
 
@@ -48,11 +48,22 @@ test('PA: il ruolo esce dal titolo del bando', () => {
   for (const [t, v] of casi) assert.equal(ruoloDelBando(t), v, t);
 });
 
-test('PA: luogo solo se concorda con la regione scritta da inPA', () => {
-  assert.equal(luogoDelBando('Comune di Malo', '', 'Veneto').sigla, 'VI');
-  assert.deepEqual(luogoDelBando('Unione Valdera', '', 'Toscana'), { comune: null, sigla: null, regione: 'Toscana' });
-  assert.equal(luogoDelBando('Comune di Paullo', '', 'Nazionale').comune, 'Paullo');
-  assert.equal(luogoDelBando('Consiglio Nazionale delle Ricerche – CNR', '', 'Nazionale'), null);
+test('PA: tutte le sedi scritte nel bando; se non è chiara "sede da bando", mai il capoluogo (Christian, 22/12, 15:28)', () => {
+  const l = (e, t, r, d) => luogoDelBando(e, t, r, d); const n = (x) => x.sedi.map((s) => s.comune || s.sigla);
+  assert.deepEqual(n(l('Comune di Malo', '', 'Veneto')), ['Malo']); assert.deepEqual(n(l('Comune di Paullo', '', 'Nazionale')), ['Paullo']);
+  assert.deepEqual(l('Unione Valdera', 'ISTRUTTORE', 'Toscana'), { sedi: [], provincia: null, regioni: ['Toscana'], daBando: true });
+  assert.deepEqual(n(l('Unione Valdera', 'ISTRUTTORE PER I COMUNI DI BIENTINA (N. 1) E CALCINAIA (N. 1)', 'Toscana')), ['Bientina', 'Calcinaia']);
+  assert.deepEqual(n(l('Unione Reno Galliera', 'N. 1 POSTO COMUNE DI ARGELATO E N. 1 POSTO COMUNE DI CASTEL MAGGIORE', 'Emilia Romagna')), ['Argelato', 'Castel Maggiore']);
+  assert.deepEqual(n(l('Comune di Castelnuovo Bozzente', 'ISTRUTTORE TECNICO DA DESTINARE AI COMUNI DI CASTELNUOVO BOZZENTE E DI RODERO', 'Lombardia')), ['Castelnuovo Bozzente', 'Rodero']);
+  assert.deepEqual(n(l('Azienda Socio Sanitaria Territoriale di Pavia', 'CON DESTINAZIONE FUNZIONALE INIZIALE PRESSO LA SC OSTETRICIA E GINECOLOGIA VOGHERA E BRONI STRADELLA.', 'Lombardia')), ['Voghera', 'Broni', 'Stradella']);
+  // la sede di lavoro vale più delle altre sedi nominate
+  assert.deepEqual(n(l('Istituto Nazionale di Fisica Nucleare', 'TECNOLOGO', 'Campania', 'attività presso la sede operativa di Salerno. La sede di lavoro sarà la Sezione di Napoli dell’INFN.')), ['Napoli']);
+  assert.deepEqual(n(l('Istituto Nazionale di Astrofisica – INAF', 'RICERCATORE', 'Sardegna', 'Sede di Servizio: O.A. Cagliari')), ['Cagliari']);
+  // sedi di prova, sedi legali e indirizzi non sono sedi di lavoro
+  assert.equal(l('Casa di Riposo di Legnago', 'INFERMIERE', 'Veneto', 'La sede di svolgimento delle prove: Verona. In sede di prova orale a Padova.').daBando, true);
+  for (const [e, r] of [['Università di Pisa', 'Toscana'], ['Azienda Sanitaria Locale di Lecce', 'Puglia'], ['Provincia di Foggia', 'Puglia'], ['Città Metropolitana di Roma Capitale', 'Lazio']]) { const x = l(e, 'FUNZIONARIO', r); assert.deepEqual([x.sedi, x.daBando], [[], true], e); }
+  assert.equal(l('Consiglio Nazionale delle Ricerche – CNR', '', 'Nazionale').daBando, true);
+  assert.equal(l('Azienda Sanitaria Locale di Matera', 'Concorso unico regionale per n. 23 posti', 'Basilicata').provincia, null); assert.equal(contrattoDelBando('TEMPO PIENO E INDETERM.,PER ESIGENZE'), 'Indeterminato');
 });
 
 test('PA: senza cifra, luogo o scadenza futura niente annuncio; la cifra dichiara da dove viene', () => {
@@ -166,16 +177,18 @@ test('PA: si accende solo con l’ok, e le tabelle cambiano versione il 1° genn
   if (c.attiva !== true) assert.ok(!existsSync('data/concorsi-sito.json') || !JSON.parse(readFileSync('data/concorsi-sito.json', 'utf8')).annunci.length);
   assert.equal(c.host, 'www.inpa.gov.it'); assert.ok(!c.sitemap.includes('portale.'));
   assert.notEqual(versionePa('2026-12-31'), versionePa('2027-01-01'));
-  if (existsSync('data/concorsi-sito.json')) for (const a of JSON.parse(readFileSync('data/concorsi-sito.json', 'utf8')).annunci) assert.ok(a.url.startsWith('https://www.inpa.gov.it/') && a.ral.da && a.regione && ['bando', 'tabella'].includes(a.pubblico.cifra), a.id);
+  if (existsSync('data/concorsi-sito.json')) for (const a of JSON.parse(readFileSync('data/concorsi-sito.json', 'utf8')).annunci) assert.ok(a.url.startsWith('https://www.inpa.gov.it/') && a.ral.da && (a.citta || a.sedi?.length || a.sedeDaBando) && ['bando', 'tabella'].includes(a.pubblico.cifra), a.id);
 });
 
 test('PA: errori del controllo alla cieca del 22/12 (60 annunci)', () => {
   // la sede scritta nel bando vale più della città dell'ente
-  assert.equal(luogoDelBando('Provincia di Sondrio', 'ISTRUTTORE AMMINISTRATIVO – destinato al COMUNE DI VALDISOTTO (SO)', 'Lombardia').comune, 'Valdisotto');
+  assert.equal(luogoDelBando('Provincia di Sondrio', 'ISTRUTTORE AMMINISTRATIVO – destinato al COMUNE DI VALDISOTTO (SO)', 'Lombardia').sedi[0].comune, 'Valdisotto');
   // un'azienda sanitaria lavora su tutta la provincia: senza la sede si dice la provincia
-  assert.deepEqual(luogoDelBando('Azienda Socio Sanitaria Territoriale di Pavia', 'DIRIGENTE FARMACISTA', 'Lombardia'), { comune: null, sigla: 'PV', regione: 'Lombardia' });
-  // più sedi in più regioni: nessun luogo solo
-  assert.equal(luogoDelBando('Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como', 'OPERATORE GENERICO', 'Lombardia, Piemonte, Veneto'), null);
+  assert.deepEqual(luogoDelBando('Azienda Socio Sanitaria Territoriale di Pavia', 'DIRIGENTE FARMACISTA', 'Lombardia'), { sedi: [], provincia: 'PV', regioni: ['Lombardia'], daBando: true });
+  assert.equal(luogoDelBando('Azienda Socio Sanitaria Territoriale di Pavia', 'DIRIGENTE FARMACISTA, PRESSO LA SC FARMACIA OSPEDALIERA – SEDE DI VIGEVANO-.', 'Lombardia').sedi[0].comune, 'Vigevano');
+  // più sedi in più regioni: tutte
+  const nav = luogoDelBando('Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como', 'con sede di servizio a DIREZIONE DI ESERCIZIO LAGO DI COMO (CO), DIREZIONE DI ESERCIZIO LAGO MAGGIORE (NO), DIREZIONE DI ESERCIZIO LAGO DI GARDA (BS)', 'Lombardia, Piemonte, Trentino Alto Adige, Veneto');
+  assert.deepEqual(nav.sedi.map((x) => x.sigla), ['CO', 'NO', 'BS']); assert.deepEqual(nav.regioni.sort(), ['Lombardia', 'Piemonte']);
   // ASP: azienda di servizi alla persona, non azienda sanitaria provinciale
   assert.equal(contrattoDellEnte('Asp Azalea Azienda di Servizi alla Persona del Distretto di Ponente', '', 'Emilia Romagna'), 'locali');
   assert.equal(contrattoCerto('locali', 'Asp Azalea Azienda di Servizi alla Persona del Distretto di Ponente', 'assistente sociale'), false);
@@ -183,5 +196,7 @@ test('PA: errori del controllo alla cieca del 22/12 (60 annunci)', () => {
   assert.equal(contrattoDellEnte('Casa per Anziani Umberto I', 'C.C.N.L. COMPARTO SANITÀ PUBBLICA', 'Friuli Venezia Giulia'), 'sanita');
   assert.equal(contrattoDelBando('INCARICO A TEMPO DETERMINATO DI N. 21 POSTI, IN ATTESA DI ASSUNZIONE A TEMPO INDETERMINATO'), 'Determinato');
   assert.equal(annuncioDaBando(bando({ 'Data chiusura candidature': '28 Dicembre 2026 23:00' }), '2026-12-22').annuncio.pubblico.ora, '23:00');
-  assert.match(schedaConcorso({ ...conc(), citta: null, provincia: 'PV', regione: 'Lombardia' }), /provincia di Pavia/);
+  assert.match(schedaConcorso({ ...conc(), citta: null, provincia: 'PV', regione: 'Lombardia', sedeDaBando: true }), /Sede da bando \(provincia di Pavia\)/);
+  const due = { ...conc(), citta: null, provincia: null, sedi: [{ comune: 'Voghera', sigla: 'PV', regione: 'Lombardia' }, { comune: 'Novara', sigla: 'NO', regione: 'Piemonte' }], regione: null, regioni: ['Lombardia', 'Piemonte'] };
+  assert.match(schedaConcorso(due), /2 sedi: Voghera \(PV\) e Novara \(NO\)/); assert.ok(inRegione(due, 'Piemonte') && inCitta(due, 'Voghera') && !inRegione(due, 'Lazio'));
 });

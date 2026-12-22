@@ -29,9 +29,22 @@ export function scadenzaConcorso(p, oggi = adessoRoma().slice(0, 10)) {
   return { testo: `Scade il ${dataLunga(p.scade)}${ora}${giorni <= 7 ? `, tra ${giorni} giorni` : ''}`, vicina: giorni <= 7 };
 }
 
+// Tutte le sedi scritte nel bando; se la sede di lavoro non è chiara lo diciamo, con la zona indicata da inPA. Mai il capoluogo al suo posto.
+const sede = (l) => (l.comune ? `${l.comune} (${l.sigla})` : `provincia di ${PROVINCE[l.sigla][0]}`);
+const elenco = (v) => (v.length > 1 ? `${v.slice(0, -1).join(', ')} e ${v.at(-1)}` : v[0]);
+export function dove(a) {
+  if (a.sedi?.length) return `${a.sedi.length} sedi: ${elenco(a.sedi.map(sede))}`;
+  if (!a.sedeDaBando) return sede({ comune: a.citta, sigla: a.provincia });
+  const zona = a.regioni?.length ? elenco(a.regioni) : a.provincia ? `provincia di ${PROVINCE[a.provincia][0]}` : a.regione;
+  return `Sede da bando${zona ? ` (${zona})` : ''}`;
+}
+// filtri per regione e città: un concorso con più sedi si trova da ognuna
+export const inRegione = (a, regione) => a.regione === regione || Boolean(a.regioni?.includes(regione)) || Boolean(a.sedi?.some((l) => l.regione === regione));
+export const inCitta = (a, citta) => a.citta === citta || Boolean(a.sedi?.some((l) => l.comune === citta));
+
 export function schedaConcorso(a, { conSettore = false, aperto = false, match = null } = {}) {
   const p = a.pubblico; const c = cifraConcorso(a); const s = scadenzaConcorso(p);
-  const dove = a.citta ? `${a.citta}${a.provincia ? ` (${a.provincia})` : ''}` : a.provincia && PROVINCE[a.provincia] ? `provincia di ${PROVINCE[a.provincia][0]}` : a.regione;
+  const luogo = dove(a);
   const segnali = [a.partTime ? '<span class="pt">Part-time</span>' : '', a.protette ? '<span class="pt">Categorie protette (L. 68/99)</span>' : ''].join('');
   const tabella = p.contratto ? `<p><b>Contratto:</b> ${esc(p.contratto)}${p.area ? `, ${esc(/livello|dirigente|ricercatore/.test(p.area) ? p.area : `area ${p.area}`)}` : ''}.${p.cifra === 'tabella' ? ' La cifra è lo stipendio base con la tredicesima: le indennità si aggiungono.' : ''}${/^Sanità 2022-2024/.test(p.contratto) ? ' Il rinnovo 2025-2027 non è ancora firmato.' : ''}</p>` : '';
   return `<article class="job concorso${aperto ? ' open' : ''}${match ? ' con-match' : ''}" data-id="${esc(a.id)}">
@@ -42,7 +55,7 @@ export function schedaConcorso(a, { conSettore = false, aperto = false, match = 
     ${conSettore && a.area ? `<p class="set-tag">${esc(a.area)}</p>` : ''}
     <h3>${esc(a.titolo)}</h3>
     <p class="az">${esc(a.azienda)}</p>
-    <p class="meta">${esc([dove, a.contratto ? `tempo ${a.contratto.toLowerCase()}` : null, p.posti ? (p.posti === 1 ? '1 posto' : `${p.posti.toLocaleString('it-IT')} posti`) : null].filter(Boolean).join(', '))}</p>
+    <p class="meta">${esc([luogo, a.contratto ? `tempo ${a.contratto.toLowerCase()}` : null, p.posti ? (p.posti === 1 ? '1 posto' : `${p.posti.toLocaleString('it-IT')} posti`) : null].filter(Boolean).join(', '))}</p>
     <p class="scade${s.vicina ? ' vicina' : ''}">${esc(s.testo)}</p>
     ${segnali ? `<p class="segnali">${segnali}</p>` : ''}
     <div class="det" ${aperto ? '' : 'hidden'}>
