@@ -8,7 +8,7 @@ import { nomeCompetenza, COMPETENZE } from './competenze.js';
 const COMPOSTE = [[/\bfull ?stack\b/g, 'fullstack'], [/\bback ?end\b/g, 'backend'], [/\bfront ?end\b/g, 'frontend'], [/\bcyber ?security\b/g, 'cybersecurity'], [/\bhelp ?desk\b/g, 'helpdesk'], [/\be ?commerce\b/g, 'ecommerce'], [/\bdev ?ops\b/g, 'devops'],
   [/\bsys ?admin\b/g, 'sysadmin'], [/\bpre ?sales\b/g, 'presales'], [/\bpart ?time\b/g, 'parttime'], [/\bfull ?time\b/g, 'fulltime'], [/\bpen ?test(er|ing)?\b/g, 'pentest$1'], [/\bnode ?js\b/g, 'nodejs'], [/\bbusiness develop(?:er|ment)\b/g, 'business bizdev'], [/\bfoto ?voltaic/g, 'fotovoltaic'], [/\bsmart ?working\b/g, 'smartworking']];
 // abbreviazioni comuni nei titoli e in chi cerca
-const ABBREVIAZIONI = { ing: 'ingegnere', eng: 'engineer', resp: 'responsabile', amm: 'amministrativo', mgr: 'manager', sr: 'senior', jr: 'junior', dev: 'developer', spec: 'specialist', prog: 'progettista', comm: 'commerciale', hs: 'hse', ehs: 'hse', 'magazz': 'magazziniere' };
+const ABBREVIAZIONI = { __proto__: null, ing: 'ingegnere', eng: 'engineer', resp: 'responsabile', amm: 'amministrativo', mgr: 'manager', sr: 'senior', jr: 'junior', dev: 'developer', spec: 'specialist', prog: 'progettista', comm: 'commerciale', hs: 'hse', ehs: 'hse', 'magazz': 'magazziniere' };
 // "AI" è l'intelligenza artificiale, "ai" nelle frasi italiane no ("addetto ai banchi"): nei titoli decide la maiuscola, in chi cerca vale sempre
 function segnaAI(s) {
   const maiuscolo = s === s.toUpperCase();
@@ -23,9 +23,13 @@ export function normalizza(s, { cercata = false } = {}) {
   return t;
 }
 const FISSE = new Set(['sales', 'business', 'data', 'dati', 'hr', 'it', 'cad', 'sede', 'java', 'scala', 'sala', 'cassa', 'cloud', 'rete', 'reti', 'operations', 'process', 'banca', 'banco', 'genai']);
-const UGUALI = { reti: 'rete', dati: 'data', banche: 'banca', banchi: 'banco' };
+const UGUALI = { __proto__: null, reti: 'rete', dati: 'data', banche: 'banca', banchi: 'banco' };
 // radice semplice: toglie plurale e genere ("sviluppatrici" = "sviluppatore", "engineers" = "engineer", "tecniche" = "tecnico")
+const RADICI = new Map(); // ogni parola si riduce una volta sola
 export function radice(w) {
+  let r = RADICI.get(w); if (r === undefined) RADICI.set(w, r = calcolaRadice(w)); return r;
+}
+function calcolaRadice(w) {
   if (UGUALI[w]) return UGUALI[w];
   if (w.length <= 3 || FISSE.has(w) || /\d/.test(w)) return w;
   let r = w;
@@ -176,17 +180,25 @@ const ha = (insieme, w) => {
 const haEsatta = (insieme, w) => insieme.has(w);
 // La frase sta nel titolo? 2 = parole attaccate, in qualunque ordine ("Engineer, Mechanical"); 1 = nell'ordine giusto con una sola parola in mezzo ("Project Risk Manager"); 0 = no.
 // "Contract … Manager" lontane, o "Manager, Construction Project", non sono un "contract manager" né un "project manager".
-export function vicinanza(parole, f, uguale = haEsatta) {
+export function vicinanza(parole, f, uguale = nessunSinonimo) {
   const n = f.length;
-  for (let i = 0; i + n <= parole.length; i++) { const finestra = new Set(parole.slice(i, i + n)); if (f.every((w) => uguale(finestra, w))) return 2; }
-  if (n < 2) return 0;
-  const una = parole.map((x) => new Set([x]));
+  if (n === 1) { for (const x of parole) if (uguale(x, f[0])) return 2; return 0; }
+  // quasi sempre manca una parola: lo si vede subito, senza provare tutte le posizioni
+  for (const w of f) { let c = false; for (const x of parole) if (uguale(x, w)) { c = true; break; } if (!c) return 0; }
+  for (let i = 0; i + n <= parole.length; i++) {
+    let tutte = true;
+    for (const w of f) { let c = false; for (let j = i; j < i + n; j++) if (uguale(parole[j], w)) { c = true; break; } if (!c) { tutte = false; break; } }
+    if (tutte) return 2;
+  }
   for (let i = 0; i + n < parole.length; i++) {
-    let k = 0; for (let j = i; j <= i + n && k < n; j++) if (uguale(una[j], f[k])) k++;
+    let k = 0; for (let j = i; j <= i + n && k < n; j++) if (uguale(parole[j], f[k])) k++;
     if (k === n) return 1;
   }
   return 0;
 }
+const nessunSinonimo = (x, w) => x === w;
+// la stessa regola di ha(), per una parola sola
+const conSinonimi = (x, w) => { if (x === w) return true; if (w.endsWith('*')) { const p = w.slice(0, -1); return x.startsWith(p) || (x.length > 3 && p.startsWith(x)); } return Boolean(GRUPPO.get(w)?.has(x)); };
 export const fraseNelTitolo = (parole, f) => vicinanza(parole, f) > 0;
 // quanto un annuncio risponde alla ricerca. Nel titolo: 0 = le parole scritte da chi cerca, 1 = un altro nome dello stesso ruolo, 2 = un ruolo molto vicino.
 // Fuori dal titolo: 3 = nome dell'azienda, 4 = competenze o benefit, 5 = solo il settore. -1 = no
@@ -194,7 +206,7 @@ export const FUORI_TITOLO = 3;
 export function livello(i, o) {
   let peggio = 0;
   for (const c of o.condizioni) {
-    let l = -1; const p = c.parole; const v = vicinanza(i.parole, p, c.ruolo ? haEsatta : ha);
+    let l = -1; const p = c.parole; const v = vicinanza(i.parole, p, c.ruolo ? nessunSinonimo : conSinonimi);
     if (v === 2) l = 0;
     else if (v || c.frasi.some((f) => fraseNelTitolo(i.parole, f))) l = 1;
     else if (c.vicini.some((f) => fraseNelTitolo(i.parole, f))) l = 2;
@@ -207,9 +219,12 @@ export function livello(i, o) {
   return peggio;
 }
 // livello di ogni annuncio della lista. Il settore da solo conta se non c'è altro; per un ruolo, le competenze contano solo se nessun titolo va bene
+const LIVELLI = new WeakMap();
 export function cerca(lista, o, R) {
   const m = new Map(); let meglio = 9;
-  for (const a of lista) { const l = o.condizioni.length ? livello(R.indice.get(a), o) : 0; if (l >= 0) { m.set(a, l); if (l < meglio) meglio = l; } }
+  // il livello di un annuncio dipende solo dalla ricerca, non dai filtri: si calcola una volta e si riusa per conteggi, stage e suggerimenti
+  let noti = LIVELLI.get(o.condizioni); if (!noti) LIVELLI.set(o.condizioni, noti = new Map());
+  for (const a of lista) { let l = noti.get(a); if (l === undefined) noti.set(a, l = o.condizioni.length ? livello(R.indice.get(a), o) : 0); if (l >= 0) { m.set(a, l); if (l < meglio) meglio = l; } }
   const soloRuoli = o.condizioni.length && o.condizioni.every((c) => c.ruolo);
   for (const [a, l] of m) if ((l === 5 && meglio < 5) || (l === 4 && soloRuoli && meglio < FUORI_TITOLO)) m.delete(a);
   return m;

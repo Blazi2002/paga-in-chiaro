@@ -4,13 +4,14 @@ export const $ = (id) => document.getElementById(id);
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 // numeri all'italiana, col punto anche a quattro cifre: 2.590, non 2590 (Christian, 22/12, 21:37)
-export const numero = (v) => new Intl.NumberFormat('it-IT', { useGrouping: 'always', maximumFractionDigits: 0 }).format(v);
+export const numero = (v) => FORMATI[0].format(v);
 
 const MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
 
+// un formattatore solo per tipo: crearne uno a ogni cifra rallentava la ricerca
+const FORMATI = [0, 2].map((dec) => new Intl.NumberFormat('it-IT', { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: 'always' }));
 export function euro(v) {
-  const dec = v < 100 && v % 1 !== 0 ? 2 : 0;
-  return new Intl.NumberFormat('it-IT', { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: 'always' }).format(v) + ' €';
+  return FORMATI[v < 100 && v % 1 !== 0 ? 1 : 0].format(v) + ' €';
 }
 
 // 42000 -> "42K", 42500 -> "42,5K"

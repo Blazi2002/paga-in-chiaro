@@ -88,3 +88,10 @@ test('se non c\'è niente: ruoli simili, e una parola che non esiste non azzera 
   assert.equal(senzaIgnote(interpreta('xyzzyk', R)), null);
   const simili = ruoliSimili(annunci, interpreta('ingegnere aerospaziale', R), R); assert.ok(simili.length >= 2); for (const s of simili) { assert.ok(s.n > 0); assert.ok(quanti(s.nome) > 0, s.nome); }
 });
+test('titoli e parole strane non bloccano la ricerca (il giro della notte può portarne)', () => {
+  const strani = ['constructor __proto__ toString', '', '   —  ', '🐟 ADDETTO <b>banco</b>', '保育士', 'Ingénieur C++/C# & .NET (m/w/d) – 50% | "R&D"', null].map((titolo, i) => ({ titolo, azienda: i ? 'Alfa' : null, citta: i % 2 ? 'L’Aquila' : null, regione: null, comp: [], benefit: [] }));
+  const R2 = preparaRicerca([...annunci, ...strani]);
+  for (const q of ['constructor', '__proto__', 'toString', 'valueOf roma', 'hasOwnProperty', '保育士', '%%%', '<b>', 'c++', '.net', "l'aquila", '     ', '*', 'a']) { const o = interpreta(q, R2); assert.ok(cerca(R2.annunci, o, R2) instanceof Map, q); ruoliSimili(R2.annunci, o, R2); }
+  assert.equal(cerca(R2.annunci, interpreta('constructor', R2), R2).size, 1);
+  assert.equal(interpreta("l'aquila", R2).citta, 'L’Aquila');
+});

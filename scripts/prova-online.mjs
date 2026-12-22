@@ -28,6 +28,13 @@ for (const tel of [true, false]) {
     await cerca('svilupatore milano'); dico('errore di battitura e città nella ricerca', /sviluppatore.*Milano/s.test(await t('#capito')) && await n() > 0, `${await n()} annunci`);
     await cerca('contabile', 'Milano'); dico('campo Dove', (await pg.$$eval('.job .meta', (l) => l.every((x) => /Milano/.test(x.textContent)))) && await n() > 0, `${await n()} annunci`);
     await pg.selectOption('#f-min', '40'); await pg.waitForTimeout(300); const m = await n(); await pg.selectOption('#f-min', '0'); await pg.waitForTimeout(300); dico('RAL minima', m < await n(), `da 40.000 €: ${m}, senza: ${await n()}`);
+    await cerca('ingegnere'); const visti = () => pg.$$eval('.job', (l) => l.length); const tutti = await n(); for (let i = 0; i < 40 && await visti() < 60; i++) { await pg.evaluate(() => window.scrollBy(0, 900)); await pg.waitForTimeout(80); }
+    const ids = await pg.$$eval('.job', (l) => l.map((x) => x.dataset.id)); dico('gli altri annunci arrivano scorrendo', ids.length >= Math.min(60, tutti) && new Set(ids).size === ids.length, `${ids.length} di ${tutti}`);
+    for (let i = 0; i < 40; i++) { await pg.evaluate(() => window.scrollTo(0, document.body.scrollHeight)); await pg.waitForTimeout(60); } dico('il piede della pagina si raggiunge', await pg.evaluate(() => document.querySelector('footer').getBoundingClientRect().top < innerHeight), `${await visti()} schede`);
+    if (tutti > await visti()) { const p = await visti(); await pg.click('#mostra-altri'); await pg.waitForTimeout(300); dico('pulsante Mostra altri', await visti() > p); }
+    const cdp = await c.newCDPSession(pg); await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 }); const ms = []; for (const q of ['sviluppatore', 'contabile milano', 'svilupatore java', 'commessa', 'risorse umane']) { ms.push(await pg.evaluate(async (x) => { document.getElementById('q').value = x; const t0 = performance.now(); document.getElementById('form-cerca').requestSubmit(); await new Promise((r) => requestAnimationFrame(() => setTimeout(r, 0))); return Math.round(performance.now() - t0); }, q)); await pg.waitForTimeout(700); } await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
+    dico('velocità della ricerca con il processore rallentato 4 volte', Math.max(...ms) <= 200, `${ms.join(', ')} millesimi`);
+    await cerca('constructor'); dico('parole strane non bloccano la ricerca', (await t('#conteggio')) !== 'Caricamento' && !errori.length);
     await cerca('qwzkjx'); dico('nessun risultato: messaggio', /nessun annuncio/i.test(await t('#risultati')));
   });
   await prova('filtri', async () => {

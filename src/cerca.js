@@ -17,8 +17,10 @@ export { passaDirette } from './filtri.js';
 const aperti = new Set();
 let PROFILO = null;
 let INDICE = null;
-const PAGINA = 24;
-let mostrati = PAGINA;
+// si disegnano solo i primi risultati; gli altri arrivano scorrendo, a pezzi. Ogni 100 circa si chiede con un pulsante, così il piede (privacy, note legali) si raggiunge
+const PRIMI = 8;
+const PEZZO = 12;
+const FINO_A = 100;
 
 export function cifraGrande(a) {
   const r = a.ral;
@@ -165,7 +167,7 @@ function filtra(conSettore = true, scelto = statoOra(), o = capito(scelto.q)) {
     const vicino = (a) => (a.citta && a.citta === PROFILO.citta ? 2 : a.regione && a.regione === PROFILO.regione ? 1 : 0);
     lista.sort((x, y) => y._match.p - x._match.p || vicino(y) - vicino(x) || (y.ralAnnua.da + y.ralAnnua.a) - (x.ralAnnua.da + x.ralAnnua.a));
   } else if (STATO.ordine === 'ral') lista.sort((x, y) => (y.ralAnnua.da + y.ralAnnua.a) - (x.ralAnnua.da + x.ralAnnua.a));
-  else lista.sort(perData);
+  // "più recenti": gli annunci sono già in quest'ordine da initCerca, e i filtri non lo cambiano
   // prima chi ha il ruolo nel titolo, poi i ruoli vicini, poi chi lo cita soltanto; dentro ogni blocco gli annunci aperti da più di 3 mesi in fondo.
   // I concorsi non coprono i lavori delle aziende (Christian, 22/12)
   return lavoriPrima(LIVELLI ? inBlocchi(lista, (a) => bloccoDi(LIVELLI.get(a))) : vecchiInFondo(lista));
@@ -263,7 +265,25 @@ function simili(o) {
 }
 const SENZA_FILTRI = { tipo: 'lavoro', benefit: [], modalita: '', concorsi: 'insieme', protette: '', soloDirette: false, escludiVecchi: false };
 
+// Gli altri risultati, a pezzi, quando chi scorre si avvicina alla fine dell'elenco
+let osserva = null;
+function continuaScorrendo(lista, disegnaUno) {
+  let fatti = PRIMI; let tetto = FINO_A;
+  const fine = document.createElement('div'); fine.className = 'altri';
+  fine.innerHTML = '<button type="button" class="btn" id="mostra-altri"></button>'; const b = fine.firstElementChild;
+  const scrivi = () => { b.textContent = `Mostra altri annunci (ne restano ${numero(lista.length - fatti)})`; };
+  const ancora = () => {
+    fine.insertAdjacentHTML('beforebegin', lista.slice(fatti, fatti + PEZZO).map(disegnaUno).join('')); fatti += PEZZO;
+    if (fatti >= lista.length) { osserva?.disconnect(); fine.remove(); } else scrivi();
+  };
+  scrivi(); $('risultati').append(fine);
+  b.addEventListener('click', () => { tetto = fatti + FINO_A; ancora(); riprendi(); });
+  // osservare di nuovo fa ripartire il controllo anche se il pulsante è ancora in vista
+  const riprendi = () => { osserva?.unobserve(fine); if (fine.isConnected) osserva?.observe(fine); };
+  if ('IntersectionObserver' in window) { osserva = new IntersectionObserver((v) => { if (v.at(-1).isIntersecting && fatti < tetto) { ancora(); riprendi(); } }, { rootMargin: '700px' }); osserva.observe(fine); }
+}
 function disegna() {
+  osserva?.disconnect(); osserva = null;
   let o = capito(STATO.q); let base = filtra(false, STATO, o); let tolte = [];
   if (!base.length && o && senzaIgnote(o)) { tolte = o.ignote; o = senzaIgnote(o); base = filtra(false, STATO, o); }
   const livelli = LIVELLI;
@@ -293,16 +313,14 @@ function disegna() {
     $('risultati').innerHTML = nota + gruppi.map(([s, l]) => gruppo(s, l, !lavori.length)).join('') + (misti ? gruppo('Concorsi pubblici', lista.filter((a) => a.pubblico), true) : '');
   } else {
     $('conteggio').textContent = (STATO.area ? `${STATO.area}: ${totale}` : totale) + (PROFILO && STATO.ordine === 'match' ? ', dal più adatto a te' : '');
-    const visibili = lista.slice(0, mostrati);
     const nBlocco = (b) => (livelli ? lavori.filter((a) => bloccoDi(livelli.get(a)) === b).length : 0);
     const nomi = livelli && STATO.ordine !== 'match' ? [null, `Ruoli vicini (${numero(nBlocco(1))})`, `Citano “${esc(STATO.q.trim())}” ma non nel titolo (${numero(nBlocco(2))})`] : [];
-    let prima = null; const pochi = livelli && nBlocco(0) + nBlocco(1) < 5 && lista.length <= mostrati ? altrove(o) : [];
+    let prima = null; const pochi = livelli && nBlocco(0) + nBlocco(1) < 5 && lista.length <= PRIMI ? altrove(o) : [];
     const conTitoli = (a) => { const b = livelli && !a.pubblico ? bloccoDi(livelli.get(a)) : null; const t = b !== null && b !== prima && nomi[b] ? `<h2 class="blocco">${nomi[b]}</h2>` : ''; prima = b ?? prima; return t + scheda(a, !STATO.area); };
-    $('risultati').innerHTML = nota + visibili.map(conTitoli).join('')
-      + (pochi.length ? `<div class="altrove"><p>Vuoi vederne altri?</p><div class="seg">${pochi.join('')}</div></div>` : '')
-      + (lista.length > mostrati ? `<div class="altri"><button type="button" class="btn" id="mostra-altri">Mostra altri ${Math.min(PAGINA, lista.length - mostrati)} di ${numero(lista.length - mostrati)}</button></div>` : '');
+    $('risultati').innerHTML = nota + lista.slice(0, PRIMI).map(conTitoli).join('')
+      + (pochi.length ? `<div class="altrove"><p>Vuoi vederne altri?</p><div class="seg">${pochi.join('')}</div></div>` : '');
+    if (lista.length > PRIMI) continuaScorrendo(lista, conTitoli);
   }
-  $('mostra-altri')?.addEventListener('click', () => { mostrati += PAGINA; disegna(); });
   $('azzera2')?.addEventListener('click', azzera);
   const nf = filtriAttivi();
   document.body.classList.toggle('inizio', inApertura());
@@ -462,7 +480,6 @@ function scegliSettore(nome) {
 }
 
 function nuovaRicerca() {
-  mostrati = PAGINA;
   disegna();
 }
 
@@ -474,7 +491,11 @@ function azzera() {
 }
 
 // Suggerimenti del campo "Dove": prima "Da remoto", poi le città e le regioni con più annunci. I numeri seguono i filtri di fondo dell'elenco
+let LUOGHI_PER = null;
 function opzioniLuoghi() {
+  // l'elenco è lungo e dipende solo dai filtri di fondo: si rifà quando cambiano quelli, non a ogni ricerca
+  const chiave = JSON.stringify([STATO.tipo, STATO.escludiVecchi, STATO.soloDirette, STATO.concorsi, STATO.protette]);
+  if (chiave === LUOGHI_PER) return; LUOGHI_PER = chiave;
   const citta = {}; const regioni = {}; let remoti = 0;
   for (const a of DATI.annunci) {
     if (!passaFondo(a, STATO)) continue;
@@ -524,6 +545,7 @@ function intestazione(stats) {
 
 export function initCerca(dati, stats) {
   DATI = dati;
+  DATI.annunci = [...DATI.annunci].sort(perData); // una volta sola: "più recenti" è l'ordine di partenza
   const ann = DATI.annunci;
 
   const regioni = [...new Set(ann.flatMap((a) => a.regioni || (a.regione ? [a.regione] : [])))].sort((a, b) => a.localeCompare(b, 'it'));
@@ -550,13 +572,13 @@ export function initCerca(dati, stats) {
   let attesaQ; const scrivi = () => { clearTimeout(attesaQ); if (STATO.q !== $('q').value) { STATO.q = $('q').value; nuovaRicerca(); } };
   $('form-cerca').addEventListener('submit', (e) => {
     e.preventDefault();
-    scrivi(); scegliDove($('f-dove').value); sincronizza(); nuovaRicerca();
+    clearTimeout(attesaQ); STATO.q = $('q').value; scegliDove($('f-dove').value); sincronizza(); nuovaRicerca();
     document.activeElement?.blur?.();
     aiRisultati();
   });
-  $('q').addEventListener('input', () => { clearTimeout(attesaQ); attesaQ = setTimeout(scrivi, 150); });
+  $('q').addEventListener('input', () => { clearTimeout(attesaQ); attesaQ = setTimeout(scrivi, 250); }); // si cerca quando si smette di scrivere
   $('f-dove').addEventListener('input', () => { scrivi(); if (scegliDove($('f-dove').value, { errori: false })) nuovaRicerca(); });
-  $('f-dove').addEventListener('change', () => { scrivi(); scegliDove($('f-dove').value); sincronizza(); nuovaRicerca(); });
+  $('f-dove').addEventListener('change', () => { if (LUOGO_IGNOTO || $('f-dove').value !== dove(STATO)) { clearTimeout(attesaQ); STATO.q = $('q').value; scegliDove($('f-dove').value); sincronizza(); nuovaRicerca(); } });
   $('f-min').addEventListener('change', () => { STATO.min = Number($('f-min').value); nuovaRicerca(); });
   // filtri a tutto schermo sul telefono
   const mostraFiltri = (si) => { $('filtri').classList.toggle('aperti', si); document.body.classList.toggle('fermo', si); $('apri-filtri').setAttribute('aria-expanded', si); $(si ? 'chiudi-filtri' : 'apri-filtri').focus({ preventScroll: true }); };
