@@ -87,6 +87,8 @@ export const titoloEstero = (t) => !/\bital(?:y|ia)\b/i.test(String(t || '')) &&
 
 // Alcuni siti (Engie, SuccessFactors) mettono nel titolo il segnaposto del modello ("${translations[locale].headerString}"):
 // il titolo si ricava dall'indirizzo, "/job/Sassari-Manutentore-Elettrico-46346/1380944355/" → "Manutentore Elettrico"
+// "Site Manager (Senigallia (AN), AN, IT, 60019)" (Acea, SuccessFactors): la coda con sigla, IT e CAP è l'indirizzo, non il titolo
+export const senzaCodaIndirizzo = (t) => String(t || '').replace(/\s*\([^()]*(?:\([A-Z]{2}\))?,\s*[A-Z]{2},\s*IT(?:,\s*\d{5})?\)\s*$/, '') || t;
 export function titoloDaSegnaposto(titolo, link) {
   if (titolo && !/\$\{|\{\{|translations\[/.test(titolo)) return titolo;
   const slug = decodeURIComponent((String(link || '').match(/\/job\/([^/]+)\//) || [])[1] || '');
@@ -122,7 +124,7 @@ export function campoLordo(g, r, a) {
 const LUOGO_ESTERO = /\bLuogo di lavoro\s*:\s*(?:Spagna|Francia|Germania|Portogallo|Svizzera|Austria|Regno Unito|Belgio|Paesi Bassi|Grecia|Croazia|Slovenia|Serbia|Romania|Polonia|Cina|India|Stati Uniti|Messico|Brasile|Emirati Arabi Uniti)\s*(?:,|\n|$)/;
 export function normalizza(grezzo) {
   // il testo può arrivare dalla cache con entità HTML non ancora decodificate
-  const g = { ...grezzo, titolo: grezzo.titolo && titoloDaSegnaposto(entita(String(grezzo.titolo)), grezzo.url) };
+  const g = { ...grezzo, titolo: grezzo.titolo && senzaCodaIndirizzo(titoloDaSegnaposto(entita(String(grezzo.titolo)), grezzo.url)) };
   const testo = pulisciDatiPersonali(entita(String(g.testo || '')));
   if (!g.titolo || !g.url) return { scarto: 'dati mancanti' };
   if (linkGenerico(g.url)) return { scarto: 'link generico (non porta all\u2019annuncio)' };
