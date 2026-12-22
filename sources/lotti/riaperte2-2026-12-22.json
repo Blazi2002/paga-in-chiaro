@@ -1,0 +1,37 @@
+{
+ "data": "2026-12-22",
+ "nota": "Chiesi e Tetra Pak Italia: accese con l'ok di Christian (22/12, 09:06).",
+ "riaccese": [
+  {
+   "nome": "Chiesi",
+   "tos_url": "https://www.chiesi.com/it/termini-di-utilizzo-sito-web.html",
+   "annunci": 36,
+   "verifica": "36 su 36 riletti a mano il 22/12 alle 08:57, dopo le correzioni: 0 errori (alle 08:28 ne avevano 12: cifra minima, contratto, comune, settore)",
+   "estratto": "divieto generico di pubblicare i contenuti senza consenso",
+   "config": {
+    "fonte": "successfactors",
+    "sitemaps": [
+     "https://careers.chiesi.com/sitemap.xml"
+    ],
+    "filtro": "/job/",
+    "soloItalia": true
+   },
+   "dove": "agenzie",
+   "motivo": "regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Accensione approvata da Christian il 22/12 alle 09:06, dopo la seconda lettura con zero errori",
+   "condizioni": "limiti"
+  },
+  {
+   "nome": "Tetra Pak Italia",
+   "tos_url": "https://www.tetrapak.com/about-tetra-pak/legal-information",
+   "annunci": 7,
+   "verifica": "7 su 7 riletti a mano il 22/12 alle 08:57, dopo la correzione del part-time: 0 errori",
+   "estratto": "divieto generico di ripubblicare o distribuire i contenuti senza permesso scritto; link ammessi",
+   "config": {
+    "ats": "successfactors",
+    "url": "https://jobs.tetrapak.com"
+   },
+   "motivo": "regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Accensione approvata da Christian il 22/12 alle 09:06, dopo la seconda lettura con zero errori",
+   "condizioni": "limiti"
+  }
+ ]
+}

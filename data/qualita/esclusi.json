@@ -12,9 +12,7 @@
   "MioDottore": "2026-12-22",
   "Tripadvisor": "2026-12-22",
   "Docker": "2026-12-22",
-  "Burger King Italia": "2026-12-22",
-  "Chiesi": "2026-12-22",
-  "Tetra Pak Italia": "2026-12-22"
+  "Burger King Italia": "2026-12-22"
  },
  "annunci": {
   "cifre": {
@@ -76,10 +74,6 @@
    },
    "114quto": {
     "fonte": "Burger King Italia",
-    "ok": true
-   },
-   "c9hy1s": {
-    "fonte": "Chiesi",
     "ok": true
    }
   },
@@ -388,41 +382,9 @@
     "fonte": "Umana",
     "ok": false
    },
-   "1iw0hk6": {
-    "fonte": "Chiesi",
-    "ok": false
-   },
    "ef1h10": {
     "fonte": "Chiesi",
     "ok": true
-   },
-   "eld55s": {
-    "fonte": "Chiesi",
-    "ok": false
-   },
-   "iez3rc": {
-    "fonte": "Chiesi",
-    "ok": true
-   },
-   "p452x8": {
-    "fonte": "Tetra Pak Italia",
-    "ok": false
-   },
-   "1phj698": {
-    "fonte": "Chiesi",
-    "ok": true
-   },
-   "1kjaz9c": {
-    "fonte": "Tetra Pak Italia",
-    "ok": true
-   },
-   "19xxzfc": {
-    "fonte": "Chiesi",
-    "ok": true
-   },
-   "fgl2y": {
-    "fonte": "Chiesi",
-    "ok": false
    }
   },
   "luoghi": {
@@ -629,14 +591,6 @@
    "27t0n6": {
     "fonte": "Umana",
     "ok": false
-   },
-   "1w3iwbk": {
-    "fonte": "Chiesi",
-    "ok": true
-   },
-   "188z4w": {
-    "fonte": "Tetra Pak Italia",
-    "ok": true
    }
   },
   "modalita": {
@@ -682,22 +636,6 @@
    },
    "14m6rb7": {
     "fonte": "Databricks",
-    "ok": true
-   },
-   "10ycocw": {
-    "fonte": "Chiesi",
-    "ok": true
-   },
-   "1octgjk": {
-    "fonte": "Chiesi",
-    "ok": true
-   },
-   "lyljww": {
-    "fonte": "Tetra Pak Italia",
-    "ok": true
-   },
-   "17fiy38": {
-    "fonte": "Chiesi",
     "ok": true
    }
   }

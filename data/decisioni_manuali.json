@@ -1470,6 +1470,20 @@
    "azione": "accesa",
    "stato": "collegata",
    "motivo": "regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Nessun divieto di bot, estrazione, banche dati o link"
+  },
+  {
+   "azienda": "Chiesi",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Accensione approvata da Christian il 22/12 alle 09:06, dopo la seconda lettura con zero errori"
+  },
+  {
+   "azienda": "Tetra Pak Italia",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Accensione approvata da Christian il 22/12 alle 09:06, dopo la seconda lettura con zero errori"
   }
  ]
 }

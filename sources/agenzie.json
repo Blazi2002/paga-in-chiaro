@@ -599,6 +599,15 @@
       ],
       "filtro": "/job/",
       "soloItalia": true
+    },
+    {
+      "nome": "Chiesi",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.chiesi.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
     }
   ]
 }

@@ -1203,18 +1203,18 @@
   ats: "successfactors"
   endpoint: "https://careers.chiesi.com/sitemap.xml"
   robots_ok: true
-  robots_controllato_il: "2026-12-17"
+  robots_controllato_il: "2026-12-22"
   tos_url: "https://www.chiesi.com/it/termini-di-utilizzo-sito-web.html"
   tos_esito: "silente"
-  tos_estratto: ""
-  stato: "vietata_tos"
-  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietata qualsiasi pubblicazione dei contenuti senza consenso; le offerte sono su un sottodominio dell'azienda"
+  tos_estratto: "divieto generico di pubblicare i contenuti senza consenso"
+  stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Accensione approvata da Christian il 22/12 alle 09:06, dopo la seconda lettura con zero errori"
   solo_fatti: true
   condizioni: "limiti"
-  annunci_italia: 45
+  annunci_italia: 36
   tasso_ral: ""
-  verifica_manuale: ""
-  note: "Condizioni d'uso rilette il 2026-12-17 (https://www.chiesi.com/it/termini-di-utilizzo-sito-web.html): nessun divieto di lettura automatica. fonte già collegata (Già collegate); annunci con RAL nell'ultimo giro: 45"
+  verifica_manuale: "2026-12-22, 36 su 36 riletti a mano il 22/12 alle 08:57, dopo le correzioni: 0 errori (alle 08:28 ne avevano 12: cifra minima, contratto, comune, settore)"
+  note: ""
   tipo_fonte: "azienda"
   categoria: "Già collegate"
 - azienda: "Thales"
@@ -5487,18 +5487,18 @@
   ats: "successfactors"
   endpoint: "https://jobs.tetrapak.com/sitemap.xml"
   robots_ok: true
-  robots_controllato_il: "2026-12-17"
-  tos_url: "https://www.tetrapak.com/about-tetra-pak/legal-information/code-of-business-conduct"
+  robots_controllato_il: "2026-12-22"
+  tos_url: "https://www.tetrapak.com/about-tetra-pak/legal-information"
   tos_esito: "silente"
-  tos_estratto: ""
-  stato: "vietata_tos"
-  decisione_manuale: "2026-12-22 | spenta | metro di Christian del 22/12 (01:40): vietato ripubblicare o distribuire i contenuti senza permesso scritto; le offerte sono su un sottodominio dell'azienda"
+  tos_estratto: "divieto generico di ripubblicare o distribuire i contenuti senza permesso scritto; link ammessi"
+  stato: "collegata"
+  decisione_manuale: "2026-12-22 | accesa | regola finale di Christian del 22/12 (08:00): la clausola generica sui contenuti non è un divieto espresso; mostriamo solo fatti e link, mai i testi. Accensione approvata da Christian il 22/12 alle 09:06, dopo la seconda lettura con zero errori"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 7
   tasso_ral: 1
-  verifica_manuale: "2026-12-17, 4/5 cifre trovate sulla pagina originale; 1 cifra letta male (refuso 34.000,200 nella fonte): lettore corretto e test aggiunto prima di accendere"
-  note: "ACCESA in fase 2. PROPOSTA: collegare (7 in Italia, 7 con RAL nel campione)"
+  verifica_manuale: "2026-12-22, 7 su 7 riletti a mano il 22/12 alle 08:57, dopo la correzione del part-time: 0 errori"
+  note: ""
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "Interpump"
