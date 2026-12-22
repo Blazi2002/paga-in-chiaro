@@ -84,8 +84,9 @@ export function fonteAmmessa(registro, nome, decisioni = []) {
   if (spenta(v, decisioni)) return { ok: false, v, motivo: v.stato };
   return { ok: v.stato === 'collegata' && v.robots_ok !== false, v };
 }
-// Fonte in modalità "solo fatti": la scheda mostra solo dati di fatto e il link, nessuna frase dell'annuncio
-export const soloFatti = (registro, nome) => voceRegistro(registro, nome)?.solo_fatti === true;
+// Regola definitiva del 22/12: ogni fonte mostra sempre e solo dati di fatto e il link, nessuna frase dell'annuncio.
+// Vale anche per le fonti nuove o non ancora nel registro (il campo solo_fatti resta come traccia delle decisioni).
+export const soloFatti = () => true;
 export function soloFattiAnnuncio(annuncio) {
   const { dove, ...resto } = annuncio;
   return { ...resto, dove: null, soloFatti: true };

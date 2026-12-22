@@ -89,7 +89,7 @@ for (const a of dati.annunci) {
     const m = pagina ? trovaModalita(`${a.titolo}\n${pulita}`, { remotoNelLuogo: /\bremote\b|\bremoto\b/i.test(a.luogo || '') }, { sedeFisica: SEDE_FISICA.has(a.area) }) : SEDE_FISICA.has(a.area) ? 'In sede' : a.modalita;
     if (m !== a.modalita) { a.modalita = m; cambiati.modalita++; }
   }
-  annunci.push(a);
+  annunci.push({ ...a, dove: null, soloFatti: true }); // solo fatti e link per ogni fonte (regola del 22/12)
 }
 // il tetto alle agenzie si riapplica dopo aver cambiato i settori: ogni settore resta entro il 15% / 25% (20/12)
 const regole = JSON.parse(readFileSync('sources/regole.json', 'utf8'));

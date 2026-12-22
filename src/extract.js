@@ -88,13 +88,28 @@ export function tempoParziale(titolo = '', testo = '', orario = null) {
 // "€27,000 – €28,500 (AL 100%)": la cifra di un part-time riferita al tempo pieno (Accor, verifica del 20/12)
 export const RIFERITA_TEMPO_PIENO = /\b(?:al|a|at)\s*100\s*%|full[\s-]?time equivalent|\bfte\b|riferit[ao] (?:al |a |ad un |a un )?(?:contratto |orario )?(?:di lavoro )?(?:a )?(?:tempo pieno|full[\s-]?time)|\bda (?:ri)?(?:proporzionare|parametrare)\b|(?:retribuzione|stipendio|ral)(?: \w+){0,2} (?:full[\s-]?time|(?:a |per il )?tempo pieno)\b|parametrat[ao] (?:al )?(?:tempo pieno|full[\s-]?time)|su base (?:full[\s-]?time|tempo pieno)|(?:based on|for) (?:a )?full[\s-]?time/i;
 
-export function trovaContratto(testo) {
+// Stage o lavoro? Conta il titolo, o un rimborso basso legato a uno stage. Una frase come "programmi di internship" o
+// "anche dopo uno stage" in fondo a un annuncio di lavoro non basta (Pirelli, Chiesi, Capco: regola del 22/12).
+const PAROLA_STAGE = /\b(?:stage|stagista|stagiaire|tirocin\w*|internship|intern)\b/i;
+export function eStage(titolo, testo, ral = {}, { partTime = false, contesto = '' } = {}) {
+  const alto = ral.a ?? ral.da ?? 0;
+  // "Candidatura spontanea Stage & Entry Level" con una RAL annua: la cifra è del lavoro, non dello stage (EY)
+  if (PAROLA_STAGE.test(titolo)) return !(ral.periodo === 'anno' && alto >= 18000 && /entry[\s-]?level|apprendist/i.test(titolo));
+  if (partTime) return false;
+  const basso = (ral.periodo === 'mese' && alto <= 1000) || (ral.periodo === 'anno' && alto <= 12000);
+  if (ral.periodo === 'mese' && alto <= 1500 && /rimborso|indennità (?:di (?:stage|tirocinio|partecipazione))/i.test(contesto) && PAROLA_STAGE.test(`${testo} ${contesto}`)) return true;
+  const t = String(testo || '').replace(/esperienz\w*[^.;:\n]{0,30}?\b(?:stage|tirocini\w*|internship)\b/gi, ' ');
+  return basso && PAROLA_STAGE.test(t) && !/\b(?:livello|ccnl|1[34] mensilit)/i.test(contesto);
+}
+
+export function trovaContratto(testo, { stage } = {}) {
   const t = String(testo || '').toLowerCase()
     // "breve esperienza in stage", "non consideriamo collaborazioni con freelance": non è il contratto offerto (21/12)
     .replace(/esperienz\w*[^.;:\n]{0,30}?\b(?:stage|tirocini\w*|internship)\b/g, ' ')
     .replace(/\bnon\s+(?:consider|accett|valut|cerch|si (?:consider|accett|valut))\w*[^.;\n]{0,60}?(?:freelance|partit[ae] iva|p\.?\s?iva)\b/g, ' ');
+  if (stage === true) return 'Stage';
   if (/apprendistato/.test(t)) return 'Apprendistato';
-  if (/tirocinio|\bstage\b|internship|\bintern\b/.test(t)) return 'Stage';
+  if (stage === undefined && /tirocinio|\bstage\b|internship|\bintern\b/.test(t)) return 'Stage';
   // "P.IVA 02895590962" in fondo alla pagina è la partita IVA dell'azienda, non il contratto
   if (/(?:partita iva|\bp\.?\s?iva\b)(?!\s*[.:]?\s*(?:n\.?\s*)?(?:it\s*)?\d)|freelance/.test(t)) return 'Partita IVA';
   if (/(?:tempo|contratto) indeterminato|\bpermanent\b|full[- ]time permanent/.test(t)) return 'Indeterminato';

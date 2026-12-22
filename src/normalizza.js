@@ -3,7 +3,7 @@
 
 import { analizza } from './analyzer.js';
 import { CCNL } from './ccnl.js';
-import { trovaBenefit, trovaModalita, trovaContratto, inItalia, annuo, entita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO, categorieProtette, minimoDelContratto } from './extract.js';
+import { trovaBenefit, trovaModalita, trovaContratto, eStage, inItalia, annuo, entita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO, categorieProtette, minimoDelContratto } from './extract.js';
 import { trovaSettore } from './settori.js';
 import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from './competenze.js';
 import { trovaLuogo, luogoDalTesto, scegliLuogo } from './geo.js';
@@ -200,6 +200,10 @@ export function normalizza(grezzo) {
     if (posti.some((p) => minimoDelContratto(tutto, p.start, p.end))) ral = { ...ral, a: null, minimoCcnl: true };
   }
   const posto = scegliLuogo({ luogo: g.luogo, testo, titolo: g.titolo, url: g.url, sede: g.sedeUnica });
+  const partTime = typeof g.tempoParziale === 'boolean' && !/\b(?:3[6-9]|40)\s*(?:h\b|ore\b)/i.test(g.titolo) ? g.tempoParziale : tempoParziale(g.titolo, testo, a.orario);
+  // stage e tirocini: mostrati a parte, con il rimborso mensile, e fuori dalle mediane degli stipendi
+  const posCifra = posizioniCifra(tutto, ral)[0] || (a.cifra ? { start: a.cifra.start, end: a.cifra.end } : null);
+  const stage = eStage(g.titolo, testo, ral, { partTime: partTime === true, contesto: posCifra ? tutto.slice(Math.max(0, posCifra.start - 60), posCifra.end + 40) : '' });
   return {
     annuncio: {
       id: hash(`${g.fonte}:${g.idEsterno}:${g.url}`),
@@ -220,10 +224,9 @@ export function normalizza(grezzo) {
       regione: posto?.regione ?? null,
       luogo: remoto && !posto?.comune ? 'Italia (remoto)' : g.luogo,
       modalita: remoto && !SEDE_FISICA.has(settore) ? 'Da remoto' : trovaModalita(tutto, { remoto: g.remoto, ibrido: g.ibrido, campo: g.modalitaCampo }, { sedeFisica: SEDE_FISICA.has(settore) }),
-      contratto: trovaContratto(tutto),
-      partTime: typeof g.tempoParziale === 'boolean' && !/\b(?:3[6-9]|40)\s*(?:h\b|ore\b)/i.test(g.titolo) ? g.tempoParziale : tempoParziale(g.titolo, testo, a.orario),
-      // stage e tirocini: mostrati a parte, con il rimborso mensile, e fuori dalle mediane degli stipendi
-      stage: /\b(stage|stagista|stagiaire|tirocin\w*|tirocinante|internship|intern)\b/i.test(g.titolo) || (ral.periodo === 'mese' && /rimborso spese/i.test(dove || (posizioniCifra(tutto, ral)[0] ? tutto.slice(Math.max(0, posizioniCifra(tutto, ral)[0].start - 60), posizioniCifra(tutto, ral)[0].end) : ''))),
+      contratto: trovaContratto(tutto, { stage }),
+      partTime,
+      stage,
       ...(categorieProtette(g.titolo, testo) ? { protette: true } : {}),
       area: settore,
       // per il confronto con il CV: cosa chiede l'annuncio

@@ -41,11 +41,13 @@ test('solo_fatti: la scheda dice "Cifra letta dall’annuncio ufficiale" e non c
   assert.equal(SOLO_FATTI, 'Cifra letta dall’annuncio ufficiale, apri il link per il testo completo.');
 });
 
-test('registro: Amplifon e Nebuly sono in modalità solo_fatti', () => {
+test('regola definitiva del 22/12: ogni fonte mostra solo fatti e link, anche una nuova', () => {
   const r = caricaRegistro();
   assert.equal(soloFatti(r, 'Amplifon'), true);
   assert.equal(soloFatti(r, 'Nebuly'), true);
-  assert.equal(soloFatti(r, 'Lexroom'), false);
+  assert.equal(soloFatti(r, 'Lexroom'), true);
+  assert.equal(soloFatti(r, 'Azienda mai vista'), true);
+  assert.deepEqual(r.filter((v) => v.stato === 'collegata' && !soloFatti(r, v.azienda)).map((v) => v.azienda), []);
 });
 
 test('condizioni con limiti: ogni fonte accesa con una clausola che limita uso o copia mostra solo fatti (decisione del 22/12)', async () => {

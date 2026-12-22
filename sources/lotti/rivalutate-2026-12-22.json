@@ -230,6 +230,27 @@
    "nome": "Ebury",
    "ats": "greenhouse",
    "slug": "ebury"
+  },
+  {
+   "nome": "Zurich Italia",
+   "fonte": "successfactors",
+   "lettore": "sitemap",
+   "sitemaps": [
+    "https://www.careers.zurich.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "nome": "TIM",
+   "fonte": "diretto",
+   "lettore": "sitemap",
+   "elenchi": [
+    "https://timretailrecruiting.gruppotim.it/",
+    "https://timrecruiting.gruppotim.it/"
+   ],
+   "filtro": "jobs/job-details\\?JobID=",
+   "soloItalia": true
   }
  ],
  "portali": [
