@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-22",
+ "nota": "Fonti escluse o in attesa che rientrano con la regola allargata di Christian del 22/12 (19:33). Letture in privato/prove/, pagine delle piattaforme in privato/aziende/porta-*. Restano fuori: Elastic, Databricks, MongoDB, SentinelOne, Hourglass (offerte sul sito aziendale che le vieta), AniCura (le condizioni Mars valgono per tutti i siti Mars), Iliad e Revolut (robots.txt della piattaforma vieta), TheFork (cifre con il variabile dentro), Belenergia (luogo e cifra), Flipp (doppione di Shopfully), Hawk-Eye (tariffa da freelance). In attesa di un sì: WeRoad, ZURU, Dandy (più di un errore alla prima lettura, corretti).",
+ "riaccese": [
+  {
+   "nome": "tsgitalia",
+   "mostra": "TSG Italia",
+   "ats": "teamtailor",
+   "endpoint": "tsgitalia",
+   "tos_url": "https://www.tsg-solutions.com/legal-notice/",
+   "annunci": 33,
+   "verifica": "7 annunci qualificati con stipendio su 7 controllati a mano (cifra, luogo, settore, contratto, modalità): 0 errori",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Teamtailor) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "teamtailor",
+    "slug": "tsgitalia",
+    "soloQualificati": true
+   },
+   "estratto": "uso privato non commerciale; link solo alla home page senza consenso scritto (vale per tsg-solutions.com)"
+  },
+  {
+   "nome": "lungarnocollection",
+   "mostra": "Lungarno Collection",
+   "ats": "teamtailor",
+   "endpoint": "lungarnocollection",
+   "tos_url": "https://lungarnocollection.teamtailor.com/",
+   "annunci": 23,
+   "verifica": "5 annunci qualificati con stipendio su 5 controllati a mano (cifra, luogo, settore, contratto, modalità): 0 errori",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il sito aziendale ci blocca, ma la piattaforma ufficiale delle offerte (Teamtailor) è pubblica e il suo robots.txt permette la lettura; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "teamtailor",
+    "slug": "lungarnocollection",
+    "soloQualificati": true
+   }
+  },
+  {
+   "nome": "wspitaly",
+   "mostra": "WSP Italy",
+   "ats": "teamtailor",
+   "endpoint": "wspitaly",
+   "tos_url": "https://www.wsp.com/en-gl/legal/terms-of-use",
+   "annunci": 3,
+   "verifica": "3 annunci su 3 controllati a mano: 1 errore di luogo (Varese invece di Ispra) corretto con una regola e un test, riletti: 0 errori",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il sito aziendale ci blocca, ma la piattaforma ufficiale delle offerte (Teamtailor) è pubblica e il suo robots.txt permette la lettura; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "teamtailor",
+    "slug": "wspitaly",
+    "soloQualificati": true
+   }
+  },
+  {
+   "nome": "Lexroom",
+   "ats": "ashby",
+   "endpoint": "lexroom",
+   "tos_url": "https://www.lexroom.ai/",
+   "annunci": 11,
+   "verifica": "11 annunci qualificati con stipendio su 11 controllati a mano (cifra, luogo, settore, contratto, modalità): 0 errori; le cifre OTE sono annullate o sospese",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33): nessun divieto trovato; era spenta per 17 fasce OTE mostrate come RAL, corrette con test; tutti gli 11 annunci con stipendio riletti a mano; solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "ashby",
+    "slug": "lexroom",
+    "soloQualificati": true
+   }
+  },
+  {
+   "nome": "Unobravo",
+   "ats": "teamtailor",
+   "endpoint": "unobravointernational",
+   "tos_url": "https://www.unobravo.com/terms-conditions",
+   "annunci": 7,
+   "verifica": "7 annunci qualificati con stipendio su 7 controllati a mano (cifra, luogo, settore, contratto, modalità): 0 errori",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Teamtailor) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "La pagina attiva è unobravointernational.teamtailor.com. Online solo i settori qualificati.",
+   "config": {
+    "ats": "teamtailor",
+    "slug": "unobravointernational",
+    "soloQualificati": true
+   },
+   "estratto": "vietati robot, spider e mezzi automatici sulla Piattaforma, definita come unobravo.com e app"
+  },
+  {
+   "nome": "Shopfully",
+   "ats": "greenhouse",
+   "endpoint": "shopfully",
+   "tos_url": "https://www.shopfully.com/terms-and-conditions/",
+   "annunci": 6,
+   "verifica": "6 annunci qualificati con stipendio su 6 controllati a mano (cifra, luogo, settore, contratto, modalità): 0 errori",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Greenhouse) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "greenhouse",
+    "slug": "shopfully",
+    "soloQualificati": true
+   },
+   "estratto": "vietati robot e spider sul sito shopfully.com"
+  },
+  {
+   "nome": "Tuidi",
+   "ats": "teamtailor",
+   "endpoint": "tuidi-1737646222",
+   "tos_url": "https://tuidi-1737646222.teamtailor.com/",
+   "annunci": 4,
+   "verifica": "4 annunci qualificati con stipendio su 4 controllati a mano (cifra, luogo, settore, contratto, modalità): 0 errori",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: condizioni non leggibili in automatico (iubenda); la piattaforma delle offerte (Teamtailor) è pubblica e il suo robots.txt permette la lettura; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "teamtailor",
+    "slug": "tuidi-1737646222",
+    "soloQualificati": true
+   }
+  },
+  {
+   "nome": "G-P",
+   "ats": "greenhouse",
+   "endpoint": "globalizationpartners",
+   "tos_url": "https://www.globalization-partners.com/terms-conditions/",
+   "annunci": 2,
+   "verifica": "3 annunci con stipendio su 3 controllati a mano: 1 errore sulla cifra (seconda cifra della fascia scritta male) corretto con una regola e un test, riletti: 0 errori",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Greenhouse) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "greenhouse",
+    "slug": "globalizationpartners",
+    "soloQualificati": true
+   },
+   "estratto": "accesso ai contenuti solo dal sito (www.globalization-partners.com)"
+  },
+  {
+   "nome": "AutoScout24",
+   "ats": "greenhouse",
+   "endpoint": "autoscout24",
+   "tos_url": "https://www.autoscout24.it/azienda/condizioni-generali/",
+   "annunci": 2,
+   "verifica": "2 annunci qualificati con stipendio su 2 controllati a mano (cifra, luogo, settore, contratto, modalità): 0 errori",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Greenhouse) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "greenhouse",
+    "slug": "autoscout24",
+    "soloQualificati": true
+   },
+   "estratto": "vietato accedere alla banca dati con programmi di terzi (vale per www.autoscout24.it)"
+  },
+  {
+   "nome": "Landor",
+   "ats": "greenhouse",
+   "endpoint": "landor",
+   "tos_url": "https://landor.com/en/terms-of-use/",
+   "annunci": 3,
+   "verifica": "3 annunci qualificati con stipendio su 3 controllati a mano (cifra, luogo, settore, contratto, modalità): 0 errori",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Greenhouse) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "greenhouse",
+    "slug": "landor",
+    "soloQualificati": true
+   },
+   "estratto": "link a pagine diverse dalla home solo con permesso scritto (vale per landor.com)"
+  },
+  {
+   "nome": "CentralReach",
+   "ats": "greenhouse",
+   "endpoint": "centralreach",
+   "tos_url": "https://centralreach.com/legal/website-terms-of-use/",
+   "annunci": 3,
+   "verifica": "3 annunci qualificati con stipendio su 3 controllati a mano (cifra, luogo, settore, contratto, modalità): 0 errori",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Greenhouse) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "greenhouse",
+    "slug": "centralreach",
+    "soloQualificati": true
+   },
+   "estratto": "vietati robot, spider e scraping sul sito centralreach.com"
+  },
+  {
+   "nome": "epackpro",
+   "mostra": "ePackPro",
+   "ats": "ashby",
+   "endpoint": "epackpro",
+   "tos_url": "https://epackpro.com/legal-notices/",
+   "annunci": 1,
+   "verifica": "1 annunci qualificati con stipendio su 1 controllati a mano (cifra, luogo, settore, contratto, modalità): 0 errori",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Ashby) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "ashby",
+    "slug": "epackpro",
+    "soloQualificati": true
+   },
+   "estratto": "link e riproduzione solo con consenso (vale per epackpro.com)"
+  },
+  {
+   "nome": "yokohama",
+   "mostra": "Yokohama",
+   "ats": "teamtailor",
+   "endpoint": "yokohama",
+   "tos_url": "https://yokohama.it/disclaimer/",
+   "annunci": 1,
+   "verifica": "1 annunci qualificati con stipendio su 1 controllati a mano (cifra, luogo, settore, contratto, modalità): 0 errori",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Teamtailor) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "teamtailor",
+    "slug": "yokohama",
+    "soloQualificati": true
+   },
+   "estratto": "link solo con autorizzazione scritta, vietato il deep linking (vale per yokohama.it)"
+  },
+  {
+   "nome": "illumio",
+   "mostra": "Illumio",
+   "ats": "ashby",
+   "endpoint": "illumio",
+   "tos_url": "https://www.illumio.com (terms of use)",
+   "annunci": 1,
+   "verifica": "1 annunci qualificati con stipendio su 1 controllati a mano (cifra, luogo, settore, contratto, modalità): 0 errori",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Ashby) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link",
+   "condizioni": "limiti",
+   "note": "Entrata con la regola allargata: online solo i settori qualificati.",
+   "config": {
+    "ats": "ashby",
+    "slug": "illumio",
+    "soloQualificati": true
+   },
+   "estratto": "nessun uso commerciale del sito; link solo alla home (vale per www.illumio.com)"
+  }
+ ]
+}

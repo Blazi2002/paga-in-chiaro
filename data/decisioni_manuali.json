@@ -1491,6 +1491,111 @@
    "azione": "spenta",
    "stato": "bloccata",
    "motivo": "un solo tentativo del 22/12 alle 10:25, autorizzato da Christian: robots.txt permette, ma l'API non ha risposto entro 25 secondi (il 21/12 dava HTTP 403). Resta bloccata: nessun altro tentativo senza l'ok di Christian"
+  },
+  {
+   "azienda": "tsgitalia",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Teamtailor) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "lungarnocollection",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il sito aziendale ci blocca, ma la piattaforma ufficiale delle offerte (Teamtailor) è pubblica e il suo robots.txt permette la lettura; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "wspitaly",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il sito aziendale ci blocca, ma la piattaforma ufficiale delle offerte (Teamtailor) è pubblica e il suo robots.txt permette la lettura; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "Lexroom",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33): nessun divieto trovato; era spenta per 17 fasce OTE mostrate come RAL, corrette con test; tutti gli 11 annunci con stipendio riletti a mano; solo fatti e link"
+  },
+  {
+   "azienda": "Unobravo",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Teamtailor) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "Shopfully",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Greenhouse) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "Tuidi",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: condizioni non leggibili in automatico (iubenda); la piattaforma delle offerte (Teamtailor) è pubblica e il suo robots.txt permette la lettura; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "G-P",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Greenhouse) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "AutoScout24",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Greenhouse) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "Landor",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Greenhouse) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "CentralReach",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Greenhouse) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "epackpro",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Ashby) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "yokohama",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Teamtailor) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "illumio",
+   "data": "2026-12-22",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola sulle fonti allargata da Christian (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Ashby) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "tuidi-1737646222",
+   "data": "2026-12-22",
+   "azione": "esclusa",
+   "stato": "esclusa",
+   "motivo": "doppione della voce Tuidi (stessa pagina delle offerte)"
   }
  ]
 }

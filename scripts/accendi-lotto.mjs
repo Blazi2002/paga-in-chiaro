@@ -36,6 +36,12 @@ for (const x of lotto.riaccese || []) {
   Object.assign(v, { robots_ok: true, robots_controllato_il: oggi, tos_url: x.tos_url, tos_esito: 'silente', condizioni: x.condizioni || 'limiti', solo_fatti: true, annunci_italia: x.annunci, verifica_manuale: `${oggi}, ${x.verifica}`, note: x.note || '', ...(x.ats ? { ats: x.ats } : {}), ...(x.endpoint ? { endpoint: x.endpoint } : {}), ...(x.estratto ? { tos_estratto: x.estratto } : {}) });
   salvaRegistro(r, { manuale: [v.azienda] });
   execFileSync('node', ['scripts/decisione.mjs', v.azienda, 'accesa', 'collegata', x.motivo], { stdio: 'inherit', env: { ...process.env, DATA_DECISIONE: oggi } });
+  // nome da mostrare sul sito ("tsgitalia" → "TSG Italia"): solo maiuscole e spazi, la voce del registro resta la stessa
+  if (x.mostra) {
+    const uguale = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, '');
+    if (uguale(x.mostra) !== uguale(v.azienda)) { console.error(`!! ${x.nome}: "${x.mostra}" è un altro nome`); process.exit(1); }
+    const r2 = caricaRegistro(); voceRegistro(r2, v.azienda).azienda = x.mostra; salvaRegistro(r2, { manuale: [x.mostra] }); v.azienda = x.mostra;
+  }
   const [file, campo] = x.dove === 'agenzie' ? ['sources/agenzie.json', 'agenzie'] : ['sources/aziende.json', 'aziende'];
   const f = JSON.parse(readFileSync(file, 'utf8'));
   if (!f[campo].some((a) => a.nome === v.azienda)) { f[campo].push({ nome: v.azienda, ...x.config }); writeFileSync(file, JSON.stringify(f, null, 2) + '\n'); }

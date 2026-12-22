@@ -649,6 +649,84 @@
       "nome": "Tetra Pak Italia",
       "ats": "successfactors",
       "url": "https://jobs.tetrapak.com"
+    },
+    {
+      "nome": "TSG Italia",
+      "ats": "teamtailor",
+      "slug": "tsgitalia",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Lungarno Collection",
+      "ats": "teamtailor",
+      "slug": "lungarnocollection",
+      "soloQualificati": true
+    },
+    {
+      "nome": "WSP Italy",
+      "ats": "teamtailor",
+      "slug": "wspitaly",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Unobravo",
+      "ats": "teamtailor",
+      "slug": "unobravointernational",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Shopfully",
+      "ats": "greenhouse",
+      "slug": "shopfully",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Tuidi",
+      "ats": "teamtailor",
+      "slug": "tuidi-1737646222",
+      "soloQualificati": true
+    },
+    {
+      "nome": "G-P",
+      "ats": "greenhouse",
+      "slug": "globalizationpartners",
+      "soloQualificati": true
+    },
+    {
+      "nome": "AutoScout24",
+      "ats": "greenhouse",
+      "slug": "autoscout24",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Landor",
+      "ats": "greenhouse",
+      "slug": "landor",
+      "soloQualificati": true
+    },
+    {
+      "nome": "CentralReach",
+      "ats": "greenhouse",
+      "slug": "centralreach",
+      "soloQualificati": true
+    },
+    {
+      "nome": "ePackPro",
+      "ats": "ashby",
+      "slug": "epackpro",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Yokohama",
+      "ats": "teamtailor",
+      "slug": "yokohama",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Illumio",
+      "ats": "ashby",
+      "slug": "illumio",
+      "soloQualificati": true
     }
   ]
 }
