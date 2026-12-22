@@ -123,6 +123,7 @@ export function fissoAParte(testo, p) {
   if (FISSO_SUBITO.test(prima) || ESCLUSO_PRIMA.test(prima)) return true;
   return PIU_VARIABILE.test(dopo) && !TOTALE_PRIMA.test(prima);
 }
+const OBIETTIVI_RAGGIUNTI = /(?:assuming|based on|upon|with|at)\s+(?:a\s+|the\s+)?100\s*%\s*(?:of\s+)?(?:the\s+)?(?:target|achievement|objective|goal)|(?:al|con il|ipotizzando il)\s+(?:raggiungimento del\s+)?100\s*%\s*(?:degli|dei|di)\s+(?:obiettiv|target)/i;
 // voce diversa dallo stipendio a cui si riferisce "fino a"
 const ALTRA_VOCE_PRIMA = /(?:bonus|variabil\w*|variable|premi\w*|\bmbo\b|incentiv\w*|welfare|ticket|buon[io] past\w*|rimbors\w*|commission\w*|provvigion\w*|benefit\w*)[^.;\n]{0,30}$/i;
 const ALTRA_VOCE_DOPO = /^\s*(?:remote|working|smart|days?\b|giorn|or[ae]\b|hours?|weeks?|settiman|mes[ie]\b|months?|%)/i;
@@ -164,6 +165,9 @@ function esitoPosto(testo, p, ral) {
   if (sempre && !aParte) return { sospeso: `"${sempre[0].toLowerCase()}" vicino alla cifra` };
   // "The total target compensation (OTE (On-Target Earnings, ovvero …) for this role is €35,200 – €44,000": OTE è lontano, ma nella stessa frase
   // (Deliveroo, misura del 22/12)
+  // "RAL ranges from €38,000 to €45,000, paid in 14 monthly salaries, …, assuming 100% target achievement" (Easyfairs): è l'OTE con un altro nome
+  const resto = testo.slice(p.end, p.end + 240).split(/[.;!?]\s+(?=[A-ZÀ-Ú])|\n/)[0];
+  if (OBIETTIVI_RAGGIUNTI.test(resto) || OBIETTIVI_RAGGIUNTI.test(frase)) return { sospeso: 'la cifra vale con gli obiettivi raggiunti' };
   if (/\bOTE\b|on[- ]target earnings?/i.test(frase) && !aParte) return { sospeso: '"ote" nella frase della cifra' };
   const fino = finoA(testo, p, ral);
   if (fino) return { sospeso: `"${fino.toLowerCase()}" vicino alla cifra` };
@@ -263,6 +267,21 @@ export function fissoScritto(testo) {
     trovati.set(`${da}-${a}`, { da, a, start: m.index, end: m.index + m[0].length });
   }
   return trovati.size === 1 ? [...trovati.values()][0] : null;
+}
+
+// Dove potrebbe esserci dentro un premio, un bonus o un variabile: categoria per il controllo di ogni notte su tutti i testi
+// (Christian, 22/12, 19:09). Non decide niente: serve a trovare formule nuove da leggere a mano.
+export function sospettoVariabile(testo, ral) {
+  const t = String(testo || '');
+  for (const p of posizioniCifra(t, ral)) {
+    const prima = t.slice(Math.max(0, p.start - 260), p.start).split(/[.;!?]\s+(?=[A-ZÀ-Ú])|\n/).at(-1); const dopo = t.slice(p.end, p.end + 240).split(/[.;!?]\s+(?=[A-ZÀ-Ú])|\n/)[0]; const frase = `${prima} # ${dopo}`;
+    if (/\bOTE\b|on[- ]target/i.test(frase)) return 'OTE';
+    if (OBIETTIVI_RAGGIUNTI.test(frase)) return 'obiettivi raggiunti';
+    if (/(?:comprensiv\w+|inclus\w+|inclusive of|including|compres[aoei])\s+(?:di |del |della |delle |dei |il |the |any )?(?:\w+ ){0,2}(?:bonus|premi|variabil|variable|incentiv|commission|provvig|mbo)/i.test(frase)) return 'premio o variabile compreso';
+    if (/(?:comprensiv\w+|inclus\w+|including|compres[aoei])\s+(?:di |del |della |delle |the )?(?:\w+ ){0,2}(?:indennit|allowance|superminim|straordinar)/i.test(frase)) return 'indennità compresa';
+    if (/\b(?:complessiv\w*|globale|total (?:annual |target |cash )?(?:compensation|salary|pay|cash)|compensation package|remuneration package|pacchetto (?:retributivo|economico)|package)\b/i.test(prima) && !/\b(?:ral|r\.a\.l|fiss[oa]|base|annua lorda|gross)\b/i.test(prima)) return 'totale non spiegato';
+  }
+  return null;
 }
 
 // firma della cifra: se la cifra cambia, la decisione presa a mano non vale più

@@ -14,7 +14,7 @@ import { contesto, ROBOTS, senzaSegreti, impostaIntervallo, intervalloDi } from 
 import { createHash } from 'node:crypto';
 import { settoreDefinitivo } from './settore-definitivo.mjs';
 import { applicaTetto, applicaTettoConTotale } from './tetto.mjs';
-import { esitoControllato, firmaCifra } from '../src/coerenza.js';
+import { esitoControllato, firmaCifra, sospettoVariabile } from '../src/coerenza.js';
 import { dettaglioErrore } from './rete.mjs';
 import { pulisciDescrizione } from '../src/settori-ai.js';
 import { applicaEsclusioni } from '../src/esclusioni.js';
@@ -177,6 +177,7 @@ const scarti = {};
 const controllate = existsSync(join(root, 'data/cifre-controllate.json')) ? leggi('data/cifre-controllate.json') : {};
 const sospesi = [];
 const descrizioni = new Map();
+const sospettiVariabile = new Map(); // cifra che potrebbe comprendere premi o variabile: da leggere a mano (22/12)
 const ingressiLuogo = new Map();
 // testo come lo vede la scelta del luogo (telefoni e nomi già tolti da pulisciDatiPersonali), meno link e righe con referenti; tiene gli a capo, che la scelta del luogo usa
 const pulisciPerLuogo = (t) => String(t || '')
@@ -226,6 +227,7 @@ for (const g of grezzi) {
   }
   delete r.annuncio.sospeso;
   delete r.annuncio.estrattoSospeso;
+  { const v = sospettoVariabile(entita(`${g.titolo}\n${g.testo || ''}`), r.annuncio.ral); if (v) sospettiVariabile.set(r.annuncio.id, v); }
   // inizio della descrizione, ripulito da dati personali: resta nella cache privata del giro (non nel repository)
   // e serve solo alla classificazione del settore (sistema misto del 20/12)
   descrizioni.set(r.annuncio.id, pulisciDescrizione(g.testo));
@@ -361,6 +363,7 @@ writeFileSync(fileStorico, JSON.stringify(storico) + '\n');
 // file compatto: un annuncio per riga, senza campi vuoti (il sito tratta assente come vuoto)
 const compatto = (o) => JSON.stringify(o, (k, v) => (v === null || v === false ? undefined : v));
 writeFileSync(join(root, 'data-cache/luoghi-ingressi.json'), JSON.stringify(Object.fromEntries(annunci.map((a) => [a.id, ingressiLuogo.get(a.id)]).filter(([, v]) => v))));
+writeFileSync(join(root, 'data/variabile-da-leggere.json'), JSON.stringify({ aggiornato: new Date().toISOString().slice(0, 10), nota: 'Annunci pubblicati dove la cifra potrebbe comprendere premi, bonus, variabile o indennità: solo categoria e indirizzo, si leggono sulla pagina originale.', annunci: annunci.filter((a) => sospettiVariabile.has(a.id)).map((a) => ({ id: a.id, azienda: a.tramite || a.azienda, tipo: sospettiVariabile.get(a.id), variabileMostrato: Boolean(a.extra), url: a.url })) }, null, 1) + '\n');
 writeFileSync(join(root, 'data-cache/descrizioni.json'), JSON.stringify(Object.fromEntries(annunci.map((a) => [a.id, { t: a.titolo, d: descrizioni.get(a.id) || '' }]))));
 // usciti oggi, per causa (annunci pubblicati ieri che oggi non ci sono)
 if (prec && !prec.esempio) {

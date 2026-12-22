@@ -161,3 +161,20 @@ test('cifre: errori della misura del 22/12 su annunci mai visti', async () => {
   const a = normalizza({ fonte: 'x', idEsterno: '1', azienda: 'Esempio', titolo: 'Business Development Manager', url: 'https://esempio.it/lavoro/123', luogo: 'Parma', testo: 'The total target compensation (OTE (On-Target Earnings, ovvero la retribuzione totale prevista al raggiungimento del 100% degli obiettivi) for this role is €35,200 – €44,000 gross per year, of which the base salary range is €17,200 – €26,000. The pay range depends on skills.' }).annuncio;
   assert.deepEqual([a.ral.da, a.ral.a, a.extra, a.sospeso], [17200, 26000, true, undefined]);
 });
+
+test('cifra che comprende premi o variabile: formule trovate il 22/12 in tutte le fonti', async () => {
+  const { sospettoVariabile } = await import('../src/coerenza.js');
+  const easy = 'The gross annual salary (RAL) for a full-time role ranges from €38,000 to €45,000, paid in 14 monthly salaries, depending on professional experience and specialist expertise, assuming 100% target achievement.';
+  const ral = { da: 38000, a: 45000, periodo: 'anno' };
+  assert.match(controllaCoerenza({ testo: easy, ral, scritto: analizza(easy).cifra }).sospeso, /obiettivi raggiunti/);
+  assert.equal(sospettoVariabile(easy, ral), 'obiettivi raggiunti');
+  const tipo = (t, da, a) => sospettoVariabile(t, { da, a, periodo: 'anno' });
+  assert.equal(tipo('Retribuzione di 35.000 € comprensiva di premio di risultato', 35000, 35000), 'premio o variabile compreso');
+  assert.equal(tipo('RAL: 35.000 € (comprensiva di indennità)', 35000, 35000), 'indennità compresa');
+  assert.equal(tipo('È prevista una retribuzione complessiva compresa in un range tra €35.000 - €45.000 lordi annui', 35000, 45000), 'totale non spiegato');
+  // il fisso dichiarato e il variabile a parte non sono sospetti
+  assert.equal(tipo('Pacchetto retributivo: RAL €37.000 - €45.000 | welfare aziendale', 37000, 45000), null);
+  assert.equal(tipo('Base salary: €70,000 – €90,000. Bonus: 10–15% upon achievement of the target', 70000, 90000), null);
+  const base = 'Gross annual salary starting from €80,000. Annual performance bonus starting from 15% of the salary at 100% target';
+  assert.equal(controllaCoerenza({ testo: base, ral: { da: 80000, a: null, periodo: 'anno' }, scritto: analizza(base).cifra })?.sospeso, undefined);
+});
