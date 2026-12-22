@@ -1,5 +1,11 @@
 # Stato dei lavori: dove ripartire (aggiornato il 21/12/2026)
 
+## 22/12 pomeriggio: pubblica amministrazione
+
+- **File**: src/pa.js (dalla pagina di inPA all'annuncio), src/contratti-pubblici.js (stipendi base), scripts/pa/ e .github/workflows/pa.yml (letture di studio, salvate solo nel privato), test/pa.test.js.
+- **Mai** portale.inpa.gov.it (API e PDF): robots.txt vieta tutto. Solo le pagine di www.inpa.gov.it elencate in sitemap-bandi.xml.
+- **Da fare dopo l'ok**: lettura di ogni notte dei soli bandi nuovi, etichetta e scadenza sulla scheda, fonte con licenza. Aggiornare la tabella della Sanità quando il contratto 2025-2027 è firmato; dal 1/1/2027 le altre tabelle passano da sole ai valori nuovi.
+
 ## 22/12 notte: TheirStack, condizioni, difesa
 
 - **TheirStack**: workflow theirstack.yml, script scripts/theirstack.mjs, piani in sources/theirstack/. Dati solo nel repository privato (theirstack/): le condizioni del piano gratuito permettono solo la valutazione interna. Niente nomi di selezionatori, email o telefoni.
