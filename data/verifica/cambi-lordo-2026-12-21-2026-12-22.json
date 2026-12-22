@@ -1,0 +1,111 @@
+{
+ "prima": "2026-12-21",
+ "dopo": "2026-12-22",
+ "annunciInEntrambi": 2201,
+ "daLordoANonIndicato": 99,
+ "altriCambi": 0,
+ "lordiDopo": 2100,
+ "nonIndicatiDopo": 638,
+ "perFonte": [
+  {
+   "fonte": "lever (Prima)",
+   "daLordoANonIndicato": 31,
+   "altri": 0
+  },
+  {
+   "fonte": "greenhouse (Jensen Hughes)",
+   "daLordoANonIndicato": 10,
+   "altri": 0
+  },
+  {
+   "fonte": "lever (Octopus Energy Italia)",
+   "daLordoANonIndicato": 10,
+   "altri": 0
+  },
+  {
+   "fonte": "recruitee (Deerns)",
+   "daLordoANonIndicato": 9,
+   "altri": 0
+  },
+  {
+   "fonte": "greenhouse (WPP Media)",
+   "daLordoANonIndicato": 7,
+   "altri": 0
+  },
+  {
+   "fonte": "ashby (Kong)",
+   "daLordoANonIndicato": 7,
+   "altri": 0
+  },
+  {
+   "fonte": "ashby (Nebuly)",
+   "daLordoANonIndicato": 4,
+   "altri": 0
+  },
+  {
+   "fonte": "ashby (Docebo)",
+   "daLordoANonIndicato": 3,
+   "altri": 0
+  },
+  {
+   "fonte": "ashby (Everai)",
+   "daLordoANonIndicato": 3,
+   "altri": 0
+  },
+  {
+   "fonte": "ashby (Legora)",
+   "daLordoANonIndicato": 3,
+   "altri": 0
+  },
+  {
+   "fonte": "ashby (Eight Sleep)",
+   "daLordoANonIndicato": 2,
+   "altri": 0
+  },
+  {
+   "fonte": "ashby (Ashby)",
+   "daLordoANonIndicato": 2,
+   "altri": 0
+  },
+  {
+   "fonte": "greenhouse (Deliveroo)",
+   "daLordoANonIndicato": 1,
+   "altri": 0
+  },
+  {
+   "fonte": "ashby (Netgear)",
+   "daLordoANonIndicato": 1,
+   "altri": 0
+  },
+  {
+   "fonte": "ashby (Satispay)",
+   "daLordoANonIndicato": 1,
+   "altri": 0
+  },
+  {
+   "fonte": "greenhouse (Adyen)",
+   "daLordoANonIndicato": 1,
+   "altri": 0
+  },
+  {
+   "fonte": "greenhouse (Zscaler)",
+   "daLordoANonIndicato": 1,
+   "altri": 0
+  },
+  {
+   "fonte": "ashby (LemFi)",
+   "daLordoANonIndicato": 1,
+   "altri": 0
+  },
+  {
+   "fonte": "lever (Foresea Technologies)",
+   "daLordoANonIndicato": 1,
+   "altri": 0
+  },
+  {
+   "fonte": "lever (Elty)",
+   "daLordoANonIndicato": 1,
+   "altri": 0
+  }
+ ]
+}

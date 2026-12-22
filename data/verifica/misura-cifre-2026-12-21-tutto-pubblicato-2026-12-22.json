@@ -1,0 +1,39 @@
+{
+ "data": "2026-12-22",
+ "campione": "2026-12-21",
+ "parte": "tutto",
+ "annunci": 70,
+ "esclusi": 2,
+ "errori": 0,
+ "grezzo": 0,
+ "pesato": 0,
+ "perTipo": {},
+ "perStrato": {
+  "testo-mese": {
+   "annunci": 10,
+   "errori": 0
+  },
+  "testo-anno": {
+   "annunci": 31,
+   "errori": 0
+  },
+  "campo-anno": {
+   "annunci": 8,
+   "errori": 0
+  },
+  "campo-mese": {
+   "annunci": 9,
+   "errori": 0
+  },
+  "testo-ora": {
+   "annunci": 7,
+   "errori": 0
+  },
+  "campo-ora": {
+   "annunci": 5,
+   "errori": 0
+  }
+ },
+ "lordoNonDetto": 0,
+ "errati": []
+}

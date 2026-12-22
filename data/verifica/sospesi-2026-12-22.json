@@ -1,0 +1,181 @@
+{
+ "data": "2026-12-22",
+ "totale": 604,
+ "perMotivo": {
+  "campo_testo": 463,
+  "ote": 3,
+  "variabile_bonus": 56,
+  "provvigioni": 7,
+  "fino_a": 39,
+  "altro": 36
+ },
+ "perGruppo": {
+  "agenzie": {
+   "campo_testo": 460,
+   "altro": 34,
+   "fino_a": 19,
+   "provvigioni": 4,
+   "variabile_bonus": 3
+  },
+  "dirette": {
+   "campo_testo": 3,
+   "ote": 3,
+   "variabile_bonus": 53,
+   "provvigioni": 3,
+   "fino_a": 20,
+   "altro": 2
+  }
+ },
+ "totaleGruppo": {
+  "agenzie": 520,
+  "dirette": 84
+ },
+ "campoTestoPerPeriodo": {
+  "campo anno, testo anno": 115,
+  "campo anno, testo mese": 36,
+  "campo mese, testo mese": 88,
+  "campo mese, testo anno": 106,
+  "campo mese, testo ora": 47,
+  "campo ora, testo anno": 22,
+  "campo anno, testo ora": 14,
+  "campo ora, testo mese": 26,
+  "campo ora, testo ora": 9
+ },
+ "perFonte": [
+  {
+   "fonte": "Synergie",
+   "totale": 520,
+   "campo_testo": 460,
+   "altro": 34,
+   "fino_a": 19,
+   "provvigioni": 4,
+   "variabile_bonus": 3
+  },
+  {
+   "fonte": "Webuild",
+   "totale": 17,
+   "variabile_bonus": 17
+  },
+  {
+   "fonte": "Humanitas",
+   "totale": 10,
+   "fino_a": 10
+  },
+  {
+   "fonte": "EssilorLuxottica",
+   "totale": 10,
+   "variabile_bonus": 10
+  },
+  {
+   "fonte": "CNH",
+   "totale": 7,
+   "variabile_bonus": 7
+  },
+  {
+   "fonte": "Tailor&Fox",
+   "totale": 6,
+   "variabile_bonus": 6
+  },
+  {
+   "fonte": "Mia-Platform",
+   "totale": 4,
+   "variabile_bonus": 4
+  },
+  {
+   "fonte": "Deliveroo",
+   "totale": 3,
+   "campo_testo": 2,
+   "ote": 1
+  },
+  {
+   "fonte": "Doctolib",
+   "totale": 3,
+   "variabile_bonus": 3
+  },
+  {
+   "fonte": "Objectway",
+   "totale": 3,
+   "fino_a": 3
+  },
+  {
+   "fonte": "Ferrari",
+   "totale": 3,
+   "variabile_bonus": 3
+  },
+  {
+   "fonte": "Digital Pills",
+   "totale": 2,
+   "ote": 2
+  },
+  {
+   "fonte": "Leaf Space",
+   "totale": 2,
+   "fino_a": 2
+  },
+  {
+   "fonte": "brumbrum",
+   "totale": 2,
+   "fino_a": 2
+  },
+  {
+   "fonte": "Datadog",
+   "totale": 1,
+   "provvigioni": 1
+  },
+  {
+   "fonte": "Ali Professional",
+   "totale": 1,
+   "fino_a": 1
+  },
+  {
+   "fonte": "TrueLayer",
+   "totale": 1,
+   "fino_a": 1
+  },
+  {
+   "fonte": "Enpal",
+   "totale": 1,
+   "variabile_bonus": 1
+  },
+  {
+   "fonte": "Ingeteam",
+   "totale": 1,
+   "variabile_bonus": 1
+  },
+  {
+   "fonte": "Jensen Hughes",
+   "totale": 1,
+   "campo_testo": 1
+  },
+  {
+   "fonte": "Obicà Mozzarella Bar",
+   "totale": 1,
+   "provvigioni": 1
+  },
+  {
+   "fonte": "Il Gabbiano Cooperativa Sociale",
+   "totale": 1,
+   "altro": 1
+  },
+  {
+   "fonte": "Target Italia",
+   "totale": 1,
+   "fino_a": 1
+  },
+  {
+   "fonte": "Croce Rossa Italiana",
+   "totale": 1,
+   "altro": 1
+  },
+  {
+   "fonte": "OVS",
+   "totale": 1,
+   "variabile_bonus": 1
+  },
+  {
+   "fonte": "Dolce & Gabbana",
+   "totale": 1,
+   "provvigioni": 1
+  }
+ ]
+}

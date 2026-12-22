@@ -1,0 +1,533 @@
+{
+ "creato": "2026-12-22T05:06:02.471Z",
+ "seme": 20261222,
+ "totaleSospesi": 604,
+ "quote": {
+  "dirette:altro": 2,
+  "dirette:campo_testo": 3,
+  "dirette:fino_a": 6,
+  "dirette:ote": 3,
+  "dirette:provvigioni": 3,
+  "dirette:variabile_bonus": 8,
+  "agenzie:altro": 4,
+  "agenzie:campo_testo": 10,
+  "agenzie:fino_a": 4,
+  "agenzie:provvigioni": 4,
+  "agenzie:variabile_bonus": 3
+ },
+ "pesi": {
+  "dirette:altro": 2,
+  "dirette:campo_testo": 3,
+  "dirette:fino_a": 20,
+  "dirette:ote": 3,
+  "dirette:provvigioni": 3,
+  "dirette:variabile_bonus": 53,
+  "agenzie:altro": 34,
+  "agenzie:campo_testo": 460,
+  "agenzie:fino_a": 19,
+  "agenzie:provvigioni": 4,
+  "agenzie:variabile_bonus": 3
+ },
+ "campione": [
+  {
+   "n": 1,
+   "id": "154e9nm",
+   "gruppo": "agenzie",
+   "motivo": "campo_testo",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ASSISTANT STORE MANGER- RISTORAZIONE VELOCE BRESCIA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/assistant-store-manger-ristorazione-veloce-brescia-367501"
+  },
+  {
+   "n": 2,
+   "id": "1fderis",
+   "gruppo": "dirette",
+   "motivo": "provvigioni",
+   "fonte": "Dolce & Gabbana",
+   "azienda": "Dolce & Gabbana",
+   "titolo": "Senior Client Advisor",
+   "url": "https://jobs.dolcegabbana.com/job/Milano-Senior-Client-Advisor-MI/1249403401/"
+  },
+  {
+   "n": 3,
+   "id": "1jvhsgj",
+   "gruppo": "dirette",
+   "motivo": "campo_testo",
+   "fonte": "Deliveroo",
+   "azienda": "Deliveroo",
+   "titolo": "Business Development Manager - Bologna (12 months)",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8236405"
+  },
+  {
+   "n": 4,
+   "id": "1q93ltf",
+   "gruppo": "dirette",
+   "motivo": "provvigioni",
+   "fonte": "Datadog",
+   "azienda": "Datadog",
+   "titolo": "Strategic Account Executive (Italy)",
+   "url": "https://careers.datadoghq.com/detail/5742916/?gh_jid=5742916"
+  },
+  {
+   "n": 5,
+   "id": "1ndrx2q",
+   "gruppo": "agenzie",
+   "motivo": "fino_a",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "REFERENTE MANUTENZIONE ELETTRO-MECCANICA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/referente-manutenzione-elettromeccanica-367633"
+  },
+  {
+   "n": 6,
+   "id": "3ukunn",
+   "gruppo": "dirette",
+   "motivo": "campo_testo",
+   "fonte": "Jensen Hughes",
+   "azienda": "Jensen Hughes",
+   "titolo": "Junior Prevenzione Incendi (Associate Fire Protection Engineer)",
+   "url": "https://job-boards.greenhouse.io/jensenhughes/jobs/5172766008"
+  },
+  {
+   "n": 7,
+   "id": "heflyu",
+   "gruppo": "dirette",
+   "motivo": "fino_a",
+   "fonte": "Target Italia",
+   "azienda": "Target Italia",
+   "titolo": "National Marketing Training Specialist – Home Appliances",
+   "url": "https://targetitalia.teamtailor.com/jobs/8799709-national-marketing-training-specialist-home-appliances"
+  },
+  {
+   "n": 8,
+   "id": "1pr6yya",
+   "gruppo": "dirette",
+   "motivo": "variabile_bonus",
+   "fonte": "Enpal",
+   "azienda": "Enpal",
+   "titolo": "Revenue Operations Analyst",
+   "url": "https://jobs.ashbyhq.com/enpal/52b330a1-a78d-4c06-a9c6-99b9351ffe12"
+  },
+  {
+   "n": 9,
+   "id": "10qe4bi",
+   "gruppo": "agenzie",
+   "motivo": "altro",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "AUTISTA PATENTE C/CQC",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/autista-patente-ccqc-363583"
+  },
+  {
+   "n": 10,
+   "id": "1c549ta",
+   "gruppo": "agenzie",
+   "motivo": "altro",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "RESPONSABILE SERVIZI DI PULIZIA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/responsabile-servizi-di-pulizia-368874"
+  },
+  {
+   "n": 11,
+   "id": "1q4x4f0",
+   "gruppo": "dirette",
+   "motivo": "altro",
+   "fonte": "Croce Rossa Italiana",
+   "azienda": "Croce Rossa Italiana",
+   "titolo": "Junior Application Support - Apprendistato",
+   "url": "https://cri.intervieweb.it/jobs/junior-application-support-apprendistato-345077/it/"
+  },
+  {
+   "n": 12,
+   "id": "fx6ruw",
+   "gruppo": "agenzie",
+   "motivo": "campo_testo",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "IMPIEGATO/A CONTABILITÀ",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/impiegatoa-contabilita-368890"
+  },
+  {
+   "n": 13,
+   "id": "oqnucy",
+   "gruppo": "agenzie",
+   "motivo": "campo_testo",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A PULIZIE - CATEGORIE PROTETTE (L.68/99)",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-pulizie-categorie-protette-l6899-368256"
+  },
+  {
+   "n": 14,
+   "id": "d6o6aq",
+   "gruppo": "agenzie",
+   "motivo": "campo_testo",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "Saldatore MIG-MAG/TIG - Carpentiere metallico",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/saldatore-migmagtig-carpentiere-metallico-367683"
+  },
+  {
+   "n": 15,
+   "id": "1np7y6a",
+   "gruppo": "agenzie",
+   "motivo": "variabile_bonus",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A CONDUZIONE MACCHINE ALIMENTARI",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-conduzione-macchine-alimentari-368937"
+  },
+  {
+   "n": 16,
+   "id": "3l698y",
+   "gruppo": "agenzie",
+   "motivo": "altro",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "OPERAIO/OPERAIA DI PRODUZIONE FARMACEUTICA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/operaiooperaia-di-produzione-farmaceutica-363800"
+  },
+  {
+   "n": 17,
+   "id": "zllsyu",
+   "gruppo": "agenzie",
+   "motivo": "campo_testo",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "Operatore / Operatrice Macchine Utensili CNC | Seregno | Full time",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/operatore-operatrice-macchine-utensili-cnc-seregno-full-time-367888"
+  },
+  {
+   "n": 18,
+   "id": "otce14",
+   "gruppo": "agenzie",
+   "motivo": "campo_testo",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "EDUCATORE/TRICE SCOLASTICO/A",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/educatoretrice-scolasticoa-369662"
+  },
+  {
+   "n": 19,
+   "id": "1u6wgy2",
+   "gruppo": "agenzie",
+   "motivo": "provvigioni",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "VENDITORE AUTO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/venditore-auto-368649"
+  },
+  {
+   "n": 20,
+   "id": "gvnt5u",
+   "gruppo": "agenzie",
+   "motivo": "fino_a",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "RESPONSABILE OPERATIVO /A Smaltimento rifiuti",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/responsabile-operativo-a-smaltimento-rifiuti-366911"
+  },
+  {
+   "n": 21,
+   "id": "3vid4l",
+   "gruppo": "dirette",
+   "motivo": "fino_a",
+   "fonte": "brumbrum",
+   "azienda": "brumbrum",
+   "titolo": "Production Manager",
+   "url": "https://brumbrumspa.teamtailor.com/jobs/8465585-production-manager"
+  },
+  {
+   "n": 22,
+   "id": "kggv96",
+   "gruppo": "agenzie",
+   "motivo": "campo_testo",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "MAGAZZINIERE/A PATENTE B - Ancona",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/magazzinierea-patente-b-ancona-367768"
+  },
+  {
+   "n": 23,
+   "id": "1c4fjuk",
+   "gruppo": "agenzie",
+   "motivo": "provvigioni",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "CONSULENTE COMMERCIALE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/consulente-commerciale-357244"
+  },
+  {
+   "n": 24,
+   "id": "1imnaz9",
+   "gruppo": "dirette",
+   "motivo": "provvigioni",
+   "fonte": "Obicà Mozzarella Bar",
+   "azienda": "Obicà Mozzarella Bar",
+   "titolo": "Sales&Events Manager",
+   "url": "https://obicamozzarellabar.teamtailor.com/jobs/8866603-sales-events-manager"
+  },
+  {
+   "n": 25,
+   "id": "8o78nu",
+   "gruppo": "agenzie",
+   "motivo": "variabile_bonus",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A MAGAZZINO E PRODUZIONE",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-magazzino-e-produzione-367413"
+  },
+  {
+   "n": 26,
+   "id": "176w53y",
+   "gruppo": "dirette",
+   "motivo": "variabile_bonus",
+   "fonte": "CNH",
+   "azienda": "CNH",
+   "titolo": "Ingénieur système senior",
+   "url": "https://join.cnh.com/job/Torino-Ing%C3%A9nieur-syst%C3%A8me-senior/1351487755/"
+  },
+  {
+   "n": 27,
+   "id": "iifh08",
+   "gruppo": "dirette",
+   "motivo": "variabile_bonus",
+   "fonte": "Doctolib",
+   "azienda": "Doctolib",
+   "titolo": "Inside Sales Partner - Milano (x/f/m)",
+   "url": "https://jobs.ashbyhq.com/doctolib/e13ffb2b-f056-45a5-b392-313d1b5df48e"
+  },
+  {
+   "n": 28,
+   "id": "7u62pa",
+   "gruppo": "dirette",
+   "motivo": "altro",
+   "fonte": "Il Gabbiano Cooperativa Sociale",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "titolo": "Addetto/a servizi di supporto operativo L.68/99 - art. 14",
+   "url": "https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr/p/a3d3d9b095bf01-addetto-a-servizi-di-supporto-operativo-l-68-99-art-14"
+  },
+  {
+   "n": 29,
+   "id": "mo6rr8",
+   "gruppo": "dirette",
+   "motivo": "variabile_bonus",
+   "fonte": "OVS",
+   "azienda": "OVS",
+   "titolo": "Assistant Store Manager OVS KIDS La Farga",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8697-assistant-store-manager-ovs-kids-la-farga-hospitalet-de-llobregat-l&language=it"
+  },
+  {
+   "n": 30,
+   "id": "12ypcib",
+   "gruppo": "dirette",
+   "motivo": "ote",
+   "fonte": "Deliveroo",
+   "azienda": "Deliveroo",
+   "titolo": "Corporate Account Manager",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8476112"
+  },
+  {
+   "n": 31,
+   "id": "e33qa5",
+   "gruppo": "dirette",
+   "motivo": "ote",
+   "fonte": "Digital Pills",
+   "azienda": "Digital Pills",
+   "titolo": "Account Executive (SMB Full Cycle o Mid-Market) | Levels",
+   "url": "https://recruiting.welyk.tech/jobs/8800907-account-executive-smb-full-cycle-o-mid-market-levels"
+  },
+  {
+   "n": 32,
+   "id": "1rn3wde",
+   "gruppo": "agenzie",
+   "motivo": "campo_testo",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A ALLA PRODUZIONE-REPARTO STAMPA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-alla-produzionereparto-stampa-370317"
+  },
+  {
+   "n": 33,
+   "id": "d8ddvs",
+   "gruppo": "dirette",
+   "motivo": "variabile_bonus",
+   "fonte": "Tailor&Fox",
+   "azienda": "Tailor&Fox",
+   "titolo": "JUNIOR CONSULTANT – Accounting & Compliance",
+   "url": "https://tailorfox.teamtailor.com/jobs/8809249-junior-consultant-accounting-compliance"
+  },
+  {
+   "n": 34,
+   "id": "180fyid",
+   "gruppo": "dirette",
+   "motivo": "fino_a",
+   "fonte": "Leaf Space",
+   "azienda": "Leaf Space",
+   "titolo": "Software Engineer",
+   "url": "https://leafspace.teamtailor.com/jobs/8333153-software-engineer"
+  },
+  {
+   "n": 35,
+   "id": "j6okqv",
+   "gruppo": "dirette",
+   "motivo": "campo_testo",
+   "fonte": "Deliveroo",
+   "azienda": "Deliveroo",
+   "titolo": "Business Development Manager - Parma/Modena  (12 months)",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8382643"
+  },
+  {
+   "n": 36,
+   "id": "4zz1x4",
+   "gruppo": "dirette",
+   "motivo": "fino_a",
+   "fonte": "Objectway",
+   "azienda": "Objectway",
+   "titolo": "IT Buyer",
+   "url": "https://jobs.eu.lever.co/objectway/cd26b888-b57e-43dc-9b5d-97842a71bfc8"
+  },
+  {
+   "n": 37,
+   "id": "1z0w3bq",
+   "gruppo": "agenzie",
+   "motivo": "provvigioni",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "Consulente commerciale settore automotive",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/consulente-commerciale-settore-automotive-367417"
+  },
+  {
+   "n": 38,
+   "id": "u6shqs",
+   "gruppo": "dirette",
+   "motivo": "fino_a",
+   "fonte": "Ali Professional",
+   "azienda": "Ali Professional",
+   "titolo": "Project manager - impianti industriali",
+   "url": "https://apply.workable.com/aliprofessional/j/0952344395/"
+  },
+  {
+   "n": 39,
+   "id": "1bnwxya",
+   "gruppo": "agenzie",
+   "motivo": "campo_testo",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "IMPIEGATO/A BACK OFFICE SPECIALIST AMMINISTRATIVA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/impiegatoa-back-office-specialist-359635"
+  },
+  {
+   "n": 40,
+   "id": "smjysg",
+   "gruppo": "dirette",
+   "motivo": "fino_a",
+   "fonte": "Humanitas",
+   "azienda": "Humanitas",
+   "titolo": "Infermiere/a | Endoscopia",
+   "url": "https://jobs.humanitas.it/job/Rozzano-Infermierea-Endoscopia-Mila-20089/1362652557/"
+  },
+  {
+   "n": 41,
+   "id": "1m5ebig",
+   "gruppo": "dirette",
+   "motivo": "variabile_bonus",
+   "fonte": "Webuild",
+   "azienda": "Webuild",
+   "titolo": "Buyer",
+   "url": "https://jobs.webuildgroup.com/job/Messina-Buyer/1220601701/"
+  },
+  {
+   "n": 42,
+   "id": "ue3yoc",
+   "gruppo": "agenzie",
+   "motivo": "provvigioni",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "COMMERCIALE EMILIA ROMAGNA - Settore Cosmesi",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/commerciale-emilia-romagna-settore-cosmesi-369557"
+  },
+  {
+   "n": 43,
+   "id": "l9bchu",
+   "gruppo": "agenzie",
+   "motivo": "fino_a",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "SHIFT LEADER – RESPONSABILE DI TURNO MAGAZZINO - 3 turni Nogara",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/shift-leader-responsabile-di-turno-magazzino-3-turni-nogara-370436"
+  },
+  {
+   "n": 44,
+   "id": "a9o4gy",
+   "gruppo": "agenzie",
+   "motivo": "variabile_bonus",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "DATA&ANALYTICS EXPERT- HEADQUARTER TORINO",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/dataanalytics-expert-headquarter-torino-358126"
+  },
+  {
+   "n": 45,
+   "id": "6fb518",
+   "gruppo": "agenzie",
+   "motivo": "campo_testo",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "MAGAZZINIERE CARRELLISTA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/magazziniere-carrellista-366306"
+  },
+  {
+   "n": 46,
+   "id": "bvpjjm",
+   "gruppo": "agenzie",
+   "motivo": "fino_a",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "CHANNEL&DIGITAL SALES-COLOGNOLA AI COLLI (VR)",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/channeldigital-salescolognola-ai-colli-vr-370319"
+  },
+  {
+   "n": 47,
+   "id": "1ieq3ue",
+   "gruppo": "dirette",
+   "motivo": "variabile_bonus",
+   "fonte": "Mia-Platform",
+   "azienda": "Mia-Platform",
+   "titolo": "Software Engineer",
+   "url": "https://miaplatform.recruitee.com/o/software-engineer-4"
+  },
+  {
+   "n": 48,
+   "id": "188bstm",
+   "gruppo": "dirette",
+   "motivo": "ote",
+   "fonte": "Digital Pills",
+   "azienda": "Digital Pills",
+   "titolo": "BDR (Business Development Representative) | Levels",
+   "url": "https://recruiting.welyk.tech/jobs/8800534-bdr-business-development-representative-levels"
+  },
+  {
+   "n": 49,
+   "id": "1h955c7",
+   "gruppo": "dirette",
+   "motivo": "variabile_bonus",
+   "fonte": "Ingeteam",
+   "azienda": "Ingeteam",
+   "titolo": "Drives & Automation - Sales Area Manager",
+   "url": "https://ingeteam.teamtailor.com/jobs/8380517-drives-automation-sales-area-manager"
+  },
+  {
+   "n": 50,
+   "id": "1nvaz2a",
+   "gruppo": "agenzie",
+   "motivo": "altro",
+   "fonte": "Synergie",
+   "azienda": "Synergie",
+   "titolo": "ADDETTI/E MONTAGGIO MOBILI - SETTORE ARREDAMENTO - POMEZIA",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettie-montaggio-mobili-settore-arredamento-pomezia-368486"
+  }
+ ]
+}
