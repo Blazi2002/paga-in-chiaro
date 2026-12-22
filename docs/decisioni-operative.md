@@ -149,7 +149,7 @@ Il redirect 301 da blazi2002.github.io lo fa GitHub Pages da solo. A Christian r
     2. Claude genera il contenuto con `node scripts/prepara-rinvio.mjs` dopo l'ultima pubblicazione (così comprende anche le pagine per Google) e lo carica;
     3. il repository principale diventa privato.
 
-- Lo ha comprato Christian su Aruba. **Attivo dal 22/12**, nameserver Cloudflare impostati, DNSSEC spento. Passi per GitHub Pages anticipati al 23/12: docs/dominio-collegamento.md. Canonical e sitemap cambiano solo quando il dominio mostra il sito in HTTPS.
+- Lo ha comprato Christian su Aruba. **Attivo dal 22/12**, nameserver Cloudflare impostati, DNSSEC spento. Passi per GitHub Pages anticipati al 23/12: docs/dominio-collegamento.md. **Passaggio fatto il 22/12 alle 19:48**: canonical, sitemap e dati strutturati su https://pagainchiaro.it, Enforce HTTPS attivo.
 - È già su Cloudflare (piano Free, stato Pending), con nameserver asa.ns.cloudflare.com e wesley.ns.cloudflare.com. Christian li imposta su Aruba appena il dominio è attivo.
 - Bot su Cloudflare: ricerca e agenti consentiti, bot di addestramento AI bloccati.
 - **Entro il 5/1** Claude prepara la lista esatta dei passi, con cosa deve fare Christian:

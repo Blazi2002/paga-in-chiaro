@@ -35,5 +35,11 @@ if (process.argv[1]?.endsWith('controlla-dominio.mjs')) {
   const indirizzi = [`https://${host}/`, `http://${host}/`, `https://www.${host}/`, 'https://blazi2002.github.io/paga-in-chiaro/'];
   const esiti = {}; for (const u of indirizzi) { esiti[u] = await prova(u); console.log(`${u} → ${esiti[u].stato} ${esiti[u].verso}${esiti[u].sito ? ' (è il sito)' : ''}`); }
   d.sito = esiti[indirizzi[0]].sito; d.httpsImposto = esiti[indirizzi[1]].verso.startsWith('https://');
+  // dopo il passaggio: canonical, sitemap e robots.txt come li vede Google
+  const testo = async (u) => { try { return await (await fetch(u, { headers: { 'user-agent': 'PagaInChiaroBot/1.0' }, signal: AbortSignal.timeout(20000) })).text(); } catch (e) { return `errore ${e.message}`; } };
+  for (const p of ['/', '/privacy.html', '/note-legali.html']) { const h = await testo(`https://${host}${p}`); console.log(`canonical ${p} → ${(h.match(/rel="canonical" href="([^"]+)"/) || [])[1] || 'manca'}; vecchi indirizzi: ${(h.match(/blazi2002\.github\.io/g) || []).length}`); }
+  const sm = await testo(`https://${host}/sitemap.xml`); const loc = [...sm.matchAll(/<loc>([^<]+)/g)].map((x) => x[1]); console.log(`sitemap: ${loc.length} indirizzi, fuori dal dominio ${loc.filter((x) => !x.startsWith(`https://${host}/`)).length}`);
+  console.log(`robots.txt: ${((await testo(`https://${host}/robots.txt`)).match(/Sitemap:.*/) || ['manca'])[0]}`);
+  console.log(`dati: elenco.json ${(await fetch(`https://${host}/data/elenco.json`).catch(() => ({}))).status}`);
   const m = passiMancanti(d); console.log(m.length ? `\nMANCA:\n${m.join('\n')}` : '\nTUTTO PRONTO: si può lanciare "Passa al dominio".');
 }

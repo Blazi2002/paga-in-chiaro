@@ -63,3 +63,6 @@
 57. **Conteggi del sito** (22/12 sera): spiegata la differenza 2.737 / 2.147 (443 aperti da più di 3 mesi, 147 stage); ora il sito la scrive. Filtro e ordine per le categorie protette.
 58. **Tetto agenzie** (22/12 sera): superato in 8 settori perché l'AI cambiava il settore dopo il calcolo. Corretto; sui dati di oggi uscirebbero 33 annunci di agenzia. Dal giro del 23/12.
 59. **Variabile dentro la cifra** (22/12 sera): cercato nelle 1.352 pagine salvate, 123 fonti su 138. Oltre a Deliveroo un solo caso certo, Easyfairs. Da stanotte il controllo passa tutti i testi.
+60. **Dominio attivo** (22/12, 19:48): https://pagainchiaro.it è l'indirizzo del sito, con HTTPS imposto; il vecchio indirizzo rimanda al nuovo. Resta Google Search Console.
+61. **Annunci oltre 3 mesi** (22/12 sera): si vedono in fondo, con etichetta e filtro, solo se la pagina risulta aperta nella notte. Obiettivo dei 4.000 contato sui soli lavori: 2.590.
+62. **Traduzioni dello stesso posto** (22/12 sera): CNH pubblicava ogni posto in 5-6 lingue. Dal 23/12 conta una volta sola: circa 50 schede in meno.
