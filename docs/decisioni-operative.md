@@ -42,6 +42,18 @@ Professionisti di 25–35 anni, lavori qualificati, grandi città. Il sito resta
 - Il parere legale si fa dopo il lancio.
 - **⚠️ Prima di qualsiasi guadagno** (pubblicità, abbonamenti, affiliazioni, annunci a pagamento, vendita di dati) **questa regola va rivista con Christian.** Vale come blocco: niente che porti soldi si costruisce o si accende prima.
 
+**Stage e internship (decisione di Christian del 22/12, 01:03; pronta entro il 10/1):**
+
+- Sezione separata, solo settori qualificati e solo con rimborso scritto, mostrato com'è ("800 € al mese"), mai convertito in RAL.
+- L'apprendistato resta tra i lavori.
+- Gli stage restano fuori dalla ricerca normale, dalle statistiche e dall'obiettivo dei 4.000.
+
+**Velocità (decisione di Christian del 22/12, 01:03; entro il 5/1):**
+
+- Si misura su un telefono medio in 4G: annunci visibili entro 2 secondi, filtri sotto 0,2 secondi.
+- Prova in locale con 10.000 annunci finti, mai pubblicati. I limiti stanno nei test.
+- Mai pop-up, banner o richieste di email.
+
 ## 4. Cancello di qualità per ogni fonte nuova
 
 1. Identità della fonte confermata.
@@ -78,6 +90,7 @@ Professionisti di 25–35 anni, lavori qualificati, grandi città. Il sito resta
 - giro da utente di Christian fatto.
 
 Il report tiene una checklist del lancio con lo stato di ogni criterio. Il report della sera ha il conto alla rovescia.
+- **Prima di qualsiasi guadagno**: rivedere con Christian la regola definitiva sulle fonti (punto 3). Promemoria programmato per l'11/1/2027.
 
 ## Modello
 

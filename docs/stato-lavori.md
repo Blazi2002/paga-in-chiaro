@@ -8,6 +8,14 @@
 - **Lettori**: luogo scritto come parola sola nei dati strutturati (OHB Italia), link con apostrofi (Factorial, D-Orbit), "not a fully remote position" non è da remoto.
 - **accendi-lotto**: non accende più un'azienda già spenta sotto un'altra voce (Rocco Forte Hotels).
 
+## 22/12, ore 01: regola definitiva sulle fonti
+
+- **Riletture** in privato/ricontrollo/rivalutate, prove di lettura in privato/prove; elenco in sources/lotti/rivalutate-2026-12-22.json, accese con sources/lotti/riaccese-2026-12-22.json (nuova sezione "riaccese" di accendi-lotto: passa da decisione.mjs).
+- **Solo fatti per tutti**: soloFatti() in scripts/registro.mjs vale sempre vero; anche ripubblica.mjs svuota la frase.
+- **Regole nuove con test** (test/stage.test.js, test/cancello-22-12.test.js): stage o lavoro, fascia dichiarata OTE, "(Remote)" nel luogo, progettisti di circuiti.
+- **In attesa di Christian**: Sanofi Italia (chiede il consenso per i link, 2 annunci), Lungarno Collection e Goodman, AstraZeneca e Mastercard (sito aziendale 403, annunci su un'altra piattaforma), Tuidi (condizioni da leggere a mano).
+- **Permesse ma senza annunci utili oggi**: Netskope (OTE), Belenergia (luoghi sbagliati alla fonte), Delinea, Candid Health, Appian.
+
 ## 21/12 notte: gruppo 3, Workday, condizioni d'uso
 
 - **Banco BPM, Indra Group, Unobravo** spente (le ultime due erano accese sotto un secondo nome; ora un test lo impedisce).
