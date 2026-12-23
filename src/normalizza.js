@@ -266,7 +266,7 @@ export function normalizza(grezzo) {
   if (ral.tipo === 'non indicato' && DICE_NETTO.test(tutto)) ral = { ...ral, citaNetto: true };
   const posto = scegliLuogo({ luogo: g.luogo, testo, titolo: g.titolo, url: g.url, sede: g.sedeUnica });
   // solo dove il campo è un elenco di città (Avature: Deloitte, Enel). Altrove "Rho, Milano" è comune e provincia, "Varese | Ispra" nome e città
-  const piuSedi = g.fonte === 'avature' ? sediDalCampo(g.luogo) : null; const sedi = piuSedi?.some((l) => l.comune === posto?.comune) ? piuSedi : null; // tutte le città scritte nel campo
+  const piuSedi = ['avature', 'allibo'].includes(g.fonte) ? sediDalCampo(g.luogo) : null; const sedi = piuSedi?.some((l) => l.comune === posto?.comune) ? piuSedi : null; // tutte le città scritte nel campo
   const partTime = typeof g.tempoParziale === 'boolean' && !/\b(?:3[6-9]|40)\s*(?:h\b|ore\b)/i.test(g.titolo) ? g.tempoParziale : tempoParziale(g.titolo, testo, a.orario);
   // stage e tirocini: mostrati a parte, con il rimborso mensile, e fuori dalle mediane degli stipendi
   const posCifra = posizioniCifra(tutto, ral)[0] || (a.cifra ? { start: a.cifra.start, end: a.cifra.end } : null);

@@ -20,8 +20,12 @@ export function voceUffici(titolo, testo = '') {
 // Titoli che dicono il mestiere senza dubbi: valgono più del reparto e del modello. Null se non lo dicono.
 const ALTRO_MESTIERE = /recepti|assistente amministrativ|developer|engineer|software|sviluppat|architect|\bsales\b|account (?:manager|executive)|marketing|buyer|designer|data scien|audit|controll|payroll|project manager|product manager/i;
 const GIURISTA = /\b(?:legal (?:counsel|specialist|advisor|officer|manager|affairs|assistant|intern|trainee)|avvocat\w*|giurist\w*|praticant\w* (?:avvocat|legal|forens)\w*|paralegal|general counsel|contract (?:manager|administrator|specialist)|affari (?:legali|societari)|segreteria societaria|company secretary|privacy (?:officer|specialist|manager|counsel)|data protection|dpo|anti ?riciclaggio|aml (?:specialist|officer|analyst|manager)|anti[- ]?money laundering)\b/i;
+const HR_NETTO = /\bhr (?:specialist|generalist|manager|business partner|administration|administrator|assistant|coordinator|director|partner|intern|analytics|recruiter|payroll)\b|\bpayroll (?:specialist|manager|partner|administrator|generalist|officer|(?:&|and|e) hr)\b|\bamministrazione del personale\b|\baddett\S* (?:alle )?paghe\b|\bpaghe e contributi\b|\btalent acquisition\b|\bhr recruit/i;
+const NON_HR = /developer|engineer|software|sviluppat|architect|\bsales\b|account (?:manager|executive)|product (?:manager|owner)|\bsap\b|consultant|consulente applicativ|application|legal|counsel|\blaw\b|contabil|sistem(?:a|i)\b/i;
 export function forzaUffici(titolo) {
   const t = String(titolo || ''); if (complianceContabile(t)) return 'Finanza e amministrazione';
+  // "HR Specialist - Amministrazione del Personale", "Payroll & HR Analytics Specialist" (Barchetti e Human Company, 23/12) finivano in Finanza e in Tech
+  if (HR_NETTO.test(t) && !NON_HR.test(t)) return HR;
   if (ALTRO_MESTIERE.test(t)) return null;
   return GIURISTA.test(t) || complianceLegale(t) ? LEGALE : null;
 }

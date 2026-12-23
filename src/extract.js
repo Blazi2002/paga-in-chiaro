@@ -165,6 +165,10 @@ export function trovaContratto(testo, { stage, campo } = {}) {
     .replace(/\bnon\s+(?:consider|accett|valut|cerch|si (?:consider|accett|valut))\w*[^.;\n]{0,60}?(?:freelance|partit[ae] iva|p\.?\s?iva)\b/g, ' ')
     // "5+ years of structural design at a consultancy, as a freelance engineer or at a contractor" (ZURU, 22/12): è l'esperienza richiesta
     .replace(/\bas an? freelance\b[^.;\n]{0,40}|\b(?:years?|experience)\b[^.;\n]{0,120}\bfreelance\w*/g, ' ')
+    // "normativa sui contratti di lavoro (incluso l'apprendistato)" è materia del lavoro di chi sta in HR; "aperta sia a un inserimento come
+    // dipendente sia a una collaborazione con Partita IVA": tutti e due, quindi non se ne sceglie uno (Gruppo Barchetti, 23/12)
+    .replace(/(?:inclus[oaie]|compres[oaie]|tra cui|gestione (?:del|dell['’]))\s*(?:l['’])?\s*apprendistato/g, ' ')
+    .replace(/\bsia [^.;\n]{0,40}\bdipendente\b[^.;\n]{0,80}\bpartita iva\b/g, ' ')
     // "assicurazione sanitaria, una volta ottenuto un contratto a tempo indeterminato": è un benefit futuro (OVS, sede: 22/12)
     .replace(/una volta (?:ottenut|raggiunt|firmat|conferm)[^.;\n]{0,50}\bindeterminato/g, ' ')
     // il banco di un bar e l'attività dell'agenzia non sono un contratto (Finiper, Synergie: 22/12)

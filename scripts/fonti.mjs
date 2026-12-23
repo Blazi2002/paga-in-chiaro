@@ -610,14 +610,25 @@ export async function allibo(az, { maxDettagli = 250 } = {}) {
   }
   const out = [];
   for (const [id, v] of primi([...voci], maxDettagli, az.nome)) {
-    const posti = (v.ListPlaces || []).map((p) => (p.CountryCode && p.CountryCode !== 'IT' ? `${p.PlaceName || ''}, ${p.CountryName}` : [p.PlaceName, p.ProvinceCode && `(${p.ProvinceCode})`].filter(Boolean).join(' ')).trim());
+    const luogo = luogoAllibo(v.ListPlaces);
     try {
       const testo = testoAllibo(await getTesto(`${id}&LN=IT`));
-      if (testo) out.push({ fonte: 'allibo', idEsterno: id.replace(/^.*\?/, ''), titolo: htmlInTesto(v.Title), azienda: az.nome, luogo: posti.length ? `${posti.join(' | ')}${(v.ListPlaces || []).every((p) => p.CountryCode === 'IT') ? ', Italia' : ''}` : 'Italia', url: `${id}&LN=IT`, testo });
+      if (testo) out.push({ fonte: 'allibo', idEsterno: id.replace(/^.*\?/, ''), titolo: htmlInTesto(v.Title), azienda: az.nome, luogo, url: `${id}&LN=IT`, testo });
     } catch { /* annuncio non leggibile: lo saltiamo */ }
     await pausa(300);
   }
   return out;
+}
+// Un posto: "Maranello (MO), Italia". Più comuni: tutti. Più province senza comune: la regione se è una sola, altrimenti "Italia"
+// (GPI, 23/12: 18 province, da Genova a Palermo, diventavano "Liguria")
+export function luogoAllibo(places) {
+  const l = (places || []).filter((p) => p.CountryCode || p.PlaceName); if (!l.length) return 'Italia';
+  const estero = l.find((p) => p.CountryCode && p.CountryCode !== 'IT');
+  if (estero && !l.some((p) => p.CountryCode === 'IT')) return `${estero.PlaceName || ''}, ${estero.CountryName}`;
+  const it = l.filter((p) => p.CountryCode === 'IT' || !p.CountryCode);
+  if (it.length === 1) return `${[it[0].PlaceName, it[0].ProvinceCode && `(${it[0].ProvinceCode})`].filter(Boolean).join(' ')}, Italia`;
+  if (it.every((p) => p.PlaceName)) return it.map((p) => p.PlaceName).join(', ');
+  const regioni = new Set(it.map((p) => PROVINCE[p.ProvinceCode]?.[1])); return regioni.size === 1 && !regioni.has(undefined) ? `${[...regioni][0]}, Italia` : 'Italia';
 }
 // Il testo sta tra il titolo della pagina e "Segnala ad un amico"; sotto ci sono gli altri annunci dell'azienda, con altre città
 export function testoAllibo(html) {

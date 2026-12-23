@@ -20,3 +20,9 @@ test('Allibo: "in manutenzione" è un errore, non un elenco vuoto; candidature s
     const l = await LETTORI.allibo(az); assert.deepEqual(l.map((x) => [x.titolo, x.luogo, x.url]), [['HR & Payroll', 'Torino (TO), Italia', 'https://joblink.allibo.com/ats4/job-offer.aspx?DM=1&ID=1&LN=IT']]);
   } finally { globalThis.fetch = vera; }
 });
+
+test('Allibo: tante province non diventano la prima; la regione se è una sola', async () => {
+  const { luogoAllibo } = await import('../scripts/fonti.mjs'); const p = (ProvinceCode, PlaceName = '') => ({ CountryCode: 'IT', ProvinceCode, PlaceName });
+  assert.equal(luogoAllibo([p('GE'), p('MI'), p('PA')]), 'Italia'); assert.equal(luogoAllibo([p('CT'), p('PA')]), 'Sicilia, Italia'); assert.equal(luogoAllibo([p('MO', 'Maranello')]), 'Maranello (MO), Italia');
+  assert.equal(luogoAllibo([p('TO', 'Torino'), p('RM', 'Roma')]), 'Torino, Roma'); assert.equal(luogoAllibo([{ CountryCode: 'BE', CountryName: 'Belgio', PlaceName: 'Sint-Truiden' }]), 'Sint-Truiden, Belgio');
+});

@@ -31,3 +31,11 @@ test('JYSK: "Puegnago sul Garda" non è Garda (VR), "Corigliano (Rossano)" è Co
   const { luogoDalTitolo } = await import('../src/geo.js');
   for (const [t, c, p] of [['Store Manager - Puegnago sul Garda', 'Puegnago del Garda', 'BS'], ['Store Manager - Corigliano (Rossano)', 'Corigliano-Rossano', 'CS'], ['Store Manager - Garda', 'Garda', 'VR'], ["Commesso - Corigliano d'Otranto (LE)", "Corigliano d'Otranto", 'LE']]) { const l = luogoDalTitolo(t); assert.deepEqual([l.comune, l.sigla], [c, p], t); }
 });
+
+test('Barchetti e Human Company: HR dal titolo; apprendistato come materia e "dipendente o Partita IVA" non sono il contratto', () => {
+  for (const t of ['HR Specialist - Amministrazione del Personale', 'Payroll & HR Analytics Specialist', 'Addetto/a paghe e contributi', 'Payroll Specialist']) assert.equal(leggi(t, 'RAL tra 26.000 e 33.000 €').area, 'HR e paghe', t);
+  for (const t of ['HR Software Developer', 'SAP HR Consultant', 'Sales Manager HR Software']) assert.notEqual(leggi(t, 'RAL tra 26.000 e 33.000 €').area, 'HR e paghe', t);
+  assert.equal(leggi('HR Specialist', 'Gestione degli apprendistati: piani formativi.\nConoscenza della normativa sui contratti di lavoro (incluso l’apprendistato).\nRAL tra 26.000 e 33.000 €').contratto, null);
+  assert.equal(leggi('Addetto', 'Contratto di apprendistato. RAL 22.000 €').contratto, 'Apprendistato');
+  assert.equal(leggi('Responsabile di Sede', 'RAL indicativa di 40.000 €. La posizione è aperta sia a un inserimento come dipendente sia a una collaborazione come Agente Direzionale con Partita IVA.').contratto, null);
+});

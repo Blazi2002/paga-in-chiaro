@@ -56,7 +56,7 @@ jobs:
             esplora) node scripts/esplora-aziende.mjs "$ELENCO" "$QUALI" "$PAGINE" ;;
             ricontrollo-tos) node scripts/ricontrollo-tos.mjs "$ELENCO" "$QUALI" 100 ;;
             cc-candidati) node scripts/cc-candidati.mjs 80 > /tmp/cand.txt; mkdir -p privato/cc; grep '^CAND\|^FINE' /tmp/cand.txt > privato/cc/candidati-$(date -u +%F).txt; tail -1 /tmp/cand.txt ;;
-            prova-sospesi) node scripts/prova-sospesi.mjs $([ "$QUALI" = sospesi ] || printf -- '--fonti %s' "$QUALI") ;;
+            prova-sospesi) if [ "$QUALI" = sospesi ]; then node scripts/prova-sospesi.mjs; else node scripts/prova-sospesi.mjs --fonti "$QUALI"; fi ;;
             modalita-orario) git fetch -q --depth 1 origin "$QUALI" && git worktree add -q --detach /tmp/prima FETCH_HEAD && node scripts/verifica/modalita-orario.mjs /tmp/prima ;;
             modalita-veri) node scripts/verifica/modalita-veri.mjs ;;
             pause-robots) node scripts/pause-robots.mjs ;;
