@@ -1,0 +1,9 @@
+{
+ "nota": "Fonti con un numero tondo di annunci (10, 15, 20, 25, 50, 100…) controllate sul sito: l'elenco è davvero intero. Vale solo per quel numero: se cambia e torna tondo, si ricontrolla.",
+ "fonti": [
+  { "nome": "Banco BPM", "letti": 10, "data": "2026-12-23", "come": "la pagina non ha altre pagine" },
+  { "nome": "S2E", "letti": 10, "data": "2026-12-23", "come": "la pagina non ha altre pagine" },
+  { "nome": "D-Orbit", "letti": 15, "data": "2026-12-23", "come": "la pagina non ha altre pagine" },
+  { "nome": "Dolce & Gabbana", "letti": 25, "data": "2026-12-23", "come": "la ricerca del sito ne trova 22 in Italia" }
+ ]
+}
