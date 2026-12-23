@@ -273,5 +273,191 @@
    "filtro": "airc\\.it/lavora-con-noi/[a-z0-9-]+$",
    "luogoPredefinito": "Italia"
   }
+ ],
+ "gruppo3": [
+  {
+   "nome": "Alia Servizi Ambientali",
+   "partenza": [
+    "https://www.aliaserviziambientali.it/lavora-con-noi/",
+    "https://www.aliaserviziambientali.it/"
+   ]
+  },
+  {
+   "nome": "eVISO",
+   "partenza": [
+    "https://www.eviso.ai/lavora-con-noi/",
+    "https://www.eviso.ai/"
+   ]
+  },
+  {
+   "nome": "Naitec",
+   "partenza": [
+    "https://www.naitec.it/lavora-con-noi/",
+    "https://www.naitec.it/"
+   ]
+  },
+  {
+   "nome": "Arriva Italia",
+   "partenza": [
+    "https://arriva.it/lavora-con-noi/",
+    "https://arriva.it/"
+   ]
+  },
+  {
+   "nome": "La Sportiva",
+   "partenza": [
+    "https://www.lasportiva.com/it/lavora-con-noi",
+    "https://www.lasportiva.com/it"
+   ]
+  },
+  {
+   "nome": "JSB Solutions",
+   "partenza": [
+    "https://www.jsbsolutions.it/careers/",
+    "https://www.jsbsolutions.it/"
+   ]
+  },
+  {
+   "nome": "MAIRE",
+   "partenza": [
+    "https://www.groupmaire.com/en/careers/",
+    "https://www.groupmaire.com/it/"
+   ]
+  },
+  {
+   "nome": "FiberCop",
+   "partenza": [
+    "https://www.fibercop.com/lavora-con-noi/",
+    "https://www.fibercop.com/"
+   ]
+  },
+  {
+   "nome": "doValue",
+   "partenza": [
+    "https://dovalue.it/it/lavora-con-noi",
+    "https://dovalue.it/"
+   ]
+  },
+  {
+   "nome": "Intrum Italy",
+   "partenza": [
+    "https://www.intrum.it/lavora-con-noi/",
+    "https://www.intrum.it/"
+   ]
+  },
+  {
+   "nome": "Axactor Italy",
+   "partenza": [
+    "https://www.axactor.com/it/carriere",
+    "https://www.axactor.com/it"
+   ]
+  },
+  {
+   "nome": "Gardant",
+   "partenza": [
+    "https://www.gardant.eu/lavora-con-noi/",
+    "https://www.gardant.eu/"
+   ]
+  },
+  {
+   "nome": "KRUK Italia",
+   "partenza": [
+    "https://it.kruk.eu/lavora-con-noi",
+    "https://it.kruk.eu/"
+   ]
+  }
+ ],
+ "gruppo4": [
+  {
+   "nome": "Hoist Finance Italia",
+   "partenza": [
+    "https://www.hoistfinance.it/lavora-con-noi/",
+    "https://www.hoistfinance.com/careers/"
+   ]
+  },
+  {
+   "nome": "CNP Vita Assicura",
+   "partenza": [
+    "https://www.cnpvita.it/lavora-con-noi",
+    "https://www.cnpvita.it/"
+   ]
+  },
+  {
+   "nome": "Gruppo CAP",
+   "partenza": [
+    "https://careers.gruppocap.it/",
+    "https://www.gruppocap.it/it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "CRIF",
+   "partenza": [
+    "https://careers.crif.com/",
+    "https://www.crif.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Sparkasse Bolzano",
+   "partenza": [
+    "https://www.sparkasse.it/lavora-con-noi/",
+    "https://www.sparkasse.it/"
+   ]
+  },
+  {
+   "nome": "Volksbank",
+   "partenza": [
+    "https://www.volksbank.it/it/lavora-con-noi",
+    "https://www.volksbank.it/it"
+   ]
+  },
+  {
+   "nome": "Gruppo BCC Iccrea",
+   "partenza": [
+    "https://www.gruppobcciccrea.it/Pagine/Carriere/LavoraConNoi.aspx",
+    "https://www.gruppobcciccrea.it/"
+   ]
+  },
+  {
+   "nome": "Marposs",
+   "partenza": [
+    "https://www.marposs.com/ita/careers",
+    "https://www.marposs.com/ita"
+   ]
+  },
+  {
+   "nome": "Feralpi",
+   "partenza": [
+    "https://www.feralpigroup.com/it/lavora-con-noi",
+    "https://www.feralpigroup.com/it"
+   ]
+  },
+  {
+   "nome": "Marcegaglia",
+   "partenza": [
+    "https://www.marcegaglia.com/it/lavora-con-noi/",
+    "https://www.marcegaglia.com/it/"
+   ]
+  },
+  {
+   "nome": "Acquedotto Pugliese",
+   "partenza": [
+    "https://www.aqp.it/lavora-con-noi",
+    "https://www.aqp.it/"
+   ]
+  },
+  {
+   "nome": "GESAC Aeroporto di Napoli",
+   "partenza": [
+    "https://www.aeroportodinapoli.it/lavora-con-noi",
+    "https://www.aeroportodinapoli.it/"
+   ]
+  },
+  {
+   "nome": "Mediaset",
+   "partenza": [
+    "https://careers.mediaset.it/",
+    "https://www.mediaset.it/lavoraconnoi/"
+   ]
+  }
  ]
 }
