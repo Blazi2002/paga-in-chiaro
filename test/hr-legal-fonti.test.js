@@ -77,3 +77,11 @@ test('"remote working and flexitime" e "vendita da remoto" non sono lavoro tutto
   assert.equal(leggi('Product Manager', r + 'We consider a great mix working remotely from home and meeting colleagues in the office.').annuncio.modalita, 'Ibrido');
   assert.equal(leggi('Inside Sales', r + 'Sviluppare i clienti attraverso attività di vendita da remoto.').annuncio.modalita, 'In sede');
 });
+
+test('variabile dentro la cifra anche se scritto più in là; un product manager non è un negozio', () => {
+  const r = leggi('Head of Business Unit', 'La retribuzione prevista parte da 70.000 euro annui lordi ed è comprensiva di una parte fissa e di una parte variabile. La proposta sarà commisurata.');
+  assert.ok((r.sospeso || r.annuncio?.sospeso));
+  const f = leggi('Sales Account', 'La retribuzione prevede una parte fissa a partire da € 26.000 di retribuzione annua lorda, a cui si aggiungerà una parte variabile legata al fatturato.');
+  assert.ok(!(f.sospeso || f.annuncio.sospeso));
+  assert.equal(leggi('Product/Application Manager - Refrigeration Food Retail', 'RAL 40.000 € - 55.000 €').annuncio.area, 'Marketing e design');
+});

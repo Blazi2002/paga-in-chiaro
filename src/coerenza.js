@@ -179,6 +179,8 @@ function esitoPosto(testo, p, ral) {
   if (TOTALE_CON_VARIABILE.test(frase) && !/\b(?:ral|fiss[oa]|base)\b[^,]{0,40}$/i.test(frase)) return { sospeso: 'cifra totale con il variabile (TTC), non RAL' };
   if (ral?.da >= 1000 && (ral.a == null || ral.a === ral.da) && FASCIA_ROTTA.test(testo.slice(p.end, p.end + 30))) return { sospeso: 'la seconda cifra della fascia è scritta male' };
   if (/\bOTE\b|on[- ]target earnings?/i.test(frase) && !aParte) return { sospeso: '"ote" nella frase della cifra' };
+  // "da 70.000 euro annui lordi ed è comprensiva di una parte fissa e di una parte variabile" (Würth, 23/12): la parola "variabile" è lontana
+  if (!aParte && DENTRO_DOPO.test(resto)) return { sospeso: 'bonus o variabile dentro la cifra' };
   const fino = finoA(testo, p, ral);
   if (fino) return { sospeso: `"${fino.toLowerCase()}" vicino alla cifra` };
   // "importo variabile in base alle ore": non è un extra, è la paga che cambia con l'orario
