@@ -1,89 +1,94 @@
 {
  "data": "2026-12-23",
- "prima": 2974,
- "ora": 3610,
- "nuovi": 688,
- "usciti": 52,
+ "prima": 3610,
+ "ora": 4178,
+ "nuovi": 682,
+ "usciti": 114,
  "perCausa": {
-  "non più alla fonte (scaduto o chiuso dall'azienda)": 41,
-  "tetto alle agenzie": 6,
-  "doppione di un annuncio da una fonte migliore": 4,
-  "scartato: senza RAL": 1
+  "non più alla fonte (scaduto o chiuso dall'azienda)": 38,
+  "fonte rallentata (429), non letta stanotte": 37,
+  "cifra molto lontana dal ruolo, da leggere": 18,
+  "doppione di un annuncio da una fonte migliore": 7,
+  "candidatura spontanea: non è un posto aperto": 5,
+  "scartato: senza RAL": 4,
+  "stesso annuncio in più città: ora è una scheda sola": 3,
+  "sospeso dal controllo delle cifre": 1,
+  "tetto alle agenzie": 1
  },
  "principaliPerFonte": [
   {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Intesa Sanpaolo",
-   "n": 6
-  },
-  {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "IMA",
-   "n": 5
-  },
-  {
-   "causa": "tetto alle agenzie",
-   "fonte": "Synergie",
-   "n": 5
+   "causa": "fonte rallentata (429), non letta stanotte",
+   "fonte": "Ali Professional",
+   "n": 36
   },
   {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
    "fonte": "OVS",
+   "n": 22
+  },
+  {
+   "causa": "doppione di un annuncio da una fonte migliore",
+   "fonte": "McDonald's Italia",
    "n": 4
   },
   {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "causa": "candidatura spontanea: non è un posto aperto",
    "fonte": "EY",
    "n": 4
   },
   {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Synergie",
+   "causa": "scartato: senza RAL",
+   "fonte": "Lipari Consulting",
    "n": 4
   },
   {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Aldi Italia",
+   "causa": "cifra molto lontana dal ruolo, da leggere",
+   "fonte": "Alfasigma",
    "n": 3
   },
   {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Pirelli",
-   "n": 2
+   "causa": "stesso annuncio in più città: ora è una scheda sola",
+   "fonte": "Synergie",
+   "n": 3
   },
   {
-   "causa": "doppione di un annuncio da una fonte migliore",
-   "fonte": "IMA",
-   "n": 2
-  },
-  {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Barilla",
+   "causa": "cifra molto lontana dal ruolo, da leggere",
+   "fonte": "CNH",
    "n": 2
   },
   {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Esselunga",
+   "fonte": "Humanitas",
+   "n": 2
+  },
+  {
+   "causa": "cifra molto lontana dal ruolo, da leggere",
+   "fonte": "Amazon",
    "n": 2
   },
   {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "EssilorLuxottica",
+   "fonte": "Cigierre",
    "n": 2
   },
   {
-   "causa": "doppione di un annuncio da una fonte migliore",
-   "fonte": "Finiper",
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "S2E",
    "n": 1
   },
   {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Webuild",
+   "fonte": "Deloitte",
    "n": 1
   },
   {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Chiesi",
+   "causa": "doppione di un annuncio da una fonte migliore",
+   "fonte": "OVS",
+   "n": 1
+  },
+  {
+   "causa": "sospeso dal controllo delle cifre",
+   "fonte": "Avio",
    "n": 1
   }
  ]

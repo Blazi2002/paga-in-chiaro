@@ -1,5 +1,5 @@
 {
- "totale": 3673,
+ "totale": 4206,
  "sospetti": [
   {
    "motivo": "sotto 10K annui, non part-time né stage",
@@ -83,6 +83,15 @@
    "url": "https://careers.bcg.com/global/en/job/58991/Principal-Tech-Digital-Advantage-ERP-Italy"
   },
   {
+   "motivo": "sotto 10K annui, non part-time né stage",
+   "azienda": "McDonald's Italia",
+   "titolo": "Crew Member",
+   "citta": "Sesto San Giovanni",
+   "cifra": "546.47-1214.37 mese",
+   "annua": "7651-17001",
+   "url": "https://careers.mcdonalds.it/crew-member/job/P8-404305-3"
+  },
+  {
    "motivo": "dati strutturati e testo diversi",
    "azienda": "Synergie",
    "titolo": "EDUCATORE/EDUCATRICE PROFESSIONALE (L-19)",
@@ -90,6 +99,15 @@
    "cifra": "2031.69-2031.69 mese",
    "annua": "26412-26412",
    "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/educatoreeducatrice-professionale-l19-370235"
+  },
+  {
+   "motivo": "dati strutturati e testo diversi",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO / ADDETTA MENSA | Part-time Mattino | Besana Brianza",
+   "citta": "Besana in Brianza",
+   "cifra": "1491.57-1491.57 mese",
+   "annua": "19390-19390",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addetto-addetta-mensa-parttime-mattino-besana-brianza-370195"
   },
   {
    "motivo": "sotto 10K annui, non part-time né stage",
@@ -108,6 +126,15 @@
    "cifra": "750-750 mese",
    "annua": "9750-9750",
    "url": "https://jobs.todsgroup.com/job/SANT&apos;ELPIDIO-A-MARE-Bottega-dei-Mestieri-FM/985905855/"
+  },
+  {
+   "motivo": "dati strutturati e testo diversi",
+   "azienda": "Synergie",
+   "titolo": "STAGISTA HR RECRUITER & ADMINISTRATION",
+   "citta": "Cernusco sul Naviglio",
+   "cifra": "600-600 mese",
+   "annua": "7800-7800",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/stagista-hr-recruiter-administration-369584"
   },
   {
    "motivo": "dati strutturati e testo diversi",
@@ -135,15 +162,6 @@
    "cifra": "750-750 mese",
    "annua": "9750-9750",
    "url": "https://careers.kampaay.com/jobs/8859898-legal-specialist"
-  },
-  {
-   "motivo": "sotto 10K annui, non part-time né stage",
-   "azienda": "Alpitour",
-   "titolo": "Addetto/a Ufficio Booking - Operativo Vendite",
-   "citta": "Milano",
-   "cifra": "600-600 mese",
-   "annua": "7800-7800",
-   "url": "https://alpitourworld.intervieweb.it/jobs/addettoa-ufficio-booking-operativo-vendite-163469/it/"
   },
   {
    "motivo": "sotto 10K annui, non part-time né stage",
@@ -191,6 +209,15 @@
    "url": "https://jobs.webuildgroup.com/job/Milano-Supply-Chain-Planning-and-Reporting-Senior-Manager/1442023433/"
   },
   {
+   "motivo": "dati strutturati e testo diversi",
+   "azienda": "Synergie",
+   "titolo": "ADDETTO/A RISTORAZIONE - RIETI",
+   "citta": "Rieti",
+   "cifra": "1491.57-1491.57 mese",
+   "annua": "19390-19390",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-ristorazione-rieti-366816"
+  },
+  {
    "motivo": "sopra 120K senza ruolo di vertice",
    "azienda": "Everai",
    "titolo": "LLM Engineer — Post-Training (Remote - Italy)",
@@ -198,6 +225,15 @@
    "cifra": "75000-125000 anno",
    "annua": "75000-125000",
    "url": "https://jobs.ashbyhq.com/everai/ca50c750-55c2-465f-8057-270cb8d9f08f"
+  },
+  {
+   "motivo": "sotto 10K annui, non part-time né stage",
+   "azienda": "McDonald's Italia",
+   "titolo": "Crew Member",
+   "citta": "Aprilia",
+   "cifra": "700-1200 mese",
+   "annua": "9800-16800",
+   "url": "https://careers.mcdonalds.it/crew-member/job/P8-404239-2"
   },
   {
    "motivo": "sopra 120K senza ruolo di vertice",
@@ -263,13 +299,26 @@
    "url": "https://jobs.ashbyhq.com/Ashby/3b9b0141-86e7-46b2-b6b4-ed039b84cdc4"
   }
  ],
- "cali": [],
- "senzaCitta": 113,
- "settoreAltro": 27,
+ "cali": [
+  {
+   "azienda": "Ali Professional",
+   "ieri": 36,
+   "oggi": 0
+  }
+ ],
+ "senzaCitta": 114,
+ "settoreAltro": 14,
  "fonti": {
   "bloccate": [],
   "robotsVieta": [],
-  "crollate": [],
+  "crollate": [
+   {
+    "nome": "Ali Professional",
+    "ieri": 100,
+    "oggi": 0,
+    "errore": null
+   }
+  ],
   "saltate": [
    {
     "nome": "Bacheca Workable (Italia)",
@@ -347,159 +396,192 @@
     "nome": "Jooble",
     "stato": "bloccata"
    }
+  ],
+  "tagliate": [
+   {
+    "nome": "Dpway",
+    "letti": 25,
+    "certo": false,
+    "motivo": "esattamente 25 annunci: forse è solo la prima pagina"
+   },
+   {
+    "nome": "Leaf Space",
+    "letti": 10,
+    "certo": false,
+    "motivo": "esattamente 10 annunci: forse è solo la prima pagina"
+   },
+   {
+    "nome": "Equalis Cooperativa Sociale",
+    "letti": 20,
+    "certo": false,
+    "motivo": "esattamente 20 annunci: forse è solo la prima pagina"
+   },
+   {
+    "nome": "Target Italia",
+    "letti": 50,
+    "certo": false,
+    "motivo": "esattamente 50 annunci: forse è solo la prima pagina"
+   }
   ]
  },
  "quote": {
-  "azienda": 3307,
+  "azienda": 3786,
   "aggregatore": 0,
-  "agenzia": 366
+  "agenzia": 420
  },
  "agenziePerSettore": [
   {
    "settore": "Logistica e magazzino",
-   "aziende": 176,
-   "agenzie": 31,
+   "aziende": 170,
+   "agenzie": 30,
    "quota": 15,
-   "agenzieLette": 492
+   "agenzieLette": 480
   },
   {
    "settore": "Negozi e supermercati",
-   "aziende": 698,
-   "agenzie": 123,
+   "aziende": 800,
+   "agenzie": 141,
    "quota": 15,
-   "agenzieLette": 299
-  },
-  {
-   "settore": "Pulizie e servizi",
-   "aziende": 51,
-   "agenzie": 9,
-   "quota": 15,
-   "agenzieLette": 183
-  },
-  {
-   "settore": "Ristorazione e turismo",
-   "aziende": 411,
-   "agenzie": 72,
-   "quota": 14.9,
-   "agenzieLette": 151
-  },
-  {
-   "settore": "Altro",
-   "aziende": 23,
-   "agenzie": 4,
-   "quota": 14.8,
-   "agenzieLette": 7
+   "agenzieLette": 277
   },
   {
    "settore": "Tecnici ed edilizia",
-   "aziende": 124,
-   "agenzie": 21,
-   "quota": 14.5,
-   "agenzieLette": 385
-  },
-  {
-   "settore": "Produzione e operai",
-   "aziende": 42,
-   "agenzie": 7,
-   "quota": 14.3,
-   "agenzieLette": 1085
+   "aziende": 126,
+   "agenzie": 22,
+   "quota": 14.9,
+   "agenzieLette": 363
   },
   {
    "settore": "Sanità e assistenza",
-   "aziende": 54,
+   "aziende": 53,
    "agenzie": 9,
-   "quota": 14.3,
+   "quota": 14.5,
    "agenzieLette": 73
+  },
+  {
+   "settore": "Pulizie e servizi",
+   "aziende": 53,
+   "agenzie": 9,
+   "quota": 14.5,
+   "agenzieLette": 176
+  },
+  {
+   "settore": "Altro",
+   "aziende": 12,
+   "agenzie": 2,
+   "quota": 14.3,
+   "agenzieLette": 5
+  },
+  {
+   "settore": "Produzione e operai",
+   "aziende": 44,
+   "agenzie": 7,
+   "quota": 13.7,
+   "agenzieLette": 1065
+  },
+  {
+   "settore": "Ristorazione e turismo",
+   "aziende": 648,
+   "agenzie": 102,
+   "quota": 13.6,
+   "agenzieLette": 133
   },
   {
    "settore": "Assistenza clienti",
-   "aziende": 20,
+   "aziende": 21,
    "agenzie": 3,
-   "quota": 13,
-   "agenzieLette": 24
-  },
-  {
-   "settore": "Finanza e amministrazione",
-   "aziende": 286,
-   "agenzie": 15,
-   "quota": 5,
-   "agenzieLette": 205
-  },
-  {
-   "settore": "Ingegneria e R&D",
-   "aziende": 352,
-   "agenzie": 18,
-   "quota": 4.9,
-   "agenzieLette": 283
+   "quota": 12.5,
+   "agenzieLette": 23
   },
   {
    "settore": "Tech e IT",
-   "aziende": 545,
-   "agenzie": 28,
-   "quota": 4.9,
-   "agenzieLette": 73
+   "aziende": 612,
+   "agenzie": 32,
+   "quota": 5,
+   "agenzieLette": 63
   },
   {
-   "settore": "Vendite e business",
-   "aziende": 175,
-   "agenzie": 9,
-   "quota": 4.9,
-   "agenzieLette": 117
+   "settore": "Finanza e amministrazione",
+   "aziende": 288,
+   "agenzie": 15,
+   "quota": 5,
+   "agenzieLette": 195
   },
   {
    "settore": "Marketing e design",
-   "aziende": 101,
+   "aziende": 98,
    "agenzie": 5,
-   "quota": 4.7,
-   "agenzieLette": 35
+   "quota": 4.9,
+   "agenzieLette": 33
+  },
+  {
+   "settore": "Vendite e business",
+   "aziende": 214,
+   "agenzie": 11,
+   "quota": 4.9,
+   "agenzieLette": 104
+  },
+  {
+   "settore": "Ingegneria e R&D",
+   "aziende": 354,
+   "agenzie": 18,
+   "quota": 4.8,
+   "agenzieLette": 269
   },
   {
    "settore": "HR, legale e uffici",
-   "aziende": 121,
-   "agenzie": 6,
+   "aziende": 142,
+   "agenzie": 7,
    "quota": 4.7,
-   "agenzieLette": 162
+   "agenzieLette": 145
   },
   {
    "settore": "Consulenza e progetti",
-   "aziende": 128,
-   "agenzie": 6,
-   "quota": 4.5,
-   "agenzieLette": 13
+   "aziende": 151,
+   "agenzie": 7,
+   "quota": 4.4,
+   "agenzieLette": 11
   }
  ],
  "settoriQuasiTuttiAgenzie": [],
  "robotsCambiati": [
   "careers.bcg.com",
   "careers.marsh.com",
+  "careers.geaerospace.com",
   "careers.siemens-healthineers.com"
  ],
  "sospesi": {
-  "totale": 538,
+  "totale": 597,
   "perFonte": [
    {
     "nome": "Synergie",
-    "sospesi": 453,
-    "totale": 4000,
-    "quota": 11.3
-   },
-   {
-    "nome": "Webuild",
-    "sospesi": 17,
-    "totale": 76,
-    "quota": 22.4
+    "sospesi": 473,
+    "totale": 3991,
+    "quota": 11.9
    },
    {
     "nome": "Lutech",
-    "sospesi": 13,
-    "totale": 14,
-    "quota": 92.9
+    "sospesi": 32,
+    "totale": 46,
+    "quota": 69.6
+   },
+   {
+    "nome": "Webuild",
+    "sospesi": 18,
+    "totale": 75,
+    "quota": 24
    },
    {
     "nome": "Humanitas",
-    "sospesi": 6,
+    "sospesi": 7,
     "totale": 69,
-    "quota": 8.7
+    "quota": 10.1
+   },
+   {
+    "nome": "Alpitour",
+    "sospesi": 6,
+    "totale": 17,
+    "quota": 35.3
    },
    {
     "nome": "Ferrari",
@@ -520,10 +602,10 @@
     "quota": 80
    },
    {
-    "nome": "Alpitour",
+    "nome": "Würth Italia",
     "sospesi": 4,
-    "totale": 14,
-    "quota": 28.6
+    "totale": 34,
+    "quota": 11.8
    },
    {
     "nome": "Doctolib",
@@ -538,28 +620,28 @@
     "quota": 4.5
    },
    {
-    "nome": "Ali Professional",
-    "sospesi": 3,
-    "totale": 83,
-    "quota": 3.6
-   },
-   {
     "nome": "Objectway",
     "sospesi": 3,
-    "totale": 10,
-    "quota": 30
+    "totale": 9,
+    "quota": 33.3
    },
    {
-    "nome": "Würth Italia",
+    "nome": "Tailor&Fox",
     "sospesi": 3,
-    "totale": 12,
-    "quota": 25
+    "totale": 67,
+    "quota": 4.5
+   },
+   {
+    "nome": "Alfasigma",
+    "sospesi": 3,
+    "totale": 29,
+    "quota": 10.3
    },
    {
     "nome": "WeRoad",
     "sospesi": 2,
-    "totale": 8,
-    "quota": 25
+    "totale": 7,
+    "quota": 28.6
    },
    {
     "nome": "Enpal",
@@ -574,10 +656,22 @@
     "quota": 100
    },
    {
-    "nome": "Datadog",
+    "nome": "CNH",
+    "sospesi": 2,
+    "totale": 78,
+    "quota": 2.6
+   },
+   {
+    "nome": "Amazon",
+    "sospesi": 2,
+    "totale": 164,
+    "quota": 1.2
+   },
+   {
+    "nome": "Avio",
     "sospesi": 1,
-    "totale": 1,
-    "quota": 100
+    "totale": 12,
+    "quota": 8.3
    },
    {
     "nome": "Revolv Space",
@@ -590,12 +684,6 @@
     "sospesi": 1,
     "totale": 1,
     "quota": 100
-   },
-   {
-    "nome": "Tailor&Fox",
-    "sospesi": 1,
-    "totale": 67,
-    "quota": 1.5
    },
    {
     "nome": "Easyfairs Italia",
@@ -624,116 +712,170 @@
    {
     "nome": "Exprivia",
     "sospesi": 1,
-    "totale": 15,
-    "quota": 6.7
+    "totale": 26,
+    "quota": 3.8
    },
    {
     "nome": "Dolomiti Energia",
     "sospesi": 1,
     "totale": 4,
     "quota": 25
+   },
+   {
+    "nome": "Marsh McLennan",
+    "sospesi": 1,
+    "totale": 11,
+    "quota": 9.1
+   },
+   {
+    "nome": "Cisco",
+    "sospesi": 1,
+    "totale": 1,
+    "quota": 100
+   },
+   {
+    "nome": "Chiesi",
+    "sospesi": 1,
+    "totale": 35,
+    "quota": 2.9
+   },
+   {
+    "nome": "Recordati",
+    "sospesi": 1,
+    "totale": 13,
+    "quota": 7.7
+   },
+   {
+    "nome": "Brembo",
+    "sospesi": 1,
+    "totale": 20,
+    "quota": 5
+   },
+   {
+    "nome": "Legora",
+    "sospesi": 1,
+    "totale": 3,
+    "quota": 33.3
+   },
+   {
+    "nome": "Club del Sole",
+    "sospesi": 1,
+    "totale": 185,
+    "quota": 0.5
+   },
+   {
+    "nome": "Eight Sleep",
+    "sospesi": 1,
+    "totale": 2,
+    "quota": 50
+   },
+   {
+    "nome": "Everai",
+    "sospesi": 1,
+    "totale": 3,
+    "quota": 33.3
    }
   ]
  },
- "conExtra": 351,
+ "conExtra": 363,
  "campioneExtra": [
   {
-   "azienda": "Satispay",
-   "titolo": "Market Development Partner - Welfare (L.68/99)",
-   "cifra": "25000-37000-anno",
+   "azienda": "Leaf Space",
+   "titolo": "Senior Digital Signal Processing Engineer (Space Communications)",
+   "cifra": "55000-70000-anno",
    "dove": null,
-   "url": "https://jobs.ashbyhq.com/satispay/64c940b5-4dc6-4e3b-a26b-28ec7c2af0ab"
+   "url": "https://leafspace.teamtailor.com/jobs/8167181-senior-digital-signal-processing-engineer-space-communications"
   },
   {
-   "azienda": "Intesa Sanpaolo",
-   "titolo": "Network Security and Endpoint Security",
-   "cifra": "40000--anno",
+   "azienda": "Würth Italia",
+   "titolo": "Sales Account - Divisione Edilizia - Milano Nord Ovest",
+   "cifra": "26000--anno",
    "dove": null,
-   "url": "https://jobs.intesasanpaolo.com/job/Torino-Milano-Napoli-Network-Security-and-Endpoint-Security/1453059833/"
-  },
-  {
-   "azienda": "Intesa Sanpaolo",
-   "titolo": "Cost Controller Contabilità industriale",
-   "cifra": "37000--anno",
-   "dove": null,
-   "url": "https://jobs.intesasanpaolo.com/job/Milano-Cost-Controller-Contabilit%C3%A0-industriale/1468211133/"
-  },
-  {
-   "azienda": "Unipol",
-   "titolo": "Compensation Specialist",
-   "cifra": "43000-55000-anno",
-   "dove": null,
-   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3269"
-  },
-  {
-   "azienda": "Unipol",
-   "titolo": "Operations Data Analyst",
-   "cifra": "32000-35000-anno",
-   "dove": null,
-   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3280"
-  },
-  {
-   "azienda": "Unipol",
-   "titolo": "Software Analyst",
-   "cifra": "38000-46000-anno",
-   "dove": null,
-   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3353"
-  },
-  {
-   "azienda": "Target Italia",
-   "titolo": "Brand Expert - Lombardia",
-   "cifra": "23800-23800-anno",
-   "dove": null,
-   "url": "https://targetitalia.teamtailor.com/jobs/8906000-brand-expert-lombardia"
-  },
-  {
-   "azienda": "Cigierre",
-   "titolo": "Responsabile di sala Pizzikotto - Opportunità a BOLOGNA",
-   "cifra": "23698-28000-anno",
-   "dove": null,
-   "url": "https://lavoraconnoi.cigierre.com/jobs/8205520-responsabile-di-sala-pizzikotto-opportunita-a-bologna"
+   "url": "https://wuerth.intervieweb.it/jobs/sales-account-divisione-edilizia-milano-nord-ovest-742741/it/"
   },
   {
    "azienda": "EssilorLuxottica",
-   "titolo": "EMEA Quality Manager",
-   "cifra": "65000-80000-anno",
+   "titolo": "EHS Wearable - Electric, Electronics, Equipment, Products Manager",
+   "cifra": "52000-68000-anno",
    "dove": null,
-   "url": "https://careers.essilorluxottica.com/job/Agordo-EMEA-Quality-Manager/1462727933/"
-  },
-  {
-   "azienda": "CNH",
-   "titolo": "ICT R&D - Business Analyst - Product Lifecycle Management CAD / (E)CAD",
-   "cifra": "39000-59800-anno",
-   "dove": null,
-   "url": "https://join.cnh.com/job/Modena-ICT-R&D-Business-Analyst-Product-Lifecycle-Management-CAD-%28E%29CAD/1379070955/"
+   "url": "https://careers.essilorluxottica.com/job/Milano-EHS-Wearable-Electric%2C-Electronics%2C-Equipment%2C-Products-Manager/1420212033/"
   },
   {
    "azienda": "Cigierre",
-   "titolo": "Vice Direttore/trice Pizzikotto - Opportunità a Torino",
-   "cifra": "25210-29660-anno",
+   "titolo": "Responsabile di cucina Wiener Haus - Opportunità a Portogruaro",
+   "cifra": "23698-28000-anno",
    "dove": null,
-   "url": "https://lavoraconnoi.cigierre.com/jobs/8633904-vice-direttore-trice-pizzikotto-opportunita-a-torino"
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8586590-responsabile-di-cucina-wiener-haus-opportunita-a-portogruaro"
   },
   {
-   "azienda": "Cigierre",
-   "titolo": "PROVINCIA DI ASCOLI-DIRETTORE-GRUPPO CIGIERRE",
-   "cifra": "26829-35000-anno",
+   "azienda": "Webuild",
+   "titolo": "Proposal Manager",
+   "cifra": "100000-113000-anno",
    "dove": null,
-   "url": "https://lavoraconnoi.cigierre.com/jobs/8870821-provincia-di-ascoli-direttore-gruppo-cigierre"
-  },
-  {
-   "azienda": "Nearform",
-   "titolo": "Senior Data Engineer",
-   "cifra": "60000--anno",
-   "dove": null,
-   "url": "https://job-boards.greenhouse.io/nearform/jobs/6536162003"
+   "url": "https://jobs.webuildgroup.com/job/Milano-Proposal-Manager/1456357733/"
   },
   {
    "azienda": "Unipol",
-   "titolo": "Addetto Gestione Operativa Servizi Telematici | Categorie Protette (ex art 1° L. 68/99)",
-   "cifra": "28000-34000-anno",
+   "titolo": "Sales Account Corporate NLT | Lazio-Abruzzo-Molise",
+   "cifra": "40000-50000-anno",
    "dove": null,
-   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3368"
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3359"
+  },
+  {
+   "azienda": "Compri",
+   "titolo": "Business Developer Representative",
+   "cifra": "30000-30000-anno",
+   "dove": null,
+   "url": "https://compriai.teamtailor.com/jobs/8906815-business-developer-representative"
+  },
+  {
+   "azienda": "Cigierre",
+   "titolo": "Vice Direttore/trice Pizzikotto - Opportunità a Scandiano",
+   "cifra": "25210-29660-anno",
+   "dove": null,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8397638-vice-direttore-trice-pizzikotto-opportunita-a-scandiano"
+  },
+  {
+   "azienda": "Intesa Sanpaolo",
+   "titolo": "ECM Senior Analyst Mid Cap",
+   "cifra": "49000--anno",
+   "dove": null,
+   "url": "https://jobs.intesasanpaolo.com/job/Milano-ECM-Senior-Analyst-Mid-Cap/1454145033/"
+  },
+  {
+   "azienda": "CNH",
+   "titolo": "Systems Engineer I",
+   "cifra": "39000-59800-anno",
+   "dove": null,
+   "url": "https://join.cnh.com/job/Modena-Systems-Engineer-I/1381541555/"
+  },
+  {
+   "azienda": "Unipol",
+   "titolo": "Area Underwriter | PMI, Professionisti ed Enti Pubblici – Lombardia Est e Triveneto Ovest",
+   "cifra": "35000-48000-anno",
+   "dove": null,
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3311"
+  },
+  {
+   "azienda": "OTB",
+   "titolo": "Team Leader - Corso Garibaldi Milano [New Store Opening]",
+   "cifra": "28000-33000-anno",
+   "dove": null,
+   "url": "https://careers.otb.net/job/Milano-Team-Leader-Corso-Garibaldi-Milano-New-Store-Opening/1377515157/"
+  },
+  {
+   "azienda": "Cigierre",
+   "titolo": "Responsabile di sala Old Wild West - Opportunità a BRESCIA OZ",
+   "cifra": "23698-28000-anno",
+   "dove": null,
+   "url": "https://lavoraconnoi.cigierre.com/jobs/7964478-responsabile-di-sala-old-wild-west-opportunita-a-brescia-oz"
+  },
+  {
+   "azienda": "Würth Italia",
+   "titolo": "Specialista Equipment - UMBRIA E ALTO LAZIO",
+   "cifra": "26000--anno",
+   "dove": null,
+   "url": "https://wuerth.intervieweb.it/jobs/specialista-equipment-umbria-e-alto-lazio-742503/it/"
   },
   {
    "azienda": "Intesa Sanpaolo",
@@ -743,45 +885,45 @@
    "url": "https://jobs.intesasanpaolo.com/job/Torino-Senior-SAS-Platform-Administrator/1458815033/"
   },
   {
-   "azienda": "Tailor&Fox",
-   "titolo": "SENIOR PROJECT MANAGER - Settore Valvole",
-   "cifra": "45000-65000-anno",
+   "azienda": "G-P",
+   "titolo": "HR Specialist - 1 Year fixed term (French Speaker)",
+   "cifra": "44000-47000-anno",
    "dove": null,
-   "url": "https://tailorfox.teamtailor.com/jobs/8484220-senior-project-manager-settore-valvole"
+   "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8008270003"
   },
   {
-   "azienda": "Synergie",
-   "titolo": "ASSISTANT MANAGER",
-   "cifra": "31000-33000-anno",
+   "azienda": "Intesa Sanpaolo",
+   "titolo": "Key Initiatives Monitoring Senior Specialist",
+   "cifra": "45000--anno",
    "dove": null,
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/assistant-manager-368739"
+   "url": "https://jobs.intesasanpaolo.com/job/Milano-Key-Initiatives-Monitoring-Senior-Specialist/1464562033/"
   },
   {
    "azienda": "Ferrero",
-   "titolo": "Quality System Food Safety Specialist - Parental Leave Substitution",
-   "cifra": "43249--anno",
+   "titolo": "Industrial Supply Chain Manager Balvano - Warehouse & Logistics",
+   "cifra": "50083--anno",
    "dove": null,
-   "url": "https://jobs.ferrero.com/job/CAIVANO-Quality-System-Food-Safety-Specialist-Parental-Leave-Substitution-NA/1457329133/"
+   "url": "https://jobs.ferrero.com/job/Balvano-Industrial-Supply-Chain-Manager-Balvano-Warehouse-&-Logistics-PZ/1461897833/"
   },
   {
-   "azienda": "Unipol",
-   "titolo": "Junior Claims Handler | RCG e Infortuni",
-   "cifra": "35638-35638-anno",
+   "azienda": "Cigierre",
+   "titolo": "Direttore/trice di ristorante",
+   "cifra": "26829-35000-anno",
    "dove": null,
-   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3323"
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8753972-direttore-trice-di-ristorante"
   },
   {
-   "azienda": "Würth Italia",
-   "titolo": "Sales Account - Divisione Auto - Lecco",
-   "cifra": "26000--anno",
+   "azienda": "Intesa Sanpaolo",
+   "titolo": "Junior Network Automation & NetDevOps Specialist",
+   "cifra": "35650--anno",
    "dove": null,
-   "url": "https://wuerth.intervieweb.it/jobs/sales-account-divisione-auto-lecco-745462/it/"
+   "url": "https://jobs.intesasanpaolo.com/job/Torino-Junior-Network-Automation-&-NetDevOps-Specialist/1466724033/"
   }
  ],
  "avvio": {
   "evento": "workflow_dispatch",
-  "creato": "2026-12-23T09:26:11Z",
-  "iniziato": "2026-12-23T09:26:11Z",
+  "creato": "2026-12-23T11:35:49Z",
+  "iniziato": "2026-12-23T11:35:49Z",
   "minutiInCoda": 0
  }
 }
