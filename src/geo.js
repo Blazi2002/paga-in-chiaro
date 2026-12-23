@@ -379,11 +379,16 @@ export function sediDalCampo(campo) {
 // "Sede di lavoro: Torino/Milano", "Sede: Roma o Milano (ibrido)": due sedi scritte, si mostrano tutte (Telepass e BDO, 23/12). Vale solo se ogni
 // pezzo, fino alla parentesi o alla fine della riga, è il nome esatto di un comune
 export function sediDichiarate(testo) {
-  const m = senzaFormazione(testo).match(/(?:^|\n|[.;•·]\s*)\s*(?:sede(?: di lavoro)?|sedi(?: di lavoro)?|luogo di lavoro|work location)\s*:\s*([^\n.;•·(]{5,120})/i); if (!m) return null;
-  const pezzi = m[1].trim().split(/\s*[,/]\s*|\s+(?:oppure|ed?|or|and|o)\s+/i).filter(Boolean); if (pezzi.length < 2 || pezzi.length > 8) return null;
-  const l = []; for (const x of pezzi) { const c = comuneEsatto(x.trim()); if (!c?.comune) return null; if (!l.some((y) => y.comune === c.comune)) l.push({ comune: c.comune, sigla: c.sigla, regione: c.regione }); }
+  // la pagina può avere prima un "Luogo di lavoro: Italia, Piemonte, Torino": si guardano tutte le righe, vale la prima con più comuni
+  for (const m of senzaFormazione(testo).matchAll(/(?:(?:^|\n|[.;•·]\s*)\s*(?:sed[ei](?:\s+di\s+lavoro)?|luogo\s+di\s+lavoro|work\s+location|workplace)|(?:una delle|nelle|le)\s+seguenti\s+sedi)\s*:\s*([^\n.;•·(]{5,160})/gi)) { const l = elencoComuni(m[1]); if (l) return l; }
+  return null;
+}
+function elencoComuni(riga) {
+  const pezzi = riga.trim().split(/\s*,\s*(?:oppure|ed?|or|and|o)\s+|\s*[,/]\s*|\s+(?:oppure|ed?|or|and|o)\s+/i).map((x) => x.replace(/\s+offices?$/i, '').trim()).filter(Boolean); if (pezzi.length < 2 || pezzi.length > 14) return null;
+  const INGLESI = { milan: 'Milano', rome: 'Roma', turin: 'Torino', naples: 'Napoli', florence: 'Firenze', genoa: 'Genova', venice: 'Venezia', padua: 'Padova' };
+  const l = []; for (const x of pezzi) { const c = comuneEsatto(INGLESI[x.toLowerCase()] || x); if (!c?.comune) return null; if (!l.some((y) => y.comune === c.comune)) l.push({ comune: c.comune, sigla: c.sigla, regione: c.regione }); }
   // "Rho, Milano" è comune e provincia, non due sedi
-  if (l.length === 2 && l[0].sigla === l[1].sigla && /,/.test(m[1])) return null;
+  if (l.length === 2 && l[0].sigla === l[1].sigla && /,/.test(riga)) return null;
   return l.length > 1 ? l : null;
 }
 

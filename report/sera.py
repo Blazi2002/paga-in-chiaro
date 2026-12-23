@@ -100,7 +100,7 @@ def main():
     except (OSError, subprocess.CalledProcessError):
         out.append("Riga fissa non disponibile.\n")
     hr, legale = (sum(1 for a in jobs["annunci"] if a.get("area") == v) for v in ("HR e paghe", "Legale e compliance"))
-    out.append(f"Obiettivi del 18/1, stage compresi: **HR {n(hr)} su 150**, **Legal {n(legale)} su 80**. Concorsi: {n(k['concorsi'])}."
+    out.append(f"Obiettivi del 18/1, stage compresi: **HR {n(hr)} su 150**, **Legal {n(legale)} su 50** (80 se passano i concorsi). Concorsi: {n(k['concorsi'])}."
                + (f" Lavori: ne mancano {n(manca)} a {n(OBIETTIVO)}." if manca else ""))
     g = next((x for x in leggi("data/crescita.json", {"giorni": []})["giorni"] if x["data"] == adesso.isoformat()), None)
     if g:

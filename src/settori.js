@@ -157,6 +157,10 @@ export function settoreForzato(titolo = '') {
   if (/\barmamento\b|\bprofil\w+ di supporto tecnico\b/i.test(t)) return 'Tecnici ed edilizia'; // armamento ferroviario (ATM), squadre su strada (Anas)
   if (/\baccise\b|\bindirect tax\b/i.test(t)) return 'Finanza e amministrazione'; // imposte (BDO, 23/12)
   if (/\b(?:infrastructure|network|system)s?\b[^|]*\b(?:system |systems |security |network )*(?:senior |junior )?engineer\b/i.test(t) && /\b(?:infrastructure (?:&|and) system|network (?:&|and) security)/i.test(t)) return 'Tech e IT';
+  // assistenza dopo la vendita, reputazione dell'azienda come datore, rischi d'impresa (Telepass e CRIF, 23/12)
+  if (/\bafter[- ]?sales?\b/i.test(t) && !/tecnic|technic|engineer|ingegner|meccanic|manager|service (?:technician|engineer)/i.test(t)) return 'Assistenza clienti';
+  if (/\bemployer branding\b/i.test(t)) return 'HR e paghe';
+  if (/\bERM\b|\bTPRM\b|\benterprise risk\b|\bthird[- ]party risk\b/i.test(t) && !/cyber|\bICT\b|security/i.test(t)) return 'Finanza e amministrazione';
   if (/\bscaffold(?:ing|er)\b|\bpontegg(?:i|iator\w*|istica)\b/i.test(t)) return 'Tecnici ed edilizia';
   for (const [nome, re, opz] of REGOLE_FORZATE) {
     if (opz?.soloMisto && tuttoMaiuscolo(t)) continue;

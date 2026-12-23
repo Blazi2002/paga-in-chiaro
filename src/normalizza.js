@@ -8,6 +8,7 @@ import { trovaBenefit, trovaModalita, ibridoDichiarato, trovaContratto, eStage, 
 import { trovaSettore } from './settori.js';
 import { settoreAnalista } from './analisti.js';
 import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from './competenze.js';
+import { unisciCifre } from './cifre-doppie.js';
 import { trovaLuogo, luogoDalTesto, scegliLuogo, sediDalCampo, sediElenco, sediDichiarate } from './geo.js';
 import { controllaCoerenza, periodoAmbiguo, posizioniCifra, fissoScritto } from './coerenza.js';
 import { scaduto } from './scadenze.js';
@@ -166,7 +167,7 @@ const REMOTO_E_SEDE = (l) => /\(\s*(?:remote|remoto|da remoto)\s*\)/i.test(Strin
 export function normalizza(grezzo) {
   // il testo può arrivare dalla cache con entità HTML non ancora decodificate
   const g = { ...grezzo, titolo: grezzo.titolo && senzaNomeDelSito(senzaCodaIndirizzo(titoloDaSegnaposto(entita(String(grezzo.titolo)), grezzo.url))) };
-  const testo = cifreLeggibili(pulisciDatiPersonali(entita(String(g.testo || ''))));
+  const testo = unisciCifre(cifreLeggibili(pulisciDatiPersonali(entita(String(g.testo || '')))));
   if (!g.titolo || !g.url) return { scarto: 'dati mancanti' };
   if (linkGenerico(g.url) && !(g.punto && new URL(g.url).hash)) return { scarto: 'link generico (non porta all\u2019annuncio)' };
   const remoto = remotoAperto(String(g.luogo || ''), testo);

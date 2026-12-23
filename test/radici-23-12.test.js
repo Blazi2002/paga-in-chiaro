@@ -57,3 +57,17 @@ test('modalità: una percentuale o qualche giorno da remoto è ibrido, non "da r
   for (const t of ['The workplace is located in Bologna, with 40% remote working.', 'up to 60% remote work', '40% di lavoro da remoto', 'remote working 2 days a week']) assert.equal(trovaModalita(t), 'Ibrido', t);
   for (const t of ['Bologna with 100% remote working', 'lavoro full remote']) assert.equal(trovaModalita(t), 'Da remoto', t);
 });
+test('due cifre per lo stesso posto: la fascia, non la prima (BDO, CRIF)', () => {
+  const r = (testo, titolo = 'Auditor Assistant') => { const a = normalizza({ fonte: 'diretto', idEsterno: '1', titolo, azienda: 'X', luogo: 'Milano, Italia', url: 'https://x.it/9', testo }).annuncio; return [a.ral.da, a.ral.a, a.ral.periodo, a.stage || false]; };
+  assert.deepEqual(r('Retribuzione apprendistato: contratto di 36 mesi RAL 26.200€ - contratto 24 mesi RAL 29.150€'), [26200, 29150, 'anno', false]);
+  for (const t of ['Il progetto di stage ha una durata di 6 mesi. Il rimborso spese mensile di €800 i primi tre mesi e €1000 i tre ultimi mesi.', 'stage di 6 mesi, con un rimborso spese mensile di 800€ per i primi tre mesi e 1.000€ per gli ultimi tre mesi.', 'A 6-month internship. The monthly allowance is €800 for the first 3 months and €1,000 for the last 3 months.'])
+    assert.deepEqual(r(t, 'Internship Data Analyst'), [800, 1000, 'mese', true], t);
+  assert.deepEqual(r('Retribuzione Senior: RAL a partire da € 33.000. Retribuzione Manager: RAL a partire da € 42.000.\nSalario lordo mensile: \n EUR \n 2000 - \n 2800'), [33000, null, 'anno', false]);
+  assert.deepEqual(r('Salario lordo mensile: \n EUR \n 2800 - \n 3600'), [2800, 3600, 'mese', false]);
+});
+test('sedi: "in una delle seguenti sedi", "Workplace: Bologna, or Milan office", anche dopo un "Luogo di lavoro: Italia, …"', () => {
+  assert.equal(sediDichiarate('L\'opportunità prevede inserimento in una delle seguenti sedi: Milano, Brescia, Verona, Firenze,Roma, Napoli, Bari\n Contratto').length, 7);
+  assert.deepEqual(sediDichiarate('Workplace: Bologna, or Milan office. What we offer').map((x) => x.comune), ['Bologna', 'Milano']);
+  assert.deepEqual(sediDichiarate('Luogo di lavoro:\n Italia , Piemonte , Torino\n Sede di lavoro: Torino/Milano\n Contratto : Apprendistato').map((x) => x.comune), ['Torino', 'Milano']);
+  for (const [t, s] of [['Truck After Sales Specialist', 'Assistenza clienti'], ['HR Employer Branding', 'HR e paghe'], ['ERM Advisor Senior', 'Finanza e amministrazione']]) assert.equal(settoreForzato(t), s); assert.equal(settoreForzato('After Sales Service Engineer'), null);
+});
