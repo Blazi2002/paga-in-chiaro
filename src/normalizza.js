@@ -8,7 +8,7 @@ import { trovaBenefit, trovaModalita, ibridoDichiarato, trovaContratto, eStage, 
 import { trovaSettore } from './settori.js';
 import { settoreAnalista } from './analisti.js';
 import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from './competenze.js';
-import { trovaLuogo, luogoDalTesto, scegliLuogo, sediDalCampo, sediElenco } from './geo.js';
+import { trovaLuogo, luogoDalTesto, scegliLuogo, sediDalCampo, sediElenco, sediDichiarate } from './geo.js';
 import { controllaCoerenza, periodoAmbiguo, posizioniCifra, fissoScritto } from './coerenza.js';
 import { scaduto } from './scadenze.js';
 import { delGruppoEscluso } from './gruppo-escluso.js';
@@ -267,7 +267,7 @@ export function normalizza(grezzo) {
   // g.piuRegioni: la fonte elenca posti in più regioni senza un comune (GPI, Barchetti): non se ne sceglie uno dal testo
   const posto = g.piuRegioni ? null : scegliLuogo({ luogo: g.luogo, testo, titolo: g.titolo, url: g.url, sede: g.sedeUnica });
   // solo dove il campo è un elenco di città (Avature: Deloitte, Enel). Altrove "Rho, Milano" è comune e provincia, "Varese | Ispra" nome e città
-  const piuSedi = g.elencoSedi ? sediElenco(g.luogo, posto) : ['avature', 'allibo'].includes(g.fonte) ? sediDalCampo(g.luogo) : null; const sedi = piuSedi?.some((l) => l.comune === posto?.comune) ? piuSedi : null; // tutte le città scritte nel campo
+  const piuSedi = g.elencoSedi ? sediElenco(g.luogo, posto) : ['avature', 'allibo'].includes(g.fonte) ? sediDalCampo(g.luogo) : sediDichiarate(g.testo); const sedi = piuSedi?.some((l) => l.comune === posto?.comune) ? piuSedi : null; // tutte le città scritte nel campo
   const partTime = typeof g.tempoParziale === 'boolean' && !/\b(?:3[6-9]|40)\s*(?:h\b|ore\b)/i.test(g.titolo) ? g.tempoParziale : tempoParziale(g.titolo, testo, a.orario);
   // stage e tirocini: mostrati a parte, con il rimborso mensile, e fuori dalle mediane degli stipendi
   const posCifra = posizioniCifra(tutto, ral)[0] || (a.cifra ? { start: a.cifra.start, end: a.cifra.end } : null);

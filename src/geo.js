@@ -376,6 +376,17 @@ export function sediDalCampo(campo) {
   return l.length > 1 ? l : null;
 }
 
+// "Sede di lavoro: Torino/Milano", "Sede: Roma o Milano (ibrido)": due sedi scritte, si mostrano tutte (Telepass e BDO, 23/12). Vale solo se ogni
+// pezzo, fino alla parentesi o alla fine della riga, è il nome esatto di un comune
+export function sediDichiarate(testo) {
+  const m = senzaFormazione(testo).match(/(?:^|\n|[.;•·]\s*)\s*(?:sede(?: di lavoro)?|sedi(?: di lavoro)?|luogo di lavoro|work location)\s*:\s*([^\n.;•·(]{5,120})/i); if (!m) return null;
+  const pezzi = m[1].trim().split(/\s*[,/]\s*|\s+(?:oppure|ed?|or|and|o)\s+/i).filter(Boolean); if (pezzi.length < 2 || pezzi.length > 8) return null;
+  const l = []; for (const x of pezzi) { const c = comuneEsatto(x.trim()); if (!c?.comune) return null; if (!l.some((y) => y.comune === c.comune)) l.push({ comune: c.comune, sigla: c.sigla, regione: c.regione }); }
+  // "Rho, Milano" è comune e provincia, non due sedi
+  if (l.length === 2 && l[0].sigla === l[1].sigla && /,/.test(m[1])) return null;
+  return l.length > 1 ? l : null;
+}
+
 // "Rimini, Emilia Romagna | Bologna, Emilia Romagna | Vicenza, Veneto": ogni pezzo fra le barre è una sede (Whitelab, 23/12).
 // Se il testo dà il comune preciso di una provincia dell'elenco (Bassano del Grappa per Vicenza), si mostra quello.
 export function sediElenco(campo, posto) {

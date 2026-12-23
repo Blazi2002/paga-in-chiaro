@@ -3,7 +3,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { settoreForzato } from '../src/settori.js';
-import { scegliLuogo } from '../src/geo.js';
+import { scegliLuogo, sediDichiarate } from '../src/geo.js';
+import { trovaContratto } from '../src/extract.js';
+import { normalizza } from '../src/normalizza.js';
 import { daPaginaAnnuncio } from '../scripts/fonti.mjs';
 
 test('settori: la regola vale per la famiglia di titoli', () => {
@@ -37,4 +39,17 @@ test('luoghi: il luogo scritto nella pagina vale più dei campi nascosti (EY)', 
   const az = { nome: 'EY', fonte: 'successfactors', soloItalia: true, luogoRe: 'Location:\\s*(.{2,60}?)\\s*Other locations:' };
   assert.equal(daPaginaAnnuncio(html, 'https://careers.ey.com/ey/job/Milano-Data-Scientist-20123/1/', { ...az, luogoPrima: true }).luogo, 'Milano, Italia');
   assert.match(daPaginaAnnuncio(html, 'https://careers.ey.com/ey/job/Milano-Data-Scientist-20123/1/', az).luogo, /^Roma/);
+});
+test('due sedi scritte nel testo si mostrano tutte e due; "Rho, Milano" resta una (Telepass, BDO)', () => {
+  const n = (t) => sediDichiarate(t)?.map((x) => x.comune) || null;
+  assert.deepEqual(n('RAL 45.000 €\nSede: Milano/Firenze (ibrido)'), ['Milano', 'Firenze']); assert.deepEqual(n('Sede : Roma o Milano (ibrido).'), ['Roma', 'Milano']); assert.deepEqual(n('Sede di lavoro: Torino/Milano'), ['Torino', 'Milano']);
+  for (const t of ['Sede di lavoro: Rho, Milano', 'Sede: Via Roma 3, Milano', 'Sede di lavoro: Milano e trasferte in Italia', 'Sede di lavoro: Milano', 'sede legale: Roma e Milano', 'Sede di lavoro: Milano o remoto']) assert.equal(n(t), null, t);
+  const a = normalizza({ fonte: 'successfactors', idEsterno: '1', titolo: 'Validation Engineer', azienda: 'X', luogo: 'Firenze, IT', url: 'https://x.it/9', testo: 'RAL: € 45.000\nSede: Milano/Firenze (ibrido)' }).annuncio;
+  assert.deepEqual(a.sedi.map((x) => x.comune), ['Milano', 'Firenze']);
+});
+test('contratto: l’apprendistato scritto nel testo vale più del campo "tempo indeterminato"; con un\'alternativa non si sceglie', () => {
+  const campo = 'Contratto a tempo indeterminato';
+  assert.equal(trovaContratto('Contratto: apprendistato, 36 mesi.', { campo }), 'Apprendistato'); assert.equal(trovaContratto('Contratto: Contratto di apprendistato o indeterminato.', { campo }), null);
+  assert.equal(trovaContratto('Contratto: apprendistato o stage curriculare', { campo }), null); assert.equal(trovaContratto('Contratto: indeterminato', { campo }), 'Indeterminato');
+  assert.equal(settoreForzato('Junior Accise'), 'Finanza e amministrazione'); assert.equal(settoreForzato('Infrastructure & System Senior Engineer'), 'Tech e IT'); assert.equal(settoreForzato('Senior System Engineer - Impianti'), null);
 });

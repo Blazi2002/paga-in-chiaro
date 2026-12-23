@@ -182,6 +182,10 @@ export function trovaContratto(testo, { stage, campo } = {}) {
     .replace(/una volta (?:ottenut|raggiunt|firmat|conferm)[^.;\n]{0,50}\bindeterminato/g, ' ')
     // il banco di un bar e l'attività dell'agenzia non sono un contratto (Finiper, Synergie: 22/12)
     .replace(/banco (?:di )?somministrazione|somministrazione (?:di|e vendita|al pubblico)\s*(?:di\s+)?(?:alimenti|bevande|cib|farmac|terapi|past)?\w*|somministrazione, (?:ricerca|selezione)/g, (m) => (/somministrazione di (?!alimenti|bevande|cib|farmac|terapi|past)/.test(m) ? m : ' '));
+  // "Contratto: apprendistato, 36 mesi" nel testo e "Contratto a tempo indeterminato" nel campo della pagina: vale quello che promette il testo;
+  // "apprendistato o indeterminato", "apprendistato o stage": non se ne sceglie uno (BDO, 23/12)
+  const appr = t.match(/\bcontratto\s*:\s*(?:contratto (?:di|in) )?apprendistato\b([^\n.;]{0,40})/);
+  if (appr) return /\b(?:o|oppure|ovvero)\b[^\n]{0,25}\b(?:indeterminato|determinato|stage|tirocinio)|\/\s*(?:indeterminato|stage)/.test(appr[1]) ? null : 'Apprendistato';
   if (campo) { const v = String(campo).toLowerCase().replace(/_/g, ' '); const c = contrattoIn(` contract type: ${v} `) || contrattoIn(`contratto ${v}`); if (c) return c; }
   const riga = t.match(/(?:tipologia (?:di )?(?:contratt\w*|offerta)|tipo (?:di )?contratto|contract type|tipo di impiego|contratto(?: di lavoro)?)\s*:\s*([^\n]{3,160})/);
   if (riga) { const c = contrattoIn(`contratto ${riga[1]}`) || (/\bpermanent\b/.test(riga[1]) && !/\bnon[- ]permanent|determinato/.test(riga[1]) ? 'Indeterminato' : null); if (c) return c; }
