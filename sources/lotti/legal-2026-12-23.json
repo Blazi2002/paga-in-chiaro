@@ -212,5 +212,66 @@
     "https://www.dongnocchi.it/"
    ]
   }
+ ],
+ "letture1": [
+  {
+   "lettore": "sitemap",
+   "nome": "BDO Italia",
+   "fonte": "diretto",
+   "paginaElenco": "https://careers.bdo.it/jobs.php?page={n}",
+   "filtro": "view-job\\.php\\?id=\\d+",
+   "luogoPredefinito": "Italia"
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Telepass",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.telepass.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "AMCO",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.amco.it/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Kedrion",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.kedrion.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Inspired Education Italia",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.inspirededu.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Fondazione AIRC",
+   "fonte": "diretto",
+   "sitemaps": [],
+   "elenchi": [
+    "https://www.airc.it/lavora-con-noi"
+   ],
+   "filtro": "airc\\.it/lavora-con-noi/[a-z0-9-]+$",
+   "luogoPredefinito": "Italia"
+  }
  ]
 }
