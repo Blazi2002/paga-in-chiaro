@@ -5,7 +5,7 @@
 import { appendFileSync, readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LETTORI, adzuna, workableBacheca, linkAperto, statoLink, jooble, AVVISI_LETTURA } from './fonti.mjs';
+import { LETTORI, adzuna, workableBacheca, linkAperto, statoLink, jooble, AVVISI_LETTURA, TAGLI } from './fonti.mjs';
 import { scriviDatiSito } from './dati-sito.mjs';
 import { scriviControlli } from './controlli.mjs';
 import { normalizza, idDi, candidaturaSpontanea } from '../src/normalizza.js';
@@ -81,7 +81,7 @@ async function leggiFonte(nome, ats, fn, minuti = Number(process.env.MINUTI_PER_
       return;
     }
     grezzi.push(...lista.map((g) => ({ ...g, _az: nome })));
-    perFonte.push({ nome, ats, letti: lista.length, ...(AVVISI_LETTURA.has(nome) ? { errore: senzaSegreti(AVVISI_LETTURA.get(nome)) } : {}), ...(store.robots ? { robots: store.robots } : {}), ...(amm.nuova ? { nonRegistrata: true } : {}) });
+    perFonte.push({ nome, ats, letti: lista.length, ...(TAGLI.has(nome) ? { tagliato: TAGLI.get(nome) } : {}), ...(AVVISI_LETTURA.has(nome) ? { errore: senzaSegreti(AVVISI_LETTURA.get(nome)) } : {}), ...(store.robots ? { robots: store.robots } : {}), ...(amm.nuova ? { nonRegistrata: true } : {}) });
     console.log(`✓ ${nome} (${ats}): ${lista.length} annunci${store.robots ? ' (alcuni percorsi vietati da robots.txt saltati)' : ''}`);
   } catch (e) {
     const blocco = store.bloccata || (e.bloccata ? e.message : null);
@@ -127,7 +127,7 @@ await Promise.all(agenzie.filter((az) => az.attiva !== false).map((az) => leggiF
       const [ats, fn, minuti] = daRiprovare.get(f.nome);
       const primaLetti = grezzi.filter((g) => g._az === f.nome);
       for (let i = grezzi.length - 1; i >= 0; i--) if (grezzi[i]._az === f.nome) grezzi.splice(i, 1);
-      perFonte.splice(perFonte.indexOf(f), 1); AVVISI_LETTURA.delete(f.nome);
+      perFonte.splice(perFonte.indexOf(f), 1); AVVISI_LETTURA.delete(f.nome); TAGLI.delete(f.nome);
       await leggiFonte(f.nome, ats, fn, minuti);
       const ora = perFonte.findLast((x) => x.nome === f.nome);
       if (nonRisponde(ora) && !ora.letti && primaLetti.length) { grezzi.push(...primaLetti); perFonte[perFonte.indexOf(ora)] = f; }
