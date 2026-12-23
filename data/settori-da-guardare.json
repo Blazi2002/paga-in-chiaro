@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-23",
  "metodo": "misto",
  "annunci": [
   {
@@ -21,57 +21,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1ionf9k",
-   "titolo": "Specialista Area Staff - Categorie Protette (L. 68/99)",
-   "azienda": "Terna",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1rfjo3o",
-   "titolo": "Senior Application Engineer",
-   "azienda": "CNH",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "149kl4q",
-   "titolo": "Engenheiro Aplicação Sênior",
-   "azienda": "CNH",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "e6khss",
-   "titolo": "INTELIGÊNCIA DE NEGÓCIOS E PRECIFICAÇÃO",
-   "azienda": "CNH",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1rdmc4o",
-   "titolo": "INTELIGENCIA EMPRESARIAL Y PRECIOS",
-   "azienda": "CNH",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "1urj6v4",
    "titolo": "BUSINESS INTELLIGENCE E PRICING",
    "azienda": "CNH",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1isiqq8",
-   "titolo": "INTELLIGENCE D'AFFAIRES ET TARIFICATION",
-   "azienda": "CNH",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "bq1q38",
-   "titolo": "BUSINESS INTELLIGENCE & PRICING",
-   "azienda": "CNH",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "3ymfns",
-   "titolo": "Senior Systems Engineer",
-   "azienda": "CNH",
+   "id": "1ionf9k",
+   "titolo": "Specialista Area Staff - Categorie Protette (L. 68/99)",
+   "azienda": "Terna",
    "motivo": "confidenza bassa"
   },
   {
@@ -84,6 +42,12 @@
    "id": "5gqe2w",
    "titolo": "MARKET STEERING – SOST. MATERNITA'",
    "azienda": "Ducati",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1kd0m8q",
+   "titolo": "WORK ANALYSIS SPECIALIST",
+   "azienda": "Pirelli",
    "motivo": "confidenza bassa"
   },
   {
@@ -117,21 +81,39 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "1iyr8bq",
+   "titolo": "Expansion Job Template",
+   "azienda": "Enpal",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1oy6eqk",
+   "titolo": "Backoffice & Field Support",
+   "azienda": "Target Italia",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "rtj17i",
+   "titolo": "- Recruiting - Spare and change parts operator",
+   "azienda": "IMA",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1e4eq14",
+   "titolo": "ZURICH BANK | Stage Transformation",
+   "azienda": "Zurich Italia",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "zup1ys",
    "titolo": "Search and Evaluation Manager",
    "azienda": "Recordati",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "6ttzmc",
-   "titolo": "Junior After Sales Specialist",
-   "azienda": "Ali Professional",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "11t9q02",
-   "titolo": "Contract Administrator",
-   "azienda": "Webuild",
+   "id": "1kcnut8",
+   "titolo": "Junior Pianificazione e Coordinamento - IT e Security",
+   "azienda": "Cassa Centrale Banca",
    "motivo": "confidenza bassa"
   },
   {
@@ -141,9 +123,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1kcnut8",
-   "titolo": "Junior Pianificazione e Coordinamento - IT e Security",
-   "azienda": "Cassa Centrale Banca",
+   "id": "11t9q02",
+   "titolo": "Contract Administrator",
+   "azienda": "Webuild",
    "motivo": "confidenza bassa"
   },
   {
@@ -159,6 +141,30 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "frki66",
+   "titolo": "Addetto/a Documentazione e Manualistica",
+   "azienda": "IMA",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "alfdj4",
+   "titolo": "Documentation and Manuals Specialist",
+   "azienda": "IMA",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "xh88za",
+   "titolo": "Bottega dei Mestieri",
+   "azienda": "Tod's",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "nporuu",
+   "titolo": "R&D Process Excellence & Digital Solutions Senior Manager",
+   "azienda": "Chiesi",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "1332bhu",
    "titolo": "ADDETTI/E INVENTARIO - CITTA' DI CASTELLO",
    "azienda": "Synergie",
@@ -171,21 +177,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "5r4ujw",
-   "titolo": "Bottega dei Mestieri",
-   "azienda": "Tod's",
+   "id": "asw7p4",
+   "titolo": "Lead Global SME PV&LCM",
+   "azienda": "Chiesi",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "frki66",
-   "titolo": "Addetto/a Documentazione e Manualistica",
-   "azienda": "IMA",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "alfdj4",
-   "titolo": "Documentation and Manuals Specialist",
-   "azienda": "IMA",
+   "id": "5fhzxe",
+   "titolo": "SUPPORTO TECNICO CONTROL ROOM H24",
+   "azienda": "ATM Milano",
    "motivo": "confidenza bassa"
   },
   {
@@ -201,15 +201,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1skdpug",
-   "titolo": "International Prequalification Manager.",
-   "azienda": "Webuild",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "7x3osw",
    "titolo": "Digital Product Data Management Internship",
    "azienda": "EssilorLuxottica",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1skdpug",
+   "titolo": "International Prequalification Manager.",
+   "azienda": "Webuild",
    "motivo": "confidenza bassa"
   },
   {
@@ -219,21 +219,21 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1tepmsk",
-   "titolo": "Patient Experience Intern",
-   "azienda": "Humanitas",
+   "id": "scloug",
+   "titolo": "Product Developer Intimate & Beachwear - maternity cover",
+   "azienda": "OTB",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1mszur0",
+   "titolo": "Chiesi Gardens Ecosystem & Stakeholder Manager",
+   "azienda": "Chiesi",
    "motivo": "confidenza bassa"
   },
   {
    "id": "gsxbu8",
    "titolo": "Proposal Manager",
    "azienda": "Webuild",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1fyh4gs",
-   "titolo": "Specialista Impianti Meccanici",
-   "azienda": "Humanitas",
    "motivo": "confidenza bassa"
   },
   {
@@ -249,9 +249,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "e6y4wy",
-   "titolo": "Planning Analyst - Bid Services",
-   "azienda": "Webuild",
+   "id": "7y66s8",
+   "titolo": "Stage, Product Steward",
+   "azienda": "Alfasigma",
    "motivo": "confidenza bassa"
   },
   {
@@ -273,15 +273,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "7y66s8",
-   "titolo": "Stage, Product Steward",
-   "azienda": "Alfasigma",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "lg90m8",
-   "titolo": "Molecular Applications & Workflow Manager EU",
-   "azienda": "Diasorin",
+   "id": "e6y4wy",
+   "titolo": "Planning Analyst - Bid Services",
+   "azienda": "Webuild",
    "motivo": "confidenza bassa"
   },
   {
@@ -315,39 +309,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "szn85a",
-   "titolo": "Profili Amministrativi_CATEGORIE PROTETTE ex Art. 18 L.68/99",
-   "azienda": "Anas",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "nrzlhy",
-   "titolo": "Business & Technology Strategy Manager (Remote)",
-   "azienda": "Agile Lab",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "a04vd8",
-   "titolo": "Junior Field Application Engineer",
-   "azienda": "Technoprobe",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1av5lk0",
-   "titolo": "Insurance Specialist - Bidding & Start-up",
-   "azienda": "Webuild",
+   "id": "17fiy38",
+   "titolo": "Digital, Data & Modeling Senior Project Manager",
+   "azienda": "Chiesi",
    "motivo": "confidenza bassa"
   },
   {
    "id": "9dz68c",
    "titolo": "Design Admin Internship",
    "azienda": "EssilorLuxottica",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "nixwzi",
-   "titolo": "Responsabile della sicurezza, Sicurezza dei data center",
-   "azienda": "Amazon",
    "motivo": "confidenza bassa"
   },
   {
@@ -363,39 +333,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1sq8w1w",
-   "titolo": "PLANT MANAGER",
-   "azienda": "Webuild",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "6lq0i",
-   "titolo": "Addetto/a alla Vendita Full Time - Milano",
-   "azienda": "Esselunga",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "k46zxc",
-   "titolo": "Addetto/a alla Vendita Full Time - Modena",
-   "azienda": "Esselunga",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "162hjkp",
    "titolo": "Tenders & Project Specialist",
    "azienda": "FAAC Technologies",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "16qo3wk",
-   "titolo": "Head of HQ Compliance Centre of Expertise",
-   "azienda": "Recordati",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1xiexwi",
-   "titolo": "Profili Amministrativi - Categorie protette",
-   "azienda": "Anas",
    "motivo": "confidenza bassa"
   },
   {
@@ -411,9 +351,27 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1t2ik4o",
-   "titolo": "Solutions Engineer - Milan",
-   "azienda": "Legora",
+   "id": "5k56a0",
+   "titolo": "Risk Analytics & Data Science Senior Consultant - Risk Consulting",
+   "azienda": "EY",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "4ib5x8",
+   "titolo": "R&D Category Manager - Temporary",
+   "azienda": "Chiesi",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "34hiqa",
+   "titolo": "R&D GRAPS Affiliate and Partnership Oversight Unit Head",
+   "azienda": "Chiesi",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1i3lf20",
+   "titolo": "RSM Space Allocation Specialist",
+   "azienda": "EssilorLuxottica",
    "motivo": "confidenza bassa"
   },
   {
@@ -429,15 +387,39 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1q9nz29",
-   "titolo": "Specialista Junior in Salute e Sicurezza sul Lavoro - Gesta srl",
-   "azienda": "Strategic Management Partners",
+   "id": "vngp6d",
+   "titolo": "Site Search & Acquisition Specialist",
+   "azienda": "INWIT",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "as3whe",
+   "titolo": "Fleet Service Performance Specialist",
+   "azienda": "Unipol",
    "motivo": "confidenza bassa"
   },
   {
    "id": "hnsaqx",
    "titolo": "Operations Director",
    "azienda": "Octopus Energy Italia",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1113s6i",
+   "titolo": "Digital Sales & Customer Experience Specialist",
+   "azienda": "Unipol",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1h71ppm",
+   "titolo": "Fleet Service Authority Specialist",
+   "azienda": "Unipol",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1n16cpi",
+   "titolo": "Fleet Allocation & BI Specialist",
+   "azienda": "Unipol",
    "motivo": "confidenza bassa"
   },
   {
@@ -453,6 +435,12 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "1amvvr2",
+   "titolo": "Addetto/a Amministrativo/a – Ufficio Acquisti",
+   "azienda": "Nieddittas",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "1mq9jom",
    "titolo": "Responsabile Sociale",
    "azienda": "Il Gabbiano Cooperativa Sociale",
@@ -465,27 +453,21 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "8c9vlw",
-   "titolo": "Military - Area Manager - North Italy, Operations",
-   "azienda": "Amazon",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "oa9g5h",
    "titolo": "IT Senior Real Estate Transactions Manager, EU Real Estate",
    "azienda": "Amazon",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "czn9b6",
-   "titolo": "Program Manager Intern ITA 2027",
-   "azienda": "Amazon",
+   "id": "1vi65is",
+   "titolo": "Workforce Planning Data Analyst",
+   "azienda": "Unipol",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "smn7r9",
-   "titolo": "Program Manager Intern ITA 2027 - MXP3 site",
-   "azienda": "Amazon",
+   "id": "1i8h4fw",
+   "titolo": "Operations Lead",
+   "azienda": "Tuidi",
    "motivo": "confidenza bassa"
   },
   {
@@ -495,15 +477,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1xwbcpu",
-   "titolo": "Operations Engineer Intern (Field)",
-   "azienda": "Amazon",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "n4vbeg",
    "titolo": "Stage Assistente Site Manager - Sesto San Giovanni",
    "azienda": "Apleona Italy",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "s82s33",
+   "titolo": "Data Centre Facility Manager (Engineering Operations)",
+   "azienda": "Amazon",
    "motivo": "confidenza bassa"
   },
   {
@@ -513,32 +495,8 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "zg28yq",
-   "titolo": "WHS Technician - ASPP",
-   "azienda": "Amazon",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1t3mk9t",
-   "titolo": "Operations & Logistics Internship Abruzzo - Talent Pool",
-   "azienda": "Amazon",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "7ehgoi",
-   "titolo": "Security Manager",
-   "azienda": "Leroy Merlin",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "6f6gwa",
-   "titolo": "Board Developer",
-   "azienda": "Méthode",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "65yd2o",
-   "titolo": "Customer Solutions Manager - Protected Categories (L.68/99 Art.1)",
+   "id": "olwyjm",
+   "titolo": "Sr. Analyst , Global Operational Excellence",
    "azienda": "Amazon",
    "motivo": "confidenza bassa"
   },
@@ -549,15 +507,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "iaichx",
-   "titolo": "Addetto/a alla Logistica",
-   "azienda": "Colnago",
+   "id": "1u3posw",
+   "titolo": "ICT Compliance Specialist",
+   "azienda": "Unipol",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1ktngey",
-   "titolo": "Business Development Operations Intern",
-   "azienda": "Enpal",
+   "id": "tiiuk2",
+   "titolo": "Senior Technical Success Manager",
+   "azienda": "Agile Lab",
    "motivo": "confidenza bassa"
   },
   {
