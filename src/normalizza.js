@@ -97,10 +97,17 @@ export const cifraDopoLoStage = (t) => /inseriment\w+ (?:iniziale )?(?:in|con|tr
 // "tra EUR 33.000 e EUR 37.500 per il grade Consultant, tra EUR 39.000 e EUR 49.000 per il grade Senior Consultant" (Deloitte, 23/12):
 // l'annuncio è per tutti e due i livelli, quindi la fascia va dal minimo del primo al massimo dell'ultimo
 export function fasciaPerGrado(t) {
-  const m = String(t || '').replace(/\s+/g, ' ').match(/(?:la retribuzione|the (?:gross |annual )*(?:salary|compensation|remuneration))\b.{0,600}/i);
+  const u = String(t || '').replace(/\s+/g, ' '); const euro = (x) => Number(x.replace(/[.,]00(?!\d)/, '').replace(/[.,]/g, ''));
+  // "RAL minima 31.000 – RAL massima 46.000 € lordi annui", anche ripetuta per due livelli (Exprivia, 23/12)
+  const minMax = [...u.matchAll(/\bRAL minima\s*:?\s*€?\s*(\d{2,3}[.,]\d{3}(?:[.,]00)?)\s*(?:€|euro)?\s*[-–—]?\s*RAL massima\s*:?\s*€?\s*(\d{2,3}[.,]\d{3}(?:[.,]00)?)/gi)].map((m) => [euro(m[1]), euro(m[2])]).filter(([a, b]) => a <= b);
+  if (minMax.length) return { da: Math.min(...minMax.map((x) => x[0])), a: Math.max(...minMax.map((x) => x[1])), lordo: true };
+  // "RAL per figure junior: 23.300€; RAL per figure con esperienza: da 28.000€ a 30.000€" (Zucchetti, 23/12): il posto è aperto a tutte e due
+  const figure = [...u.matchAll(/\bRAL (?:di partenza )?per figure (junior|con esperienza)\s*:\s*(?:da\s*)?(\d{2,3}[.,]\d{3})\s*€?(?:\s*a\s*(\d{2,3}[.,]\d{3})\s*€)?/gi)];
+  if (new Set(figure.map((m) => m[1].toLowerCase())).size === 2) { const n = figure.flatMap((m) => [m[2], m[3]]).filter(Boolean).map(euro); return { da: Math.min(...n), a: Math.max(...n), lordo: true }; }
+  const m = String(t || '').replace(/\s+/g, ' ').match(/(?:la retribuzione|the (?:reference |gross |annual |fixed )*(?:salary|compensation|remuneration))\b.{0,600}/i);
   if (!m) return null;
   const frase = m[0].split(/L[’'] ?inquadramento|La definizione|The (?:employment level|grade and|definition)|In caso di stage|In the case of/i)[0];
-  const gradi = new Set([...frase.matchAll(/per (?:il|la) (?:grade|posizione|livello)(?: di)? ([A-Z][a-z]+(?: [A-Z][a-z]+)?)|for the ([A-Z][a-z]+(?: [A-Z][a-z]+)?) (?:grade|position)/g)].map((x) => x[1] || x[2]));
+  const gradi = new Set([...frase.matchAll(/per (?:il|la) (?:grade|posizione|livello)(?: di)? ([A-Z][a-z]+(?: [A-Z][a-z]+)?)|for (?:the )?([A-Z][a-z]+(?: [A-Z][a-z]+)?) (?:grade|position)/g)].map((x) => x[1] || x[2]));
   if (gradi.size < 2) return null;
   const cifre = [...frase.matchAll(/(?<![\d.,])(\d{2,3})[.,]?(\d{3})(?:[.,]\d{2})?(?![\d])/g)].map((x) => Number(x[1] + x[2])).filter((n) => n >= 15000 && n <= 250000);
   if (cifre.length < 2) return null;

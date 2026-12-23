@@ -56,3 +56,24 @@ test('Avature: elenco senza sede (Deloitte) e con <article>', async () => {
   const h = '<article class="article article--result"><h3><a class="link" href="https://x.avature.net/en_US/careers/JobDetail/Web-App/11550"> Web App </a></h3></article>';
   assert.deepEqual(vociAvature(h), [{ titolo: 'Web App', url: 'https://x.avature.net/en_US/careers/JobDetail/Web-App/11550', luogo: '' }]);
 });
+
+test('RAL minima e massima, e RAL per figure junior e con esperienza (Exprivia, Zucchetti, Carel)', () => {
+  const f = (t) => { const { ral } = leggi('Developer', t).annuncio; return [ral.da, ral.a, ral.tipo]; };
+  assert.deepEqual(f('Range retributivo: RAL minima 31.000 – RAL massima 46.000 € lordi annui - CCNL applicato: Commercio'), [31000, 46000, 'lordo']);
+  assert.deepEqual(f('Range retributivo: RAL minima 45.000 – RAL massima 50.000 € lordi annui + 10.000 variabile'), [45000, 50000, 'lordo']);
+  assert.deepEqual(f('Associate - RAL minima 29.000€ - RAL massima 35.000€ Professional - RAL minima 28.000€ - RAL massima 41.000€'), [28000, 41000, 'lordo']);
+  assert.deepEqual(f('RAL per figure junior: 23.300€; - RAL per figure con esperienza: da 28.000€ a 30.000€ in funzione delle competenze'), [23300, 30000, 'lordo']);
+  assert.deepEqual(f('RAL per figure con esperienza: da 31.000€ a 36.000€ in funzione delle competenze'), [31000, 36000, 'lordo']);
+  assert.deepEqual(f('The reference gross annual fixed salary (RAL) range for Specialist position is between €30,000 and €40,000, for Manager position is €40,000 and €55,000. The overall compensation package will also include a bonus.'), [30000, 55000, 'lordo']);
+});
+
+test('una cifra annua scritta male non diventa oraria (Würth)', () => {
+  assert.equal(leggi('Ingegnere di campo', 'La retribuzione annua lorda complessiva prevista è a partire da € 35.00, con auto aziendale.').scarto, 'cifra non plausibile');
+});
+
+test('"remote working and flexitime" e "vendita da remoto" non sono lavoro tutto da casa', () => {
+  const r = 'RAL 30.000 € - 40.000 €. ';
+  assert.equal(leggi('Product Manager', r + 'Work-life balance : remote working and flexitime').annuncio.modalita, 'Ibrido');
+  assert.equal(leggi('Product Manager', r + 'We consider a great mix working remotely from home and meeting colleagues in the office.').annuncio.modalita, 'Ibrido');
+  assert.equal(leggi('Inside Sales', r + 'Sviluppare i clienti attraverso attività di vendita da remoto.').annuncio.modalita, 'In sede');
+});

@@ -36,10 +36,12 @@ const IBRIDO_GIORNI = /mostly remote|partly remote|partially remote|meeting in t
 export const SEDE_FISICA = new Set(['Ristorazione e turismo', 'Negozi e supermercati', 'Sanità e assistenza', 'Logistica e magazzino', 'Produzione e operai', 'Tecnici ed edilizia', 'Pulizie e servizi']);
 // frasi aziendali sui vantaggi, uguali in ogni annuncio ("we offer flexible working arrangements, remote work options,
 // and tax assistance", "opzioni di lavoro da remoto"): non dicono la modalità di quel posto (Chiesi, 22/12)
-const REMOTO_VANTAGGIO = /\bno full[\s-]?remote\b|flexible working (?:arrangements|approach),? remote work(?:ing)?(?: options)?|(?:\be )?opzioni di lavoro da remoto|remote work(?:ing)? options/g;
+// "attività di vendita da remoto" (BRT, 23/12): è il modo di vendere, non il posto da cui si lavora
+const REMOTO_VANTAGGIO = /\b(?:vendit\w+|assistenza|supporto|consulenza)(?: \w+)? da remoto\b|\bno full[\s-]?remote\b|flexible working (?:arrangements|approach),? remote work(?:ing)?(?: options)?|(?:\be )?opzioni di lavoro da remoto|remote work(?:ing)? options/g;
 // "combining on-site presence with remote work", "remote working is possible with regular presence", "weekly presence required"
 // "*Flexible working hours. *Remote Working." nell'elenco dei vantaggi (Pirelli): come lo smart working, non tutto da casa
-const PRESENZA_E_REMOTO = /flexible working hours[\W_]{1,8}remote working\b|on.?site presence with remote|remote working is possible with (?:regular )?presence|\b(?:weekly|regular) presence (?:is )?required/;
+// "Work-life balance: remote working and flexitime", "a great mix working remotely from home and meeting colleagues in the office" (Carel, 23/12)
+const PRESENZA_E_REMOTO = /remote working (?:and|&) flex\w+|working remotely from home and meeting colleagues|flexible working hours[\W_]{1,8}remote working\b|on.?site presence with remote|remote working is possible with (?:regular )?presence|\b(?:weekly|regular) presence (?:is )?required/;
 // dalla misura alla cieca del 22/12 (100 annunci): "non è prevista possibilità di smart working", "NO SMART WORKING"
 const NIENTE_REMOTO = /\b(?:no|senza|non (?:è|e'|sono) (?:previst\w*|disponibil\w*|possibil\w*|consentit\w*)(?: (?:la |il |lo )?(?:possibilit[aà] (?:di|del|dello) )?)?)\s*(?:il |lo )?(?:smart[\s-]?working|lavoro (?:da|in) remoto|lavoro agile)\b|\bno remote work\b|\b(?:not|don't) offer (?:fully )?remote[- ]only|\bremote work(?:ing)? is not (?:available|possible)/;
 // ibrido detto di un prodotto o di un impianto informatico, non del lavoro: "heat pumps, hybrids", "piattaforme on-premise e ibride"

@@ -173,6 +173,8 @@ function descriviGruppo(g, testo) {
   // "paga oraria", "lordi orari", ma non "Orario di lavoro" (Randstad, controllo del 21/12)
   else if (/\borari[ae]?\b|all'ora/.test(vicinoPrima)) periodo = 'ora';
   else if (/\bral\b|annu/.test(vicinoPrima)) periodo = 'anno';
+  // "retribuzione annua lorda complessiva prevista è a partire da € 35.00" (Würth, 23/12): scritta male, ma oraria non è
+  else if (/\bannua lorda\b[^.;:]{0,55}$/.test(prima) && Math.max(...g.valori) < 200) { periodo = 'anno'; scrittoAnno = true; }
 
   const max = Math.max(...g.valori);
   const min = Math.min(...g.valori);
