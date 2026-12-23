@@ -1,6 +1,7 @@
 // Avvio: carica gli annunci, prepara le due sezioni e gestisce la navigazione.
 import { initCerca } from './cerca.js';
 import { initQuantoPaga } from './quanto-paga.js';
+import { initStipendioNetto } from './stipendio-netto.js';
 import { initControlla } from './controlla.js';
 import { $ } from './ui.js';
 import { decodifica } from './formato.js';
@@ -33,6 +34,7 @@ async function avvia() {
     const { dati, stats } = await caricaDati();
     initCerca(dati, stats);
     initQuantoPaga(dati);
+    initStipendioNetto();
   } catch {
     $('risultati').innerHTML = '<div class="vuoto"><p>Non riesco a caricare gli annunci. Ricarica la pagina tra poco.</p></div>';
   }

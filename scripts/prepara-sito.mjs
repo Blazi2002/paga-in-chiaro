@@ -6,7 +6,7 @@ import { togliSezioni } from './sezione.mjs';
 import { mettiPagina, versioneScelta } from './torna-indietro.mjs';
 import { cpSync, existsSync, mkdirSync, rmSync, readdirSync, writeFileSync, readFileSync } from 'node:fs';
 
-export const FILE_SITO = ['index.html', 'privacy.html', 'note-legali.html', 'robots.txt', 'favicon.ico', 'assets', 'src', 'data/elenco.json', 'data/stats.json', 'data/dettagli', 'data/concorsi-sito.json'];
+export const FILE_SITO = ['index.html', 'privacy.html', 'note-legali.html', 'robots.txt', 'favicon.ico', 'assets', 'src', 'data/elenco.json', 'data/stats.json', 'data/dettagli', 'data/concorsi-sito.json', 'data/netto'];
 // indirizzo pubblico (sources/sito.json): GitHub Pages finché pagainchiaro.it non risponde, poi il dominio
 // (npm run passa-al-dominio). Canonical, sitemap e dati strutturati usano questo.
 const SITO = JSON.parse(readFileSync(new URL('../sources/sito.json', import.meta.url), 'utf8'));

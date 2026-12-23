@@ -1,4 +1,5 @@
 {
   "nota": "Sezioni della pagina, oltre a Cerca lavoro: true = online. Si cambia con: npm run sezione -- quanto-paga spegni (oppure accendi). Spenta, sparisce dal menu e dalla pagina; gli annunci non cambiano.",
-  "quanto-paga": true
+  "quanto-paga": true,
+  "stipendio-netto": true
 }
