@@ -16,7 +16,8 @@
     "report": "python3 report/genera.py",
     "report-sera": "python3 report/sera.py",
     "passa-al-dominio": "node scripts/passa-al-dominio.mjs",
-    "torna-indietro": "node scripts/torna-indietro.mjs"
+    "torna-indietro": "node scripts/torna-indietro.mjs",
+    "sezione": "node scripts/sezione.mjs"
   },
   "engines": {
     "node": ">=20"

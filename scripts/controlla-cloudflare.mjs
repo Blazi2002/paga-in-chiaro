@@ -7,6 +7,7 @@ import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { esterniIn } from './esterni.mjs';
 import { UA } from './rete.mjs';
+import { togliSezioni } from './sezione.mjs';
 
 const SITO = JSON.parse(readFileSync('sources/sito.json', 'utf8')).dominio;
 export const INSERITI = /cloudflareinsights|beacon\.min\.js|\/cdn-cgi\/|email-decode|data-cfemail|rocket-loader|zaraz/gi;
@@ -24,7 +25,7 @@ if (process.argv[1]?.endsWith('controlla-cloudflare.mjs')) {
   for (const [via, file] of [['/', 'index.html'], ['/privacy.html', 'privacy.html'], ['/note-legali.html', 'note-legali.html']]) {
     const r = await fetch(SITO + via, { headers: { 'user-agent': UA } }); const servito = await r.text();
     let aperto = ''; try { aperto = execFileSync('google-chrome', ['--headless=new', '--no-sandbox', '--disable-gpu', '--virtual-time-budget=8000', '--dump-dom', SITO + via], { encoding: 'utf8', maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] }); } catch { console.log('Chrome non disponibile: controllo solo la pagina servita'); }
-    const p = esito({ servito, nostro: readFileSync(file, 'utf8'), intestazioni: Object.fromEntries(r.headers), aperto });
+    const p = esito({ servito, nostro: togliSezioni(readFileSync(file, 'utf8')), intestazioni: Object.fromEntries(r.headers), aperto });
     console.log(`PAGINA ${via} → ${r.status}${r.redirected ? ` (rinvio a ${r.url})` : ''}, server ${r.headers.get('server')}, aperta in Chrome: ${aperto ? 'sì' : 'no'}: ${p.length ? p.join('; ') : 'identica a quella pubblicata, niente di inserito'}`); male += p.length;
   }
   console.log(male ? `CLOUDFLARE: ${male} cose da spegnere` : 'CLOUDFLARE: tutto pulito');

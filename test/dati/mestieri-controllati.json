@@ -1,0 +1,690 @@
+{
+ "nota": "Quanto paga, regola 7: titoli contati per ogni mestiere, letti uno per uno il 23/12/2026 (due letture) sugli annunci del 22/12. Nella seconda lettura 3 annunci su 417 erano sbagliati (0,7%): corretti, ora 0. \"giusti\": è proprio quel mestiere. \"sbagliati\": titoli che non devono contare (erano stati presi dalla prima stesura).",
+ "annunci": 411,
+ "mostrati": [
+  "sviluppatore",
+  "sistemista",
+  "reti",
+  "cybersecurity",
+  "data-engineer",
+  "data-analyst",
+  "data-scientist",
+  "product-manager",
+  "ing-meccanico",
+  "ing-elettronico",
+  "automazione",
+  "processo",
+  "qualita",
+  "hse",
+  "project-manager",
+  "contabile",
+  "controller",
+  "hr",
+  "buyer",
+  "commerciale",
+  "sales-manager",
+  "addetto-vendite",
+  "store-manager",
+  "vice-store",
+  "cuoco",
+  "magazziniere",
+  "logistica",
+  "manutentore",
+  "montatore",
+  "elettricista"
+ ],
+ "giusti": {
+  "sviluppatore": [
+   "Full Stack .Net Developer",
+   "Full-stack Engineer",
+   "Fullstack Software Engineer | Piattaforma Telematica",
+   "JAVA DEVELOPER SENIOR",
+   "JUNIOR SOFTWARE DEVELOPER",
+   "Java Developer",
+   "Junior Backend Developer",
+   "Lead Software Engineer - Backend",
+   "Senior Backend Software Engineer - Consumer Wealth",
+   "Senior Software Engineer",
+   "Senior Software Engineer - Backend",
+   "Senior Software Engineer | Bancassurance",
+   "Senior/Staff Software Engineer - Heterogeneous Computing",
+   "Software Application Engineer",
+   "Software Developer - Riservato cat. protette L.68/99 (Art. 1 e Art. 18)",
+   "Software Engineer",
+   "Software Engineer III, Backend - Consumer Payment & Services Domain",
+   "Software Engineer Java",
+   "Software Engineer | Core Insurance",
+   "Software Engineer, Backend",
+   "[IT] Senior Backend Developer (Java)"
+  ],
+  "sistemista": [
+   "SISTEMISTA SENIOR INFRASTRUTTURE IT",
+   "Sistemista",
+   "Sistemista Applicativo",
+   "Sistemista DevOps",
+   "Sistemista IT",
+   "Sistemista Microsoft Azure",
+   "Sistemista Senior IBM Power",
+   "Sistemista Windows Senior",
+   "Tecnico Sistemista"
+  ],
+  "reti": [
+   "Enterprise Network Engineer",
+   "Junior Network Operations Engineer (NOC)",
+   "Network Engineer Fortinet",
+   "Network Engineer Fortinet Roma",
+   "Network Specialist – Data Center",
+   "Network engineer",
+   "Senior Network Engineer",
+   "System & Network Engineer"
+  ],
+  "devops": [
+   "DevOps Engineer",
+   "Oracle Cloud Engineer",
+   "Senior SRE/DevOps Engineer (on-site Roma)"
+  ],
+  "cybersecurity": [
+   "Cloud Security Engineer (Azure, AKS)",
+   "Cyber Security Incident Response Analyst",
+   "Cyber Security Specialist",
+   "Cybersecurity Consultant - Advisory, Governance, Strategy & Compliance (SASG)",
+   "DevSecOps e AI Security Specialist",
+   "Incident Responder - Cybersecurity (Entry Level)",
+   "Incident Responder - Digital Forensics & Cyber Defense",
+   "Network Security Engineer",
+   "SOC Analyst L1",
+   "SOC Analyst L1 H24",
+   "Senior Cyber Security Engineer"
+  ],
+  "data-engineer": [
+   "Data Engineer Business Intelligence",
+   "Data Engineer | Microsoft Data Platform",
+   "Lead Data Engineer",
+   "Senior Backend Engineer/Data Engineer",
+   "Senior Data Engineer"
+  ],
+  "data-analyst": [
+   "Business Intelligence Consultant (Categorie Protette L. 68/99)",
+   "Customer Data Analyst",
+   "Data Analyst - Growth & Marketing",
+   "Data Analyst | Processi Amministrativi Sinistri",
+   "Operations Data Analyst",
+   "Senior Data Analyst - Product",
+   "Workforce Planning Data Analyst"
+  ],
+  "data-scientist": [
+   "AI Engineer",
+   "Data Scientist",
+   "Senior AI Engineer"
+  ],
+  "help-desk": [
+   "ADDETTO/A SUPPORTO INFORMATICO – HELP DESK",
+   "HELP DESK 1° livello (categorie protette)",
+   "Help Desk",
+   "Help desk Ambito Assicurativo",
+   "Helpdesk H24",
+   "Helpdesk Tecnico di 1 livello",
+   "It Specialist Service Desk",
+   "Tecnico informatico helpdesk (m/f) _ Chierese"
+  ],
+  "product-manager": [
+   "Digital Product Manager",
+   "INDUSTRIAL PRODUCT MANAGER",
+   "Product Manager - Consumer",
+   "Product Manager, Royalties (AI-first)",
+   "Product Owner",
+   "Senior Product Manager",
+   "Senior Product Manager - Consumer",
+   "Technical Product Manager – Sistemi Energetici"
+  ],
+  "analista-funzionale": [
+   "Analista Funzionale | Core Insurance",
+   "Business Analyst"
+  ],
+  "sap": [
+   "SAP Consultant",
+   "SAP Finance Specialist"
+  ],
+  "ing-meccanico": [
+   "Ingegnere meccanico senior - TBM Expert",
+   "Mechanical Designer",
+   "PROGETTISTA MECCANICO SENIOR",
+   "Progettista Meccanico",
+   "R&D Mechanical Engineer"
+  ],
+  "ing-elettrico": [
+   "Electrical Hardware Designer",
+   "PROGETTISTA ELETTRICO",
+   "Progettista Elettrico - Media Tensione Secondaria",
+   "progettista elettrico"
+  ],
+  "ing-elettronico": [
+   "Electronic System Engineer",
+   "Electronics Design Engineer",
+   "Junior FPGA site engineer",
+   "Senior Electrical Engineer - AI Accelerator Boards",
+   "Senior Hardware Design Engineer"
+  ],
+  "automazione": [
+   "AUTOMATION ENGINEER",
+   "PROGETTISTA SOFTWARE - PLC & MOTION CONTROL 1",
+   "Progettista Software PLC on field",
+   "SOFTWARE ENGINEER UFFICIO AUTOMAZIONE INDUSTRIALE",
+   "TECNICO SOFTWARISTA PLC"
+  ],
+  "processo": [
+   "Advanced Manufacturing Engineering - Hardware",
+   "Bottling Performance & Process Engineer",
+   "Industrialization Engineer",
+   "Industrialization Specialist",
+   "Manufacturing Engineer",
+   "Manufacturing Engineering Specialist",
+   "Manufacturing Engineering System"
+  ],
+  "qualita": [
+   "ADDETTO/A CONTROLLO QUALITA' VERNICIATURA",
+   "Process Quality Engineer",
+   "Quality Assurance Specialist",
+   "SUPPLIER & PRODUCT QUALITY ENGINEER - AUDITOR",
+   "Senior Process Quality Engineer",
+   "Site Quality Junior Engineer",
+   "Supplier Development & Quality Engineer"
+  ],
+  "hse": [
+   "ASPP",
+   "Addetto/a Servizio Prevenzione e Protezione",
+   "CA - HSE Manager",
+   "CA - HSE SPECIALIST",
+   "HSE - ASPP (SETTORE INDUSTRIAL)",
+   "HSE Manager",
+   "HSE SPECIALIST",
+   "HSE Specialist",
+   "RSPP",
+   "RSPP - Health&Safety manager",
+   "RSPP – RESPONSABILE DEL SERVIZIO DI PREVENZIONE E PROTEZIONE",
+   "RSSP e HSE MANAGER-ZEVIO",
+   "Specialista Junior in Salute e Sicurezza sul Lavoro - Gesta srl",
+   "Tecnico Sicurezza sul Lavoro",
+   "Tecnico/a Sicurezza sul Lavoro",
+   "Tecnico/a Sicurezza sul Lavoro, WHS",
+   "WHS Technician - ASPP"
+  ],
+  "project-manager": [
+   "CAPO/A COMMESSA - SENIOR ELECTRICAL & AUTOMATION PROJECT MANAGER",
+   "Discount and Promo Jr Project Manager",
+   "Energy Associate Project Manager - Offshore project",
+   "ICT Project Manager",
+   "PROJECT MANAGER",
+   "Project Manager",
+   "Project Manager - Automation",
+   "Project Manager | Business Vita",
+   "Project Manager | Iniziative Commerciali",
+   "Project Manager | Service Model Retail",
+   "Project manager - Automazione Fine Linea",
+   "SENIOR DESIGN PROJECT MANAGER - AIRPORT & ROAD INFRASTRUCTURE",
+   "SENIOR DESIGN PROJECT MANAGER - ELECTROMECHANICAL SYSTEMS"
+  ],
+  "contabile": [
+   "ACCOUNT PAYABLE",
+   "ACCOUNTING SPECIALIST",
+   "ADDETTO/A CONTABILITÀ CLIENTI",
+   "Addetto/a alla Contabilità generale appartenente alle categorie protette",
+   "Administration & Accounting Specialist",
+   "Contabile",
+   "Contabile Amministrativo",
+   "Contabile Specialista Fondi",
+   "Contabile junior - Apprendistato",
+   "Financial Accounting Specialist - Maternity Leave",
+   "IMPIEGATO/A AMMINISTRATIVO/A CONTABILE - Categoria Protetta L. 68/99",
+   "IMPIEGATO/A CONTABILE",
+   "IMPIEGATO/A CONTABILE JUNIOR - CATEGORIA PROTETTA (L.68/99)",
+   "IMPIEGATO/IMPIEGATA AMMINISTRATIVO/AMMINISTRATIVA CONTABILE- SALUZZESE",
+   "Junior Accounting Specialist",
+   "Junior Life Technical Accountant",
+   "Senior Accountant",
+   "Senior Financial Accountant",
+   "Senior Officer Contabile"
+  ],
+  "controller": [
+   "Business Controller",
+   "Controller",
+   "Cost Controller",
+   "Junior Plant Controller",
+   "OPEX / CAPEX Controller",
+   "Production Cost Controller Junior"
+  ],
+  "analista-finanziario": [
+   "Senior FP&A Analyst"
+  ],
+  "consulente-banca": [
+   "Consulente Clientela Rete Commerciale",
+   "Consulente Clientela Rete Commerciale - Chiavari",
+   "Consulente Clientela Rete Commerciale - Province di Bergamo e Brescia",
+   "Consulente Clientela Rete Commerciale - Provincia di Vicenza",
+   "Consulente Clientela Rete Commerciale - Regione Emilia Romagna",
+   "Consulente Clientela Rete Commerciale - Regione Piemonte",
+   "Consulente Clientela Rete Commerciale - Toscana e Umbria"
+  ],
+  "hr": [
+   "HR Business Partner",
+   "HR Business Partner - Nord Ovest Italia",
+   "HR Cost & Transformation Specialist",
+   "HR Generalist (m/f/d) – German, English, Italian",
+   "HR Operations Specialist",
+   "HR SPECIALIST - LEARNING & DEVELOPMENT",
+   "IMPIEGATO/A AMMINISTRAZIONE E GESTIONE PERSONALE",
+   "Senior HR Business Partner"
+  ],
+  "recruiter": [
+   "Talent Acquisition Partner"
+  ],
+  "segreteria": [
+   "ADDETTO/A SEGRETERIA, FRONT OFFICE E ARCHIVIO – CATEGORIE PROTETTE L.68/99",
+   "Assistente di direzione Junior",
+   "Assistente di direzione- Supply chain process coordination",
+   "Office Manager & Executive Assistant"
+  ],
+  "legale": [
+   "Legal Advisor",
+   "Legal Counsel | Privacy & Data Protection",
+   "Senior Legal Counsel - Milan"
+  ],
+  "marketing": [
+   "Digital Performance Marketing Specialist",
+   "marketing specialist"
+  ],
+  "buyer": [
+   "Addetto Ufficio acquisti e gare",
+   "BUYER - CATEGORIA PROTETTA L.68/99",
+   "BUYER - Liguria",
+   "Buyer",
+   "Buyer Acquisti Indiretti",
+   "EMEA Junior Buyer Other Packaging",
+   "Procurement Specialist (f/m/d)",
+   "SENIOR BUYER",
+   "Senior Buyer",
+   "Senior Buyer Materials and Permanent Systems",
+   "Subcontracting Buyer",
+   "TECHNICAL BUYER"
+  ],
+  "commerciale": [
+   "Account Executive, Italy",
+   "Business Development Manager - Genova (12 months)",
+   "Business Development Manager - Parma/Modena (12 months)",
+   "COMMERCIALE ITALIA ED ESTERO",
+   "Inside Business Developer B2B - Milano",
+   "Inside Business Developer B2B - Napoli",
+   "KEY ACCOUNT MANAGER ONCOLOGIA - EMILIA-ROMAGNA E VENETO",
+   "Sales Account Executive PA",
+   "Sales Engineer",
+   "Sales Executive MICE",
+   "Sales Specialist (categorie protette)",
+   "Sales Specialist Swine ( Brescia / Mantova / Bergamo )",
+   "Senior Business Development Manager",
+   "Strategic Account Manager",
+   "TECNICO COMMERCIALE JUNIOR"
+  ],
+  "sales-manager": [
+   "Area Manager Nord Italia - Quadri elettrici Media Tensione Secondaria",
+   "Sales Area Manager da Settore Chimico | zona Busto Arsizio",
+   "Sales Manager - MICE & Corporate",
+   "Sales Manager | Area Lombardia Est",
+   "Sales Manager | Area Milano e Brianza"
+  ],
+  "addetto-vendite": [
+   "ADDETTA/O VENDITE FULL TIME - BOLZANO",
+   "ADDETTO/A VENDITA - categoria protetta l. 68/99 art. 18 | Pesaro",
+   "ADDETTO/A VENDITE - ARCO",
+   "ADDETTO/A VENDITE - PREDAZZO",
+   "ADDETTO/A VENDITE - RIVA DEL GARDA",
+   "ADDETTO/A VENDITE PRODOTTI TECNICI - FULL TIME - TRENTO NORD",
+   "ADDETTO/A VENDITE SUPERMERCATO - BOLZANO",
+   "Addetto/a Vendita full-time",
+   "Addetto/a alla Vendita Full Time - Bolzano",
+   "Addetto/a alla Vendita Full Time - Lecco",
+   "Addetto/a alla Vendita Full Time - Milano",
+   "Addetto/a alla Vendita Full Time - Modena",
+   "COMMESSO/A - ADDETTO/A VENDITA CAFFÈ - BOLOGNA",
+   "SALES ASSISTANT - LOMBARDIA E PIEMONTE",
+   "SALES ASSISTANT - LUXURY RETAIL",
+   "SALES ASSISTANT FULL TIME",
+   "Sales Assistant 40h - Brunico / Bruneck",
+   "Sales Assistant 40h - Olbia",
+   "Sales Assistant Blukids (Vignola)",
+   "Sales Assistant CROFF (Campi Bisenzio)",
+   "Sales Assistant CROFF (Cortina)",
+   "Sales Assistant CROFF (Parma)",
+   "Sales Assistant Full Time DEV Verona",
+   "Sales Assistant Full Time Fay Milano",
+   "Sales Assistant Full-Time Roma Rinascente Roger Vivier",
+   "Sales Assistant OVS (Acqui Terme)",
+   "Sales Assistant OVS (Alba)",
+   "Sales Assistant OVS (Aosta)",
+   "Sales Assistant OVS (Belluno)",
+   "Sales Assistant OVS (Brescia. Via Mantova)",
+   "Sales Assistant OVS (Bressanone)",
+   "Sales Assistant OVS (Brunico)",
+   "Sales Assistant OVS (Camposampiero)",
+   "Sales Assistant OVS (Cantù)",
+   "Sales Assistant OVS (Capena)",
+   "Sales Assistant OVS (Casalecchio)",
+   "Sales Assistant OVS (Castelfranco)",
+   "Sales Assistant OVS (Como)",
+   "Sales Assistant OVS (Firenze. Talenti)",
+   "Sales Assistant OVS (Forlì)",
+   "Sales Assistant OVS (Gallarate)",
+   "Sales Assistant OVS (Milano - Bonola) - Appartenente Categorie protette Art. 1 L. 68-99",
+   "Sales Assistant OVS (Monza)",
+   "Sales Assistant OVS (Nocera Inferiore)",
+   "Sales Assistant OVS (Osimo)",
+   "Sales Assistant OVS (Piove di Sacco)",
+   "Sales Assistant OVS (Pontecagnano)",
+   "Sales Assistant OVS (Roma. Termini)",
+   "Sales Assistant OVS (Rovato)",
+   "Sales Assistant OVS (Seregno)",
+   "Sales Assistant OVS (Seriate)",
+   "Sales Assistant OVS (Tivoli)",
+   "Sales Assistant OVS (Udine)",
+   "Sales Assistant OVS (Villasanta)",
+   "Sales Assistant OVS (Villesse)",
+   "Sales Assistant OVS Atelier (Trento)",
+   "Sales Assistant STEFANEL (Venezia)",
+   "Sales Assistant Senior OVS (Padova. San Fermo)",
+   "Sales Assistant UPIM (Bolzano)",
+   "Sales Assistant UPIM (Catania)",
+   "Sales Assistant UPIM (Cremona)",
+   "Sales Assistant UPIM (Faenza)",
+   "Sales Assistant UPIM (Jesi)",
+   "Sales Assistant UPIM (Montecchio)",
+   "Sales Assistant UPIM (Palermo. Libertà)",
+   "Sales Assistant UPIM (San Donà Di Piave)"
+  ],
+  "store-manager": [
+   "DIRETTORE/DIRETTRICE DI NEGOZIO",
+   "STORE MANAGER",
+   "STORE MANAGER - FASHION RETAIL PREMIUM",
+   "Store Manager - Quart (AOSTA)",
+   "Store Manager - Rom'antica - Milano",
+   "Store Manager - Rom'antica - Verona",
+   "Store Manager / Responsabile di Punto Vendita - Retail/GDO",
+   "Store Manager Full-Time - Savigliano (Cuneo)",
+   "Store Manager Jr STEFANEL (Roma. Appia)",
+   "Store Manager STEFANEL (Milano)",
+   "Store Manager Smashie - Centro Commerciale BariBlu",
+   "Store Manager settore Luxury Food | Milano Linate",
+   "Store Manager | Bologna",
+   "Store Manager/Responsabile punto vendita - Retail/GDO"
+  ],
+  "vice-store": [
+   "Assistant Store Manager (m/f/x) - Bolzano (BZ)",
+   "Assistant Store Manager (m/f/x) - Lana (BZ)",
+   "Assistant Store Manager Hogan Milano",
+   "Assistant Store Manager STEFANEL (Bolzano)",
+   "Deputy Store Director BOH",
+   "Store Manager Trainee OVS SpA (Campania)",
+   "Store Manager Trainee OVS SpA (Emilia-Romagna)",
+   "Store Manager Trainee OVS SpA (Friuli Venezia Giulia)",
+   "Store Manager Trainee OVS SpA (Lazio)",
+   "Store Manager Trainee OVS SpA (Liguria)",
+   "Store Manager Trainee OVS SpA (Lombardia)",
+   "Store Manager Trainee OVS SpA (Piemonte)",
+   "Store Manager Trainee OVS SpA (Puglia)",
+   "Store Manager Trainee OVS SpA (Sicilia)",
+   "Store Manager Trainee OVS SpA (Toscana)",
+   "Store Manager Trainee OVS SpA (Trentino-Alto Adige)",
+   "Store Manager Trainee OVS SpA (Veneto)",
+   "VICE STORE MANAGER - LUXURY RETAIL",
+   "Vice Store Manager - Bolzano",
+   "Vice Store Manager - Brunico",
+   "Vice Store Manager - Cassola",
+   "Vice Store Manager 40 h - Savigliano",
+   "Vice Store Manager 40h - Sassuolo",
+   "Vice Store Manager 40h - Trapani"
+  ],
+  "customer-service": [
+   "ADDETTO/A CUSTOMER CARE SPECIALIST - SETTORE BANCARIO"
+  ],
+  "infermiere": [
+   "Infermiere Legge 68/99 art. 1",
+   "Infermiere Strumentista",
+   "Infermiere/a | Degenza",
+   "Infermieri di Area Critica",
+   "Infermieri in Area Critica o Blocco Operatorio",
+   "Nurse di Anestesia"
+  ],
+  "medico": [
+   "DIRIGENTE MEDICO RADIOLOGO",
+   "Medico Cardiologo",
+   "Medico Non Specialista - Pronto Soccorso",
+   "Medico Specialista in Medicina Fisica e Riabilitativa",
+   "Medico specialista in Medicina Nucleare"
+  ],
+  "oss": [
+   "OSS - Legge 68/99",
+   "Operatore Socio-Sanitario"
+  ],
+  "farmacista": [
+   "Farmacista con Alloggio Gratuito | Venezia",
+   "Farmacista | Provincia di Varese"
+  ],
+  "cameriere": [
+   "Cameriere/a di Sala",
+   "Cameriere/a di sala - Milano Risorgimento"
+  ],
+  "cuoco": [
+   "CUOCO/A",
+   "Chef de partie",
+   "Commis di Cucina - UNA HOTELS Vittoria",
+   "Cuoco",
+   "Cuoco/a - Milano Risorgimento",
+   "Demi Chef de Partie - UNA Hotels Bologna San Vitale",
+   "Pizzaiolo/a",
+   "Sous Chef (F/M/L)"
+  ],
+  "receptionist-hotel": [
+   "Front Desk Agent",
+   "Receptionist turnante - Principi di Piemonte | UNA ESPERIENZE",
+   "Receptionist turnante - UNA Hotels Cusani",
+   "Receptionist turnante - Versilia Lido | UNA ESPERIENZE"
+  ],
+  "magazziniere": [
+   "ADDETTO/A MAGAZZINO RICAMBI E PREVENTIVAZIONE",
+   "MAGAZZINIERE ESPERTO",
+   "MAGAZZINIERE/A MULETTISTA",
+   "MAGAZZINIERI/E - MANTOVA",
+   "Magazziniere - Categorie protette l.68/99",
+   "Magazziniere OVS (Alba)",
+   "Magazziniere OVS (Borgo San Dalmazzo)",
+   "Magazziniere OVS (Bussolengo)",
+   "Magazziniere OVS (Cadoneghe)",
+   "Magazziniere OVS (Como. Piazza Perretta)",
+   "Magazziniere OVS (Cuneo)",
+   "Magazziniere OVS (Desenzano)",
+   "Magazziniere OVS (Fermo)",
+   "Magazziniere OVS (Magliano Alfieri)",
+   "Magazziniere OVS (Messina)",
+   "Magazziniere OVS (Oderzo)",
+   "Magazziniere OVS (Reggio Emilia)",
+   "Magazziniere OVS (Rovigo)",
+   "Magazziniere OVS (Seriate)",
+   "Magazziniere OVS (Siena)",
+   "Magazziniere OVS (Torino Nord)",
+   "Magazziniere OVS (Trento. Via Brennero)",
+   "Magazziniere OVS (Villasanta)",
+   "Magazziniere UPIM (Faenza. Maioliche)"
+  ],
+  "logistica": [
+   "Digital Logistics Specialist",
+   "IMPIEGATO/A LOGISTICO CON LINGUA INGLESE",
+   "IMPIEGATO/A UFFICIO LOGISTICA CON SAP - BASSA VALSUGANA",
+   "LOGISTIC SPECIALIST",
+   "Logistics System Coordinator",
+   "Production Planner"
+  ],
+  "autista": [
+   "AUTISTA",
+   "Autista Consegnatario/a Patente C + CQC merci"
+  ],
+  "manutentore": [
+   "ADDETTO/A ALLA MANUTENZIONE",
+   "MANUTENTORE ELETTRICO",
+   "MANUTENTORE ELETTROMECCANICO Settore Alimentare",
+   "MANUTENTORE MECCANICO",
+   "MANUTENTORE MECCANICO SENIOR",
+   "MANUTENTORE STAMPI - SETTORE GOMMA PLASTICA",
+   "Maintenance Operator",
+   "Manutentore Elettrico - Pavia/ Piacenza",
+   "Manutentore Elettrico - Vittuone",
+   "Manutentore Elettromeccanico",
+   "Manutentore Frigorista Itinerante",
+   "Manutentore Polivalente Toscana",
+   "Manutentore d'Hotel - Principi di Piemonte UNA Esperienze",
+   "Manutentore d'Hotel - Torre Galfa Luxury Apartments UNA ESPERIENZE",
+   "Manutentore idraulico - Pavia/Piacenza",
+   "Manutentore meccanico",
+   "Manutentore meccanico / Packaging",
+   "Tecnico Manutentore Certificato",
+   "Tecnico di Manutenzione / Manutentore Elettromeccanico / Manutentore Industriale / Manutentore elettrico / Manutentore meccanico, RME"
+  ],
+  "operaio": [
+   "OPERATORE / OPERATRICE DI PRODUZIONE - PERITO MECCANICO",
+   "OPERATORE di LINEA DI PRODUZIONE",
+   "Operatore/Operatice di Produzione - Carrellista"
+  ],
+  "montatore": [
+   "MONTATORE/ASSEMBLATORE",
+   "Montatore Elettrico",
+   "Montatore Elettromeccanico",
+   "Montatore Meccanico Trasfertista",
+   "Montatore elettrico trasfertista 1",
+   "Tecnico di Montaggio e Processo_ Trasfertista"
+  ],
+  "elettricista": [
+   "Cablatore Elettrico",
+   "Elettricista industriale",
+   "MANUTENTORE ELETTROMECCANICO Settore Alimentare",
+   "Manutentore Elettromeccanico",
+   "Manutentore elettromeccanico",
+   "Montatore Elettromeccanico",
+   "Tecnico di Manutenzione / Manutentore Elettromeccanico / Manutentore Industriale / Manutentore elettrico / Manutentore meccanico, RME"
+  ],
+  "field-service": [
+   "Customer Service - Software Technician 1",
+   "Customer Service Technician",
+   "Field Service Engineer",
+   "TECNICO ASSISTENZA"
+  ]
+ },
+ "sbagliati": {
+  "sviluppatore": [
+   "Board Developer",
+   "Forward Deployed Engineer",
+   "Machine Learning Engineer",
+   "Business Developer",
+   "PROGRAMMATORE PLC"
+  ],
+  "data-analyst": [
+   "Fleet Allocation & BI Specialist"
+  ],
+  "data-scientist": [
+   "FullStack Software & AI Engineer",
+   "AI AUTOMATION ENGINEER"
+  ],
+  "product-manager": [
+   "Global Sr Specialist ITSM Process & Product Owner",
+   "Product Marketing Manager"
+  ],
+  "processo": [
+   "TECNOLOGO ALIMENTARE - regolarmente iscritto ad ordine o collegio professionale",
+   "Process Safety Engineer-Industrial Fire"
+  ],
+  "project-manager": [
+   "Project Risk Manager",
+   "PROJECT DEVELOPMENT MANAGER",
+   "Project Controls Manager (m/f)"
+  ],
+  "contabile": [
+   "Contabile di Magazzino",
+   "Chief Accountant F/M/X",
+   "Asset Inventory Accounting Analyst - fixed term"
+  ],
+  "controller": [
+   "HR Controller",
+   "Credit Controller"
+  ],
+  "hr": [
+   "HR Controller"
+  ],
+  "segreteria": [
+   "Front Office Manager - Trastevere Roma | UNA ESPERIENZE",
+   "Team Member Front Office"
+  ],
+  "buyer": [
+   "Addetto/a Amministrativo/a – Ufficio Acquisti"
+  ],
+  "commerciale": [
+   "Rappresentante Tecnico",
+   "Technical Pre-Sales Engineer-AI Infrastructure & Enterprise Solutions",
+   "Beauty Sales Specialist OVS (Roma. Tuscolana)",
+   "Junior After Sales Specialist",
+   "Senior Consultant Operations Commerciale"
+  ],
+  "sales-manager": [
+   "Sales Manager Milano Rinascente",
+   "Graduate Area/Shift Manager - Pisa"
+  ],
+  "addetto-vendite": [
+   "After Sales Assistant",
+   "TECNICO DI COMMESSA SENIOR",
+   "Referente Logistico e Sales Assistant - Sarzana"
+  ],
+  "store-manager": [
+   "Store Manager Trainee OVS SpA (Lazio)",
+   "Multi Site Manager"
+  ],
+  "vice-store": [
+   "UN/UNA VICE CAPO REPARTO",
+   "Vice Direttore Old Wild West - Opportunità a Carpi"
+  ],
+  "cuoco": [
+   "Pastry Chef de Partie (M/F/NB)",
+   "Chef de la Conception Technique",
+   "NUOVA APERTURA ROM'ANTICA GENOVA - Crew multifunzione pizzaiol*/banconista - Rom'antica"
+  ],
+  "receptionist-hotel": [
+   "Addetto/a al Ricevimento Merci Centro di Distribuzione - Biandrate (NO)"
+  ],
+  "magazziniere": [
+   "Operatore/Operatice di Produzione - Carrellista"
+  ],
+  "sap": [
+   "IMPIEGATO/A UFFICIO LOGISTICA CON SAP - BASSA VALSUGANA"
+  ],
+  "ing-elettrico": [
+   "Senior Electrical Engineer - AI Accelerator Boards"
+  ],
+  "ing-elettronico": [
+   "Electrical Hardware Designer"
+  ],
+  "marketing": [
+   "Data Analyst - Growth & Marketing",
+   "Junior Graphic Designer / Direct Marketing"
+  ],
+  "customer-service": [
+   "Customer Service - Software Technician 1",
+   "Customer Service Technician"
+  ],
+  "amministrativo": [
+   "IMPIEGATO/A UFFICIO LOGISTICA CON SAP - BASSA VALSUGANA",
+   "Back Office- Assistenza Tecnica"
+  ],
+  "operaio": [
+   "MONTATORE/ASSEMBLATORE"
+  ],
+  "medico": [
+   "Tecnico Sanitario di Radiologia Medica",
+   "Informatore medico scientifico",
+   "Medical Advisor"
+  ]
+ }
+}

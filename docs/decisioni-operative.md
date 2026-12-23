@@ -402,3 +402,10 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - **Soglie del cancello**: valore misurato nell'ultimo giro riuscito, più il margine di 2 annunci. Vale anche per la modalità, con soglia 0.
 - **Concorsi inPA**: la decisione è già presa. Il 23/12 alle 17:23 si applica il metro fissato: si accende tutto, solo i gruppi puliti o niente. Non serve un altro ok.
 - **Indirizzi brevi** (22/12, 21:25): pagainchiaro.it/da/<canale>, stessa anteprima della home, canonical verso la home, fuori dalla sitemap, rinvio senza JavaScript. Dettagli in docs/passaggio-repo-privato.md.
+
+## Quanto paga, Stipendio netto, HR e Legal: decisioni del 23/12
+
+- 00:16. "Quanto paga" e "Stipendio netto" si fanno adesso, non a gennaio. Ogni pezzo va online da solo quando supera tutte le sue regole; se una regola non passa, non si pubblica. Ordine: aspetto e ricerca, Quanto paga, Stipendio netto. Ogni pezzo si annulla con un comando (`npm run sezione -- quanto-paga spegni`).
+- Regole di "Quanto paga": solo RAL lorda annua, a tempo pieno, senza stage e doppioni; almeno 5 annunci di 3 aziende, altrimenti si allarga alla regione, poi all'Italia, e si scrive; se non basta "dati insufficienti"; errore massimo 1% nel controllo a mano su 30 mestieri; stipendi offerti (annunci) e pagati (ISTAT, INPS) mai mescolati. Nella verifica settimanale: `node scripts/nuovi-mestieri.mjs` e lettura a mano dei titoli nuovi.
+- 00:18. Aliquote dei Comuni e delle Regioni dal sito del Dipartimento delle Finanze: sì, con fonte e link. Confronto con calcolatori noti: sì, solo dove è permesso; se ne resta uno solo si pubblica lo stesso e si segnala.
+- 00:48. Aumentare le posizioni **HR** e **Legal**, stage compresi. Punto di partenza: 44 HR (16 stage) e 22 Legal (1 stage).
