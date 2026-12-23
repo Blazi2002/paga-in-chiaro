@@ -423,4 +423,17 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - **Due livelli nello stesso annuncio** (Deloitte, Zucchetti, Exprivia): la fascia va dal minimo del primo livello al massimo dell'ultimo.
 - **RAL che arriva solo dopo lo stage**: non è lo stipendio del posto, l'annuncio non entra.
 - **Sito che non risponde**: una sola riprova a fine letture. Un rifiuto (403, 429, verifica anti-bot) resta senza riprove. robots.txt che non risponde vale come vietato.
-- **InRecruiting**: si legge solo la prima pagina dell'elenco (15 annunci). Le altre si aprono con una chiamata interna del sito: decide Christian.
+- **InRecruiting**: vedi la decisione delle 10:32.
+
+## Decisioni del 23/12, 10:32
+
+- **InRecruiting**: elenco intero sì. Prima sitemap o feed pubblici, se lo danno; altrimenti la richiesta di "avanti" col codice dato a ogni visitatore, solo se robots.txt permette quell'indirizzo e le condizioni non lo vietano. Una al secondo, col nostro nome. A 403, 429 o captcha ci si ferma.
+- **Agenzie che assumono per sé** (Synergie e le altre): fuori dal tetto, solo se il testo dice chiaramente che il datore è l'agenzia. Lo stesso annuncio in più città conta una volta sola, con le città elencate.
+- **Workday**: fermo fino a dopo il lancio.
+- **Cifre estreme**: si leggono sulla pagina originale il 2% più basso e il 2% più alto di ogni settore. Poi, in automatico, una cifra molto lontana dal suo ruolo resta sospesa finché non è letta.
+- **Annunci nuovi**: controllo alla cieca su 30 Deloitte e 30 tra Cigierre, Club del Sole e Axpo. La RAL dopo lo stage non è la paga dello stage.
+- **Elenchi tagliati**: chi ha esattamente 10, 15, 20, 50 o 100 annunci letti è sospetto; avviso automatico.
+- **Settori**: per "business analyst" e "analista funzionale" decide il contenuto, non il titolo. Sistemi, software, SAP, SQL → Tech e IT; contabilità, controllo di gestione, rischio, credito → Finanza; processi → Consulenza.
+- **Competenze**: mai lette dai link.
+- **Stage**: il rimborso si scrive una volta sola nella scheda.
+- **Nome**: "Christian" e il link a GitHub non compaiono nelle note legali e nei file del sito, con un test. Contatto: pagainchiaro.contatti@gmail.com.
