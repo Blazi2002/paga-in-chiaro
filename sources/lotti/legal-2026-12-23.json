@@ -459,5 +459,45 @@
     "https://www.mediaset.it/lavoraconnoi/"
    ]
   }
+ ],
+ "letture2": [
+  {
+   "lettore": "allibo",
+   "nome": "KRUK Italia",
+   "connettori": [
+    "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=rj55ImIA4xIjXilJFSZPK084KLpNd20tlum%2B%2BpYPtX4%3D&SG=2&FT=100738&LN=IT",
+    "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=rj55ImIA4xIjXilJFSZPK084KLpNd20tlum%2B%2BpYPtX4%3D&SG=2&FT=100740&LN=IT"
+   ]
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "CRIF",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.crif.com/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Sparkasse Bolzano",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.sparkasse.it/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Gruppo CAP",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.gruppocap.it/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  }
  ]
 }
