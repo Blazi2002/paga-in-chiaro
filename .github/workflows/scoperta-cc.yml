@@ -29,7 +29,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   gia-partito:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm
     outputs:
       salta: ${{ steps.oggi.outputs.salta }}
     steps:
@@ -54,7 +54,7 @@ jobs:
   scoperta:
     needs: gia-partito
     if: needs.gia-partito.outputs.salta != 'si'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4

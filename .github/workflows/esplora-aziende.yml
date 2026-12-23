@@ -26,7 +26,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   esplora:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm
     timeout-minutes: 120
     steps:
       # mai letture a mano mentre il giro è in corso (Christian, 23/12): due letture insieme raddoppiano il ritmo sugli stessi siti

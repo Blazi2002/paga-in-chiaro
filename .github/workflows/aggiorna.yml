@@ -38,7 +38,8 @@ concurrency:
 
 jobs:
   aggiorna:
-    runs-on: ubuntu-latest
+    # ARM costa meno e legge gli stessi siti (provata il 23/12 su 70 siti); gli orari di riserva restano sulla macchina di sempre
+    runs-on: ${{ github.event_name == 'schedule' && 'ubuntu-latest' || 'ubuntu-24.04-arm' }}
     timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
@@ -183,7 +184,7 @@ jobs:
 
   pubblica:
     needs: aggiorna
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

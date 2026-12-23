@@ -21,7 +21,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   confronta:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
