@@ -363,6 +363,16 @@ export function sediDalCampo(campo) {
   return l.length > 1 ? l : null;
 }
 
+// "Rimini, Emilia Romagna | Bologna, Emilia Romagna | Vicenza, Veneto": ogni pezzo fra le barre è una sede (Whitelab, 23/12).
+// Se il testo dà il comune preciso di una provincia dell'elenco (Bassano del Grappa per Vicenza), si mostra quello.
+export function sediElenco(campo, posto) {
+  const l = []; for (const x of String(campo || '').split(/\s*\|\s*/).filter(Boolean)) {
+    const c = trovaLuogo(x); if (!c?.comune) return null;
+    const d = posto?.comune && posto.sigla === c.sigla ? posto : c; if (!l.some((y) => y.comune === d.comune)) l.push({ comune: d.comune, sigla: d.sigla, regione: d.regione });
+  }
+  return l.length > 1 && l.length <= 12 ? l : null;
+}
+
 // Luogo dal titolo: solo dopo il ruolo ("Addetto Vendite - Mestre (VE)", "Sales Assistant OVS (Cantù)", "… a Bologna"),
 // mai la prima parola del titolo: "Perito/a Chimico" non è il comune di Perito (verifica del 20/12)
 export function luogoDalTitolo(titolo) {

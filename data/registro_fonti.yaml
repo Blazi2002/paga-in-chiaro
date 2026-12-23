@@ -44545,3 +44545,23 @@
   tos_estratto: "Le condizioni valgono per chi si candida: 'Utilizzando nCore HR per proporre la propria candidatura l'utente accetta'. Non parlano di chi guarda soltanto gli annunci e non sono quelle delle aziende clienti. Dentro, una clausola generica vieta di usare i contenuti senza autorizzazione e di accedere con un metodo diverso dall'interfaccia. Nessun cenno a bot, estrazione, banche dati o link."
   stato: "bloccata"
   decisione_manuale: "2026-12-23 | spenta | verifica anti-bot (HTTP 202 vuoto) dalla settima pagina su 100: ci si ferma, come deciso da Christian il 23/12 alle 19:21"
+- azienda: "Sirti"
+  settore: "Reti, telecomunicazioni e impianti"
+  sito_carriere: "https://www.sirti.it/posizioni-aperte/"
+  ats: "allibo"
+  endpoint: "https://joblink.allibo.com/ats2/Widget/connector.aspx?DM=WYedtQ4M1k65WSpe1rbDhfQ3XlG%2FymGtuFr8GRKoTaE%3D&SG=2&FT=452&LN=IT"
+  robots_ok: true
+  robots_controllato_il: "2026-12-23"
+  tos_url: "https://allibo.com/condizioni-utilizo/"
+  tos_esito: "silente"
+  tos_estratto: "l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link"
+  stato: "collegata"
+  decisione_manuale: "2026-12-23 | accesa | regola sulle fonti di Christian (22/12, 08:00): solo fatti e link: l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link"
+  solo_fatti: true
+  condizioni: "limiti"
+  annunci_italia: 16
+  tasso_ral: ""
+  verifica_manuale: "2026-12-23, 16 annunci su 16 riletti per intero sulla pagina originale il 23/12 sera: 0 errori. I primi 10 annunci nuovi si controllano a mano"
+  note: "Accesa il 2026-12-23 (Common Crawl, condizioni d'uso lette a mano dai file di scarica-tos). Identità: Gruppo Sirti, sito ufficiale sirti.it"
+  tipo_fonte: "azienda"
+  categoria: "Grandi aziende (richiesta del 21/12)"

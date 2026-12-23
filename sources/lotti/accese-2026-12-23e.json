@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-23",
+ "nota": "Christian, 23/12, 19:21: rilettura di tutti gli annunci sulla pagina originale, zero errori per accendere, poi i primi 10 nuovi a mano. Whitelab e Orion restano ferme: cifre giuste, ma tre errori su settore e contratto.",
+ "accese": [
+  {
+   "nome": "Sirti",
+   "ats": "allibo",
+   "nuova": true,
+   "config": {
+    "connettori": [
+     "https://joblink.allibo.com/ats2/Widget/connector.aspx?DM=WYedtQ4M1k65WSpe1rbDhfQ3XlG%2FymGtuFr8GRKoTaE%3D&SG=2&FT=452&LN=IT",
+     "https://joblink.allibo.com/ats2/Widget/connector.aspx?DM=WYedtQ4M1k65WSpe1rbDhfQ3XlG%2FymGtuFr8GRKoTaE%3D&SG=2&FT=453&LN=IT"
+    ]
+   },
+   "annunci": 16,
+   "endpoint": "https://joblink.allibo.com/ats2/Widget/connector.aspx?DM=WYedtQ4M1k65WSpe1rbDhfQ3XlG%2FymGtuFr8GRKoTaE%3D&SG=2&FT=452&LN=IT",
+   "sito": "https://www.sirti.it/posizioni-aperte/",
+   "settore": "Reti, telecomunicazioni e impianti",
+   "tos_url": "https://allibo.com/condizioni-utilizo/",
+   "tos_esito": "silente",
+   "estratto": "l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti",
+   "verifica": "16 annunci su 16 riletti per intero sulla pagina originale il 23/12 sera: 0 errori. I primi 10 annunci nuovi si controllano a mano",
+   "identita": "Gruppo Sirti, sito ufficiale sirti.it",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 08:00): solo fatti e link: l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link"
+  }
+ ]
+}

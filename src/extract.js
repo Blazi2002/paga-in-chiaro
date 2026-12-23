@@ -150,7 +150,8 @@ const PIVA = /(?:\b(?:in|con|titolar\w+ di|possesso di|apertura (?:di |della )?|
 const TUTTI_E_DUE = /\bindeterminato\s*(?:\/|,?\s*(?:o|oppure|e\/o)\s)\s*(?:a )?(?:tempo |contratto (?:a tempo )?)?determinato\b/;
 function contrattoIn(pezzo) {
   let t = pezzo;
-  if (TUTTI_E_DUE.test(t)) return null;
+  // "a tempo determinato per figure junior, indeterminato per figure middle/senior": dipende da chi si candida (Orion, 23/12)
+  if (TUTTI_E_DUE.test(t) || /\bdeterminato\b[^.;\n]{0,50}\bper (?:figure|profili|risorse)\b[^.;\n]{0,40}\bindeterminato per\b/.test(t)) return null;
   if (DET.test(t)) t = t.replace(FUTURO, ' ');
   if (/apprendistato/.test(t)) return 'Apprendistato';
   if (PIVA.test(t)) return 'Partita IVA';

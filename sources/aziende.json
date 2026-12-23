@@ -950,6 +950,14 @@
       "ats": "teamtailor",
       "slug": "issinternational",
       "soloItalia": true
+    },
+    {
+      "nome": "Sirti",
+      "ats": "allibo",
+      "connettori": [
+        "https://joblink.allibo.com/ats2/Widget/connector.aspx?DM=WYedtQ4M1k65WSpe1rbDhfQ3XlG%2FymGtuFr8GRKoTaE%3D&SG=2&FT=452&LN=IT",
+        "https://joblink.allibo.com/ats2/Widget/connector.aspx?DM=WYedtQ4M1k65WSpe1rbDhfQ3XlG%2FymGtuFr8GRKoTaE%3D&SG=2&FT=453&LN=IT"
+      ]
     }
   ]
 }

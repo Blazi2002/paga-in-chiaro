@@ -43,3 +43,15 @@ test('un premio "per ogni vendita conclusa" non è lo stipendio', () => {
   const r = normalizza({ fonte: 'x', idEsterno: '1', titolo: 'Consulente commerciale', azienda: 'X', luogo: 'Bologna, Italia', url: 'https://x.it/a/2', testo: 'Un contratto di agenzia con un fisso di circa 1.000 € al mese, a cui si aggiungono da 1.000 a 1.400 € per ogni vendita conclusa.' });
   assert.notDeepEqual([r.annuncio?.ral?.da, r.annuncio?.ral?.a], [1000, 1400]);
 });
+test('contratto diverso per junior e senior: non se ne sceglie uno; report di laboratorio fuori da Finanza (Orion, Whitelab)', () => {
+  assert.equal(trovaContratto('Contratto a tempo determinato a scopo assuntivo per figure junior, indeterminato per figure middle/senior'), null);
+  assert.equal(trovaContratto('contratto a tempo determinato a scopo assuntivo (da trasformarsi in indeterminato)'), 'Determinato');
+  assert.equal(settoreForzato('Junior Radon Reporting - Tirocinio'), 'Ingegneria e R&D'); assert.equal(settoreForzato('Reporting Specialist'), 'Segreteria e uffici');
+  assert.notEqual(settoreForzato('Financial Reporting Specialist'), 'Segreteria e uffici');
+});
+test('elencoSedi: una fonte che elenca le città le mostra tutte', () => {
+  const g = { fonte: 'diretto', idEsterno: '1', titolo: 'Corporate AR Specialist', azienda: 'X', luogo: 'Rimini, Emilia Romagna | Bologna, Emilia Romagna | Vicenza, Veneto', url: 'https://x.it/a/3', testo: 'RAL: € 27.000 – € 33.000.' };
+  assert.equal(normalizza({ ...g, elencoSedi: true }).annuncio.sedi.length, 3); assert.ok(!normalizza(g).annuncio.sedi);
+  const crm = normalizza({ ...g, elencoSedi: true, luogo: 'Vicenza, Veneto | Padova, Veneto | Bologna, Emilia Romagna', testo: 'RAL: € 27.000 – € 33.000.\nSede: Via Baggi, n. 28 – Bassano del Grappa (VI)' }).annuncio;
+  assert.deepEqual(crm.sedi.map((x) => x.comune), ['Bassano del Grappa', 'Padova', 'Bologna']);
+});
