@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from '../src/competenze.js';
+import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto, frasiRicorrenti, senzaFrasi } from '../src/competenze.js';
 import { codifica, decodifica } from '../src/formato.js';
 
 test('competenze di un annuncio, senza farsi ingannare da privacy, banca ore, CCNL', () => {
@@ -40,4 +40,26 @@ test('falsi amici: pulizia dei dati, inventario dei dati, rettifiche contabili, 
   for (const x of ['pulizie', 'magazzino', 'tornio', 'selezione']) assert.ok(!c.includes(x), x);
   assert.ok(trovaCompetenze('Addetto alle pulizie uffici').includes('pulizie'));
   assert.ok(trovaCompetenze('Esperienza su tornio CNC e rettifica cilindri').includes('tornio'));
+});
+
+// Christian, 23/12: 186 annunci su 192 con "php" lo prendevano dall'indirizzo della pagina
+test('le competenze non si leggono da indirizzi, codice della pagina o firma del robot', () => {
+  for (const [t, no] of [
+    ["'joburl': 'https://careers-ovsgroup.ovs.it/job/view-job.php?id=9181&source=x' Addetto vendite", 'php'],
+    ['User-Agent: PagaInChiaroBot/1.0 (+https://pagainchiaro.it/; contatto: https://github.com/Blazi2002/paga-in-chiaro/issues)', 'git'],
+    ['Abilita JavaScript i lettori schermo non sono in grado di leggere la mappa', 'javascript'], ['Please enable JavaScript screen readers cannot read the following map', 'javascript'],
+    ['.html().indexOf("Panoramica offerta") pagina.html', 'html'], ['Job Segment: Ophthalmic, Social Media, Healthcare, Marketing', 'social'],
+    ['health insurance coverage, ticket restaurants', 'assicurazioni'], ['colloqui di feedback costanti con i propri responsabili', 'selezione'], ['we have embedded sustainability in our bylaws', 'embedded'],
+  ]) assert.ok(!trovaCompetenze(t).includes(no), `${no}: ${t}`);
+  // quelle vere restano
+  for (const [t, si] of [['Sviluppo in PHP e Laravel, versionamento con Git', 'php'], ['Sviluppo in PHP, versionamento con Git', 'git'], ['Ottima conoscenza di JavaScript', 'javascript'], ['HTML e CSS', 'html'], ['Esperienza su sistemi embedded', 'embedded'], ['Gestione dei sinistri e delle polizze', 'assicurazioni'], ['Embedded software developer', 'embedded'], ['Conduzione dei colloqui e screening CV', 'selezione']]) assert.ok(trovaCompetenze(t).includes(si), `${si}: ${t}`);
+});
+
+test('la presentazione dell’azienda, uguale in tutti gli annunci, non è una competenza richiesta', () => {
+  const chi = 'Ci occupiamo di consulenza direzionale, strategica, legale, tributaria e di revisione contabile';
+  const l = ['Sviluppatore', 'Recruiter', 'Grafico', 'Tax Specialist', 'Autista'].map((titolo) => ({ titolo, testo: `${chi}. ${titolo === 'Tax Specialist' ? 'Ti occuperai di liquidazioni IVA e adempimenti fiscali' : `Cerchiamo un ${titolo} esperto`}.` }));
+  const r = frasiRicorrenti(l); assert.equal(r.size, 1);
+  assert.deepEqual(trovaCompetenze(senzaFrasi(l[0].testo, r)), []); assert.ok(trovaCompetenze(senzaFrasi(l[3].testo, r)).includes('fiscale'));
+  // lo stesso mestiere in tante città non fa sparire i suoi requisiti
+  const uguali = Array.from({ length: 9 }, (_, i) => ({ titolo: `Magazziniere - Città ${i}`, testo: 'Patentino del muletto e picking con terminalino.' })); assert.equal(frasiRicorrenti(uguali).size, 0);
 });

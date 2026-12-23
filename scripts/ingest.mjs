@@ -9,6 +9,7 @@ import { LETTORI, adzuna, workableBacheca, linkAperto, statoLink, jooble, AVVISI
 import { scriviDatiSito } from './dati-sito.mjs';
 import { scriviControlli } from './controlli.mjs';
 import { normalizza, idDi, candidaturaSpontanea } from '../src/normalizza.js';
+import { trovaCompetenze, frasiRicorrenti, senzaFrasi } from '../src/competenze.js';
 import { improntaTesto, unisciCitta } from '../src/per-se.js';
 import { medianePerRuolo, lontanaDalRuolo } from '../src/lontane.js';
 import { causaUscita, riepilogoUsciti } from './usciti.mjs';
@@ -207,6 +208,7 @@ const sospesi = [];
 const descrizioni = new Map();
 const sospettiVariabile = new Map(); // cifra che potrebbe comprendere premi o variabile: da leggere a mano (22/12)
 const ingressiLuogo = new Map();
+const testiInteri = new Map(); // per togliere dalle competenze la presentazione dell'azienda, uguale in tutti i suoi annunci
 const impronte = new Map(); // testo senza le città, solo per gli annunci d'agenzia: lo stesso annuncio in più città conta una volta (23/12)
 // testo come lo vede la scelta del luogo (telefoni e nomi già tolti da pulisciDatiPersonali), meno link e righe con referenti; tiene gli a capo, che la scelta del luogo usa
 const pulisciPerLuogo = (t) => String(t || '')
@@ -262,6 +264,7 @@ for (const g of grezzi) {
   // inizio della descrizione, ripulito da dati personali: resta nella cache privata del giro (non nel repository)
   // e serve solo alla classificazione del settore (sistema misto del 20/12)
   descrizioni.set(r.annuncio.id, pulisciDescrizione(g.testo));
+  testiInteri.set(r.annuncio.id, entita(String(g.testo || '')));
   // ingressi della scelta del luogo (campo della fonte, testo ripulito, indirizzo, sede unica): cache privata,
   // servono a rimisurare il metodo dei luoghi sul set di riferimento senza rileggere le fonti (decisione del 21/12)
   ingressiLuogo.set(r.annuncio.id, { c: g.luogo || '', d: pulisciPerLuogo(pulisciDatiPersonali(entita(String(g.testo || '')))), u: g.url || '', s: SEDI.has(g._az) ? SEDI.get(g._az) : '' });
@@ -364,6 +367,11 @@ const QUOTA = Number(process.env.QUOTA_AGENZIE ?? regole.quotaAgenzie ?? 1);
     sospesi.push({ id: a.id, area: a.area, sospesoDal: SOSPESI_PRIMA.get(a.id) || oggiCache, fonte: a.tramite || a.azienda, azienda: a.tramite && a.cliente ? a.cliente : a.azienda, titolo: a.titolo, url: a.url, cifra: firmaCifra(a.ral), dichiarata: a.ral.dichiarata, motivo: l.motivo, estratto: null });
   }
   if (k) console.log(`Cifre molto lontane dal loro ruolo: ${k} annunci sospesi finché non sono letti (data/da-guardare.json)`);
+}
+// Competenze: via le frasi che l'azienda ripete in annunci di mestieri diversi (Christian, 23/12, 10:32)
+{
+  const per = new Map(); for (const a of annunci) { const k = a.tramite || a.azienda; if (!per.has(k)) per.set(k, []); per.get(k).push(a); }
+  for (const l of per.values()) { const r = frasiRicorrenti(l.map((a) => ({ titolo: a.titolo, testo: testiInteri.get(a.id) }))); if (r.size) for (const a of l) a.comp = trovaCompetenze(senzaFrasi(testiInteri.get(a.id), r), { titolo: a.titolo }); }
 }
 const totaleSenzaTetto = annunci.length;
 const primaDelTetto = new Set(annunci.map((a) => a.id));
