@@ -300,7 +300,7 @@ export function analizza(testoGrezzo) {
   let cifra = ordinati.find((g) => paesi.get(g) === 'italia') || ordinati.find((g) => paesi.get(g) !== 'estero') || null;
   // una paga che per un anno intero farebbe meno di 12.000 € accanto a una RAL vera scritta altrove: vale la RAL (23/12). Non per gli stage
   const sogliaBassa = { mese: 925, ora: 5.8, giorno: 46 };
-  if (cifra && Math.max(cifra.da || 0, cifra.a || 0) < (sogliaBassa[cifra.periodo] || 0) && !/tirocin|\bstage\b|stagista|\bintern(?:ship)?\b/i.test(testo)) cifra = ordinati.find((g) => g.periodo === 'anno' && Math.max(g.da || 0, g.a || 0) >= 15000 && g.tipo !== 'netto' && paesi.get(g) !== 'estero') || cifra;
+  if (cifra && Math.max(cifra.da || 0, cifra.a || 0) < (sogliaBassa[cifra.periodo] || 0) && !/tirocin|\bstage\b|stagista|\bintern(?:ship)?\b/i.test(testo)) cifra = ordinati.find((g) => g.periodo === 'anno' && g.da >= 15000 && g.tipo !== 'netto' && paesi.get(g) !== 'estero') || cifra;
 
   const vaghe = [];
   for (const re of VAGHE) {
