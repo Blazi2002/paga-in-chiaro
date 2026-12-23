@@ -348,8 +348,23 @@ export function pagaDaDipendente(cifra, testo, base = null) {
   return !(contrattoDelBando('', testo) === 'Determinato' && brevi.length && Math.max(...brevi) < 12);
 }
 
+// Sulla scheda si mostra solo quello che il bando scrive (23/12, 19:21): la sigla della provincia compare solo se è scritta accanto al comune.
+// Provincia e regione ricavate da noi restano nei campi che servono ai filtri
+const perRegex = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+export function sediScritte(sedi, testo) {
+  const t = accenti(testo).replace(/[’`´]/g, "'");
+  return sedi.filter((l) => l.comune).map((l) => { const n = perRegex(accenti(l.comune).replace(/’/g, "'")).replace(/\s+/g, '\\s+');
+    return new RegExp(`(?<![\\p{L}])${n}\\s*[,–-]?\\s*\\(\\s*${l.sigla}\\s*\\)`, 'iu').test(t) ? `${l.comune} (${l.sigla})` : l.comune; });
+}
 // "2 posti, di cui n. 1 posto riservato alle categorie protette": il concorso è aperto a tutti, l'etichetta direbbe il contrario (Varazze, 23/12)
 export const riservaParziale = (t) => /\bdi cui\b[^;]{0,40}\briservat|\bcon riserva\b/i.test(String(t || '')) && !/\b(?:esclusivamente|interamente)\b/i.test(String(t || ''));
+// La durata come la dice il bando: un contratto di formazione e lavoro o un incarico art. 110 sono a termine per legge, ma se "determinato" non è scritto non lo scriviamo
+export function tempoScritto(contratto, testo) {
+  if (/\bformazione e lavoro\b|\bC\.?F\.?L\b/i.test(testo) && !/trasformazion\w+ d\w+ contratt/i.test(testo)) return 'contratto di formazione e lavoro';
+  if (contratto === 'Indeterminato') return /\bindet(?:er|\b)|\bt(?:empo)?\.?\s*ind\b/i.test(testo) ? 'tempo indeterminato' : null;
+  if (contratto === 'Determinato') return /\bdet(?:erm|\b)|\bt(?:empo)?\.?\s*det\b/i.test(testo) ? 'tempo determinato' : null;
+  return null;
+}
 // Dalla pagina di inPA all'annuncio. null con il motivo se manca uno dei dati che promettiamo: cifra, luogo, ente, scadenza futura.
 export function annuncioDaBando(b, oggi) {
   b = { ...b, titolo: String(b.titolo || '').replace(/_/g, ' ') }; // "FUNZIONARIO_TECNICO_PER_IL_COMUNE_DI_CASALMAIOCCO"
@@ -383,7 +398,7 @@ export function annuncioDaBando(b, oggi) {
   const base = daBando && voceDiTabella(daBando.da, orario.quota || 1);
   if (daBando && base && (daBando.a === daBando.da || daBando.a === null)) daBando.a = null;
   if (!daBando && !t) return no(piena && !orario.quota ? 'part-time senza ore' : a && !certo ? 'contratto non certo' : 'senza cifra');
-  const ruolo = ruoloDelBando(b.titolo, b.descrizione, a?.area); if (!ruolo) return no('ruolo');
+  const ruolo = ruoloDelBando(b.titolo, b.descrizione, a?.area)?.replace(/^(Funzionario|Istruttore|Collaboratore|Assistente|Operatore) (tecnic|amministrativ|informatic)i\b/, '$1 $2o'); if (!ruolo) return no('ruolo');
   const l = luogoDelBando(ente, b.titolo, c['Area geografica'], b.descrizione); if (!l) return no('luogo');
   // si mostra sempre la data scritta, anche lontana (31/12/2040); solo un anno impossibile (2926) diventa "scadenza da bando" (22/12, 15:54).
   // Nelle graduatorie aperte per anni il numero dei posti è indicativo e non si mostra
@@ -393,7 +408,8 @@ export function annuncioDaBando(b, oggi) {
     citta: l.sedi.length === 1 ? l.sedi[0].comune : null, provincia: l.sedi.length === 1 ? l.sedi[0].sigla : l.provincia, regione: l.regioni.length === 1 ? l.regioni[0] : null,
     ...(l.sedi.length > 1 ? { sedi: l.sedi } : {}), ...(l.regioni.length > 1 ? { regioni: l.regioni } : {}), ...(l.daBando ? { sedeDaBando: true } : {}), area: settoreDelBando(ruolo), contratto: contrattoDelBando(b.titolo, b.descrizione), partTime: orario.partTime,
     ral: { ...(daBando || { da: t.min, a: null }), periodo: 'anno', tipo: 'lordo' },
-    pubblico: { cifra: daBando ? 'bando' : 'tabella', ...(daBando && base === 'senza tredicesima' ? { senzaTredicesima: true } : {}), contratto: certo ? piena?.contratto || null : null, area: certo ? a.area : null,
+    pubblico: { titoloBando: String(b.titolo).replace(/\s+/g, ' ').trim(), tempo: tempoScritto(contrattoDelBando(b.titolo, b.descrizione), tutto), sedi: sediScritte(l.sedi, `${ente} | ${b.titolo} | ${b.descrizione}`), areaInpa: String(c['Area geografica'] || '').replace(/\s+/g, ' ').trim() || null, chiusura: impossibile ? null : String(c['Data chiusura candidature']).replace(/\s+/g, ' ').trim(),
+      cifra: daBando ? 'bando' : 'tabella', ...(daBando && base === 'senza tredicesima' ? { senzaTredicesima: true } : {}), contratto: certo ? piena?.contratto || null : null, area: certo ? a.area : null,
       scade: impossibile ? null : scade, ora: impossibile ? null : ora, posti: anni > 5 ? null : Number(c['Numero di posti']) || null },
     protette: categorieProtette(b.titolo, '') && !riservaParziale(b.titolo), pubblicato: giornoBando(c['Data apertura candidature']), url: b.url, fonte: 'inpa' } };
 }

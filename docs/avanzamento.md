@@ -9,16 +9,16 @@ Aggiornato a mano da Claude il 23/12/2026, 15:20. Solo voci ancora valide: quell
 | 23/12, 03:07 | Giro con tutte le correzioni del 22/12: settori, modalità, orario, cifre minime, tetto alle agenzie, traduzioni, annunci oltre 3 mesi |
 | 23/12 | Rheinmetall Italia (entro il 24/12), piattaforme solo per qualificati, HR, Legal e Sud |
 | 24/12 | Pagine per Google; primo giro con Workable a 3 secondi |
-| fino al 6/1 | Primi 10 annunci nuovi di GPI, Kineton, Bolton e Barchetti letti a mano (`node scripts/osservate.mjs`) |
+| fino al 6/1 | Primi 10 annunci nuovi di GPI, Kineton, Bolton, Barchetti e Sirti letti a mano (`node scripts/osservate.mjs`) |
 | dopo il lancio | Workday: il 23/12 alle 10:26 di nuovo 429 alla prima richiesta (robots.txt di Menarini). Nessun altro tentativo fino ad allora |
-| 24/12 | Conferma delle cifre su annunci mai visti |
+| 24/12, 10:13 | Conferma delle cifre su annunci mai visti (la più importante), poi quarto controllo dei concorsi |
 | 24–30/12 | Se i concorsi sono accesi: 20 nuovi al giorno controllati alla cieca |
 | 27/12 | Velocità del sito (scadenza 5/1) |
 | 28/12 | Settori su 100 annunci nuovi; tabella per canale; si riparla di TheirStack |
 | 29/12 | Sezione stage (scadenza 10/1) |
 | 3/1 | Prime pagine per Google pronte |
 | 4/1 | Primo campione nuovo alla cieca del mese |
-| entro il 12/1 | Cloudflare Pages, statistiche del server, repo privato (docs/passaggio-repo-privato.md) |
+| 29/12 mattina | Cloudflare Pages, poi repo privato, statistiche del server (docs/passaggio-29-12.md) |
 | 15/1 | Da qui solo correzioni |
 | 18/1 | Lancio, se tutti i criteri sono veri |
 

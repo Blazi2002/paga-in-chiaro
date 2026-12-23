@@ -1,6 +1,6 @@
 # Passaggio al repo privato: cosa cambia
 
-Da fare insieme a Cloudflare Pages, entro il 12/1. Richiesta di Christian del 22/12/2026, 20:23. Niente di questo elenco va fatto prima.
+Da fare insieme a Cloudflare Pages **il 29/12 mattina** (anticipato da Christian il 23/12, 19:21; prima era il 12/1). I passaggi uno per uno e come tornare indietro: docs/passaggio-29-12.md. Richiesta di Christian del 22/12/2026, 20:23. Niente di questo elenco va fatto prima.
 
 ## Testi e link del sito
 

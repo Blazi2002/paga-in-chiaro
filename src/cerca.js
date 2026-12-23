@@ -65,7 +65,7 @@ const nomeFonte = (f) => ({ agenzia: 'sito dell’agenzia per il lavoro', adzuna
 export const SOLO_FATTI = 'Cifra letta dall’annuncio ufficiale, apri il link per il testo completo.';
 
 export function scheda(a, conSettore = false) {
-  if (a.pubblico) return schedaConcorso(a, { conSettore, aperto: aperti.has(a.id), match: PROFILO && a._match ? { ...a._match, perche: perche(a, a._match) } : null });
+  if (a.pubblico) return schedaConcorso(a, { aperto: aperti.has(a.id), match: PROFILO && a._match ? { ...a._match, perche: perche(a, a._match) } : null });
   const c = cifraGrande(a);
   const luogo = (l) => `${l.comune}${l.sigla ? ` (${l.sigla})` : ''}`;
   const qui = a.sedi?.find((l) => l.comune === STATO.citta) || a.sedi?.find((l) => STATO.regione && l.regione === STATO.regione);

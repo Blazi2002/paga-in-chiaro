@@ -2,7 +2,7 @@
 
 **Fatto il 22/12/2026 alle 19:48**, passi 1-3. Il primo lancio di "Passa al dominio" si era fermato per una prova automatica che valeva solo con il vecchio indirizzo; corretta e rilanciato. Passo 4 (Google Search Console) fatto il 22/12: proprietà verificata, sitemap inviata.
 
-Richiesta di Christian del 22/12/2026, 17:10. Un passo alla volta: si va avanti quando il controllo del passo è verde. Cloudflare Pages e repo privato restano per dopo, entro il 12/1.
+Richiesta di Christian del 22/12/2026, 17:10. Un passo alla volta: si va avanti quando il controllo del passo è verde. Cloudflare Pages e repo privato: 29/12, docs/passaggio-29-12.md.
 
 Controllo di sola lettura dopo ogni passo (lo lancia Claude): workflow "Sonda fonti", comando `node scripts/controlla-dominio.mjs`. Dice il primo passo che manca.
 

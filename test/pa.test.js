@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
-import { ultimoGiorno, riservaParziale, pagaDaDipendente, paginaInpa, tipoBando, contrattoDellEnte, areaDelBando, ruoloDelBando, luogoDelBando, giornoBando, annuncioDaBando, orarioDelBando, contrattoDelBando, nomeEnte, settoreDelBando, contrattoCerto } from '../src/pa.js';
+import { sediScritte, tempoScritto, ultimoGiorno, riservaParziale, pagaDaDipendente, paginaInpa, tipoBando, contrattoDellEnte, areaDelBando, ruoloDelBando, luogoDelBando, giornoBando, annuncioDaBando, orarioDelBando, contrattoDelBando, nomeEnte, settoreDelBando, contrattoCerto } from '../src/pa.js';
 import { pagaDaTabella, voceDiTabella, versionePa } from '../src/contratti-pubblici.js';
 import { concorsoScaduto } from '../src/scadenza-concorsi.js';
 import { gruppoConcorso, preparaConcorsi, passaConcorsi, lavoriPrima, schedaConcorso, scadenzaConcorso, cifraConcorso, inRegione, inCitta } from '../src/concorsi.js';
@@ -126,12 +126,12 @@ test('PA: il concorso scaduto esce da solo, all’ora scritta nel bando', () => 
   assert.equal(concorsoScaduto(null, null, '2099-01-01 00:00'), false);
   const dati = { annunci: [conc()] };
   assert.equal(preparaConcorsi(dati, '2027-01-16 11:00').length, 1); assert.equal(preparaConcorsi(dati, '2027-01-16 12:30').length, 0);
-  assert.equal(scadenzaConcorso({ scade: '2026-12-24', ora: '12:00' }, '2026-12-22').testo, 'Scade il 24 dicembre 2026 alle 12:00, tra 2 giorni');
+  assert.equal(scadenzaConcorso({ scade: '2026-12-24', ora: '12:00', chiusura: '24 Dicembre 2026 12:00' }, '2026-12-22').testo, 'Chiusura candidature: 24 Dicembre 2026 12:00');
 });
 
 test('PA: la scheda dice concorso, ente, scadenza, posti, fonte e da dove viene la cifra', () => {
   const [a] = preparaConcorsi({ annunci: [conc()] }, '2026-12-22 15:00'); const h = scheda(a);
-  for (const x of ['Concorso pubblico', 'Comune di Malo', 'Scade il 16 gennaio 2027 alle 12:00', '2 posti', 'dalla tabella del contratto pubblico, minimo senza indennità', 'da 26.255 €', 'inPA', 'CC-BY 3.0', 'Vai al bando', 'concorso_id=1', 'Funzioni locali 2025-2027']) assert.ok(h.includes(x), x);
+  for (const x of ['Concorso pubblico', 'Comune di Malo', 'Chiusura candidature: 16 Gennaio 2027 12:00', '2 posti', 'dalla tabella del contratto pubblico, minimo senza indennità', 'da 26.255 €', 'inPA', 'CC-BY 3.0', 'Vai al bando', 'concorso_id=1', 'Funzioni locali 2025-2027']) assert.ok(h.includes(x), x);
   assert.ok(!/RAL lorda|Candidati sul sito|in sede/.test(h));
   const [b] = preparaConcorsi({ annunci: [conc({ 'Corrispettivo minimo annuo': '26.726€' })] }, '2026-12-22 15:00');
   assert.match(cifraConcorso(b).sotto, /dal bando$/); assert.ok(!schedaConcorso(b).includes('minimo senza indennità'));
@@ -196,9 +196,10 @@ test('PA: errori del controllo alla cieca del 22/12 (60 annunci)', () => {
   assert.equal(contrattoDellEnte('Casa per Anziani Umberto I', 'C.C.N.L. COMPARTO SANITÀ PUBBLICA', 'Friuli Venezia Giulia'), 'sanita');
   assert.equal(contrattoDelBando('INCARICO A TEMPO DETERMINATO DI N. 21 POSTI, IN ATTESA DI ASSUNZIONE A TEMPO INDETERMINATO'), 'Determinato');
   assert.equal(annuncioDaBando(bando({ 'Data chiusura candidature': '28 Dicembre 2026 23:00' }), '2026-12-22').annuncio.pubblico.ora, '23:00');
-  assert.match(schedaConcorso({ ...conc(), citta: null, provincia: 'PV', regione: 'Lombardia', sedeDaBando: true }), /Sede da bando \(provincia di Pavia\)/);
-  const due = { ...conc(), citta: null, provincia: null, sedi: [{ comune: 'Voghera', sigla: 'PV', regione: 'Lombardia' }, { comune: 'Novara', sigla: 'NO', regione: 'Piemonte' }], regione: null, regioni: ['Lombardia', 'Piemonte'] };
-  assert.match(schedaConcorso(due), /2 sedi: Voghera \(PV\) e Novara \(NO\)/); assert.ok(inRegione(due, 'Piemonte') && inCitta(due, 'Voghera') && !inRegione(due, 'Lazio'));
+  const c0 = conc(); const zona = schedaConcorso({ ...c0, citta: null, provincia: 'PV', regione: 'Lombardia', sedeDaBando: true, pubblico: { ...c0.pubblico, areaInpa: 'Lombardia' } });
+  assert.match(zona, /Sede da bando, area geografica: Lombardia/); assert.ok(!/Pavia/.test(zona));
+  const due = { ...c0, pubblico: { ...c0.pubblico, sedi: ['Voghera', 'Novara (NO)'], areaInpa: 'Lombardia, Piemonte' }, citta: null, provincia: null, sedi: [{ comune: 'Voghera', sigla: 'PV', regione: 'Lombardia' }, { comune: 'Novara', sigla: 'NO', regione: 'Piemonte' }], regione: null, regioni: ['Lombardia', 'Piemonte'] };
+  assert.match(schedaConcorso(due), /2 sedi: Voghera e Novara \(NO\), area geografica: Lombardia, Piemonte/); assert.ok(inRegione(due, 'Piemonte') && inCitta(due, 'Voghera') && !inRegione(due, 'Lazio'));
 });
 
 test('PA: errori del secondo controllo alla cieca del 22/12', () => {
@@ -279,4 +280,17 @@ test('una Camera di Commercio con più province nel nome non sta nella prima', (
 test('posto riservato solo in parte alle categorie protette: niente etichetta', () => {
   assert.equal(riservaParziale('2 POSTI (DI CUI N. 1 POSTO RISERVATO ALLE CATEGORIE PROTETTE ART. 18)'), true);
   assert.equal(riservaParziale('CONCORSO RISERVATO ESCLUSIVAMENTE ALLE CATEGORIE PROTETTE L. 68/99'), false);
+});
+
+test('PA: la scheda mostra solo quello che il bando scrive (23/12, 19:21)', () => {
+  const f = (campi, titolo, descrizione) => annuncioDaBando({ ...bando(campi, titolo), ...(descrizione ? { descrizione } : {}) }, '2026-12-22').annuncio;
+  // mezzanotte: la scheda riporta la data scritta, il bando sparisce comunque dopo il 31
+  const m = f({ 'Data chiusura candidature': '01 Gennaio 2027 00:00' }); assert.match(schedaConcorso(m), /Chiusura candidature: 01 Gennaio 2027 00:00/); assert.equal(m.pubblico.scade, '2026-12-31');
+  assert.match(schedaConcorso(f({ 'Data chiusura candidature': '15 Gennaio 2027 23:59' })), /15 Gennaio 2027 23:59/);
+  // la sigla della provincia solo se è scritta accanto al comune
+  const b = f({ 'Ente di riferimento': 'Comune di Budoni', 'Area geografica': 'Sardegna' }); assert.equal(b.provincia, 'OT'); assert.ok(!/\(OT\)|\(SS\)/.test(schedaConcorso(b))); assert.match(schedaConcorso(b), /Budoni, area geografica: Sardegna/);
+  assert.deepEqual(sediScritte([{ comune: 'Cerea', sigla: 'VR' }, { comune: 'Pavia', sigla: 'PV' }], 'Via S. Zeno, 51 – Cerea (VR), uffici di PAVIA'), ['Cerea (VR)', 'Pavia']);
+  // la durata solo se scritta
+  assert.equal(tempoScritto('Determinato', 'contratto di formazione e lavoro della durata di 12 mesi'), 'contratto di formazione e lavoro');
+  assert.equal(tempoScritto('Determinato', 'selezione ex articolo 110 comma 1 del TUEL'), null); assert.equal(tempoScritto('Indeterminato', 'A TEMPO PIENO E INDET.'), 'tempo indeterminato'); assert.equal(tempoScritto('Determinato', 'A TEMPO DETERMINATO'), 'tempo determinato');
 });

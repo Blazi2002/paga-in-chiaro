@@ -90,7 +90,7 @@ Professionisti di 25–35 anni, lavori qualificati, grandi città. Il sito resta
 
 | Quando | Cosa |
 |---|---|
-| entro il 12/1 | Cloudflare Pages, statistiche, repo privato con codice proprietario |
+| 29/12 mattina | Cloudflare Pages, statistiche, repo privato con codice proprietario (anticipato il 23/12; docs/passaggio-29-12.md) |
 | dal 15/1 | solo correzioni, niente novità |
 | 15–16/1 | controllo indipendente su 30 annunci e giro da utente di Christian |
 | 17/1 | dati aggiornati per il post di lancio |
@@ -153,7 +153,7 @@ Il redirect 301 da blazi2002.github.io lo fa GitHub Pages da solo. A Christian r
 - È già su Cloudflare (piano Free, stato Pending), con nameserver asa.ns.cloudflare.com e wesley.ns.cloudflare.com. Christian li imposta su Aruba appena il dominio è attivo.
 - Bot su Cloudflare: ricerca e agenti consentiti, bot di addestramento AI bloccati.
 - **Entro il 5/1** Claude prepara la lista esatta dei passi, con cosa deve fare Christian:
-  - collegamento del dominio: prima GitHub Pages se conviene, poi Cloudflare Pages entro il 12/1, con i record DNS;
+  - collegamento del dominio: prima GitHub Pages se conviene, poi Cloudflare Pages il 29/12, con i record DNS;
   - redirect da blazi2002.github.io/paga-in-chiaro senza perdere nulla su Google;
   - Cloudflare Web Analytics senza cookie e Google Search Console;
   - repo privato e licenza proprietaria: impatto su workflow, segreti, cron-job.org, token e minuti di Actions.
@@ -460,3 +460,11 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - **GPI, Kineton, Bolton Group, Gruppo Barchetti**: accese dopo il controllo di tutti i 97 annunci sulla pagina originale con zero errori sulle cifre. Fino al 6/1/2027 si leggono a mano i loro primi 10 annunci nuovi (`node scripts/osservate.mjs`).
 - **Una cifra HR o Legal non verificata resta sospesa** finché non è letta. Le 3 del 23/12 (due EY, una Alfasigma) sono state lette alle 14:41: giuste.
 - **Conta il tipo, non il numero**: stop a nuove catene di negozi e ristorazione. Si lavora solo su settori qualificati, HR e Legal, e sul Sud. Ogni sera la quota dei qualificati (nella riga fissa).
+
+## Decisioni del 23/12, 19:21
+
+- **Concorsi**: quarto controllo il 24/12, 60 bandi mai visti, stesso metro. La scheda mostra solo quello che il bando scrive: luogo e scadenza come nel testo, ora compresa. Provincia e regione ricavate da noi servono solo ai filtri. Se passa si accende; se non passa ci si ferma fino a dopo il lancio.
+- **nCore**: sì a solo fatti e link, con prova su 100 annunci. **Esito: chiusa.** Dopo 6 pagine la piattaforma ha risposto con una verifica anti-bot: nessun altro tentativo. L'interruttore unico per piattaforma è in sources/regole.json (piattaformeSpente).
+- **Sirti, Whitelab, Orion**: si accendono solo con zero errori su tutti i 29 annunci riletti sull'originale, poi i primi 10 nuovi di ciascuna a mano. **Esito: Sirti accesa (16 su 16). Whitelab (2 settori sbagliati, più una sola sede mostrata su più scritte) e Orion (1 contratto) restano ferme**: errori corretti con regola e test, ma la regola era zero.
+- **Cronologia**: non si riscrive.
+- **Cloudflare Pages e repo privato**: anticipati al 29/12 mattina. Prima il sito funziona su Cloudflare, solo dopo il repo diventa privato. Passaggi e ritorno indietro: docs/passaggio-29-12.md.
