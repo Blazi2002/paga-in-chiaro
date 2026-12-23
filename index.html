@@ -70,7 +70,7 @@ nav a[aria-current=page]{color:var(--ink);font-weight:600;border-bottom-color:va
 .avviso{margin-top:16px}.avviso .wrap{display:flex;gap:4px 16px;align-items:baseline;flex-wrap:wrap;border:1px solid var(--av);color:var(--av);padding:12px 16px}
 
 /* apertura e ricerca */
-.hero{padding-top:clamp(22px,3.4vw,46px);padding-bottom:10px}
+.hero{padding-top:clamp(22px,3.4vw,46px);padding-bottom:16px}
 h1{font-size:clamp(42px,7.3vw,96px);line-height:1.06;letter-spacing:-.028em}
 h1 .ev{font:inherit;letter-spacing:inherit;padding:0 .08em;margin-left:-.04em}h1 .ev::before{inset:-.03em -.02em -.1em;clip-path:polygon(.4% 9%,22% 4%,58% 6%,99.6% 0,100% 90%,71% 96%,33% 94%,0 100%);animation-duration:.7s;animation-delay:.15s}
 .hero p{margin:0;max-width:62ch}
@@ -184,6 +184,21 @@ label.check{display:flex;gap:10px;align-items:flex-start;font-size:15px;cursor:p
 footer{padding-top:36px;padding-bottom:40px}footer .wrap{border-top:1px solid var(--ink);padding-top:16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;font-size:14.5px}
 footer h3{font-size:18px;margin:0 0 5px}footer p{margin:0 0 8px}footer .small{font-size:14px}
 
+/* quanto paga */
+.sott{margin-top:16px!important;font-size:19px;color:var(--grey)}.ricerca.tre{grid-template-columns:minmax(0,5fr) minmax(0,4fr) auto}
+.qp{padding-top:26px}.qp h2{font-size:27px;margin:0 0 12px}
+.frase{font-family:var(--serif);font-weight:600;font-size:clamp(28px,4.4vw,50px);line-height:1.24;letter-spacing:-.018em;margin:0;max-width:24em}.frase .ev{margin-left:0;font-size:1.06em}.frase span{white-space:nowrap}
+.spiega{max-width:62ch;margin:12px 0 0;font-size:17px}.allarga{border-left:3px solid var(--av);padding-left:12px;margin:0 0 16px;max-width:66ch;color:var(--av)}
+.quattro{display:grid;grid-template-columns:repeat(4,1fr);margin:24px 0 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}.quattro>div{padding:12px 16px 14px 0}.quattro>div+div{border-left:1px solid var(--line);padding-left:16px}.quattro dt{color:var(--grey);font-size:15px}.quattro dd{margin:2px 0 0;font-stretch:114%;font-weight:700;font-size:clamp(21px,2.7vw,32px);line-height:1.1;white-space:nowrap}
+.due{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:0 40px;margin-top:28px}.pagati{border-left:1px solid var(--line);padding-left:40px}
+.punti{width:100%;height:auto;display:block;margin-bottom:8px}.punti text{font:13px var(--sans);fill:var(--grey)}.punti .tip{font-size:15px;font-weight:700;fill:var(--ink)}
+.coppia{display:grid;grid-template-columns:1fr 1fr;gap:8px 40px;margin-top:22px;align-items:start}
+.qp table{border-collapse:collapse;width:100%}.qp td,.qp th{text-align:left;vertical-align:baseline;padding:10px 0;border-top:1px solid var(--line);font-weight:400;font-size:16.5px}.qp th{color:var(--grey);font-size:14px;border-top:2px solid var(--ink);padding:8px 0}.qp .n{text-align:right;padding-left:14px;white-space:nowrap}.qp td.n{font-stretch:112%;font-weight:700}.qp small{display:block;font-size:14px;color:var(--grey);line-height:1.4}.qp small.av{color:var(--av)}
+.pagati>p{margin:0 0 6px}.pagati ul,.qp-ann ul{list-style:none;margin:0;padding:0}.pagati li{padding:12px 0;border-top:1px solid var(--line)}.pagati li>span{display:block;font-size:15px}.pagati li>b{display:block;font-stretch:108%;font-weight:700;font-size:19px;line-height:1.25;margin:2px 0 3px}
+.qp-ann{margin-top:22px;border-top:1px solid var(--line)}.qp-ann summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:640;text-decoration:underline;text-underline-offset:3px;list-style:none}.qp-ann summary::-webkit-details-marker{display:none}
+.qp-ann li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;padding:9px 0;border-top:1px solid var(--line)}.qp-ann li a{overflow-wrap:anywhere}.qp-ann li span{grid-column:1;color:var(--grey);font-size:14.5px}.qp-ann li b{grid-column:2;grid-row:1;font-stretch:108%;white-space:nowrap}
+.qp-no h2{font-size:36px}.qp-no .seg{gap:0 20px;margin-bottom:26px}.qp-no .chip{min-height:44px;color:var(--ink);text-decoration:underline;text-underline-offset:3px}.qp-no~.pagati{border-left:0;padding:22px 0 0}
+
 /* controlla */
 .ctl{padding-top:26px!important}.ctl .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,48px);align-items:start}
 .ctl label{font-size:14px;color:var(--grey);display:block;margin-bottom:6px}
@@ -208,7 +223,7 @@ pre.mail{white-space:pre-wrap;font:15px/1.5 var(--sans);border:1px solid var(--l
 
 @media(max-width:1020px){#risultati,.g-grid{--n:2}.set-riga.aperti .set-grid{columns:3}}
 @media(max-width:900px){
-  .ctl .wrap,.oss .wrap,.az-band .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}
+  .ctl .wrap,.oss .wrap,.az-band .wrap,footer .wrap,.due{grid-template-columns:minmax(0,1fr)}.pagati{border-left:0;padding:26px 0 0}.ricerca.tre{grid-template-columns:minmax(0,1fr)}.ricerca.tre .campo-dove{border-right:0}
   .ricerca{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   .campo-q{grid-column:1/-1;border-right:0!important;border-bottom:1px solid var(--line)}.campo-min{border-right:0!important}
   .ricerca input,.ricerca select{height:54px;padding:22px 12px 3px;font-size:18px}.ricerca label{left:12px;top:6px;font-size:13px}.campo-min::after{top:30px;right:14px}
@@ -233,8 +248,9 @@ pre.mail{white-space:pre-wrap;font:15px/1.5 var(--sans);border:1px solid var(--l
 }
 @media(max-width:640px){
   #risultati,.g-grid{--n:1}.job{padding:15px 0 10px}.job::before{right:0}.job::after{display:none}.match{top:15px}
-  .top .wrap{padding-top:10px;gap:0 16px;flex-wrap:wrap}.brand{font-size:24px;white-space:nowrap;padding-bottom:7px}nav{gap:16px}nav a{font-size:15px;white-space:nowrap}nav:not(:has(a+a)){display:none}
-  .hero{padding-top:14px;padding-bottom:4px}h1{font-size:clamp(36px,11.6vw,50px)}#contatore{font-size:16px;margin-top:5px}.ricerca{margin-top:11px}.cv-riga>summary{min-height:42px}.contr{display:none}
+  .top .wrap{padding-top:7px;gap:0 16px;flex-wrap:wrap}.brand{font-size:24px;white-space:nowrap;padding-bottom:0;line-height:1.05}nav{gap:16px}nav a{font-size:15px;white-space:nowrap}nav:not(:has(a+a)){display:none}
+  .hero{padding-top:9px;padding-bottom:4px}h1{font-size:clamp(34px,11vw,50px)}#contatore{font-size:16px;margin-top:3px}.ricerca{margin-top:7px}.cv-riga>summary{min-height:42px}.contr{display:none}
+  .sott{font-size:16px;margin-top:6px!important}.qp{padding-top:18px}.quattro{grid-template-columns:1fr 1fr}.quattro>div:nth-child(3){border-left:0;padding-left:0}.quattro>div:nth-child(n+3){border-top:1px solid var(--line)}.coppia{grid-template-columns:minmax(0,1fr)}
   .job .ral{font-size:clamp(38px,12.2vw,48px)}.job .ral.lunga{font-size:clamp(29px,9.2vw,36px)}section.blk,.verdict{grid-template-columns:minmax(0,1fr)}.disc{justify-self:start}textarea{min-height:220px}
 }
 /* su carta: solo annunci, inchiostro nero e la cifra evidenziata */
@@ -256,6 +272,7 @@ pre.mail{white-space:pre-wrap;font:15px/1.5 var(--sans);border:1px solid var(--l
     <a class="brand" href="#">Paga in chiaro</a>
     <nav aria-label="Sezioni">
       <a href="#">Cerca lavoro</a>
+      <!-- sezione:quanto-paga --><a href="#quanto-paga">Quanto paga</a><!-- /sezione:quanto-paga -->
     </nav>
   </div>
 </header>
@@ -389,6 +406,23 @@ pre.mail{white-space:pre-wrap;font:15px/1.5 var(--sans);border:1px solid var(--l
     </div>
   </section>
 </div>
+
+<!-- sezione:quanto-paga -->
+<div id="vista-quanto-paga" hidden>
+  <section class="band hero nero">
+    <div class="wrap">
+      <h1>Quanto paga</h1>
+      <p class="sott">Le RAL offerte oggi negli annunci, mestiere per mestiere, e accanto gli stipendi pagati secondo ISTAT e INPS.</p>
+      <form id="form-paga" class="ricerca tre">
+        <div class="campo-q"><label for="qp-lavoro">Che lavoro</label><input id="qp-lavoro" type="search" list="qp-mestieri" placeholder="contabile, sviluppatore" autocomplete="off" enterkeyhint="go"><datalist id="qp-mestieri"></datalist></div>
+        <div class="campo-dove"><label for="qp-dove">Dove</label><input id="qp-dove" type="text" list="qp-luoghi" placeholder="tutta Italia" autocomplete="off" enterkeyhint="go"><datalist id="qp-luoghi"></datalist></div>
+        <button type="submit" class="btn primary">Mostra</button>
+      </form>
+    </div>
+  </section>
+  <section class="band qp"><div class="wrap" id="qp-esito" aria-live="polite"><p>Caricamento</p></div></section>
+</div>
+<!-- /sezione:quanto-paga -->
 
 <div id="vista-controlla" hidden>
   <section class="band hero nero">

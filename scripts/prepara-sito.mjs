@@ -2,6 +2,7 @@
 // Restano fuori le fonti, i documenti e gli script (le copie di pagine di terzi sono solo nel repository privato),
 // le fonti, i documenti e gli script: il sito non deve servire copie di pagine di terzi (note legali, 21/12).
 import { scriviArrivi } from './arrivi.mjs';
+import { togliSezioni } from './sezione.mjs';
 import { mettiPagina, versioneScelta } from './torna-indietro.mjs';
 import { cpSync, existsSync, mkdirSync, rmSync, readdirSync, writeFileSync, readFileSync } from 'node:fs';
 
@@ -26,6 +27,7 @@ export function preparaSito(dest = '_site', versione = versioneScelta()) {
     copiati.push(f);
   }
   if (versione !== 'nuova') mettiPagina(dest, versione); // npm run torna-indietro
+  writeFileSync(`${dest}/index.html`, togliSezioni(readFileSync(`${dest}/index.html`, 'utf8'))); // npm run sezione
   writeFileSync(`${dest}/sitemap.xml`, sitemap());
   scriviArrivi(dest); // indirizzi brevi /da/reddit…: fuori dalla sitemap
   // dominio attivo: file CNAME per GitHub Pages (con deploy da Actions il dominio va anche impostato nelle impostazioni Pages)
