@@ -674,7 +674,7 @@ export async function successfactors(az) {
 
 // elenco "JobOpenings" di Avature: titolo, indirizzo e luogo di ogni riga
 export function vociAvature(html) {
-  return String(html || '').split(/<div class="article article--result"/).slice(1).map((r) => {
+  return String(html || '').split(/<(?:div|article) class="article article--result"/).slice(1).map((r) => {
     const a = r.match(/<a[^>]*href="([^"]*\/JobDetail\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/i);
     const luogo = htmlInTesto((r.match(/subtitle--location"[^>]*>([\s\S]*?)<\/span>/i) || [])[1] || '').replace(/\s+/g, ' ').trim();
     return a && { titolo: htmlInTesto(a[2]).replace(/\s+/g, ' ').trim(), url: a[1].replace(/&amp;/g, '&').replace(/\?.*$/, ''), luogo };
@@ -694,14 +694,15 @@ export async function avature(az, { maxDettagli = 150 } = {}) {
       voci.push(...nuove);
       da += pagina.length;
     }
-    voci = voci.filter((v) => /\bital(?:y|ia)\b/i.test(v.luogo));
+    // Deloitte (23/12) non scrive la sede nell'elenco: si guarda nella pagina dell'annuncio
+    voci = voci.filter((v) => !v.luogo || /\bital(?:y|ia)\b/i.test(v.luogo));
   } else {
     const xml = await getTesto(`${base}/SearchJobs/feed/?jobRecordsPerPage=500`);
     voci = blocchi(xml, 'item').map((it) => ({ titolo: htmlInTesto(campo(it, 'title')), url: campo(it, 'link'), data: campo(it, 'pubDate') }));
   }
   if (maxDettagli === 0) return voci.map((v) => ({ fonte: 'avature', idEsterno: v.url, titolo: v.titolo, azienda: az.nome, luogo: v.luogo || '', testo: '', url: v.url }));
   const out = [];
-  for (const v of voci.slice(0, maxDettagli)) {
+  for (const v of voci.slice(0, az.maxDettagli || maxDettagli)) {
     let testo = '';
     let luogo = '';
     let retr = null;
