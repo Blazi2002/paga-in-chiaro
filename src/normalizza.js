@@ -91,6 +91,8 @@ export const titoloEstero = (t) => !/\bital(?:y|ia)\b/i.test(String(t || '')) &&
 const RUOLO_UFFICIO = /\bpurchas|\bbuyer\b|\bprocurement\b|\bacquist|\bdemand plann|\bsupply plann/i;
 // "Site Manager (Senigallia (AN), AN, IT, 60019)" (Acea, SuccessFactors): la coda con sigla, IT e CAP è l'indirizzo, non il titolo
 export const senzaCodaIndirizzo = (t) => String(t || '').replace(/\s*\([^()]*(?:\([A-Z]{2}\))?,\s*[A-Z]{2},\s*IT(?:,\s*\d{5})?\)\s*$/, '') || t;
+// "Paralegal - Milano - Pirola Careers" (23/12): il nome del sito carriere in coda non fa parte del titolo
+export const senzaNomeDelSito = (t) => String(t || '').replace(/\s+[-–|]\s+(?:[\wÀ-ÿ&.']+ ){0,3}Careers\s*$/, '') || t;
 export function titoloDaSegnaposto(titolo, link) {
   if (titolo && !/\$\{|\{\{|translations\[/.test(titolo)) return titolo;
   const slug = decodeURIComponent((String(link || '').match(/\/job\/([^/]+)\//) || [])[1] || '');
@@ -128,7 +130,7 @@ const LUOGO_ESTERO = /\bLuogo di lavoro\s*:\s*(?:Spagna|Francia|Germania|Portoga
 const REMOTO_E_SEDE = (l) => /\(\s*(?:remote|remoto|da remoto)\s*\)/i.test(String(l || '')) && /\(\s*(?:on-?site|in sede|in presenza|hybrid|ibrido)\s*\)/i.test(String(l || ''));
 export function normalizza(grezzo) {
   // il testo può arrivare dalla cache con entità HTML non ancora decodificate
-  const g = { ...grezzo, titolo: grezzo.titolo && senzaCodaIndirizzo(titoloDaSegnaposto(entita(String(grezzo.titolo)), grezzo.url)) };
+  const g = { ...grezzo, titolo: grezzo.titolo && senzaNomeDelSito(senzaCodaIndirizzo(titoloDaSegnaposto(entita(String(grezzo.titolo)), grezzo.url))) };
   const testo = pulisciDatiPersonali(entita(String(g.testo || '')));
   if (!g.titolo || !g.url) return { scarto: 'dati mancanti' };
   if (linkGenerico(g.url)) return { scarto: 'link generico (non porta all\u2019annuncio)' };
@@ -186,6 +188,8 @@ export function normalizza(grezzo) {
   if (autonomo && !/\bral\b|retribuzione (?:annua )?lorda|stipendio (?:annuo|mensile) lordo|contratto (?:a tempo|di lavoro dipendente)/i.test(dove || '')) return { scarto: 'provvigioni o partita IVA' };
   ral = periodoPlausibile(ral);
   if (ral.da && ral.a && ral.a / ral.da > 4) return { scarto: 'cifra non plausibile' };
+  // "compresa tra € 23.00 e € 26.000" (Gruppo Pirola, 23/12): il minimo è scritto male. Non si indovina e il massimo da solo sarebbe una cifra esatta falsa
+  if (ral.da === ral.a && ral.da >= 1000 && new RegExp(`(?:\\btra|\\bda|\\bfrom|\\bbetween)\\s*(?:€|euro)?\\s*\\d{1,3}[.,]\\d{1,2}\\s*(?:€|euro)?\\s*(?:e|a|ed|to|and|[-–])\\s*(?:€|euro)?\\s*${String(ral.a).replace(/(\d)(?=(\d{3})+$)/g, '$1[.,’\' ]?')}\\b`, 'i').test(testo)) return { scarto: 'cifra non plausibile' };
   if (ral.periodo === 'ora' && Math.max(ral.da || 0, ral.a || 0) > 50) return { scarto: 'cifra non plausibile' };
 
   const mens = ral.mensilita || (a.ccnl?.id ? CCNL[a.ccnl.id].mensilita : 13);
