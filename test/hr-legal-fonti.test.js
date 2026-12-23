@@ -44,11 +44,11 @@ test('la RAL che arriva solo dopo lo stage non è lo stipendio del posto', () =>
   assert.equal(leggi('Junior - Audit', 'È previsto un inserimento in stage con indennità di tirocinio. In caso di assunzione come Analyst, la retribuzione sarà indicativamente di 27.900 € lordi annui.').scarto, 'senza RAL');
 });
 
-test('un minimo con uno zero di troppo non si indovina; vigilanza bancaria e SAP hanno il settore giusto', () => {
+test('un minimo con uno zero di troppo non si indovina; la vigilanza bancaria non è sorveglianza', () => {
   assert.equal(leggi('Associate - Valuation', 'La retribuzione prevista è compresa tra EUR 37.0000 e EUR 40.000 lordi annui per il grade di Associate.').scarto, 'cifra non plausibile');
   const t = 'La retribuzione prevista è compresa tra EUR 29.000 e EUR 35.000 lordi annui.';
   assert.equal(leggi('Experienced - Segnalazioni di Vigilanza', t).annuncio.area, 'Finanza e amministrazione');
-  assert.equal(leggi('Experienced - SAP Supply Chain Fashion & Retail', t).annuncio.area, 'Tech e IT');
+  assert.equal(leggi('Addetto alla vigilanza', t).annuncio.area, 'Pulizie e servizi');
 });
 
 test('Avature: elenco senza sede (Deloitte) e con <article>', async () => {

@@ -68,7 +68,6 @@ export const SETTORI = [
   ['Assistenza clienti', /customer (?:service|care|support|experience|success)|assistenza clienti|servizio clienti|call ?center|contact ?center|operator[ei] telefonic|inbound|back ?office clienti/i],
   ['HR, legale e uffici', /compensation (?:&|and) benefits|development (?:&|and) compensation|talent development|learning (?:&|and) development|people development|\blegal\b|\blegale\b|avvocat|giurist|counsel\b|paralegal|\btraining (?:coordinator|specialist|manager)|personnel admin/i],
   ['Finanza e amministrazione', /segnalazion\w+ di vigilanza|vigilanza (?:bancaria|prudenziale)/i],
-  ['Tech e IT', /\bSAP\b/],
   // palestra e piscina: non sono formazione aziendale né ufficio (Rocco Forte, 23/12)
   ['Ristorazione e turismo', /bagnin[oaie]\b/i],
   ['Altro', /fitness (?:trainer|coach|instructor)|personal trainer|istruttor[ei] (?:di )?(?:fitness|nuoto|palestra)/i],
