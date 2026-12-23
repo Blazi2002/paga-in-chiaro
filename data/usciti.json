@@ -1,95 +1,90 @@
 {
  "data": "2026-12-23",
- "prima": 2737,
- "ora": 2974,
- "nuovi": 487,
- "usciti": 250,
+ "prima": 2974,
+ "ora": 3610,
+ "nuovi": 688,
+ "usciti": 52,
  "perCausa": {
-  "non più alla fonte (scaduto o chiuso dall'azienda)": 100,
-  "tetto alle agenzie": 77,
-  "stesso posto già pubblicato in un'altra lingua": 47,
-  "doppione di un annuncio da una fonte migliore": 12,
-  "sospeso dal controllo delle cifre": 9,
-  "scartato: cifra non plausibile": 2,
-  "scartato: provvigioni o partita IVA": 1,
-  "link chiuso": 1,
+  "non più alla fonte (scaduto o chiuso dall'azienda)": 41,
+  "tetto alle agenzie": 6,
+  "doppione di un annuncio da una fonte migliore": 4,
   "scartato: senza RAL": 1
  },
  "principaliPerFonte": [
   {
-   "causa": "tetto alle agenzie",
-   "fonte": "Synergie",
-   "n": 65
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "Intesa Sanpaolo",
+   "n": 6
   },
   {
-   "causa": "stesso posto già pubblicato in un'altra lingua",
-   "fonte": "CNH",
-   "n": 43
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "IMA",
+   "n": 5
+  },
+  {
+   "causa": "tetto alle agenzie",
+   "fonte": "Synergie",
+   "n": 5
   },
   {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
    "fonte": "OVS",
-   "n": 21
+   "n": 4
   },
   {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "CNH",
-   "n": 11
+   "fonte": "EY",
+   "n": 4
   },
   {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "McDonald's Italia",
-   "n": 10
-  },
-  {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Ali Professional",
-   "n": 7
-  },
-  {
-   "causa": "tetto alle agenzie",
-   "fonte": "Ali Professional",
-   "n": 5
-  },
-  {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Amazon",
-   "n": 5
-  },
-  {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "IMA",
-   "n": 5
+   "fonte": "Synergie",
+   "n": 4
   },
   {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
    "fonte": "Aldi Italia",
-   "n": 5
-  },
-  {
-   "causa": "stesso posto già pubblicato in un'altra lingua",
-   "fonte": "IMA",
-   "n": 4
+   "n": 3
   },
   {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Humanitas",
-   "n": 4
-  },
-  {
-   "causa": "sospeso dal controllo delle cifre",
-   "fonte": "Humanitas",
-   "n": 4
-  },
-  {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Cigierre",
-   "n": 4
+   "fonte": "Pirelli",
+   "n": 2
   },
   {
    "causa": "doppione di un annuncio da una fonte migliore",
-   "fonte": "CNH",
-   "n": 3
+   "fonte": "IMA",
+   "n": 2
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "Barilla",
+   "n": 2
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "Esselunga",
+   "n": 2
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "EssilorLuxottica",
+   "n": 2
+  },
+  {
+   "causa": "doppione di un annuncio da una fonte migliore",
+   "fonte": "Finiper",
+   "n": 1
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "Webuild",
+   "n": 1
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "Chiesi",
+   "n": 1
   }
  ]
 }

@@ -22,5 +22,14 @@
   "modalita": 0,
   "contratto": 0.0044,
   "orario": 0
+ },
+ {
+  "data": "2026-12-23",
+  "cifre": 0.009,
+  "settori": 0.0333,
+  "luoghi": 0.0333,
+  "modalita": 0,
+  "contratto": 0,
+  "orario": 0
  }
 ]
