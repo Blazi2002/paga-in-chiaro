@@ -1,0 +1,690 @@
+{
+ "nota": "Sud, isole e studi legali (Christian, 23/12 14:38, punto 6: conta il tipo). Esplorazione: robots, pagine carriere, condizioni. Non accende niente.",
+ "sud1": [
+  {
+   "nome": "Studio Legale Metta",
+   "partenza": [
+    "https://www.studiolegalemetta.com/it/il-gruppo/lavora-con-noi/",
+    "https://www.studiolegalemetta.com/"
+   ]
+  },
+  {
+   "nome": "Dr. Schär",
+   "partenza": [
+    "https://www.drschaer.com/",
+    "https://www.drschaer.com/it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "Otis Italia",
+   "partenza": [
+    "https://www.otis.com/it/it/",
+    "https://www.otis.com/it/it/our-company/careers"
+   ]
+  },
+  {
+   "nome": "InPost Italia",
+   "partenza": [
+    "https://inpost.it/",
+    "https://inpost.it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "Whitelab",
+   "partenza": [
+    "https://www.whitelab.it/"
+   ]
+  },
+  {
+   "nome": "Senex",
+   "partenza": [
+    "https://senexpert.com/"
+   ]
+  },
+  {
+   "nome": "Technode",
+   "partenza": [
+    "https://www.technode.it/"
+   ]
+  },
+  {
+   "nome": "Agriverse",
+   "partenza": [
+    "https://www.agriverse.com/"
+   ]
+  },
+  {
+   "nome": "Marshmallow Games",
+   "partenza": [
+    "https://www.marshmallow-games.com/"
+   ]
+  },
+  {
+   "nome": "Planetek Italia",
+   "partenza": [
+    "https://www.planetek.it/",
+    "https://www.planetek.it/lavora_con_noi"
+   ]
+  },
+  {
+   "nome": "Ubroker",
+   "partenza": [
+    "https://ubroker.it/",
+    "https://ubroker.it/chi-siamo/careers/"
+   ]
+  },
+  {
+   "nome": "Guber Banca",
+   "partenza": [
+    "https://www.guber.it/",
+    "https://www.guber.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "MCA Italia",
+   "partenza": [
+    "https://www.mca-group.com/it/"
+   ]
+  },
+  {
+   "nome": "Banca Profilo",
+   "partenza": [
+    "https://www.bancaprofilo.it/",
+    "https://www.bancaprofilo.it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "juwi Italia",
+   "partenza": [
+    "https://career.juwi.com/",
+    "https://www.juwi.it/"
+   ]
+  },
+  {
+   "nome": "Consorzio Blu",
+   "partenza": [
+    "https://www.consorzioblu.it/",
+    "https://www.consorzioblu.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "SOL Group",
+   "partenza": [
+    "https://www.solgroup.com/it/",
+    "https://www.solgroup.com/it/careers"
+   ]
+  },
+  {
+   "nome": "Osborne Clarke Italia",
+   "partenza": [
+    "https://www.osborneclarke.com/",
+    "https://careers.osborneclarke.com/"
+   ]
+  },
+  {
+   "nome": "Rödl Italia",
+   "partenza": [
+    "https://www.roedl.it/",
+    "https://www.roedl.it/it/carriera"
+   ]
+  },
+  {
+   "nome": "Portolano Cavallo",
+   "partenza": [
+    "https://portolano.it/",
+    "https://portolano.it/careers"
+   ]
+  },
+  {
+   "nome": "Bird & Bird Italia",
+   "partenza": [
+    "https://www.twobirds.com/it",
+    "https://www.twobirds.com/it/careers"
+   ]
+  },
+  {
+   "nome": "Skydental",
+   "partenza": [
+    "https://www.skydental.it/"
+   ]
+  },
+  {
+   "nome": "Fresenius Medical Care Italia",
+   "partenza": [
+    "https://www.freseniusmedicalcare.com/it-it/",
+    "https://www.freseniusmedicalcare.com/it-it/carriere"
+   ]
+  },
+  {
+   "nome": "Permasteelisa",
+   "partenza": [
+    "https://www.permasteelisagroup.com/",
+    "https://www.permasteelisagroup.com/careers"
+   ]
+  },
+  {
+   "nome": "Sirti",
+   "partenza": [
+    "https://www.sirti.it/",
+    "https://www.sirti.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Sielte",
+   "partenza": [
+    "https://www.sielte.it/",
+    "https://www.sielte.it/lavora-con-noi/"
+   ]
+  }
+ ],
+ "sud2": [
+  {
+   "nome": "NetCom Group",
+   "partenza": [
+    "https://www.netcomgroup.eu/",
+    "https://www.netcomgroup.eu/careers/"
+   ]
+  },
+  {
+   "nome": "Kiton",
+   "partenza": [
+    "https://www.kiton.com/"
+   ]
+  },
+  {
+   "nome": "Adler Group",
+   "partenza": [
+    "https://www.adlergroup.it/",
+    "https://www.adlergroup.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Laminazione Sottile",
+   "partenza": [
+    "https://www.laminazionesottile.com/",
+    "https://www.laminazionesottile.com/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Natuzzi",
+   "partenza": [
+    "https://www.natuzzigroup.com/",
+    "https://www.natuzzigroup.com/it-IT/lavora-con-noi.html"
+   ]
+  },
+  {
+   "nome": "Casillo Group",
+   "partenza": [
+    "https://casillogroup.it/",
+    "https://casillogroup.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Divella",
+   "partenza": [
+    "https://www.divella.it/"
+   ]
+  },
+  {
+   "nome": "Lasim",
+   "partenza": [
+    "https://www.lasim.it/"
+   ]
+  },
+  {
+   "nome": "IREM",
+   "partenza": [
+    "https://www.irem.it/",
+    "https://www.irem.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Sibeg",
+   "partenza": [
+    "https://www.sibeg.it/",
+    "https://www.sibeg.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "ISAB",
+   "partenza": [
+    "https://www.isab.com/",
+    "https://www.isab.com/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "Invitalia",
+   "partenza": [
+    "https://www.invitalia.it/",
+    "https://www.invitalia.it/chi-siamo/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "Acquedotto Pugliese",
+   "partenza": [
+    "https://www.aqp.it/",
+    "https://www.aqp.it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "AMAP Palermo",
+   "partenza": [
+    "https://www.amapspa.it/"
+   ]
+  },
+  {
+   "nome": "Abbanoa",
+   "partenza": [
+    "https://www.abbanoa.it/",
+    "https://www.abbanoa.it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "Tiscali",
+   "partenza": [
+    "https://www.tiscali.com/",
+    "https://www.tessellis.it/"
+   ]
+  },
+  {
+   "nome": "MERMEC",
+   "partenza": [
+    "https://www.mermecgroup.com/",
+    "https://www.mermecgroup.com/careers/"
+   ]
+  },
+  {
+   "nome": "Angel Holding",
+   "partenza": [
+    "https://www.angelcompany.com/",
+    "https://www.angelcompany.com/careers/"
+   ]
+  },
+  {
+   "nome": "Magna PT Modugno",
+   "partenza": [
+    "https://www.magna.com/careers"
+   ]
+  },
+  {
+   "nome": "Graded",
+   "partenza": [
+    "https://www.graded.it/",
+    "https://www.graded.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Seda International",
+   "partenza": [
+    "https://www.sedagroup.com/",
+    "https://www.sedagroup.com/careers/"
+   ]
+  },
+  {
+   "nome": "La Doria",
+   "partenza": [
+    "https://www.gruppoladoria.it/",
+    "https://www.gruppoladoria.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Links Management",
+   "partenza": [
+    "https://www.linksmt.it/",
+    "https://www.linksmt.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Macnil",
+   "partenza": [
+    "https://www.macnil.it/",
+    "https://www.macnil.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Auriga",
+   "partenza": [
+    "https://www.aurigaspa.com/",
+    "https://www.aurigaspa.com/it/careers/"
+   ]
+  },
+  {
+   "nome": "Kineo",
+   "partenza": [
+    "https://www.sudsistemi.it/",
+    "https://www.sudsistemi.it/lavora-con-noi/"
+   ]
+  }
+ ],
+ "sud3": [
+  {
+   "nome": "Xenia Hospitality",
+   "partenza": [
+    "https://www.xeniahs.com/",
+    "https://www.xeniahs.com/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Sud Sistemi Informatici",
+   "partenza": [
+    "https://www.ssi.it/"
+   ]
+  },
+  {
+   "nome": "EHT Catania",
+   "partenza": [
+    "https://www.eht.eu/",
+    "https://www.eht.eu/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Park Smart",
+   "partenza": [
+    "https://www.parksmart.it/"
+   ]
+  },
+  {
+   "nome": "Edisonweb",
+   "partenza": [
+    "https://www.edisonweb.com/"
+   ]
+  },
+  {
+   "nome": "Free Mind Foundry",
+   "partenza": [
+    "https://www.freemindfoundry.it/"
+   ]
+  },
+  {
+   "nome": "Netith",
+   "partenza": [
+    "https://www.netith.it/",
+    "https://www.netith.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Entaksi",
+   "partenza": [
+    "https://www.entaksi.eu/"
+   ]
+  },
+  {
+   "nome": "Nurideas",
+   "partenza": [
+    "https://www.nurideas.it/"
+   ]
+  },
+  {
+   "nome": "Sardegna IT",
+   "partenza": [
+    "https://www.sardegnait.it/"
+   ]
+  },
+  {
+   "nome": "Caronte e Tourist",
+   "partenza": [
+    "https://www.carontetourist.it/",
+    "https://carontetourist.it/it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "EPM Napoli",
+   "partenza": [
+    "https://www.epmservizi.it/"
+   ]
+  },
+  {
+   "nome": "Protom",
+   "partenza": [
+    "https://www.protom.com/",
+    "https://www.protom.com/careers/"
+   ]
+  },
+  {
+   "nome": "Healthware",
+   "partenza": [
+    "https://www.healthwaregroup.com/"
+   ]
+  },
+  {
+   "nome": "Buzzoole",
+   "partenza": [
+    "https://buzzoole.com/"
+   ]
+  },
+  {
+   "nome": "Digitalcom Salerno",
+   "partenza": [
+    "https://www.dcgroupitalia.com/"
+   ]
+  },
+  {
+   "nome": "Arti Grafiche Boccia",
+   "partenza": [
+    "https://www.artigraficheboccia.com/"
+   ]
+  },
+  {
+   "nome": "Sideralba",
+   "partenza": [
+    "https://www.sideralba.it/",
+    "https://www.sideralba.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Sorgenia Sud",
+   "partenza": [
+    "https://www.sorgenia.it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "Cantiere Navale Vittoria",
+   "partenza": [
+    "https://www.vittoria.biz/"
+   ]
+  },
+  {
+   "nome": "Intergroup",
+   "partenza": [
+    "https://www.intergroup.it/"
+   ]
+  },
+  {
+   "nome": "Temi Napoli",
+   "partenza": [
+    "https://www.temispa.it/"
+   ]
+  },
+  {
+   "nome": "Capri Holding Fashion",
+   "partenza": [
+    "https://www.capri-group.it/",
+    "https://www.capri-group.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Harmont & Blaine",
+   "partenza": [
+    "https://www.harmontblaine.com/",
+    "https://www.harmontblaine.com/it_it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "Carpisa Yamamay",
+   "partenza": [
+    "https://www.pianofortegroup.com/",
+    "https://www.pianofortegroup.com/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Fosan",
+   "partenza": [
+    "https://www.fosan.it/"
+   ]
+  }
+ ],
+ "sud4": [
+  {
+   "nome": "Callipo",
+   "partenza": [
+    "https://www.callipo.com/",
+    "https://www.callipogroup.com/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Entopan",
+   "partenza": [
+    "https://entopan.com/",
+    "https://entopan.com/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Altrama",
+   "partenza": [
+    "https://www.altrama.com/"
+   ]
+  },
+  {
+   "nome": "Relatech",
+   "partenza": [
+    "https://www.relatech.com/",
+    "https://www.relatech.com/careers/"
+   ]
+  },
+  {
+   "nome": "Coop Alleanza Puglia",
+   "partenza": [
+    "https://www.masterfood.it/"
+   ]
+  },
+  {
+   "nome": "Farmalabor",
+   "partenza": [
+    "https://www.farmalabor.it/",
+    "https://www.farmalabor.it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "Masmec",
+   "partenza": [
+    "https://www.masmec.com/",
+    "https://www.masmec.com/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Isotta Fraschini Motori",
+   "partenza": [
+    "https://www.isottafraschini.it/"
+   ]
+  },
+  {
+   "nome": "Tecnomec Engineering",
+   "partenza": [
+    "https://www.mermecengineering.com/"
+   ]
+  },
+  {
+   "nome": "Mv Line",
+   "partenza": [
+    "https://www.mvline.it/",
+    "https://www.mvline.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Sanofi Brindisi",
+   "partenza": [
+    "https://www.sanofi.it/it/carriere"
+   ]
+  },
+  {
+   "nome": "Cooperativa Auxilium",
+   "partenza": [
+    "https://www.coopauxilium.it/",
+    "https://www.coopauxilium.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Universo Salute",
+   "partenza": [
+    "https://www.universosalute.it/",
+    "https://www.universosalute.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "GVM Puglia",
+   "partenza": [
+    "https://www.gvmnet.it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "Neuromed",
+   "partenza": [
+    "https://www.neuromed.it/",
+    "https://www.neuromed.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "ISMETT",
+   "partenza": [
+    "https://www.ismett.edu/",
+    "https://www.ismett.edu/it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Fondazione Giglio",
+   "partenza": [
+    "https://www.fondazionegiglio.it/",
+    "https://www.fondazionegiglio.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Mater Olbia",
+   "partenza": [
+    "https://www.materolbia.com/",
+    "https://www.materolbia.com/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "CIRA",
+   "partenza": [
+    "https://www.cira.it/",
+    "https://www.cira.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Fondazione Bruno Kessler",
+   "partenza": [
+    "https://www.fbk.eu/",
+    "https://jobs.fbk.eu/"
+   ]
+  },
+  {
+   "nome": "CMCC",
+   "partenza": [
+    "https://www.cmcc.it/",
+    "https://www.cmcc.it/jobs"
+   ]
+  },
+  {
+   "nome": "IIT",
+   "partenza": [
+    "https://www.iit.it/",
+    "https://www.iit.it/it/careers"
+   ]
+  },
+  {
+   "nome": "Fondazione Telethon TIGEM",
+   "partenza": [
+    "https://www.tigem.it/",
+    "https://www.tigem.it/careers"
+   ]
+  },
+  {
+   "nome": "Biogem",
+   "partenza": [
+    "https://www.biogem.it/",
+    "https://www.biogem.it/lavora-con-noi/"
+   ]
+  }
+ ]
+}
