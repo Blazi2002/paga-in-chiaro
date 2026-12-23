@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { settoreForzato } from '../src/settori.js';
 import { scegliLuogo, sediDichiarate } from '../src/geo.js';
-import { trovaContratto } from '../src/extract.js';
+import { trovaContratto, trovaModalita } from '../src/extract.js';
 import { normalizza } from '../src/normalizza.js';
 import { daPaginaAnnuncio } from '../scripts/fonti.mjs';
 
@@ -52,4 +52,8 @@ test('contratto: l’apprendistato scritto nel testo vale più del campo "tempo 
   assert.equal(trovaContratto('Contratto: apprendistato, 36 mesi.', { campo }), 'Apprendistato'); assert.equal(trovaContratto('Contratto: Contratto di apprendistato o indeterminato.', { campo }), null);
   assert.equal(trovaContratto('Contratto: apprendistato o stage curriculare', { campo }), null); assert.equal(trovaContratto('Contratto: indeterminato', { campo }), 'Indeterminato');
   assert.equal(settoreForzato('Junior Accise'), 'Finanza e amministrazione'); assert.equal(settoreForzato('Infrastructure & System Senior Engineer'), 'Tech e IT'); assert.equal(settoreForzato('Senior System Engineer - Impianti'), null);
+});
+test('modalità: una percentuale o qualche giorno da remoto è ibrido, non "da remoto" (CRIF)', () => {
+  for (const t of ['The workplace is located in Bologna, with 40% remote working.', 'up to 60% remote work', '40% di lavoro da remoto', 'remote working 2 days a week']) assert.equal(trovaModalita(t), 'Ibrido', t);
+  for (const t of ['Bologna with 100% remote working', 'lavoro full remote']) assert.equal(trovaModalita(t), 'Da remoto', t);
 });

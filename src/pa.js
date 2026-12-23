@@ -398,7 +398,7 @@ export function annuncioDaBando(b, oggi) {
   const base = daBando && voceDiTabella(daBando.da, orario.quota || 1);
   if (daBando && base && (daBando.a === daBando.da || daBando.a === null)) daBando.a = null;
   if (!daBando && !t) return no(piena && !orario.quota ? 'part-time senza ore' : a && !certo ? 'contratto non certo' : 'senza cifra');
-  const ruolo = ruoloDelBando(b.titolo, b.descrizione, a?.area)?.replace(/^(Funzionario|Istruttore|Collaboratore|Assistente|Operatore) (tecnic|amministrativ|informatic)i\b/, '$1 $2o'); if (!ruolo) return no('ruolo');
+  const ruolo = ruoloDelBando(b.titolo, b.descrizione, a?.area)?.replace(/^(Funzionario|Istruttore|Collaboratore|Assistente|Operatore) (tecnic|amministrativ|informatic)i\b/, '$1 $2o').replace(/^Funzionari (?=amministrativo|tecnico|informatico|contabile\b)/, 'Funzionario '); if (!ruolo) return no('ruolo');
   const l = luogoDelBando(ente, b.titolo, c['Area geografica'], b.descrizione); if (!l) return no('luogo');
   // si mostra sempre la data scritta, anche lontana (31/12/2040); solo un anno impossibile (2926) diventa "scadenza da bando" (22/12, 15:54).
   // Nelle graduatorie aperte per anni il numero dei posti è indicativo e non si mostra

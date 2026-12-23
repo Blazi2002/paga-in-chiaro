@@ -67,6 +67,8 @@ export function trovaModalita(testo, extra = {}, opz = {}) {
   if (voce && !REMOTO_ESPLICITO.test(t)) return voce[1] === 'no' ? 'In sede' : 'Ibrido';
   // "Please note this role is based in-office in Milan" con il campo dell'ATS su "remote" (Dandy, 22/12): vince la frase su quel posto
   if (/\bth(?:is|e) (?:role|position|job) is (?:fully |100% )?(?:based )?(?:in[- ]office|on[- ]?site)\b/.test(t) && !/\bhybrid\b/.test(t)) return 'In sede';
+  // "with 40% remote working", "60% di lavoro da remoto", "remote working 2 days a week": una parte, non tutto (CRIF, 23/12)
+  if (/(?<![\d.,])(?:[1-9]\d|[5-9])\s*%\s*(?:di |of |in )?(?:lavoro (?:da|in) remoto|da remoto|remoto|remote|smart|lavoro agile)\b|\b(?:remote work(?:ing)?|lavoro da remoto|da remoto)\s*(?:\(|:|per |for |fino a |up to )?\s*[1-4]\s*(?:days?|giorn[oi])\b/.test(t)) return 'Ibrido';
   if (IBRIDO_FORTE.test(t)) return 'Ibrido';
   // la fonte elenca sia "Italy (remote)" sia "Milan (on-site)" (Axelera AI, 22/12): si può fare in tutti e due i modi, non è tutto da casa
   if (extra.remotoESede && !opz.sedeFisica) return 'Ibrido';
