@@ -110,7 +110,7 @@ const BASE_DOPO = /^\s*(?:€|eur\b|euro)?\s*(?:\)|,)?\s*(?:lord[ia]|gross|annu[
 // Resta sospeso tutto ciò che comprende il variabile o si contraddice.
 const VAR = String.raw`(?:variabil|variable|bonus|provvig|commission|mbo\b|incentiv|premi(?:o|ante)|\bprime\b|\bboni\b)`;
 // parola da paga fissa attaccata alla cifra
-const FISSO_SUBITO = /(?:\bral\b|r\.a\.l\.?|\bfiss[oa]\b|\bbase\b|\bbase salary(?: range)?|retribuzione (?:annua lorda|lorda annua|annuale lorda)|(?:annual gross|gross annual|gross) salary)\s*(?:\(ral\)|(?:indicativa|iniziale|base|annua|lorda|range|intervallo|minim[ao])\s*)*\s*(?:is|è|:|di|da|tra|fra|compres[ao] tra|between|from|starting from|a partire da|\s)*\s*(?:€|eur\b|euro\b|i\b)?\s*$/i;
+const FISSO_SUBITO = /(?:\bral\b|r\.a\.l\.?|\bfiss[oa]\b|\bfixed\b\s*\(?|\bbase\b|\bbase salary(?: range)?|retribuzione (?:annua lorda|lorda annua|annuale lorda)|(?:annual gross|gross annual|gross) salary)\s*(?:\(ral\)|(?:indicativa|iniziale|base|annua|lorda|range|intervallo|minim[ao])\s*)*\s*(?:is|è|:|di|da|tra|fra|compres[ao] tra|between|from|starting from|a partire da|\s)*\s*(?:€|eur\b|euro\b|i\b)?\s*$/i;
 // "+ provvigioni", "oltre a componente variabile", "plus tout bonus", "zuzüglich eines Bonus" subito dopo la cifra
 const PIU_VARIABILE = new RegExp(String.raw`^\s*(?:(?:€|eur|euro|k|lord[ie]|annu[aei]|gross|all'anno|per year|ral)\b\s*|€\s*|\s)*,?\s*(?:commisurat[oa][^,+.;]{0,45}?)?(?:\+|\bpi[uù]\b|\bplus\b|\boltre a(?:d|l|lla|lle|i|gli)?\b|\ben plus\b|\bzuz[uü]glich\b|\bzzgl\b\.?|\bin addition to\b|\bcon (?:un )?sistema premiante\b|\be una parte\b)[^.;\n]{0,45}?${VAR}`, 'i');
 const ESCLUSO_PRIMA = new RegExp(String.raw`(?:exclusive of|excluding|esclus[oaie])\b[^.;\n]{0,90}${VAR}[^.;\n]{0,70}$`, 'i');

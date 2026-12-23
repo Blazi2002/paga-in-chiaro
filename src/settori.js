@@ -3,6 +3,9 @@
 import { forzaUffici } from './uffici.js';
 
 export const SETTORI = [
+  // Bolton, 23/12: contabilità dei costi informatici e investimenti sugli impianti
+  ['Finanza e amministrazione', /\bIT accounting\b/i],
+  ['Ingegneria e R&D', /\bproduction development (?:specialist|engineer|manager)\b/i],
   // Regole precise prima di tutto (verifica indipendente del 19/12: 1 annuncio su 5 era nel settore sbagliato,
   // soprattutto ruoli d'ufficio finiti in Negozi per la parola "Retail" e titoli in francese o spagnolo).
   // controllo dei settori del 20/12 (100 annunci nuovi): altri titoli d'ufficio e tecnici finiti nel posto sbagliato

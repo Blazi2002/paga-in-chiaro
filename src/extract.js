@@ -61,6 +61,10 @@ export function trovaModalita(testo, extra = {}, opz = {}) {
   // "is not a fully remote position" (D-Orbit, 22/12): idem in inglese
   if (/\bnon\b[^.\n]{0,80}(?:100\s*%|full|totalmente)[\s-]*(?:da )?remot[eo]|\bnot (?:a |an )?(?:100\s*%|fully|full|entirely|completely)[\s-]*remote\b/.test(t)) return /remot|ibrid|hybrid|smart[\s-]?working/.test(t) ? 'Ibrido' : 'In sede';
   if (NIENTE_REMOTO.test(t)) return 'In sede';
+  // voce con risposta: "Possibility of Remote Working: Yes, flexible smart working policy", "Remote working: Yes" (Bolton, 23/12): qualche giorno
+  // da casa, non tutto; vale anche per un ruolo di stabilimento
+  const voce = String(testo || '').toLowerCase().match(/(?:possibility of |possibilit[aà] di )?(?:remote work(?:ing)?|smart working|lavoro da remoto)\s*:\s*(yes|s[iì](?![a-z])|no(?![a-z])|standard business hours with remote)/);
+  if (voce && !REMOTO_ESPLICITO.test(t)) return voce[1] === 'no' ? 'In sede' : 'Ibrido';
   // "Please note this role is based in-office in Milan" con il campo dell'ATS su "remote" (Dandy, 22/12): vince la frase su quel posto
   if (/\bth(?:is|e) (?:role|position|job) is (?:fully |100% )?(?:based )?(?:in[- ]office|on[- ]?site)\b/.test(t) && !/\bhybrid\b/.test(t)) return 'In sede';
   if (IBRIDO_FORTE.test(t)) return 'Ibrido';
@@ -137,7 +141,7 @@ export function eStage(titolo, testo, ral = {}, { partTime = false, contesto = '
 // ("Tipologia contrattuale: …"); testo. Vale il contratto offerto all'inizio: "a tempo determinato di 6 mesi, con prospettiva
 // di inserimento a tempo indeterminato" è Determinato (Aldi, 62 annunci sbagliati fino al 21/12).
 const FUTURO = /(?:prospettiv|finalizzat|possibilit|scop[oi]|obiettiv|opportunit|eventual|successiv|trasform|stabilizzazion|conferma|consolidament|passaggio|volt[oa] |mirat)(?:(?!\bdeterminato)[^.;\n]){0,90}?\bindeterminato/g;
-const DET = /(?:tempo|contratto|lavoro) determinato|determinato (?:intermittente|di \d|\(?\d)|\bfixed[- ]term|\bseasonal (?:contract|position|employment)|\btemporary (?:worker|contract|position|employment)|job type\W{0,4}temporary|\bsomministrazione\b|(?:contratto|incaric\w+|inseriment\w+|assunzion\w+|lavoro|rapporto|figur\w+) stagional|\bstagionale (?:da|dal)\b|sostituzione (?:di |per )?maternit|\b(?:extra|lavoro) (?:e )?(?:di )?surroga\b/;
+const DET = /(?:tempo|contratto|lavoro) determinato|determinato (?:intermittente|di \d|\(?\d)|\bfixed[- ]term|\bseasonal (?:contract|position|employment)|\btemporary (?:worker|contract|position|employment)|(?:job|contract) type\W{0,4}temporary|\bsomministrazione\b|(?:contratto|incaric\w+|inseriment\w+|assunzion\w+|lavoro|rapporto|figur\w+) stagional|\bstagionale (?:da|dal)\b|sostituzione (?:di |per )?maternit|\b(?:extra|lavoro) (?:e )?(?:di )?surroga\b/;
 const IND = /(?:tempo|contratto) indeterminato|\bpermanent (?:contract|position|role|employment|basis|job|full)|on a permanent|full[-_ ]?time,?[-_ /]{0,3}permanent|permanent\W{0,3}full[- ]time|\bcontract(?: type)?\W{1,4}permanent|\bjob type\W{0,6}permanent|\bpermanent opportunity|staff leasing/;
 // la partita IVA dell'azienda in fondo alla pagina non è un contratto: serve una parola che la leghi al lavoro offerto
 const PIVA = /(?:\b(?:in|con|titolar\w+ di|possesso di|apertura (?:di |della )?|apri\w* (?:la )?|regime|collaborazion\w*(?: in| con| a)?|contratto(?: in| con| a|:)?|oppure|o|anche)\s+(?:partita iva|p\.?\s?iva\b))|\bfreelance|\bprefer b2b\b|\bb2b contract/;

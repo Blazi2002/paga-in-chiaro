@@ -569,7 +569,7 @@ export async function inrecruiting(az, { maxDettagli = 250 } = {}) {
   let link = [];
   for (const elenco of elenchi) {
     const host = suoi ? '[a-z0-9-]+\\.intervieweb\\.it' : new URL(elenco).host.replace(/\./g, '\\.');
-    const prefisso = az.elenco ? '' : `${az.slug}/`;
+    const prefisso = az.elenco || (suoi && !az.slug) ? '' : `${az.slug}/`;
     const html = (await getTesto(elenco)).replace(/\\\//g, '/');
     const suoiLink = (h) => h.match(new RegExp(`https://${host}/${prefisso}jobs/[^"'\\s<>\\\\]+`, 'gi')) || [];
     link.push(...suoiLink(html));
@@ -592,6 +592,38 @@ export async function inrecruiting(az, { maxDettagli = 250 } = {}) {
     await pausa(300);
   }
   return out;
+}
+
+// Allibo (23/12): il sito dell'azienda mostra le posizioni con un riquadro pubblico (data-allibo="…/Widget/connector.aspx?…") che risponde
+// in JSON; joblink.allibo.com/robots.txt permette tutto. az.connettori: gli indirizzi scritti nella pagina dell'azienda. Un "in manutenzione"
+// della piattaforma è un errore, non un elenco vuoto: altrimenti in una notte sparirebbero tutti gli annunci.
+export async function allibo(az, { maxDettagli = 250 } = {}) {
+  if (delGruppoEscluso(az.nome, ...(az.connettori || []))) return [];
+  const voci = new Map();
+  for (const url of az.connettori) {
+    const j = await getJson(url);
+    if (j?.ReturnCode !== 0) throw new Error(`Allibo: ${String(j?.ReturnMessage || 'risposta senza elenco').slice(0, 80)}`);
+    for (const v of j.Content?.WidgetData?.AdsList || []) {
+      const id = String(v.DetailLink || '').match(/^https:\/\/joblink\.allibo\.com\/ats\d+\/job-offer\.aspx\?DM=\d+&ID=\d+/)?.[0];
+      if (id && !/candidatura spontanea/i.test(v.Title) && !voci.has(id)) voci.set(id, v);
+    }
+  }
+  const out = [];
+  for (const [id, v] of primi([...voci], maxDettagli, az.nome)) {
+    const posti = (v.ListPlaces || []).map((p) => (p.CountryCode && p.CountryCode !== 'IT' ? `${p.PlaceName || ''}, ${p.CountryName}` : [p.PlaceName, p.ProvinceCode && `(${p.ProvinceCode})`].filter(Boolean).join(' ')).trim());
+    try {
+      const testo = testoAllibo(await getTesto(`${id}&LN=IT`));
+      if (testo) out.push({ fonte: 'allibo', idEsterno: id.replace(/^.*\?/, ''), titolo: htmlInTesto(v.Title), azienda: az.nome, luogo: posti.length ? `${posti.join(' | ')}${(v.ListPlaces || []).every((p) => p.CountryCode === 'IT') ? ', Italia' : ''}` : 'Italia', url: `${id}&LN=IT`, testo });
+    } catch { /* annuncio non leggibile: lo saltiamo */ }
+    await pausa(300);
+  }
+  return out;
+}
+// Il testo sta tra il titolo della pagina e "Segnala ad un amico"; sotto ci sono gli altri annunci dell'azienda, con altre città
+export function testoAllibo(html) {
+  const h = String(html || '').replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<input\b[^>]*>/gi, '');
+  const i = h.search(/<\/h1>/i); if (i < 0) return '';
+  return htmlInTesto(h.slice(i + 5).split(/<div class="social-box|Segnala ad un amico|Altre posizioni aperte/i)[0]).trim();
 }
 
 // Pagina di un annuncio Intervieweb: dati strutturati JobPosting se ci sono, altrimenti i campi della pagina
@@ -1203,4 +1235,4 @@ export async function jibe(az) {
   return out;
 }
 
-export const LETTORI = { jibe, capgemini, sitemap, greenhouse, lever, ashby, workable, recruitee, smartrecruiters, teamtailor, personio, breezy, inrecruiting, oracle, successfactors, avature, amazon };
+export const LETTORI = { jibe, capgemini, sitemap, greenhouse, lever, ashby, workable, recruitee, smartrecruiters, teamtailor, personio, breezy, inrecruiting, allibo, oracle, successfactors, avature, amazon };

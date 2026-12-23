@@ -1007,5 +1007,61 @@
    "filtro": "iongroup\\.com/jobs/[^/]*italy[^/]*/$",
    "soloItalia": true
   }
+ ],
+ "letture2": [
+  {
+   "lettore": "sitemap",
+   "nome": "Stantup",
+   "fonte": "diretto",
+   "sitemaps": [],
+   "filtro": "stantup\\.it/posizioni-aperte/[^/]+/$",
+   "elenchi": [
+    "https://www.stantup.it/posizioni-aperte/"
+   ]
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Andplus",
+   "fonte": "diretto",
+   "sitemaps": [],
+   "filtro": "andplus\\.it/careers/[^/]+$",
+   "elenchi": [
+    "https://www.andplus.it/careers"
+   ]
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "ION Group",
+   "fonte": "diretto",
+   "sitemaps": [
+    "https://iongroup.com/job-sitemap2.xml"
+   ],
+   "filtro": "iongroup\\.com/jobs/[^/]*-italy-[^/]*/$"
+  },
+  {
+   "lettore": "inrecruiting",
+   "nome": "Moltiply",
+   "elenchi": [
+    "https://www.moltiplygroup.com/it/join-us"
+   ]
+  },
+  {
+   "lettore": "allibo",
+   "nome": "Kineton",
+   "connettori": [
+    "https://joblink.allibo.com/ats4/Widget/connector.aspx?DM=1zd28f8Jo%2BHSEwY2k4Ux37aOBq2MAiw2y8WSueIzrus%3D&SG=2&FT=1061&LN=IT",
+    "https://joblink.allibo.com/ats4/Widget/connector.aspx?DM=1zd28f8Jo%2BHSEwY2k4Ux37aOBq2MAiw2y8WSueIzrus%3D&SG=2&FT=1063&LN=IT"
+   ]
+  },
+  {
+   "lettore": "allibo",
+   "nome": "Sicuritalia",
+   "connettori": [
+    "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=PpQ9TwLsGKFEgoyDiFh3%2BFaChhvQcLLHp9s4tWjDBRI%3D&SG=2&FT=411&LN=IT",
+    "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=PpQ9TwLsGKFEgoyDiFh3%2BFaChhvQcLLHp9s4tWjDBRI%3D&SG=2&FT=413&LN=IT",
+    "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=PpQ9TwLsGKFEgoyDiFh3%2BFaChhvQcLLHp9s4tWjDBRI%3D&SG=2&FT=415&LN=IT",
+    "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=PpQ9TwLsGKFEgoyDiFh3%2BFaChhvQcLLHp9s4tWjDBRI%3D&SG=2&FT=477&LN=IT"
+   ]
+  }
  ]
 }
