@@ -983,5 +983,48 @@
    "codiceHtml": "class=\"field-entry Codice[\\s\\S]{0,120}?class=\"field-value \">([^<]*)<"
   }
  ],
- "nota_fuori": "Sirti e Whitelab: cifre tutte giuste, ma 2 errori ciascuna nel controllo (contratto e luogo; due luoghi): ferme, regole corrette. Sida Group: selezione per conto di clienti. Consorzio Blu: assistenza, non è la priorità. SACE e Invitalia: la pagina delle offerte chiede l'accesso o il sito ci blocca. nCore: in attesa della risposta di Christian sulle condizioni."
+ "nota_fuori": "Sirti e Whitelab: cifre tutte giuste, ma 2 errori ciascuna nel controllo (contratto e luogo; due luoghi): ferme, regole corrette. Sida Group: selezione per conto di clienti. Consorzio Blu: assistenza, non è la priorità. SACE e Invitalia: la pagina delle offerte chiede l'accesso o il sito ci blocca. nCore: in attesa della risposta di Christian sulle condizioni.",
+ "letture6": [
+  {
+   "lettore": "sitemap",
+   "nome": "Agenzia del Demanio",
+   "fonte": "diretto",
+   "sitemaps": [],
+   "elenchi": [
+    "https://career_agenziadeldemanio.sites.altamiraweb.com/"
+   ],
+   "filtro": "career_agenziadeldemanio\\.sites\\.altamiraweb\\.com/(?:jobs|annunci-lavoro)/[^/]+\\.htm"
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Unicoop Firenze",
+   "fonte": "diretto",
+   "sitemaps": [],
+   "elenchi": [
+    "https://unicoopfirenze.altamiraweb.com/"
+   ],
+   "filtro": "unicoopfirenze\\.altamiraweb\\.com/(?:jobs|annunci-lavoro)/[^/]+\\.htm"
+  },
+  {
+   "lettore": "teamtailor",
+   "nome": "SalesValley",
+   "slug": "salesvalley",
+   "soloItalia": true
+  },
+  {
+   "lettore": "breezy",
+   "nome": "Colnago",
+   "slug": "colnago-ernesto-e-c-srl"
+  },
+  {
+   "lettore": "inrecruiting",
+   "nome": "Orion",
+   "slug": "orion"
+  },
+  {
+   "lettore": "inrecruiting",
+   "nome": "Max Streicher",
+   "elenco": "https://streicher.intervieweb.it/it/career"
+  }
+ ]
 }
