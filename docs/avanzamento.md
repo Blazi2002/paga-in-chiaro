@@ -1,13 +1,14 @@
 # Avanzamento
 
-Aggiornato a mano da Claude il 22/12/2026, 21:15. Solo voci ancora valide: quelle superate sono state tolte (restano nella cronologia di git). Non entra nel report della sera. Le cose aperte che bloccano o aspettano Christian stanno in docs/in-sospeso.md.
+Aggiornato a mano da Claude il 23/12/2026, 10:30. Solo voci ancora valide: quelle superate sono state tolte (restano nella cronologia di git). Non entra nel report della sera. Le cose aperte che bloccano o aspettano Christian stanno in docs/in-sospeso.md.
 
 ## Con una data
 
 | Quando | Cosa |
 |---|---|
 | 23/12, 03:07 | Giro con tutte le correzioni del 22/12: settori, modalità, orario, cifre minime, tetto alle agenzie, traduzioni, annunci oltre 3 mesi |
-| 23/12 | Rheinmetall Italia (entro il 24/12), Workday alle 10:17, pagine per Google, piattaforme in blocco, prime 150 aziende "da fare", concorsi alle 17:23 |
+| 23/12 | Rheinmetall Italia (entro il 24/12), pagine per Google, piattaforme in blocco, concorsi alle 17:23 |
+| dopo il lancio | Workday: il 23/12 alle 10:26 di nuovo 429 alla prima richiesta (robots.txt di Menarini). Nessun altro tentativo fino ad allora |
 | 24/12 | Conferma delle cifre su annunci mai visti |
 | 24–30/12 | Se i concorsi sono accesi: 20 nuovi al giorno controllati alla cieca |
 | 27/12 | Velocità del sito (scadenza 5/1) |
@@ -28,6 +29,14 @@ Aggiornato a mano da Claude il 22/12/2026, 21:15. Solo voci ancora valide: quell
 - **Annunci oltre 3 mesi**: in fondo, con etichetta e filtro, solo se la pagina risulta aperta nella notte.
 - **Categorie protette**: etichetta, filtro e ordine. Le schede scrivono "da" per le cifre minime e "+ variabile" quando c'è.
 - **Icona e immagine per le condivisioni** online.
+
+## Fonti (23/12)
+
+- **Aziende "da fare" ripassate tutte**: 658 su piattaforme note e 157 con sito proprio. Con lo stipendio scritto sono poche decine: 23 lette a mano e accese (elenco in sources/lotti/accese-2026-12-23.json).
+- **Elenchi letti solo in parte, corretto**: Teamtailor si fermava a 100 annunci (Cigierre, Club del Sole, Axpo) e Deloitte leggeva 20 annunci su 426, nessuno italiano.
+- **InRecruiting**: riconosciuto l'indirizzo giusto dell'elenco. Si legge la prima pagina (15 annunci); le altre aspettano la decisione di Christian. In attesa anche Despar, Nova Coop e Consorzio Blu (settori non qualificati).
+- **Siti che non rispondono**: il 23/12 Ferrero, Acea, Tetra Pak, AXA e Moncler erano a zero. Ora c'è una riprova a fine letture.
+- **Studi legali**: su 20 letti, solo LCA, Gruppo Pirola e Portolano Cavallo (un programma di stage) scrivono una cifra.
 
 ## Qualità
 
