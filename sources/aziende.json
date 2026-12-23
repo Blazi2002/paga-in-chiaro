@@ -854,6 +854,26 @@
       "nome": "Dolomiti Energia",
       "ats": "inrecruiting",
       "elenco": "https://dolomitienergia.intervieweb.it/it/career"
+    },
+    {
+      "nome": "Human Company",
+      "ats": "allibo",
+      "connettori": [
+        "https://joblink.allibo.com/ats4/Widget/connector.aspx?DM=uUltcKugkqWhJo11hqSLiA%2FEZe5iqjb%2FyGR4jkTdfQc%3D&SG=2&FT=600&LN=IT"
+      ]
+    },
+    {
+      "nome": "Normal Italia",
+      "ats": "teamtailor",
+      "url": "https://jobs.normal.it",
+      "soloItalia": true
+    },
+    {
+      "nome": "Moltiply",
+      "ats": "inrecruiting",
+      "elenchi": [
+        "https://www.moltiplygroup.com/it/join-us"
+      ]
     }
   ]
 }

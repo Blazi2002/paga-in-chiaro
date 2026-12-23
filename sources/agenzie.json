@@ -498,7 +498,8 @@
     {
       "nome": "JYSK",
       "fonte": "diretto",
-      "paginaElenco": "https://lavoro.jysk.it/offerte-di-lavoro?page={n}", "elenchi": [
+      "paginaElenco": "https://lavoro.jysk.it/offerte-di-lavoro?page={n}",
+      "elenchi": [
         "https://lavoro.jysk.it/offerte-di-lavoro"
       ],
       "filtro": "lavoro\\.jysk\\.it/offerte-di-lavoro/[a-z0-9]",
@@ -649,6 +650,41 @@
         "https://careers.wtwco.com/sitemap.xml"
       ],
       "filtro": "careers\\.wtwco\\.com/jobs/",
+      "soloItalia": true,
+      "soloQualificati": true
+    },
+    {
+      "nome": "ION Group",
+      "sitemaps": [
+        "https://iongroup.com/job-sitemap2.xml"
+      ],
+      "filtro": "iongroup\\.com/jobs/[^/]*-italy-[^/]*/$",
+      "fonte": "diretto"
+    },
+    {
+      "nome": "Stantup",
+      "elenchi": [
+        "https://www.stantup.it/posizioni-aperte/"
+      ],
+      "filtro": "stantup\\.it/posizioni-aperte/[^/]+/$",
+      "titoloRe": "LA POSIZIONE\\. (.+?)(?: - Candidatura)? Chi siamo",
+      "fonte": "diretto"
+    },
+    {
+      "nome": "Andplus",
+      "elenchi": [
+        "https://www.andplus.it/careers"
+      ],
+      "filtro": "andplus\\.it/careers/[^/]+$",
+      "fonte": "diretto"
+    },
+    {
+      "nome": "Munich Re Italia",
+      "sitemaps": [
+        "https://careers.munichre.com/sitemap.xml"
+      ],
+      "filtro": "careers\\.munichre\\.com/en/job/(?:milan|rom|turin|florence|bologna|verona|genoa)[a-z-]*/",
+      "fonte": "diretto",
       "soloItalia": true,
       "soloQualificati": true
     }
