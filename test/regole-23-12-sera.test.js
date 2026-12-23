@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { trovaContratto } from '../src/extract.js';
 import { scegliLuogo } from '../src/geo.js';
 import { normalizza } from '../src/normalizza.js';
+import { settoreForzato } from '../src/settori.js';
 import { readFileSync } from 'node:fs';
 
 test('"a tempo indeterminato o determinato": il contratto resta non detto', () => {
@@ -26,4 +27,9 @@ test('"RAL 36.000 - 40.000, variabile in base all\'esperienza" non è un bonus; 
 });
 test('soloSe: le pagine senza il segno degli annunci non diventano annunci', () => {
   assert.match(readFileSync('scripts/fonti.mjs', 'utf8'), /az\.soloSe && !new RegExp\(az\.soloSe, 'i'\)\.test\(html\)/);
+});
+test('segreteria e ponteggi dal titolo, anche in una catena di negozi', () => {
+  assert.equal(settoreForzato('ADDETTO/A SEGRETERIA E SERVIZI GENERALI'), 'Segreteria e uffici');
+  assert.equal(settoreForzato('Scaffolding Supervisor'), 'Tecnici ed edilizia');
+  assert.notEqual(settoreForzato('Addetta alla segreteria medica'), 'Segreteria e uffici');
 });

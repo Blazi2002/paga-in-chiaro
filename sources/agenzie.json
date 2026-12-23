@@ -696,6 +696,16 @@
       ],
       "filtro": "/job/",
       "soloItalia": true
+    },
+    {
+      "nome": "Digital360",
+      "fonte": "diretto",
+      "sitemaps": [],
+      "elenchi": [
+        "https://www.digital360.it/posizioni-aperte"
+      ],
+      "filtro": "digital360\\.it/[a-z0-9-]+$",
+      "soloSe": "informativa-candidatura"
     }
   ]
 }

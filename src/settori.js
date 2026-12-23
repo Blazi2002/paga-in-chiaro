@@ -137,6 +137,9 @@ export const REGOLE_FORZATE = SETTORI.slice(0, PRIMA_GENERICA);
 export function settoreForzato(titolo = '') {
   const t = pulisciTitolo(String(titolo || ''));
   const netto = forzaUffici(t); if (netto) return netto;
+  // "Addetto/a segreteria e servizi generali" di una catena di negozi finiva in Negozi, "Scaffolding Supervisor" (ponteggi) in Logistica (23/12)
+  if (/^addett\S*\s+(?:alla\s+)?segreteria\b|^segretari[ao]\b(?!.*(?:medic|studio|clinic|poliambul|scolastic|comunale))/i.test(t) && !/vendit|commercial|medic|clinic|sanitari/i.test(t)) return 'Segreteria e uffici';
+  if (/\bscaffold(?:ing|er)\b|\bpontegg(?:i|iator\w*|istica)\b/i.test(t)) return 'Tecnici ed edilizia';
   for (const [nome, re, opz] of REGOLE_FORZATE) {
     if (opz?.soloMisto && tuttoMaiuscolo(t)) continue;
     if (re.test(t)) return nome;

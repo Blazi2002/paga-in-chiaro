@@ -10,4 +10,6 @@ Lo legge il report della sera. Solo cose aperte oggi, al massimo cinque righe pe
 
 ## Aspetta te
 
+- **nCore** (1.155 annunci di grandi aziende): il robots.txt permette, le condizioni hanno una frase generica sull'accesso. Serve il tuo sì o no.
+- **Sirti e Whitelab** (26 annunci, cifre tutte giuste): ferme per due errori ciascuna su contratto e luogo, già corretti. Decidi se bastano o se restano fuori.
 - **KPMG**: incolla la richiesta di permesso nel modulo del loro sito.

@@ -902,6 +902,54 @@
       "connettori": [
         "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=5%2BJL5jcrfhirKc31qML77KITTwHo70SRwZ5ZTmyaMxU%3D&SG=2&FT=100519&LN=IT"
       ]
+    },
+    {
+      "nome": "Gifrab Italia",
+      "ats": "allibo",
+      "connettori": [
+        "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=No8GIBDwNUA64kOHy0FSMxQyfRoc8QPjHYHZMWV63uM%3D&SG=2&FT=913&LN=IT",
+        "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=No8GIBDwNUA64kOHy0FSMxQyfRoc8QPjHYHZMWV63uM%3D&SG=2&FT=914&LN=IT",
+        "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=No8GIBDwNUA64kOHy0FSMxQyfRoc8QPjHYHZMWV63uM%3D&SG=2&FT=915&LN=IT",
+        "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=No8GIBDwNUA64kOHy0FSMxQyfRoc8QPjHYHZMWV63uM%3D&SG=2&FT=916&LN=IT"
+      ],
+      "soloQualificati": true
+    },
+    {
+      "nome": "Banca Profilo",
+      "ats": "paginaUnica",
+      "pagina": "https://www.bancaprofilo.it/lavora-con-noi/",
+      "inizio": "<div (?:id=\"(?<ancora>[^\"]+)\" )?class=\"h3 accordion-title[^>]*>(?<titolo>[^<]+)</div>",
+      "fine": "<footer",
+      "luogoPredefinito": "Italia"
+    },
+    {
+      "nome": "Technital",
+      "ats": "paginaUnica",
+      "pagina": "https://www.technital.net/it/lavora-con-noi/posizioni-aperte",
+      "inizio": "<header class=\"article-header clearfix\">\\s*<h2><span>([\\s\\S]*?)</span>",
+      "fine": "<p class=\"pulsante\"|<!-- //Article",
+      "luogoHtml": "class=\"field-entry Luogo[\\s\\S]{0,120}?class=\"field-value \">([^<]*)<",
+      "codiceHtml": "class=\"field-entry Codice[\\s\\S]{0,120}?class=\"field-value \">([^<]*)<"
+    },
+    {
+      "nome": "Mater Olbia Hospital",
+      "ats": "paginaUnica",
+      "pagina": "https://materolbia.com/lavora-con-noi/",
+      "inizio": "<h3><span class=\"kf-accordion-item-label\">([\\s\\S]*?)</span></h3>",
+      "fine": "<footer|wp-block-kadence-form",
+      "luogoPredefinito": "Olbia, Italia"
+    },
+    {
+      "nome": "Otovo",
+      "ats": "recruitee",
+      "url": "https://careers.otovo.com",
+      "soloItalia": true
+    },
+    {
+      "nome": "ISS International",
+      "ats": "teamtailor",
+      "slug": "issinternational",
+      "soloItalia": true
     }
   ]
 }

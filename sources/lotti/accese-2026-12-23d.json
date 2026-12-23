@@ -1,0 +1,159 @@
+{
+ "data": "2026-12-23",
+ "nota": "Christian, 23/12, 14:38, punto 6: conta il tipo, non il numero. Qualificati, Legale, HR e Sud. Vanno online con il giro delle 03:07.",
+ "accese": [
+  {
+   "nome": "Gifrab Italia",
+   "ats": "allibo",
+   "nuova": true,
+   "config": {
+    "connettori": [
+     "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=No8GIBDwNUA64kOHy0FSMxQyfRoc8QPjHYHZMWV63uM%3D&SG=2&FT=913&LN=IT",
+     "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=No8GIBDwNUA64kOHy0FSMxQyfRoc8QPjHYHZMWV63uM%3D&SG=2&FT=914&LN=IT",
+     "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=No8GIBDwNUA64kOHy0FSMxQyfRoc8QPjHYHZMWV63uM%3D&SG=2&FT=915&LN=IT",
+     "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=No8GIBDwNUA64kOHy0FSMxQyfRoc8QPjHYHZMWV63uM%3D&SG=2&FT=916&LN=IT"
+    ],
+    "soloQualificati": true
+   },
+   "annunci": 5,
+   "endpoint": "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=No8GIBDwNUA64kOHy0FSMxQyfRoc8QPjHYHZMWV63uM%3D&SG=2&FT=913&LN=IT",
+   "sito": "https://www.gifrab.it/people-careers/",
+   "settore": "Moda, sede di Palermo",
+   "tos_url": "https://allibo.com/condizioni-utilizo/",
+   "tos_esito": "silente",
+   "estratto": "l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti",
+   "verifica": "11 annunci della sede letti a mano: cifre 11 su 11 giuste, 1 settore sbagliato (segreteria e servizi generali) corretto con una regola e una prova, rifatto: 0 errori. Solo profili qualificati, niente negozi (Christian, 23/12, 14:38, punto 6)",
+   "identita": "Gifrab Italia S.p.A., Palermo, sito ufficiale gifrab.it",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 08:00): solo fatti e link: l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link"
+  },
+  {
+   "nome": "Banca Profilo",
+   "ats": "paginaUnica",
+   "nuova": true,
+   "config": {
+    "pagina": "https://www.bancaprofilo.it/lavora-con-noi/",
+    "inizio": "<div (?:id=\"(?<ancora>[^\"]+)\" )?class=\"h3 accordion-title[^>]*>(?<titolo>[^<]+)</div>",
+    "fine": "<footer",
+    "luogoPredefinito": "Italia"
+   },
+   "annunci": 8,
+   "endpoint": "https://www.bancaprofilo.it/lavora-con-noi/",
+   "sito": "https://www.bancaprofilo.it/",
+   "settore": "Banca",
+   "tos_url": "https://www.bancaprofilo.it/note-legali/",
+   "tos_esito": "silente",
+   "estratto": "disclaimer e note legali letti: nessun limite su contenuti, bot, estrazione, banche dati o link",
+   "condizioni": "nessun_limite",
+   "verifica": "8 annunci con stipendio su 8 letti a mano per intero: 0 errori. La sede non è scritta negli annunci: luogo \"Italia\"",
+   "identita": "Banca Profilo S.p.A., Milano, sito ufficiale bancaprofilo.it"
+  },
+  {
+   "nome": "Digital360",
+   "ats": "diretto",
+   "nuova": true,
+   "config": {
+    "fonte": "diretto",
+    "sitemaps": [],
+    "elenchi": [
+     "https://www.digital360.it/posizioni-aperte"
+    ],
+    "filtro": "digital360\\.it/[a-z0-9-]+$",
+    "soloSe": "informativa-candidatura"
+   },
+   "annunci": 9,
+   "endpoint": "https://www.digital360.it/posizioni-aperte",
+   "sito": "https://www.digital360.it/posizioni-aperte",
+   "settore": "Consulenza e digitale",
+   "tos_url": "https://www.digital360.it/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito",
+   "condizioni": "non_trovate",
+   "verifica": "9 annunci con stipendio su 9 letti a mano: 1 pagina di servizi presa per annuncio, corretta con una regola (soloSe) e una prova, rifatto: 0 errori",
+   "identita": "Digital360 S.p.A., sito ufficiale digital360.it",
+   "dove": "agenzie"
+  },
+  {
+   "nome": "Technital",
+   "ats": "paginaUnica",
+   "nuova": true,
+   "config": {
+    "pagina": "https://www.technital.net/it/lavora-con-noi/posizioni-aperte",
+    "inizio": "<header class=\"article-header clearfix\">\\s*<h2><span>([\\s\\S]*?)</span>",
+    "fine": "<p class=\"pulsante\"|<!-- //Article",
+    "luogoHtml": "class=\"field-entry Luogo[\\s\\S]{0,120}?class=\"field-value \">([^<]*)<",
+    "codiceHtml": "class=\"field-entry Codice[\\s\\S]{0,120}?class=\"field-value \">([^<]*)<"
+   },
+   "annunci": 4,
+   "endpoint": "https://www.technital.net/it/lavora-con-noi/posizioni-aperte",
+   "sito": "https://www.technital.net/",
+   "settore": "Ingegneria",
+   "tos_url": "https://www.technital.net/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito",
+   "condizioni": "non_trovate",
+   "verifica": "4 annunci con stipendio su 4 letti a mano: 1 etichetta sbagliata (\"variabile in base all'esperienza\" letto come bonus) corretta con una regola e una prova, rifatto: 0 errori",
+   "identita": "Technital S.p.A., Verona, sito ufficiale technital.net"
+  },
+  {
+   "nome": "Mater Olbia Hospital",
+   "ats": "paginaUnica",
+   "nuova": true,
+   "config": {
+    "pagina": "https://materolbia.com/lavora-con-noi/",
+    "inizio": "<h3><span class=\"kf-accordion-item-label\">([\\s\\S]*?)</span></h3>",
+    "fine": "<footer|wp-block-kadence-form",
+    "luogoPredefinito": "Olbia, Italia"
+   },
+   "annunci": 1,
+   "endpoint": "https://materolbia.com/lavora-con-noi/",
+   "sito": "https://materolbia.com/",
+   "settore": "Ospedale",
+   "tos_url": "https://materolbia.com/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito",
+   "condizioni": "non_trovate",
+   "verifica": "1 annuncio con stipendio su 1 letto a mano (11 sulla pagina): 0 errori",
+   "identita": "Mater Olbia S.p.A., Olbia, sito ufficiale materolbia.com"
+  },
+  {
+   "nome": "Otovo",
+   "ats": "recruitee",
+   "nuova": true,
+   "config": {
+    "url": "https://careers.otovo.com",
+    "soloItalia": true
+   },
+   "annunci": 2,
+   "endpoint": "https://careers.otovo.com",
+   "sito": "https://www.otovo.it/",
+   "settore": "Fotovoltaico",
+   "tos_url": "https://www.otovo.it/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito",
+   "condizioni": "non_trovate",
+   "verifica": "2 annunci italiani con stipendio su 2 letti a mano: 0 errori",
+   "identita": "Otovo, sito ufficiale otovo.it"
+  },
+  {
+   "nome": "ISS International",
+   "ats": "teamtailor",
+   "nuova": true,
+   "config": {
+    "slug": "issinternational",
+    "soloItalia": true
+   },
+   "annunci": 29,
+   "endpoint": "https://issinternational.teamtailor.com",
+   "sito": "https://issinternational.teamtailor.com/",
+   "settore": "Ingegneria e cantieri",
+   "tos_url": "https://issinternational.teamtailor.com/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito delle offerte",
+   "condizioni": "non_trovate",
+   "verifica": "29 annunci con stipendio su 29 controllati a mano: cifre 29 su 29 giuste, 1 settore sbagliato (ponteggi) corretto con una regola e una prova, rifatto: 0 errori. Assume direttamente, a tempo determinato",
+   "identita": "ISS International S.p.A., bacheca ufficiale"
+  }
+ ]
+}

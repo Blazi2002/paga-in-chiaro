@@ -982,5 +982,6 @@
    "luogoHtml": "class=\"field-entry Luogo[\\s\\S]{0,120}?class=\"field-value \">([^<]*)<",
    "codiceHtml": "class=\"field-entry Codice[\\s\\S]{0,120}?class=\"field-value \">([^<]*)<"
   }
- ]
+ ],
+ "nota_fuori": "Sirti e Whitelab: cifre tutte giuste, ma 2 errori ciascuna nel controllo (contratto e luogo; due luoghi): ferme, regole corrette. Sida Group: selezione per conto di clienti. Consorzio Blu: assistenza, non è la priorità. SACE e Invitalia: la pagina delle offerte chiede l'accesso o il sito ci blocca. nCore: in attesa della risposta di Christian sulle condizioni."
 }
