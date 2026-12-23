@@ -1,94 +1,39 @@
 {
  "data": "2026-12-23",
- "prima": 3610,
- "ora": 4178,
- "nuovi": 682,
- "usciti": 114,
+ "prima": 4178,
+ "ora": 4428,
+ "nuovi": 281,
+ "usciti": 31,
  "perCausa": {
-  "non più alla fonte (scaduto o chiuso dall'azienda)": 38,
-  "fonte rallentata (429), non letta stanotte": 37,
-  "cifra molto lontana dal ruolo, da leggere": 18,
-  "doppione di un annuncio da una fonte migliore": 7,
-  "candidatura spontanea: non è un posto aperto": 5,
-  "scartato: senza RAL": 4,
-  "stesso annuncio in più città: ora è una scheda sola": 3,
-  "sospeso dal controllo delle cifre": 1,
-  "tetto alle agenzie": 1
+  "doppione di un annuncio da una fonte migliore": 13,
+  "tetto alle agenzie": 16,
+  "stesso posto già pubblicato in un'altra lingua": 1,
+  "stesso annuncio in più città: ora è una scheda sola": 1
  },
  "principaliPerFonte": [
   {
-   "causa": "fonte rallentata (429), non letta stanotte",
-   "fonte": "Ali Professional",
-   "n": 36
-  },
-  {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "OVS",
-   "n": 22
-  },
-  {
    "causa": "doppione di un annuncio da una fonte migliore",
-   "fonte": "McDonald's Italia",
-   "n": 4
+   "fonte": "Synergie",
+   "n": 13
   },
   {
-   "causa": "candidatura spontanea: non è un posto aperto",
-   "fonte": "EY",
-   "n": 4
+   "causa": "tetto alle agenzie",
+   "fonte": "Synergie",
+   "n": 12
   },
   {
-   "causa": "scartato: senza RAL",
-   "fonte": "Lipari Consulting",
-   "n": 4
-  },
-  {
-   "causa": "cifra molto lontana dal ruolo, da leggere",
-   "fonte": "Alfasigma",
-   "n": 3
+   "causa": "stesso posto già pubblicato in un'altra lingua",
+   "fonte": "IMA",
+   "n": 1
   },
   {
    "causa": "stesso annuncio in più città: ora è una scheda sola",
    "fonte": "Synergie",
-   "n": 3
-  },
-  {
-   "causa": "cifra molto lontana dal ruolo, da leggere",
-   "fonte": "CNH",
-   "n": 2
-  },
-  {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Humanitas",
-   "n": 2
-  },
-  {
-   "causa": "cifra molto lontana dal ruolo, da leggere",
-   "fonte": "Amazon",
-   "n": 2
-  },
-  {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Cigierre",
-   "n": 2
-  },
-  {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "S2E",
    "n": 1
   },
   {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Deloitte",
-   "n": 1
-  },
-  {
-   "causa": "doppione di un annuncio da una fonte migliore",
-   "fonte": "OVS",
-   "n": 1
-  },
-  {
-   "causa": "sospeso dal controllo delle cifre",
-   "fonte": "Avio",
+   "causa": "tetto alle agenzie",
+   "fonte": "Tailor&Fox",
    "n": 1
   }
  ]

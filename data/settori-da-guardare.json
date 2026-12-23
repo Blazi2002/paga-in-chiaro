@@ -9,8 +9,8 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "gbkvu5",
-   "titolo": "Experienced - Functional Digital Transformation",
+   "id": "o2wl3r",
+   "titolo": "Experienced - Finance Transformation Data Governance FSI",
    "azienda": "Deloitte",
    "motivo": "confidenza bassa"
   },
@@ -27,33 +27,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "dcwecb",
-   "titolo": "Experienced – Data & AI Ethics",
-   "azienda": "Deloitte",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "17ilhhv",
    "titolo": "DCS Categorie protette - Junior Sustainability Analyst",
    "azienda": "Deloitte",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "grhkv",
-   "titolo": "Experienced - Supply Chain & Network Operation - Manufacturing",
-   "azienda": "Deloitte",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "vdv6d8",
-   "titolo": "Officer Prevenzione e Promozione Salute",
+   "id": "kj4g72",
+   "titolo": "Migration Officer - Progetto FAMI Settimo Piano",
    "azienda": "Croce Rossa Italiana",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "raleh8",
-   "titolo": "Founder's Associate Intern (Strategic Operations)",
-   "azienda": "S2E",
    "motivo": "confidenza bassa"
   },
   {
@@ -63,14 +45,32 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "n1ssv6",
+   "titolo": "DFCIS - Presale Contact Center",
+   "azienda": "Exprivia",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "1ionf9k",
    "titolo": "Specialista Area Staff - Categorie Protette (L. 68/99)",
    "azienda": "Terna",
    "motivo": "confidenza bassa"
   },
   {
+   "id": "13rpo0w",
+   "titolo": "Rappresentante Tecnico",
+   "azienda": "ITA Airways",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "1urj6v4",
    "titolo": "BUSINESS INTELLIGENCE E PRICING",
+   "azienda": "CNH",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "ovtana",
+   "titolo": "Systems Engineer I",
    "azienda": "CNH",
    "motivo": "confidenza bassa"
   },
@@ -105,8 +105,14 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1g4h6d0",
-   "titolo": "OVS Internship Program",
+   "id": "1m8dj7o",
+   "titolo": "Style Specialist (Stage curriculare)",
+   "azienda": "OVS",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "brdr74",
+   "titolo": "Style Specialist - Womanswear",
    "azienda": "OVS",
    "motivo": "confidenza bassa"
   },
@@ -117,21 +123,75 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "9nb810",
+   "titolo": "Genius - Consegnatore Ford - Verona",
+   "azienda": "Gruppo Barchetti",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "oz40cg",
+   "titolo": "ESPERTO DI PRODOTTO - CONSEGNATORE AUTO - Bolzano",
+   "azienda": "Gruppo Barchetti",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "bs2idu",
+   "titolo": "Used Car Pricer (Senior)",
+   "azienda": "Gruppo Barchetti",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1ai6kf2",
+   "titolo": "Service Manager",
+   "azienda": "GPI",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "sdr3xp",
+   "titolo": "Addetto/a Fattoria Didattica per La Palagina",
+   "azienda": "Human Company",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "4o6u6z",
+   "titolo": "Addetto/a Centri Estivi per La Palagina",
+   "azienda": "Human Company",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "a2x6bb",
+   "titolo": "Responsabile Area Customer per hu Altomincio Village",
+   "azienda": "Human Company",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "5jtc9x",
+   "titolo": "REFERENTE CORPORATE DI hu Eraclea Mare",
+   "azienda": "Human Company",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "143lxco",
+   "titolo": "Product Associate, Italy",
+   "azienda": "ION Group",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "p5nbum",
+   "titolo": "ADDETTI/E ALL'INVENTARIO TURNI NOTTURNI | TARQUINIA",
+   "azienda": "Synergie",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "1iyr8bq",
    "titolo": "Expansion Job Template",
    "azienda": "Enpal",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1oy6eqk",
-   "titolo": "Backoffice & Field Support",
-   "azienda": "Target Italia",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1xlf7lc",
-   "titolo": "R&D Developer - presso ENGINIA SRL Trezzo sull'Adda",
-   "azienda": "Carel",
+   "id": "arwuce",
+   "titolo": "Digital Signage Analyst Internship",
+   "azienda": "EssilorLuxottica",
    "motivo": "confidenza bassa"
   },
   {
@@ -147,9 +207,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "11t9q02",
-   "titolo": "Contract Administrator",
-   "azienda": "Webuild",
+   "id": "gv8kee",
+   "titolo": "Real Estate, Asset & Lease Expert",
+   "azienda": "MediaWorld",
    "motivo": "confidenza bassa"
   },
   {
@@ -159,15 +219,21 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "1rte166",
+   "titolo": "Head of Facility",
+   "azienda": "Humanitas",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "1kcnut8",
    "titolo": "Junior Pianificazione e Coordinamento - IT e Security",
    "azienda": "Cassa Centrale Banca",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "pl9dz8",
-   "titolo": "Senior Expert Tech Compliance",
-   "azienda": "Maggioli",
+   "id": "1lyaylc",
+   "titolo": "Addetto/a alla Manualistica e Validazione",
+   "azienda": "IMA",
    "motivo": "confidenza bassa"
   },
   {
@@ -177,51 +243,21 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "1j1jxgw",
+   "titolo": "Manager, Legal Distributors & Emerging Markets",
+   "azienda": "Alfasigma",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "8hkzxz",
    "titolo": "Country Manager - HOP",
    "azienda": "Deliveroo",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "xh88za",
-   "titolo": "Bottega dei Mestieri",
-   "azienda": "Tod's",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "nporuu",
-   "titolo": "R&D Process Excellence & Digital Solutions Senior Manager",
-   "azienda": "Chiesi",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "frki66",
-   "titolo": "Addetto/a Documentazione e Manualistica",
-   "azienda": "IMA",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "alfdj4",
-   "titolo": "Documentation and Manuals Specialist",
-   "azienda": "IMA",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1332bhu",
-   "titolo": "ADDETTI/E INVENTARIO - CITTA' DI CASTELLO",
-   "azienda": "Synergie",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "142b2mq",
-   "titolo": "ADDETTI/E INVENTARIO - SANSEPOLCRO",
-   "azienda": "Synergie",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "asw7p4",
-   "titolo": "Lead Global SME PV&LCM",
-   "azienda": "Chiesi",
+   "id": "769ik4",
+   "titolo": "Product Assortment Execution Internship",
+   "azienda": "EssilorLuxottica",
    "motivo": "confidenza bassa"
   },
   {
@@ -249,15 +285,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "cvcz88",
-   "titolo": "AI Transformation Manager",
-   "azienda": "Satispay",
+   "id": "xzwqjo",
+   "titolo": "AREA MANAGER – SETTORE SANITARIO",
+   "azienda": "Tailor&Fox",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "suxlfc",
-   "titolo": "Proposal Manager",
-   "azienda": "Webuild",
+   "id": "cvcz88",
+   "titolo": "AI Transformation Manager",
+   "azienda": "Satispay",
    "motivo": "confidenza bassa"
   },
   {
@@ -273,15 +309,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "196uimp",
-   "titolo": "Digital Energy Specialist",
-   "azienda": "Octopus Energy Italia",
+   "id": "1g71bfa",
+   "titolo": "Responsabile Planning",
+   "azienda": "Webuild",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1s07qde",
-   "titolo": "Stage Planning & Operations Specialties Product",
-   "azienda": "Alpitour",
+   "id": "196uimp",
+   "titolo": "Digital Energy Specialist",
+   "azienda": "Octopus Energy Italia",
    "motivo": "confidenza bassa"
   },
   {
@@ -498,6 +534,12 @@
    "id": "1amvvr2",
    "titolo": "Addetto/a Amministrativo/a – Ufficio Acquisti",
    "azienda": "Nieddittas",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1ww1vw4",
+   "titolo": "Customer Success Manager",
+   "azienda": "Mia-Platform",
    "motivo": "confidenza bassa"
   },
   {

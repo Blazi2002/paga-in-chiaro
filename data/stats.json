@@ -2,150 +2,151 @@
  "aggiornato": "2026-12-23",
  "letti": 17538,
  "inItalia": 9646,
- "conRal": 4178,
+ "rilancio": "2026-12-23T13:55:46.102Z",
+ "conRal": 4428,
+ "posti": 4244,
+ "schede": 3045,
  "quotaConRal": 87,
- "chiusiAlControllo": 13,
+ "chiusiAlControllo": 0,
  "quote": {
-  "azienda": 3786,
+  "azienda": 3996,
   "aggregatore": 0,
-  "agenzia": 406
+  "agenzia": 433
  },
  "quotePercento": {
-  "azienda": 90.6,
+  "azienda": 90.2,
   "aggregatore": 0,
-  "agenzia": 9.7
+  "agenzia": 9.8
  },
  "tettoAgenzie": {
   "quota": "per settore",
   "modo": "settore",
-  "agenzieLette": 3415,
-  "agenziePubblicate": 406,
+  "agenzieLette": 3266,
+  "agenziePubblicate": 433,
   "conCliente": 4,
   "perSettorePrima": {
-   "Finanza e amministrazione": {
-    "aziende": 288,
-    "agenzie": 195,
-    "quota": 0.05,
-    "maxAgenzie": 15
-   },
-   "Vendite e business": {
-    "aziende": 214,
-    "agenzie": 104,
-    "quota": 0.05,
-    "maxAgenzie": 11
-   },
-   "Tech e IT": {
-    "aziende": 612,
-    "agenzie": 63,
-    "quota": 0.05,
-    "maxAgenzie": 32
-   },
-   "Assistenza clienti": {
-    "aziende": 21,
-    "agenzie": 23,
-    "quota": 0.15,
-    "maxAgenzie": 3
-   },
-   "Consulenza e progetti": {
-    "aziende": 151,
-    "agenzie": 11,
-    "quota": 0.05,
-    "maxAgenzie": 7
-   },
-   "HR, legale e uffici": {
-    "aziende": 142,
-    "agenzie": 145,
-    "quota": 0.05,
-    "maxAgenzie": 7
-   },
-   "Marketing e design": {
-    "aziende": 98,
-    "agenzie": 33,
-    "quota": 0.05,
-    "maxAgenzie": 5
-   },
-   "Ingegneria e R&D": {
-    "aziende": 354,
-    "agenzie": 269,
-    "quota": 0.05,
-    "maxAgenzie": 18
-   },
    "Logistica e magazzino": {
-    "aziende": 170,
-    "agenzie": 480,
+    "aziende": 175,
+    "agenzie": 461,
     "quota": 0.15,
     "maxAgenzie": 30
    },
-   "Tecnici ed edilizia": {
-    "aziende": 126,
-    "agenzie": 363,
-    "quota": 0.15,
-    "maxAgenzie": 22
+   "Vendite e business": {
+    "aziende": 230,
+    "agenzie": 93,
+    "quota": 0.05,
+    "maxAgenzie": 12
+   },
+   "HR e paghe": {
+    "aziende": 93,
+    "agenzie": 45,
+    "quota": 0.2,
+    "maxAgenzie": 23
    },
    "Produzione e operai": {
-    "aziende": 44,
-    "agenzie": 1065,
+    "aziende": 42,
+    "agenzie": 1033,
     "quota": 0.15,
     "maxAgenzie": 7
    },
-   "Altro": {
-    "aziende": 12,
-    "agenzie": 5,
-    "quota": 0.15,
-    "maxAgenzie": 2
-   },
-   "Pulizie e servizi": {
-    "aziende": 53,
-    "agenzie": 176,
-    "quota": 0.15,
-    "maxAgenzie": 9
-   },
-   "Sanità e assistenza": {
-    "aziende": 53,
-    "agenzie": 73,
-    "quota": 0.15,
-    "maxAgenzie": 9
-   },
    "Negozi e supermercati": {
-    "aziende": 800,
-    "agenzie": 277,
+    "aziende": 801,
+    "agenzie": 275,
     "quota": 0.15,
     "maxAgenzie": 141
    },
+   "Ingegneria e R&D": {
+    "aziende": 395,
+    "agenzie": 257,
+    "quota": 0.05,
+    "maxAgenzie": 20
+   },
+   "Marketing e design": {
+    "aziende": 106,
+    "agenzie": 32,
+    "quota": 0.05,
+    "maxAgenzie": 5
+   },
+   "Finanza e amministrazione": {
+    "aziende": 310,
+    "agenzie": 178,
+    "quota": 0.05,
+    "maxAgenzie": 16
+   },
    "Ristorazione e turismo": {
-    "aziende": 648,
-    "agenzie": 133,
+    "aziende": 649,
+    "agenzie": 131,
     "quota": 0.15,
     "maxAgenzie": 114
+   },
+   "Pulizie e servizi": {
+    "aziende": 56,
+    "agenzie": 171,
+    "quota": 0.15,
+    "maxAgenzie": 9
+   },
+   "Tech e IT": {
+    "aziende": 684,
+    "agenzie": 46,
+    "quota": 0.05,
+    "maxAgenzie": 36
+   },
+   "Tecnici ed edilizia": {
+    "aziende": 133,
+    "agenzie": 360,
+    "quota": 0.15,
+    "maxAgenzie": 23
+   },
+   "Segreteria e uffici": {
+    "aziende": 47,
+    "agenzie": 80,
+    "quota": 0.05,
+    "maxAgenzie": 2
+   },
+   "Sanità e assistenza": {
+    "aziende": 56,
+    "agenzie": 64,
+    "quota": 0.15,
+    "maxAgenzie": 9
+   },
+   "Legale e compliance": {
+    "aziende": 32,
+    "agenzie": 6,
+    "quota": 0.2,
+    "maxAgenzie": 6
+   },
+   "Altro": {
+    "aziende": 11,
+    "agenzie": 6,
+    "quota": 0.15,
+    "maxAgenzie": 1
+   },
+   "Consulenza e progetti": {
+    "aziende": 156,
+    "agenzie": 7,
+    "quota": 0.05,
+    "maxAgenzie": 7
+   },
+   "Assistenza clienti": {
+    "aziende": 20,
+    "agenzie": 21,
+    "quota": 0.15,
+    "maxAgenzie": 3
    }
   },
   "perGruppo": [
    4,
-   367,
-   49,
+   388,
+   52,
    0
   ],
-  "conSettoreCliente": 367,
-  "massimoTotale": 420,
-  "toltiDopoISettori": 28
+  "conSettoreCliente": 388,
+  "massimoTotale": 444,
+  "toltiDopoISettori": 12
  },
- "fontiCambiate": [
-  {
-   "nome": "Ali Professional",
-   "motivo": "429, notte 1 di 3"
-  },
-  {
-   "nome": "Base.com",
-   "motivo": "429, notte 1 di 3"
-  }
- ],
- "robotsCambiati": [
-  "careers.bcg.com",
-  "careers.marsh.com",
-  "careers.geaerospace.com",
-  "careers.siemens-healthineers.com"
- ],
- "vecchi": 634,
+ "fontiCambiate": [],
+ "robotsCambiati": [],
+ "vecchi": 639,
  "scarti": {
   "provvigioni o partita IVA": 55,
   "fuori Italia": 7803,
@@ -159,112 +160,10 @@
  },
  "scartiStage": [
   {
-   "titolo": "2027 Pathways Internship – MBA & Master of Engineering | Operations Leadership | Italy",
-   "fonte": "Amazon",
+   "titolo": "HR RECRUITER- STAGE",
+   "fonte": "Synergie",
    "motivo": "cifra non plausibile",
-   "url": "https://www.amazon.jobs/it/jobs/10544548/2027-pathways-internship-mba-master-of-engineering-operations-leadership-italy"
-  },
-  {
-   "titolo": "2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition",
-   "fonte": "Amazon",
-   "motivo": "cifra non plausibile",
-   "url": "https://www.amazon.jobs/it/jobs/10587678/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition"
-  },
-  {
-   "titolo": "Stage Sales Support - Team Wholesale",
-   "fonte": "Retelit",
-   "motivo": "solo netto",
-   "url": "https://careers.retelit.it/jobs/4995770-stage-sales-support-team-wholesale"
-  },
-  {
-   "titolo": "TIROCINIO CURRICULARE 3D ARTIST",
-   "fonte": "Ducati",
-   "motivo": "cifra non plausibile",
-   "url": "https://careers.ducati.com/job/view-job.php?id=631-tirocinio-curriculare-3d-artist-bologna&language=it"
-  },
-  {
-   "titolo": "TIROCINIO PRODUCT SPONSOR",
-   "fonte": "Ducati",
-   "motivo": "cifra non plausibile",
-   "url": "https://careers.ducati.com/job/view-job.php?id=630-tirocinio-product-sponsor-bologna&language=it"
-  },
-  {
-   "titolo": "TIROCINIO PER TESI: CONTROL SYSTEM DESIGN FOR AN ADVANCED LIGHTING DEVICE",
-   "fonte": "Ducati",
-   "motivo": "cifra non plausibile",
-   "url": "https://careers.ducati.com/job/view-job.php?id=629-tirocinio-per-tesi-control-system-design-for-an-advanced-lighting-device-bologna&language=it"
-  },
-  {
-   "titolo": "TIROCINIO VEHICLE BUYER",
-   "fonte": "Ducati",
-   "motivo": "cifra non plausibile",
-   "url": "https://careers.ducati.com/job/view-job.php?id=604-tirocinio-vehicle-buyer-bologna&language=it"
-  },
-  {
-   "titolo": "TIROCINIO R&D – SOFTWARE DEVELOPER & ADVANCED ANALYTICS (MACHINE LEARNING/LLM)",
-   "fonte": "Ducati",
-   "motivo": "cifra non plausibile",
-   "url": "https://careers.ducati.com/job/view-job.php?id=626-tirocinio-r-d-?-software-developer-advanced-analytics-machine-learning-llm-bologna&language=it"
-  },
-  {
-   "titolo": "TIROCINIO AREA LAVORAZIONI MECCANICHE",
-   "fonte": "Ducati",
-   "motivo": "cifra non plausibile",
-   "url": "https://careers.ducati.com/job/view-job.php?id=615-tirocinio-area-lavorazioni-meccaniche-bologna&language=it"
-  },
-  {
-   "titolo": "TIROCINIO AREA ASSEMBLAGGIO MOTORE",
-   "fonte": "Ducati",
-   "motivo": "cifra non plausibile",
-   "url": "https://careers.ducati.com/job/view-job.php?id=620-tirocinio-area-assemblaggio-motore-bologna&language=it"
-  },
-  {
-   "titolo": "TIROCINIO IN APPLICATION OF AI & MESHLESS TECHNIQUES TO STRUCTURAL CAE",
-   "fonte": "Ducati",
-   "motivo": "cifra non plausibile",
-   "url": "https://careers.ducati.com/job/view-job.php?id=622-tirocinio-in-application-of-ai-meshless-techniques-to-structural-cae-bologna&language=it"
-  },
-  {
-   "titolo": "TIROCINIO IN ARTIFICIAL INTELLIGENCE",
-   "fonte": "Ducati",
-   "motivo": "cifra non plausibile",
-   "url": "https://careers.ducati.com/job/view-job.php?id=624-tirocinio-in-artificial-intelligence-bologna&language=it"
-  },
-  {
-   "titolo": "TIROCINIO CURRICULARE APPAREL",
-   "fonte": "Ducati",
-   "motivo": "cifra non plausibile",
-   "url": "https://careers.ducati.com/job/view-job.php?id=623-tirocinio-curriculare-apparel-bologna&language=it"
-  },
-  {
-   "titolo": "TIROCINIO APPAREL DUCATI RETAIL",
-   "fonte": "Ducati",
-   "motivo": "cifra non plausibile",
-   "url": "https://careers.ducati.com/job/view-job.php?id=606-tirocinio-apparel-ducati-retail-bologna&language=it"
-  },
-  {
-   "titolo": "Intern Orlatura",
-   "fonte": "OTB",
-   "motivo": "solo netto",
-   "url": "https://careers.otb.net/job/Pianezze-Intern-Orlatura/1378611457/"
-  },
-  {
-   "titolo": "Footwear Materials R&D Intern",
-   "fonte": "OTB",
-   "motivo": "solo netto",
-   "url": "https://careers.otb.net/job/Marostica-Footwear-Materials-R&D-Intern/1374942157/"
-  },
-  {
-   "titolo": "Back Office & Quality Control Intern",
-   "fonte": "OTB",
-   "motivo": "solo netto",
-   "url": "https://careers.otb.net/job/Noventa-Vicentina-Back-Office-&-Quality-Control-Intern/1375867457/"
-  },
-  {
-   "titolo": "HR Talent Acquisition ed Employer Branding (Tirocinio curriculare)",
-   "fonte": "OVS",
-   "motivo": "cifra non plausibile",
-   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8886-hr-talent-acquisition-ed-employer-branding-tirocinio-curriculare-mestre&language=it"
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/hr-recruiter-stage-368795"
   },
   {
    "titolo": "TIROCINANTE ADDETTO/A BANCO PESCHERIA E SALUMERIA",
@@ -333,43 +232,25 @@
    "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/stage-backoffice-commerciale-366559"
   }
  ],
- "sospesi": 597,
+ "sospesi": 508,
  "sospesiPerFonte": [
   {
    "nome": "Synergie",
-   "sospesi": 473,
-   "totale": 3991,
-   "quota": 11.9
-  },
-  {
-   "nome": "Lutech",
-   "sospesi": 32,
-   "totale": 46,
-   "quota": 69.6
-  },
-  {
-   "nome": "Webuild",
-   "sospesi": 18,
-   "totale": 75,
-   "quota": 24
+   "sospesi": 460,
+   "totale": 3908,
+   "quota": 11.8
   },
   {
    "nome": "Humanitas",
-   "sospesi": 7,
-   "totale": 69,
-   "quota": 10.1
+   "sospesi": 6,
+   "totale": 68,
+   "quota": 8.8
   },
   {
    "nome": "Alpitour",
    "sospesi": 6,
-   "totale": 17,
-   "quota": 35.3
-  },
-  {
-   "nome": "Ferrari",
-   "sospesi": 5,
-   "totale": 5,
-   "quota": 100
+   "totale": 11,
+   "quota": 54.5
   },
   {
    "nome": "OTB",
@@ -378,46 +259,22 @@
    "quota": 18.5
   },
   {
-   "nome": "Mia-Platform",
-   "sospesi": 4,
-   "totale": 5,
-   "quota": 80
-  },
-  {
-   "nome": "Würth Italia",
-   "sospesi": 4,
-   "totale": 34,
-   "quota": 11.8
-  },
-  {
-   "nome": "Doctolib",
+   "nome": "Lutech",
    "sospesi": 3,
-   "totale": 6,
-   "quota": 50
+   "totale": 45,
+   "quota": 6.7
   },
   {
    "nome": "Var Group",
    "sospesi": 3,
-   "totale": 67,
+   "totale": 66,
    "quota": 4.5
   },
   {
-   "nome": "Objectway",
-   "sospesi": 3,
-   "totale": 9,
-   "quota": 33.3
-  },
-  {
-   "nome": "Tailor&Fox",
-   "sospesi": 3,
-   "totale": 67,
-   "quota": 4.5
-  },
-  {
-   "nome": "Alfasigma",
-   "sospesi": 3,
-   "totale": 29,
-   "quota": 10.3
+   "nome": "Würth Italia",
+   "sospesi": 2,
+   "totale": 25,
+   "quota": 8
   },
   {
    "nome": "WeRoad",
@@ -426,28 +283,22 @@
    "quota": 28.6
   },
   {
-   "nome": "Enpal",
-   "sospesi": 2,
-   "totale": 12,
-   "quota": 16.7
-  },
-  {
    "nome": "brumbrum",
    "sospesi": 2,
    "totale": 2,
    "quota": 100
   },
   {
-   "nome": "CNH",
-   "sospesi": 2,
-   "totale": 78,
-   "quota": 2.6
-  },
-  {
    "nome": "Amazon",
    "sospesi": 2,
-   "totale": 164,
-   "quota": 1.2
+   "totale": 144,
+   "quota": 1.4
+  },
+  {
+   "nome": "Enpal",
+   "sospesi": 1,
+   "totale": 12,
+   "quota": 8.3
   },
   {
    "nome": "Avio",
@@ -480,12 +331,6 @@
    "quota": 11.1
   },
   {
-   "nome": "Unobravo",
-   "sospesi": 1,
-   "totale": 8,
-   "quota": 12.5
-  },
-  {
    "nome": "G-P",
    "sospesi": 1,
    "totale": 3,
@@ -494,38 +339,14 @@
   {
    "nome": "Exprivia",
    "sospesi": 1,
-   "totale": 26,
-   "quota": 3.8
+   "totale": 25,
+   "quota": 4
   },
   {
    "nome": "Dolomiti Energia",
    "sospesi": 1,
    "totale": 4,
    "quota": 25
-  },
-  {
-   "nome": "Marsh McLennan",
-   "sospesi": 1,
-   "totale": 11,
-   "quota": 9.1
-  },
-  {
-   "nome": "Cisco",
-   "sospesi": 1,
-   "totale": 1,
-   "quota": 100
-  },
-  {
-   "nome": "Chiesi",
-   "sospesi": 1,
-   "totale": 35,
-   "quota": 2.9
-  },
-  {
-   "nome": "Recordati",
-   "sospesi": 1,
-   "totale": 13,
-   "quota": 7.7
   },
   {
    "nome": "Brembo",
@@ -542,8 +363,8 @@
   {
    "nome": "Club del Sole",
    "sospesi": 1,
-   "totale": 185,
-   "quota": 0.5
+   "totale": 157,
+   "quota": 0.6
   },
   {
    "nome": "Eight Sleep",
@@ -556,13 +377,31 @@
    "sospesi": 1,
    "totale": 3,
    "quota": 33.3
+  },
+  {
+   "nome": "Munich Re Italia",
+   "sospesi": 1,
+   "totale": 1,
+   "quota": 100
+  },
+  {
+   "nome": "Ferrari",
+   "sospesi": 1,
+   "totale": 5,
+   "quota": 20
+  },
+  {
+   "nome": "Objectway",
+   "sospesi": 1,
+   "totale": 9,
+   "quota": 11.1
   }
  ],
- "conExtra": 363,
+ "conExtra": 379,
  "avvio": {
   "evento": "workflow_dispatch",
-  "creato": "2026-12-23T11:35:49Z",
-  "iniziato": "2026-12-23T11:35:49Z",
+  "creato": "2026-12-23T13:49:57Z",
+  "iniziato": "2026-12-23T13:49:57Z",
   "minutiInCoda": 0
  },
  "fonti": [
@@ -1747,6 +1586,61 @@
    "ats": "jooble",
    "letti": 0,
    "saltata": "bloccata"
+  },
+  {
+   "nome": "Normal Italia",
+   "ats": "teamtailor",
+   "letti": 39
+  },
+  {
+   "nome": "Moltiply",
+   "ats": "inrecruiting",
+   "letti": 17
+  },
+  {
+   "nome": "Gruppo Barchetti",
+   "ats": "allibo",
+   "letti": 28
+  },
+  {
+   "nome": "Kineton",
+   "ats": "allibo",
+   "letti": 38
+  },
+  {
+   "nome": "GPI",
+   "ats": "allibo",
+   "letti": 37
+  },
+  {
+   "nome": "Human Company",
+   "ats": "allibo",
+   "letti": 57
+  },
+  {
+   "nome": "Munich Re Italia",
+   "ats": "diretto",
+   "letti": 1
+  },
+  {
+   "nome": "Andplus",
+   "ats": "diretto",
+   "letti": 3
+  },
+  {
+   "nome": "ION Group",
+   "ats": "diretto",
+   "letti": 13
+  },
+  {
+   "nome": "Bolton Group",
+   "ats": "successfactors",
+   "letti": 15
+  },
+  {
+   "nome": "Stantup",
+   "ats": "diretto",
+   "letti": 8
   }
  ]
 }
