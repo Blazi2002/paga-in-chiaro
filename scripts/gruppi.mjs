@@ -49,7 +49,7 @@ export function titoloBase(titolo, a = {}) {
   }
   return out.join('').replace(/[\s,\-–|_:]+$/, '').trim() || t;
 }
-export const chiaveGruppo = (a) => [a.azienda, a.tramite || '', a.cliente || '', piano(titoloBase(a.titolo, a)).replace(/[^a-z0-9+#]+/g, ' ').trim(), a.ral?.da ?? '', a.ral?.a ?? '', a.ral?.periodo || '', a.contratto || '', a.partTime ? 'pt' : '', a.ral?.tempoPieno ? 'tp' : '', a.stage ? 's' : '', a.modalita || '', a.protette ? 'p' : '', a.extra ? 'v' : '', a.area || ''].join('|');
+export const chiaveGruppo = (a) => [a.azienda, a.tramite || '', a.cliente || '', piano(titoloBase(a.titolo, a)).replace(/[^a-z0-9+#]+/g, ' ').trim(), a.ral?.da ?? '', a.ral?.a ?? '', a.ral?.periodo || '', a.contratto || '', a.partTime ? 'pt' : '', a.ral?.tempoPieno ? 'tp' : '', a.stage ? 's' : '', a.modalita || '', a.protette ? 'p' : '', a.extra ? 'v' : a.compreso ? 'vc' : '', a.area || ''].join('|');
 // [{ titolo, annunci: [indici] }], solo i gruppi con almeno due annunci
 export function gruppi(annunci) {
   const m = new Map(); annunci.forEach((a, i) => { if (a.pubblico) return; const k = chiaveGruppo(a); if (!m.has(k)) m.set(k, []); m.get(k).push(i); });

@@ -14,11 +14,11 @@ import { cifraGrande, scheda } from '../src/cerca.js';
 
 const leggi = (testo, x = {}) => normalizza({ fonte: 'diretto', idEsterno: '1', titolo: 'Impiegato', azienda: 'Azienda', url: 'https://azienda.it/job/impiegato/1', luogo: 'Milano', testo, ...x });
 
-test('Ferrari: il pacchetto totale con la parte variabile non è la RAL', () => {
+test('Ferrari: il pacchetto totale con la parte variabile esce come "variabile compreso", non come RAL', () => {
   for (const t of [
     'Compensation Package: The total compensation package, including gross annual salary, company and/or individual variable components, will be in a range between € 56.000 and € 60.000 with 13 monthly payments.',
     'Il pacchetto retributivo complessivo, comprensivo di retribuzione annua lorda e componenti variabili aziendali e individuali, sarà compreso tra 53.000 € e 56.000 € su 13 mensilità.',
-  ]) assert.match(leggi(t).annuncio.sospeso, /pacchetto totale|variabile/i, t);
+  ]) { assert.equal(leggi(t).annuncio.compreso, true, t); assert.equal(leggi(t).annuncio.sospeso, undefined, t); }
   // la RAL dichiarata a parte si pubblica, con l'etichetta del variabile
   const ok = leggi('Pacchetto retributivo: RAL 35.000 € - 45.000 € lordi annui, più bonus variabile annuale.').annuncio;
   assert.equal(ok.sospeso, undefined);

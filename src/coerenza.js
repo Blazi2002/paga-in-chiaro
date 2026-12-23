@@ -200,6 +200,20 @@ function esitoPosto(testo, p, ral) {
   return { sospeso: 'variabile o bonus vicino a una cifra non dichiarata come fissa' };
 }
 
+// Il variabile è dentro la cifra e il testo lo dice ("a partire da € 45.000, comprensiva di eventuale componente variabile": Lutech, Würth;
+// "comprensiva delle componenti complementari e/o variabili: 40.000 – 50.000": Webuild; "Total Package … (comprising base salary and … bonuses)").
+// Dal 23/12 (12:55) si pubblica con "variabile compreso" ben visibile, fuori da Quanto paga. OTE e commissioni restano sospesi, e così
+// "retribuzione complessiva", che non dice se il variabile c'è.
+const V2 = String.raw`(?:variabil|variable|bonus|incentiv|\bmbo\b)`; const D2 = String.raw`(?:comprensiv\w*|inclus\w*|including|\bincl\b\.?|comprising|compres[oaie]\b(?! tra))`;
+const COMPRESO_DOPO = new RegExp(String.raw`^[^.;\n]{0,45}(?:${D2}|base salary\s*\+)[^.;\n]{0,90}?${V2}`, 'i');
+const COMPRESO_PRIMA = new RegExp(String.raw`${D2}[^.;\n]{0,240}${V2}[^.;\n]{0,110}$`, 'i');
+const PER_COMPRESO = new Set(['bonus o variabile dentro la cifra', 'pacchetto totale con parte variabile, non RAL', 'la cifra sembra il bonus o il variabile', 'cifra complessiva o a pacchetto: non dice se comprende il variabile']);
+export function variabileDentro(testo, p) {
+  // il punto delle migliaia ("€ 45.000") non chiude la frase
+  const pari = (t) => t.replace(/(\d)\.(?=\d{3})/g, '$1'); const prima = pari(testo.slice(Math.max(0, p.start - 380), p.start)).split(/[.;]\s|\n/).at(-1); const dopo = pari(testo.slice(p.end, p.end + 220));
+  return COMPRESO_DOPO.test(dopo) || COMPRESO_PRIMA.test(prima);
+}
+
 /**
  * testo: titolo + testo dell'annuncio (le posizioni di "scritto" si riferiscono a questo testo);
  * ral: la cifra che pubblicheremmo; campo: la cifra del campo strutturato (se c'è);
@@ -228,12 +242,14 @@ export function controllaCoerenza({ testo, ral, campo = null, scritto = null }) 
   const ote = t.match(FASCIA_OTE);
   if (ote) return { sospeso: 'la fascia pubblicata è OTE (fisso più commissioni)', estratto: estratto(t, ote.index, ote.index + ote[0].length) };
   const posti = scritto && !campo ? [{ start: scritto.start, end: scritto.end }] : posizioniCifra(t, ral);
-  let extra = null;
+  let extra = null; let compreso = null;
   for (const p of posti) {
     const e = esitoPosto(t, p, ral);
+    if (e?.sospeso && ral?.periodo === 'anno' && PER_COMPRESO.has(e.sospeso) && variabileDentro(t, p) && !finoA(t, p, ral)) { compreso ??= { compreso: true, estratto: estratto(t, p.start, p.end) }; continue; }
     if (e?.sospeso) return { sospeso: e.sospeso, estratto: estratto(t, p.start, p.end) };
     if (e?.extra && !extra) extra = { extra: true, estratto: estratto(t, p.start, p.end) };
   }
+  if (compreso) return compreso;
   // la cifra è scritta due volte e solo l'altra dice "oltre a componente variabile" (Tailor&Fox: riquadro e testo)
   if (!extra) for (const p of posizioniCifra(t, ral)) if (PIU_VARIABILE.test(t.slice(p.end, p.end + 130))) return { extra: true, estratto: estratto(t, p.start, p.end) };
   return extra;

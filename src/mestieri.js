@@ -75,7 +75,7 @@ export const MESTIERI = [
 export const PLAUSIBILE = { min: 16000, max: 250000, sotto: 0.6, sopra: 3, servono: 5 };
 export const senzaLordo = (a) => a.ral?.tipo === 'non indicato';
 export function entra(a) {
-  return !a.pubblico && !a.stage && !a.partTime && a.ral?.periodo === 'anno' && (a.ral.tipo === 'lordo' || (senzaLordo(a) && !a.ral.citaNetto)) && a.ral.da != null && a.ral.a != null && !a.ral.minimoCcnl && !a.minimoCcnl
+  return !a.pubblico && !a.compreso && !a.stage && !a.partTime && a.ral?.periodo === 'anno' && (a.ral.tipo === 'lordo' || (senzaLordo(a) && !a.ral.citaNetto)) && a.ral.da != null && a.ral.a != null && !a.ral.minimoCcnl && !a.minimoCcnl
     && !/part[- ]?time|\bPT\b|stage|tirocin|intern(?:ship)?\b/i.test(a.titolo) && a.contratto !== 'Partita IVA';
 }
 export const azienda = (a) => String(a.cliente || a.azienda || '').trim().toLowerCase();

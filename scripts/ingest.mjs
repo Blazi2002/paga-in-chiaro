@@ -11,6 +11,7 @@ import { scriviControlli } from './controlli.mjs';
 import { normalizza, idDi, candidaturaSpontanea } from '../src/normalizza.js';
 import { trovaCompetenze, frasiRicorrenti, senzaFrasi } from '../src/competenze.js';
 import { improntaTesto, unisciCitta } from '../src/per-se.js';
+import { HR, LEGALE, ruoloChiaro } from '../src/uffici.js';
 import { medianePerRuolo, lontanaDalRuolo } from '../src/lontane.js';
 import { causaUscita, riepilogoUsciti } from './usciti.mjs';
 import { contesto, ROBOTS, senzaSegreti, impostaIntervallo, intervalloDi } from './rete.mjs';
@@ -259,7 +260,7 @@ for (const g of grezzi) {
   }
   delete r.annuncio.sospeso;
   delete r.annuncio.estrattoSospeso;
-  { const v = sospettoVariabile(entita(`${g.titolo}\n${g.testo || ''}`), r.annuncio.ral); if (v) sospettiVariabile.set(r.annuncio.id, v); }
+  if (!r.annuncio.compreso) { const v = sospettoVariabile(entita(`${g.titolo}\n${g.testo || ''}`), r.annuncio.ral); if (v) sospettiVariabile.set(r.annuncio.id, v); }
   { const l = linguaTesto(entita(g.testo || '')) || linguaTitolo(g.titolo); if (l) r.annuncio.lingua = l; }
   // inizio della descrizione, ripulito da dati personali: resta nella cache privata del giro (non nel repository)
   // e serve solo alla classificazione del settore (sistema misto del 20/12)
@@ -373,6 +374,8 @@ const QUOTA = Number(process.env.QUOTA_AGENZIE ?? regole.quotaAgenzie ?? 1);
   const per = new Map(); for (const a of annunci) { const k = a.tramite || a.azienda; if (!per.has(k)) per.set(k, []); per.get(k).push(a); }
   for (const l of per.values()) { const r = frasiRicorrenti(l.map((a) => ({ titolo: a.titolo, testo: testiInteri.get(a.id) }))); if (r.size) for (const a of l) a.comp = trovaCompetenze(senzaFrasi(testiInteri.get(a.id), r), { titolo: a.titolo }); }
 }
+// Agenzie in HR e Legale: solo ruoli scritti chiaramente nel titolo (23/12, 12:55, punto 5)
+for (let i = annunci.length - 1; i >= 0; i--) { const a = annunci[i]; if (a.tramite && [HR, LEGALE].includes(a.area) && !ruoloChiaro(a.titolo, a.area)) { motivoUscita.set(a.id, 'agenzia: il ruolo non è chiaro dal titolo'); annunci.splice(i, 1); } }
 const totaleSenzaTetto = annunci.length;
 const primaDelTetto = new Set(annunci.map((a) => a.id));
 // nei settori qualificati il tetto è più basso (15%): lì le agenzie riempirebbero il posto delle aziende dirette

@@ -80,7 +80,7 @@ test('"remote working and flexitime" e "vendita da remoto" non sono lavoro tutto
 
 test('variabile dentro la cifra anche se scritto più in là; un product manager non è un negozio', () => {
   const r = leggi('Head of Business Unit', 'La retribuzione prevista parte da 70.000 euro annui lordi ed è comprensiva di una parte fissa e di una parte variabile. La proposta sarà commisurata.');
-  assert.ok((r.sospeso || r.annuncio?.sospeso));
+  assert.equal(r.annuncio.compreso, true); assert.equal(r.annuncio.sospeso, undefined);
   const f = leggi('Sales Account', 'La retribuzione prevede una parte fissa a partire da € 26.000 di retribuzione annua lorda, a cui si aggiungerà una parte variabile legata al fatturato.');
   assert.ok(!(f.sospeso || f.annuncio.sospeso));
   assert.equal(leggi('Product/Application Manager - Refrigeration Food Retail', 'RAL 40.000 € - 55.000 €').annuncio.area, 'Marketing e design');

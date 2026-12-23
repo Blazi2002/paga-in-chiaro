@@ -25,3 +25,6 @@ export function forzaUffici(titolo) {
   if (ALTRO_MESTIERE.test(t)) return null;
   return GIURISTA.test(t) || complianceLegale(t) ? LEGALE : null;
 }
+// Con il tetto al 20% entrano solo annunci d'agenzia che dicono il mestiere nel titolo: "Addetto curvatura tubi" finiva in HR perché
+// l'agenzia si presenta come "specializzata in risorse umane"; academy e recruiting day non sono un posto da HR
+export const ruoloChiaro = (titolo, voce) => { const t = String(titolo || ''); return !/academy|recruiting day|open day|addett\w* (?:alla|al|ai|alle|all['’]) /i.test(t.replace(/addett\S* (?:alla|al|ai|alle|all['’]) ?(?:paghe|selezione|personale|risorse umane|formazione|compliance|segreteria societaria)/gi, ' ')) && (voce === LEGALE ? DIRITTO.test(t) || complianceLegale(t) : PERSONE.test(t)); };

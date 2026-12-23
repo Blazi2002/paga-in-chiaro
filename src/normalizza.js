@@ -246,7 +246,7 @@ export function normalizza(grezzo) {
   const campoStip = g.retribuzione ? { da: g.retribuzione.da, a: g.retribuzione.a, periodo: g.retribuzione.periodo } : null;
   let coerenza = periodoAmbiguo(tutto, ral, a.cifra) || controllaCoerenza({ testo: tutto, ral, campo: campoStip, scritto: a.cifra });
   // la cifra letta comprende il variabile ma la pagina scrive anche il fisso: si mostra solo il fisso, "+ variabile"
-  const fisso = coerenza?.sospeso && ral.periodo === 'anno' ? fissoScritto(tutto) : null;
+  const fisso = (coerenza?.sospeso || coerenza?.compreso) && ral.periodo === 'anno' ? fissoScritto(tutto) : null;
   if (fisso && fisso.a <= (ral.a ?? ral.da) && fisso.da >= 12000) {
     ral = { da: fisso.da, a: fisso.a, periodo: 'anno', tipo: 'lordo', dichiarata: 'testo dell’annuncio' };
     dove = estratto(tutto, fisso.start, fisso.end);
@@ -290,6 +290,8 @@ export function normalizza(grezzo) {
       ...(coerenza?.sospeso ? { sospeso: coerenza.sospeso, estrattoSospeso: coerenza.estratto } : {}),
       // bonus o variabile oltre alla RAL fissa: sul sito l'etichetta "+ variabile"
       ...(coerenza?.extra ? { extra: true } : {}),
+      // il variabile è dentro la cifra: etichetta "variabile compreso", fuori da Quanto paga (23/12)
+      ...(coerenza?.compreso ? { compreso: true } : {}),
       cliente: agenziaDi(g) && !perSe ? clienteDichiarato(testo, g.titolo, agenziaDi(g)) : null,
       ...(agenziaDi(g) && !perSe && settoreClienteDichiarato(testo) ? { settoreCliente: settoreClienteDichiarato(testo) } : {}),
       ...(sedi ? { sedi } : {}),

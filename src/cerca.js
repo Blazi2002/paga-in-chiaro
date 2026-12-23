@@ -39,7 +39,8 @@ export function cifraGrande(a) {
   else if (r.da === r.a) testo = f(r.da);
   else testo = anno ? `${kappa(r.da).replace('K', '')}–${kappa(r.a)}` : `${euro(r.da).replace(' €', '')}–${euro(r.a)}`;
   let sotto;
-  if (anno) sotto = r.tipo === 'non indicato' ? 'all’anno, lordo o netto non indicato' : 'RAL lorda annua';
+  if (anno && a.compreso) sotto = 'lordi l’anno, bonus o parte variabile compresi';
+  else if (anno) sotto = r.tipo === 'non indicato' ? 'all’anno, lordo o netto non indicato' : 'RAL lorda annua';
   else if (r.periodo === 'mese') sotto = `${r.tipo === 'non indicato' ? 'al mese, lordo o netto non indicato' : 'lordi al mese'}${r.mensilita ? `, ${r.mensilita} mensilità` : ''}`;
   else if (r.periodo === 'giorno') sotto = r.tipo === 'non indicato' ? 'al giorno, lordo o netto non indicato' : 'lordi al giorno';
   else sotto = r.tipo === 'non indicato' ? 'all’ora, lordo o netto non indicato' : 'lordi all’ora';
@@ -94,7 +95,7 @@ export function scheda(a, conSettore = false) {
   const badge = m ? `<p class="match ${m.p >= 75 ? 'alto' : m.p >= 50 ? 'medio' : 'basso'}" title="Quanto l’annuncio fa per te"><b>${m.p}%</b><span>match</span></p>` : '';
   return `<article class="job${aperto ? ' open' : ''}${m ? ' con-match' : ''}" data-id="${esc(a.id)}">
     ${badge}
-    <p class="ral${c.testo.length > 10 ? ' lunga' : ''}"><mark class="ev">${esc(c.testo)}</mark>${a.extra ? ' <span class="extra" title="Oltre alla cifra fissa l’annuncio prevede un bonus o una parte variabile">+ variabile</span>' : ''}</p>
+    <p class="ral${c.testo.length > 10 ? ' lunga' : ''}"><mark class="ev">${esc(c.testo)}</mark>${a.compreso ? ' <span class="extra dentro">variabile compreso</span>' : a.extra ? ' <span class="extra" title="Oltre alla cifra fissa l’annuncio prevede un bonus o una parte variabile">+ variabile</span>' : ''}</p>
     <p class="ral-sub">${esc(c.sotto)}</p>
     ${conSettore && a.area ? `<p class="set-tag">${esc(a.area)}</p>` : ''}
     <h3>${esc(a.titolo)}</h3>
@@ -196,7 +197,7 @@ export const inBlocchi = (lista, blocco) => [0, 1, 2].flatMap((b) => vecchiInFon
 
 // mediana: mai con gli stage dentro (abbasserebbero gli stipendi dei ruoli junior) e mai con i concorsi (cifre minime da tabella)
 export const mediana = (l) => {
-  const v = senzaConcorsi(l).filter((a) => !a.stage || cercaStage()).map((a) => ((a.ralAnnua.da ?? a.ralAnnua.a) + (a.ralAnnua.a ?? a.ralAnnua.da)) / 2).sort((x, y) => x - y);
+  const v = senzaConcorsi(l).filter((a) => !a.compreso && (!a.stage || cercaStage())).map((a) => ((a.ralAnnua.da ?? a.ralAnnua.a) + (a.ralAnnua.a ?? a.ralAnnua.da)) / 2).sort((x, y) => x - y);
   return v.length ? v[Math.floor(v.length / 2)] : 0;
 };
 const medianaMese = (l) => {
