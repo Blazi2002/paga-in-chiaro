@@ -58,6 +58,10 @@ jobs:
           if [ "${{ github.event_name }}" != "push" ] && [ "${{ inputs.forza }}" != "true" ] && [ "$AGG" = "$(date -u +%F)" ]; then
             echo "salta=si" >> "$GITHUB_OUTPUT"; echo "Dati già aggiornati oggi: niente da fare."
           fi
+          # un solo giro completo al giorno (Christian, 23/12): forzare un secondo giro rifà i conti sui dati già letti e apre solo le fonti nuove
+          if [ "${{ github.event_name }}" != "push" ] && [ "${{ inputs.forza }}" = "true" ] && [ "$AGG" = "$(date -u +%F)" ]; then
+            echo "rilancio=true" >> "$GITHUB_OUTPUT"; echo "RILANCIO=true" >> "$GITHUB_ENV"; echo "Rilancio sui dati di oggi."
+          fi
       - name: Cache degli annunci delle agenzie
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         uses: actions/cache/restore@v4
@@ -65,6 +69,14 @@ jobs:
           path: data-cache
           key: agenzie-${{ github.run_id }}
           restore-keys: agenzie-
+      - name: Testi riletti a mano oggi (repository privato, solo nei rilanci)
+        if: steps.oggi.outputs.rilancio == 'true'
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          repository: Blazi2002/paga-in-chiaro-privato
+          token: ${{ secrets.PRIVATO_TOKEN }}
+          path: privato
       - name: Controllo del registro (nessuna fonte spenta accesa)
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         run: node scripts/controlla-registro.mjs
@@ -135,7 +147,7 @@ jobs:
           path: data-cache
           key: agenzie-${{ github.run_id }}
       - name: Concorsi pubblici da inPA (dati a parte; se non riesce restano quelli di ieri e il resto del giro va avanti)
-        if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
+        if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si' && steps.oggi.outputs.rilancio != 'true'
         continue-on-error: true
         timeout-minutes: 90
         run: node scripts/pa/aggiorna-concorsi.mjs

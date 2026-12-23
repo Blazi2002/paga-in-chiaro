@@ -30,8 +30,7 @@ test('la voce vecchia non esiste più, e le risposte vecchie del modello si divi
 });
 
 test('agenzie: 20% in HR e Legale, 5% in Segreteria e negli altri qualificati, 15% nel resto, 10% in tutto', () => {
-  // il 20% parte dopo il sì di Christian ai numeri (12:55, punto 5): fino ad allora la voce si chiama quotaPerSettore_in_attesa_del_si
-  const q = quotaDi({ ...regole, quotaPerSettore: regole.quotaPerSettore || regole.quotaPerSettore_in_attesa_del_si }); assert.deepEqual([HR, LEGALE, UFFICI, 'Tech e IT', 'Negozi e supermercati'].map(q), [0.2, 0.2, 0.05, 0.05, 0.15]); assert.equal(regole.quotaAgenzieTotale, 0.1);
+  const q = quotaDi(regole); assert.deepEqual([HR, LEGALE, UFFICI, 'Tech e IT', 'Negozi e supermercati'].map(q), [0.2, 0.2, 0.05, 0.05, 0.15]); assert.equal(regole.quotaAgenzieTotale, 0.1);
   const l = []; for (const [area, az, ag] of [[HR, 40, 30], [UFFICI, 40, 30], ['Negozi e supermercati', 400, 0]]) { for (let i = 0; i < az; i++) l.push({ id: `${area}a${i}`, area, azienda: `A${i}` }); for (let i = 0; i < ag; i++) l.push({ id: `${area}g${i}`, area, azienda: 'Ag', tramite: 'Ag', ral: { da: 1, a: 1 } }); }
   applicaTettoConTotale(l, q, 0.1, new Set(regole.settoriQualificati)); const n = (x) => l.filter((a) => a.tramite && a.area === x).length; assert.deepEqual([n(HR), n(UFFICI)], [10, 2]);
 });
