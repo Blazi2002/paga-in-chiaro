@@ -41,11 +41,11 @@ test('ogni lettore, bloccato alla prima richiesta, non ne fa altre sullo stesso 
   }
   assert.ok(provati >= 12, `lettori provati: ${provati}`); BLOCCHI.clear(); PIATTAFORME_FERME.clear();
 });
-test('stessa piattaforma: la verifica anti-bot su due aziende ferma anche la terza; due 403 semplici no', async () => {
-  await conRete(() => new Response('', { status: 202 }), async (quante) => {
-    for (const a of ['uno', 'due', 'tre', 'quattro']) await richiesta(`https://${a}.piattaforma.example/x`).catch(() => {}); assert.equal(quante(), 2);
+test('un blocco su un indirizzo ferma tutto il dominio base per quel giro, e solo quella fonte risulta "bloccata" (Christian, 23/12, 22:54)', async () => {
+  for (const stato of [202, 403]) await conRete(() => new Response('', { status: stato }), async (quante) => {
+    const errori = []; for (const a of ['uno', 'due', 'tre', 'quattro']) errori.push(await richiesta(`https://${a}.p${stato}.example/x`).catch((e) => e));
+    assert.equal(quante(), 1); assert.ok(errori[0].bloccata); assert.ok(errori.slice(1).every((e) => e.ferma && !e.bloccata));
   });
-  await conRete(() => new Response('', { status: 403 }), async (quante) => { for (const a of ['uno', 'due', 'tre']) await richiesta(`https://${a}.altra.example/x`).catch(() => {}); assert.equal(quante(), 3); });
   assert.equal(dominioBase('jobs.azienda.co.uk'), 'azienda.co.uk'); assert.equal(dominioBase('careers.ey.com'), 'ey.com'); PIATTAFORME_FERME.clear();
 });
 test('cinque risposte negative di fila: ci si ferma, ma la fonte non diventa "bloccata"; un annuncio sparito (404) non conta', async () => {

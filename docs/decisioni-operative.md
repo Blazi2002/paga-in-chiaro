@@ -477,3 +477,9 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - **Whitelab e Orion**: ferme, se ne riparla dopo il lancio.
 - **Settori e luoghi**: si correggono le regole che producono gli errori del cancello, cercandole in tutti gli annunci, mai solo quelli del campione.
 - **Legal** ha la precedenza su HR finché non arriva a 80.
+
+## Decisioni del 23/12, 22:54
+
+- **Ritmo per piattaforma**: una richiesta al secondo in tutto per ogni piattaforma condivisa (Teamtailor, Intervieweb, Oracle, Breezy, Recruitee, Greenhouse, Lever, Workable, SuccessFactors e simili) e per ogni dominio base, robots.txt compresi, anche quando l'azienda usa un dominio proprio. Un 429 o un blocco su un indirizzo ferma tutta la piattaforma per quel giro. Meglio un giro di 90 minuti che un blocco. Codice: scripts/piattaforme.mjs, scripts/rete.mjs; prova con 30 aziende: test/ritmo-piattaforme.test.js; ritmo tenuto ogni notte in data/ritmo.json.
+- **BDO Italia, CRIF, Telepass**: come Sirti. Si rileggono tutti i 57 annunci sull'originale, zero errori per accenderle, poi i primi 10 nuovi di ciascuna a mano.
+- **Legal**: obiettivo 50 con le sole aziende, 80 se passano i concorsi. Nessuna forzatura per arrivarci.

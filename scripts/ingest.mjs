@@ -17,7 +17,8 @@ import { salvaLetture, lettureDiOggi, fontiNuove, ricomponi, oggiRoma } from './
 import { HR, LEGALE, ruoloChiaro } from '../src/uffici.js';
 import { medianePerRuolo, lontanaDalRuolo } from '../src/lontane.js';
 import { causaUscita, riepilogoUsciti } from './usciti.mjs';
-import { contesto, ROBOTS, senzaSegreti, impostaIntervallo, intervalloDi } from './rete.mjs';
+import { contesto, ROBOTS, senzaSegreti, impostaRitmo, intervalloDi, riassuntoRitmo } from './rete.mjs';
+import { PIATTAFORME, registraUrl } from './piattaforme.mjs';
 import { createHash } from 'node:crypto';
 import { settoreDefinitivo, fontiSoloQualificati, togliNonQualificati } from './settore-definitivo.mjs';
 import { applicaTetto, applicaTettoConTotale, quotaDi as quotaDaRegole } from './tetto.mjs';
@@ -55,10 +56,10 @@ const ammessa = (nome) => fonteAmmessa(registro, nome, decisioni);
 // Ritmo per dominio deciso nel registro: intervallo_ms (es. 2000 = una richiesta ogni 2 secondi) su host_lettura;
 // dopo una notte con 429 il ritmo su quel dominio si dimezza (intervallo raddoppiato) finché la fonte non torna normale.
 // ritmo più lento per qualche dominio (Workable: 3 secondi dal 24/12, dopo il 429 del 23/12)
-for (const [h, ms] of Object.entries(leggi('sources/regole.json').intervalliPerHost || {})) impostaIntervallo(h, ms);
+for (const [h, ms] of Object.entries(leggi('sources/regole.json').intervalliPerHost || {})) impostaRitmo(h, ms);
 for (const v of registro) {
-  if (v.host_lettura && +v.intervallo_ms) impostaIntervallo(v.host_lettura, +v.intervallo_ms);
-  if (+v.notti_429 > 0 && v.host_429) impostaIntervallo(v.host_429, 2 * Math.max(+v.intervallo_ms || 0, intervalloDi(v.host_429)));
+  if (v.host_lettura && +v.intervallo_ms) impostaRitmo(v.host_lettura, +v.intervallo_ms);
+  if (+v.notti_429 > 0 && v.host_429) impostaRitmo(v.host_429, 2 * Math.max(+v.intervallo_ms || 0, intervalloDi(v.host_429)));
 }
 
 // Legge una fonte dentro il suo "contesto": se un dominio la blocca (403, 429, verifica anti-bot)
@@ -129,9 +130,10 @@ async function lavoratore() {
       console.warn(`! ${az.nome}: ATS "${az.ats}" non supportato`);
       continue;
     }
+    // le aziende sulla stessa piattaforma si aspettano a vicenda (una fila sola): il tempo massimo conta anche l'attesa, quindi è più lungo
     // società di ricerca e selezione su un ATS (es. Teamtailor): i loro annunci sono "tramite agenzia" e contano nel tetto
     const leggiAz = () => (az.ats === 'avature' ? lettore(az, { cache }) : lettore(az));
-    await leggiFonte(az.nome, az.ats, async () => (az.agenzia ? (await leggiAz()).map((g) => ({ ...g, agenzia: true })) : leggiAz()), az.minuti);
+    await leggiFonte(az.nome, az.ats, async () => (az.agenzia ? (await leggiAz()).map((g) => ({ ...g, agenzia: true })) : leggiAz()), az.minuti || (PIATTAFORME[az.ats] ? 45 : undefined));
   }
 }
 // Bacheca pubblica dell'ATS Workable (annunci pubblicati dalle aziende stesse): decide il registro
@@ -142,7 +144,7 @@ const leAziende = Promise.all([...Array.from({ length: 4 }, lavoratore), bacheca
 // Agenzie per il lavoro e siti carriere letti dal sitemap, con una cache tra una notte e l'altra
 // (data-cache/agenzie.json, salvata da actions/cache, non nel repository).
 const { agenzie } = leggi('sources/agenzie.json');
-await Promise.all([leAziende, ...(RILANCIO ? nuoveDi(agenzie) : agenzie).filter((az) => az.attiva !== false).map((az) => leggiFonte(az.nome, az.fonte === 'agenzia' || !az.fonte ? 'agenzia' : az.fonte, async () => (await LETTORI.sitemap(az, { cache })).map((g) => ({ ...g, controllaLink: true })), Number(process.env.AGENZIE_MINUTI || 40) + 10))]);
+await Promise.all([leAziende, ...(RILANCIO ? nuoveDi(agenzie) : agenzie).filter((az) => az.attiva !== false).map((az) => leggiFonte(az.nome, az.fonte === 'agenzia' || !az.fonte ? 'agenzia' : az.fonte, async () => (await LETTORI.sitemap(az, { cache })).map((g) => ({ ...g, controllaLink: true })), Number(process.env.AGENZIE_MINUTI || 40) + 25))]);
 {
   const cadute = perFonte.slice(lettePrima).filter((f) => nonRisponde(f) && daRiprovare.has(f.nome));
   if (cadute.length) {
@@ -319,12 +321,13 @@ for (const x of sospesiFermi) if (controllate[x.id]?.esito !== 'scarta') { sospe
 // li controlliamo aprendo il link originale.
 // Ogni notte controlliamo anche i link degli annunci letti dai sitemap (la pagina può essere in cache):
 // prima gli aggregatori, poi a rotazione un settimo degli annunci da sitemap, così ognuno è controllato almeno una volta a settimana.
+for (const a of annunci) registraUrl(a.url, a.fonte); // aziende con dominio proprio: il controllo dei link resta nella fila della piattaforma
 const giornoN = Math.floor(Date.now() / 86400000);
 const turno = (a) => [...String(a.id)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 0) % 7 === giornoN % 7;
 const daControllare = [...annunci.filter((a) => a._verifica === 'aggregatore'), ...annunci.filter((a) => a._verifica === 'sitemap' && turno(a))];
 let chiusi = 0;
-// Stesso dominio una richiesta al secondo (lo fa rete.mjs); domini diversi in parallelo; tetto di 30 minuti.
-const fineControlli = Date.now() + Number(process.env.CONTROLLI_MINUTI || 30) * 60000;
+// Stesso dominio una richiesta al secondo (lo fa rete.mjs); piattaforme diverse in parallelo; tetto di 45 minuti (una fila sola per piattaforma: meglio un giro lungo che un blocco).
+const fineControlli = Date.now() + Number(process.env.CONTROLLI_MINUTI || 45) * 60000;
 const lettaStanotte = (url) => cache.get(url)?.apertoIl === new Date().toISOString().slice(0, 10);
 const statiStanotte = new Map(); // indirizzo -> aperto, chiuso o incerto: gli annunci vecchi non si riaprono due volte
 {
@@ -371,7 +374,7 @@ const chiusiOggi = [...motivoUscita].filter(([, m]) => m === 'link chiuso').map(
   const st = existsSync(join(root, 'data/storico.json')) ? leggi('data/storico.json') : {}; const limite = Date.now() - 90 * 86400000;
   const vecchi = annunci.filter((a) => { const i = [a.pubblicato, st[a.id]?.p].filter(Boolean).sort()[0]; return i && Date.parse(i) < limite && !API_APERTI.has(a.fonte) && !annunciGia.has(a.id); });
   const lettiOggi = new Set(RILANCIO ? grezzi.filter((g) => g._letto).map((g) => g.url) : []); // in un rilancio non si riapre la pagina: aspetta il giro della notte
-  const fine = Date.now() + Number(process.env.VECCHI_MINUTI || 20) * 60000; const via = new Map();
+  const fine = Date.now() + Number(process.env.VECCHI_MINUTI || 45) * 60000; const via = new Map();
   await perSito(vecchi, (a) => a.url, async (a, intempo) => { const s = onlineOra.has(a.id) || lettaStanotte(a.url) ? 'aperto' : lettiOggi.has(a.url) ? 'incerto' : statiStanotte.get(a.url) || (intempo ? await statoLink(a.url) : 'incerto'); if (s !== 'aperto') via.set(a.id, s); }, { fine });
   chiusiOggi.push(...via.keys()); // resteranno fuori anche dai rilanci di oggi
   if (!SENZA_TESTI) salvaLetture(FILE_LETTURE, { grezzi: grezzi.map(({ _letto, ...g }) => g), perFonte, chiusi: [...(letture?.chiusi || []), ...chiusiOggi] });
@@ -549,5 +552,12 @@ writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
 
 console.log(`\nLetti ${grezzi.length}, in Italia ${italiaTotale}, pubblicati ${annunci.length} con RAL.`);
 console.log('Scartati:', scarti);
+
+// ritmo tenuto e blocchi ricevuti, piattaforma per piattaforma (Christian, 23/12, 22:54)
+{
+  const r = riassuntoRitmo(); writeFileSync(join(root, 'data/ritmo.json'), JSON.stringify({ aggiornato: new Date().toISOString(), rilancio: RILANCIO, minuti: Math.round(process.uptime() / 60), piattaforme: r }, null, 1) + '\n');
+  console.log('\nRitmo per piattaforma (richieste, indirizzi, distanza minima fra due richieste):');
+  for (const [f, x] of Object.entries(r).slice(0, 30)) console.log(`  ${f}: ${x.richieste}, ${x.indirizzi}, ${x.minimoMs ?? '-'} ms${x.blocchi ? ` ⛔ ${x.blocchi.join('; ')}` : ''}${x.rallentamenti ? ` 🐢 ${x.rallentamenti.join('; ')}` : ''}`);
+}
 
 process.exit(0); // chiude anche eventuali letture rimaste appese

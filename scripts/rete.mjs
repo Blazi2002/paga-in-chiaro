@@ -1,6 +1,8 @@
 // Rete "educata": tutte le letture passano da qui.
 // - ci presentiamo sempre con lo stesso User-Agent dichiarato;
-// - al massimo una richiesta al secondo per dominio, mai due insieme sullo stesso dominio;
+// - al massimo una richiesta al secondo per dominio base e per piattaforma condivisa (scripts/piattaforme.mjs): le 50 aziende su Teamtailor
+//   stanno in una fila sola, robots.txt compresi, mai due richieste insieme (Christian, 23/12, 22:54);
+// - un 429 o un blocco su un indirizzo ferma tutta la piattaforma fino al giro dopo;
 // - se il robots.txt chiede una pausa più lunga (Crawl-delay, nel gruppo che vale per noi) la rispettiamo (21/12);
 // - rispettiamo robots.txt (gruppo PagaInChiaroBot o, se manca, il gruppo *);
 // - 403 o una pagina di verifica anti-bot: il dominio è "bloccato" per tutto il giro e non insistiamo;
@@ -11,6 +13,8 @@
 import { AsyncLocalStorage } from 'node:async_hooks';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { dominioBase, ereditaFila, filaDi, piattaformaDi } from './piattaforme.mjs';
+export { dominioBase };
 
 // Quale fonte sta leggendo: serve a sapere chi è stato bloccato o fermato da robots.txt
 export const contesto = new AsyncLocalStorage();
@@ -55,19 +59,19 @@ export function ricordaFermo(host, motivo, file = FILE_FERMI) {
   f.host[host] = motivo; writeFileSync(file, JSON.stringify(f, null, 1));
 }
 if (!process.env.NODE_TEST_CONTEXT) caricaFermi();
-// Una piattaforma usata da molte aziende: se la verifica anti-bot scatta su due indirizzi diversi dello stesso dominio, per stanotte
-// si ferma tutto il dominio (nCore: tutte le aziende stanno sugli stessi server). Fermo di una notte, non nel registro.
-export const PIATTAFORME_FERME = new Map(); // dominio -> motivo
-export const dominioBase = (host) => { const p = String(host).replace(/:\d+$/, '').split('.'); return p.slice(/^(?:co|com|org|gov)$/.test(p.at(-2)) && p.at(-1).length === 2 ? -3 : -2).join('.'); };
-const antibotSu = new Map(); // dominio -> insieme degli indirizzi con verifica anti-bot
+// Un 429 o un blocco su un indirizzo ferma tutta la fila (piattaforma o dominio base) fino al giro dopo: gli altri indirizzi stanno sugli
+// stessi server. Nel registro cambia solo la fonte che ha ricevuto il blocco: le altre saltano una notte.
+export const PIATTAFORME_FERME = new Map(); // fila -> motivo
+export const RITMO = new Map(); // fila -> { richieste, blocchi, rallentamenti, prima, ultima, minimo }: finisce in data/ritmo.json
+const conta = (fila) => { let x = RITMO.get(fila); if (!x) RITMO.set(fila, x = { richieste: 0, blocchi: [], rallentamenti: [], indirizzi: new Set(), minimo: null, avvio: 0 }); return x; };
+function fermaFila(host, motivo) {
+  const f = filaDi(host); if (!PIATTAFORME_FERME.has(f)) { PIATTAFORME_FERME.set(f, `${motivo} su ${host}`); console.warn(`⛔ ${f}: ${motivo} su ${host}. Fila ferma fino al prossimo giro.`); }
+}
+for (const h of BLOCCHI.keys()) PIATTAFORME_FERME.set(filaDi(h), `${BLOCCHI.get(h)} su ${h}`); // spente a mano o già ferme stanotte
 // Il punto unico in cui un blocco viene registrato
 export function blocca(host, motivo, dettaglio = '') {
-  if (!BLOCCHI.has(host)) ricordaFermo(host, motivo);
-  BLOCCHI.set(host, motivo); segna('bloccata', `${host}: ${motivo}${dettaglio ? ` ${dettaglio}` : ''}`);
-  if (/anti-bot/.test(motivo)) {
-    const d = dominioBase(host); const s = antibotSu.get(d) || new Set(); s.add(host); antibotSu.set(d, s);
-    if (s.size >= 2 && !PIATTAFORME_FERME.has(d)) { PIATTAFORME_FERME.set(d, `verifica anti-bot su ${s.size} indirizzi`); console.warn(`⛔ ${d}: verifica anti-bot su ${[...s].join(', ')}: piattaforma ferma fino al prossimo giro`); }
-  }
+  if (!BLOCCHI.has(host)) { ricordaFermo(host, motivo); conta(filaDi(host)).blocchi.push(`${host}: ${motivo}${dettaglio ? ` ${dettaglio}` : ''}`); }
+  BLOCCHI.set(host, motivo); segna('bloccata', `${host}: ${motivo}${dettaglio ? ` ${dettaglio}` : ''}`); fermaFila(host, motivo);
   return new Bloccata(host, motivo);
 }
 // Cinque risposte negative di fila (sito muto, 401, 5xx, pagine vuote): ci si ferma per 20 minuti, così la riprova di fine letture resta possibile
@@ -79,8 +83,8 @@ const positiva = (host) => negative.delete(host);
 // le richieste già in fila quando scatta il blocco non devono partire
 function fermati(host) {
   if (BLOCCHI.has(host)) { segna('bloccata', `${host}: ${BLOCCHI.get(host)}`); throw new Bloccata(host, BLOCCHI.get(host)); }
-  const d = dominioBase(host); if (PIATTAFORME_FERME.has(d)) throw new Ferma(host, PIATTAFORME_FERME.get(d));
-  if ((RALLENTATI.get(host) || 0) >= 2) { segna('rallentata', `${host}: fermo fino al prossimo giro (due 429)`); throw new Rallentata(host, 0); }
+  if ((RALLENTATI.get(host) || 0) >= 2) { segna('rallentata', `${host}: fermo fino al prossimo giro (429)`); throw new Rallentata(host, 0); }
+  const f = filaDi(host); if (PIATTAFORME_FERME.has(f)) throw new Ferma(host, PIATTAFORME_FERME.get(f));
   const x = negative.get(host); if (x?.fino) { if (x.fino > Date.now()) throw new Ferma(host, `${x.n} risposte negative di fila: ${x.motivo}`); negative.delete(host); }
 }
 export const RINVII_VIETATI = new Map(); // indirizzo chiesto -> arrivo vietato da robots.txt
@@ -91,6 +95,10 @@ export const INTERVALLI = new Map(); // host -> ms tra due richieste (se diverso
 export const RALLENTATI = new Map(); // host -> quanti 429 in questo giro
 const pausaFino = new Map(); // host -> istante prima del quale non si chiede niente (Retry-After)
 export const impostaIntervallo = (host, ms) => INTERVALLI.set(host, Math.max(INTERVALLO, ms));
+// ritmo deciso da noi o imposto da un 429: vale per tutta la fila. Un Crawl-delay nel robots.txt di un'azienda vale solo per il suo indirizzo
+const RITMO_FILA = new Map(); // fila -> ms tra due richieste
+export const impostaRitmo = (host, ms) => { impostaIntervallo(host, ms); const f = filaDi(host); RITMO_FILA.set(f, Math.max(RITMO_FILA.get(f) || 0, INTERVALLO, ms)); };
+export const intervalloFila = (host) => RITMO_FILA.get(filaDi(host)) ?? INTERVALLO;
 export const intervalloDi = (host) => INTERVALLI.get(host) ?? INTERVALLO;
 // Retry-After: secondi o data HTTP; se manca, 60 secondi
 export function attesaRetryAfter(valore, adesso = Date.now()) {
@@ -175,19 +183,22 @@ async function caricaRobots(host, protocollo) {
   const promessa = (async () => {
     for (let prova = 0; prova < 2; prova++) try {
       if (prova) await pausa(Number(process.env.ROBOTS_RIPROVA_MS ?? 3000));
-      const res = await fetch(`${protocollo}//${host}/robots.txt`, { headers: { 'User-Agent': UA }, redirect: 'follow', signal: AbortSignal.timeout(15000) });
+      const res = await inCoda(host, () => fetch(`${protocollo}//${host}/robots.txt`, { headers: { 'User-Agent': UA }, redirect: 'follow', signal: AbortSignal.timeout(15000) }));
       // 429 sul robots.txt (Workday, 21/12): non sappiamo cosa permette, quindi per questo giro niente; prima valeva come "nessun robots"
-      if (res.status === 429) return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: 429 };
+      if (res.status === 429) { segna429(host, attesaRetryAfter(res.headers?.get?.('retry-after'))); return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: 429 }; }
       // verifica anti-bot già sul robots.txt: il sito non ci vuole, non si legge niente
-      if (await verificaAntibot(res)) return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: 'protezione' };
+      const segno = await verificaAntibot(res); if (segno) blocca(host, 'verifica anti-bot', `(robots.txt: ${segno})`);
+      if (segno) return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: 'protezione' };
       if (res.status >= 400 && res.status < 500) return { testo: '', regole: [], stato: res.status }; // nessun robots: tutto permesso
       if (!res.ok) return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: res.status }; // robots irraggiungibile (5xx): per prudenza niente
       const testo = await res.text();
+      if (sembraProtezione(testo)) blocca(host, 'verifica anti-bot', '(robots.txt)');
       if (sembraProtezione(testo)) return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: 'protezione' };
       const pausaMs = pausaRobots(testo);
       if (pausaMs > intervalloDi(host)) impostaIntervallo(host, pausaMs);
       return { testo, regole: regoleRobots(testo), stato: 200, pausaMs };
     } catch (e) {
+      if (e.bloccata || e.rallentata || e.ferma) { ROBOTS.delete(host); return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: 'ferma' }; }
       // robots.txt che non risponde: non sappiamo cosa permette, quindi non si legge niente (23/12; prima valeva come "tutto permesso")
       if (prova) return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: 'errore', errore: dettaglioErrore(e) };
     }
@@ -203,21 +214,30 @@ export async function robotsConsente(url) {
 }
 
 // --- coda per dominio
-async function inCoda(host, lavoro) {
-  const prima = code.get(host) || Promise.resolve();
+async function turno(chiave, aspettaFino, lavoro) {
+  const prima = code.get(chiave) || Promise.resolve();
   let libera;
   const mia = new Promise((r) => { libera = r; });
-  code.set(host, prima.then(() => mia));
+  code.set(chiave, prima.then(() => mia));
   await prima;
   try {
-    const attesa = Math.max((ultima.get(host) || 0) + intervalloDi(host), pausaFino.get(host) || 0) - Date.now();
-    if (attesa > 0) await pausa(attesa);
+    for (let attesa; (attesa = aspettaFino() - Date.now()) > 0;) await pausa(attesa); // il timer può scattare un millisecondo prima
     return await lavoro();
   } finally {
-    ultima.set(host, Date.now());
+    ultima.set(chiave, Date.now());
     libera();
   }
 }
+// Prima la fila dell'indirizzo (con il suo Crawl-delay, che così non tiene ferme le altre aziende), poi quella della piattaforma
+function inCoda(host, lavoro) {
+  const fila = filaDi(host); const k = `fila:${fila}`;
+  return turno(host, () => Math.max((ultima.get(host) || 0) + intervalloDi(host), pausaFino.get(host) || 0),
+    () => turno(k, () => (ultima.get(k) || 0) + intervalloFila(host), () => {
+      fermati(host); const x = conta(fila); const ora = Date.now(); if (x.avvio) x.minimo = Math.min(x.minimo ?? Infinity, ora - x.avvio); x.avvio = ora; x.richieste++; x.indirizzi.add(host);
+      return lavoro();
+    }));
+}
+export const riassuntoRitmo = () => Object.fromEntries([...RITMO].sort((a, b) => b[1].richieste - a[1].richieste).map(([f, x]) => [f, { richieste: x.richieste, indirizzi: x.indirizzi.size, minimoMs: x.minimo, ...(x.blocchi.length ? { blocchi: x.blocchi } : {}), ...(x.rallentamenti.length ? { rallentamenti: x.rallentamenti } : {}) }]));
 
 // Verifica anti-bot senza 403, riconosciuta in ogni risposta e non solo da chi legge il testo: intestazioni di AWS, Cloudflare e DataDome,
 // 202 vuoto (nCore, 23/12), pagina di verifica con qualsiasi codice (anche 503, che altrimenti si riprovava)
@@ -231,15 +251,19 @@ export async function verificaAntibot(res, aMano = true) {
 }
 
 // Guarda la risposta mentre la fila è ancora ferma: se si aspettasse dopo, la richiesta successiva sarebbe già partita
+function segna429(host, ms) {
+  RALLENTATI.set(host, (RALLENTATI.get(host) || 0) + 1);
+  impostaRitmo(host, Math.max(intervalloDi(host), intervalloFila(host)) * 2);
+  conta(filaDi(host)).rallentamenti.push(`${host}: HTTP 429, Retry-After ${Math.round(ms / 1000)} s`);
+  // una piattaforma condivisa si ferma al primo 429; il sito di un'azienda sola al secondo, o se chiede un'attesa troppo lunga
+  if (piattaformaDi(host) || ms > ATTESA_MAX) { RALLENTATI.set(host, 2); fermaFila(host, 'HTTP 429'); }
+  else { if (RALLENTATI.get(host) >= 2) fermaFila(host, 'due HTTP 429'); pausaFino.set(host, Date.now() + ms); }
+  segna('rallentata', `${host}: HTTP 429`);
+}
 async function controllaRisposta(res, host, aMano) {
   if (res.status === 429) {
     const ms = attesaRetryAfter(res.headers.get('retry-after'));
-    RALLENTATI.set(host, (RALLENTATI.get(host) || 0) + 1);
-    impostaIntervallo(host, intervalloDi(host) * 2);
-    // un Retry-After troppo lungo vale come "fermati per stanotte"
-    if (ms > ATTESA_MAX) RALLENTATI.set(host, 2);
-    else pausaFino.set(host, Date.now() + ms);
-    segna('rallentata', `${host}: HTTP 429`);
+    segna429(host, ms);
     throw new Rallentata(host, ms);
   }
   if (res.status === 403) {
@@ -258,6 +282,7 @@ export async function richiesta(url, opzioni = {}) {
   const host = u.host;
   fermati(host);
   if (opzioni.rispettaRobots !== false && !(await robotsConsente(url))) {
+    fermati(host); // la fila si è fermata mentre si aspettava il robots.txt
     const r = await ROBOTS.get(host);
     if (r?.stato === 'errore') throw new Error(`robots.txt non raggiungibile: ${r.errore}`);
     segna('robots', url); throw new VietataRobots(url);
@@ -267,7 +292,7 @@ export async function richiesta(url, opzioni = {}) {
   for (let t = 0; ; t++) {
     let res;
     try {
-      res = await inCoda(host, async () => { fermati(host); return controllaRisposta(await fetch(url, {
+      res = await inCoda(host, async () => { return controllaRisposta(await fetch(url, {
         method: opzioni.metodo || 'GET',
         body: opzioni.corpo,
         redirect: aMano ? 'manual' : 'follow',
@@ -289,7 +314,7 @@ export async function richiesta(url, opzioni = {}) {
       const passi = (opzioni.passi || 0) + 1;
       if (passi > 10) throw new Error(`troppi rinvii: ${senzaSegreti(url)}`);
       await res.body?.cancel().catch(() => {});
-      const dopo = new URL(arrivo, url).href;
+      const dopo = new URL(arrivo, url).href; ereditaFila(host, new URL(dopo).host);
       if (!(await robotsConsente(dopo))) { RINVII_VIETATI.set(url, dopo); segna('robots', dopo); throw new VietataRobots(dopo); }
       return richiesta(dopo, { ...opzioni, passi });
     }
