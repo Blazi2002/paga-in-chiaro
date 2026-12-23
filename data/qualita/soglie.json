@@ -3,10 +3,10 @@
  "aggiornate": "2026-12-23",
  "soglie": {
   "cifre": 0.0089,
-  "settori": 0.0355,
-  "luoghi": 0.0335,
+  "settori": 0.0333,
+  "luoghi": 0.0333,
   "modalita": 0,
-  "contratto": 0.0044,
+  "contratto": 0,
   "orario": 0
  }
 }

@@ -21,9 +21,69 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1urj6v4",
-   "titolo": "BUSINESS INTELLIGENCE E PRICING",
-   "azienda": "CNH",
+   "id": "4egl4o",
+   "titolo": "Internship in Acea",
+   "azienda": "Acea",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1dl9lw9",
+   "titolo": "Junior – Real Estate Specialist",
+   "azienda": "Deloitte",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "z9ymuf",
+   "titolo": "Categorie Protette - Junior STEM - Nexthub Bari",
+   "azienda": "Deloitte",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1j2ugd5",
+   "titolo": "Categorie Protette - Experienced Sustainability",
+   "azienda": "Deloitte",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "u2whbf",
+   "titolo": "Junior - Energy & AI Infrastructure Analyst - NextHub Bari",
+   "azienda": "Deloitte",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "dcwecb",
+   "titolo": "Experienced – Data & AI Ethics",
+   "azienda": "Deloitte",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "jf4hu7",
+   "titolo": "Experienced - Corporate Governance",
+   "azienda": "Deloitte",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "gbkvu5",
+   "titolo": "Experienced - Functional Digital Transformation",
+   "azienda": "Deloitte",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "g9520p",
+   "titolo": "Categorie Protette Art.1/18 - Junior STEM",
+   "azienda": "Deloitte",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "17ilhhv",
+   "titolo": "DCS Categorie protette - Junior Sustainability Analyst",
+   "azienda": "Deloitte",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "grhkv",
+   "titolo": "Experienced - Supply Chain & Network Operation - Manufacturing",
+   "azienda": "Deloitte",
    "motivo": "confidenza bassa"
   },
   {
@@ -33,9 +93,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1fow3yc",
-   "titolo": "International Manufacturing Capability & Workforce Manager",
-   "azienda": "D-Orbit",
+   "id": "1urj6v4",
+   "titolo": "BUSINESS INTELLIGENCE E PRICING",
+   "azienda": "CNH",
    "motivo": "confidenza bassa"
   },
   {
@@ -45,9 +105,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1kd0m8q",
-   "titolo": "WORK ANALYSIS SPECIALIST",
-   "azienda": "Pirelli",
+   "id": "1fow3yc",
+   "titolo": "International Manufacturing Capability & Workforce Manager",
+   "azienda": "D-Orbit",
    "motivo": "confidenza bassa"
   },
   {
@@ -81,6 +141,12 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "1kd0m8q",
+   "titolo": "WORK ANALYSIS SPECIALIST",
+   "azienda": "Pirelli",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "1iyr8bq",
    "titolo": "Expansion Job Template",
    "azienda": "Enpal",
@@ -93,15 +159,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "rtj17i",
-   "titolo": "- Recruiting - Spare and change parts operator",
-   "azienda": "IMA",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1e4eq14",
-   "titolo": "ZURICH BANK | Stage Transformation",
-   "azienda": "Zurich Italia",
+   "id": "oummoj",
+   "titolo": "Driving Range Attendant",
+   "azienda": "Rocco Forte Hotels",
    "motivo": "confidenza bassa"
   },
   {
@@ -111,21 +171,27 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "1e4eq14",
+   "titolo": "ZURICH BANK | Stage Transformation",
+   "azienda": "Zurich Italia",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "1kcnut8",
    "titolo": "Junior Pianificazione e Coordinamento - IT e Security",
    "azienda": "Cassa Centrale Banca",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "anfxlc",
-   "titolo": "Junior Proposal Specialist - Deal Activation Area",
-   "azienda": "EY",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "11t9q02",
    "titolo": "Contract Administrator",
    "azienda": "Webuild",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "anfxlc",
+   "titolo": "Junior Proposal Specialist - Deal Activation Area",
+   "azienda": "EY",
    "motivo": "confidenza bassa"
   },
   {
@@ -141,6 +207,12 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "xh88za",
+   "titolo": "Bottega dei Mestieri",
+   "azienda": "Tod's",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "frki66",
    "titolo": "Addetto/a Documentazione e Manualistica",
    "azienda": "IMA",
@@ -150,12 +222,6 @@
    "id": "alfdj4",
    "titolo": "Documentation and Manuals Specialist",
    "azienda": "IMA",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "xh88za",
-   "titolo": "Bottega dei Mestieri",
-   "azienda": "Tod's",
    "motivo": "confidenza bassa"
   },
   {
@@ -219,6 +285,12 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "19kw33w",
+   "titolo": "INSERIMENTO CATEGORIE PROTETTE (L.68/99)_MILANO",
+   "azienda": "Alpitour",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "scloug",
    "titolo": "Product Developer Intimate & Beachwear - maternity cover",
    "azienda": "OTB",
@@ -231,7 +303,7 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "gsxbu8",
+   "id": "suxlfc",
    "titolo": "Proposal Manager",
    "azienda": "Webuild",
    "motivo": "confidenza bassa"
@@ -255,14 +327,14 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "8lwh8u",
-   "titolo": "People Data & AI Transformation - Roma/Milano",
-   "azienda": "EY",
+   "id": "e6y4wy",
+   "titolo": "Planning Analyst - Bid Services",
+   "azienda": "Webuild",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1uhz9mm",
-   "titolo": "ICT Risk & Governance Senior Manager - Digital Risk",
+   "id": "8lwh8u",
+   "titolo": "People Data & AI Transformation - Roma/Milano",
    "azienda": "EY",
    "motivo": "confidenza bassa"
   },
@@ -273,9 +345,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "e6y4wy",
-   "titolo": "Planning Analyst - Bid Services",
-   "azienda": "Webuild",
+   "id": "1uhz9mm",
+   "titolo": "ICT Risk & Governance Senior Manager - Digital Risk",
+   "azienda": "EY",
    "motivo": "confidenza bassa"
   },
   {
@@ -306,6 +378,12 @@
    "id": "ufub8k",
    "titolo": "Profili Tecnici_CATEGORIE PROTETTE ex Art. 18 L.68/99",
    "azienda": "Anas",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "7u62pa",
+   "titolo": "Addetto/a servizi di supporto operativo L.68/99 - art. 14",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
    "motivo": "confidenza bassa"
   },
   {
@@ -357,6 +435,12 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "zlwhvq",
+   "titolo": "Affissatore/trice Valle d'Aosta e Piemonte (Canavese e Biella)",
+   "azienda": "Maggioli",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "4ib5x8",
    "titolo": "R&D Category Manager - Temporary",
    "azienda": "Chiesi",
@@ -393,6 +477,18 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "7bp87x",
+   "titolo": "Technical Office Specialist",
+   "azienda": "Cigierre",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "qox310",
+   "titolo": "Facility Manager Equipment",
+   "azienda": "Cigierre",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "as3whe",
    "titolo": "Fleet Service Performance Specialist",
    "azienda": "Unipol",
@@ -402,6 +498,12 @@
    "id": "hnsaqx",
    "titolo": "Operations Director",
    "azienda": "Octopus Energy Italia",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "lcmh4k",
+   "titolo": "Business Management Support",
+   "azienda": "Würth Italia",
    "motivo": "confidenza bassa"
   },
   {
@@ -459,6 +561,12 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "16gdoys",
+   "titolo": "Inserimento Profili L. 68/99_PESARO",
+   "azienda": "Alpitour",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "1vi65is",
    "titolo": "Workforce Planning Data Analyst",
    "azienda": "Unipol",
@@ -501,6 +609,12 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "h0i9ds",
+   "titolo": "Affissatore/trice comuni di Borgosesia e Orta San Giulio",
+   "azienda": "Maggioli",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "u7t36d",
    "titolo": "Energy Specialist",
    "azienda": "Octopus Energy Italia",
@@ -510,6 +624,18 @@
    "id": "1u3posw",
    "titolo": "ICT Compliance Specialist",
    "azienda": "Unipol",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "9post0",
+   "titolo": "Inserimento Profili L. 68/99",
+   "azienda": "Alpitour",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "15s2mjm",
+   "titolo": "ADDETTO/A APPARTENENTE ALLE CATEGORIE PROTETTE (ART. 1 L. 68/99)",
+   "azienda": "Frigel",
    "motivo": "confidenza bassa"
   },
   {
@@ -534,6 +660,12 @@
    "id": "1sw6gg5",
    "titolo": "Energy Specialist",
    "azienda": "Octopus Energy Italia",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "kgypxy",
+   "titolo": "Employee Sales Planning - Ufficio Anagrafica L.68/99",
+   "azienda": "Alpitour",
    "motivo": "confidenza bassa"
   },
   {
