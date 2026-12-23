@@ -18,7 +18,7 @@ export function versioneDefinizioni(testo) {
   let h = 5381; for (const c of String(testo)) h = ((h * 33) ^ c.charCodeAt(0)) >>> 0;
   return h.toString(36);
 }
-export const SETTORI_AI = ORDINE_SETTORI; // 15 settori + "Altro"
+export const SETTORI_AI = ORDINE_SETTORI; // 17 settori + "Altro"
 
 // "Software Engineer (m/f/d) - Milano" e "software engineer m/w/d" sono lo stesso titolo
 // Riclassificazioni mirate (decisione del 21/12): quando cambiano le definizioni si rifanno solo i titoli
@@ -28,7 +28,7 @@ export const SETTORI_AI = ORDINE_SETTORI; // 15 settori + "Altro"
 const NOMI_SETTORI = [
   ['Tech e IT', /\bTech\b/], ['Ingegneria e R&D', /\bIngegneria\b/], ['Finanza e amministrazione', /\bFinanza\b/],
   ['Consulenza e progetti', /\bConsulenza\b/], ['Vendite e business', /\bVendite\b/], ['Marketing e design', /\bMarketing\b/],
-  ['HR, legale e uffici', /\bHR\b/], ['Assistenza clienti', /\bAssistenza clienti\b/], ['Negozi e supermercati', /\bNegozi\b/],
+  ['HR e paghe', /\bHR\b/], ['Legale e compliance', /\bLegale\b/], ['Segreteria e uffici', /\bSegreteria\b/], ['HR, legale e uffici', /HR, legale e uffici/], ['Assistenza clienti', /\bAssistenza clienti\b/], ['Negozi e supermercati', /\bNegozi\b/],
   ['Ristorazione e turismo', /\bRistorazione\b/], ['Sanità e assistenza', /\bSanità\b/], ['Logistica e magazzino', /\bLogistica\b/],
   ['Produzione e operai', /\bProduzione\b/], ['Tecnici ed edilizia', /\bTecnici\b/], ['Pulizie e servizi', /\bPulizie\b/], ['Altro', /\bAltro\b/],
 ];

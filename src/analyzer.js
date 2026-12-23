@@ -44,7 +44,7 @@ function trovaToken(testo) {
     const a = out[i];
     const b = out[i + 1];
     const gap = testo.slice(a.end, b.start);
-    if (!a.k && a.valore < 1000 && /^\s*(?:-|–|—|\/|a|e|e i|e gli|ai|agli|to|and)\s*$/i.test(gap)) {
+    if (!a.k && a.valore < 1000 && /^\s*(?:-|–|—|\/|a|ed?|ed? i|ed? gli|ai|agli|to|and)\s*$/i.test(gap)) {
       const comeMigliaia = a.valore * 1000;
       if (b.k || (b.valore >= 1000 && comeMigliaia <= b.valore && comeMigliaia >= b.valore * 0.3)) {
         a.valore = comeMigliaia;
@@ -125,7 +125,7 @@ function raggruppa(token, testo) {
     if (b) {
       const gap = testo.slice(a.end, b.start);
       // anche con "lordi"/"gross" tra cifra e legame: "between EUR 100.000 gross and EUR 125.000 gross" (misura cifre 21/12, n. 22)
-      if (gap.length <= 24 && /^\s*(?:€|euro|eur)?\s*(?:(?:lord[oia]|gross)\s+)?(?:-|–|—|\/|a|ad|e|ed|fino a|fino ad|e i|e gli|ai|agli|to|and|et|à|y|und|bis)\s*(?:€|euro|eur)?\s*$/i.test(gap)) {
+      if (gap.length <= 24 && /^\s*(?:€|euro|eur)?\s*(?:(?:lord[oia]|gross)\s+)?(?:(?:-|–|—)\s*(?:up to|fino a)|-|–|—|\/|a|ad|e|ed|fino a|fino ad|up to|ed? i|ed? gli|ai|agli|to|and|et|à|y|und|bis)\s*(?:€|euro|eur)?\s*$/i.test(gap)) {
         gruppi.push({ start: a.start, end: b.end, valori: [a.valore, b.valore] });
         i++;
         continue;
@@ -290,7 +290,7 @@ export function analizza(testoGrezzo) {
   for (let i = 0; i < tutti.length - 1; i++) {
     const gap = testo.slice(tutti[i].end, tutti[i + 1].start);
     const valutaEstera = (t) => /[$£]\s*$/.test(testo.slice(Math.max(0, t.start - 3), t.start)) || /^\s*(?:usd|gbp|chf|\$)/i.test(testo.slice(t.end, t.end + 6));
-    if (ok[i] !== ok[i + 1] && !valutaEstera(tutti[i]) && !valutaEstera(tutti[i + 1]) && /^\s*(?:€|euro)?\s*(?:-|–|—|\/|a|e|e i|e gli|y|und)\s*(?:€|euro)?\s*$/i.test(gap)) {
+    if (ok[i] !== ok[i + 1] && !valutaEstera(tutti[i]) && !valutaEstera(tutti[i + 1]) && /^\s*(?:€|euro)?\s*(?:-|–|—|\/|a|ed?|ed? i|ed? gli|y|und)\s*(?:€|euro)?\s*$/i.test(gap)) {
       const [x, y] = [tutti[i].valore, tutti[i + 1].valore];
       if (Math.max(x, y) / Math.min(x, y) < 3) ok[i] = ok[i + 1] = true;
     }

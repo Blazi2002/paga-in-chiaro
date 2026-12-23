@@ -61,6 +61,10 @@ export function trovaModalita(testo, extra = {}, opz = {}) {
   // "is not a fully remote position" (D-Orbit, 22/12): idem in inglese
   if (/\bnon\b[^.\n]{0,80}(?:100\s*%|full|totalmente)[\s-]*(?:da )?remot[eo]|\bnot (?:a |an )?(?:100\s*%|fully|full|entirely|completely)[\s-]*remote\b/.test(t)) return /remot|ibrid|hybrid|smart[\s-]?working/.test(t) ? 'Ibrido' : 'In sede';
   if (NIENTE_REMOTO.test(t)) return 'In sede';
+  // voce con risposta: "Possibility of Remote Working: Yes, flexible smart working policy", "Remote working: Yes" (Bolton, 23/12): qualche giorno
+  // da casa, non tutto; vale anche per un ruolo di stabilimento
+  const voce = String(testo || '').toLowerCase().match(/(?:possibility of |possibilit[aà] di )?(?:remote work(?:ing)?|smart working|lavoro da remoto)\s*:\s*(yes|s[iì](?![a-z])|no(?![a-z])|standard business hours with remote)/);
+  if (voce && !REMOTO_ESPLICITO.test(t)) return voce[1] === 'no' ? 'In sede' : 'Ibrido';
   // "Please note this role is based in-office in Milan" con il campo dell'ATS su "remote" (Dandy, 22/12): vince la frase su quel posto
   if (/\bth(?:is|e) (?:role|position|job) is (?:fully |100% )?(?:based )?(?:in[- ]office|on[- ]?site)\b/.test(t) && !/\bhybrid\b/.test(t)) return 'In sede';
   if (IBRIDO_FORTE.test(t)) return 'Ibrido';
@@ -137,7 +141,7 @@ export function eStage(titolo, testo, ral = {}, { partTime = false, contesto = '
 // ("Tipologia contrattuale: …"); testo. Vale il contratto offerto all'inizio: "a tempo determinato di 6 mesi, con prospettiva
 // di inserimento a tempo indeterminato" è Determinato (Aldi, 62 annunci sbagliati fino al 21/12).
 const FUTURO = /(?:prospettiv|finalizzat|possibilit|scop[oi]|obiettiv|opportunit|eventual|successiv|trasform|stabilizzazion|conferma|consolidament|passaggio|volt[oa] |mirat)(?:(?!\bdeterminato)[^.;\n]){0,90}?\bindeterminato/g;
-const DET = /(?:tempo|contratto|lavoro) determinato|determinato (?:intermittente|di \d|\(?\d)|\bfixed[- ]term|\bseasonal (?:contract|position|employment)|\btemporary (?:worker|contract|position|employment)|job type\W{0,4}temporary|\bsomministrazione\b|(?:contratto|incaric\w+|inseriment\w+|assunzion\w+|lavoro|rapporto|figur\w+) stagional|\bstagionale (?:da|dal)\b|sostituzione (?:di |per )?maternit|\b(?:extra|lavoro) (?:e )?(?:di )?surroga\b/;
+const DET = /(?:tempo|contratto|lavoro) determinato|determinato (?:intermittente|di \d|\(?\d)|\bfixed[- ]term|\bseasonal (?:contract|position|employment)|\btemporary (?:worker|contract|position|employment)|(?:job|contract) type\W{0,4}temporary|\bsomministrazione\b|(?:contratto|incaric\w+|inseriment\w+|assunzion\w+|lavoro|rapporto|figur\w+) stagional|\bstagionale (?:da|dal)\b|sostituzione (?:di |per )?maternit|\b(?:extra|lavoro) (?:e )?(?:di )?surroga\b/;
 const IND = /(?:tempo|contratto) indeterminato|\bpermanent (?:contract|position|role|employment|basis|job|full)|on a permanent|full[-_ ]?time,?[-_ /]{0,3}permanent|permanent\W{0,3}full[- ]time|\bcontract(?: type)?\W{1,4}permanent|\bjob type\W{0,6}permanent|\bpermanent opportunity|staff leasing/;
 // la partita IVA dell'azienda in fondo alla pagina non è un contratto: serve una parola che la leghi al lavoro offerto
 const PIVA = /(?:\b(?:in|con|titolar\w+ di|possesso di|apertura (?:di |della )?|apri\w* (?:la )?|regime|collaborazion\w*(?: in| con| a)?|contratto(?: in| con| a|:)?|oppure|o|anche)\s+(?:partita iva|p\.?\s?iva\b))|\bfreelance|\bprefer b2b\b|\bb2b contract/;
@@ -161,6 +165,14 @@ export function trovaContratto(testo, { stage, campo } = {}) {
     .replace(/\bnon\s+(?:consider|accett|valut|cerch|si (?:consider|accett|valut))\w*[^.;\n]{0,60}?(?:freelance|partit[ae] iva|p\.?\s?iva)\b/g, ' ')
     // "5+ years of structural design at a consultancy, as a freelance engineer or at a contractor" (ZURU, 22/12): è l'esperienza richiesta
     .replace(/\bas an? freelance\b[^.;\n]{0,40}|\b(?:years?|experience)\b[^.;\n]{0,120}\bfreelance\w*/g, ' ')
+    // "normativa sui contratti di lavoro (incluso l'apprendistato)" è materia del lavoro di chi sta in HR; "aperta sia a un inserimento come
+    // dipendente sia a una collaborazione con Partita IVA": tutti e due, quindi non se ne sceglie uno (Gruppo Barchetti, 23/12)
+    .replace(/(?:inclus[oaie]|compres[oaie]|tra cui|gestione (?:del|dell['’]))\s*(?:l['’])?\s*apprendistato/g, ' ')
+    // "per inserimento come dipendente: RAL 30.000–40.000 €. Per collaborazione in Partita IVA: …" (Club del Sole): idem
+    .replace(/\bper (?:l['’])?inserimento come dipendente\b[\s\S]{0,160}?\bpartita iva\b/g, ' ').replace(/\bcome dipendente\b[^.;\n]{0,60}\b(?:o|oppure|sia)\b[^.;\n]{0,60}\bpartita iva\b/g, ' ')
+    // "selezione di personale sia per la somministrazione che per il permanent": è il mestiere di chi lavora in agenzia (Synergie)
+    .replace(/\b(?:selezione|ricerca|recruiting|personale)\b[^.;\n]{0,60}\bsomministrazione (?:che|e|o) (?:per )?(?:il |in )?permanent\w*/g, ' ')
+    .replace(/\bsia [^.;\n]{0,40}\bdipendente\b[^.;\n]{0,80}\bpartita iva\b/g, ' ')
     // "assicurazione sanitaria, una volta ottenuto un contratto a tempo indeterminato": è un benefit futuro (OVS, sede: 22/12)
     .replace(/una volta (?:ottenut|raggiunt|firmat|conferm)[^.;\n]{0,50}\bindeterminato/g, ' ')
     // il banco di un bar e l'attività dell'agenzia non sono un contratto (Finiper, Synergie: 22/12)

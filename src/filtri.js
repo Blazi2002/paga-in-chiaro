@@ -20,7 +20,7 @@ export function anteprimaDi(lista, quante = 2) {
   const scelte = [];
   for (const parte of [lista.filter((a) => !a.protette && !a.vecchio), lista.filter((a) => a.protette && !a.vecchio), lista.filter((a) => a.vecchio)]) {
     for (const a of parte) if (scelte.length < quante && !scelte.some((x) => x.azienda === a.azienda)) scelte.push(a);
-    for (const a of parte) if (scelte.length < quante && !scelte.includes(a)) scelte.push(a);
+    for (const a of parte) if (scelte.length < quante && !scelte.includes(a) && scelte.filter((x) => x.azienda === a.azienda).length < 2) scelte.push(a); // mai più di 2 schede della stessa azienda (23/12)
   }
   return scelte;
 }

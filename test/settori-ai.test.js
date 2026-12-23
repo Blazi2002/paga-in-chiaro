@@ -15,10 +15,10 @@ test('nessun dato personale verso il modello: email, telefoni, link, referenti',
   assert.ok(pulisciDescrizione('x'.repeat(900)).length <= 500);
 });
 
-test('la richiesta contiene solo titolo e descrizione, e il settore è vincolato ai 16 valori', () => {
+test('la richiesta contiene solo titolo e descrizione, e il settore è vincolato ai 18 valori', () => {
   const r = richiesta('DEFINIZIONI', [{ titolo: 'Barista', descrizione: 'Bar in centro' }]);
   assert.equal(r.messages[0].content, '1. Titolo: Barista\nDescrizione: Bar in centro');
-  assert.equal(r.tools[0].input_schema.properties.risultati.items.properties.settore.enum.length, 16);
+  assert.equal(r.tools[0].input_schema.properties.risultati.items.properties.settore.enum.length, 18);
   assert.equal(r.tool_choice.name, 'classifica');
 });
 

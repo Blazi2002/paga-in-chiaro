@@ -11,12 +11,15 @@ import { scriviControlli } from './controlli.mjs';
 import { normalizza, idDi, candidaturaSpontanea } from '../src/normalizza.js';
 import { trovaCompetenze, frasiRicorrenti, senzaFrasi } from '../src/competenze.js';
 import { improntaTesto, unisciCitta } from '../src/per-se.js';
+import { quanteSchede } from './gruppi.mjs';
+import { salvaLetture, lettureDiOggi, fontiNuove, ricomponi, oggiRoma } from './rilancio.mjs';
+import { HR, LEGALE, ruoloChiaro } from '../src/uffici.js';
 import { medianePerRuolo, lontanaDalRuolo } from '../src/lontane.js';
 import { causaUscita, riepilogoUsciti } from './usciti.mjs';
 import { contesto, ROBOTS, senzaSegreti, impostaIntervallo, intervalloDi } from './rete.mjs';
 import { createHash } from 'node:crypto';
 import { settoreDefinitivo, fontiSoloQualificati, togliNonQualificati } from './settore-definitivo.mjs';
-import { applicaTetto, applicaTettoConTotale } from './tetto.mjs';
+import { applicaTetto, applicaTettoConTotale, quotaDi as quotaDaRegole } from './tetto.mjs';
 import { esitoControllato, firmaCifra, sospettoVariabile } from '../src/coerenza.js';
 import { dettaglioErrore } from './rete.mjs';
 import { pulisciDescrizione } from '../src/settori-ai.js';
@@ -50,6 +53,8 @@ const decisioni = caricaDecisioni();
 const ammessa = (nome) => fonteAmmessa(registro, nome, decisioni);
 // Ritmo per dominio deciso nel registro: intervallo_ms (es. 2000 = una richiesta ogni 2 secondi) su host_lettura;
 // dopo una notte con 429 il ritmo su quel dominio si dimezza (intervallo raddoppiato) finché la fonte non torna normale.
+// ritmo più lento per qualche dominio (Workable: 3 secondi dal 24/12, dopo il 429 del 23/12)
+for (const [h, ms] of Object.entries(leggi('sources/regole.json').intervalliPerHost || {})) impostaIntervallo(h, ms);
 for (const v of registro) {
   if (v.host_lettura && +v.intervallo_ms) impostaIntervallo(v.host_lettura, +v.intervallo_ms);
   if (+v.notti_429 > 0 && v.host_429) impostaIntervallo(v.host_429, 2 * Math.max(+v.intervallo_ms || 0, intervalloDi(v.host_429)));
@@ -96,10 +101,28 @@ async function leggiFonte(nome, ats, fn, minuti = Number(process.env.MINUTI_PER_
 const fileCache = join(root, 'data-cache/agenzie.json');
 const cache = new Map(existsSync(fileCache) ? Object.entries(JSON.parse(readFileSync(fileCache, 'utf8'))) : []);
 
+// Rilancio (Christian, 23/12, 14:38): se oggi c'è già stato un giro completo, le fonti già lette non si riaprono
+const FILE_LETTURE = join(root, 'data-cache/letture.json.gz');
+const statsPrima = existsSync(join(root, 'data/stats.json')) ? leggi('data/stats.json') : {};
+const letture = lettureDiOggi(FILE_LETTURE); const RILANCIO = Boolean(letture) || process.env.RILANCIO === 'true';
+let sospesiFermi = []; const SENZA_TESTI = RILANCIO && !letture; // solo il 23/12
+if (RILANCIO) {
+  if (letture) { grezzi.push(...letture.grezzi.filter((g) => !(letture.chiusi || []).includes(idDi(g))).map((g) => ({ ...g, _letto: true }))); perFonte.push(...letture.perFonte); }
+  else {
+    if (statsPrima.aggiornato !== oggiRoma()) { console.error('Rilancio senza letture di oggi: non si pubblica niente.'); process.exit(1); }
+    const privati = join(root, 'privato/prove/rilancio.json'); const testi = new Map(existsSync(privati) ? JSON.parse(readFileSync(privati, 'utf8')).map((x) => [x.id, x.grezzo]) : []);
+    const x = ricomponi({ pubblicati: leggi('data/jobs.json').annunci, sospesi: leggi('data/da-guardare.json').annunci, cache, testi, giorno: oggiRoma(), fontiDaTesto: { Synergie: 'www.synergie-italia.it' }, idDi });
+    grezzi.push(...x.grezzi); sospesiFermi = x.sospesiSenzaTesto; perFonte.push(...(statsPrima.fonti || []));
+  }
+  console.log(`Rilancio: ${grezzi.length} annunci già letti oggi, nessuna fonte riaperta. Fonti nuove da leggere: ${[...fontiNuove(aziende, perFonte), ...fontiNuove(leggi('sources/agenzie.json').agenzie.filter((a) => a.attiva !== false), perFonte)].map((a) => a.nome).join(', ') || 'nessuna'}`);
+}
+const lettePrima = perFonte.length; // le fonti del giro di oggi: in un rilancio il registro non le ricalcola
+const nuoveDi = (l) => (process.env.SENZA_NUOVE ? [] : fontiNuove(l, perFonte)); // SENZA_NUOVE: prova a vuoto, non apre nessun sito
+const daLeggere = RILANCIO ? nuoveDi(aziende) : aziende;
 let prossima = 0;
 async function lavoratore() {
-  while (prossima < aziende.length) {
-    const az = aziende[prossima++];
+  while (prossima < daLeggere.length) {
+    const az = daLeggere[prossima++];
     const lettore = LETTORI[az.ats];
     if (!lettore) {
       console.warn(`! ${az.nome}: ATS "${az.ats}" non supportato`);
@@ -111,15 +134,15 @@ async function lavoratore() {
   }
 }
 // Bacheca pubblica dell'ATS Workable (annunci pubblicati dalle aziende stesse): decide il registro
-const bacheca = leggiFonte('Bacheca Workable (Italia)', 'workable', () => workableBacheca({ pagineMax: Number(process.env.WORKABLE_PAGINE || 200) }), 20);
+const bacheca = RILANCIO ? null : leggiFonte('Bacheca Workable (Italia)', 'workable', () => workableBacheca({ pagineMax: Number(process.env.WORKABLE_PAGINE || 200) }), 20);
 await Promise.all([...Array.from({ length: 4 }, lavoratore), bacheca]);
 
 // Agenzie per il lavoro e siti carriere letti dal sitemap, con una cache tra una notte e l'altra
 // (data-cache/agenzie.json, salvata da actions/cache, non nel repository).
 const { agenzie } = leggi('sources/agenzie.json');
-await Promise.all(agenzie.filter((az) => az.attiva !== false).map((az) => leggiFonte(az.nome, az.fonte === 'agenzia' || !az.fonte ? 'agenzia' : az.fonte, async () => (await LETTORI.sitemap(az, { cache })).map((g) => ({ ...g, controllaLink: true })), Number(process.env.AGENZIE_MINUTI || 40) + 10)));
+await Promise.all((RILANCIO ? nuoveDi(agenzie) : agenzie).filter((az) => az.attiva !== false).map((az) => leggiFonte(az.nome, az.fonte === 'agenzia' || !az.fonte ? 'agenzia' : az.fonte, async () => (await LETTORI.sitemap(az, { cache })).map((g) => ({ ...g, controllaLink: true })), Number(process.env.AGENZIE_MINUTI || 40) + 10)));
 {
-  const cadute = perFonte.filter((f) => nonRisponde(f) && daRiprovare.has(f.nome));
+  const cadute = perFonte.slice(lettePrima).filter((f) => nonRisponde(f) && daRiprovare.has(f.nome));
   if (cadute.length) {
     console.log(`Non hanno risposto: ${cadute.map((f) => f.nome).join(', ')}. Si riprova una volta fra 3 minuti.`);
     await new Promise((r) => setTimeout(r, Number(process.env.RIPROVA_MS ?? 180000)));
@@ -139,8 +162,9 @@ const oggiCache = new Date().toISOString().slice(0, 10);
 for (const [url, v] of cache) if (!v.visto || (Date.parse(oggiCache) - Date.parse(v.visto)) / 86400000 > 14) cache.delete(url);
 mkdirSync(join(root, 'data-cache'), { recursive: true });
 writeFileSync(fileCache, JSON.stringify(Object.fromEntries(cache)));
+if (!SENZA_TESTI) salvaLetture(FILE_LETTURE, { grezzi, perFonte });
 
-if (process.env.ADZUNA_APP_ID && process.env.ADZUNA_APP_KEY) {
+if (!RILANCIO && process.env.ADZUNA_APP_ID && process.env.ADZUNA_APP_KEY) {
   const piano = leggi('sources/adzuna.json');
   // alterna aziende e città, così anche con poche chiamate copriamo entrambe
   const aziendeAdz = piano.aziende.map((company) => ({ company, pagine: 1 }));
@@ -154,7 +178,7 @@ if (process.env.ADZUNA_APP_ID && process.env.ADZUNA_APP_KEY) {
   await leggiFonte('Adzuna', 'adzuna', async () => (await adzuna({ appId: process.env.ADZUNA_APP_ID, appKey: process.env.ADZUNA_APP_KEY, ricerche, maxChiamate: Number(process.env.ADZUNA_MAX_CHIAMATE || piano.maxChiamate || 75) })).annunci, 30);
 }
 
-if (process.env.JOOBLE_API_KEY) {
+if (!RILANCIO && process.env.JOOBLE_API_KEY) {
   const piano = leggi('sources/adzuna.json'); // stesse città e aziende di Adzuna
   const ricerche = [
     ...piano.aziende.map((a) => ({ keywords: a, azienda: a, location: 'Italia', pagine: 1 })),
@@ -166,7 +190,7 @@ if (process.env.JOOBLE_API_KEY) {
 // Aggiorna il registro: le fonti che ci hanno bloccato stanotte passano a "bloccata" e non si riprovano.
 const oggiReg = new Date().toISOString().slice(0, 10);
 const cambiateStanotte = [];
-for (const f of perFonte) {
+for (const f of perFonte.slice(lettePrima)) {
   // 429: una notte saltata non spegne la fonte; dopo 3 notti consecutive diventa "bloccata", con la decisione registrata
   const esito429 = aggiorna429(voceRegistro(registro, f.nome), f, oggiReg);
   if (esito429) { cambiateStanotte.push({ nome: f.nome, motivo: esito429 }); continue; }
@@ -219,6 +243,9 @@ const pulisciPerLuogo = (t) => String(t || '')
 const daGuardarePrima = existsSync(join(root, 'data/da-guardare.json')) ? leggi('data/da-guardare.json') : { annunci: [] };
 const SOSPESI_PRIMA = new Map((daGuardarePrima.annunci || []).map((x) => [x.id, x.sospesoDal || String(daGuardarePrima.aggiornato || oggiCache).slice(0, 10)]));
 const passatiPerFonte = {};
+const annunciGia = new Set(); // in un rilancio: annunci online presi come sono, senza testo
+const cacheGiro = (f) => (RILANCIO && existsSync(join(root, 'data-cache', f)) ? JSON.parse(readFileSync(join(root, 'data-cache', f), 'utf8')) : {});
+const descrizioniPrima = cacheGiro('descrizioni.json'); const ingressiPrima = cacheGiro('luoghi-ingressi.json');
 const visti = new Map(); // chiave -> posizione in annunci
 const annunci = [];
 let inItalia = 0;
@@ -231,7 +258,7 @@ const scartiStage = [];
 const priorita = (a) => (['adzuna', 'jooble'].includes(a.fonte) ? 3 : a.tramite ? 2 : ATS_UFFICIALI.has(a.fonte) ? 0 : 1);
 for (const g of grezzi) {
   let r;
-  try {
+  if (g._gia) { r = { annuncio: { ...g._gia, benefit: g._gia.benefit || [], comp: g._gia.comp || [] } }; } else try {
     r = normalizza(SEDI.has(g._az) ? { ...g, sedeUnica: SEDI.get(g._az) } : g);
   } catch (e) {
     console.warn(`! annuncio saltato (${g.url || g.titolo}): ${e.message}`);
@@ -259,20 +286,20 @@ for (const g of grezzi) {
   }
   delete r.annuncio.sospeso;
   delete r.annuncio.estrattoSospeso;
-  { const v = sospettoVariabile(entita(`${g.titolo}\n${g.testo || ''}`), r.annuncio.ral); if (v) sospettiVariabile.set(r.annuncio.id, v); }
-  { const l = linguaTesto(entita(g.testo || '')) || linguaTitolo(g.titolo); if (l) r.annuncio.lingua = l; }
+  if (g._gia) { annunciGia.add(r.annuncio.id); } else if (!r.annuncio.compreso) { const v = sospettoVariabile(entita(`${g.titolo}\n${g.testo || ''}`), r.annuncio.ral); if (v) sospettiVariabile.set(r.annuncio.id, v); }
+  if (!g._gia) { const l = linguaTesto(entita(g.testo || '')) || linguaTitolo(g.titolo); if (l) r.annuncio.lingua = l; }
   // inizio della descrizione, ripulito da dati personali: resta nella cache privata del giro (non nel repository)
   // e serve solo alla classificazione del settore (sistema misto del 20/12)
-  descrizioni.set(r.annuncio.id, pulisciDescrizione(g.testo));
-  testiInteri.set(r.annuncio.id, entita(String(g.testo || '')));
+  descrizioni.set(r.annuncio.id, g._gia ? descrizioniPrima[r.annuncio.id]?.d || '' : pulisciDescrizione(g.testo));
+  if (!g._gia) testiInteri.set(r.annuncio.id, entita(String(g.testo || '')));
   // ingressi della scelta del luogo (campo della fonte, testo ripulito, indirizzo, sede unica): cache privata,
   // servono a rimisurare il metodo dei luoghi sul set di riferimento senza rileggere le fonti (decisione del 21/12)
-  ingressiLuogo.set(r.annuncio.id, { c: g.luogo || '', d: pulisciPerLuogo(pulisciDatiPersonali(entita(String(g.testo || '')))), u: g.url || '', s: SEDI.has(g._az) ? SEDI.get(g._az) : '' });
-  if (r.annuncio.tramite || r.annuncio.internoAgenzia) testiSenzaCitta.set(r.annuncio.id, improntaTesto(entita(g.testo || ''), [r.annuncio.citta, g.luogo, String(g.luogo || '').split(',')[0]]));
+  ingressiLuogo.set(r.annuncio.id, g._gia ? ingressiPrima[r.annuncio.id] : { c: g.luogo || '', d: pulisciPerLuogo(pulisciDatiPersonali(entita(String(g.testo || '')))), u: g.url || '', s: SEDI.has(g._az) ? SEDI.get(g._az) : '' });
+  if (!g._gia && (r.annuncio.tramite || r.annuncio.internoAgenzia)) testiSenzaCitta.set(r.annuncio.id, improntaTesto(entita(g.testo || ''), [r.annuncio.citta, g.luogo, String(g.luogo || '').split(',')[0]]));
   // per le agenzie conta l'azienda cliente, se dichiarata: così l'annuncio dell'agenzia e quello dell'azienda coincidono
   const chiave = `${r.annuncio.cliente || r.annuncio.azienda}|${r.annuncio.titolo}|${r.annuncio.citta}`.toLowerCase().replace(/[^a-z0-9|]+/g, '');
-  const base = soloFatti(registro, g._az) ? soloFattiAnnuncio(r.annuncio) : r.annuncio;
-  const nuovo = { ...base, _verifica: g.daVerificare === true ? 'aggregatore' : g.controllaLink ? 'sitemap' : false };
+  const base = !g._gia && soloFatti(registro, g._az) ? soloFattiAnnuncio(r.annuncio) : r.annuncio;
+  const nuovo = { ...base, _verifica: g._gia || (RILANCIO && g._letto) ? false : g.daVerificare === true ? 'aggregatore' : g.controllaLink ? 'sitemap' : false };
   if (visti.has(chiave)) {
     const i = visti.get(chiave);
     if (priorita(nuovo) < priorita(annunci[i])) { motivoUscita.set(annunci[i].id, 'doppione di un annuncio da una fonte migliore'); annunci[i] = nuovo; } else motivoUscita.set(nuovo.id, 'doppione di un annuncio da una fonte migliore');
@@ -281,6 +308,9 @@ for (const g of grezzi) {
   visti.set(chiave, annunci.length);
   annunci.push(nuovo);
 }
+
+// in un rilancio senza testi i sospesi restano sospesi finché non si rileggono di notte
+for (const x of sospesiFermi) if (controllate[x.id]?.esito !== 'scarta') { sospesi.push(x); passatiPerFonte[x.fonte] = (passatiPerFonte[x.fonte] || 0) + 1; }
 
 // Gli annunci letti dalle pagine carriere sono aperti per definizione: se l'azienda
 // li chiude spariscono dalla lista e quindi anche da qui. Quelli presi da aggregatori
@@ -305,6 +335,8 @@ for (let i = annunci.length - 1; i >= 0; i--) {
 }
 
 // Esclusioni su richiesta (sources/esclusioni.json, rimozione entro 48 ore): prima del tetto, sempre
+const onlineOra = RILANCIO ? new Set((existsSync(join(root, 'data/jobs.json')) ? leggi('data/jobs.json').annunci : []).map((a) => a.id)) : new Set();
+const chiusiOggi = [...motivoUscita].filter(([, m]) => m === 'link chiuso').map(([id]) => id);
 {
   const fileEscl = join(root, 'sources/esclusioni.json');
   const { tenuti, tolti } = applicaEsclusioni(annunci, existsSync(fileEscl) ? leggi('sources/esclusioni.json').esclusioni : []);
@@ -334,9 +366,12 @@ for (let i = annunci.length - 1; i >= 0; i--) {
 {
   const API_APERTI = new Set(['ashby', 'greenhouse', 'lever', 'recruitee', 'workable', 'smartrecruiters', 'oracle', 'amazon', 'personio']);
   const st = existsSync(join(root, 'data/storico.json')) ? leggi('data/storico.json') : {}; const limite = Date.now() - 90 * 86400000;
-  const vecchi = annunci.filter((a) => { const i = [a.pubblicato, st[a.id]?.p].filter(Boolean).sort()[0]; return i && Date.parse(i) < limite && !API_APERTI.has(a.fonte); });
+  const vecchi = annunci.filter((a) => { const i = [a.pubblicato, st[a.id]?.p].filter(Boolean).sort()[0]; return i && Date.parse(i) < limite && !API_APERTI.has(a.fonte) && !annunciGia.has(a.id); });
+  const lettiOggi = new Set(RILANCIO ? grezzi.filter((g) => g._letto).map((g) => g.url) : []); // in un rilancio non si riapre la pagina: aspetta il giro della notte
   const fine = Date.now() + Number(process.env.VECCHI_MINUTI || 20) * 60000; const via = new Map(); let k = 0;
-  await Promise.all(Array.from({ length: 12 }, async () => { while (k < vecchi.length) { const a = vecchi[k++]; const s = Date.now() < fine ? await statoLink(a.url) : 'incerto'; if (s !== 'aperto') via.set(a.id, s); } }));
+  await Promise.all(Array.from({ length: 12 }, async () => { while (k < vecchi.length) { const a = vecchi[k++]; const s = onlineOra.has(a.id) ? 'aperto' : lettiOggi.has(a.url) ? 'incerto' : Date.now() < fine ? await statoLink(a.url) : 'incerto'; if (s !== 'aperto') via.set(a.id, s); } }));
+  chiusiOggi.push(...via.keys()); // resteranno fuori anche dai rilanci di oggi
+  if (!SENZA_TESTI) salvaLetture(FILE_LETTURE, { grezzi: grezzi.map(({ _letto, ...g }) => g), perFonte, chiusi: [...(letture?.chiusi || []), ...chiusiOggi] });
   for (const [id, s] of via) motivoUscita.set(id, s === 'chiuso' ? 'link chiuso' : 'aperto da più di 3 mesi e pagina non verificata stanotte');
   for (let i = annunci.length - 1; i >= 0; i--) if (via.has(annunci[i].id)) annunci.splice(i, 1);
   if (vecchi.length) console.log(`Aperti da più di 3 mesi, pagine controllate: ${vecchi.length}; chiuse o non verificate: ${via.size}`);
@@ -371,13 +406,15 @@ const QUOTA = Number(process.env.QUOTA_AGENZIE ?? regole.quotaAgenzie ?? 1);
 // Competenze: via le frasi che l'azienda ripete in annunci di mestieri diversi (Christian, 23/12, 10:32)
 {
   const per = new Map(); for (const a of annunci) { const k = a.tramite || a.azienda; if (!per.has(k)) per.set(k, []); per.get(k).push(a); }
-  for (const l of per.values()) { const r = frasiRicorrenti(l.map((a) => ({ titolo: a.titolo, testo: testiInteri.get(a.id) }))); if (r.size) for (const a of l) a.comp = trovaCompetenze(senzaFrasi(testiInteri.get(a.id), r), { titolo: a.titolo }); }
+  for (const tutti of per.values()) { const l = tutti.filter((a) => testiInteri.has(a.id)); if (!l.length) continue; const r = frasiRicorrenti(l.map((a) => ({ titolo: a.titolo, testo: testiInteri.get(a.id) }))); if (r.size) for (const a of l) a.comp = trovaCompetenze(senzaFrasi(testiInteri.get(a.id), r), { titolo: a.titolo }); }
 }
+// Agenzie in HR e Legale: solo ruoli scritti chiaramente nel titolo (23/12, 12:55, punto 5)
+for (let i = annunci.length - 1; i >= 0; i--) { const a = annunci[i]; if (a.tramite && [HR, LEGALE].includes(a.area) && !ruoloChiaro(a.titolo, a.area)) { motivoUscita.set(a.id, 'agenzia: il ruolo non è chiaro dal titolo'); annunci.splice(i, 1); } }
 const totaleSenzaTetto = annunci.length;
 const primaDelTetto = new Set(annunci.map((a) => a.id));
 // nei settori qualificati il tetto è più basso (15%): lì le agenzie riempirebbero il posto delle aziende dirette
 const QUALIFICATI = new Set(regole.settoriQualificati || []);
-const quotaDi = regole.quotaQualificati != null && !process.env.QUOTA_AGENZIE ? (settore) => (QUALIFICATI.has(settore) ? regole.quotaQualificati : QUOTA) : QUOTA;
+const quotaDi = process.env.QUOTA_AGENZIE ? QUOTA : quotaDaRegole(regole); // HR e Legale 20%, altri qualificati 5%, il resto 15%
 // dal 22/12 anche un massimo sul totale (quotaAgenzieTotale, 10%)
 const tetto = regole.quotaAgenzieTotale != null && !process.env.QUOTA_AGENZIE
   ? applicaTettoConTotale(annunci, quotaDi, regole.quotaAgenzieTotale, QUALIFICATI)
@@ -485,10 +522,12 @@ const campioneExtra = oggi <= (regole.campioneExtraFinoAl || '') ? conExtra.map(
 scriviControlli(annunci, prec?.esempio ? [] : prec?.annunci || [], { fonti: perFonte, fontiPrec, quote, robotsCambiati, tetto, sospesi: { totale: sospesi.length, perFonte: sospesiPerFonte }, conExtra: conExtra.length, campioneExtra, avvio: avvio() });
 writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
   aggiornato: oggi,
-  letti: grezzi.length,
-  inItalia: italiaTotale,
+  letti: SENZA_TESTI ? statsPrima.letti : grezzi.length,
+  inItalia: SENZA_TESTI ? statsPrima.inItalia : italiaTotale,
+  ...(RILANCIO ? { rilancio: new Date().toISOString() } : {}),
   conRal: annunci.length,
-  quotaConRal: italiaTotale ? Math.round((inItalia / italiaTotale) * 100) : null,
+  posti: annunci.filter((a) => !a.stage).length, schede: quanteSchede(annunci.filter((a) => !a.stage)), // un posto = una candidatura; una scheda può raccogliere più città (23/12)
+  quotaConRal: SENZA_TESTI ? statsPrima.quotaConRal : italiaTotale ? Math.round((inItalia / italiaTotale) * 100) : null,
   chiusiAlControllo: chiusi,
   quote,
   quotePercento: Object.fromEntries(Object.entries(quote).map(([k, v]) => [k, Math.round((v / annunci.length) * 1000) / 10])),
@@ -496,7 +535,7 @@ writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
   fontiCambiate: cambiateStanotte,
   robotsCambiati,
   vecchi: annunci.filter((a) => a.vecchio).length,
-  scarti,
+  scarti: SENZA_TESTI ? statsPrima.scarti : scarti,
   scartiStage,
   sospesi: sospesi.length,
   sospesiPerFonte,

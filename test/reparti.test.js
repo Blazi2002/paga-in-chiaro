@@ -5,7 +5,7 @@ import { settoreDaReparto } from '../src/reparti.js';
 test('reparto ATS → settore solo quando non ci sono dubbi', () => {
   const casi = {
     Finance: 'Finanza e amministrazione', 'Finance / Accounting': 'Finanza e amministrazione', Sales: 'Vendite e business',
-    'People & Culture': 'HR, legale e uffici', Legal: 'HR, legale e uffici', 'Customer Success': 'Assistenza clienti',
+    'People & Culture': 'HR e paghe', Legal: 'Legale e compliance', 'Customer Success': 'Assistenza clienti',
     'Customer Service / Operations': 'Assistenza clienti', 'Data Science': 'Tech e IT', IT: 'Tech e IT', 'Supply Chain': 'Logistica e magazzino',
     Marketing: 'Marketing e design', 'Research & Development': 'Ingegneria e R&D', Manufacturing: 'Produzione e operai',
     'Food & Beverage': 'Ristorazione e turismo', Stores: 'Negozi e supermercati', Maintenance: 'Tecnici ed edilizia',

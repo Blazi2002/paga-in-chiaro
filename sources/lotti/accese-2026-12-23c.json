@@ -1,0 +1,104 @@
+{
+ "data": "2026-12-23",
+ "nota": "Christian, 23/12, 14:38: controllo su tutti gli annunci sulla pagina originale, zero errori sulle cifre, si accende; i primi 10 annunci nuovi a mano fino al 6/1/2027",
+ "accese": [
+  {
+   "nome": "GPI",
+   "ats": "allibo",
+   "nuova": true,
+   "config": {
+    "connettori": [
+     "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=D9ed7Njx8XRJgk92IuLrXzzPHU9J5tNAbTNJzYl0zws%3D&SG=2&FT=100574&LN=IT",
+     "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=D9ed7Njx8XRJgk92IuLrXzzPHU9J5tNAbTNJzYl0zws%3D&SG=2&FT=100687&LN=IT",
+     "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=D9ed7Njx8XRJgk92IuLrXzzPHU9J5tNAbTNJzYl0zws%3D&SG=2&FT=100689&LN=IT",
+     "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=D9ed7Njx8XRJgk92IuLrXzzPHU9J5tNAbTNJzYl0zws%3D&SG=2&FT=100691&LN=IT",
+     "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=D9ed7Njx8XRJgk92IuLrXzzPHU9J5tNAbTNJzYl0zws%3D&SG=2&FT=100693&LN=IT",
+     "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=D9ed7Njx8XRJgk92IuLrXzzPHU9J5tNAbTNJzYl0zws%3D&SG=2&FT=100695&LN=IT",
+     "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=D9ed7Njx8XRJgk92IuLrXzzPHU9J5tNAbTNJzYl0zws%3D&SG=2&FT=100697&LN=IT"
+    ]
+   },
+   "annunci": 36,
+   "endpoint": "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=D9ed7Njx8XRJgk92IuLrXzzPHU9J5tNAbTNJzYl0zws%3D&SG=2&FT=100574&LN=IT",
+   "sito": "https://www.gpigroup.com/",
+   "settore": "Informatica e servizi per la sanità",
+   "tos_url": "https://allibo.com/condizioni-utilizo/",
+   "tos_esito": "silente",
+   "estratto": "l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti",
+   "verifica": "36 annunci con stipendio su 36 riletti sulla pagina originale dopo le correzioni: 0 errori sulle cifre",
+   "identita": "GPI S.p.A., Trento, sito ufficiale gpigroup.com",
+   "soloFatti": true,
+   "motivoSoloFatti": "Christian, 23/12, 14:38: controllo su tutti gli annunci sulla pagina originale, zero errori sulle cifre, si accende; i primi 10 annunci nuovi a mano fino al 6/1/2027; l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link; solo fatti e link"
+  },
+  {
+   "nome": "Kineton",
+   "ats": "allibo",
+   "nuova": true,
+   "config": {
+    "connettori": [
+     "https://joblink.allibo.com/ats4/Widget/connector.aspx?DM=1zd28f8Jo%2BHSEwY2k4Ux37aOBq2MAiw2y8WSueIzrus%3D&SG=2&FT=1061&LN=IT",
+     "https://joblink.allibo.com/ats4/Widget/connector.aspx?DM=1zd28f8Jo%2BHSEwY2k4Ux37aOBq2MAiw2y8WSueIzrus%3D&SG=2&FT=1063&LN=IT"
+    ]
+   },
+   "annunci": 31,
+   "endpoint": "https://joblink.allibo.com/ats4/Widget/connector.aspx?DM=1zd28f8Jo%2BHSEwY2k4Ux37aOBq2MAiw2y8WSueIzrus%3D&SG=2&FT=1061&LN=IT",
+   "sito": "https://www.kineton.it/hr-allibo/",
+   "settore": "Ingegneria e software",
+   "tos_url": "https://allibo.com/condizioni-utilizo/",
+   "tos_esito": "silente",
+   "estratto": "l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti",
+   "verifica": "31 annunci con stipendio su 31 riletti sulla pagina originale dopo le correzioni: 0 errori sulle cifre",
+   "identita": "Kineton, Napoli, sito ufficiale kineton.it",
+   "soloFatti": true,
+   "motivoSoloFatti": "Christian, 23/12, 14:38: controllo su tutti gli annunci sulla pagina originale, zero errori sulle cifre, si accende; i primi 10 annunci nuovi a mano fino al 6/1/2027; l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link; solo fatti e link"
+  },
+  {
+   "nome": "Gruppo Barchetti",
+   "ats": "allibo",
+   "nuova": true,
+   "config": {
+    "connettori": [
+     "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=5%2BJL5jcrfhirKc31qML77KITTwHo70SRwZ5ZTmyaMxU%3D&SG=2&FT=100519&LN=IT"
+    ]
+   },
+   "annunci": 15,
+   "endpoint": "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=5%2BJL5jcrfhirKc31qML77KITTwHo70SRwZ5ZTmyaMxU%3D&SG=2&FT=100519&LN=IT",
+   "sito": "https://www.barchetti.it/",
+   "settore": "Automotive",
+   "tos_url": "https://allibo.com/condizioni-utilizo/",
+   "tos_esito": "silente",
+   "estratto": "l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti",
+   "verifica": "15 annunci con stipendio su 15 riletti sulla pagina originale dopo le correzioni: 0 errori sulle cifre",
+   "identita": "Gruppo Barchetti, Bolzano, sito ufficiale barchetti.it",
+   "soloFatti": true,
+   "motivoSoloFatti": "Christian, 23/12, 14:38: controllo su tutti gli annunci sulla pagina originale, zero errori sulle cifre, si accende; i primi 10 annunci nuovi a mano fino al 6/1/2027; l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link; solo fatti e link"
+  },
+  {
+   "nome": "Bolton Group",
+   "ats": "diretto",
+   "nuova": true,
+   "dove": "agenzie",
+   "config": {
+    "fonte": "successfactors",
+    "sitemaps": [
+     "https://jobs.boltongroup.net/sitemap.xml"
+    ],
+    "filtro": "/job/",
+    "soloItalia": true
+   },
+   "annunci": 15,
+   "endpoint": "https://jobs.boltongroup.net/sitemap.xml",
+   "sito": "https://jobs.boltongroup.net/",
+   "settore": "Beni di consumo",
+   "tos_url": "https://www.bolton.com/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito",
+   "condizioni": "non_trovate",
+   "verifica": "15 annunci con stipendio su 15 riletti sulla pagina originale dopo le correzioni: 0 errori sulle cifre",
+   "identita": "Bolton Group, sito carriere ufficiale jobs.boltongroup.net",
+   "nota_decisione": "Christian, 23/12, 14:38: controllo su tutti gli annunci sulla pagina originale, zero errori sulle cifre, si accende; i primi 10 annunci nuovi a mano fino al 6/1/2027"
+  }
+ ]
+}

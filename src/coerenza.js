@@ -110,9 +110,9 @@ const BASE_DOPO = /^\s*(?:€|eur\b|euro)?\s*(?:\)|,)?\s*(?:lord[ia]|gross|annu[
 // Resta sospeso tutto ciò che comprende il variabile o si contraddice.
 const VAR = String.raw`(?:variabil|variable|bonus|provvig|commission|mbo\b|incentiv|premi(?:o|ante)|\bprime\b|\bboni\b)`;
 // parola da paga fissa attaccata alla cifra
-const FISSO_SUBITO = /(?:\bral\b|r\.a\.l\.?|\bfiss[oa]\b|\bbase\b|\bbase salary(?: range)?|retribuzione (?:annua lorda|lorda annua|annuale lorda)|(?:annual gross|gross annual|gross) salary)\s*(?:\(ral\)|(?:indicativa|iniziale|base|annua|lorda|range|intervallo|minim[ao])\s*)*\s*(?:is|è|:|di|da|tra|fra|compres[ao] tra|between|from|starting from|a partire da|\s)*\s*(?:€|eur\b|euro\b|i\b)?\s*$/i;
+const FISSO_SUBITO = /(?:\bral\b|r\.a\.l\.?|\bfiss[oa]\b|\bfixed\b\s*\(?|\bbase\b|\bbase salary(?: range)?|retribuzione (?:annua lorda|lorda annua|annuale lorda)|(?:annual gross|gross annual|gross) salary)\s*(?:\(ral\)|(?:indicativa|iniziale|base|annua|lorda|range|intervallo|minim[ao])\s*)*\s*(?:is|è|:|di|da|tra|fra|compres[ao] tra|between|from|starting from|a partire da|\s)*\s*(?:€|eur\b|euro\b|i\b)?\s*$/i;
 // "+ provvigioni", "oltre a componente variabile", "plus tout bonus", "zuzüglich eines Bonus" subito dopo la cifra
-const PIU_VARIABILE = new RegExp(String.raw`^\s*(?:(?:€|eur|euro|k|lord[ie]|annu[aei]|gross|all'anno|per year|ral)\b\s*|€\s*|\s)*,?\s*(?:commisurat[oa][^,+.;]{0,45}?)?(?:\+|\bpi[uù]\b|\bplus\b|\boltre a(?:d|l|lla|lle|i|gli)?\b|\ben plus\b|\bzuz[uü]glich\b|\bzzgl\b\.?|\bin addition to\b|\bcon (?:un )?sistema premiante\b|\be una parte\b)[^.;\n]{0,45}?${VAR}`, 'i');
+const PIU_VARIABILE = new RegExp(String.raw`^\s*(?:(?:€|eur|euro|k|lord[ie]|annu[aei]|gross|all'anno|per year|ral)\b\s*|€\s*|\s)*,?\s*(?:commisurat[oa][^+.;\n]{0,95}?)?(?:\+|\bpi[uù]\b|\bplus\b|\boltre a(?:d|l|lla|lle|i|gli)?\b|\ben plus\b|\bzuz[uü]glich\b|\bzzgl\b\.?|\bin addition to\b|\bcon (?:un )?sistema premiante\b|\be una parte\b)[^.;\n]{0,45}?${VAR}`, 'i');
 const ESCLUSO_PRIMA = new RegExp(String.raw`(?:exclusive of|excluding|esclus[oaie])\b[^.;\n]{0,90}${VAR}[^.;\n]{0,70}$`, 'i');
 const DENTRO_DOPO = new RegExp(String.raw`^[^.;\n]{0,45}(?:comprensiv\w*|inclus\w*|including|compres[oaie]|di cui|of which)[^.;\n]{0,40}${VAR}`, 'i');
 const TOTALE_PRIMA = /(?:\bOTE\b|on[- ]target|\btotal[ei]?\b|complessiv\w*|\bpackage\b|\bpacchetto\b|\bglobale\b|comprensiv\w*|inclus\w*|including)[^.;\n]{0,80}$/i;
@@ -145,7 +145,7 @@ function finoA(testo, p, ral) {
     const assoluto = da + m.index;
     if (assoluto >= p.start && assoluto < p.end) continue; // dentro la fascia trovata dal testo
     const primaDelFino = testo.slice(Math.max(0, assoluto - 25), assoluto);
-    const legaFascia = ral?.da != null && ral?.a != null && ral.da !== ral.a && /\d[\d.,]*\s*(?:k\b)?\s*(?:€|eur\b|euro)?\s*$/i.test(primaDelFino) && posizioniCifra(m[0], { a: ral.a }).length > 0;
+    const legaFascia = ral?.da != null && ral?.a != null && ral.da !== ral.a && /\d[\d.,]*\s*(?:k\b)?\s*(?:€|eur\b|euro)?\s*(?:[-–—]\s*)?$/i.test(primaDelFino) && posizioniCifra(m[0], { a: ral.a }).length > 0;
     // "bonus fino a 7.000 €", "up to 2 remote working days": non è lo stipendio (caso 2)
     const suaCifra = posizioniCifra(m[0], ral).length > 0;
     if (!suaCifra && (ALTRA_VOCE_PRIMA.test(testo.slice(Math.max(0, assoluto - 45), assoluto)) || ALTRA_VOCE_DOPO.test(testo.slice(assoluto + m[0].length, assoluto + m[0].length + 20)))) continue;
@@ -200,6 +200,20 @@ function esitoPosto(testo, p, ral) {
   return { sospeso: 'variabile o bonus vicino a una cifra non dichiarata come fissa' };
 }
 
+// Il variabile è dentro la cifra e il testo lo dice ("a partire da € 45.000, comprensiva di eventuale componente variabile": Lutech, Würth;
+// "comprensiva delle componenti complementari e/o variabili: 40.000 – 50.000": Webuild; "Total Package … (comprising base salary and … bonuses)").
+// Dal 23/12 (12:55) si pubblica con "variabile compreso" ben visibile, fuori da Quanto paga. OTE e commissioni restano sospesi, e così
+// "retribuzione complessiva", che non dice se il variabile c'è.
+const V2 = String.raw`(?:variabil|variable|bonus|incentiv|\bmbo\b)`; const D2 = String.raw`(?:comprensiv\w*|inclus\w*|including|\bincl\b\.?|comprising|compres[oaie]\b(?! tra))`;
+const COMPRESO_DOPO = new RegExp(String.raw`^[^.;\n]{0,45}(?:${D2}|base salary\s*\+)[^.;\n]{0,90}?${V2}`, 'i');
+const COMPRESO_PRIMA = new RegExp(String.raw`${D2}[^.;\n]{0,240}${V2}[^.;\n]{0,110}$`, 'i');
+const PER_COMPRESO = new Set(['bonus o variabile dentro la cifra', 'pacchetto totale con parte variabile, non RAL', 'la cifra sembra il bonus o il variabile', 'cifra complessiva o a pacchetto: non dice se comprende il variabile']);
+export function variabileDentro(testo, p) {
+  // il punto delle migliaia ("€ 45.000") non chiude la frase
+  const pari = (t) => t.replace(/(\d)\.(?=\d{3})/g, '$1'); const prima = pari(testo.slice(Math.max(0, p.start - 380), p.start)).split(/[.;]\s|\n/).at(-1); const dopo = pari(testo.slice(p.end, p.end + 220));
+  return COMPRESO_DOPO.test(dopo) || COMPRESO_PRIMA.test(prima);
+}
+
 /**
  * testo: titolo + testo dell'annuncio (le posizioni di "scritto" si riferiscono a questo testo);
  * ral: la cifra che pubblicheremmo; campo: la cifra del campo strutturato (se c'è);
@@ -228,12 +242,14 @@ export function controllaCoerenza({ testo, ral, campo = null, scritto = null }) 
   const ote = t.match(FASCIA_OTE);
   if (ote) return { sospeso: 'la fascia pubblicata è OTE (fisso più commissioni)', estratto: estratto(t, ote.index, ote.index + ote[0].length) };
   const posti = scritto && !campo ? [{ start: scritto.start, end: scritto.end }] : posizioniCifra(t, ral);
-  let extra = null;
+  let extra = null; let compreso = null;
   for (const p of posti) {
     const e = esitoPosto(t, p, ral);
+    if (e?.sospeso && ral?.periodo === 'anno' && PER_COMPRESO.has(e.sospeso) && variabileDentro(t, p) && !finoA(t, p, ral)) { compreso ??= { compreso: true, estratto: estratto(t, p.start, p.end) }; continue; }
     if (e?.sospeso) return { sospeso: e.sospeso, estratto: estratto(t, p.start, p.end) };
     if (e?.extra && !extra) extra = { extra: true, estratto: estratto(t, p.start, p.end) };
   }
+  if (compreso) return compreso;
   // la cifra è scritta due volte e solo l'altra dice "oltre a componente variabile" (Tailor&Fox: riquadro e testo)
   if (!extra) for (const p of posizioniCifra(t, ral)) if (PIU_VARIABILE.test(t.slice(p.end, p.end + 130))) return { extra: true, estratto: estratto(t, p.start, p.end) };
   return extra;

@@ -12,7 +12,7 @@ test('titoli tipici finiscono nel settore giusto', () => {
     'Mechanical Engineer': 'Ingegneria e R&D', 'Mechanical Designer Junior': 'Ingegneria e R&D',
     'Financial Controller': 'Finanza e amministrazione', 'Impiegata amministrativa contabile': 'Finanza e amministrazione',
     'Project Manager': 'Consulenza e progetti', 'Key Account Manager': 'Vendite e business', 'Graphic Designer': 'Marketing e design',
-    'HR Business Partner': 'HR, legale e uffici', 'Customer Service': 'Assistenza clienti',
+    'HR Business Partner': 'HR e paghe', 'Customer Service': 'Assistenza clienti',
     'Addetti/e Vendita Torino': 'Negozi e supermercati', 'Sales Assistant OVS (Cantù)': 'Negozi e supermercati', 'Addetti/e banchi serviti, casse e scaffali GDO': 'Negozi e supermercati',
     'Cameriere di sala': 'Ristorazione e turismo', 'Crew member': 'Ristorazione e turismo', 'Infermiere/a': 'Sanità e assistenza',
     'Magazziniere carrellista': 'Logistica e magazzino', 'OPERAI/E ALIMENTARI MARANO (PR)': 'Produzione e operai', 'Operatore Stampa Digitale': 'Produzione e operai',
@@ -27,7 +27,7 @@ test('se il titolo non basta decide l\'inizio del testo', () => {
 });
 
 test('"Development" non vuol dire sempre informatica', () => {
-  assert.equal(trovaSettore('Senior Development & Compensation Specialist'), 'HR, legale e uffici');
+  assert.equal(trovaSettore('Senior Development & Compensation Specialist'), 'HR e paghe');
   assert.equal(trovaSettore('Corporate Development and M&A Specialist'), 'Finanza e amministrazione');
   assert.equal(trovaSettore('Business Developer'), 'Vendite e business');
   assert.equal(trovaSettore('Java Developer'), 'Tech e IT');
@@ -43,10 +43,10 @@ test('sigle informatiche solo in titoli scritti normalmente', () => {
 test('classificazione sul ruolo, non sull\'azienda (verifica di 100 annunci)', () => {
   const casi = [
     ['Impiegato/a tecnico- progettazione meccanica', '', 'Ingegneria e R&D'],
-    ['Legal Counsel – Commercial Contracts', '', 'HR, legale e uffici'],
+    ['Legal Counsel – Commercial Contracts', '', 'Legale e compliance'],
     ['Venditore/Venditrice - Porte e Finestre', 'Nel nostro punto vendita ti occuperai dei clienti', 'Negozi e supermercati'],
     ['Recruiting Day Meccanici Auto', '', 'Tecnici ed edilizia'],
-    ['Functional Training Coordinator', 'Satispay finance team', 'HR, legale e uffici'],
+    ['Functional Training Coordinator', 'Satispay finance team', 'HR e paghe'],
     ['junior impiegato ufficio tecnico', '', 'Ingegneria e R&D'],
     ['ICQA Area Manager, Inventory Control and Quality Assurance', '', 'Logistica e magazzino'],
     ['Software Engineer', 'Banca leader nel settore finanziario', 'Tech e IT'],
@@ -80,7 +80,7 @@ test("verifica del 19/12: i titoli finiti nel settore sbagliato vanno nel settor
     "Consumer Products & Retail Strategy & Transformation Manager": "Consulenza e progetti",
     "Customer Operations Manager": "Assistenza clienti",
     "Health, Safety & Environment Retail Italia International": "Ingegneria e R&D",
-    "Addetto/a Organizzazione ambito Normativa Interna": "HR, legale e uffici",
+    "Addetto/a Organizzazione ambito Normativa Interna": "Legale e compliance",
     "Specialista Reclami e Antifrode | Danni Auto": "Finanza e amministrazione",
     "SISTEMISTA ELETTRICO": "Tecnici ed edilizia",
     "Stage - Servizio di Prevenzione e Protezione": "Ingegneria e R&D",
@@ -142,7 +142,7 @@ test("controllo dei settori del 20/12: i titoli sbagliati vanno nel settore gius
     "OSS Architect - Autonomous Networks": "Tech e IT",
     "Product Specialist CARDIO-PED Bari": "Vendite e business",
     "Senior Biostatistician": "Ingegneria e R&D",
-    "Specialista Costo del lavoro": "HR, legale e uffici",
+    "Specialista Costo del lavoro": "HR e paghe",
     "Business Analytics & Global Reporting Lead": "Finanza e amministrazione",
     "TECNICO COMMERCIALE - SETTORE CLEANING": "Vendite e business",
     "Financial Reporting Expert": "Finanza e amministrazione",

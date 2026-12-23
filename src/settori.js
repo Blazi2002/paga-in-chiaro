@@ -1,12 +1,17 @@
 // Settori in cui dividiamo gli annunci. Si decide dal titolo; se il titolo non basta, dall'inizio del testo.
 // L'ordine conta: vince la prima regola che corrisponde (le più specifiche prima).
+import { forzaUffici } from './uffici.js';
+
 export const SETTORI = [
+  // Bolton, 23/12: contabilità dei costi informatici e investimenti sugli impianti
+  ['Finanza e amministrazione', /\bIT accounting\b|\bgeneral ledger\b/i],
+  ['Ingegneria e R&D', /\bproduction development (?:specialist|engineer|manager)\b/i],
   // Regole precise prima di tutto (verifica indipendente del 19/12: 1 annuncio su 5 era nel settore sbagliato,
   // soprattutto ruoli d'ufficio finiti in Negozi per la parola "Retail" e titoli in francese o spagnolo).
   // controllo dei settori del 20/12 (100 annunci nuovi): altri titoli d'ufficio e tecnici finiti nel posto sbagliato
   ['Tecnici ed edilizia', /customer service (?:technician|engineer)|field service|site operations/i],
   ['Tech e IT', /\bsystem analyst|application (?:maintenance|specialist)|\boss architect|\bmoc\b|\bsql server/i],
-  ['HR, legale e uffici', /costo del lavoro/i],
+  ['HR e paghe', /costo del lavoro/i],
   // controllo a mano delle fonti nuove, giro del 22/12: capoturno di produzione letto come turno in un ristorante (Bauli),
   // "Security Assurance" come revisione contabile (Enel), stesso ruolo di banca in due settori (Banco BPM), sicurezza fisica (Amazon)
   ['Produzione e operai', /capo ?turno (?:di )?produzione|(?:production|produzione) shift (?:leader|manager)/i],
@@ -36,7 +41,7 @@ export const SETTORI = [
   ['Ristorazione e turismo', /night audit|portiere di notte|front office (?:hotel|alberg)/i],
   ['Negozi e supermercati', /consulente (?:d['’]|di |dell['’])?arred|\bbrand expert\b|in-?store promoter|brand ambassador.*(?:store|negozio|punto vendita)/i],
   ['Vendite e business', /consulente immobiliar|agente immobiliar/i],
-  ['HR, legale e uffici', /consulente del lavoro/i],
+  ['HR e paghe', /consulente del lavoro/i],
   ['Tech e IT', /consulente applicativ|consulente (?:software|erp|gestional)|amministratore di (?:sistema|rete)|system administrator|sysadmin/i],
   ['Ingegneria e R&D', /phase[- ]?in(?:\/| ?\/ ?)?(?:out)?\b|phase[- ]?out|aircraft|aeromobil|airworthiness|aeronavigabil|\bcamo\b|part[- ]?(?:145|66)\b/i],
   ['Vendite e business', /product specialist|tecnico commerciale|vendor manager/i],
@@ -58,7 +63,7 @@ export const SETTORI = [
   ['Tecnici ed edilizia', /sistemista elettric|surveyor/i],
   ['Logistica e magazzino', /category buyer|\bbuyer\b/i],
   ['Assistenza clienti', /customer operations/i],
-  ['HR, legale e uffici', /normativa interna/i],
+  ['Legale e compliance', /normativa interna/i],
   // operai e stampa prima di tutto: "digitale", "(PR)" e simili non devono trascinarli altrove
   ['Produzione e operai', /\boperai|\boperaio|stampa digitale|stampator|serigraf|tipograf|stampa a caldo|estrusion|\btrance\b|rimaglio|miscelazion|laminator|carropontist|piegatur|saldobrasatur|cucitur|macchine da cucire|smarchio|\bcnc\b|programmator[ei] (?:cnc|cad)|cad\/cam|linee automatiche|\blinee\b|carteggiat/i],
   ['Pulizie e servizi', /pulizi|cleaning|sanificaz|disinfest|\bportier|\bportin[aeio]|custode|parrucch|sorveglianza|guardiania|control room|estetist|pedicure|lavanderi|(?<!segnalazion[ei] di )vigilan(?!za (?:bancaria|prudenziale))|guardia giurata|steward(?:ing)? (?:di )?sicurezza|addett[oa] ai servizi/i],
@@ -71,7 +76,9 @@ export const SETTORI = [
   ['Negozi e supermercati', /\bpromoter\b|^\s*merchandiser\b(?! (?:manager|planner|analyst))/i],
   ['Negozi e supermercati', /addett[oaie](?:\/[aoie])?(?: e addett[ae])? (?:alle |alla |ai )?vendit|addett[ie] vendita|\bgdo\b|banchi serviti|banco (?:gastronomia|macelleria|pescheria|salumi)|\bcass[ae]\b|scaffal|inventari|allestimento|responsabile di reparto|addett[oaie](?:\/[aoie])? (?:ai|al) repart|reparti? freschi|allievo responsabile|capo settore|shop assistant|operazioni ausiliarie alla vendita|nuova apertura|commess|cassier|store manager|\bstore\b|negozio|retail|sales assistant|sales advisor|visual merchandis|banconist|scaffalist|capo ?reparto|vice ?responsabile (?:di )?(?:punto vendita|negozio)|punto vendita|gastronomia|macell|salumier|pescheria|ortofrutta|panettier|addett[oa] (?:al |ai )?(?:banco|reparto|rifornimento)|beauty advisor|client advisor|\bottic[oa]\b|salumeri|consulente (?:di )?bellezza|fashion consultant|personal shopper|supermercat|ipermercat/i],
   ['Assistenza clienti', /customer (?:service|care|support|experience|success)|assistenza clienti|servizio clienti|call ?center|contact ?center|operator[ei] telefonic|inbound|back ?office clienti/i],
-  ['HR, legale e uffici', /compensation (?:&|and) benefits|development (?:&|and) compensation|talent development|learning (?:&|and) development|people development|\blegal\b|\blegale\b|avvocat|giurist|counsel\b|paralegal|\btraining (?:coordinator|specialist|manager)|personnel admin/i],
+  // "HR, legale e uffici" diviso in tre voci (23/12, 12:55)
+  ['Legale e compliance', /\blegal\b|\blegale\b|avvocat|giurist|counsel\b|paralegal/i],
+  ['HR e paghe', /compensation (?:&|and) benefits|development (?:&|and) compensation|talent development|learning (?:&|and) development|people development|\btraining (?:coordinator|specialist|manager)|personnel admin/i],
   ['Finanza e amministrazione', /segnalazion\w+ di vigilanza|vigilanza (?:bancaria|prudenziale)/i],
   // palestra e piscina: non sono formazione aziendale né ufficio (Rocco Forte, 23/12)
   ['Ristorazione e turismo', /bagnin[oaie]\b/i],
@@ -87,15 +94,17 @@ export const SETTORI = [
   ['Finanza e amministrazione', /corporate development|contabil|amministra(?!tore di (?:sistema|rete))|financ|finanz|controller|controllo di gestione|accounting|accountant|tesoreri|treasury|fiscal|\btax\b|revisor|\baudit|bilanci|\bcredit|\bcrediti|\brisk|rischi|compliance|antiriciclaggio|\baml\b|banca|bancari|gestore|private banker|wealth|consulente finanziari|assicurativ|sinistri|underwrit|attuar|investment|investiment|payable|receivable|fatturazion|\bm&a\b|corporate finance|economist|sportell|asset management|portfolio manager|pricing|reporting|claims|liquidazione sinistri/i],
   ['Consulenza e progetti', /consultant|consulente|advisory|advisor|restructuring|transaction services|strategy|project manag|program manag|\bpmo\b|implementation specialist|project engineer|project coordinator|coordinatore di progetto|politiche attive/i],
   ['Marketing e design', /marketing|comunicazion|\bcontent\b|social media|\bbrand|\bseo\b|\bsem\b|copywrit|public relations|\bpr (?:specialist|manager)|ufficio stampa|designer|\bux\b|\bui\b|grafic|art director|creative|creativ|e-?commerce|digital|product manager|merchandis|giornalist|\beditor|redattor|video|fotograf|\beventi\b|\bevents\b|trade marketing|category manager|stilist|modellist|fashion/i],
-  ['HR, legale e uffici', /compensation|\bbenefits? specialist|\bhr\b|risorse umane|recruit|talent acquisition|selezione del personale|\bpeople\b|payroll|paghe|legal|legale|avvocat|giurist|counsel|notai|segretari|impiegat|back ?office|office manager|assistente di direzione|executive assistant|data entry|front ?office|reception|centralinist|archivist|protocollo|accoglienza|office assistant|facility manag|ufficio gare|gare d'appalto|tender|privacy|dpo\b|formazione|trainer|formator|docent|insegnant|tutor/i],
+  ['Legale e compliance', /legal|legale|avvocat|giurist|counsel|notai|privacy|dpo\b/i],
+  ['HR e paghe', /compensation|\bbenefits? specialist|\bhr\b|risorse umane|recruit|talent acquisition|selezione del personale|\bpeople\b|payroll|paghe|formazione|trainer|formator|docent|insegnant|tutor/i],
+  ['Segreteria e uffici', /segretari|impiegat|back ?office|office manager|assistente di direzione|executive assistant|data entry|front ?office|reception|centralinist|archivist|protocollo|accoglienza|office assistant|facility manag|ufficio gare|gare d'appalto|tender/i],
   ['Produzione e operai', /operai|operator[ei]|addett[oa]\/?[aoei]* (?:alla |di )?produzione|produzione|assemblat|assemblaggio|montator|montaggio|saldat|\bcnc\b|tornitor|fresator|confezionament|imballaggio|confezion|\blinea\b|stampaggio|verniciat|cablator|cablaggio|metalmeccanic|alimentar|\bplant\b|stabiliment|turnist|conduttor[ei]|attrezzist|carpenteria|manovale|manovalanza|sarta|sarto|cucitric|orafo|tessil|falegnam|lattoniere|lavorazion|macchinist|addett[oa] macchin|production|manufacturing|factory|blue collar|controllo qualit[aà] (?:in )?linea|piegator|taglio laser|\bpress[ae]\b|tappezzier|alesator|fabbro|pastai|\bstiro\b|cucito|carroponte|orlat|tomaia|calzatur|capo ?turno|cartotecnic|tornio|addett[oa]\/?[aoei]* al taglio/i],
   ['Tecnici ed edilizia', /manutent|manutenzion|elettricist|idraulic|impiantist|installator|(?<!poli)tecnic[oaie]|termotecnic|frigorist|meccanic|carpentier|murator|edil|cantier|geometr|serramentist|antennist|elettromeccanic|caldaist|giardinier|verde pubblico|tubist|ponteggiat|gruista|escavator|palista|giuntist|fibra ottica|trazione elettrica|telecontrollo|macchine movimento terra|topograf|architett|direttore lavori|site manager|perito|riparator|carrozzier|elettrauto|officina|pompista|ferraiol|gommist|tecnician|technician|maintenance|service engineer|field service|installazione/i],
 ];
 
 export const ALTRO = 'Altro';
 
-// Ordine in cui mostriamo i settori: prima i lavori d'ufficio, poi quelli operativi.
-export const ORDINE_SETTORI = ['Tech e IT', 'Ingegneria e R&D', 'Finanza e amministrazione', 'Consulenza e progetti', 'Vendite e business', 'Marketing e design', 'HR, legale e uffici', 'Assistenza clienti', 'Negozi e supermercati', 'Ristorazione e turismo', 'Sanità e assistenza', 'Logistica e magazzino', 'Produzione e operai', 'Tecnici ed edilizia', 'Pulizie e servizi', ALTRO];
+// Ordine in cui mostriamo i settori: prima i lavori d'ufficio, poi quelli operativi. HR e Legale in vista, subito dopo Tech (23/12, 12:55).
+export const ORDINE_SETTORI = ['Tech e IT', 'HR e paghe', 'Legale e compliance', 'Ingegneria e R&D', 'Finanza e amministrazione', 'Consulenza e progetti', 'Vendite e business', 'Marketing e design', 'Segreteria e uffici', 'Assistenza clienti', 'Negozi e supermercati', 'Ristorazione e turismo', 'Sanità e assistenza', 'Logistica e magazzino', 'Produzione e operai', 'Tecnici ed edilizia', 'Pulizie e servizi', ALTRO];
 
 const tuttoMaiuscolo = (t) => !/[a-zà-ù]/.test(t);
 // eventi di selezione nel titolo ("Recruiting Day Meccanici") non dicono il ruolo
@@ -103,6 +112,7 @@ const pulisciTitolo = (t) => t.replace(/\b(?:recruiting|career|open|job) ?day\b/
 const IN_NEGOZIO = /punto vendita|negozio|\bstore\b|in-?store|reparto|clienti in negozio/i;
 
 export function trovaSettore(titolo = '', testo = '') {
+  const netto = forzaUffici(titolo); if (netto) return netto; // compliance contabile → Finanza, giuristi → Legale
   const inizio = String(testo || '').slice(0, 500);
   for (const [n, pezzo] of [pulisciTitolo(String(titolo || '')), inizio].entries()) {
     for (const [nome, re, opz] of SETTORI) {
@@ -126,6 +136,7 @@ const PRIMA_GENERICA = SETTORI.findIndex(([, re]) => /stampa digitale/.test(re.s
 export const REGOLE_FORZATE = SETTORI.slice(0, PRIMA_GENERICA);
 export function settoreForzato(titolo = '') {
   const t = pulisciTitolo(String(titolo || ''));
+  const netto = forzaUffici(t); if (netto) return netto;
   for (const [nome, re, opz] of REGOLE_FORZATE) {
     if (opz?.soloMisto && tuttoMaiuscolo(t)) continue;
     if (re.test(t)) return nome;

@@ -246,7 +246,7 @@ export function normalizza(grezzo) {
   const campoStip = g.retribuzione ? { da: g.retribuzione.da, a: g.retribuzione.a, periodo: g.retribuzione.periodo } : null;
   let coerenza = periodoAmbiguo(tutto, ral, a.cifra) || controllaCoerenza({ testo: tutto, ral, campo: campoStip, scritto: a.cifra });
   // la cifra letta comprende il variabile ma la pagina scrive anche il fisso: si mostra solo il fisso, "+ variabile"
-  const fisso = coerenza?.sospeso && ral.periodo === 'anno' ? fissoScritto(tutto) : null;
+  const fisso = (coerenza?.sospeso || coerenza?.compreso) && ral.periodo === 'anno' ? fissoScritto(tutto) : null;
   if (fisso && fisso.a <= (ral.a ?? ral.da) && fisso.da >= 12000) {
     ral = { da: fisso.da, a: fisso.a, periodo: 'anno', tipo: 'lordo', dichiarata: 'testo dell’annuncio' };
     dove = estratto(tutto, fisso.start, fisso.end);
@@ -264,9 +264,10 @@ export function normalizza(grezzo) {
   }
   // "lordo o netto non indicato", ma da qualche parte la pagina dice "netto": in Quanto paga non conta (23/12)
   if (ral.tipo === 'non indicato' && DICE_NETTO.test(tutto)) ral = { ...ral, citaNetto: true };
-  const posto = scegliLuogo({ luogo: g.luogo, testo, titolo: g.titolo, url: g.url, sede: g.sedeUnica });
+  // g.piuRegioni: la fonte elenca posti in più regioni senza un comune (GPI, Barchetti): non se ne sceglie uno dal testo
+  const posto = g.piuRegioni ? null : scegliLuogo({ luogo: g.luogo, testo, titolo: g.titolo, url: g.url, sede: g.sedeUnica });
   // solo dove il campo è un elenco di città (Avature: Deloitte, Enel). Altrove "Rho, Milano" è comune e provincia, "Varese | Ispra" nome e città
-  const piuSedi = g.fonte === 'avature' ? sediDalCampo(g.luogo) : null; const sedi = piuSedi?.some((l) => l.comune === posto?.comune) ? piuSedi : null; // tutte le città scritte nel campo
+  const piuSedi = ['avature', 'allibo'].includes(g.fonte) ? sediDalCampo(g.luogo) : null; const sedi = piuSedi?.some((l) => l.comune === posto?.comune) ? piuSedi : null; // tutte le città scritte nel campo
   const partTime = typeof g.tempoParziale === 'boolean' && !/\b(?:3[6-9]|40)\s*(?:h\b|ore\b)/i.test(g.titolo) ? g.tempoParziale : tempoParziale(g.titolo, testo, a.orario);
   // stage e tirocini: mostrati a parte, con il rimborso mensile, e fuori dalle mediane degli stipendi
   const posCifra = posizioniCifra(tutto, ral)[0] || (a.cifra ? { start: a.cifra.start, end: a.cifra.end } : null);
@@ -290,6 +291,8 @@ export function normalizza(grezzo) {
       ...(coerenza?.sospeso ? { sospeso: coerenza.sospeso, estrattoSospeso: coerenza.estratto } : {}),
       // bonus o variabile oltre alla RAL fissa: sul sito l'etichetta "+ variabile"
       ...(coerenza?.extra ? { extra: true } : {}),
+      // il variabile è dentro la cifra: etichetta "variabile compreso", fuori da Quanto paga (23/12)
+      ...(coerenza?.compreso ? { compreso: true } : {}),
       cliente: agenziaDi(g) && !perSe ? clienteDichiarato(testo, g.titolo, agenziaDi(g)) : null,
       ...(agenziaDi(g) && !perSe && settoreClienteDichiarato(testo) ? { settoreCliente: settoreClienteDichiarato(testo) } : {}),
       ...(sedi ? { sedi } : {}),

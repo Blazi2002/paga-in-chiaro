@@ -14,7 +14,7 @@ import { entita } from '../src/extract.js';
 
 const QUANTI = Number(process.argv[2] || 300);
 const SOLO_CACHE = process.argv[3] === 'soloCache';
-export const QUALIFICATI = ['Tech e IT', 'Ingegneria e R&D', 'Finanza e amministrazione', 'Consulenza e progetti', 'Vendite e business', 'Marketing e design', 'HR, legale e uffici'];
+export const QUALIFICATI = ['Tech e IT', 'Ingegneria e R&D', 'Finanza e amministrazione', 'Consulenza e progetti', 'Vendite e business', 'Marketing e design', 'HR e paghe', 'Legale e compliance', 'Segreteria e uffici'];
 const FINE = Date.now() + Number(process.env.SCARTATI_MINUTI || 35) * 60000;
 function conTempo(p, ms) {
   let t;

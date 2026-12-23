@@ -1,0 +1,166 @@
+{
+ "data": "2026-12-23",
+ "nota": "Ricerca per ruolo HR e Legal (richiesta di Christian del 23/12, 12:55). Annunci letti a mano dalle pagine lette dal runner. Restano spente, per la regola dei 2 errori alla prima lettura: GPI, Kineton, Bolton Group, Gruppo Barchetti.",
+ "accese": [
+  {
+   "nome": "ION Group",
+   "ats": "diretto",
+   "nuova": true,
+   "config": {
+    "sitemaps": [
+     "https://iongroup.com/job-sitemap2.xml"
+    ],
+    "filtro": "iongroup\\.com/jobs/[^/]*-italy-[^/]*/$",
+    "fonte": "diretto"
+   },
+   "annunci": 12,
+   "endpoint": "https://iongroup.com/job-sitemap2.xml",
+   "sito": "https://iongroup.com/careers/",
+   "settore": "Software per la finanza",
+   "tos_url": "https://iongroup.com/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito",
+   "condizioni": "non_trovate",
+   "verifica": "12 annunci con stipendio su 12 letti a mano: 1 settore sbagliato (General Ledger Specialist) corretto con una regola e una prova, rifatto: 0 errori",
+   "identita": "ION Group (Cedacri), sito ufficiale iongroup.com",
+   "dove": "agenzie"
+  },
+  {
+   "nome": "Human Company",
+   "ats": "allibo",
+   "nuova": true,
+   "config": {
+    "connettori": [
+     "https://joblink.allibo.com/ats4/Widget/connector.aspx?DM=uUltcKugkqWhJo11hqSLiA%2FEZe5iqjb%2FyGR4jkTdfQc%3D&SG=2&FT=600&LN=IT"
+    ]
+   },
+   "annunci": 16,
+   "endpoint": "https://joblink.allibo.com/ats4/Widget/connector.aspx?DM=uUltcKugkqWhJo11hqSLiA%2FEZe5iqjb%2FyGR4jkTdfQc%3D&SG=2&FT=600&LN=IT",
+   "sito": "https://humancompany.com/lavora-con-noi/",
+   "settore": "Turismo all’aria aperta",
+   "tos_url": "https://allibo.com/condizioni-utilizo/",
+   "tos_esito": "silente",
+   "estratto": "l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti",
+   "verifica": "16 annunci con stipendio su 16 letti a mano: 1 settore sbagliato (Payroll & HR Analytics) corretto con una regola e una prova, rifatto: 0 errori",
+   "identita": "Human Company, Firenze, sito ufficiale humancompany.com",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link; solo fatti e link"
+  },
+  {
+   "nome": "Normal Italia",
+   "ats": "teamtailor",
+   "nuova": true,
+   "config": {
+    "url": "https://jobs.normal.it",
+    "soloItalia": true
+   },
+   "annunci": 12,
+   "endpoint": "https://jobs.normal.it/jobs.rss",
+   "sito": "https://jobs.normal.it/",
+   "settore": "Negozi",
+   "tos_url": "https://www.normalstores.com/it/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito",
+   "condizioni": "non_trovate",
+   "verifica": "12 annunci con stipendio su 12 letti a mano: 0 errori; aggiunte due regole per un fisso scritto in inglese e per un comune mancante",
+   "identita": "NORMAL Italy, sito carriere ufficiale jobs.normal.it"
+  },
+  {
+   "nome": "Moltiply",
+   "ats": "inrecruiting",
+   "nuova": true,
+   "config": {
+    "elenchi": [
+     "https://www.moltiplygroup.com/it/join-us"
+    ]
+   },
+   "annunci": 7,
+   "endpoint": "https://www.moltiplygroup.com/it/join-us",
+   "sito": "https://www.moltiplygroup.com/it/join-us",
+   "settore": "Servizi finanziari e assicurativi",
+   "tos_url": "https://www.moltiplygroup.com/it/legal-notice",
+   "tos_esito": "silente",
+   "estratto": "contenuti protetti da diritto d’autore, uso privato delle pagine scaricate; nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti",
+   "verifica": "7 annunci con stipendio su 7 letti a mano: 0 errori",
+   "identita": "Moltiply Group S.p.A., elenco preso dal sito ufficiale",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): clausola generica su copia e uso personale dei contenuti; nessun divieto di bot, estrazione, banche dati o link; solo fatti e link"
+  },
+  {
+   "nome": "Stantup",
+   "ats": "diretto",
+   "nuova": true,
+   "config": {
+    "elenchi": [
+     "https://www.stantup.it/posizioni-aperte/"
+    ],
+    "filtro": "stantup\\.it/posizioni-aperte/[^/]+/$",
+    "titoloRe": "LA POSIZIONE\\. (.+?)(?: - Candidatura)? Chi siamo",
+    "fonte": "diretto"
+   },
+   "annunci": 6,
+   "endpoint": "https://www.stantup.it/posizioni-aperte/",
+   "sito": "https://www.stantup.it/posizioni-aperte/",
+   "settore": "Servizi per l’energia",
+   "tos_url": "https://www.stantup.it/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito",
+   "condizioni": "non_trovate",
+   "verifica": "6 annunci con stipendio su 6 letti a mano: 1 titolo sporco corretto, rifatto: 0 errori",
+   "identita": "Stantup Service S.r.l., Salerno, sito ufficiale stantup.it",
+   "dove": "agenzie"
+  },
+  {
+   "nome": "Andplus",
+   "ats": "diretto",
+   "nuova": true,
+   "config": {
+    "elenchi": [
+     "https://www.andplus.it/careers"
+    ],
+    "filtro": "andplus\\.it/careers/[^/]+$",
+    "fonte": "diretto"
+   },
+   "annunci": 3,
+   "endpoint": "https://www.andplus.it/careers",
+   "sito": "https://www.andplus.it/careers",
+   "settore": "Consulenza del lavoro e paghe",
+   "tos_url": "https://www.andplus.it/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito",
+   "condizioni": "non_trovate",
+   "verifica": "3 annunci con stipendio su 3 letti a mano: 0 errori",
+   "identita": "&plus, società di consulenza del lavoro, sito ufficiale andplus.it",
+   "dove": "agenzie"
+  },
+  {
+   "nome": "Munich Re Italia",
+   "ats": "diretto",
+   "nuova": true,
+   "config": {
+    "sitemaps": [
+     "https://careers.munichre.com/sitemap.xml"
+    ],
+    "filtro": "careers\\.munichre\\.com/en/job/(?:milan|rom|turin|florence|bologna|verona|genoa)[a-z-]*/",
+    "fonte": "diretto",
+    "soloItalia": true,
+    "soloQualificati": true
+   },
+   "annunci": 1,
+   "endpoint": "https://careers.munichre.com/sitemap.xml",
+   "sito": "https://careers.munichre.com/en",
+   "settore": "Assicurazioni",
+   "tos_url": "https://www.munichre.com/en/general/legal-notice.html",
+   "tos_esito": "silente",
+   "estratto": "materiali del sito solo per uso personale e non commerciale; nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti",
+   "verifica": "1 annuncio con stipendio su 1 letto a mano: 0 errori",
+   "identita": "Munich Re, sito carriere ufficiale careers.munichre.com",
+   "dove": "agenzie",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): clausola generica su copia e uso personale dei contenuti; nessun divieto di bot, estrazione, banche dati o link; solo fatti e link"
+  }
+ ]
+}

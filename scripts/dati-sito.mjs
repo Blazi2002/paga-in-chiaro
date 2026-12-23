@@ -4,11 +4,12 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { codifica, dettagli } from '../src/formato.js';
+import { gruppi } from './gruppi.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 export function scriviDatiSito({ aggiornato, esempio, annunci }) {
-  writeFileSync(join(root, 'data/elenco.json'), JSON.stringify(codifica(annunci, { aggiornato, esempio: Boolean(esempio) })) + '\n');
+  writeFileSync(join(root, 'data/elenco.json'), JSON.stringify(codifica(annunci, { aggiornato, esempio: Boolean(esempio), gruppi: gruppi(annunci) })) + '\n');
   const cartella = join(root, 'data/dettagli');
   rmSync(cartella, { recursive: true, force: true });
   mkdirSync(cartella, { recursive: true });

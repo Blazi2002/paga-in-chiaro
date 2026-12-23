@@ -3,6 +3,7 @@ import { $, esc, euro, kappa, quanto, dataLunga, salva, carica, numero } from '.
 import { preparaRicerca, interpreta, cerca, ruoliSimili, senzaIgnote, leggiLuogo, pertinenza, FUORI_TITOLO } from './ricerca.js';
 import { ORDINE_SETTORI } from './settori.js';
 import { passaFondo, perData, anteprimaDi, composizione, vecchiInFondo } from './filtri.js';
+import { inSchede, quantiPosti, nomiPosti, quanteCitta } from './gruppi.js';
 import { lavoriPrima, senzaConcorsi, schedaConcorso, inRegione, inCitta } from './concorsi.js';
 import { preparaIndice, leggiProfilo, calcolaMatch, parole } from './match.js';
 import { nomeCompetenza } from './competenze.js';
@@ -14,6 +15,8 @@ let STATO = { tipo: 'lavoro', q: '', regione: '', citta: '', area: '', modalita:
 // "Solo aziende dirette": fuori gli annunci pubblicati tramite un'agenzia per il lavoro o di selezione
 export { passaDirette } from './filtri.js';
 const aperti = new Set();
+let CARTE = new Map(); // id → scheda disegnata (un gruppo sta sotto l'id del suo primo posto)
+const schede = (lista) => { const l = inSchede(lista, DATI.annunci, (a) => passaFondo(a, conLuogo(STATO, capito(STATO.q)))); for (const a of l) CARTE.set(a.id, a); return l; };
 let PROFILO = null;
 let INDICE = null;
 // si disegnano solo i primi risultati; gli altri arrivano scorrendo, a pezzi. Ogni 100 circa si chiede con un pulsante, così il piede (privacy, note legali) si raggiunge
@@ -36,7 +39,8 @@ export function cifraGrande(a) {
   else if (r.da === r.a) testo = f(r.da);
   else testo = anno ? `${kappa(r.da).replace('K', '')}–${kappa(r.a)}` : `${euro(r.da).replace(' €', '')}–${euro(r.a)}`;
   let sotto;
-  if (anno) sotto = r.tipo === 'non indicato' ? 'all’anno, lordo o netto non indicato' : 'RAL lorda annua';
+  if (anno && a.compreso) sotto = 'lordi l’anno, bonus o parte variabile compresi';
+  else if (anno) sotto = r.tipo === 'non indicato' ? 'all’anno, lordo o netto non indicato' : 'RAL lorda annua';
   else if (r.periodo === 'mese') sotto = `${r.tipo === 'non indicato' ? 'al mese, lordo o netto non indicato' : 'lordi al mese'}${r.mensilita ? `, ${r.mensilita} mensilità` : ''}`;
   else if (r.periodo === 'giorno') sotto = r.tipo === 'non indicato' ? 'al giorno, lordo o netto non indicato' : 'lordi al giorno';
   else sotto = r.tipo === 'non indicato' ? 'all’ora, lordo o netto non indicato' : 'lordi all’ora';
@@ -65,7 +69,8 @@ export function scheda(a, conSettore = false) {
   const c = cifraGrande(a);
   const luogo = (l) => `${l.comune}${l.sigla ? ` (${l.sigla})` : ''}`;
   const qui = a.sedi?.find((l) => l.comune === STATO.citta) || a.sedi?.find((l) => STATO.regione && l.regione === STATO.regione);
-  const dove = a.sedi ? `${a.sedi.length} città: ${a.sedi.slice(0, 4).map(luogo).join(', ')}${a.sedi.length > 4 ? ` e altre ${a.sedi.length - 4}` : ''}` : a.citta ? `${a.citta}${a.provincia ? ` (${a.provincia})` : ''}` : a.regione || (a.modalita === 'Da remoto' ? 'Italia (remoto)' : null);
+  const nomi = a.posti ? nomiPosti(a.posti) : null; const primoPosto = nomi && (a.posti[0].citta || nomi[0]);
+  const dove = a.posti ? `${numero(a.posti.length)} posti${quanteCitta(a.posti) > 1 ? ` in ${numero(quanteCitta(a.posti))} città` : ''}` : a.sedi ? `${a.sedi.length} città: ${a.sedi.slice(0, 4).map(luogo).join(', ')}${a.sedi.length > 4 ? ` e altre ${a.sedi.length - 4}` : ''}` : a.citta ? `${a.citta}${a.provincia ? ` (${a.provincia})` : ''}` : a.regione || (a.modalita === 'Da remoto' ? 'Italia (remoto)' : null);
   const meta = [dove, a.modalita.toLowerCase(), a.contratto?.toLowerCase()].filter(Boolean).join(', ');
   const ben = a.benefit.slice(0, 3).map((b) => `<li>${esc(b)}</li>`).join('') + (a.benefit.length > 3 ? `<li class="piu">+${a.benefit.length - 3}</li>` : '');
   const segnali = [];
@@ -80,7 +85,9 @@ export function scheda(a, conSettore = false) {
   const esempio = a.url === '#esempio';
   const link = esempio
     ? '<span class="btn disabled" aria-disabled="true">Annuncio di esempio</span>'
-    : `<a class="btn primary" href="${esc(qui?.url || a.url)}" target="_blank" rel="noopener">Candidati sul sito</a>`;
+    : `<a class="btn primary" href="${esc(qui?.url || a.url)}" target="_blank" rel="noopener">${a.posti ? `Candidati: ${esc(primoPosto)}` : 'Candidati sul sito'}</a>`;
+  const linkPosto = (i) => `<a href="${esc(a.posti[i].url)}" target="_blank" rel="noopener">${esc(nomi[i])}</a>${a.posti[i].vecchio && !a.vecchio ? ' <small>da più di 3 mesi</small>' : ''}`;
+  const elencoPosti = a.posti ? `<div class="posti"><p>${a.posti.slice(0, 3).map((_, i) => linkPosto(i)).join(', ')}</p>${a.posti.length > 3 ? `<details><summary>${a.posti.length === 4 ? 'Un altro posto' : `Altri ${numero(a.posti.length - 3)} posti`}, ognuno col suo link</summary><ul>${a.posti.slice(3).map((_, i) => `<li>${linkPosto(i + 3)}</li>`).join('')}</ul></details>` : ''}</div>` : '';
   const ccnl = a.ccnl?.minimoAnnuo
     ? `<p><b>Contratto:</b> ${esc(a.ccnl.nome)}, livello ${esc(a.ccnl.livello)}. Minimo annuo ${euro(a.ccnl.minimoAnnuo)}.</p>`
     : a.ccnl?.nome ? `<p><b>Contratto:</b> ${esc(a.ccnl.nome)}.</p>` : '';
@@ -88,13 +95,14 @@ export function scheda(a, conSettore = false) {
   const badge = m ? `<p class="match ${m.p >= 75 ? 'alto' : m.p >= 50 ? 'medio' : 'basso'}" title="Quanto l’annuncio fa per te"><b>${m.p}%</b><span>match</span></p>` : '';
   return `<article class="job${aperto ? ' open' : ''}${m ? ' con-match' : ''}" data-id="${esc(a.id)}">
     ${badge}
-    <p class="ral${c.testo.length > 10 ? ' lunga' : ''}"><mark class="ev">${esc(c.testo)}</mark>${a.extra ? ' <span class="extra" title="Oltre alla cifra fissa l’annuncio prevede un bonus o una parte variabile">+ variabile</span>' : ''}</p>
+    <p class="ral${c.testo.length > 10 ? ' lunga' : ''}"><mark class="ev">${esc(c.testo)}</mark>${a.compreso ? ' <span class="extra dentro">variabile compreso</span>' : a.extra ? ' <span class="extra" title="Oltre alla cifra fissa l’annuncio prevede un bonus o una parte variabile">+ variabile</span>' : ''}</p>
     <p class="ral-sub">${esc(c.sotto)}</p>
     ${conSettore && a.area ? `<p class="set-tag">${esc(a.area)}</p>` : ''}
     <h3>${esc(a.titolo)}</h3>
     <p class="az">${esc(a.tramite && a.cliente ? a.cliente : a.azienda)}</p>
     ${a.tramite ? `<p class="via agenzia">Annuncio tramite agenzia: ${esc(a.tramite)}</p>` : ''}
     <p class="meta">${esc(meta)}</p>
+    ${elencoPosti}
     ${ben ? `<ul class="ben">${ben}</ul>` : ''}
     ${segnali.length ? `<p class="segnali">${segnali.join('')}</p>` : ''}
     <div class="det" ${aperto ? '' : 'hidden'}>
@@ -189,7 +197,7 @@ export const inBlocchi = (lista, blocco) => [0, 1, 2].flatMap((b) => vecchiInFon
 
 // mediana: mai con gli stage dentro (abbasserebbero gli stipendi dei ruoli junior) e mai con i concorsi (cifre minime da tabella)
 export const mediana = (l) => {
-  const v = senzaConcorsi(l).filter((a) => !a.stage || cercaStage()).map((a) => ((a.ralAnnua.da ?? a.ralAnnua.a) + (a.ralAnnua.a ?? a.ralAnnua.da)) / 2).sort((x, y) => x - y);
+  const v = senzaConcorsi(l).filter((a) => !a.compreso && (!a.stage || cercaStage())).map((a) => ((a.ralAnnua.da ?? a.ralAnnua.a) + (a.ralAnnua.a ?? a.ralAnnua.da)) / 2).sort((x, y) => x - y);
   return v.length ? v[Math.floor(v.length / 2)] : 0;
 };
 const medianaMese = (l) => {
@@ -213,10 +221,10 @@ function disegnaSettori(base) {
 
 function gruppo(nome, lista, concorsi = false) {
   // due o tre annunci (quante sono le colonne) di aziende diverse, per dare un'idea del settore
-  const anteprima = anteprimaDi(lista, window.matchMedia?.('(min-width: 1021px)').matches ? 3 : 2);
+  const l = concorsi ? lista : schede(lista); const anteprima = anteprimaDi(l, window.matchMedia?.('(min-width: 1021px)').matches ? 3 : 2);
   return `<section class="gruppo" aria-label="${esc(nome)}">
     <div class="g-head">
-      <div><h2>${esc(nome)}</h2><p>${concorsi ? `${lista.length === 1 ? '1 concorso' : `${numero(lista.length)} concorsi`}${nome === 'Concorsi pubblici' ? ', con la scadenza e i posti' : ''}` : `${annunci(lista.length)}, ${cercaStage() ? `rimborso mediano ${euro(medianaMese(lista))} al mese` : `RAL mediana ${kappa(mediana(lista))}`}`}</p></div>
+      <div><h2>${esc(nome)}</h2><p>${concorsi ? `${lista.length === 1 ? '1 concorso' : `${numero(lista.length)} concorsi`}${nome === 'Concorsi pubblici' ? ', con la scadenza e i posti' : ''}` : `${annunci(lista.length)}, ${cercaStage() ? `rimborso mediano ${euro(medianaMese(lista))} al mese` : `RAL mediana ${kappa(mediana(l))}`}`}</p></div>
       ${lista.length > anteprima.length ? `<button type="button" class="btn" ${nome === 'Concorsi pubblici' ? 'data-concorsi="solo"' : `data-settore="${esc(nome)}"`}>${telefono() ? 'Tutti' : 'Vedi tutti i'} ${numero(lista.length)}</button>` : ''}
     </div>
     <div class="g-grid">${anteprima.map((a) => scheda(a)).join('')}</div>
@@ -285,7 +293,7 @@ function continuaScorrendo(lista, disegnaUno) {
   let fatti = PRIMI; let tetto = FINO_A;
   const fine = document.createElement('div'); fine.className = 'altri';
   fine.innerHTML = '<button type="button" class="btn" id="mostra-altri"></button>'; const b = fine.firstElementChild;
-  const scrivi = () => { b.textContent = `Mostra altri annunci (ne restano ${numero(lista.length - fatti)})`; };
+  const scrivi = () => { b.textContent = `Mostra altri annunci (ne restano ${numero(quantiPosti(lista.slice(fatti)))})`; };
   const ancora = () => {
     fine.insertAdjacentHTML('beforebegin', lista.slice(fatti, fatti + PEZZO).map(disegnaUno).join('')); fatti += PEZZO;
     if (fatti >= lista.length) { osserva?.disconnect(); fine.remove(); } else scrivi();
@@ -297,6 +305,7 @@ function continuaScorrendo(lista, disegnaUno) {
   if ('IntersectionObserver' in window) { osserva = new IntersectionObserver((v) => { if (v.at(-1).isIntersecting && fatti < tetto) { ancora(); riprendi(); } }, { rootMargin: '700px' }); osserva.observe(fine); }
 }
 function disegna() {
+  CARTE = new Map();
   osserva?.disconnect(); osserva = null;
   let o = capito(STATO.q); let base = filtra(false, STATO, o); let tolte = [];
   if (!base.length && o && senzaIgnote(o)) { tolte = o.ignote; o = senzaIgnote(o); base = filtra(false, STATO, o); }
@@ -330,10 +339,11 @@ function disegna() {
     const nBlocco = (b) => (livelli ? lavori.filter((a) => bloccoDi(livelli.get(a)) === b).length : 0);
     const nomi = livelli && STATO.ordine !== 'match' ? [null, `Ruoli vicini (${numero(nBlocco(1))})`, `Citano “${esc(STATO.q.trim())}” ma non nel titolo (${numero(nBlocco(2))})`] : [];
     let prima = null; const pochi = livelli && nBlocco(0) + nBlocco(1) < 5 && lista.length <= PRIMI ? altrove(o) : [];
-    const conTitoli = (a) => { const b = livelli && !a.pubblico ? bloccoDi(livelli.get(a)) : null; const t = b !== null && b !== prima && nomi[b] ? `<h2 class="blocco">${nomi[b]}</h2>` : ''; prima = b ?? prima; return t + scheda(a, !STATO.area); };
-    $('risultati').innerHTML = nota + lista.slice(0, PRIMI).map(conTitoli).join('')
+    const conTitoli = (a) => { const b = livelli && !a.pubblico ? bloccoDi(livelli.get(a.posti ? a.posti[0] : a)) : null; const t = b !== null && b !== prima && nomi[b] ? `<h2 class="blocco">${nomi[b]}</h2>` : ''; prima = b ?? prima; return t + scheda(a, !STATO.area); };
+    const carte = schede(lista);
+    $('risultati').innerHTML = nota + carte.slice(0, PRIMI).map(conTitoli).join('')
       + (pochi.length ? `<div class="altrove"><p>Vuoi vederne altri?</p><div class="seg">${pochi.join('')}</div></div>` : '');
-    if (lista.length > PRIMI) continuaScorrendo(lista, conTitoli);
+    if (carte.length > PRIMI) continuaScorrendo(carte, conTitoli);
   }
   $('azzera2')?.addEventListener('click', azzera);
   const nf = filtriAttivi();
@@ -669,7 +679,7 @@ export function initCerca(dati, stats) {
     card.querySelector('.det').hidden = !ora;
     t.setAttribute('aria-expanded', ora);
     t.textContent = ora ? 'Chiudi' : 'Dettagli';
-    const a = DATI.annunci.find((x) => x.id === id);
+    const a = CARTE.get(id) || DATI.annunci.find((x) => x.id === id);
     if (ora && a?.dettagliDa && !a.dettagliCaricati) {
       await caricaDettagli(a);
       const nuova = document.createElement('div');

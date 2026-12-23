@@ -1401,7 +1401,7 @@
    "azienda": "Tailor&Fox",
    "settore": "Altro",
    "anche": [
-    "HR, legale e uffici",
+    "Legale e compliance",
     "Pulizie e servizi"
    ],
    "strato": "Ingegneria e R&D",
@@ -1454,7 +1454,7 @@
    "id": "11t9q02",
    "titolo": "Contract Administrator",
    "azienda": "Webuild",
-   "settore": "HR, legale e uffici",
+   "settore": "Legale e compliance",
    "anche": [
     "Finanza e amministrazione",
     "Consulenza e progetti"
@@ -1479,7 +1479,7 @@
    "azienda": "EssilorLuxottica",
    "settore": "Ingegneria e R&D",
    "anche": [
-    "HR, legale e uffici"
+    "HR e paghe"
    ],
    "strato": "Ingegneria e R&D",
    "dalCsv": false
@@ -1601,7 +1601,7 @@
    "id": "17rbnn8",
    "titolo": "Addetto Hospitality - Milano",
    "azienda": "EY",
-   "settore": "HR, legale e uffici",
+   "settore": "Segreteria e uffici",
    "anche": [
     "Pulizie e servizi",
     "Ristorazione e turismo"
@@ -2121,7 +2121,7 @@
    "id": "17klmku",
    "titolo": "Specialista in conformità commerciale",
    "azienda": "CNH",
-   "settore": "HR, legale e uffici",
+   "settore": "Legale e compliance",
    "anche": [
     "Logistica e magazzino"
    ],
@@ -2349,7 +2349,7 @@
    "id": "h24va0",
    "titolo": "Stage Employer Branding (m/f/x) - Verona (VR)",
    "azienda": "Aldi Italia",
-   "settore": "HR, legale e uffici",
+   "settore": "HR e paghe",
    "anche": [
     "Marketing e design"
    ],
@@ -2383,7 +2383,7 @@
    "azienda": "Synergie",
    "settore": "Tech e IT",
    "anche": [
-    "HR, legale e uffici"
+    "Segreteria e uffici"
    ],
    "strato": "Marketing e design",
    "dalCsv": false
@@ -2467,7 +2467,7 @@
    "id": "j3x1vf",
    "titolo": "Talent Acquisition Partner",
    "azienda": "Prima",
-   "settore": "HR, legale e uffici",
+   "settore": "HR e paghe",
    "anche": [],
    "strato": "HR, legale e uffici",
    "dalCsv": false
@@ -2477,7 +2477,7 @@
    "id": "1daoapw",
    "titolo": "Assistente di direzione Junior",
    "azienda": "Webuild",
-   "settore": "HR, legale e uffici",
+   "settore": "Segreteria e uffici",
    "anche": [],
    "strato": "HR, legale e uffici",
    "dalCsv": false
@@ -2487,7 +2487,7 @@
    "id": "4y7336",
    "titolo": "Mid/Senior Talent Acquisition Specialist (Remote - Italy)",
    "azienda": "Everai",
-   "settore": "HR, legale e uffici",
+   "settore": "HR e paghe",
    "anche": [],
    "strato": "HR, legale e uffici",
    "dalCsv": false
@@ -2497,7 +2497,7 @@
    "id": "42jgg",
    "titolo": "Addetto/a alla Reception - Headquarter Esselunga - Pioltello (MI)",
    "azienda": "Esselunga",
-   "settore": "HR, legale e uffici",
+   "settore": "Segreteria e uffici",
    "anche": [],
    "strato": "HR, legale e uffici",
    "dalCsv": false
@@ -2507,7 +2507,7 @@
    "id": "1cycz4u",
    "titolo": "Executive Assistant - Categorie Protette L.68/99",
    "azienda": "Manpower",
-   "settore": "HR, legale e uffici",
+   "settore": "Segreteria e uffici",
    "anche": [],
    "strato": "HR, legale e uffici",
    "dalCsv": false
@@ -2517,7 +2517,7 @@
    "id": "xwcild",
    "titolo": "CONSULENTE DEL LAVORO",
    "azienda": "Tailor&Fox",
-   "settore": "HR, legale e uffici",
+   "settore": "HR e paghe",
    "anche": [],
    "strato": "HR, legale e uffici",
    "dalCsv": false
@@ -3000,7 +3000,7 @@
    "id": "1rk49d2",
    "titolo": "Product Legal Senior Specialist",
    "azienda": "Intesa Sanpaolo",
-   "settore": "HR, legale e uffici",
+   "settore": "Legale e compliance",
    "anche": [],
    "strato": "HR, legale e uffici",
    "dalCsv": true
@@ -3012,7 +3012,7 @@
    "azienda": "Humanitas",
    "settore": "Assistenza clienti",
    "anche": [
-    "HR, legale e uffici"
+    "Segreteria e uffici"
    ],
    "strato": "HR, legale e uffici",
    "dalCsv": true
@@ -3062,7 +3062,7 @@
    "id": "1u145jm",
    "titolo": "ADDETTI/E AMMINISTRATIVI/E | PREVISTA FORMAZIONE GRATUITA E POSSIBILITÀ DI INSERIMENTO",
    "azienda": "Synergie",
-   "settore": "HR, legale e uffici",
+   "settore": "Segreteria e uffici",
    "anche": [
     "Finanza e amministrazione"
    ],

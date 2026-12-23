@@ -5,9 +5,14 @@ import { readFileSync } from 'node:fs';
 import { settoreForzato } from '../src/settori.js';
 import { settoreDaReparto } from '../src/reparti.js';
 import { rispostaAI, settoreMisto, repartoUtile } from '../src/settori-ai.js';
-import { applicaTettoConTotale, applicaTetto } from './tetto.mjs';
+import { applicaTettoConTotale, applicaTetto, quotaDi } from './tetto.mjs';
+import { VECCHIO, voceUffici } from '../src/uffici.js';
 
-export function settoreDefinitivo(a, { metodo = 'regole', ai = {}, descrizione = '' } = {}) {
+// le risposte del modello date prima del 23/12 hanno ancora la voce unica "HR, legale e uffici": la si divide dal titolo finché non si rifanno
+export function settoreDefinitivo(a, opzioni = {}) {
+  const r = scegli(a, opzioni); return r.settore === VECCHIO ? { ...r, settore: voceUffici(a.titolo, opzioni.descrizione) } : r;
+}
+function scegli(a, { metodo = 'regole', ai = {}, descrizione = '' } = {}) {
   if (metodo === 'regole') return { settore: a.area };
   if (a.settoreContenuto) return { settore: a.settoreContenuto, metodo: 'contenuto' };
   const forzato = settoreForzato(a.titolo); const daReparto = settoreDaReparto(repartoUtile(a));
@@ -18,7 +23,7 @@ export function settoreDefinitivo(a, { metodo = 'regole', ai = {}, descrizione =
 // toglie dalla lista gli annunci di agenzia oltre il tetto e dice quali
 export function tettoSulPubblicato(annunci, regole) {
   const qualificati = new Set(regole.settoriQualificati || []); const prima = [...annunci];
-  const quota = regole.quotaQualificati != null ? (s) => (qualificati.has(s) ? regole.quotaQualificati : regole.quotaAgenzie) : regole.quotaAgenzie;
+  const quota = quotaDi(regole);
   const esito = regole.quotaAgenzieTotale != null ? applicaTettoConTotale(annunci, quota, regole.quotaAgenzieTotale, qualificati) : applicaTetto(annunci, quota, regole.tettoPer || 'settore');
   const dopo = new Set(annunci); return { esito, tolti: prima.filter((a) => !dopo.has(a)) };
 }

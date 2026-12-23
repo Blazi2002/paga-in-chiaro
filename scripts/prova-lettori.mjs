@@ -42,7 +42,7 @@ if (quali === 'rinvii') {
 
 const dati = JSON.parse(readFileSync(file, 'utf8'));
 const nomi = quali.toLowerCase().split(',').map((s) => s.trim());
-const lista = dati.letture.filter((a) => quali === 'letture' || nomi.includes(a.nome.toLowerCase()));
+const lista = /^letture\d+$/.test(quali) ? dati[quali] : dati.letture.filter((a) => quali === 'letture' || nomi.includes(a.nome.toLowerCase()));
 await Promise.all(lista.map(async (az) => {
   const store = {}; let grezzi = []; let errore = null;
   try { grezzi = await contesto.run(store, () => LETTORI[az.lettore || az.ats](az, {})); } catch (e) { errore = dettaglioErrore(e); }

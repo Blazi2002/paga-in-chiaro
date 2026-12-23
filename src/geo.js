@@ -18,7 +18,7 @@ const ALIAS = {
   'lido di pomposa': 'comacchio', 'lido di spina': 'comacchio', 'lido degli estensi': 'comacchio', 'lido delle nazioni': 'comacchio', 'vigna sul mar': 'comacchio',
   'marina romea': 'ravenna', 'marina di ravenna': 'ravenna', 'punta marina': 'ravenna', 'lido adriano': 'ravenna', 'milano marittima': 'cervia',
   'lido di jesolo': 'jesolo', 'marina julia': 'monfalcone', 'bellamonte': 'predazzo', 'sottomarina': 'chioggia', 'bibione': 'san michele al tagliamento', 'lido di venezia': 'venezia',
-  'lido di camaiore': 'camaiore', 'marina di pietrasanta': 'pietrasanta', 'ostia': 'roma', 'lido di ostia': 'roma', frattocchie: 'marino', 'marino frattocchie': 'marino', 'fiumicino aeroporto': 'fiumicino', torrazza: 'torrazza piemonte', 'passo corese': 'fara in sabina', 'cologna spiaggia': 'roseto degli abruzzi', 'caslino al piano': 'cadorago', 'agrate': 'agrate brianza', 'san donato': 'san donato milanese', 'pozzuoli (na)': 'pozzuoli',
+  'lido di camaiore': 'camaiore', 'marina di pietrasanta': 'pietrasanta', 'ostia': 'roma', 'lido di ostia': 'roma', frattocchie: 'marino', pontecagnano: 'pontecagnano faiano', 'puegnago sul garda': 'puegnago del garda', puegnago: 'puegnago del garda', corigliano: 'corigliano-rossano', 'corigliano calabro': 'corigliano-rossano', 'marino frattocchie': 'marino', 'fiumicino aeroporto': 'fiumicino', torrazza: 'torrazza piemonte', 'passo corese': 'fara in sabina', 'cologna spiaggia': 'roseto degli abruzzi', 'caslino al piano': 'cadorago', 'agrate': 'agrate brianza', 'san donato': 'san donato milanese', 'pozzuoli (na)': 'pozzuoli',
   // refusi visti nei titoli (luoghi del 21/12)
   'zola pedrosa': 'zola predosa',
 };
@@ -308,6 +308,14 @@ export function scegliLuogo({ luogo: campo = '', testo = '', titolo = '', url = 
   if (rigido) return (dalCampo?.comune && dalCampo) || [luogoDaUrl(url), luogoDalTitolo(titolo), luogoDalTesto(testo), sede ? trovaLuogo(sede) : null].find((c) => c?.comune) || dalCampo || null;
   // il posto di lavoro dichiarato nel testo ("Sede di lavoro: Fiumicino Aeroporto", "Work location: Ozzano dell'Emilia (BO)",
   // "📍 Sede di lavoro Alta Valle Susa (TO)") vince sul campo luogo, che spesso è la sede legale o la filiale (controllo del 20/12)
+  // "Work Location: Veneto, Italy", "Zona di lavoro: Veneto", "Work location: Northern Italy" con campo "Milano" (Bolton, 23/12): il venditore
+  // lavora nella regione o nell'area, non nella sede dell'azienda
+  const zona = String(testo || '').match(/(?:work location|zona di lavoro|area di lavoro)\s*:\s*([^\n.;•·,(]{4,40})/i)?.[1].trim();
+  if (zona && dalCampo?.comune) {
+    const r = REGIONI.find((x) => norm(x) === norm(zona) || norm(REGIONI_EN[norm(zona)] || '') === norm(x));
+    if (r && r !== dalCampo.regione) return { comune: null, sigla: null, provincia: null, regione: r };
+    if (/^(?:nort?h(?:ern|en)?|south(?:ern)?|cent(?:er|ral)|nord|sud|centro)[\s-]*(?:-\s*)?(?:east|west|est|ovest)?\s*(?:italy|italia)?$/i.test(zona)) return null;
+  }
   const dich = luogoDichiarato(testo);
   // più sedi dichiarate ("Roma o Milano") che comprendono quella del campo: vale il campo
   const nelDichiarato = dalCampo?.comune && dich && norm((dich.testo.match(/,/g) || []).length >= 2 ? dich.elenco : dich.testo.replace(/\([^)]*\)/g, ' ')).includes(norm(String(dalCampo.comune).split('/')[0]));

@@ -20,6 +20,7 @@ on:
         default: '16'
 permissions:
   contents: read
+  actions: read   # per vedere se il giro è in corso
 concurrency:
   group: esplora-aziende-${{ inputs.comando }}-${{ inputs.quali }}
   cancel-in-progress: false
@@ -28,6 +29,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
+      # mai letture a mano mentre il giro è in corso (Christian, 23/12): due letture insieme raddoppiano il ritmo sugli stessi siti
+      - name: Il giro è in corso?
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          N=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/aggiorna.yml/runs?per_page=10" --jq '[.workflow_runs[] | select(.event != "push" and .status != "completed")] | length')
+          if [ "$N" != "0" ]; then echo "Il giro è in corso: questa lettura si ferma."; exit 1; fi
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
@@ -56,7 +64,7 @@ jobs:
             esplora) node scripts/esplora-aziende.mjs "$ELENCO" "$QUALI" "$PAGINE" ;;
             ricontrollo-tos) node scripts/ricontrollo-tos.mjs "$ELENCO" "$QUALI" 100 ;;
             cc-candidati) node scripts/cc-candidati.mjs 80 > /tmp/cand.txt; mkdir -p privato/cc; grep '^CAND\|^FINE' /tmp/cand.txt > privato/cc/candidati-$(date -u +%F).txt; tail -1 /tmp/cand.txt ;;
-            prova-sospesi) node scripts/prova-sospesi.mjs $([ "$QUALI" = sospesi ] || printf -- '--fonti %s' "$QUALI") ;;
+            prova-sospesi) if [ "$QUALI" = sospesi ]; then node scripts/prova-sospesi.mjs; else node scripts/prova-sospesi.mjs --fonti "$QUALI"; fi ;;
             modalita-orario) git fetch -q --depth 1 origin "$QUALI" && git worktree add -q --detach /tmp/prima FETCH_HEAD && node scripts/verifica/modalita-orario.mjs /tmp/prima ;;
             modalita-veri) node scripts/verifica/modalita-veri.mjs ;;
             pause-robots) node scripts/pause-robots.mjs ;;

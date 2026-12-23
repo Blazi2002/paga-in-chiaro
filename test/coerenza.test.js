@@ -41,7 +41,8 @@ test('coerenza cifre: variabile/bonus dopo una RAL dichiarata → si pubblica co
 test('coerenza cifre: variabile/bonus ambiguo o dentro la cifra → sospeso', () => {
   assert.equal(analizza('Previsto un bonus annuale di 5.000 € lordi').cifra, null); // l'analizzatore già non la prende
   assert.match(dalCampo('Offerta: variabile di 12.000 € annui oltre al fisso', { da: 12000, a: 12000, periodo: 'anno' })?.sospeso || '', /sembra il bonus/);
-  assert.match(dalTesto('Total compensation 50.000 € including bonus')?.sospeso || '', /dentro la cifra/);
+  // dal 23/12 (12:55, regola di Christian): se il testo dice che il variabile è dentro, si pubblica con "variabile compreso"
+  const dentro = dalTesto('Total compensation 50.000 € including bonus'); assert.equal(dentro?.compreso, true); assert.equal(dentro?.sospeso, undefined);
   assert.match(dalTesto('Pacchetto complessivo di 45.000 € annui con variabile')?.sospeso || '', /dentro la cifra|variabile/);
   assert.ok(dalTesto('Si offre 35.000 € e un variabile interessante')?.sospeso);
 });
@@ -103,13 +104,15 @@ test('sospesi, caso 1: fisso scritto e variabile a parte → si pubblica il fiss
   ]) { const r = dalTesto(t); assert.equal(r?.extra, true, t); assert.equal(r?.sospeso, undefined, t); }
 });
 
-test('sospesi: ciò che comprende il variabile o è solo un massimo resta sospeso', () => {
+test('ciò che comprende il variabile esce con "variabile compreso" (23/12); provvigioni dentro e solo massimo restano sospesi', () => {
   for (const t of [
     'Retribuzione globale da 30.000€ a 36.000€ comprensivo di bonus',
     'Pacchetto totale: €40.000 - €48.000 annui lordi (incluso bonus legato alla performance) - Bonus senza tetto',
     'Total Package: between €45.000 and €60.000 (comprising base salary and performance-based variable bonuses)',
     'Range di retribuzione lorda annua comprensiva delle componenti complementari e/o variabili: 45.000 € – 65.000 €',
     'The total compensation package, including gross annual salary, company and/or individual variable components, will be in a range between € 56.000 and € 60.000',
+  ]) { const e = dalTesto(t); assert.equal(e?.sospeso, undefined, t); assert.equal(e?.compreso, true, t); }
+  for (const t of [
     'RAL 35.000 € comprensiva di provvigioni',
     'RAL fino a 60.000 € + MBO 10%',
   ]) assert.ok(dalTesto(t)?.sospeso, t);

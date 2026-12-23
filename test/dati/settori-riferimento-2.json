@@ -942,7 +942,7 @@
    "azienda": "Groupama Italia",
    "settore": "Tech e IT",
    "anche": [
-    "HR, legale e uffici"
+    "Legale e compliance"
    ],
    "dalCsv": false,
    "strato": "Tech e IT"
@@ -954,7 +954,7 @@
    "azienda": "Unipol",
    "settore": "Tech e IT",
    "anche": [
-    "HR, legale e uffici"
+    "HR e paghe"
    ],
    "dalCsv": false,
    "strato": "Tech e IT"
@@ -1349,7 +1349,7 @@
    "azienda": "Manpower",
    "settore": "Logistica e magazzino",
    "anche": [
-    "HR, legale e uffici",
+    "Segreteria e uffici",
     "Assistenza clienti"
    ],
    "dalCsv": false,
@@ -1880,7 +1880,7 @@
    "id": "1uf4xye",
    "titolo": "MILANO_RECEPTIONIST PART TIME PER SOSTITUZIONI",
    "azienda": "Manpower",
-   "settore": "HR, legale e uffici",
+   "settore": "Segreteria e uffici",
    "anche": [
     "Ristorazione e turismo"
    ],
@@ -2114,7 +2114,7 @@
    "id": "szn85a",
    "titolo": "Profili Amministrativi_CATEGORIE PROTETTE ex Art. 18 L.68/99",
    "azienda": "Anas",
-   "settore": "HR, legale e uffici",
+   "settore": "Segreteria e uffici",
    "anche": [
     "Finanza e amministrazione"
    ],
@@ -2176,7 +2176,7 @@
    "id": "1wn9frm",
    "titolo": "Impiegato/a amministrativo/a",
    "azienda": "Manpower",
-   "settore": "HR, legale e uffici",
+   "settore": "Segreteria e uffici",
    "anche": [
     "Finanza e amministrazione"
    ],
@@ -2210,7 +2210,7 @@
    "azienda": "Tailor&Fox",
    "settore": "Finanza e amministrazione",
    "anche": [
-    "HR, legale e uffici",
+    "Legale e compliance",
     "Altro"
    ],
    "dalCsv": false,
@@ -2231,7 +2231,7 @@
    "id": "fgl2y",
    "titolo": "Head of Global Operational Compliance",
    "azienda": "Chiesi",
-   "settore": "HR, legale e uffici",
+   "settore": "Legale e compliance",
    "anche": [
     "Ingegneria e R&D"
    ],
@@ -2348,7 +2348,7 @@
    "azienda": "Nieddittas",
    "settore": "Logistica e magazzino",
    "anche": [
-    "HR, legale e uffici"
+    "Segreteria e uffici"
    ],
    "dalCsv": false,
    "strato": "Logistica e magazzino"
@@ -2669,7 +2669,7 @@
    "settore": "Tecnici ed edilizia",
    "anche": [
     "Ingegneria e R&D",
-    "HR, legale e uffici"
+    "Segreteria e uffici"
    ],
    "dalCsv": false,
    "strato": "Tecnici ed edilizia"
@@ -2744,7 +2744,7 @@
    "id": "anfexi",
    "titolo": "Segreteria di Redazione | Roma Centro",
    "azienda": "Randstad",
-   "settore": "HR, legale e uffici",
+   "settore": "Segreteria e uffici",
    "anche": [
     "Marketing e design"
    ],
@@ -2868,7 +2868,7 @@
    "id": "147ce7w",
    "titolo": "Compensation Specialist",
    "azienda": "Unipol",
-   "settore": "HR, legale e uffici",
+   "settore": "HR e paghe",
    "anche": [],
    "dalCsv": false,
    "strato": "HR, legale e uffici"
@@ -2880,7 +2880,7 @@
    "azienda": "Umana",
    "settore": "Consulenza e progetti",
    "anche": [
-    "HR, legale e uffici",
+    "Segreteria e uffici",
     "Logistica e magazzino",
     "Ingegneria e R&D",
     "Produzione e operai"
@@ -2898,7 +2898,7 @@
    "id": "1wlw2n4",
    "titolo": "Facility Management Analyst",
    "azienda": "Webuild",
-   "settore": "HR, legale e uffici",
+   "settore": "Segreteria e uffici",
    "anche": [],
    "dalCsv": false,
    "strato": "HR, legale e uffici"
@@ -2910,7 +2910,7 @@
    "azienda": "Club del Sole",
    "settore": "Ristorazione e turismo",
    "anche": [
-    "HR, legale e uffici"
+    "Segreteria e uffici"
    ],
    "dalCsv": false,
    "strato": "HR, legale e uffici"
@@ -2923,7 +2923,7 @@
    "settore": "Ristorazione e turismo",
    "anche": [
     "Assistenza clienti",
-    "HR, legale e uffici"
+    "Segreteria e uffici"
    ],
    "dalCsv": false,
    "strato": "HR, legale e uffici"
@@ -2933,7 +2933,7 @@
    "id": "57nogk",
    "titolo": "Data Protection Intern",
    "azienda": "Alfasigma",
-   "settore": "HR, legale e uffici",
+   "settore": "Legale e compliance",
    "anche": [
     "Tech e IT"
    ],

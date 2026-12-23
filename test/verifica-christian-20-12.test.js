@@ -66,7 +66,7 @@ test('5-11. settori: la causa di ciascun errore', () => {
     "Consulente d'arredo": 'Negozi e supermercati', // "consulente" → Consulenza
     'Brand Expert - Friuli Venezia Giulia': 'Negozi e supermercati', // "brand" → Marketing prima della regola promoter
     'Night Auditor (M/F/NB) PART TIME': 'Ristorazione e turismo', // "audit" → Finanza
-    'CONSULENTE DEL LAVORO': 'HR, legale e uffici',
+    'CONSULENTE DEL LAVORO': 'HR e paghe',
     'Consulente Applicativo WMS Senior': 'Tech e IT',
     'CONSULENTE IMMOBILIARE': 'Vendite e business',
     'Amministratore di sistema Linux': 'Tech e IT',
