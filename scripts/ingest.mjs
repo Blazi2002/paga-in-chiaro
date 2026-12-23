@@ -84,6 +84,10 @@ async function leggiFonte(nome, ats, fn, minuti = Number(process.env.MINUTI_PER_
   }
 }
 
+// pagine già lette le notti scorse (siti con sitemap, agenzie, elenchi Avature)
+const fileCache = join(root, 'data-cache/agenzie.json');
+const cache = new Map(existsSync(fileCache) ? Object.entries(JSON.parse(readFileSync(fileCache, 'utf8'))) : []);
+
 let prossima = 0;
 async function lavoratore() {
   while (prossima < aziende.length) {
@@ -94,7 +98,8 @@ async function lavoratore() {
       continue;
     }
     // società di ricerca e selezione su un ATS (es. Teamtailor): i loro annunci sono "tramite agenzia" e contano nel tetto
-    await leggiFonte(az.nome, az.ats, async () => (az.agenzia ? (await lettore(az)).map((g) => ({ ...g, agenzia: true })) : lettore(az)));
+    const leggiAz = () => (az.ats === 'avature' ? lettore(az, { cache }) : lettore(az));
+    await leggiFonte(az.nome, az.ats, async () => (az.agenzia ? (await leggiAz()).map((g) => ({ ...g, agenzia: true })) : leggiAz()), az.minuti);
   }
 }
 // Bacheca pubblica dell'ATS Workable (annunci pubblicati dalle aziende stesse): decide il registro
@@ -103,8 +108,6 @@ await Promise.all([...Array.from({ length: 4 }, lavoratore), bacheca]);
 
 // Agenzie per il lavoro e siti carriere letti dal sitemap, con una cache tra una notte e l'altra
 // (data-cache/agenzie.json, salvata da actions/cache, non nel repository).
-const fileCache = join(root, 'data-cache/agenzie.json');
-const cache = new Map(existsSync(fileCache) ? Object.entries(JSON.parse(readFileSync(fileCache, 'utf8'))) : []);
 const { agenzie } = leggi('sources/agenzie.json');
 await Promise.all(agenzie.filter((az) => az.attiva !== false).map((az) => leggiFonte(az.nome, az.fonte === 'agenzia' || !az.fonte ? 'agenzia' : az.fonte, async () => (await LETTORI.sitemap(az, { cache })).map((g) => ({ ...g, controllaLink: true })), Number(process.env.AGENZIE_MINUTI || 40) + 10)));
 const oggiCache = new Date().toISOString().slice(0, 10);

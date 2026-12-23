@@ -128,7 +128,11 @@
     {
       "nome": "Deloitte",
       "ats": "avature",
-      "url": "https://deloittecm.avature.net/en_US/careers"
+      "url": "https://deloittecm.avature.net/en_US/careers",
+      "elencoPagine": "SearchJobs",
+      "pagineMax": 120,
+      "maxDettagli": 700,
+      "minuti": 30
     },
     {
       "nome": "Amazon",

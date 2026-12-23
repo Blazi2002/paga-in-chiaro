@@ -682,7 +682,9 @@ export function vociAvature(html) {
 }
 
 // --- Avature (feed RSS pubblico + pagina di ogni annuncio)
-export async function avature(az, { maxDettagli = 150 } = {}) {
+// ctx.cache: le pagine già lette si tengono 5 giorni, così ogni notte si aprono solo quelle nuove (Deloitte: 426 pagine)
+export async function avature(az, { maxDettagli = 150, cache = null } = {}) {
+  const oggi = new Date().toISOString().slice(0, 10);
   const base = az.url.replace(/\/$/, '');
   let voci = [];
   if (az.elencoPagine) {
@@ -703,6 +705,8 @@ export async function avature(az, { maxDettagli = 150 } = {}) {
   if (maxDettagli === 0) return voci.map((v) => ({ fonte: 'avature', idEsterno: v.url, titolo: v.titolo, azienda: az.nome, luogo: v.luogo || '', testo: '', url: v.url }));
   const out = [];
   for (const v of voci.slice(0, az.maxDettagli || maxDettagli)) {
+    const c = az.elencoPagine && cache?.get(v.url);
+    if (c?.grezzo && c.letto && (Date.parse(oggi) - Date.parse(c.letto)) / 86400000 < 5) { c.visto = oggi; out.push(c.grezzo); continue; }
     let testo = '';
     let luogo = '';
     let retr = null;
@@ -727,7 +731,9 @@ export async function avature(az, { maxDettagli = 150 } = {}) {
     } catch {
       // saltiamo il dettaglio
     }
-    out.push({ fonte: 'avature', idEsterno: v.url, titolo: v.titolo, azienda: az.nome, luogo: luogo || v.luogo || '', testo, url: v.url, pubblicato: v.data ? new Date(v.data).toISOString() : null, retribuzione: retr, ...extra });
+    const grezzo = { fonte: 'avature', idEsterno: v.url, titolo: v.titolo, azienda: az.nome, luogo: luogo || v.luogo || '', testo, url: v.url, pubblicato: v.data ? new Date(v.data).toISOString() : null, retribuzione: retr, ...extra };
+    out.push(grezzo);
+    if (az.elencoPagine && cache && testo) cache.set(v.url, { lastmod: '', grezzo, visto: oggi, letto: oggi });
     await pausa(300);
   }
   return out;
