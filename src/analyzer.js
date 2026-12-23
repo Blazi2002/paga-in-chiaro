@@ -167,7 +167,7 @@ function descriviGruppo(g, testo) {
   if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/|al|a|x|per)?\s*(?:mese|mensil|mensilmente|month|monthly)/.test(dopo)) periodo = 'mese';
   else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*h\b|\/\s*ora|l'ora|all'ora|per ora|orari[ae]?\b|ora\b|per hour|an hour|hourly)/.test(dopo)) periodo = 'ora';
   else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:al giorno|a giornata|giornalier|\/\s*giorno|per giorno|per day|a day|daily)/.test(dopo)) periodo = 'giorno';
-  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*ann[ou]|all'anno|annu|l'anno|per anno|per annum|per year|a year|\/\s*year|yearly)/.test(dopo)) { periodo = 'anno'; scrittoAnno = true; }
+  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*ann[ou]|all'anno|annu(?!nc)|l'anno|per anno|per annum|per year|a year|\/\s*year|yearly)/.test(dopo)) { periodo = 'anno'; scrittoAnno = true; }
   else if (/mensil|al mese/.test(vicinoPrima)) periodo = 'mese';
   // "paga oraria", "lordi orari", ma non "Orario di lavoro" (Randstad, controllo del 21/12)
   else if (/\borari[ae]?\b|all'ora/.test(vicinoPrima)) periodo = 'ora';
