@@ -93,7 +93,7 @@ const RUOLO_UFFICIO = /\bpurchas|\bbuyer\b|\bprocurement\b|\bacquist|\bdemand pl
 const FASCIA_ROTTA = /(?:\btra|\bda|\bfrom|\bbetween)\s*(?:€|euro?)?\s*\d{1,3}[.,](?:\d{1,2}|\d{4,})\s*(?:€|euro?)?\s*(?:e|a|ed|to|and|[-–])\s*(?:€|euro?)?\s*\d{2,3}[.,’' ]\d{3}\b/i;
 // "È previsto un inserimento in stage con indennità. In caso di assunzione come Analyst, la retribuzione sarà di 27.900 €" (Deloitte, 23/12):
 // il posto è uno stage senza cifra, la RAL arriva solo dopo
-export const cifraDopoLoStage = (t) => /inseriment\w+ (?:iniziale )?(?:in|con|tramite) (?:stage|tirocinio)[^€]{0,140}in caso di (?:successiva )?assunzione/i.test(String(t || ''));
+export const cifraDopoLoStage = (t) => /inseriment\w+ (?:iniziale )?(?:in|con|tramite) (?:stage|tirocinio)[^€]{0,140}in caso di (?:successiva )?assunzione|(?:inseriment|ingress)\w+ iniziale[^.€]{0,40}(?:stage|tirocinio),? finalizzat\w+ all.assunzione[^.€]{0,60}\bRAL\b/i.test(String(t || ''));
 // "tra EUR 33.000 e EUR 37.500 per il grade Consultant, tra EUR 39.000 e EUR 49.000 per il grade Senior Consultant" (Deloitte, 23/12):
 // l'annuncio è per tutti e due i livelli, quindi la fascia va dal minimo del primo al massimo dell'ultimo
 export function fasciaPerGrado(t) {
@@ -113,6 +113,16 @@ export function fasciaPerGrado(t) {
   if (cifre.length < 2) return null;
   return { da: Math.min(...cifre), a: Math.max(...cifre), lordo: /lord[oi]|gross/i.test(frase) };
 }
+// Lette a mano il 23/12 tra le cifre più basse e più alte di ogni settore:
+//  "between EUR [_80.000 ] gross and EUR [ 90.000 ] gross" (Marsh McLennan): le parentesi del modello nascondevano il massimo;
+//  "RAL €17.400 (part time); €23.313,36 (full time)" (Var Group): per il posto a tempo pieno vale la seconda;
+//  "€ 600 lordi/mese per 4h – € 900 per 6h" (I.M.C.): è una fascia, non 600 esatti.
+export const cifreLeggibili = (t) => String(t || '')
+  .replace(/\[\s*_*\s*(\d[\d.,]*)\s*_*\s*\]/g, '$1')
+  .replace(/(?:€\s*)?\d[\d.,]*\d\s*€?\s*\(part[- ]?time\)\s*[;,/|]\s*(?=(?:€\s*)?\d[\d.,]*\d\s*€?\s*\(full[- ]?time\))/gi, '')
+  .replace(/€\s*(\d{3,4})\s*(lord[ie])\s*\/\s*mese per \d+ ?h\s*[-–]\s*€\s*(\d{3,4}) per \d+ ?h/gi, 'tra € $1 e € $3 $2 al mese');
+// "Candidatura spontanea Stage & Entry Level" (EY), "Spontaneous application" (WeRoad): non c'è un posto aperto, quindi non è un annuncio
+export const candidaturaSpontanea = (titolo) => /candidatur\w* spontane|spontaneous (?:application|candidac)|unsolicited application|open application/i.test(String(titolo || ''));
 export const senzaCodaIndirizzo = (t) => String(t || '').replace(/\s*\([^()]*(?:\([A-Z]{2}\))?,\s*[A-Z]{2},\s*IT(?:,\s*\d{5})?\)\s*$/, '') || t;
 // "Paralegal - Milano - Pirola Careers" (23/12): il nome del sito carriere in coda non fa parte del titolo
 export const senzaNomeDelSito = (t) => String(t || '').replace(/\s+[-–|]\s+(?:[\wÀ-ÿ&.']+ ){0,3}Careers\s*$/, '') || t;
@@ -154,7 +164,7 @@ const REMOTO_E_SEDE = (l) => /\(\s*(?:remote|remoto|da remoto)\s*\)/i.test(Strin
 export function normalizza(grezzo) {
   // il testo può arrivare dalla cache con entità HTML non ancora decodificate
   const g = { ...grezzo, titolo: grezzo.titolo && senzaNomeDelSito(senzaCodaIndirizzo(titoloDaSegnaposto(entita(String(grezzo.titolo)), grezzo.url))) };
-  const testo = pulisciDatiPersonali(entita(String(g.testo || '')));
+  const testo = cifreLeggibili(pulisciDatiPersonali(entita(String(g.testo || ''))));
   if (!g.titolo || !g.url) return { scarto: 'dati mancanti' };
   if (linkGenerico(g.url)) return { scarto: 'link generico (non porta all\u2019annuncio)' };
   const remoto = remotoAperto(String(g.luogo || ''), testo);

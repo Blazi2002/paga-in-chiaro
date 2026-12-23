@@ -8,7 +8,8 @@ import { fileURLToPath } from 'node:url';
 import { LETTORI, adzuna, workableBacheca, linkAperto, statoLink, jooble, AVVISI_LETTURA } from './fonti.mjs';
 import { scriviDatiSito } from './dati-sito.mjs';
 import { scriviControlli } from './controlli.mjs';
-import { normalizza, idDi } from '../src/normalizza.js';
+import { normalizza, idDi, candidaturaSpontanea } from '../src/normalizza.js';
+import { medianePerRuolo, lontanaDalRuolo } from '../src/lontane.js';
 import { causaUscita, riepilogoUsciti } from './usciti.mjs';
 import { contesto, ROBOTS, senzaSegreti, impostaIntervallo, intervalloDi } from './rete.mjs';
 import { createHash } from 'node:crypto';
@@ -239,6 +240,7 @@ for (const g of grezzi) {
     motivoUscita.set(idDi(g), `scartato: ${r.scarto}`);
     continue;
   }
+  if (candidaturaSpontanea(g.titolo)) { scarti['candidatura spontanea'] = (scarti['candidatura spontanea'] || 0) + 1; motivoUscita.set(r.annuncio.id, 'candidatura spontanea: non è un posto aperto'); continue; }
   inItalia++;
   passatiPerFonte[g._az] = (passatiPerFonte[g._az] || 0) + 1;
   if (r.annuncio.sospeso) {
@@ -337,6 +339,20 @@ const QUOTA = Number(process.env.QUOTA_AGENZIE ?? regole.quotaAgenzie ?? 1);
   const daClassificare = new Set(); // titoli nuovi: il settore vero lo dice l'AI fra poco, e applica-settori toglie i non qualificati dopo
   for (const a of annunci) { const r = settoreDefinitivo(a, { metodo: regole.metodoSettori, ai }); a.area = r.settore || a.area; if (r.metodo === 'regole') daClassificare.add(a.id); }
   for (const a of togliNonQualificati(annunci, fontiSoloQualificati(leggi), regole.settoriQualificati || [], daClassificare)) motivoUscita.set(a.id, 'fonte entrata solo per i settori qualificati');
+}
+// Cifre molto lontane dal ruolo: sospese finché non sono lette sulla pagina (Christian, 23/12, 10:32)
+{
+  const mediane = medianePerRuolo(annunci); let k = 0;
+  for (let i = annunci.length - 1; i >= 0; i--) {
+    const a = annunci[i]; const l = lontanaDalRuolo(a, mediane); if (!l) continue;
+    const esito = esitoControllato(controllate, a);
+    if (esito === 'pubblica') continue;
+    annunci.splice(i, 1);
+    if (esito === 'scarta') { scarti['cifra scartata a mano'] = (scarti['cifra scartata a mano'] || 0) + 1; motivoUscita.set(a.id, 'cifra scartata a mano'); continue; }
+    k++; motivoUscita.set(a.id, 'cifra molto lontana dal ruolo, da leggere');
+    sospesi.push({ id: a.id, area: a.area, sospesoDal: SOSPESI_PRIMA.get(a.id) || oggiCache, fonte: a.tramite || a.azienda, azienda: a.tramite && a.cliente ? a.cliente : a.azienda, titolo: a.titolo, url: a.url, cifra: firmaCifra(a.ral), dichiarata: a.ral.dichiarata, motivo: l.motivo, estratto: null });
+  }
+  if (k) console.log(`Cifre molto lontane dal loro ruolo: ${k} annunci sospesi finché non sono letti (data/da-guardare.json)`);
 }
 const totaleSenzaTetto = annunci.length;
 const primaDelTetto = new Set(annunci.map((a) => a.id));
