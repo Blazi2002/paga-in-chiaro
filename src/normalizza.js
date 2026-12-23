@@ -6,6 +6,7 @@ import { analizza } from './analyzer.js';
 import { CCNL } from './ccnl.js';
 import { trovaBenefit, trovaModalita, ibridoDichiarato, trovaContratto, eStage, titoloStage, inItalia, annuo, entita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO, categorieProtette, minimoDelContratto } from './extract.js';
 import { trovaSettore } from './settori.js';
+import { settoreAnalista } from './analisti.js';
 import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from './competenze.js';
 import { trovaLuogo, luogoDalTesto, scegliLuogo } from './geo.js';
 import { controllaCoerenza, periodoAmbiguo, posizioniCifra, fissoScritto } from './coerenza.js';
@@ -252,7 +253,8 @@ export function normalizza(grezzo) {
     coerenza = { extra: true, estratto: dove };
     annuaDa = fisso.da; annuaA = fisso.a;
   }
-  const settore = trovaSettore(g.titolo, testo);
+  const settoreContenuto = settoreAnalista(g.titolo, testo); // business analyst e analisti funzionali: decide il testo (23/12)
+  const settore = settoreContenuto || trovaSettore(g.titolo, testo);
   // cifra di un part-time riferita al tempo pieno ("(AL 100%)"), scritta accanto alla cifra
   if (dove && RIFERITA_TEMPO_PIENO.test(dove)) ral = { ...ral, tempoPieno: true };
   // minimo del contratto collettivo (Bracco, Ferrero, Brembo): è una base, non l'offerta
@@ -298,6 +300,7 @@ export function normalizza(grezzo) {
       stage,
       ...(categorieProtette(g.titolo, testo) ? { protette: true } : {}),
       area: settore,
+      ...(settoreContenuto ? { settoreContenuto } : {}),
       // per il confronto con il CV: cosa chiede l'annuncio
       comp: trovaCompetenze(testo, { titolo: g.titolo }),
       livello: livelloRichiesto(g.titolo, testo),

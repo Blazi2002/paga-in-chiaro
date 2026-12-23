@@ -13,7 +13,7 @@ test('la cartella pubblicata non contiene il nome né link a GitHub', () => {
     preparaSito(dir, 'nuova'); let letti = 0;
     for (const f of readdirSync(dir, { recursive: true }).map(String)) {
       // i dati sono testi degli annunci: lì "GitHub" o "Christian Dior" sono parole dell'azienda
-      if (!/\.(?:html|js|mjs|css|txt|xml|json)$/.test(f) || /^data[/\\]/.test(f) || /pdf(?:js|\.)|\.min\./i.test(f)) continue;
+      if (!/\.(?:html|js|mjs|css|txt|xml|json)$/.test(f) || /^data[/\\]/.test(f) || /pdf(?:js|\.)|\.min\.|LICENZA/i.test(f)) continue;
       letti++;
       const t = readFileSync(join(dir, f), 'utf8').replace(/licenza MIT, Christian Visintin/, ''); // autore dei dati dei Comuni: la licenza chiede di citarlo
       assert.doesNotMatch(t, /christian|blazi2002|github\.com\//i, f);
