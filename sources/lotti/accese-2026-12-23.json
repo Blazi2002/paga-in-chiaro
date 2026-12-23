@@ -12,7 +12,8 @@
      "https://careers.gruppopirola.com/sitemap_index.xml"
     ],
     "filtroSitemap": "application-sitemap",
-    "filtro": "careers\\.gruppopirola\\.com/application/[^/]+/$"
+    "filtro": "careers\\.gruppopirola\\.com/application/[^/]+/$",
+    "fonte": "diretto"
    },
    "annunci": 28,
    "endpoint": "https://careers.gruppopirola.com/sitemap_index.xml",
@@ -23,7 +24,9 @@
    "estratto": "divieto generico di riprodurre, pubblicare o sfruttare commercialmente i contenuti; nessun divieto di bot, estrazione, banche dati o link",
    "condizioni": "limiti",
    "verifica": "13 annunci con stipendio su 13 letti a mano: 1 errore di cifra (minimo scritto male nella pagina) corretto con una regola e una prova, rifatto: 0 errori",
-   "identita": "Pirola Pennuto Zei & Associati, sito carriere ufficiale careers.gruppopirola.com"
+   "identita": "Pirola Pennuto Zei & Associati, sito carriere ufficiale careers.gruppopirola.com",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): divieto generico di riprodurre, pubblicare o sfruttare commercialmente i contenuti; nessun divieto di bot, estrazione, banche dati o link; solo fatti e link"
   },
   {
    "nome": "SD Worx",
@@ -42,7 +45,9 @@
    "estratto": "divieto generico di copiare o distribuire le informazioni del sito; nessun divieto di bot, estrazione, banche dati o link",
    "condizioni": "limiti",
    "verifica": "6 annunci con stipendio su 6 letti a mano: 1 regola aggiunta (minimo scritto come cifra esatta), rifatto: 0 errori",
-   "identita": "SD Worx Italy S.r.l. (già F2A), sito carriere ufficiale"
+   "identita": "SD Worx Italy S.r.l. (già F2A), sito carriere ufficiale",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): divieto generico di copiare o distribuire le informazioni del sito; nessun divieto di bot, estrazione, banche dati o link; solo fatti e link"
   },
   {
    "nome": "LCA Studio Legale",
@@ -58,7 +63,7 @@
    "tos_url": "https://www.lcalex.it/legal-notice/",
    "tos_esito": "silente",
    "estratto": "la nota legale parla solo della società e del copyright; nessun divieto trovato",
-   "condizioni": "nessun_divieto",
+   "condizioni": "nessun_limite",
    "verifica": "1 annuncio con stipendio su 1 letto a mano: 0 errori",
    "identita": "LCA Studio Legale, Milano, sito carriere ufficiale collegato dal sito"
   },
@@ -108,7 +113,9 @@
    "estratto": "il divieto di robot e link sta solo su huawei.com; le offerte sono su Teamtailor, che non lo riporta e le permette in robots.txt",
    "condizioni": "limiti",
    "verifica": "3 annunci con stipendio (stage) su 3 letti a mano: 0 errori",
-   "identita": "Huawei, annunci di Milano su Teamtailor"
+   "identita": "Huawei, annunci di Milano su Teamtailor",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): il divieto di robot e link sta solo su huawei.com; le offerte sono su Teamtailor, che non lo riporta e le permette in robots.txt; solo fatti e link"
   },
   {
    "nome": "Zucchetti",
@@ -168,7 +175,9 @@
    "condizioni": "limiti",
    "verifica": "13 annunci su 13 letti a mano: 1 cifra scritta male e 1 con il variabile dentro, corrette con regole e prove, rifatto: 0 errori",
    "identita": "Würth Italia, sito carriere ufficiale su InRecruiting",
-   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati."
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati.",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): il sito aziendale ci blocca; le offerte sono sulla piattaforma ufficiale InRecruiting, pubblica; solo fatti e link"
   },
   {
    "nome": "Alpitour",
@@ -247,7 +256,9 @@
    "condizioni": "limiti",
    "verifica": "11 annunci su 11 letti a mano: 1 fascia, 3 modalità e 1 settore corretti con regole e prove, rifatto: 0 errori",
    "identita": "Carel, sito carriere ufficiale su InRecruiting",
-   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian."
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian.",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): divieto generico di riprodurre i contenuti; nessun divieto di bot, estrazione o link; solo fatti e link"
   },
   {
    "nome": "BRT",
@@ -287,7 +298,9 @@
    "condizioni": "limiti",
    "verifica": "9 annunci su 9 letti a mano: 0 errori",
    "identita": "Rinascente, sito carriere ufficiale su InRecruiting",
-   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati."
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati.",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): il sito aziendale ci blocca; le offerte sono sulla piattaforma ufficiale InRecruiting, pubblica; solo fatti e link"
   },
   {
    "nome": "La Marzocco",
@@ -307,7 +320,9 @@
    "condizioni": "limiti",
    "verifica": "5 annunci con stipendio su 5 letti a mano: 0 errori",
    "identita": "La Marzocco, sito carriere ufficiale su InRecruiting",
-   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati."
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati.",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): il divieto di strumenti automatici vale per il sito del negozio; la piattaforma delle offerte non lo riporta; solo fatti e link"
   },
   {
    "nome": "TELT",
@@ -327,27 +342,9 @@
    "condizioni": "limiti",
    "verifica": "5 annunci con stipendio su 5 letti a mano: 0 errori",
    "identita": "TELT, sito carriere ufficiale su InRecruiting",
-   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati."
-  },
-  {
-   "nome": "FinecoBank",
-   "ats": "inrecruiting",
-   "nuova": true,
-   "config": {
-    "elenco": "https://finecobank.intervieweb.it/it/career",
-    "soloQualificati": true
-   },
-   "annunci": 4,
-   "endpoint": "https://finecobank.intervieweb.it/it/career",
-   "sito": "https://finecobank.intervieweb.it/it/career",
-   "settore": "",
-   "tos_url": "https://it.finecobank.com/note-legali/",
-   "tos_esito": "silente",
-   "estratto": "il divieto di web scraping è scritto solo sul sito della banca; la piattaforma delle offerte non lo riporta",
-   "condizioni": "limiti",
-   "verifica": "3 annunci con stipendio su 3 letti a mano: 0 errori",
-   "identita": "FinecoBank, sito carriere ufficiale su InRecruiting",
-   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati."
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati.",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): il divieto di estrazione è scritto solo su telt.eu; la piattaforma delle offerte non lo riporta; solo fatti e link"
   },
   {
    "nome": "Frigel",
@@ -386,7 +383,9 @@
    "condizioni": "limiti",
    "verifica": "4 annunci su 4 letti a mano: 1 resta sospeso, 0 errori",
    "identita": "Dolomiti Energia, sito carriere ufficiale su InRecruiting",
-   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian."
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian.",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): divieto generico di riprodurre o pubblicare i contenuti; nessun divieto di bot, estrazione o link; solo fatti e link"
   },
   {
    "nome": "Intella",
@@ -438,7 +437,9 @@
    "estratto": "il sito aziendale chiede una verifica anti-bot; il sito delle offerte è pubblico e robots.txt lo permette",
    "condizioni": "limiti",
    "verifica": "3 annunci su 3 letti a mano: 0 errori",
-   "identita": "Experian, sito delle offerte ufficiale jobs.experian.com"
+   "identita": "Experian, sito delle offerte ufficiale jobs.experian.com",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): il sito aziendale chiede una verifica anti-bot; il sito delle offerte è pubblico e robots.txt lo permette; solo fatti e link"
   },
   {
    "nome": "Willis Towers Watson",
@@ -463,7 +464,9 @@
    "estratto": "robots.txt del sito aziendale non permette le pagine legali; il sito delle offerte è pubblico e robots.txt lo permette",
    "condizioni": "limiti",
    "verifica": "3 annunci con stipendio su 3 letti a mano: 0 errori",
-   "identita": "WTW, sito delle offerte ufficiale careers.wtwco.com"
+   "identita": "WTW, sito delle offerte ufficiale careers.wtwco.com",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): robots.txt del sito aziendale non permette le pagine legali; il sito delle offerte è pubblico e robots.txt lo permette; solo fatti e link"
   }
  ],
  "riaccese": [

@@ -743,6 +743,117 @@
       "ats": "ashby",
       "slug": "dandy",
       "soloQualificati": true
+    },
+    {
+      "nome": "Rocco Forte Hotels",
+      "ats": "teamtailor",
+      "slug": "roccofortehotelsitaly",
+      "soloQualificati": true
+    },
+    {
+      "nome": "SD Worx",
+      "ats": "teamtailor",
+      "url": "https://careers.sdworx.com",
+      "soloItalia": true
+    },
+    {
+      "nome": "LCA Studio Legale",
+      "ats": "inrecruiting",
+      "elenco": "https://lcalex.intervieweb.it/it/career"
+    },
+    {
+      "nome": "Exelab",
+      "ats": "recruitee",
+      "slug": "exelab",
+      "soloQualificati": true
+    },
+    {
+      "nome": "TransPerfect",
+      "ats": "recruitee",
+      "slug": "transperfect",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Huawei",
+      "ats": "teamtailor",
+      "slug": "huaweidusseldorf-1719303222",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Zucchetti",
+      "ats": "inrecruiting",
+      "elenco": "https://zucchetti.intervieweb.it/it/career",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Maggioli",
+      "ats": "inrecruiting",
+      "elenco": "https://maggioli.intervieweb.it/it/career",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Würth Italia",
+      "ats": "inrecruiting",
+      "elenco": "https://wuerth.intervieweb.it/it/career",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Alpitour",
+      "ats": "inrecruiting",
+      "elenco": "https://alpitourworld.intervieweb.it/it/career",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Lutech",
+      "ats": "inrecruiting",
+      "elenco": "https://lutech.intervieweb.it/it/career",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Exprivia",
+      "ats": "inrecruiting",
+      "elenco": "https://exprivia.intervieweb.it/it/career",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Carel",
+      "ats": "inrecruiting",
+      "elenco": "https://carel.intervieweb.it/it/career"
+    },
+    {
+      "nome": "BRT",
+      "ats": "inrecruiting",
+      "elenco": "https://brt.intervieweb.it/it/career",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Rinascente",
+      "ats": "inrecruiting",
+      "elenco": "https://rinascente.intervieweb.it/it/career",
+      "soloQualificati": true
+    },
+    {
+      "nome": "La Marzocco",
+      "ats": "inrecruiting",
+      "elenco": "https://lamarzocco.intervieweb.it/it/career",
+      "soloQualificati": true
+    },
+    {
+      "nome": "TELT",
+      "ats": "inrecruiting",
+      "elenco": "https://telt.intervieweb.it/it/career",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Frigel",
+      "ats": "inrecruiting",
+      "elenco": "https://frigel.intervieweb.it/it/career",
+      "soloQualificati": true
+    },
+    {
+      "nome": "Dolomiti Energia",
+      "ats": "inrecruiting",
+      "elenco": "https://dolomitienergia.intervieweb.it/it/career"
     }
   ]
 }
