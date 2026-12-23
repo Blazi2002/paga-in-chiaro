@@ -29,3 +29,8 @@ test('agenzie in HR e Legale: solo se il titolo dice il mestiere', () => {
   for (const [t, v] of [['ADDETTO/A PAGHE E CONTRIBUTI', HR], ['HR GENERALIST - BOLZANO', HR], ['JUNIOR LEGAL COUNSEL', LEGALE], ['addetto/a compliance', LEGALE]]) assert.ok(ruoloChiaro(t, v), t);
   for (const [t, v] of [['ADDETTO/A ALLA CURVATURA TUBI JUNIOR', HR], ['ACADEMY FORMAZIONE PER SALDATORI/TRICI', HR], ['RECRUITING DAY – Filiale di Sarezzo', HR], ['ASSISTENTE DI TESSITURA', HR], ['SPECIALISTA APPALTI E SUBAPPALTI - PROTOCOLLO DI LEGALITÀ', LEGALE]]) assert.equal(ruoloChiaro(t, v), false, t);
 });
+
+test('"€30.000 - up to €35.000" è una fascia (Objectway), "fino a" da solo resta un massimo', () => {
+  const x = leggi('Salary range: €30.000 - up to €35.000 gross annual salary (RAL).', 'Talent Acquisition Specialist'); assert.equal(x.sospeso, undefined); assert.deepEqual([x.ral.da, x.ral.a], [30000, 35000]);
+  assert.ok(leggi('RAL: up to €35.000 gross annual salary').sospeso);
+});

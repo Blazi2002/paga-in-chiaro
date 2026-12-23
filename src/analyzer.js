@@ -125,7 +125,7 @@ function raggruppa(token, testo) {
     if (b) {
       const gap = testo.slice(a.end, b.start);
       // anche con "lordi"/"gross" tra cifra e legame: "between EUR 100.000 gross and EUR 125.000 gross" (misura cifre 21/12, n. 22)
-      if (gap.length <= 24 && /^\s*(?:€|euro|eur)?\s*(?:(?:lord[oia]|gross)\s+)?(?:-|–|—|\/|a|ad|e|ed|fino a|fino ad|e i|e gli|ai|agli|to|and|et|à|y|und|bis)\s*(?:€|euro|eur)?\s*$/i.test(gap)) {
+      if (gap.length <= 24 && /^\s*(?:€|euro|eur)?\s*(?:(?:lord[oia]|gross)\s+)?(?:(?:-|–|—)\s*(?:up to|fino a)|-|–|—|\/|a|ad|e|ed|fino a|fino ad|up to|e i|e gli|ai|agli|to|and|et|à|y|und|bis)\s*(?:€|euro|eur)?\s*$/i.test(gap)) {
         gruppi.push({ start: a.start, end: b.end, valori: [a.valore, b.valore] });
         i++;
         continue;

@@ -145,7 +145,7 @@ function finoA(testo, p, ral) {
     const assoluto = da + m.index;
     if (assoluto >= p.start && assoluto < p.end) continue; // dentro la fascia trovata dal testo
     const primaDelFino = testo.slice(Math.max(0, assoluto - 25), assoluto);
-    const legaFascia = ral?.da != null && ral?.a != null && ral.da !== ral.a && /\d[\d.,]*\s*(?:k\b)?\s*(?:€|eur\b|euro)?\s*$/i.test(primaDelFino) && posizioniCifra(m[0], { a: ral.a }).length > 0;
+    const legaFascia = ral?.da != null && ral?.a != null && ral.da !== ral.a && /\d[\d.,]*\s*(?:k\b)?\s*(?:€|eur\b|euro)?\s*(?:[-–—]\s*)?$/i.test(primaDelFino) && posizioniCifra(m[0], { a: ral.a }).length > 0;
     // "bonus fino a 7.000 €", "up to 2 remote working days": non è lo stipendio (caso 2)
     const suaCifra = posizioniCifra(m[0], ral).length > 0;
     if (!suaCifra && (ALTRA_VOCE_PRIMA.test(testo.slice(Math.max(0, assoluto - 45), assoluto)) || ALTRA_VOCE_DOPO.test(testo.slice(assoluto + m[0].length, assoluto + m[0].length + 20)))) continue;
