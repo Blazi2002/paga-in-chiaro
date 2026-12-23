@@ -21,3 +21,8 @@ test('Normal: "Fixed (starting from € 45.000) + bonus" è il fisso; Pontecagna
   assert.deepEqual([a.sospeso, a.extra, a.ral.da, a.ral.a, a.area], [undefined, true, 45000, null, 'HR e paghe']);
   assert.equal(leggi('Store Manager - Pontecagnano (SA), Maximall', 'RAL a partire da €35.800 + 10% bonus', "Pontecagnano, CC Maximall | Via Antonio Pacinotti | Sant'Antonio | Italy").regione, 'Campania');
 });
+
+test('Kineton: "tra 30K ed i 38K", "RAL tra i 30 ed i 37K" sono fasce, non la cifra esatta', () => {
+  for (const [t, da, a] of [['Retribuzione: tra 30K ed i 38K in base all’esperienza.', 30000, 38000], ['Contratto a tempo indeterminato con RAL tra i 30 ed i 37K (commisurata all’esperienza).', 30000, 37000], ['Retribuzione: tra i 30 ed i 38K, commisurati all’effettiva esperienza', 30000, 38000], ['Retribuzione: tra 36K e 43K € in base all’esperienza', 36000, 43000]]) { const x = leggi('FPGA Engineer', t); assert.deepEqual([x.ral.da, x.ral.a, x.sospeso], [da, a, undefined], t); }
+  assert.equal(leggi('General Ledger Specialist, Italy', 'Gross Annual Salary (RAL) ranging from €40,000 to €50,000').area, 'Finanza e amministrazione');
+});

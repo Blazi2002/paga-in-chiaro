@@ -1063,5 +1063,41 @@
     "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=PpQ9TwLsGKFEgoyDiFh3%2BFaChhvQcLLHp9s4tWjDBRI%3D&SG=2&FT=477&LN=IT"
    ]
   }
+ ],
+ "hrlegal2312c": [
+  {
+   "nome": "GPI",
+   "partenza": [
+    "https://www.gpigroup.com/",
+    "https://www.gpigroup.com/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Gruppo Barchetti",
+   "partenza": [
+    "https://www.gruppobarchetti.it/",
+    "https://www.barchetti.it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "SIME",
+   "partenza": [
+    "https://www.sime.it/"
+   ]
+  },
+  {
+   "nome": "Human Company",
+   "partenza": [
+    "https://humancompany.com/",
+    "https://humancompany.com/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Skydental",
+   "partenza": [
+    "https://www.skydental.it/",
+    "https://www.skydental.it/lavora-con-noi/"
+   ]
+  }
  ]
 }
