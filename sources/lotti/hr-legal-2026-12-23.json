@@ -930,5 +930,82 @@
     "https://jobs.freseniusmedicalcare.com/"
    ]
   }
+ ],
+ "letture": [
+  {
+   "lettore": "sitemap",
+   "nome": "Munich Re Italia",
+   "fonte": "diretto",
+   "sitemaps": [
+    "https://careers.munichre.com/sitemap.xml"
+   ],
+   "filtro": "careers\\.munichre\\.com/en/job/(?:milan|rom|turin|florence|bologna|verona|genoa)[a-z-]*/",
+   "soloItalia": true
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Human Technopole",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://careers.humantechnopole.it/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Bolton Group",
+   "fonte": "successfactors",
+   "sitemaps": [
+    "https://jobs.boltongroup.net/sitemap.xml"
+   ],
+   "filtro": "/job/",
+   "soloItalia": true
+  },
+  {
+   "lettore": "teamtailor",
+   "nome": "Normal Italia",
+   "url": "https://jobs.normal.it",
+   "soloItalia": true
+  },
+  {
+   "lettore": "teamtailor",
+   "nome": "Coverflex",
+   "url": "https://careers.coverflex.com",
+   "soloItalia": true
+  },
+  {
+   "lettore": "inrecruiting",
+   "nome": "Moltiply",
+   "elenco": "https://gruppomol.intervieweb.it/it/career"
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Stantup",
+   "fonte": "diretto",
+   "sitemaps": [
+    "https://www.stantup.it/sitemap_index.xml"
+   ],
+   "filtro": "/posizioni-aperte/[^/]+/$"
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Andplus",
+   "fonte": "diretto",
+   "sitemaps": [
+    "https://www.andplus.it/sitemap_index.xml"
+   ],
+   "filtro": "/careers/[^/]+$"
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "ION Group",
+   "fonte": "diretto",
+   "sitemaps": [
+    "https://iongroup.com/sitemap_index.xml"
+   ],
+   "filtro": "iongroup\\.com/jobs/[^/]*italy[^/]*/$",
+   "soloItalia": true
+  }
  ]
 }
