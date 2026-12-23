@@ -75,3 +75,4 @@ Aggiornato a mano da Claude il 23/12/2026, 15:20. Solo voci ancora valide: quell
 - **Concorsi inPA**: lettura, schede e tabelle dei contratti pubblici pronte; metro fissato (docs/pa-fonti.md).
 - **TheirStack**: niente comprato, niente pubblicato.
 - **Email di permesso**: bozze in docs/email-da-mandare.md.
+- **BDO Italia, CRIF, Telepass**: accese il 23/12 sera, 57 annunci riletti; online dal giro del 24/12. Primi 10 nuovi di ciascuna a mano.

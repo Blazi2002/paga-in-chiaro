@@ -708,6 +708,32 @@
       ],
       "filtro": "digital360\\.it/[a-z0-9-]+$",
       "soloSe": "informativa-candidatura"
+    },
+    {
+      "nome": "BDO Italia",
+      "fonte": "diretto",
+      "paginaElenco": "https://careers.bdo.it/jobs.php?page={n}",
+      "sitemaps": [],
+      "filtro": "view-job\\.php\\?id=\\d+",
+      "luogoPredefinito": "Italia"
+    },
+    {
+      "nome": "CRIF",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.crif.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
+    },
+    {
+      "nome": "Telepass",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://careers.telepass.com/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
     }
   ]
 }

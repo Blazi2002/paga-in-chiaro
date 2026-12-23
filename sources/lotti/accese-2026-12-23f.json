@@ -1,0 +1,79 @@
+{
+ "data": "2026-12-23",
+ "nota": "Christian, 23/12, 22:54, punto 4: BDO, CRIF e Telepass come Sirti. Riletti tutti i 57 annunci con stipendio sulla pagina originale: gli errori trovati sono stati corretti con regole e prove, poi tutto rifatto con zero errori. Primi 10 nuovi di ciascuna a mano.",
+ "accese": [
+  {
+   "nome": "BDO Italia",
+   "ats": "diretto",
+   "nuova": true,
+   "dove": "agenzie",
+   "config": {
+    "fonte": "diretto",
+    "paginaElenco": "https://careers.bdo.it/jobs.php?page={n}",
+    "sitemaps": [],
+    "filtro": "view-job\\.php\\?id=\\d+",
+    "luogoPredefinito": "Italia"
+   },
+   "annunci": 24,
+   "endpoint": "https://careers.bdo.it/jobs.php",
+   "sito": "https://careers.bdo.it/",
+   "settore": "Revisione e consulenza",
+   "tos_url": "https://www.bdo.it/it-it/condizioni-di-utilizzo",
+   "tos_esito": "silente",
+   "estratto": "le condizioni di bdo.it limitano la riproduzione dei contenuti a uso personale; nessun divieto di bot, estrazione, banche dati o link; robots.txt di careers.bdo.it permette gli annunci",
+   "condizioni": "limiti",
+   "verifica": "24 annunci con stipendio su 24 riletti sulla pagina originale: 9 da correggere (fasce per durata dell'apprendistato, più sedi, RAL contro campo mensile, settori), corretti con regole e prove, rifatto: 0 errori. I primi 10 nuovi a mano",
+   "identita": "BDO Italia S.p.A., sito ufficiale bdo.it",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 08:00): solo fatti e link: le condizioni di bdo.it limitano la riproduzione dei contenuti a uso personale; nessun divieto di bot, estrazione, banche dati o link; robots.txt di careers.bdo.it permette gli annunci"
+  },
+  {
+   "nome": "CRIF",
+   "ats": "successfactors",
+   "nuova": true,
+   "dove": "agenzie",
+   "config": {
+    "fonte": "successfactors",
+    "sitemaps": [
+     "https://careers.crif.com/sitemap.xml"
+    ],
+    "filtro": "/job/",
+    "soloItalia": true
+   },
+   "annunci": 23,
+   "endpoint": "https://careers.crif.com/sitemap.xml",
+   "sito": "https://careers.crif.com/",
+   "settore": "Informazioni creditizie e software",
+   "tos_url": "https://careers.crif.com/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito delle offerte; robots.txt permette gli annunci",
+   "condizioni": "non_trovate",
+   "verifica": "23 annunci con stipendio su 23 riletti sulla pagina originale: 11 da correggere (rimborso degli stage in due tempi, sede, modalità, settori), corretti con regole e prove, rifatto: 0 errori. I primi 10 nuovi a mano",
+   "identita": "CRIF S.p.A., Bologna, sito ufficiale crif.it"
+  },
+  {
+   "nome": "Telepass",
+   "ats": "successfactors",
+   "nuova": true,
+   "dove": "agenzie",
+   "config": {
+    "fonte": "successfactors",
+    "sitemaps": [
+     "https://careers.telepass.com/sitemap.xml"
+    ],
+    "filtro": "/job/",
+    "soloItalia": true
+   },
+   "annunci": 10,
+   "endpoint": "https://careers.telepass.com/sitemap.xml",
+   "sito": "https://careers.telepass.com/",
+   "settore": "Mobilità",
+   "tos_url": "https://careers.telepass.com/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito delle offerte; robots.txt permette gli annunci",
+   "condizioni": "non_trovate",
+   "verifica": "10 annunci con stipendio su 10 (ciascuno anche in copia inglese) riletti sulla pagina originale: 3 da correggere (due sedi, settore), corretti con regole e prove, rifatto: 0 errori. I primi 10 nuovi a mano",
+   "identita": "Telepass S.p.A., Roma, sito ufficiale telepass.com"
+  }
+ ]
+}

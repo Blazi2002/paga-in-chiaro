@@ -1,5 +1,5 @@
 {
- "nota": "Fonti accese dopo una correzione fatta sui loro stessi annunci: fino alla data si leggono a mano i primi N annunci nuovi (Christian, 23/12, 14:38). Elenco: node scripts/osservate.mjs Sirti: Christian, 23/12, 19:21.",
+ "nota": "Fonti accese dopo una correzione fatta sui loro stessi annunci: fino alla data si leggono a mano i primi N annunci nuovi (Christian, 23/12, 14:38). Elenco: node scripts/osservate.mjs Sirti: Christian, 23/12, 19:21. BDO Italia, CRIF e Telepass: Christian, 23/12, 22:54.",
  "fonti": [
   {
    "nome": "GPI",
@@ -27,6 +27,24 @@
   },
   {
    "nome": "Sirti",
+   "accesa": "2026-12-23",
+   "finoAl": "2027-01-08",
+   "primi": 10
+  },
+  {
+   "nome": "BDO Italia",
+   "accesa": "2026-12-23",
+   "finoAl": "2027-01-08",
+   "primi": 10
+  },
+  {
+   "nome": "CRIF",
+   "accesa": "2026-12-23",
+   "finoAl": "2027-01-08",
+   "primi": 10
+  },
+  {
+   "nome": "Telepass",
    "accesa": "2026-12-23",
    "finoAl": "2027-01-08",
    "primi": 10
