@@ -184,7 +184,7 @@ function esitoPosto(testo, p, ral) {
   const fino = finoA(testo, p, ral);
   if (fino) return { sospeso: `"${fino.toLowerCase()}" vicino alla cifra` };
   // "importo variabile in base alle ore": non è un extra, è la paga che cambia con l'orario
-  const attornoExtra = attorno.replace(/(?:importo|retribuzione|compenso|orario) variabile|variabil[ei] in base (?:a|al|alle|agli)\b/gi, ' ');
+  const attornoExtra = attorno.replace(/(?:importo|retribuzione|compenso|orario) variabile|variabil[ei] in base (?:a|al|alla|alle|agli|all['’])(?=\s|\w)/gi, ' ');
   if (aParte && (sempre || EXTRA.test(attornoExtra) || PIU_VARIABILE.test(testo.slice(p.end, p.end + 130)))) return { extra: true };
   if (!EXTRA.test(attornoExtra)) return null;
   // "Total compensation 50.000 (incl. bonus)": il totale sta prima della cifra o subito dopo

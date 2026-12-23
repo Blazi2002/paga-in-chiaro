@@ -145,8 +145,12 @@ const DET = /(?:tempo|contratto|lavoro) determinato|determinato (?:intermittente
 const IND = /(?:tempo|contratto) indeterminato|\bpermanent (?:contract|position|role|employment|basis|job|full)|on a permanent|full[-_ ]?time,?[-_ /]{0,3}permanent|permanent\W{0,3}full[- ]time|\bcontract(?: type)?\W{1,4}permanent|\bjob type\W{0,6}permanent|\bpermanent opportunity|staff leasing/;
 // la partita IVA dell'azienda in fondo alla pagina non è un contratto: serve una parola che la leghi al lavoro offerto
 const PIVA = /(?:\b(?:in|con|titolar\w+ di|possesso di|apertura (?:di |della )?|apri\w* (?:la )?|regime|collaborazion\w*(?: in| con| a)?|contratto(?: in| con| a|:)?|oppure|o|anche)\s+(?:partita iva|p\.?\s?iva\b))|\bfreelance|\bprefer b2b\b|\bb2b contract/;
+// "a tempo indeterminato o determinato": l'annuncio non sceglie, e scrivere "Indeterminato" promette di più (Sirti, 23/12: 10 annunci su 16).
+// L'ordine inverso, "determinato o indeterminato", resta Determinato come prima.
+const TUTTI_E_DUE = /\bindeterminato\s*(?:\/|,?\s*(?:o|oppure|e\/o)\s)\s*(?:a )?(?:tempo |contratto (?:a tempo )?)?determinato\b/;
 function contrattoIn(pezzo) {
   let t = pezzo;
+  if (TUTTI_E_DUE.test(t)) return null;
   if (DET.test(t)) t = t.replace(FUTURO, ' ');
   if (/apprendistato/.test(t)) return 'Apprendistato';
   if (PIVA.test(t)) return 'Partita IVA';

@@ -18,7 +18,7 @@ const ALIAS = {
   'lido di pomposa': 'comacchio', 'lido di spina': 'comacchio', 'lido degli estensi': 'comacchio', 'lido delle nazioni': 'comacchio', 'vigna sul mar': 'comacchio',
   'marina romea': 'ravenna', 'marina di ravenna': 'ravenna', 'punta marina': 'ravenna', 'lido adriano': 'ravenna', 'milano marittima': 'cervia',
   'lido di jesolo': 'jesolo', 'marina julia': 'monfalcone', 'bellamonte': 'predazzo', 'sottomarina': 'chioggia', 'bibione': 'san michele al tagliamento', 'lido di venezia': 'venezia',
-  'lido di camaiore': 'camaiore', 'marina di pietrasanta': 'pietrasanta', 'ostia': 'roma', 'lido di ostia': 'roma', frattocchie: 'marino', pontecagnano: 'pontecagnano faiano', 'puegnago sul garda': 'puegnago del garda', puegnago: 'puegnago del garda', corigliano: 'corigliano-rossano', 'corigliano calabro': 'corigliano-rossano', 'marino frattocchie': 'marino', 'fiumicino aeroporto': 'fiumicino', torrazza: 'torrazza piemonte', 'passo corese': 'fara in sabina', 'cologna spiaggia': 'roseto degli abruzzi', 'caslino al piano': 'cadorago', 'agrate': 'agrate brianza', 'san donato': 'san donato milanese', 'pozzuoli (na)': 'pozzuoli',
+  'sesto san giovannni': 'sesto san giovanni', 'lido di camaiore': 'camaiore', 'marina di pietrasanta': 'pietrasanta', 'ostia': 'roma', 'lido di ostia': 'roma', frattocchie: 'marino', pontecagnano: 'pontecagnano faiano', 'puegnago sul garda': 'puegnago del garda', puegnago: 'puegnago del garda', corigliano: 'corigliano-rossano', 'corigliano calabro': 'corigliano-rossano', 'marino frattocchie': 'marino', 'fiumicino aeroporto': 'fiumicino', torrazza: 'torrazza piemonte', 'passo corese': 'fara in sabina', 'cologna spiaggia': 'roseto degli abruzzi', 'caslino al piano': 'cadorago', 'agrate': 'agrate brianza', 'san donato': 'san donato milanese', 'pozzuoli (na)': 'pozzuoli',
   // refusi visti nei titoli (luoghi del 21/12)
   'zola pedrosa': 'zola predosa',
 };
@@ -337,9 +337,11 @@ export function scegliLuogo({ luogo: campo = '', testo = '', titolo = '', url = 
   const dalTitolo = luogoDalTitolo(titolo);
   if (dalCampo?.comune && dalTitolo?.comune && dalTitolo.comune !== dalCampo.comune && dalTitolo.regione === dalCampo.regione && capoluogo(dalCampo) && !capoluogo(dalTitolo)) return dalTitolo;
   // campo "Milano, IT", ma il paragrafo "Location" dice "Nerviano (MI)" o "Nerviano, Milano" (Chiesi, 22/12): vale il comune scritto,
-  // solo se sta nella stessa provincia e non è il capoluogo
+  // solo se sta nella stessa provincia e non è il capoluogo. Lo stesso per "Sede: Castel Guelfo di Bologna, Via dell'Agricoltura n. 6" e
+  // "Sede: Via Baggi, n. 28 – Bassano del Grappa (VI)" (Whitelab, 23/12)
   if (dalCampo?.comune && capoluogo(dalCampo)) {
-    const m = String(testo || '').match(/(?:^|\n)\s*(?:Location|Località)\s*:?\s*\n?\s*([A-ZÀ-Ü][A-Za-zÀ-ÿ'’ ]{2,30}?)\s*(?:\([A-Z]{2}\)|,\s*[A-Z][a-zà-ü]+)/);
+    const m = String(testo || '').replace(/(\bsede\s*:\s*)(?:via|viale|corso|piazza|piazzale|strada|largo)\s[^\n]{2,60}?\d+\s?[a-z]?\s*[–-]\s*/gi, '$1')
+      .match(/(?:^|\n|[.*•]\s*)\s*(?:Location|Località|Sede(?=\s*:))\s*:?\s*\n?\s*([A-ZÀ-Ü][A-Za-zÀ-ÿ'’ ]{2,30}?)\s*(?:\([A-Z]{2}\)|,\s*[A-Z][a-zà-ü]+)/);
     const p = m && trovaLuogo(`${m[1]}, Italia`);
     if (p?.comune && p.sigla === dalCampo.sigla && p.comune !== dalCampo.comune && !capoluogo(p)) return p;
   }

@@ -1057,7 +1057,9 @@ export async function sitemap(az, ctx = {}) {
         continue;
       }
       protezioniDiFila = 0;
-      if (html) grezzo = daPaginaAnnuncio(html, url, az);
+      // az.soloSe: segno che c'è solo negli annunci, quando il sito mette offerte e pagine dei servizi allo stesso livello (Digital360, 23/12:
+      // la pagina di un servizio diventava "2.024 € al mese")
+      if (html && !(az.soloSe && !new RegExp(az.soloSe, 'i').test(html))) grezzo = daPaginaAnnuncio(html, url, az);
       c = { lastmod, grezzo, v: VERSIONE_LETTORE, ...(az.versioneCampi ? { vc: az.versioneCampi } : {}), ...(rileggiLuogo ? { rl: 1 } : {}), ...(rileggiContratto ? { cc: 1 } : {}) };
       cache.set(url, c);
       await pausa(Number(process.env.AGENZIE_PAUSA_MS || 0));
