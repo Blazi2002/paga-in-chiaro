@@ -584,11 +584,13 @@
    "PROGRAMMATORE PLC"
   ],
   "data-analyst": [
-   "Fleet Allocation & BI Specialist"
+   "Fleet Allocation & BI Specialist",
+   "BUSINESS INTELLIGENCE E PRICING"
   ],
   "data-scientist": [
    "FullStack Software & AI Engineer",
-   "AI AUTOMATION ENGINEER"
+   "AI AUTOMATION ENGINEER",
+   "Visiting Forward Deployed AI Engineer, Italy - BCG X"
   ],
   "product-manager": [
    "Global Sr Specialist ITSM Process & Product Owner",
@@ -596,7 +598,8 @@
   ],
   "processo": [
    "TECNOLOGO ALIMENTARE - regolarmente iscritto ad ordine o collegio professionale",
-   "Process Safety Engineer-Industrial Fire"
+   "Process Safety Engineer-Industrial Fire",
+   "Manufacturing Engineering Technician C2V"
   ],
   "project-manager": [
    "Project Risk Manager",
@@ -620,14 +623,18 @@
    "Team Member Front Office"
   ],
   "buyer": [
-   "Addetto/a Amministrativo/a – Ufficio Acquisti"
+   "Addetto/a Amministrativo/a – Ufficio Acquisti",
+   "Global P&S Purchasing PMO"
   ],
   "commerciale": [
    "Rappresentante Tecnico",
    "Technical Pre-Sales Engineer-AI Infrastructure & Enterprise Solutions",
    "Beauty Sales Specialist OVS (Roma. Tuscolana)",
    "Junior After Sales Specialist",
-   "Senior Consultant Operations Commerciale"
+   "Senior Consultant Operations Commerciale",
+   "Specialista in conformità commerciale",
+   "Manager, Business Development",
+   "Senior Manager, Business Development Morpho CDMO"
   ],
   "sales-manager": [
    "Sales Manager Milano Rinascente",
@@ -685,6 +692,19 @@
    "Tecnico Sanitario di Radiologia Medica",
    "Informatore medico scientifico",
    "Medical Advisor"
+  ],
+  "reti": [
+   "Software Network Engineer"
+  ],
+  "farmacista": [
+   "Application Anaylst Pharmacist"
+  ],
+  "cybersecurity": [
+   "Manager Cyber Security - Milan | BCG Platinion",
+   "Cyber Security Manager - Security Strategy & Governance"
+  ],
+  "ing-meccanico": [
+   "Mechanical Processes Engineer"
   ]
  }
 }

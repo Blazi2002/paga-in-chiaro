@@ -434,14 +434,15 @@ export async function personio(az) {
 export async function breezy(az) {
   const dati = await getJson(`https://${az.slug}.breezy.hr/json`);
   // l'elenco non ha il testo: per gli annunci con la cifra si legge la pagina, che dice anche contratto e orario (FAAC, Il Gabbiano: 23/12)
-  const testi = new Map(); for (const j of (dati || []).filter((x) => x.salary && x.url).slice(0, 80)) { try { const jp = jobPostingDa(await getTesto(j.url, 12000, 'text/html,application/xhtml+xml,*/*;q=0.8')); if (jp?.description) testi.set(j.id, htmlInTesto(jp.description)); } catch (e) { if (e.bloccata) break; } }
+  const testi = new Map(); for (const j of (dati || []).filter((x) => x.salary && x.url).slice(0, 80)) { try { const jp = jobPostingDa(await getTesto(j.url, 12000, 'text/html,application/xhtml+xml,*/*;q=0.8')); if (jp?.description) testi.set(j.id, { testo: htmlInTesto(jp.description), parziale: /part/i.test([jp.employmentType].flat().join(' ')) }); } catch (e) { if (e.bloccata) break; } }
   return (dati || []).map((j) => ({
     fonte: 'breezy',
     idEsterno: j.id,
     titolo: j.name,
     azienda: az.nome || j.company?.name,
     luogo: [j.location?.city, j.location?.state?.name, j.location?.country?.name, j.location?.country?.id].filter(Boolean).join(' | '),
-    testo: j.salary ? `Retribuzione: ${String(j.salary).replace(/\/\s*year/i, 'lordi all’anno').replace(/\/\s*month/i, 'al mese').replace(/\/\s*hour/i, 'all’ora')}${testi.has(j.id) ? `\n${testi.get(j.id)}` : ''}` : '',
+    testo: j.salary ? `Retribuzione: ${String(j.salary).replace(/\/\s*year/i, 'lordi all’anno').replace(/\/\s*month/i, 'al mese').replace(/\/\s*hour/i, 'all’ora')}${testi.has(j.id) ? `\n${testi.get(j.id).testo}` : ''}` : '',
+    ...(testi.get(j.id)?.parziale ? { tempoParziale: true } : {}),
     url: j.url,
     pubblicato: j.published_date,
     remoto: j.location?.is_remote === true,

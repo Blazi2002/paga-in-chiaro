@@ -123,6 +123,7 @@ export function campoLordo(g, r, a) {
   return 'non indicato';
 }
 
+export const DICE_NETTO = /\bnett[oaie]\b|\bnet[\s-]+(?:base |annual |monthly |yearly )?(?:salary|pay|wage|income|compensation|remuneration)\b|\b(?:gross|lord[oaie])\s*(?:\/|or|o|e|and)\s*net/i;
 const LUOGO_ESTERO = /\bLuogo di lavoro\s*:\s*(?:Spagna|Francia|Germania|Portogallo|Svizzera|Austria|Regno Unito|Belgio|Paesi Bassi|Grecia|Croazia|Slovenia|Serbia|Romania|Polonia|Cina|India|Stati Uniti|Messico|Brasile|Emirati Arabi Uniti)\s*(?:,|\n|$)/;
 const REMOTO_E_SEDE = (l) => /\(\s*(?:remote|remoto|da remoto)\s*\)/i.test(String(l || '')) && /\(\s*(?:on-?site|in sede|in presenza|hybrid|ibrido)\s*\)/i.test(String(l || ''));
 export function normalizza(grezzo) {
@@ -217,11 +218,16 @@ export function normalizza(grezzo) {
     const posti = [...posizioniCifra(tutto, ral), ...(a.cifra && a.cifra.da === ral.da ? [{ start: a.cifra.start, end: a.cifra.end }] : [])];
     if (posti.some((p) => minimoDelContratto(tutto, p.start, p.end))) ral = { ...ral, a: null, minimoCcnl: true };
   }
+  // "lordo o netto non indicato", ma da qualche parte la pagina dice "netto": in Quanto paga non conta (Christian, 23/12)
+  if (ral.tipo === 'non indicato' && DICE_NETTO.test(tutto)) ral = { ...ral, citaNetto: true };
   const posto = scegliLuogo({ luogo: g.luogo, testo, titolo: g.titolo, url: g.url, sede: g.sedeUnica });
   const partTime = typeof g.tempoParziale === 'boolean' && !/\b(?:3[6-9]|40)\s*(?:h\b|ore\b)/i.test(g.titolo) ? g.tempoParziale : tempoParziale(g.titolo, testo, a.orario);
   // stage e tirocini: mostrati a parte, con il rimborso mensile, e fuori dalle mediane degli stipendi
   const posCifra = posizioniCifra(tutto, ral)[0] || (a.cifra ? { start: a.cifra.start, end: a.cifra.end } : null);
   const stage = eStage(g.titolo, testo, ral, { partTime: partTime === true, contesto: posCifra ? tutto.slice(Math.max(0, posCifra.start - 60), posCifra.end + 40) : '' });
+  // a tempo pieno, meno di 12.000 € l'anno non è uno stipendio: è un budget per la formazione, un codice, o un part-time che non lo dice
+  // (Camunda 1.000 €, Rina "I480", Alfasigma "5": 23/12). Meglio senza annuncio che con una cifra sbagliata
+  if (!stage && partTime !== true && annuaA < 12000 && !/apprendist|a chiamata|intermittent|part[- ]?time/i.test(`${g.titolo}\n${g.contrattoCampo || ''}`) && trovaContratto(tutto, { stage, campo: g.contrattoCampo }) !== 'Apprendistato') return { scarto: 'cifra non plausibile' };
   return {
     annuncio: {
       id: hash(`${g.fonte}:${g.idEsterno}:${g.url}`),

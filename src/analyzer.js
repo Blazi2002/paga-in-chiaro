@@ -34,6 +34,8 @@ export function parseNumero(raw, k) {
 function trovaToken(testo) {
   const out = [];
   for (const m of testo.matchAll(TOKEN_RE)) {
+    // "CNEL code I480", "S1000D": una lettera maiuscola attaccata al numero è un codice, non una cifra (Rina, 23/12)
+    if (/(?:^|[^A-Za-z])[A-Z]$/.test(testo.slice(Math.max(0, m.index - 2), m.index))) continue;
     const k = Boolean(m[2]);
     out.push({ start: m.index, end: m.index + m[0].length, raw: m[0], valore: parseNumero(m[1], k), k });
   }
@@ -295,7 +297,10 @@ export function analizza(testoGrezzo) {
   const gruppi = raggruppa(token, testo).filter((g) => !oteDopo(g)).map((g) => descriviGruppo(g, testo));
   const ordinati = [...gruppi].sort((x, y) => y.punteggio - x.punteggio || x.start - y.start);
   const paesi = new Map(gruppi.map((g) => [g, paeseDellaCifra(testo, g.start)]));
-  const cifra = ordinati.find((g) => paesi.get(g) === 'italia') || ordinati.find((g) => paesi.get(g) !== 'estero') || null;
+  let cifra = ordinati.find((g) => paesi.get(g) === 'italia') || ordinati.find((g) => paesi.get(g) !== 'estero') || null;
+  // una paga che per un anno intero farebbe meno di 12.000 € accanto a una RAL vera scritta altrove: vale la RAL (23/12). Non per gli stage
+  const sogliaBassa = { mese: 925, ora: 5.8, giorno: 46 };
+  if (cifra && Math.max(cifra.da || 0, cifra.a || 0) < (sogliaBassa[cifra.periodo] || 0) && !/tirocin|\bstage\b|stagista|\bintern(?:ship)?\b/i.test(testo)) cifra = ordinati.find((g) => g.periodo === 'anno' && Math.max(g.da || 0, g.a || 0) >= 15000 && g.tipo !== 'netto' && paesi.get(g) !== 'estero') || cifra;
 
   const vaghe = [];
   for (const re of VAGHE) {

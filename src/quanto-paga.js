@@ -1,6 +1,6 @@
 // Sezione "Quanto paga": stipendi offerti (i nostri annunci) e, a parte, stipendi pagati (ISTAT e INPS). Tutto calcolato nel browser sugli annunci di oggi.
 import { $, esc, euro, numero, dataLunga } from './ui.js';
-import { MESTIERI, statistica, traCitta, perEsperienza, centro, MIN_ANNUNCI, MIN_AZIENDE } from './mestieri.js';
+import { MESTIERI, statistica, traLuoghi, vicino, senzaLordo, perEsperienza, centro, MIN_ANNUNCI, MIN_AZIENDE } from './mestieri.js';
 import { interpreta, preparaRicerca, leggiLuogo } from './ricerca.js';
 import { PAGATI } from './pagati.js';
 
@@ -32,24 +32,26 @@ function grafico(p, larga) {
   return `<svg class="punti" viewBox="0 0 ${w} ${h.toFixed(0)}" role="img" aria-label="${p.n} annunci, da ${cifra(p.min)} a ${cifra(p.max)}, stipendio tipico ${cifra(p.mediana)}">${punti}<path d="M0 ${base}H${w}" stroke="currentColor" stroke-width="1.5"/><path d="M${m.toFixed(1)} 8V${base}" stroke="currentColor" stroke-width="2.5"/><text class="tip" x="${(m + (destra ? 8 : -8)).toFixed(1)}" y="19" text-anchor="${destra ? 'start' : 'end'}">tipico ${cifra(p.mediana)}</text>${tacche.join('')}</svg>`;
 }
 const riga = (nome, sotto, v, avviso = '') => `<tr><td>${esc(nome)}${sotto ? `<small>${esc(sotto)}</small>` : ''}${avviso ? `<small class="av">${esc(avviso)}</small>` : ''}</td><td class="n">${v == null ? '' : cifra(v)}</td></tr>`;
+const tabella = (titolo, righe) => (righe.length ? `<table><tr><th>${titolo}</th><th class="n">Tipico</th></tr>${righe.map((r) => riga(r.dove || r.nome, quanti(r), r.mediana)).join('')}</table>` : '');
+export const linkAnnunci = (x) => `./?q=${encodeURIComponent(x.nome.split(/,| e /)[0])}`;
 const FONTE_OFFERTI = () => `Fonte: annunci di Paga in chiaro del ${dataLunga(DATI.aggiornato)}, presi dai siti di aziende e agenzie.`;
 
 export function disegnaRisultato(annunci, x, luogo, { larga = true, fonte = '' } = {}) {
   const s = statistica(annunci, x, luogo); const p = s.scelto;
   const allargo = s.scartati.length ? `<p class="allarga">${s.scartati.map((q) => `Dati insufficienti ${esc(inLuogo(q))}: ${esc(manca(q))}.`).join(' ')}${p ? ` Allarghiamo ${p.tipo === 'italia' ? 'a tutta Italia' : `a ${esc(p.dove)}`}.` : ''}</p>` : '';
-  if (!p) return `<div class="qp-no"><h2>${esc(x.nome)}: dati insufficienti</h2>${allargo}<p>Mostriamo una cifra solo con almeno ${MIN_ANNUNCI} annunci di ${MIN_AZIENDE} aziende diverse, con la RAL lorda annua scritta e a tempo pieno.</p></div>`;
-  const esp = perEsperienza(s.tutti); const citta = traCitta(annunci, x); const ordinati = [...p.annunci].sort((a, b) => centro(b) - centro(a));
+  if (!p) { const v = vicino(annunci, x); const it = s.passi.at(-1); return `<div class="qp-no"><h2>${esc(x.nome)}: dati insufficienti</h2><p>In tutta Italia ${esc(manca(it))}. Contiamo solo gli annunci a tempo pieno con la RAL annua completa.</p><p class="proposte">${v ? `<button type="button" class="btn" data-m="${esc(v.id)}">Guarda il ruolo più vicino: ${esc(v.nome)}</button>` : '<span>Nessun ruolo simile ha ancora abbastanza dati.</span>'} <a href="${esc(linkAnnunci(x))}">Vedi gli annunci aperti per ${esc(x.nome)}</a></p></div>`; }
+  const esp = perEsperienza(s.tutti).filter((e) => e.basta); const luoghi = traLuoghi(annunci, x); const nd = p.annunci.filter(senzaLordo).length; const ordinati = [...p.annunci].sort((a, b) => centro(b) - centro(a));
   return `${allargo}
     <p class="frase">${esc(x.nome)}, ${esc(inLuogo(p))}: ${`<mark class="ev">${cifra(p.mediana)}</mark>`} <span>lordi l’anno.</span></p>
     <p class="spiega">È lo stipendio tipico, cioè la mediana di ${quanti(p)}: metà offre di più, metà di meno. È meglio della media, che pochi stipendi molto alti o molto bassi spostano.</p>
     ${p.dominante ? `<p class="spiega">Attenzione: ${numero(p.dominante.n)} annunci su ${numero(p.n)} sono di ${esc(p.dominante.nome)}.</p>` : ''}
+    ${nd ? `<p class="spiega">${numero(nd)} ${nd === 1 ? 'annuncio' : 'annunci'} su ${numero(p.n)} non ${nd === 1 ? 'scrive “lordo”: lo contiamo come lordo' : 'scrivono “lordo”: li contiamo come lordi'}, come si usa in Italia.</p>` : ''}
     <dl class="quattro"><div><dt>Minimo</dt><dd>${cifra(p.min)}</dd></div><div><dt>Stipendio tipico</dt><dd>${cifra(p.mediana)}</dd></div><div><dt>Media</dt><dd>${cifra(p.media)}</dd></div><div><dt>Massimo</dt><dd>${cifra(p.max)}</dd></div></dl>
     <div class="due"><div>
       <h2>Stipendi offerti, un punto per annuncio</h2>${grafico(p, larga)}
       <p class="small">Per le fasce contiamo il punto a metà; minimo e massimo sono gli estremi scritti negli annunci. ${esc(fonte || FONTE_OFFERTI())}</p>
-      <div class="coppia"><table><tr><th>Città o regione</th><th class="n">Tipico</th></tr>${citta.map((c) => (c.prima.basta ? riga(c.citta, quanti(c.prima), c.prima.mediana) : c.regione?.basta ? riga(c.regione.dove, quanti(c.regione), c.regione.mediana, `${c.citta}, ${quanti(c.prima)}: dati insufficienti`) : riga(c.citta, '', null, `${quanti(c.prima)}: dati insufficienti`))).join('')}</table>
-      <table><tr><th>Esperienza scritta nel titolo, tutta Italia</th><th class="n">Tipico</th></tr>${esp.map((e) => (e.basta ? riga(e.nome, quanti(e), e.mediana) : riga(e.nome, '', null, `${quanti(e)}: dati insufficienti`))).join('')}</table></div>
-      <details class="qp-ann"><summary>Vedi ${p.n === 1 ? 'l’annuncio' : `i ${numero(p.n)} annunci`}</summary><ul>${ordinati.map((a) => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titolo)}</a><span>${esc([a.cliente || a.azienda, a.citta || a.regione].filter(Boolean).join(', '))}</span><b>${a.ral.da === a.ral.a ? cifra(a.ral.da) : `${numero(a.ral.da)}–${cifra(a.ral.a)}`}</b></li>`).join('')}</ul></details>
+      ${luoghi.length || esp.length ? `<div class="coppia">${tabella('Città o regione', luoghi)}${tabella('Esperienza scritta nel titolo, tutta Italia', esp)}</div>` : ''}
+      <details class="qp-ann"><summary>Vedi ${p.n === 1 ? 'l’annuncio' : `i ${numero(p.n)} annunci`}</summary><ul>${ordinati.map((a) => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titolo)}</a><span>${esc([a.cliente || a.azienda, a.citta || a.regione, senzaLordo(a) ? 'lordo o netto non indicato' : ''].filter(Boolean).join(', '))}</span><b>${a.ral.da === a.ral.a ? cifra(a.ral.da) : `${numero(a.ral.da)}–${cifra(a.ral.a)}`}</b></li>`).join('')}</ul></details>
     </div>`;
 }
 const pagati = () => `<div class="pagati"><h2>Stipendi pagati</h2><p>Statistiche ufficiali su chi lavora già. Misurano un’altra cosa: non vanno sommate né confrontate riga per riga con gli annunci. Per il singolo mestiere non abbiamo trovato un dato ufficiale.</p><ul>${PAGATI.map((x) => `<li><span>${esc(x.cosa)}</span><b>${x.cifra ? esc(x.cifra) : 'dato non disponibile'}</b>${x.nota ? `<small>${esc(x.nota)}</small>` : ''}<small><a href="${esc(x.fonte.link)}" target="_blank" rel="noopener">${esc(x.fonte.nome)}</a>, ${esc(x.fonte.anno)}</small></li>`).join('')}</ul></div>`;
@@ -57,7 +59,7 @@ const pagati = () => `<div class="pagati"><h2>Stipendi pagati</h2><p>Statistiche
 function mostra(porta = false) {
   const testo = $('qp-lavoro').value; const x = trovaMestiere(testo); const dove = $('qp-dove').value.trim(); const l = dove ? leggiLuogo(dove, indice()) : {};
   const larga = window.matchMedia('(min-width: 700px)').matches; const out = $('qp-esito');
-  if (!x) { out.innerHTML = `<div class="qp-no"><h2>Non abbiamo ancora i dati per “${esc(testo)}”</h2><p>Prova uno di questi mestieri:</p><div class="seg">${conDati().slice(0, 12).map((y) => `<button type="button" class="chip" data-m="${esc(y.id)}">${esc(y.nome)}</button>`).join('')}</div></div>`; return; }
+  if (!x) { out.innerHTML = `<div class="qp-no"><h2>Non abbiamo ancora i dati per “${esc(testo)}”</h2><p>Prova uno di questi mestieri:</p><div class="seg">${conDati().slice(0, 12).map((y) => `<button type="button" class="chip" data-m="${esc(y.id)}">${esc(y.nome)}</button>`).join('')}</div><p><a href="./?q=${encodeURIComponent(testo)}">Cerca “${esc(testo)}” tra gli annunci aperti</a></p></div>`; return; }
   $('qp-lavoro').value = x.nome;
   const avviso = l.sconosciuto ? `<p class="allarga">Non conosciamo il posto “${esc(l.sconosciuto)}”: guardiamo tutta Italia.</p>` : l.corretto || (l.citta && piano(l.citta) !== piano(dove)) ? `<p class="allarga">Abbiamo letto “${esc(dove)}” come ${esc(l.citta || l.regione)}.</p>` : '';
   const h = disegnaRisultato(DATI.annunci, x, { citta: l.citta || '', regione: l.regione || '' }, { larga });
