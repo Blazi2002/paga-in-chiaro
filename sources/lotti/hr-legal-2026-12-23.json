@@ -1017,7 +1017,8 @@
    "filtro": "stantup\\.it/posizioni-aperte/[^/]+/$",
    "elenchi": [
     "https://www.stantup.it/posizioni-aperte/"
-   ]
+   ],
+   "titoloRe": "LA POSIZIONE\\. (.+?)(?: - Candidatura)? Chi siamo"
   },
   {
    "lettore": "sitemap",
