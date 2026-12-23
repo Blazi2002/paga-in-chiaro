@@ -1,1 +1,21 @@
-[]
+[
+ {
+  "data": "2026-12-23",
+  "indicatori": [
+   "contratto"
+  ],
+  "risultato": {
+   "contratto": {
+    "annunci": 234,
+    "misuratiStanotte": 220,
+    "ereditati": 14,
+    "errori": 8,
+    "tasso": 0.0342,
+    "soglia": 0.0187
+   }
+  },
+  "colpevoli": {
+   "contratto": []
+  }
+ }
+]
