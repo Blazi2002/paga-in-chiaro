@@ -35,3 +35,9 @@ test('agenzie: 20% in HR e Legale, 5% in Segreteria e negli altri qualificati, 1
   const l = []; for (const [area, az, ag] of [[HR, 40, 30], [UFFICI, 40, 30], ['Negozi e supermercati', 400, 0]]) { for (let i = 0; i < az; i++) l.push({ id: `${area}a${i}`, area, azienda: `A${i}` }); for (let i = 0; i < ag; i++) l.push({ id: `${area}g${i}`, area, azienda: 'Ag', tramite: 'Ag', ral: { da: 1, a: 1 } }); }
   applicaTettoConTotale(l, q, 0.1, new Set(regole.settoriQualificati)); const n = (x) => l.filter((a) => a.tramite && a.area === x).length; assert.deepEqual([n(HR), n(UFFICI)], [10, 2]);
 });
+
+test('la formazione offerta non è un mestiere da HR', async () => {
+  const { voceUffici: v, ruoloChiaro: r, HR: H, UFFICI: U } = await import('../src/uffici.js');
+  assert.equal(v('ADDETTI/E AMMINISTRATIVI/E | PREVISTA FORMAZIONE GRATUITA E RETRIBUITA'), U); assert.equal(r('ADDETTI/E AMMINISTRATIVI/E | PREVISTA FORMAZIONE GRATUITA E RETRIBUITA', H), false);
+  assert.equal(v('Specialista Formazione e Sviluppo'), H); assert.equal(r('ADDETTO/A ALLA FORMAZIONE', H), true);
+});

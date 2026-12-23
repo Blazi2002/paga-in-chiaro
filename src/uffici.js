@@ -8,8 +8,10 @@ const PERSONE = /\b(?:hr|hrbp|human resources?|risorse umane|personale(?! shoppe
 export const complianceLegale = (t) => /\bcompliance\b/i.test(t) && !CONTI.test(t) && !ALTRO_COMPLIANCE.test(t);
 export const complianceContabile = (t) => /\bcompliance\b/i.test(t) && CONTI.test(t) && !DIRITTO.test(t.replace(/compliance/gi, ''));
 // una delle tre voci, dal titolo e, se il titolo non basta, dall'inizio del testo
+// "ADDETTI/E AMMINISTRATIVI/E | PREVISTA FORMAZIONE GRATUITA" (Synergie, 23/12): la formazione è offerta, non è il mestiere
+const senzaCorso = (t) => String(t || '').replace(/(?:prevista|con|previa|offriamo)\s+(?:una\s+)?formazione(?:\s+(?:gratuita|retribuita|iniziale|inclusa|pagata))?(?:\s+e\s+\w+)?|formazione\s+(?:gratuita|retribuita|iniziale|inclusa|pagata)/gi, ' ');
 export function voceUffici(titolo, testo = '') {
-  const t = String(titolo || ''); if (/recepti|assistente amministrativ|personal assistant/i.test(t)) return UFFICI; // "Receptionist Tax&Legal" sta alla reception
+  const t = senzaCorso(titolo); if (/recepti|assistente amministrativ|personal assistant/i.test(t)) return UFFICI; // "Receptionist Tax&Legal" sta alla reception
   const d = t.search(DIRITTO); const p = t.search(PERSONE);
   // "HR Legal Counsel", "Labour Law Specialist": vince il mestiere, cioè il diritto quando c'è una parola da giurista
   if (d >= 0) return LEGALE; if (complianceLegale(t)) return LEGALE; if (p >= 0) return HR;
@@ -31,4 +33,4 @@ export function forzaUffici(titolo) {
 }
 // Con il tetto al 20% entrano solo annunci d'agenzia che dicono il mestiere nel titolo: "Addetto curvatura tubi" finiva in HR perché
 // l'agenzia si presenta come "specializzata in risorse umane"; academy e recruiting day non sono un posto da HR
-export const ruoloChiaro = (titolo, voce) => { const t = String(titolo || ''); return !/academy|recruiting day|open day|addett\w* (?:alla|al|ai|alle|all['’]) /i.test(t.replace(/addett\S* (?:alla|al|ai|alle|all['’]) ?(?:paghe|selezione|personale|risorse umane|formazione|compliance|segreteria societaria)/gi, ' ')) && (voce === LEGALE ? DIRITTO.test(t) || complianceLegale(t) : PERSONE.test(t)); };
+export const ruoloChiaro = (titolo, voce) => { const t = senzaCorso(titolo); return !/academy|recruiting day|open day|addett\w* (?:alla|al|ai|alle|all['’]) /i.test(t.replace(/addett\S* (?:alla|al|ai|alle|all['’]) ?(?:paghe|selezione|personale|risorse umane|formazione|compliance|segreteria societaria)/gi, ' ')) && (voce === LEGALE ? DIRITTO.test(t) || complianceLegale(t) : PERSONE.test(t)); };
