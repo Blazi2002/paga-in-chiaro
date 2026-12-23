@@ -39,3 +39,10 @@ test('Quanto paga: un gruppo conta una volta sola, anche città per città', () 
   const x = MESTIERI.find((m) => m.id === 'addetto-vendite'); const ov = Array.from({ length: 50 }, (_, i) => an('Sales Assistant OVS', `Città${i}`, 'TO', 'Piemonte')); const altri = ['A', 'B', 'C', 'D'].map((n, i) => an('Sales Assistant', 'Torino', 'TO', 'Piemonte', { azienda: n, ral: { da: 30000 + i, a: 30000 + i, periodo: 'anno', tipo: 'lordo' } }));
   const d = leggi([...ov, ...altri]); const s = statistica(d, x); assert.equal(s.tutti.length, 5); assert.equal(s.scelto.n, 5); assert.ok(s.scelto.mediana >= 30000); assert.equal(statistica(d, x, { regione: 'Piemonte' }).scelto.n, 5);
 });
+
+test('riga fissa del report: posti e schede, HR e Legal con gli stage, nuovi e persi', async () => {
+  const { riga } = await import('../scripts/riga-fissa.mjs');
+  const x = (id, citta, area = 'Vendite e retail', stage) => ({ id, titolo: stage ? `Stage ${area}` : area === 'HR e paghe' ? 'Payroll Specialist' : 'Commesso', azienda: 'X', citta, regione: citta === 'Torino' ? 'Piemonte' : 'Lazio', area, stage, ral: { da: 20000, a: 22000, periodo: 'anno' } });
+  assert.equal(riga([x('a', 'Torino'), x('b', 'Roma'), x('c', 'Roma', 'HR e paghe'), x('d', 'Roma', 'HR e paghe', true), x('e', 'Roma', 'Legale e compliance')], [x('a', 'Torino'), x('z', 'Roma')]),
+    'Posti 4 (più 1 stage) · schede 3 · HR 2 (1 stage) · Legal 1 · nuovi oggi 4 · persi oggi 1');
+});

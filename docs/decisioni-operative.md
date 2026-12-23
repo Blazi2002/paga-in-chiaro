@@ -437,3 +437,16 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - **Competenze**: mai lette dai link.
 - **Stage**: il rimborso si scrive una volta sola nella scheda.
 - **Nome**: "Christian" e il link a GitHub non compaiono nelle note legali e nei file del sito, con un test. Contatto: pagainchiaro.contatti@gmail.com.
+
+## Decisioni del 23/12, 12:55
+
+- **Schede raggruppate**, per tutte le aziende: stessa azienda, ruolo, paga, contratto e orario = una scheda sola, con le città e un link per ognuna. Chi cerca una città trova la scheda con quella città per prima. Il contatore conta i **posti** (ognuno ha la sua candidatura); nei report si danno sempre posti e schede. In "Quanto paga" un gruppo conta una volta sola. Pagina iniziale: massimo 2 schede per azienda in ogni settore.
+- **Variabile compreso**: se il testo dice che la cifra comprende il variabile, si pubblica con "variabile compreso" ben visibile e resta fuori da "Quanto paga". Prima si controlla che la cifra cambi da ruolo a ruolo (Lutech: sì, da 23.000 a 130.000 €). OTE, provvigioni dentro la cifra, solo massimi e "retribuzione complessiva" che non dice cosa contiene restano sospesi.
+- **Note legali**: restano come sono; il titolare si decide prima del lancio.
+- **HR e Legal, priorità fissa**: obiettivo per il 18/1/2027 150 HR e 80 Legal, stage compresi. Non è un motivo per abbassare la qualità.
+- **Settori**: "HR, legale e uffici" diventa "HR e paghe", "Legale e compliance", "Segreteria e uffici". "Compliance" contabile o fiscale va in Finanza.
+- **Tetto agenzie**: 20% per HR e paghe e per Legale e compliance, 5% per Segreteria e uffici; solo cifra e ruolo chiari, con "tramite agenzia" scritto. Prima si dice a Christian quanti ne entrano.
+- **Ricerca per ruolo**: aziende nuove a partire dai titoli HR e Legal; società di paghe e consulenza HR, banche e assicurazioni, farmaceutiche, energia, studi internazionali, grandi catene già collegate. Studi legali solo se scrivono la cifra.
+- **Concorsi**: se inPA passa, i profili giuridici e del personale vanno in queste due voci.
+- **Controllo**: 30 HR e 20 Legal alla cieca su cifra e settore.
+- **Report della sera**, riga fissa (`node scripts/riga-fissa.mjs`): posti, schede, HR, Legal, nuovi oggi, persi oggi.

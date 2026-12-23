@@ -11,6 +11,7 @@ import { scriviControlli } from './controlli.mjs';
 import { normalizza, idDi, candidaturaSpontanea } from '../src/normalizza.js';
 import { trovaCompetenze, frasiRicorrenti, senzaFrasi } from '../src/competenze.js';
 import { improntaTesto, unisciCitta } from '../src/per-se.js';
+import { quanteSchede } from './gruppi.mjs';
 import { HR, LEGALE, ruoloChiaro } from '../src/uffici.js';
 import { medianePerRuolo, lontanaDalRuolo } from '../src/lontane.js';
 import { causaUscita, riepilogoUsciti } from './usciti.mjs';
@@ -491,6 +492,7 @@ writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
   letti: grezzi.length,
   inItalia: italiaTotale,
   conRal: annunci.length,
+  posti: annunci.filter((a) => !a.stage).length, schede: quanteSchede(annunci.filter((a) => !a.stage)), // un posto = una candidatura; una scheda può raccogliere più città (23/12)
   quotaConRal: italiaTotale ? Math.round((inItalia / italiaTotale) * 100) : null,
   chiusiAlControllo: chiusi,
   quote,
