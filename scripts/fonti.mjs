@@ -532,6 +532,29 @@ const unici = (xs) => [...new Set(xs)];
 // Tre forme: zinrec.intervieweb.it/<slug>/it/career; <azienda>.intervieweb.it/<qualcosa>/it/career (az.elenco);
 // elenco sul sito dell'azienda con gli annunci su un altro dominio Intervieweb (az.elenchi + az.slug: Bauli, Sintesia).
 // Il gruppo escluso per conflitto di interessi usa lo stesso sistema: le sue pagine non si aprono nemmeno.
+// Le pagine dopo la prima (Christian, 23/12, 10:32): la prima ne mostra 15, le altre arrivano solo con la richiesta che fa il pulsante
+// "avanti" (non c'è sitemap né feed: controllato su 21 siti). Stesso codice che la pagina dà a ogni visitatore, una richiesta al secondo,
+// col nostro nome. 403, 429 e captcha fermano il sito per tutto il giro (rete.mjs): non si insiste.
+export function richiestaAvanti(html) {
+  const h = String(html || '');
+  const url = (h.match(/id="url-for-announces"\s+value="([^"]+)"/i) || [])[1]?.replace(/&amp;/g, '&');
+  const pagine = Number((h.match(/Pagina\s+1\s+di\s+(\d+)|Page\s+1\s+of\s+(\d+)/i) || []).slice(1).find(Boolean) || 1);
+  const sezione = (h.match(/'section'\s*:\s*'([^']+)'/) || [])[1];
+  const ordine = (h.match(/researchAnnounces\(\s*2\s*,\s*'([^']*)'/) || [])[1];
+  if (!url || pagine < 2 || !sezione || ordine == null) return pagine > 1 ? { pagine, manca: true } : null;
+  return { url, pagine: Math.min(pagine, 40), corpo: (n) => new URLSearchParams({ act1: 'vacancyListCareer', section: sezione, order: ordine, page: String(n), country: '', region: '', function: '', project: '', text: '', division: '', company: '' }).toString() };
+}
+async function* altrePagineIntervieweb(html) {
+  const r = richiestaAvanti(html); if (!r) return;
+  if (r.manca) throw new Error(`Intervieweb: ${r.pagine} pagine ma la richiesta per le altre non è leggibile`);
+  for (let n = 2; n <= r.pagine; n++) {
+    const t = await leggiTesto(r.url, { metodo: 'POST', corpo: r.corpo(n), accetta: 'application/json', intestazioni: { 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8', 'X-Requested-With': 'XMLHttpRequest' } });
+    let dati; try { dati = JSON.parse(t); } catch { dati = null; }
+    if (!dati?.success || typeof dati.data !== 'string') throw new Error(`Intervieweb: la pagina ${n} di ${r.pagine} non è arrivata`);
+    yield dati.data.replace(/\\\//g, '/');
+  }
+}
+
 export async function inrecruiting(az, { maxDettagli = 150 } = {}) {
   const suoi = az.elenchi || null;
   const elenchi = suoi || [az.elenco || `https://${az.host || 'zinrec.intervieweb.it'}/${az.slug}/it/career`];
@@ -541,7 +564,9 @@ export async function inrecruiting(az, { maxDettagli = 150 } = {}) {
     const host = suoi ? '[a-z0-9-]+\\.intervieweb\\.it' : new URL(elenco).host.replace(/\./g, '\\.');
     const prefisso = az.elenco ? '' : `${az.slug}/`;
     const html = (await getTesto(elenco)).replace(/\\\//g, '/');
-    link.push(...(html.match(new RegExp(`https://${host}/${prefisso}jobs/[^"'\\s<>\\\\]+`, 'gi')) || []));
+    const suoiLink = (h) => h.match(new RegExp(`https://${host}/${prefisso}jobs/[^"'\\s<>\\\\]+`, 'gi')) || [];
+    link.push(...suoiLink(html));
+    for await (const pagina of altrePagineIntervieweb(html)) link.push(...suoiLink(pagina));
   }
   link = unici(link.map((u) => u.replace(/&amp;/g, '&'))).filter((u) => !delGruppoEscluso(u) && !/candidatura[-_]spontanea/i.test(u));
   if (maxDettagli === 0) return link.map((url) => ({ fonte: 'inrecruiting', idEsterno: url, titolo: url, azienda: az.nome, luogo: 'Italia', testo: '', url }));
