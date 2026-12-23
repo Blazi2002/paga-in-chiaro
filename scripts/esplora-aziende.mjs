@@ -9,11 +9,13 @@ import { join } from 'node:path';
 import { PRIVATO } from './privato.mjs';
 import { richiesta, robotsConsente, sembraProtezione, BLOCCHI, ROBOTS } from './rete.mjs';
 import { htmlInTesto } from '../src/extract.js';
+import { delGruppoEscluso } from '../src/gruppo-escluso.js';
 
 const [file, quali, maxArg] = process.argv.slice(2);
 const dati = JSON.parse(readFileSync(file, 'utf8'));
 const tutte = [...(dati.gruppo1 || []), ...(dati.gruppo2 || [])];
-const lista = dati[quali] || tutte.filter((a) => quali.toLowerCase().split(',').map((s) => s.trim()).includes(a.nome.toLowerCase()));
+// il gruppo escluso per conflitto di interessi non si esplora nemmeno (23/12: era successo, il blocco c'era solo nei lettori)
+const lista = (dati[quali] || tutte.filter((a) => quali.toLowerCase().split(',').map((s) => s.trim()).includes(a.nome.toLowerCase()))).filter((a) => !delGruppoEscluso(a.nome, ...a.partenza));
 const MAX = Number(maxArg || 16);
 const slug = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const MAI = /myworkday(?:jobs|site)\.com|linkedin\.|indeed\.|infojobs|glassdoor|monster\.|subito\.it|facebook|instagram|twitter|youtube|tiktok/i;
@@ -25,6 +27,7 @@ const base2 = (u) => new URL(u).hostname.split('.').slice(-2).join('.');
 
 async function pagina(url) {
   try {
+    if (delGruppoEscluso(url)) return { stato: 'non si legge' };
     if (MAI.test(url)) return { stato: 'non si legge' };
     const r = await richiesta(url, { ms: 20000, accetta: 'text/html,application/xhtml+xml,application/xml,*/*;q=0.8', tentativi: 0 });
     const finale = r.url || url;

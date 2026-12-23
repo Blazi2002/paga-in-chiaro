@@ -723,13 +723,6 @@
    ]
   },
   {
-   "nome": "ENAV",
-   "partenza": [
-    "https://enav.intervieweb.it/it/career",
-    "https://www.enav.it/"
-   ]
-  },
-  {
    "nome": "KNET",
    "partenza": [
     "https://knet.intervieweb.it/it/career",
@@ -883,11 +876,6 @@
   }
  ],
  "letture5": [
-  {
-   "lettore": "inrecruiting",
-   "nome": "ENAV",
-   "elenco": "https://enav.intervieweb.it/it/career"
-  },
   {
    "lettore": "inrecruiting",
    "nome": "Invitalia",
