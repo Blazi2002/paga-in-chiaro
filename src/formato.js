@@ -38,7 +38,9 @@ export function codifica(annunci, extra = {}) {
       return val[c] ?? null;
     });
   });
-  return { formato: 2, ...extra, colonne: COL, diz, righe };
+  // le poche schede con più città (agenzie, 23/12): fuori dalle righe, che restano corte
+  const sedi = Object.fromEntries(annunci.filter((a) => a.sedi?.length > 1 && !a.pubblico).map((a) => [a.id, a.sedi.map((l) => [l.comune, l.sigla, l.regione, l.url])]));
+  return { formato: 2, ...extra, ...(Object.keys(sedi).length ? { sedi } : {}), colonne: COL, diz, righe };
 }
 
 export function decodifica(dati) {
@@ -60,6 +62,7 @@ export function decodifica(dati) {
       cliente: pos.cliente != null ? d('cliente', r) : null,
       partTime: Boolean(flag & F.partTime), fasciaLarga: Boolean(flag & F.fasciaLarga), vecchio: Boolean(flag & F.vecchio), stage: Boolean(flag & F.stage), soloFatti: Boolean(flag & F.soloFatti), extra: Boolean(flag & F.extra), protette: Boolean(flag & F.protette),
       ccnl: flag & F.ccnlOk ? { esito: 'ok' } : null,
+      ...(dati.sedi?.[r[pos.id]] ? { sedi: dati.sedi[r[pos.id]].map(([comune, sigla, regione, url]) => ({ comune, sigla, regione, url })) } : {}),
       dettagliDa: pezzoDi(r[pos.id]),
     };
   });

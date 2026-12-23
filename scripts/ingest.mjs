@@ -9,6 +9,7 @@ import { LETTORI, adzuna, workableBacheca, linkAperto, statoLink, jooble, AVVISI
 import { scriviDatiSito } from './dati-sito.mjs';
 import { scriviControlli } from './controlli.mjs';
 import { normalizza, idDi, candidaturaSpontanea } from '../src/normalizza.js';
+import { improntaTesto, unisciCitta } from '../src/per-se.js';
 import { medianePerRuolo, lontanaDalRuolo } from '../src/lontane.js';
 import { causaUscita, riepilogoUsciti } from './usciti.mjs';
 import { contesto, ROBOTS, senzaSegreti, impostaIntervallo, intervalloDi } from './rete.mjs';
@@ -206,6 +207,7 @@ const sospesi = [];
 const descrizioni = new Map();
 const sospettiVariabile = new Map(); // cifra che potrebbe comprendere premi o variabile: da leggere a mano (22/12)
 const ingressiLuogo = new Map();
+const impronte = new Map(); // testo senza le città, solo per gli annunci d'agenzia: lo stesso annuncio in più città conta una volta (23/12)
 // testo come lo vede la scelta del luogo (telefoni e nomi già tolti da pulisciDatiPersonali), meno link e righe con referenti; tiene gli a capo, che la scelta del luogo usa
 const pulisciPerLuogo = (t) => String(t || '')
   .replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, ' ').replace(/https?:\/\/\S+|www\.\S+/g, ' ')
@@ -263,6 +265,7 @@ for (const g of grezzi) {
   // ingressi della scelta del luogo (campo della fonte, testo ripulito, indirizzo, sede unica): cache privata,
   // servono a rimisurare il metodo dei luoghi sul set di riferimento senza rileggere le fonti (decisione del 21/12)
   ingressiLuogo.set(r.annuncio.id, { c: g.luogo || '', d: pulisciPerLuogo(pulisciDatiPersonali(entita(String(g.testo || '')))), u: g.url || '', s: SEDI.has(g._az) ? SEDI.get(g._az) : '' });
+  if (r.annuncio.tramite || r.annuncio.internoAgenzia) impronte.set(r.annuncio.id, improntaTesto(entita(g.testo || ''), [r.annuncio.citta, g.luogo, String(g.luogo || '').split(',')[0]]));
   // per le agenzie conta l'azienda cliente, se dichiarata: così l'annuncio dell'agenzia e quello dell'azienda coincidono
   const chiave = `${r.annuncio.cliente || r.annuncio.azienda}|${r.annuncio.titolo}|${r.annuncio.citta}`.toLowerCase().replace(/[^a-z0-9|]+/g, '');
   const base = soloFatti(registro, g._az) ? soloFattiAnnuncio(r.annuncio) : r.annuncio;
@@ -312,6 +315,14 @@ for (let i = annunci.length - 1; i >= 0; i--) {
   const doppi = versioniTradotte(annunci); const via = new Set(doppi.map((x) => x.annuncio.id));
   if (via.size) console.log(`Stesso posto in altre lingue: ${via.size} schede tolte`);
   for (const id of via) motivoUscita.set(id, 'stesso posto già pubblicato in un\'altra lingua');
+  for (let i = annunci.length - 1; i >= 0; i--) if (via.has(annunci[i].id)) annunci.splice(i, 1);
+}
+
+// Lo stesso annuncio di un'agenzia in più città: una scheda sola, con le città elencate (Christian, 23/12, 10:32)
+{
+  const doppi = unisciCitta(annunci, impronte); const via = new Map(doppi.map((x) => [x.id, x.resta]));
+  if (via.size) console.log(`Stesso annuncio d'agenzia in più città: ${via.size} schede unite`);
+  for (const id of via.keys()) motivoUscita.set(id, 'stesso annuncio in più città: ora è una scheda sola');
   for (let i = annunci.length - 1; i >= 0; i--) if (via.has(annunci[i].id)) annunci.splice(i, 1);
 }
 

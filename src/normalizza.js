@@ -1,6 +1,7 @@
 // Trasforma un annuncio grezzo (da scripts/fonti.mjs) nella scheda che il
 // sito mostra. Tiene solo annunci in Italia con una retribuzione lorda.
 
+import { agenziaPerSe } from './per-se.js';
 import { analizza } from './analyzer.js';
 import { CCNL } from './ccnl.js';
 import { trovaBenefit, trovaModalita, ibridoDichiarato, trovaContratto, eStage, titoloStage, inItalia, annuo, entita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO, categorieProtette, minimoDelContratto } from './extract.js';
@@ -269,21 +270,24 @@ export function normalizza(grezzo) {
   // a tempo pieno, meno di 12.000 € l'anno non è uno stipendio: è un budget per la formazione, un codice, o un part-time che non lo dice
   // (Camunda 1.000 €, Rina "I480", Alfasigma "5": 23/12). Meglio senza annuncio che con una cifra sbagliata
   if (!stage && partTime !== true && annuaA < 12000 && !/apprendist|a chiamata|intermittent|part[- ]?time/i.test(`${g.titolo}\n${g.contrattoCampo || ''}`) && trovaContratto(tutto, { stage, campo: g.contrattoCampo }) !== 'Apprendistato') return { scarto: 'cifra non plausibile' };
+  const perSe = Boolean(agenziaDi(g)) && agenziaPerSe(testo, g.titolo, agenziaDi(g));
   return {
     annuncio: {
       id: hash(`${g.fonte}:${g.idEsterno}:${g.url}`),
       titolo: g.titolo.trim(),
       azienda: (g.azienda || '').trim() || 'Azienda non indicata',
       // agenzia per il lavoro che pubblica l'annuncio (null = annuncio dell'azienda) e azienda cliente, se dichiarata
-      tramite: agenziaDi(g),
+      // l'agenzia che assume per sé è un'azienda come le altre: fuori dal tetto (Christian, 23/12)
+      tramite: perSe ? null : agenziaDi(g),
+      ...(perSe ? { internoAgenzia: true } : {}),
       ...(daGuardare ? { daGuardare } : {}),
       // reparto o team dichiarato dall'ATS: non si mostra, serve a scegliere il settore
       ...(g.reparto ? { reparto: String(g.reparto).slice(0, 120) } : {}),
       ...(coerenza?.sospeso ? { sospeso: coerenza.sospeso, estrattoSospeso: coerenza.estratto } : {}),
       // bonus o variabile oltre alla RAL fissa: sul sito l'etichetta "+ variabile"
       ...(coerenza?.extra ? { extra: true } : {}),
-      cliente: agenziaDi(g) ? clienteDichiarato(testo, g.titolo, agenziaDi(g)) : null,
-      ...(agenziaDi(g) && settoreClienteDichiarato(testo) ? { settoreCliente: settoreClienteDichiarato(testo) } : {}),
+      cliente: agenziaDi(g) && !perSe ? clienteDichiarato(testo, g.titolo, agenziaDi(g)) : null,
+      ...(agenziaDi(g) && !perSe && settoreClienteDichiarato(testo) ? { settoreCliente: settoreClienteDichiarato(testo) } : {}),
       citta: posto?.comune ?? null,
       provincia: posto?.sigla ?? null,
       regione: posto?.regione ?? null,
