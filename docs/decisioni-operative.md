@@ -409,3 +409,11 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - Regole di "Quanto paga": solo RAL lorda annua, a tempo pieno, senza stage e doppioni; almeno 5 annunci di 3 aziende, altrimenti si allarga alla regione, poi all'Italia, e si scrive; se non basta "dati insufficienti"; errore massimo 1% nel controllo a mano su 30 mestieri; stipendi offerti (annunci) e pagati (ISTAT, INPS) mai mescolati. Nella verifica settimanale: `node scripts/nuovi-mestieri.mjs` e lettura a mano dei titoli nuovi.
 - 00:18. Aliquote dei Comuni e delle Regioni dal sito del Dipartimento delle Finanze: sì, con fonte e link. Confronto con calcolatori noti: sì, solo dove è permesso; se ne resta uno solo si pubblica lo stesso e si segnala.
 - 00:48. Aumentare le posizioni **HR** e **Legal**, stage compresi. Punto di partenza: 44 HR (16 stage) e 22 Legal (1 stage).
+
+## Decisioni del 23/12, 07:59
+
+- Sezioni e aspetto approvati.
+- Cancello: le soglie non si alzano. Da oggi il cancello elenca anche gli errori degli annunci misurati per la prima volta, non solo quelli peggiorati.
+- "Quanto paga", regola 4 cambiata: contano anche le cifre annue con "lordo o netto non indicato", se l'annuncio non dice "netto" e l'importo è plausibile per quel ruolo. Nella pagina: "X annunci su Y non scrivono 'lordo': li contiamo come lordi, come si usa in Italia". Sull'annuncio resta "non indicato". Prima di pubblicare si confrontano le mediane dei due gruppi per ruolo; se differiscono molto, controllo a mano. Restano 5 annunci e 3 aziende come minimo.
+- "Quanto paga": le città senza dati non si elencano. Se per un ruolo i dati non bastano si propone il ruolo più vicino che li ha e il link agli annunci aperti.
+- Poi HR e Legal, stage compresi.
