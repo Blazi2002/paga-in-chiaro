@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { normalizzaTitolo, pulisciDescrizione, classificaGruppo, settoreMisto, richiesta } from '../src/settori-ai.js';
+import { normalizzaTitolo, pulisciDescrizione, dalLavoro, classificaGruppo, settoreMisto, richiesta } from '../src/settori-ai.js';
 
 test('titolo normalizzato: generi, parentesi e luoghi tra parentesi non contano', () => {
   assert.equal(normalizzaTitolo('Software Engineer (m/f/d)'), 'software engineer');
@@ -138,4 +138,11 @@ test('titolo contro reparto: sui 65 casi etichettati alla cieca il 22/12 il meto
   assert.ok(annunci.reduce((n, a) => n + a.annunci, 0) >= 50);
   const sbagliati = annunci.filter((a) => !a.giusti.includes(settoreMisto({ daReparto: a.reparto, ai: { settore: a.modello, confidenza: a.confidenza } }).settore));
   assert.deepEqual(sbagliati.map((a) => a.titolo), []);
+});
+
+test('il modello legge il lavoro, non i cookie e la presentazione dell\'azienda (BDO, 23/12)', () => {
+  const intro = 'Questo sito usa i cookie. Accetta tutti. Chi siamo: siamo una società di consulenza che da oltre 50 anni affianca imprese di ogni dimensione. '.repeat(4);
+  assert.match(pulisciDescrizione(dalLavoro(`${intro}\nCosa farai come parte del team? Analisi della normativa antiriciclaggio.`)), /^Cosa farai .*antiriciclaggio/);
+  assert.equal(dalLavoro('Cerchiamo un contabile. Responsabilità: registrare fatture.'), 'Cerchiamo un contabile. Responsabilità: registrare fatture.');
+  assert.equal(dalLavoro(intro), intro);
 });

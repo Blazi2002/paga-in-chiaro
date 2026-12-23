@@ -154,6 +154,8 @@ export function settoreForzato(titolo = '') {
   if (/\bhealth\s*(?:&|and)\s*safety\b/i.test(t)) return 'Ingegneria e R&D';
   if (/\bimpiegat\S* tecnic\S*(?! ?-? ?commercial)/i.test(t) && !/commercial/i.test(t)) return 'Ingegneria e R&D';
   if (/\bengenheir[oa]\b|\bspecialista impianti (?:meccanic|elettric|tecnologic)/i.test(t)) return 'Ingegneria e R&D';
+  if (/\b(?:IS|IT|ICT|information systems?)[- ]audit(?:or)?\b/i.test(t)) return 'Finanza e amministrazione'; // è revisione, anche se dei sistemi (definizioni, caso 9)
+  if (/\bEPM\b|\bonestream\b|\btagetik\b|\bhyperion\b/i.test(t)) return 'Tech e IT'; // consulente applicativo (definizioni, caso 4)
   if (/\barmamento\b|\bprofil\w+ di supporto tecnico\b/i.test(t)) return 'Tecnici ed edilizia'; // armamento ferroviario (ATM), squadre su strada (Anas)
   if (/\baccise\b|\bindirect tax\b/i.test(t)) return 'Finanza e amministrazione'; // imposte (BDO, 23/12)
   if (/\b(?:infrastructure|network|system)s?\b[^|]*\b(?:system |systems |security |network )*(?:senior |junior )?engineer\b/i.test(t) && /\b(?:infrastructure (?:&|and) system|network (?:&|and) security)/i.test(t)) return 'Tech e IT';

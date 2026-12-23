@@ -10,7 +10,7 @@
 // Scrive: data/settori-ai.json = { "<titolo normalizzato>": { settore, confidenza, modello, il } } (solo titoli, pubblici).
 // Senza ANTHROPIC_API_KEY non fa niente. La chiave sta solo nei secret di GitHub.
 import { readFileSync, writeFileSync, existsSync, appendFileSync } from 'node:fs';
-import { riepilogoSpesa, chiaveCache, pulisciDescrizione, classificaGruppo, avvisiStabilita, costo, MODELLO, versioneDefinizioni, repartoUtile, blocchiDefinizioni, daRifare } from '../src/settori-ai.js';
+import { riepilogoSpesa, chiaveCache, pulisciDescrizione, dalLavoro, classificaGruppo, avvisiStabilita, costo, MODELLO, versioneDefinizioni, repartoUtile, blocchiDefinizioni, daRifare } from '../src/settori-ai.js';
 import { normalizza } from '../src/normalizza.js';
 import { settoreForzato } from '../src/settori.js';
 import { settoreDaReparto } from '../src/reparti.js';
@@ -44,7 +44,7 @@ if (arg('--prove')) {
   for (const slug of (arg('--fonti') || '').split(',').filter(Boolean)) {
     for (const x of JSON.parse(readFileSync(`${arg('--prove')}/${slug}.json`, 'utf8')).annunci) {
       const { annuncio } = normalizza(x.grezzo);
-      if (annuncio) { annunci.push(annuncio); descr[annuncio.id] = { d: annuncio.descrizione || x.grezzo.testo || '' }; }
+      if (annuncio) { annunci.push(annuncio); descr[annuncio.id] = { d: annuncio.tramite ? x.grezzo.testo || '' : dalLavoro(x.grezzo.testo) }; }
     }
   }
 }

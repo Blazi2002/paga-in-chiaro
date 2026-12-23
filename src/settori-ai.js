@@ -107,6 +107,11 @@ export function chiaveCache(a, descrizione = '') {
 }
 
 // nessun dato personale verso il modello: via email, telefoni, link e le righe con referenti o contatti
+// Il modello legge solo i primi 500 caratteri: se la pagina comincia con cookie, menu e "Chi siamo", si parte da dove c'è scritto il lavoro (BDO, 23/12).
+const INIZIO_LAVORO = /\b(?:cosa farai|di cosa ti occuperai|ti occuperai d|si occuperà d|(?:principali|le tue) (?:attività|responsabilità|mansioni)|(?:attività|responsabilità|mansioni)(?: principali)?\s*:|responsabilità\s*[\n-]|(?:key |main |your )?responsibilities|what you(?:['’]ll| will) (?:do|be doing)|chi cerchiamo)/i;
+export function dalLavoro(testo) {
+  const t = String(testo || ''); const i = t.search(INIZIO_LAVORO); return i > 300 ? t.slice(i) : t;
+}
 export function pulisciDescrizione(testo, max = 500) {
   return String(testo || '')
     .replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, ' ')

@@ -71,3 +71,6 @@ test('sedi: "in una delle seguenti sedi", "Workplace: Bologna, or Milan office",
   assert.deepEqual(sediDichiarate('Luogo di lavoro:\n Italia , Piemonte , Torino\n Sede di lavoro: Torino/Milano\n Contratto : Apprendistato').map((x) => x.comune), ['Torino', 'Milano']);
   for (const [t, s] of [['Truck After Sales Specialist', 'Assistenza clienti'], ['HR Employer Branding', 'HR e paghe'], ['ERM Advisor Senior', 'Finanza e amministrazione']]) assert.equal(settoreForzato(t), s); assert.equal(settoreForzato('After Sales Service Engineer'), null);
 });
+test('settori: revisione dei sistemi, applicativi EPM', () => {
+  for (const [t, x] of [['Manager - IS Audit', 'Finanza e amministrazione'], ['Senior Consultant EPM | OneStream', 'Tech e IT'], ['Tecnico armamento ferroviario', 'Tecnici ed edilizia']]) assert.equal(settoreForzato(t), x, t);
+});

@@ -24,7 +24,7 @@ import { settoreDefinitivo, fontiSoloQualificati, togliNonQualificati } from './
 import { applicaTetto, applicaTettoConTotale, quotaDi as quotaDaRegole } from './tetto.mjs';
 import { esitoControllato, firmaCifra, sospettoVariabile } from '../src/coerenza.js';
 import { dettaglioErrore } from './rete.mjs';
-import { pulisciDescrizione } from '../src/settori-ai.js';
+import { pulisciDescrizione, dalLavoro } from '../src/settori-ai.js';
 import { linguaTesto, linguaTitolo, versioniTradotte } from '../src/lingua.js';
 import { applicaEsclusioni } from '../src/esclusioni.js';
 import { pulisciDatiPersonali } from '../src/normalizza.js';
@@ -294,7 +294,7 @@ for (const g of grezzi) {
   if (!g._gia) { const l = linguaTesto(entita(g.testo || '')) || linguaTitolo(g.titolo); if (l) r.annuncio.lingua = l; }
   // inizio della descrizione, ripulito da dati personali: resta nella cache privata del giro (non nel repository)
   // e serve solo alla classificazione del settore (sistema misto del 20/12)
-  descrizioni.set(r.annuncio.id, g._gia ? descrizioniPrima[r.annuncio.id]?.d || '' : pulisciDescrizione(g.testo));
+  descrizioni.set(r.annuncio.id, g._gia ? descrizioniPrima[r.annuncio.id]?.d || '' : pulisciDescrizione(r.annuncio.tramite ? g.testo : dalLavoro(g.testo)));
   if (!g._gia) testiInteri.set(r.annuncio.id, entita(String(g.testo || '')));
   // ingressi della scelta del luogo (campo della fonte, testo ripulito, indirizzo, sede unica): cache privata,
   // servono a rimisurare il metodo dei luoghi sul set di riferimento senza rileggere le fonti (decisione del 21/12)
