@@ -13,7 +13,8 @@ Aggiornato a mano da Claude il 23/12/2026, 15:20. Solo voci ancora valide: quell
 | dopo il lancio | Workday: il 23/12 alle 10:26 di nuovo 429 alla prima richiesta (robots.txt di Menarini). Nessun altro tentativo fino ad allora |
 | 24/12, 10:13 | Conferma delle cifre su annunci mai visti (la più importante), poi quarto controllo dei concorsi |
 | 24–30/12 | Se i concorsi sono accesi: 20 nuovi al giorno controllati alla cieca |
-| 27/12 | Velocità del sito (scadenza 5/1) |
+| entro il 28/12 | Lavori pesanti finché i minuti di GitHub sono gratis: aziende per Legal, scoperta Common Crawl (27/12), verifiche alla cieca |
+| 27/12 | Velocità del sito (scadenza 5/1); preparazione del passaggio a Cloudflare |
 | 28/12 | Settori su 100 annunci nuovi; tabella per canale; si riparla di TheirStack |
 | 29/12 | Sezione stage (scadenza 10/1) |
 | 3/1 | Prime pagine per Google pronte |
