@@ -7,7 +7,7 @@ Aggiornato a mano da Claude il 23/12/2026, 15:20. Solo voci ancora valide: quell
 | Quando | Cosa |
 |---|---|
 | 23/12, 03:07 | Giro con tutte le correzioni del 22/12: settori, modalità, orario, cifre minime, tetto alle agenzie, traduzioni, annunci oltre 3 mesi |
-| 23/12 | Rheinmetall Italia (entro il 24/12), piattaforme solo per qualificati, HR, Legal e Sud, concorsi alle 17:23 |
+| 23/12 | Rheinmetall Italia (entro il 24/12), piattaforme solo per qualificati, HR, Legal e Sud |
 | 24/12 | Pagine per Google; primo giro con Workable a 3 secondi |
 | fino al 6/1 | Primi 10 annunci nuovi di GPI, Kineton, Bolton e Barchetti letti a mano (`node scripts/osservate.mjs`) |
 | dopo il lancio | Workday: il 23/12 alle 10:26 di nuovo 429 alla prima richiesta (robots.txt di Menarini). Nessun altro tentativo fino ad allora |

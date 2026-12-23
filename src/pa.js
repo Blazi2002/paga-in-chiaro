@@ -247,7 +247,9 @@ export function luogoDelBando(ente, titolo, area, descrizione = '') {
   const prov = e.match(/^(?:provincia|città metropolitana|libero consorzio comunale)(?: di| dell[a'’]| del)?\s+(.+)$/i);
   // concorso unico per più aziende della regione: nemmeno la provincia è certa
   const piuEnti = /\bunico regionale\b|\bunificat|\baggregat|\bcongiunt|\baziende (?:del|sanitarie|della)|(?:azienda|asl|asst|asp)\b[^.]{0,120}\be? ?per (?:l['’]|la )(?:azienda|asl|asst|asp)\b/i.test(testo);
-  const l = PROVINCIALE.test(e) && !piuEnti ? (prov && comuneEsatto(prov[1].replace(/\s+capitale$/i, ''))) || trovaLuogo(prov ? prov[1] : e) : null;
+  // "Camera di Commercio di Catanzaro, Crotone e Vibo Valentia": tre province, non la prima (terzo controllo, 23/12)
+  const nominate = Object.values(PROVINCE).filter(([n]) => new RegExp(`(?<![\\p{L}])${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}])`, 'iu').test(e)).length;
+  const l = PROVINCIALE.test(e) && !piuEnti && nominate < 2 ? (prov && comuneEsatto(prov[1].replace(/\s+capitale$/i, ''))) || trovaLuogo(prov ? prov[1] : e) : null;
   return ok(l) ? { ...zona, provincia: l.sigla } : zona;
 }
 
@@ -319,6 +321,11 @@ export function settoreDelBando(ruolo) {
 
 // Ora di chiusura, quando non è fine giornata ("16 Gennaio 2027 12:00")
 export const oraBando = (t) => { const m = String(t || '').match(/(\d{1,2}):(\d{2})/); return m && !((m[1] === '23' && m[2] >= '30') || (m[1] === '00' && m[2] === '00')) ? `${m[1].padStart(2, '0')}:${m[2]}` : null; };
+// "01 Gennaio 2027 00:00" è la mezzanotte fra il 31 dicembre e il 1° gennaio: l'ultimo giorno utile è il 31 (Varazze, terzo controllo, 23/12)
+export function ultimoGiorno(t) {
+  const g = giornoBando(t); if (!g || !/\b0?0:00\b/.test(String(t))) return g;
+  return new Date(Date.parse(`${g}T12:00:00Z`) - 86400000).toISOString().slice(0, 10);
+}
 export { concorsoScaduto, adessoRoma } from './scadenza-concorsi.js';
 
 // "il trattamento economico a tempo pieno è di € 21.945,59 annui lordi": vale come cifra dell'ente solo se è lo stipendio base di quell'area,
@@ -341,12 +348,14 @@ export function pagaDaDipendente(cifra, testo, base = null) {
   return !(contrattoDelBando('', testo) === 'Determinato' && brevi.length && Math.max(...brevi) < 12);
 }
 
+// "2 posti, di cui n. 1 posto riservato alle categorie protette": il concorso è aperto a tutti, l'etichetta direbbe il contrario (Varazze, 23/12)
+export const riservaParziale = (t) => /\bdi cui\b[^;]{0,40}\briservat|\bcon riserva\b/i.test(String(t || '')) && !/\b(?:esclusivamente|interamente)\b/i.test(String(t || ''));
 // Dalla pagina di inPA all'annuncio. null con il motivo se manca uno dei dati che promettiamo: cifra, luogo, ente, scadenza futura.
 export function annuncioDaBando(b, oggi) {
   b = { ...b, titolo: String(b.titolo || '').replace(/_/g, ' ') }; // "FUNZIONARIO_TECNICO_PER_IL_COMUNE_DI_CASALMAIOCCO"
   const c = b.campi || {}; const no = (motivo) => ({ annuncio: null, motivo });
   if (c.Stato !== 'Aperto') return no('chiuso');
-  const scade = giornoBando(c['Data chiusura candidature']); const ora = oraBando(c['Data chiusura candidature']);
+  const scade = ultimoGiorno(c['Data chiusura candidature']); const ora = oraBando(c['Data chiusura candidature']);
   if (!scade || scade < oggi) return no('scaduto o senza scadenza');
   const tipo = tipoBando(b.titolo, b.descrizione); if (tipo !== 'concorso') return no(tipo);
   const ente = String(c['Ente di riferimento'] || '').trim(); if (!ente) return no('ente');
@@ -380,11 +389,11 @@ export function annuncioDaBando(b, oggi) {
   // Nelle graduatorie aperte per anni il numero dei posti è indicativo e non si mostra
   const anni = Number(scade.slice(0, 4)) - Number(oggi.slice(0, 4)); const impossibile = anni > 30;
   return { motivo: null, annuncio: {
-    titolo: ruolo, azienda: /^comune di /i.test(ente) && l.sedi[0]?.comune ? `Comune di ${l.sedi[0].comune.replace(/'/g, '’')}` : nomeEnte(ente),
+    titolo: /\bper i profili(?: professionali)? di\b/i.test(b.titolo) ? `${ruolo} e altri profili` : ruolo, azienda: /^comune di /i.test(ente) && l.sedi[0]?.comune ? `Comune di ${l.sedi[0].comune.replace(/'/g, '’')}` : nomeEnte(ente),
     citta: l.sedi.length === 1 ? l.sedi[0].comune : null, provincia: l.sedi.length === 1 ? l.sedi[0].sigla : l.provincia, regione: l.regioni.length === 1 ? l.regioni[0] : null,
     ...(l.sedi.length > 1 ? { sedi: l.sedi } : {}), ...(l.regioni.length > 1 ? { regioni: l.regioni } : {}), ...(l.daBando ? { sedeDaBando: true } : {}), area: settoreDelBando(ruolo), contratto: contrattoDelBando(b.titolo, b.descrizione), partTime: orario.partTime,
     ral: { ...(daBando || { da: t.min, a: null }), periodo: 'anno', tipo: 'lordo' },
     pubblico: { cifra: daBando ? 'bando' : 'tabella', ...(daBando && base === 'senza tredicesima' ? { senzaTredicesima: true } : {}), contratto: certo ? piena?.contratto || null : null, area: certo ? a.area : null,
       scade: impossibile ? null : scade, ora: impossibile ? null : ora, posti: anni > 5 ? null : Number(c['Numero di posti']) || null },
-    protette: categorieProtette(b.titolo, ''), pubblicato: giornoBando(c['Data apertura candidature']), url: b.url, fonte: 'inpa' } };
+    protette: categorieProtette(b.titolo, '') && !riservaParziale(b.titolo), pubblicato: giornoBando(c['Data apertura candidature']), url: b.url, fonte: 'inpa' } };
 }

@@ -135,10 +135,12 @@ Il metro è in docs/decisioni-operative.md, "Concorsi pubblici". Qui le scelte p
 - **Gruppi** per l'accensione parziale, uno solo per annuncio, assegnati dal programma (`gruppoConcorso`): Comune che assume per sé; altro ente con una sede scritta; più sedi; sede da bando. Non si inventano altri gruppi dopo aver visto gli errori.
 - Regole congelate prima del sorteggio, etichette scritte dalle pagine originali prima del confronto.
 
+**Esito**: 3 annunci con un'informazione falsa su 60, limite 2; cifra 0 errori; 1 mancante. Non passa, nemmeno per gruppi. Il confronto automatico ne vedeva 1: gli altri due sono usciti guardando la scheda come la vede chi legge, quindi da ora le schede si guardano sempre tutte. Titoli da migliorare, non contati: "Operatore sociale" (era operatore sociale, psicologo), "Architetto" (architetto o ingegnere).
+
 ## Cosa manca per accendere
 
-1. Il terzo controllo alla cieca, con il metro del 22/12, 15:54.
-2. L'ok di Christian: già dato, se il controllo passa.
+1. Un controllo alla cieca passato. Il terzo no: per farne un quarto serve la decisione di Christian.
+2. L'ok di Christian.
 3. Voce nel registro delle fonti e `attiva: true` in sources/pa/concorsi.json.
 4. In note-legali.html, sotto "Da dove vengono i dati", questo paragrafo (tolto finché i concorsi non sono online):
 

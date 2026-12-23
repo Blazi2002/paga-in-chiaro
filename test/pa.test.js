@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
-import { pagaDaDipendente, paginaInpa, tipoBando, contrattoDellEnte, areaDelBando, ruoloDelBando, luogoDelBando, giornoBando, annuncioDaBando, orarioDelBando, contrattoDelBando, nomeEnte, settoreDelBando, contrattoCerto } from '../src/pa.js';
+import { ultimoGiorno, riservaParziale, pagaDaDipendente, paginaInpa, tipoBando, contrattoDellEnte, areaDelBando, ruoloDelBando, luogoDelBando, giornoBando, annuncioDaBando, orarioDelBando, contrattoDelBando, nomeEnte, settoreDelBando, contrattoCerto } from '../src/pa.js';
 import { pagaDaTabella, voceDiTabella, versionePa } from '../src/contratti-pubblici.js';
 import { concorsoScaduto } from '../src/scadenza-concorsi.js';
 import { gruppoConcorso, preparaConcorsi, passaConcorsi, lavoriPrima, schedaConcorso, scadenzaConcorso, cifraConcorso, inRegione, inCitta } from '../src/concorsi.js';
@@ -262,4 +262,21 @@ test('PA: il "Corrispettivo" vale solo se è la paga annua di un dipendente (Chr
   assert.equal(pagaDaDipendente(23000, 'a tempo determinato per 9 (nove) mesi'), false);
   assert.equal(pagaDaDipendente(23000, 'a tempo determinato per 6 mesi, prorogabile fino a 36 mesi'), true);
   assert.equal(pagaDaDipendente(23000, 'selezione di un esperto'), false);
+});
+
+// Terzo controllo alla cieca, 23/12: le tre cause degli errori
+test('chiusura a mezzanotte in punto: l\'ultimo giorno utile è quello prima (Varazze)', () => {
+  assert.equal(ultimoGiorno('01 Gennaio 2027 00:00'), '2026-12-31');
+  assert.equal(ultimoGiorno('31 Dicembre 2026 00:01'), '2026-12-31');
+  assert.equal(ultimoGiorno('31 Dicembre 2026 23:59'), '2026-12-31');
+  assert.equal(ultimoGiorno(''), null);
+});
+test('una Camera di Commercio con più province nel nome non sta nella prima', () => {
+  assert.equal(luogoDelBando('Camera di Commercio Industria Artigianato e Agricoltura di Catanzaro Crotone e Vibo Valentia', 'SELEZIONE PUBBLICA', 'Calabria', '').provincia, null);
+  assert.equal(luogoDelBando('Camera di Commercio di Pordenone-Udine', 'SELEZIONE PUBBLICA', 'Friuli Venezia Giulia', '').provincia, null);
+  assert.equal(luogoDelBando('Camera di Commercio di Cosenza', 'SELEZIONE PUBBLICA', 'Calabria', '').provincia, 'CS');
+});
+test('posto riservato solo in parte alle categorie protette: niente etichetta', () => {
+  assert.equal(riservaParziale('2 POSTI (DI CUI N. 1 POSTO RISERVATO ALLE CATEGORIE PROTETTE ART. 18)'), true);
+  assert.equal(riservaParziale('CONCORSO RISERVATO ESCLUSIVAMENTE ALLE CATEGORIE PROTETTE L. 68/99'), false);
 });

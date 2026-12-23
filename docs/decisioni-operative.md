@@ -342,6 +342,7 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
   - (17:00) Dopo il controllo si procede senza chiedere conferma: accendere tutto, solo i gruppi puliti o niente.
   - Se passa: inPA si accende dal giro del 24/12. Se non passa: si accendono solo i gruppi che nel controllo hanno zero errori e almeno 20 annunci; gli altri restano fuori, con le cause a Christian.
   - Dopo l'accensione, per la prima settimana 20 concorsi nuovi al giorno controllati alla cieca.
+  - **Esito (23/12, sera): non passa.** 60 annunci di 60 enti mai visti, 20 al Sud, 11 part-time, 10 cifre scritte dall'ente; i casi di sede difficile erano 12 e sono stati usati tutti. Cifra: 0 errori. Annunci con un'informazione falsa: 3, limite 2 (Varazze, scadenza un giorno dopo; Camera di Commercio di Catanzaro, Crotone e Vibo, "provincia di Catanzaro"; Budoni, provincia SS invece di OT). Mancanti: 1, limite 6. Gruppi: "comune" 48 annunci con 2 errori, "sede da bando" 11 con 1, "sede scritta" 1: nessuno ha zero errori e almeno 20 annunci. **Resta tutto spento**; cause corrette con prove.
 
 ## Sito, cifre e tetto: decisioni del 22/12, 19:09
 
