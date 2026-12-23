@@ -16,7 +16,7 @@ import { causaUscita, riepilogoUsciti } from './usciti.mjs';
 import { contesto, ROBOTS, senzaSegreti, impostaIntervallo, intervalloDi } from './rete.mjs';
 import { createHash } from 'node:crypto';
 import { settoreDefinitivo, fontiSoloQualificati, togliNonQualificati } from './settore-definitivo.mjs';
-import { applicaTetto, applicaTettoConTotale } from './tetto.mjs';
+import { applicaTetto, applicaTettoConTotale, quotaDi as quotaDaRegole } from './tetto.mjs';
 import { esitoControllato, firmaCifra, sospettoVariabile } from '../src/coerenza.js';
 import { dettaglioErrore } from './rete.mjs';
 import { pulisciDescrizione } from '../src/settori-ai.js';
@@ -377,7 +377,7 @@ const totaleSenzaTetto = annunci.length;
 const primaDelTetto = new Set(annunci.map((a) => a.id));
 // nei settori qualificati il tetto è più basso (15%): lì le agenzie riempirebbero il posto delle aziende dirette
 const QUALIFICATI = new Set(regole.settoriQualificati || []);
-const quotaDi = regole.quotaQualificati != null && !process.env.QUOTA_AGENZIE ? (settore) => (QUALIFICATI.has(settore) ? regole.quotaQualificati : QUOTA) : QUOTA;
+const quotaDi = process.env.QUOTA_AGENZIE ? QUOTA : quotaDaRegole(regole); // HR e Legale 20%, altri qualificati 5%, il resto 15%
 // dal 22/12 anche un massimo sul totale (quotaAgenzieTotale, 10%)
 const tetto = regole.quotaAgenzieTotale != null && !process.env.QUOTA_AGENZIE
   ? applicaTettoConTotale(annunci, quotaDi, regole.quotaAgenzieTotale, QUALIFICATI)

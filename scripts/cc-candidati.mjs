@@ -10,7 +10,7 @@ import { leggiTesto, contesto } from './rete.mjs';
 import { normalizza } from '../src/normalizza.js';
 import { caricaRegistro, voceRegistro, caricaDecisioni, spenta } from './registro.mjs';
 
-const QUALIFICATI = new Set(['Tech e IT', 'Ingegneria e R&D', 'Finanza e amministrazione', 'Consulenza e progetti', 'Vendite e business', 'Marketing e design', 'HR, legale e uffici']);
+const QUALIFICATI = new Set(['Tech e IT', 'Ingegneria e R&D', 'Finanza e amministrazione', 'Consulenza e progetti', 'Vendite e business', 'Marketing e design', 'HR e paghe', 'Legale e compliance', 'Segreteria e uffici']);
 const FINE = Date.now() + Number(process.argv[2] || 50) * 60000;
 const conf = JSON.parse(readFileSync('data/scoperta/confermate.json', 'utf8')).confermate;
 const registro = caricaRegistro();

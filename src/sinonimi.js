@@ -19,7 +19,7 @@ export const PAROLE = [
 
 // RUOLI: nome da mostrare, settore, modi di chiederlo ("cerca"), titoli da trovare in più ("anche": più specifici o quasi uguali).
 // Le frasi si separano con la virgola; una frase va bene se tutte le sue parole sono nel titolo.
-const T = 'Tech e IT'; const I = 'Ingegneria e R&D'; const F = 'Finanza e amministrazione'; const C = 'Consulenza e progetti'; const M = 'Marketing e design'; const H = 'HR, legale e uffici'; const V = 'Vendite e business';
+const T = 'Tech e IT'; const I = 'Ingegneria e R&D'; const F = 'Finanza e amministrazione'; const C = 'Consulenza e progetti'; const M = 'Marketing e design'; const H = 'HR e paghe'; const L = 'Legale e compliance'; const U = 'Segreteria e uffici'; const V = 'Vendite e business';
 export const RUOLI = [
   ['Sviluppatore', T, 'sviluppatore, programmatore, developer, software engineer, software developer, ingegnere software, coder, sviluppatore software, programmer', 'backend, frontend, fullstack, software specialist, sviluppo software, deployed engineer, java engineer, php, python engineer, web developer, sviluppo applicativo, analista programmatore'],
   ['Sviluppatore backend', T, 'backend, sviluppatore backend, backend developer, backend engineer', 'fullstack'],
@@ -81,7 +81,7 @@ export const RUOLI = [
   ['Business analyst', C, 'business analyst, analista di business, analista di processo, analista business', 'process analyst, analista funzionale'],
   ['Strategia', C, 'strategy, strategia, strategist, corporate strategy', 'strategic'],
   ['Sostenibilità', C, 'sostenibilita, sustainability, esg, consulente esg', 'csrd, esg specialist, climate'],
-  ['Compliance', C, 'compliance, antiriciclaggio, aml, compliance officer, compliance specialist', 'regulatory compliance, financial crime'],
+  ['Compliance', L, 'compliance, antiriciclaggio, aml, compliance officer, compliance specialist', 'regulatory compliance, financial crime'],
 
   ['Marketing', M, 'marketing, marketing manager, marketing specialist, addetto marketing, responsabile marketing, trade marketing', 'brand manager, growth manager, growth marketing, campaign manager, crm marketing, performance marketing, product marketing'],
   ['Digital marketing', M, 'digital marketing, performance marketing, web marketing, seo, seo specialist, sea, media buyer, google ads, digital marketing specialist', 'paid media, paid social, growth marketing, digital media'],
@@ -98,10 +98,10 @@ export const RUOLI = [
   ['Recruiter', H, 'recruiter, selezionatore, talent acquisition, selezione del personale, recruiting, it recruiter, headhunter, talent acquisition specialist', 'talent, recruitment, selezione personale'],
   ['Paghe e contributi', H, 'paghe e contributi, payroll, addetto paghe, consulente del lavoro, payroll specialist, buste paga, paghe', 'amministrazione del personale, hr administration, compensation'],
   ['Formazione', H, 'formazione, formatore, learning and development, training specialist, trainer', 'learning, training'],
-  ['Avvocato e legale', H, 'avvocato, legale, legal counsel, giurista, lawyer, ufficio legale, legal, legal specialist, giurista impresa', 'legal affairs, contract administrator, litigation, affari legali, paralegal, corporate affairs'],
-  ['Privacy', H, 'privacy, dpo, data protection, data protection officer, gdpr', 'privacy specialist'],
-  ['Segreteria', H, 'segretaria, segretario, segreteria, office manager, receptionist, executive assistant, personal assistant, assistente di direzione, addetto segreteria, front office', 'office assistant, reception, assistente direzione, centralinista'],
-  ['Back office', H, 'back office, impiegato, impiegata, impiegato ufficio, addetto ufficio, data entry, impiegato back office', 'office administrator, operatore back office'],
+  ['Avvocato e legale', L, 'avvocato, legale, legal counsel, giurista, lawyer, ufficio legale, legal, legal specialist, giurista impresa', 'legal affairs, contract administrator, litigation, affari legali, paralegal, corporate affairs'],
+  ['Privacy', L, 'privacy, dpo, data protection, data protection officer, gdpr', 'privacy specialist'],
+  ['Segreteria', U, 'segretaria, segretario, segreteria, office manager, receptionist, executive assistant, personal assistant, assistente di direzione, addetto segreteria, front office', 'office assistant, reception, assistente direzione, centralinista'],
+  ['Back office', U, 'back office, impiegato, impiegata, impiegato ufficio, addetto ufficio, data entry, impiegato back office', 'office administrator, operatore back office'],
 
   ['Commerciale', V, 'commerciale, venditore, sales, agente di commercio, agente commerciale, sales representative, rappresentante, sales specialist, addetto vendite b2b, funzionario commerciale, vendite', 'account executive, account manager, sales manager, sales account, business developer, area manager, tecnico commerciale, business development, inside sales, export, sales consultant, consulente commerciale, sales engineer, informatore'],
   ['Account manager', V, 'account manager, key account manager, account, kam, gestore clienti', 'account executive, customer success, account director'],

@@ -77,3 +77,10 @@ export function applicaTettoConTotale(annunci, quota, massimoTotale, qualificati
   return esito;
 }
 
+
+// Quota di ogni settore da sources/regole.json: prima quella scritta per il settore (HR e Legale 20%, 23/12), poi 5% nei qualificati, 15% negli altri
+export function quotaDi(regole) {
+  const q = new Set(regole.settoriQualificati || []); const base = regole.quotaAgenzie ?? 1;
+  if (regole.quotaQualificati == null && !regole.quotaPerSettore) return base;
+  return (s) => regole.quotaPerSettore?.[s] ?? (q.has(s) ? regole.quotaQualificati ?? base : base);
+}
