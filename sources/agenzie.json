@@ -610,6 +610,47 @@
       ],
       "filtro": "/job/",
       "soloItalia": true
+    },
+    {
+      "nome": "Gruppo Pirola",
+      "sitemaps": [
+        "https://careers.gruppopirola.com/sitemap_index.xml"
+      ],
+      "filtroSitemap": "application-sitemap",
+      "filtro": "careers\\.gruppopirola\\.com/application/[^/]+/$",
+      "fonte": "diretto"
+    },
+    {
+      "nome": "Intella",
+      "fonte": "diretto",
+      "elenchi": [
+        "https://www.intella.tech/careers"
+      ],
+      "filtro": "intella\\.tech/careers/[a-z]",
+      "senzaQuery": true,
+      "soloQualificati": true
+    },
+    {
+      "nome": "Experian",
+      "fonte": "diretto",
+      "sitemapDaRobots": {
+        "sito": "https://jobs.experian.com/",
+        "filtro": "."
+      },
+      "filtro": "jobs\\.experian\\.com/job/",
+      "filtroSitemap": ".",
+      "soloItalia": true,
+      "soloQualificati": true
+    },
+    {
+      "nome": "Willis Towers Watson",
+      "fonte": "diretto",
+      "sitemaps": [
+        "https://careers.wtwco.com/sitemap.xml"
+      ],
+      "filtro": "careers\\.wtwco\\.com/jobs/",
+      "soloItalia": true,
+      "soloQualificati": true
     }
   ]
 }

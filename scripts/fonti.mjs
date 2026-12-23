@@ -389,10 +389,24 @@ export async function teamtailor(az) {
   return lista;
 }
 const CIFRA_PAGA = /€|\beuro?\b/i;
+const PASSO_TT = 200;
+export async function pagineTeamtailor(leggi, passo = PASSO_TT) {
+  const visti = new Set(); const voci = [];
+  for (let da = 0; da < 3000; da += passo) {
+    const p = blocchi(await leggi(da), 'item');
+    const nuovi = p.filter((it) => { const k = campo(it, 'guid') || campo(it, 'link'); if (k && visti.has(k)) return false; visti.add(k); return true; });
+    voci.push(...nuovi);
+    if (p.length < passo || !nuovi.length) break;
+  }
+  return voci;
+}
+// soloItalia: gruppi che aprono lo stesso posto in più paesi con una cifra sola, che non è quella italiana (SD Worx, 23/12)
+export const soloSediItaliane = (it) => { const p = [...it.matchAll(/<tt:country[^>]*>([^<]*)</g)].map((m) => m[1].trim()).filter(Boolean); return p.length > 0 && p.every((x) => /^ital/i.test(x)); };
 async function feedTeamtailor(az) {
   const base = az.url || `https://${az.slug}.teamtailor.com`;
-  const xml = await getTesto(`${base.replace(/\/$/, '')}/jobs.rss`);
-  return blocchi(xml, 'item').map((it) => {
+  // senza parametri il feed si ferma a 100 annunci (Cigierre, Club del Sole, Axpo, SD Worx: 23/12): si leggono tutte le pagine
+  const voci = await pagineTeamtailor((da) => getTesto(`${base.replace(/\/$/, '')}/jobs.rss?per_page=${PASSO_TT}${da ? `&offset=${da}` : ''}`));
+  return voci.filter((it) => !az.soloItalia || soloSediItaliane(it)).map((it) => {
     return {
       fonte: 'teamtailor',
       idEsterno: campo(it, 'guid') || campo(it, 'link'),
@@ -660,7 +674,7 @@ export async function successfactors(az) {
 
 // elenco "JobOpenings" di Avature: titolo, indirizzo e luogo di ogni riga
 export function vociAvature(html) {
-  return String(html || '').split(/<div class="article article--result"/).slice(1).map((r) => {
+  return String(html || '').split(/<(?:div|article) class="article article--result"/).slice(1).map((r) => {
     const a = r.match(/<a[^>]*href="([^"]*\/JobDetail\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/i);
     const luogo = htmlInTesto((r.match(/subtitle--location"[^>]*>([\s\S]*?)<\/span>/i) || [])[1] || '').replace(/\s+/g, ' ').trim();
     return a && { titolo: htmlInTesto(a[2]).replace(/\s+/g, ' ').trim(), url: a[1].replace(/&amp;/g, '&').replace(/\?.*$/, ''), luogo };
@@ -668,7 +682,9 @@ export function vociAvature(html) {
 }
 
 // --- Avature (feed RSS pubblico + pagina di ogni annuncio)
-export async function avature(az, { maxDettagli = 150 } = {}) {
+// ctx.cache: le pagine già lette si tengono 5 giorni, così ogni notte si aprono solo quelle nuove (Deloitte: 426 pagine)
+export async function avature(az, { maxDettagli = 150, cache = null } = {}) {
+  const oggi = new Date().toISOString().slice(0, 10);
   const base = az.url.replace(/\/$/, '');
   let voci = [];
   if (az.elencoPagine) {
@@ -680,14 +696,17 @@ export async function avature(az, { maxDettagli = 150 } = {}) {
       voci.push(...nuove);
       da += pagina.length;
     }
-    voci = voci.filter((v) => /\bital(?:y|ia)\b/i.test(v.luogo));
+    // Deloitte (23/12) non scrive la sede nell'elenco: si guarda nella pagina dell'annuncio
+    voci = voci.filter((v) => !v.luogo || /\bital(?:y|ia)\b/i.test(v.luogo));
   } else {
     const xml = await getTesto(`${base}/SearchJobs/feed/?jobRecordsPerPage=500`);
     voci = blocchi(xml, 'item').map((it) => ({ titolo: htmlInTesto(campo(it, 'title')), url: campo(it, 'link'), data: campo(it, 'pubDate') }));
   }
   if (maxDettagli === 0) return voci.map((v) => ({ fonte: 'avature', idEsterno: v.url, titolo: v.titolo, azienda: az.nome, luogo: v.luogo || '', testo: '', url: v.url }));
   const out = [];
-  for (const v of voci.slice(0, maxDettagli)) {
+  for (const v of voci.slice(0, az.maxDettagli || maxDettagli)) {
+    const c = az.elencoPagine && cache?.get(v.url);
+    if (c?.grezzo && c.letto && (Date.parse(oggi) - Date.parse(c.letto)) / 86400000 < 5) { c.visto = oggi; out.push(c.grezzo); continue; }
     let testo = '';
     let luogo = '';
     let retr = null;
@@ -712,7 +731,9 @@ export async function avature(az, { maxDettagli = 150 } = {}) {
     } catch {
       // saltiamo il dettaglio
     }
-    out.push({ fonte: 'avature', idEsterno: v.url, titolo: v.titolo, azienda: az.nome, luogo: luogo || v.luogo || '', testo, url: v.url, pubblicato: v.data ? new Date(v.data).toISOString() : null, retribuzione: retr, ...extra });
+    const grezzo = { fonte: 'avature', idEsterno: v.url, titolo: v.titolo, azienda: az.nome, luogo: luogo || v.luogo || '', testo, url: v.url, pubblicato: v.data ? new Date(v.data).toISOString() : null, retribuzione: retr, ...extra };
+    out.push(grezzo);
+    if (az.elencoPagine && cache && testo) cache.set(v.url, { lastmod: '', grezzo, visto: oggi, letto: oggi });
     await pausa(300);
   }
   return out;
@@ -813,7 +834,7 @@ export async function sitemap(az, ctx = {}) {
   if (az.paginaElenco) {
     // elenco a pagine (es. Arca24: jobs.php?page=N): ci fermiamo quando una pagina non porta link nuovi
     az = { ...az, elenchi: [...(az.elenchi || [])] };
-    for (let n = 1; n <= (az.pagineMax || 30); n++) {
+    for (let n = 1; n <= (az.pagineMax || 150); n++) {
       const u = az.paginaElenco.replace('{n}', n);
       let html = '';
       try { html = await getTesto(u, 30000, 'text/html,application/xhtml+xml,*/*;q=0.8'); } catch { break; }

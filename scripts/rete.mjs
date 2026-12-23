@@ -125,7 +125,8 @@ export function consentito(regole, url) {
 async function caricaRobots(host, protocollo) {
   if (ROBOTS.has(host)) return ROBOTS.get(host);
   const promessa = (async () => {
-    try {
+    for (let prova = 0; prova < 2; prova++) try {
+      if (prova) await pausa(Number(process.env.ROBOTS_RIPROVA_MS ?? 3000));
       const res = await fetch(`${protocollo}//${host}/robots.txt`, { headers: { 'User-Agent': UA }, redirect: 'follow', signal: AbortSignal.timeout(15000) });
       // 429 sul robots.txt (Workday, 21/12): non sappiamo cosa permette, quindi per questo giro niente; prima valeva come "nessun robots"
       if (res.status === 429) return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: 429 };
@@ -136,8 +137,9 @@ async function caricaRobots(host, protocollo) {
       const pausaMs = pausaRobots(testo);
       if (pausaMs > intervalloDi(host)) impostaIntervallo(host, pausaMs);
       return { testo, regole: regoleRobots(testo), stato: 200, pausaMs };
-    } catch {
-      return { testo: '', regole: [], stato: 'errore' };
+    } catch (e) {
+      // robots.txt che non risponde: non sappiamo cosa permette, quindi non si legge niente (23/12; prima valeva come "tutto permesso")
+      if (prova) return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: 'errore', errore: dettaglioErrore(e) };
     }
   })();
   ROBOTS.set(host, promessa);
@@ -173,7 +175,11 @@ export async function richiesta(url, opzioni = {}) {
   const host = u.host;
   if (BLOCCHI.has(host)) { segna('bloccata', `${host}: ${BLOCCHI.get(host)}`); throw new Bloccata(host, BLOCCHI.get(host)); }
   if ((RALLENTATI.get(host) || 0) >= 2) { segna('rallentata', `${host}: fermo fino al prossimo giro (due 429)`); throw new Rallentata(host, 0); }
-  if (opzioni.rispettaRobots !== false && !(await robotsConsente(url))) { segna('robots', url); throw new VietataRobots(url); }
+  if (opzioni.rispettaRobots !== false && !(await robotsConsente(url))) {
+    const r = await ROBOTS.get(host);
+    if (r?.stato === 'errore') throw new Error(`robots.txt non raggiungibile: ${r.errore}`);
+    segna('robots', url); throw new VietataRobots(url);
+  }
   const aMano = (opzioni.metodo || 'GET') === 'GET' && opzioni.rispettaRobots !== false;
   const tentativi = opzioni.tentativi ?? 2;
   for (let t = 0; ; t++) {

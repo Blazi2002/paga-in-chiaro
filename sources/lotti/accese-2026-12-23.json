@@ -1,0 +1,488 @@
+{
+ "data": "2026-12-23",
+ "nota": "HR e Legal (richiesta di Christian del 23/12) e aziende \"da fare\" con lo stipendio scritto. Annunci letti a mano il 23/12 dalle pagine lette dal runner; condizioni in ricontrollo/hrlegal2312 del repository privato.",
+ "accese": [
+  {
+   "nome": "Gruppo Pirola",
+   "ats": "diretto",
+   "nuova": true,
+   "dove": "agenzie",
+   "config": {
+    "sitemaps": [
+     "https://careers.gruppopirola.com/sitemap_index.xml"
+    ],
+    "filtroSitemap": "application-sitemap",
+    "filtro": "careers\\.gruppopirola\\.com/application/[^/]+/$",
+    "fonte": "diretto"
+   },
+   "annunci": 28,
+   "endpoint": "https://careers.gruppopirola.com/sitemap_index.xml",
+   "sito": "https://careers.gruppopirola.com/",
+   "settore": "Consulenza legale e fiscale",
+   "tos_url": "https://pirolapennutozei.it/note-legali/",
+   "tos_esito": "silente",
+   "estratto": "divieto generico di riprodurre, pubblicare o sfruttare commercialmente i contenuti; nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti",
+   "verifica": "13 annunci con stipendio su 13 letti a mano: 1 errore di cifra (minimo scritto male nella pagina) corretto con una regola e una prova, rifatto: 0 errori",
+   "identita": "Pirola Pennuto Zei & Associati, sito carriere ufficiale careers.gruppopirola.com",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): divieto generico di riprodurre, pubblicare o sfruttare commercialmente i contenuti; nessun divieto di bot, estrazione, banche dati o link; solo fatti e link"
+  },
+  {
+   "nome": "SD Worx",
+   "ats": "teamtailor",
+   "nuova": true,
+   "config": {
+    "url": "https://careers.sdworx.com",
+    "soloItalia": true
+   },
+   "annunci": 7,
+   "endpoint": "https://careers.sdworx.com/jobs.rss",
+   "sito": "https://careers.sdworx.com/",
+   "settore": "Servizi HR e paghe",
+   "tos_url": "https://www.sdworx.it/it-it/disclaimer",
+   "tos_esito": "silente",
+   "estratto": "divieto generico di copiare o distribuire le informazioni del sito; nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti",
+   "verifica": "6 annunci con stipendio su 6 letti a mano: 1 regola aggiunta (minimo scritto come cifra esatta), rifatto: 0 errori",
+   "identita": "SD Worx Italy S.r.l. (già F2A), sito carriere ufficiale",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): divieto generico di copiare o distribuire le informazioni del sito; nessun divieto di bot, estrazione, banche dati o link; solo fatti e link"
+  },
+  {
+   "nome": "LCA Studio Legale",
+   "ats": "inrecruiting",
+   "nuova": true,
+   "config": {
+    "elenco": "https://lcalex.intervieweb.it/it/career"
+   },
+   "annunci": 7,
+   "endpoint": "https://lcalex.intervieweb.it/it/career",
+   "sito": "https://www.lcalex.it/careers/",
+   "settore": "Consulenza legale e fiscale",
+   "tos_url": "https://www.lcalex.it/legal-notice/",
+   "tos_esito": "silente",
+   "estratto": "la nota legale parla solo della società e del copyright; nessun divieto trovato",
+   "condizioni": "nessun_limite",
+   "verifica": "1 annuncio con stipendio su 1 letto a mano: 0 errori",
+   "identita": "LCA Studio Legale, Milano, sito carriere ufficiale collegato dal sito"
+  },
+  {
+   "nome": "Exelab",
+   "ats": "recruitee",
+   "slug": "exelab",
+   "nuova": false,
+   "config": {
+    "soloQualificati": true
+   },
+   "annunci": 2,
+   "tos_url": "https://www.exelab.com/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata",
+   "condizioni": "non_trovate",
+   "verifica": "1 annuncio con stipendio su 1 letto a mano: 0 errori",
+   "identita": "Exelab, sito carriere ufficiale su Recruitee"
+  },
+  {
+   "nome": "TransPerfect",
+   "ats": "recruitee",
+   "slug": "transperfect",
+   "nuova": false,
+   "config": {
+    "soloQualificati": true
+   },
+   "annunci": 9,
+   "tos_url": "https://www.transperfect.com/legal",
+   "tos_esito": "silente",
+   "estratto": "nessuna condizione leggibile trovata",
+   "condizioni": "non_trovate",
+   "verifica": "2 annunci con stipendio su 2 letti a mano: 0 errori",
+   "identita": "TransPerfect, sito carriere ufficiale su Recruitee"
+  },
+  {
+   "nome": "Huawei",
+   "ats": "teamtailor",
+   "slug": "huaweidusseldorf-1719303222",
+   "nuova": false,
+   "config": {
+    "soloQualificati": true
+   },
+   "annunci": 6,
+   "tos_url": "https://www.huawei.com/it/legal",
+   "tos_esito": "silente",
+   "estratto": "il divieto di robot e link sta solo su huawei.com; le offerte sono su Teamtailor, che non lo riporta e le permette in robots.txt",
+   "condizioni": "limiti",
+   "verifica": "3 annunci con stipendio (stage) su 3 letti a mano: 0 errori",
+   "identita": "Huawei, annunci di Milano su Teamtailor",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): il divieto di robot e link sta solo su huawei.com; le offerte sono su Teamtailor, che non lo riporta e le permette in robots.txt; solo fatti e link"
+  },
+  {
+   "nome": "Zucchetti",
+   "ats": "inrecruiting",
+   "nuova": false,
+   "config": {
+    "elenco": "https://zucchetti.intervieweb.it/it/career",
+    "soloQualificati": true
+   },
+   "annunci": 15,
+   "endpoint": "https://zucchetti.intervieweb.it/it/career",
+   "sito": "https://zucchetti.intervieweb.it/it/career",
+   "settore": "Tech e IT",
+   "tos_url": "https://www.zucchetti.it/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito aziendale",
+   "condizioni": "non_trovate",
+   "verifica": "15 annunci su 15 letti a mano: 5 fasce lette a metà (junior ed esperti) corrette con una regola e una prova, rifatto: 0 errori",
+   "identita": "Zucchetti, sito carriere ufficiale su InRecruiting",
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati."
+  },
+  {
+   "nome": "Maggioli",
+   "ats": "inrecruiting",
+   "nuova": true,
+   "config": {
+    "elenco": "https://maggioli.intervieweb.it/it/career",
+    "soloQualificati": true
+   },
+   "annunci": 15,
+   "endpoint": "https://maggioli.intervieweb.it/it/career",
+   "sito": "https://maggioli.intervieweb.it/it/career",
+   "settore": "Tech e IT",
+   "tos_url": "https://www.maggioli.com/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito aziendale",
+   "condizioni": "non_trovate",
+   "verifica": "10 annunci su 10 letti a mano (cifra, luogo, contratto, modalità): 0 errori; il settore lo decide il sistema misto",
+   "identita": "Maggioli, sito carriere ufficiale su InRecruiting",
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati."
+  },
+  {
+   "nome": "Würth Italia",
+   "ats": "inrecruiting",
+   "nuova": true,
+   "config": {
+    "elenco": "https://wuerth.intervieweb.it/it/career",
+    "soloQualificati": true
+   },
+   "annunci": 15,
+   "endpoint": "https://wuerth.intervieweb.it/it/career",
+   "sito": "https://wuerth.intervieweb.it/it/career",
+   "settore": "",
+   "tos_url": "https://www.wuerth.it/",
+   "tos_esito": "silente",
+   "estratto": "il sito aziendale ci blocca; le offerte sono sulla piattaforma ufficiale InRecruiting, pubblica",
+   "condizioni": "limiti",
+   "verifica": "13 annunci su 13 letti a mano: 1 cifra scritta male e 1 con il variabile dentro, corrette con regole e prove, rifatto: 0 errori",
+   "identita": "Würth Italia, sito carriere ufficiale su InRecruiting",
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati.",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): il sito aziendale ci blocca; le offerte sono sulla piattaforma ufficiale InRecruiting, pubblica; solo fatti e link"
+  },
+  {
+   "nome": "Alpitour",
+   "ats": "inrecruiting",
+   "nuova": false,
+   "config": {
+    "elenco": "https://alpitourworld.intervieweb.it/it/career",
+    "soloQualificati": true
+   },
+   "annunci": 15,
+   "endpoint": "https://alpitourworld.intervieweb.it/it/career",
+   "sito": "https://alpitourworld.intervieweb.it/it/career",
+   "settore": "",
+   "tos_url": "https://www.alpitourworld.com/",
+   "tos_esito": "silente",
+   "estratto": "pagine legali non raggiungibili (errore 500)",
+   "condizioni": "non_trovate",
+   "verifica": "10 annunci su 10 letti a mano: 0 errori",
+   "identita": "Alpitour, sito carriere ufficiale su InRecruiting",
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati."
+  },
+  {
+   "nome": "Lutech",
+   "ats": "inrecruiting",
+   "nuova": false,
+   "config": {
+    "elenco": "https://lutech.intervieweb.it/it/career",
+    "soloQualificati": true
+   },
+   "annunci": 15,
+   "endpoint": "https://lutech.intervieweb.it/it/career",
+   "sito": "https://lutech.intervieweb.it/it/career",
+   "settore": "",
+   "tos_url": "https://lutech.group/it",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito aziendale",
+   "condizioni": "non_trovate",
+   "verifica": "14 annunci su 14 letti a mano: 13 con il variabile dentro la cifra restano sospesi, 1 giusto; 0 errori",
+   "identita": "Lutech, sito carriere ufficiale su InRecruiting",
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati."
+  },
+  {
+   "nome": "Exprivia",
+   "ats": "inrecruiting",
+   "nuova": false,
+   "config": {
+    "elenco": "https://exprivia.intervieweb.it/it/career",
+    "soloQualificati": true
+   },
+   "annunci": 15,
+   "endpoint": "https://exprivia.intervieweb.it/it/career",
+   "sito": "https://exprivia.intervieweb.it/it/career",
+   "settore": "",
+   "tos_url": "https://www.exprivia.it/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito aziendale",
+   "condizioni": "non_trovate",
+   "verifica": "15 annunci su 15 letti a mano: 3 fasce (RAL minima e massima) corrette con una regola e una prova, rifatto: 0 errori",
+   "identita": "Exprivia, sito carriere ufficiale su InRecruiting",
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati."
+  },
+  {
+   "nome": "Carel",
+   "ats": "inrecruiting",
+   "nuova": false,
+   "config": {
+    "elenco": "https://carel.intervieweb.it/it/career"
+   },
+   "annunci": 15,
+   "endpoint": "https://carel.intervieweb.it/it/career",
+   "sito": "https://carel.intervieweb.it/it/career",
+   "settore": "",
+   "tos_url": "https://corporate.carel.com/legal-notices",
+   "tos_esito": "silente",
+   "estratto": "divieto generico di riprodurre i contenuti; nessun divieto di bot, estrazione o link",
+   "condizioni": "limiti",
+   "verifica": "11 annunci su 11 letti a mano: 1 fascia, 3 modalità e 1 settore corretti con regole e prove, rifatto: 0 errori",
+   "identita": "Carel, sito carriere ufficiale su InRecruiting",
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian.",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): divieto generico di riprodurre i contenuti; nessun divieto di bot, estrazione o link; solo fatti e link"
+  },
+  {
+   "nome": "BRT",
+   "ats": "inrecruiting",
+   "nuova": false,
+   "config": {
+    "elenco": "https://brt.intervieweb.it/it/career",
+    "soloQualificati": true
+   },
+   "annunci": 15,
+   "endpoint": "https://brt.intervieweb.it/it/career",
+   "sito": "https://brt.intervieweb.it/it/career",
+   "settore": "",
+   "tos_url": "https://www.brt.it/it/condizioni-e-termini-duso/",
+   "tos_esito": "silente",
+   "estratto": "condizioni non leggibili in automatico",
+   "condizioni": "non_trovate",
+   "verifica": "10 annunci su 10 letti a mano (campi della pagina): 0 errori",
+   "identita": "BRT, sito carriere ufficiale su InRecruiting",
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati."
+  },
+  {
+   "nome": "Rinascente",
+   "ats": "inrecruiting",
+   "nuova": true,
+   "config": {
+    "elenco": "https://rinascente.intervieweb.it/it/career",
+    "soloQualificati": true
+   },
+   "annunci": 9,
+   "endpoint": "https://rinascente.intervieweb.it/it/career",
+   "sito": "https://rinascente.intervieweb.it/it/career",
+   "settore": "",
+   "tos_url": "https://www.rinascente.it/",
+   "tos_esito": "silente",
+   "estratto": "il sito aziendale ci blocca; le offerte sono sulla piattaforma ufficiale InRecruiting, pubblica",
+   "condizioni": "limiti",
+   "verifica": "9 annunci su 9 letti a mano: 0 errori",
+   "identita": "Rinascente, sito carriere ufficiale su InRecruiting",
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati.",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): il sito aziendale ci blocca; le offerte sono sulla piattaforma ufficiale InRecruiting, pubblica; solo fatti e link"
+  },
+  {
+   "nome": "La Marzocco",
+   "ats": "inrecruiting",
+   "nuova": true,
+   "config": {
+    "elenco": "https://lamarzocco.intervieweb.it/it/career",
+    "soloQualificati": true
+   },
+   "annunci": 13,
+   "endpoint": "https://lamarzocco.intervieweb.it/it/career",
+   "sito": "https://lamarzocco.intervieweb.it/it/career",
+   "settore": "",
+   "tos_url": "https://www.lamarzocco.com/it/it/termini-e-condizioni/",
+   "tos_esito": "silente",
+   "estratto": "il divieto di strumenti automatici vale per il sito del negozio; la piattaforma delle offerte non lo riporta",
+   "condizioni": "limiti",
+   "verifica": "5 annunci con stipendio su 5 letti a mano: 0 errori",
+   "identita": "La Marzocco, sito carriere ufficiale su InRecruiting",
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati.",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): il divieto di strumenti automatici vale per il sito del negozio; la piattaforma delle offerte non lo riporta; solo fatti e link"
+  },
+  {
+   "nome": "TELT",
+   "ats": "inrecruiting",
+   "nuova": true,
+   "config": {
+    "elenco": "https://telt.intervieweb.it/it/career",
+    "soloQualificati": true
+   },
+   "annunci": 12,
+   "endpoint": "https://telt.intervieweb.it/it/career",
+   "sito": "https://telt.intervieweb.it/it/career",
+   "settore": "",
+   "tos_url": "https://www.telt.eu/it/link-utili/note-legali",
+   "tos_esito": "silente",
+   "estratto": "il divieto di estrazione è scritto solo su telt.eu; la piattaforma delle offerte non lo riporta",
+   "condizioni": "limiti",
+   "verifica": "5 annunci con stipendio su 5 letti a mano: 0 errori",
+   "identita": "TELT, sito carriere ufficiale su InRecruiting",
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati.",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): il divieto di estrazione è scritto solo su telt.eu; la piattaforma delle offerte non lo riporta; solo fatti e link"
+  },
+  {
+   "nome": "Frigel",
+   "ats": "inrecruiting",
+   "nuova": true,
+   "config": {
+    "elenco": "https://frigel.intervieweb.it/it/career",
+    "soloQualificati": true
+   },
+   "annunci": 2,
+   "endpoint": "https://frigel.intervieweb.it/it/career",
+   "sito": "https://frigel.intervieweb.it/it/career",
+   "settore": "",
+   "tos_url": "https://www.frigel.com/it/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito aziendale",
+   "condizioni": "non_trovate",
+   "verifica": "2 annunci su 2 letti a mano: 0 errori",
+   "identita": "Frigel, sito carriere ufficiale su InRecruiting",
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian. Online solo i settori qualificati."
+  },
+  {
+   "nome": "Dolomiti Energia",
+   "ats": "inrecruiting",
+   "nuova": false,
+   "config": {
+    "elenco": "https://dolomitienergia.intervieweb.it/it/career"
+   },
+   "annunci": 4,
+   "endpoint": "https://dolomitienergia.intervieweb.it/it/career",
+   "sito": "https://dolomitienergia.intervieweb.it/it/career",
+   "settore": "",
+   "tos_url": "https://www.gruppodolomitienergia.it/it/footer/copyright-e-note-legali.html",
+   "tos_esito": "silente",
+   "estratto": "divieto generico di riprodurre o pubblicare i contenuti; nessun divieto di bot, estrazione o link",
+   "condizioni": "limiti",
+   "verifica": "4 annunci su 4 letti a mano: 1 resta sospeso, 0 errori",
+   "identita": "Dolomiti Energia, sito carriere ufficiale su InRecruiting",
+   "note": "Accesa il 2026-12-23. Si legge la prima pagina dell'elenco (15 annunci): le altre si aprono solo con una chiamata interna del sito, decide Christian.",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): divieto generico di riprodurre o pubblicare i contenuti; nessun divieto di bot, estrazione o link; solo fatti e link"
+  },
+  {
+   "nome": "Intella",
+   "ats": "diretto",
+   "nuova": false,
+   "dove": "agenzie",
+   "config": {
+    "fonte": "diretto",
+    "elenchi": [
+     "https://www.intella.tech/careers"
+    ],
+    "filtro": "intella\\.tech/careers/[a-z]",
+    "senzaQuery": true,
+    "soloQualificati": true
+   },
+   "annunci": 4,
+   "endpoint": "https://www.intella.tech/careers",
+   "sito": "https://www.intella.tech/careers",
+   "settore": "Tech e IT",
+   "tos_url": "https://www.intella.tech/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata sul sito aziendale",
+   "condizioni": "non_trovate",
+   "verifica": "4 annunci su 4 letti a mano: 0 errori",
+   "identita": "Intella, Milano, sito ufficiale"
+  },
+  {
+   "nome": "Experian",
+   "ats": "diretto",
+   "nuova": false,
+   "dove": "agenzie",
+   "config": {
+    "fonte": "diretto",
+    "sitemapDaRobots": {
+     "sito": "https://jobs.experian.com/",
+     "filtro": "."
+    },
+    "filtro": "jobs\\.experian\\.com/job/",
+    "filtroSitemap": ".",
+    "soloItalia": true,
+    "soloQualificati": true
+   },
+   "annunci": 3,
+   "endpoint": "https://jobs.experian.com/sitemap.xml",
+   "sito": "https://jobs.experian.com/",
+   "settore": "Tech e IT",
+   "tos_url": "https://www.experian.it/",
+   "tos_esito": "silente",
+   "estratto": "il sito aziendale chiede una verifica anti-bot; il sito delle offerte è pubblico e robots.txt lo permette",
+   "condizioni": "limiti",
+   "verifica": "3 annunci su 3 letti a mano: 0 errori",
+   "identita": "Experian, sito delle offerte ufficiale jobs.experian.com",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): il sito aziendale chiede una verifica anti-bot; il sito delle offerte è pubblico e robots.txt lo permette; solo fatti e link"
+  },
+  {
+   "nome": "Willis Towers Watson",
+   "ats": "diretto",
+   "nuova": false,
+   "dove": "agenzie",
+   "config": {
+    "fonte": "diretto",
+    "sitemaps": [
+     "https://careers.wtwco.com/sitemap.xml"
+    ],
+    "filtro": "careers\\.wtwco\\.com/jobs/",
+    "soloItalia": true,
+    "soloQualificati": true
+   },
+   "annunci": 5,
+   "endpoint": "https://careers.wtwco.com/sitemap.xml",
+   "sito": "https://careers.wtwco.com/",
+   "settore": "Consulenza e progetti",
+   "tos_url": "https://www.wtwco.com/",
+   "tos_esito": "silente",
+   "estratto": "robots.txt del sito aziendale non permette le pagine legali; il sito delle offerte è pubblico e robots.txt lo permette",
+   "condizioni": "limiti",
+   "verifica": "3 annunci con stipendio su 3 letti a mano: 0 errori",
+   "identita": "WTW, sito delle offerte ufficiale careers.wtwco.com",
+   "soloFatti": true,
+   "motivoSoloFatti": "regola sulle fonti di Christian (22/12, 01:03 e 19:33): robots.txt del sito aziendale non permette le pagine legali; il sito delle offerte è pubblico e robots.txt lo permette; solo fatti e link"
+  }
+ ],
+ "riaccese": [
+  {
+   "nome": "Rocco Forte Hotels",
+   "tos_url": "https://roccofortehotelsitaly.teamtailor.com/",
+   "annunci": 54,
+   "verifica": "52 annunci con stipendio su 52 letti a mano: 3 errori (settore di due posti, contratto stagionale scritto in inglese) corretti con regole e prove, rifatto: 0 errori",
+   "estratto": "il sito aziendale ci blocca; le offerte sono sulla piattaforma ufficiale Teamtailor, pubblica e permessa da robots.txt",
+   "config": {
+    "ats": "teamtailor",
+    "slug": "roccofortehotelsitaly",
+    "soloQualificati": true
+   },
+   "motivo": "regola di Christian del 22/12 (19:33) per i settori qualificati: sito aziendale che ci blocca, ma piattaforma ufficiale degli annunci pubblica e permessa da robots.txt",
+   "condizioni": "limiti"
+  }
+ ]
+}

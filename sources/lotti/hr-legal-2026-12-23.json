@@ -1,0 +1,581 @@
+{
+ "nota": "Studi legali, aziende di servizi HR e paghe: richiesta di Christian del 23/12 (HR e Legal, stage compresi). Solo indirizzi di partenza ufficiali; niente agenzie per il lavoro.",
+ "gruppo1": [
+  {
+   "nome": "BonelliErede",
+   "partenza": [
+    "https://www.belex.com/",
+    "https://www.belex.com/careers/"
+   ]
+  },
+  {
+   "nome": "Chiomenti",
+   "partenza": [
+    "https://www.chiomenti.net/",
+    "https://www.chiomenti.net/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "Gianni & Origoni",
+   "partenza": [
+    "https://www.gop.it/",
+    "https://www.gop.it/careers.php"
+   ]
+  },
+  {
+   "nome": "Legance",
+   "partenza": [
+    "https://www.legance.it/",
+    "https://www.legance.it/careers/"
+   ]
+  },
+  {
+   "nome": "PedersoliGattai",
+   "partenza": [
+    "https://www.pglex.it/",
+    "https://www.pglex.it/careers/"
+   ]
+  },
+  {
+   "nome": "LCA Studio Legale",
+   "partenza": [
+    "https://www.lcalex.it/",
+    "https://www.lcalex.it/careers/"
+   ]
+  },
+  {
+   "nome": "ADVANT Nctm",
+   "partenza": [
+    "https://www.advant-nctm.com/lavora-con-noi/posizioni-aperte",
+    "https://www.advant-nctm.com/"
+   ]
+  },
+  {
+   "nome": "Portolano Cavallo",
+   "partenza": [
+    "https://portolano.it/",
+    "https://portolano.it/careers"
+   ]
+  },
+  {
+   "nome": "La Scala",
+   "partenza": [
+    "https://www.lascalaw.com/",
+    "https://www.lascalaw.com/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Osborne Clarke",
+   "partenza": [
+    "https://www.osborneclarke.com/it/careers/careers-in-italy",
+    "https://www.osborneclarke.com/it"
+   ]
+  },
+  {
+   "nome": "DLA Piper",
+   "partenza": [
+    "https://careers.dlapiper.com/jobs/",
+    "https://careers.dlapiper.com/"
+   ]
+  },
+  {
+   "nome": "Baker McKenzie",
+   "partenza": [
+    "https://careers.bakermckenzie.com/it_IT/opportunities",
+    "https://careers.bakermckenzie.com/"
+   ]
+  },
+  {
+   "nome": "Withers",
+   "partenza": [
+    "https://www.withersworldwide.com/en-gb/careers",
+    "https://www.withersworldwide.com/"
+   ]
+  },
+  {
+   "nome": "Hogan Lovells",
+   "partenza": [
+    "https://www.hoganlovells.com/en/careers",
+    "https://careers.hoganlovells.com/"
+   ]
+  },
+  {
+   "nome": "CMS",
+   "partenza": [
+    "https://cms.law/it/ita/carriere",
+    "https://cms.law/it/ita"
+   ]
+  },
+  {
+   "nome": "Bird & Bird",
+   "partenza": [
+    "https://www.twobirds.com/it/careers",
+    "https://www.twobirds.com/"
+   ]
+  },
+  {
+   "nome": "Rödl & Partner",
+   "partenza": [
+    "https://www.roedl.it/",
+    "https://www.roedl.it/it/carriera"
+   ]
+  },
+  {
+   "nome": "Pirola Pennuto Zei",
+   "partenza": [
+    "https://www.pirolapennutozei.it/",
+    "https://www.pirolapennutozei.it/careers/"
+   ]
+  },
+  {
+   "nome": "Toffoletto De Luca Tamajo",
+   "partenza": [
+    "https://www.toffolettodeluca.it/",
+    "https://www.toffolettodeluca.it/careers/"
+   ]
+  },
+  {
+   "nome": "Grimaldi Alliance",
+   "partenza": [
+    "https://grimaldialliance.com/",
+    "https://grimaldialliance.com/it/careers/"
+   ]
+  }
+ ],
+ "gruppo2": [
+  {
+   "nome": "Zeta Service",
+   "partenza": [
+    "https://www.zetaservice.com/",
+    "https://www.zetaservice.com/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Praxi",
+   "partenza": [
+    "https://www.praxi.praxi/",
+    "https://www.praxi.praxi/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "F2A",
+   "partenza": [
+    "https://www.f2a.biz/",
+    "https://www.f2a.biz/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Zucchetti",
+   "partenza": [
+    "https://www.zucchetti.it/it/cms/lavora-con-noi.html",
+    "https://www.zucchetti.it/"
+   ]
+  },
+  {
+   "nome": "Jet HR",
+   "partenza": [
+    "https://www.jethr.com/",
+    "https://www.jethr.com/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "SD Worx",
+   "partenza": [
+    "https://www.sdworx.it/",
+    "https://careers.sdworx.com/"
+   ]
+  },
+  {
+   "nome": "ADP Italia",
+   "partenza": [
+    "https://jobs.adp.com/",
+    "https://www.it-adp.com/"
+   ]
+  },
+  {
+   "nome": "Great Place to Work Italia",
+   "partenza": [
+    "https://www.greatplacetowork.it/",
+    "https://www.greatplacetowork.it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "Double You",
+   "partenza": [
+    "https://www.double-you.it/",
+    "https://www.double-you.it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "Coverflex",
+   "partenza": [
+    "https://www.coverflex.com/it",
+    "https://www.coverflex.com/it/careers"
+   ]
+  },
+  {
+   "nome": "Pluxee Italia",
+   "partenza": [
+    "https://www.pluxee.it/",
+    "https://www.pluxee.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "doValue",
+   "partenza": [
+    "https://dovalue.it/",
+    "https://dovalue.it/it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "Prelios",
+   "partenza": [
+    "https://www.prelios.com/",
+    "https://www.prelios.com/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Giuffrè Francis Lefebvre",
+   "partenza": [
+    "https://www.giuffrefrancislefebvre.it/",
+    "https://www.giuffrefrancislefebvre.it/lavora-con-noi"
+   ]
+  },
+  {
+   "nome": "RSM",
+   "partenza": [
+    "https://www.rsm.global/italy/it",
+    "https://www.rsm.global/italy/it/careers"
+   ]
+  },
+  {
+   "nome": "Grant Thornton Italia",
+   "partenza": [
+    "https://www.grantthornton.global/it",
+    "https://www.bernoni.it/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "LS Lexjus Sinacta",
+   "partenza": [
+    "https://www.lexjus.it/",
+    "https://www.lslex.com/lavora-con-noi/"
+   ]
+  },
+  {
+   "nome": "Lexia",
+   "partenza": [
+    "https://www.lexia.it/",
+    "https://www.lexia.it/careers/"
+   ]
+  }
+ ],
+ "hrlegal2312": [
+  {
+   "nome": "Rocco Forte Hotels",
+   "partenza": [
+    "https://www.roccofortehotels.com/",
+    "https://www.roccofortehotels.com/terms-and-conditions/",
+    "https://roccofortehotelsitaly.teamtailor.com/"
+   ]
+  },
+  {
+   "nome": "Allnet Italia",
+   "partenza": [
+    "https://www.allnet-italia.it/",
+    "https://apply.workable.com/allnet-dot-italia-spa/"
+   ]
+  },
+  {
+   "nome": "Cortilia",
+   "partenza": [
+    "https://www.cortilia.it/",
+    "https://jobs.cortilia.it/"
+   ]
+  },
+  {
+   "nome": "Exelab",
+   "partenza": [
+    "https://www.exelab.com/",
+    "https://exelab.recruitee.com/"
+   ]
+  },
+  {
+   "nome": "TransPerfect",
+   "partenza": [
+    "https://www.transperfect.com/",
+    "https://www.transperfect.com/about/terms-of-use",
+    "https://transperfect.com/careers"
+   ]
+  },
+  {
+   "nome": "Catawiki",
+   "partenza": [
+    "https://www.catawiki.com/en/help/terms",
+    "https://www.catawiki.com/it/",
+    "https://boards.greenhouse.io/catawiki"
+   ]
+  },
+  {
+   "nome": "roadsurfer",
+   "partenza": [
+    "https://roadsurfer.com/it/",
+    "https://roadsurfer.com/careers/",
+    "https://jobs.ashbyhq.com/roadsurfer.com"
+   ]
+  },
+  {
+   "nome": "Huawei Italia",
+   "partenza": [
+    "https://huaweidusseldorf-1719303222.teamtailor.com/",
+    "https://www.huawei.com/it/legal",
+    "https://www.huawei.com/it/"
+   ]
+  },
+  {
+   "nome": "Reedsy",
+   "partenza": [
+    "https://reedsy.com/",
+    "https://reedsy.com/terms",
+    "https://jobs.ashbyhq.com/reedsy"
+   ]
+  },
+  {
+   "nome": "LCA Studio Legale",
+   "partenza": [
+    "https://www.lcalex.it/",
+    "https://www.lcalex.it/note-legali/",
+    "https://lcalex.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "SD Worx",
+   "partenza": [
+    "https://www.sdworx.it/",
+    "https://www.sdworx.it/it-it/note-legali",
+    "https://careers.sdworx.com/"
+   ]
+  },
+  {
+   "nome": "Gruppo Pirola",
+   "partenza": [
+    "https://careers.gruppopirola.com/",
+    "https://pirolapennutozei.it/",
+    "https://pirolapennutozei.it/note-legali/"
+   ]
+  }
+ ],
+ "intervieweb2312": [
+  {
+   "nome": "Zucchetti",
+   "partenza": [
+    "https://www.zucchetti.it/",
+    "https://zucchetti.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "Maggioli",
+   "partenza": [
+    "https://www.maggioli.com/",
+    "https://maggioli.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "Würth Italia",
+   "partenza": [
+    "https://www.wuerth.it/",
+    "https://wuerth.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "Despar Aspiag",
+   "partenza": [
+    "https://www.despar.it/",
+    "https://despar.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "Consorzio Blu",
+   "partenza": [
+    "https://www.consorzioblu.it/",
+    "https://consorzioblu.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "Alpitour",
+   "partenza": [
+    "https://www.alpitourworld.com/",
+    "https://alpitourworld.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "Lutech",
+   "partenza": [
+    "https://lutech.group/it",
+    "https://lutech.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "Exprivia",
+   "partenza": [
+    "https://www.exprivia.it/",
+    "https://exprivia.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "Carel",
+   "partenza": [
+    "https://www.carel.it/",
+    "https://corporate.carel.com/",
+    "https://carel.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "BRT",
+   "partenza": [
+    "https://www.brt.it/",
+    "https://brt.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "Nova Coop",
+   "partenza": [
+    "https://www.novacoop.it/",
+    "https://novacoop.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "Policlinico Gemelli",
+   "partenza": [
+    "https://www.policlinicogemelli.it/",
+    "https://policlinicogemelli.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "Dolomiti Energia",
+   "partenza": [
+    "https://www.gruppodolomitienergia.it/it/footer/copyright-e-note-legali.html",
+    "https://dolomitienergia.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "La Marzocco",
+   "partenza": [
+    "https://www.lamarzocco.com/it/it/",
+    "https://lamarzocco.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "Rinascente",
+   "partenza": [
+    "https://www.rinascente.it/it",
+    "https://rinascente.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "TELT",
+   "partenza": [
+    "https://www.telt.eu/it/",
+    "https://telt.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "FinecoBank",
+   "partenza": [
+    "https://finecobank.com/",
+    "https://finecobank.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "Frigel",
+   "partenza": [
+    "https://www.frigel.com/it/",
+    "https://frigel.intervieweb.it/it/career"
+   ]
+  },
+  {
+   "nome": "Intella",
+   "partenza": [
+    "https://www.intella.tech/"
+   ]
+  },
+  {
+   "nome": "Experian",
+   "partenza": [
+    "https://www.experian.it/",
+    "https://www.experianplc.com/",
+    "https://jobs.experian.com/"
+   ]
+  },
+  {
+   "nome": "Willis Towers Watson",
+   "partenza": [
+    "https://www.wtwco.com/it-it",
+    "https://careers.wtwco.com/"
+   ]
+  },
+  {
+   "nome": "Glovo",
+   "partenza": [
+    "https://glovoapp.com/it",
+    "https://careers.glovoapp.com/"
+   ]
+  },
+  {
+   "nome": "Fater",
+   "partenza": [
+    "https://www.fatergroup.com/it",
+    "https://fatergroup.intervieweb.it/access/it/career"
+   ]
+  },
+  {
+   "nome": "Gruppo MutuiOnline",
+   "partenza": [
+    "https://www.moltiplygroup.com/",
+    "https://gruppomol.intervieweb.it/access/it/career"
+   ]
+  },
+  {
+   "nome": "Eurospin",
+   "partenza": [
+    "https://www.eurospin.it/",
+    "https://eurospin.intervieweb.it/access/it/career"
+   ]
+  },
+  {
+   "nome": "Ferroli",
+   "partenza": [
+    "https://www.ferroli.com/it",
+    "https://ferroli.intervieweb.it/access/it/career"
+   ]
+  },
+  {
+   "nome": "Coopservice",
+   "partenza": [
+    "https://www.coopservice.it/",
+    "https://gruppocoopservice.intervieweb.it/access/it/career"
+   ]
+  },
+  {
+   "nome": "Invitalia",
+   "partenza": [
+    "https://www.invitalia.it/",
+    "https://invitalia.intervieweb.it/access/it/career"
+   ]
+  },
+  {
+   "nome": "Mediobanca",
+   "partenza": [
+    "https://www.mediobanca.com/it",
+    "https://mediobanca.intervieweb.it/access/it/career"
+   ]
+  },
+  {
+   "nome": "Veritas",
+   "partenza": [
+    "https://www.gruppoveritas.it/",
+    "https://gruppoveritas.intervieweb.it/access/it/career"
+   ]
+  }
+ ]
+}

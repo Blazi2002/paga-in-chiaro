@@ -36,10 +36,12 @@ const IBRIDO_GIORNI = /mostly remote|partly remote|partially remote|meeting in t
 export const SEDE_FISICA = new Set(['Ristorazione e turismo', 'Negozi e supermercati', 'Sanità e assistenza', 'Logistica e magazzino', 'Produzione e operai', 'Tecnici ed edilizia', 'Pulizie e servizi']);
 // frasi aziendali sui vantaggi, uguali in ogni annuncio ("we offer flexible working arrangements, remote work options,
 // and tax assistance", "opzioni di lavoro da remoto"): non dicono la modalità di quel posto (Chiesi, 22/12)
-const REMOTO_VANTAGGIO = /\bno full[\s-]?remote\b|flexible working (?:arrangements|approach),? remote work(?:ing)?(?: options)?|(?:\be )?opzioni di lavoro da remoto|remote work(?:ing)? options/g;
+// "attività di vendita da remoto" (BRT, 23/12): è il modo di vendere, non il posto da cui si lavora
+const REMOTO_VANTAGGIO = /\b(?:vendit\w+|assistenza|supporto|consulenza)(?: \w+)? da remoto\b|\bno full[\s-]?remote\b|flexible working (?:arrangements|approach),? remote work(?:ing)?(?: options)?|(?:\be )?opzioni di lavoro da remoto|remote work(?:ing)? options/g;
 // "combining on-site presence with remote work", "remote working is possible with regular presence", "weekly presence required"
 // "*Flexible working hours. *Remote Working." nell'elenco dei vantaggi (Pirelli): come lo smart working, non tutto da casa
-const PRESENZA_E_REMOTO = /flexible working hours[\W_]{1,8}remote working\b|on.?site presence with remote|remote working is possible with (?:regular )?presence|\b(?:weekly|regular) presence (?:is )?required/;
+// "Work-life balance: remote working and flexitime", "a great mix working remotely from home and meeting colleagues in the office" (Carel, 23/12)
+const PRESENZA_E_REMOTO = /remote working (?:and|&) flex\w+|working remotely from home and meeting colleagues|flexible working hours[\W_]{1,8}remote working\b|on.?site presence with remote|remote working is possible with (?:regular )?presence|\b(?:weekly|regular) presence (?:is )?required/;
 // dalla misura alla cieca del 22/12 (100 annunci): "non è prevista possibilità di smart working", "NO SMART WORKING"
 const NIENTE_REMOTO = /\b(?:no|senza|non (?:è|e'|sono) (?:previst\w*|disponibil\w*|possibil\w*|consentit\w*)(?: (?:la |il |lo )?(?:possibilit[aà] (?:di|del|dello) )?)?)\s*(?:il |lo )?(?:smart[\s-]?working|lavoro (?:da|in) remoto|lavoro agile)\b|\bno remote work\b|\b(?:not|don't) offer (?:fully )?remote[- ]only|\bremote work(?:ing)? is not (?:available|possible)/;
 // ibrido detto di un prodotto o di un impianto informatico, non del lavoro: "heat pumps, hybrids", "piattaforme on-premise e ibride"
@@ -135,7 +137,7 @@ export function eStage(titolo, testo, ral = {}, { partTime = false, contesto = '
 // ("Tipologia contrattuale: …"); testo. Vale il contratto offerto all'inizio: "a tempo determinato di 6 mesi, con prospettiva
 // di inserimento a tempo indeterminato" è Determinato (Aldi, 62 annunci sbagliati fino al 21/12).
 const FUTURO = /(?:prospettiv|finalizzat|possibilit|scop[oi]|obiettiv|opportunit|eventual|successiv|trasform|stabilizzazion|conferma|consolidament|passaggio|volt[oa] |mirat)(?:(?!\bdeterminato)[^.;\n]){0,90}?\bindeterminato/g;
-const DET = /(?:tempo|contratto|lavoro) determinato|determinato (?:intermittente|di \d|\(?\d)|\bfixed[- ]term|\btemporary (?:worker|contract|position|employment)|job type\W{0,4}temporary|\bsomministrazione\b|(?:contratto|inseriment\w+|assunzion\w+|lavoro|rapporto|figur\w+) stagional|\bstagionale (?:da|dal)\b|sostituzione (?:di |per )?maternit|\b(?:extra|lavoro) (?:e )?(?:di )?surroga\b/;
+const DET = /(?:tempo|contratto|lavoro) determinato|determinato (?:intermittente|di \d|\(?\d)|\bfixed[- ]term|\bseasonal (?:contract|position|employment)|\btemporary (?:worker|contract|position|employment)|job type\W{0,4}temporary|\bsomministrazione\b|(?:contratto|inseriment\w+|assunzion\w+|lavoro|rapporto|figur\w+) stagional|\bstagionale (?:da|dal)\b|sostituzione (?:di |per )?maternit|\b(?:extra|lavoro) (?:e )?(?:di )?surroga\b/;
 const IND = /(?:tempo|contratto) indeterminato|\bpermanent (?:contract|position|role|employment|basis|job|full)|on a permanent|full[-_ ]?time,?[-_ /]{0,3}permanent|permanent\W{0,3}full[- ]time|\bcontract(?: type)?\W{1,4}permanent|\bjob type\W{0,6}permanent|\bpermanent opportunity|staff leasing/;
 // la partita IVA dell'azienda in fondo alla pagina non è un contratto: serve una parola che la leghi al lavoro offerto
 const PIVA = /(?:\b(?:in|con|titolar\w+ di|possesso di|apertura (?:di |della )?|apri\w* (?:la )?|regime|collaborazion\w*(?: in| con| a)?|contratto(?: in| con| a|:)?|oppure|o|anche)\s+(?:partita iva|p\.?\s?iva\b))|\bfreelance|\bprefer b2b\b|\bb2b contract/;

@@ -1617,6 +1617,13 @@
    "azione": "accesa",
    "stato": "collegata",
    "motivo": "sì di Christian del 22/12 (20:23), regola sulle fonti allargata (22/12, 19:33), rischio preso da lui: il divieto è scritto solo sul sito aziendale, la piattaforma delle offerte (Ashby) non lo riporta né lo collega; online solo i settori qualificati, solo fatti e link"
+  },
+  {
+   "azienda": "Rocco Forte Hotels",
+   "data": "2026-12-23",
+   "azione": "accesa",
+   "stato": "collegata",
+   "motivo": "regola di Christian del 22/12 (19:33) per i settori qualificati: sito aziendale che ci blocca, ma piattaforma ufficiale degli annunci pubblica e permessa da robots.txt"
   }
  ]
 }

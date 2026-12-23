@@ -148,7 +148,7 @@ function raggruppa(token, testo) {
   return gruppi;
 }
 
-const SOLO_MINIMO = /(?:(?:superiore|maggiore) (?:a|di)|più di|more than|a partire da(?:i|gli|lle|ll')?|minimum salary(?: for this (?:role|position))?(?: is)?|retribuzione minima per quest\w+ (?:posizione|ruolo) è (?:di|pari a)|no(?:t)? (?:be )?(?:less|lower) than|upwards of|non meno di|non (?:sarà |è |potrà essere |può essere )?inferiore a(?:d)?|starting from an? (?:annual )?gross (?:annual )?salary of|\bab\b|mindestens|à partir de|au moins|a partir de|al menos|desde|start(?:s|ing)?\s+(?:at|from)|minim\w*(?:\s+(?:garantit\w*|annu\w*|lord\w*|previst\w*|d['i]\s?ingresso|di partenza))*(?:\s+(?:di|è|pari a))?|\b(?:di |d')(?:partenza|ingresso)|\bda|\bfrom|almeno|at least|oltre|non inferiore a)(?:\s*\([^)]{0,30}\))?[\s:–—-]*(?:(?:€|euro|eur|circa|ca\.?)\s*)*$/;
+const SOLO_MINIMO = /(?:(?:superiore|maggiore) (?:a|di)|più di|more than|a partire da(?:i|gli|lle|ll')?|minimum salary(?: for this (?:role|position))?(?: is)?|retribuzione minima per quest\w+ (?:posizione|ruolo) è (?:di|pari a)|no(?:t)? (?:be )?(?:less|lower) than|upwards of|non meno di|non (?:sarà |è |potrà essere |può essere )?inferiore a(?:d)?|starting from an? (?:annual )?gross (?:annual )?salary of|\bab\b|mindestens|à partir de|au moins|a partir de|al menos|desde|start(?:s|ing)?\s+(?:at|from)|starting (?:base|salary|package) of(?: (?:approximately|around|about))?|part(?:e|ono) da (?:una |un )?(?:ral|retribuzione|stipendio)(?: (?:annu\w+|lord\w+))* di|minim\w*(?:\s+(?:garantit\w*|annu\w*|lord\w*|previst\w*|d['i]\s?ingresso|di partenza))*(?:\s+(?:di|è|pari a))?|\b(?:di |d')(?:partenza|ingresso)|\bda|\bfrom|almeno|at least|oltre|non inferiore a)(?:\s*\([^)]{0,30}\))?[\s:–—-]*(?:(?:€|euro|eur|circa|ca\.?)\s*)*$/;
 
 // "The minimum gross base salary for this position: Milan, ITA - 44,900.00 EUR" (Amazon), "La retribuzione annua lorda minima sarà di € 26.000" (IMA):
 // tra la parola e la cifra può esserci un luogo o un verbo, mai un'altra cifra (controllo del 22/12 su tutte le fonti)
@@ -163,20 +163,24 @@ function descriviGruppo(g, testo) {
   const dopo = testo.slice(g.end, g.end + 40).toLowerCase();
   const finestra = vicinoPrima + ' ' + dopo.slice(0, 30);
 
-  let periodo = null;
+  let periodo = null; let scrittoAnno = false;
   if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/|al|a|x|per)?\s*(?:mese|mensil|mensilmente|month|monthly)/.test(dopo)) periodo = 'mese';
   else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*h\b|\/\s*ora|l'ora|all'ora|per ora|orari[ae]?\b|ora\b|per hour|an hour|hourly)/.test(dopo)) periodo = 'ora';
   else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:al giorno|a giornata|giornalier|\/\s*giorno|per giorno|per day|a day|daily)/.test(dopo)) periodo = 'giorno';
-  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*anno|all'anno|annu|l'anno|per anno|per annum|per year|a year|\/\s*year|yearly)/.test(dopo)) periodo = 'anno';
-  else if (/mensil|al mese/.test(vicinoPrima)) periodo = 'mese';
+  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*ann[ou]|all'anno|annu(?!nc)|l'anno|per anno|per annum|per year|a year|\/\s*year|yearly)/.test(dopo)) { periodo = 'anno'; scrittoAnno = true; }
+  // "retribuzione mensile lorda oraria 8,69 euro": con due periodi e una cifra così piccola è quella oraria
+  else if (/mensil|al mese/.test(vicinoPrima) && !(Math.max(...g.valori) < 100 && /\borari[ae]?\b/.test(vicinoPrima))) periodo = 'mese';
   // "paga oraria", "lordi orari", ma non "Orario di lavoro" (Randstad, controllo del 21/12)
   else if (/\borari[ae]?\b|all'ora/.test(vicinoPrima)) periodo = 'ora';
   else if (/\bral\b|annu/.test(vicinoPrima)) periodo = 'anno';
+  // "retribuzione annua lorda complessiva prevista è a partire da € 35.00" (Würth, 23/12): scritta male, ma oraria non è
+  else if (/\bannua lorda\b[^.;:]{0,55}$/.test(prima) && Math.max(...g.valori) < 200) { periodo = 'anno'; scrittoAnno = true; }
 
   const max = Math.max(...g.valori);
   const min = Math.min(...g.valori);
   if (!periodo) periodo = max >= 10000 ? 'anno' : max >= 250 ? 'mese' : 'ora';
-  if (periodo === 'anno' && max < 5000) periodo = max < 100 ? 'ora' : 'mese';
+  // "€25 – €30 / Annuale" (Aspria, 23/12): la pagina dice all’anno e il numero no. Non si indovina ora o mese: resta annua, e se non c’è un’altra cifra l’annuncio si scarta
+  if (periodo === 'anno' && max < 5000 && !scrittoAnno) periodo = max < 100 ? 'ora' : 'mese';
   // nessuna paga oraria arriva a 200 €: "RAL 21K - 23K" letta come oraria è annua (o mensile)
   if (periodo === 'ora' && max >= 200) periodo = max >= 10000 ? 'anno' : 'mese';
   if (periodo === 'mese' && min >= 10000) periodo = 'anno';

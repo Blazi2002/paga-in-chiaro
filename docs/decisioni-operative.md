@@ -417,3 +417,10 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - "Quanto paga", regola 4 cambiata: contano anche le cifre annue con "lordo o netto non indicato", se l'annuncio non dice "netto" e l'importo è plausibile per quel ruolo. Nella pagina: "X annunci su Y non scrivono 'lordo': li contiamo come lordi, come si usa in Italia". Sull'annuncio resta "non indicato". Prima di pubblicare si confrontano le mediane dei due gruppi per ruolo; se differiscono molto, controllo a mano. Restano 5 annunci e 3 aziende come minimo.
 - "Quanto paga": le città senza dati non si elencano. Se per un ruolo i dati non bastano si propone il ruolo più vicino che li ha e il link agli annunci aperti.
 - Poi HR e Legal, stage compresi.
+
+### Regole aggiunte il 23/12 leggendo le fonti nuove (non cambiano le decisioni)
+
+- **Due livelli nello stesso annuncio** (Deloitte, Zucchetti, Exprivia): la fascia va dal minimo del primo livello al massimo dell'ultimo.
+- **RAL che arriva solo dopo lo stage**: non è lo stipendio del posto, l'annuncio non entra.
+- **Sito che non risponde**: una sola riprova a fine letture. Un rifiuto (403, 429, verifica anti-bot) resta senza riprove. robots.txt che non risponde vale come vietato.
+- **InRecruiting**: si legge solo la prima pagina dell'elenco (15 annunci). Le altre si aprono con una chiamata interna del sito: decide Christian.

@@ -14,3 +14,6 @@ export function crollo({ fontiIeri = [], fontiOggi = [], annunciIeri = [], pubbl
   if (pubblicatiIeri >= minimo && pubblicatiOggi < pubblicatiIeri * soglia) return `pubblicati dalle stesse fonti: da ${pubblicatiIeri} a ${pubblicatiOggi}`;
   return null;
 }
+
+// Il sito non ha risposto (connessione non riuscita o interrotta): non è un rifiuto e si può riprovare una volta a fine giro
+export const sitoMuto = (errore) => /CONNECT_TIMEOUT|HEADERS_TIMEOUT|ECONNRESET|ECONNREFUSED|ETIMEDOUT|EAI_AGAIN|ENETUNREACH|UND_ERR_SOCKET|aborted due to timeout/i.test(String(errore || ''));
