@@ -180,7 +180,7 @@ export async function workable(az, { maxDettagli = 300 } = {}) {
 
 // --- Recruitee --------------------------------------------------------------
 export async function recruitee(az) {
-  const dati = await getJson(`https://${az.slug}.recruitee.com/api/offers/`);
+  const dati = await getJson(`${az.url || `https://${az.slug}.recruitee.com`}/api/offers/`);
   return (dati.offers || []).map((j) => ({
     fonte: 'recruitee',
     idEsterno: String(j.id),
@@ -591,6 +591,34 @@ export async function inrecruiting(az, { maxDettagli = 250 } = {}) {
     }
     await pausa(300);
   }
+  return out;
+}
+
+// Più annunci scritti per intero in una pagina sola (23/12: Banca Profilo, Mater Olbia, Technital). az.pagina: l'indirizzo; az.inizio: regola
+// sull'HTML che trova l'inizio di ogni annuncio (gruppo 1: il titolo; gruppo "ancora", se c'è: il suo segnalibro nella pagina); az.fine: dove
+// finisce l'ultimo; az.luogoHtml: il campo del luogo dentro il blocco; az.luogoPredefinito: l'unica sede. Il link porta al punto esatto:
+// segnalibro, o ricerca del testo (#:~:text=) sul codice o sul titolo. Senza nemmeno un inizio la pagina è cambiata: errore, non "zero annunci".
+export async function paginaUnica(az) {
+  if (delGruppoEscluso(az.nome, az.pagina)) return [];
+  return annunciInPagina(await getTesto(az.pagina, 60000, 'text/html,application/xhtml+xml,*/*;q=0.8'), az);
+}
+export function annunciInPagina(html, az) {
+  const h = String(html || '').replace(/<!--[\s\S]*?-->/g, ' ');
+  const inizi = [...h.matchAll(new RegExp(az.inizio, 'gi'))];
+  if (!inizi.length) throw new Error('pagina cambiata: nessun annuncio riconosciuto');
+  const out = []; const visti = new Set();
+  inizi.forEach((m, i) => {
+    let blocco = h.slice(m.index + m[0].length, inizi[i + 1]?.index ?? h.length);
+    if (az.fine) blocco = blocco.split(new RegExp(az.fine, 'i'))[0];
+    const titolo = htmlInTesto(m.groups?.titolo ?? m[1]).replace(/\s+/g, ' ').trim();
+    const testo = htmlInTesto(blocco.replace(/<(script|style|form|select|button|noscript)\b[\s\S]*?<\/\1>/gi, ' ')).slice(0, 12000).trim();
+    if (!titolo || !testo || /candidatura spontanea/i.test(titolo)) return;
+    const luogo = (az.luogoHtml && htmlInTesto(blocco.match(new RegExp(az.luogoHtml, 'i'))?.[1] || '').trim()) || az.luogoPredefinito || '';
+    const codice = az.codiceHtml ? htmlInTesto(blocco.match(new RegExp(az.codiceHtml, 'i'))?.[1] || '').trim() : '';
+    const url = `${az.pagina}#${(m.groups?.ancora && encodeURIComponent(htmlInTesto(m.groups.ancora))) || `:~:text=${encodeURIComponent(codice || titolo).replace(/-/g, '%2D')}`}`;
+    if (visti.has(url)) return;
+    visti.add(url); out.push({ fonte: 'diretto', idEsterno: url, titolo, azienda: az.nome, luogo, url, testo, punto: true }); // punto: il link porta al punto della pagina, non è un link generico
+  });
   return out;
 }
 
@@ -1247,4 +1275,4 @@ export async function jibe(az) {
   return out;
 }
 
-export const LETTORI = { jibe, capgemini, sitemap, greenhouse, lever, ashby, workable, recruitee, smartrecruiters, teamtailor, personio, breezy, inrecruiting, allibo, oracle, successfactors, avature, amazon };
+export const LETTORI = { jibe, capgemini, sitemap, greenhouse, lever, ashby, workable, recruitee, smartrecruiters, teamtailor, personio, breezy, inrecruiting, allibo, paginaUnica, oracle, successfactors, avature, amazon };

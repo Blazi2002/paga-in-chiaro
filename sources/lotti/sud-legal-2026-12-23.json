@@ -881,5 +881,118 @@
     "https://www.bauligroup.com/"
    ]
   }
+ ],
+ "letture5": [
+  {
+   "lettore": "inrecruiting",
+   "nome": "ENAV",
+   "elenco": "https://enav.intervieweb.it/it/career"
+  },
+  {
+   "lettore": "inrecruiting",
+   "nome": "Invitalia",
+   "elenco": "https://invitalia.intervieweb.it/it/career"
+  },
+  {
+   "lettore": "inrecruiting",
+   "nome": "SACE",
+   "elenco": "https://sace.intervieweb.it/it/career"
+  },
+  {
+   "lettore": "inrecruiting",
+   "nome": "Consorzio Blu",
+   "elenco": "https://consorzioblu.intervieweb.it/it/career"
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Whitelab",
+   "fonte": "diretto",
+   "sitemaps": [],
+   "elenchi": [
+    "https://careers.whitelab.it/"
+   ],
+   "filtro": "careers\\.whitelab\\.it/jobs/[^/]+\\.htm"
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Luxury Living Group",
+   "fonte": "diretto",
+   "sitemaps": [],
+   "elenchi": [
+    "https://luxurylivinggroup.altamiraweb.com/"
+   ],
+   "filtro": "altamiraweb\\.com/jobs/[^/]+\\.htm"
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Digital360",
+   "fonte": "diretto",
+   "sitemaps": [],
+   "elenchi": [
+    "https://www.digital360.it/posizioni-aperte"
+   ],
+   "filtro": "digital360\\.it/[a-z0-9-]+$"
+  },
+  {
+   "lettore": "recruitee",
+   "nome": "Otovo",
+   "url": "https://careers.otovo.com",
+   "soloItalia": true
+  },
+  {
+   "lettore": "teamtailor",
+   "nome": "Sida Group",
+   "slug": "sidagroup",
+   "soloItalia": true
+  },
+  {
+   "lettore": "teamtailor",
+   "nome": "ISS International",
+   "slug": "issinternational",
+   "soloItalia": true
+  },
+  {
+   "lettore": "allibo",
+   "nome": "Gifrab Italia",
+   "connettori": [
+    "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=No8GIBDwNUA64kOHy0FSMxQyfRoc8QPjHYHZMWV63uM%3D&SG=2&FT=913&LN=IT",
+    "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=No8GIBDwNUA64kOHy0FSMxQyfRoc8QPjHYHZMWV63uM%3D&SG=2&FT=914&LN=IT",
+    "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=No8GIBDwNUA64kOHy0FSMxQyfRoc8QPjHYHZMWV63uM%3D&SG=2&FT=915&LN=IT",
+    "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=No8GIBDwNUA64kOHy0FSMxQyfRoc8QPjHYHZMWV63uM%3D&SG=2&FT=916&LN=IT"
+   ]
+  },
+  {
+   "lettore": "allibo",
+   "nome": "Sirti",
+   "connettori": [
+    "https://joblink.allibo.com/ats2/Widget/connector.aspx?DM=WYedtQ4M1k65WSpe1rbDhfQ3XlG%2FymGtuFr8GRKoTaE%3D&SG=2&FT=452&LN=IT",
+    "https://joblink.allibo.com/ats2/Widget/connector.aspx?DM=WYedtQ4M1k65WSpe1rbDhfQ3XlG%2FymGtuFr8GRKoTaE%3D&SG=2&FT=453&LN=IT"
+   ]
+  },
+  {
+   "lettore": "paginaUnica",
+   "nome": "Banca Profilo",
+   "pagina": "https://www.bancaprofilo.it/lavora-con-noi/",
+   "inizio": "<div (?:id=\"(?<ancora>[^\"]+)\" )?class=\"h3 accordion-title[^>]*>(?<titolo>[^<]+)</div>",
+   "fine": "<footer",
+   "luogoPredefinito": "Italia"
+  },
+  {
+   "lettore": "paginaUnica",
+   "nome": "Mater Olbia Hospital",
+   "pagina": "https://materolbia.com/lavora-con-noi/",
+   "inizio": "<h3><span class=\"kf-accordion-item-label\">([\\s\\S]*?)</span></h3>",
+   "fine": "<footer|wp-block-kadence-form",
+   "luogoPredefinito": "Olbia, Italia"
+  },
+  {
+   "lettore": "paginaUnica",
+   "nome": "Technital",
+   "pagina": "https://www.technital.net/it/lavora-con-noi/posizioni-aperte",
+   "inizio": "<header class=\"article-header clearfix\">\\s*<h2><span>([\\s\\S]*?)</span>",
+   "fine": "<p class=\"pulsante\"|<!-- //Article",
+   "luogoHtml": "class=\"field-entry Luogo[\\s\\S]{0,120}?class=\"field-value \">([^<]*)<",
+   "codiceHtml": "class=\"field-entry Codice[\\s\\S]{0,120}?class=\"field-value \">([^<]*)<"
+  }
  ]
 }

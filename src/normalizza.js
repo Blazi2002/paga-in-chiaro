@@ -168,7 +168,7 @@ export function normalizza(grezzo) {
   const g = { ...grezzo, titolo: grezzo.titolo && senzaNomeDelSito(senzaCodaIndirizzo(titoloDaSegnaposto(entita(String(grezzo.titolo)), grezzo.url))) };
   const testo = cifreLeggibili(pulisciDatiPersonali(entita(String(g.testo || ''))));
   if (!g.titolo || !g.url) return { scarto: 'dati mancanti' };
-  if (linkGenerico(g.url)) return { scarto: 'link generico (non porta all\u2019annuncio)' };
+  if (linkGenerico(g.url) && !(g.punto && new URL(g.url).hash)) return { scarto: 'link generico (non porta all\u2019annuncio)' };
   const remoto = remotoAperto(String(g.luogo || ''), testo);
   if (remoto === 'escluso') return { scarto: 'remoto non aperto all\'Italia' };
   if (!inItalia(g.luogo) && !remoto) return { scarto: 'fuori Italia' };
