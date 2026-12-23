@@ -101,7 +101,8 @@ export function scheda(a, conSettore = false) {
       ${m ? perche(a, m) : ''}
       ${a.soloFatti ? `<p><b>Cifra:</b> ${esc(SOLO_FATTI)}</p>` : a.dettagliDa && !a.dettagliCaricati ? '<p class="small">Carico i dettagli…</p>' : a.dove ? `<p><b>Dove l’abbiamo letta:</b> “${esc(a.dove)}”</p>` : a.ral.dichiarata ? `<p><b>Cifra:</b> indicata nel ${esc(a.ral.dichiarata)}.</p>` : ''}
       ${ccnl}
-      ${a.sedi ? `<p><b>Un annuncio per ogni città:</b> ${a.sedi.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(luogo(l))}</a>`).join(', ')}.</p>` : ''}
+      ${a.sedi?.length > 4 ? `<p><b>Tutte le città:</b> ${esc(a.sedi.map(luogo).join(', '))}.</p>` : ''}
+      ${a.sedi?.[0].url && a.sedi.some((l) => l.url !== a.sedi[0].url) ? `<p><b>Un annuncio per ogni città:</b> ${a.sedi.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(luogo(l))}</a>`).join(', ')}.</p>` : ''}
       ${a.benefit.length > 3 ? `<p><b>Tutti i benefit:</b> ${a.benefit.map(esc).join(', ')}.</p>` : ''}
       <p class="small">Fonte: ${esc(nomeFonte(a.fonte))}${a.pubblicato ? `, pubblicato il ${dataLunga(a.pubblicato)}` : ''}.</p>
     </div>

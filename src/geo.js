@@ -17,7 +17,7 @@ const ALIAS = {
   // località turistiche che sono frazioni (Club del Sole e simili, controllo del 21/12)
   'lido di pomposa': 'comacchio', 'lido di spina': 'comacchio', 'lido degli estensi': 'comacchio', 'lido delle nazioni': 'comacchio', 'vigna sul mar': 'comacchio',
   'marina romea': 'ravenna', 'marina di ravenna': 'ravenna', 'punta marina': 'ravenna', 'lido adriano': 'ravenna', 'milano marittima': 'cervia',
-  'lido di jesolo': 'jesolo', 'marina julia': 'monfalcone', 'sottomarina': 'chioggia', 'bibione': 'san michele al tagliamento', 'lido di venezia': 'venezia',
+  'lido di jesolo': 'jesolo', 'marina julia': 'monfalcone', 'bellamonte': 'predazzo', 'sottomarina': 'chioggia', 'bibione': 'san michele al tagliamento', 'lido di venezia': 'venezia',
   'lido di camaiore': 'camaiore', 'marina di pietrasanta': 'pietrasanta', 'ostia': 'roma', 'lido di ostia': 'roma', frattocchie: 'marino', 'marino frattocchie': 'marino', 'fiumicino aeroporto': 'fiumicino', torrazza: 'torrazza piemonte', 'passo corese': 'fara in sabina', 'cologna spiaggia': 'roseto degli abruzzi', 'caslino al piano': 'cadorago', 'agrate': 'agrate brianza', 'san donato': 'san donato milanese', 'pozzuoli (na)': 'pozzuoli',
   // refusi visti nei titoli (luoghi del 21/12)
   'zola pedrosa': 'zola predosa',
@@ -340,6 +340,14 @@ export function scegliLuogo({ luogo: campo = '', testo = '', titolo = '', url = 
   const candidati = [luogoDaUrl(url), luogoDalTitolo(titolo), luogoDalTesto(testo), sede ? trovaLuogo(sede) : null];
   const compatibile = (c) => c?.comune && (!dalCampo || (dalCampo.sigla ? c.sigla === dalCampo.sigla : !dalCampo.regione || c.regione === dalCampo.regione));
   return candidati.find(compatibile) || dalCampo || candidati.find(Boolean) || null;
+}
+
+// Più comuni nel campo della fonte ("Milano, Roma, Torino": 15 annunci Deloitte su 30 nel controllo del 23/12 ne mostravano uno solo).
+// Vale solo se ogni pezzo è il nome esatto di un comune; "Milano, Lombardia, Italia" resta un posto solo.
+export function sediDalCampo(campo) {
+  const pezzi = String(campo || '').split(/\s*[,;|/]\s*/).filter((x) => x && !/^(?:it|ita|ital(?:y|ia))$/i.test(x)); if (pezzi.length < 2 || pezzi.length > 12) return null;
+  const l = []; for (const x of pezzi) { const c = comuneEsatto(x) || (/^(?:rome|milan|turin|naples|florence|genoa|venice|padua)$/i.test(x) ? trovaLuogo(x) : null); if (!c?.comune) return null; if (!l.some((y) => y.comune === c.comune)) l.push({ comune: c.comune, sigla: c.sigla, regione: c.regione }); }
+  return l.length > 1 ? l : null;
 }
 
 // Luogo dal titolo: solo dopo il ruolo ("Addetto Vendite - Mestre (VE)", "Sales Assistant OVS (Cantù)", "… a Bologna"),
