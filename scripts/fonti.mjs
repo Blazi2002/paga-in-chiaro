@@ -389,10 +389,24 @@ export async function teamtailor(az) {
   return lista;
 }
 const CIFRA_PAGA = /€|\beuro?\b/i;
+const PASSO_TT = 200;
+export async function pagineTeamtailor(leggi, passo = PASSO_TT) {
+  const visti = new Set(); const voci = [];
+  for (let da = 0; da < 3000; da += passo) {
+    const p = blocchi(await leggi(da), 'item');
+    const nuovi = p.filter((it) => { const k = campo(it, 'guid') || campo(it, 'link'); if (k && visti.has(k)) return false; visti.add(k); return true; });
+    voci.push(...nuovi);
+    if (p.length < passo || !nuovi.length) break;
+  }
+  return voci;
+}
+// soloItalia: gruppi che aprono lo stesso posto in più paesi con una cifra sola, che non è quella italiana (SD Worx, 23/12)
+export const soloSediItaliane = (it) => { const p = [...it.matchAll(/<tt:country[^>]*>([^<]*)</g)].map((m) => m[1].trim()).filter(Boolean); return p.length > 0 && p.every((x) => /^ital/i.test(x)); };
 async function feedTeamtailor(az) {
   const base = az.url || `https://${az.slug}.teamtailor.com`;
-  const xml = await getTesto(`${base.replace(/\/$/, '')}/jobs.rss`);
-  return blocchi(xml, 'item').map((it) => {
+  // senza parametri il feed si ferma a 100 annunci (Cigierre, Club del Sole, Axpo, SD Worx: 23/12): si leggono tutte le pagine
+  const voci = await pagineTeamtailor((da) => getTesto(`${base.replace(/\/$/, '')}/jobs.rss?per_page=${PASSO_TT}${da ? `&offset=${da}` : ''}`));
+  return voci.filter((it) => !az.soloItalia || soloSediItaliane(it)).map((it) => {
     return {
       fonte: 'teamtailor',
       idEsterno: campo(it, 'guid') || campo(it, 'link'),
