@@ -30,7 +30,7 @@ const REGIONI_EN = {
 };
 
 const PER_NOME = new Map();
-// varianti dei nomi (verifica di Christian del 20/12): i comuni bilingui "Bolzano/Bozen", "Brunico/Bruneck" si cercano
+// varianti dei nomi (verifica del 20/12): i comuni bilingui "Bolzano/Bozen", "Brunico/Bruneck" si cercano
 // anche per ciascuna parte; quelli con l'apostrofo anche senza ("Pomigliano DArco", "Casirate Dadda")
 const varianti = (nome) => {
   const out = new Set([norm(nome)]);
@@ -189,7 +189,7 @@ export function trovaLuogo(...testi) {
   }
   // 2. un capoluogo citato dentro il testo (anche con nome inglese)
   // i nomi di regione e di provincia composti contengono nomi di comuni ("Friuli Venezia Giulia" → Venezia,
-  // "Valle d'Aosta" → Aosta, "Forlì-Cesena" → Cesena): si tolgono prima di cercare un capoluogo (verifica di Christian del 20/12)
+  // "Valle d'Aosta" → Aosta, "Forlì-Cesena" → Cesena): si tolgono prima di cercare un capoluogo (verifica del 20/12)
   let k2 = senzaNomiComposti(n);
   for (const [en, it] of Object.entries(ALIAS)) k2 = k2.replace(new RegExp(`(^|[^a-z])${esc(en)}(?![a-z])`, 'g'), `$1${it}`);
   let meglio = null;
@@ -262,7 +262,7 @@ export function luogoDalTesto(testo) {
   return regione;
 }
 
-// Luogo dall'indirizzo dell'annuncio (verifica di Christian del 20/12: ITA Airways "…/job/Roma-Phase-InOut-Specialist-RM/…"
+// Luogo dall'indirizzo dell'annuncio (verifica del 20/12: ITA Airways "…/job/Roma-Phase-InOut-Specialist-RM/…"
 // aveva il comune vuoto). Solo forme sicure:
 //  - SuccessFactors "/job/<Comune>-<titolo>-<PR>/": il comune in testa e la sigla della sua provincia in coda;
 //  - "/job/<Comune>-<titolo>/" senza sigla: solo se il comune in testa è un capoluogo;
@@ -336,7 +336,7 @@ export function scegliLuogo({ luogo: campo = '', testo = '', titolo = '', url = 
     if (p?.comune && p.sigla === dalCampo.sigla && p.comune !== dalCampo.comune && !capoluogo(p)) return p;
   }
   if (dalCampo?.comune) return dalCampo;
-  // senza comune nel campo: indirizzo → titolo → testo → sede unica dell'azienda (ordine deciso da Christian il 21/12)
+  // senza comune nel campo: indirizzo → titolo → testo → sede unica dell'azienda (ordine deciso il 21/12)
   const candidati = [luogoDaUrl(url), luogoDalTitolo(titolo), luogoDalTesto(testo), sede ? trovaLuogo(sede) : null];
   const compatibile = (c) => c?.comune && (!dalCampo || (dalCampo.sigla ? c.sigla === dalCampo.sigla : !dalCampo.regione || c.regione === dalCampo.regione));
   return candidati.find(compatibile) || dalCampo || candidati.find(Boolean) || null;

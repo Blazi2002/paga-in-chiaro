@@ -24,7 +24,7 @@ export function trovaBenefit(testo) {
   return BENEFIT.filter(([, re]) => re.test(t)).map(([nome]) => nome);
 }
 
-// Modalità di lavoro. Verifica di Christian del 20/12: un "Night Auditor" in hotel risultava "Da remoto" perché
+// Modalità di lavoro. Verifica del 20/12: un "Night Auditor" in hotel risultava "Da remoto" perché
 // bastava la parola "remote" ovunque nel testo. Ora:
 //  - "Da remoto" solo se il testo lo dice come modalità del lavoro (full remote, lavoro da remoto, remote position…)
 //    o se lo dice il campo dell'ATS;
@@ -237,7 +237,7 @@ export function annuo(valore, periodo, mensilita = 13) {
   return null;
 }
 
-// Annuncio riservato alle categorie protette (L. 68/99): si dice sulla scheda (decisione di Christian del 21/12).
+// Annuncio riservato alle categorie protette (L. 68/99): si dice sulla scheda (decisione del 21/12).
 // Vale se lo dice il titolo o se il testo lo chiede; non per le frasi generiche ("la ricerca è rivolta anche a…",
 // "incoraggiamo le candidature di…", "verrà data priorità a…", né "Offerta di lavoro tutelata dalla L. 68/99" che Aeroporti
 // di Roma mette in tutti gli annunci).

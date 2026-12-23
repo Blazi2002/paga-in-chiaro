@@ -52,7 +52,7 @@ test('le competenze non si leggono da indirizzi, codice della pagina o firma del
     ['health insurance coverage, ticket restaurants', 'assicurazioni'], ['colloqui di feedback costanti con i propri responsabili', 'selezione'], ['we have embedded sustainability in our bylaws', 'embedded'],
   ]) assert.ok(!trovaCompetenze(t).includes(no), `${no}: ${t}`);
   // quelle vere restano
-  for (const [t, si] of [['Sviluppo in PHP e Laravel, versionamento con Git', 'php'], ['Sviluppo in PHP, versionamento con Git', 'git'], ['Ottima conoscenza di JavaScript', 'javascript'], ['HTML e CSS', 'html'], ['Esperienza su sistemi embedded', 'embedded'], ['Gestione dei sinistri e delle polizze', 'assicurazioni'], ['Embedded software developer', 'embedded'], ['Conduzione dei colloqui e screening CV', 'selezione']]) assert.ok(trovaCompetenze(t).includes(si), `${si}: ${t}`);
+  for (const [t, si] of [['Sviluppo in PHP e Laravel, versionamento con Git', 'php'], ['Sviluppo in PHP, uso di GitLab', 'git'], ['Ottima conoscenza di JavaScript', 'javascript'], ['HTML e CSS', 'html'], ['Esperienza su sistemi embedded', 'embedded'], ['Gestione dei sinistri e delle polizze', 'assicurazioni'], ['Embedded software developer', 'embedded'], ['Conduzione dei colloqui e screening CV', 'selezione']]) assert.ok(trovaCompetenze(t).includes(si), `${si}: ${t}`);
 });
 
 test('la presentazione dell’azienda, uguale in tutti gli annunci, non è una competenza richiesta', () => {

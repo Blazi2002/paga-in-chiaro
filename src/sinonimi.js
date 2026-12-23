@@ -1,4 +1,4 @@
-// Sinonimi italiano/inglese per la ricerca (Christian, 22/12/2026, 21:37). Solo dati: il motore è in ricerca.js.
+// Sinonimi italiano/inglese per la ricerca (22/12/2026, 21:37). Solo dati: il motore è in ricerca.js.
 //
 // PAROLE: gruppi di parole singole che valgono l'una per l'altra, in qualunque ricerca ("ingegnere elettrico" = "electrical engineer").
 export const PAROLE = [
@@ -140,7 +140,7 @@ export const RUOLI = [
   ['Stage', null, 'stage, tirocinio, internship, stagista, intern, tirocinante', ''],
 ].map(([nome, area, cerca, anche]) => ({ nome, area, cerca: cerca.split(',').map((x) => x.trim()).filter(Boolean), anche: anche.split(',').map((x) => x.trim()).filter(Boolean) }));
 
-// Falsi amici: titoli che contengono le parole di un ruolo ma sono un altro mestiere (Christian, 23/12/2026, 00:16)
+// Falsi amici: titoli che contengono le parole di un ruolo ma sono un altro mestiere (23/12/2026, 00:16)
 export const MAI = {
   'Ingegnere aerospaziale': /\b(?:space (?:allocation|planning|planner)|workspace|retail space)\b/i,
   'Primo impiego': /castano primo|\bmedic[oa]\b|dirigente/i,

@@ -3,7 +3,7 @@
 export const $ = (id) => document.getElementById(id);
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-// numeri all'italiana, col punto anche a quattro cifre: 2.590, non 2590 (Christian, 22/12, 21:37)
+// numeri all'italiana, col punto anche a quattro cifre: 2.590, non 2590 (22/12, 21:37)
 export const numero = (v) => FORMATI[0].format(v);
 
 const MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];

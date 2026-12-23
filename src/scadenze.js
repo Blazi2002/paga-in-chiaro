@@ -1,4 +1,4 @@
-// Annunci scaduti (verifica di Christian del 20/12: "Recruiting Day Manpower per Biofarma Group - 20 NOVEMBRE"
+// Annunci scaduti (verifica del 20/12: "Recruiting Day Manpower per Biofarma Group - 20 NOVEMBRE"
 // era ancora pubblicato un mese dopo). Una data già passata nel titolo, o nel testo accanto a parole di scadenza
 // o di evento (scadenza, entro il, recruiting day, colloqui…), vuol dire annuncio scaduto: non si pubblica.
 

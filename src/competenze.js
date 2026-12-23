@@ -128,7 +128,7 @@ const FALSI_AMICI = [
   /pulizia (?:dei |del |delle )?(?:dat\w*|codice|database)|data cleaning/g, // non sono pulizie
   /inventari\w* (?:dei |degli |delle )?(?:dati|asset|applicativ\w*|sistemi|processi)/g, // non è magazzino
   /rettific\w* (?:contabil\w*|di bilancio|di fine anno|di valore|fiscal\w*)|scritture di rettifica/g, // non è il tornio
-  // Mai dagli indirizzi, dal codice della pagina o dalla firma del nostro stesso robot (Christian, 23/12): "php" veniva da view-job.php
+  // Mai dagli indirizzi, dal codice della pagina o dalla firma del nostro stesso robot (23/12): "php" veniva da view-job.php
   // (186 annunci su 192, OVS e Ducati), "git" dal nostro User-Agent scritto nella pagina (OVS 160), "javascript" dagli avvisi per i
   // lettori di schermo (Humanitas, Chiesi), "html" dal codice (Esselunga), i "job segment" sono etichette automatiche (EssilorLuxottica)
   /(?:https?:\/\/|www\.)[^\s'"<>)]+/g, /\b[\w.-]+\.(?:php|html?|aspx?|jsp|js|css)\b(?:\?[^\s'"]*)?/g, /pagainchiarobot\S*[^\n]{0,160}/g,

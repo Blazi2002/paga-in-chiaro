@@ -95,7 +95,7 @@ function eCifraDiStipendio(t, testo) {
   if (/^\s*(?:-|–|—|to|and|a|e)\s*\d[\d., ]*k?\s*(?:\$|£|usd\b|gbp\b|chf\b|pln\b|zł|sek\b|nok\b|dkk\b|czk\b|huf\b|ron\b)/.test(testo.slice(t.end, t.end + 40).toLowerCase())) return false;
   // importi che non sono stipendio: quote, costi, buoni pasto, fatturato...
   if (!chiaveSubitoPrima && !stage && /(?:quota|iscrizion|costo|prezzo|\brata|investiment|fatturato|budget|capitale|finanziament|buon\w* pasto|ticket|voucher|rimborso|rimbroso|reimbursement|welfare|indennit\S* aggiuntiv\w*|in aggiunta|aggiuntiv\w*|una tantum|valore di|del valore|bonus|premi[oa]? (?:di |annual|produzion|risultat|performance)|incentiv\w*|commission\w*|provvigion\w*)[^.\n]{0,25}$/.test(prima)) return false;
-  // "circa 900€ a trimestre": bonus o premio di periodo, non lo stipendio (verifica di Christian del 20/12, Target Italia)
+  // "circa 900€ a trimestre": bonus o premio di periodo, non lo stipendio (verifica del 20/12, Target Italia)
   if (/^\s*(?:€|euro\b|eur\b)?\s*(?:netti\s+|lordi\s+)?(?:a|al|per|ogni|\/)\s*(?:trimestre|semestre|quarter|bimestre)|^\s*(?:€|euro\b|eur\b)?\s*(?:trimestral|semestral|quarterly)/.test(dopo)) return false;
   if (/^\s*(?:€|euro\b|eur\b)?\s*(?:ciascun|cadauno|a seduta|per seduta|a sessione|per session|a visita|per visita|a consegna|per consegna|a pezzo)/.test(dopo)) return false;
   if (/^\s*(?:€|euro|eur)?\s*(?:di |in )?(?:buon\w* pasto|ticket|voucher|di welfare|al giorno|per giorno|per ogni giorn|a pasto)/.test(dopo)) return false;
@@ -213,7 +213,7 @@ function descriviGruppo(g, testo) {
   if (g.valori.length === 1) {
     if (MASSIMO.test(prima)) da = null;
     // "a partire da: 39.000€", "RAL a partire da - 32.000 €", "starting from: 45.000€", "at least EUR 54.000", "RAL di partenza: € 29.685":
-    // è un minimo e in scheda si legge "da" (Recordati, Reale Mutua, BCG, Diasorin: decisione di Christian del 21/12)
+    // è un minimo e in scheda si legge "da" (Recordati, Reale Mutua, BCG, Diasorin: decisione del 21/12)
     else if (SOLO_MINIMO.test(prima) || MINIMO_FRASE.test(testo.slice(Math.max(0, g.start - 190), g.start).toLowerCase()) || MINIMO_SOTTO.test(testo)) a = null;
     // "40K+", "30.000 € in su", "35.000 € e oltre"; non "35.000 € + bonus"
     else if (/^\+(?!\s*(?:bonus|variab|benefit|mbo|premi|incentiv|welfare|auto|ticket|buoni|provvig))(?=[\s.,;)]|$)|^\s*(?:€|euro|eur)?\s*(?:lord\w*\s*)?(?:annu\w*\s*)?(?:in su\b|a salire\b|e oltre\b|minim[oi]\b)/.test(dopo)) a = null;

@@ -1,4 +1,4 @@
-// Reparto o team dichiarato dall'ATS → settore (decisione di Christian del 20/12, sistema misto).
+// Reparto o team dichiarato dall'ATS → settore (decisione del 20/12, sistema misto).
 // Solo i reparti che dicono il lavoro senza dubbi. "Engineering", "Product", "Operations", "Retail", "Design",
 // "Technology & Engineering" e simili restano ambigui (software o meccanica? negozio o sede?): decidono AI e regole.
 // Le definizioni dei settori sono in docs/settori-definizioni.md.

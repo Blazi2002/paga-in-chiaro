@@ -8,7 +8,6 @@ import { preparaIndice, leggiProfilo, calcolaMatch, parole } from './match.js';
 import { nomeCompetenza } from './competenze.js';
 import { leggiFileCv, disegnaPannello, ricordaProfilo, profiloRicordato, profiloDaSalvato, idDaNome } from './cv.js';
 
-const REPO = 'https://github.com/Blazi2002/paga-in-chiaro';
 
 let DATI = { annunci: [] };
 let STATO = { tipo: 'lavoro', q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: '', escludiVecchi: false, soloDirette: false, concorsi: 'insieme', protette: '' };
@@ -73,7 +72,7 @@ export function scheda(a, conSettore = false) {
   if (a.partTime) segnali.push('<span class="pt">Part-time</span>');
   if (a.protette) segnali.push('<span class="pt">Categorie protette (L. 68/99)</span>');
   if (a.ccnl?.esito === 'ok' && !a.ral.minimoCcnl) segnali.push('<span class="ok">Sopra il minimo del contratto</span>');
-  // il rimborso al mese e la parola stage sono già in alto (Christian, 23/12): qui solo se la cifra non è mensile
+  // il rimborso al mese e la parola stage sono già in alto (23/12): qui solo se la cifra non è mensile
   if (a.stage && a.ral.periodo !== 'mese') segnali.unshift('<span class="stage">Stage</span>');
   if (a.fasciaLarga) segnali.push('<span class="warn">Fascia ampia</span>');
   if (a.vecchio) segnali.push('<span class="warn">Aperto da più di 3 mesi</span>');
@@ -181,7 +180,7 @@ function filtra(conSettore = true, scelto = statoOra(), o = capito(scelto.q)) {
   }
   // "più recenti": gli annunci sono già in quest'ordine da initCerca, e i filtri non lo cambiano
   // prima chi ha il ruolo nel titolo, poi i ruoli vicini, poi chi lo cita soltanto; dentro ogni blocco gli annunci aperti da più di 3 mesi in fondo.
-  // I concorsi non coprono i lavori delle aziende (Christian, 22/12)
+  // I concorsi non coprono i lavori delle aziende (22/12)
   return lavoriPrima(LIVELLI ? inBlocchi(lista, (a) => bloccoDi(LIVELLI.get(a))) : vecchiInFondo(lista));
 }
 export const bloccoDi = (livello) => (livello >= FUORI_TITOLO ? 2 : livello === FUORI_TITOLO - 1 ? 1 : 0);
@@ -223,7 +222,7 @@ function gruppo(nome, lista, concorsi = false) {
   </section>`;
 }
 
-// Cosa c'è dentro e fuori dal conteggio con i filtri di adesso (Christian, 22/12: 19:09 e 19:33). In apertura no: lì c'è un numero solo, quello dei lavori (21:37)
+// Cosa c'è dentro e fuori dal conteggio con i filtri di adesso (22/12: 19:09 e 19:33). In apertura no: lì c'è un numero solo, quello dei lavori (21:37)
 function disegnaNascosti(lista) {
   const vecchi = senzaConcorsi(lista).filter((a) => a.vecchio).length;
   const stage = cercaStage() ? 0 : filtra(true, { ...STATO, tipo: 'stage' }).length;
@@ -476,7 +475,7 @@ function initCv() {
   if (salvato) attivaProfilo(salvato);
 }
 
-// su telefono, dopo una ricerca, la pagina porta ai risultati (Christian, 22/12, 21:37)
+// su telefono, dopo una ricerca, la pagina porta ai risultati (22/12, 21:37)
 function aiRisultati() {
   if (telefono()) document.querySelector('.res-head').scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 }
@@ -677,7 +676,8 @@ export function initCerca(dati, stats) {
       if (card.isConnected) card.replaceWith(nuova.firstElementChild);
     }
   });
-  for (const a of document.querySelectorAll('a[data-repo]')) a.href = REPO + (a.dataset.repo || '');
+  // l'indirizzo di posta si compone qui, così i programmi che raccolgono indirizzi non lo trovano nella pagina
+  for (const e of document.querySelectorAll('.email')) { const m = `${e.dataset.u}@${e.dataset.d}`; const a = document.createElement('a'); a.href = `mailto:${m}`; a.textContent = m; e.replaceWith(a); }
 
   intestazione(stats);
   initCv();

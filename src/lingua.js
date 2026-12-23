@@ -1,4 +1,4 @@
-// Lingua di un annuncio e versioni tradotte dello stesso posto (Christian, 22/12, 19:33).
+// Lingua di un annuncio e versioni tradotte dello stesso posto (22/12, 19:33).
 // CNH pubblica ogni posto in 5-6 lingue: 69 schede per una quindicina di posti. Online ne resta una sola: italiano, poi inglese, poi le altre.
 const PAROLE = {
   it: 'il lo la gli le di del della dei delle che per con una sono nel nella alla ai al si come più anche presso o e è offriamo ricerca esperienza lavoro',

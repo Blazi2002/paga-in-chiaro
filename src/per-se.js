@@ -1,4 +1,4 @@
-// Agenzie che assumono per sé (Christian, 23/12, 10:32): "Synergie per sé: sì, fuori dal tetto, solo se il testo dice chiaramente che il
+// Agenzie che assumono per sé (23/12, 10:32): "Synergie per sé: sì, fuori dal tetto, solo se il testo dice chiaramente che il
 // datore è Synergie. Stessa regola per le altre agenzie." In quel caso l'annuncio è dell'agenzia come azienda, non "tramite agenzia".
 const prot = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 // un cliente nominato da qualche parte: nel dubbio resta un annuncio d'agenzia. "Gestione dei clienti" è una mansione, non un datore.

@@ -140,7 +140,7 @@ export function titoloDaSegnaposto(titolo, link) {
   return pezzi.join(' ') || titolo;
 }
 
-// "Lordo" solo se la pagina lo dice (regola di Christian del 21/12): RAL, lordo, gross o equivalente vicino alla
+// "Lordo" solo se la pagina lo dice (regola del 21/12): RAL, lordo, gross o equivalente vicino alla
 // stessa cifra nel testo, oppure un campo che sul sito della fonte è etichettato come lordo. Altrimenti la scheda
 // mostra "lordo o netto non indicato". Campi con l'etichetta "Retribuzione Lorda" sulla pagina (verificato sulle
 // pagine originali del 21/12): Synergie.
@@ -260,7 +260,7 @@ export function normalizza(grezzo) {
     const posti = [...posizioniCifra(tutto, ral), ...(a.cifra && a.cifra.da === ral.da ? [{ start: a.cifra.start, end: a.cifra.end }] : [])];
     if (posti.some((p) => minimoDelContratto(tutto, p.start, p.end))) ral = { ...ral, a: null, minimoCcnl: true };
   }
-  // "lordo o netto non indicato", ma da qualche parte la pagina dice "netto": in Quanto paga non conta (Christian, 23/12)
+  // "lordo o netto non indicato", ma da qualche parte la pagina dice "netto": in Quanto paga non conta (23/12)
   if (ral.tipo === 'non indicato' && DICE_NETTO.test(tutto)) ral = { ...ral, citaNetto: true };
   const posto = scegliLuogo({ luogo: g.luogo, testo, titolo: g.titolo, url: g.url, sede: g.sedeUnica });
   const partTime = typeof g.tempoParziale === 'boolean' && !/\b(?:3[6-9]|40)\s*(?:h\b|ore\b)/i.test(g.titolo) ? g.tempoParziale : tempoParziale(g.titolo, testo, a.orario);
@@ -277,7 +277,7 @@ export function normalizza(grezzo) {
       titolo: g.titolo.trim(),
       azienda: (g.azienda || '').trim() || 'Azienda non indicata',
       // agenzia per il lavoro che pubblica l'annuncio (null = annuncio dell'azienda) e azienda cliente, se dichiarata
-      // l'agenzia che assume per sé è un'azienda come le altre: fuori dal tetto (Christian, 23/12)
+      // l'agenzia che assume per sé è un'azienda come le altre: fuori dal tetto (23/12)
       tramite: perSe ? null : agenziaDi(g),
       ...(perSe ? { internoAgenzia: true } : {}),
       ...(daGuardare ? { daGuardare } : {}),

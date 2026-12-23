@@ -1,4 +1,4 @@
-// Cifre molto lontane dal ruolo (Christian, 23/12, 10:32): Rina "480 €/mese", Camunda 1.000 €, Alfasigma 5 €/ora erano online e trovate per caso.
+// Cifre molto lontane dal ruolo (23/12, 10:32): Rina "480 €/mese", Camunda 1.000 €, Alfasigma 5 €/ora erano online e trovate per caso.
 // Ogni notte ogni cifra si confronta con quelle dello stesso ruolo (o, se sono poche, dello stesso settore). Se è molto lontana l'annuncio
 // resta sospeso finché qualcuno non apre la pagina e lo segna in data/cifre-controllate.json.
 import { MESTIERI, diMestiere } from './mestieri.js';

@@ -18,7 +18,7 @@ Uso: python3 scripts/cc-parquet.py [numero_raccolte=4] [minuti=150]
 import gzip, io, json, os, re, sys, time, urllib.request, urllib.parse
 import duckdb
 
-UA = 'PagaInChiaroBot/1.0 (+https://blazi2002.github.io/paga-in-chiaro/; contatto: https://github.com/Blazi2002/paga-in-chiaro/issues)'
+UA = 'PagaInChiaroBot/1.0 (+https://pagainchiaro.it/; contatto: pagainchiaro.contatti@gmail.com)'
 DATI = 'https://data.commoncrawl.org'
 INDICE = 'https://index.commoncrawl.org'
 FRASE_DATI = "welcome to download our data via https"

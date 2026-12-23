@@ -161,7 +161,7 @@ const regioneNorm = (t) => String(t || '').toLowerCase().replace(/[^a-zàèéì�
 const REGIONI = [...new Set(Object.values(PROVINCE).map((p) => p[1]))];
 // Il luogo: il comune scritto nel nome dell'ente (o nel titolo) solo se sta nella regione indicata da inPA; altrimenti solo la regione, se è una.
 // Le sedi di lavoro scritte nel bando: "sede di Vigevano", "sede di lavoro: Sezione di Bari", "per i Comuni di Bientina e Calcinaia",
-// "destinazione funzionale presso la SC Urologia Voghera". Si prendono tutte (Christian, 22/12, 15:28), mai la città dell'ente.
+// "destinazione funzionale presso la SC Urologia Voghera". Si prendono tutte (22/12, 15:28), mai la città dell'ente.
 const FRASE_SEDE = [
   /\bsed[ei]\b(?!\s+(?:di |d['’])?(?:prov[ae]|esam|svolgimento|concors|legal|istituzional|disagiat|competent|colloqui|valutazion|dedicat|d['’ ]esam))/gi,
   /\b(?:presso|per|nei|nel|destin\w*|assegn\w*|assunzion\w*|copertura|posto|posti|territorio|convenzion\w*|ent[ei])\b[^.;|]{0,40}?\bcomun[ei]\s+di\b/gi,
@@ -328,7 +328,7 @@ function cifraNelTesto(t, quota, a) {
   return null;
 }
 
-// Il campo "Corrispettivo" è una paga annua da dipendente, o il compenso di un incarico? (Christian, 22/12, 17:00)
+// Il campo "Corrispettivo" è una paga annua da dipendente, o il compenso di un incarico? (22/12, 17:00)
 // Con la tabella: la cifra sta vicino allo stipendio base di quell'area (nei bandi veri da 0,92, senza tredicesima, a 1,04).
 // Senza tabella: serve un contratto da dipendente scritto nel bando, di almeno un anno (più breve potrebbe essere il totale del periodo).
 const COMPENSO = /\blavoro autonomo\b|\bpartita iva\b|\bco\.?\s?co\.?\s?co\b|\bcollaborazion[ei] (?:coordinat|occasional|autonom|professional)|\blibero[- ]professional|\bprestazion[ei] (?:d['’ ]opera|occasional)|\bcompenso (?:complessiv|total|onnicomprensiv|orari|forfet|massim|lord)|\bonnicomprensiv|(?:€|\beuro)\s*[\d.,]+\s*(?:lordi |lorde |netti )?(?:\/\s*h\b|\/\s*or[ae]\b|(?:per ogni|all['’]|l['’])\s*ora\b|orari\b)|\bcorrispettivo (?:complessiv|total|orari)/i;
@@ -376,7 +376,7 @@ export function annuncioDaBando(b, oggi) {
   if (!daBando && !t) return no(piena && !orario.quota ? 'part-time senza ore' : a && !certo ? 'contratto non certo' : 'senza cifra');
   const ruolo = ruoloDelBando(b.titolo, b.descrizione, a?.area); if (!ruolo) return no('ruolo');
   const l = luogoDelBando(ente, b.titolo, c['Area geografica'], b.descrizione); if (!l) return no('luogo');
-  // si mostra sempre la data scritta, anche lontana (31/12/2040); solo un anno impossibile (2926) diventa "scadenza da bando" (Christian, 22/12, 15:54).
+  // si mostra sempre la data scritta, anche lontana (31/12/2040); solo un anno impossibile (2926) diventa "scadenza da bando" (22/12, 15:54).
   // Nelle graduatorie aperte per anni il numero dei posti è indicativo e non si mostra
   const anni = Number(scade.slice(0, 4)) - Number(oggi.slice(0, 4)); const impossibile = anni > 30;
   return { motivo: null, annuncio: {
