@@ -217,5 +217,18 @@
   "cache_creation_input_tokens": 7741,
   "chiamate": 2,
   "costoDollari": 0.05112
+ },
+ {
+  "il": "2026-12-23T22:29:39.183Z",
+  "modello": "claude-sonnet-5-5",
+  "versione": "tjyrmh",
+  "file": "data/settori-ai.json",
+  "titoli": 36,
+  "input_tokens": 8046,
+  "output_tokens": 1190,
+  "cache_read_input_tokens": 7741,
+  "cache_creation_input_tokens": 7741,
+  "chiamate": 2,
+  "costoDollari": 0.04812
  }
 ]
