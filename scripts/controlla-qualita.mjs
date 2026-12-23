@@ -114,7 +114,7 @@ export function misura(annunci, statoPrima = {}, { impronte = {}, improntePrima 
     }
   }
   const sets = setDiRiferimento();
-  const risultato = {}; const stato = {}; const peggiorati = {};
+  const risultato = {}; const stato = {}; const peggiorati = {}; const primaVolta = {};
   for (const [ind, voci] of Object.entries(sets)) {
     const prima = statoPrima[ind] || {};
     const esiti = {};
@@ -127,12 +127,13 @@ export function misura(annunci, statoPrima = {}, { impronte = {}, improntePrima 
       esiti[v.id] = esito.ok ? { ok: true } : { ok: false, tipo: esito.tipo || null };
       if (!esito.ok) errori++;
       if (a && prima[v.id]?.ok && !esito.ok) (peggiorati[ind] ||= []).push({ id: v.id, titolo: a.titolo, azienda: a.azienda, tipo: esito.tipo || null });
+      if (a && !prima[v.id] && !esito.ok) (primaVolta[ind] ||= []).push({ id: v.id, titolo: a.titolo, azienda: a.azienda, tipo: esito.tipo || null });
     }
     const conEsito = Object.keys(esiti).length;
     risultato[ind] = { annunci: conEsito, misuratiStanotte: misurati, ereditati, errori, tasso: conEsito ? +(errori / conEsito).toFixed(4) : null };
     stato[ind] = esiti;
   }
-  return { risultato, stato, peggiorati, cambiati, nuoviCambiati };
+  return { risultato, stato, peggiorati, primaVolta, cambiati, nuoviCambiati };
 }
 
 // cricchetto: fuori soglia se il tasso supera la soglia; altrimenti la soglia scende al tasso (non sale mai)
@@ -178,7 +179,7 @@ if (process.argv[1]?.endsWith('controlla-qualita.mjs')) {
   const idSet = new Set(Object.values(setDiRiferimento()).flat().map((v) => v.id).filter(Boolean));
   const impronte = {};
   for (const a of jobs.annunci) if (idSet.has(a.id)) impronte[a.id] = impronta(a, descr[a.id]?.d ?? descr[a.id] ?? '');
-  const { risultato, stato, peggiorati, cambiati, nuoviCambiati } = misura(jobs.annunci, prima.esiti || {},
+  const { risultato, stato, peggiorati, primaVolta, cambiati, nuoviCambiati } = misura(jobs.annunci, prima.esiti || {},
     { impronte, improntePrima: prima.impronte || {}, cambiatiPrima: prima.cambiati || {}, oggi: jobs.aggiornato, esclusi });
   const { sopra, attenzione, nuove } = decidi(soglie.soglie, risultato, congelati);
   // soglia sul set di stanotte: uguale a quella salvata, tranne quando dal set sono usciti annunci di fonti spente
@@ -192,10 +193,13 @@ if (process.argv[1]?.endsWith('controlla-qualita.mjs')) {
     righe.push(`${segno} ${NOMI[ind]}: ${r.errori} su ${r.annunci} = ${(r.tasso * 100).toFixed(1)}% (soglia ${s != null ? (s * 100).toFixed(1) + '%' : 'nessuna'}, cioè ${ammessi} errori ammessi; blocca da ${MARGINE} in più; misurati stanotte ${r.misuratiStanotte}, ereditati ${r.ereditati}${f.annunci ? `, fuori dal set ${f.annunci} di fonti spente` : ''})`);
   }
   const dett = Object.entries(peggiorati).flatMap(([ind, xs]) => xs.map((x) => `   - ${NOMI[ind]}: ${x.azienda} | ${x.titolo} (${x.id}) → ${x.tipo || 'sbagliato'}`));
+  // sbagliati e misurati per la prima volta: di solito fonti appena accese o riaperte (Chiesi, 23/12)
+  const dettPrima = Object.entries(primaVolta).flatMap(([ind, xs]) => xs.map((x) => `   - ${NOMI[ind]}: ${x.azienda} | ${x.titolo} (${x.id}) → ${x.tipo || 'sbagliato'}`));
   const camb = nuoviCambiati.map((id) => `   - ${cambiati[id].azienda} | ${cambiati[id].titolo} (${id})`);
   const daRietichettare = Object.keys(cambiati).length;
   const testo = ['### Cancello di qualità (la qualità può solo salire)', ...righe,
     ...(dett.length ? ['Annunci del set di riferimento giusti ieri e sbagliati stanotte:', ...dett] : []),
+    ...(dettPrima.length ? ['Annunci del set misurati stanotte per la prima volta e sbagliati:', ...dettPrima] : []),
     ...(camb.length ? ['Annunci del set cambiati alla fonte stanotte (fuori dalla misura finché non si rietichettano):', ...camb] : []),
     ...(daRietichettare ? [`Annunci del set da rietichettare sulla pagina nuova: ${daRietichettare} (data/qualita/stato.json → cambiati)`] : [])].join('\n');
   console.log(testo);
@@ -206,7 +210,7 @@ if (process.argv[1]?.endsWith('controlla-qualita.mjs')) {
   if (sopra.length) {
     if (!prova) {
       blocchi.push({ data: jobs.aggiornato, indicatori: sopra, risultato: Object.fromEntries(sopra.map((k) => [k, { ...risultato[k], soglia: soglie.soglie[k] }])),
-        colpevoli: Object.fromEntries(sopra.map((k) => [k, peggiorati[k] || []])) });
+        colpevoli: Object.fromEntries(sopra.map((k) => [k, [...(peggiorati[k] || []), ...(primaVolta[k] || []).map((x) => ({ ...x, primaVolta: true }))]])) });
       writeFileSync(FILE_BLOCCHI, JSON.stringify(blocchi, null, 1) + '\n');
     }
     console.error(`\nPUBBLICAZIONE BLOCCATA: peggiorano ${sopra.map((x) => NOMI[x]).join(', ')} di almeno ${MARGINE} annunci. Il sito resta quello di ieri.`);

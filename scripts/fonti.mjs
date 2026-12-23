@@ -433,13 +433,15 @@ export async function personio(az) {
 // --- Breezy HR (JSON pubblico, con campo stipendio testuale)
 export async function breezy(az) {
   const dati = await getJson(`https://${az.slug}.breezy.hr/json`);
+  // l'elenco non ha il testo: per gli annunci con la cifra si legge la pagina, che dice anche contratto e orario (FAAC, Il Gabbiano: 23/12)
+  const testi = new Map(); for (const j of (dati || []).filter((x) => x.salary && x.url).slice(0, 80)) { try { const jp = jobPostingDa(await getTesto(j.url, 12000, 'text/html,application/xhtml+xml,*/*;q=0.8')); if (jp?.description) testi.set(j.id, htmlInTesto(jp.description)); } catch (e) { if (e.bloccata) break; } }
   return (dati || []).map((j) => ({
     fonte: 'breezy',
     idEsterno: j.id,
     titolo: j.name,
     azienda: az.nome || j.company?.name,
     luogo: [j.location?.city, j.location?.state?.name, j.location?.country?.name, j.location?.country?.id].filter(Boolean).join(' | '),
-    testo: j.salary ? `Retribuzione: ${String(j.salary).replace(/\/\s*year/i, 'lordi all’anno').replace(/\/\s*month/i, 'al mese').replace(/\/\s*hour/i, 'all’ora')}` : '',
+    testo: j.salary ? `Retribuzione: ${String(j.salary).replace(/\/\s*year/i, 'lordi all’anno').replace(/\/\s*month/i, 'al mese').replace(/\/\s*hour/i, 'all’ora')}${testi.has(j.id) ? `\n${testi.get(j.id)}` : ''}` : '',
     url: j.url,
     pubblicato: j.published_date,
     remoto: j.location?.is_remote === true,
@@ -484,6 +486,9 @@ export function luogoJsonLd(jp) {
   }).join(' | ');
 }
 // la pagina in cache ha un luogo senza comune ("Puglia, BA, IT"): la rileggiamo una volta con il lettore nuovo
+// pagina in memoria da prima del 22/12, quando si è imparato a leggere il contratto scritto nella testata: si rilegge una volta sola.
+// Senza questo, le fonti riaperte uscivano col contratto "non indicato" (Chiesi, 4 errori: il cancello ha bloccato il giro del 23/12)
+export const contrattoDaRileggere = (c) => Boolean(c?.grezzo && !c.cc && !('contrattoCampo' in c.grezzo));
 export const luogoDaRileggere = (c) => Boolean(c?.grezzo && !c.rl && /^[^,|]+,\s*[A-Z]{2},\s*IT$/.test(String(c.grezzo.luogo || '').trim()) && !comuneEsatto(String(c.grezzo.luogo).split(',')[0]));
 // "Retribuzione Lorda Minimo 9.75 all'ora" (Synergie): nei dati strutturati c'è solo un valore, la pagina dice che è un minimo
 export function estremoDaPagina(html, r) {
@@ -885,7 +890,10 @@ export async function sitemap(az, ctx = {}) {
   const max = Number(process.env.AGENZIE_MAX_NUOVI || az.maxNuovi || 2500);
   // tetto di tempo per agenzia: il resto lo leggiamo la notte dopo
   const fine = Date.now() + Number(process.env.AGENZIE_MINUTI || az.minuti || 40) * 60000;
-  for (const [url, lastmod] of voci) {
+  // Prima gli annunci nuovi o cambiati; poi, col tempo che resta, le pagine da rileggere solo per un campo in più (prima quelle con la cifra)
+  const turno = ([url, lastmod]) => { const c = cache.get(url); return !c || (lastmod && c.lastmod !== lastmod) ? 0 : !contrattoDaRileggere(c) ? 1 : c.grezzo.retribuzione ? 2 : 3; };
+  const inOrdine = [...voci].map((v) => [turno(v), v]).sort((a, b) => a[0] - b[0]).map(([, v]) => v);
+  for (const [url, lastmod] of inOrdine) {
     let c = cache.get(url);
     // le pagine lette dai dati strutturati (hanno 'scade') non cambiano con la versione del lettore di testo
     const superata = c && c.v !== VERSIONE_LETTORE && !(c.grezzo && 'scade' in c.grezzo);
@@ -893,7 +901,8 @@ export async function sitemap(az, ctx = {}) {
     // si rilegge solo questa fonte quando il lettore impara un campo nuovo della sua pagina (Campari e CNH: modalità, 22/12)
     // (az.rileggiEsatte: solo le pagine con una cifra sola; Synergie, 22/12)
     const rileggiCampi = Boolean(c && az.versioneCampi && c.vc !== az.versioneCampi && (!az.rileggiEsatte || (c.grezzo?.retribuzione && c.grezzo.retribuzione.da === c.grezzo.retribuzione.a)));
-    if (!c || superata || rileggiLuogo || rileggiCampi || (lastmod && c.lastmod !== lastmod)) {
+    const rileggiContratto = contrattoDaRileggere(c);
+    if (!c || superata || rileggiLuogo || rileggiCampi || rileggiContratto || (lastmod && c.lastmod !== lastmod)) {
       if (nuovi >= max || Date.now() > fine || erroriDiFila >= 15 || bloccato) {
         if (c?.grezzo) out.push(c.grezzo); // vecchia versione, ancora nel sitemap: la aggiorniamo la notte dopo
         continue;
@@ -918,7 +927,7 @@ export async function sitemap(az, ctx = {}) {
       }
       protezioniDiFila = 0;
       if (html) grezzo = daPaginaAnnuncio(html, url, az);
-      c = { lastmod, grezzo, v: VERSIONE_LETTORE, ...(az.versioneCampi ? { vc: az.versioneCampi } : {}), ...(rileggiLuogo ? { rl: 1 } : {}) };
+      c = { lastmod, grezzo, v: VERSIONE_LETTORE, ...(az.versioneCampi ? { vc: az.versioneCampi } : {}), ...(rileggiLuogo ? { rl: 1 } : {}), ...(rileggiContratto ? { cc: 1 } : {}) };
       cache.set(url, c);
       await pausa(Number(process.env.AGENZIE_PAUSA_MS || 0));
     }
