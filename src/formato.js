@@ -47,7 +47,8 @@ export function decodifica(dati) {
   if (!dati || dati.formato !== 2) return dati; // formato vecchio: già oggetti
   const pos = Object.fromEntries(dati.colonne.map((c, i) => [c, i]));
   const d = (k, r) => (r[pos[k]] >= 0 ? dati.diz[k][r[pos[k]]] : null);
-  const annunci = dati.righe.map((r) => {
+  const gr = new Map(); (dati.gruppi || []).forEach((x, g) => x.annunci.forEach((i) => gr.set(i, [g, x.titolo]))); // annunci uguali in una scheda sola
+  const annunci = dati.righe.map((r, i) => {
     const flag = r[pos.flag] || 0;
     return {
       id: r[pos.id], titolo: r[pos.titolo], azienda: d('azienda', r), citta: d('citta', r), provincia: d('provincia', r), regione: d('regione', r),
@@ -63,6 +64,7 @@ export function decodifica(dati) {
       partTime: Boolean(flag & F.partTime), fasciaLarga: Boolean(flag & F.fasciaLarga), vecchio: Boolean(flag & F.vecchio), stage: Boolean(flag & F.stage), soloFatti: Boolean(flag & F.soloFatti), extra: Boolean(flag & F.extra), protette: Boolean(flag & F.protette),
       ccnl: flag & F.ccnlOk ? { esito: 'ok' } : null,
       ...(dati.sedi?.[r[pos.id]] ? { sedi: dati.sedi[r[pos.id]].map(([comune, sigla, regione, url]) => ({ comune, sigla, regione, url })) } : {}),
+      ...(gr.has(i) ? { g: gr.get(i)[0], gt: gr.get(i)[1] } : {}),
       dettagliDa: pezzoDi(r[pos.id]),
     };
   });

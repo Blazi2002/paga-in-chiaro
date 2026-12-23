@@ -81,14 +81,16 @@ export function entra(a) {
 export const azienda = (a) => String(a.cliente || a.azienda || '').trim().toLowerCase();
 export const centro = (a) => (a.ral.da + a.ral.a) / 2;
 export const diMestiere = (a, x) => x.si.test(a.titolo) && !(x.no && x.no.test(a.titolo));
+// Annunci uguali in più città (una scheda sola): contano una volta, così OVS con 100 negozi non decide da sola lo stipendio (23/12, 12:55).
 // doppioni: stessa azienda, stessa città, stessa cifra nello stesso mestiere (lo stesso posto pubblicato due volte o in più lingue)
-export function senzaDoppioni(l) { const v = new Set(); return l.filter((a) => { const k = `${azienda(a)}|${a.citta || a.regione || ''}|${a.ral.da}|${a.ral.a}`; if (v.has(k)) return false; v.add(k); return true; }); }
+export function senzaDoppioni(l) { const v = new Set(); return l.filter((a) => { const k = a.g != null ? `gruppo ${a.g}` : `${azienda(a)}|${a.citta || a.regione || ''}|${a.ral.da}|${a.ral.a}`; if (v.has(k)) return false; v.add(k); return true; }); }
 // tra quelli senza "lordo" si tolgono gli importi fuori scala: in assoluto, e rispetto alla mediana di chi scrive "lordo" nello stesso ruolo
-export function plausibili(l) {
-  const lordi = l.filter((a) => !senzaLordo(a)); const m = lordi.length >= PLAUSIBILE.servono ? mediana(lordi.map(centro)) : null;
+export function plausibili(l, rispettoA = l) {
+  const lordi = rispettoA.filter((a) => !senzaLordo(a)); const m = lordi.length >= PLAUSIBILE.servono ? mediana(lordi.map(centro)) : null;
   return l.filter((a) => { if (!senzaLordo(a)) return true; const c = centro(a); return c >= PLAUSIBILE.min && c <= PLAUSIBILE.max && (!m || (c >= m * PLAUSIBILE.sotto && c <= m * PLAUSIBILE.sopra)); });
 }
-export const contati = (annunci, x) => plausibili(senzaDoppioni(annunci.filter((a) => entra(a) && diMestiere(a, x))));
+// dove: prima si sceglie il posto e poi si tolgono i doppioni, così un gruppo con un posto a Torino conta anche a Torino
+export function contati(annunci, x, dove = () => true) { const l = annunci.filter((a) => entra(a) && diMestiere(a, x)); return plausibili(senzaDoppioni(l.filter(dove)), senzaDoppioni(l)); }
 
 // --- statistica
 export const MIN_ANNUNCI = 5; export const MIN_AZIENDE = 3;
@@ -104,15 +106,15 @@ export function conto(l) {
 export function statistica(annunci, x, { citta = '', regione = '' } = {}) {
   const tutti = contati(annunci, x); const passi = [];
   const reg = regione || (citta && annunci.find((a) => a.citta === citta && a.regione)?.regione) || '';
-  if (citta) passi.push({ dove: citta, tipo: 'citta', ...conto(tutti.filter((a) => a.citta === citta)) });
-  if (reg) passi.push({ dove: reg, tipo: 'regione', ...conto(tutti.filter((a) => a.regione === reg)) });
+  if (citta) passi.push({ dove: citta, tipo: 'citta', ...conto(contati(annunci, x, (a) => a.citta === citta)) });
+  if (reg) passi.push({ dove: reg, tipo: 'regione', ...conto(contati(annunci, x, (a) => a.regione === reg)) });
   passi.push({ dove: 'Italia', tipo: 'italia', ...conto(tutti) });
   const scelto = passi.find((p) => p.basta) || null;
   return { passi, scelto, scartati: scelto ? passi.slice(0, passi.indexOf(scelto)) : passi, tutti };
 }
 // confronto tra i posti: solo quelli con abbastanza dati (23/12, 07:59). Prima le città, poi le regioni; gli altri non si elencano
 export function traLuoghi(annunci, x, quanti = 6) {
-  const tutti = contati(annunci, x); const gruppi = (k) => { const g = {}; for (const a of tutti) if (a[k]) (g[a[k]] ||= []).push(a); return Object.entries(g).map(([dove, l]) => ({ dove, ...conto(l) })).filter((r) => r.basta).sort((p, q) => q.n - p.n || p.dove.localeCompare(q.dove, 'it')); };
+  const l = annunci.filter((a) => entra(a) && diMestiere(a, x)); const unici = senzaDoppioni(l); const gruppi = (k) => { const g = {}; for (const a of l) if (a[k]) (g[a[k]] ||= []).push(a); return Object.entries(g).map(([dove, v]) => ({ dove, ...conto(plausibili(senzaDoppioni(v), unici)) })).filter((r) => r.basta).sort((p, q) => q.n - p.n || p.dove.localeCompare(q.dove, 'it')); };
   const citta = gruppi('citta'); const regioni = gruppi('regione'); return [...citta, ...regioni.filter((r) => !citta.some((c) => c.dove === r.dove))].slice(0, quanti);
 }
 // se per un ruolo i dati non bastano si propone il più vicino che li ha; dove non ce n'è uno davvero simile, si dice
