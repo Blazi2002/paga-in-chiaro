@@ -1006,7 +1006,8 @@ export async function sitemap(az, ctx = {}) {
     if (!c || superata || rileggiLuogo || rileggiCampi || rileggiContratto || (lastmod && c.lastmod !== lastmod)) {
       if (nuovi >= max || Date.now() > fine || erroriDiFila >= 15 || bloccato) {
         if (!c) nonLetti++;
-        if (c?.grezzo) out.push(c.grezzo); // vecchia versione, ancora nel sitemap: la aggiorniamo la notte dopo
+        // una cifra letta col lettore vecchio può mostrare come esatto un "Minimo 28.000" (Synergie, 2 su 133 il 23/12): finché non si rilegge resta fuori
+        if (c?.grezzo && !rileggiCampi) out.push(c.grezzo); // vecchia versione, ancora nel sitemap: la aggiorniamo la notte dopo
         continue;
       }
       nuovi++;

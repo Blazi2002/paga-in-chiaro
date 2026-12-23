@@ -39,3 +39,11 @@ test('Barchetti e Human Company: HR dal titolo; apprendistato come materia e "di
   assert.equal(leggi('Addetto', 'Contratto di apprendistato. RAL 22.000 €').contratto, 'Apprendistato');
   assert.equal(leggi('Responsabile di Sede', 'RAL indicativa di 40.000 €. La posizione è aperta sia a un inserimento come dipendente sia a una collaborazione come Agente Direzionale con Partita IVA.').contratto, null);
 });
+
+test('controllo alla cieca del 23/12 (30 HR, 20 Legal): qualità non è Legale, dipendente o Partita IVA non si sceglie, il permanent dell’agenzia non è il contratto', () => {
+  assert.notEqual(leggi('Head of Global Operational Compliance', 'Life Cycle Quality Head for our manufacturing facilities. Salary range between € 73.000 and € 100.000 gross per year').area, 'Legale e compliance');
+  assert.equal(leggi('Compliance Specialist', 'RAL 30.000 €').area, 'Legale e compliance');
+  assert.equal(leggi('Legal Specialist', 'Possibilità di inserimento come dipendente o in libera professione con Partita IVA , in funzione del profilo.\n- Per inserimento come dipendente : RAL indicativa 30.000–40.000 €, commisurata all’esperienza.\n- Per collaborazione in Partita IVA : compenso indicativo 35.000–50.000 €').contratto, null);
+  assert.equal(leggi('HR Recruiter', 'Gestione del processo di ricerca e selezione di personale sia per la somministrazione che per il permanent. RAL 28.000 €').contratto, null);
+  assert.equal(leggi('Magazziniere', 'Contratto in somministrazione. RAL 22.000 €').contratto, 'Determinato');
+});

@@ -168,6 +168,10 @@ export function trovaContratto(testo, { stage, campo } = {}) {
     // "normativa sui contratti di lavoro (incluso l'apprendistato)" è materia del lavoro di chi sta in HR; "aperta sia a un inserimento come
     // dipendente sia a una collaborazione con Partita IVA": tutti e due, quindi non se ne sceglie uno (Gruppo Barchetti, 23/12)
     .replace(/(?:inclus[oaie]|compres[oaie]|tra cui|gestione (?:del|dell['’]))\s*(?:l['’])?\s*apprendistato/g, ' ')
+    // "per inserimento come dipendente: RAL 30.000–40.000 €. Per collaborazione in Partita IVA: …" (Club del Sole): idem
+    .replace(/\bper (?:l['’])?inserimento come dipendente\b[\s\S]{0,160}?\bpartita iva\b/g, ' ').replace(/\bcome dipendente\b[^.;\n]{0,60}\b(?:o|oppure|sia)\b[^.;\n]{0,60}\bpartita iva\b/g, ' ')
+    // "selezione di personale sia per la somministrazione che per il permanent": è il mestiere di chi lavora in agenzia (Synergie)
+    .replace(/\b(?:selezione|ricerca|recruiting|personale)\b[^.;\n]{0,60}\bsomministrazione (?:che|e|o) (?:per )?(?:il |in )?permanent\w*/g, ' ')
     .replace(/\bsia [^.;\n]{0,40}\bdipendente\b[^.;\n]{0,80}\bpartita iva\b/g, ' ')
     // "assicurazione sanitaria, una volta ottenuto un contratto a tempo indeterminato": è un benefit futuro (OVS, sede: 22/12)
     .replace(/una volta (?:ottenut|raggiunt|firmat|conferm)[^.;\n]{0,50}\bindeterminato/g, ' ')
