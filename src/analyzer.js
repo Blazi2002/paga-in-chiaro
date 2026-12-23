@@ -163,11 +163,11 @@ function descriviGruppo(g, testo) {
   const dopo = testo.slice(g.end, g.end + 40).toLowerCase();
   const finestra = vicinoPrima + ' ' + dopo.slice(0, 30);
 
-  let periodo = null;
+  let periodo = null; let scrittoAnno = false;
   if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/|al|a|x|per)?\s*(?:mese|mensil|mensilmente|month|monthly)/.test(dopo)) periodo = 'mese';
   else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*h\b|\/\s*ora|l'ora|all'ora|per ora|orari[ae]?\b|ora\b|per hour|an hour|hourly)/.test(dopo)) periodo = 'ora';
   else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:al giorno|a giornata|giornalier|\/\s*giorno|per giorno|per day|a day|daily)/.test(dopo)) periodo = 'giorno';
-  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*anno|all'anno|annu|l'anno|per anno|per annum|per year|a year|\/\s*year|yearly)/.test(dopo)) periodo = 'anno';
+  else if (/^\s*(?:€|euro|eur)?\s*(?:lord\w*|nett\w*|gross|net)?\s*(?:\/\s*ann[ou]|all'anno|annu|l'anno|per anno|per annum|per year|a year|\/\s*year|yearly)/.test(dopo)) { periodo = 'anno'; scrittoAnno = true; }
   else if (/mensil|al mese/.test(vicinoPrima)) periodo = 'mese';
   // "paga oraria", "lordi orari", ma non "Orario di lavoro" (Randstad, controllo del 21/12)
   else if (/\borari[ae]?\b|all'ora/.test(vicinoPrima)) periodo = 'ora';
@@ -176,7 +176,8 @@ function descriviGruppo(g, testo) {
   const max = Math.max(...g.valori);
   const min = Math.min(...g.valori);
   if (!periodo) periodo = max >= 10000 ? 'anno' : max >= 250 ? 'mese' : 'ora';
-  if (periodo === 'anno' && max < 5000) periodo = max < 100 ? 'ora' : 'mese';
+  // "€25 – €30 / Annuale" (Aspria, 23/12): la pagina dice all’anno e il numero no. Non si indovina ora o mese: resta annua, e se non c’è un’altra cifra l’annuncio si scarta
+  if (periodo === 'anno' && max < 5000 && !scrittoAnno) periodo = max < 100 ? 'ora' : 'mese';
   // nessuna paga oraria arriva a 200 €: "RAL 21K - 23K" letta come oraria è annua (o mensile)
   if (periodo === 'ora' && max >= 200) periodo = max >= 10000 ? 'anno' : 'mese';
   if (periodo === 'mese' && min >= 10000) periodo = 'anno';
