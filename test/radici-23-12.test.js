@@ -72,5 +72,12 @@ test('sedi: "in una delle seguenti sedi", "Workplace: Bologna, or Milan office",
   for (const [t, s] of [['Truck After Sales Specialist', 'Assistenza clienti'], ['HR Employer Branding', 'HR e paghe'], ['ERM Advisor Senior', 'Finanza e amministrazione']]) assert.equal(settoreForzato(t), s); assert.equal(settoreForzato('After Sales Service Engineer'), null);
 });
 test('settori: revisione dei sistemi, applicativi EPM', () => {
-  for (const [t, x] of [['Manager - IS Audit', 'Finanza e amministrazione'], ['Senior Consultant EPM | OneStream', 'Tech e IT'], ['Tecnico armamento ferroviario', 'Tecnici ed edilizia']]) assert.equal(settoreForzato(t), x, t);
+  for (const [t, x] of [['Manager - IS Audit', 'Finanza e amministrazione'], ['Senior Consultant EPM | OneStream', 'Tech e IT'], ['Tecnico armamento ferroviario', 'Tecnici ed edilizia'], ['Risk & Compliance Consultant', 'Legale e compliance'], ['Information Security Governance Internship', 'Tech e IT'], ['Sales Operations Specialist - TEMPO DETERMINATO', 'Vendite e business']]) assert.equal(settoreForzato(t), x, t);
+});
+test('"Agile or hybrid delivery models" parla del metodo, non di dove si lavora (CRIF)', () => {
+  const m = (testo) => normalizza({ fonte: 'diretto', idEsterno: '1', titolo: 'Project Manager Senior', azienda: 'X', luogo: 'Bologna, Italia', url: 'https://x.it/9', testo: `${testo} RAL 55.000 euro` }).annuncio.modalita;
+  assert.equal(m('Knowledge of PMI/PMBOK, PRINCE2, Agile or hybrid delivery models is valuable.'), 'In sede');
+  assert.equal(m('Experience with Waterfall, Agile and Hybrid methodologies.'), 'In sede');
+  assert.equal(m('We offer agile or hybrid working.'), 'Ibrido');
+  assert.equal(m('Agile team, hybrid work model, two days in the office.'), 'Ibrido');
 });
