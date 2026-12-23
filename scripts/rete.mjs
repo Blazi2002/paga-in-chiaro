@@ -9,7 +9,7 @@
 // - errori di rete o 5xx: riproviamo con attese crescenti (backoff), al massimo 2 volte.
 
 import { AsyncLocalStorage } from 'node:async_hooks';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 // Quale fonte sta leggendo: serve a sapere chi è stato bloccato o fermato da robots.txt
@@ -35,6 +35,8 @@ export class VietataRobots extends Error {
 }
 
 export const BLOCCHI = new Map(); // host -> motivo
+// piattaforme spente per intero (sources/regole.json): bloccate da subito, prima di qualsiasi richiesta
+for (const [h, m] of Object.entries(JSON.parse(readFileSync(new URL('../sources/regole.json', import.meta.url), 'utf8')).piattaformeSpente?.host || {})) BLOCCHI.set(h, m);
 export const RINVII_VIETATI = new Map(); // indirizzo chiesto -> arrivo vietato da robots.txt
 export const ROBOTS = new Map(); // host -> { testo, regole }
 const code = new Map(); // host -> promessa dell'ultima richiesta
@@ -210,6 +212,13 @@ export async function richiesta(url, opzioni = {}) {
       BLOCCHI.set(host, `HTTP ${res.status}`);
       segna('bloccata', `${host}: HTTP ${res.status}`);
       throw new Bloccata(host, `HTTP ${res.status}`);
+    }
+    // Verifica anti-bot senza 403: intestazione x-amzn-waf-action, oppure una pagina vuota con codice 202 (nCore, 23/12: dalla settima pagina;
+    // non lo riconoscevamo e abbiamo continuato a chiedere). Vale come un blocco: ci si ferma.
+    const waf = res.headers?.get?.('x-amzn-waf-action');
+    if (waf || (res.status === 202 && aMano && !(await res.clone().text()).trim())) {
+      BLOCCHI.set(host, 'verifica anti-bot'); segna('bloccata', `${host}: verifica anti-bot${waf ? ` (${waf})` : ' (HTTP 202 vuoto)'}`);
+      await res.body?.cancel().catch(() => {}); throw new Bloccata(host, 'verifica anti-bot');
     }
     if (res.status >= 500 && t < tentativi) { await pausa(2000 * 2 ** t); continue; }
     // Rinvio (21/12): la pagina d'arrivo passa dagli stessi controlli della prima (robots.txt, blocchi, ritmo).

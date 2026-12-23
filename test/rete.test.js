@@ -110,3 +110,23 @@ test('robots.txt che risponde 429: per questo giro non si legge niente da quel s
   await new Promise((ok) => srv.once('listening', ok));
   try { assert.equal(await robotsConsente(`http://127.0.0.1:${srv.address().port}/lavoro/1`), false); } finally { srv.close(); }
 });
+
+test('pagina vuota con codice 202 o verifica AWS: blocco subito, nessuna altra richiesta (nCore, 23/12)', async () => {
+  process.env.RETE_INTERVALLO_MS = '0'; const vecchio = globalThis.fetch; let n = 0;
+  globalThis.fetch = async (u) => {
+    if (String(u).endsWith('robots.txt')) return new Response('', { status: 404 });
+    n++; if (String(u).includes('waf')) return new Response('verifica', { status: 405, headers: { 'x-amzn-waf-action': 'captcha' } });
+    return new Response(String(u).includes('piena') ? '{"ok":1}' : '', { status: 202 });
+  };
+  try {
+    assert.equal((await richiesta('https://piena.example/piena')).status, 202);
+    await assert.rejects(() => richiesta('https://vuota.example/1'), /anti-bot/); await assert.rejects(() => richiesta('https://vuota.example/2'), /anti-bot/);
+    await assert.rejects(() => richiesta('https://waf.example/waf'), /anti-bot/); assert.equal(n, 3);
+    assert.ok(BLOCCHI.has('vuota.example'));
+  } finally { globalThis.fetch = vecchio; for (const h of ['vuota.example', 'waf.example']) BLOCCHI.delete(h); }
+});
+
+test('una piattaforma spenta in sources/regole.json non si apre mai', async () => {
+  const vecchio = globalThis.fetch; let n = 0; globalThis.fetch = async () => { n++; return new Response('ok'); };
+  try { await assert.rejects(() => richiesta('https://app.ncoreplat.com/sitemap.xml'), /nCore/); assert.equal(n, 0); } finally { globalThis.fetch = vecchio; }
+});

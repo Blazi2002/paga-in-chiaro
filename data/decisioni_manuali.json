@@ -1624,6 +1624,13 @@
    "azione": "accesa",
    "stato": "collegata",
    "motivo": "regola di Christian del 22/12 (19:33) per i settori qualificati: sito aziendale che ci blocca, ma piattaforma ufficiale degli annunci pubblica e permessa da robots.txt"
+  },
+  {
+   "azienda": "nCore (piattaforma)",
+   "data": "2026-12-23",
+   "azione": "spenta",
+   "stato": "bloccata",
+   "motivo": "verifica anti-bot (HTTP 202 vuoto) dalla settima pagina su 100: ci si ferma, come deciso da Christian il 23/12 alle 19:21"
   }
  ]
 }

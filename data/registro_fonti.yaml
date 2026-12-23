@@ -44535,3 +44535,13 @@
   note: "Accesa il 2026-12-23 (Common Crawl, condizioni d'uso lette a mano dai file di scarica-tos). Identità: ISS International S.p.A., bacheca ufficiale"
   tipo_fonte: "azienda"
   categoria: "Grandi aziende (richiesta del 21/12)"
+- azienda: "nCore (piattaforma)"
+  settore: "Piattaforma di selezione"
+  sito_carriere: "https://app.ncoreplat.com/"
+  robots_ok: true
+  robots_controllato_il: "2026-12-23"
+  tos_url: "https://app.ncoreplat.com/ (riquadro Termini e condizioni nella pagina di ogni annuncio)"
+  tos_esito: "consentito_solo_fatti"
+  tos_estratto: "Le condizioni valgono per chi si candida: 'Utilizzando nCore HR per proporre la propria candidatura l'utente accetta'. Non parlano di chi guarda soltanto gli annunci e non sono quelle delle aziende clienti. Dentro, una clausola generica vieta di usare i contenuti senza autorizzazione e di accedere con un metodo diverso dall'interfaccia. Nessun cenno a bot, estrazione, banche dati o link."
+  stato: "bloccata"
+  decisione_manuale: "2026-12-23 | spenta | verifica anti-bot (HTTP 202 vuoto) dalla settima pagina su 100: ci si ferma, come deciso da Christian il 23/12 alle 19:21"

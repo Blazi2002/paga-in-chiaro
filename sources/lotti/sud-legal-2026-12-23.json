@@ -983,7 +983,7 @@
    "codiceHtml": "class=\"field-entry Codice[\\s\\S]{0,120}?class=\"field-value \">([^<]*)<"
   }
  ],
- "nota_fuori": "Sirti e Whitelab: cifre tutte giuste, ma 2 errori ciascuna nel controllo (contratto e luogo; due luoghi): ferme, regole corrette. Orion: due luoghi sbagliati, corretti, ferma. Sida Group e SalesValley: selezione per conto di clienti. Agenzia del Demanio: RAL sempre scritta ma i 4 avvisi sono scaduti, da riguardare a gennaio. Max Streicher: 1 cifra su 15, quasi tutto estero. Consorzio Blu: assistenza, non è la priorità. SACE e Invitalia: la pagina delle offerte chiede l'accesso o il sito ci blocca. nCore: in attesa della risposta di Christian sulle condizioni.",
+ "nota_fuori": "Sirti e Whitelab: cifre tutte giuste, ma 2 errori ciascuna nel controllo (contratto e luogo; due luoghi): ferme, regole corrette. Orion: due luoghi sbagliati, corretti, ferma. Sida Group e SalesValley: selezione per conto di clienti. Agenzia del Demanio: RAL sempre scritta ma i 4 avvisi sono scaduti, da riguardare a gennaio. Max Streicher: 1 cifra su 15, quasi tutto estero. Consorzio Blu: assistenza, non è la priorità. SACE e Invitalia: la pagina delle offerte chiede l'accesso o il sito ci blocca. nCore: chiusa il 23/12 sera, verifica anti-bot dalla settima pagina.",
  "letture6": [
   {
    "lettore": "sitemap",
@@ -1025,6 +1025,31 @@
    "lettore": "inrecruiting",
    "nome": "Max Streicher",
    "elenco": "https://streicher.intervieweb.it/it/career"
+  }
+ ],
+ "letture7": [
+  {
+   "lettore": "sitemap",
+   "nome": "Whitelab",
+   "fonte": "diretto",
+   "sitemaps": [],
+   "elenchi": [
+    "https://careers.whitelab.it/"
+   ],
+   "filtro": "careers\\.whitelab\\.it/jobs/[^/]+\\.htm"
+  },
+  {
+   "lettore": "allibo",
+   "nome": "Sirti",
+   "connettori": [
+    "https://joblink.allibo.com/ats2/Widget/connector.aspx?DM=WYedtQ4M1k65WSpe1rbDhfQ3XlG%2FymGtuFr8GRKoTaE%3D&SG=2&FT=452&LN=IT",
+    "https://joblink.allibo.com/ats2/Widget/connector.aspx?DM=WYedtQ4M1k65WSpe1rbDhfQ3XlG%2FymGtuFr8GRKoTaE%3D&SG=2&FT=453&LN=IT"
+   ]
+  },
+  {
+   "lettore": "inrecruiting",
+   "nome": "Orion",
+   "slug": "orion"
   }
  ]
 }
