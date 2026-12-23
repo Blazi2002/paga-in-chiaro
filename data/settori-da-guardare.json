@@ -3,38 +3,14 @@
  "metodo": "misto",
  "annunci": [
   {
-   "id": "vdv6d8",
-   "titolo": "Officer Prevenzione e Promozione Salute",
-   "azienda": "Croce Rossa Italiana",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "raleh8",
-   "titolo": "Founder's Associate Intern (Strategic Operations)",
-   "azienda": "S2E",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "v49kz2",
-   "titolo": "Partner Operations Intern",
-   "azienda": "S2E",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "4egl4o",
-   "titolo": "Internship in Acea",
-   "azienda": "Acea",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "1dl9lw9",
    "titolo": "Junior – Real Estate Specialist",
    "azienda": "Deloitte",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "z9ymuf",
-   "titolo": "Categorie Protette - Junior STEM - Nexthub Bari",
+   "id": "gbkvu5",
+   "titolo": "Experienced - Functional Digital Transformation",
    "azienda": "Deloitte",
    "motivo": "confidenza bassa"
   },
@@ -57,24 +33,6 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "jf4hu7",
-   "titolo": "Experienced - Corporate Governance",
-   "azienda": "Deloitte",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "gbkvu5",
-   "titolo": "Experienced - Functional Digital Transformation",
-   "azienda": "Deloitte",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "g9520p",
-   "titolo": "Categorie Protette Art.1/18 - Junior STEM",
-   "azienda": "Deloitte",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "17ilhhv",
    "titolo": "DCS Categorie protette - Junior Sustainability Analyst",
    "azienda": "Deloitte",
@@ -84,6 +42,24 @@
    "id": "grhkv",
    "titolo": "Experienced - Supply Chain & Network Operation - Manufacturing",
    "azienda": "Deloitte",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "vdv6d8",
+   "titolo": "Officer Prevenzione e Promozione Salute",
+   "azienda": "Croce Rossa Italiana",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "raleh8",
+   "titolo": "Founder's Associate Intern (Strategic Operations)",
+   "azienda": "S2E",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "4egl4o",
+   "titolo": "Internship in Acea",
+   "azienda": "Acea",
    "motivo": "confidenza bassa"
   },
   {
@@ -111,9 +87,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1m33ld0",
-   "titolo": "Junior Retail Operations Specialist",
-   "azienda": "OVS",
+   "id": "1kd0m8q",
+   "titolo": "WORK ANALYSIS SPECIALIST",
+   "azienda": "Pirelli",
    "motivo": "confidenza bassa"
   },
   {
@@ -123,8 +99,8 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1j6akse",
-   "titolo": "Showroom Assistant (Stage curriculare)",
+   "id": "1m33ld0",
+   "titolo": "Junior Retail Operations Specialist",
    "azienda": "OVS",
    "motivo": "confidenza bassa"
   },
@@ -141,12 +117,6 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1kd0m8q",
-   "titolo": "WORK ANALYSIS SPECIALIST",
-   "azienda": "Pirelli",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "1iyr8bq",
    "titolo": "Expansion Job Template",
    "azienda": "Enpal",
@@ -159,9 +129,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "oummoj",
-   "titolo": "Driving Range Attendant",
-   "azienda": "Rocco Forte Hotels",
+   "id": "1xlf7lc",
+   "titolo": "R&D Developer - presso ENGINIA SRL Trezzo sull'Adda",
+   "azienda": "Carel",
    "motivo": "confidenza bassa"
   },
   {
@@ -177,12 +147,6 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1kcnut8",
-   "titolo": "Junior Pianificazione e Coordinamento - IT e Security",
-   "azienda": "Cassa Centrale Banca",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "11t9q02",
    "titolo": "Contract Administrator",
    "azienda": "Webuild",
@@ -192,6 +156,18 @@
    "id": "anfxlc",
    "titolo": "Junior Proposal Specialist - Deal Activation Area",
    "azienda": "EY",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1kcnut8",
+   "titolo": "Junior Pianificazione e Coordinamento - IT e Security",
+   "azienda": "Cassa Centrale Banca",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "pl9dz8",
+   "titolo": "Senior Expert Tech Compliance",
+   "azienda": "Maggioli",
    "motivo": "confidenza bassa"
   },
   {
@@ -213,6 +189,12 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "nporuu",
+   "titolo": "R&D Process Excellence & Digital Solutions Senior Manager",
+   "azienda": "Chiesi",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "frki66",
    "titolo": "Addetto/a Documentazione e Manualistica",
    "azienda": "IMA",
@@ -222,12 +204,6 @@
    "id": "alfdj4",
    "titolo": "Documentation and Manuals Specialist",
    "azienda": "IMA",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "nporuu",
-   "titolo": "R&D Process Excellence & Digital Solutions Senior Manager",
-   "azienda": "Chiesi",
    "motivo": "confidenza bassa"
   },
   {
@@ -255,9 +231,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1fa08c6",
-   "titolo": "Tax & Law - Candidatura Spontanea Stage & Entry Level 1",
-   "azienda": "EY",
+   "id": "1skdpug",
+   "titolo": "International Prequalification Manager.",
+   "azienda": "Webuild",
    "motivo": "confidenza bassa"
   },
   {
@@ -273,21 +249,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1skdpug",
-   "titolo": "International Prequalification Manager.",
-   "azienda": "Webuild",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "cvcz88",
    "titolo": "AI Transformation Manager",
    "azienda": "Satispay",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "19kw33w",
-   "titolo": "INSERIMENTO CATEGORIE PROTETTE (L.68/99)_MILANO",
-   "azienda": "Alpitour",
+   "id": "suxlfc",
+   "titolo": "Proposal Manager",
+   "azienda": "Webuild",
    "motivo": "confidenza bassa"
   },
   {
@@ -303,27 +273,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "suxlfc",
-   "titolo": "Proposal Manager",
-   "azienda": "Webuild",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "196uimp",
    "titolo": "Digital Energy Specialist",
    "azienda": "Octopus Energy Italia",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "l52ea0",
-   "titolo": "Projects Development Manager",
-   "azienda": "Humanitas",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "7y66s8",
-   "titolo": "Stage, Product Steward",
-   "azienda": "Alfasigma",
+   "id": "1s07qde",
+   "titolo": "Stage Planning & Operations Specialties Product",
+   "azienda": "Alpitour",
    "motivo": "confidenza bassa"
   },
   {
@@ -348,6 +306,12 @@
    "id": "1uhz9mm",
    "titolo": "ICT Risk & Governance Senior Manager - Digital Risk",
    "azienda": "EY",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "7y66s8",
+   "titolo": "Stage, Product Steward",
+   "azienda": "Alfasigma",
    "motivo": "confidenza bassa"
   },
   {
@@ -417,6 +381,12 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "5k56a0",
+   "titolo": "Risk Analytics & Data Science Senior Consultant - Risk Consulting",
+   "azienda": "EY",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "1st3q04",
    "titolo": "Profili di Supporto Tecnico - Categorie Protette",
    "azienda": "Anas",
@@ -426,18 +396,6 @@
    "id": "318dw8",
    "titolo": "Operations sustainability Internship",
    "azienda": "EssilorLuxottica",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "5k56a0",
-   "titolo": "Risk Analytics & Data Science Senior Consultant - Risk Consulting",
-   "azienda": "EY",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "zlwhvq",
-   "titolo": "Affissatore/trice Valle d'Aosta e Piemonte (Canavese e Biella)",
-   "azienda": "Maggioli",
    "motivo": "confidenza bassa"
   },
   {
@@ -456,12 +414,6 @@
    "id": "1i3lf20",
    "titolo": "RSM Space Allocation Specialist",
    "azienda": "EssilorLuxottica",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1qb1jro",
-   "titolo": "Financial Services - Candidatura Spontanea Stage & Entry Level",
-   "azienda": "EY",
    "motivo": "confidenza bassa"
   },
   {
@@ -519,6 +471,12 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "1cm4sri",
+   "titolo": "Stage | Delivery Operations Specialist",
+   "azienda": "Lutech",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "1n16cpi",
    "titolo": "Fleet Allocation & BI Specialist",
    "azienda": "Unipol",
@@ -549,6 +507,12 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "1rh4uf8",
+   "titolo": "Technical Project Specialist",
+   "azienda": "Würth Italia",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "1mfld0m",
    "titolo": "OPERATIONS & BUSINESS PROCESS MANAGER",
    "azienda": "Studio Santagostino",
@@ -558,12 +522,6 @@
    "id": "oa9g5h",
    "titolo": "IT Senior Real Estate Transactions Manager, EU Real Estate",
    "azienda": "Amazon",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "16gdoys",
-   "titolo": "Inserimento Profili L. 68/99_PESARO",
-   "azienda": "Alpitour",
    "motivo": "confidenza bassa"
   },
   {
@@ -603,15 +561,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "olwyjm",
-   "titolo": "Sr. Analyst , Global Operational Excellence",
-   "azienda": "Amazon",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "h0i9ds",
-   "titolo": "Affissatore/trice comuni di Borgosesia e Orta San Giulio",
-   "azienda": "Maggioli",
+   "id": "ur02pz",
+   "titolo": "COLLABORATORE INVESTIGATIVO - TUTELA AZIENDALE",
+   "azienda": "Tailor&Fox",
    "motivo": "confidenza bassa"
   },
   {
@@ -624,18 +576,6 @@
    "id": "1u3posw",
    "titolo": "ICT Compliance Specialist",
    "azienda": "Unipol",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "9post0",
-   "titolo": "Inserimento Profili L. 68/99",
-   "azienda": "Alpitour",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "15s2mjm",
-   "titolo": "ADDETTO/A APPARTENENTE ALLE CATEGORIE PROTETTE (ART. 1 L. 68/99)",
-   "azienda": "Frigel",
    "motivo": "confidenza bassa"
   },
   {
@@ -660,12 +600,6 @@
    "id": "1sw6gg5",
    "titolo": "Energy Specialist",
    "azienda": "Octopus Energy Italia",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "kgypxy",
-   "titolo": "Employee Sales Planning - Ufficio Anagrafica L.68/99",
-   "azienda": "Alpitour",
    "motivo": "confidenza bassa"
   },
   {

@@ -57,9 +57,11 @@
   annunci_italia: 701
   tasso_ral: ""
   verifica_manuale: ""
-  note: "Ali Professional è un brand di Ali Lavoro (ALI - Agenzia per il lavoro S.p.A., P.IVA 04216420986), ricerca e selezione \"per azienda cliente\": agenzia (tipo_fonte agenzia, agenzia:true in sources/aziende.json, nel tetto del 25% per settore). Decisione di Christian del 2026-12-17."
+  note: "2026-12-23: HTTP 429 (notte 1 di 3): saltata stanotte, la prossima a ritmo dimezzato. Ali Professional è un brand di Ali Lavoro (ALI - Agenzia per il lavoro S.p.A., P.IVA 04216420986), ricerca e selezione \"per azienda cliente\": agenzia (tipo_fonte agenzia, agenzia:true in sources/aziende.json, nel tetto del 25% per settore). Decisione di Christian del 2026-12-17."
   tipo_fonte: "agenzia"
   categoria: "Già collegate"
+  notti_429: 1
+  ultimo_429: "2026-12-23"
 - azienda: "ESW"
   gruppo: ""
   settore: ""
@@ -43927,9 +43929,11 @@
   annunci_italia: 1
   tasso_ral: ""
   verifica_manuale: "2026-12-21, 1 annuncio italiano su 1 controllato a mano: 0 errori"
-  note: "Collegata il 2026-12-21 (richiesta di Christian sulle grandi aziende). robots.txt e condizioni salvati nel repository privato (aziende/ e prove/). Identità: conto Workable base-com, testi e marchio Base.com"
+  note: "2026-12-23: HTTP 429 (notte 1 di 3): saltata stanotte, la prossima a ritmo dimezzato. Collegata il 2026-12-21 (richiesta di Christian sulle grandi aziende). robots.txt e condizioni salvati nel repository privato (aziende/ e prove/). Identità: conto Workable base-com, testi e marchio Base.com"
   tipo_fonte: "azienda"
   categoria: "Grandi aziende (richiesta del 21/12)"
+  notti_429: 1
+  ultimo_429: "2026-12-23"
 - azienda: "JYSK"
   settore: "Arredamento e retail"
   sito_carriere: "https://lavoro.jysk.it"
