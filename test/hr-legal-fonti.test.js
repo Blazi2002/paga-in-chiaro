@@ -29,3 +29,30 @@ test('settori e contratto letti a mano negli hotel Rocco Forte', () => {
   assert.equal(leggi('Personnel Administration Supervisor', 'CCNL Settore Turismo; RAL 30.000 €. Hotel.').annuncio.area, 'HR, legale e uffici');
   assert.equal(leggi('Bagnino con brevetto', t).annuncio.area, 'Ristorazione e turismo');
 });
+
+test('due livelli nello stesso annuncio: la fascia va dal minimo del primo al massimo dell’ultimo (Deloitte)', () => {
+  const f = (t) => { const { ral } = leggi('Experienced - Consultant', t).annuncio; return [ral.da, ral.a, ral.tipo]; };
+  assert.deepEqual(f('La retribuzione prevista per questa posizione è compresa tra EUR 33.000 e EUR 37.500 lordi annui per il grade Consultant, tra EUR 39.000 e EUR 49.000 lordi annui per il grade Senior Consultant. L\'inquadramento verrà definito in fase di selezione.'), [33000, 49000, 'lordo']);
+  assert.deepEqual(f('La retribuzione prevista è compresa tra EUR 28.500 ed i 34.000 lordi annui per il grade Consultant e tra EUR 36.000 e 44.000 lordi annui per il grade Senior Consultant, in applicazione del CCNL Terziario.'), [28500, 44000, 'lordo']);
+  assert.deepEqual(f('La retribuzione prevista è indicativamente di 32,000.00 € lordi annui per il grade Consultant, e tra 34,000.00 € e 38,500.00 € lordi annui per il grade Senior Consultant.'), [32000, 38500, 'lordo']);
+  assert.deepEqual(f('The gross annual salary for the Consultant position ranges between EUR 33.000 and EUR 37.500, and for the Senior Consultant position ranges between EUR 39.000 and EUR 49.000. The employment level will be defined.'), [33000, 49000, 'lordo']);
+  // un livello solo: la fascia resta quella scritta, e l'indennità di stage non c'entra
+  assert.deepEqual(f('La retribuzione prevista per la posizione di Analyst è compresa tra EUR 25.000 e EUR 28.000 lordi annui. In caso di stage, è prevista un’indennità di tirocinio.'), [25000, 28000, 'lordo']);
+});
+
+test('la RAL che arriva solo dopo lo stage non è lo stipendio del posto', () => {
+  assert.equal(leggi('Junior - Audit', 'È previsto un inserimento in stage con indennità di tirocinio. In caso di assunzione come Analyst, la retribuzione sarà indicativamente di 27.900 € lordi annui.').scarto, 'senza RAL');
+});
+
+test('un minimo con uno zero di troppo non si indovina; vigilanza bancaria e SAP hanno il settore giusto', () => {
+  assert.equal(leggi('Associate - Valuation', 'La retribuzione prevista è compresa tra EUR 37.0000 e EUR 40.000 lordi annui per il grade di Associate.').scarto, 'cifra non plausibile');
+  const t = 'La retribuzione prevista è compresa tra EUR 29.000 e EUR 35.000 lordi annui.';
+  assert.equal(leggi('Experienced - Segnalazioni di Vigilanza', t).annuncio.area, 'Finanza e amministrazione');
+  assert.equal(leggi('Experienced - SAP Supply Chain Fashion & Retail', t).annuncio.area, 'Tech e IT');
+});
+
+test('Avature: elenco senza sede (Deloitte) e con <article>', async () => {
+  const { vociAvature } = await import('../scripts/fonti.mjs');
+  const h = '<article class="article article--result"><h3><a class="link" href="https://x.avature.net/en_US/careers/JobDetail/Web-App/11550"> Web App </a></h3></article>';
+  assert.deepEqual(vociAvature(h), [{ titolo: 'Web App', url: 'https://x.avature.net/en_US/careers/JobDetail/Web-App/11550', luogo: '' }]);
+});

@@ -90,6 +90,22 @@ export const titoloEstero = (t) => !/\bital(?:y|ia)\b/i.test(String(t || '')) &&
 // acquisti e pianificazione stanno in "Logistica e magazzino" ma sono lavori d'ufficio: lo smart working scritto vale (OTB, 22/12)
 const RUOLO_UFFICIO = /\bpurchas|\bbuyer\b|\bprocurement\b|\bacquist|\bdemand plann|\bsupply plann/i;
 // "Site Manager (Senigallia (AN), AN, IT, 60019)" (Acea, SuccessFactors): la coda con sigla, IT e CAP è l'indirizzo, non il titolo
+const FASCIA_ROTTA = /(?:\btra|\bda|\bfrom|\bbetween)\s*(?:€|euro?)?\s*\d{1,3}[.,](?:\d{1,2}|\d{4,})\s*(?:€|euro?)?\s*(?:e|a|ed|to|and|[-–])\s*(?:€|euro?)?\s*\d{2,3}[.,’' ]\d{3}\b/i;
+// "È previsto un inserimento in stage con indennità. In caso di assunzione come Analyst, la retribuzione sarà di 27.900 €" (Deloitte, 23/12):
+// il posto è uno stage senza cifra, la RAL arriva solo dopo
+export const cifraDopoLoStage = (t) => /inseriment\w+ (?:iniziale )?(?:in|con|tramite) (?:stage|tirocinio)[^€]{0,140}in caso di (?:successiva )?assunzione/i.test(String(t || ''));
+// "tra EUR 33.000 e EUR 37.500 per il grade Consultant, tra EUR 39.000 e EUR 49.000 per il grade Senior Consultant" (Deloitte, 23/12):
+// l'annuncio è per tutti e due i livelli, quindi la fascia va dal minimo del primo al massimo dell'ultimo
+export function fasciaPerGrado(t) {
+  const m = String(t || '').replace(/\s+/g, ' ').match(/(?:la retribuzione|the (?:gross |annual )*(?:salary|compensation|remuneration))\b.{0,600}/i);
+  if (!m) return null;
+  const frase = m[0].split(/L[’'] ?inquadramento|La definizione|The (?:employment level|grade and|definition)|In caso di stage|In the case of/i)[0];
+  const gradi = new Set([...frase.matchAll(/per (?:il|la) (?:grade|posizione|livello)(?: di)? ([A-Z][a-z]+(?: [A-Z][a-z]+)?)|for the ([A-Z][a-z]+(?: [A-Z][a-z]+)?) (?:grade|position)/g)].map((x) => x[1] || x[2]));
+  if (gradi.size < 2) return null;
+  const cifre = [...frase.matchAll(/(?<![\d.,])(\d{2,3})[.,]?(\d{3})(?:[.,]\d{2})?(?![\d])/g)].map((x) => Number(x[1] + x[2])).filter((n) => n >= 15000 && n <= 250000);
+  if (cifre.length < 2) return null;
+  return { da: Math.min(...cifre), a: Math.max(...cifre), lordo: /lord[oi]|gross/i.test(frase) };
+}
 export const senzaCodaIndirizzo = (t) => String(t || '').replace(/\s*\([^()]*(?:\([A-Z]{2}\))?,\s*[A-Z]{2},\s*IT(?:,\s*\d{5})?\)\s*$/, '') || t;
 // "Paralegal - Milano - Pirola Careers" (23/12): il nome del sito carriere in coda non fa parte del titolo
 export const senzaNomeDelSito = (t) => String(t || '').replace(/\s+[-–|]\s+(?:[\wÀ-ÿ&.']+ ){0,3}Careers\s*$/, '') || t;
@@ -182,14 +198,18 @@ export function normalizza(grezzo) {
   }
   // il campo dà una cifra sola, il testo dice che è un minimo ("a partire da 45.000 €"): in scheda "da 45.000 €"
   if (ral && ral.da != null && ral.da === ral.a && a.cifra && a.cifra.a == null && a.cifra.periodo === ral.periodo && Math.abs(a.cifra.da - ral.da) / ral.da <= 0.01) ral.a = null;
+  if (ral && cifraDopoLoStage(testo)) return { scarto: 'senza RAL' };
   if (!ral) return { scarto: a.cifra?.tipo === 'netto' ? 'solo netto' : 'senza RAL' };
   // Agenti a provvigione e partite IVA: la cifra è un guadagno stimato, non uno stipendio (filtro di qualità)
   const autonomo = /(?:p\.?\s?iva\b|partita iva)(?!\s*[.:]?\s*(?:n\.?\s*)?(?:it\s*)?\d)|procacciator|enasarco|agent[ei] di commercio|lavoratore autonomo|solo provvigion|potenziale (?:di )?guadagno|independent contractor/i.test(`${g.titolo}\n${testo.slice(0, 4000)}`);
   if (autonomo && !/\bral\b|retribuzione (?:annua )?lorda|stipendio (?:annuo|mensile) lordo|contratto (?:a tempo|di lavoro dipendente)/i.test(dove || '')) return { scarto: 'provvigioni o partita IVA' };
   ral = periodoPlausibile(ral);
   if (ral.da && ral.a && ral.a / ral.da > 4) return { scarto: 'cifra non plausibile' };
-  // "compresa tra € 23.00 e € 26.000" (Gruppo Pirola, 23/12): il minimo è scritto male. Non si indovina e il massimo da solo sarebbe una cifra esatta falsa
-  if (ral.da === ral.a && ral.da >= 1000 && new RegExp(`(?:\\btra|\\bda|\\bfrom|\\bbetween)\\s*(?:€|euro)?\\s*\\d{1,3}[.,]\\d{1,2}\\s*(?:€|euro)?\\s*(?:e|a|ed|to|and|[-–])\\s*(?:€|euro)?\\s*${String(ral.a).replace(/(\d)(?=(\d{3})+$)/g, '$1[.,’\' ]?')}\\b`, 'i').test(testo)) return { scarto: 'cifra non plausibile' };
+  // "compresa tra € 23.00 e € 26.000" (Gruppo Pirola), "tra EUR 37.0000 e EUR 40.000" (Deloitte, 23/12): il minimo è scritto male.
+  // Non si indovina, e l'altro estremo da solo sarebbe una cifra esatta falsa
+  if (ral.da === ral.a && FASCIA_ROTTA.test(testo)) return { scarto: 'cifra non plausibile' };
+  const gradi = ral.periodo === 'anno' && fasciaPerGrado(testo);
+  if (gradi) ral = { ...ral, da: gradi.da, a: gradi.a, ...(gradi.lordo ? { tipo: 'lordo' } : {}) };
   if (ral.periodo === 'ora' && Math.max(ral.da || 0, ral.a || 0) > 50) return { scarto: 'cifra non plausibile' };
 
   const mens = ral.mensilita || (a.ccnl?.id ? CCNL[a.ccnl.id].mensilita : 13);
