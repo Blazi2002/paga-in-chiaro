@@ -303,7 +303,20 @@ export function luogoDaUrl(url) {
 // il campo luogo della fonte se dà un comune; altrimenti testo, titolo, indirizzo e sede unica dell'azienda,
 // purché il comune trovato stia nella provincia o regione indicata dal campo (se il campo ne indica una).
 export function scegliLuogo({ luogo: campo = '', testo = '', titolo = '', url = '', sede = '', rigido = false } = {}) {
-  const dalCampo = trovaLuogo(campo);
+  let dalCampo = trovaLuogo(campo);
+  // "PROVINCIA DI MONZA E BRIANZA | Via Tommaso Grossi 9, Monza | MONZA": è la provincia del cliente, non il Comune di Monza (Studio Santagostino: 20 annunci, 23/12).
+  // Il comune si dice solo se lo scrivono il titolo o il testo
+  const province = [...String(campo).matchAll(/(?:^|\|)\s*provincia d(?:i|ell['’])\s*([^|]+?)\s*(?=\|)/gi)].map((m) => trovaLuogo(m[1])).filter((l) => l?.sigla);
+  if (province.length && !rigido) {
+    const s = new Set(province.map((l) => l.sigla)); const r = new Set(province.map((l) => l.regione));
+    if (r.size > 1) return luogoDichiarato(testo)?.comune ? scegliLuogo({ testo, titolo, url, sede }) : null;
+    dalCampo = { comune: null, sigla: s.size === 1 ? province[0].sigla : null, provincia: s.size === 1 ? province[0].provincia : null, regione: province[0].regione };
+  }
+  // "Brand Expert - Lombardia", "Sales Area Manager - Lazio" con il capoluogo nel campo (la sede dell'azienda): si gira per la regione (23/12)
+  if (!rigido && dalCampo?.comune && capoluogo(dalCampo) && /\b(?:sales area manager|area sales manager|capo area|brand expert|field (?:promoter|specialist)|agente (?:di commercio|plurimandatari\w+|monomandatari\w+))\b/i.test(titolo)) {
+    const r = String(titolo).split(/\s[-–|]\s|[()|]/).slice(1).map((x) => REGIONI.find((y) => norm(y) === norm(x.replace(/^(?:regione|zona|area)\s+/i, '')))).find(Boolean);
+    if (r && r === dalCampo.regione) return { comune: null, sigla: null, provincia: null, regione: r };
+  }
   // ordine rigido (solo per la misura del 21/12): campo → indirizzo → titolo → testo, senza eccezioni
   if (rigido) return (dalCampo?.comune && dalCampo) || [luogoDaUrl(url), luogoDalTitolo(titolo), luogoDalTesto(testo), sede ? trovaLuogo(sede) : null].find((c) => c?.comune) || dalCampo || null;
   // il posto di lavoro dichiarato nel testo ("Sede di lavoro: Fiumicino Aeroporto", "Work location: Ozzano dell'Emilia (BO)",
@@ -400,7 +413,7 @@ export function luogoDalTitolo(titolo) {
 // "tre mesi di formazione presso la sede di Pastorano (CE)": è dove ci si forma, non dove si lavora (Orion, Messina: 23/12)
 const senzaFormazione = (t) => String(t || '').replace(/\b(?:formazione|affiancamento|training)\b[^.;\n]{0,80}\bpresso la sede di\s+[^\n.;,(]{2,40}(?:\([A-Z]{2}\))?/gi, ' ');
 export function luogoDichiarato(testo) {
-  const m = senzaFormazione(testo).match(/(?:sede di lavoro|luogo di lavoro|work location|località di lavoro|📍\s*sede(?: di lavoro)?|presso la sede di|\bsede\s*:)\s*:?\s*([^\n.;•·]{2,60})/i);
+  const m = senzaFormazione(testo).match(/(?:sede di lavoro|luogo di lavoro|dove lavorerai\s*\?|work location|località di lavoro|📍\s*sede(?: di lavoro)?|presso la sede di|\bsede\s*:)\s*:?\s*([^\n.;•·]{2,60})/i);
   if (!m) return null;
   // "La sede di lavoro è Castel d'Azzano (Verona), ma farai parte di…": si tolgono il verbo e la frase che segue
   const pezzo = m[1].replace(/^(?:è|e'|sarà|si trova)\s+(?:(?:a|ad|in|presso|sita|situata|hq|headquarter)\s+)*/i, '').replace(/\s*,?\s+ma\s.*$/i, '').replace(/’/g, "'").replace(/\s+(?:il presente|l'offerta|la sede non|orario|contratto|tipologia|job summary|candidati|ambito)\b.*$/i, '');

@@ -142,6 +142,19 @@ export function settoreForzato(titolo = '') {
   // report di laboratorio e documentazione, non bilanci (Whitelab, 23/12: "Reporting Specialist" e "Junior Radon Reporting" finivano in Finanza)
   if (/\bradon\b/i.test(t)) return 'Ingegneria e R&D';
   if (/^(?:junior |senior )?reporting specialist$/i.test(t.trim())) return 'Segreteria e uffici';
+  // Cause dei 15 errori del cancello, cercate in tutti i titoli pubblicati (23/12, 21:23)
+  if (/\bdata analyst\b(?! agent)/i.test(t) && !/\bcosts?\b|controllo di gestione|financ/i.test(t)) return 'Tech e IT'; // finivano nel settore di chi li usa: sinistri, turni, acquisti
+  if (/\bproduct owner\b|\bbusiness intelligence\b|\bintelig[eê]ncia de neg[oó]cios?\b/i.test(t)) return 'Tech e IT';
+  if (/\bdigitali[sz]zazione\b|\bdigitali[sz]ation\b/i.test(t) && !/document|archiv|cartell/i.test(t)) return 'Tech e IT';
+  if (/\bretail merchandiser\b/i.test(t)) return 'Marketing e design'; // della sede, che decide l'assortimento; il merchandiser di negozio resta in Negozi
+  if (/^(?!.*\b(?:sales|vendit\w*)\b).*\bcustomer experience (?:manager|specialist|lead(?:er)?|agent|associate|representative|coordinator)\b/i.test(t)) return 'Assistenza clienti';
+  if (/\bprocess improvement\b/i.test(t) && !/logisti|warehouse|supply/i.test(t)) return 'Consulenza e progetti';
+  if (/\bprogrammazione (?:della )?produzione\b/i.test(t)) return 'Logistica e magazzino';
+  if (/\bcondut\S+ (?:di )?(?:impiant|line[ae]\b)/i.test(t)) return 'Produzione e operai';
+  if (/\bhealth\s*(?:&|and)\s*safety\b/i.test(t)) return 'Ingegneria e R&D';
+  if (/\bimpiegat\S* tecnic\S*(?! ?-? ?commercial)/i.test(t) && !/commercial/i.test(t)) return 'Ingegneria e R&D';
+  if (/\bengenheir[oa]\b|\bspecialista impianti (?:meccanic|elettric|tecnologic)/i.test(t)) return 'Ingegneria e R&D';
+  if (/\barmamento\b|\bprofil\w+ di supporto tecnico\b/i.test(t)) return 'Tecnici ed edilizia'; // armamento ferroviario (ATM), squadre su strada (Anas)
   if (/\bscaffold(?:ing|er)\b|\bpontegg(?:i|iator\w*|istica)\b/i.test(t)) return 'Tecnici ed edilizia';
   for (const [nome, re, opz] of REGOLE_FORZATE) {
     if (opz?.soloMisto && tuttoMaiuscolo(t)) continue;

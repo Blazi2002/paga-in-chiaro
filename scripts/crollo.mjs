@@ -16,4 +16,4 @@ export function crollo({ fontiIeri = [], fontiOggi = [], annunciIeri = [], pubbl
 }
 
 // Il sito non ha risposto (connessione non riuscita o interrotta): non è un rifiuto e si può riprovare una volta a fine giro
-export const sitoMuto = (errore) => /CONNECT_TIMEOUT|HEADERS_TIMEOUT|ECONNRESET|ECONNREFUSED|ETIMEDOUT|EAI_AGAIN|ENETUNREACH|UND_ERR_SOCKET|aborted due to timeout/i.test(String(errore || ''));
+export const sitoMuto = (errore) => /CONNECT_TIMEOUT|HEADERS_TIMEOUT|ECONNRESET|ECONNREFUSED|ETIMEDOUT|EAI_AGAIN|ENETUNREACH|UND_ERR_SOCKET|aborted due to timeout|risposte negative di fila/i.test(String(errore || ''));

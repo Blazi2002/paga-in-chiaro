@@ -1,6 +1,6 @@
 import { htmlInTesto } from '../src/extract.js';
-const UA = 'PagaInChiaroBot/0.1 (+https://github.com/Blazi2002/paga-in-chiaro)';
-const get = async (u) => { try { const r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); return [r.status, await r.text()]; } catch (e) { return [0, e.message]; } };
+import { richiesta } from './rete.mjs';
+const get = async (u) => { try { const r = await richiesta(u, { ms: 30000, tentativi: 0 }); return [r.status, await r.text()]; } catch (e) { return [0, e.message]; } };
 const [, e] = await get('https://jobs.enel.com/it_IT/careers');
 const ids = [...e.matchAll(/JobDetail\/(\d+)[^"]*"[\s\S]{0,1500}?article__header__text__title[^>]*>\s*([^<]+)<[\s\S]{0,400}?<\/[a-z]+>\s*([^<]{0,120})/g)].slice(0, 3);
 const ita = [...e.matchAll(/JobDetail\/(\d+)/g)].length;

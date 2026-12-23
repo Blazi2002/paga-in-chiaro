@@ -43,6 +43,8 @@
         "https://careers.ey.com/sitemap.xml"
       ],
       "filtro": "/job/",
+      "luogoRe": "Location:\\s*(.{2,60}?)\\s*Other locations:",
+      "luogoPrima": true,
       "soloItalia": true
     },
     {

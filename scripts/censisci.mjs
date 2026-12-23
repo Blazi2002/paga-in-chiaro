@@ -6,7 +6,7 @@
 // Uso: node scripts/censisci.mjs [nome1,nome2]   (CENSIMENTO_MINUTI, CENSIMENTO_PARALLELI)
 import { delGruppoEscluso } from '../src/gruppo-escluso.js';
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { richiesta, robotsConsente, sembraProtezione, contesto, BLOCCHI, ROBOTS } from './rete.mjs';
+import { richiesta, robotsConsente, sembraProtezione, contesto, BLOCCHI, blocca, ROBOTS } from './rete.mjs';
 import { LETTORI } from './fonti.mjs';
 import { normalizza } from '../src/normalizza.js';
 import { caricaRegistro, salvaRegistro, voceRegistro } from './registro.mjs';
@@ -141,7 +141,7 @@ async function scarica(url, accetta = 'text/html,application/xhtml+xml,*/*;q=0.8
     const r = await richiesta(url, { ms: 15000, accetta, tentativi: 0 });
     const testo = (await r.text()).slice(0, 2_000_000);
     if (r.url && new URL(r.url).host !== new URL(url).host && !(await robotsConsente(r.url).catch(() => true))) return { stato: 'robots', finale: r.url, testo: '' };
-    if (sembraProtezione(testo)) { BLOCCHI.set(new URL(r.url || url).host, 'verifica anti-bot'); return { stato: 'protezione', finale: r.url || url, testo: '' }; }
+    if (sembraProtezione(testo)) { blocca(new URL(r.url || url).host, 'verifica anti-bot'); return { stato: 'protezione', finale: r.url || url, testo: '' }; }
     return { stato: r.status, finale: r.url || url, testo };
   } catch (e) {
     return { stato: e.bloccata || e.rallentata ? 'bloccata' : e.robots ? 'robots' : 'errore', finale: url, testo: '', errore: String(e.message).slice(0, 120) };

@@ -1026,7 +1026,7 @@ export async function sitemap(az, ctx = {}) {
     let c = cache.get(url);
     // le pagine lette dai dati strutturati (hanno 'scade') non cambiano con la versione del lettore di testo
     const superata = c && c.v !== VERSIONE_LETTORE && !(c.grezzo && 'scade' in c.grezzo);
-    const rileggiLuogo = luogoDaRileggere(c);
+    const rileggiLuogo = luogoDaRileggere(c) || Boolean(az.luogoPrima && c?.grezzo && !c.grezzo.luogoLetto && !c.rl);
     // si rilegge solo questa fonte quando il lettore impara un campo nuovo della sua pagina (Campari e CNH: modalità, 22/12)
     // (az.rileggiEsatte: solo le pagine con una cifra sola; Synergie, 22/12)
     const rileggiCampi = Boolean(c && az.versioneCampi && c.vc !== az.versioneCampi && (!az.rileggiEsatte || (c.grezzo?.retribuzione && c.grezzo.retribuzione.da === c.grezzo.retribuzione.a)));
@@ -1045,13 +1045,14 @@ export async function sitemap(az, ctx = {}) {
         html = await getTesto(url, 12000, 'text/html,application/xhtml+xml,*/*;q=0.8');
         erroriDiFila = 0;
       } catch (e) {
-        if (e.bloccata) throw e; // 403, 429 o verifica anti-bot: la fonte si ferma e non insistiamo
+        if (e.bloccata || e.rallentata || e.ferma) throw e; // 403, 429, verifica anti-bot o sito che risponde male di fila: la fonte si ferma e non insistiamo
         if (e.robots) continue; // percorso vietato da robots.txt: non lo leggiamo
         erroriDiFila++; // pagina sparita o lenta: l'annuncio non entra
       }
       if (html && paginaDiProtezione(html)) {
         // il sito ci chiede di fermarci: non insistiamo e non aggiriamo la protezione
-        if (++protezioniDiFila >= 3) bloccato = true;
+        // una pagina di verifica certa ferma subito; una pagina quasi vuota può essere un annuncio sparito: tre di fila (23/12, 21:23)
+        if (++protezioniDiFila >= 3 || verificaCerta(html)) bloccato = true;
         if (c?.grezzo) out.push(c.grezzo);
         await pausa(Number(process.env.AGENZIE_PAUSA_MS || 0));
         continue;
@@ -1126,6 +1127,9 @@ export function daPaginaAnnuncio(html, url, az) {
   }
   const md = microdatiJobPosting(html);
   if (md) {
+    // luogoPrima: il luogo scritto nella pagina ("Location: Milano Other locations: …") vale più dei campi nascosti, che possono dire altro
+    // (EY, 23/12: "Roma" nei campi per lavori a Milano, 21 annunci su 84)
+    const scritto = az.luogoPrima && luogoDaRegex(html, az); if (scritto) { md.luogo = `${scritto}, Italia`; md.luogoLetto = true; }
     if (!md.luogo && az.soloItalia) md.luogo = `${decodeURIComponent(url).replace(/^.*\/job\//, '').replace(/[-_/]+/g, ' ').slice(0, 80)}, Italia`;
     if (!md.luogo) md.luogo = luogoDaRegex(html, az);
     if (!md.luogo && az.luogoPredefinito) md.luogo = az.luogoPredefinito;
@@ -1208,6 +1212,7 @@ function luogoDaRegex(html, az) {
   return m ? m.slice(1).filter(Boolean).join(', ') : '';
 }
 
+export const verificaCerta = (html) => /_Incapsula_Resource|cf-challenge|challenge-platform|Just a moment\.\.\.|Attention Required|window\.location\.reload\(\)/i.test(String(html).slice(0, 4000));
 export function paginaDiProtezione(html) {
   if (/_Incapsula_Resource|cf-challenge|challenge-platform|Just a moment\.\.\.|Attention Required|window\.location\.reload\(\)/i.test(html.slice(0, 4000))) return true;
   return html.length < 1500 && !/<h1|JobPosting/i.test(html);

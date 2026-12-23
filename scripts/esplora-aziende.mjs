@@ -7,7 +7,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { PRIVATO } from './privato.mjs';
-import { richiesta, robotsConsente, sembraProtezione, BLOCCHI, ROBOTS } from './rete.mjs';
+import { richiesta, robotsConsente, sembraProtezione, BLOCCHI, blocca, ROBOTS } from './rete.mjs';
 import { htmlInTesto } from '../src/extract.js';
 import { delGruppoEscluso } from '../src/gruppo-escluso.js';
 
@@ -34,7 +34,7 @@ async function pagina(url) {
     if (MAI.test(finale)) return { stato: 'rimanda a un sito che non si legge', finale };
     if (new URL(finale).host !== new URL(url).host && !(await robotsConsente(finale))) return { stato: 'robots', finale };
     const html = (await r.text()).slice(0, 1_500_000);
-    if (sembraProtezione(html)) { BLOCCHI.set(new URL(finale).host, 'verifica anti-bot'); return { stato: 'verifica anti-bot', finale }; }
+    if (sembraProtezione(html)) { blocca(new URL(finale).host, 'verifica anti-bot'); return { stato: 'verifica anti-bot', finale }; }
     return { stato: r.status, finale, html };
   } catch (e) { return { stato: e.bloccata ? 'bloccata' : e.rallentata ? 'rallentata' : e.robots ? 'robots' : 'errore', errore: String(e.message).slice(0, 160) }; }
 }

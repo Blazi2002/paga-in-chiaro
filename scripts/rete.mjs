@@ -9,7 +9,7 @@
 // - errori di rete o 5xx: riproviamo con attese crescenti (backoff), al massimo 2 volte.
 
 import { AsyncLocalStorage } from 'node:async_hooks';
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 // Quale fonte sta leggendo: serve a sapere chi è stato bloccato o fermato da robots.txt
@@ -34,9 +34,55 @@ export class VietataRobots extends Error {
   constructor(url) { super(`robots.txt vieta ${senzaSegreti(url)}`); this.url = senzaSegreti(url); this.robots = true; }
 }
 
+// Un sito che non risponde o risponde male di fila: ci si ferma, ma la fonte non è "bloccata" (il registro non cambia)
+export class Ferma extends Error {
+  constructor(host, motivo) { super(`ferma: ${host} (${motivo})`); this.host = host; this.motivo = motivo; this.ferma = true; }
+}
+
 export const BLOCCHI = new Map(); // host -> motivo
 // piattaforme spente per intero (sources/regole.json): bloccate da subito, prima di qualsiasi richiesta
 for (const [h, m] of Object.entries(JSON.parse(readFileSync(new URL('../sources/regole.json', import.meta.url), 'utf8')).piattaformeSpente?.host || {})) BLOCCHI.set(h, m);
+// I blocchi valgono per tutta la notte, non per il singolo programma: il giro ne lancia diversi uno dopo l'altro (23/12, 21:23)
+const oggiRoma = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' });
+const FILE_FERMI = process.env.RETE_FERMI || 'data-cache/fermi.json';
+export function caricaFermi(file = FILE_FERMI) {
+  try { const f = JSON.parse(readFileSync(file, 'utf8')); if (f.data !== oggiRoma()) return 0; for (const [h, m] of Object.entries(f.host)) if (!BLOCCHI.has(h)) BLOCCHI.set(h, m); return Object.keys(f.host).length; } catch { return 0; }
+}
+export function ricordaFermo(host, motivo, file = FILE_FERMI) {
+  if (file === 'data-cache/fermi.json' && !existsSync('data-cache')) return;
+  let f = null; try { f = JSON.parse(readFileSync(file, 'utf8')); } catch { /* primo blocco di oggi */ }
+  if (f?.data !== oggiRoma()) f = { data: oggiRoma(), host: {} };
+  f.host[host] = motivo; writeFileSync(file, JSON.stringify(f, null, 1));
+}
+if (!process.env.NODE_TEST_CONTEXT) caricaFermi();
+// Una piattaforma usata da molte aziende: se la verifica anti-bot scatta su due indirizzi diversi dello stesso dominio, per stanotte
+// si ferma tutto il dominio (nCore: tutte le aziende stanno sugli stessi server). Fermo di una notte, non nel registro.
+export const PIATTAFORME_FERME = new Map(); // dominio -> motivo
+export const dominioBase = (host) => { const p = String(host).replace(/:\d+$/, '').split('.'); return p.slice(/^(?:co|com|org|gov)$/.test(p.at(-2)) && p.at(-1).length === 2 ? -3 : -2).join('.'); };
+const antibotSu = new Map(); // dominio -> insieme degli indirizzi con verifica anti-bot
+// Il punto unico in cui un blocco viene registrato
+export function blocca(host, motivo, dettaglio = '') {
+  if (!BLOCCHI.has(host)) ricordaFermo(host, motivo);
+  BLOCCHI.set(host, motivo); segna('bloccata', `${host}: ${motivo}${dettaglio ? ` ${dettaglio}` : ''}`);
+  if (/anti-bot/.test(motivo)) {
+    const d = dominioBase(host); const s = antibotSu.get(d) || new Set(); s.add(host); antibotSu.set(d, s);
+    if (s.size >= 2 && !PIATTAFORME_FERME.has(d)) { PIATTAFORME_FERME.set(d, `verifica anti-bot su ${s.size} indirizzi`); console.warn(`⛔ ${d}: verifica anti-bot su ${[...s].join(', ')}: piattaforma ferma fino al prossimo giro`); }
+  }
+  return new Bloccata(host, motivo);
+}
+// Cinque risposte negative di fila (sito muto, 401, 5xx, pagine vuote): ci si ferma per 20 minuti, così la riprova di fine letture resta possibile
+const NEGATIVE_MAX = 5; const FERMO_MS = 20 * 60 * 1000;
+const negative = new Map(); // host -> { n, motivo, fino }
+function negativa(host, motivo) { const x = negative.get(host) || { n: 0, fino: 0 }; x.n++; x.motivo = motivo; if (x.n >= NEGATIVE_MAX) x.fino = Date.now() + FERMO_MS; negative.set(host, x); }
+const positiva = (host) => negative.delete(host);
+// Si può chiedere ancora a questo host? Si controlla all'inizio e di nuovo quando arriva il proprio turno in coda:
+// le richieste già in fila quando scatta il blocco non devono partire
+function fermati(host) {
+  if (BLOCCHI.has(host)) { segna('bloccata', `${host}: ${BLOCCHI.get(host)}`); throw new Bloccata(host, BLOCCHI.get(host)); }
+  const d = dominioBase(host); if (PIATTAFORME_FERME.has(d)) throw new Ferma(host, PIATTAFORME_FERME.get(d));
+  if ((RALLENTATI.get(host) || 0) >= 2) { segna('rallentata', `${host}: fermo fino al prossimo giro (due 429)`); throw new Rallentata(host, 0); }
+  const x = negative.get(host); if (x?.fino) { if (x.fino > Date.now()) throw new Ferma(host, `${x.n} risposte negative di fila: ${x.motivo}`); negative.delete(host); }
+}
 export const RINVII_VIETATI = new Map(); // indirizzo chiesto -> arrivo vietato da robots.txt
 export const ROBOTS = new Map(); // host -> { testo, regole }
 const code = new Map(); // host -> promessa dell'ultima richiesta
@@ -132,6 +178,8 @@ async function caricaRobots(host, protocollo) {
       const res = await fetch(`${protocollo}//${host}/robots.txt`, { headers: { 'User-Agent': UA }, redirect: 'follow', signal: AbortSignal.timeout(15000) });
       // 429 sul robots.txt (Workday, 21/12): non sappiamo cosa permette, quindi per questo giro niente; prima valeva come "nessun robots"
       if (res.status === 429) return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: 429 };
+      // verifica anti-bot già sul robots.txt: il sito non ci vuole, non si legge niente
+      if (await verificaAntibot(res)) return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: 'protezione' };
       if (res.status >= 400 && res.status < 500) return { testo: '', regole: [], stato: res.status }; // nessun robots: tutto permesso
       if (!res.ok) return { testo: '', regole: [{ permesso: false, percorso: '/' }], stato: res.status }; // robots irraggiungibile (5xx): per prudenza niente
       const testo = await res.text();
@@ -171,12 +219,44 @@ async function inCoda(host, lavoro) {
   }
 }
 
+// Verifica anti-bot senza 403, riconosciuta in ogni risposta e non solo da chi legge il testo: intestazioni di AWS, Cloudflare e DataDome,
+// 202 vuoto (nCore, 23/12), pagina di verifica con qualsiasi codice (anche 503, che altrimenti si riprovava)
+export async function verificaAntibot(res, aMano = true) {
+  const h = (k) => res.headers?.get?.(k); const waf = h('x-amzn-waf-action'); if (waf) return waf;
+  if (/challenge/i.test(h('cf-mitigated') || '')) return 'cf-mitigated';
+  const copia = async () => { try { return await res.clone().text(); } catch { return null; } };
+  if (res.status === 202 && aMano && typeof res.clone === 'function') { const t = await copia(); if (t !== null && !t.trim()) return 'HTTP 202 vuoto'; }
+  if (typeof res.clone === 'function' && (/html/i.test(h('content-type') || '') || res.status === 503)) { const t = await copia(); if (t && sembraProtezione(t)) return 'pagina di verifica'; }
+  return null;
+}
+
+// Guarda la risposta mentre la fila è ancora ferma: se si aspettasse dopo, la richiesta successiva sarebbe già partita
+async function controllaRisposta(res, host, aMano) {
+  if (res.status === 429) {
+    const ms = attesaRetryAfter(res.headers.get('retry-after'));
+    RALLENTATI.set(host, (RALLENTATI.get(host) || 0) + 1);
+    impostaIntervallo(host, intervalloDi(host) * 2);
+    // un Retry-After troppo lungo vale come "fermati per stanotte"
+    if (ms > ATTESA_MAX) RALLENTATI.set(host, 2);
+    else pausaFino.set(host, Date.now() + ms);
+    segna('rallentata', `${host}: HTTP 429`);
+    throw new Rallentata(host, ms);
+  }
+  if (res.status === 403) {
+    throw blocca(host, `HTTP ${res.status}`);
+  }
+  // Verifica anti-bot senza 403: intestazione x-amzn-waf-action, oppure una pagina vuota con codice 202 (nCore, 23/12: dalla settima pagina;
+  // non lo riconoscevamo e abbiamo continuato a chiedere). Vale come un blocco: ci si ferma.
+  const segno = await verificaAntibot(res, aMano);
+  if (segno) { await res.body?.cancel?.().catch(() => {}); throw blocca(host, 'verifica anti-bot', `(${segno})`); }
+  return res;
+}
+
 // Richiesta educata. opzioni: { metodo, corpo, intestazioni, ms, accetta, rispettaRobots (default true), tentativi }
 export async function richiesta(url, opzioni = {}) {
   const u = new URL(url);
   const host = u.host;
-  if (BLOCCHI.has(host)) { segna('bloccata', `${host}: ${BLOCCHI.get(host)}`); throw new Bloccata(host, BLOCCHI.get(host)); }
-  if ((RALLENTATI.get(host) || 0) >= 2) { segna('rallentata', `${host}: fermo fino al prossimo giro (due 429)`); throw new Rallentata(host, 0); }
+  fermati(host);
   if (opzioni.rispettaRobots !== false && !(await robotsConsente(url))) {
     const r = await ROBOTS.get(host);
     if (r?.stato === 'errore') throw new Error(`robots.txt non raggiungibile: ${r.errore}`);
@@ -187,40 +267,21 @@ export async function richiesta(url, opzioni = {}) {
   for (let t = 0; ; t++) {
     let res;
     try {
-      res = await inCoda(host, () => fetch(url, {
+      res = await inCoda(host, async () => { fermati(host); return controllaRisposta(await fetch(url, {
         method: opzioni.metodo || 'GET',
         body: opzioni.corpo,
         redirect: aMano ? 'manual' : 'follow',
         headers: { 'User-Agent': UA, Accept: opzioni.accetta || '*/*', 'Accept-Language': 'it-IT,it;q=0.9,en;q=0.7', ...(opzioni.intestazioni || {}) },
         signal: AbortSignal.timeout(opzioni.ms || 25000),
-      }));
+      }), host, aMano); });
     } catch (e) {
+      if (e.bloccata || e.rallentata || e.ferma) throw e;
+      if (t >= tentativi) negativa(host, dettaglioErrore(e).slice(0, 80));
       if (t < tentativi) { await pausa(2000 * 2 ** t); continue; }
       throw e;
     }
-    if (res.status === 429) {
-      const ms = attesaRetryAfter(res.headers.get('retry-after'));
-      RALLENTATI.set(host, (RALLENTATI.get(host) || 0) + 1);
-      impostaIntervallo(host, intervalloDi(host) * 2);
-      // un Retry-After troppo lungo vale come "fermati per stanotte"
-      if (ms > ATTESA_MAX) RALLENTATI.set(host, 2);
-      else pausaFino.set(host, Date.now() + ms);
-      segna('rallentata', `${host}: HTTP 429`);
-      throw new Rallentata(host, ms);
-    }
-    if (res.status === 403) {
-      BLOCCHI.set(host, `HTTP ${res.status}`);
-      segna('bloccata', `${host}: HTTP ${res.status}`);
-      throw new Bloccata(host, `HTTP ${res.status}`);
-    }
-    // Verifica anti-bot senza 403: intestazione x-amzn-waf-action, oppure una pagina vuota con codice 202 (nCore, 23/12: dalla settima pagina;
-    // non lo riconoscevamo e abbiamo continuato a chiedere). Vale come un blocco: ci si ferma.
-    const waf = res.headers?.get?.('x-amzn-waf-action');
-    if (waf || (res.status === 202 && aMano && !(await res.clone().text()).trim())) {
-      BLOCCHI.set(host, 'verifica anti-bot'); segna('bloccata', `${host}: verifica anti-bot${waf ? ` (${waf})` : ' (HTTP 202 vuoto)'}`);
-      await res.body?.cancel().catch(() => {}); throw new Bloccata(host, 'verifica anti-bot');
-    }
     if (res.status >= 500 && t < tentativi) { await pausa(2000 * 2 ** t); continue; }
+    if (res.status >= 500 || res.status === 401 || res.status === 451) negativa(host, `HTTP ${res.status}`); else positiva(host);
     // Rinvio (21/12): la pagina d'arrivo passa dagli stessi controlli della prima (robots.txt, blocchi, ritmo).
     // Prima il rinvio si seguiva da solo e poteva finire su un percorso vietato (pagine di accesso di Intervieweb).
     const arrivo = aMano && [301, 302, 303, 307, 308].includes(res.status) && res.headers.get('location');
@@ -247,9 +308,7 @@ export async function leggiTesto(url, opzioni = {}) {
   const res = await richiesta(url, opzioni);
   const testo = await res.text();
   if (sembraProtezione(testo)) {
-    BLOCCHI.set(new URL(url).host, 'verifica anti-bot');
-    segna('bloccata', `${new URL(url).host}: verifica anti-bot`);
-    throw new Bloccata(new URL(url).host, 'verifica anti-bot');
+    throw blocca(new URL(url).host, 'verifica anti-bot', '(pagina di verifica)');
   }
   if (!res.ok) throw new Error(`HTTP ${res.status} su ${senzaSegreti(url)}`);
   if (process.env.SALVA_PAGINE) salvaPagina(url, testo);
