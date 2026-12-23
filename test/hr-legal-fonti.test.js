@@ -21,3 +21,11 @@ test('il nome del sito carriere non resta nel titolo', () => {
   assert.equal(leggi('Paralegal - Milano - Pirola Careers', t).annuncio.titolo, 'Paralegal - Milano');
   assert.equal(leggi('Head of Careers', t).annuncio.titolo, 'Head of Careers');
 });
+
+test('settori e contratto letti a mano negli hotel Rocco Forte', () => {
+  const t = 'We offer: Seasonal contract Full-Time; RAL 22.720 €. Accoglienza degli ospiti.';
+  assert.equal(leggi('Golf Course Marshal', t).annuncio.contratto, 'Determinato');
+  assert.equal(leggi('Fitness Trainer', t).annuncio.area, 'Altro');
+  assert.equal(leggi('Personnel Administration Supervisor', 'CCNL Settore Turismo; RAL 30.000 €. Hotel.').annuncio.area, 'HR, legale e uffici');
+  assert.equal(leggi('Bagnino con brevetto', t).annuncio.area, 'Ristorazione e turismo');
+});
