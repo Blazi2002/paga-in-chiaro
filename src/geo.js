@@ -18,7 +18,7 @@ const ALIAS = {
   'lido di pomposa': 'comacchio', 'lido di spina': 'comacchio', 'lido degli estensi': 'comacchio', 'lido delle nazioni': 'comacchio', 'vigna sul mar': 'comacchio',
   'marina romea': 'ravenna', 'marina di ravenna': 'ravenna', 'punta marina': 'ravenna', 'lido adriano': 'ravenna', 'milano marittima': 'cervia',
   'lido di jesolo': 'jesolo', 'marina julia': 'monfalcone', 'bellamonte': 'predazzo', 'sottomarina': 'chioggia', 'bibione': 'san michele al tagliamento', 'lido di venezia': 'venezia',
-  'lido di camaiore': 'camaiore', 'marina di pietrasanta': 'pietrasanta', 'ostia': 'roma', 'lido di ostia': 'roma', frattocchie: 'marino', pontecagnano: 'pontecagnano faiano', 'marino frattocchie': 'marino', 'fiumicino aeroporto': 'fiumicino', torrazza: 'torrazza piemonte', 'passo corese': 'fara in sabina', 'cologna spiaggia': 'roseto degli abruzzi', 'caslino al piano': 'cadorago', 'agrate': 'agrate brianza', 'san donato': 'san donato milanese', 'pozzuoli (na)': 'pozzuoli',
+  'lido di camaiore': 'camaiore', 'marina di pietrasanta': 'pietrasanta', 'ostia': 'roma', 'lido di ostia': 'roma', frattocchie: 'marino', pontecagnano: 'pontecagnano faiano', 'puegnago sul garda': 'puegnago del garda', puegnago: 'puegnago del garda', corigliano: 'corigliano-rossano', 'corigliano calabro': 'corigliano-rossano', 'marino frattocchie': 'marino', 'fiumicino aeroporto': 'fiumicino', torrazza: 'torrazza piemonte', 'passo corese': 'fara in sabina', 'cologna spiaggia': 'roseto degli abruzzi', 'caslino al piano': 'cadorago', 'agrate': 'agrate brianza', 'san donato': 'san donato milanese', 'pozzuoli (na)': 'pozzuoli',
   // refusi visti nei titoli (luoghi del 21/12)
   'zola pedrosa': 'zola predosa',
 };

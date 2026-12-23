@@ -1100,5 +1100,62 @@
     "https://www.skydental.it/lavora-con-noi/"
    ]
   }
+ ],
+ "letture3": [
+  {
+   "lettore": "allibo",
+   "nome": "GPI",
+   "connettori": [
+    "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=D9ed7Njx8XRJgk92IuLrXzzPHU9J5tNAbTNJzYl0zws%3D&SG=2&FT=100574&LN=IT",
+    "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=D9ed7Njx8XRJgk92IuLrXzzPHU9J5tNAbTNJzYl0zws%3D&SG=2&FT=100687&LN=IT",
+    "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=D9ed7Njx8XRJgk92IuLrXzzPHU9J5tNAbTNJzYl0zws%3D&SG=2&FT=100689&LN=IT",
+    "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=D9ed7Njx8XRJgk92IuLrXzzPHU9J5tNAbTNJzYl0zws%3D&SG=2&FT=100691&LN=IT",
+    "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=D9ed7Njx8XRJgk92IuLrXzzPHU9J5tNAbTNJzYl0zws%3D&SG=2&FT=100693&LN=IT",
+    "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=D9ed7Njx8XRJgk92IuLrXzzPHU9J5tNAbTNJzYl0zws%3D&SG=2&FT=100695&LN=IT",
+    "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=D9ed7Njx8XRJgk92IuLrXzzPHU9J5tNAbTNJzYl0zws%3D&SG=2&FT=100697&LN=IT"
+   ]
+  },
+  {
+   "lettore": "allibo",
+   "nome": "Gruppo Barchetti",
+   "connettori": [
+    "https://joblink.allibo.com/ats9/Widget/connector.aspx?DM=5%2BJL5jcrfhirKc31qML77KITTwHo70SRwZ5ZTmyaMxU%3D&SG=2&FT=100519&LN=IT"
+   ]
+  },
+  {
+   "lettore": "allibo",
+   "nome": "Human Company",
+   "connettori": [
+    "https://joblink.allibo.com/ats4/Widget/connector.aspx?DM=uUltcKugkqWhJo11hqSLiA%2FEZe5iqjb%2FyGR4jkTdfQc%3D&SG=2&FT=600&LN=IT"
+   ]
+  },
+  {
+   "lettore": "sitemap",
+   "nome": "Stantup",
+   "fonte": "diretto",
+   "sitemaps": [],
+   "filtro": "stantup\\.it/posizioni-aperte/[^/]+/$",
+   "elenchi": [
+    "https://www.stantup.it/posizioni-aperte/"
+   ],
+   "titoloRe": "LA POSIZIONE\\. (.+?)(?: - Candidatura)? Chi siamo"
+  },
+  {
+   "lettore": "inrecruiting",
+   "nome": "Moltiply",
+   "elenchi": [
+    "https://www.moltiplygroup.com/it/join-us"
+   ]
+  },
+  {
+   "lettore": "allibo",
+   "nome": "Sicuritalia",
+   "connettori": [
+    "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=PpQ9TwLsGKFEgoyDiFh3%2BFaChhvQcLLHp9s4tWjDBRI%3D&SG=2&FT=411&LN=IT",
+    "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=PpQ9TwLsGKFEgoyDiFh3%2BFaChhvQcLLHp9s4tWjDBRI%3D&SG=2&FT=413&LN=IT",
+    "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=PpQ9TwLsGKFEgoyDiFh3%2BFaChhvQcLLHp9s4tWjDBRI%3D&SG=2&FT=415&LN=IT",
+    "https://joblink.allibo.com/ats3/Widget/connector.aspx?DM=PpQ9TwLsGKFEgoyDiFh3%2BFaChhvQcLLHp9s4tWjDBRI%3D&SG=2&FT=477&LN=IT"
+   ]
+  }
  ]
 }

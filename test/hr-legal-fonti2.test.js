@@ -26,3 +26,8 @@ test('Kineton: "tra 30K ed i 38K", "RAL tra i 30 ed i 37K" sono fasce, non la ci
   for (const [t, da, a] of [['Retribuzione: tra 30K ed i 38K in base all’esperienza.', 30000, 38000], ['Contratto a tempo indeterminato con RAL tra i 30 ed i 37K (commisurata all’esperienza).', 30000, 37000], ['Retribuzione: tra i 30 ed i 38K, commisurati all’effettiva esperienza', 30000, 38000], ['Retribuzione: tra 36K e 43K € in base all’esperienza', 36000, 43000]]) { const x = leggi('FPGA Engineer', t); assert.deepEqual([x.ral.da, x.ral.a, x.sospeso], [da, a, undefined], t); }
   assert.equal(leggi('General Ledger Specialist, Italy', 'Gross Annual Salary (RAL) ranging from €40,000 to €50,000').area, 'Finanza e amministrazione');
 });
+
+test('JYSK: "Puegnago sul Garda" non è Garda (VR), "Corigliano (Rossano)" è Corigliano-Rossano', async () => {
+  const { luogoDalTitolo } = await import('../src/geo.js');
+  for (const [t, c, p] of [['Store Manager - Puegnago sul Garda', 'Puegnago del Garda', 'BS'], ['Store Manager - Corigliano (Rossano)', 'Corigliano-Rossano', 'CS'], ['Store Manager - Garda', 'Garda', 'VR'], ["Commesso - Corigliano d'Otranto (LE)", "Corigliano d'Otranto", 'LE']]) { const l = luogoDalTitolo(t); assert.deepEqual([l.comune, l.sigla], [c, p], t); }
+});
