@@ -22,7 +22,7 @@ import { applicaEsclusioni } from '../src/esclusioni.js';
 import { pulisciDatiPersonali } from '../src/normalizza.js';
 import { entita } from '../src/extract.js';
 import { aggiorna429 } from './regola429.mjs';
-import { crollo } from './crollo.mjs';
+import { crollo, sitoMuto } from './crollo.mjs';
 import { caricaRegistro, salvaRegistro, voceRegistro, caricaDecisioni, fonteAmmessa, spenta, violazioni, soloFatti, soloFattiAnnuncio } from './registro.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -54,7 +54,12 @@ for (const v of registro) {
 
 // Legge una fonte dentro il suo "contesto": se un dominio la blocca (403, 429, verifica anti-bot)
 // o robots.txt vieta un percorso, lo sappiamo e i suoi annunci non entrano.
+// Connessione non riuscita (il sito non risponde al computer del giro): 23/12, 18 siti SuccessFactors tutti insieme, Ferrero e Acea a zero.
+// Non è un rifiuto (403, 429 e verifiche anti-bot restano senza riprove): si riprova una volta sola, a fine letture.
+const daRiprovare = new Map();
+const nonRisponde = (f) => Boolean(f && !f.bloccata && !f.rallentata && sitoMuto(f.errore));
 async function leggiFonte(nome, ats, fn, minuti = Number(process.env.MINUTI_PER_AZIENDA || 10)) {
+  daRiprovare.set(nome, [ats, fn, minuti]);
   const amm = ammessa(nome);
   if (!amm.ok) {
     perFonte.push({ nome, ats, letti: 0, saltata: amm.v.stato });
@@ -110,6 +115,23 @@ await Promise.all([...Array.from({ length: 4 }, lavoratore), bacheca]);
 // (data-cache/agenzie.json, salvata da actions/cache, non nel repository).
 const { agenzie } = leggi('sources/agenzie.json');
 await Promise.all(agenzie.filter((az) => az.attiva !== false).map((az) => leggiFonte(az.nome, az.fonte === 'agenzia' || !az.fonte ? 'agenzia' : az.fonte, async () => (await LETTORI.sitemap(az, { cache })).map((g) => ({ ...g, controllaLink: true })), Number(process.env.AGENZIE_MINUTI || 40) + 10)));
+{
+  const cadute = perFonte.filter((f) => nonRisponde(f) && daRiprovare.has(f.nome));
+  if (cadute.length) {
+    console.log(`Non hanno risposto: ${cadute.map((f) => f.nome).join(', ')}. Si riprova una volta fra 3 minuti.`);
+    await new Promise((r) => setTimeout(r, Number(process.env.RIPROVA_MS ?? 180000)));
+    for (const [h, r] of ROBOTS) if ((await r)?.stato === 'errore') ROBOTS.delete(h);
+    for (const f of cadute) {
+      const [ats, fn, minuti] = daRiprovare.get(f.nome);
+      const primaLetti = grezzi.filter((g) => g._az === f.nome);
+      for (let i = grezzi.length - 1; i >= 0; i--) if (grezzi[i]._az === f.nome) grezzi.splice(i, 1);
+      perFonte.splice(perFonte.indexOf(f), 1); AVVISI_LETTURA.delete(f.nome);
+      await leggiFonte(f.nome, ats, fn, minuti);
+      const ora = perFonte.findLast((x) => x.nome === f.nome);
+      if (nonRisponde(ora) && !ora.letti && primaLetti.length) { grezzi.push(...primaLetti); perFonte[perFonte.indexOf(ora)] = f; }
+    }
+  }
+}
 const oggiCache = new Date().toISOString().slice(0, 10);
 for (const [url, v] of cache) if (!v.visto || (Date.parse(oggiCache) - Date.parse(v.visto)) / 86400000 > 14) cache.delete(url);
 mkdirSync(join(root, 'data-cache'), { recursive: true });

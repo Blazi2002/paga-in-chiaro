@@ -87,6 +87,7 @@ test('Personio, Breezy e bacheca Workable', async () => {
   const { personio, breezy, workableBacheca } = await import('../scripts/fonti.mjs');
   globalThis.fetch = async (url) => {
     const u = String(url);
+    if (u.endsWith('/robots.txt')) return { ok: false, status: 404 }; // il finto sito non ha robots.txt
     if (u.includes('personio')) return { ok: true, status: 200, text: async () => '<workzag-jobs><position><id>9</id><office>Milano</office><name>Contabile</name><jobDescriptions><jobDescription><name>Offriamo</name><value><![CDATA[<p>RAL 30.000 - 34.000 €, buoni pasto</p>]]></value></jobDescription></jobDescriptions><createdAt>2026-12-01T10:00:00+00:00</createdAt></position></workzag-jobs>' };
     if (u.includes('breezy')) return { ok: true, status: 200, json: async () => [{ id: 'b1', name: 'Cuoco', url: 'https://x.breezy.hr/p/b1', location: { city: 'Torino', country: { name: 'Italy', id: 'IT' } }, salary: '€24,000 – €27,000 / year' }, { id: 'b2', name: 'Dev', url: 'https://x.breezy.hr/p/b2', location: { city: 'Roma', country: { name: 'Italy', id: 'IT' } }, salary: '$50,000 – $60,000 / year' }] };
     if (u.includes('jobs.workable.com')) {
@@ -107,7 +108,7 @@ test('Personio, Breezy e bacheca Workable', async () => {
 
 test('Jooble: stipendio dal campo salary', async () => {
   const { jooble } = await import('../scripts/fonti.mjs');
-  globalThis.fetch = async () => ({ ok: true, status: 200, json: async () => ({ totalCount: 1, jobs: [{ id: 1, title: 'Ingegnere di sistema', company: 'Leonardo S.p.A.', location: 'Roma, Lazio', salary: '€ 35.000 - 42.000 all\'anno', snippet: 'Progettazione...', link: 'https://jooble.org/desc/1', updated: '2026-12-15T10:00:00' }, { id: 2, title: 'Altro', company: 'Altra Srl', location: 'Roma', salary: '', snippet: '', link: 'https://jooble.org/desc/2' }] }) });
+  globalThis.fetch = async (url) => (String(url).endsWith('/robots.txt') ? { ok: false, status: 404 } : { ok: true, status: 200, json: async () => ({ totalCount: 1, jobs: [{ id: 1, title: 'Ingegnere di sistema', company: 'Leonardo S.p.A.', location: 'Roma, Lazio', salary: '€ 35.000 - 42.000 all\'anno', snippet: 'Progettazione...', link: 'https://jooble.org/desc/1', updated: '2026-12-15T10:00:00' }, { id: 2, title: 'Altro', company: 'Altra Srl', location: 'Roma', salary: '', snippet: '', link: 'https://jooble.org/desc/2' }] }) });
   const { annunci } = await jooble({ chiave: 'x', ricerche: [{ keywords: 'Leonardo', azienda: 'Leonardo', pagine: 1 }] });
   assert.equal(annunci.length, 1);
   const r = normalizza(annunci[0]);
