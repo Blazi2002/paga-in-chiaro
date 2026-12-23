@@ -9,6 +9,7 @@ lavori, entrati e usciti per causa, qualità, cosa è bloccato, cosa aspetta Chr
 
 Uso: python3 report/sera.py   → stampa il report e lo salva in report/out/sera-<data>.md (escluso da git)
 """
+import subprocess
 import json
 import math
 import sys
@@ -79,7 +80,10 @@ def main():
         out.append(f"⚠️ **Il sito è fermo ai dati del {giorno_it(oggi)}:** il giro di stanotte non ha pubblicato.\n")
     blocchi = leggi("data/qualita/blocchi.json", [])
     date_b = sorted({b["data"] for b in blocchi})
-    if date_b and (adesso - date.fromisoformat(date_b[-1])).days <= 1:
+    if date_b and date_b[-1] == adesso.isoformat() == oggi:
+        # bloccato nella notte ma poi pubblicato (23/12): non è più un blocco, si dice in una riga
+        out.append("Stanotte il cancello ha fermato una pubblicazione; corretta la causa, il sito è stato aggiornato in giornata.\n")
+    elif date_b and (adesso - date.fromisoformat(date_b[-1])).days <= 1:
         due = len(date_b) > 1 and (date.fromisoformat(date_b[-1]) - date.fromisoformat(date_b[-2])).days == 1
         ult = [b for b in blocchi if b["data"] == date_b[-1]][-1]
         out.append(f"## 🚨 PUBBLICAZIONE BLOCCATA{' DA DUE NOTTI' if due else ''}\n")
@@ -90,11 +94,17 @@ def main():
         out.append("")
 
     out.append("## Lavori\n")
-    out.append(f"**{n(k['lavori'])} lavori** ({n(k['qualificati'])} qualificati), {n(k['concorsi'])} concorsi, {n(k['stage'])} stage. "
-               f"Ne mancano **{n(manca)}** per arrivare a {n(OBIETTIVO)}: **{n(math.ceil(manca / giorni))} netti al giorno** per {giorni} giorni.")
+    # riga fissa chiesta da Christian il 23/12 (12:55 e 14:38): posti, schede, quota dei qualificati, Sud, HR, Legal, nuovi e persi di tutta la giornata
+    try:
+        out.append(subprocess.run(["node", "scripts/riga-fissa.mjs"], cwd=RADICE, capture_output=True, text=True, check=True).stdout.strip() + ".\n")
+    except (OSError, subprocess.CalledProcessError):
+        out.append("Riga fissa non disponibile.\n")
+    hr, legale = (sum(1 for a in jobs["annunci"] if a.get("area") == v) for v in ("HR e paghe", "Legale e compliance"))
+    out.append(f"Obiettivi del 18/1, stage compresi: **HR {n(hr)} su 150**, **Legal {n(legale)} su 80**. Concorsi: {n(k['concorsi'])}."
+               + (f" Lavori: ne mancano {n(manca)} a {n(OBIETTIVO)}." if manca else ""))
     g = next((x for x in leggi("data/crescita.json", {"giorni": []})["giorni"] if x["data"] == adesso.isoformat()), None)
     if g:
-        out.append(f"\nOggi: {n(g['controllate'])} aziende controllate, {n(g['collegate'])} collegate, {n(g['annunci'])} lavori in arrivo stanotte ({n(g['qualificati'])} qualificati).")
+        out.append(f"\nOggi: {n(g['controllate'])} aziende controllate, {n(g['collegate'])} collegate, {n(g['annunci'])} lavori dalle aziende nuove ({n(g['qualificati'])} qualificati).")
     else:
         out.append("\nOggi: nessuna azienda nuova.")
 
@@ -103,7 +113,7 @@ def main():
     if u and u.get("data") == oggi:
         cause = sorted(u["perCausa"].items(), key=lambda x: -x[1])
         prime, altre = cause[:4], sum(v for _, v in cause[4:])
-        out.append(f"**Entrati {n(u['nuovi'])}, usciti {n(u['usciti'])}** (compresi gli stage). Usciti per: "
+        out.append(f"Ultimo aggiornamento: **entrati {n(u['nuovi'])}, usciti {n(u['usciti'])}** (compresi gli stage). Usciti per: "
                    + "; ".join(f"{CAUSE.get(c, c)} {n(v)}" for c, v in prime) + (f"; altro {n(altre)}" if altre else "") + ".")
     else:
         out.append("Non disponibile: il giro di oggi non ha registrato le uscite.")

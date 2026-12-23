@@ -1,13 +1,15 @@
 # Avanzamento
 
-Aggiornato a mano da Claude il 23/12/2026, 12:30. Solo voci ancora valide: quelle superate sono state tolte (restano nella cronologia di git). Non entra nel report della sera. Le cose aperte che bloccano o aspettano Christian stanno in docs/in-sospeso.md.
+Aggiornato a mano da Claude il 23/12/2026, 15:20. Solo voci ancora valide: quelle superate sono state tolte (restano nella cronologia di git). Non entra nel report della sera. Le cose aperte che bloccano o aspettano Christian stanno in docs/in-sospeso.md.
 
 ## Con una data
 
 | Quando | Cosa |
 |---|---|
 | 23/12, 03:07 | Giro con tutte le correzioni del 22/12: settori, modalità, orario, cifre minime, tetto alle agenzie, traduzioni, annunci oltre 3 mesi |
-| 23/12 | Rheinmetall Italia (entro il 24/12), pagine per Google, piattaforme in blocco, concorsi alle 17:23 |
+| 23/12 | Rheinmetall Italia (entro il 24/12), piattaforme solo per qualificati, HR, Legal e Sud, concorsi alle 17:23 |
+| 24/12 | Pagine per Google; primo giro con Workable a 3 secondi |
+| fino al 6/1 | Primi 10 annunci nuovi di GPI, Kineton, Bolton e Barchetti letti a mano (`node scripts/osservate.mjs`) |
 | dopo il lancio | Workday: il 23/12 alle 10:26 di nuovo 429 alla prima richiesta (robots.txt di Menarini). Nessun altro tentativo fino ad allora |
 | 24/12 | Conferma delle cifre su annunci mai visti |
 | 24–30/12 | Se i concorsi sono accesi: 20 nuovi al giorno controllati alla cieca |
@@ -30,6 +32,14 @@ Aggiornato a mano da Claude il 23/12/2026, 12:30. Solo voci ancora valide: quell
 - **Categorie protette**: etichetta, filtro e ordine. Le schede scrivono "da" per le cifre minime e "+ variabile" quando c'è.
 - **Icona e immagine per le condivisioni** online.
 
+## Priorità dal 23/12, 14:38
+
+- **Conta il tipo, non il numero**: niente nuove catene di negozi e ristorazione. Solo qualificati, HR e Legal, e Sud. Obiettivi del 18/1: 150 HR, 80 Legal.
+- **Un giro completo al giorno**: i rilanci usano i dati già letti (scripts/rilancio.mjs). Le letture a mano si fermano da sole durante il giro.
+- **Schede raggruppate, tre settori (HR, Legale, Segreteria), "variabile compreso", tetto agenzie 20% per HR e Legale**: online dal 23/12, 15:00.
+- **Allibo**: lettore nuovo per una piattaforma usata da molte aziende italiane (GPI, Kineton, Barchetti, Human Company). Sicuritalia era in manutenzione, da riprovare.
+- **Settori**: circa 1.800 titoli aspettano la rilettura dell'AI con le definizioni nuove (tetto di 1 $ a giro); intanto vale la risposta di prima.
+
 ## Fonti (23/12)
 
 - **Aziende "da fare" ripassate tutte**: 658 su piattaforme note e 157 con sito proprio. Con lo stipendio scritto sono poche decine: 23 lette a mano e accese (elenco in sources/lotti/accese-2026-12-23.json).
@@ -49,7 +59,7 @@ Aggiornato a mano da Claude il 23/12/2026, 12:30. Solo voci ancora valide: quell
 - **Controllo alla cieca del 23/12** su 30 Deloitte e 30 tra Cigierre, Club del Sole e Axpo: cifre 60 su 60, contratti 60 su 60, 2 settori e 1 città da correggere, corretti. Le Deloitte con più città ora le mostrano tutte.
 - **Business analyst**: il settore lo decide il testo (src/analisti.js).
 - **Competenze**: mai da indirizzi, codice della pagina o presentazione dell'azienda.
-- **Cifra con dentro il variabile**, a pacchetto o scritta male: annuncio sospeso.
+- **Cifra con dentro il variabile**: online con "variabile compreso", fuori da Quanto paga. A pacchetto, OTE o scritta male: sospesa.
 - **Tetto alle agenzie** calcolato sul settore definitivo, dal 23/12.
 - **Stesso posto in più lingue** (CNH, IMA): conta una volta, dal 23/12.
 - **Fonti spente**: i loro annunci escono anche se il giro fallisce.
