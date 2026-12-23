@@ -18,6 +18,7 @@ test('sistemi → Tech, conti e rischio → Finanza, processi → Consulenza', (
     ['Analista Funzionale | Core Insurance', 'Analisi funzionale e analisi tecnica a supporto dello sviluppo di applicazioni. Triage delle difettosità software, bug fixing e ticket di supporto.', T],
     ['SAP EWM Business Analyst', 'Analizzare i processi di magazzino', T], ['IT Business Analyst', INTESA, T], ['ERP Business Analyst - IBM i / AS400', '', T],
   ]) assert.equal(settoreAnalista(titolo, testo), atteso, titolo);
+  assert.equal(settoreAnalista('Analista funzionale - categorie protette', 'Cerchiamo per una società di Roma una persona precisa, con buona capacità di relazione e voglia di imparare.'), T);
   assert.equal(settoreAnalista('Data Analyst', OVS), null); assert.equal(settoreAnalista('Business Analyst', ''), null);
 });
 

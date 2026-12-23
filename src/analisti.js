@@ -18,7 +18,7 @@ export function settoreAnalista(titolo, testo) {
   if (TITOLO_FINANZA.test(t.replace(/financial services/gi, ''))) return 'Finanza e amministrazione';
   if (String(testo || '').trim().length < 80) return null; // senza testo decide il titolo
   const c = senzaAzienda(testo); const punti = Object.entries(SEGNI).map(([s, l]) => [s, l.filter((r) => r.test(c)).length]).sort((a, b) => b[1] - a[1]);
-  const [primo, secondo] = punti; if (primo[1] < 2) return 'Consulenza e progetti';
+  const [primo, secondo] = punti; if (primo[1] < 2) return /funzional|functional/i.test(t) ? 'Tech e IT' : 'Consulenza e progetti'; // l'analista funzionale scrive specifiche di sistemi
   // a pari merito il lavoro è di chi sta in mezzo tra le due parti: progetti e processi
   return primo[1] === secondo[1] ? 'Consulenza e progetti' : primo[0];
 }
