@@ -613,7 +613,7 @@ export async function allibo(az, { maxDettagli = 250 } = {}) {
     const luogo = luogoAllibo(v.ListPlaces);
     try {
       const testo = testoAllibo(await getTesto(`${id}&LN=IT`));
-      if (testo) out.push({ fonte: 'allibo', idEsterno: id.replace(/^.*\?/, ''), titolo: htmlInTesto(v.Title), azienda: az.nome, luogo, url: `${id}&LN=IT`, testo });
+      if (testo) out.push({ fonte: 'allibo', idEsterno: id.replace(/^.*\?/, ''), titolo: htmlInTesto(v.Title), azienda: az.nome, luogo, ...(luogo === 'Italia' && (v.ListPlaces || []).length > 1 ? { piuRegioni: true } : {}), url: `${id}&LN=IT`, testo });
     } catch { /* annuncio non leggibile: lo saltiamo */ }
     await pausa(300);
   }

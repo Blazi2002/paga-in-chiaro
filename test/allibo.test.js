@@ -26,3 +26,8 @@ test('Allibo: tante province non diventano la prima; la regione se è una sola',
   assert.equal(luogoAllibo([p('GE'), p('MI'), p('PA')]), 'Italia'); assert.equal(luogoAllibo([p('CT'), p('PA')]), 'Sicilia, Italia'); assert.equal(luogoAllibo([p('MO', 'Maranello')]), 'Maranello (MO), Italia');
   assert.equal(luogoAllibo([p('TO', 'Torino'), p('RM', 'Roma')]), 'Torino, Roma'); assert.equal(luogoAllibo([{ CountryCode: 'BE', CountryName: 'Belgio', PlaceName: 'Sint-Truiden' }]), 'Sint-Truiden, Belgio');
 });
+
+test('più regioni senza comune: nessuna città scelta dal testo (Used Car Pricer di Barchetti diventava Trentino)', async () => {
+  const { normalizza } = await import('../src/normalizza.js'); const g = { fonte: 'allibo', idEsterno: '1', titolo: 'Used Car Pricer', azienda: 'X', luogo: 'Italia', testo: 'RAL tra 29000€ e 33000€. Zona: Brescia / Verona / Trento', url: 'https://x.it/1' };
+  const a = normalizza({ ...g, piuRegioni: true }).annuncio; assert.deepEqual([a.citta, a.regione, a.ral.da, a.ral.a], [null, null, 29000, 33000]);
+});

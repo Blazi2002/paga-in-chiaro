@@ -44,5 +44,5 @@ test('riga fissa del report: posti e schede, HR e Legal con gli stage, nuovi e p
   const { riga } = await import('../scripts/riga-fissa.mjs');
   const x = (id, citta, area = 'Vendite e retail', stage) => ({ id, titolo: stage ? `Stage ${area}` : area === 'HR e paghe' ? 'Payroll Specialist' : 'Commesso', azienda: 'X', citta, regione: citta === 'Torino' ? 'Piemonte' : 'Lazio', area, stage, ral: { da: 20000, a: 22000, periodo: 'anno' } });
   assert.equal(riga([x('a', 'Torino'), x('b', 'Roma'), x('c', 'Roma', 'HR e paghe'), x('d', 'Roma', 'HR e paghe', true), x('e', 'Roma', 'Legale e compliance')], [x('a', 'Torino'), x('z', 'Roma')]),
-    'Posti 4 (più 1 stage) · schede 3 · HR 2 (1 stage) · Legal 1 · nuovi oggi 4 · persi oggi 1');
+    'Posti 4 (più 1 stage) · schede 3 · qualificati 2, 50% · Sud e isole 0, 0% · HR 2 (1 stage) · Legal 1 · nuovi oggi 4 · persi oggi 1');
 });

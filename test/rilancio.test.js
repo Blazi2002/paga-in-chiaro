@@ -29,3 +29,9 @@ test('nei flussi: un secondo giro forzato è un rilancio, le letture a mano si f
   for (const f of ['sonda', 'esplora-aziende']) assert.match(readFileSync(`.github/workflows/${f}.yml`, 'utf8'), /Il giro è in corso: questa lettura si ferma/);
   assert.ok(JSON.parse(readFileSync('sources/regole.json', 'utf8')).intervalliPerHost['apply.workable.com'] >= 3000);
 });
+
+test('fonti in osservazione: i primi 10 annunci nuovi, solo fino alla data, senza quelli già letti', async () => {
+  const { daLeggere } = await import('../scripts/osservate.mjs'); const a = Array.from({ length: 14 }, (_, i) => ({ id: `n${i}`, azienda: 'GPI', vistoDal: i < 2 ? '2026-12-23' : '2026-12-26' }));
+  const o = { fonti: [{ nome: 'GPI', accesa: '2026-12-23', finoAl: '2027-01-06', primi: 10 }], letti: { GPI: ['n2', 'n3', 'n4'] } };
+  const [f] = daLeggere(o, a, '2026-12-27'); assert.equal(f.nuovi.length, 7); assert.equal(f.nuovi[0].id, 'n5'); assert.deepEqual(daLeggere(o, a, '2027-01-07'), []);
+});

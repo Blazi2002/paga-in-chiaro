@@ -687,6 +687,15 @@
       "fonte": "diretto",
       "soloItalia": true,
       "soloQualificati": true
+    },
+    {
+      "nome": "Bolton Group",
+      "fonte": "successfactors",
+      "sitemaps": [
+        "https://jobs.boltongroup.net/sitemap.xml"
+      ],
+      "filtro": "/job/",
+      "soloItalia": true
     }
   ]
 }

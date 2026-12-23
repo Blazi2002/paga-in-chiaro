@@ -264,7 +264,8 @@ export function normalizza(grezzo) {
   }
   // "lordo o netto non indicato", ma da qualche parte la pagina dice "netto": in Quanto paga non conta (23/12)
   if (ral.tipo === 'non indicato' && DICE_NETTO.test(tutto)) ral = { ...ral, citaNetto: true };
-  const posto = scegliLuogo({ luogo: g.luogo, testo, titolo: g.titolo, url: g.url, sede: g.sedeUnica });
+  // g.piuRegioni: la fonte elenca posti in più regioni senza un comune (GPI, Barchetti): non se ne sceglie uno dal testo
+  const posto = g.piuRegioni ? null : scegliLuogo({ luogo: g.luogo, testo, titolo: g.titolo, url: g.url, sede: g.sedeUnica });
   // solo dove il campo è un elenco di città (Avature: Deloitte, Enel). Altrove "Rho, Milano" è comune e provincia, "Varese | Ispra" nome e città
   const piuSedi = ['avature', 'allibo'].includes(g.fonte) ? sediDalCampo(g.luogo) : null; const sedi = piuSedi?.some((l) => l.comune === posto?.comune) ? piuSedi : null; // tutte le città scritte nel campo
   const partTime = typeof g.tempoParziale === 'boolean' && !/\b(?:3[6-9]|40)\s*(?:h\b|ore\b)/i.test(g.titolo) ? g.tempoParziale : tempoParziale(g.titolo, testo, a.orario);

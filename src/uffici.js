@@ -29,7 +29,7 @@ export function forzaUffici(titolo) {
   // "HR Specialist - Amministrazione del Personale", "Payroll & HR Analytics Specialist" (Barchetti e Human Company, 23/12) finivano in Finanza e in Tech
   if (HR_NETTO.test(t) && !NON_HR.test(t)) return HR;
   if (ALTRO_MESTIERE.test(t)) return null;
-  return GIURISTA.test(t) || complianceLegale(t) ? LEGALE : null;
+  return GIURISTA.test(t) || (complianceLegale(t) && !/\b(?:consult(?:ant|ing)|consulen\w*|digital|advisory)\b/i.test(t)) ? LEGALE : null; // "Digital Compliance Senior Consultant - Risk Consulting" (EY) è consulenza: decide il testo
 }
 // Con il tetto al 20% entrano solo annunci d'agenzia che dicono il mestiere nel titolo: "Addetto curvatura tubi" finiva in HR perché
 // l'agenzia si presenta come "specializzata in risorse umane"; academy e recruiting day non sono un posto da HR
