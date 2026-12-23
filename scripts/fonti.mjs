@@ -827,7 +827,7 @@ export async function sitemap(az, ctx = {}) {
   if (az.paginaElenco) {
     // elenco a pagine (es. Arca24: jobs.php?page=N): ci fermiamo quando una pagina non porta link nuovi
     az = { ...az, elenchi: [...(az.elenchi || [])] };
-    for (let n = 1; n <= (az.pagineMax || 30); n++) {
+    for (let n = 1; n <= (az.pagineMax || 150); n++) {
       const u = az.paginaElenco.replace('{n}', n);
       let html = '';
       try { html = await getTesto(u, 30000, 'text/html,application/xhtml+xml,*/*;q=0.8'); } catch { break; }

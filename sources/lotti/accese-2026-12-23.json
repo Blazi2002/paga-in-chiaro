@@ -1,0 +1,130 @@
+{
+ "data": "2026-12-23",
+ "nota": "HR e Legal (richiesta di Christian del 23/12) e aziende \"da fare\" con lo stipendio scritto. Annunci letti a mano il 23/12 dalle pagine lette dal runner; condizioni in ricontrollo/hrlegal2312 del repository privato.",
+ "accese": [
+  {
+   "nome": "Gruppo Pirola",
+   "ats": "diretto",
+   "nuova": true,
+   "dove": "agenzie",
+   "config": {
+    "sitemaps": [
+     "https://careers.gruppopirola.com/sitemap_index.xml"
+    ],
+    "filtroSitemap": "application-sitemap",
+    "filtro": "careers\\.gruppopirola\\.com/application/[^/]+/$"
+   },
+   "annunci": 28,
+   "endpoint": "https://careers.gruppopirola.com/sitemap_index.xml",
+   "sito": "https://careers.gruppopirola.com/",
+   "settore": "Consulenza legale e fiscale",
+   "tos_url": "https://pirolapennutozei.it/note-legali/",
+   "tos_esito": "silente",
+   "estratto": "divieto generico di riprodurre, pubblicare o sfruttare commercialmente i contenuti; nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti",
+   "verifica": "13 annunci con stipendio su 13 letti a mano: 1 errore di cifra (minimo scritto male nella pagina) corretto con una regola e una prova, rifatto: 0 errori",
+   "identita": "Pirola Pennuto Zei & Associati, sito carriere ufficiale careers.gruppopirola.com"
+  },
+  {
+   "nome": "SD Worx",
+   "ats": "teamtailor",
+   "nuova": true,
+   "config": {
+    "url": "https://careers.sdworx.com",
+    "soloItalia": true
+   },
+   "annunci": 7,
+   "endpoint": "https://careers.sdworx.com/jobs.rss",
+   "sito": "https://careers.sdworx.com/",
+   "settore": "Servizi HR e paghe",
+   "tos_url": "https://www.sdworx.it/it-it/disclaimer",
+   "tos_esito": "silente",
+   "estratto": "divieto generico di copiare o distribuire le informazioni del sito; nessun divieto di bot, estrazione, banche dati o link",
+   "condizioni": "limiti",
+   "verifica": "6 annunci con stipendio su 6 letti a mano: 1 regola aggiunta (minimo scritto come cifra esatta), rifatto: 0 errori",
+   "identita": "SD Worx Italy S.r.l. (già F2A), sito carriere ufficiale"
+  },
+  {
+   "nome": "LCA Studio Legale",
+   "ats": "inrecruiting",
+   "nuova": true,
+   "config": {
+    "elenco": "https://lcalex.intervieweb.it/it/career"
+   },
+   "annunci": 7,
+   "endpoint": "https://lcalex.intervieweb.it/it/career",
+   "sito": "https://www.lcalex.it/careers/",
+   "settore": "Consulenza legale e fiscale",
+   "tos_url": "https://www.lcalex.it/legal-notice/",
+   "tos_esito": "silente",
+   "estratto": "la nota legale parla solo della società e del copyright; nessun divieto trovato",
+   "condizioni": "nessun_divieto",
+   "verifica": "1 annuncio con stipendio su 1 letto a mano: 0 errori",
+   "identita": "LCA Studio Legale, Milano, sito carriere ufficiale collegato dal sito"
+  },
+  {
+   "nome": "Exelab",
+   "ats": "recruitee",
+   "slug": "exelab",
+   "nuova": false,
+   "config": {
+    "soloQualificati": true
+   },
+   "annunci": 2,
+   "tos_url": "https://www.exelab.com/",
+   "tos_esito": "silente",
+   "estratto": "nessuna pagina di condizioni trovata",
+   "condizioni": "non_trovate",
+   "verifica": "1 annuncio con stipendio su 1 letto a mano: 0 errori",
+   "identita": "Exelab, sito carriere ufficiale su Recruitee"
+  },
+  {
+   "nome": "TransPerfect",
+   "ats": "recruitee",
+   "slug": "transperfect",
+   "nuova": false,
+   "config": {
+    "soloQualificati": true
+   },
+   "annunci": 9,
+   "tos_url": "https://www.transperfect.com/legal",
+   "tos_esito": "silente",
+   "estratto": "nessuna condizione leggibile trovata",
+   "condizioni": "non_trovate",
+   "verifica": "2 annunci con stipendio su 2 letti a mano: 0 errori",
+   "identita": "TransPerfect, sito carriere ufficiale su Recruitee"
+  },
+  {
+   "nome": "Huawei",
+   "ats": "teamtailor",
+   "slug": "huaweidusseldorf-1719303222",
+   "nuova": false,
+   "config": {
+    "soloQualificati": true
+   },
+   "annunci": 6,
+   "tos_url": "https://www.huawei.com/it/legal",
+   "tos_esito": "silente",
+   "estratto": "il divieto di robot e link sta solo su huawei.com; le offerte sono su Teamtailor, che non lo riporta e le permette in robots.txt",
+   "condizioni": "limiti",
+   "verifica": "3 annunci con stipendio (stage) su 3 letti a mano: 0 errori",
+   "identita": "Huawei, annunci di Milano su Teamtailor"
+  }
+ ],
+ "riaccese": [
+  {
+   "nome": "Rocco Forte Hotels",
+   "tos_url": "https://roccofortehotelsitaly.teamtailor.com/",
+   "annunci": 54,
+   "verifica": "52 annunci con stipendio su 52 letti a mano: 3 errori (settore di due posti, contratto stagionale scritto in inglese) corretti con regole e prove, rifatto: 0 errori",
+   "estratto": "il sito aziendale ci blocca; le offerte sono sulla piattaforma ufficiale Teamtailor, pubblica e permessa da robots.txt",
+   "config": {
+    "ats": "teamtailor",
+    "slug": "roccofortehotelsitaly",
+    "soloQualificati": true
+   },
+   "motivo": "regola di Christian del 22/12 (19:33) per i settori qualificati: sito aziendale che ci blocca, ma piattaforma ufficiale degli annunci pubblica e permessa da robots.txt",
+   "condizioni": "limiti"
+  }
+ ]
+}
