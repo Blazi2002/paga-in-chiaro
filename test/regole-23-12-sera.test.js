@@ -33,3 +33,13 @@ test('segreteria e ponteggi dal titolo, anche in una catena di negozi', () => {
   assert.equal(settoreForzato('Scaffolding Supervisor'), 'Tecnici ed edilizia');
   assert.notEqual(settoreForzato('Addetta alla segreteria medica'), 'Segreteria e uffici');
 });
+test('la sede della formazione non è il posto di lavoro; il cantiere nel titolo sì (Orion)', () => {
+  assert.equal(scegliLuogo({ luogo: 'Messina, ME, IT', titolo: 'TECNICO SERVICE', testo: "E' previsto un periodo di formazione iniziale di almeno tre mesi presso la sede di Pastorano (CE), con vitto. La sede di lavoro sarà a Torregrotta (ME). E' previsto un periodo di formazione iniziale di almeno tre mesi presso la sede di Pastorano (CE)." }).comune, 'Torregrotta');
+  assert.equal(scegliLuogo({ luogo: 'Veggiano, PD, IT', titolo: 'TECNICO STRUMENTISTA - CANTIERE BRINDISI', testo: '' }).comune, 'Brindisi');
+  assert.equal(scegliLuogo({ luogo: 'Milano, Italia', titolo: 'Direttore di cantiere', testo: '' }).comune, 'Milano');
+  assert.equal(scegliLuogo({ luogo: 'Milano, Italia', titolo: 'Assistente di cantiere Senior', testo: '' }).comune, 'Milano');
+});
+test('un premio "per ogni vendita conclusa" non è lo stipendio', () => {
+  const r = normalizza({ fonte: 'x', idEsterno: '1', titolo: 'Consulente commerciale', azienda: 'X', luogo: 'Bologna, Italia', url: 'https://x.it/a/2', testo: 'Un contratto di agenzia con un fisso di circa 1.000 € al mese, a cui si aggiungono da 1.000 a 1.400 € per ogni vendita conclusa.' });
+  assert.notDeepEqual([r.annuncio?.ral?.da, r.annuncio?.ral?.a], [1000, 1400]);
+});

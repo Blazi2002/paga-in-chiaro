@@ -316,6 +316,9 @@ export function scegliLuogo({ luogo: campo = '', testo = '', titolo = '', url = 
     if (r && r !== dalCampo.regione) return { comune: null, sigla: null, provincia: null, regione: r };
     if (/^(?:nort?h(?:ern|en)?|south(?:ern)?|cent(?:er|ral)|nord|sud|centro)[\s-]*(?:-\s*)?(?:east|west|est|ovest)?\s*(?:italy|italia)?$/i.test(zona)) return null;
   }
+  // "Tecnico strumentista - Cantiere Brindisi" con campo "Veggiano (PD)", la sede dell'azienda: si lavora in cantiere (Orion, 23/12)
+  const cantiere = String(titolo || '').match(/\bcantiere(?: di)?\s+([A-ZÀ-Ü][A-Za-zÀ-ÿ'’ ]{2,30}?)\s*(?:$|[-–|(,])/i); const inCantiere = cantiere && trovaLuogo(`${cantiere[1]}, Italia`);
+  if (inCantiere?.comune) return inCantiere;
   const dich = luogoDichiarato(testo);
   // più sedi dichiarate ("Roma o Milano") che comprendono quella del campo: vale il campo
   const nelDichiarato = dalCampo?.comune && dich && norm((dich.testo.match(/,/g) || []).length >= 2 ? dich.elenco : dich.testo.replace(/\([^)]*\)/g, ' ')).includes(norm(String(dalCampo.comune).split('/')[0]));
@@ -384,8 +387,10 @@ export function luogoDalTitolo(titolo) {
 }
 
 // Posto di lavoro dichiarato con un'etichetta forte (non "sede legale", non "filiale di riferimento")
+// "tre mesi di formazione presso la sede di Pastorano (CE)": è dove ci si forma, non dove si lavora (Orion, Messina: 23/12)
+const senzaFormazione = (t) => String(t || '').replace(/\b(?:formazione|affiancamento|training)\b[^.;\n]{0,80}\bpresso la sede di\s+[^\n.;,(]{2,40}(?:\([A-Z]{2}\))?/gi, ' ');
 export function luogoDichiarato(testo) {
-  const m = String(testo || '').match(/(?:sede di lavoro|luogo di lavoro|work location|località di lavoro|📍\s*sede(?: di lavoro)?|presso la sede di|\bsede\s*:)\s*:?\s*([^\n.;•·]{2,60})/i);
+  const m = senzaFormazione(testo).match(/(?:sede di lavoro|luogo di lavoro|work location|località di lavoro|📍\s*sede(?: di lavoro)?|presso la sede di|\bsede\s*:)\s*:?\s*([^\n.;•·]{2,60})/i);
   if (!m) return null;
   // "La sede di lavoro è Castel d'Azzano (Verona), ma farai parte di…": si tolgono il verbo e la frase che segue
   const pezzo = m[1].replace(/^(?:è|e'|sarà|si trova)\s+(?:(?:a|ad|in|presso|sita|situata|hq|headquarter)\s+)*/i, '').replace(/\s*,?\s+ma\s.*$/i, '').replace(/’/g, "'").replace(/\s+(?:il presente|l'offerta|la sede non|orario|contratto|tipologia|job summary|candidati|ambito)\b.*$/i, '');

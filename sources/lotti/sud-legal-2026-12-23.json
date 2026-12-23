@@ -983,7 +983,7 @@
    "codiceHtml": "class=\"field-entry Codice[\\s\\S]{0,120}?class=\"field-value \">([^<]*)<"
   }
  ],
- "nota_fuori": "Sirti e Whitelab: cifre tutte giuste, ma 2 errori ciascuna nel controllo (contratto e luogo; due luoghi): ferme, regole corrette. Sida Group: selezione per conto di clienti. Consorzio Blu: assistenza, non è la priorità. SACE e Invitalia: la pagina delle offerte chiede l'accesso o il sito ci blocca. nCore: in attesa della risposta di Christian sulle condizioni.",
+ "nota_fuori": "Sirti e Whitelab: cifre tutte giuste, ma 2 errori ciascuna nel controllo (contratto e luogo; due luoghi): ferme, regole corrette. Orion: due luoghi sbagliati, corretti, ferma. Sida Group e SalesValley: selezione per conto di clienti. Agenzia del Demanio: RAL sempre scritta ma i 4 avvisi sono scaduti, da riguardare a gennaio. Max Streicher: 1 cifra su 15, quasi tutto estero. Consorzio Blu: assistenza, non è la priorità. SACE e Invitalia: la pagina delle offerte chiede l'accesso o il sito ci blocca. nCore: in attesa della risposta di Christian sulle condizioni.",
  "letture6": [
   {
    "lettore": "sitemap",
