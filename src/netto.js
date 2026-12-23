@@ -1,4 +1,4 @@
-// "Stipendio netto" (Christian, 23/12/2026, 00:16): dalla RAL al netto e ritorno, regole 2026. Tutto nel browser: nessun dato esce o si salva.
+// "Stipendio netto" (23/12/2026, 00:16): dalla RAL al netto e ritorno, regole 2026. Tutto nel browser: nessun dato esce o si salva.
 // Ogni numero qui sotto viene dal testo originale della norma (FONTI), letto il 23/12/2026. Il secondo calcolo, scritto a parte in Python,
 // rilegge i documenti originali e deve dare gli stessi centesimi: test/dati/netto-casi.json.
 import { PROVINCE } from './province.js';

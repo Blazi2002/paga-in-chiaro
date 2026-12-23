@@ -1,4 +1,4 @@
-// Ricerca degli annunci (Christian, 22/12/2026, 21:37): sinonimi italiano/inglese, maiuscole, accenti, trattini, plurale e genere ignorati,
+// Ricerca degli annunci (22/12/2026, 21:37): sinonimi italiano/inglese, maiuscole, accenti, trattini, plurale e genere ignorati,
 // piccoli errori di battitura, città e "remoto" letti come filtri, prima i risultati con il ruolo nel titolo.
 // Nessuna dipendenza dal browser: si prova con i test (test/ricerca.test.js).
 import { PAROLE, RUOLI, LUOGHI, LUOGHI_AMBIGUI, MAI, COMPETENZE_SOLO_IT } from './sinonimi.js';

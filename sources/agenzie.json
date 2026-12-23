@@ -203,9 +203,9 @@
     {
       "nome": "McDonald's Italia",
       "fonte": "diretto",
-      "paginaElenco": "https://careers.mcdonalds.it/jobs?page={n}",
+      "paginaElenco": "https://careers.mcdonalds.it/jobs/page/{n}",
       "filtro": "/job/P\\d+-\\d+",
-      "pagineMax": 5,
+      "pagineMax": 60,
       "luogoPredefinito": "Italia"
     },
     {
@@ -498,7 +498,7 @@
     {
       "nome": "JYSK",
       "fonte": "diretto",
-      "elenchi": [
+      "paginaElenco": "https://lavoro.jysk.it/offerte-di-lavoro?page={n}", "elenchi": [
         "https://lavoro.jysk.it/offerte-di-lavoro"
       ],
       "filtro": "lavoro\\.jysk\\.it/offerte-di-lavoro/[a-z0-9]",

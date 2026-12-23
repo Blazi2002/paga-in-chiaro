@@ -1,4 +1,4 @@
-// Classificazione del settore con un modello AI (sistema misto deciso da Christian il 20/12).
+// Classificazione del settore con un modello AI (sistema misto deciso il 20/12).
 // Ordine nel giro: regole forzate (casi noti) → reparto dichiarato dall'ATS → AI; se la confidenza è bassa vale
 // comunque la sua risposta (dal 22/12) e l'annuncio va nella lista da guardare a mano. Al modello arrivano SOLO il titolo e le prime 500 battute della descrizione
 // dell'annuncio, ripulite da email, telefoni, indirizzi web e nomi di referenti: nessun dato personale.
@@ -21,7 +21,7 @@ export function versioneDefinizioni(testo) {
 export const SETTORI_AI = ORDINE_SETTORI; // 15 settori + "Altro"
 
 // "Software Engineer (m/f/d) - Milano" e "software engineer m/w/d" sono lo stesso titolo
-// Riclassificazioni mirate (decisione di Christian del 21/12): quando cambiano le definizioni si rifanno solo i titoli
+// Riclassificazioni mirate (decisione del 21/12): quando cambiano le definizioni si rifanno solo i titoli
 // dei settori toccati. Il file si divide in blocchi (righe della tabella, regole numerate, punti elenco, paragrafi);
 // per ogni blocco aggiunto, tolto o cambiato si guardano i settori che nomina. Se un blocco cambiato non nomina
 // nessun settore (istruzioni generali), si rifà tutto: è l'unico modo affidabile.
@@ -68,7 +68,7 @@ export function normalizzaTitolo(t) {
     .replace(/\s+/g, ' ').trim();
 }
 
-// Chiave della cache (decisione di Christian del 21/12): lo stesso titolo può essere lavori diversi.
+// Chiave della cache (decisione del 21/12): lo stesso titolo può essere lavori diversi.
 // - annunci di agenzia: titolo + azienda cliente, o settore del cliente dichiarato nel testo ("operante nel settore ristorativo");
 //   se il testo non lo dice, titolo + annuncio (ognuno classificato a sé: il cliente cambia da annuncio ad annuncio);
 // - titoli generici di aziende dirette ("Store manager", "Responsabile", "Addetto"…): titolo + azienda.
@@ -155,7 +155,7 @@ Rispondi solo con lo strumento "classifica".`;
 
 export const STRUMENTO_OBBLIGATO = (modello) => /haiku/.test(modello);
 
-// Stabilità (decisione di Christian del 21/12): stesse risposte per lo stesso titolo. La cache (data/settori-ai.json,
+// Stabilità (decisione del 21/12): stesse risposte per lo stesso titolo. La cache (data/settori-ai.json,
 // chiave titolo + azienda/cliente) fa sì che un titolo già classificato non si richieda più; la temperatura 0 toglie
 // la casualità quando si chiede. Se un modello rifiutasse il parametro, si riprova una volta senza e lo si segnala.
 export function richiesta(definizioni, voci, modello = MODELLO, { senzaTemperatura = false } = {}) {
@@ -208,7 +208,7 @@ export async function classificaGruppo(definizioni, voci, { chiave, fetchFn = fe
   };
 }
 
-// Spesa cumulata (decisione di Christian del 21/12): somma dei costi calcolati dai token restituiti dall'API,
+// Spesa cumulata (decisione del 21/12): somma dei costi calcolati dai token restituiti dall'API,
 // da confrontare col credito caricato (sources/regole.json → creditoAI). Avviso ⚠️ oltre la soglia, per ricaricare in tempo.
 export function spesaCumulata(storico = []) {
   return Number(storico.reduce((t, x) => t + (x.costoDollari || 0), 0).toFixed(4));
@@ -235,20 +235,20 @@ export function costo(uso = {}, modello = MODELLO) {
 }
 
 // Il reparto dichiarato dall'ATS vale solo per gli annunci delle aziende: per le agenzie è il reparto di chi seleziona,
-// non del lavoro (Tailor&Fox mette un data analyst sotto "Supply Chain") — decisione di Christian del 21/12
+// non del lavoro (Tailor&Fox mette un data analyst sotto "Supply Chain") — decisione del 21/12
 export const repartoUtile = (a) => (a.tramite ? null : a.reparto);
 
 // settore finale col sistema misto: forzato → titolo letto dal modello, se è sicuro → reparto → AI (con confidenza bassa: da guardare)
 // Se il titolo non è ancora stato classificato dall'AI (API ferma, credito finito) valgono le regole.
 export function settoreMisto({ forzato, daReparto, ai, regole = null }) {
   if (forzato) return { settore: forzato, metodo: 'regola' };
-  // modifica B (Christian, 22/12 08:00): se il titolo dice chiaramente il mestiere vale più del reparto scritto dall'azienda
+  // modifica B (22/12 08:00): se il titolo dice chiaramente il mestiere vale più del reparto scritto dall'azienda
   // ("Contabile" nel reparto "Security Services"). Il titolo lo legge il modello, non le regole a parole: su 65 casi
   // discordanti etichettati alla cieca le regole creavano 17 errori nuovi, il modello nessuno. Con confidenza bassa vale il reparto.
   if (daReparto && ai && ai.confidenza !== 'bassa' && ai.settore !== 'Altro' && ai.settore !== daReparto) return { settore: ai.settore, metodo: 'ai-titolo' };
   if (daReparto) return { settore: daReparto, metodo: 'reparto' };
   if (ai && ai.confidenza !== 'bassa') return { settore: ai.settore, metodo: 'ai' };
-  // modifica A (Christian, 22/12 08:00): se il modello è incerto si usa comunque la sua risposta, non "Altro"; resta nella lista da guardare
+  // modifica A (22/12 08:00): se il modello è incerto si usa comunque la sua risposta, non "Altro"; resta nella lista da guardare
   if (ai) return { settore: ai.settore, metodo: 'ai-bassa', daGuardare: true };
   if (regole) return { settore: regole, metodo: 'regole', daGuardare: true };
   return { settore: 'Altro', metodo: 'nessuno', daGuardare: true };

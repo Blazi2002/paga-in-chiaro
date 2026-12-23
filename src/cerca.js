@@ -8,7 +8,6 @@ import { preparaIndice, leggiProfilo, calcolaMatch, parole } from './match.js';
 import { nomeCompetenza } from './competenze.js';
 import { leggiFileCv, disegnaPannello, ricordaProfilo, profiloRicordato, profiloDaSalvato, idDaNome } from './cv.js';
 
-const REPO = 'https://github.com/Blazi2002/paga-in-chiaro';
 
 let DATI = { annunci: [] };
 let STATO = { tipo: 'lavoro', q: '', regione: '', citta: '', area: '', modalita: '', min: 0, benefit: [], ordine: '', escludiVecchi: false, soloDirette: false, concorsi: 'insieme', protette: '' };
@@ -64,21 +63,24 @@ export const SOLO_FATTI = 'Cifra letta dall’annuncio ufficiale, apri il link p
 export function scheda(a, conSettore = false) {
   if (a.pubblico) return schedaConcorso(a, { conSettore, aperto: aperti.has(a.id), match: PROFILO && a._match ? { ...a._match, perche: perche(a, a._match) } : null });
   const c = cifraGrande(a);
-  const dove = a.citta ? `${a.citta}${a.provincia ? ` (${a.provincia})` : ''}` : a.regione || (a.modalita === 'Da remoto' ? 'Italia (remoto)' : null);
+  const luogo = (l) => `${l.comune}${l.sigla ? ` (${l.sigla})` : ''}`;
+  const qui = a.sedi?.find((l) => l.comune === STATO.citta) || a.sedi?.find((l) => STATO.regione && l.regione === STATO.regione);
+  const dove = a.sedi ? `${a.sedi.length} città: ${a.sedi.slice(0, 4).map(luogo).join(', ')}${a.sedi.length > 4 ? ` e altre ${a.sedi.length - 4}` : ''}` : a.citta ? `${a.citta}${a.provincia ? ` (${a.provincia})` : ''}` : a.regione || (a.modalita === 'Da remoto' ? 'Italia (remoto)' : null);
   const meta = [dove, a.modalita.toLowerCase(), a.contratto?.toLowerCase()].filter(Boolean).join(', ');
   const ben = a.benefit.slice(0, 3).map((b) => `<li>${esc(b)}</li>`).join('') + (a.benefit.length > 3 ? `<li class="piu">+${a.benefit.length - 3}</li>` : '');
   const segnali = [];
   if (a.partTime) segnali.push('<span class="pt">Part-time</span>');
   if (a.protette) segnali.push('<span class="pt">Categorie protette (L. 68/99)</span>');
   if (a.ccnl?.esito === 'ok' && !a.ral.minimoCcnl) segnali.push('<span class="ok">Sopra il minimo del contratto</span>');
-  if (a.stage) segnali.unshift(`<span class="stage">Stage${a.ral.periodo === 'mese' ? ` – rimborso ${esc(cifraGrande(a).testo)}/mese` : ''}</span>`);
+  // il rimborso al mese e la parola stage sono già in alto (23/12): qui solo se la cifra non è mensile
+  if (a.stage && a.ral.periodo !== 'mese') segnali.unshift('<span class="stage">Stage</span>');
   if (a.fasciaLarga) segnali.push('<span class="warn">Fascia ampia</span>');
   if (a.vecchio) segnali.push('<span class="warn">Aperto da più di 3 mesi</span>');
   const aperto = aperti.has(a.id);
   const esempio = a.url === '#esempio';
   const link = esempio
     ? '<span class="btn disabled" aria-disabled="true">Annuncio di esempio</span>'
-    : `<a class="btn primary" href="${esc(a.url)}" target="_blank" rel="noopener">Candidati sul sito</a>`;
+    : `<a class="btn primary" href="${esc(qui?.url || a.url)}" target="_blank" rel="noopener">Candidati sul sito</a>`;
   const ccnl = a.ccnl?.minimoAnnuo
     ? `<p><b>Contratto:</b> ${esc(a.ccnl.nome)}, livello ${esc(a.ccnl.livello)}. Minimo annuo ${euro(a.ccnl.minimoAnnuo)}.</p>`
     : a.ccnl?.nome ? `<p><b>Contratto:</b> ${esc(a.ccnl.nome)}.</p>` : '';
@@ -99,6 +101,8 @@ export function scheda(a, conSettore = false) {
       ${m ? perche(a, m) : ''}
       ${a.soloFatti ? `<p><b>Cifra:</b> ${esc(SOLO_FATTI)}</p>` : a.dettagliDa && !a.dettagliCaricati ? '<p class="small">Carico i dettagli…</p>' : a.dove ? `<p><b>Dove l’abbiamo letta:</b> “${esc(a.dove)}”</p>` : a.ral.dichiarata ? `<p><b>Cifra:</b> indicata nel ${esc(a.ral.dichiarata)}.</p>` : ''}
       ${ccnl}
+      ${a.sedi?.length > 4 ? `<p><b>Tutte le città:</b> ${esc(a.sedi.map(luogo).join(', '))}.</p>` : ''}
+      ${a.sedi?.[0].url && a.sedi.some((l) => l.url !== a.sedi[0].url) ? `<p><b>Un annuncio per ogni città:</b> ${a.sedi.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(luogo(l))}</a>`).join(', ')}.</p>` : ''}
       ${a.benefit.length > 3 ? `<p><b>Tutti i benefit:</b> ${a.benefit.map(esc).join(', ')}.</p>` : ''}
       <p class="small">Fonte: ${esc(nomeFonte(a.fonte))}${a.pubblicato ? `, pubblicato il ${dataLunga(a.pubblicato)}` : ''}.</p>
     </div>
@@ -177,7 +181,7 @@ function filtra(conSettore = true, scelto = statoOra(), o = capito(scelto.q)) {
   }
   // "più recenti": gli annunci sono già in quest'ordine da initCerca, e i filtri non lo cambiano
   // prima chi ha il ruolo nel titolo, poi i ruoli vicini, poi chi lo cita soltanto; dentro ogni blocco gli annunci aperti da più di 3 mesi in fondo.
-  // I concorsi non coprono i lavori delle aziende (Christian, 22/12)
+  // I concorsi non coprono i lavori delle aziende (22/12)
   return lavoriPrima(LIVELLI ? inBlocchi(lista, (a) => bloccoDi(LIVELLI.get(a))) : vecchiInFondo(lista));
 }
 export const bloccoDi = (livello) => (livello >= FUORI_TITOLO ? 2 : livello === FUORI_TITOLO - 1 ? 1 : 0);
@@ -219,7 +223,7 @@ function gruppo(nome, lista, concorsi = false) {
   </section>`;
 }
 
-// Cosa c'è dentro e fuori dal conteggio con i filtri di adesso (Christian, 22/12: 19:09 e 19:33). In apertura no: lì c'è un numero solo, quello dei lavori (21:37)
+// Cosa c'è dentro e fuori dal conteggio con i filtri di adesso (22/12: 19:09 e 19:33). In apertura no: lì c'è un numero solo, quello dei lavori (21:37)
 function disegnaNascosti(lista) {
   const vecchi = senzaConcorsi(lista).filter((a) => a.vecchio).length;
   const stage = cercaStage() ? 0 : filtra(true, { ...STATO, tipo: 'stage' }).length;
@@ -472,7 +476,7 @@ function initCv() {
   if (salvato) attivaProfilo(salvato);
 }
 
-// su telefono, dopo una ricerca, la pagina porta ai risultati (Christian, 22/12, 21:37)
+// su telefono, dopo una ricerca, la pagina porta ai risultati (22/12, 21:37)
 function aiRisultati() {
   if (telefono()) document.querySelector('.res-head').scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 }
@@ -673,7 +677,8 @@ export function initCerca(dati, stats) {
       if (card.isConnected) card.replaceWith(nuova.firstElementChild);
     }
   });
-  for (const a of document.querySelectorAll('a[data-repo]')) a.href = REPO + (a.dataset.repo || '');
+  // l'indirizzo di posta si compone qui, così i programmi che raccolgono indirizzi non lo trovano nella pagina
+  for (const e of document.querySelectorAll('.email')) { const m = `${e.dataset.u}@${e.dataset.d}`; const a = document.createElement('a'); a.href = `mailto:${m}`; a.textContent = m; e.replaceWith(a); }
 
   intestazione(stats);
   initCv();

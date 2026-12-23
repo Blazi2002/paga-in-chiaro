@@ -1,12 +1,14 @@
 // Trasforma un annuncio grezzo (da scripts/fonti.mjs) nella scheda che il
 // sito mostra. Tiene solo annunci in Italia con una retribuzione lorda.
 
+import { agenziaPerSe } from './per-se.js';
 import { analizza } from './analyzer.js';
 import { CCNL } from './ccnl.js';
 import { trovaBenefit, trovaModalita, ibridoDichiarato, trovaContratto, eStage, titoloStage, inItalia, annuo, entita, tempoParziale, SEDE_FISICA, RIFERITA_TEMPO_PIENO, categorieProtette, minimoDelContratto } from './extract.js';
 import { trovaSettore } from './settori.js';
+import { settoreAnalista } from './analisti.js';
 import { trovaCompetenze, livelloRichiesto, anniRichiesti, studioRichiesto } from './competenze.js';
-import { trovaLuogo, luogoDalTesto, scegliLuogo } from './geo.js';
+import { trovaLuogo, luogoDalTesto, scegliLuogo, sediDalCampo } from './geo.js';
 import { controllaCoerenza, periodoAmbiguo, posizioniCifra, fissoScritto } from './coerenza.js';
 import { scaduto } from './scadenze.js';
 import { delGruppoEscluso } from './gruppo-escluso.js';
@@ -93,7 +95,7 @@ const RUOLO_UFFICIO = /\bpurchas|\bbuyer\b|\bprocurement\b|\bacquist|\bdemand pl
 const FASCIA_ROTTA = /(?:\btra|\bda|\bfrom|\bbetween)\s*(?:€|euro?)?\s*\d{1,3}[.,](?:\d{1,2}|\d{4,})\s*(?:€|euro?)?\s*(?:e|a|ed|to|and|[-–])\s*(?:€|euro?)?\s*\d{2,3}[.,’' ]\d{3}\b/i;
 // "È previsto un inserimento in stage con indennità. In caso di assunzione come Analyst, la retribuzione sarà di 27.900 €" (Deloitte, 23/12):
 // il posto è uno stage senza cifra, la RAL arriva solo dopo
-export const cifraDopoLoStage = (t) => /inseriment\w+ (?:iniziale )?(?:in|con|tramite) (?:stage|tirocinio)[^€]{0,140}in caso di (?:successiva )?assunzione/i.test(String(t || ''));
+export const cifraDopoLoStage = (t) => /inseriment\w+ (?:iniziale )?(?:in|con|tramite) (?:stage|tirocinio)[^€]{0,140}in caso di (?:successiva )?assunzione|(?:inseriment|ingress)\w+ iniziale[^.€]{0,40}(?:stage|tirocinio),? finalizzat\w+ all.assunzione[^.€]{0,60}\bRAL\b/i.test(String(t || ''));
 // "tra EUR 33.000 e EUR 37.500 per il grade Consultant, tra EUR 39.000 e EUR 49.000 per il grade Senior Consultant" (Deloitte, 23/12):
 // l'annuncio è per tutti e due i livelli, quindi la fascia va dal minimo del primo al massimo dell'ultimo
 export function fasciaPerGrado(t) {
@@ -113,6 +115,16 @@ export function fasciaPerGrado(t) {
   if (cifre.length < 2) return null;
   return { da: Math.min(...cifre), a: Math.max(...cifre), lordo: /lord[oi]|gross/i.test(frase) };
 }
+// Lette a mano il 23/12 tra le cifre più basse e più alte di ogni settore:
+//  "between EUR [_80.000 ] gross and EUR [ 90.000 ] gross" (Marsh McLennan): le parentesi del modello nascondevano il massimo;
+//  "RAL €17.400 (part time); €23.313,36 (full time)" (Var Group): per il posto a tempo pieno vale la seconda;
+//  "€ 600 lordi/mese per 4h – € 900 per 6h" (I.M.C.): è una fascia, non 600 esatti.
+export const cifreLeggibili = (t) => String(t || '')
+  .replace(/\[\s*_*\s*(\d[\d.,]*)\s*_*\s*\]/g, '$1')
+  .replace(/(?:€\s*)?\d[\d.,]*\d\s*€?\s*\(part[- ]?time\)\s*[;,/|]\s*(?=(?:€\s*)?\d[\d.,]*\d\s*€?\s*\(full[- ]?time\))/gi, '')
+  .replace(/€\s*(\d{3,4})\s*(lord[ie])\s*\/\s*mese per \d+ ?h\s*[-–]\s*€\s*(\d{3,4}) per \d+ ?h/gi, 'tra € $1 e € $3 $2 al mese');
+// "Candidatura spontanea Stage & Entry Level" (EY), "Spontaneous application" (WeRoad): non c'è un posto aperto, quindi non è un annuncio
+export const candidaturaSpontanea = (titolo) => /candidatur\w* spontane|spontaneous (?:application|candidac)|unsolicited application|open application/i.test(String(titolo || ''));
 export const senzaCodaIndirizzo = (t) => String(t || '').replace(/\s*\([^()]*(?:\([A-Z]{2}\))?,\s*[A-Z]{2},\s*IT(?:,\s*\d{5})?\)\s*$/, '') || t;
 // "Paralegal - Milano - Pirola Careers" (23/12): il nome del sito carriere in coda non fa parte del titolo
 export const senzaNomeDelSito = (t) => String(t || '').replace(/\s+[-–|]\s+(?:[\wÀ-ÿ&.']+ ){0,3}Careers\s*$/, '') || t;
@@ -129,7 +141,7 @@ export function titoloDaSegnaposto(titolo, link) {
   return pezzi.join(' ') || titolo;
 }
 
-// "Lordo" solo se la pagina lo dice (regola di Christian del 21/12): RAL, lordo, gross o equivalente vicino alla
+// "Lordo" solo se la pagina lo dice (regola del 21/12): RAL, lordo, gross o equivalente vicino alla
 // stessa cifra nel testo, oppure un campo che sul sito della fonte è etichettato come lordo. Altrimenti la scheda
 // mostra "lordo o netto non indicato". Campi con l'etichetta "Retribuzione Lorda" sulla pagina (verificato sulle
 // pagine originali del 21/12): Synergie.
@@ -154,7 +166,7 @@ const REMOTO_E_SEDE = (l) => /\(\s*(?:remote|remoto|da remoto)\s*\)/i.test(Strin
 export function normalizza(grezzo) {
   // il testo può arrivare dalla cache con entità HTML non ancora decodificate
   const g = { ...grezzo, titolo: grezzo.titolo && senzaNomeDelSito(senzaCodaIndirizzo(titoloDaSegnaposto(entita(String(grezzo.titolo)), grezzo.url))) };
-  const testo = pulisciDatiPersonali(entita(String(g.testo || '')));
+  const testo = cifreLeggibili(pulisciDatiPersonali(entita(String(g.testo || ''))));
   if (!g.titolo || !g.url) return { scarto: 'dati mancanti' };
   if (linkGenerico(g.url)) return { scarto: 'link generico (non porta all\u2019annuncio)' };
   const remoto = remotoAperto(String(g.luogo || ''), testo);
@@ -241,7 +253,8 @@ export function normalizza(grezzo) {
     coerenza = { extra: true, estratto: dove };
     annuaDa = fisso.da; annuaA = fisso.a;
   }
-  const settore = trovaSettore(g.titolo, testo);
+  const settoreContenuto = settoreAnalista(g.titolo, testo); // business analyst e analisti funzionali: decide il testo (23/12)
+  const settore = settoreContenuto || trovaSettore(g.titolo, testo);
   // cifra di un part-time riferita al tempo pieno ("(AL 100%)"), scritta accanto alla cifra
   if (dove && RIFERITA_TEMPO_PIENO.test(dove)) ral = { ...ral, tempoPieno: true };
   // minimo del contratto collettivo (Bracco, Ferrero, Brembo): è una base, non l'offerta
@@ -249,9 +262,11 @@ export function normalizza(grezzo) {
     const posti = [...posizioniCifra(tutto, ral), ...(a.cifra && a.cifra.da === ral.da ? [{ start: a.cifra.start, end: a.cifra.end }] : [])];
     if (posti.some((p) => minimoDelContratto(tutto, p.start, p.end))) ral = { ...ral, a: null, minimoCcnl: true };
   }
-  // "lordo o netto non indicato", ma da qualche parte la pagina dice "netto": in Quanto paga non conta (Christian, 23/12)
+  // "lordo o netto non indicato", ma da qualche parte la pagina dice "netto": in Quanto paga non conta (23/12)
   if (ral.tipo === 'non indicato' && DICE_NETTO.test(tutto)) ral = { ...ral, citaNetto: true };
   const posto = scegliLuogo({ luogo: g.luogo, testo, titolo: g.titolo, url: g.url, sede: g.sedeUnica });
+  // solo dove il campo è un elenco di città (Avature: Deloitte, Enel). Altrove "Rho, Milano" è comune e provincia, "Varese | Ispra" nome e città
+  const piuSedi = g.fonte === 'avature' ? sediDalCampo(g.luogo) : null; const sedi = piuSedi?.some((l) => l.comune === posto?.comune) ? piuSedi : null; // tutte le città scritte nel campo
   const partTime = typeof g.tempoParziale === 'boolean' && !/\b(?:3[6-9]|40)\s*(?:h\b|ore\b)/i.test(g.titolo) ? g.tempoParziale : tempoParziale(g.titolo, testo, a.orario);
   // stage e tirocini: mostrati a parte, con il rimborso mensile, e fuori dalle mediane degli stipendi
   const posCifra = posizioniCifra(tutto, ral)[0] || (a.cifra ? { start: a.cifra.start, end: a.cifra.end } : null);
@@ -259,21 +274,25 @@ export function normalizza(grezzo) {
   // a tempo pieno, meno di 12.000 € l'anno non è uno stipendio: è un budget per la formazione, un codice, o un part-time che non lo dice
   // (Camunda 1.000 €, Rina "I480", Alfasigma "5": 23/12). Meglio senza annuncio che con una cifra sbagliata
   if (!stage && partTime !== true && annuaA < 12000 && !/apprendist|a chiamata|intermittent|part[- ]?time/i.test(`${g.titolo}\n${g.contrattoCampo || ''}`) && trovaContratto(tutto, { stage, campo: g.contrattoCampo }) !== 'Apprendistato') return { scarto: 'cifra non plausibile' };
+  const perSe = Boolean(agenziaDi(g)) && agenziaPerSe(testo, g.titolo, agenziaDi(g));
   return {
     annuncio: {
       id: hash(`${g.fonte}:${g.idEsterno}:${g.url}`),
       titolo: g.titolo.trim(),
       azienda: (g.azienda || '').trim() || 'Azienda non indicata',
       // agenzia per il lavoro che pubblica l'annuncio (null = annuncio dell'azienda) e azienda cliente, se dichiarata
-      tramite: agenziaDi(g),
+      // l'agenzia che assume per sé è un'azienda come le altre: fuori dal tetto (23/12)
+      tramite: perSe ? null : agenziaDi(g),
+      ...(perSe ? { internoAgenzia: true } : {}),
       ...(daGuardare ? { daGuardare } : {}),
       // reparto o team dichiarato dall'ATS: non si mostra, serve a scegliere il settore
       ...(g.reparto ? { reparto: String(g.reparto).slice(0, 120) } : {}),
       ...(coerenza?.sospeso ? { sospeso: coerenza.sospeso, estrattoSospeso: coerenza.estratto } : {}),
       // bonus o variabile oltre alla RAL fissa: sul sito l'etichetta "+ variabile"
       ...(coerenza?.extra ? { extra: true } : {}),
-      cliente: agenziaDi(g) ? clienteDichiarato(testo, g.titolo, agenziaDi(g)) : null,
-      ...(agenziaDi(g) && settoreClienteDichiarato(testo) ? { settoreCliente: settoreClienteDichiarato(testo) } : {}),
+      cliente: agenziaDi(g) && !perSe ? clienteDichiarato(testo, g.titolo, agenziaDi(g)) : null,
+      ...(agenziaDi(g) && !perSe && settoreClienteDichiarato(testo) ? { settoreCliente: settoreClienteDichiarato(testo) } : {}),
+      ...(sedi ? { sedi } : {}),
       citta: posto?.comune ?? null,
       provincia: posto?.sigla ?? null,
       regione: posto?.regione ?? null,
@@ -284,6 +303,7 @@ export function normalizza(grezzo) {
       stage,
       ...(categorieProtette(g.titolo, testo) ? { protette: true } : {}),
       area: settore,
+      ...(settoreContenuto ? { settoreContenuto } : {}),
       // per il confronto con il CV: cosa chiede l'annuncio
       comp: trovaCompetenze(testo, { titolo: g.titolo }),
       livello: livelloRichiesto(g.titolo, testo),

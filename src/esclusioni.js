@@ -1,4 +1,4 @@
-// Esclusioni su richiesta (note legali: rimozione entro 48 ore, decisione di Christian del 21/12).
+// Esclusioni su richiesta (note legali: rimozione entro 48 ore, decisione del 21/12).
 // sources/esclusioni.json = { esclusioni: [{ tipo: "azienda" | "annuncio", azienda?, id?, url?, motivo, data }] }
 // Il giro notturno, la ripubblicazione e la rimozione immediata le rispettano sempre.
 const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();

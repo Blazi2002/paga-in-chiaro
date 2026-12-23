@@ -24,7 +24,7 @@ export function trovaBenefit(testo) {
   return BENEFIT.filter(([, re]) => re.test(t)).map(([nome]) => nome);
 }
 
-// Modalità di lavoro. Verifica di Christian del 20/12: un "Night Auditor" in hotel risultava "Da remoto" perché
+// Modalità di lavoro. Verifica del 20/12: un "Night Auditor" in hotel risultava "Da remoto" perché
 // bastava la parola "remote" ovunque nel testo. Ora:
 //  - "Da remoto" solo se il testo lo dice come modalità del lavoro (full remote, lavoro da remoto, remote position…)
 //    o se lo dice il campo dell'ATS;
@@ -137,7 +137,7 @@ export function eStage(titolo, testo, ral = {}, { partTime = false, contesto = '
 // ("Tipologia contrattuale: …"); testo. Vale il contratto offerto all'inizio: "a tempo determinato di 6 mesi, con prospettiva
 // di inserimento a tempo indeterminato" è Determinato (Aldi, 62 annunci sbagliati fino al 21/12).
 const FUTURO = /(?:prospettiv|finalizzat|possibilit|scop[oi]|obiettiv|opportunit|eventual|successiv|trasform|stabilizzazion|conferma|consolidament|passaggio|volt[oa] |mirat)(?:(?!\bdeterminato)[^.;\n]){0,90}?\bindeterminato/g;
-const DET = /(?:tempo|contratto|lavoro) determinato|determinato (?:intermittente|di \d|\(?\d)|\bfixed[- ]term|\bseasonal (?:contract|position|employment)|\btemporary (?:worker|contract|position|employment)|job type\W{0,4}temporary|\bsomministrazione\b|(?:contratto|inseriment\w+|assunzion\w+|lavoro|rapporto|figur\w+) stagional|\bstagionale (?:da|dal)\b|sostituzione (?:di |per )?maternit|\b(?:extra|lavoro) (?:e )?(?:di )?surroga\b/;
+const DET = /(?:tempo|contratto|lavoro) determinato|determinato (?:intermittente|di \d|\(?\d)|\bfixed[- ]term|\bseasonal (?:contract|position|employment)|\btemporary (?:worker|contract|position|employment)|job type\W{0,4}temporary|\bsomministrazione\b|(?:contratto|incaric\w+|inseriment\w+|assunzion\w+|lavoro|rapporto|figur\w+) stagional|\bstagionale (?:da|dal)\b|sostituzione (?:di |per )?maternit|\b(?:extra|lavoro) (?:e )?(?:di )?surroga\b/;
 const IND = /(?:tempo|contratto) indeterminato|\bpermanent (?:contract|position|role|employment|basis|job|full)|on a permanent|full[-_ ]?time,?[-_ /]{0,3}permanent|permanent\W{0,3}full[- ]time|\bcontract(?: type)?\W{1,4}permanent|\bjob type\W{0,6}permanent|\bpermanent opportunity|staff leasing/;
 // la partita IVA dell'azienda in fondo alla pagina non è un contratto: serve una parola che la leghi al lavoro offerto
 const PIVA = /(?:\b(?:in|con|titolar\w+ di|possesso di|apertura (?:di |della )?|apri\w* (?:la )?|regime|collaborazion\w*(?: in| con| a)?|contratto(?: in| con| a|:)?|oppure|o|anche)\s+(?:partita iva|p\.?\s?iva\b))|\bfreelance|\bprefer b2b\b|\bb2b contract/;
@@ -237,7 +237,7 @@ export function annuo(valore, periodo, mensilita = 13) {
   return null;
 }
 
-// Annuncio riservato alle categorie protette (L. 68/99): si dice sulla scheda (decisione di Christian del 21/12).
+// Annuncio riservato alle categorie protette (L. 68/99): si dice sulla scheda (decisione del 21/12).
 // Vale se lo dice il titolo o se il testo lo chiede; non per le frasi generiche ("la ricerca è rivolta anche a…",
 // "incoraggiamo le candidature di…", "verrà data priorità a…", né "Offerta di lavoro tutelata dalla L. 68/99" che Aeroporti
 // di Roma mette in tutti gli annunci).

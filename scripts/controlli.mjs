@@ -42,6 +42,17 @@ export function controllaFonti(fonti = [], fontiPrec = []) {
   };
 }
 
+// Elenchi forse tagliati (Christian, 23/12, 10:32). Due casi: il lettore si è fermato per un suo limite e lo dice (tagliato), oppure il
+// numero di annunci è quello di una pagina intera (10, 15, 20, 25, 50, 100…). Il numero tondo può essere vero: si guarda il sito una volta
+// e si scrive in sources/elenchi-verificati.json. Le API che danno tutto in una risposta sola non hanno pagine da perdere.
+const TUTTO_IN_UNA_RISPOSTA = new Set(['greenhouse', 'lever', 'ashby', 'recruitee', 'personio', 'breezy']);
+export const numeroDiPagina = (n) => [10, 15, 20, 25].includes(n) || (n >= 50 && n % 50 === 0);
+export function elenchiTagliati(fonti = [], verificati = []) {
+  const ok = new Set(verificati.map((v) => `${v.nome}|${v.letti}`));
+  return fonti.filter((f) => f.letti > 0 && (f.tagliato || (numeroDiPagina(f.letti) && !TUTTO_IN_UNA_RISPOSTA.has(f.ats) && !ok.has(`${f.nome}|${f.letti}`))))
+    .map((f) => ({ nome: f.nome, letti: f.letti, certo: Boolean(f.tagliato), motivo: f.tagliato || `esattamente ${f.letti} annunci: forse è solo la prima pagina` }));
+}
+
 export function agenziePerSettore(annunci, tetto) {
   const r = {};
   // agenzie per settore: pubblicati ora, e letti prima del tetto (per vedere quanto il tetto taglia)
@@ -62,6 +73,9 @@ const oraRoma = (iso) => new Date(iso).toLocaleString('it-IT', { timeZone: 'Euro
 export function scriviControlli(annunci, prec, extra = {}) {
   const r = controlla(annunci, prec);
   r.fonti = controllaFonti(extra.fonti, extra.fontiPrec);
+  const fileVer = join(root, 'sources/elenchi-verificati.json');
+  r.fonti.tagliate = elenchiTagliati(extra.fonti, existsSync(fileVer) ? JSON.parse(readFileSync(fileVer, 'utf8')).fonti : []);
+  for (const f of r.fonti.tagliate) console.log(`${process.env.GITHUB_ACTIONS ? '::warning title=Elenco forse tagliato::' : ''}${f.nome}: ${f.motivo}`);
   r.quote = extra.quote || null;
   Object.assign(r, agenziePerSettore(annunci, extra.tetto));
   r.robotsCambiati = extra.robotsCambiati || [];
@@ -93,6 +107,9 @@ export function scriviControlli(annunci, prec, extra = {}) {
     `### Fonti bloccate stanotte (${r.fonti.bloccate.length}): passate da sole a "bloccata" nel registro`,
     ...r.fonti.bloccate.map((f) => `- ${f.nome}: ${f.motivo}`),
     ...(r.fonti.robotsVieta.length ? ['', `### robots.txt vieta un percorso letto (${r.fonti.robotsVieta.length})`, ...r.fonti.robotsVieta.map((f) => `- ${f.nome}: ${f.percorso}`)] : []),
+    '',
+    `### Elenchi tagliati o sospetti (${r.fonti.tagliate.length})`,
+    ...r.fonti.tagliate.map((f) => `- ${f.certo ? '⚠️ ' : ''}${f.nome}: ${f.motivo}`),
     '',
     `### Fonti crollate rispetto a ieri (${r.fonti.crollate.length})`,
     ...r.fonti.crollate.map((f) => `- ${f.nome}: da ${f.ieri} a ${f.oggi}${f.errore ? ` (${f.errore})` : ''}`),

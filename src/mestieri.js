@@ -1,4 +1,4 @@
-// "Quanto paga": quali annunci contano per ogni mestiere (Christian, 23/12/2026, 00:16). Qui la precisione viene prima della quantità:
+// "Quanto paga": quali annunci contano per ogni mestiere (23/12/2026, 00:16). Qui la precisione viene prima della quantità:
 // un annuncio conta solo se il titolo è proprio quel mestiere. `si` deve esserci, `no` non deve esserci; si guarda solo il titolo.
 // Ogni mestiere è stato controllato a mano leggendo i titoli contati (test/dati/mestieri-controllati.json).
 const m = (id, nome, area, si, no = null) => ({ id, nome, area, si, no });
@@ -70,7 +70,7 @@ export const MESTIERI = [
 ];
 
 // un annuncio può entrare nella statistica? Solo RAL annua, tempo pieno, cifra completa (esatta o fascia con i due estremi).
-// Dal 23/12 (Christian, 07:59) conta anche chi non scrive "lordo", se l'annuncio non dice "netto" e l'importo è plausibile per quel ruolo:
+// Dal 23/12 (07:59) conta anche chi non scrive "lordo", se l'annuncio non dice "netto" e l'importo è plausibile per quel ruolo:
 // in Italia l'annuo si indica lordo. Sull'annuncio resta scritto "lordo o netto non indicato".
 export const PLAUSIBILE = { min: 16000, max: 250000, sotto: 0.6, sopra: 3, servono: 5 };
 export const senzaLordo = (a) => a.ral?.tipo === 'non indicato';
@@ -110,7 +110,7 @@ export function statistica(annunci, x, { citta = '', regione = '' } = {}) {
   const scelto = passi.find((p) => p.basta) || null;
   return { passi, scelto, scartati: scelto ? passi.slice(0, passi.indexOf(scelto)) : passi, tutti };
 }
-// confronto tra i posti: solo quelli con abbastanza dati (Christian, 23/12, 07:59). Prima le città, poi le regioni; gli altri non si elencano
+// confronto tra i posti: solo quelli con abbastanza dati (23/12, 07:59). Prima le città, poi le regioni; gli altri non si elencano
 export function traLuoghi(annunci, x, quanti = 6) {
   const tutti = contati(annunci, x); const gruppi = (k) => { const g = {}; for (const a of tutti) if (a[k]) (g[a[k]] ||= []).push(a); return Object.entries(g).map(([dove, l]) => ({ dove, ...conto(l) })).filter((r) => r.basta).sort((p, q) => q.n - p.n || p.dove.localeCompare(q.dove, 'it')); };
   const citta = gruppi('citta'); const regioni = gruppi('regione'); return [...citta, ...regioni.filter((r) => !citta.some((c) => c.dove === r.dove))].slice(0, quanti);

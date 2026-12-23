@@ -9,6 +9,7 @@ import { applicaTettoConTotale, applicaTetto } from './tetto.mjs';
 
 export function settoreDefinitivo(a, { metodo = 'regole', ai = {}, descrizione = '' } = {}) {
   if (metodo === 'regole') return { settore: a.area };
+  if (a.settoreContenuto) return { settore: a.settoreContenuto, metodo: 'contenuto' };
   const forzato = settoreForzato(a.titolo); const daReparto = settoreDaReparto(repartoUtile(a));
   if (metodo === 'reparto') return { settore: forzato || daReparto || a.area };
   return settoreMisto({ forzato, daReparto, ai: rispostaAI(ai, a, descrizione), regole: a.area });

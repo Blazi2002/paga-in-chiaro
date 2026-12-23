@@ -42,6 +42,11 @@ export function retribuzione(da, a, periodo, valuta) {
 
 // errori di rete gestiti dentro un lettore (che poi restituisce 0 annunci): finiscono nel riepilogo della fonte
 export const AVVISI_LETTURA = new Map();
+// Elenchi tagliati (Christian, 23/12, 10:32): i feed di Teamtailor si fermavano a 100, InRecruiting a 15, Deloitte a 20, e nessuno lo diceva.
+// Ogni volta che un lettore si ferma per un suo limite (pagine, dettagli, tempo) lo scrive qui; i controlli del giro lo mostrano.
+export const TAGLI = new Map();
+export const segnaTaglio = (nome, motivo) => { if (!TAGLI.has(nome)) TAGLI.set(nome, motivo); };
+function primi(lista, max, nome, cosa = 'annunci') { if (lista.length > max) segnaTaglio(nome, `letti i primi ${max} ${cosa} su ${lista.length}`); return lista.slice(0, max); }
 
 // Reparto o team dichiarato dall'ATS ("Engineering", "Finance", "Sales / EMEA"): serve a scegliere il settore (20/12)
 const reparto = (...v) => [...new Set(v.flat().filter((x) => typeof x === 'string' && x.trim()).map((x) => htmlInTesto(x).trim()))].join(' / ').slice(0, 120) || null;
@@ -127,7 +132,8 @@ const prioritario = (l) => inItalia(l) || /remote|remoto|europe|emea|\beu\b/i.te
 export async function workable(az, { maxDettagli = 300 } = {}) {
   const elenco = [];
   let token;
-  for (let pagina = 0; pagina < 10; pagina++) {
+  // 10 annunci per pagina: con 10 pagine Ali Professional si fermava a 100 (23/12)
+  for (let pagina = 0; pagina < 40; pagina++) {
     const corpo = { query: '', location: [], department: [], worktype: [], remote: [] };
     if (token) corpo.token = token;
     const d = await getJson(`https://apply.workable.com/api/v3/accounts/${az.slug}/jobs`, {
@@ -144,7 +150,8 @@ export async function workable(az, { maxDettagli = 300 } = {}) {
   }
   const out = [];
   const luogoW = (j) => [j.location?.city, j.location?.country, ...(j.locations || []).map((l) => `${l.city || ''} ${l.country || ''}`), j.remote ? 'remote' : ''].join(' ');
-  for (const j of primaItalia(elenco, luogoW).filter((j) => prioritario(luogoW(j))).slice(0, maxDettagli)) {
+  if (token) segnaTaglio(az.nome, `letti ${elenco.length} annunci: il sito ne ha altre pagine`);
+  for (const j of primi(primaItalia(elenco, luogoW).filter((j) => prioritario(luogoW(j))), maxDettagli, az.nome)) {
     const loc = j.location || {};
     let testo = '';
     try {
@@ -203,7 +210,7 @@ export async function smartrecruiters(az, { maxDettagli = 300 } = {}) {
     return (d.content || []).map((j) => ({ fonte: 'smartrecruiters', idEsterno: j.id, titolo: j.name, azienda: az.nome, luogo: [j.location?.city, j.location?.country].filter(Boolean).join(' | '), testo: '', url: `https://jobs.smartrecruiters.com/${az.slug}/${j.id}` }));
   }
   const out = [];
-  for (const j of (d.content || []).slice(0, maxDettagli)) {
+  for (const j of primi(d.content || [], maxDettagli, az.nome)) {
     let testo = '';
     try {
       const det = await getJson(j.ref || `https://api.smartrecruiters.com/v1/companies/${az.slug}/postings/${j.id}`);
@@ -532,7 +539,30 @@ const unici = (xs) => [...new Set(xs)];
 // Tre forme: zinrec.intervieweb.it/<slug>/it/career; <azienda>.intervieweb.it/<qualcosa>/it/career (az.elenco);
 // elenco sul sito dell'azienda con gli annunci su un altro dominio Intervieweb (az.elenchi + az.slug: Bauli, Sintesia).
 // Il gruppo escluso per conflitto di interessi usa lo stesso sistema: le sue pagine non si aprono nemmeno.
-export async function inrecruiting(az, { maxDettagli = 150 } = {}) {
+// Le pagine dopo la prima (Christian, 23/12, 10:32): la prima ne mostra 15, le altre arrivano solo con la richiesta che fa il pulsante
+// "avanti" (non c'è sitemap né feed: controllato su 21 siti). Stesso codice che la pagina dà a ogni visitatore, una richiesta al secondo,
+// col nostro nome. 403, 429 e captcha fermano il sito per tutto il giro (rete.mjs): non si insiste.
+export function richiestaAvanti(html) {
+  const h = String(html || '');
+  const url = (h.match(/id="url-for-announces"\s+value="([^"]+)"/i) || [])[1]?.replace(/&amp;/g, '&');
+  const pagine = Number((h.match(/Pagina\s+1\s+di\s+(\d+)|Page\s+1\s+of\s+(\d+)/i) || []).slice(1).find(Boolean) || 1);
+  const sezione = (h.match(/'section'\s*:\s*'([^']+)'/) || [])[1];
+  const ordine = (h.match(/researchAnnounces\(\s*2\s*,\s*'([^']*)'/) || [])[1];
+  if (!url || pagine < 2 || !sezione || ordine == null) return pagine > 1 ? { pagine, manca: true } : null;
+  return { url, pagine: Math.min(pagine, 40), corpo: (n) => new URLSearchParams({ act1: 'vacancyListCareer', section: sezione, order: ordine, page: String(n), country: '', region: '', function: '', project: '', text: '', division: '', company: '' }).toString() };
+}
+async function* altrePagineIntervieweb(html) {
+  const r = richiestaAvanti(html); if (!r) return;
+  if (r.manca) throw new Error(`Intervieweb: ${r.pagine} pagine ma la richiesta per le altre non è leggibile`);
+  for (let n = 2; n <= r.pagine; n++) {
+    const t = await leggiTesto(r.url, { metodo: 'POST', corpo: r.corpo(n), accetta: 'application/json', intestazioni: { 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8', 'X-Requested-With': 'XMLHttpRequest' } });
+    let dati; try { dati = JSON.parse(t); } catch { dati = null; }
+    if (!dati?.success || typeof dati.data !== 'string') throw new Error(`Intervieweb: la pagina ${n} di ${r.pagine} non è arrivata`);
+    yield dati.data.replace(/\\\//g, '/');
+  }
+}
+
+export async function inrecruiting(az, { maxDettagli = 250 } = {}) {
   const suoi = az.elenchi || null;
   const elenchi = suoi || [az.elenco || `https://${az.host || 'zinrec.intervieweb.it'}/${az.slug}/it/career`];
   if (delGruppoEscluso(az.nome, az.slug, ...elenchi)) return [];
@@ -541,12 +571,14 @@ export async function inrecruiting(az, { maxDettagli = 150 } = {}) {
     const host = suoi ? '[a-z0-9-]+\\.intervieweb\\.it' : new URL(elenco).host.replace(/\./g, '\\.');
     const prefisso = az.elenco ? '' : `${az.slug}/`;
     const html = (await getTesto(elenco)).replace(/\\\//g, '/');
-    link.push(...(html.match(new RegExp(`https://${host}/${prefisso}jobs/[^"'\\s<>\\\\]+`, 'gi')) || []));
+    const suoiLink = (h) => h.match(new RegExp(`https://${host}/${prefisso}jobs/[^"'\\s<>\\\\]+`, 'gi')) || [];
+    link.push(...suoiLink(html));
+    for await (const pagina of altrePagineIntervieweb(html)) link.push(...suoiLink(pagina));
   }
   link = unici(link.map((u) => u.replace(/&amp;/g, '&'))).filter((u) => !delGruppoEscluso(u) && !/candidatura[-_]spontanea/i.test(u));
   if (maxDettagli === 0) return link.map((url) => ({ fonte: 'inrecruiting', idEsterno: url, titolo: url, azienda: az.nome, luogo: 'Italia', testo: '', url }));
   const out = [];
-  for (const url of link.slice(0, maxDettagli)) {
+  for (const url of primi(link, maxDettagli, az.nome)) {
     try {
       const x = paginaIntervieweb(await getTesto(url));
       if (x?.titolo) {
@@ -695,6 +727,7 @@ export async function avature(az, { maxDettagli = 150, cache = null } = {}) {
       if (!nuove.length) break;
       voci.push(...nuove);
       da += pagina.length;
+      if (n + 1 === (az.pagineMax || 40)) segnaTaglio(az.nome, `lette ${n + 1} pagine dell'elenco, il massimo impostato`);
     }
     // Deloitte (23/12) non scrive la sede nell'elenco: si guarda nella pagina dell'annuncio
     voci = voci.filter((v) => !v.luogo || /\bital(?:y|ia)\b/i.test(v.luogo));
@@ -704,7 +737,7 @@ export async function avature(az, { maxDettagli = 150, cache = null } = {}) {
   }
   if (maxDettagli === 0) return voci.map((v) => ({ fonte: 'avature', idEsterno: v.url, titolo: v.titolo, azienda: az.nome, luogo: v.luogo || '', testo: '', url: v.url }));
   const out = [];
-  for (const v of voci.slice(0, az.maxDettagli || maxDettagli)) {
+  for (const v of primi(voci, az.maxDettagli || maxDettagli, az.nome)) {
     const c = az.elencoPagine && cache?.get(v.url);
     if (c?.grezzo && c.letto && (Date.parse(oggi) - Date.parse(c.letto)) / 86400000 < 5) { c.visto = oggi; out.push(c.grezzo); continue; }
     let testo = '';
@@ -845,6 +878,7 @@ export async function sitemap(az, ctx = {}) {
         if (filtro.test(x)) voci.set(az.senzaQuery ? x.split('?')[0] : x, '');
       }
       if (voci.size === prima) break;
+      if (n === (az.pagineMax || 150)) segnaTaglio(az.nome, `lette ${n} pagine dell'elenco, il massimo impostato`);
       await pausa(800);
     }
   }
@@ -888,6 +922,7 @@ export async function sitemap(az, ctx = {}) {
     }
     await pausa(500);
   }
+  if (daLeggere.length > 40) segnaTaglio(az.nome, `letti 40 elenchi su ${daLeggere.length}`);
   if (voci.size === 0) {
     // sitemap vuoto o irraggiungibile stanotte: teniamo gli annunci visti aperti negli ultimi 2 giorni,
     // così un intoppo di una notte non svuota il sito; dopo 2 giorni senza conferma escono.
@@ -905,6 +940,7 @@ export async function sitemap(az, ctx = {}) {
   }
   const out = [];
   let nuovi = 0;
+  let nonLetti = 0; // pagine nuove rimaste fuori per tempo o per numero: si leggono la notte dopo
   let scaduti = 0;
   let erroriDiFila = 0;
   let protezioniDiFila = 0;
@@ -926,6 +962,7 @@ export async function sitemap(az, ctx = {}) {
     const rileggiContratto = contrattoDaRileggere(c);
     if (!c || superata || rileggiLuogo || rileggiCampi || rileggiContratto || (lastmod && c.lastmod !== lastmod)) {
       if (nuovi >= max || Date.now() > fine || erroriDiFila >= 15 || bloccato) {
+        if (!c) nonLetti++;
         if (c?.grezzo) out.push(c.grezzo); // vecchia versione, ancora nel sitemap: la aggiorniamo la notte dopo
         continue;
       }
@@ -961,6 +998,7 @@ export async function sitemap(az, ctx = {}) {
     }
     out.push(c.grezzo);
   }
+  if (nonLetti) segnaTaglio(az.nome, `${nonLetti} pagine nuove su ${voci.size} non lette (${nuovi >= max ? `massimo di ${max} a notte` : Date.now() > fine ? 'tempo finito' : 'troppi errori'})`);
   console.log(`  ${az.nome}: ${voci.size} annunci nel sitemap, ${nuovi} letti stanotte, ${scaduti} scaduti${erroriDiFila >= 15 ? ', fermato per troppi errori di fila' : ''}${Date.now() > fine ? ', fermato per tempo' : ''}${bloccato ? ', FERMATO: il sito mostra una protezione anti-bot, riprovo la notte dopo' : ''}`);
   return out;
 }
@@ -1159,6 +1197,7 @@ export async function jibe(az) {
       });
     }
     if ((d.jobs || []).length < 100 || out.length >= (d.totalCount || 0)) break;
+    if (pagina === 20) segnaTaglio(az.nome, `lette 20 pagine da 100`);
     await pausa(500);
   }
   return out;

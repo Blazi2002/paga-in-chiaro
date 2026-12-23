@@ -20,7 +20,7 @@ export function senzaSegreti(testo) {
 }
 const segna = (chiave, valore) => { const c = contesto.getStore(); if (c && !c[chiave]) c[chiave] = senzaSegreti(valore); };
 
-export const UA = 'PagaInChiaroBot/1.0 (+https://pagainchiaro.it/; contatto: https://github.com/Blazi2002/paga-in-chiaro/issues)';
+export const UA = 'PagaInChiaroBot/1.0 (+https://pagainchiaro.it/; contatto: pagainchiaro.contatti@gmail.com)';
 const INTERVALLO = Number(process.env.RETE_INTERVALLO_MS || 1000);
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
 

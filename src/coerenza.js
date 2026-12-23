@@ -1,4 +1,4 @@
-// Controllo di coerenza sulle cifre (decisione di Christian del 20/12): ogni notte, su tutte le fonti.
+// Controllo di coerenza sulle cifre (decisione del 20/12): ogni notte, su tutte le fonti.
 // Un annuncio NON si pubblica, e va nella lista "da guardare a mano", se:
 //  1) vicino alla cifra pubblicata il testo parla di OTE, "on target", variabile, bonus, commissioni,
 //     provvigioni o "fino a" (la cifra potrebbe non essere la RAL);
@@ -87,7 +87,7 @@ export function orarioCorto(testo) {
 
 const descrivi = (r) => `${r.da ?? ''}${r.a != null && r.a !== r.da ? `–${r.a}` : ''} ${r.periodo || ''}`.trim();
 
-// Regola scelta da Christian il 20/12 (opzione A, "sospendi solo se ambiguo"):
+// Regola scelta il 20/12 (opzione A, "sospendi solo se ambiguo"):
 //  - OTE, on target, commissioni, provvigioni vicino alla cifra → sempre sospeso;
 //  - "fino a"/"up to" seguito da una cifra → sospeso (non le date: "valido fino a: 31 dicembre"; non la fascia "da 30.000 fino a 35.000");
 //  - variabile/bonus → sospeso solo se la cifra non è dichiarata come RAL/fisso/base, o se il bonus è dentro la cifra;
@@ -103,7 +103,7 @@ const DENTRO = /\b(?:totale|complessiv\w*|pacchetto|package|total (?:compensatio
 const BASE_PRIMA = /\b(?:ral|r\.a\.l|retribuzione|stipendio|salario|salary|fisso|base|paga|pay|lordi|gross|minimo)\b/gi;
 const BASE_DOPO = /^\s*(?:€|eur\b|euro)?\s*(?:\)|,)?\s*(?:lord[ia]|gross|annu[ia]|\/\s*(?:anno|year|mese)|all'anno|per anno|per year|al mese|mensil|di ral|ral\b|base)/i;
 
-// Tre casi sbloccati da Christian il 22/12 (07:13): si pubblica solo il fisso, con "+ variabile" quando c'è.
+// Tre casi sbloccati il 22/12 (07:13): si pubblica solo il fisso, con "+ variabile" quando c'è.
 //  1) il fisso è scritto e il variabile è a parte ("RAL 26-30K + provvigioni", "fisso 30-45k + variabile, OTE 48-70k");
 //  2) "fino a" riguarda un'altra voce ("RAL 26.000 €. Bonus variabile fino a 7.000 €", "up to 2 remote days");
 //  3) campo e testo dicono la stessa paga con periodi diversi (11,5–12 € l'ora e RAL 25.000).
@@ -174,7 +174,7 @@ function esitoPosto(testo, p, ral) {
   const resto = testo.slice(p.end, p.end + 240).split(/[.;!?]\s+(?=[A-ZÀ-Ú])|\n/)[0];
   if (OBIETTIVI_RAGGIUNTI.test(resto) || OBIETTIVI_RAGGIUNTI.test(frase)) return { sospeso: 'la cifra vale con gli obiettivi raggiunti' };
   // "retribuzione complessiva compresa tra…", "Pacchetto retributivo: 85.000-95.000": non si sa se comprende il variabile, quindi si sospende
-  // (Christian, 22/12, 19:33: Humanitas, Var Group, Enpal, Revolv Space)
+  // (22/12, 19:33: Humanitas, Var Group, Enpal, Revolv Space)
   if (TOTALE_NON_SPIEGATO.test(frase) && !/^\s*(?:€|euro?)?\s*(?:di |lordi |mensili )*rimborso/i.test(testo.slice(p.end, p.end + 40))) return { sospeso: 'cifra complessiva o a pacchetto: non dice se comprende il variabile' };
   if (TOTALE_CON_VARIABILE.test(frase) && !/\b(?:ral|fiss[oa]|base)\b[^,]{0,40}$/i.test(frase)) return { sospeso: 'cifra totale con il variabile (TTC), non RAL' };
   if (ral?.da >= 1000 && (ral.a == null || ral.a === ral.da) && FASCIA_ROTTA.test(testo.slice(p.end, p.end + 30))) return { sospeso: 'la seconda cifra della fascia è scritta male' };
@@ -282,7 +282,7 @@ export function fissoScritto(testo) {
 }
 
 // Dove potrebbe esserci dentro un premio, un bonus o un variabile: categoria per il controllo di ogni notte su tutti i testi
-// (Christian, 22/12, 19:09). Non decide niente: serve a trovare formule nuove da leggere a mano.
+// (22/12, 19:09). Non decide niente: serve a trovare formule nuove da leggere a mano.
 export function sospettoVariabile(testo, ral) {
   const t = String(testo || '');
   for (const p of posizioniCifra(t, ral)) {

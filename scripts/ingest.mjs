@@ -5,10 +5,13 @@
 import { appendFileSync, readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LETTORI, adzuna, workableBacheca, linkAperto, statoLink, jooble, AVVISI_LETTURA } from './fonti.mjs';
+import { LETTORI, adzuna, workableBacheca, linkAperto, statoLink, jooble, AVVISI_LETTURA, TAGLI } from './fonti.mjs';
 import { scriviDatiSito } from './dati-sito.mjs';
 import { scriviControlli } from './controlli.mjs';
-import { normalizza, idDi } from '../src/normalizza.js';
+import { normalizza, idDi, candidaturaSpontanea } from '../src/normalizza.js';
+import { trovaCompetenze, frasiRicorrenti, senzaFrasi } from '../src/competenze.js';
+import { improntaTesto, unisciCitta } from '../src/per-se.js';
+import { medianePerRuolo, lontanaDalRuolo } from '../src/lontane.js';
 import { causaUscita, riepilogoUsciti } from './usciti.mjs';
 import { contesto, ROBOTS, senzaSegreti, impostaIntervallo, intervalloDi } from './rete.mjs';
 import { createHash } from 'node:crypto';
@@ -79,7 +82,7 @@ async function leggiFonte(nome, ats, fn, minuti = Number(process.env.MINUTI_PER_
       return;
     }
     grezzi.push(...lista.map((g) => ({ ...g, _az: nome })));
-    perFonte.push({ nome, ats, letti: lista.length, ...(AVVISI_LETTURA.has(nome) ? { errore: senzaSegreti(AVVISI_LETTURA.get(nome)) } : {}), ...(store.robots ? { robots: store.robots } : {}), ...(amm.nuova ? { nonRegistrata: true } : {}) });
+    perFonte.push({ nome, ats, letti: lista.length, ...(TAGLI.has(nome) ? { tagliato: TAGLI.get(nome) } : {}), ...(AVVISI_LETTURA.has(nome) ? { errore: senzaSegreti(AVVISI_LETTURA.get(nome)) } : {}), ...(store.robots ? { robots: store.robots } : {}), ...(amm.nuova ? { nonRegistrata: true } : {}) });
     console.log(`✓ ${nome} (${ats}): ${lista.length} annunci${store.robots ? ' (alcuni percorsi vietati da robots.txt saltati)' : ''}`);
   } catch (e) {
     const blocco = store.bloccata || (e.bloccata ? e.message : null);
@@ -125,7 +128,7 @@ await Promise.all(agenzie.filter((az) => az.attiva !== false).map((az) => leggiF
       const [ats, fn, minuti] = daRiprovare.get(f.nome);
       const primaLetti = grezzi.filter((g) => g._az === f.nome);
       for (let i = grezzi.length - 1; i >= 0; i--) if (grezzi[i]._az === f.nome) grezzi.splice(i, 1);
-      perFonte.splice(perFonte.indexOf(f), 1); AVVISI_LETTURA.delete(f.nome);
+      perFonte.splice(perFonte.indexOf(f), 1); AVVISI_LETTURA.delete(f.nome); TAGLI.delete(f.nome);
       await leggiFonte(f.nome, ats, fn, minuti);
       const ora = perFonte.findLast((x) => x.nome === f.nome);
       if (nonRisponde(ora) && !ora.letti && primaLetti.length) { grezzi.push(...primaLetti); perFonte[perFonte.indexOf(ora)] = f; }
@@ -205,6 +208,8 @@ const sospesi = [];
 const descrizioni = new Map();
 const sospettiVariabile = new Map(); // cifra che potrebbe comprendere premi o variabile: da leggere a mano (22/12)
 const ingressiLuogo = new Map();
+const testiInteri = new Map(); // per togliere dalle competenze la presentazione dell'azienda, uguale in tutti i suoi annunci
+const impronte = new Map(); // testo senza le città, solo per gli annunci d'agenzia: lo stesso annuncio in più città conta una volta (23/12)
 // testo come lo vede la scelta del luogo (telefoni e nomi già tolti da pulisciDatiPersonali), meno link e righe con referenti; tiene gli a capo, che la scelta del luogo usa
 const pulisciPerLuogo = (t) => String(t || '')
   .replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, ' ').replace(/https?:\/\/\S+|www\.\S+/g, ' ')
@@ -239,6 +244,7 @@ for (const g of grezzi) {
     motivoUscita.set(idDi(g), `scartato: ${r.scarto}`);
     continue;
   }
+  if (candidaturaSpontanea(g.titolo)) { scarti['candidatura spontanea'] = (scarti['candidatura spontanea'] || 0) + 1; motivoUscita.set(r.annuncio.id, 'candidatura spontanea: non è un posto aperto'); continue; }
   inItalia++;
   passatiPerFonte[g._az] = (passatiPerFonte[g._az] || 0) + 1;
   if (r.annuncio.sospeso) {
@@ -258,9 +264,11 @@ for (const g of grezzi) {
   // inizio della descrizione, ripulito da dati personali: resta nella cache privata del giro (non nel repository)
   // e serve solo alla classificazione del settore (sistema misto del 20/12)
   descrizioni.set(r.annuncio.id, pulisciDescrizione(g.testo));
+  testiInteri.set(r.annuncio.id, entita(String(g.testo || '')));
   // ingressi della scelta del luogo (campo della fonte, testo ripulito, indirizzo, sede unica): cache privata,
   // servono a rimisurare il metodo dei luoghi sul set di riferimento senza rileggere le fonti (decisione del 21/12)
   ingressiLuogo.set(r.annuncio.id, { c: g.luogo || '', d: pulisciPerLuogo(pulisciDatiPersonali(entita(String(g.testo || '')))), u: g.url || '', s: SEDI.has(g._az) ? SEDI.get(g._az) : '' });
+  if (r.annuncio.tramite || r.annuncio.internoAgenzia) impronte.set(r.annuncio.id, improntaTesto(entita(g.testo || ''), [r.annuncio.citta, g.luogo, String(g.luogo || '').split(',')[0]]));
   // per le agenzie conta l'azienda cliente, se dichiarata: così l'annuncio dell'agenzia e quello dell'azienda coincidono
   const chiave = `${r.annuncio.cliente || r.annuncio.azienda}|${r.annuncio.titolo}|${r.annuncio.citta}`.toLowerCase().replace(/[^a-z0-9|]+/g, '');
   const base = soloFatti(registro, g._az) ? soloFattiAnnuncio(r.annuncio) : r.annuncio;
@@ -313,6 +321,14 @@ for (let i = annunci.length - 1; i >= 0; i--) {
   for (let i = annunci.length - 1; i >= 0; i--) if (via.has(annunci[i].id)) annunci.splice(i, 1);
 }
 
+// Lo stesso annuncio di un'agenzia in più città: una scheda sola, con le città elencate (Christian, 23/12, 10:32)
+{
+  const doppi = unisciCitta(annunci, impronte); const via = new Map(doppi.map((x) => [x.id, x.resta]));
+  if (via.size) console.log(`Stesso annuncio d'agenzia in più città: ${via.size} schede unite`);
+  for (const id of via.keys()) motivoUscita.set(id, 'stesso annuncio in più città: ora è una scheda sola');
+  for (let i = annunci.length - 1; i >= 0; i--) if (via.has(annunci[i].id)) annunci.splice(i, 1);
+}
+
 // Annunci aperti da più di 3 mesi: online solo se stanotte la pagina risulta ancora aperta (Christian, 22/12, 19:33). Le fonti che danno
 // l'elenco degli annunci aperti (API) lo dicono da sole; per quelle lette da sitemap o pagine si apre il link. Nel dubbio non si mostrano.
 {
@@ -337,6 +353,25 @@ const QUOTA = Number(process.env.QUOTA_AGENZIE ?? regole.quotaAgenzie ?? 1);
   const daClassificare = new Set(); // titoli nuovi: il settore vero lo dice l'AI fra poco, e applica-settori toglie i non qualificati dopo
   for (const a of annunci) { const r = settoreDefinitivo(a, { metodo: regole.metodoSettori, ai }); a.area = r.settore || a.area; if (r.metodo === 'regole') daClassificare.add(a.id); }
   for (const a of togliNonQualificati(annunci, fontiSoloQualificati(leggi), regole.settoriQualificati || [], daClassificare)) motivoUscita.set(a.id, 'fonte entrata solo per i settori qualificati');
+}
+// Cifre molto lontane dal ruolo: sospese finché non sono lette sulla pagina (Christian, 23/12, 10:32)
+{
+  const mediane = medianePerRuolo(annunci); let k = 0;
+  for (let i = annunci.length - 1; i >= 0; i--) {
+    const a = annunci[i]; const l = lontanaDalRuolo(a, mediane); if (!l) continue;
+    const esito = esitoControllato(controllate, a);
+    if (esito === 'pubblica') continue;
+    annunci.splice(i, 1);
+    if (esito === 'scarta') { scarti['cifra scartata a mano'] = (scarti['cifra scartata a mano'] || 0) + 1; motivoUscita.set(a.id, 'cifra scartata a mano'); continue; }
+    k++; motivoUscita.set(a.id, 'cifra molto lontana dal ruolo, da leggere');
+    sospesi.push({ id: a.id, area: a.area, sospesoDal: SOSPESI_PRIMA.get(a.id) || oggiCache, fonte: a.tramite || a.azienda, azienda: a.tramite && a.cliente ? a.cliente : a.azienda, titolo: a.titolo, url: a.url, cifra: firmaCifra(a.ral), dichiarata: a.ral.dichiarata, motivo: l.motivo, estratto: null });
+  }
+  if (k) console.log(`Cifre molto lontane dal loro ruolo: ${k} annunci sospesi finché non sono letti (data/da-guardare.json)`);
+}
+// Competenze: via le frasi che l'azienda ripete in annunci di mestieri diversi (Christian, 23/12, 10:32)
+{
+  const per = new Map(); for (const a of annunci) { const k = a.tramite || a.azienda; if (!per.has(k)) per.set(k, []); per.get(k).push(a); }
+  for (const l of per.values()) { const r = frasiRicorrenti(l.map((a) => ({ titolo: a.titolo, testo: testiInteri.get(a.id) }))); if (r.size) for (const a of l) a.comp = trovaCompetenze(senzaFrasi(testiInteri.get(a.id), r), { titolo: a.titolo }); }
 }
 const totaleSenzaTetto = annunci.length;
 const primaDelTetto = new Set(annunci.map((a) => a.id));

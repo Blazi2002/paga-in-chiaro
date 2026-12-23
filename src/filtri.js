@@ -1,4 +1,4 @@
-// Regole di chi si vede e in che ordine, in un posto solo: conteggi, elenchi e menu usano le stesse (Christian, 22/12, 19:09).
+// Regole di chi si vede e in che ordine, in un posto solo: conteggi, elenchi e menu usano le stesse (22/12, 19:09).
 import { passaConcorsi, senzaConcorsi } from './concorsi.js';
 
 // filtri "di fondo": stage a parte, annunci aperti da più di 3 mesi in fondo (dal 22/12, 19:33: non più nascosti), agenzie, concorsi, categorie protette

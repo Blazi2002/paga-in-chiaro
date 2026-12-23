@@ -128,8 +128,30 @@ const FALSI_AMICI = [
   /pulizia (?:dei |del |delle )?(?:dat\w*|codice|database)|data cleaning/g, // non sono pulizie
   /inventari\w* (?:dei |degli |delle )?(?:dati|asset|applicativ\w*|sistemi|processi)/g, // non è magazzino
   /rettific\w* (?:contabil\w*|di bilancio|di fine anno|di valore|fiscal\w*)|scritture di rettifica/g, // non è il tornio
+  // Mai dagli indirizzi, dal codice della pagina o dalla firma del nostro stesso robot (23/12): "php" veniva da view-job.php
+  // (186 annunci su 192, OVS e Ducati), "git" dal nostro User-Agent scritto nella pagina (OVS 160), "javascript" dagli avvisi per i
+  // lettori di schermo (Humanitas, Chiesi), "html" dal codice (Esselunga), i "job segment" sono etichette automatiche (EssilorLuxottica)
+  /(?:https?:\/\/|www\.)[^\s'"<>)]+/g, /\b[\w.-]+\.(?:php|html?|aspx?|jsp|js|css)\b(?:\?[^\s'"]*)?/g, /pagainchiarobot\S*[^\n]{0,160}/g,
+  /(?:please )?(?:enable|abilita(?:re)?|attiva(?:re)?|requires?|richiede) javascript[^.\n]{0,80}|javascript (?:is |è )?(?:disabled|disattivat\w*|required)/g,
+  /\.(?:html|css)\(/g, /job segment:[^\n]*/g, /\$\([^\n]*/g, /'[a-z_]+': '[^']*'/g,
+  // il beneficio e l'annuncio stesso: assicurazione sanitaria, colloqui di feedback, corsi per i dipendenti, "embedded sustainability"
+  /(?:health|medical|life|dental|private|accident|travel)[- ](?:\w+ )?insurance|insurance (?:coverage|benefit)|(?:polizz\w|copertur\w|assicurazion\w) (?:sanitari\w|assicurativ\w|vita|infortuni|medic\w|integrativ\w)/g,
+  /colloqui (?:di feedback|individuali|conoscitiv\w)|recruit(?:ing|ment) process[^.\n]*|(?:corsi|percorsi|piattaforma|accesso)[^.\n]{0,60}e-learning|embedded (?!systems?|software|firmware|linux|developer|engineer|c\b)/g,
   /[^.\n]*(?:aut\.?\s*min\.?|autorizzazione ministeriale|agenzia per il lavoro|iscritta all'albo)[^.\n]*/g, // firma delle agenzie
 ];
+// La presentazione dell'azienda si ripete uguale in annunci di mestieri diversi e non dice che cosa sa fare chi cerca lavoro
+// ("ci occupiamo di consulenza legale, tributaria…": EY; "leading e-commerce platforms": EssilorLuxottica).
+const pezzi = (t) => String(t || '').split(/[.\n;•!?]+|\s[-–]\s/).map((x) => x.replace(/\s+/g, ' ').trim()).filter((x) => x.length >= 12);
+const chiavePezzo = (x) => x.toLowerCase().replace(/[^a-zà-ù]+/g, '');
+const titoloBase = (t) => String(t || '').toLowerCase().split(/\s[-–|]\s|[|(]/)[0].replace(/[^a-zà-ù]+/g, ' ').trim();
+export function frasiRicorrenti(annunci) {
+  const titoli = new Set(); const per = new Map();
+  for (const { titolo, testo } of annunci) { const b = titoloBase(titolo); titoli.add(b); for (const k of new Set(pezzi(testo).map(chiavePezzo))) { if (!per.has(k)) per.set(k, new Set()); per.get(k).add(b); } }
+  const minimo = Math.max(4, Math.ceil(titoli.size * 0.25));
+  return new Set([...per].filter(([, t]) => t.size >= minimo).map(([k]) => k));
+}
+export const senzaFrasi = (testo, ricorrenti) => (ricorrenti.size ? pezzi(testo).filter((x) => !ricorrenti.has(chiavePezzo(x))).join('.\n') : testo);
+
 export function trovaCompetenze(testo, { titolo = '' } = {}) {
   let t = String(testo || '').toLowerCase();
   for (const re of FALSI_AMICI) t = t.replace(re, ' ');

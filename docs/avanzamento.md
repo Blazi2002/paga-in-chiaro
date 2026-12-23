@@ -1,6 +1,6 @@
 # Avanzamento
 
-Aggiornato a mano da Claude il 23/12/2026, 10:30. Solo voci ancora valide: quelle superate sono state tolte (restano nella cronologia di git). Non entra nel report della sera. Le cose aperte che bloccano o aspettano Christian stanno in docs/in-sospeso.md.
+Aggiornato a mano da Claude il 23/12/2026, 12:30. Solo voci ancora valide: quelle superate sono state tolte (restano nella cronologia di git). Non entra nel report della sera. Le cose aperte che bloccano o aspettano Christian stanno in docs/in-sospeso.md.
 
 ## Con una data
 
@@ -33,8 +33,9 @@ Aggiornato a mano da Claude il 23/12/2026, 10:30. Solo voci ancora valide: quell
 ## Fonti (23/12)
 
 - **Aziende "da fare" ripassate tutte**: 658 su piattaforme note e 157 con sito proprio. Con lo stipendio scritto sono poche decine: 23 lette a mano e accese (elenco in sources/lotti/accese-2026-12-23.json).
-- **Elenchi letti solo in parte, corretto**: Teamtailor si fermava a 100 annunci (Cigierre, Club del Sole, Axpo) e Deloitte leggeva 20 annunci su 426, nessuno italiano.
-- **InRecruiting**: riconosciuto l'indirizzo giusto dell'elenco. Si legge la prima pagina (15 annunci); le altre aspettano la decisione di Christian. In attesa anche Despar, Nova Coop e Consorzio Blu (settori non qualificati).
+- **Elenchi letti solo in parte, corretto**: Teamtailor (Cigierre, Club del Sole, Axpo), Deloitte, tutte le aziende InRecruiting, McDonald's (10 annunci su 351), JYSK (40 su 160), Workable oltre 100. Ora ogni lettore dice quando si ferma prima della fine e un numero tondo dà un avviso (sources/elenchi-verificati.json per quelli controllati). Resta tagliata Apleona: 8 su 42, gli altri arrivano solo da un servizio esterno con chiave.
+- **InRecruiting**: tutte le pagine, con la richiesta del pulsante "avanti". Niente sitemap né feed, robots.txt assente su 21 siti su 21. Da valutare con la prova di qualità: Despar (162 annunci), Consorzio Blu (113), Gemelli (31), Nova Coop (27), quasi tutti non qualificati.
+- **Agenzie che assumono per sé**: contano come aziende se il testo lo dice (src/per-se.js); lo stesso annuncio in più città è una scheda sola.
 - **Siti che non rispondono**: il 23/12 Ferrero, Acea, Tetra Pak, AXA e Moncler erano a zero. Ora c'è una riprova a fine letture.
 - **Studi legali**: su 20 letti, solo LCA, Gruppo Pirola e Portolano Cavallo (un programma di stage) scrivono una cifra.
 
@@ -44,6 +45,10 @@ Aggiornato a mano da Claude il 23/12/2026, 10:30. Solo voci ancora valide: quell
 - **Settori**: 8,1% sul sito del 22/12. Dal 23/12 valgono le due modifiche approvate; sugli stessi annunci restano 8 errori su 416 (1,9%). Conferma su annunci nuovi il 28/12.
 - **Modalità e orario**: 178 annunci etichettati in più. Sul sito del 22/12 erano sbagliate 22 modalità su 253 e 25 orari su 178; corretti dal giro del 23/12.
 - **Cifre minime e massime**: 167 annunci corretti dal giro del 23/12. Un minimo o un massimo mostrato come cifra esatta è un errore.
+- **Cifre lontane dal ruolo**: dal 23/12 l'annuncio resta sospeso finché la pagina non è letta (src/lontane.js, data/cifre-controllate.json). Lette a mano le 156 cifre estreme del 23/12: 7 forme sbagliate, corrette.
+- **Controllo alla cieca del 23/12** su 30 Deloitte e 30 tra Cigierre, Club del Sole e Axpo: cifre 60 su 60, contratti 60 su 60, 2 settori e 1 città da correggere, corretti. Le Deloitte con più città ora le mostrano tutte.
+- **Business analyst**: il settore lo decide il testo (src/analisti.js).
+- **Competenze**: mai da indirizzi, codice della pagina o presentazione dell'azienda.
 - **Cifra con dentro il variabile**, a pacchetto o scritta male: annuncio sospeso.
 - **Tetto alle agenzie** calcolato sul settore definitivo, dal 23/12.
 - **Stesso posto in più lingue** (CNH, IMA): conta una volta, dal 23/12.

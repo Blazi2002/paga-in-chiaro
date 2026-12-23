@@ -42,7 +42,8 @@ test('email di contatto: nelle pagine non c\'è in chiaro (la compone il browser
     assert.match(m[3], /chiocciola/);
     assert.match(t, /querySelectorAll\('\.email'\)/);
   }
-  assert.match(readFileSync('note-legali.html', 'utf8'), /gestito da Christian \(su GitHub/);
+  // dal 23/12 (10:32) niente nome e niente GitHub: solo l'indirizzo di posta
+  assert.match(readFileSync('note-legali.html', 'utf8'), /progetto indipendente\. Per parlare con chi lo gestisce scrivi a <span class="email"/);
 });
 
 test('dominio definitivo pagainchiaro.it (21/12): canonical su ogni pagina, sitemap e robots.txt', async () => {

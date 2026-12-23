@@ -11,6 +11,9 @@ export const SETTORI = [
   // "Security Assurance" come revisione contabile (Enel), stesso ruolo di banca in due settori (Banco BPM), sicurezza fisica (Amazon)
   ['Produzione e operai', /capo ?turno (?:di )?produzione|(?:production|produzione) shift (?:leader|manager)/i],
   ['Tech e IT', /ethical hack|cyber ?security analyst/i],
+  // controllo alla cieca di Deloitte (23/12): progetti digitali per i programmi del cliente, e sviluppo di applicazioni per laureati STEM
+  ['Consulenza e progetti', /^experienced\b.*\bcorporate governance\b/i],
+  ['Tech e IT', /\bjunior stem\b/i],
   ['Ingegneria e R&D', /quality audit/i], // revisione della qualità in produzione, non contabile (Chiesi, 22/12)
   ['Finanza e amministrazione', /consulente clientela|\besg steering\b/i],
   ['Pulizie e servizi', /physical\)? security|(?<!cyber )data center security/i],
@@ -27,9 +30,9 @@ export const SETTORI = [
   ['Marketing e design', /graphic design/i],
   ['Produzione e operai', /\bcapo impianto\b/i],
   ['Consulenza e progetti', /\breengineering\b/i],
-  // "Senior Manager - Assurance": la revisione contabile (assurance) ovunque nel titolo, non solo all'inizio (verifica di Christian del 20/12)
+  // "Senior Manager - Assurance": la revisione contabile (assurance) ovunque nel titolo, non solo all'inizio (verifica del 20/12)
   ['Finanza e amministrazione', /financial reporting|global reporting|planning (?:&|and) control|controlling (?:&|and) reporting|(?<!quality |information |software |product |sterility |data |process |supplier )\bassurance\b/i],
-  // verifica di Christian del 20/12: i titoli che sembravano d'altro settore per una parola sola
+  // verifica del 20/12: i titoli che sembravano d'altro settore per una parola sola
   ['Ristorazione e turismo', /night audit|portiere di notte|front office (?:hotel|alberg)/i],
   ['Negozi e supermercati', /consulente (?:d['’]|di |dell['’])?arred|\bbrand expert\b|in-?store promoter|brand ambassador.*(?:store|negozio|punto vendita)/i],
   ['Vendite e business', /consulente immobiliar|agente immobiliar/i],
