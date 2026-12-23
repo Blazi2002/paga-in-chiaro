@@ -40,6 +40,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Spesa di GitHub sotto la soglia? (a 15 $ i lavori non necessari si fermano, il giro della notte no)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/minuti.mjs --freno
       - name: Repository privato delle copie di pagine di terzi
         uses: actions/checkout@v4
         with:

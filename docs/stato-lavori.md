@@ -65,7 +65,7 @@ Decisioni di Christian (14:39).
   - .gitignore;
   - test (test/copie.test.js);
   - hook pre-commit (.githooks, attivo con `git config core.hooksPath .githooks`);
-  - workflow controllo-copie.yml su ogni push.
+  - passo del workflow aggiorna.yml su ogni push (dal 23/12; prima un workflow a parte).
 - Come per la chiave Adzuna: GitHub può tenere i vecchi commit raggiungibili per indirizzo diretto finché non li pulisce. La pulizia completa si chiede al supporto di GitHub.
 
 **Email**

@@ -1,7 +1,7 @@
 // Controllo: nel repository pubblico non devono esserci copie integrali di pagine di terzi (decisione del 21/12).
 // Vietati: data/tos/**, le cartelle di pagine in data/verifica/<cartella>/, la cartella privato/, e ogni file
 // che inizia con l'intestazione delle pagine salvate ("URL: …" + "HTTP: …" + "Origine: pagina originale").
-// Usato da: test (npm test), hook pre-commit (.githooks/pre-commit), workflow controllo-copie.yml su ogni push.
+// Usato da: test (npm test), hook pre-commit (.githooks/pre-commit), passo del workflow aggiorna.yml su ogni push.
 // Uso: node scripts/controlla-copie.mjs [--staged]   (--staged: solo i file in stage, per il pre-commit)
 import { execFileSync } from 'node:child_process';
 import { readFileSync, statSync, existsSync } from 'node:fs';

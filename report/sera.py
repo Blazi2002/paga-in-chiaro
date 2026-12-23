@@ -108,6 +108,12 @@ def main():
     else:
         out.append("\nOggi: nessuna azienda nuova.")
 
+    # quanto resta dei 30 $ al mese di GitHub (Christian, 23/12, 21:23)
+    try:
+        out.append("\n" + subprocess.run(["node", "scripts/minuti.mjs", "--riga"], cwd=RADICE, capture_output=True, text=True, check=True, timeout=300).stdout.strip().splitlines()[-1])
+    except (OSError, IndexError, subprocess.SubprocessError):
+        out.append("\n**GitHub**: spesa non letta stasera.")
+
     out.append("\n## Entrati e usciti\n")
     u = leggi("data/usciti.json")
     if u and u.get("data") == oggi:

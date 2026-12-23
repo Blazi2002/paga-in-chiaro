@@ -309,6 +309,7 @@ export function rimandaAllaHome(originale, finale) {
   }
 }
 // 'aperto', 'chiuso' oppure 'incerto' (errore di rete o risposta che non dice niente)
+const DICE_CHIUSO = /(annuncio|offerta|posizione) (non è più disponibile|scadut|chius)|job (is )?no longer available|this job has expired|position (has been )?(filled|closed)/;
 export async function statoLink(url) {
   try {
     const res = await richiesta(url, { ms: 12000, accetta: 'text/html,*/*' });
@@ -316,7 +317,7 @@ export async function statoLink(url) {
     if (rimandaAllaHome(url, res.url)) return 'chiuso';
     if (res.ok) {
       const t = (await res.text()).slice(0, 200000).toLowerCase();
-      if (/(annuncio|offerta|posizione) (non è più disponibile|scadut|chius)|job (is )?no longer available|this job has expired|position (has been )?(filled|closed)/.test(t)) return 'chiuso';
+      if (DICE_CHIUSO.test(t)) return 'chiuso';
       return 'aperto';
     }
     return 'incerto';
@@ -1063,6 +1064,8 @@ export async function sitemap(az, ctx = {}) {
       if (html && !(az.soloSe && !new RegExp(az.soloSe, 'i').test(html))) grezzo = daPaginaAnnuncio(html, url, az);
       if (grezzo && az.elencoSedi) grezzo.elencoSedi = true; // il campo luogo è un elenco di città, tutte vere (Whitelab)
       c = { lastmod, grezzo, v: VERSIONE_LETTORE, ...(az.versioneCampi ? { vc: az.versioneCampi } : {}), ...(rileggiLuogo ? { rl: 1 } : {}), ...(rileggiContratto ? { cc: 1 } : {}) };
+      // la pagina appena aperta dice già se l'annuncio è attivo: il controllo dei link non la riapre nella stessa notte (23/12)
+      if (grezzo && html && !DICE_CHIUSO.test(html.slice(0, 200000).toLowerCase())) c.apertoIl = oggi;
       cache.set(url, c);
       await pausa(Number(process.env.AGENZIE_PAUSA_MS || 0));
     }

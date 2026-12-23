@@ -11,6 +11,7 @@ on:
         default: sources/verifica/campione-2026-12-19.json
 permissions:
   contents: write
+  actions: read   # per la spesa di GitHub
 concurrency:
   group: verifica
   cancel-in-progress: false

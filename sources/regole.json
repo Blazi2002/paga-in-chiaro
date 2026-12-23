@@ -37,5 +37,13 @@
     "host": {
       "app.ncoreplat.com": "nCore: verifica anti-bot dalla settima pagina, 23/12/2026"
     }
+  },
+  "spesaGitHub": {
+    "nota": "Christian, 23/12/2026, 21:23. In dollari al mese, oltre i 12 compresi nel piano gratuito. privatoDal si scrive il giorno in cui il repo diventa privato.",
+    "tetto": 30,
+    "fermaProve": 15,
+    "avviso": 22,
+    "compresi": 12,
+    "privatoDal": null
   }
 }

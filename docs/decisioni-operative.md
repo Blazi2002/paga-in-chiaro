@@ -468,3 +468,12 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - **Sirti, Whitelab, Orion**: si accendono solo con zero errori su tutti i 29 annunci riletti sull'originale, poi i primi 10 nuovi di ciascuna a mano. **Esito: Sirti accesa (16 su 16). Whitelab (2 settori sbagliati, più una sola sede mostrata su più scritte) e Orion (1 contratto) restano ferme**: errori corretti con regola e test, ma la regola era zero.
 - **Cronologia**: non si riscrive.
 - **Cloudflare Pages e repo privato**: anticipati al 29/12 mattina. Prima il sito funziona su Cloudflare, solo dopo il repo diventa privato. Passaggi e ritorno indietro: docs/passaggio-29-12.md.
+
+## Decisioni del 23/12, 21:23
+
+- **Spesa GitHub**: carta e tetto di 30 $ al mese con il blocco, creati prima di rendere privato il repo. Il giro della notte ha la precedenza; a 15 $ si fermano esplorazioni, sonde e prove; a 22 $ avviso. Una riga nel report della sera. Lavori pesanti entro il 28/12, sempre con un solo giro completo al giorno. Macchine ARM se funzionano; il giro si accorcia senza leggere più in fretta.
+- **Blocchi**: nCore resta chiusa. Al primo segno di blocco nessun lettore manda altre richieste (test/blocchi.test.js li prova tutti).
+- **Concorsi**: se il controllo del 24/12 passa, prima di accendere si leggono a mano **tutti** quelli con la cifra scritta dall'ente.
+- **Whitelab e Orion**: ferme, se ne riparla dopo il lancio.
+- **Settori e luoghi**: si correggono le regole che producono gli errori del cancello, cercandole in tutti gli annunci, mai solo quelli del campione.
+- **Legal** ha la precedenza su HR finché non arriva a 80.

@@ -5,12 +5,15 @@ on:
       comando:
         description: Script da eseguire
         default: node scripts/sonda.mjs
+      macchina:
+        description: Macchina (ubuntu-latest solo quando serve Chrome)
+        default: ubuntu-24.04-arm
 permissions:
   contents: read
   actions: read   # per vedere se il giro è in corso
 jobs:
   sonda:
-    runs-on: ubuntu-latest
+    runs-on: ${{ inputs.macchina }}
     timeout-minutes: 300
     steps:
       # mai letture a mano mentre il giro è in corso (Christian, 23/12): due letture insieme raddoppiano il ritmo sugli stessi siti
@@ -24,6 +27,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Spesa di GitHub sotto la soglia? (a 15 $ i lavori non necessari si fermano, il giro della notte no)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/minuti.mjs --freno
       - name: Cache delle pagine lette di notte (solo lettura)
         uses: actions/cache/restore@v4
         with:

@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: read   # per la spesa di GitHub
 
 jobs:
   scopri:
@@ -16,6 +17,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Spesa di GitHub sotto la soglia? (a 15 $ i lavori non necessari si fermano, il giro della notte no)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/minuti.mjs --freno
       - run: node scripts/scopri.mjs
       - run: |
           git config user.name "paga-in-chiaro-bot"

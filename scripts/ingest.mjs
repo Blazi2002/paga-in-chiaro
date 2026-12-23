@@ -5,7 +5,8 @@
 import { appendFileSync, readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LETTORI, adzuna, workableBacheca, linkAperto, statoLink, jooble, AVVISI_LETTURA, TAGLI } from './fonti.mjs';
+import { LETTORI, adzuna, workableBacheca, statoLink, jooble, AVVISI_LETTURA, TAGLI } from './fonti.mjs';
+import { perSito } from './per-sito.mjs';
 import { scriviDatiSito } from './dati-sito.mjs';
 import { scriviControlli } from './controlli.mjs';
 import { normalizza, idDi, candidaturaSpontanea } from '../src/normalizza.js';
@@ -135,12 +136,13 @@ async function lavoratore() {
 }
 // Bacheca pubblica dell'ATS Workable (annunci pubblicati dalle aziende stesse): decide il registro
 const bacheca = RILANCIO ? null : leggiFonte('Bacheca Workable (Italia)', 'workable', () => workableBacheca({ pagineMax: Number(process.env.WORKABLE_PAGINE || 200) }), 20);
-await Promise.all([...Array.from({ length: 4 }, lavoratore), bacheca]);
+// aziende, bacheca e siti con sitemap partono insieme: sono siti diversi, e il ritmo su ognuno lo tiene rete.mjs (23/12, 21:23; prima i sitemap aspettavano le aziende)
+const leAziende = Promise.all([...Array.from({ length: 4 }, lavoratore), bacheca]);
 
 // Agenzie per il lavoro e siti carriere letti dal sitemap, con una cache tra una notte e l'altra
 // (data-cache/agenzie.json, salvata da actions/cache, non nel repository).
 const { agenzie } = leggi('sources/agenzie.json');
-await Promise.all((RILANCIO ? nuoveDi(agenzie) : agenzie).filter((az) => az.attiva !== false).map((az) => leggiFonte(az.nome, az.fonte === 'agenzia' || !az.fonte ? 'agenzia' : az.fonte, async () => (await LETTORI.sitemap(az, { cache })).map((g) => ({ ...g, controllaLink: true })), Number(process.env.AGENZIE_MINUTI || 40) + 10)));
+await Promise.all([leAziende, ...(RILANCIO ? nuoveDi(agenzie) : agenzie).filter((az) => az.attiva !== false).map((az) => leggiFonte(az.nome, az.fonte === 'agenzia' || !az.fonte ? 'agenzia' : az.fonte, async () => (await LETTORI.sitemap(az, { cache })).map((g) => ({ ...g, controllaLink: true })), Number(process.env.AGENZIE_MINUTI || 40) + 10))]);
 {
   const cadute = perFonte.slice(lettePrima).filter((f) => nonRisponde(f) && daRiprovare.has(f.nome));
   if (cadute.length) {
@@ -323,12 +325,13 @@ const daControllare = [...annunci.filter((a) => a._verifica === 'aggregatore'), 
 let chiusi = 0;
 // Stesso dominio una richiesta al secondo (lo fa rete.mjs); domini diversi in parallelo; tetto di 30 minuti.
 const fineControlli = Date.now() + Number(process.env.CONTROLLI_MINUTI || 30) * 60000;
-for (let i = 0; i < daControllare.length && Date.now() < fineControlli; i += 8) {
-  const gruppo = daControllare.slice(i, i + 8);
-  const esiti = await Promise.all(gruppo.map((a) => linkAperto(a.url)));
-  esiti.forEach((ok, k) => { if (!ok) { gruppo[k]._chiuso = true; chiusi++; } });
+const lettaStanotte = (url) => cache.get(url)?.apertoIl === new Date().toISOString().slice(0, 10);
+const statiStanotte = new Map(); // indirizzo -> aperto, chiuso o incerto: gli annunci vecchi non si riaprono due volte
+{
+  const daAprire = daControllare.filter((a) => !lettaStanotte(a.url)); const t0 = Date.now();
+  const x = await perSito(daAprire, (a) => a.url, async (a, intempo) => { if (!intempo) return; const s = await statoLink(a.url); statiStanotte.set(a.url, s); if (s === 'chiuso') { a._chiuso = true; chiusi++; } }, { fine: fineControlli });
+  if (daControllare.length) console.log(`Link controllati: ${x.fatti} su ${daControllare.length} (${daControllare.length - daAprire.length} già aperti stanotte), chiusi: ${chiusi}, siti ${x.siti}, fila più lunga ${x.filaPiuLunga}, ${Math.round((Date.now() - t0) / 60000)} minuti`);
 }
-if (daControllare.length) console.log(`Link controllati: ${daControllare.length}, chiusi: ${chiusi}`);
 for (let i = annunci.length - 1; i >= 0; i--) {
   if (annunci[i]._chiuso) { motivoUscita.set(annunci[i].id, 'link chiuso'); annunci.splice(i, 1); }
   else delete annunci[i]._verifica;
@@ -368,8 +371,8 @@ const chiusiOggi = [...motivoUscita].filter(([, m]) => m === 'link chiuso').map(
   const st = existsSync(join(root, 'data/storico.json')) ? leggi('data/storico.json') : {}; const limite = Date.now() - 90 * 86400000;
   const vecchi = annunci.filter((a) => { const i = [a.pubblicato, st[a.id]?.p].filter(Boolean).sort()[0]; return i && Date.parse(i) < limite && !API_APERTI.has(a.fonte) && !annunciGia.has(a.id); });
   const lettiOggi = new Set(RILANCIO ? grezzi.filter((g) => g._letto).map((g) => g.url) : []); // in un rilancio non si riapre la pagina: aspetta il giro della notte
-  const fine = Date.now() + Number(process.env.VECCHI_MINUTI || 20) * 60000; const via = new Map(); let k = 0;
-  await Promise.all(Array.from({ length: 12 }, async () => { while (k < vecchi.length) { const a = vecchi[k++]; const s = onlineOra.has(a.id) ? 'aperto' : lettiOggi.has(a.url) ? 'incerto' : Date.now() < fine ? await statoLink(a.url) : 'incerto'; if (s !== 'aperto') via.set(a.id, s); } }));
+  const fine = Date.now() + Number(process.env.VECCHI_MINUTI || 20) * 60000; const via = new Map();
+  await perSito(vecchi, (a) => a.url, async (a, intempo) => { const s = onlineOra.has(a.id) || lettaStanotte(a.url) ? 'aperto' : lettiOggi.has(a.url) ? 'incerto' : statiStanotte.get(a.url) || (intempo ? await statoLink(a.url) : 'incerto'); if (s !== 'aperto') via.set(a.id, s); }, { fine });
   chiusiOggi.push(...via.keys()); // resteranno fuori anche dai rilanci di oggi
   if (!SENZA_TESTI) salvaLetture(FILE_LETTURE, { grezzi: grezzi.map(({ _letto, ...g }) => g), perFonte, chiusi: [...(letture?.chiusi || []), ...chiusiOggi] });
   for (const [id, s] of via) motivoUscita.set(id, s === 'chiuso' ? 'link chiuso' : 'aperto da più di 3 mesi e pagina non verificata stanotte');

@@ -15,6 +15,7 @@ on:
         default: claude-haiku-5-5 claude-sonnet-5-5 claude-opus-5-5
 permissions:
   contents: write
+  actions: read   # per la spesa di GitHub
 concurrency:
   group: aggiorna
   cancel-in-progress: false
@@ -29,6 +30,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Spesa di GitHub sotto la soglia? (a 15 $ i lavori non necessari si fermano, il giro della notte no)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/minuti.mjs --freno
       - name: Descrizioni del giro notturno (cache privata)
         uses: actions/cache/restore@v4
         with:
