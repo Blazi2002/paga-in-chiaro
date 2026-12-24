@@ -1,0 +1,694 @@
+{
+ "Epta": {
+  "url": "https://www.eptarefrigeration.com/sites/default/files/documents/EPTA_BILANCIO_INTEGRATO_2024_ENG_LD.pdf",
+  "settore": "Refrigerazione per supermercati",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Epta S.p.A.",
+  "unita": "k",
+  "anno": "2024",
+  "voci": {
+   "ricavi": [
+    1682149,
+    1432171,
+    86,
+    "Totale ricavi"
+   ],
+   "utile": [
+    50245,
+    56328,
+    86,
+    "Risultato netto, quota di terzi compresa"
+   ],
+   "patrimonio": [
+    512202,
+    439022,
+    92,
+    "Patrimonio netto"
+   ],
+   "dipendenti": [
+    7987,
+    8053,
+    132,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Rete Ferroviaria Italiana": {
+  "url": "https://www.rfi.it/content/dam/rfi/chi-siamo/dati-e-bilancio/2025/RFA_RFI_2025_affiancate_10072026.pdf",
+  "settore": "Rete dei treni",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "infrastrutture ferroviarie",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Rete Ferroviaria Italiana S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    3359079004,
+    3019450144,
+    45,
+    "Ricavi e proventi"
+   ],
+   "utile": [
+    117603483,
+    -99078039,
+    45,
+    "Risultato netto di esercizio"
+   ],
+   "dipendenti": [
+    32459,
+    32555,
+    13,
+    "Totale dipendenti a fine anno"
+   ]
+  },
+  "perimetro": "societa"
+ },
+ "Colser": {
+  "url": "https://www.colser.com/documenti/bilanci/653-bilancio-2025/file.html",
+  "settore": "Pulizie e servizi per ospedali e aziende",
+  "famiglia": "Servizi",
+  "ramo": "servizi agli edifici",
+  "citta": "Parma",
+  "regione": "Emilia-Romagna",
+  "ente": "Colser Servizi S.C.r.L.",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    152018558,
+    140800900,
+    10,
+    "Ricavi dell’attività operativa"
+   ],
+   "personale": [
+    116011540,
+    107668591,
+    10,
+    "Costi del personale"
+   ],
+   "utile": [
+    1883507,
+    2199770,
+    10,
+    "Risultato netto"
+   ],
+   "medi": [
+    5144,
+    4786,
+    40,
+    "Organico medio"
+   ]
+  },
+  "perimetro": "societa"
+ },
+ "Coopselios": {
+  "url": "https://www.coopselios.com/uploads/2026/07/ReportIntegrato2025_23.07_DEF.pdf",
+  "settore": "Asili, anziani e assistenza",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Reggio Emilia",
+  "regione": "Emilia-Romagna",
+  "ente": "Coopselios S.C.",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    149579626,
+    143708743,
+    80,
+    "Totale valore della produzione"
+   ],
+   "utile": [
+    -73310,
+    149130,
+    80,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    3235,
+    3183,
+    74,
+    "Dipendenti totali al 31 dicembre"
+   ]
+  },
+  "perimetro": "societa"
+ },
+ "INWIT": {
+  "url": "https://www.inwit.it/wp-content/uploads/2026/04/inwit-integrated-report-2025.pdf",
+  "settore": "Torri per la telefonia",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "telecomunicazioni",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Infrastrutture Wireless Italiane S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1077163,
+    1036036,
+    161,
+    "Ricavi"
+   ],
+   "personale": [
+    26742,
+    22821,
+    161,
+    "Costi del personale"
+   ],
+   "utile": [
+    360827,
+    353822,
+    161,
+    "Risultato del periodo"
+   ],
+   "medi": [
+    334.3,
+    null,
+    201,
+    "Consistenza media dei dipendenti"
+   ]
+  }
+ },
+ "Gefran": {
+  "url": "https://doc.gefran.com/media/24454/Gefran-Group-2025-Annual-Report-as-of-December-31-2025-COURTESY-VERSION.pdf",
+  "settore": "Sensori e automazione",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Provaglio d’Iseo",
+  "regione": "Lombardia",
+  "ente": "Gefran S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    141189,
+    134755,
+    180,
+    "Totale ricavi"
+   ],
+   "personale": [
+    53160,
+    49473,
+    180,
+    "Costi del personale"
+   ],
+   "utile": [
+    9869,
+    11142,
+    180,
+    "Risultato netto"
+   ],
+   "dipendenti": [
+    748,
+    null,
+    32,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Biesse": {
+  "url": "https://downloads.ctfassets.net/bdj0rlksezwc/5ULU5jCmoIqjETWsdDLjGC/6ad9852b9b2be5e7f52fc9569161facb/Relazione_Finanziaria_Annuale_2025_Gruppo_Biesse.pdf",
+  "settore": "Macchine per legno, vetro e pietra",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Pesaro",
+  "regione": "Marche",
+  "ente": "Biesse S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    662482,
+    754698,
+    8,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "personale": [
+    225288,
+    244831,
+    19,
+    "Costi del personale"
+   ],
+   "utile": [
+    -19570,
+    3750,
+    22,
+    "Utile o perdita del periodo"
+   ],
+   "dipendenti": [
+    3663,
+    3972,
+    10,
+    "Dipendenti a fine periodo"
+   ]
+  }
+ },
+ "Acciaierie Venete": {
+  "url": "https://acciaierievenete.com/sites/default/files/bilanci-sostenibilita/file/Acciaierie-Venete_Bilancio-Integrato_IT_2025.pdf",
+  "settore": "Acciaio",
+  "famiglia": "Industria",
+  "ramo": "siderurgia",
+  "citta": "Padova",
+  "regione": "Veneto",
+  "ente": "Acciaierie Venete S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1203403,
+    1163824,
+    112,
+    "Ricavi"
+   ],
+   "personale": [
+    125827,
+    110859,
+    112,
+    "Costi per il personale"
+   ],
+   "utile": [
+    15180,
+    19195,
+    112,
+    "Risultato netto dell’esercizio"
+   ],
+   "dipendenti": [
+    1788,
+    1694,
+    25,
+    "Organico del gruppo al 31 dicembre"
+   ]
+  }
+ },
+ "Punto Service": {
+  "url": "https://puntoservice.org/wp-content/uploads/2026/06/2026_06_19_bilancio_sociale_2025.pdf",
+  "settore": "Case di riposo e assistenza",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Caresanablot",
+  "regione": "Piemonte",
+  "ente": "Punto Service Cooperativa Sociale a r.l.",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    59758782,
+    60603131,
+    33,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    432651,
+    426497,
+    33,
+    "Utile d’esercizio"
+   ],
+   "dipendenti": [
+    1207,
+    null,
+    49,
+    "Totale dipendenti"
+   ]
+  },
+  "perimetro": "societa"
+ },
+ "Nova Coop": {
+  "url": "https://novacoop-assets-production-v2.s3.eu-west-1.amazonaws.com/13115eb1-50cf-4c23-be68-e78d32ebd330/novacoop_report2025.pdf",
+  "settore": "Supermercati Coop",
+  "famiglia": "Commercio",
+  "ramo": "supermercati",
+  "citta": "Vercelli",
+  "regione": "Piemonte",
+  "ente": "Nova Coop S.C.",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1224400022,
+    1193881562,
+    84,
+    "Totale valore della produzione"
+   ],
+   "utile": [
+    25294734,
+    12011810,
+    85,
+    "Utile dell’esercizio"
+   ],
+   "dipendenti": [
+    4521,
+    null,
+    8,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "perimetro": "societa"
+ },
+ "Ancora Servizi": {
+  "url": "https://www.ancoraservizi.it/cm-files/2026/06/26/bil2025-0005_view.pdf",
+  "settore": "Pulizie e assistenza",
+  "famiglia": "Servizi",
+  "ramo": "servizi agli edifici",
+  "citta": "Bologna",
+  "regione": "Emilia-Romagna",
+  "ente": "Ancora Servizi Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    77703536,
+    73046498,
+    4,
+    "Totale valore della produzione"
+   ],
+   "personale": [
+    55484631,
+    52142144,
+    4,
+    "Totale costi per il personale"
+   ],
+   "utile": [
+    740401,
+    725180,
+    5,
+    "Utile dell’esercizio"
+   ],
+   "medi": [
+    1760,
+    null,
+    39,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "perimetro": "societa"
+ },
+ "Formula Servizi": {
+  "url": "https://www.formulaservizi.it/app/uploads/governance/FORMULA-SERVIZI-Bilancio-2025_WEB-Definitivo.pdf",
+  "settore": "Pulizie, logistica e servizi",
+  "famiglia": "Servizi",
+  "ramo": "servizi agli edifici",
+  "citta": "Forlì",
+  "regione": "Emilia-Romagna",
+  "ente": "Formula Servizi Società Cooperativa",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    115970292,
+    117192215,
+    87,
+    "Totale valore della produzione"
+   ],
+   "personale": [
+    60651149,
+    59176005,
+    87,
+    "Totale costi per il personale"
+   ],
+   "utile": [
+    749350,
+    1016774,
+    88,
+    "Utile dell’esercizio"
+   ],
+   "dipendenti": [
+    1721,
+    1746,
+    57,
+    "Dipendenti"
+   ]
+  },
+  "perimetro": "societa"
+ },
+ "Colacem": {
+  "url": "https://www.colacem.com/downloads/3268/1424/COLACEM%20Bilancio%20esercizio%202025.pdf",
+  "settore": "Cemento",
+  "famiglia": "Costruzioni",
+  "ramo": "cemento",
+  "citta": "Gubbio",
+  "regione": "Umbria",
+  "ente": "Colacem S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    528850,
+    493634,
+    12,
+    "Ricavi"
+   ],
+   "utile": [
+    118140,
+    115858,
+    12,
+    "Utile dell’esercizio"
+   ],
+   "dipendenti": [
+    795,
+    null,
+    23,
+    "Dipendenti a fine anno"
+   ]
+  },
+  "perimetro": "societa"
+ },
+ "Mediaset": {
+  "url": "https://www.mfemediaforeurope.com/binary/documentRepository/25/MFE%20Group%20Annual%20Report%202025_2495.pdf",
+  "settore": "Televisione e pubblicità",
+  "famiglia": "Media",
+  "ramo": "radio e televisione",
+  "citta": "Cologno Monzese",
+  "regione": "Lombardia",
+  "ente": "MFE-MediaForEurope N.V.",
+  "unita": "mln",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    3992.9,
+    2913.6,
+    288,
+    "Ricavi"
+   ],
+   "personale": [
+    749.5,
+    null,
+    288,
+    "Costi del personale"
+   ],
+   "dipendenti": [
+    11798,
+    null,
+    146,
+    "Dipendenti al 31 dicembre"
+   ],
+   "utile": [
+    317.0,
+    140.4,
+    42,
+    "Utile netto dell’anno"
+   ]
+  },
+  "marchi": [
+   "Canale 5",
+   "Italia 1",
+   "Rete 4",
+   "Infinity",
+   "Radio 105"
+  ],
+  "cambi": [
+   {
+    "anno": "2025",
+    "testo": "Nel 2025 è entrato il gruppo tedesco ProSiebenSat.1, con 6.606 dipendenti.",
+    "doc": "2025",
+    "p": 13,
+    "acquisizione": true
+   }
+  ]
+ },
+ "Sofidel": {
+  "url": "https://www.sofidel.com/wp-content/uploads/2026/01/Report_Integrato_2024_Sofidel_IT-1.pdf",
+  "settore": "Carta igienica e carta per la casa",
+  "famiglia": "Industria",
+  "ramo": "carta",
+  "citta": "Porcari",
+  "regione": "Toscana",
+  "ente": "Sofidel S.p.A.",
+  "unita": "k",
+  "anno": "2024",
+  "voci": {
+   "ricavi": [
+    3281526,
+    3217212,
+    73,
+    "Totale ricavi"
+   ],
+   "personale": [
+    520549,
+    458247,
+    73,
+    "Costi del personale"
+   ],
+   "utile": [
+    232783,
+    313568,
+    73,
+    "Utile dell’esercizio"
+   ],
+   "dipendenti": [
+    9044,
+    7071,
+    47,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "marchi": [
+   "Regina"
+  ]
+ },
+ "Fondazione Don Gnocchi": {
+  "url": "https://assets.ctfassets.net/3h9zedug72pl/4UYn2hcUku2AVddZUouTU8/9f785cf7cd52f13a472c96c97e2a57e5/bilancio_missione_2025_web.pdf",
+  "settore": "Riabilitazione e assistenza",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "sanità",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Fondazione Don Carlo Gnocchi",
+  "unita": "mln",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    326.51,
+    315.31,
+    28,
+    "Totale ricavi"
+   ],
+   "personale": [
+    216.86,
+    210.96,
+    28,
+    "Personale"
+   ],
+   "utile": [
+    0.12,
+    0.46,
+    28,
+    "Risultato di esercizio"
+   ],
+   "dipendenti": [
+    3986,
+    null,
+    14,
+    "Dipendenti"
+   ]
+  },
+  "perimetro": "societa"
+ },
+ "Clabo": {
+  "url": "https://www.clabo.it/wp-content/uploads/2026/06/CLABO-SPA-Bilancio-civilistico-anno-2025_fascicolo-completo.pdf",
+  "settore": "Vetrine per gelaterie e bar",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Jesi",
+  "regione": "Marche",
+  "ente": "Clabo S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    28362906,
+    21860869,
+    22,
+    "Totale ricavi"
+   ],
+   "utile": [
+    -6257191,
+    -30492884,
+    22,
+    "Risultato di periodo"
+   ],
+   "dipendenti": [
+    148,
+    146,
+    59,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "perimetro": "societa"
+ },
+ "Open Fiber": {
+  "url": "https://openfiber.it/app/uploads/2025/06/Report-sostenibilita-2024.pdf",
+  "settore": "Rete in fibra ottica",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "telecomunicazioni",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Open Fiber S.p.A.",
+  "unita": "k",
+  "anno": "2024",
+  "voci": {
+   "ricavi": [
+    674798,
+    581501,
+    221,
+    "Totale ricavi"
+   ],
+   "personale": [
+    110017,
+    102016,
+    221,
+    "Costi per il personale"
+   ],
+   "utile": [
+    -363920,
+    -296304,
+    221,
+    "Perdita d’esercizio"
+   ],
+   "dipendenti": [
+    1803,
+    null,
+    80,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "perimetro": "societa"
+ },
+ "Istituti Maugeri": {
+  "url": "https://www.icsmaugeri.it/docs/default-source/documenti-sito-web/amministrazione-trasparente/icsm-fascicolo-bilancio-completo-2025-f-to.pdf?sfvrsn=edbef156_5",
+  "settore": "Ospedali di riabilitazione",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "sanità",
+  "citta": "Pavia",
+  "regione": "Lombardia",
+  "ente": "Istituti Clinici Scientifici Maugeri S.p.A. SB",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    320303557,
+    311904237,
+    5,
+    "Ricavi netti"
+   ],
+   "medi": [
+    3546,
+    null,
+    52,
+    "Numero medio dei dipendenti"
+   ],
+   "utile": [
+    -9832282,
+    20786494,
+    24,
+    "Utile o perdita dell’esercizio"
+   ]
+  },
+  "perimetro": "societa"
+ }
+}
