@@ -71,3 +71,7 @@ test('pagine solo da 3 annunci in su; le altre nell’elenco; link dal nome nell
 test('sezione spenta: nel menu e nella pagina non c’è niente', () => {
   const h = togliSezioni(readFileSync('index.html', 'utf8'), { 'quanto-paga': true }); assert.doesNotMatch(h, /href="\/aziende|pagine-aziende/); assert.match(togliSezioni(readFileSync('index.html', 'utf8'), { aziende: true }), /<a href="\/aziende\/">Aziende<\/a>/);
 });
+test('se gli annunci scrivono solo il minimo del contratto, la pagina lo dice', () => {
+  const m = [1, 2, 3].map(() => ann('Alfa', 30000, null, { ral: { minimoCcnl: true } })); assert.match(paginaAzienda(uno(m), opz), /Tutti gli annunci scrivono il minimo del contratto collettivo, non la paga offerta/);
+  assert.match(paginaAzienda(uno([...m, ann('Alfa', 30000, 30000)]), opz), /3 annunci scrivono il minimo/); assert.doesNotMatch(paginaAzienda(uno([m[0], ann('Alfa', 1, 1), ann('Alfa', 1, 1)]), opz), /minimo del contratto collettivo/);
+});

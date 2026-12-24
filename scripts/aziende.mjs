@@ -84,12 +84,12 @@ export function paginaAzienda(r, { aggiornato, dal, c, sito }) {
   const nonContati = r.lavori - t.n;
   const paga = t.basta ? `
       <p class="frase">Stipendio tipico offerto: <mark class="ev">${cifra(t.mediana)}</mark> <span>lordi l’anno.</span></p>
-      <p class="spiega">È la mediana di ${parola(t.n, 'annuncio', 'annunci')} a tempo pieno con la RAL annua completa: metà offre di più, metà di meno.${r.agenzia ? ' Sono stipendi offerti dalle aziende clienti dell’agenzia.' : ''} ${nonContati > 0 ? `${nonContati === 1 ? 'Un annuncio non entra' : `${numero(nonContati)} annunci non entrano`} nel conto: part-time, paghe al mese o all’ora, cifre non complete, minimi del contratto, o lo stesso annuncio in più città, che vale una volta sola.` : ''}</p>
+      <p class="spiega">È la mediana di ${parola(t.n, 'annuncio', 'annunci')} a tempo pieno con la RAL annua completa: metà offre di più, metà di meno.${r.agenzia ? ' Sono quasi sempre stipendi offerti dalle aziende clienti.' : ''} ${nonContati > 0 ? `${nonContati === 1 ? 'Un annuncio non entra' : `${numero(nonContati)} annunci non entrano`} nel conto: part-time, paghe al mese o all’ora, cifre non complete, minimi del contratto, o lo stesso annuncio in più città, che vale una volta sola.` : ''}</p>
       ${t.senzaLordo ? `<p class="spiega">${numero(t.senzaLordo)} ${t.senzaLordo === 1 ? 'annuncio' : 'annunci'} su ${numero(t.n)} non ${t.senzaLordo === 1 ? 'scrive “lordo”: lo contiamo come lordo' : 'scrivono “lordo”: li contiamo come lordi'}, come si usa in Italia.</p>` : ''}
       <dl class="quattro"><div><dt>Minimo</dt><dd>${cifra(t.min)}</dd></div><div><dt>Stipendio tipico</dt><dd>${cifra(t.mediana)}</dd></div><div><dt>Media</dt><dd>${cifra(t.media)}</dd></div><div><dt>Massimo</dt><dd>${cifra(t.max)}</dd></div></dl>`
     : `
       <p class="frase">Stipendio tipico: dati insufficienti.</p>
-      <p class="spiega">${t.n === 0 ? 'Nessun annuncio è' : t.n === 1 ? 'Un solo annuncio è' : `Solo ${numero(t.n)} annunci sono`} a tempo pieno con la RAL annua completa: per calcolarlo ne servono almeno ${MIN_ANNUNCI}. Le cifre scritte in ogni annuncio sono qui sotto.</p>`;
+      <p class="spiega">${t.n === 0 ? 'Nessun annuncio è' : t.n === 1 ? 'Un solo annuncio è' : `Solo ${numero(t.n)} annunci sono`} a tempo pieno con la RAL annua completa: per calcolarlo ne servono almeno ${MIN_ANNUNCI}. ${r.minimi * 2 > r.lavori ? `${r.minimi === r.lavori ? 'Tutti gli' : 'Quasi tutti gli'} annunci scrivono il minimo del contratto collettivo, non la paga offerta. `.replace('Quasi tutti gli', `${numero(r.minimi)}`) : ''}Le cifre scritte in ogni annuncio sono qui sotto.</p>`;
   const corpo = `
 <main class="azp">
   <section class="band hero nero"><div class="wrap">

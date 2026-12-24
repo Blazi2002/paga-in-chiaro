@@ -62,7 +62,7 @@ export function riassunto(x, tutti) {
   const schede = inSchede(lavori, lavori); const per = new Map(); for (const a of schede) { const k = a.area || 'Altro'; if (!per.has(k)) per.set(k, []); per.get(k).push(a); }
   const quanti = (l) => l.reduce((t, a) => t + (a.posti?.length || 1), 0);
   const ordine = (a) => (a.ralAnnua?.da != null || a.ralAnnua?.a != null ? ((a.ralAnnua.da ?? a.ralAnnua.a) + (a.ralAnnua.a ?? a.ralAnnua.da)) / 2 : 0);
-  return { nome: x.nome, chiave: x.chiave, slug: x.chiave.replace(/ /g, '-'), nomi: Object.keys(x.nomi), n: x.annunci.length, lavori: lavori.length, schede: schede.length, stage: inSchede(stage, stage), nStage: stage.length, agenzia, perSe: agenzia ? x.annunci.length - perClienti.length : 0,
+  return { nome: x.nome, chiave: x.chiave, slug: x.chiave.replace(/ /g, '-'), nomi: Object.keys(x.nomi), n: x.annunci.length, lavori: lavori.length, minimi: lavori.filter((a) => a.ral.minimoCcnl).length, schede: schede.length, stage: inSchede(stage, stage), nStage: stage.length, agenzia, perSe: agenzia ? x.annunci.length - perClienti.length : 0,
     tipico: tipico(lavori, tutti), ruoli: [...per].map(([area, l]) => ({ area, posti: quanti(l), schede: l.sort((a, b) => ordine(b) - ordine(a) || a.titolo.localeCompare(b.titolo, 'it')) })).sort((a, b) => b.posti - a.posti || a.area.localeCompare(b.area, 'it')),
     citta: conta(x.annunci.flatMap(postiDi)), senzaCitta: x.annunci.filter((a) => !a.citta && !a.regione && !a.sedi?.length).length, benefit: conta(x.annunci.flatMap((a) => [...new Set(a.benefit || [])])) };
 }
