@@ -450,15 +450,15 @@
   "anno": "2025",
   "voci": {
    "ricavi": [
-    293161,
-    404436,
-    33,
-    "Total revenues (totale ricavi)"
+    282030,
+    406103,
+    174,
+    "Operating revenues (ricavi operativi)"
    ],
    "utile": [
     -170918,
     33894,
-    33,
+    174,
     "Risultato dell’esercizio"
    ],
    "personale": [

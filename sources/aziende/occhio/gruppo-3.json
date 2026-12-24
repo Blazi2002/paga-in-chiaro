@@ -76,20 +76,20 @@
   "citta": "Milano",
   "regione": "Lombardia",
   "ente": "Istituto Europeo di Oncologia S.r.l.",
-  "unita": "k",
+  "unita": "eur",
   "anno": "2025",
   "voci": {
    "ricavi": [
-    324320,
-    304676,
-    14,
-    "Totale ricavi"
+    324320011,
+    304676029,
+    75,
+    "Totale valore della produzione"
    ],
    "utile": [
-    4471,
-    5372,
-    14,
-    "Risultato netto d’esercizio"
+    4471204,
+    5371848,
+    76,
+    "Utile dell’esercizio"
    ],
    "dipendenti": [
     1475,
@@ -143,22 +143,22 @@
   "anno": "2025",
   "voci": {
    "ricavi": [
-    596007,
-    615654,
-    15,
+    444837,
+    454519,
+    153,
     "Ricavi"
    ],
    "utile": [
     27254,
     51559,
-    15,
-    "Risultato netto consolidato, quota di terzi compresa"
+    153,
+    "Risultato netto, quota di terzi compresa"
    ],
    "personale": [
     85519,
     84758,
-    226,
-    "Costi del personale"
+    153,
+    "Costo del personale"
    ],
    "dipendenti": [
     1639,
@@ -202,43 +202,6 @@
     null,
     24,
     "Organico al 31 dicembre"
-   ]
-  }
- },
- "Banca Profilo": {
-  "url": "https://www.bancaprofilo.it/wp-content/uploads/2026/05/Relazione-finanziaria-2025-Banca-Profilo.pdf",
-  "settore": "Banca",
-  "famiglia": "Banche e assicurazioni",
-  "ramo": "banca",
-  "citta": "Milano",
-  "regione": "Lombardia",
-  "ente": "Banca Profilo S.p.A.",
-  "unita": "k",
-  "anno": "2025",
-  "voci": {
-   "ricavi": [
-    64609,
-    72806,
-    36,
-    "Totale ricavi netti"
-   ],
-   "utile": [
-    10003,
-    9286,
-    36,
-    "Utile dell’esercizio"
-   ],
-   "personale": [
-    27977,
-    32102,
-    36,
-    "Spese per il personale"
-   ],
-   "medi": [
-    197,
-    203,
-    154,
-    "Numero medio dei dipendenti"
    ]
   }
  },

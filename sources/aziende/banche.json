@@ -103,5 +103,11 @@
   "ente": "BCC Milano",
   "citta": "Carugate",
   "regione": "Lombardia"
+ },
+ "Santander Consumer Bank": {
+  "ente": "Santander Consumer Bank S.p.A.",
+  "citta": "Torino",
+  "regione": "Piemonte",
+  "settore": "Credito al consumo"
  }
 }

@@ -283,43 +283,6 @@
    ]
   }
  },
- "Santander Consumer Bank": {
-  "url": "https://www.santanderconsumer.it/sites/default/files/PdfShare/bilanci/Bilancio%20Santander%20Consumer%20Bank%20S.p.A.%20Individuale%20e%20Consolidato%202025.pdf",
-  "settore": "Credito al consumo",
-  "famiglia": "Banche e assicurazioni",
-  "ramo": "banca",
-  "citta": "Torino",
-  "regione": "Piemonte",
-  "ente": "Santander Consumer Bank S.p.A.",
-  "unita": "mln",
-  "anno": "2025",
-  "voci": {
-   "ricavi": [
-    573.2,
-    473.2,
-    25,
-    "Proventi operativi"
-   ],
-   "utile": [
-    135.7,
-    102.4,
-    25,
-    "Utile dopo le imposte, quota di terzi compresa"
-   ],
-   "personale": [
-    98.3,
-    90.4,
-    25,
-    "Spese del personale"
-   ],
-   "medi": [
-    1138,
-    1147,
-    117,
-    "Numero medio dei dipendenti"
-   ]
-  }
- },
  "Sogefi": {
   "url": "https://www.sogefigroup.com/static/upload/rel/0000/relazione-annuale-2025.pdf",
   "settore": "Sospensioni e raffreddamento per auto",
@@ -359,26 +322,32 @@
   "citta": "Roma",
   "regione": "Lazio",
   "ente": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
-  "unita": "k",
+  "unita": "eur",
   "anno": "2025",
   "voci": {
    "ricavi": [
-    939880,
-    875595,
-    11,
-    "Totale ricavi"
+    1011764980,
+    1010847462,
+    40,
+    "Totale valore della produzione"
    ],
    "utile": [
-    -23926,
-    -52318,
-    11,
-    "Risultato consolidato, quota di terzi compresa"
+    -23926161,
+    -52319114,
+    40,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
    ],
    "medi": [
     6976,
     6702,
     20,
     "Organico medio"
+   ],
+   "personale": [
+    378274855,
+    359308536,
+    40,
+    "Costi per il personale"
    ]
   }
  },
