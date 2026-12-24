@@ -112,6 +112,6 @@ if __name__ == '__main__':
         for y, x in docs.items():
             q = D.get(slug, {}).get(y, {}).get('pdf', {}); b = q.get('byte') if q.get('url') == x['pdf'] else vd.get(y, {}).get('byte') if vd.get(y, {}).get('pdf') == x['pdf'] else None
             if b: x['byte'] = b
-        vecchio['aziende'][slug] = {'ente': a['ente'], 'perimetro': a['perimetro'], 'chiusura': a['chiusura'], 'voci': {k: x[0] for k, x in a['voci'].items()}, 'documenti': docs, **{k: a[k] for k in ('soloParte', 'holding') if k in a}, 'cifre': cifre}
+        vecchio['aziende'][slug] = {'ente': a['ente'], 'perimetro': a['perimetro'], 'chiusura': a['chiusura'], 'voci': {k: x[0] for k, x in a['voci'].items()}, 'documenti': {y: x for y, x in docs.items() if any(c['doc'] == y for l in cifre.values() for c in l.values())}, **{k: a[k] for k in ('soloParte', 'holding') if k in a}, 'cifre': cifre}
         tot += sum(len(x) for x in cifre.values()); print(slug, sum(len(x) for x in cifre.values()), 'cifre', 'FUORI: ' + '; '.join(' '.join(x) for x in fuori) if fuori else '', 'riviste:', sum(1 for x in cifre.values() for c in x.values() if c.get('incrocio') == 'rivisto'))
     json.dump({'verificato': OGGI, 'aziende': dict(sorted(vecchio['aziende'].items()))}, open(F, 'w'), ensure_ascii=False, indent=1); print(tot, 'cifre verificate')
