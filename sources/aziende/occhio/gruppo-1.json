@@ -1,0 +1,767 @@
+{
+ "Emak": {
+  "url": "https://www.emakgroup.it/media/filer_public/6d/cc/6dcc097f-bfef-4284-9f95-97363464a033/emak_relazione_finanziaria_annuale_es2025_final.pdf",
+  "settore": "Macchine per il giardinaggio",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Bagnolo in Piano",
+  "regione": "Emilia-Romagna",
+  "ente": "Emak S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    612494,
+    601914,
+    126,
+    "Ricavi"
+   ],
+   "utile": [
+    14176,
+    6500,
+    126,
+    "Utile netto, quota di terzi compresa"
+   ],
+   "patrimonio": [
+    281627,
+    280314,
+    127,
+    "Totale patrimonio netto"
+   ],
+   "dipendenti": [
+    2504,
+    2527,
+    13,
+    "Dipendenti a fine periodo"
+   ]
+  }
+ },
+ "Garofalo Health Care": {
+  "url": "https://www.garofalohealthcare.com/sites/default/files/2026-04/Relazione%20Finanziaria%20Annuale%2031.12.2025_v1.pdf",
+  "settore": "Ospedali e cliniche private",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "sanità",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Garofalo Health Care S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    487079,
+    470706,
+    242,
+    "Totale ricavi"
+   ],
+   "utile": [
+    23567,
+    21848,
+    242,
+    "Risultato dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    114994,
+    112341,
+    242,
+    "Costi del personale"
+   ],
+   "dipendenti": [
+    2714,
+    2708,
+    327,
+    "Dipendenti"
+   ]
+  }
+ },
+ "RCS MediaGroup": {
+  "url": "https://www.rcsmediagroup.it/sites/default/files/relazioni_bilanci/BILANCIO%202025%20RCS%20WEB.pdf",
+  "settore": "Giornali, periodici e libri",
+  "famiglia": "Media",
+  "ramo": "editoria e media",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "RCS MediaGroup S.p.A.",
+  "unita": "mln",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    787.7,
+    819.2,
+    285,
+    "Ricavi netti"
+   ],
+   "utile": [
+    55.1,
+    62.1,
+    285,
+    "Risultato, quota di terzi compresa"
+   ],
+   "patrimonio": [
+    462.9,
+    443.8,
+    161,
+    "Totale patrimonio netto"
+   ],
+   "medi": [
+    2920,
+    2908,
+    18,
+    "Dipendenti, numero medio"
+   ]
+  }
+ },
+ "Landi Renzo": {
+  "url": "https://landirenzogroup.com/wp-content/uploads/2026/10/2025_Relazione_Finanziaria_Annuale_v05_def.pdf",
+  "settore": "Impianti a gas per auto",
+  "famiglia": "Auto e moto",
+  "ramo": "veicoli",
+  "citta": "Cavriago",
+  "regione": "Emilia-Romagna",
+  "ente": "Landi Renzo S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    251322,
+    272442,
+    200,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    -20853,
+    -66986,
+    200,
+    "Utile o perdita, quota di terzi compresa"
+   ],
+   "patrimonio": [
+    21440,
+    43340,
+    199,
+    "Totale patrimonio netto"
+   ],
+   "medi": [
+    883,
+    952,
+    280,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Unidata": {
+  "url": "https://investors.unidata.it/wp-content/uploads/2026/03/Unidata-S.p.A.-Bilancio-consolidato-2025.pdf",
+  "settore": "Fibra e connessioni internet",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "telecomunicazioni",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Unidata S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    109502887,
+    101306872,
+    30,
+    "Totale ricavi"
+   ],
+   "utile": [
+    6992990,
+    8554061,
+    30,
+    "Risultato del periodo"
+   ],
+   "personale": [
+    12094952,
+    12241918,
+    30,
+    "Costi del personale"
+   ],
+   "patrimonio": [
+    86702338,
+    72990600,
+    29,
+    "Totale patrimonio netto"
+   ],
+   "dipendenti": [
+    198,
+    197,
+    85,
+    "Dipendenti"
+   ]
+  }
+ },
+ "Orsero": {
+  "url": "https://prodmediaorserogroup.alkemy.digital/wp-content/uploads/2026/03/27184913/Orsero-S.p.A.-Consolidated-Financial-Statement-31.12.2025-DEF.pdf",
+  "settore": "Frutta e verdura",
+  "famiglia": "Alimentare",
+  "ramo": "alimentare",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Orsero S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1700555,
+    1571270,
+    142,
+    "Net sales (vendite nette)"
+   ],
+   "utile": [
+    29988,
+    27680,
+    142,
+    "Profit/loss of the year (utile, terzi compresi)"
+   ],
+   "patrimonio": [
+    274454,
+    256400,
+    141,
+    "Total equity (patrimonio netto)"
+   ],
+   "dipendenti": [
+    2147.8,
+    null,
+    112,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "GVS": {
+  "url": "https://static.gvs.com/investor-relations/documents/202604231632-1001f5ad1767c858/Annual-Financial-Report-2025.pdf",
+  "settore": "Filtri per sanità e industria",
+  "famiglia": "Industria",
+  "ramo": "plastica e filtri",
+  "citta": "Zola Predosa",
+  "regione": "Emilia-Romagna",
+  "ente": "GVS S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    433189,
+    436357,
+    179,
+    "Total revenues (totale ricavi)"
+   ],
+   "utile": [
+    18414,
+    33375,
+    179,
+    "Net profit (utile netto)"
+   ],
+   "personale": [
+    132194,
+    134910,
+    179,
+    "Personnel costs (costo del personale)"
+   ],
+   "patrimonio": [
+    437182,
+    451231,
+    178,
+    "Total shareholders’ equity (patrimonio netto)"
+   ],
+   "medi": [
+    4079,
+    4234,
+    241,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Ferretti": {
+  "url": "https://www.ferrettigroup.com/Upload/EI_IPO_IT/20260424100515_2026042400099.pdf",
+  "settore": "Yacht",
+  "famiglia": "Industria",
+  "ramo": "cantieri navali",
+  "citta": "Forlì",
+  "regione": "Emilia-Romagna",
+  "ente": "Ferretti S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1346590,
+    1301623,
+    17,
+    "Revenue (ricavi)"
+   ],
+   "utile": [
+    90104,
+    88160,
+    17,
+    "Profit for the year (utile)"
+   ],
+   "personale": [
+    145310,
+    144944,
+    17,
+    "Personnel costs (costo del personale)"
+   ],
+   "dipendenti": [
+    2176,
+    2102,
+    366,
+    "Persone al 31 dicembre, collaboratori compresi"
+   ]
+  }
+ },
+ "Italmobiliare": {
+  "url": "https://www.italmobiliare.it/sites/default/files/documenti/2026-03/Relazione%20Finanziaria%20Annuale%20al%2031.12.2025.pdf",
+  "settore": "Holding di partecipazioni",
+  "famiglia": "Servizi",
+  "ramo": "altre holding",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Italmobiliare S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    773399,
+    701370,
+    351,
+    "Ricavi e proventi"
+   ],
+   "utile": [
+    66670,
+    107331,
+    351,
+    "Utile dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    137790,
+    122671,
+    351,
+    "Costi per il personale"
+   ],
+   "patrimonio": [
+    1695000,
+    1673102,
+    350,
+    "Totale patrimonio netto"
+   ],
+   "medi": [
+    1729,
+    1626,
+    407,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "FinecoBank": {
+  "url": "https://images.finecobank.com/docs/pdf/pub/corporate/investors/bilanci-e-relazioni/bilanci-e-relazioni-2025.pdf",
+  "settore": "Banca",
+  "famiglia": "Banche e assicurazioni",
+  "ramo": "banca",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "FinecoBank S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1316500,
+    1316475,
+    522,
+    "Proventi operativi (nel bilancio: «Ricavi»)"
+   ],
+   "utile": [
+    647041,
+    652285,
+    522,
+    "Risultato dell’esercizio"
+   ],
+   "personale": [
+    150501,
+    137847,
+    522,
+    "Spese per il personale"
+   ],
+   "dipendenti": [
+    1529,
+    1451,
+    205,
+    "Totale dipendenti"
+   ]
+  }
+ },
+ "Aeffe": {
+  "url": "https://aeffe.com/documents/001_HeaderMenuDocuments/020_InvestorRelations/026_Bilanci%20e%20Relazioni/Italiano/2025/2025-03-28|Relazione%20finanziaria%20annuale%202024%20in%20formato%20pdf.pdf",
+  "settore": "Moda",
+  "famiglia": "Industria",
+  "ramo": "abbigliamento",
+  "citta": "San Giovanni in Marignano",
+  "regione": "Emilia-Romagna",
+  "ente": "Aeffe S.p.A.",
+  "unita": "eur",
+  "anno": "2024",
+  "voci": {
+   "ricavi": [
+    250798738,
+    318622270,
+    15,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    19462858,
+    -31990234,
+    15,
+    "Risultato netto, quota di terzi compresa"
+   ],
+   "personale": [
+    68336744,
+    71819173,
+    15,
+    "Costi per il personale"
+   ],
+   "medi": [
+    1315,
+    1342,
+    17,
+    "Dipendenti"
+   ]
+  }
+ },
+ "Industrie De Nora": {
+  "url": "https://a.storyblok.com/f/286863414504080/x/5e8828be37/integrated-annual-report-2025_eng.pdf",
+  "settore": "Elettrodi e tecnologie per l’acqua",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Industrie De Nora S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    874957,
+    862613,
+    231,
+    "Revenues (ricavi)"
+   ],
+   "utile": [
+    82729,
+    83312,
+    231,
+    "Profit for the period (utile)"
+   ],
+   "personale": [
+    160325,
+    154523,
+    231,
+    "Personnel expenses (costo del personale)"
+   ],
+   "patrimonio": [
+    970602,
+    953783,
+    230,
+    "Total equity (patrimonio netto)"
+   ],
+   "medi": [
+    2066,
+    2047,
+    260,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "The Italian Sea Group": {
+  "url": "https://investor.theitalianseagroup.com/wp-content/uploads/2026/09/TISG-2025-Annual-report.pdf",
+  "settore": "Yacht",
+  "famiglia": "Industria",
+  "ramo": "cantieri navali",
+  "citta": "Carrara",
+  "regione": "Toscana",
+  "ente": "The Italian Sea Group S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    293161,
+    404436,
+    33,
+    "Total revenues (totale ricavi)"
+   ],
+   "utile": [
+    -170918,
+    33894,
+    33,
+    "Risultato dell’esercizio"
+   ],
+   "personale": [
+    46822,
+    43915,
+    33,
+    "Personnel costs (costo del personale)"
+   ],
+   "medi": [
+    712,
+    713,
+    231,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Aquafil": {
+  "url": "https://www.aquafil.com/assets/uploads/BILANCIO_ITA_2025-2.pdf",
+  "settore": "Fibre sintetiche",
+  "famiglia": "Industria",
+  "ramo": "abbigliamento e tessile",
+  "citta": "Arco",
+  "regione": "Trentino-Alto Adige",
+  "ente": "Aquafil S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    534326,
+    551043,
+    16,
+    "Totale ricavi e altri ricavi e proventi"
+   ],
+   "utile": [
+    -4694,
+    -16313,
+    16,
+    "Risultato di periodo"
+   ],
+   "patrimonio": [
+    131258,
+    158352,
+    203,
+    "Totale patrimonio netto consolidato"
+   ],
+   "medi": [
+    2432,
+    2528,
+    260,
+    "Organico medio"
+   ]
+  }
+ },
+ "Esselunga": {
+  "url": "https://www.esselunga.it/media/investor-relations/financial-information/2025/esselunga-bilancio-consolidato-2025-ita.pdf",
+  "settore": "Supermercati",
+  "famiglia": "Commercio",
+  "ramo": "supermercati",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Esselunga S.p.A.",
+  "unita": "mln",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    9439.6,
+    9229.4,
+    9,
+    "Ricavi netti"
+   ],
+   "utile": [
+    163.8,
+    55.9,
+    9,
+    "Risultato netto"
+   ],
+   "personale": [
+    1268.6,
+    1231.4,
+    9,
+    "Costi per il personale"
+   ],
+   "medi": [
+    28895,
+    28139,
+    198,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Immsi": {
+  "url": "https://www.immsi.it/sites/default/files/doc/260408-Relazione%20degli%20Amministratori%20e%20Bilancio%2031%2012%202025%20Gruppo%20Immsi_1.pdf",
+  "settore": "Holding di Piaggio e Intermarine",
+  "famiglia": "Auto e moto",
+  "ramo": "altre holding",
+  "citta": "Mantova",
+  "regione": "Lombardia",
+  "ente": "Immsi S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1592808,
+    1748351,
+    238,
+    "Ricavi netti"
+   ],
+   "utile": [
+    10745,
+    29583,
+    238,
+    "Risultato di periodo, quota di terzi compresa"
+   ],
+   "personale": [
+    254704,
+    269796,
+    238,
+    "Costi del personale"
+   ],
+   "patrimonio": [
+    350547,
+    385403,
+    237,
+    "Totale patrimonio netto"
+   ],
+   "medi": [
+    6050,
+    6376,
+    306,
+    "Dipendenti"
+   ]
+  }
+ },
+ "Itinera": {
+  "url": "https://www.itinera-spa.it/wp-content/uploads/2026/06/Itinera_Bilancio_finanziario-ITA-2025_WEB.pdf",
+  "settore": "Grandi opere e costruzioni",
+  "famiglia": "Costruzioni",
+  "ramo": "costruzioni",
+  "citta": "Tortona",
+  "regione": "Piemonte",
+  "ente": "Itinera S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    2308085,
+    2092418,
+    156,
+    "Totale ricavi"
+   ],
+   "utile": [
+    42910,
+    17288,
+    156,
+    "Utile dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    338974,
+    342448,
+    156,
+    "Costi per il personale"
+   ],
+   "medi": [
+    4289,
+    4021,
+    123,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Centrale del Latte d'Italia": {
+  "url": "https://centralelatteitalia.com/wp-content/uploads/2026/05/Relazione-Finanziaria-31-dicembre-2025-Centrale-del-Latte-dItalia-SpA_definitiva.pdf",
+  "settore": "Latte e formaggi",
+  "famiglia": "Alimentare",
+  "ramo": "alimentare",
+  "citta": "Torino",
+  "regione": "Piemonte",
+  "ente": "Centrale del Latte d’Italia S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    351498,
+    349712,
+    14,
+    "Ricavi da contratti con i clienti"
+   ],
+   "utile": [
+    4651,
+    4419,
+    14,
+    "Risultato netto"
+   ],
+   "dipendenti": [
+    623,
+    612,
+    80,
+    "Totale dipendenti al 31 dicembre"
+   ]
+  },
+  "perimetro": "societa"
+ },
+ "Prada": {
+  "url": "https://www.pradagroup.com/content/dam/pradagroup/documents/Shareholderinformation/2026/inglese/e_Annual_Report_2025.pdf",
+  "settore": "Moda e lusso",
+  "famiglia": "Industria",
+  "ramo": "abbigliamento",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Prada S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    5717521,
+    5431557,
+    113,
+    "Net revenues (ricavi netti)"
+   ],
+   "utile": [
+    854922,
+    843400,
+    113,
+    "Profit for the year (utile, terzi compresi)"
+   ],
+   "patrimonio": [
+    4665767,
+    4353377,
+    112,
+    "Total equity (patrimonio netto)"
+   ],
+   "dipendenti": [
+    17901,
+    15216,
+    169,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "EI Towers": {
+  "url": "https://www.eitowers.it/wp-content/uploads/2026/05/Bilancio-di-esercizio-2025-web-singole.pdf",
+  "settore": "Torri per tv e radio",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "telecomunicazioni",
+  "citta": "Lissone",
+  "regione": "Lombardia",
+  "ente": "EI Towers S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    267961,
+    275870,
+    25,
+    "Totale ricavi"
+   ],
+   "utile": [
+    17737,
+    14005,
+    25,
+    "Risultato netto dell’esercizio"
+   ],
+   "patrimonio": [
+    901330,
+    909586,
+    24,
+    "Totale patrimonio netto"
+   ],
+   "medi": [
+    481,
+    501,
+    18,
+    "Dipendenti"
+   ]
+  }
+ }
+}
