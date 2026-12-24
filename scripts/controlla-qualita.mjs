@@ -15,8 +15,8 @@
 //
 // Soglie a cricchetto (data/qualita/soglie.json, salvate dal giro): l'ultimo tasso misurato è la soglia massima.
 // Margine per il rumore (decisione di Christian del 21/12, 20:34): errori attesi alla soglia = soglia × annunci misurati.
-//   - almeno 2 errori in più → BLOCCA: esce con errore, il giro non salva e non pubblica (resta il sito di ieri),
-//     scrive il blocco in data/qualita/blocchi.json e il riepilogo dice quali annunci sono peggiorati;
+//   - almeno 2 errori in più → la soglia non scende e il riepilogo dice quali annunci sono peggiorati; il giro si pubblica lo stesso se il
+//     tasso sta sotto il limite del lancio, senza gli annunci sbagliati noti;
 //   - 1 errore in più (meno di 2) → ⚠️ segnalato, non blocca, la soglia resta quella;
 //   - nessun errore in più → la soglia scende al tasso di stanotte (mai sale) e lo stato si aggiorna.
 // Annunci cambiati alla fonte: se titolo, luogo o descrizione di un annuncio del set non sono più quelli della notte
@@ -25,14 +25,20 @@
 // Fonti spente per decisione di Christian (22/12, Randstad e Manpower): i loro annunci escono dai set (data/qualita/esclusi.json,
 // scritto da scripts/escludi-dal-riferimento.mjs). La soglia non cambia e non si allarga: agli errori ammessi sul set intero
 // si tolgono gli errori che quegli annunci avevano nell'ultima misura, quindi sui rimasti gli errori ammessi restano gli stessi.
+// Annunci sbagliati noti (Christian, 24/12, 22:35, dopo due notti bloccate): quelli del set che stanotte risultano sbagliati si sospendono e il resto
+// si pubblica. PRIMA si misura il tasso e lo si scrive (stato.json, storico.json, sospesi-noti.json), POI si sospendono: la misura resta vera, e la
+// notte dopo gli stessi annunci tornano nella misura. BLOCCO TOTALE, esce con errore e resta il sito di ieri, solo se un tasso peggiorato supera
+// il limite del lancio (LIMITI_LANCIO), se peggiorano le cifre, o se una fonte porta gli annunci di un'altra azienda.
 // Le soglie non si allargano mai: lo script non le alza e test/cricchetto.test.js controlla la cronologia.
 //
 // Uso: node scripts/controlla-qualita.mjs [--prova]   (--prova: misura e stampa, non scrive niente)
 import { readFileSync, writeFileSync, existsSync, mkdirSync, appendFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import { confronta as confrontaCifra } from './verifica/misura-cifre.mjs';
 import { giudicaTutto as giudicaLuogo } from './verifica/misura-luoghi.mjs';
 import { problemi, chiaveAnnuncio } from './stesso-annuncio.mjs';
+import { scriviDatiSito } from './dati-sito.mjs';
 
 const leggi = (f) => JSON.parse(readFileSync(f, 'utf8'));
 const prova = process.argv.includes('--prova');
@@ -171,6 +177,44 @@ export function consolida(nuove, risultato, congelati, esclusi) {
   return fatte;
 }
 
+// limiti del lancio (docs/decisioni-operative.md): non si alzano
+export const LIMITI_LANCIO = { cifre: 0.02, settori: 0.05, luoghi: 0.05, modalita: 0.05, contratto: 0.05, orario: 0.05 };
+// degli indicatori peggiorati, quelli che fermano tutto il giro
+export const ferma = (sopra, risultato) => sopra.filter((k) => k === 'cifre' || (risultato[k].tasso ?? 0) > LIMITI_LANCIO[k]);
+
+// annunci pubblicati stanotte che il set di riferimento dà per sbagliati: [{ id, azienda, titolo, errori: [{ indicatore, tipo }] }]
+export function sbagliatiNoti(annunci, stato) {
+  const perId = new Map(annunci.map((a) => [a.id, a])); const out = new Map();
+  for (const [ind, esiti] of Object.entries(stato)) for (const [id, e] of Object.entries(esiti)) {
+    const a = perId.get(id); if (e.ok || !a) continue;
+    if (!out.has(id)) out.set(id, { id, azienda: a.azienda, titolo: a.titolo, errori: [] });
+    out.get(id).errori.push({ indicatore: ind, tipo: e.tipo || null });
+  }
+  return [...out.values()];
+}
+
+// toglie gli annunci sbagliati noti da tutto quello che va online e li mette tra i sospesi (data/da-guardare.json)
+export function sospendi(noti, { giorno, ieri = new Set() } = {}) {
+  const via = new Map(noti.map((x) => [x.id, x])); const jobs = leggi('data/jobs.json'); const tolti = jobs.annunci.filter((a) => via.has(a.id)); if (!tolti.length) return 0;
+  jobs.annunci = jobs.annunci.filter((a) => !via.has(a.id));
+  const compatto = (o) => JSON.stringify(o, (k, v) => (v === null || v === false ? undefined : v)); const { annunci, ...testa } = jobs;
+  writeFileSync('data/jobs.json', `${JSON.stringify(testa).slice(0, -1)},"annunci":[\n${annunci.map(compatto).join(',\n')}\n]}\n`);
+  scriviDatiSito({ aggiornato: jobs.aggiornato, esempio: false, annunci });
+  const n = annunci.length; const stats = leggi('data/stats.json'); stats.conRal = n;
+  if (stats.quote) { stats.quote.agenzia = annunci.filter((a) => a.tramite).length; stats.quotePercento = Object.fromEntries(Object.entries(stats.quote).map(([k, v]) => [k, Math.round((v / n) * 1000) / 10])); }
+  writeFileSync('data/stats.json', JSON.stringify(stats, null, 1) + '\n');
+  if (existsSync('data/usciti.json')) {
+    const u = leggi('data/usciti.json');
+    if (u.data === giorno) { const cera = tolti.filter((a) => ieri.has(a.id)).length; if (cera) { u.perCausa['sbagliato nella verifica a mano, sospeso'] = cera; u.usciti += cera; } if (typeof u.nuovi === 'number') u.nuovi -= tolti.length - cera; u.ora = n; writeFileSync('data/usciti.json', JSON.stringify(u, null, 1) + '\n'); }
+  }
+  if (existsSync('data/da-guardare.json')) {
+    const d = leggi('data/da-guardare.json'); const gia = new Map((d.annunci || []).map((x) => [x.id, x]));
+    for (const a of tolti) if (!gia.has(a.id)) d.annunci.push({ id: a.id, area: a.area, sospesoDal: giorno, fonte: a.tramite || a.azienda, azienda: a.tramite && a.cliente ? a.cliente : a.azienda, titolo: a.titolo, url: a.url, motivo: `sbagliato nella verifica a mano (${via.get(a.id).errori.map((e) => `${NOMI[e.indicatore]}: ${e.tipo || 'sbagliato'}`).join('; ')})`, estratto: null });
+    writeFileSync('data/da-guardare.json', JSON.stringify(d, null, 1) + '\n');
+  }
+  return tolti.length;
+}
+
 if (process.argv[1]?.endsWith('controlla-qualita.mjs')) {
   const jobs = leggi('data/jobs.json');
   // prima di tutto: una fonte che porta gli annunci di un'altra (almeno 3 e almeno metà dei suoi) ferma tutto. Uno o due annunci uguali li ha già
@@ -201,13 +245,14 @@ if (process.argv[1]?.endsWith('controlla-qualita.mjs')) {
   const { sopra, attenzione, nuove } = decidi(soglie.soglie, risultato, congelati);
   // soglia sul set di stanotte: uguale a quella salvata, tranne quando dal set sono usciti annunci di fonti spente
   for (const [ind, r] of Object.entries(risultato)) { const f = congelati[ind]; const s = soglie.soglie[ind]; if (f?.annunci && s != null && r.annunci) r.sogliaSulSet = +((s * (r.annunci + f.annunci) - f.errori) / r.annunci).toFixed(4); }
+  const fermi = ferma(sopra, risultato); const noti = sbagliatiNoti(jobs.annunci, stato);
   const righe = [];
   for (const [ind, r] of Object.entries(risultato)) {
     const s = soglie.soglie[ind];
-    const segno = sopra.includes(ind) ? '❌' : attenzione.includes(ind) ? '⚠️' : '✅';
+    const segno = fermi.includes(ind) ? '❌' : sopra.includes(ind) ? '⚠️ peggiorato, sotto il limite del lancio:' : attenzione.includes(ind) ? '⚠️' : '✅';
     const f = congelati[ind] || { annunci: 0, errori: 0 };
     const ammessi = s != null ? (s * (r.annunci + f.annunci) - f.errori).toFixed(1) : '–';
-    righe.push(`${segno} ${NOMI[ind]}: ${r.errori} su ${r.annunci} = ${(r.tasso * 100).toFixed(1)}% (soglia ${s != null ? (s * 100).toFixed(1) + '%' : 'nessuna'}, cioè ${ammessi} errori ammessi; blocca da ${MARGINE} in più; misurati stanotte ${r.misuratiStanotte}, ereditati ${r.ereditati}${f.annunci ? `, fuori dal set ${f.annunci} di fonti spente` : ''})`);
+    righe.push(`${segno} ${NOMI[ind]}: ${r.errori} su ${r.annunci} = ${(r.tasso * 100).toFixed(1)}% (soglia ${s != null ? (s * 100).toFixed(1) + '%' : 'nessuna'}, cioè ${ammessi} errori ammessi; peggiorato da ${MARGINE} in più, blocca tutto sopra il ${(LIMITI_LANCIO[ind] * 100).toFixed(0)}%; misurati stanotte ${r.misuratiStanotte}, ereditati ${r.ereditati}${f.annunci ? `, fuori dal set ${f.annunci} di fonti spente` : ''})`);
   }
   const dett = Object.entries(peggiorati).flatMap(([ind, xs]) => xs.map((x) => `   - ${NOMI[ind]}: ${x.azienda} | ${x.titolo} (${x.id}) → ${x.tipo || 'sbagliato'}`));
   // sbagliati e misurati per la prima volta: di solito fonti appena accese o riaperte (Chiesi, 23/12)
@@ -218,19 +263,20 @@ if (process.argv[1]?.endsWith('controlla-qualita.mjs')) {
     ...(dett.length ? ['Annunci del set di riferimento giusti ieri e sbagliati stanotte:', ...dett] : []),
     ...(dettPrima.length ? ['Annunci del set misurati stanotte per la prima volta e sbagliati:', ...dettPrima] : []),
     ...(camb.length ? ['Annunci del set cambiati alla fonte stanotte (fuori dalla misura finché non si rietichettano):', ...camb] : []),
+    ...(noti.length && !fermi.length ? [`Sbagliati noti, sospesi dopo la misura (${noti.length}): il resto si pubblica`, ...noti.map((x) => `   - ${x.azienda} | ${x.titolo} (${x.id}) → ${x.errori.map((e) => `${NOMI[e.indicatore]}: ${e.tipo || 'sbagliato'}`).join('; ')}`)] : []),
     ...(daRietichettare ? [`Annunci del set da rietichettare sulla pagina nuova: ${daRietichettare} (data/qualita/stato.json → cambiati)`] : [])].join('\n');
   console.log(testo);
   if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, testo + '\n');
   mkdirSync('data/qualita', { recursive: true });
   const FILE_BLOCCHI = 'data/qualita/blocchi.json';
   const blocchi = existsSync(FILE_BLOCCHI) ? leggi(FILE_BLOCCHI) : [];
-  if (sopra.length) {
+  if (fermi.length) {
     if (!prova) {
-      blocchi.push({ data: jobs.aggiornato, indicatori: sopra, risultato: Object.fromEntries(sopra.map((k) => [k, { ...risultato[k], soglia: soglie.soglie[k] }])),
-        colpevoli: Object.fromEntries(sopra.map((k) => [k, [...(peggiorati[k] || []), ...(primaVolta[k] || []).map((x) => ({ ...x, primaVolta: true }))]])) });
+      blocchi.push({ data: jobs.aggiornato, indicatori: fermi, risultato: Object.fromEntries(fermi.map((k) => [k, { ...risultato[k], soglia: soglie.soglie[k] }])),
+        colpevoli: Object.fromEntries(fermi.map((k) => [k, [...(peggiorati[k] || []), ...(primaVolta[k] || []).map((x) => ({ ...x, primaVolta: true }))]])) });
       writeFileSync(FILE_BLOCCHI, JSON.stringify(blocchi, null, 1) + '\n');
     }
-    console.error(`\nPUBBLICAZIONE BLOCCATA: peggiorano ${sopra.map((x) => NOMI[x]).join(', ')} di almeno ${MARGINE} annunci. Il sito resta quello di ieri.`);
+    console.error(`\nPUBBLICAZIONE BLOCCATA: ${fermi.map((x) => NOMI[x]).join(', ')}: peggiorato di almeno ${MARGINE} annunci e oltre il limite. Il sito resta quello di ieri.`);
     process.exit(1);
   }
   if (!prova) {
@@ -238,9 +284,13 @@ if (process.argv[1]?.endsWith('controlla-qualita.mjs')) {
     const datiEsclusi = existsSync(FILE_ESCLUSI) ? leggi(FILE_ESCLUSI) : null;
     if (datiEsclusi) { const cambiate = consolida(nuove, risultato, congelati, datiEsclusi.annunci); if (cambiate.length) writeFileSync(FILE_ESCLUSI, JSON.stringify(datiEsclusi, null, 1) + '\n'); }
     writeFileSync(FILE_SOGLIE, JSON.stringify({ nota: soglie.nota, aggiornate: jobs.aggiornato, soglie: nuove }, null, 1) + '\n');
-    writeFileSync(FILE_STATO, JSON.stringify({ aggiornato: jobs.aggiornato, risultato, attenzione, esiti: stato, impronte: { ...(prima.impronte || {}), ...impronte }, cambiati }) + '\n');
+    writeFileSync(FILE_STATO, JSON.stringify({ aggiornato: jobs.aggiornato, risultato, attenzione, ...(sopra.length ? { peggiorati: sopra } : {}), esiti: stato, impronte: { ...(prima.impronte || {}), ...impronte }, cambiati }) + '\n');
     const storico = existsSync('data/qualita/storico.json') ? leggi('data/qualita/storico.json') : [];
-    storico.push({ data: jobs.aggiornato, ...Object.fromEntries(Object.entries(risultato).map(([k, r]) => [k, r.tasso])), ...(attenzione.length ? { attenzione } : {}) });
+    storico.push({ data: jobs.aggiornato, ...Object.fromEntries(Object.entries(risultato).map(([k, r]) => [k, r.tasso])), ...(attenzione.length ? { attenzione } : {}), ...(sopra.length ? { peggiorati: sopra } : {}), ...(noti.length ? { sospesiNoti: noti.length } : {}) });
     writeFileSync('data/qualita/storico.json', JSON.stringify(storico, null, 1) + '\n');
+    writeFileSync('data/qualita/sospesi-noti.json', JSON.stringify({ data: jobs.aggiornato, nota: 'Annunci del set di riferimento sbagliati stanotte: contati nel tasso, poi sospesi. Il resto è stato pubblicato.', peggiorati: sopra, annunci: noti }, null, 1) + '\n');
+    // solo adesso, con la misura già scritta
+    let ieri = new Set(); try { ieri = new Set(JSON.parse(execFileSync('git', ['show', 'HEAD:data/jobs.json'], { encoding: 'utf8', maxBuffer: 1 << 30 })).annunci.map((x) => x.id)); } catch { /* senza git: niente confronto con ieri */ }
+    const quanti = sospendi(noti, { giorno: jobs.aggiornato, ieri }); if (quanti) console.log(`Sospesi ${quanti} annunci sbagliati noti; si pubblicano gli altri ${jobs.annunci.length - quanti}`);
   }
 }

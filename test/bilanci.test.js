@@ -170,3 +170,11 @@ test('mappa: con centinaia di aziende la riga in basso tiene solo le più grandi
   assert.ok((h.match(/href="\/aziende\/a\d+\//g) || []).length <= SOTTO);
   assert.ok(h.includes('a299/') && !h.includes('/aziende/a1/'));
 });
+
+test('grafico degli anni: numeri grandi quanto la colonna, uguali per tutti, e controllo nel giro di pubblicazione (24/12: Poste, 119.755)', async () => {
+  const { lungo, misure, quali } = await import('../src/aziende-pagina-browser.js'); const l = [{ s: '121.423' }, { s: '9.755' }];
+  assert.equal(lungo(l), 4.1); assert.equal(misure(l), '--l:4.1;--n:2');
+  assert.equal(quali(60, 7, 4.1, 4), 'tutti'); assert.equal(quali(40, 7, 4.1, 4), 'due'); assert.equal(quali(40, 7, 4.1, 1), 'uno'); assert.equal(quali(40, 7, 4.1, 0), 'due');
+  const css = readFileSync('scripts/aziende-stile.mjs', 'utf8'); assert.match(css, /\.colonne \.val\{font-stretch:100%;font-size:max\(12px,/);
+  assert.match(readFileSync('.github/workflows/aggiorna.yml', 'utf8'), /npm test\n[\s\S]{0,1200}prepara-sito\.mjs \/tmp\/_prova[\s\S]{0,60}prova-grafici\.mjs \/tmp\/_prova/);
+});

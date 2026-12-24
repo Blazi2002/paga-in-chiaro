@@ -196,7 +196,8 @@ Decisa da Christian il 21/12/2026 alle 19:43.
      - contratto: 250 annunci (dal 22/12, quinto indicatore: indeterminato, determinato, apprendistato, stage, partita IVA, non indicato);
      - orario: 178 annunci (dal 22/12, sesto indicatore: part-time o tempo pieno; obiettivo di lancio sotto il 5%, Christian 08:27). Gli stessi 178 si aggiungono alla modalità, che ora ne ha 274.
    - Un annuncio del set che quella notte non è pubblicato tiene il suo ultimo esito, così il set resta fisso.
-   - Se un tasso supera la sua soglia, il giro non salva e non pubblica: il sito resta quello del giorno prima. Si apre una segnalazione con gli annunci peggiorati.
+   - Se un tasso supera la sua soglia, il giro si pubblica lo stesso ma senza gli annunci sbagliati noti (Christian, 24/12, 22:35, dopo due notti bloccate su due). Il tasso si misura e si scrive prima di sospenderli, così la misura resta vera. Le soglie non cambiano.
+   - Blocco totale, il sito resta quello del giorno prima, solo se il tasso peggiorato supera il limite del lancio (cifre 2%, gli altri 5%), se peggiorano le cifre, o se una fonte porta gli annunci di un'altra azienda. Si apre una segnalazione con gli annunci peggiorati.
    - Se nessun tasso supera la soglia, le soglie scendono ai tassi della notte.
    - Ogni modifica al codice passa da qui prima di arrivare al sito: è la misura prima della produzione. Le modifiche all'AI e alle definizioni si misurano anche prima, con i confronti sui set di riferimento.
 2. **Soglie** in `data/qualita/soglie.json`.

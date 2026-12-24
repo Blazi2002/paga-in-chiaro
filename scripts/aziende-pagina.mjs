@@ -3,7 +3,7 @@ import { esc, euro, numero, dataLunga } from '../src/ui.js';
 import * as B from '../src/bilanci.js';
 import { grafico } from '../src/quanto-paga.js';
 import { centro } from '../src/mestieri.js';
-import { colonne, nota } from '../src/aziende-pagina-browser.js';
+import { colonne, nota, misure } from '../src/aziende-pagina-browser.js';
 import { documento, elencoRuoli, parola, cifra } from './aziende.mjs';
 
 const N1 = (v, d = 1) => new Intl.NumberFormat('it-IT', { maximumFractionDigits: d, useGrouping: 'always' }).format(v);
@@ -25,7 +25,9 @@ export function striscia(b, y) {
 }
 
 function var1(b, quale, y, nome = 'sul') { const s = B.serie(b, quale); const a = s.at(-1); const p = s.at(-2); if (!a || a.anno !== y || !p || +a.anno - +p.anno !== 1) return ''; if (quale === 'utile' && (p.v <= 0 || a.v <= 0)) return `<p class="var">Nel ${p.anno}: ${esc(B.inParole(p.v))}</p>`; const x = B.variazione(p.v, a.v); return x == null ? '' : `<p class="var"><b>${B.pc(x)}</b> ${nome} ${p.anno}</p>`; }
-const num = (g, dopo = '') => `<p class="num"><span>${g.n}</span>${g.u || dopo ? `<small>${g.u}${g.u ? dopo : dopo.trim()}</small>` : ''}</p>`;
+// larghezza della cifra e dell'unità in em (Archivo 800 espanso): sul telefono la cifra si stringe quanto basta per stare nella riga, mai tagliata
+const larga = (g, dopo) => `--l:${[...String(g.n)].reduce((t, c) => t + ('.,'.includes(c) ? 0.4 : 0.8), 0).toFixed(2)};--u:${((g.u + dopo).trim().length * 0.6 + ((g.u + dopo).trim() ? 0.5 : 0)).toFixed(2)}`;
+const num = (g, dopo = '') => `<p class="num" style="${larga(g, dopo)}"><span>${g.n}</span>${g.u || dopo ? `<small>${g.u}${g.u ? dopo : dopo.trim()}</small>` : ''}</p>`;
 export function sei(b, y, prova = null) {
   const c = b.cifre[y]; const blocchi = []; const persone = B.serie(b, 'dipendenti').at(-1); const costo = B.costoPersona(b, y); const rp = B.ricaviPersona(b, y); const media = B.mediaPersone(b, y);
   const bl = (classe, t, corpo, spiega, v = '') => blocchi.push(`<div class="${classe}"><h3>${t}</h3>${corpo}${v}<p class="che-e">${spiega}</p></div>`);
@@ -50,7 +52,7 @@ export function graficoGrande(b) {
   const chiavi = Object.keys(dati); if (!chiavi.length) return ''; const q = chiavi[0]; const n = Math.max(...chiavi.map((k) => dati[k].length));
   return `<section class="band anni-b"><div class="wrap"><h2>${n === 2 ? 'Due anni a confronto' : `Gli ultimi ${n} anni`}</h2>
     <div class="scelte" role="group" aria-label="Cosa mostrare">${chiavi.map((k) => `<button type="button" data-q="${k}" aria-pressed="${k === q}">${k === 'ricavi' ? B.nomeRicavi(b) : NOMI[k]}</button>`).join('')}</div>
-    <div class="colonne" id="colonne">${colonne(dati[q])}</div>
+    <div class="colonne" id="colonne" style="${misure(dati[q])}">${colonne(dati[q])}</div>
     <p class="nota-anno" id="nota-anno" aria-live="polite">${nota(dati[q].at(-1))}</p>${(b.cambi || []).map((x) => `<p class="cambio">${esc(x.testo)} <a href="${esc(b.documenti[x.doc].pdf)}#page=${x.p}" target="_blank" rel="noopener">${esc(b.documenti[x.doc].titolo)}, pagina ${x.p}</a>.</p>`).join('')}
     <script type="application/json" id="dati-anni">${JSON.stringify(dati).replace(/</g, '\\u003c')}</script></div></section>`;
 }
@@ -135,5 +137,5 @@ export function paginaNuova(p, { tutti = [], simili = [], aggiornato, c, sito, n
     <p><a href="/aziende/">Tutte le aziende</a></p>
   </div></section>
 </main>`;
-  return documento({ titolo: b ? `${nome}: ricavi, dipendenti e stipendi offerti` : `Lavorare in ${nome}: stipendi e annunci aperti`, descrizione: descr || `${nome}: bilancio, stipendi offerti e annunci aperti.`, canonico: `/aziende/${p.slug}/`, corpo, c, sito, noindex, sorgente: '/src/aziende-pagina-browser.js' });
+  return documento({ titolo: b ? `${nome}: ricavi, dipendenti e stipendi offerti` : `Lavorare in ${nome}: stipendi e annunci aperti`, descrizione: descr ? `${nome}: ${descr.charAt(0).toLowerCase()}${descr.slice(1)}` : `${nome}: bilancio, stipendi offerti e annunci aperti.`, canonico: `/aziende/${p.slug}/`, corpo, c, sito, noindex, sorgente: '/src/aziende-pagina-browser.js' });
 }

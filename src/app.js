@@ -21,11 +21,18 @@ async function caricaDati() {
   return { dati: { ...d, annunci: [...d.annunci, ...preparaConcorsi(c)] }, stats: s };
 }
 
+// ogni parte della pagina ha titolo e descrizione suoi (scheda del browser, preferiti, condivisione); per Google sono la stessa pagina, la home
+const TESTATE = {
+  'quanto-paga': ['Quanto paga un lavoro: stipendi per ruolo e città', 'Cerca un ruolo e vedi lo stipendio tipico, dal più basso al più alto, calcolato dagli annunci aperti con la cifra scritta.'],
+  'stipendio-netto': ['Stipendio netto: dalla RAL al mese in busta', 'Scrivi la RAL e vedi quanto resta al mese, con contributi, IRPEF e addizionali spiegati voce per voce.'],
+};
 // una vista per indirizzo: #controlla, e le sezioni che hanno la loro parte nella pagina
+let CASA;
 function vista() {
   const v = location.hash.slice(1); const ora = $(`vista-${v}`) ? v : 'cerca';
   for (const x of document.querySelectorAll('[id^="vista-"]')) x.hidden = x.id !== `vista-${ora}`;
   for (const a of document.querySelectorAll('nav a')) a.setAttribute('aria-current', a.getAttribute('href').startsWith('#') && a.getAttribute('href').slice(1) === (ora === 'cerca' ? '' : ora) ? 'page' : 'false');
+  const desc = document.querySelector('meta[name=description]'); CASA ||= [document.title, desc.content]; [document.title, desc.content] = TESTATE[ora] || CASA;
   document.dispatchEvent(new CustomEvent('vista', { detail: ora }));
 }
 

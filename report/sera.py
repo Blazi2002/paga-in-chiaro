@@ -111,6 +111,16 @@ def main():
             out.append(f"- **{NOMI.get(i, i)}**: {r['errori']} errori su {r['annunci']} (soglia {pc(r['soglia'])}). {colpa}")
         out.append("")
 
+    # annunci sbagliati noti: contati nel tasso, poi sospesi; il resto è online (Christian, 24/12, 22:35)
+    noti = leggi("data/qualita/sospesi-noti.json", {})
+    if noti.get("data") == oggi and noti.get("annunci"):
+        peggio = ", ".join(NOMI.get(i, i) for i in noti.get("peggiorati", []))
+        out.append(f"## Sbagliati noti: {n(len(noti['annunci']))} sospesi, il resto pubblicato\n")
+        if peggio:
+            out.append(f"⚠️ Peggiorato rispetto a ieri: **{peggio}**. Il tasso è sotto il limite del lancio, quindi il giro è uscito.\n")
+        out += [f"- {x['azienda']}: {x['titolo']} ({'; '.join(NOMI.get(e['indicatore'], e['indicatore']) + ': ' + (e.get('tipo') or 'sbagliato') for e in x['errori'])})" for x in noti["annunci"][:15]]
+        out.append("")
+
     # uno o due annunci uguali sotto due aziende: sospesi, il giro è andato avanti (Christian, 24/12, 16:12)
     stesso = leggi("data/qualita/stesso-annuncio.json", {})
     if stesso.get("giorno") == oggi and stesso.get("sospesi"):

@@ -49,6 +49,14 @@ jobs:
         with:
           node-version: 22
       - run: npm test
+      # il grafico delle schede, aperto davvero a 360, 393 e 1280 px (Christian, 24/12, 22:40): se un numero ne tocca un altro non si pubblica.
+      # Solo quando si pubblica il sito: il giro della notte non cambia i bilanci e non aspetta
+      - name: Numeri dei grafici delle Aziende (nessuno si tocca, nessuno esce dal margine)
+        if: github.event_name == 'push'
+        run: |
+          npm i --no-save --no-package-lock --silent playwright && npx playwright install --with-deps --only-shell chromium > /tmp/pw.txt 2>&1 || { tail -5 /tmp/pw.txt; exit 1; }
+          node scripts/prepara-sito.mjs /tmp/_prova > /dev/null && node scripts/prova-grafici.mjs /tmp/_prova
+          git checkout -q -- data
       - name: Nessuna copia di pagine di terzi nel repository
         run: node scripts/controlla-copie.mjs
       - name: Prova di guasto (solo a mano)
@@ -129,7 +137,7 @@ jobs:
       - name: Applica il metodo dei settori scelto (sources/regole.json → metodoSettori)
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         run: node scripts/applica-settori.mjs
-      - name: Cancello di qualità (la qualità può solo salire; se un indicatore peggiora il giro non salva e non pubblica)
+      - name: Cancello di qualità (misura, poi sospende gli annunci sbagliati noti; blocca tutto solo oltre il limite del lancio, sulle cifre o sui doppioni)
         id: qualita
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         run: node scripts/controlla-qualita.mjs
