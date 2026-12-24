@@ -137,26 +137,48 @@ def leggi(righe, passo):
     return o
 
 
+CAT = r"(?:dirigent[ei]|quadr[oi]|impiegat[oiae]|opera[io]|altr[io](?: dipendenti| personale)?|apprendist[ai]|soc[io](?: lavoratori| dipendenti)?|collaborator[ie]|educator[ie]|autist[ai]|insegnanti|docenti|tecnic[oi]|infermier[ie]|ausiliar[ie]|lavorator[ie](?: a domicilio| subordinati)?|medic[io]|farmacist[ai]|intermed[io]|tempi? determinat[oi]|amministrativ[oi]|conducenti|viaggianti|personale [a-z ]{3,30}|area [a-z ]{3,25}|equiparat[io])"
+RIGA = re.compile(r"^[^\w]*(?:n\.? ?)?(" + CAT + r")\b([^\d]{0,45}?)[:.]?\s*(?:n\.?\s*)?((?:[-–]?\d[\d.,]*|[-–])(?:\s+(?:[-–+]?\s?\d[\d.,]*|[-–]))*)\s*(?:unit.)?$", re.I)
+TOT = re.compile(r"^[^\w]*(?:in )?totale?(?: (?:media|medio|n\.?|numero|complessivo|generale|dipendenti|organico|personale|occupati|addetti|unit.|dei|del|medi))*[^\w\d]*(?:n\.?\s*)?((?:\d[\d.,]*)(?:\s+(?:[-–+]?\s?\d[\d.,]*|[-–]))*)\s*(?:unit.)?$", re.I)
+
+
+def quanti(t):
+    o = []
+    for x in re.findall(r'[-–+]?\s?\d[\d.,]*|[-–]', t):
+        x = x.replace(' ', '').replace('–', '-').lstrip('+').rstrip('.,')
+        if x == '-': o.append(0.0); continue
+        g = x.startswith('-'); x = x.lstrip('-')
+        if re.fullmatch(r'\d{1,3}(?:\.\d{3})+(?:,\d+)?', x): x = x.replace('.', '').replace(',', '.')
+        elif re.fullmatch(r'\d+[.,]\d{1,2}', x): x = x.replace(',', '.')
+        elif not x.isdigit(): return []
+        o.append(-float(x) if g else float(x))
+    return o
+
+
 def occupati(righe):
-    """numero medio dei dipendenti: la tabella con le categorie (dirigenti, quadri, impiegati, operai) e il totale"""
-    cat = re.compile(r'^(?:n\.? ?)?(dirigenti|quadri|impiegati|operai|altri(?: dipendenti)?|apprendisti|soci(?: lavoratori)?|collaboratori|educatori|autisti|insegnanti|tecnici|infermieri|ausiliari|lavoratori)\b', re.I)
-    for i, (p, pezzi) in enumerate(righe):
-        et, num = dividi(pezzi)
-        if not re.match(r'^totale(?: dipendenti| organico| personale| generale)?$', et, re.I) or not num: continue
-        k = i - 1; c = []; salti = 0; testo = ''
-        while k >= 0 and i - k < 22 and salti < 4:
-            e, n = dividi(righe[k][1]); testo += ' ' + e.lower()
-            if cat.match(e) and n: c.append([cifra(x[0]) for x in n]); salti = 0
-            else: salti += 1
-            k -= 1
-        if len(c) < 2: continue
-        sopra = ' '.join(' '.join(w for w, _, _ in righe[j][1]) for j in range(max(0, k - 14), i)).lower()
-        if not re.search(r'numero medio|occupazion|organico|dipendenti|personale', sopra): continue
-        n = [cifra(x[0]) for x in num]; m = min(len(n), min(len(x) for x in c)); s = [sum(x[j] for x in c) for j in range(m)]
-        torna = [abs(s[j] - n[j]) <= 1.01 for j in range(m)]
-        an = [y for j in range(max(0, k - 3), i) for w, _, _ in righe[j][1] for y in re.findall(r'\b(20[12]\d)\b', w)]
-        return {'numeri': n, 'torna': torna, 'anni': an[:4], 'medio': bool(re.search(r'medi[oa]', sopra)), 'p': p}
-    return None
+    """dipendenti: la tabella con le categorie e il totale, in verticale (una categoria per riga) o in orizzontale. Vale solo se la somma torna"""
+    R = [(p, re.sub(r'\s+', ' ', ' '.join(w for w, _, _ in r)).strip()) for p, r in righe]; trovate = []
+    contesto = lambda i: ' '.join(x for _, x in R[max(0, i - 16):i]).lower()
+    for i, (p, x) in enumerate(R):
+        m = TOT.match(x); n = quanti(m.group(1)) if m else []
+        if n and 0 < n[0] < 200000:
+            c = []; salti = 0; k = i - 1
+            while k >= 0 and i - k < 20 and salti < 3:
+                q = RIGA.match(R[k][1]); v = quanti(q.group(3)) if q else []
+                if v: c.append(v); salti = 0
+                elif len(R[k][1]) < 4 or re.search('di cui', R[k][1], re.I): pass
+                else: salti += 1
+                k -= 1
+            t = contesto(i)
+            if c and re.search(r'numero medio|occupazion|organico|dipendenti|forza lavoro|personale in', t) and not re.search(r'salari|oneri sociali|compenso', ' '.join(y for _, y in R[max(0, i - 8):i]).lower()):
+                z = min(len(n), min(len(v) for v in c)); s = [sum(v[j] for v in c) for j in range(z)]; torna = [abs(s[j] - n[j]) <= 1.01 for j in range(z)]
+                an = re.findall(r'\b(20[12]\d)\b', ' '.join(y for _, y in R[max(0, k):i + 1])); trovate.append({'numeri': n, 'torna': torna, 'anni': an[:4], 'medio': bool(re.search(r'medi[oa]', t + x.lower())), 'p': p, 'v': (torna[0], bool(re.search('numero medio|organico medio|occupazion', t)), len(c))})
+        m = re.match(r'^(?:numero medio|n\.? medio|dipendenti|media|organico medio|totale)[^\d]{0,25}((?:\d[\d.,]*|-)(?:\s+(?:\d[\d.,]*|-))+)$', x, re.I); n = quanti(m.group(1)) if m else []
+        if len(n) >= 2 and 0 < n[-1] < 200000 and abs(sum(n[:-1]) - n[-1]) <= 1.01:
+            t = ' '.join(y for _, y in R[max(0, i - 6):i]).lower()
+            if len(re.findall(r'dirigenti|quadri|impiegati|operai', t)) >= 1 and 'totale' in t: trovate.append({'numeri': [n[-1]], 'torna': [True], 'anni': [], 'medio': 'medio' in t + x.lower(), 'p': p, 'v': (True, True, len(n) - 1)})
+    if not trovate: return None
+    b = max(trovate, key=lambda z: z['v']); b.pop('v'); return b
 
 
 def testata(t):
