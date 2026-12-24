@@ -51,6 +51,18 @@ Con i comandi, in ordine (su un ramo, sul runner; `raccogli` salva i documenti n
 
 Il nome della cartella è quello già usato dagli annunci (`banco-bpm`, non `bancobpm`). Campi in più: `senzaEsef` (il file marcato è sbagliato, con il motivo), `cambi` (società entrate o uscite, con documento e pagina; `stacco` se gli anni prima non si confrontano), `capitalizzato` (costo del lavoro lordo: niente striscia dei 100 euro).
 
+### Schede brevi (due anni), come si fanno in quantità
+
+1. **Elenco dei documenti**: `trova-trasparenza.mjs elenco-siti.json` (MODO=investitori per le quotate, MODO=grandi per private, cooperative e rapporti di sostenibilità, con la mappa del sito). Elenchi in sources/aziende/siti-*.json.
+2. **Lettura in massa**: `massa.mjs documenti.json`. LETTORE=civile (schema del codice civile), LETTORE=banca (schema della Banca d'Italia, uguale per tutte le banche), LETTORE=scan (bilanci fotografati, due riconoscimenti), ANCHE=scheda (righe da leggere a occhio per i gruppi).
+3. **Prove**: `breve.py` e `banche.py` accettano solo quello che torna. Una cifra letta da due programmi con la stessa regola non basta: `prove.py` cerca una somma che torna o la stessa cifra in un'altra pagina.
+4. **Gruppi letti a occhio**: sources/aziende/occhio/gruppo-N.json, poi `conferma.py` (seconda lettura) e `prospetto.py`: ricavi e utile devono venire dal prospetto di bilancio, non dalla tabella riclassificata della relazione. Dove c'è, si confronta con l'etichetta messa dall'azienda nel formato europeo (`esef.mjs`).
+5. `brevi.mjs fonte esito.json` scrive data/bilanci-brevi.json e sources/aziende/anagrafica-brevi.json. Settori delle società pubbliche: sources/aziende/settori-verificati.json vale più del codice ATECO.
+6. **Ogni 50 aziende 10 rilette da zero**: `rilettura.mjs nome,nome`. Conti del giorno in data/aziende-lavoro.json, per il report della sera.
+7. **Prima di pubblicare**: `npm test` e `node scripts/prova-grafici.mjs cartella` (gira anche nel giro di pubblicazione).
+
+Società pubbliche locali: in pausa, erano oltre il tetto del 40%. Le letture già fatte sono in sources/aziende/occhio/pausa-*.json.
+
 ## Aggiornamento
 
 - **Annunci e stipendi**: ogni notte, con il giro.
@@ -65,7 +77,7 @@ Il nome della cartella è quello già usato dagli annunci (`banco-bpm`, non `ban
 | Fonte | Licenza e condizioni | Esito |
 |---|---|---|
 | GLEIF | CC0; robots.txt libero | Usata: sede, codice fiscale. 266.576 soggetti italiani, ma senza dimensione. La data di nascita non è affidabile (Enel: 2012) e non si usa |
-| filings.xbrl.org | API gratuita; robots.txt ammette API e indici, 1 richiesta ogni 2 secondi. Nessuna licenza scritta sulla raccolta | Il 24/12 non rispondeva: da riprovare. Copre le quotate, solo cifre di gruppo |
+| filings.xbrl.org | API gratuita; robots.txt ammette API e indici, 1 richiesta ogni 2 secondi. Nessuna licenza scritta sulla raccolta | Usata il 24/12 per confrontare 36 quotate (indirizzo nuovo: /api/filings); poi il sito ha smesso di rispondere. Da riprendere |
 | Siti ufficiali delle aziende | documenti pubblici; robots.txt controllato uno per uno | Usata per le prime 15: solo cifre e link, nessuna copia |
 | emarketstorage.it | robots.txt vieta tutto | Fuori |
 | MEF, partecipate | dati liberi citando la fonte, ma il sito ha una verifica anti-bot | Fuori |

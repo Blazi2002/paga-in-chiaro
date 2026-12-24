@@ -8,6 +8,15 @@
    "errori": 9,
    "quali": "Irisacqua, 72 uomini presi per 102 dipendenti; Ferretti, colonne 2024 e 2025 invertite; Gruppo CAP, 753 dipendenti di una sola società al posto di 977; Volksbank, 1.317 al posto di 1.316; Zignago Vetro, Policlinico Gemelli, The Italian Sea Group, Santander Consumer Bank e Banca Profilo, cifre prese dalla tabella riclassificata della relazione e non dal prospetto di bilancio. Tre erano già online: Gemelli, The Italian Sea Group, Santander",
    "rallenta": "Metà dei siti delle aziende private non ha un bilancio, blocca (403) o vieta la lettura; molti rapporti di sostenibilità dicono quante persone ma non quanto incassano; per i gruppi quotati si legge a occhio. Le banche si leggono da sole: schema uguale per tutte."
+  },
+  {
+   "data": "2026-12-25",
+   "minuti": 30,
+   "fatte": 14,
+   "rilette": 8,
+   "errori": 0,
+   "quali": "",
+   "rallenta": "Metà dei siti di banche e aziende vieta la lettura o la blocca: su 177 banche locali 36 la vietano in robots.txt, 35 la bloccano, 27 indirizzi non esistono più. filings.xbrl.org si è fermato dopo 36 società su 103."
   }
  ]
 }
