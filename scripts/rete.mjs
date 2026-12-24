@@ -15,6 +15,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { dominioBase, ereditaFila, filaDi, piattaformaDi } from './piattaforme.mjs';
 import { DI_FILA, giudica, statoNuovo } from './attese.mjs';
+import { delGruppoEscluso } from '../src/gruppo-escluso.js';
 export { dominioBase };
 
 // Quale fonte sta leggendo: serve a sapere chi è stato bloccato o fermato da robots.txt
@@ -43,6 +44,13 @@ export class VietataRobots extends Error {
 export class Ferma extends Error {
   constructor(host, motivo) { super(`ferma: ${host} (${motivo})`); this.host = host; this.motivo = motivo; this.ferma = true; }
 }
+
+// Chi è escluso (src/gruppo-escluso.js) non si apre mai, nemmeno il suo robots.txt: vale per ogni programma, perché tutti passano da qui (24/12)
+export class Esclusa extends Error {
+  constructor() { super('esclusa: indirizzo di chi è fuori dal progetto, non si apre'); this.esclusa = true; }
+}
+const decodificato = (url) => { try { return decodeURIComponent(url); } catch { return String(url); } };
+export function nonEscluso(url) { const u = new URL(url); if (delGruppoEscluso(u.host, decodificato(u.pathname + u.search))) throw new Esclusa(); }
 
 export const BLOCCHI = new Map(); // host -> motivo
 // piattaforme spente per intero (sources/regole.json): bloccate da subito, prima di qualsiasi richiesta
@@ -230,6 +238,7 @@ async function caricaRobots(host, protocollo) {
 }
 
 export async function robotsConsente(url) {
+  nonEscluso(url);
   const u = new URL(url);
   const r = await caricaRobots(u.host, u.protocol);
   return consentito(r.regole, url);
@@ -300,6 +309,7 @@ async function controllaRisposta(res, host, aMano) {
 
 // Richiesta educata. opzioni: { metodo, corpo, intestazioni, ms, accetta, rispettaRobots (default true), tentativi }
 export async function richiesta(url, opzioni = {}) {
+  nonEscluso(url);
   const u = new URL(url);
   const host = u.host;
   fermati(host);
