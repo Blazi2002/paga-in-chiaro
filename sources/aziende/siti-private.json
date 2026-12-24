@@ -1,0 +1,1962 @@
+[
+{
+"n": "Bolton",
+"u": "https://www.bolton.com/"
+},
+{
+"n": "Burgo",
+"u": "https://www.burgo.com/"
+},
+{
+"n": "Caviro",
+"u": "https://www.caviro.com/"
+},
+{
+"n": "Carraro",
+"u": "https://www.carraro.com/"
+},
+{
+"n": "Conserve Italia",
+"u": "https://www.conserveitalia.it/"
+},
+{
+"n": "Orogel",
+"u": "https://www.orogel.it/"
+},
+{
+"n": "Apofruit",
+"u": "https://www.apofruit.it/"
+},
+{
+"n": "Veronesi",
+"u": "https://www.gruppoveronesi.it/"
+},
+{
+"n": "Epta",
+"u": "https://www.eptarefrigeration.com/"
+},
+{
+"n": "Gewiss",
+"u": "https://www.gewiss.com/"
+},
+{
+"n": "SDF",
+"u": "https://www.sdfgroup.com/"
+},
+{
+"n": "SCM Group",
+"u": "https://www.scmgroup.com/"
+},
+{
+"n": "SIAD",
+"u": "https://www.siad.com/"
+},
+{
+"n": "Trevi",
+"u": "https://www.trevifin.com/"
+},
+{
+"n": "SIT",
+"u": "https://www.sitgroup.it/"
+},
+{
+"n": "Natuzzi",
+"u": "https://www.natuzzigroup.com/"
+},
+{
+"n": "Iris Ceramica",
+"u": "https://www.irisceramicagroup.com/"
+},
+{
+"n": "Perfetti Van Melle",
+"u": "https://www.perfettivanmelle.com/"
+},
+{
+"n": "Permasteelisa",
+"u": "https://www.permasteelisagroup.com/"
+},
+{
+"n": "Rana",
+"u": "https://www.giovannirana.com/"
+},
+{
+"n": "Casalasco",
+"u": "https://www.casalasco.com/"
+},
+{
+"n": "Massimo Zanetti Beverage",
+"u": "https://www.mzb-group.com/"
+},
+{
+"n": "Aboca",
+"u": "https://www.aboca.com/"
+},
+{
+"n": "Agrati",
+"u": "https://www.agrati.com/"
+},
+{
+"n": "Coop Centro Italia",
+"u": "https://www.coopcentroitalia.it/"
+},
+{
+"n": "Unicoop Tirreno",
+"u": "https://www.unicooptirreno.it/"
+},
+{
+"n": "Coop Reno",
+"u": "https://www.coopreno.it/"
+},
+{
+"n": "Unicoop Etruria",
+"u": "https://www.unicoopetruria.it/"
+},
+{
+"n": "Sapio",
+"u": "https://www.grupposapio.it/"
+},
+{
+"n": "Saviola",
+"u": "https://www.grupposaviola.com/"
+},
+{
+"n": "iGuzzini",
+"u": "https://www.iguzzini.com/"
+},
+{
+"n": "Illumia",
+"u": "https://www.illumia.it/"
+},
+{
+"n": "Faac",
+"u": "https://www.faac.com/"
+},
+{
+"n": "LimaCorporate",
+"u": "https://www.enovis.com/"
+},
+{
+"n": "Liu Jo",
+"u": "https://www.liujo.com/"
+},
+{
+"n": "Maschio Gaspardo",
+"u": "https://www.maschio.com/"
+},
+{
+"n": "Molteni",
+"u": "https://www.moltenigroup.com/"
+},
+{
+"n": "Savino Del Bene",
+"u": "https://www.savinodelbene.com/"
+},
+{
+"n": "Streparava",
+"u": "https://www.streparava.com/"
+},
+{
+"n": "Tecnica Group",
+"u": "https://www.tecnicagroup.com/"
+},
+{
+"n": "Telepass",
+"u": "https://www.telepass.com/"
+},
+{
+"n": "Vimar",
+"u": "https://www.vimar.com/"
+},
+{
+"n": "Riello",
+"u": "https://www.riello.com/"
+},
+{
+"n": "Alfa Acciai",
+"u": "https://www.alfaacciai.it/"
+},
+{
+"n": "Acciaierie Venete",
+"u": "https://www.acciaierievenete.it/"
+},
+{
+"n": "Ori Martin",
+"u": "https://www.orimartin.it/"
+},
+{
+"n": "Cimolai",
+"u": "https://www.cimolai.com/"
+},
+{
+"n": "Colacem",
+"u": "https://www.colacem.com/"
+},
+{
+"n": "Italcer",
+"u": "https://www.italcergroup.com/"
+},
+{
+"n": "Panariagroup",
+"u": "https://www.panariagroup.it/"
+},
+{
+"n": "Cooperativa Ceramica d'Imola",
+"u": "https://www.imolaceramica.com/"
+},
+{
+"n": "Pasta Zara",
+"u": "https://www.pastazara.it/"
+},
+{
+"n": "Fruttagel",
+"u": "https://www.fruttagel.it/"
+},
+{
+"n": "Italpizza",
+"u": "https://www.italpizza.it/"
+},
+{
+"n": "Surgital",
+"u": "https://www.surgital.it/"
+},
+{
+"n": "Valagro",
+"u": "https://www.valagro.com/"
+},
+{
+"n": "Polynt",
+"u": "https://www.polynt.com/"
+},
+{
+"n": "Radici Group",
+"u": "https://www.radicigroup.com/"
+},
+{
+"n": "Italmatch",
+"u": "https://www.italmatch.com/"
+},
+{
+"n": "Sofinter",
+"u": "https://www.sofinter.it/"
+},
+{
+"n": "Trenitalia",
+"u": "https://www.trenitalia.com/"
+},
+{
+"n": "Rete Ferroviaria Italiana",
+"u": "https://www.rfi.it/"
+},
+{
+"n": "Italferr",
+"u": "https://www.italferr.it/"
+},
+{
+"n": "Anas",
+"u": "https://www.stradeanas.it/"
+},
+{
+"n": "Busitalia",
+"u": "https://www.fsbusitalia.it/"
+},
+{
+"n": "Dainese",
+"u": "https://www.dainese.com/"
+},
+{
+"n": "Diadora",
+"u": "https://www.diadora.com/"
+},
+{
+"n": "NaturaSì",
+"u": "https://www.naturasi.it/"
+},
+{
+"n": "Thun",
+"u": "https://www.thun.com/"
+},
+{
+"n": "Zoppas Industries",
+"u": "https://www.zoppasindustries.com/"
+},
+{
+"n": "De Rigo",
+"u": "https://www.derigo.com/"
+},
+{
+"n": "Ariston",
+"u": "https://www.aristongroup.com/"
+},
+{
+"n": "Engie Italia",
+"u": "https://www.engie.it/"
+},
+{
+"n": "Eolo",
+"u": "https://www.eolo.it/"
+},
+{
+"n": "INWIT",
+"u": "https://www.inwit.it/"
+},
+{
+"n": "Iccrea Banca",
+"u": "https://www.gruppobcciccrea.it/"
+},
+{
+"n": "Cassa Centrale Banca",
+"u": "https://www.cassacentrale.it/"
+},
+{
+"n": "Banca Sella",
+"u": "https://www.sellagroup.eu/"
+},
+{
+"n": "Volksbank",
+"u": "https://www.volksbank.it/"
+},
+{
+"n": "Sparkasse Bolzano",
+"u": "https://www.sparkasse.it/"
+},
+{
+"n": "CiviBank",
+"u": "https://www.civibank.it/"
+},
+{
+"n": "Banca di Asti",
+"u": "https://www.bancadiasti.it/"
+},
+{
+"n": "Banca Popolare Pugliese",
+"u": "https://www.bpp.it/"
+},
+{
+"n": "Banca Agricola Popolare di Sicilia",
+"u": "https://www.bapsicilia.it/"
+},
+{
+"n": "Cassa di Risparmio di Fermo",
+"u": "https://www.carifermo.it/"
+},
+{
+"n": "Cassa di Risparmio di Volterra",
+"u": "https://www.crvolterra.it/"
+},
+{
+"n": "Cassa di Risparmio di Fossano",
+"u": "https://www.crfossano.it/"
+},
+{
+"n": "Banca del Fucino",
+"u": "https://www.bancafucino.it/"
+},
+{
+"n": "Blu Banca",
+"u": "https://www.blubanca.it/"
+},
+{
+"n": "Banca Popolare del Lazio",
+"u": "https://www.bplazio.it/"
+},
+{
+"n": "Banca Valsabbina",
+"u": "https://www.bancavalsabbina.com/"
+},
+{
+"n": "Banca Popolare di Fondi",
+"u": "https://www.bpfondi.it/"
+},
+{
+"n": "Banca Popolare del Cassinate",
+"u": "https://www.bancapopolaredelcassinate.it/"
+},
+{
+"n": "Sanfelice 1893",
+"u": "https://www.sanfelice1893.it/"
+},
+{
+"n": "Banca Cambiano",
+"u": "https://www.bancacambiano.it/"
+},
+{
+"n": "ViViBanca",
+"u": "https://www.vivibanca.it/"
+},
+{
+"n": "Banca Etica",
+"u": "https://www.bancaetica.it/"
+},
+{
+"n": "Mediocredito Centrale",
+"u": "https://www.mcc.it/"
+},
+{
+"n": "BdM Banca",
+"u": "https://www.bdmbanca.it/"
+},
+{
+"n": "Banca Popolare di Puglia e Basilicata",
+"u": "https://www.bppb.it/"
+},
+{
+"n": "Banca Finint",
+"u": "https://www.bancafinint.com/"
+},
+{
+"n": "Agos",
+"u": "https://www.agos.it/"
+},
+{
+"n": "IBL Banca",
+"u": "https://www.iblbanca.it/"
+},
+{
+"n": "Banca Progetto",
+"u": "https://www.bancaprogetto.it/"
+},
+{
+"n": "Banca Passadore",
+"u": "https://www.passadore.it/"
+},
+{
+"n": "Cherry Bank",
+"u": "https://www.cherrybank.it/"
+},
+{
+"n": "BFF Bank",
+"u": "https://www.bff.com/"
+},
+{
+"n": "Banca Sistema",
+"u": "https://www.bancasistema.it/"
+},
+{
+"n": "Fideuram",
+"u": "https://www.fideuram.it/"
+},
+{
+"n": "Banca Macerata",
+"u": "https://www.bancamacerata.it/"
+},
+{
+"n": "Cassa di Risparmio di Orvieto",
+"u": "https://www.cariorvieto.it/"
+},
+{
+"n": "Banca Popolare Sant'Angelo",
+"u": "https://www.bancasantangelo.com/"
+},
+{
+"n": "CRS Savigliano",
+"u": "https://www.bancacrs.it/"
+},
+{
+"n": "Banco Desio",
+"u": "https://www.bancodesio.it/"
+},
+{
+"n": "Chianti Banca",
+"u": "https://www.chiantibanca.it/"
+},
+{
+"n": "Banca di Bologna",
+"u": "https://www.bancadibologna.it/"
+},
+{
+"n": "Emil Banca",
+"u": "https://www.emilbanca.it/"
+},
+{
+"n": "BCC Roma",
+"u": "https://www.bccroma.it/"
+},
+{
+"n": "BCC Milano",
+"u": "https://www.bccmilano.it/"
+},
+{
+"n": "Banca Alpi Marittime",
+"u": "https://www.bancaalpimarittime.it/"
+},
+{
+"n": "Banca d'Alba",
+"u": "https://www.bancadalba.it/"
+},
+{
+"n": "BCC Brescia",
+"u": "https://www.bccbrescia.it/"
+},
+{
+"n": "Reale Mutua",
+"u": "https://www.realemutua.it/"
+},
+{
+"n": "ITAS",
+"u": "https://www.gruppoitas.it/"
+},
+{
+"n": "Groupama Italia",
+"u": "https://www.groupama.it/"
+},
+{
+"n": "Net Insurance",
+"u": "https://www.netinsurance.it/"
+},
+{
+"n": "REVO",
+"u": "https://www.revoinsurance.com/"
+},
+{
+"n": "Assimoco",
+"u": "https://www.assimoco.it/"
+},
+{
+"n": "Vittoria Assicurazioni",
+"u": "https://www.vittoriaassicurazioni.com/"
+},
+{
+"n": "Europ Assistance Italia",
+"u": "https://www.europassistance.it/"
+},
+{
+"n": "Credito Emiliano",
+"u": "https://www.credem.it/"
+},
+{
+"n": "Banca Generali",
+"u": "https://www.bancagenerali.com/"
+},
+{
+"n": "Mediolanum",
+"u": "https://www.mediolanum.com/"
+},
+{
+"n": "Anima",
+"u": "https://www.animasgr.it/"
+},
+{
+"n": "Nice",
+"u": "https://www.niceforyou.com/"
+},
+{
+"n": "Clabo",
+"u": "https://www.clabo.it/"
+},
+{
+"n": "Safilo",
+"u": "https://www.safilogroup.com/"
+},
+{
+"n": "Rosss",
+"u": "https://www.rosss.it/"
+},
+{
+"n": "Openjobmetis",
+"u": "https://www.openjobmetis.it/"
+},
+{
+"n": "Gi Group",
+"u": "https://www.gigroupholding.com/"
+},
+{
+"n": "Synergie Italia",
+"u": "https://www.synergie-italia.it/"
+},
+{
+"n": "Umana",
+"u": "https://www.umana.it/"
+},
+{
+"n": "Orienta",
+"u": "https://www.orienta.net/"
+},
+{
+"n": "Etjca",
+"u": "https://www.etjca.it/"
+},
+{
+"n": "Coopselios",
+"u": "https://www.coopselios.com/"
+},
+{
+"n": "Cadiai",
+"u": "https://www.cadiai.it/"
+},
+{
+"n": "KCS caregiver",
+"u": "https://www.kcscaregiver.it/"
+},
+{
+"n": "Proges",
+"u": "https://www.proges.it/"
+},
+{
+"n": "Universiis",
+"u": "https://www.universiis.com/"
+},
+{
+"n": "Codess Sociale",
+"u": "https://www.codess.org/"
+},
+{
+"n": "Coop Dolce",
+"u": "https://www.societadolce.it/"
+},
+{
+"n": "Ancora Servizi",
+"u": "https://www.ancoraservizi.it/"
+},
+{
+"n": "Cooperativa Animazione Valdocco",
+"u": "https://www.cooperativavaldocco.it/"
+},
+{
+"n": "Punto Service",
+"u": "https://www.puntoservice.org/"
+},
+{
+"n": "Sereni Orizzonti",
+"u": "https://www.sereniorizzonti.it/"
+},
+{
+"n": "Korian Italia",
+"u": "https://www.clariane.it/"
+},
+{
+"n": "Opera San Camillo",
+"u": "https://www.operasancamillo.net/"
+},
+{
+"n": "Fondazione Don Gnocchi",
+"u": "https://www.dongnocchi.it/"
+},
+{
+"n": "Emergency",
+"u": "https://www.emergency.it/"
+},
+{
+"n": "Save the Children Italia",
+"u": "https://www.savethechildren.it/"
+},
+{
+"n": "Croce Rossa Italiana",
+"u": "https://www.cri.it/"
+},
+{
+"n": "AISM",
+"u": "https://www.aism.it/"
+},
+{
+"n": "Telethon",
+"u": "https://www.fondazionetelethon.it/"
+},
+{
+"n": "ActionAid Italia",
+"u": "https://www.actionaid.it/"
+},
+{
+"n": "Medici Senza Frontiere",
+"u": "https://www.medicisenzafrontiere.it/"
+},
+{
+"n": "FAI",
+"u": "https://www.fondoambiente.it/"
+},
+{
+"n": "WWF Italia",
+"u": "https://www.wwf.it/"
+},
+{
+"n": "Unicef Italia",
+"u": "https://www.unicef.it/"
+},
+{
+"n": "Fondazione Maugeri",
+"u": "https://www.icsmaugeri.it/"
+},
+{
+"n": "Istituto Auxologico",
+"u": "https://www.auxologico.it/"
+},
+{
+"n": "Opera Don Guanella",
+"u": "https://www.operadonguanella.it/"
+},
+{
+"n": "Fondazione Sacra Famiglia",
+"u": "https://www.sacrafamiglia.org/"
+},
+{
+"n": "CIDAS",
+"u": "https://www.cidas.coop/"
+},
+{
+"n": "Gruppo Spaggiari",
+"u": "https://www.spaggiari.eu/"
+},
+{
+"n": "Formula Servizi",
+"u": "https://www.formulaservizi.it/"
+},
+{
+"n": "Copma",
+"u": "https://www.copma.it/"
+},
+{
+"n": "Coopservice",
+"u": "https://www.coopservice.it/"
+},
+{
+"n": "L'Operosa",
+"u": "https://www.operosa.it/"
+},
+{
+"n": "Civis",
+"u": "https://www.civis.it/"
+},
+{
+"n": "Sicuritalia",
+"u": "https://www.sicuritalia.it/"
+},
+{
+"n": "Mondialpol",
+"u": "https://www.mondialpol.it/"
+},
+{
+"n": "Cosmopol",
+"u": "https://www.cosmopol.it/"
+},
+{
+"n": "Colser",
+"u": "https://www.colser.com/"
+},
+{
+"n": "Elior Italia",
+"u": "https://www.elior.it/"
+},
+{
+"n": "Gemos",
+"u": "https://www.gemos.it/"
+},
+{
+"n": "Felsinea Ristorazione",
+"u": "https://www.felsinearistorazione.it/"
+},
+{
+"n": "Gruppo Pellegrini",
+"u": "https://www.gruppopellegrini.it/"
+},
+{
+"n": "Terna",
+"u": "https://www.terna.it/"
+},
+{
+"n": "Snam",
+"u": "https://www.snam.it/"
+},
+{
+"n": "TIM",
+"u": "https://www.gruppotim.it/"
+},
+{
+"n": "DiaSorin",
+"u": "https://int.diasorin.com/"
+},
+{
+"n": "Brembo",
+"u": "https://www.brembogroup.com/"
+},
+{
+"n": "Banca Mediolanum",
+"u": "https://www.bancamediolanum.it/"
+},
+{
+"n": "BPER Banca",
+"u": "https://group.bper.it/"
+},
+{
+"n": "Banca Ifis",
+"u": "https://www.bancaifis.it/"
+},
+{
+"n": "illimity",
+"u": "https://www.illimity.com/"
+},
+{
+"n": "Banca Popolare di Sondrio",
+"u": "https://www.popso.it/"
+},
+{
+"n": "Maire",
+"u": "https://www.groupmaire.com/"
+},
+{
+"n": "Danieli",
+"u": "https://www.danieli.com/"
+},
+{
+"n": "SOL",
+"u": "https://www.solgroup.com/"
+},
+{
+"n": "Carel",
+"u": "https://www.carel.com/"
+},
+{
+"n": "Avio",
+"u": "https://www.avio.com/"
+},
+{
+"n": "Basicnet",
+"u": "https://www.basicnet.com/"
+},
+{
+"n": "Tod's",
+"u": "https://www.todsgroup.com/"
+},
+{
+"n": "Marr",
+"u": "https://www.marr.it/"
+},
+{
+"n": "La Doria",
+"u": "https://www.gruppoladoria.it/"
+},
+{
+"n": "Newlat Food",
+"u": "https://www.newlat.it/"
+},
+{
+"n": "Valsoia",
+"u": "https://www.valsoiaspa.com/"
+},
+{
+"n": "Enervit",
+"u": "https://www.enervit.com/"
+},
+{
+"n": "Tinexta",
+"u": "https://www.tinexta.com/"
+},
+{
+"n": "Sesa",
+"u": "https://www.sesa.it/"
+},
+{
+"n": "Engineering",
+"u": "https://www.eng.it/"
+},
+{
+"n": "Almawave",
+"u": "https://www.almawave.it/"
+},
+{
+"n": "Retelit",
+"u": "https://www.retelit.it/"
+},
+{
+"n": "Expert.ai",
+"u": "https://www.expert.ai/"
+},
+{
+"n": "Biesse",
+"u": "https://www.biesse.com/"
+},
+{
+"n": "Cembre",
+"u": "https://www.cembre.it/"
+},
+{
+"n": "Prima Industrie",
+"u": "https://www.primaindustrie.com/"
+},
+{
+"n": "Elica",
+"u": "https://corporate.elica.com/"
+},
+{
+"n": "Gefran",
+"u": "https://www.gefran.com/"
+},
+{
+"n": "B&C Speakers",
+"u": "https://www.bcspeakers.com/"
+},
+{
+"n": "Saes Getters",
+"u": "https://www.saesgetters.com/"
+},
+{
+"n": "Pharmanutra",
+"u": "https://www.pharmanutra.it/"
+},
+{
+"n": "Italian Exhibition Group",
+"u": "https://www.iegexpo.it/"
+},
+{
+"n": "Fiera Milano",
+"u": "https://www.fieramilano.it/"
+},
+{
+"n": "Toscana Aeroporti",
+"u": "https://www.toscana-aeroporti.com/"
+},
+{
+"n": "SEA Aeroporti di Milano",
+"u": "https://www.seamilano.eu/"
+},
+{
+"n": "SAVE",
+"u": "https://www.grupposave.com/"
+},
+{
+"n": "Trenord",
+"u": "https://www.trenord.it/"
+},
+{
+"n": "ATM Milano",
+"u": "https://www.atm.it/"
+},
+{
+"n": "ATAC",
+"u": "https://atac.roma.it/"
+},
+{
+"n": "Mondadori",
+"u": "https://www.mondadorigroup.it/"
+},
+{
+"n": "GEDI",
+"u": "https://www.gedispa.it/"
+},
+{
+"n": "Il Sole 24 Ore",
+"u": "https://gruppo24ore.ilsole24ore.com/"
+},
+{
+"n": "Mediaset",
+"u": "https://www.mfemediaforeurope.com/"
+},
+{
+"n": "AS Roma",
+"u": "https://www.asroma.com/"
+},
+{
+"n": "Tecnoinvestimenti",
+"u": "https://www.tecnoinvestimenti.it/"
+},
+{
+"n": "Cerved",
+"u": "https://www.cerved.com/"
+},
+{
+"n": "doValue",
+"u": "https://www.dovalue.it/"
+},
+{
+"n": "Intercos",
+"u": "https://www.intercos.com/"
+},
+{
+"n": "Eurogroup Laminations",
+"u": "https://www.euro-group.it/"
+},
+{
+"n": "Lu-Ve",
+"u": "https://www.luvegroup.com/"
+},
+{
+"n": "Seri Industrial",
+"u": "https://www.seri-industrial.it/"
+},
+{
+"n": "Comer Industries",
+"u": "https://www.comerindustries.com/"
+},
+{
+"n": "Pininfarina",
+"u": "https://www.pininfarina.it/"
+},
+{
+"n": "Moncler",
+"u": "https://www.monclergroup.com/"
+},
+{
+"n": "Technogym",
+"u": "https://www.technogym.com/"
+},
+{
+"n": "Bialetti",
+"u": "https://www.bialettigroup.it/"
+},
+{
+"n": "Cellularline",
+"u": "https://www.cellularlinegroup.com/"
+},
+{
+"n": "Dexelance",
+"u": "https://www.dexelance.com/"
+},
+{
+"n": "d'Amico",
+"u": "https://www.damicointernationalshipping.com/"
+},
+{
+"n": "Lottomatica",
+"u": "https://www.lottomaticagroup.com/"
+},
+{
+"n": "Snaitech",
+"u": "https://www.snaitech.it/"
+},
+{
+"n": "Sisal",
+"u": "https://www.sisal.com/"
+},
+{
+"n": "IGT",
+"u": "https://www.igt.com/"
+},
+{
+"n": "Coop Alleanza 3.0",
+"u": "https://www.coopalleanza3-0.it/"
+},
+{
+"n": "Nova Coop",
+"u": "https://www.novacoop.it/"
+},
+{
+"n": "Coop Lombardia",
+"u": "https://www.cooplombardia.it/"
+},
+{
+"n": "Coop Liguria",
+"u": "https://liguria.e-coop.it/"
+},
+{
+"n": "Conad",
+"u": "https://www.conad.it/"
+},
+{
+"n": "Granarolo",
+"u": "https://www.granarologroup.com/"
+},
+{
+"n": "Barilla",
+"u": "https://www.barillagroup.com/"
+},
+{
+"n": "illycaffè",
+"u": "https://www.illy.com/"
+},
+{
+"n": "Amadori",
+"u": "https://www.amadori.it/"
+},
+{
+"n": "Camst",
+"u": "https://www.camstgroup.com/"
+},
+{
+"n": "CIRFOOD",
+"u": "https://www.cirfood.com/"
+},
+{
+"n": "Dussmann Italia",
+"u": "https://www.dussmann.it/"
+},
+{
+"n": "Markas",
+"u": "https://www.markas.com/"
+},
+{
+"n": "Sacmi",
+"u": "https://www.sacmi.it/"
+},
+{
+"n": "IMA",
+"u": "https://www.ima.it/"
+},
+{
+"n": "CEFLA",
+"u": "https://www.ceflagroup.com/"
+},
+{
+"n": "CMC Ravenna",
+"u": "https://www.cmcgruppo.com/"
+},
+{
+"n": "Pizzarotti",
+"u": "https://www.pizzarotti.it/"
+},
+{
+"n": "Bonatti",
+"u": "https://www.bonattinternational.com/"
+},
+{
+"n": "Bracco",
+"u": "https://www.bracco.com/"
+},
+{
+"n": "Menarini",
+"u": "https://www.menarini.com/"
+},
+{
+"n": "Zambon",
+"u": "https://www.zambon.com/"
+},
+{
+"n": "Alfasigma",
+"u": "https://www.alfasigma.com/"
+},
+{
+"n": "Dompé",
+"u": "https://www.dompe.com/"
+},
+{
+"n": "Kedrion",
+"u": "https://www.kedrion.com/"
+},
+{
+"n": "Dedalus",
+"u": "https://www.dedalus.com/"
+},
+{
+"n": "Gruppo San Donato",
+"u": "https://www.grupposandonato.it/"
+},
+{
+"n": "ABS Acciaierie",
+"u": "https://www.absacciai.it/"
+},
+{
+"n": "Duferco",
+"u": "https://www.duferco.com/"
+},
+{
+"n": "Mapei",
+"u": "https://www.mapei.com/"
+},
+{
+"n": "Kerakoll",
+"u": "https://www.kerakoll.com/"
+},
+{
+"n": "Sofidel",
+"u": "https://www.sofidel.com/"
+},
+{
+"n": "Lucart",
+"u": "https://www.lucartgroup.com/"
+},
+{
+"n": "Fedrigoni",
+"u": "https://www.fedrigoni.com/"
+},
+{
+"n": "Bormioli Pharma",
+"u": "https://www.bormiolipharma.com/"
+},
+{
+"n": "Bormioli Rocco",
+"u": "https://www.bormioliroccogroup.com/"
+},
+{
+"n": "SACE",
+"u": "https://www.sace.it/"
+},
+{
+"n": "Cassa Depositi e Prestiti",
+"u": "https://www.cdp.it/"
+},
+{
+"n": "Sogei",
+"u": "https://www.sogei.it/"
+},
+{
+"n": "Consip",
+"u": "https://www.consip.it/"
+},
+{
+"n": "GSE",
+"u": "https://www.gse.it/"
+},
+{
+"n": "PagoPA",
+"u": "https://pagopa.gov.it/"
+},
+{
+"n": "ANSA",
+"u": "https://www.ansa.it/"
+},
+{
+"n": "Grimaldi",
+"u": "https://grimaldi.napoli.it/"
+},
+{
+"n": "BRT",
+"u": "https://www.brt.it/"
+},
+{
+"n": "GLS Italy",
+"u": "https://www.gls-group.eu/"
+},
+{
+"n": "Lamborghini",
+"u": "https://www.lamborghini.com/"
+},
+{
+"n": "Ducati",
+"u": "https://www.ducati.com/"
+},
+{
+"n": "Dallara",
+"u": "https://www.dallara.it/"
+},
+{
+"n": "Marelli",
+"u": "https://www.marelli.com/"
+},
+{
+"n": "Iveco Group",
+"u": "https://www.ivecogroup.com/"
+},
+{
+"n": "CNH",
+"u": "https://www.cnh.com/"
+},
+{
+"n": "Coesia",
+"u": "https://www.coesia.com/"
+},
+{
+"n": "Fater",
+"u": "https://www.fatergroup.com/"
+},
+{
+"n": "Artsana",
+"u": "https://www.artsana.com/"
+},
+{
+"n": "Calzedonia Oniverse",
+"u": "https://www.oniverse.it/"
+},
+{
+"n": "Max Mara",
+"u": "https://www.maxmarafashiongroup.com/"
+},
+{
+"n": "Ermenegildo Zegna",
+"u": "https://www.zegnagroup.com/"
+},
+{
+"n": "Golden Goose",
+"u": "https://www.goldengoosegroup.com/"
+},
+{
+"n": "OTB",
+"u": "https://www.otb.net/"
+},
+{
+"n": "Miroglio",
+"u": "https://www.mirogliogroup.com/"
+},
+{
+"n": "Yamamay Inticom",
+"u": "https://www.inticom.it/"
+},
+{
+"n": "Conbipel",
+"u": "https://www.conbipel.com/"
+},
+{
+"n": "Eataly",
+"u": "https://www.eataly.it/"
+},
+{
+"n": "Bauli",
+"u": "https://www.bauligroup.com/"
+},
+{
+"n": "Balocco",
+"u": "https://www.balocco.it/"
+},
+{
+"n": "Loacker",
+"u": "https://www.loacker.com/"
+},
+{
+"n": "Mutti",
+"u": "https://www.mutti-parma.com/"
+},
+{
+"n": "Rummo",
+"u": "https://www.pastarummo.it/"
+},
+{
+"n": "De Cecco",
+"u": "https://www.dececco.com/"
+},
+{
+"n": "Divella",
+"u": "https://www.divella.it/"
+},
+{
+"n": "Sammontana",
+"u": "https://www.sammontana.it/"
+},
+{
+"n": "San Benedetto",
+"u": "https://www.sanbenedetto.it/"
+},
+{
+"n": "Sanpellegrino",
+"u": "https://www.sanpellegrino.com/"
+},
+{
+"n": "Ferrarelle",
+"u": "https://www.ferrarellesocietabenefit.it/"
+},
+{
+"n": "Zucchetti",
+"u": "https://www.zucchetti.it/"
+},
+{
+"n": "Dedagroup",
+"u": "https://www.dedagroup.it/"
+},
+{
+"n": "Lutech",
+"u": "https://www.lutech.group/"
+},
+{
+"n": "Almaviva",
+"u": "https://www.almaviva.it/"
+},
+{
+"n": "Comdata",
+"u": "https://www.konecta.com/"
+},
+{
+"n": "Covisian",
+"u": "https://www.covisian.com/"
+},
+{
+"n": "Sirti",
+"u": "https://www.sirti.it/"
+},
+{
+"n": "Open Fiber",
+"u": "https://www.openfiber.it/"
+},
+{
+"n": "Fastweb Vodafone",
+"u": "https://www.fastweb.it/"
+},
+{
+"n": "WindTre",
+"u": "https://www.windtregroup.it/"
+},
+{
+"n": "Iliad Italia",
+"u": "https://www.iliad.it/"
+},
+{
+"n": "Tiscali",
+"u": "https://www.tiscali.com/"
+},
+{
+"n": "Serenissima Ristorazione",
+"u": "https://www.grupposerenissima.it/"
+},
+{
+"n": "Vivenda",
+"u": "https://www.vivendaspa.it/"
+},
+{
+"n": "McDonald's Italia",
+"u": "https://www.mcdonalds.it/"
+},
+{
+"n": "JYSK",
+"u": "https://www.jysk.it/"
+},
+{
+"n": "Experian",
+"u": "https://www.experian.com/"
+},
+{
+"n": "BDO Italia",
+"u": "https://www.bdo.it/"
+},
+{
+"n": "Hera",
+"u": "https://www.gruppohera.it/"
+},
+{
+"n": "Saipem",
+"u": "https://www.saipem.com/"
+},
+{
+"n": "MBDA",
+"u": "https://www.mbda-systems.com/"
+},
+{
+"n": "Thales Alenia Space",
+"u": "https://www.thalesaleniaspace.com/"
+},
+{
+"n": "Thales",
+"u": "https://www.thalesgroup.com/"
+},
+{
+"n": "Elettronica",
+"u": "https://www.elt-roma.com/"
+},
+{
+"n": "Italo",
+"u": "https://www.italotreno.com/"
+},
+{
+"n": "ITA Airways",
+"u": "https://www.ita-airways.com/"
+},
+{
+"n": "MSC",
+"u": "https://www.msc.com/"
+},
+{
+"n": "UniCredit",
+"u": "https://www.unicreditgroup.eu/"
+},
+{
+"n": "Allianz Italia",
+"u": "https://www.allianz.it/"
+},
+{
+"n": "AXA Italia",
+"u": "https://www.axa.it/"
+},
+{
+"n": "Vodafone Italia",
+"u": "https://www.vodafone.it/"
+},
+{
+"n": "Ferrari",
+"u": "https://www.ferrari.com/"
+},
+{
+"n": "Brembo",
+"u": "https://www.brembo.com/"
+},
+{
+"n": "STMicroelectronics",
+"u": "https://www.st.com/"
+},
+{
+"n": "EssilorLuxottica",
+"u": "https://www.essilorluxottica.com/"
+},
+{
+"n": "Recordati",
+"u": "https://www.recordati.com/"
+},
+{
+"n": "Armani",
+"u": "https://www.armani.com/"
+},
+{
+"n": "Calzedonia",
+"u": "https://www.calzedoniagroup.com/"
+},
+{
+"n": "Carrefour Italia",
+"u": "https://www.carrefour.it/"
+},
+{
+"n": "Lidl Italia",
+"u": "https://www.lidl.it/"
+},
+{
+"n": "Eurospin",
+"u": "https://www.eurospin.it/"
+},
+{
+"n": "Leroy Merlin",
+"u": "https://www.leroymerlin.it/"
+},
+{
+"n": "MediaWorld",
+"u": "https://www.mediaworld.it/"
+},
+{
+"n": "Sky Italia",
+"u": "https://www.sky.com/"
+},
+{
+"n": "Spring Professional",
+"u": "https://www.springprofessional.it/"
+},
+{
+"n": "Badenoch + Clark",
+"u": "https://www.badenochandclark.com/"
+},
+{
+"n": "Wyser",
+"u": "https://www.wyser.it/"
+},
+{
+"n": "Talent Garden Recruiting",
+"u": "https://www.talentgarden.org/"
+},
+{
+"n": "Key2People",
+"u": "https://www.key2people.com/"
+},
+{
+"n": "Gucci",
+"u": "https://www.kering.com/"
+},
+{
+"n": "Protiviti",
+"u": "https://www.protiviti.com/"
+},
+{
+"n": "Var Group",
+"u": "https://www.vargroup.com/"
+},
+{
+"n": "Axpo Italia",
+"u": "https://www.axpo.com/"
+},
+{
+"n": "Brico Center",
+"u": "https://www.bricocenter.it/"
+},
+{
+"n": "Cigierre",
+"u": "https://www.cigierre.com/"
+},
+{
+"n": "Dpway",
+"u": "https://www.dpway.it/"
+},
+{
+"n": "Digital Pills",
+"u": "https://www.welyk.tech/"
+},
+{
+"n": "Agile Lab",
+"u": "https://www.agilelab.it/"
+},
+{
+"n": "Dos Design",
+"u": "https://www.dos.design/"
+},
+{
+"n": "Revolv Space",
+"u": "https://www.revolvspace.com/"
+},
+{
+"n": "Kampaay",
+"u": "https://www.kampaay.com/"
+},
+{
+"n": "Tetra Pak Italia",
+"u": "https://www.tetrapak.com/"
+},
+{
+"n": "Normal Italia",
+"u": "https://www.normal.it/"
+},
+{
+"n": "Technital",
+"u": "https://www.technital.net/"
+},
+{
+"n": "Mater Olbia Hospital",
+"u": "https://www.materolbia.com/"
+},
+{
+"n": "Translated",
+"u": "https://www.translated.com/"
+},
+{
+"n": "Fabrick",
+"u": "https://www.fabrick.com/"
+},
+{
+"n": "BIP",
+"u": "https://www.bipconsulting.com/"
+},
+{
+"n": "Fincons",
+"u": "https://www.finconsgroup.com/"
+},
+{
+"n": "Vedrai",
+"u": "https://www.vedrai.com/"
+},
+{
+"n": "Casavo",
+"u": "https://www.casavo.com/"
+},
+{
+"n": "InfoCert",
+"u": "https://www.infocert.it/"
+},
+{
+"n": "Facile.it",
+"u": "https://www.facile.it/"
+},
+{
+"n": "Everli",
+"u": "https://www.everli.com/"
+},
+{
+"n": "Aruba",
+"u": "https://www.aruba.it/"
+},
+{
+"n": "WindTre",
+"u": "https://www.windtre.it/"
+},
+{
+"n": "The European House Ambrosetti",
+"u": "https://www.ambrosetti.eu/"
+},
+{
+"n": "Value Partners",
+"u": "https://www.valuepartners.com/"
+},
+{
+"n": "Cellnex Italia",
+"u": "https://www.cellnex.com/"
+},
+{
+"n": "BNL BNP Paribas",
+"u": "https://www.bnl.it/"
+},
+{
+"n": "Banca Sella",
+"u": "https://www.sella.it/"
+},
+{
+"n": "Crédit Agricole Italia",
+"u": "https://www.credit-agricole.it/"
+},
+{
+"n": "Banca MPS",
+"u": "https://www.mps.it/"
+},
+{
+"n": "UniCredit",
+"u": "https://www.unicredit.eu/"
+},
+{
+"n": "Sara Assicurazioni",
+"u": "https://www.sara.it/"
+},
+{
+"n": "Zurich Italia",
+"u": "https://www.zurich.it/"
+},
+{
+"n": "Kairos",
+"u": "https://www.kairospartners.com/"
+},
+{
+"n": "Intesa Sanpaolo Assicurazioni",
+"u": "https://www.intesasanpaoloassicurazioni.com/"
+},
+{
+"n": "Cattolica",
+"u": "https://www.cattolica.it/"
+},
+{
+"n": "Compass",
+"u": "https://www.compass.it/"
+},
+{
+"n": "HDI Italia",
+"u": "https://www.hdiassicurazioni.it/"
+},
+{
+"n": "Findomestic",
+"u": "https://www.findomestic.it/"
+},
+{
+"n": "Helvetia Italia",
+"u": "https://www.helvetia.com/"
+},
+{
+"n": "Renantis",
+"u": "https://www.nadara.com/"
+},
+{
+"n": "Sorgenia",
+"u": "https://www.sorgenia.it/"
+},
+{
+"n": "Consob",
+"u": "https://www.consob.it/"
+},
+{
+"n": "Estra",
+"u": "https://www.estra.it/"
+},
+{
+"n": "Maserati",
+"u": "https://www.maserati.com/"
+},
+{
+"n": "Duferco Energia",
+"u": "https://www.dufercoenergia.com/"
+},
+{
+"n": "Tenaris",
+"u": "https://www.tenaris.com/"
+},
+{
+"n": "Rheinmetall Italia",
+"u": "https://www.rheinmetall-italia.com/"
+},
+{
+"n": "Hitachi Rail",
+"u": "https://www.hitachirail.com/"
+},
+{
+"n": "GD",
+"u": "https://www.gidi.it/"
+},
+{
+"n": "Marchesini Group",
+"u": "https://www.marchesini.com/"
+},
+{
+"n": "Sacmi",
+"u": "https://www.sacmi.com/"
+},
+{
+"n": "Beko Europe",
+"u": "https://www.beko-europe.com/"
+},
+{
+"n": "Comau",
+"u": "https://www.comau.com/"
+},
+{
+"n": "Heidelberg Materials Italia",
+"u": "https://www.heidelbergmaterials.it/"
+},
+{
+"n": "Azimut-Benetti",
+"u": "https://www.azimutbenettigroup.com/"
+},
+{
+"n": "Italfarmaco",
+"u": "https://www.italfarmacogroup.com/"
+},
+{
+"n": "GE HealthCare Italia",
+"u": "https://www.gehealthcare.com/"
+},
+{
+"n": "Centro Cardiologico Monzino",
+"u": "https://www.cardiologicomonzino.it/"
+},
+{
+"n": "Lifebrain",
+"u": "https://www.lifebrain.it/"
+},
+{
+"n": "Granarolo",
+"u": "https://www.granarolo.it/"
+},
+{
+"n": "Lactalis Italia",
+"u": "https://www.lactalis.it/"
+},
+{
+"n": "Galbani",
+"u": "https://www.galbani.it/"
+},
+{
+"n": "Davines",
+"u": "https://www.davines.com/"
+},
+{
+"n": "Birra Peroni",
+"u": "https://www.birraperoni.it/"
+},
+{
+"n": "Sanpellegrino",
+"u": "https://www.sanpellegrino-corporate.it/"
+},
+{
+"n": "Kiko",
+"u": "https://www.kikocosmetics.com/"
+},
+{
+"n": "Fater",
+"u": "https://www.fater.it/"
+},
+{
+"n": "Fendi",
+"u": "https://www.fendi.com/"
+},
+{
+"n": "Brunello Cucinelli",
+"u": "https://www.brunellocucinelli.com/"
+},
+{
+"n": "Golden Goose",
+"u": "https://www.goldengoose.com/"
+},
+{
+"n": "Unicoop Firenze",
+"u": "https://www.arca24.careers/"
+},
+{
+"n": "Eurospin",
+"u": "https://www.eurospin.com/"
+},
+{
+"n": "Iper La grande i",
+"u": "https://www.iper.it/"
+},
+{
+"n": "Pam Panorama",
+"u": "https://www.pampanorama.it/"
+},
+{
+"n": "Tigros",
+"u": "https://www.tigros.it/"
+},
+{
+"n": "Penny Italia",
+"u": "https://www.penny.it/"
+},
+{
+"n": "Despar Aspiag",
+"u": "https://www.despar.it/"
+},
+{
+"n": "Coin",
+"u": "https://www.coin.it/"
+},
+{
+"n": "Unieuro",
+"u": "https://www.unieuro.it/"
+},
+{
+"n": "Autogrill",
+"u": "https://www.avolta.com/"
+},
+{
+"n": "Feltrinelli",
+"u": "https://www.gruppofeltrinelli.it/"
+},
+{
+"n": "Il Gigante",
+"u": "https://www.ilgigante.net/"
+},
+{
+"n": "Eataly",
+"u": "https://www.eataly.net/"
+},
+{
+"n": "Loro Piana",
+"u": "https://www.loropiana.com/"
+},
+{
+"n": "GLS Italy",
+"u": "https://www.gls-italy.com/"
+},
+{
+"n": "Number1 Logistics",
+"u": "https://www.number1.it/"
+},
+{
+"n": "Arcese",
+"u": "https://www.arcese.com/"
+},
+{
+"n": "Fercam",
+"u": "https://www.fercam.com/"
+},
+{
+"n": "Mercitalia",
+"u": "https://www.mercitalialogistics.it/"
+},
+{
+"n": "Rizzani de Eccher",
+"u": "https://www.rizzanideeccher.com/"
+},
+{
+"n": "Generali Real Estate",
+"u": "https://www.generalirealestate.com/"
+},
+{
+"n": "Contship Italia",
+"u": "https://www.contshipitalia.com/"
+},
+{
+"n": "Proger",
+"u": "https://www.proger.it/"
+},
+{
+"n": "Coima",
+"u": "https://www.coima.com/"
+},
+{
+"n": "ISS Italia",
+"u": "https://www.issitalia.it/"
+},
+{
+"n": "Sodexo Italia",
+"u": "https://www.sodexo.it/"
+},
+{
+"n": "Compass Group Italia",
+"u": "https://www.compass-group.it/"
+},
+{
+"n": "Alpitour",
+"u": "https://www.alpitourworld.com/"
+},
+{
+"n": "Club Med",
+"u": "https://www.clubmedjobs.com/"
+},
+{
+"n": "Starhotels",
+"u": "https://www.starhotels.com/"
+},
+{
+"n": "Pluxee Italia",
+"u": "https://www.pluxee.it/"
+},
+{
+"n": "Camst",
+"u": "https://www.camst.it/"
+},
+{
+"n": "Serenissima Ristorazione",
+"u": "https://www.serenissimaristorazione.it/"
+},
+{
+"n": "Tecnocasa",
+"u": "https://www.tecnocasa.it/"
+},
+{
+"n": "Costa Crociere",
+"u": "https://www.costacrociere.it/"
+},
+{
+"n": "Randstad Professionals",
+"u": "https://www.randstad.it/"
+}
+]
