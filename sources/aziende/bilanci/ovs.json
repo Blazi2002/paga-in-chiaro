@@ -1,0 +1,189 @@
+{
+ "ente": "OVS S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "01-31",
+ "voci": {
+  "ricavi": [
+   "Ricavi",
+   "^Ricavi  ",
+   "ifrs-full:RevenueFromContractsWithCustomers"
+  ],
+  "utile": [
+   "Risultato dell'esercizio",
+   "^Risultato dell'esercizio  ",
+   "ifrs-full:ProfitLoss"
+  ],
+  "personale": [
+   "Costi del personale",
+   "^Costi del personale|^Totale",
+   "ifrs-full:EmployeeBenefitsExpense"
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^Totale patrimonio netto",
+   "ifrs-full:Equity"
+  ],
+  "dipendenti": [
+   "Dipendenti a tempo indeterminato al 31 gennaio",
+   "^\\d",
+   ""
+  ],
+  "medi": [
+   "Numero medio del personale",
+   "^\\d",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    1746021
+   ],
+   "utile": [
+    49159
+   ],
+   "personale": [
+    370392
+   ],
+   "patrimonio": [
+    903627
+   ],
+   "dipendenti": [
+    8434,
+    135,
+    null,
+    "n"
+   ],
+   "medi": [
+    10136,
+    210,
+    null,
+    "n",
+    "somma"
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    1631958
+   ],
+   "utile": [
+    52066
+   ],
+   "personale": [
+    337860,
+    269
+   ],
+   "patrimonio": [
+    893236
+   ],
+   "dipendenti": [
+    7153,
+    263,
+    null,
+    "n",
+    "somma"
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    1535166
+   ],
+   "utile": [
+    52374
+   ],
+   "personale": [
+    312173,
+    122
+   ],
+   "patrimonio": [
+    900877
+   ],
+   "dipendenti": [
+    6992,
+    116,
+    null,
+    "n",
+    "somma"
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    1512719,
+    51
+   ],
+   "utile": [
+    39572,
+    51
+   ],
+   "personale": [
+    307078,
+    123
+   ],
+   "patrimonio": [
+    903170,
+    50
+   ],
+   "dipendenti": [
+    6939,
+    117,
+    null,
+    "n",
+    "somma"
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    1358899,
+    51,
+    "2022"
+   ],
+   "utile": [
+    48640,
+    51,
+    "2022"
+   ],
+   "personale": [
+    288721,
+    123
+   ],
+   "patrimonio": [
+    896843,
+    50,
+    "2022"
+   ],
+   "dipendenti": [
+    6762,
+    115,
+    null,
+    "n",
+    "somma"
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione finanziaria annuale 2025",
+   "pdf": "https://www.ovscorporate.it/sites/default/files/documents/2026-05/ovs_relazione_finanziaria_annuale_2025_def.pdf"
+  },
+  "2024": {
+   "titolo": "Relazione finanziaria annuale 2024",
+   "pdf": "https://www.ovscorporate.it/sites/default/files/documents/2025-05/gruppo_ovs_relazione_finanziaria_annuale_2024_def.pdf"
+  },
+  "2023": {
+   "titolo": "Relazione finanziaria annuale 2023",
+   "pdf": "https://www.ovscorporate.it/sites/default/files/documents/2024-05/ovs_relazione_finanziaria_annuale_2023_def_09.05.2024.pdf"
+  },
+  "2022": {
+   "titolo": "Relazione finanziaria annuale 2022",
+   "pdf": "https://www.ovscorporate.it/sites/default/files/documents/2023-10/ovs_relazione_finanziaria_annuale_2022_defin.pdf"
+  },
+  "2021": {
+   "titolo": "Relazione finanziaria annuale 2021",
+   "pdf": "https://www.ovscorporate.it/sites/default/files/documents/2023-10/relazione_finanziaria_annuale_ovs_fy2021.pdf"
+  }
+ },
+ "soloParte": [
+  "dipendenti"
+ ]
+}

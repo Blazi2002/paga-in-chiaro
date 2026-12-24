@@ -1,0 +1,234 @@
+{
+ "ente": "Intesa Sanpaolo S.p.A.",
+ "unita": "mln",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Proventi operativi netti",
+   "^Proventi operativi netti  ",
+   ""
+  ],
+  "utile": [
+   "Utile dell'esercizio, quota di terzi compresa",
+   "^PATRIMONIO NETTO AL",
+   "ifrs-full:ProfitLoss"
+  ],
+  "personale": [
+   "Spese del personale",
+   "^Spese del personale  ",
+   ""
+  ],
+  "patrimonio": [
+   "Patrimonio netto dallo stato patrimoniale, terzi compresi",
+   "^Patrimonio netto dallo Stato",
+   ""
+  ],
+  "dipendenti": [
+   "Numero dei dipendenti a fine anno",
+   "^Numero dei dipendenti",
+   ""
+  ],
+  "medi": [
+   "Numero medio dei dipendenti",
+   "^TOTALE",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    27270,
+    73
+   ],
+   "utile": [
+    9341
+   ],
+   "personale": [
+    7019,
+    73
+   ],
+   "patrimonio": [
+    65378,
+    106
+   ],
+   "dipendenti": [
+    90831,
+    29
+   ],
+   "medi": [
+    85818,
+    605
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    27107,
+    69
+   ],
+   "utile": [
+    8659,
+    426
+   ],
+   "personale": [
+    7185,
+    69
+   ],
+   "patrimonio": [
+    65321,
+    101
+   ],
+   "dipendenti": [
+    94736,
+    29
+   ],
+   "medi": [
+    88335,
+    638
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    25138,
+    77
+   ],
+   "utile": [
+    7752,
+    184
+   ],
+   "personale": [
+    6981,
+    77
+   ],
+   "patrimonio": [
+    64127,
+    109
+   ],
+   "dipendenti": [
+    94368,
+    29
+   ],
+   "medi": [
+    88599,
+    418
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    21470,
+    90
+   ],
+   "utile": [
+    4377,
+    208
+   ],
+   "personale": [
+    6742,
+    90
+   ],
+   "patrimonio": [
+    61821,
+    130
+   ],
+   "dipendenti": [
+    95574,
+    29
+   ],
+   "medi": [
+    90088,
+    412
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    20918,
+    84
+   ],
+   "utile": [
+    4043,
+    202
+   ],
+   "personale": [
+    6824,
+    84
+   ],
+   "patrimonio": [
+    64066,
+    127
+   ],
+   "dipendenti": [
+    97698,
+    30
+   ],
+   "medi": [
+    92765,
+    398
+   ]
+  }
+ },
+ "rivisti": {
+  "2023": {
+   "ricavi": [
+    25227,
+    69,
+    "2024"
+   ],
+   "personale": [
+    7026,
+    69,
+    "2024"
+   ],
+   "dipendenti": [
+    95366,
+    29,
+    "2024"
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    21440,
+    77,
+    "2023"
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    20925,
+    90,
+    "2022"
+   ],
+   "personale": [
+    6794,
+    90,
+    "2022"
+   ],
+   "dipendenti": [
+    97687,
+    29,
+    "2022"
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Bilanci 2025",
+   "pdf": "https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/investor-relations/bilanci-relazioni-it/2025/Bilanci_2025.pdf"
+  },
+  "2024": {
+   "titolo": "Bilanci 2024",
+   "pdf": "https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/investor-relations/bilanci-relazioni-it/2024/Bilanci_2024.pdf"
+  },
+  "2023": {
+   "titolo": "Bilanci 2023",
+   "pdf": "https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/investor-relations/bilanci-relazioni-it/2023/Bilanci__2023.pdf"
+  },
+  "2022": {
+   "titolo": "Bilanci 2022",
+   "pdf": "https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/investor-relations/bilanci-relazioni-it/2022/Bilanci__2022.pdf"
+  },
+  "2021": {
+   "titolo": "Bilanci 2021",
+   "pdf": "https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/investor-relations/bilanci-relazioni-it/2021/Bilanci__2021.pdf"
+  }
+ }
+}

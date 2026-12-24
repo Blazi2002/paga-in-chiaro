@@ -1,0 +1,89 @@
+{
+ "ente": "Ariston Holding N.V.",
+ "unita": "mln",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Net revenue (ricavi netti)",
+   "^Net revenue",
+   "ifrs-full:RevenueFromContractsWithCustomers"
+  ],
+  "utile": [
+   "Net profit (utile netto)",
+   "^NET PROFIT",
+   "ifrs-full:ProfitLoss"
+  ],
+  "personale": [
+   "Personnel (costo del personale)",
+   "^Personnel",
+   "ifrs-full:EmployeeBenefitsExpense"
+  ],
+  "patrimonio": [
+   "Total equity (patrimonio netto)",
+   "^Total equity",
+   "ifrs-full:Equity"
+  ],
+  "dipendenti": [
+   "Dipendenti al 31 dicembre",
+   "^Headcount|^Total employees",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    2707.1,
+    205
+   ],
+   "utile": [
+    132.5,
+    205
+   ],
+   "personale": [
+    666.5,
+    205
+   ],
+   "patrimonio": [
+    1515.1
+   ],
+   "dipendenti": [
+    10830,
+    124
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    2632.7,
+    205,
+    "2025"
+   ],
+   "utile": [
+    2.3,
+    205,
+    "2025"
+   ],
+   "personale": [
+    667.4,
+    205,
+    "2025"
+   ],
+   "patrimonio": [
+    1425.1,
+    null,
+    "2025"
+   ],
+   "dipendenti": [
+    10612,
+    124,
+    "2025"
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Annual report 2025",
+   "pdf": "https://www.aristongroup.com/content/dam/aristongroup/downloads/corporate-publications/Ariston%20Group_Annual%20Report%202025.pdf"
+  }
+ }
+}

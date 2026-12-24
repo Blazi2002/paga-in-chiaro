@@ -1,0 +1,177 @@
+{
+ "ente": "Leonardo S.p.A.",
+ "unita": "mln",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Ricavi",
+   "^Ricavi\\b",
+   "ifrs-full:Revenue"
+  ],
+  "utile": [
+   "Risultato netto",
+   "^Risultato netto|^Utile",
+   "ifrs-full:ProfitLoss"
+  ],
+  "personale": [
+   "Costi per il personale",
+   "^Costi per il personale",
+   ""
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^Totale patrimonio netto|^Patrimonio netto",
+   "ifrs-full:Equity"
+  ],
+  "dipendenti": [
+   "Organico puntuale al 31 dicembre",
+   "^Organico \\(n|^Totale dei dip",
+   ""
+  ],
+  "medi": [
+   "Organico medio",
+   "^\\d",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    19503
+   ],
+   "utile": [
+    1334
+   ],
+   "personale": [
+    5450,
+    234
+   ],
+   "patrimonio": [
+    10740
+   ],
+   "dipendenti": [
+    62762,
+    234
+   ],
+   "medi": [
+    60640,
+    234
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    17763
+   ],
+   "utile": [
+    1159
+   ],
+   "personale": [
+    5070,
+    267
+   ],
+   "patrimonio": [
+    10200
+   ],
+   "dipendenti": [
+    60468,
+    267
+   ],
+   "medi": [
+    58055,
+    267
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    15291
+   ],
+   "utile": [
+    695
+   ],
+   "personale": [
+    4307,
+    253
+   ],
+   "patrimonio": [
+    8561
+   ],
+   "dipendenti": [
+    53566,
+    253
+   ],
+   "medi": [
+    52042,
+    253
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    14713
+   ],
+   "utile": [
+    932
+   ],
+   "personale": [
+    4116,
+    256
+   ],
+   "patrimonio": [
+    7699
+   ],
+   "dipendenti": [
+    51392,
+    257
+   ],
+   "medi": [
+    50145,
+    257
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    14135
+   ],
+   "utile": [
+    587
+   ],
+   "personale": [
+    3839,
+    221
+   ],
+   "patrimonio": [
+    6455
+   ],
+   "dipendenti": [
+    50413,
+    222
+   ],
+   "medi": [
+    49615,
+    222
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Bilancio integrato 2025",
+   "pdf": "https://www.leonardo.com/documents/15646808/30043445/Bilancio+integrato+2025.pdf/7c0fdcbe-aa3c-e051-e9fc-fa5a20797e23?t=1773421693711"
+  },
+  "2024": {
+   "titolo": "Bilancio integrato 2024",
+   "pdf": "https://www.leonardo.com/documents/15646808/28608810/Bilancio%20Integrato%202024.pdf?t=1741973485310"
+  },
+  "2023": {
+   "titolo": "Bilancio integrato 2023",
+   "pdf": "https://www.leonardo.com/documents/15646808/25622604/Bilancio%20Integrato%202023_12032024_per%20sito.pdf?t=1710523393690"
+  },
+  "2022": {
+   "titolo": "Bilancio integrato 2022",
+   "pdf": "https://www.leonardo.com/documents/15646808/0/Bilancio%20integrato%2031%2012%202022%20FINALE.pdf?t=1684159761260"
+  },
+  "2021": {
+   "titolo": "Bilancio integrato 2021",
+   "pdf": "https://www.leonardo.com/documents/15646808/16736384/Bilancio%20integrato%202021%20PER%20SITO.pdf"
+  }
+ }
+}

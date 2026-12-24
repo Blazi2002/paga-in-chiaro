@@ -1,0 +1,90 @@
+{
+ "ente": "Amplifon S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Ricavi delle vendite e delle prestazioni",
+   "^(Totale )?Ricavi delle vendite e delle prestazioni",
+   "ifrs-full:RevenueFromContractsWithCustomers"
+  ],
+  "utile": [
+   "Risultato dell'esercizio",
+   "^Risultato dell.esercizio",
+   "ifrs-full:ProfitLoss"
+  ],
+  "personale": [
+   "Costi per il personale, punti di vendita e altri",
+   "^Totale",
+   ""
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^Totale patrimonio netto",
+   "ifrs-full:Equity"
+  ],
+  "dipendenti": [
+   "Dipendenti al 31 dicembre",
+   "^\\d",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    2395705,
+    244
+   ],
+   "utile": [
+    91551,
+    248
+   ],
+   "personale": [
+    872259,
+    285
+   ],
+   "patrimonio": [
+    998525,
+    42
+   ],
+   "dipendenti": [
+    15078,
+    192
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    2409241,
+    244,
+    "2025"
+   ],
+   "utile": [
+    145570,
+    248,
+    "2025"
+   ],
+   "personale": [
+    864002,
+    285,
+    "2025"
+   ],
+   "patrimonio": [
+    1150224,
+    42,
+    "2025"
+   ],
+   "dipendenti": [
+    15070,
+    192,
+    "2025"
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Annual report 2025",
+   "pdf": "https://corporate.amplifon.com/content/dam/amplifon/archive/media/investors/relazioni-finanziarie/2026/260409_Amplifon_REPORT_ITA_web.pdf"
+  }
+ }
+}

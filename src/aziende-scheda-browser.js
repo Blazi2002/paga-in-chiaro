@@ -1,0 +1,3 @@
+// Scheda di un'azienda senza bilancio e senza annunci (livello B): una pagina sola, i dati in blocchi piccoli. Sempre fuori da Google.
+const box = document.getElementById('scheda'); const s = new URL(location.href).searchParams.get('a') || ''; const f = box?.dataset.blocchi; let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+if (box) try { const d = await fetch(`/data/az/s/${h % Number(f)}.json`).then((r) => r.json()); if (!d[s]) throw new Error('manca'); box.outerHTML = d[s].corpo; document.title = d[s].titolo; } catch { box.innerHTML = '<section class="band hero nero apri"><div class="wrap"><h1 style="--l:9">Non c’è</h1><p class="che">Questa azienda non è nel nostro elenco. <a href="/aziende/">Cercane un’altra</a>.</p></div></section>'; }

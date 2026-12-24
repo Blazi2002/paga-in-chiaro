@@ -1,48 +1,66 @@
 # Sezione Aziende, seconda versione
 
-Richiesta di Christian del 24/12/2026, 14:56. Si comincia il 27/12. La versione attuale resta online finché questa non è pronta, poi la sostituisce agli stessi indirizzi (`/aziende/`, `/aziende/<nome>/`).
+Richiesta di Christian del 24/12/2026, 14:56, e istruzioni complete delle 16:12. Online al posto della prima versione, agli stessi indirizzi.
 
-**Scopo**: far capire quanto è solida un'azienda e com'è lavorarci. Non è un elenco di annunci.
+**Annullare tutto**: `npm run sezione -- aziende-nuove spegni` (torna la sezione di prima), `accendi` per rimetterla.
 
-## Pagina di un'azienda, dall'alto
+## Quali aziende
 
-1. Una frase chiara calcolata dai dati, per esempio "In utile da 5 anni, ricavi +38% dal 2021, 24 persone in più nell'ultimo anno".
-2. Ricavi, utile, dipendenti, costo medio per dipendente (con scritto "contributi e TFR compresi, non è lo stipendio"). Ognuno con variazione e anno.
-3. Grafici degli ultimi 5 anni di ricavi, utile e dipendenti.
-4. Stipendio tipico offerto da noi, confrontato con il suo settore.
-5. "Come si lavora, solo fatti": tempo indeterminato, ibrido e benefit negli annunci, parità di genere certificata, Top Employer.
-6. Annunci aperti in fondo, compatti.
+- **Livello A**: bilancio verificato. Pagina fissa, su Google, in classifiche e confronto.
+- **Livello B**: senza bilancio. Con almeno 3 annunci ha una pagina fissa; se no una scheda generata da blocchi (`/aziende/scheda/?a=nome`), fuori da Google.
+- Chi non ha annunci entra solo con una prova ufficiale della dimensione (`prova` in sources/aziende/anagrafica.json).
+- Gruppo escluso fuori da tutto. Niente ditte individuali, persone, loghi, voti.
 
-## Pagina iniziale
+## File
 
-- Ricerca grande per nome.
-- Classifiche: chi cresce, chi assume, chi offre di più.
-- Filtri per settore, regione, dimensione.
-- Confronto tra 2 o 3 aziende affiancate.
-
-## Regole
-
-- **Niente voti di solidità**: solo numeri spiegati in parole semplici. Se un'azienda è in perdita si scrive il dato, senza giudizi.
-- **Fonti ammesse**: anagrafica dai dati aperti InfoCamere (hvdataset.infocamere.it), dopo aver verificato licenza e condizioni. Ricavi, utile, dipendenti e costo del personale solo dai bilanci ufficiali pubblicati dalle aziende, o da fonti con una licenza che permette di ripubblicare.
-- **Fonti vietate**: Saikoo, ReportAziende e siti simili, Glassdoor, Indeed.
-- **Ogni cifra** ha anno, link alla fonte e se riguarda la società o il gruppo. Società e gruppo non si mescolano mai. Cifra non trovata: "non disponibile".
-- **La società giusta**: Deloitte, EY e Intesa ne hanno molte. Il codice fiscale scritto nel bilancio deve essere quello della società che assume.
-- **Niente persone**: né soci, né amministratori, né ditte individuali. Gruppo escluso fuori.
-- **Per pubblicare**: 40 aziende controllate a mano, zero cifre sbagliate.
-
-Valgono le regole di sempre: robots.txt, nessuna protezione aggirata, niente copie di documenti di terzi nel repo pubblico, dubbio legale = ci si ferma e si chiede.
-
-## Tappe
-
-| Entro | Cosa |
+| File | Cosa contiene |
 |---|---|
-| 30/12 | Bozza di 5 aziende vere, su telefono e computer. Per quante delle nostre circa 200 aziende si trovano i dati gratis |
-| 10/1 | Le nostre aziende, dopo il controllo su 40. Se non è pronta si lancia senza |
-| Dopo il lancio | Le 2.500-3.000 più grandi |
+| sources/aziende/anagrafica.json | nome, settore, sede, marchi per la ricerca, gruppo, prova della dimensione |
+| sources/aziende/documenti.json | indirizzi dei bilanci da leggere (PDF e file ESEF) |
+| sources/aziende/bilanci/NOME.json | prima lettura, a occhio: cifra, pagina, voce, valori rivisti, cifre rilette |
+| data/bilanci.json | cifre pubblicate, scritte solo da scripts/bilanci/verifica.py |
+| sources/aziende/contestate.json | cifre contestate: nascoste finché non sono ricontrollate |
 
-## Primi passi del 27/12
+## Le cifre
 
-1. Licenza, condizioni e robots.txt di InfoCamere: cosa si può ripubblicare e se ci sono anche i bilanci.
-2. Elenco delle nostre aziende con la società giusta: ragione sociale e codice fiscale presi dagli annunci o dal sito ufficiale.
-3. Per ognuna: esiste un bilancio pubblico e gratuito, della società o del gruppo, e per quali anni. È il conteggio promesso per il 30/12.
-4. Cinque aziende diverse tra loro per la bozza: una quotata, una società di un gruppo estero, una media non quotata, una in perdita, un'agenzia per il lavoro.
+1. **Lettura 1**, a occhio sulla pagina: sources/aziende/bilanci/.
+2. **Lettura 2**, da zero: valore marcato nel file ESEF; se non c'è, riga e colonna del PDF alla pagina indicata.
+3. **Prova incrociata**: la colonna dell'anno prima nel bilancio dopo. Se è cambiata vale la più recente, con "dato rivisto dall'azienda".
+4. **Cancello** (`motivoCifra` in src/bilanci.js): senza valore, voce, società o gruppo, link, data e due letture la cifra non esce. Migliaia o milioni, utile oltre i ricavi, costo a persona fuori da 20.000-200.000 €, variazioni oltre il 40% non rilette: fuori.
+5. Ogni variazione è calcolata con due formule; i test rifanno tutti i conti con numeri interi.
+6. Società e gruppo non si mescolano: classifiche e mappa usano solo i gruppi.
+
+**Utile** = utile dell'anno compresa la parte dei soci di minoranza, come i ricavi e il patrimonio. I giornali spesso scrivono solo la parte del gruppo (Enel 2025: 5.581 e 4.225 milioni).
+
+**Banche**: al posto dei ricavi i proventi operativi netti, scritto nella pagina.
+
+## Aggiungere un'azienda o un anno
+
+1. Indirizzi in sources/aziende/documenti.json.
+2. Dalla macchina di GitHub: `node scripts/bilanci/raccogli.mjs azienda` (con `FUOCO=1` anche le pagine sul personale). Stampa le letture: non vanno nel repository.
+3. Lettura a occhio in sources/aziende/bilanci/, anagrafica in sources/aziende/anagrafica.json.
+4. `python3 scripts/bilanci/verifica.py letture.json`: scrive data/bilanci.json e dice che cosa resta fuori.
+5. `npm test`, poi pubblicare.
+
+## Aggiornamento
+
+- **Annunci e stipendi**: ogni notte, con il giro.
+- **Documenti**: .github/workflows/bilanci.yml, il 2 del mese e ogni lunedì da marzo a luglio. Link rotto o documento cambiato: cifre sospese.
+- **Bilanci nuovi**: stessi giorni, a mano, con la verifica completa. Mai in automatico.
+- **30 cifre a caso** rilette da zero ogni mese; una sbagliata = tutta l'azienda.
+- **Oltre 18 mesi** "ultimo bilancio disponibile"; oltre 30 fuori da classifiche e confronti.
+- **Cifra contestata**: `npm run contesta -- leonardo 2025 utile`; `... utile ok` quando è ricontrollata.
+
+## Fonti: licenza e copertura (24/12/2026)
+
+| Fonte | Licenza e condizioni | Esito |
+|---|---|---|
+| GLEIF | CC0; robots.txt libero | Usata: sede, codice fiscale. 266.576 soggetti italiani, ma senza dimensione. La data di nascita non è affidabile (Enel: 2012) e non si usa |
+| filings.xbrl.org | API gratuita; robots.txt ammette API e indici, 1 richiesta ogni 2 secondi. Nessuna licenza scritta sulla raccolta | Il 24/12 non rispondeva: da riprovare. Copre le quotate, solo cifre di gruppo |
+| Siti ufficiali delle aziende | documenti pubblici; robots.txt controllato uno per uno | Usata per le prime 15: solo cifre e link, nessuna copia |
+| emarketstorage.it | robots.txt vieta tutto | Fuori |
+| MEF, partecipate | dati liberi citando la fonte, ma il sito ha una verifica anti-bot | Fuori |
+| InfoCamere | CC BY 4.0, robots.txt vieta la lettura automatica; niente bilanci né dipendenti | Solo con API, se servirà |
+| Ministero del Lavoro, rapporto biennale (oltre 50 dipendenti) | la legge dice che l'elenco si pubblica; non l'abbiamo trovato e il portale risponde 403 | Sarebbe la prova della dimensione per circa 29.000 aziende: si può chiedere |
+| Parità di genere | elenco delle aziende su Accredia, da verificare | Da fare |
+| Top Employer | sito leggibile, 144 aziende italiane, tutti i diritti riservati | Da fare: un fatto per azienda, con il link |

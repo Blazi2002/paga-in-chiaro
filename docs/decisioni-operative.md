@@ -535,3 +535,10 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - **Blocco totale** solo quando una fonte ne porta almeno 3 e almeno metà dei suoi, come nel caso di Amazon.
 - **Stesso gruppo** (elenco `gruppi` in sources/aziende-nomi.json): resta l'annuncio dell'azienda scritta nel testo; se non è chiaro, sospeso.
 - Sostituisce il blocco per un solo annuncio deciso alle 15:54.
+
+## Decisioni del 24/12, 16:12: nuova sezione Aziende
+
+- La sezione Aziende si lavora anche il 25 e 26/12, e va online appena passa le regole sulle cifre. Per il resto del sito, fino al 27, solo giro della notte e correzioni.
+- Livelli A e B, fonti ammesse e vietate, regole a-q sulle cifre, aggiornamento e ordine dei lavori: docs/aziende-dashboard.md.
+- Prime 15 aziende, poi tutte le quotate a gruppi di 25, poi le altre grandi da quelle con più dipendenti.
+- Dalle 03:07 alla fine del giro niente letture dai siti e niente unioni su main. Gli annunci hanno la precedenza e il lancio del 18/1 non si sposta.

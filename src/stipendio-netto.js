@@ -2,6 +2,8 @@
 import { $, esc, euro, numero } from './ui.js';
 import { ANNO, FONTI, REGIONI, R, netto, lordoDaNetto, regioneDi } from './netto.js';
 
+// dalle pagine delle aziende: /?ral=30000#stipendio-netto apre il conto con la cifra già scritta. Si legge subito: la ricerca poi pulisce l'indirizzo
+const DA_LINK = typeof location === 'undefined' ? NaN : Number(new URL(location.href).searchParams.get('ral') || NaN);
 let COMUNI = null; let verso = 'netto'; let pronto = false;
 const piano = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const cent = (v) => `${v.toLocaleString('it-IT', { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: 'always' })} €`;
@@ -84,5 +86,6 @@ export function initStipendioNetto() {
   $('form-netto').addEventListener('change', (e) => { if (e.target.name !== 'sn-verso') { if (e.target.id === 'sn-comune') $('sn-aliquota').value = ''; calcola(); } });
   for (const b of document.querySelectorAll('[data-verso]')) b.addEventListener('click', () => { if (verso === b.dataset.verso) return; const prima = leggiCifra($('sn-cifra').value); const o = confronta.o; const fatto = o && prima ? (verso === 'netto' ? netto(prima, o).mese : lordoDaNetto(prima, o)) : null; verso = b.dataset.verso; for (const x of document.querySelectorAll('[data-verso]')) x.setAttribute('aria-pressed', String(x === b)); $('sn-cifra-et').textContent = verso === 'netto' ? 'RAL, lordo dell’anno' : 'Netto al mese'; if (fatto) $('sn-cifra').value = numero(Math.round(fatto)); calcola(); });
   $('form-netto2').addEventListener('submit', (e) => { e.preventDefault(); document.activeElement?.blur?.(); confronta(); }); $('form-netto2').addEventListener('change', () => confronta());
+  if (Number.isInteger(DA_LINK) && DA_LINK >= 5000 && DA_LINK <= 500000) $('sn-cifra').value = numero(DA_LINK);
   document.addEventListener('vista', (e) => { if (e.detail === 'stipendio-netto') apri(); }); if (location.hash === '#stipendio-netto') apri();
 }

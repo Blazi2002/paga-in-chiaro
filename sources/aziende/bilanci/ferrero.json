@@ -1,0 +1,64 @@
+{
+ "ente": "Ferrero S.p.A.",
+ "unita": "mln",
+ "perimetro": "societa",
+ "chiusura": "08-31",
+ "voci": {
+  "ricavi": [
+   "Ricavi netti di Ferrero S.p.A.",
+   "",
+   ""
+  ],
+  "utile": [
+   "Utile d'esercizio di Ferrero S.p.A.",
+   "",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    258.5,
+    null,
+    null,
+    null,
+    "due"
+   ],
+   "utile": [
+    202.4,
+    null,
+    null,
+    null,
+    "due"
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    235.6,
+    null,
+    null,
+    null,
+    "due"
+   ],
+   "utile": [
+    168.7,
+    null,
+    null,
+    null,
+    "due"
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Comunicato ufficiale sui bilanci al 31 agosto 2025",
+   "pdf": "https://www.ferrero.com/it/it/news-media/comunicati-stampa/le-societa-del-gruppo-ferrero-in-italia-approvano-i-bilanci-civilistici"
+  },
+  "2024": {
+   "titolo": "Comunicato ufficiale sui bilanci al 31 agosto 2024",
+   "pdf": "https://www.ferrero.com/it/it/news-media/comunicati-stampa/societa-gruppo-ferrero-approvano-bilanci-civilistici-31-agosto-2024"
+  }
+ },
+ "holding": true,
+ "senzaDocumenti": true
+}

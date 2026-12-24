@@ -1,0 +1,192 @@
+{
+ "ente": "Poste Italiane S.p.A.",
+ "unita": "mln",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Ricavi",
+   "^Ricavi  ",
+   ""
+  ],
+  "utile": [
+   "Utile netto",
+   "^Utile netto  ",
+   ""
+  ],
+  "personale": [
+   "Costo del lavoro",
+   "^Costo del lavoro totale",
+   ""
+  ],
+  "patrimonio": [
+   "Patrimonio netto",
+   "^Patrimonio netto  ",
+   ""
+  ],
+  "medi": [
+   "Numero medio dei dipendenti, contratti flessibili compresi, a tempo pieno equivalente",
+   "^\\d",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    13121,
+    196
+   ],
+   "utile": [
+    2235,
+    523
+   ],
+   "personale": [
+    5166,
+    554
+   ],
+   "patrimonio": [
+    13997,
+    170
+   ],
+   "medi": [
+    119755,
+    555
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    12589,
+    192
+   ],
+   "utile": [
+    2013,
+    192
+   ],
+   "personale": [
+    5135,
+    192
+   ],
+   "patrimonio": [
+    11709,
+    166
+   ],
+   "medi": [
+    119117,
+    501
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    11989,
+    492
+   ],
+   "utile": [
+    1933,
+    492
+   ],
+   "personale": [
+    5170,
+    492
+   ],
+   "patrimonio": [
+    10439,
+    249
+   ],
+   "medi": [
+    119310,
+    679
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    11889,
+    439
+   ],
+   "utile": [
+    1511,
+    439
+   ],
+   "personale": [
+    5226,
+    439
+   ],
+   "patrimonio": [
+    8937,
+    444
+   ],
+   "medi": [
+    119806,
+    599
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    11220,
+    439,
+    "2022"
+   ],
+   "utile": [
+    1580,
+    439,
+    "2022"
+   ],
+   "personale": [
+    5467,
+    439,
+    "2022"
+   ],
+   "patrimonio": [
+    12110,
+    444,
+    "2022"
+   ],
+   "medi": [
+    121423,
+    599,
+    "2022"
+   ]
+  }
+ },
+ "rivisti": {
+  "2022": {
+   "ricavi": [
+    11374,
+    492,
+    "2023"
+   ],
+   "utile": [
+    1583,
+    492,
+    "2023"
+   ],
+   "personale": [
+    4823,
+    492,
+    "2023"
+   ],
+   "patrimonio": [
+    7878,
+    249,
+    "2023"
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione finanziaria annuale 2025",
+   "pdf": "https://www.media.poste.it/3a8c7962-06a1-48e1-98f5-6b3fb5fa4a1e/file/Relazione-Finanziaria-Annuale-2025"
+  },
+  "2024": {
+   "titolo": "Relazione finanziaria annuale 2024",
+   "pdf": "https://www.media.poste.it/ce2e25a4-73de-4c47-b289-8f0d897bb690/file/Relazione-Finanziaria-Annuale-2024"
+  },
+  "2023": {
+   "titolo": "Relazione finanziaria annuale 2023",
+   "pdf": "https://www.media.poste.it/5060245a-fed9-45f4-9af1-3216372c2a0a/file/Relazione-Finanziaria-Annuale-2023-ita"
+  },
+  "2022": {
+   "titolo": "Relazione finanziaria annuale 2022",
+   "pdf": "https://www.media.poste.it/0c6c83e6-9cb1-46e6-a4d9-1aba1ae52a4e/file/Relazione-Finanziaria-Annuale-2022"
+  }
+ }
+}

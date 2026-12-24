@@ -18,7 +18,9 @@
     "passa-al-dominio": "node scripts/passa-al-dominio.mjs",
     "torna-indietro": "node scripts/torna-indietro.mjs",
     "sezione": "node scripts/sezione.mjs",
-    "ritira": "node scripts/ritira.mjs"
+    "ritira": "node scripts/ritira.mjs",
+    "contesta": "node scripts/contesta.mjs",
+    "bilanci": "node scripts/bilanci/documenti.mjs"
   },
   "engines": {
     "node": ">=20"

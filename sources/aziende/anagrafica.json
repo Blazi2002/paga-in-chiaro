@@ -1,0 +1,291 @@
+{
+ "nota": "Aziende della nuova sezione. nomi: come sono scritte negli annunci (per collegarle); marchi: per la ricerca; settore: descrizione breve; famiglia: per filtri e confronti; sede e codice fiscale da GLEIF (CC0); prova: il documento ufficiale che dice quanto è grande, per chi non ha ancora il bilancio. gruppoCon: il gruppo e dove è scritto.",
+ "aziende": {
+  "leonardo": {
+   "nome": "Leonardo",
+   "nomi": [
+    "Leonardo"
+   ],
+   "marchi": [
+    "Finmeccanica",
+    "Leonardo DRS",
+    "AgustaWestland",
+    "Alenia",
+    "Selex"
+   ],
+   "settore": "Elicotteri, aerei, elettronica per la difesa",
+   "famiglia": "Aerospazio e difesa",
+   "citta": "Roma",
+   "regione": "Lazio",
+   "lei": "529900X4EEX1U9LN3U39"
+  },
+  "telespazio": {
+   "nome": "Telespazio",
+   "nomi": [
+    "Telespazio"
+   ],
+   "marchi": [
+    "e-GEOS"
+   ],
+   "settore": "Satelliti e servizi spaziali",
+   "famiglia": "Aerospazio e difesa",
+   "citta": "Roma",
+   "regione": "Lazio",
+   "cf": "01366520284",
+   "gruppoCon": {
+    "nome": "Leonardo",
+    "slug": "leonardo",
+    "testo": "controllata da Leonardo, che ha il 67%",
+    "url": "https://www.leonardo.com/documents/15646808/30043445/Bilancio+integrato+2025.pdf/7c0fdcbe-aa3c-e051-e9fc-fa5a20797e23?t=1773421693711",
+    "p": 39
+   },
+   "prova": {
+    "dipendenti": 3261,
+    "testo": "dipendenti del gruppo Telespazio nel 2024, quando è entrato nei conti di Leonardo",
+    "url": "https://www.leonardo.com/documents/15646808/28608810/Bilancio%20Integrato%202024.pdf?t=1741973485310",
+    "p": 267,
+    "titolo": "Bilancio integrato 2024 di Leonardo"
+   }
+  },
+  "eni": {
+   "nome": "Eni",
+   "nomi": [
+    "Eni"
+   ],
+   "marchi": [
+    "Agip",
+    "Enilive",
+    "Plenitude",
+    "Versalis"
+   ],
+   "settore": "Petrolio, gas ed elettricità",
+   "famiglia": "Energia",
+   "citta": "Roma",
+   "regione": "Lazio",
+   "cf": "00484960588"
+  },
+  "enel": {
+   "nome": "Enel",
+   "nomi": [
+    "Enel"
+   ],
+   "marchi": [
+    "Enel Green Power",
+    "e-distribuzione",
+    "Enel X"
+   ],
+   "settore": "Elettricità e gas",
+   "famiglia": "Energia",
+   "citta": "Roma",
+   "regione": "Lazio",
+   "cf": "00811720580",
+   "lei": "WOCMU6HCI0OJWNPRZS33"
+  },
+  "poste-italiane": {
+   "nome": "Poste Italiane",
+   "nomi": [
+    "Poste Italiane"
+   ],
+   "marchi": [
+    "Postepay",
+    "BancoPosta",
+    "Poste Vita",
+    "SDA"
+   ],
+   "settore": "Posta, pacchi, pagamenti e assicurazioni",
+   "famiglia": "Servizi",
+   "citta": "Roma",
+   "regione": "Lazio",
+   "cf": "97103880585",
+   "lei": "815600354DEDBD0BA991"
+  },
+  "fincantieri": {
+   "nome": "Fincantieri",
+   "nomi": [
+    "Fincantieri"
+   ],
+   "marchi": [
+    "Vard",
+    "Isotta Fraschini"
+   ],
+   "settore": "Cantieri navali",
+   "famiglia": "Industria",
+   "citta": "Trieste",
+   "regione": "Friuli-Venezia Giulia",
+   "cf": "00397130584"
+  },
+  "prysmian": {
+   "nome": "Prysmian",
+   "nomi": [
+    "Prysmian"
+   ],
+   "marchi": [
+    "General Cable",
+    "Draka"
+   ],
+   "settore": "Cavi per energia e telecomunicazioni",
+   "famiglia": "Industria",
+   "citta": "Milano",
+   "regione": "Lombardia",
+   "cf": "04866320965"
+  },
+  "pirelli": {
+   "nome": "Pirelli",
+   "nomi": [
+    "Pirelli"
+   ],
+   "marchi": [],
+   "settore": "Pneumatici",
+   "famiglia": "Industria",
+   "citta": "Milano",
+   "regione": "Lombardia",
+   "cf": "00860340157"
+  },
+  "amplifon": {
+   "nome": "Amplifon",
+   "nomi": [
+    "Amplifon"
+   ],
+   "marchi": [
+    "Miracle-Ear",
+    "GAES"
+   ],
+   "settore": "Apparecchi acustici",
+   "famiglia": "Commercio",
+   "citta": "Milano",
+   "regione": "Lombardia",
+   "cf": "04923960159",
+   "lei": "ZYXJDNVM2JI3VBM8G556"
+  },
+  "ovs": {
+   "nome": "OVS",
+   "nomi": [
+    "OVS"
+   ],
+   "marchi": [
+    "Upim",
+    "Stefanel",
+    "Goldenpoint",
+    "Oviesse",
+    "BluKids"
+   ],
+   "settore": "Negozi di abbigliamento",
+   "famiglia": "Commercio",
+   "citta": "Venezia",
+   "regione": "Veneto",
+   "cf": "04240010274",
+   "lei": "8156001A772766DCAA71"
+  },
+  "ariston-group": {
+   "nome": "Ariston Group",
+   "bilancio": "ariston",
+   "nomi": [
+    "Ariston Group"
+   ],
+   "marchi": [
+    "Ariston",
+    "Elco",
+    "Wolf",
+    "Chaffoteaux"
+   ],
+   "settore": "Caldaie, scaldabagni e pompe di calore",
+   "famiglia": "Industria",
+   "citta": "Milano",
+   "regione": "Lombardia",
+   "lei": "815600CC86D25A205563"
+  },
+  "intesa-sanpaolo": {
+   "nome": "Intesa Sanpaolo",
+   "nomi": [
+    "Intesa Sanpaolo"
+   ],
+   "marchi": [
+    "Isybank",
+    "Fideuram",
+    "Eurizon",
+    "UBI Banca"
+   ],
+   "settore": "Banca e assicurazioni",
+   "famiglia": "Banche e assicurazioni",
+   "citta": "Torino",
+   "regione": "Piemonte",
+   "cf": "00799960158",
+   "lei": "2W8N8UU78PMDQKZENC08"
+  },
+  "ferrero": {
+   "nome": "Ferrero",
+   "nomi": [
+    "Ferrero"
+   ],
+   "marchi": [
+    "Nutella",
+    "Kinder",
+    "Tic Tac",
+    "Rocher",
+    "Estathé"
+   ],
+   "settore": "Dolci",
+   "famiglia": "Alimentare",
+   "citta": "Alba",
+   "regione": "Piemonte",
+   "cf": "00934460049",
+   "prova": {
+    "dipendenti": 7754,
+    "testo": "persone al 31 agosto 2025 in Ferrero S.p.A. e nelle quattro società italiane che controlla",
+    "url": "https://www.ferrero.com/it/it/news-media/comunicati-stampa/le-societa-del-gruppo-ferrero-in-italia-approvano-i-bilanci-civilistici",
+    "titolo": "Comunicato ufficiale del 23 dicembre 2025"
+   }
+  },
+  "stellantis-europe": {
+   "nome": "Stellantis Europe",
+   "nomi": [
+    "Stellantis Europe",
+    "Stellantis"
+   ],
+   "marchi": [
+    "Fiat",
+    "Alfa Romeo",
+    "Lancia",
+    "Abarth",
+    "Jeep",
+    "Peugeot",
+    "FCA Italy"
+   ],
+   "settore": "Automobili e furgoni",
+   "famiglia": "Auto e moto",
+   "citta": "Torino",
+   "regione": "Piemonte",
+   "cf": "07973780013",
+   "gruppoCon": {
+    "nome": "Stellantis",
+    "url": "https://www.stellantis.com/it/il-gruppo/chi-siamo"
+   },
+   "prova": {
+    "testo": "Quante persone ha la società italiana non è scritto in un documento che possiamo citare. Che sia grande sì: in un anno e mezzo, dice Stellantis, solo gli operai italiani in trasferta volontaria all’estero sono stati tra 600 e 2.600.",
+    "url": "https://www.media.stellantis.com/it-it/corporate/statement/stellantis-italia-fake-news-su-operai-in-trasferta-in-polonia",
+    "titolo": "comunicato ufficiale"
+   }
+  },
+  "deloitte": {
+   "nome": "Deloitte",
+   "nomi": [
+    "Deloitte"
+   ],
+   "marchi": [
+    "Deloitte Consulting",
+    "Deloitte & Touche"
+   ],
+   "settore": "Consulenza e revisione dei conti",
+   "famiglia": "Consulenza",
+   "citta": "Milano",
+   "regione": "Lombardia",
+   "cf": "03049560166",
+   "prova": {
+    "dipendenti": 15349,
+    "testo": "persone nelle società italiane di Deloitte al 31 maggio 2026",
+    "url": "https://www.deloitte.com/it/it/about/governance/corporate-responsibility-report/business-cr-report.html",
+    "titolo": "Corporate Responsibility Report 2026"
+   }
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ente": "Pirelli & C. S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Revenues from sales and services (ricavi delle vendite)",
+   "^Revenues from sales",
+   ""
+  ],
+  "utile": [
+   "Net income (utile netto)",
+   "^Net income  ",
+   ""
+  ],
+  "personale": [
+   "Personnel expenses (costi del personale)",
+   "^Personnel expenses",
+   ""
+  ],
+  "patrimonio": [
+   "Total equity (patrimonio netto)",
+   "^Total equity",
+   ""
+  ],
+  "dipendenti": [
+   "Dipendenti a fine anno",
+   "^Employees \\(headcount",
+   ""
+  ],
+  "medi": [
+   "Numero medio dei dipendenti",
+   "^Total",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    6776157,
+    323
+   ],
+   "utile": [
+    530696,
+    323
+   ],
+   "personale": [
+    1304932,
+    323
+   ],
+   "patrimonio": [
+    6456737,
+    322
+   ],
+   "dipendenti": [
+    29915,
+    21
+   ],
+   "medi": [
+    30801,
+    412
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    6773324,
+    323,
+    "2025"
+   ],
+   "utile": [
+    501104,
+    323,
+    "2025"
+   ],
+   "personale": [
+    1301297,
+    323,
+    "2025"
+   ],
+   "patrimonio": [
+    5912254,
+    322,
+    "2025"
+   ],
+   "dipendenti": [
+    31219,
+    21,
+    "2025"
+   ],
+   "medi": [
+    31351,
+    412,
+    "2025"
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Annual report 2025",
+   "pdf": "https://corp-assets.pirelli.com/corporate/PIRELLI_ANNUAL_REPORT_2025_ENG.pdf"
+  }
+ }
+}

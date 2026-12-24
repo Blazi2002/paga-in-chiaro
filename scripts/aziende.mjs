@@ -45,7 +45,7 @@ export const STILE = `
 const EMAIL = '<span class="email" data-u="pagainchiaro.contatti" data-d="gmail.com">pagainchiaro.contatti [chiocciola] gmail [punto] com</span>';
 const COMPONI = "for(const e of document.querySelectorAll('.email')){const a=document.createElement('a');const i=e.dataset.u+'\\u0040'+e.dataset.d;a.href='mail'+'to:'+i;a.textContent=i;e.replaceChildren(a)}";
 
-export function documento({ titolo, descrizione, canonico, corpo, c, sito, script = '', stile = '/aziende/stile.css', dati = null, noindex = false }) {
+export function documento({ titolo, descrizione, canonico, corpo, c, sito, script = '', stile = '/aziende/stile.css', dati = null, noindex = false, sorgente = null }) {
   return `<!doctype html>
 <html lang="it">
 <head>
@@ -64,7 +64,7 @@ export function documento({ titolo, descrizione, canonico, corpo, c, sito, scrip
 ${c.testata}
 ${corpo}
 ${c.piede}
-<script>${COMPONI}${script}</script>
+<script>${COMPONI}${script}</script>${sorgente ? `\n<script type="module" src="${sorgente}"></script>` : ''}
 </body>
 </html>
 `;

@@ -1,0 +1,204 @@
+{
+ "ente": "Eni S.p.A.",
+ "unita": "mln",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Ricavi della gestione caratteristica",
+   "^Ricavi della gestione caratteristica",
+   ""
+  ],
+  "utile": [
+   "Utile netto",
+   "^Utile \\(perdita\\) netto  ",
+   ""
+  ],
+  "personale": [
+   "Costo lavoro",
+   "^Costo lavoro",
+   ""
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^TOTALE PATRIMONIO NETTO",
+   ""
+  ],
+  "dipendenti": [
+   "Dipendenti in servizio al 31 dicembre",
+   "^Dipendenti( \\(head count\\))?(\\([ab]\\))?  ",
+   ""
+  ],
+  "medi": [
+   "Numero medio dei dipendenti delle società controllate",
+   "^\\d",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    82151,
+    89
+   ],
+   "utile": [
+    2758,
+    88
+   ],
+   "personale": [
+    3229,
+    90
+   ],
+   "patrimonio": [
+    52787,
+    270
+   ],
+   "dipendenti": [
+    31523,
+    202
+   ],
+   "medi": [
+    31596,
+    358
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    88797,
+    99
+   ],
+   "utile": [
+    2764,
+    97
+   ],
+   "personale": [
+    3262,
+    99
+   ],
+   "patrimonio": [
+    55648,
+    284
+   ],
+   "dipendenti": [
+    31669,
+    200
+   ],
+   "medi": [
+    31995,
+    378
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    93717,
+    106
+   ],
+   "utile": [
+    4860,
+    102
+   ],
+   "personale": [
+    3136,
+    106
+   ],
+   "patrimonio": [
+    53644,
+    250
+   ],
+   "dipendenti": [
+    32321,
+    182
+   ],
+   "medi": [
+    31848,
+    348
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    132512,
+    106,
+    "2023"
+   ],
+   "utile": [
+    13961,
+    102,
+    "2023"
+   ],
+   "personale": [
+    3015,
+    106,
+    "2023"
+   ],
+   "patrimonio": [
+    55230,
+    250,
+    "2023"
+   ],
+   "dipendenti": [
+    31376,
+    182,
+    "2023"
+   ],
+   "medi": [
+    31632,
+    348,
+    "2023"
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    76575,
+    106,
+    "2023"
+   ],
+   "utile": [
+    5840,
+    102,
+    "2023"
+   ],
+   "personale": [
+    2888,
+    106,
+    "2023"
+   ],
+   "dipendenti": [
+    31888,
+    182,
+    "2023"
+   ],
+   "medi": [
+    31332,
+    348,
+    "2023"
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione finanziaria annuale 2025",
+   "pdf": "https://report.eni.com/annual-report-2025/it/_assets/downloads/entire-eni-ba25.pdf"
+  },
+  "2024": {
+   "titolo": "Relazione finanziaria annuale 2024",
+   "pdf": "https://report.eni.com/annual-report-2024/it/_assets/downloads/entire-eni-ba24.pdf"
+  },
+  "2023": {
+   "titolo": "Relazione finanziaria annuale 2023",
+   "pdf": "https://report.eni.com/annual-report-2023/it/_assets/downloads/entire-eni-ba23.pdf"
+  },
+  "2022": {
+   "titolo": "Relazione finanziaria annuale 2022",
+   "pdf": "https://report.eni.com/annual-report-2022/it/_assets/downloads/entire-eni-ar22.pdf"
+  },
+  "2021": {
+   "titolo": "Relazione finanziaria annuale 2021",
+   "pdf": "https://report.eni.com/annual-report-2021/it/_assets/downloads/entire-eni-ar21.pdf"
+  }
+ },
+ "rilette": {
+  "2022": {
+   "ricavi": "confermata nei bilanci 2023 e 2024: prezzi di gas e petrolio del 2022"
+  }
+ }
+}

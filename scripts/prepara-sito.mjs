@@ -4,6 +4,7 @@
 import { scriviArrivi } from './arrivi.mjs';
 import { togliSezioni, sezioni } from './sezione.mjs';
 import { scriviAziende } from './aziende.mjs';
+import { scriviNuove } from './aziende-nuove.mjs';
 import { scriviPagine } from './pagine-seo.mjs';
 import { mettiPagina, versioneScelta } from './torna-indietro.mjs';
 import { cpSync, existsSync, mkdirSync, rmSync, readdirSync, writeFileSync, readFileSync } from 'node:fs';
@@ -32,6 +33,8 @@ export function preparaSito(dest = '_site', versione = versioneScelta(), accese 
   // pagine delle aziende (24/12): solo con la sezione accesa. Se qualcosa va storto il sito esce lo stesso, senza la sezione.
   let aziende = [];
   if (accese.aziende === true && existsSync('data/elenco.json')) try { aziende = scriviAziende(dest, { sito: INDIRIZZO }); } catch (e) { console.log(`::warning::Sezione Aziende non preparata: ${e.message}`); rmSync(`${dest}/aziende`, { recursive: true, force: true }); }
+  // seconda versione (24/12, 16:12), sopra la prima: se è spenta o va storta restano le pagine di prima
+  if (aziende.length && accese['aziende-nuove'] === true) try { const r = scriviNuove(dest, { sito: INDIRIZZO }); aziende = [...new Set([...r.sitemap, ...aziende])]; console.log(`Aziende: livello A ${r.A}, livello B ${r.B}`); } catch (e) { console.log(`::warning::Aziende, seconda versione non preparata: ${e.message}`); rmSync(`${dest}/aziende`, { recursive: true, force: true }); rmSync(`${dest}/data/az`, { recursive: true, force: true }); aziende = scriviAziende(dest, { sito: INDIRIZZO }); }
   // pagine per Google: stessa regola
   let pagine = [];
   if (accese['pagine-google'] === true && existsSync('data/elenco.json')) try { pagine = scriviPagine(dest, { sito: INDIRIZZO, accese: { ...accese, aziende: aziende.length > 0 } }); } catch (e) { console.log(`::warning::Pagine per Google non preparate: ${e.message}`); for (const d of ['lavoro', 'stipendi']) rmSync(`${dest}/${d}`, { recursive: true, force: true }); }

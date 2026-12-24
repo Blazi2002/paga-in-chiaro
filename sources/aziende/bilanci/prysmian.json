@@ -1,0 +1,193 @@
+{
+ "ente": "Prysmian S.p.A.",
+ "unita": "mln",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Ricavi",
+   "^Ricavi  ",
+   ""
+  ],
+  "utile": [
+   "Risultato netto",
+   "^Risultato netto  ",
+   ""
+  ],
+  "personale": [
+   "Costi del personale",
+   "^Costi del personale",
+   ""
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^Totale patrimonio netto",
+   ""
+  ],
+  "dipendenti": [
+   "Dipendenti a fine anno, a tempo pieno equivalente",
+   "^Dipendenti \\(a fine",
+   ""
+  ],
+  "medi": [
+   "Numero medio dei dipendenti, a tempo pieno equivalente",
+   "^Totale",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    19650,
+    370
+   ],
+   "utile": [
+    1294,
+    370
+   ],
+   "personale": [
+    2212,
+    370
+   ],
+   "patrimonio": [
+    6680,
+    400
+   ],
+   "dipendenti": [
+    34368,
+    466
+   ],
+   "medi": [
+    34582,
+    466
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    17026,
+    389
+   ],
+   "utile": [
+    748,
+    389
+   ],
+   "personale": [
+    1965,
+    389
+   ],
+   "patrimonio": [
+    5297,
+    388
+   ],
+   "dipendenti": [
+    33161,
+    454
+   ],
+   "medi": [
+    31511,
+    454
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    15354,
+    77
+   ],
+   "utile": [
+    547,
+    246
+   ],
+   "personale": [
+    1804,
+    77
+   ],
+   "patrimonio": [
+    3972,
+    245
+   ],
+   "dipendenti": [
+    30088,
+    301
+   ],
+   "medi": [
+    30604,
+    301
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    16067,
+    220
+   ],
+   "utile": [
+    509,
+    220
+   ],
+   "personale": [
+    1758,
+    220
+   ],
+   "patrimonio": [
+    3771,
+    219
+   ],
+   "dipendenti": [
+    30185,
+    12
+   ],
+   "medi": [
+    30604,
+    301,
+    "2023"
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    12736,
+    89
+   ],
+   "utile": [
+    310,
+    122
+   ],
+   "personale": [
+    1486,
+    89
+   ],
+   "patrimonio": [
+    3089,
+    121
+   ],
+   "dipendenti": [
+    29763,
+    179
+   ],
+   "medi": [
+    29612,
+    179
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione annuale integrata 2025",
+   "pdf": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/Prysmian_Relazione%20Annuale%20Integrata%202025_3.pdf"
+  },
+  "2024": {
+   "titolo": "Relazione annuale integrata 2024",
+   "pdf": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/Relazione_Annuale_Integrata_2024_Prysmian_ITA_0.pdf"
+  },
+  "2023": {
+   "titolo": "Relazione annuale integrata 2023",
+   "pdf": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/Relazione-Annuale-Integrata-2023_0.pdf"
+  },
+  "2022": {
+   "titolo": "Relazione annuale integrata 2022",
+   "pdf": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/pr-2302-rsg--2022-relazioneannualeintegrata-it-web-compr.pdf"
+  },
+  "2021": {
+   "titolo": "Relazione annuale integrata 2021",
+   "pdf": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/_ANN_REP_ITA_2021_7.pdf"
+  }
+ }
+}

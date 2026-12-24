@@ -1,0 +1,182 @@
+{
+ "ente": "Enel S.p.A.",
+ "unita": "mln",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Totale ricavi, altri proventi compresi",
+   "^(Totale )?Ricavi",
+   "ifrs-full:RevenueAndOperatingIncome|ifrs-full:Revenue"
+  ],
+  "utile": [
+   "Risultato netto dell'esercizio",
+   "^Risultato netto|^Utile",
+   "ifrs-full:ProfitLoss"
+  ],
+  "personale": [
+   "Costo del personale",
+   "^Costo del personale",
+   "ifrs-full:EmployeeBenefitsExpense"
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^Totale patrimonio netto",
+   "ifrs-full:Equity"
+  ],
+  "dipendenti": [
+   "Consistenza dei dipendenti al 31 dicembre",
+   "^Totale dipendenti|^Dipendenti per genere",
+   ""
+  ],
+  "medi": [
+   "Consistenza media dei dipendenti",
+   "^Numero medio dipendenti|^Totale",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    80346
+   ],
+   "utile": [
+    5581
+   ],
+   "personale": [
+    4740,
+    408
+   ],
+   "patrimonio": [
+    46805
+   ],
+   "dipendenti": [
+    61634,
+    336
+   ],
+   "medi": [
+    60657,
+    461
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    78947
+   ],
+   "utile": [
+    8229
+   ],
+   "personale": [
+    4938,
+    420
+   ],
+   "patrimonio": [
+    49171
+   ],
+   "dipendenti": [
+    60359,
+    343
+   ],
+   "medi": [
+    60276,
+    476
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    95565
+   ],
+   "utile": [
+    4267
+   ],
+   "personale": [
+    5030,
+    276
+   ],
+   "patrimonio": [
+    45109
+   ],
+   "dipendenti": [
+    61055,
+    196
+   ],
+   "medi": [
+    64396,
+    333
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    140517
+   ],
+   "utile": [
+    2920
+   ],
+   "personale": [
+    4570,
+    292
+   ],
+   "patrimonio": [
+    42082
+   ],
+   "dipendenti": [
+    65124,
+    354
+   ],
+   "medi": [
+    66476,
+    354
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    88006
+   ],
+   "utile": [
+    3857
+   ],
+   "personale": [
+    5281,
+    262
+   ],
+   "patrimonio": [
+    42342
+   ],
+   "dipendenti": [
+    66279,
+    212
+   ],
+   "medi": [
+    65976,
+    318
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione finanziaria annuale consolidata 2025",
+   "pdf": "https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2025/annuali/it/relazione-finanziaria-annuale-consolidata_2025.pdf"
+  },
+  "2024": {
+   "titolo": "Relazione finanziaria annuale consolidata 2024",
+   "pdf": "https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2024/annuali/it/relazione-finanziaria-annuale-consolidata_2024.pdf"
+  },
+  "2023": {
+   "titolo": "Relazione finanziaria annuale consolidata 2023",
+   "pdf": "https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2023/annuali/it/relazione-finanziaria-annuale-consolidata_2023.pdf"
+  },
+  "2022": {
+   "titolo": "Relazione finanziaria annuale consolidata 2022",
+   "pdf": "https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2022/annuali/it/relazione-finanziaria-annuale-consolidata_2022.pdf"
+  },
+  "2021": {
+   "titolo": "Relazione finanziaria annuale consolidata 2021",
+   "pdf": "https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2021/annuali/it/relazione-finanziaria-annuale_2021.pdf"
+  }
+ },
+ "rilette": {
+  "2022": {
+   "ricavi": "confermata nel bilancio 2023: prezzi dell’energia del 2022"
+  }
+ }
+}

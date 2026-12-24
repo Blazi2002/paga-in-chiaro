@@ -1,0 +1,211 @@
+{
+ "ente": "Fincantieri S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Totale ricavi e proventi",
+   "^(Totale )?Ricavi e proventi  ",
+   ""
+  ],
+  "utile": [
+   "Utile o perdita d'esercizio",
+   "^Utile/\\(Perdita\\) d.esercizio",
+   ""
+  ],
+  "personale": [
+   "Costo del personale",
+   "^(Totale )?costo del personale",
+   ""
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^Totale patrimonio netto",
+   ""
+  ],
+  "dipendenti": [
+   "Organico a fine periodo",
+   "^Organico a fine periodo",
+   ""
+  ],
+  "medi": [
+   "Occupazione media retribuita",
+   "^Occupazione media|^Totale occupazione",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    9194,
+    223,
+    null,
+    "mln"
+   ],
+   "utile": [
+    117336,
+    199,
+    null,
+    null,
+    "somma"
+   ],
+   "personale": [
+    1508,
+    56,
+    null,
+    "mln"
+   ],
+   "patrimonio": [
+    987045,
+    199
+   ],
+   "dipendenti": [
+    24370,
+    18
+   ],
+   "medi": [
+    23680,
+    220
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    8128,
+    29,
+    null,
+    "mln"
+   ],
+   "utile": [
+    27377,
+    245
+   ],
+   "personale": [
+    1371094,
+    233
+   ],
+   "patrimonio": [
+    845109,
+    225
+   ],
+   "dipendenti": [
+    22588,
+    18
+   ],
+   "medi": [
+    21871,
+    233
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    7650747,
+    121
+   ],
+   "utile": [
+    -53111,
+    135
+   ],
+   "personale": [
+    1218388,
+    122
+   ],
+   "patrimonio": [
+    434161,
+    114
+   ],
+   "dipendenti": [
+    21215,
+    16
+   ],
+   "medi": [
+    20793,
+    122
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    7482,
+    16,
+    null,
+    "mln"
+   ],
+   "utile": [
+    -323953,
+    137
+   ],
+   "personale": [
+    1185684,
+    123
+   ],
+   "patrimonio": [
+    586903,
+    112
+   ],
+   "dipendenti": [
+    20792,
+    16
+   ],
+   "medi": [
+    20783,
+    123
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    6911,
+    25,
+    null,
+    "mln"
+   ],
+   "utile": [
+    21815,
+    137,
+    "2022"
+   ],
+   "personale": [
+    1085182,
+    121
+   ],
+   "patrimonio": [
+    834237,
+    111
+   ],
+   "dipendenti": [
+    20774,
+    17
+   ],
+   "medi": [
+    20520,
+    121
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Bilancio 2025",
+   "pdf": "https://dam.fincantieri.com/adobe/assets/urn:aaid:aem:d9b3a4a3-6165-4479-9564-d1780d61043a/renditions/original/as/FINCANTIERI%20Bilancio%202025%20(Versione%20in%20formato%20PDF%20-%20volontaria).pdf"
+  },
+  "2024": {
+   "titolo": "Bilancio 2024",
+   "pdf": "https://dam.fincantieri.com/adobe/assets/urn:aaid:aem:d76b9008-7052-4605-8230-4a0aa39d5685/renditions/original/as/fincantieri_bilancio-2024_versione-volontaria.pdf"
+  },
+  "2023": {
+   "titolo": "Bilancio 2023",
+   "pdf": "https://dam.fincantieri.com/adobe/assets/urn:aaid:aem:861fb9a9-8006-4d4e-95c5-8e1e99ff9306/renditions/original/as/fincantieri-bilancio-2023-versione-in-formato-pdf---volontaria.pdf"
+  },
+  "2022": {
+   "titolo": "Bilancio 2022",
+   "pdf": "https://dam.fincantieri.com/adobe/assets/urn:aaid:aem:2a53dc99-2d0e-4e11-8b7a-6c90df51aa7f/renditions/original/as/ita_fincantieri_bilancio_2022.pdf"
+  },
+  "2021": {
+   "titolo": "Bilancio 2021",
+   "pdf": "https://dam.fincantieri.com/adobe/assets/urn:aaid:aem:7e9a66ba-7ae3-4ccc-9541-7bb743e5d8fe/renditions/original/as/fincantieri-bilancio-finanziario-ita-2021.pdf"
+  }
+ },
+ "rilette": {
+  "2024": {
+   "patrimonio": "confermata nel bilancio 2025: aumento di capitale del 2024"
+  }
+ }
+}

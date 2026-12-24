@@ -37,8 +37,20 @@ jobs:
           path: data-cache
           key: sonda-${{ github.run_id }}
           restore-keys: agenzie-
+      - name: Cache dei bilanci letti (sezione Aziende)
+        uses: actions/cache/restore@v4
+        with:
+          path: az-cache
+          key: az-${{ github.run_id }}
+          restore-keys: az-
       - run: ${{ inputs.comando || 'node scripts/sonda.mjs' }}
         env:
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
           JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
+      - name: Conserva i bilanci letti
+        if: always() && contains(inputs.comando, 'raccogli') && hashFiles('az-cache/**') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: az-cache
+          key: az-${{ github.run_id }}

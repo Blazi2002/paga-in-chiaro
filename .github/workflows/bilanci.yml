@@ -1,0 +1,39 @@
+name: Bilanci, documenti ancora validi
+
+on:
+  # Il 2 di ogni mese, e ogni lunedì da marzo a luglio, quando escono i bilanci nuovi (Christian, 24/12/2026, 16:12). Mai insieme al giro della notte.
+  schedule:
+    - cron: '23 13 2 * *'
+    - cron: '23 13 * 3-7 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  documenti:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 30
+    steps:
+      - name: Il giro è in corso?
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          N=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/aggiorna.yml/runs?per_page=10" --jq '[.workflow_runs[] | select(.event != "push" and .status != "completed")] | length')
+          [ "$N" = "0" ] || { echo "Il giro è in corso: questa lettura si ferma."; exit 1; }
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Spesa di GitHub sotto la soglia?
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/minuti.mjs --freno pesante
+      - run: node scripts/bilanci/documenti.mjs
+      - run: |
+          git config user.name "paga-in-chiaro-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/bilanci.json
+          git diff --cached --quiet || git commit -m "Bilanci: documenti controllati il $(date -u +%F)"
+          git pull --rebase origin main && git push
