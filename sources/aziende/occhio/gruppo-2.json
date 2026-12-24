@@ -1,0 +1,431 @@
+{
+ "Geox": {
+  "url": "https://www.geox.biz/static/upload/rel/relazione-finanziaria-annuale-al-31-dicembre-2025.pdf",
+  "settore": "Scarpe",
+  "famiglia": "Commercio",
+  "ramo": "abbigliamento",
+  "citta": "Montebelluna",
+  "regione": "Veneto",
+  "ente": "Geox S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    608653,
+    663761,
+    50,
+    "Totale ricavi"
+   ],
+   "utile": [
+    -16208,
+    -30343,
+    50,
+    "Risultato netto"
+   ],
+   "medi": [
+    2342,
+    2503,
+    182,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Manutencoop Rekeep": {
+  "url": "https://www.rekeep.com/pdf/Bilancio-Rekeep-2025-IT.pdf",
+  "settore": "Pulizie, manutenzioni e servizi per edifici",
+  "famiglia": "Servizi",
+  "ramo": "servizi agli edifici",
+  "citta": "Zola Predosa",
+  "regione": "Emilia-Romagna",
+  "ente": "Rekeep S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1247115,
+    1260141,
+    97,
+    "Totale ricavi"
+   ],
+   "utile": [
+    -3423,
+    1165,
+    97,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    535261,
+    511253,
+    97,
+    "Costi del personale"
+   ],
+   "medi": [
+    25463,
+    25105,
+    162,
+    "Organico medio"
+   ]
+  }
+ },
+ "Feralpi": {
+  "url": "https://www.feralpigroup.com/sites/default/files/media/documents/2026-07/Feralpi_Report_IT_2025_ESEok_WEB_1.pdf",
+  "settore": "Acciaio",
+  "famiglia": "Industria",
+  "ramo": "siderurgia",
+  "citta": "Lonato del Garda",
+  "regione": "Lombardia",
+  "ente": "Feralpi Holding S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1703187,
+    1652984,
+    44,
+    "Ricavi da contratti con i clienti"
+   ],
+   "utile": [
+    401,
+    -37742,
+    44,
+    "Risultato netto, quota di terzi compresa"
+   ],
+   "personale": [
+    153065,
+    138277,
+    178,
+    "Costi per il personale"
+   ],
+   "patrimonio": [
+    914805,
+    895650,
+    177,
+    "Totale patrimonio netto"
+   ],
+   "medi": [
+    2146,
+    1972,
+    230,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Ansaldo Energia": {
+  "url": "https://www.ansaldoenergia.com/fileadmin/documenti/WEB_Ansaldo_bilancio_AEN_CONSOLIDATO_20260622.pdf",
+  "settore": "Turbine e centrali elettriche",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Genova",
+  "regione": "Liguria",
+  "ente": "Ansaldo Energia S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1232220,
+    1116339,
+    56,
+    "Ricavi"
+   ],
+   "utile": [
+    20448,
+    -21468,
+    56,
+    "Risultato netto, quota di terzi compresa"
+   ],
+   "personale": [
+    260702,
+    250433,
+    56,
+    "Costi per il personale"
+   ],
+   "patrimonio": [
+    365496,
+    342886,
+    58,
+    "Totale patrimonio netto"
+   ],
+   "medi": [
+    3321,
+    3204,
+    26,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Marcolin": {
+  "url": "https://www.marcolin.com/wp-content/uploads/2022/11/Bilancio-Marcolin-Group-31.12.2024.pdf?x18925",
+  "settore": "Occhiali",
+  "famiglia": "Industria",
+  "ramo": "occhialeria",
+  "citta": "Longarone",
+  "regione": "Veneto",
+  "ente": "Marcolin S.p.A.",
+  "unita": "k",
+  "anno": "2024",
+  "voci": {
+   "ricavi": [
+    545761,
+    558314,
+    60,
+    "Ricavi netti"
+   ],
+   "utile": [
+    8046,
+    10287,
+    60,
+    "Risultato dell’esercizio"
+   ],
+   "patrimonio": [
+    333633,
+    319810,
+    59,
+    "Totale patrimonio netto"
+   ],
+   "dipendenti": [
+    1978,
+    2000,
+    47,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Bonfiglioli": {
+  "url": "https://www.bonfiglioli.com/_default_upload_bucket/Annual%20Report%202025_ITA_FINAL.pdf",
+  "settore": "Riduttori e motori",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Calderara di Reno",
+  "regione": "Emilia-Romagna",
+  "ente": "Bonfiglioli S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1172942,
+    1190872,
+    37,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    22096,
+    19869,
+    37,
+    "Utile consolidato, quota di terzi compresa"
+   ],
+   "medi": [
+    4530,
+    4790,
+    28,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Gruppo CAP": {
+  "url": "https://www.gruppocap.it/content/dam/groupcap/assets/documents/documents-web/investor-relations/bilanci-cap-holding/2025/Bilancio%20Consolidato%202025.pdf",
+  "settore": "Acqua e fognature",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "acqua",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "CAP Holding S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    304167581,
+    321291411,
+    48,
+    "Ricavi"
+   ],
+   "utile": [
+    36434893,
+    83082775,
+    48,
+    "Risultato netto dell’esercizio, quota di terzi compresa"
+   ],
+   "dipendenti": [
+    753,
+    null,
+    59,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Veritas": {
+  "url": "https://www.gruppoveritas.it/sites/default/files/documenti/trasparenza/bilanci/bilancio_consolidato_2025.pdf",
+  "settore": "Acqua, rifiuti e servizi di Venezia",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "rifiuti",
+  "citta": "Venezia",
+  "regione": "Veneto",
+  "ente": "Veritas S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    553378241,
+    535721677,
+    168,
+    "Ricavi totali"
+   ],
+   "utile": [
+    10690116,
+    9235479,
+    168,
+    "Risultato dell’esercizio consolidato"
+   ],
+   "medi": [
+    3550.92,
+    3483.1,
+    248,
+    "Organico medio a tempo pieno equivalente"
+   ]
+  }
+ },
+ "Santander Consumer Bank": {
+  "url": "https://www.santanderconsumer.it/sites/default/files/PdfShare/bilanci/Bilancio%20Santander%20Consumer%20Bank%20S.p.A.%20Individuale%20e%20Consolidato%202025.pdf",
+  "settore": "Credito al consumo",
+  "famiglia": "Banche e assicurazioni",
+  "ramo": "banca",
+  "citta": "Torino",
+  "regione": "Piemonte",
+  "ente": "Santander Consumer Bank S.p.A.",
+  "unita": "mln",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    573.2,
+    473.2,
+    25,
+    "Proventi operativi"
+   ],
+   "utile": [
+    135.7,
+    102.4,
+    25,
+    "Utile dopo le imposte, quota di terzi compresa"
+   ],
+   "personale": [
+    98.3,
+    90.4,
+    25,
+    "Spese del personale"
+   ],
+   "medi": [
+    1138,
+    1147,
+    117,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Sogefi": {
+  "url": "https://www.sogefigroup.com/static/upload/rel/0000/relazione-annuale-2025.pdf",
+  "settore": "Sospensioni e raffreddamento per auto",
+  "famiglia": "Auto e moto",
+  "ramo": "componenti auto",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Sogefi S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    984750,
+    1022277,
+    142,
+    "Ricavi delle vendite"
+   ],
+   "utile": [
+    10274,
+    141288,
+    142,
+    "Utile del gruppo, senza la quota di terzi"
+   ],
+   "dipendenti": [
+    3289,
+    3331,
+    215,
+    "Dipendenti"
+   ]
+  }
+ },
+ "Policlinico Gemelli": {
+  "url": "https://www.policlinicogemelli.it/wp-content/uploads/2026/06/Relazione-e-Bilancio_nota-integrativa_Consolidato_2025.pdf",
+  "settore": "Ospedale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "sanità",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    939880,
+    875595,
+    11,
+    "Totale ricavi"
+   ],
+   "utile": [
+    -23926,
+    -52318,
+    11,
+    "Risultato consolidato, quota di terzi compresa"
+   ],
+   "medi": [
+    6976,
+    6702,
+    20,
+    "Organico medio"
+   ]
+  }
+ },
+ "Ascopiave": {
+  "url": "https://www.gruppoascopiave.it/wp-content/uploads/2026/03/Gruppo-Ascopiave_Copia-di-cortesia_Relazione-finanziaria-annuale-2025.pdf",
+  "settore": "Distribuzione del gas",
+  "famiglia": "Energia",
+  "ramo": "energia",
+  "citta": "Pieve di Soligo",
+  "regione": "Veneto",
+  "ente": "Ascopiave S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    244321,
+    204958,
+    172,
+    "Ricavi"
+   ],
+   "utile": [
+    86834,
+    36500,
+    172,
+    "Utile dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    23940,
+    18185,
+    172,
+    "Costi del personale"
+   ],
+   "medi": [
+    606,
+    505,
+    228,
+    "Totale personale dipendente medio"
+   ]
+  },
+  "cambi": [
+   {
+    "anno": "2025",
+    "testo": "Nel 2025 sono entrate altre aziende: 115 persone in media.",
+    "doc": "2025",
+    "p": 228,
+    "acquisizione": true
+   }
+  ]
+ }
+}
