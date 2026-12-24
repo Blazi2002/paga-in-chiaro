@@ -94,8 +94,10 @@ export function trovaModalita(testo, extra = {}, opz = {}) {
 //     ("the base salary corresponds to a full-time basis. For part-time hours…") non contano né per l'uno né per l'altro.
 const RIF_TEMPO_PIENO = /(?:su base|on a|riferit[ao] a(?:d)? (?:un )?(?:impiego|contratto)?|corresponds to working on a|for a|based on a)\s*(?:full[\s-]?time|tempo pieno)(?: basis)?|for part[\s-]?time (?:hours|or alternative schedules)|(?:pro-?rated|riproporzionat\w*|riparametrat\w*|proporzionat\w*|da riproporzionare)[^.\n]{0,40}(?:part[\s-]?time|tempo parziale|orario)|(?:in the case of|nel caso di|per (?:un )?(?:impiego|rapport\w*)(?: di lavoro)? a) (?:part[\s-]?time|tempo parziale)|full or part time all|(?:da |ri|to be )?(?:pro-?rated|(?:ri)?proporzion\w+|(?:ri)?parametrat\w+)[^.\n]{0,40}part[\s-]?time\w*|(?:in the case of|in case of|in caso di|for|per(?: (?:il|i|un))?(?: rapport\w*| contratt\w*)?) part[\s-]?time(?:work)?(?: arrangements)?,? (?:la retribuzione|the salary|pay will|based on)|\b(?:in the case of|in case of|in caso di) part[\s-]?time\w*|contratt\w* da full[\s-]?time a part[\s-]?time|\bpart[\s-]?time jobs\b|type of employe?ment\s*:\s*full[\s-]?time\s*\/\s*part[\s-]?time|(?:anche|even) part[\s-]?time/gi;
 export function tempoParziale(titolo = '', testo = '', orario = null) {
-  const ti = String(titolo || '').toLowerCase();
-  const t = String(testo || '').toLowerCase().replace(RIF_TEMPO_PIENO, ' ');
+  // "part - time", "PART – TIME": stessa cosa di part-time (24/12)
+  const unito = (x) => String(x || '').toLowerCase().replace(/\b(part|full)\s*[–—-]\s*time\b/g, '$1-time');
+  const ti = unito(titolo);
+  const t = unito(testo).replace(RIF_TEMPO_PIENO, ' ');
   const pt = /part[\s-]?time|\btempo parziale\b/;
   const pieno = /full[\s-]?time|tempo pieno/;
   if (pt.test(ti)) return !pieno.test(ti);

@@ -4,7 +4,7 @@ Lo legge il report della sera. Solo cose aperte oggi, al massimo cinque righe pe
 
 ## Bloccato
 
-- **Concorsi inPA**: spenti. Quarto e ultimo controllo il 24/12, con la scheda che mostra solo quello che scrive il bando. Se passa, prima di accendere si leggono a mano tutti quelli con la cifra scritta dall'ente. Se non passa, fermi fino a dopo il lancio.
+- **Concorsi inPA**: spenti fino a dopo il lancio. Il quarto controllo (24/12) non è passato: 3 annunci sbagliati su 60, 2 sulla cifra (part-time letti come tempo pieno).
 - **Workday** (AstraZeneca, Mastercard e altre): il 22/12 ha risposto "troppe richieste". Fermo fino a dopo il lancio.
 
 ## Aspetta te

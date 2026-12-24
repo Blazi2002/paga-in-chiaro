@@ -9,7 +9,6 @@ Aggiornato a mano da Claude il 23/12/2026, 15:20. Solo voci ancora valide: quell
 | 23/12, 03:07 | Giro con tutte le correzioni del 22/12: settori, modalità, orario, cifre minime, tetto alle agenzie, traduzioni, annunci oltre 3 mesi |
 | fino al 6/1 | Primi 10 annunci nuovi di Bolton, BDO, CRIF e Telepass letti a mano (`node scripts/osservate.mjs`) |
 | dopo il lancio | Workday: il 23/12 alle 10:26 di nuovo 429 alla prima richiesta (robots.txt di Menarini). Nessun altro tentativo fino ad allora |
-| 24–30/12 | Se i concorsi sono accesi: 20 nuovi al giorno controllati alla cieca |
 | entro il 28/12 | Lavori pesanti finché i minuti di GitHub sono gratis: aziende per Legal, scoperta Common Crawl (27/12), verifiche alla cieca |
 | 27/12 | Velocità del sito (scadenza 5/1); preparazione del passaggio a Cloudflare |
 | 28/12 | Settori su 100 annunci nuovi; tabella per canale; si riparla di TheirStack |
@@ -69,7 +68,7 @@ Aggiornato a mano da Claude il 23/12/2026, 15:20. Solo voci ancora valide: quell
 - **Fuori**: KPMG (si chiede il permesso), Capgemini (non risponde), le aziende con divieto sul sito delle offerte. JOIN e Welcome to the Jungle fuori.
 - **Da provare**: Dompé, Valentino, Dana ed Engie, solo dalle pagine normali.
 - **Da fare**: 816 aziende, almeno 150 al giorno dal 23/12.
-- **Concorsi inPA**: lettura, schede e tabelle dei contratti pubblici pronte; metro fissato (docs/pa-fonti.md).
+- **Concorsi inPA**: quattro controlli non passati, spenti fino a dopo il lancio (docs/pa-fonti.md).
 - **TheirStack**: niente comprato, niente pubblicato.
 - **Email di permesso**: bozze in docs/email-da-mandare.md.
 - **BDO Italia, CRIF, Telepass**: accese il 23/12 sera, 57 annunci riletti; online dal giro del 24/12. Primi 10 nuovi di ciascuna a mano.

@@ -94,3 +94,8 @@ test('compenso per tutta la durata del contratto: non è una paga annua, resta s
   assert.match(r("Compenso lordo 24.000 euro per l'intera durata dell'incarico.").sospeso, /durata del contratto/); assert.match(r('Compenso complessivo lordo: 30.000 euro per 18 mesi').sospeso, /durata del contratto/);
   assert.ok(!r("RAL 25.000 euro. Disponibilità per l'intera durata del turno.").sospeso); assert.ok(!r('Durata contratto: 12 mesi. RAL: 25.000 euro lordi annui, contratto a termine.').sospeso);
 });
+test('part-time scritto con gli spazi intorno al trattino (24/12)', async () => {
+  const { tempoParziale } = await import('../src/extract.js');
+  assert.equal(tempoParziale('Addetto vendite PART – TIME', ''), true); assert.equal(tempoParziale('Addetto vendite', 'Offriamo contratto part - time 20 ore'), true);
+  assert.equal(tempoParziale('Addetto vendite', 'Contratto full - time'), tempoParziale('Addetto vendite', 'Contratto full-time'));
+});
