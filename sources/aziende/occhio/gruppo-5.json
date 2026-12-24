@@ -1,0 +1,274 @@
+{
+ "Terna": {
+  "url": "https://download.terna.it/terna/Terna_Relazione_Finanziaria_Annuale_2025_8de9f193139ef49.pdf",
+  "settore": "Rete elettrica nazionale",
+  "famiglia": "Energia",
+  "ramo": "energia",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Terna S.p.A.",
+  "unita": "mln",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    4033.0,
+    3680.2,
+    134,
+    "Totale ricavi"
+   ],
+   "utile": [
+    1113.5,
+    1062.5,
+    134,
+    "Utile netto dell’esercizio, quota di terzi compresa"
+   ],
+   "dipendenti": [
+    7117,
+    6420,
+    326,
+    "Totale dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "ATM Milano": {
+  "url": "https://risultati.atm.it/2025/sites/default/files/documents/ATM-Group-Integrated-Financial-Report-12-2025-Opinion.pdf",
+  "settore": "Trasporto pubblico",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "trasporto pubblico",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Azienda Trasporti Milanesi S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1335949,
+    1161284,
+    360,
+    "Totale ricavi e altri proventi operativi"
+   ],
+   "personale": [
+    704825,
+    615310,
+    360,
+    "Costi per benefici a dipendenti"
+   ],
+   "utile": [
+    13195,
+    5812,
+    360,
+    "Utile dell’esercizio, quota di terzi compresa"
+   ],
+   "dipendenti": [
+    11356,
+    null,
+    286,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Technoprobe": {
+  "url": "https://www.technoprobe.com/wp-content/uploads/2026/04/Technoprobe-SpA-Relazione-Finanziaria-Annuale-31.12.2025.pdf",
+  "settore": "Sonde per collaudare i chip",
+  "famiglia": "Industria",
+  "ramo": "elettronica",
+  "citta": "Cernusco Lombardone",
+  "regione": "Lombardia",
+  "ente": "Technoprobe S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    628380,
+    543153,
+    135,
+    "Ricavi"
+   ],
+   "utile": [
+    98845,
+    62792,
+    135,
+    "Risultato netto"
+   ],
+   "medi": [
+    3137,
+    2876,
+    173,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Cy4gate": {
+  "url": "https://www.cy4gate.com/wp-content/uploads/2026/06/CY4Gate-Relazione-Finanziaria-Annuale-2025-con-relazioni-revisione-Pubblicazione2.pdf",
+  "settore": "Cybersicurezza e intelligence",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "CY4Gate S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    99133947,
+    72364427,
+    104,
+    "Ricavi operativi"
+   ],
+   "personale": [
+    37333491,
+    32791815,
+    13,
+    "Costi del personale"
+   ],
+   "utile": [
+    -7993995,
+    -5638510,
+    104,
+    "Perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "medi": [
+    544,
+    549,
+    17,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Neodecortech": {
+  "url": "https://www.neodecortech.it/app/uploads/2026/03/2025_BILANCIO_NDT_ITA.pdf",
+  "settore": "Carte decorative per mobili e pavimenti",
+  "famiglia": "Industria",
+  "ramo": "carta",
+  "citta": "Filago",
+  "regione": "Lombardia",
+  "ente": "Neodecortech S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    184072,
+    168575,
+    74,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    7294,
+    3977,
+    74,
+    "Utile dell’esercizio"
+   ],
+   "medi": [
+    441,
+    null,
+    66,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Mondadori": {
+  "url": "https://www.gruppomondadori.it/content/uploads/2026/03/Relazione-Finanziaria-Annuale-2025.pdf",
+  "settore": "Libri, librerie e giornali",
+  "famiglia": "Media",
+  "ramo": "editoria e media",
+  "citta": "Segrate",
+  "regione": "Lombardia",
+  "ente": "Arnoldo Mondadori Editore S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    931567,
+    934734,
+    266,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    54833,
+    62453,
+    266,
+    "Risultato netto, quota di terzi compresa"
+   ],
+   "dipendenti": [
+    2231,
+    2133,
+    30,
+    "Dipendenti a fine anno"
+   ]
+  },
+  "marchi": [
+   "Mondadori Store",
+   "Einaudi",
+   "Rizzoli",
+   "Giallozafferano"
+  ]
+ },
+ "Piovan": {
+  "url": "https://www.piovan.com/wp-content/uploads/Relazione-Integrata-Annuale-2024.pdf",
+  "settore": "Macchine per la plastica",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Santa Maria di Sala",
+  "regione": "Veneto",
+  "ente": "Piovan S.p.A.",
+  "unita": "k",
+  "anno": "2024",
+  "voci": {
+   "ricavi": [
+    571765,
+    570521,
+    207,
+    "Totale ricavi e altri proventi"
+   ],
+   "utile": [
+    46334,
+    48910,
+    207,
+    "Utile del periodo"
+   ],
+   "dipendenti": [
+    2086,
+    null,
+    270,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Fine Foods": {
+  "url": "https://www.finefoods.it/wp-content/uploads/2026/03/2.-Fascicolo-completo-31.12.2025-v.-23.03-Finale-con-opinion.pdf",
+  "settore": "Integratori e farmaci per conto terzi",
+  "famiglia": "Industria",
+  "ramo": "farmaceutica",
+  "citta": "Verdellino",
+  "regione": "Lombardia",
+  "ente": "Fine Foods & Pharmaceuticals N.T.M. S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    253462904,
+    245070270,
+    144,
+    "Totale ricavi"
+   ],
+   "personale": [
+    52468547,
+    47623798,
+    144,
+    "Costi del personale"
+   ],
+   "utile": [
+    10097286,
+    8155879,
+    144,
+    "Utile d’esercizio"
+   ],
+   "dipendenti": [
+    839,
+    779,
+    177,
+    "Totale dipendenti al 31 dicembre"
+   ]
+  }
+ }
+}
