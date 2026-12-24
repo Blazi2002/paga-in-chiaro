@@ -91,12 +91,12 @@ async function leggiFonte(nome, ats, fn, minuti = Number(process.env.MINUTI_PER_
       return;
     }
     grezzi.push(...lista.map((g) => ({ ...g, _az: nome })));
-    perFonte.push({ nome, ats, letti: lista.length, ...(TAGLI.has(nome) ? { tagliato: TAGLI.get(nome) } : {}), ...(AVVISI_LETTURA.has(nome) ? { errore: senzaSegreti(AVVISI_LETTURA.get(nome)) } : {}), ...(store.robots ? { robots: store.robots } : {}), ...(amm.nuova ? { nonRegistrata: true } : {}) });
+    perFonte.push({ nome, ats, letti: lista.length, ...(TAGLI.has(nome) ? { tagliato: TAGLI.get(nome) } : {}), ...(AVVISI_LETTURA.has(nome) ? { errore: senzaSegreti(AVVISI_LETTURA.get(nome)) } : {}), ...(store.robots ? { robots: store.robots } : {}), ...(store.ferma ? { ferma: store.ferma } : {}), ...(amm.nuova ? { nonRegistrata: true } : {}) });
     console.log(`✓ ${nome} (${ats}): ${lista.length} annunci${store.robots ? ' (alcuni percorsi vietati da robots.txt saltati)' : ''}`);
   } catch (e) {
     const blocco = store.bloccata || (e.bloccata ? e.message : null);
     const lenta = !blocco && (store.rallentata || (e.rallentata ? e.message : null));
-    perFonte.push({ nome, ats, letti: 0, errore: senzaSegreti(dettaglioErrore(e)), ...(blocco ? { bloccata: blocco } : {}), ...(lenta ? { rallentata: lenta } : {}), ...(store.robots ? { robots: store.robots } : {}) });
+    perFonte.push({ nome, ats, letti: 0, errore: senzaSegreti(dettaglioErrore(e)), ...(blocco ? { bloccata: blocco } : {}), ...(lenta ? { rallentata: lenta } : {}), ...(store.robots ? { robots: store.robots } : {}), ...(store.ferma ? { ferma: store.ferma } : {}) });
     console.warn(`${blocco ? '⛔' : '✗'} ${nome} (${ats}): ${dettaglioErrore(e)}`);
   }
 }

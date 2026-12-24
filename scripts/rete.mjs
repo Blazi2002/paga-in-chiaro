@@ -14,6 +14,7 @@ import { AsyncLocalStorage } from 'node:async_hooks';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { dominioBase, ereditaFila, filaDi, piattaformaDi } from './piattaforme.mjs';
+import { DI_FILA, giudica, statoNuovo } from './attese.mjs';
 export { dominioBase };
 
 // Quale fonte sta leggendo: serve a sapere chi è stato bloccato o fermato da robots.txt
@@ -73,6 +74,18 @@ export function blocca(host, motivo, dettaglio = '') {
   if (!BLOCCHI.has(host)) { ricordaFermo(host, motivo); conta(filaDi(host)).blocchi.push(`${host}: ${motivo}${dettaglio ? ` ${dettaglio}` : ''}`); }
   BLOCCHI.set(host, motivo); segna('bloccata', `${host}: ${motivo}${dettaglio ? ` ${dettaglio}` : ''}`); fermaFila(host, motivo);
   return new Bloccata(host, motivo);
+}
+// 3 pagine di fila senza titolo e testo dell'annuncio (scripts/attese.mjs): la piattaforma si ferma per tutto il giro, anche se la pagina di blocco
+// non l'abbiamo mai vista. Il registro non cambia: può essere un sito rifatto, si guarda la mattina. Il conto è della singola fonte su quell'indirizzo.
+const senzaFonte = new Map(); export const INATTESE = new Map(); // fila -> motivo
+export function pagina(p) {
+  const host = new URL(p.url).host; const c = contesto.getStore(); const per = c ? (c.attese ||= new Map()) : senzaFonte;
+  if (!per.has(host)) per.set(host, statoNuovo()); const stato = per.get(host); const esito = giudica(stato, p);
+  if (esito === 'inattesa' && stato.n >= DI_FILA) {
+    const motivo = `${DI_FILA} pagine di fila senza titolo e testo dell'annuncio`; ricordaFermo(host, motivo); conta(filaDi(host)).blocchi.push(`${host}: ${motivo}`);
+    INATTESE.set(filaDi(host), motivo); segna('ferma', `${host}: ${motivo}`); fermaFila(host, motivo);
+  }
+  return { esito, ferma: PIATTAFORME_FERME.has(filaDi(host)), dubbi: [...stato.dubbi] };
 }
 // Cinque risposte negative di fila (sito muto, 401, 5xx, pagine vuote): ci si ferma per 20 minuti, così la riprova di fine letture resta possibile
 const NEGATIVE_MAX = 5; const FERMO_MS = 20 * 60 * 1000;

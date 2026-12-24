@@ -9,8 +9,6 @@ Lo legge il report della sera. Solo cose aperte oggi, al massimo cinque righe pe
 
 ## Aspetta te
 
-- **Sezione Aziende**: guarda le immagini e di' sì o no alla pubblicazione.
-- **Pagine per Google**: sì o no alla pubblicazione, senza i dati strutturati degli annunci (Google li vieta sugli elenchi).
 - **GitHub, entro il 28/12**: carta e tetto di 30 $ al mese con il blocco, prima di rendere privato il repo.
 - **Cloudflare, entro il 28/12 sera**: i primi quattro passaggi (docs/passaggio-29-12.md).
 - **Domanda legale**: nome e titolare del sito, prima del lancio.
