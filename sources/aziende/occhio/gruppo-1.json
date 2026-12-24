@@ -268,7 +268,11 @@
     366,
     "Persone al 31 dicembre, collaboratori compresi"
    ]
-  }
+  },
+  "marchi": [
+   "Riva",
+   "Pershing"
+  ]
  },
  "Italmobiliare": {
   "url": "https://www.italmobiliare.it/sites/default/files/documenti/2026-03/Relazione%20Finanziaria%20Annuale%20al%2031.12.2025.pdf",
@@ -311,7 +315,11 @@
     407,
     "Numero medio dei dipendenti"
    ]
-  }
+  },
+  "marchi": [
+   "Caffè Borbone",
+   "Officina Profumo Santa Maria Novella"
+  ]
  },
  "FinecoBank": {
   "url": "https://images.finecobank.com/docs/pdf/pub/corporate/investors/bilanci-e-relazioni/bilanci-e-relazioni-2025.pdf",
@@ -582,7 +590,10 @@
     306,
     "Dipendenti"
    ]
-  }
+  },
+  "marchi": [
+   "Intermarine"
+  ]
  },
  "Itinera": {
   "url": "https://www.itinera-spa.it/wp-content/uploads/2026/06/Itinera_Bilancio_finanziario-ITA-2025_WEB.pdf",
@@ -651,7 +662,10 @@
     "Totale dipendenti al 31 dicembre"
    ]
   },
-  "perimetro": "societa"
+  "perimetro": "societa",
+  "marchi": [
+   "Mukki"
+  ]
  },
  "Prada": {
   "url": "https://www.pradagroup.com/content/dam/pradagroup/documents/Shareholderinformation/2026/inglese/e_Annual_Report_2025.pdf",
@@ -688,7 +702,21 @@
     169,
     "Dipendenti al 31 dicembre"
    ]
-  }
+  },
+  "cambi": [
+   {
+    "anno": "2025",
+    "testo": "Dal 2 dicembre 2025 c’è anche Versace.",
+    "doc": "2025",
+    "p": 10,
+    "acquisizione": true
+   }
+  ],
+  "marchi": [
+   "Miu Miu",
+   "Church’s",
+   "Versace"
+  ]
  },
  "EI Towers": {
   "url": "https://www.eitowers.it/wp-content/uploads/2026/05/Bilancio-di-esercizio-2025-web-singole.pdf",
@@ -960,7 +988,16 @@
     65,
     "Dipendenti al 31 dicembre"
    ]
-  }
+  },
+  "cambi": [
+   {
+    "anno": "2025",
+    "testo": "Nel 2025 sono entrate altre aziende comprate, tra cui Kluo e Xtream.",
+    "doc": "2025",
+    "p": 12,
+    "acquisizione": true
+   }
+  ]
  },
  "Aeroporto di Bologna": {
   "url": "https://media.bologna-airport.it/System/3312949/Gruppo-AdB-Bilancio2025versione-cortesia.pdf",
@@ -1040,7 +1077,11 @@
     64,
     "Dipendenti al 31 dicembre"
    ]
-  }
+  },
+  "marchi": [
+   "La7",
+   "RCS"
+  ]
  },
  "Mundys": {
   "url": "https://www.mundys.com/sites/default/files/documents/2025%20RAI%20MUNDYS_ITA_20260330.pdf",
@@ -1071,6 +1112,11 @@
     230,
     "Organico medio"
    ]
-  }
+  },
+  "marchi": [
+   "Atlantia",
+   "Aeroporti di Roma",
+   "Telepass"
+  ]
  }
 }

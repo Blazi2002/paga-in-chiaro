@@ -2,11 +2,11 @@
  "giorni": [
   {
    "data": "2026-12-24",
-   "minuti": 120,
-   "fatte": 107,
-   "rilette": 44,
-   "errori": 1,
-   "quali": "Irisacqua, 72 uomini presi per 102 dipendenti; causa corretta, gruppo riletto",
+   "minuti": 165,
+   "fatte": 135,
+   "rilette": 72,
+   "errori": 2,
+   "quali": "Irisacqua, 72 uomini presi per 102 dipendenti; Ferretti, colonne 2024 e 2025 invertite sui dipendenti: corrette prima di andare online",
    "rallenta": "325 bilanci pubblicati come scansione, senza testo; 270 siti pubblici senza bilanci o che non rispondono; per i gruppi quotati la lettura automatica non basta e si legge a occhio."
   }
  ]
