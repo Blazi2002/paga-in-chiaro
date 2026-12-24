@@ -17,5 +17,37 @@
   "colpevoli": {
    "contratto": []
   }
+ },
+ {
+  "data": "2026-12-24",
+  "indicatori": [
+   "settori"
+  ],
+  "risultato": {
+   "settori": {
+    "annunci": 230,
+    "misuratiStanotte": 151,
+    "ereditati": 79,
+    "errori": 11,
+    "tasso": 0.0478,
+    "soglia": 0.0314
+   }
+  },
+  "colpevoli": {
+   "settori": [
+    {
+     "id": "188ls74",
+     "titolo": "IT Supply Chain and Logistics Associate Manager",
+     "azienda": "Barilla",
+     "tipo": "Logistica e magazzino invece di Tech e IT"
+    },
+    {
+     "id": "1t51dwk",
+     "titolo": "Data Governance Project Management Specialist",
+     "azienda": "Intesa Sanpaolo",
+     "tipo": "Legale e compliance invece di Consulenza e progetti"
+    }
+   ]
+  }
  }
 ]
