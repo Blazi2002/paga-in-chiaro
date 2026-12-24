@@ -44229,8 +44229,8 @@
   tos_url: "https://allibo.com/condizioni-utilizo/"
   tos_esito: "silente"
   tos_estratto: "l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link"
-  stato: "collegata"
-  decisione_manuale: "2026-12-23 | accesa | regola sulle fonti di Christian (22/12, 01:03 e 19:33): l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link; solo fatti e link"
+  stato: "bloccata"
+  decisione_manuale: "2026-12-24 | spenta | Allibo mostra un CAPTCHA al posto degli annunci (notte del 24/12): bloccata per regola, nessuna riprova e nessun aggiramento"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 16
@@ -44343,8 +44343,8 @@
   tos_url: "https://allibo.com/condizioni-utilizo/"
   tos_esito: "silente"
   tos_estratto: "l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link"
-  stato: "collegata"
-  decisione_manuale: "2026-12-23 | accesa | Christian, 23/12, 14:38: controllo su tutti gli annunci sulla pagina originale, zero errori sulle cifre, si accende; i primi 10 annunci nuovi a mano fino al 6/1/2027; l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link; solo fatti e link"
+  stato: "bloccata"
+  decisione_manuale: "2026-12-24 | spenta | Allibo mostra un CAPTCHA al posto degli annunci (notte del 24/12): bloccata per regola, nessuna riprova e nessun aggiramento"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 36
@@ -44363,8 +44363,8 @@
   tos_url: "https://allibo.com/condizioni-utilizo/"
   tos_esito: "silente"
   tos_estratto: "l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link"
-  stato: "collegata"
-  decisione_manuale: "2026-12-23 | accesa | Christian, 23/12, 14:38: controllo su tutti gli annunci sulla pagina originale, zero errori sulle cifre, si accende; i primi 10 annunci nuovi a mano fino al 6/1/2027; l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link; solo fatti e link"
+  stato: "bloccata"
+  decisione_manuale: "2026-12-24 | spenta | Allibo mostra un CAPTCHA al posto degli annunci (notte del 24/12): bloccata per regola, nessuna riprova e nessun aggiramento"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 31
@@ -44383,8 +44383,8 @@
   tos_url: "https://allibo.com/condizioni-utilizo/"
   tos_esito: "silente"
   tos_estratto: "l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link"
-  stato: "collegata"
-  decisione_manuale: "2026-12-23 | accesa | Christian, 23/12, 14:38: controllo su tutti gli annunci sulla pagina originale, zero errori sulle cifre, si accende; i primi 10 annunci nuovi a mano fino al 6/1/2027; l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link; solo fatti e link"
+  stato: "bloccata"
+  decisione_manuale: "2026-12-24 | spenta | Allibo mostra un CAPTCHA al posto degli annunci (notte del 24/12): bloccata per regola, nessuna riprova e nessun aggiramento"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 15
@@ -44421,8 +44421,8 @@
   tos_url: "https://allibo.com/condizioni-utilizo/"
   tos_esito: "silente"
   tos_estratto: "l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link"
-  stato: "collegata"
-  decisione_manuale: "2026-12-23 | accesa | regola sulle fonti di Christian (22/12, 08:00): solo fatti e link: l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link"
+  stato: "bloccata"
+  decisione_manuale: "2026-12-24 | spenta | Allibo mostra un CAPTCHA al posto degli annunci (notte del 24/12): bloccata per regola, nessuna riprova e nessun aggiramento"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 5
@@ -44559,8 +44559,8 @@
   tos_url: "https://allibo.com/condizioni-utilizo/"
   tos_esito: "silente"
   tos_estratto: "l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link"
-  stato: "collegata"
-  decisione_manuale: "2026-12-23 | accesa | regola sulle fonti di Christian (22/12, 08:00): solo fatti e link: l'elenco è il riquadro pubblico di Allibo sul sito dell'azienda (robots.txt: tutto permesso); allibo.com vieta di riprodurre i contenuti del proprio sito, nessun divieto di bot, estrazione, banche dati o link"
+  stato: "bloccata"
+  decisione_manuale: "2026-12-24 | spenta | Allibo mostra un CAPTCHA al posto degli annunci (notte del 24/12): bloccata per regola, nessuna riprova e nessun aggiramento"
   solo_fatti: true
   condizioni: "limiti"
   annunci_italia: 16

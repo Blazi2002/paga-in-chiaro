@@ -81,3 +81,10 @@ test('"Agile or hybrid delivery models" parla del metodo, non di dove si lavora 
   assert.equal(m('We offer agile or hybrid working.'), 'Ibrido');
   assert.equal(m('Agile team, hybrid work model, two days in the office.'), 'Ibrido');
 });
+test('giro del 24/12: "Hinterland Milano Ovest" è la provincia; IT che serve la logistica; project management', () => {
+  const l = (testo, luogo = 'PROVINCIA DI MILANO | Via Vivaio 1, Milano | MILANO') => { const a = normalizza({ fonte: 'diretto', idEsterno: '1', titolo: 'Operations manager', azienda: 'X', luogo, url: 'https://x.it/a', testo: `${testo} RAL 60.000 euro lordi` }).annuncio; return [a.citta || null, a.provincia]; };
+  assert.deepEqual(l("azienda cliente con sede nell'hinterland di Milano Ovest.\n Sede di lavoro: Hinterland Milano Ovest. \n"), [null, 'MI']); assert.deepEqual(l('Sede di lavoro: Hinterland Milano Ovest.', 'Milano'), [null, 'MI']);
+  assert.deepEqual(l('Sede di lavoro: Milano.'), ['Milano', 'MI']); assert.deepEqual(l('Sede di lavoro: Corsico, hinterland di Milano.'), ['Corsico', 'MI']);
+  for (const [t, x] of [['IT Supply Chain and Logistics Associate Manager', 'Tech e IT'], ['Data Governance Project Management Specialist', 'Consulenza e progetti'], ['Data Governance Project Management - Junior', 'Consulenza e progetti']]) assert.equal(settoreForzato(t), x, t);
+  for (const t of ['Supply Chain and Logistics Manager', 'IT Sales Manager', 'Construction Project Management Specialist', 'IT Program & Project Management - Core Lending']) assert.ok(!['Tech e IT', 'Consulenza e progetti'].includes(settoreForzato(t)), t);
+});

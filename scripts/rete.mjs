@@ -110,7 +110,16 @@ export function attesaRetryAfter(valore, adesso = Date.now()) {
 const ATTESA_MAX = 15 * 60 * 1000;
 
 const PROTEZIONE = /_Incapsula_Resource|cf-chl|challenge-platform|cf_chl_opt|Just a moment\.\.\.|Attention Required! \| Cloudflare|captcha-delivery|datadome|px-captcha|perimeterx|_pxhd|akamai.{0,40}(?:bot|challenge)|<title>Access Denied<\/title>/i;
-export const sembraProtezione = (testo) => PROTEZIONE.test(String(testo).slice(0, 8000));
+// CAPTCHA scritto nella pagina con codice 200, al posto dell'annuncio (Allibo, notte del 24/12: 300 pagine lette così senza accorgersene).
+// La frase italiana basta da sola; quelle generiche in inglese solo se la pagina è quasi vuota (un modulo di candidatura può averle in fondo).
+const CAPTCHA = /verificare che (?:tu |lei )?non sia(?:te)? un robot/i;
+const CAPTCHA_EN = /verify (?:that )?you(?:['’]re| are) (?:not a robot|(?:a )?human)|are you a robot\?|checking if the site connection is secure/i;
+const visibile = (h) => h.replace(/<(script|style|noscript)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]*>/g, ' ').replace(/&nbsp;|\s+/g, ' ').trim();
+export function sembraProtezione(testo) {
+  const h = String(testo); if (PROTEZIONE.test(h.slice(0, 8000))) return true;
+  if (!CAPTCHA.test(h) && !CAPTCHA_EN.test(h)) return false;
+  const v = visibile(h); return CAPTCHA.test(v) || (v.length < 2500 && CAPTCHA_EN.test(v));
+}
 
 // --- robots.txt
 export function regoleRobots(testo) {

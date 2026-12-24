@@ -63,8 +63,13 @@ jobs:
           if [ "${{ github.event_name }}" != "push" ] && [ "${{ inputs.forza }}" != "true" ] && [ "$AGG" = "$(date -u +%F)" ]; then
             echo "salta=si" >> "$GITHUB_OUTPUT"; echo "Dati già aggiornati oggi: niente da fare."
           fi
+          # se il cancello di qualità ha già bloccato il giro di oggi, gli orari di riserva non lo rifanno: prima si corregge la regola,
+          # poi un solo rilancio a mano sui dati già letti (Christian, 24/12, 01:47)
+          if [ "${{ github.event_name }}" = "schedule" ] && git show origin/main:data/qualita/blocchi.json | grep -q "\"$(date -u +%F)\""; then
+            echo "salta=si" >> "$GITHUB_OUTPUT"; echo "Giro di oggi già bloccato dal cancello: aspetta la correzione."
+          fi
           # un solo giro completo al giorno (Christian, 23/12): forzare un secondo giro rifà i conti sui dati già letti e apre solo le fonti nuove
-          if [ "${{ github.event_name }}" != "push" ] && [ "${{ inputs.forza }}" = "true" ] && [ "$AGG" = "$(date -u +%F)" ]; then
+          if [ "${{ github.event_name }}" != "push" ] && [ "${{ inputs.forza }}" = "true" ] && { [ "$AGG" = "$(date -u +%F)" ] || git show origin/main:data/qualita/blocchi.json | grep -q "\"$(date -u +%F)\""; }; then
             echo "rilancio=true" >> "$GITHUB_OUTPUT"; echo "RILANCIO=true" >> "$GITHUB_ENV"; echo "Rilancio sui dati di oggi."
           fi
       - name: Cache degli annunci delle agenzie
@@ -106,7 +111,7 @@ jobs:
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: node scripts/settori-ai.mjs --max 4000 --spesa 1
+        run: node scripts/settori-ai.mjs --max 4000 --spesa 0.5 --solo-nuovi
       - name: Avviso credito AI (spesa oltre la soglia o credito finito)
         if: steps.ai.outputs.avviso == 'si'
         continue-on-error: true
@@ -135,12 +140,15 @@ jobs:
         run: |
           # salva solo il registro dei blocchi (data/qualita/blocchi.json): i dati di stanotte non si salvano
           cp data/qualita/blocchi.json /tmp/blocchi.json
+          # le risposte dell'AI sono già pagate: restano nella cache privata per il rilancio, e la spesa si registra lo stesso (24/12: persi 1,01 $)
+          cp data/settori-ai.json data-cache/settori-ai-pagate.json || true; cp data/settori-ai-uso.json /tmp/uso.json || true
           git config user.name "paga-in-chiaro-bot"
           git config user.email "actions@users.noreply.github.com"
           git stash push --include-untracked -- data/ || true
           git pull --rebase origin main
           cp /tmp/blocchi.json data/qualita/blocchi.json
-          git add data/qualita/blocchi.json
+          cp /tmp/uso.json data/settori-ai-uso.json || true
+          git add data/qualita/blocchi.json data/settori-ai-uso.json
           git diff --cached --quiet || git commit -m "Pubblicazione bloccata dal cancello di qualità $(date -u +%F)"
           git push || true
           gh issue create --title "Pubblicazione bloccata: un indicatore di qualità è peggiorato ($(date -u +%F))" \

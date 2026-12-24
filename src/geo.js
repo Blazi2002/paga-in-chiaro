@@ -230,6 +230,7 @@ const PROVINCE_COMPOSTE = [[/monza e (?:della )?brianza/, 'MB'], [/forli cesena/
 export const senzaNomiComposti = (n) => String(n).replace(NOMI_COMPOSTI, ' ');
 
 // Sede indicata nel testo dell'annuncio: "Sede di lavoro: Schio"
+const soloLaProvincia = (l) => ({ comune: null, sigla: l.sigla, provincia: l.provincia, regione: l.regione });
 export function luogoDalTesto(testo) {
   // tutte le occorrenze, nell'ordine: "Sede Treviso", "sulla sede di Roma", "Luogo di lavoro: Italia, Trentino-Alto Adige, Bolzano"
   // (verifica del 20/12); la sede legale o amministrativa non è il posto di lavoro
@@ -248,10 +249,14 @@ export function luogoDalTesto(testo) {
       for (let n = Math.min(5, parole.length); n >= 1; n--) {
         const k = norm(parole.slice(0, n).join(' ').replace(/[,()]+$/, ''));
         const c = PER_NOME.get(ALIAS[k] || k);
-        if (c && !AMBIGUI.has(k)) return luogo(...(c.find((x) => CAPOLUOGHI.includes(x)) || c[0]));
+        if (c && !AMBIGUI.has(k)) {
+          const l = luogo(...(c.find((x) => CAPOLUOGHI.includes(x)) || c[0]));
+          if (/^\s*hinterland/i.test(pezzoGrezzo) && capoluogo(l)) { regione ||= soloLaProvincia(l); break; } // "Hinterland Milano Ovest": non è Milano (24/12)
+          return l;
+        }
       }
     }
-    regione ||= trovaLuogo(m[1]);
+    const altro = regione ? null : trovaLuogo(m[1]); regione ||= altro?.comune && /\bhinterland\b/i.test(m[1]) && capoluogo(altro) ? soloLaProvincia(altro) : altro;
   }
   // nessuna etichetta, ma "in provincia di Belluno (BL)" nel testo: la provincia (Umana, luoghi del 21/12)
   if (!regione?.sigla) {

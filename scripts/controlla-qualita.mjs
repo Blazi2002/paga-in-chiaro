@@ -97,6 +97,8 @@ export function setDiRiferimento() {
 }
 
 // impronta del contenuto alla fonte (non dei campi che calcoliamo noi): titolo, luogo come scritto, descrizione
+// l'inizio della pagina com'era scritto (p), non il pezzo scelto per il modello (d): il 24/12 cambiare quel pezzo ha fatto sembrare cambiati 600 annunci
+export const inizioPagina = (x) => x?.p ?? x?.d ?? x ?? '';
 export function impronta(a, descrizione = '') {
   const t = [a.titolo, a.luogo, String(descrizione || '').replace(/\s+/g, ' ').trim()].join('\n');
   return createHash('sha1').update(t).digest('hex').slice(0, 16);
@@ -178,7 +180,7 @@ if (process.argv[1]?.endsWith('controlla-qualita.mjs')) {
   const congelati = congela(esclusi);
   const idSet = new Set(Object.values(setDiRiferimento()).flat().map((v) => v.id).filter(Boolean));
   const impronte = {};
-  for (const a of jobs.annunci) if (idSet.has(a.id)) impronte[a.id] = impronta(a, descr[a.id]?.d ?? descr[a.id] ?? '');
+  for (const a of jobs.annunci) if (idSet.has(a.id)) impronte[a.id] = impronta(a, inizioPagina(descr[a.id]));
   const { risultato, stato, peggiorati, primaVolta, cambiati, nuoviCambiati } = misura(jobs.annunci, prima.esiti || {},
     { impronte, improntePrima: prima.impronte || {}, cambiatiPrima: prima.cambiati || {}, oggi: jobs.aggiornato, esclusi });
   const { sopra, attenzione, nuove } = decidi(soglie.soglie, risultato, congelati);
