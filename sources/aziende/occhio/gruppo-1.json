@@ -73,43 +73,6 @@
    ]
   }
  },
- "RCS MediaGroup": {
-  "url": "https://www.rcsmediagroup.it/sites/default/files/relazioni_bilanci/BILANCIO%202025%20RCS%20WEB.pdf",
-  "settore": "Giornali, periodici e libri",
-  "famiglia": "Media",
-  "ramo": "editoria e media",
-  "citta": "Milano",
-  "regione": "Lombardia",
-  "ente": "RCS MediaGroup S.p.A.",
-  "unita": "mln",
-  "anno": "2025",
-  "voci": {
-   "ricavi": [
-    787.7,
-    819.2,
-    285,
-    "Ricavi netti"
-   ],
-   "utile": [
-    55.1,
-    62.1,
-    285,
-    "Risultato, quota di terzi compresa"
-   ],
-   "patrimonio": [
-    462.9,
-    443.8,
-    161,
-    "Totale patrimonio netto"
-   ],
-   "medi": [
-    2920,
-    2908,
-    18,
-    "Dipendenti, numero medio"
-   ]
-  }
- },
  "Landi Renzo": {
   "url": "https://landirenzogroup.com/wp-content/uploads/2026/10/2025_Relazione_Finanziaria_Annuale_v05_def.pdf",
   "settore": "Impianti a gas per auto",
@@ -300,8 +263,8 @@
     "Personnel costs (costo del personale)"
    ],
    "dipendenti": [
-    2176,
     2102,
+    2176,
     366,
     "Persone al 31 dicembre, collaboratori compresi"
    ]
@@ -761,6 +724,352 @@
     501,
     18,
     "Dipendenti"
+   ]
+  }
+ },
+ "Alerion": {
+  "url": "https://www.alerion.it/wp-content/uploads/2026/04/Alerion-Relazione-Finanziaria-Annuale-2025-1.pdf",
+  "settore": "Energia da vento e sole",
+  "famiglia": "Energia",
+  "ramo": "energia",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Alerion Clean Power S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    246924,
+    243638,
+    43,
+    "Totale ricavi"
+   ],
+   "utile": [
+    93958,
+    96296,
+    43,
+    "Risultato netto dell’esercizio"
+   ],
+   "personale": [
+    15820,
+    12954,
+    43,
+    "Costi del personale"
+   ],
+   "dipendenti": [
+    214,
+    204,
+    37,
+    "Totale dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Sabaf": {
+  "url": "https://www.sabafgroup.com/sites/default/files/2026-03/1.%20Relazione%20finanziaria%20annuale%2031.12.2025%20firmata%20-%20Versione%20definitiva.pdf",
+  "settore": "Componenti per cucine a gas",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Ospitaletto",
+  "regione": "Lombardia",
+  "ente": "Sabaf S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    288658,
+    296025,
+    148,
+    "Totale ricavi e proventi operativi"
+   ],
+   "utile": [
+    6839,
+    7893,
+    148,
+    "Utile dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    70518,
+    70402,
+    148,
+    "Costi del personale"
+   ],
+   "patrimonio": [
+    159788,
+    173744,
+    147,
+    "Totale patrimonio netto"
+   ],
+   "dipendenti": [
+    1617,
+    1570,
+    114,
+    "Totale dipendenti a fine periodo"
+   ]
+  }
+ },
+ "Sanlorenzo": {
+  "url": "https://www.sanlorenzoyacht.com/hubfs/Investors/Financial-results-and-financial-documents/EN/2025/5858-Sanlorenzo%20-%20Annual%20financial%20report%20as%20at%2031%20December%202025.pdf",
+  "settore": "Yacht",
+  "famiglia": "Industria",
+  "ramo": "cantieri navali",
+  "citta": "Ameglia",
+  "regione": "Liguria",
+  "ente": "Sanlorenzo S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1027031,
+    982836,
+    268,
+    "Total net revenue and income (totale ricavi netti)"
+   ],
+   "utile": [
+    109147,
+    103122,
+    268,
+    "Profit for the period (utile, terzi compresi)"
+   ],
+   "personale": [
+    111635,
+    94220,
+    268,
+    "Personnel expenses (costo del personale)"
+   ],
+   "dipendenti": [
+    1655,
+    1659,
+    231,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Cementir": {
+  "url": "https://www.cementirholding.com/sites/default/files/documenti/2026-09/Cementir_Annual%20Report%202025_ACC.pdf",
+  "settore": "Cemento bianco e calcestruzzo",
+  "famiglia": "Costruzioni",
+  "ramo": "cemento",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Cementir Holding N.V.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1639640,
+    1686943,
+    277,
+    "Revenue (ricavi)"
+   ],
+   "utile": [
+    208902,
+    214455,
+    277,
+    "Profit (utile, terzi compresi)"
+   ],
+   "personale": [
+    212956,
+    215192,
+    277,
+    "Personnel costs (costo del personale)"
+   ],
+   "patrimonio": [
+    1974982,
+    1856384,
+    276,
+    "Total equity (patrimonio netto)"
+   ],
+   "dipendenti": [
+    2987,
+    3082,
+    320,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Rai Way": {
+  "url": "https://www.raiway.it/it/documents/documenti-investitori/bilanci-e-relazioni/2025/bilancio-e-relazione-sulla-gestione-al-31-dicembre-2025/@@download/file",
+  "settore": "Torri e ripetitori per radio e tv",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "telecomunicazioni",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Rai Way S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    282770694,
+    276089050,
+    186,
+    "Ricavi"
+   ],
+   "utile": [
+    88633170,
+    89914826,
+    186,
+    "Utile del periodo"
+   ],
+   "patrimonio": [
+    192009586,
+    192451767,
+    187,
+    "Totale patrimonio netto"
+   ],
+   "medi": [
+    598,
+    586,
+    215,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "perimetro": "societa"
+ },
+ "TeamSystem": {
+  "url": "https://www.teamsystem.com/media/files/1690_2026%2004%2016%20-%20Documento%20bilancio%20Consolidato%202025_ENG_fascicolo%20completo.pdf",
+  "settore": "Software gestionale per imprese",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Pesaro",
+  "regione": "Marche",
+  "ente": "TeamSystem S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1058415,
+    921793,
+    13,
+    "Total revenue (totale ricavi)"
+   ],
+   "utile": [
+    -37680,
+    -109253,
+    13,
+    "Profit (loss) for the year (risultato, terzi compresi)"
+   ],
+   "personale": [
+    292634,
+    252093,
+    65,
+    "Personnel costs (costo del personale)"
+   ],
+   "dipendenti": [
+    5848,
+    5195,
+    65,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Aeroporto di Bologna": {
+  "url": "https://media.bologna-airport.it/System/3312949/Gruppo-AdB-Bilancio2025versione-cortesia.pdf",
+  "settore": "Aeroporto",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "logistica e scali",
+  "citta": "Bologna",
+  "regione": "Emilia-Romagna",
+  "ente": "Aeroporto Guglielmo Marconi di Bologna S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    181411,
+    166053,
+    197,
+    "Ricavi"
+   ],
+   "utile": [
+    24842,
+    24437,
+    197,
+    "Utile dell’esercizio"
+   ],
+   "personale": [
+    37270,
+    34396,
+    197,
+    "Costo del personale"
+   ],
+   "patrimonio": [
+    228738,
+    220879,
+    196,
+    "Totale patrimonio netto"
+   ],
+   "medi": [
+    640,
+    595,
+    249,
+    "Organico medio"
+   ]
+  }
+ },
+ "Cairo Communication": {
+  "url": "https://www.cairocommunication.it/sites/default/files/relazioni_bilanci/Relazione%20Finanziaria%20Annuale%20al%2031%2012%2025.pdf",
+  "settore": "Tv, giornali e pubblicità: La7, Corriere della Sera",
+  "famiglia": "Media",
+  "ramo": "editoria e media",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Cairo Communication S.p.A.",
+  "unita": "mln",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    999.5,
+    1037.3,
+    167,
+    "Ricavi netti"
+   ],
+   "utile": [
+    61.4,
+    69.6,
+    167,
+    "Risultato netto dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    321.6,
+    323.9,
+    167,
+    "Costi del personale"
+   ],
+   "dipendenti": [
+    3819,
+    3810,
+    64,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Mundys": {
+  "url": "https://www.mundys.com/sites/default/files/documents/2025%20RAI%20MUNDYS_ITA_20260330.pdf",
+  "settore": "Autostrade e aeroporti",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "logistica e scali",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Mundys S.p.A.",
+  "unita": "mln",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    10733,
+    10227,
+    212,
+    "Totale ricavi"
+   ],
+   "utile": [
+    674,
+    -315,
+    212,
+    "Risultato dell’esercizio, quota di terzi compresa"
+   ],
+   "medi": [
+    23185,
+    22470,
+    230,
+    "Organico medio"
    ]
   }
  }
