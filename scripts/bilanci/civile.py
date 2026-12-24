@@ -214,10 +214,16 @@ def testata(t):
 def bilancio(f):
     A, t = righe_a(f); 
     if len(t.strip()) < 1500: return {'no': 'senza testo (scansione)'}
-    o = testata(t); a = leggi(A, 14); o['pagine'] = t.count('\f')
-    if 'produzione' not in a and 'personale' not in a: return {**o, 'no': 'non è lo schema del codice civile'}
+    o = testata(t); o['pagine'] = t.count('\f')
     try: B = righe_b(f)
     except Exception as e: return {**o, 'no': f'seconda lettura non riuscita: {e}'}
+    return confronta(o, A, B)
+
+
+def confronta(o, A, B, passo_a=14):
+    """le due letture una contro l'altra, poi i conti che devono tornare"""
+    a = leggi(A, passo_a)
+    if 'produzione' not in a and 'personale' not in a: return {**o, 'no': 'non è lo schema del codice civile'}
     b = leggi(B, 30); o['multipli'] = 'multipli' in a or 'multipli' in b; o['cifre'] = {}; o['scarti'] = []; anni_ = sorted({y for v in ('ricavi', 'produzione', 'utile_ce') for y in a.get(v, {})}, reverse=True)[:2]
     for y in anni_:
         x = lambda q, v: q.get(v, {}).get(y, (None, None))[0]; r = {}
