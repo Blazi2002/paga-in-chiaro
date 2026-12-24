@@ -1,0 +1,107 @@
+{
+ "BdM Banca": {
+  "ente": "BdM Banca S.p.A.",
+  "citta": "Bari",
+  "regione": "Puglia"
+ },
+ "Banca Profilo": {
+  "ente": "Banca Profilo S.p.A.",
+  "citta": "Milano",
+  "regione": "Lombardia"
+ },
+ "Sparkasse Bolzano": {
+  "ente": "Cassa di Risparmio di Bolzano S.p.A.",
+  "citta": "Bolzano",
+  "regione": "Trentino-Alto Adige"
+ },
+ "Banca Popolare di Puglia e Basilicata": {
+  "ente": "Banca Popolare di Puglia e Basilicata S.p.A.",
+  "citta": "Altamura",
+  "regione": "Puglia"
+ },
+ "Banca Popolare Pugliese": {
+  "ente": "Banca Popolare Pugliese S.C.p.A.",
+  "citta": "Matino",
+  "regione": "Puglia"
+ },
+ "Banca di Bologna": {
+  "ente": "Banca di Bologna Credito Cooperativo",
+  "citta": "Bologna",
+  "regione": "Emilia-Romagna"
+ },
+ "Banca Cambiano": {
+  "ente": "Banca Cambiano 1884 S.p.A.",
+  "citta": "Firenze",
+  "regione": "Toscana"
+ },
+ "Banca Finint": {
+  "ente": "Banca Finanziaria Internazionale S.p.A.",
+  "citta": "Conegliano",
+  "regione": "Veneto"
+ },
+ "Sanfelice 1893": {
+  "ente": "Sanfelice 1893 Banca Popolare",
+  "citta": "San Felice sul Panaro",
+  "regione": "Emilia-Romagna"
+ },
+ "Cassa Centrale Banca": {
+  "ente": "Cassa Centrale Banca - Credito Cooperativo Italiano S.p.A.",
+  "citta": "Trento",
+  "regione": "Trentino-Alto Adige"
+ },
+ "Volksbank": {
+  "ente": "Banca Popolare dell’Alto Adige S.p.A.",
+  "citta": "Bolzano",
+  "regione": "Trentino-Alto Adige"
+ },
+ "Banca del Fucino": {
+  "ente": "Banca del Fucino S.p.A.",
+  "citta": "Roma",
+  "regione": "Lazio"
+ },
+ "Banca Popolare del Cassinate": {
+  "ente": "Banca Popolare del Cassinate S.C.p.A.",
+  "citta": "Cassino",
+  "regione": "Lazio"
+ },
+ "Banco Desio": {
+  "ente": "Banco di Desio e della Brianza S.p.A.",
+  "citta": "Desio",
+  "regione": "Lombardia"
+ },
+ "Banca Valsabbina": {
+  "ente": "Banca Valsabbina S.C.p.A.",
+  "citta": "Vestone",
+  "regione": "Lombardia"
+ },
+ "Blu Banca": {
+  "ente": "Blu Banca S.p.A.",
+  "citta": "Viterbo",
+  "regione": "Lazio"
+ },
+ "Banca Popolare del Lazio": {
+  "ente": "Banca Popolare del Lazio S.C.p.A.",
+  "citta": "Velletri",
+  "regione": "Lazio"
+ },
+ "CiviBank": {
+  "ente": "Banca di Cividale S.p.A.",
+  "citta": "Cividale del Friuli",
+  "regione": "Friuli-Venezia Giulia"
+ },
+ "Mediocredito Centrale": {
+  "ente": "Mediocredito Centrale - Banca del Mezzogiorno S.p.A.",
+  "citta": "Roma",
+  "regione": "Lazio"
+ },
+ "BPER Banca": {
+  "ente": "BPER Banca S.p.A.",
+  "citta": "Modena",
+  "regione": "Emilia-Romagna"
+ },
+ "BCC Milano": {
+  "ente": "BCC Milano",
+  "citta": "Carugate",
+  "regione": "Lombardia"
+ }
+}

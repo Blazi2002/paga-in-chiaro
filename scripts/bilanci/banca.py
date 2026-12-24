@@ -21,11 +21,17 @@ def conti(R):
     out = []
     for p, l in per.items():
         q = {}; col = None; testo = [re.sub(r'\s+', ' ', ' '.join(w for w, _, _ in r)) for _, r in l]
+        aperta = None
         for (i, r), t in zip(l, testo):
             y = [int(m.group(1) or m.group(2)) for m in (DATA.search(w) for w, _, _ in r) if m]
             if not col and len(y) == 2 and abs(y[0] - y[1]) == 1 and not re.search(r'\d\.\d{3}', t): col = y
             et, num = dividi(r)
+            if not num: aperta = next((k for k, rx in V.items() if k not in q and k in ('fv', 'ces', 'neg', 'cop') and rx.search(et)), aperta if aperta and not re.match(r'\d{2,3}\.', et) else None); continue
             if len(num) not in (2, 3): continue
+            if aperta and aperta not in q and not re.match(r'(?:\d{2,3}\.|[abc]\))', et) and len(num) >= 2:
+                try: q[aperta] = [cifra(num[-2][0]), cifra(num[-1][0])]
+                except ValueError: pass
+                aperta = None; continue
             if len(num) == 3: num = num[1:] if re.fullmatch(r'\d{1,2}', num[0][0]) else num[:2]
             for k, rx in V.items():
                 if k not in q and rx.search(et) and not (k == 'utile' and NO.search(et)):
@@ -71,11 +77,12 @@ def medi(R):
 
 
 def altrove(R, v, p, rx):
-    f = f'{abs(v):,.0f}'.replace(',', '.')
-    if len(f) < 5: return None
+    F = [f'{abs(v):,.0f}'.replace(',', '.')] + ([f'{abs(v) / 1000:,.0f}'.replace(',', '.')] if abs(v) >= 1e7 else [])
+    f = '|'.join(re.escape(x) for x in F if len(x) >= 5)
+    if not f: return None
     for q, r in R:
         t = ' '.join(w for w, _, _ in r)
-        if q != p and rx.search(t) and re.search(r'(?<![\d.,])' + re.escape(f) + r'(?![\d]|[.,]\d{3})', t): return q
+        if q != p and rx.search(t) and re.search(r'(?<![\d.,])(?:' + f + r')(?![\d]|[.,]\d{3})', t): return q
     return None
 
 
@@ -102,8 +109,8 @@ def banca(f):
                 if not pr[j]:
                     q = altrove(B, x, pag, rx); pr[j] = q and f'stessa cifra a pagina {q}'
             z['cifre'][v] = [abs(n) if v == 'personale' else n for n in c['v'][v]] + [pag]; z['prove'][v] = pr
-        # la tabella dei dipendenti del conto: una sola per tutti, oppure una per conto nello stesso ordine
-        m = mm[0] if len(a) == 1 and len(mm) == 1 else mm[k] if len(mm) == len(a) else None
+        # la tabella dei dipendenti del conto è quella che sta tra questo conto e il successivo: prima il gruppo con le sue note, poi la banca
+        dopo = min([e['p'] for e in a if e['p'] > c['p']], default=1e9); m = [x for x in mm if c['p'] < x['p'] < dopo]; m = m[0] if len(m) == 1 else None
         if m: z['medi'] = [m['numeri'], m['p'], m['torna'], m['anni']]
         o['conti'].append(z)
     return o
