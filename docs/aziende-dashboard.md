@@ -42,6 +42,15 @@ Richiesta di Christian del 24/12/2026, 14:56, e istruzioni complete delle 16:12.
 4. `python3 scripts/bilanci/verifica.py letture.json`: scrive data/bilanci.json e dice che cosa resta fuori.
 5. `npm test`, poi pubblicare.
 
+Con i comandi, in ordine (su un ramo, sul runner; `raccogli` salva i documenti nella cache):
+
+1. `node scripts/bilanci/trova-documenti.mjs nome=https://sito-ufficiale/investitori ...` trova i bilanci (al massimo 16 pagine per sito).
+2. Gli indirizzi scelti vanno in `sources/aziende/documenti.json`; `sh scripts/bilanci/leggi.sh nome,nome` li legge.
+3. `python3 scripts/bilanci/proposta.py letture.json nome` stampa le righe da guardare; la lettura a occhio va in `sources/aziende/bilanci/<nome>.json` con la pagina.
+4. `python3 scripts/bilanci/verifica.py letture.json` rilegge tutto da zero e scrive `data/bilanci.json`: resta fuori quello che non torna.
+
+Il nome della cartella è quello già usato dagli annunci (`banco-bpm`, non `bancobpm`). Campi in più: `senzaEsef` (il file marcato è sbagliato, con il motivo), `cambi` (società entrate o uscite, con documento e pagina; `stacco` se gli anni prima non si confrontano), `capitalizzato` (costo del lavoro lordo: niente striscia dei 100 euro).
+
 ## Aggiornamento
 
 - **Annunci e stipendi**: ogni notte, con il giro.

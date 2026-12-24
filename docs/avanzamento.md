@@ -85,6 +85,6 @@ Aggiornato a mano da Claude il 23/12/2026, 15:20. Solo voci ancora valide: quell
 - **Credito AI**: tetto di 0,30 $ a notte; una notte normale costa circa 0,20 $. Senza credito decidono le regole e i titoli dubbi aspettano fuori dal sito.
 - **Cancello, stesso annuncio sotto due aziende**: attivo dal giro del 25/12. Prova generale del 24/12 sulle letture di oggi: 8.089 annunci guardati, nessun caso.
 - **Ricerca del lunedì corretta**: il 21/12 aveva dato gli annunci di Amazon a 202 altre aziende; niente è andato online perché il salvataggio era fallito. Ora scrive solo un elenco da guardare. Ultima volta il 28/12.
-- **Sezione Aziende, seconda versione**: dal 27/12, bozza di 5 aziende entro il 30/12, tutte entro il 10/1 (docs/aziende-dashboard.md).
+- **Sezione Aziende, seconda versione**: online dal 24/12. 30 aziende con il bilancio verificato (654 cifre), 153 senza. Le altre quotate dal 25/12, a gruppi. Si torna alla versione di prima con `npm run sezione -- aziende-nuove spegni`.
 - **Sezione Aziende**: online dal 24/12, 164 pagine (129 per Google). Si toglie con `npm run sezione -- aziende spegni`.
 - **Pagine per Google**: online dal 24/12, 125 per posto e settore e 44 di stipendi. Si tolgono con `npm run sezione -- pagine-google spegni`.
