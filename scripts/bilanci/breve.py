@@ -79,6 +79,7 @@ def prova(r, atteso):
     if j >= len(o['torna']) or not o['torna'][j]: return None, 'la somma delle categorie di dipendenti non torna'
     d = o['numeri'][j]
     if d < 50: return None, 'meno di 50 dipendenti'
+    if any(v > 1.2 * d or 0.1 * d < v < 0.8 * d for v in o.get('altri', []) if v >= 30): return None, 'dipendenti: cifre diverse in punti diversi del documento'
     prod = 'produzione' in c and c['produzione'][0] > 1.15 * c['ricavi'][0]  # trasporti, ricerca, cultura: gran parte delle entrate sono contributi
     out = {'_prod': prod}
     for a in y[:2]:

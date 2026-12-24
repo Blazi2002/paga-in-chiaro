@@ -155,6 +155,10 @@ def quanti(t):
     return o
 
 
+# tabelle che contano solo una parte delle persone o i movimenti dell'anno (24/12: Irisacqua, 72 uomini presi per 102 dipendenti)
+PARTE = re.compile(r'uomini|donne|maschi|femmin|sesso|genere|\bet[àa]\b|turn ?over|entrat[ei]|uscit[ei]|cessa|assunt|assunzion|part.?time|full.?time|infortun|formazion|laurea|diplom|titolo di studio|malatti|ore lavorate|interinal|somministra', re.I)
+
+
 def occupati(righe):
     """dipendenti: la tabella con le categorie e il totale, in verticale (una categoria per riga) o in orizzontale. Vale solo se la somma torna"""
     R = [(p, re.sub(r'\s+', ' ', ' '.join(w for w, _, _ in r)).strip()) for p, r in righe]; trovate = []
@@ -169,14 +173,14 @@ def occupati(righe):
                 elif len(R[k][1]) < 4 or re.search('di cui', R[k][1], re.I): pass
                 else: salti += 1
                 k -= 1
-            t = contesto(i)
-            if c and re.search(r'numero medio|occupazion|organico|dipendenti|forza lavoro|personale in', t) and not re.search(r'salari|oneri sociali|compenso', ' '.join(y for _, y in R[max(0, i - 8):i]).lower()):
+            t = contesto(i); vicino = ' '.join(y for _, y in R[max(0, k - 1):i + 1])
+            if c and not PARTE.search(vicino) and re.search(r'numero medio|occupazion|organico|dipendenti|forza lavoro|personale in', t) and not re.search(r'salari|oneri sociali|compenso', ' '.join(y for _, y in R[max(0, i - 8):i]).lower()):
                 z = min(len(n), min(len(v) for v in c)); s = [sum(v[j] for v in c) for j in range(z)]; torna = [abs(s[j] - n[j]) <= 1.01 for j in range(z)]
                 an = re.findall(r'\b(20[12]\d)\b', ' '.join(y for _, y in R[max(0, k):i + 1])); trovate.append({'numeri': n, 'torna': torna, 'anni': an[:4], 'medio': bool(re.search(r'medi[oa]', t + x.lower())), 'p': p, 'v': (torna[0], bool(re.search('numero medio|organico medio|occupazion', t)), len(c))})
         m = re.match(r'^(?:numero medio|n\.? medio|dipendenti|media|organico medio|totale)[^\d]{0,25}((?:\d[\d.,]*|-)(?:\s+(?:\d[\d.,]*|-))+)$', x, re.I); n = quanti(m.group(1)) if m else []
         if len(n) >= 2 and 0 < n[-1] < 200000 and abs(sum(n[:-1]) - n[-1]) <= 1.01:
             t = ' '.join(y for _, y in R[max(0, i - 6):i]).lower()
-            if len(re.findall(r'dirigenti|quadri|impiegati|operai', t)) >= 1 and 'totale' in t: trovate.append({'numeri': [n[-1]], 'torna': [True], 'anni': [], 'medio': 'medio' in t + x.lower(), 'p': p, 'v': (True, True, len(n) - 1)})
+            if len(re.findall(r'dirigenti|quadri|impiegati|operai', t)) >= 1 and 'totale' in t and not PARTE.search(t[-260:]): trovate.append({'numeri': [n[-1]], 'torna': [True], 'anni': [], 'medio': 'medio' in t + x.lower(), 'p': p, 'v': (True, True, len(n) - 1)})
         # livelli del contratto al posto delle categorie: una riga di soli numeri che chiude la tabella
         if re.fullmatch(r'(?:totale? ?)?\d[\d.,]*(?: [-–+]?\d[\d.,]*){1,3}', x, re.I) and re.search(r'organico|occupazion|numero medio|dipendenti', contesto(i)):
             n = quanti(x); c = []; k = i - 1
@@ -184,18 +188,18 @@ def occupati(righe):
                 q = re.match(r'^(.*?[^\d\s.,/-].*?)\s((?:\d[\d.,]*|-)(?: [-–+]?\d[\d.,]*| -){1,3})$', R[k][1]); v = quanti(q.group(2)) if q else []
                 if len(v) != len(n): break
                 c.append(v); k -= 1
-            if len(c) >= 3 and 0 < n[0] < 200000 and abs(sum(v[0] for v in c) - n[0]) <= 1.01: trovate.append({'numeri': n, 'torna': [abs(sum(v[j] for v in c) - n[j]) <= 1.01 for j in range(len(n))], 'anni': re.findall(r'\b(20[12]\d)\b', R[k][1])[:4] if k >= 0 else [], 'medio': 'medi' in contesto(i), 'p': p, 'v': (True, False, len(c))})
-    if not any(z['v'][0] for z in trovate):  # scritto in una frase: vale solo se la stessa cifra è in almeno due pagine
-        f = {}
+            if len(c) >= 3 and not PARTE.search(' '.join(y for _, y in R[max(0, k - 2):i + 1])) and 0 < n[0] < 200000 and abs(sum(v[0] for v in c) - n[0]) <= 1.01: trovate.append({'numeri': n, 'torna': [abs(sum(v[j] for v in c) - n[j]) <= 1.01 for j in range(len(n))], 'anni': re.findall(r'\b(20[12]\d)\b', R[k][1])[:4] if k >= 0 else [], 'medio': 'medi' in contesto(i), 'p': p, 'v': (True, False, len(c))})
+    f = {}
+    if True:  # scritto in una frase: vale solo se la stessa cifra è in almeno due pagine
         for i, (p, x) in enumerate(R):
             y = x + ' ' + (R[i + 1][1] if i + 1 < len(R) else '')
             for m in re.finditer(r'(?:numero medio|organico medio|forza media|numero|organico|personale|dipendenti)[^.;\d]{0,90}?(?:pari a|di|risulta|stat[oi]|composto da|conta|è|erano|sono)\s+(?:n\.? ?)?(\d{1,3}(?:\.\d{3})+|\d{2,4})(,\d+)?\s*(?:unit|dipendenti|risorse|addetti|persone|lavoratori)', y, re.I):
                 v = quanti(m.group(1) + (m.group(2) or ''))
                 if v and 10 <= v[0] < 200000: f.setdefault(v[0], {'p': set(), 'm': False}); f[v[0]]['p'].add(p); f[v[0]]['m'] |= bool(re.search('medi[oa]', m.group(0), re.I))
-        due = [(len(z['p']), v, z) for v, z in f.items() if len(z['p']) >= 2]
+        due = [] if any(z['v'][0] for z in trovate) else [(len(z['p']), v, z) for v, z in f.items() if len(z['p']) >= 2]
         if due: n, v, z = max(due, key=lambda q: q[:2]); return {'numeri': [v], 'torna': [True], 'anni': [], 'medio': z['m'], 'p': min(z['p']), 'frase': n}
     if not trovate: return None
-    b = max(trovate, key=lambda z: z['v']); b.pop('v'); return b
+    b = max(trovate, key=lambda z: z['v']); buone = [z['numeri'][0] for z in trovate if z['v'][0] and z is not b] + [v for v, z in f.items() if z['m']]; b['altri'] = sorted(set(buone))[:12]; b.pop('v'); return b
 
 
 def testata(t):
