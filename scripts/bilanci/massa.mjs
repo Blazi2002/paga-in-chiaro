@@ -15,7 +15,7 @@ async function sito(urls) {
     if (Date.now() > FINE) { segna(conta.errori, 'tempo'); continue; }
     try {
       const x = await scarica(u, { ms: 90000, prove: 0 }); if (x.subarray(0, 5).toString() !== '%PDF-') { segna(conta.no, 'non è un pdf'); continue; } if (x.length > 60e6) { segna(conta.no, 'troppo grande'); continue; }
-      await posto(); let r; try { const { stdout } = await corri('python3', ['-W', 'ignore', `scripts/bilanci/${process.env.LETTORE || 'civile'}.py`, fileDi(u)], { maxBuffer: 1e8, timeout: Number(process.env.AZ_LENTO || 90) * 1000 }); r = JSON.parse(stdout.trim().split('\n').at(-1)); } finally { libera(); }
+      await posto(); let r; try { const { stdout } = await corri('python3', ['-W', 'ignore', `scripts/bilanci/${process.env.LETTORE || 'civile'}.py`, fileDi(u)], { maxBuffer: 1e8, timeout: Number(process.env.AZ_LENTO || 90) * 1000 }); r = JSON.parse(stdout.trim().split('\n').at(-1)); if (process.env.LETTORE === undefined && process.env.ANCHE && r.no?.startsWith('non è lo schema')) { const q = await corri('python3', ['-W', 'ignore', 'scripts/bilanci/ifrs.py', fileDi(u)], { maxBuffer: 1e8, timeout: 240000 }); r = { ...JSON.parse(q.stdout.trim().split('\n').at(-1)), ifrs: true }; } } finally { libera(); }
       conta.letti++; if (delGruppoEscluso(r.nome || '', r.capogruppo || '')) continue; if (r.no) { segna(conta.no, r.no.slice(0, 40)); if (!process.env.TUTTI) continue; } else conta.buoni++; out[u] = { ...r, byte: x.length };
     } catch (e) { segna(conta.errori, String(e.killed ? 'lettore lento' : e.message).replace(/https?:\S+|[\w.-]+\.\w{2,}/g, '').slice(0, 40)); if (e.bloccata || e.rallentata || e.ferma || e.esclusa) break; } finally { try { rmSync(fileDi(u), { force: true }); } catch { /* già via */ } }
   }
