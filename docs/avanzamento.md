@@ -76,3 +76,8 @@ Aggiornato a mano da Claude il 23/12/2026, 15:20. Solo voci ancora valide: quell
 - **TheirStack**: niente comprato, niente pubblicato.
 - **Email di permesso**: bozze in docs/email-da-mandare.md.
 - **BDO Italia, CRIF, Telepass**: accese il 23/12 sera, 57 annunci riletti; online dal giro del 24/12. Primi 10 nuovi di ciascuna a mano.
+- **Notte del 24/12**: giro delle 03:07 durato 67 minuti e bloccato dal cancello (settori 11 errori sulla metà del set rimasta: l'impronta degli annunci cambiava per una mia modifica); corrette le cause, un solo rilancio sui dati già letti, 05:09 online. Settori 9 errori su 470, luoghi 3 su 236. Un solo rallentamento: Workable, 429 dopo 194 richieste.
+- **Allibo**: mostra un CAPTCHA al posto degli annunci. Bloccate per regola Human Company, GPI, Kineton, Gruppo Barchetti, Gifrab Italia e Sirti (99 annunci in meno). Il CAPTCHA con codice 200 ora si riconosce alla prima pagina.
+- **Settori letti male**: 1.716 titoli, 860 rifatti (0,71 $), 145 cambi guardati a mano, 62 applicati. Restano 856 titoli, quasi tutti con risposta già sicura dal titolo.
+- **AI dei settori**: di notte si chiedono solo i titoli mai classificati (tetto 0,5 $); una modifica alle definizioni non rifà più gli altri.
+- **Sezione Aziende**: pronta sul ramo `aziende`, 164 pagine, non pubblicata: aspetta il sì di Christian sulle immagini.
