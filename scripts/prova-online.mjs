@@ -63,8 +63,8 @@ for (const tel of [true, false]) {
     dico('Controlla un annuncio', (await t('#esito')).length > 40 && /28\.000/.test(await t('#esito')), (await t('#esito h2')).replace(/\s+/g, ' ')); await pg.click('.brand'); await pg.waitForTimeout(200); dico('ritorno a Cerca lavoro', await pg.isVisible('#q'));
   });
   await prova('Quanto paga', async () => {
-    await apri('/'); if (!(await pg.$('nav a[href="#quanto-paga"]'))) return; // sezione spenta (npm run sezione)
-    await pg.click('nav a[href="#quanto-paga"]'); await pg.waitForSelector('#qp-esito .frase'); dico('Quanto paga: si apre dal menu', await pg.isVisible('#qp-lavoro') && !(await pg.isVisible('#q')));
+    await apri('/'); if (!(await pg.$('nav a[href="/quanto-paga/"]'))) return; // sezione spenta (npm run sezione)
+    await pg.click('nav a[href="/quanto-paga/"]'); await pg.waitForSelector('#qp-esito .frase'); dico('Quanto paga: si apre dal menu', await pg.isVisible('#qp-lavoro') && !(await pg.isVisible('#q')));
     const num = (x) => Number(x.replace(/[^\d]/g, '')); const mostrati = await pg.$$eval('#qp-mestieri option', (l) => l.map((x) => x.value)); let bene = 0; const sbagliati = [];
     for (const m of mostrati) { // rifà i conti da capo con gli annunci elencati nella pagina e li confronta con le cifre scritte
       await pg.fill('#qp-lavoro', m); await pg.fill('#qp-dove', ''); await pg.click('#form-paga button'); await pg.waitForTimeout(40);
@@ -79,8 +79,8 @@ for (const tel of [true, false]) {
     await pg.goto(`${BASE}/?mestiere=contabile&luogo=Milano#quanto-paga`); await pg.waitForSelector('#qp-esito .frase'); dico('Quanto paga: link diretto', /Contabile/.test(await t('.frase')), (await t('.frase')).trim()); await pg.goto('about:blank');
   });
   await prova('Stipendio netto', async () => {
-    await apri('/'); if (!(await pg.$('nav a[href="#stipendio-netto"]'))) return; const chieste = []; const spia = (r) => chieste.push(`${r.method()} ${new URL(r.url()).pathname}${new URL(r.url()).search}`); pg.on('request', spia);
-    await pg.click('nav a[href="#stipendio-netto"]'); await pg.waitForSelector('#sn-esito .frase'); const frase = async () => (await t('#sn-esito .frase')).replace(/\s+/g, ' ').trim();
+    await apri('/'); if (!(await pg.$('nav a[href="/stipendio-netto/"]'))) return; const chieste = []; const spia = (r) => chieste.push(`${r.method()} ${new URL(r.url()).pathname}${new URL(r.url()).search}`); pg.on('request', spia);
+    await pg.goto(`${BASE}/?ral=30000#stipendio-netto`); await pg.waitForURL(/\/stipendio-netto\/\?ral=30000$/); await pg.waitForSelector('#sn-esito .frase'); dico('Stipendio netto: il vecchio link porta alla pagina nuova con la cifra', /30\.000 €/.test(await t('#sn-esito .frase'))); await pg.goto(BASE + '/'); chieste.length = 0; await pg.click('nav a[href="/stipendio-netto/"]'); await pg.waitForSelector('#sn-esito .frase'); const frase = async () => (await t('#sn-esito .frase')).replace(/\s+/g, ' ').trim();
     dico('Stipendio netto: 45.000 € a Milano = 2.305 €', /2\.305 €/.test(await frase()), await frase()); dico('Stipendio netto: anno e ipotesi accanto al risultato', /Regole 2026/.test(await t('.spiega')) && /13 mensilità.*Milano.*più di 15 dipendenti.*nessun familiare a carico/s.test(await t('.ipotesi')));
     dico('Stipendio netto: si calcola subito, niente scorrimento di lato', await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     const num = (x) => Number(x.replace(/[^\d,−-]/g, '').replace('−', '-').replace(',', '.')); const righe = await pg.$$eval('.busta tbody tr:not(.nota) td:nth-child(2)', (l) => l.map((x) => x.textContent)); const somma = righe.reduce((a, x) => a + num(x), 0); const tot = num(await t('.busta tfoot td')); dico('Stipendio netto: le voci sommate fanno il netto', Math.abs(somma - tot) < 0.02, `${somma.toFixed(2)} e ${tot}`);
@@ -90,7 +90,7 @@ for (const tel of [true, false]) {
     await pg.fill('#sn-aliquota', ''); await pg.fill('#sn-cifra', '45000'); await pg.selectOption('#sn-mensilita', '13'); await pg.fill('#sn-comune', 'Milano'); await pg.press('#sn-comune', 'Enter'); await pg.click('[data-verso=lordo]'); await pg.fill('#sn-cifra', '2.300'); await pg.press('#sn-cifra', 'Enter'); await pg.waitForTimeout(80); dico('Stipendio netto: da netto a RAL', /servono 44\.8\d\d €|servono 44\.9\d\d €/.test(await frase()), await frase()); await pg.click('[data-verso=netto]');
     await pg.fill('#sn-cifra', '45.000'); await pg.press('#sn-cifra', 'Enter'); await pg.waitForTimeout(80); dico('Stipendio netto: confronto tra due offerte', /Milano[\s\S]*Bari/.test(await t('#sn-due')) && /netti in più/.test(await t('#sn-due')), (await t('#sn-due .frase')).trim());
     await pg.fill('#sn-cifra', 'tanti'); await pg.press('#sn-cifra', 'Enter'); await pg.waitForTimeout(80); dico('Stipendio netto: cifra non valida', /Scrivi la RAL/.test(await t('#sn-esito')));
-    pg.off('request', spia); dico('Stipendio netto: niente inviato né salvato', chieste.every((x) => /^GET \/(data\/netto\/comuni\.json|assets\/[\w./-]+)$/.test(x)) && !(await pg.evaluate(() => location.search + JSON.stringify(localStorage))).match(/45|Milano/), chieste.join(', ')); await pg.goto('about:blank');
+    pg.off('request', spia); dico('Stipendio netto: niente inviato né salvato', chieste.every((x) => /^GET \/(|stipendio-netto\/|data\/netto\/comuni\.json|src\/[\w-]+\.js|assets\/[\w./-]+)$/.test(x)) && !(await pg.evaluate(() => location.search + JSON.stringify(localStorage))).match(/45|Milano/), chieste.join(', ')); await pg.goto('about:blank');
   });
   await prova('pagine', async () => { for (const p of ['/privacy.html', '/note-legali.html']) { const r = await pg.goto(BASE + p); dico(`pagina ${p}`, r.status() === 200 && (await t('body')).length > 800 && await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth), await pg.title()); } });
   for (const x of ['reddit', 'linkedin', 'whatsapp']) await prova(`/da/${x}`, async () => { const r = await pg.goto(`${BASE}/da/${x}`); await pg.waitForSelector('.job', { timeout: 20000 }); dico(`/da/${x}`, r.status() === 200 && new URL(pg.url()).pathname === '/', `porta a ${pg.url()}`); });

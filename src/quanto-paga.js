@@ -54,7 +54,7 @@ export function disegnaRisultato(annunci, x, luogo, { larga = true, fonte = '' }
       <details class="qp-ann"><summary>Vedi ${p.n === 1 ? 'l’annuncio' : `i ${numero(p.n)} annunci`}</summary><ul>${ordinati.map((a) => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.g != null ? a.gt : a.titolo)}</a><span>${esc([a.cliente || a.azienda, a.g != null ? `${numero(annunci.filter((y) => y.g === a.g).length)} posti uguali, contati una volta` : a.citta || a.regione, senzaLordo(a) ? 'lordo o netto non indicato' : ''].filter(Boolean).join(', '))}</span><b>${a.ral.da === a.ral.a ? cifra(a.ral.da) : `${numero(a.ral.da)}–${cifra(a.ral.a)}`}</b></li>`).join('')}</ul></details>
     </div>`;
 }
-const pagati = () => `<div class="pagati"><h2>Stipendi pagati</h2><p>Statistiche ufficiali su chi lavora già. Misurano un’altra cosa: non vanno sommate né confrontate riga per riga con gli annunci. Per il singolo mestiere non abbiamo trovato un dato ufficiale.</p><ul>${PAGATI.map((x) => `<li><span>${esc(x.cosa)}</span><b>${x.cifra ? esc(x.cifra) : 'dato non disponibile'}</b>${x.nota ? `<small>${esc(x.nota)}</small>` : ''}<small><a href="${esc(x.fonte.link)}" target="_blank" rel="noopener">${esc(x.fonte.nome)}</a>, ${esc(x.fonte.anno)}</small></li>`).join('')}</ul></div>`;
+export const pagati = () => `<div class="pagati"><h2>Stipendi pagati</h2><p>Statistiche ufficiali su chi lavora già. Misurano un’altra cosa: non vanno sommate né confrontate riga per riga con gli annunci. Per il singolo mestiere non abbiamo trovato un dato ufficiale.</p><ul>${PAGATI.map((x) => `<li><span>${esc(x.cosa)}</span><b>${x.cifra ? esc(x.cifra) : 'dato non disponibile'}</b>${x.nota ? `<small>${esc(x.nota)}</small>` : ''}<small><a href="${esc(x.fonte.link)}" target="_blank" rel="noopener">${esc(x.fonte.nome)}</a>, ${esc(x.fonte.anno)}</small></li>`).join('')}</ul></div>`;
 
 function mostra(porta = false) {
   const testo = $('qp-lavoro').value; const x = trovaMestiere(testo); const dove = $('qp-dove').value.trim(); const l = dove ? leggiLuogo(dove, indice()) : {};
@@ -82,5 +82,5 @@ export function initQuantoPaga(dati) {
   for (const id of ['qp-lavoro', 'qp-dove']) $(id).addEventListener('change', () => mostra());
   $('qp-esito').addEventListener('click', (e) => { const b = e.target.closest('button[data-m]'); if (b) { $('qp-lavoro').value = MESTIERI.find((y) => y.id === b.dataset.m).nome; mostra(true); } });
   document.addEventListener('vista', (e) => { if (e.detail === 'quanto-paga') apri(); });
-  if (location.hash === '#quanto-paga') apri();
+  if (location.hash === '#quanto-paga' || $('vista-quanto-paga').dataset.pagina) apri();
 }

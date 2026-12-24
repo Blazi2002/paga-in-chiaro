@@ -50,6 +50,20 @@ export function busta(r, o, c) {
 }
 function errore(m) { $('sn-esito').innerHTML = `<div class="qp-no"><h2>${m[0]}</h2><p>${m[1]}</p></div>`; }
 
+// il risultato intero, uguale nel browser e nella pagina già scritta (scripts/pagine-proprie.mjs)
+export function esito(ral, cifra, verso, o, r, c, luogo) {
+  const mensilita = o.mensilita; const ip = ipotesi(o, `residenza a ${c[0]}`);
+  return `${verso === 'netto' ? `<p class="frase">${euro(ral)} lordi a ${esc(c[0])}: <mark class="ev">${euro(Math.round(r.mese))}</mark> <span>netti al mese.</span></p>` : `<p class="frase">Per ${euro(cifra)} netti al mese a ${esc(c[0])} servono <mark class="ev">${euro(ral)}</mark> <span>lordi l’anno.</span></p>`}
+    <p class="spiega"><b>Regole ${ANNO}.</b> ${verso === 'netto' ? '' : `Con questa RAL il netto è ${cent(r.mese)} al mese. `}In un anno sono ${euro(Math.round(r.annuo))}, divisi in ${mensilita} mensilità uguali. ${mensilita > 12 ? `In busta, di solito, la ${mensilita === 13 ? 'tredicesima è' : 'tredicesima e la quattordicesima sono'} un po’ più ${mensilita === 13 ? 'bassa' : 'basse'} dei mesi normali: l’anno non cambia.` : ''}</p>
+    <p class="ipotesi"><b>Ipotesi:</b> ${esc(ip.join('; '))}. Cambia qualcosa? Correggilo in “Più precisione”.</p>
+    <div class="due sn"><div>${busta(r, o, luogo)}</div><div>${striscia(r)}<p class="small">Addizionali: contiamo quelle dell’anno intero, anche se in busta arrivano a rate e in parte l’anno dopo.</p><p class="small">Non contiamo: detrazioni per disabilità, per il genitore solo, per spese e mutui, bonus delle lavoratrici madri, agevolazioni per chi rientra dall’estero, trattenute sindacali o del contratto. È un conto indicativo, non sostituisce la busta paga.</p></div></div>`;
+}
+// il netto già calcolato, una riga per RAL: stesso conto della pagina
+export function tabellaRal(o, dove, da = 20000, a = 100000, passo = 5000) {
+  const righe = []; for (let ral = da; ral <= a; ral += passo) { const r = netto(ral, o); righe.push(`<tr><td><a href="/stipendio-netto/?ral=${ral}">${euro(ral)}</a></td><td class="n"><mark class="ev">${euro(Math.round(r.mese))}</mark></td><td class="n">${euro(Math.round(netto(ral, { ...o, mensilita: 14 }).mese))}</td><td class="n">${euro(Math.round(r.annuo))}</td><td class="n">${Math.round((100 * r.annuo) / ral)}%</td></tr>`); }
+  return `<div class="scorre"><table class="ral-netto"><caption>Netto per RAL, da ${da / 1000}K a ${a / 1000}K, ${dove}</caption><thead><tr><th>RAL</th><th class="n">Al mese, 13 mensilità</th><th class="n">Al mese, 14 mensilità</th><th class="n">All’anno</th><th class="n">Quanto resta</th></tr></thead><tbody>${righe.join('')}</tbody></table></div>`;
+}
+
 function calcola(porta = false) {
   if (!COMUNI) return; const cifra = leggiCifra($('sn-cifra').value); const mensilita = Number($('sn-mensilita').value); const c = trova('sn-comune');
   if (!c) return errore(['Quale comune?', 'Scrivi il comune dove abiti: serve per le addizionali. Se ti trasferisci, conta quello dove risiedi il 1° gennaio.']);
@@ -58,11 +72,7 @@ function calcola(porta = false) {
   $('sn-comune').value = nomePr(c); const o = { ...opzioni(), mensilita, regione, comunale: com }; const luogo = { nome: c[0], scritta: com.scritta };
   const max = verso === 'netto' ? 1000000 : 40000; const min = verso === 'netto' ? 1000 : 100; if (cifra === null || cifra < min || cifra > max) return errore(verso === 'netto' ? ['Scrivi la RAL', 'La cifra lorda di un anno, per esempio 32.000.'] : ['Scrivi il netto al mese', 'Quanto vuoi ricevere ogni mese, per esempio 1.800.']);
   const ral = verso === 'netto' ? cifra : lordoDaNetto(cifra, o); if (!ral) return errore(['Con questi dati il conto non torna', 'Controlla la cifra: è fuori da quello che possiamo calcolare.']);
-  const r = netto(ral, o); const ip = ipotesi(o, `residenza a ${c[0]}`);
-  $('sn-esito').innerHTML = `${verso === 'netto' ? `<p class="frase">${euro(ral)} lordi a ${esc(c[0])}: <mark class="ev">${euro(Math.round(r.mese))}</mark> <span>netti al mese.</span></p>` : `<p class="frase">Per ${euro(cifra)} netti al mese a ${esc(c[0])} servono <mark class="ev">${euro(ral)}</mark> <span>lordi l’anno.</span></p>`}
-    <p class="spiega"><b>Regole ${ANNO}.</b> ${verso === 'netto' ? '' : `Con questa RAL il netto è ${cent(r.mese)} al mese. `}In un anno sono ${euro(Math.round(r.annuo))}, divisi in ${mensilita} mensilità uguali. ${mensilita > 12 ? `In busta, di solito, la ${mensilita === 13 ? 'tredicesima è' : 'tredicesima e la quattordicesima sono'} un po’ più ${mensilita === 13 ? 'bassa' : 'basse'} dei mesi normali: l’anno non cambia.` : ''}</p>
-    <p class="ipotesi"><b>Ipotesi:</b> ${esc(ip.join('; '))}. Cambia qualcosa? Correggilo in “Più precisione”.</p>
-    <div class="due sn"><div>${busta(r, o, luogo)}</div><div>${striscia(r)}<p class="small">Addizionali: contiamo quelle dell’anno intero, anche se in busta arrivano a rate e in parte l’anno dopo.</p><p class="small">Non contiamo: detrazioni per disabilità, per il genitore solo, per spese e mutui, bonus delle lavoratrici madri, agevolazioni per chi rientra dall’estero, trattenute sindacali o del contratto. È un conto indicativo, non sostituisce la busta paga.</p></div></div>`;
+  const r = netto(ral, o); $('sn-esito').innerHTML = esito(ral, cifra, verso, o, r, c, luogo);
   confronta(o, r, ral, c); $('sn-confronto').hidden = false; if (porta && window.matchMedia('(max-width: 820px)').matches) $('sn-esito').scrollIntoView({ block: 'start' });
 }
 function confronta(o = null, r = null, ral = null, c = null) {
@@ -87,5 +97,5 @@ export function initStipendioNetto() {
   for (const b of document.querySelectorAll('[data-verso]')) b.addEventListener('click', () => { if (verso === b.dataset.verso) return; const prima = leggiCifra($('sn-cifra').value); const o = confronta.o; const fatto = o && prima ? (verso === 'netto' ? netto(prima, o).mese : lordoDaNetto(prima, o)) : null; verso = b.dataset.verso; for (const x of document.querySelectorAll('[data-verso]')) x.setAttribute('aria-pressed', String(x === b)); $('sn-cifra-et').textContent = verso === 'netto' ? 'RAL, lordo dell’anno' : 'Netto al mese'; if (fatto) $('sn-cifra').value = numero(Math.round(fatto)); calcola(); });
   $('form-netto2').addEventListener('submit', (e) => { e.preventDefault(); document.activeElement?.blur?.(); confronta(); }); $('form-netto2').addEventListener('change', () => confronta());
   if (Number.isInteger(DA_LINK) && DA_LINK >= 5000 && DA_LINK <= 500000) $('sn-cifra').value = numero(DA_LINK);
-  document.addEventListener('vista', (e) => { if (e.detail === 'stipendio-netto') apri(); }); if (location.hash === '#stipendio-netto') apri();
+  document.addEventListener('vista', (e) => { if (e.detail === 'stipendio-netto') apri(); }); if (location.hash === '#stipendio-netto' || $('vista-stipendio-netto').dataset.pagina) apri();
 }
