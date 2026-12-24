@@ -21,6 +21,8 @@ export function giudica(stato, p) {
   // un titolo che conosciamo già (dall'elenco, o dalle parole dell'indirizzo) e che la pagina riporta: è l'annuncio giusto
   const riconosciuta = p.atteso ? piano(riga(p.pagina ?? testo)).includes(piano(riga(p.atteso)).slice(0, 40)) : paroleComuni(titolo, decodeURI(String(p.url || '')).replace(/^https?:\/\/[^/]+/, ''));
   if (pieno && riconosciuta) return nuova();
+  // la pagina parla di questo annuncio ma il testo non c'è (Baker Hughes: 147 pagine di annunci tolti): non è un blocco, e non è nemmeno una prova che va bene
+  if (titolo.length >= 3 && riconosciuta) return 'neutra';
   if (pieno && !p.atteso) {
     // titolo e testo ci sono, ma non sappiamo se sono quelli giusti: una pagina di blocco si ripete uguale per annunci diversi
     const k = impronta(titolo, testo);
