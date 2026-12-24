@@ -10,7 +10,7 @@ from itertools import combinations
 from civile import cifra, dividi, righe_b
 from conferma import file_di, forme, ha
 
-VOCE = {'ricavi': re.compile(r'ricav|vendit|prestazion|fatturat', re.I), 'patrimonio': re.compile(r'patrimonio|mezzi propri|valore di fine|saldo|totale', re.I)}
+VOCE = {'ricavi': re.compile(r'ricav|vendit|prestazion|fatturat|valore della produzione|^totale \(?a\)?', re.I), 'patrimonio': re.compile(r'patrimonio|mezzi propri|valore di fine|saldo|totale', re.I)}
 NO = {'ricavi': re.compile(r'altri ricavi|costi|contribut|%', re.I), 'patrimonio': re.compile(r'fondo|debiti|attivo|passivo e', re.I)}
 FA = re.compile(r'(?:la|vostra|nostra) (?:societ|azienda|cooperativa|fondazione)[^.]{0,60}(?:svolge|opera|gestisce|si occupa|ha per oggetto|eroga|esercita)|oggetto sociale|attività svolt|attività prevalente|settore di attivit|ateco', re.I)
 
@@ -54,7 +54,13 @@ def prova(R, voce, v, p):
     for i in qui:
         b = colonna(R, i, v)
         if b is None: continue
-        if voce == 'ricavi':
+        if voce == 'ricavi' and re.search(r'totale (?:del )?valore della produzione|^totale \(?a\)?', righe[i][1], re.I):
+            # ricavi e contributi insieme: la cifra è già il totale. Meno i costi deve dare la differenza scritta sotto, oppure le voci sopra devono sommare
+            vic = range(i + 1, min(i + 75, len(R))); c = [in_colonna(R[j][1], b) for j in vic if re.search(r'totale (?:dei )?costi della produzione|^totale \(?b\)?', righe[j][1], re.I)]; dif = [in_colonna(R[j][1], b) for j in vic if re.search(r'differenza', righe[j][1], re.I)]
+            if any(x is not None and y is not None and tonda(v - abs(x), y) for x in c for y in dif): return 'meno i costi della produzione dà la differenza scritta nel bilancio'
+            j0 = next((j for j in range(i - 1, max(-1, i - 25), -1) if re.search(r'ricavi delle vendite', righe[j][1], re.I)), None)
+            if j0 is not None and somma([in_colonna(R[j][1], b) for j in range(j0, i)], v, 0): return 'le voci del valore della produzione, sommate, danno il totale'
+        elif voce == 'ricavi':
             fine = next((j for j in range(i + 1, min(i + 45, len(R))) if re.search(r'totale (?:del )?valore della produzione|^totale \(?a\)?$', righe[j][1], re.I) and in_colonna(R[j][1], b) is not None), None)
             if fine and somma([in_colonna(R[j][1], b) for j in range(i + 1, fine)], in_colonna(R[fine][1], b), v): return 'le voci del valore della produzione, sommate, danno il totale'
         else:
