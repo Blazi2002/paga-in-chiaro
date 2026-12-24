@@ -1,0 +1,28 @@
+// Trova i bilanci nella sezione "Amministrazione trasparente" (d.lgs. 33/2013, articolo 29) o nel sito di un elenco di enti. Al massimo 9 pagine per ente,
+// una richiesta al secondo per sito, robots.txt sempre. Uso: node scripts/bilanci/trova-trasparenza.mjs /tmp/ipa.json|elenco.json [da] [a]   (scrive /tmp/elenco.json)
+import { readFileSync, writeFileSync } from 'node:fs';
+import { gzipSync } from 'node:zlib';
+import { delGruppoEscluso } from '../../src/gruppo-escluso.js';
+import { scarica, stampa } from './rete.mjs';
+import { dominioBase } from '../rete.mjs';
+const [f, da, a] = process.argv.slice(2); const j = JSON.parse(readFileSync(f, 'utf8')); const sito = (s) => { const x = String(s || '').trim(); if (!x) return null; try { return new URL(/^https?:/i.test(x) ? x : `https://${x}`).href; } catch { return null; } };
+const enti = (Array.isArray(j) ? j : j.l.map((r) => ({ n: r[j.testa.indexOf('Denominazione_ente')], cf: r[j.testa.indexOf('Codice_fiscale_ente')], u: r[j.testa.indexOf('Sito_istituzionale')] }))).map((x) => ({ ...x, u: sito(x.u) })).filter((x) => x.u && !delGruppoEscluso(x.n, x.u)).slice(Number(da || 0), Number(a || 1e9));
+const FINE = Date.now() + Number(process.env.AZ_FINE || 12) * 60000; const MAX = Number(process.env.AZ_PAGINE || 9); const out = {}; const conta = {}; const segna = (k) => { conta[k] = (conta[k] || 0) + 1; };
+const SI = /bilanci|nota[-_ %20]*integrativa|fascicolo|relazione[-_ %20]*finanziaria/i; const NO = /preventiv|prevision|budget|variazion|assestament|infrannual|semestr|trimestr|piano|tempi|indicator|patrimonio immob|canoni|sostenibilit|sociale|delibera|verbale|convocaz|attestazion|griglia|oiv|competenz|parere|relazione[-_ ]*(?:del|dei)[-_ ]*(?:sindac|collegio|revisor)/i;
+const voto = (s) => (/trasparen/i.test(s) ? 5 : 0) + (/bilanc/i.test(s) ? 9 : 0) + (/consuntiv|esercizio|d.esercizio/i.test(s) ? 3 : 0) + (/investor|societ|chi[- ]siamo|azienda|corporate|documenti|dati[- ]economic/i.test(s) ? 1 : 0) - (/preventiv|previs|partecip|sostenib|sociale|news|notizi|comunicat|gare|bandi|concors|carriere|privacy|cookie/i.test(s) ? 4 : 0);
+const collega = (h, u) => { const l = []; for (const z of h.slice(0, 3e6).split(/<a\s/i).slice(1)) { const g = z.indexOf('>'); if (g < 0 || g > 5000) continue; const r = /href=(?:"([^"]+)"|'([^']+)'|([^\s>]+))/i.exec(z.slice(0, g)); if (!r) continue; const c = z.indexOf('</a', g); const t = `${(/(?:aria-label|title)="([^"]*)"/i.exec(z.slice(0, g)) || [])[1] || ''} ${z.slice(g + 1, c < 0 || c - g > 2500 ? g + 250 : c).replace(/<[^>]*>/g, ' ')}`.replace(/&#?\w+;/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 160); let v; try { v = new URL((r[1] || r[2] || r[3]).replace(/&amp;/g, '&'), u); } catch { continue; } if (/^https?:$/.test(v.protocol)) { v.hash = ''; l.push([v, t]); } } return l; };
+async function ente(e) {
+  const casa = dominioBase(new URL(e.u).host); const viste = new Set(); const coda = [[1, e.u, 0]]; const docs = new Map(); let ospite = null; let n = 0; let errore = null;
+  while (coda.length && n < MAX && Date.now() < FINE) {
+    coda.sort((x, y) => y[0] - x[0]); const [, u, liv] = coda.shift(); if (viste.has(u)) continue; viste.add(u); let h;
+    try { const b = await scarica(u, { ms: 30000, prove: 0 }); n++; if (b.subarray(0, 5).toString() === '%PDF-') { continue; } h = b.toString('utf8'); } catch (x) { errore ||= String(x.message).replace(/https?:\S+|[\w.-]+\.\w{2,}/g, '').slice(0, 30); if (x.bloccata || x.rallentata || x.ferma || x.esclusa) break; continue; }
+    for (const [v, t] of collega(h, u)) {
+      const via = decodeURIComponent(v.pathname.replace(/%(?![0-9a-f]{2})/gi, '')); const s = `${via.split('/').slice(-2).join(' ')} ${t}`; const pdf = /\.pdf$/i.test(v.pathname);
+      if (pdf || /download|attachment|allegat|\/file/i.test(v.pathname + v.search)) { if (SI.test(s) && !NO.test(s)) { const y = [...s.matchAll(/20[12]\d/g)].map((m) => +m[0]).filter((x) => x >= 2015 && x <= 2026); docs.set(v.href, { u: v.href, t: t.slice(0, 90), y: y.length ? Math.max(...y.filter((x) => x < 2026), 0) || 2025 : null, pdf }); } if (pdf) continue; }
+      const p = voto(`${via} ${t}`); if (p < 4 || liv >= 4 || viste.has(v.href)) continue; const d = dominioBase(v.host); if (d !== casa && d !== ospite) { if (!ospite && /trasparen/i.test(`${v.href} ${t}`)) ospite = d; else continue; } if (delGruppoEscluso(v.href)) continue; coda.push([p - liv * 0.5, v.href, liv + 1]);
+    }
+  }
+  segna(docs.size ? 'con documenti' : errore ? `no: ${errore}` : 'no: nessun bilancio trovato'); const l = [...docs.values()].sort((x, y) => (y.y || 2014.5) - (x.y || 2014.5) || y.pdf - x.pdf); const ult = l.filter((x) => x.y && x.y >= 2024); if (l.length) out[e.u] = { n: e.n, cf: e.cf, d: (ult.length ? ult : l).slice(0, 4) };
+}
+await new Promise((fine) => { let attivi = 0; const coda = [...enti]; const avanti = () => { while (attivi < Number(process.env.AZ_SITI || 120) && coda.length && Date.now() < FINE) { attivi++; ente(coda.shift()).catch((x) => segna(`errore ${String(x.message).slice(0, 30)}`)).finally(() => { attivi--; avanti(); }); } if (!attivi) fine(); }; const t = setInterval(() => console.log('in attesa', coda.length, JSON.stringify(conta).slice(0, 200)), 30000); avanti(); setTimeout(fine, FINE - Date.now() + 40000).unref(); process.on('exit', () => clearInterval(t)); });
+console.log(enti.length, 'enti', JSON.stringify(conta)); writeFileSync('/tmp/elenco.json', JSON.stringify(Object.values(out).flatMap((x) => x.d.map((d) => d.u)))); writeFileSync('/tmp/trovati.json', JSON.stringify(out)); stampa(out, gzipSync); setTimeout(() => process.exit(0), 3000);
