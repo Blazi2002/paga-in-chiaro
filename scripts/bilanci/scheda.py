@@ -23,12 +23,12 @@ def main(f):
             for k, rx in VOCI.items():
                 if rx.search(x): q.setdefault(k, []).append(x[:105]); break
         c = 3 * bool(re.search('consolidat', capo, re.I)) - 3 * bool(re.search(r'separat|d.esercizio di|parent company', capo, re.I))
-        if CE.search(capo) and 'ric' in q and 'uti' in q: ce.append((c + ('per' in q) + bool(re.search('prospett|schem|statement', capo, re.I)), -p, p, q, l))
+        if 'ric' in q and 'uti' in q and (CE.search(testo[:1800]) or 'per' in q): ce.append((c + 2 * ('per' in q) + bool(CE.search(capo)) + bool(re.search(r'costi|costs|expenses', testo, re.I)) + bool(re.search('prospett|schem|statement', capo, re.I)), -p, p, q, l))
         if 'pat' in q and SP.search(testo[:900]) and re.search(r'totale attiv|total assets|totale passiv', testo, re.I): sp.append((c, -p, p, q))
     ce.sort(key=lambda x: x[:2], reverse=True); sp.sort(key=lambda x: x[:2], reverse=True); unita = ''
     for _, _, p, q, l in ce[:2]:
         u = re.search(r'[^.]{0,20}(?:migliaia|milioni|thousand|million|€/?000|unit. di euro)[^.]{0,12}', ' '.join(l[:12]), re.I); unita += f'p{p}:{u.group(0).strip()[:34] if u else "?"} '
-        for k in ('ric', 'per', 'uti'): out += [[p, x] for x in q.get(k, [])[:3 if k != 'per' else 1]]
+        for k in ('ric', 'per', 'uti'): out += [[p, x] for x in q.get(k, [])[:2 if k != 'per' else 1]]
     for _, _, p, q in sp[:1]: out.append([p, q['pat'][-1]])
     d = []
     for p, l in P.items():
@@ -39,8 +39,8 @@ def main(f):
                 if re.search(r'azioni|shares|formazion|training|ore |€|euro', x, re.I): continue
                 y = re.sub(r'[^a-z]', '', x.lower())[:22]
                 if (p, y) in vis: continue
-                vis.add((p, y)); d.append((2 * bool(re.search(r'numero medio|organico medio|average', vic, re.I)) + bool(re.search(r'impiegat|operai|white|blue|dirigenti|executives', vic, re.I)), -p, p, x[:110]))
-    d.sort(key=lambda x: x[:2], reverse=True); out += [[p, x] for _, _, p, x in d[:4]]
+                vis.add((p, y)); d.append((2 * bool(re.search(r'numero medio|organico medio|average', vic, re.I)) + bool(re.search(r'impiegat|operai|white|blue|dirigenti|executives', vic, re.I)), -p, p, x[:70] + ' <' + next((z[-40:] for z in reversed(l[max(0, i - 14):i]) if len(set(re.findall(r'20[12]\d', z))) >= 2), '?') + '>'))
+    d.sort(key=lambda x: x[:2], reverse=True); out += [[p, x] for _, _, p, x in d[:3]]
     return {'nome': '', 'righe': out, 'unita': unita, 'pagine': t.count('\f')}
 
 
