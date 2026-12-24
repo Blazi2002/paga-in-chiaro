@@ -19,7 +19,7 @@ export function motivoCifra(b, anno, voce, c, contestate = []) {
   if (contestate.some((x) => x.anno === anno && (x.voce === voce || x.voce === 'tutte'))) return 'contestata, in verifica';
   const u = b.cifre[anno] || {}; const ricavi = u.ricavi?.v;
   if (voce !== 'utile' && voce !== 'patrimonio' && c.v <= 0) return 'zero o negativa';
-  if (EURO.has(voce) && Math.abs(c.v) < 100000) return 'troppo piccola: forse migliaia o milioni';
+  const alEuro = b.breve && voce === 'utile' && ricavi >= 1e6; /* bilanci scritti in euro: un utile di poche migliaia è normale */ if (EURO.has(voce) && Math.abs(c.v) < 100000 && !alEuro) return 'troppo piccola: forse migliaia o milioni';
   if (EURO.has(voce) && Math.abs(c.v) > 1e12) return 'troppo grande: forse migliaia o milioni';
   if (voce === 'ricavi' && u.dipendenti && (c.v / u.dipendenti.v < 5000 || c.v / u.dipendenti.v > 2e7)) return 'ricavi per dipendente impossibili';
   if (voce === 'utile' && ricavi && c.v > ricavi && !c.riletta) return 'utile più grande dei ricavi';
@@ -73,7 +73,9 @@ export const inParole = (v) => { const g = grande(v); return `${g.n}${g.u ? ` ${
 // come si chiama la prima voce: le banche non hanno ricavi, hanno proventi operativi
 export const banca = (b) => /^(?:proventi|margine)/i.test(b.voci?.ricavi || '');
 export const assicurazione = (b) => /^ricavi assicurativi/i.test(b.voci?.ricavi || '');
-export const nomeRicavi = (b) => (banca(b) ? 'Proventi operativi' : assicurazione(b) ? 'Ricavi assicurativi' : 'Ricavi');
+// nei conti di trasporti, ricerca e cultura gran parte delle entrate sono contributi pubblici: si usa il valore della produzione e si dice
+export const contributi = (b) => /contributi compresi/i.test(b.voci?.ricavi || '');
+export const nomeRicavi = (b) => (contributi(b) ? 'Ricavi e contributi' : banca(b) ? 'Proventi operativi' : assicurazione(b) ? 'Ricavi assicurativi' : 'Ricavi');
 
 // anno da cui le cifre contano società diverse e non si confrontano con quelle prima (attività vendute)
 export const stacco = (b) => (b.cambi || []).filter((x) => x.stacco).map((x) => x.anno).sort().at(-1) || null;

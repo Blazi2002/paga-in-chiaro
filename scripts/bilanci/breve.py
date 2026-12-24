@@ -15,11 +15,12 @@ def piano(s): return re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFD', str
 
 
 def nome(s):
-    s = re.sub(r'\s+', ' ', str(s or '').replace('"', ' ').replace('“', ' ').replace('”', ' ')).strip(' -.,')
+    s = re.sub(r'\s+', ' ', re.sub(r"([aeiouAEIOU])'(?=\s|$)", lambda m: {'a': 'à', 'e': 'è', 'i': 'ì', 'o': 'ò', 'u': 'ù', 'A': 'À', 'E': 'È', 'I': 'Ì', 'O': 'Ò', 'U': 'Ù'}[m.group(1)], str(s or '').replace('’', "'")).replace('"', ' ').replace('“', ' ').replace('”', ' ')).strip(' -.,')
     for _ in range(4):
         n = FORMA.sub('', s).strip(' -.,')
         if n == s or len(n) < 2: break
         s = n
+    s = re.sub(r'\s+(?:a|per)\s+(?:responsabilit.*|azioni.*)$|\s+(?:srl|spa|s\.?r\.?l\.?u?|scarl|scpa|sb|unip\.?)\b.*$', '', s, flags=re.I).strip(' -.,')
     if s.upper() == s or s.lower() == s:
         w = s.split(' '); out = []
         for i, x in enumerate(w):
@@ -28,6 +29,7 @@ def nome(s):
             elif re.fullmatch(r'(?:[A-Za-z]\.){2,}[A-Za-z]?\.?', x): out.append(x.upper().replace('.', ''))
             elif len(x) <= 3 and not re.search('[aeiou]', x.lower()): out.append(x.upper())
             elif len(x) <= 4 and len(w) <= 3 and i == 0 and k not in ('casa', 'area', 'nord', 'alto', 'sole', 'vita', 'acqua'): out.append(x.upper())
+            elif re.match(r"(?:l|d|dell|all|nell|sull|un)['’]", x, re.I): a_, b_ = re.split("['’]", x, maxsplit=1); out.append((a_.lower() if i else a_.capitalize()) + '’' + b_.capitalize())
             else: out.append('’'.join(y[:1].upper() + y[1:].lower() if len(y) > 1 or j else y for j, y in enumerate(re.split("['’]", x))))
         s = ' '.join(out)
     return re.sub(r"'", '’', s)
@@ -40,13 +42,13 @@ ATECO = [(('01', '02', '03'), 'agricoltura', 'Agricoltura', 'Alimentare'), (('10
          (('35',), 'energia', 'Elettricità e gas', 'Energia'), (('36', '37'), 'acqua', 'Acqua', 'Acqua e rifiuti'), (('38', '39'), 'rifiuti', 'Rifiuti e igiene urbana', 'Acqua e rifiuti'), (('41', '42', '43'), 'costruzioni', 'Costruzioni', 'Costruzioni'), (('45', '46', '47'), 'commercio', 'Commercio', 'Commercio'), (('49',), 'trasporto pubblico', 'Trasporti', 'Trasporti e logistica'), (('50', '51', '52', '53'), 'logistica e scali', 'Porti, aeroporti, logistica', 'Trasporti e logistica'),
          (('55', '56'), 'ristorazione e alberghi', 'Ristorazione e alberghi', 'Turismo'), (('58', '59', '60'), 'editoria e media', 'Editoria e media', 'Media'), (('61', '62', '63'), 'informatica', 'Informatica', 'Informatica e telecomunicazioni'), (('64', '65', '66'), 'finanza', 'Finanza', 'Banche e assicurazioni'), (('68', '81'), 'servizi agli edifici', 'Servizi per edifici', 'Servizi'), (('69', '70', '71', '72', '73', '74'), 'servizi professionali', 'Servizi tecnici e professionali', 'Consulenza'),
          (('77', '78', '79', '80', '82', '84', '94', '95', '96'), 'servizi', 'Servizi', 'Servizi'), (('85',), 'formazione', 'Scuola e formazione', 'Scuola e formazione'), (('86',), 'sanità', 'Sanità', 'Sanità e assistenza'), (('87', '88'), 'assistenza', 'Assistenza sociale', 'Sanità e assistenza'), (('90', '91', '92', '93'), 'cultura e sport', 'Cultura, sport e tempo libero', 'Turismo')]
-PAROLE = [(r'gestione rifiuti|ambient|igiene|ecolog|raccolta', '38'), (r'\bacqu|idric|acquedott', '36'), (r'traspor|mobilit|autoline|ferrov|\btram|bus\b', '49'), (r'aeroport|porto|interport', '52'), (r'farmac', '47'), (r'gas|energia|elettric|\bluce', '35'), (r'informatic|digital', '62'), (r'autostrad|strade', '52'), (r'fier|teatro|musei|sport|cultur|turism', '90'), (r'ospedal|sanitar|clinic|istituto di ricovero', '86'), (r'sociale|assistenz|anzian|rsa\b|cooperativa sociale', '88'), (r'casa|edilizia|immobil', '68'), (r'parcheggi|sosta', '52'), (r'formazion|scuol|universit', '85')]
+PAROLE = [(r'gestione rifiuti|ambient|igiene|ecolog|raccolta', '38'), (r'\bacqu|idric|acquedott', '36'), (r'traspor|mobilit|autoline|ferrov|\btram|bus\b', '49'), (r'aeroport|porto|interport', '52'), (r'farmac', '47'), (r'gas|energia|elettric|\bluce', '35'), (r'informatic|digital', '62'), (r'autostrad|strade', '52'), (r'fier|teatro|musei|sport|cultur|turism', '90'), (r'ospedal|sanitar|clinic|casa di cura|istituto di ricovero|poliambulator', '86'), (r'\bsociale|assistenz|anzian|\brsa\b|casa di riposo|solidale', '88'), (r'casa|edilizia|immobil', '68'), (r'parcheggi|sosta', '52'), (r'formazion|scuol|universit', '85')]
 
 
 def ramo(ateco, testo):
-    m = re.search(r'(\d{2})(?:[.\s]?\d)?', str(ateco or '')); c = m.group(1) if m else None
-    if not c:
-        c = next((k for rx, k in PAROLE if re.search(rx, piano(testo))), None)
+    m = re.search(r'^\D{0,3}(\d{2})(?:[.\s]?\d)', str(ateco or '')); c = m.group(1) if m else None
+    if re.search(r'casa di cura|ospedale|poliambulator|casa di riposo|\brsa\b|farmaci', piano(testo)) or not c or c in ('70', '84', '82', '96', '94'):  # il nome dice più del codice
+        c = next((k for rx, k in PAROLE[::-1] if re.search(rx, piano(testo))) if re.search(r'casa di|ospedale|poliamb|\brsa\b|farmaci', piano(testo)) else (k for rx, k in PAROLE if re.search(rx, piano(testo))), c)
     return next(((r, s, f) for l, r, s, f in ATECO if c in l), None)
 
 
@@ -61,6 +63,7 @@ def prova(r, atteso):
     """(cifre, motivo). atteso: codice fiscale dell'ente"""
     if r.get('no'): return None, r['no']
     if atteso and r.get('cf') and r['cf'] != atteso: return None, 'il documento è di un’altra società'
+    if r.get('chiusura') and r['chiusura'] != '31-12': return None, 'esercizio che non chiude a dicembre'
     if r.get('multipli'): return None, 'più conti economici nello stesso documento'
     y = sorted(r['cifre'], reverse=True); y0 = y[0] if y else None
     if not y0 or int(y0) < 2024: return None, 'bilancio vecchio o anno non letto'
@@ -76,9 +79,11 @@ def prova(r, atteso):
     if j >= len(o['torna']) or not o['torna'][j]: return None, 'la somma delle categorie di dipendenti non torna'
     d = o['numeri'][j]
     if d < 50: return None, 'meno di 50 dipendenti'
-    out = {}
+    prod = 'produzione' in c and c['produzione'][0] > 1.15 * c['ricavi'][0]  # trasporti, ricerca, cultura: gran parte delle entrate sono contributi
+    out = {'_prod': prod}
     for a in y[:2]:
         k = r['cifre'][a]; z = {}
+        if prod: k = {**k, 'ricavi': k.get('produzione')} if k.get('produzione') else {a_: b_ for a_, b_ in k.items() if a_ != 'ricavi'}
         for v in ('ricavi', 'utile', 'personale', 'patrimonio'):
             if v not in k or (v == 'utile' and not k[v][2]) or (v == 'personale' and not k[v][2]): continue
             z[v] = [k[v][0] * m, k[v][1], ['pdftotext', 'MuPDF'] + ({'utile': ['uguale nel patrimonio netto'], 'personale': ['somma delle voci']}.get(v, []))]
@@ -90,6 +95,7 @@ def prova(r, atteso):
     if p and not 12000 <= p[0] / d <= 160000: return None, f'costo a persona impossibile: {p[0] / d:.0f}'
     if not 3000 <= out[y0]['ricavi'][0] / d <= 2e7: return None, f'ricavi a persona impossibili: {out[y0]["ricavi"][0] / d:.0f}'
     if abs(out[y0]['utile'][0]) > out[y0]['ricavi'][0]: return None, 'utile più grande dei ricavi'
+    if p and p[0] > out[y0]['ricavi'][0]: return None, 'personale più grande dei ricavi'
     q = out.get(str(int(y0) - 1), {})
     for v in ('ricavi', 'personale'):
         if v in q and q[v][0] > 0 and v in out[y0] and abs(out[y0][v][0] / q[v][0] - 1) > 0.6: return None, f'{v}: salto oltre il 60%, da guardare a mano'
@@ -99,10 +105,10 @@ def prova(r, atteso):
 if __name__ == '__main__':
     T, L = json.load(open(sys.argv[1])), json.load(open(sys.argv[2])); scarti = {}; buoni = {}; dove = {d['u']: (k, x) for k, x in T.items() for d in x['d']}
     for u, r in L.items():
-        k, x = dove.get(u, (None, {})); c, no = prova(r, x.get('cf'))
+        k, x = dove.get(u, (None, {})); c, no = prova(r, x.get('cf')); prod = (c or {}).pop('_prod', False)
         if no: scarti.setdefault(no.split(':')[0], []).append(u); continue
         n = nome(x.get('n') or r.get('nome')); g = ramo(r.get('ateco'), f"{x.get('n')} {r.get('nome')}"); citta, reg = luogo(r.get('sede')); chi = r.get('cf') or x.get('cf') or slug(n); y = max(c)
         if chi in buoni and (buoni[chi]['anno'], buoni[chi]['punti']) >= (y, len(c[y])): continue
-        buoni[chi] = {'anno': y, 'punti': len(c[y]), 'nome': n, 'ente': re.sub(r'\s+', ' ', (r.get('nome') or x.get('n') or n)).strip(), 'cf': r.get('cf') or x.get('cf'), 'ramo': g, 'citta': citta, 'regione': reg, 'perimetro': 'gruppo' if r.get('consolidato') else 'societa', 'url': u, 'byte': r.get('byte'), 'cifre': c, 'sito': k}
+        buoni[chi] = {'anno': y, 'punti': len(c[y]), 'nome': n, 'ente': re.sub(r'\s+', ' ', (x.get('n') or r.get('nome') or n)).strip(), 'cf': r.get('cf') or x.get('cf'), 'ramo': g, 'citta': citta, 'regione': reg, 'prod': prod, 'perimetro': 'gruppo' if r.get('consolidato') else 'societa', 'url': u, 'byte': r.get('byte'), 'cifre': c, 'sito': k}
     print(len(L), 'letti;', len(buoni), 'buoni;', json.dumps({k: len(v) for k, v in sorted(scarti.items(), key=lambda z: -len(z[1]))}, ensure_ascii=False))
     json.dump({'buoni': buoni, 'scarti': scarti}, open(sys.argv[2].replace('.json', '-esito.json'), 'w'), ensure_ascii=False, indent=1)

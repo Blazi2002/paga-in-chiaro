@@ -203,7 +203,7 @@ def testata(t):
     capo = t[:9000]; g = lambda rx: (re.search(rx, capo, re.I | re.M) or [None, None])[1]
     o = {'cf': g(r'^\s*(?:codice fiscale|cod\.? ?fisc\w*\.?|c\.f\.)[^\d\n]{0,60}(\d{11})\b') or g(r'(?:codice fiscale|c\.f\.|p\.? ?iva|partita iva|registro (?:delle )?imprese)[^\n]{0,60}?\b(\d{11})\b'), 'sede': g(r'^\s*sede in\s+(.+?)\s*$'), 'forma': g(r'^\s*forma giuridica\s+(.+?)\s*$'), 'ateco': g(r'settore di attivit.\s?prevalente \(ateco\)\s+(.+?)\s*$'), 'capogruppo': g(r'denominazione della societ.\s?capogruppo\s+(.+?)\s*$')}
     m = re.search(r'^\s*(\S.{2,90}?)\s*\n+\s*bilancio (di esercizio|consolidato|sociale|d.esercizio)?[^\n]{0,20}(?:al|chiuso)', capo, re.I | re.M); o['nome'] = m and re.sub(r'^v\.\d[\d.]*\s*', '', m.group(1)).strip()
-    o['ufficiale'] = 'tassonomia itcc' in t; o['consolidato'] = bool(re.search(r'bilancio consolidato', capo[:2500], re.I)); o['migliaia'] = bool(re.search(r'(?:in|importi in|valori in|dati in) (?:migliaia|/000|€/000|euro/000)', t[:60000], re.I)); return o
+    o['ufficiale'] = 'tassonomia itcc' in t; o['consolidato'] = bool(re.search(r'bilancio consolidato', capo[:2500], re.I)); o['migliaia'] = bool(re.search(r'(?:in|importi in|valori in|dati in) (?:migliaia|/000|€/000|euro/000)', t[:60000], re.I)); m = re.search(r'bilancio[^\n]{0,60}(?:al|chiuso il)\s+(\d\d)[-/. ](\d\d)[-/. ]20\d\d', capo, re.I); o['chiusura'] = m and f'{m.group(1)}-{m.group(2)}'; return o
 
 
 def bilancio(f):
