@@ -491,5 +491,17 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - **Sezione "Aziende"**, su un ramo separato e solo con dati che abbiamo già: una pagina per ogni azienda con almeno 3 annunci (annunci aperti, stipendio tipico offerto con le regole di "Quanto paga" oppure "dati insufficienti", ruoli, città, stage, benefit, da quando la seguiamo); ricerca per nome e link dal nome nelle schede; niente voti, giudizi, loghi o nomi di persone; "pagina non ufficiale, dati dagli annunci pubblici" e contatto per le correzioni; nomi scritti in modi diversi = una sola azienda; agenzie segnate come agenzie; gruppo escluso fuori; titolo "Lavorare in X: stipendi e annunci aperti". Non si pubblica finché non ha visto le immagini.
 - **Settori**: si riclassificano solo i titoli in cui l'AI aveva letto cookie o presentazione al posto delle mansioni. Spesa massima 1 $.
 - **Cifre, 10:13**: almeno metà del campione dalle aziende accese il 23/12; risultato separato per aziende vecchie e nuove; una fascia mostrata come cifra unica è un errore di cifra. Se non passa si correggono le cause, senza ripetere il controllo sugli stessi annunci.
-- **Concorsi**: quarto controllo dopo le 10:13; se passa, prima si leggono a mano tutti quelli con la cifra scritta dall'ente; se non passa, fermi fino a dopo il lancio.
+- **Concorsi**: quarto controllo dopo le 10:13; se passa, prima si leggono a mano tutti quelli con la cifra scritta dall'ente; se non passa, fermi fino a dopo il lancio. **Esito: non passa** (3 annunci sbagliati su 60, 2 sulla cifra). Fermi fino a dopo il lancio.
 - **Senza di lui non si fa**: spese oltre quella dei settori, email, moduli, account, repo privato, Cloudflare, DNS, cancellazioni o riscritture.
+
+## Decisioni del 24/12, 13:42
+
+- **Annunci sbagliati**: un annuncio che sappiamo sbagliato non resta mai online fino al giro dopo. Si toglie appena lo si scopre: `npm run ritira -- CAMPO "motivo" ID` (sources/ritirati.json). Rientra da solo quando il dato sbagliato è cambiato. Primi tre: Croce Rossa, progetto FAMI.
+- **Sezione Aziende e pagine per Google**: pubblicate in due passi separati, ognuno annullabile con un comando (`npm run sezione -- aziende spegni`, `npm run sezione -- pagine-google spegni`).
+  - Aziende con meno di 5 annunci **e** "dati insufficienti": visibili sul sito, ma noindex e fuori dalla sitemap.
+  - Azienda o combinazione che scende sotto il minimo: la pagina resta per 60 giorni con "nessun annuncio al momento" e noindex, poi sparisce.
+- **Blocchi, regola generale**: 3 pagine di fila di una fonte senza quello che ci aspettiamo (titolo e testo dell'annuncio) fermano quella piattaforma per tutto il giro. Vale per qualsiasi pagina di blocco, anche mai vista.
+- **Credito AI**: tetto di 0,30 $ a notte. Se il credito finisce il giro va avanti con le sole regole e i titoli dubbi restano sospesi: non si blocca mai per questo.
+- **Cifre**: un controllo su 100 annunci mai letti il 4/1 e uno il 15/1. Il limite del 2% vale sul conteggio semplice, non solo su quello pesato.
+- **Concorsi**: fermi fino a dopo il lancio.
+- **25 e 26 dicembre**: solo giro della notte e correzioni di errori. Niente novità.

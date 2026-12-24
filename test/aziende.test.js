@@ -8,6 +8,7 @@ import { chiaveNome, slugNome, nomiVicini, perAzienda, riassunto, tipico } from 
 import { paginaAzienda, paginaElenco, cornice, titoloPagina, aggiornaDal, segnaDal, scriviAziende } from '../scripts/aziende.mjs';
 import { codifica } from '../src/formato.js';
 import { togliSezioni, sezioni } from '../scripts/sezione.mjs';
+import { aggiornaViste, inAttesa, puoRestare } from '../scripts/pagine-viste.mjs';
 import { scheda, impostaAziende } from '../src/cerca.js';
 
 let n = 0; const ann = (azienda, da, a, altro = {}) => ({ id: `z${n++}`, titolo: `Impiegato ${n}`, azienda, citta: 'Milano', provincia: 'MI', regione: 'Lombardia', modalita: 'In sede', area: 'Finanza e amministrazione', contratto: 'Indeterminato', benefit: ['Buoni pasto'], comp: [], url: `https://esempio.it/${n}`, fonte: 'diretto', ...altro, ral: { da, a, periodo: 'anno', tipo: 'lordo', ...(altro.ral || {}) } });
@@ -63,7 +64,7 @@ test('da quando la seguiamo: un giorno scritto non cambia, le nuove partono da o
 });
 test('pagine solo da 3 annunci in su; le altre nell’elenco; link dal nome nelle schede solo se la pagina esiste', () => {
   const d = mkdtempSync(join(tmpdir(), 'az-')); writeFileSync(join(d, 'elenco.json'), JSON.stringify(codifica([...[1, 2, 3].map(() => ann('Alfa S.p.A.', 30000, 30000)), ann('Beta', 30000, 30000)], { aggiornato: '2026-12-24' }))); const s = join(d, 'sito'); const fuori = join(s, 'data');
-  const pagine = scriviAziende(s, { sito: 'https://pagainchiaro.it', elenco: join(d, 'elenco.json') }); assert.deepEqual(pagine, ['/aziende/', '/aziende/alfa/']);
+  const pagine = scriviAziende(s, { sito: 'https://pagainchiaro.it', elenco: join(d, 'elenco.json'), viste: {} }); assert.deepEqual(pagine, ['/aziende/'], 'Alfa ha 3 annunci e dati insufficienti: visibile, fuori dalla sitemap (Christian, 24/12, 13:42)');
   assert.deepEqual(readdirSync(join(s, 'aziende')).sort(), ['alfa', 'index.html', 'stile.css']); assert.deepEqual(JSON.parse(readFileSync(join(s, 'data/aziende.json'), 'utf8')), { 'Alfa S.p.A.': 'alfa' });
   assert.match(readFileSync(join(s, 'aziende/index.html'), 'utf8'), /Con uno o due annunci[\s\S]*Beta/); assert.doesNotMatch(readFileSync(join(s, 'aziende/stile.css'), 'utf8'), /url\(assets/);
   const a = ann('Alfa S.p.A.', 30000, 30000); impostaAziende(null); assert.doesNotMatch(scheda(a), /\/aziende\//); impostaAziende({ 'Alfa S.p.A.': 'alfa' }); assert.match(scheda(a), /<a href="\/aziende\/alfa\/">Alfa S\.p\.A\.<\/a>/); assert.doesNotMatch(scheda(ann('Beta', 1, 1)), /\/aziende\//); impostaAziende(null);
@@ -74,4 +75,26 @@ test('sezione spenta: nel menu e nella pagina non c’è niente', () => {
 test('se gli annunci scrivono solo il minimo del contratto, la pagina lo dice', () => {
   const m = [1, 2, 3].map(() => ann('Alfa', 30000, null, { ral: { minimoCcnl: true } })); assert.match(paginaAzienda(uno(m), opz), /Tutti gli annunci scrivono il minimo del contratto collettivo, non la paga offerta/);
   assert.match(paginaAzienda(uno([...m, ann('Alfa', 30000, 30000)]), opz), /3 annunci scrivono il minimo/); assert.doesNotMatch(paginaAzienda(uno([m[0], ann('Alfa', 1, 1), ann('Alfa', 1, 1)]), opz), /minimo del contratto collettivo/);
+});
+
+test('meno di 5 annunci e dati insufficienti: visibile, ma noindex e fuori dalla sitemap (Christian, 24/12, 13:42)', () => {
+  const d = mkdtempSync(join(tmpdir(), 'az-')); const l = [...[1, 2, 3, 4].map(() => ann('Poca', 30000, 30000)), ...[1, 2, 3, 4, 5].map(() => ann('Cinque', 30000, null)), ...[1, 2, 3, 4, 5].map((x) => ann('Piena', 30000 + x, 30000 + x))];
+  writeFileSync(join(d, 'elenco.json'), JSON.stringify(codifica(l, { aggiornato: '2026-12-24' }))); const s = join(d, 'sito');
+  assert.deepEqual(scriviAziende(s, { sito: 'https://pagainchiaro.it', elenco: join(d, 'elenco.json'), viste: {} }).sort(), ['/aziende/', '/aziende/cinque/', '/aziende/piena/']);
+  const p = (n) => readFileSync(join(s, `aziende/${n}/index.html`), 'utf8'); assert.match(p('poca'), /<meta name="robots" content="noindex">/); assert.match(p('poca'), /dati insufficienti/); assert.match(readFileSync(join(s, 'aziende/index.html'), 'utf8'), /href="\/aziende\/poca\/"/);
+  assert.doesNotMatch(p('cinque'), /noindex/); assert.doesNotMatch(p('piena'), /noindex/); assert.doesNotMatch(readFileSync(join(s, 'aziende/index.html'), 'utf8'), /noindex/);
+});
+test('sotto il minimo la pagina resta 60 giorni con "nessun annuncio al momento" e noindex, poi sparisce', () => {
+  const v = { aziende: { zeta: { nome: 'Zeta', vista: '2026-12-24' }, sigma: { nome: 'Sigma', vista: '2026-12-24' } } };
+  const dopo = aggiornaViste(v, { aziende: { zeta: { nome: 'Zeta' } } }, '2027-02-22'); assert.deepEqual([dopo.aziende.zeta.vista, dopo.aziende.sigma.vista], ['2027-02-22', '2026-12-24']);
+  assert.deepEqual(Object.keys(aggiornaViste(v, { aziende: {} }, '2027-02-23').aziende), []); assert.deepEqual(Object.keys(aggiornaViste(v, {}, '2027-02-22').aziende), ['sigma', 'zeta'], 'sezione spenta: non si azzera niente');
+  assert.deepEqual(inAttesa(v, 'aziende', new Set(['zeta']), '2027-02-22').map((x) => x.slug), ['sigma']); assert.equal(inAttesa(v, 'aziende', new Set(), '2027-02-23').length, 0);
+  const d = mkdtempSync(join(tmpdir(), 'az-')); writeFileSync(join(d, 'elenco.json'), JSON.stringify(codifica([ann('Sigma', 30000, 30000), ...[1, 2, 3].map(() => ann('Alfa', 1, 1))], { aggiornato: '2027-01-10' }))); const s = join(d, 'sito');
+  const pagine = scriviAziende(s, { sito: 'https://pagainchiaro.it', elenco: join(d, 'elenco.json'), viste: v, oggi: '2027-01-10' }); assert.doesNotMatch(pagine.join(), /zeta|sigma/);
+  const z = readFileSync(join(s, 'aziende/zeta/index.html'), 'utf8'); assert.match(z, /Nessun annuncio al momento\./); assert.match(z, /noindex/); assert.match(z, /Pagina non ufficiale/);
+  assert.match(readFileSync(join(s, 'aziende/sigma/index.html'), 'utf8'), /c’è solo un annuncio[\s\S]*troppo pochi/); assert.doesNotMatch(readFileSync(join(s, 'aziende/index.html'), 'utf8'), /href="\/aziende\/(?:zeta|sigma)\/"/);
+});
+test('chi ha chiesto di uscire o vieta l’uso dei suoi annunci non tiene nemmeno la pagina vuota', () => {
+  assert.equal(puoRestare('Zeta', { esclusioni: [{ tipo: 'azienda', azienda: 'Zeta', motivo: 'x', data: '2026-12-24' }] }), false); assert.equal(puoRestare('Azienda Mai Vista', { esclusioni: [] }), true);
+  assert.match(readFileSync('.github/workflows/aggiorna.yml', 'utf8'), /continue-on-error: true\n\s+run: node scripts\/pagine-viste\.mjs/);
 });

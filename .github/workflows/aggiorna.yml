@@ -180,6 +180,10 @@ jobs:
         run: |
           T="⚠️ GitHub: spesi ${{ steps.spesa.outputs.spesi }} \$ su 30 ($(date -u +%Y-%m))"
           [ -n "$(gh issue list --state all --search "GitHub: spesi in:title $(date -u +%Y-%m)" --json number --jq '.[].number')" ] || gh issue create --title "$T" --body "Soglia di avviso a 22 dollari. Esplorazioni, sonde e prove sono già ferme da 15; il giro della notte continua fino al tetto di 30."
+      - name: Pagine uscite e ultimo giorno con abbastanza annunci (sotto il minimo restano 60 giorni)
+        if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
+        continue-on-error: true
+        run: node scripts/pagine-viste.mjs
       - name: Salva i dati aggiornati
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         run: |

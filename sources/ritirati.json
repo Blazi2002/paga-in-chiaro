@@ -1,0 +1,32 @@
+{
+ "nota": "Annunci tolti perché sbagliati, prima del giro della notte. Si aggiungono con: npm run ritira. Regola: docs/decisioni-operative.md.",
+ "ritirati": [
+  {
+   "id": "ux1buk",
+   "azienda": "Croce Rossa Italiana",
+   "titolo": "Migration Officer -Inclusion Specialist - Progetto FAMI Settimo Piano",
+   "campo": "cifra",
+   "valore": "30515-30515/anno",
+   "motivo": "compenso per tutta la durata del progetto (21 mesi) mostrato come annuo",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "kj4g72",
+   "azienda": "Croce Rossa Italiana",
+   "titolo": "Migration Officer - Progetto FAMI Settimo Piano",
+   "campo": "cifra",
+   "valore": "24412-24412/anno",
+   "motivo": "compenso per tutta la durata del progetto (21 mesi) mostrato come annuo",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "11138zs",
+   "azienda": "Croce Rossa Italiana",
+   "titolo": "Mediatore linguistico culturale - Progetto FAMI Settimo Piano",
+   "campo": "cifra",
+   "valore": "20146-20146/anno",
+   "motivo": "compenso per tutta la durata del progetto (21 mesi) mostrato come annuo",
+   "data": "2026-12-24"
+  }
+ ]
+}

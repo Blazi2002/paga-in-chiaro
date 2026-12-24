@@ -5092,7 +5092,7 @@
   annunci_italia: 0
   tasso_ral: 0
   verifica_manuale: ""
-  note: "22/12: robots.txt vieta /it/job/, permette /en/job/ e /de/job/; non ho ancora letto annunci italiani: da controllare entro il 24/12"
+  note: "22/12: robots.txt vieta /it/job/, permette /en/job/ e /de/job/; 24/12: letti tutti i 1.439 annunci permessi (/en/job/), nessuno con sede in Italia. Si ricontrolla dopo il lancio"
   tipo_fonte: "azienda"
   categoria: "Industria, automotive, aerospazio e meccanica"
 - azienda: "Hitachi Rail"

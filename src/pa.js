@@ -23,6 +23,8 @@ export function paginaInpa(html) {
 // "CITTA'", "MOBILITA'", "MOBILITÁ" → con l'accento giusto, così le regole hanno una forma sola
 export const accenti = (t) => String(t || '').replace(/([aeiou])['’](?=[\s.,;:)\-–"]|$)/gi, (m, v) => ({ a: 'à', e: 'è', i: 'ì', o: 'ò', u: 'ù', A: 'À', E: 'È', I: 'Ì', O: 'Ò', U: 'Ù' })[v]).replace(/Á/g, 'À').replace(/á/g, 'à');
 const TIPI = [
+  // "Scelta amministrazione vincitori": lo compila solo chi ha già vinto il concorso (RIPAM, 24/12)
+  ['vincitori', /\bscelta (?:dell['’]\s*|della |delle )?(?:amministrazion[ei]|sed[ei])\b/i],
   ['annullato', /\bannullat[oa]\b|\brevocat[oa]\b|\brevoca\b/i],
   ['mobilita', /\bpassaggio diretto\b|\bmobilit[àa]'?(?! (?:sostenibile|urbana|elettrica|manager))|\bart(?:\.|icolo)?\s*30\b[^.]{0,60}\b165|\bcomando\b|\bassegnazione temporanea\b|\bdistacco\b/i],
   ['scuola', /\binterpell[oi]\b|\bgraduatori[ae] (?:provincial|permanent|d['’ ]istituto|di circolo|ad esaurimento|24 mesi)|\bpersonale ATA\b|\b24 mesi\b|\bGPS\b|\bmessa a disposizione\b|\bsupplen[zt]|\bclass[ei] di concorso\b|\bconcorso (?:ordinario |straordinario )?(?:secondaria|infanzia|primaria|PNRR)|\bcommission[ei] (?:di concorso|esaminatric|giudicatric)|\bdocent[ei] (?:di (?:prima|seconda) fascia|a tempo)|\bAFAM\s?\d{2,3}|\bpersonale docente\b|\bcontratti d.insegnamento/i],
@@ -188,6 +190,8 @@ function comuniIn(frase, ok) {
       let c = comuneEsatto(nome, siglaOk(sigla) ? sigla : null);
       if (c && siglaOk(sigla) && c.sigla !== sigla) c = null;
       if (c && !ok(c)) c = Object.keys(PROVINCE).map((x) => comuneEsatto(nome, x)).find((x) => ok(x)) || null;
+      // "le sedi dell'Arpa Molise": è la regione, non il comune di Molise (24/12)
+      if (c?.comune === 'Molise' && !siglaOk(sigla)) c = null;
       if (c) preso = { c, n };
     }
     if (preso) { trovate.push({ ...preso.c, i: parole[a].i, f: parole[a + preso.n - 1].f }); a += preso.n - 1; }
@@ -277,7 +281,8 @@ export function nomeEnte(t) {
 // Part-time: { partTime, quota }. La cifra della tabella è per 36 ore: per un part-time si riduce alle ore scritte,
 // altrimenti il "minimo" sarebbe più alto della paga vera. Senza ore scritte la quota è null e dalla tabella non esce nessuna cifra.
 export function orarioDelBando(titolo, descrizione = '') {
-  const PT = /\bpart[ -]?time\b|\bparzial[ei]\b/i; const PIENO = /\b(?:tempo )?pieno\b|\bfull[ -]?time\b|\b36 ore\b/i;
+  // anche "PART – TIME", "part -time" e "PART- TIME": lette male, davano la paga del tempo pieno (Arpa Molise e Belpasso, 24/12)
+  const PT = /\bpart\s*[–—-]?\s*time\b|\bparzial[ei]\b/i; const PIENO = /\b(?:tempo )?pieno\b|\bfull[ -]?time\b|\b36 ore\b/i;
   const t = accenti(titolo); const d = accenti(String(descrizione).slice(0, 1500));
   const dove = PT.test(t) ? t : PIENO.test(t) ? '' : PT.test(d) ? d : '';
   if (!dove) return { partTime: false, quota: 1 };

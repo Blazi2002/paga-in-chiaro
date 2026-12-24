@@ -32,7 +32,7 @@ export function preparaSito(dest = '_site', versione = versioneScelta(), accese 
   let aziende = [];
   if (accese.aziende === true && existsSync('data/elenco.json')) try { aziende = scriviAziende(dest, { sito: INDIRIZZO }); } catch (e) { console.log(`::warning::Sezione Aziende non preparata: ${e.message}`); rmSync(`${dest}/aziende`, { recursive: true, force: true }); }
   for (const f of ['index.html', 'note-legali.html']) writeFileSync(`${dest}/${f}`, togliSezioni(readFileSync(`${dest}/${f}`, 'utf8'), { ...accese, aziende: aziende.length > 0 })); // npm run sezione
-  if (aziende.length) copiati.push(`aziende (${aziende.length} pagine)`);
+  if (aziende.length) copiati.push(`aziende (${readdirSync(`${dest}/aziende`).length - 2} pagine, ${aziende.length} nella sitemap)`);
   writeFileSync(`${dest}/sitemap.xml`, sitemap([...PAGINE, ...aziende]));
   scriviArrivi(dest); // indirizzi brevi /da/reddit…: fuori dalla sitemap
   // dominio attivo: file CNAME per GitHub Pages (con deploy da Actions il dominio va anche impostato nelle impostazioni Pages)
@@ -45,7 +45,7 @@ if (process.argv[1]?.endsWith('prepara-sito.mjs')) {
   const { togliSpente, togliConcorsi } = await import('./togli-spente.mjs');
   if (togliConcorsi()) console.log('inPA spenta: concorsi tolti dal sito');
   const tolti = togliSpente();
-  if (tolti) console.log(`tolti ${tolti} annunci di fonti spente`);
+  if (tolti) console.log(`tolti ${tolti} annunci di fonti spente o ritirati perché sbagliati`);
   const c = preparaSito(process.argv[2] || '_site');
   const n = (d) => readdirSync(d, { recursive: true }).length;
   console.log(`sito pronto in ${process.argv[2] || '_site'}: ${c.join(', ')} (${n(process.argv[2] || '_site')} voci)`);

@@ -1,5 +1,5 @@
 {
- "nota": "Fonti accese dopo una correzione fatta sui loro stessi annunci: fino alla data si leggono a mano i primi N annunci nuovi (Christian, 23/12, 14:38). Elenco: node scripts/osservate.mjs Sirti: Christian, 23/12, 19:21. BDO Italia, CRIF e Telepass: Christian, 23/12, 22:54.",
+ "nota": "Fonti accese dopo una correzione fatta sui loro stessi annunci: fino alla data si leggono a mano i primi N annunci nuovi (Christian, 23/12, 14:38). Elenco: node scripts/osservate.mjs Sirti: Christian, 23/12, 19:21. BDO Italia, CRIF e Telepass: Christian, 23/12, 22:54. BDO Italia, CRIF e Telepass sono online dal 24/12: i 55 annunci di quel giorno erano già stati letti tutti il 23/12, i primi nuovi sono quelli dal 25/12.",
  "fonti": [
   {
    "nome": "GPI",
@@ -33,22 +33,26 @@
   },
   {
    "nome": "BDO Italia",
-   "accesa": "2026-12-23",
+   "accesa": "2026-12-24",
    "finoAl": "2027-01-08",
    "primi": 10
   },
   {
    "nome": "CRIF",
-   "accesa": "2026-12-23",
+   "accesa": "2026-12-24",
    "finoAl": "2027-01-08",
    "primi": 10
   },
   {
    "nome": "Telepass",
-   "accesa": "2026-12-23",
+   "accesa": "2026-12-24",
    "finoAl": "2027-01-08",
    "primi": 10
   }
  ],
- "letti": {}
+ "letti": {
+  "Bolton Group": [
+   "1ib5ou8"
+  ]
+ }
 }
