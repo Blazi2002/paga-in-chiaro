@@ -109,5 +109,885 @@
   "citta": "Torino",
   "regione": "Piemonte",
   "settore": "Credito al consumo"
+ },
+ "BCC Roma": {
+  "ente": "BCC Roma",
+  "citta": "Roma",
+  "regione": "Lazio"
+ },
+ "Banca di Asti": {
+  "ente": "Banca di Asti",
+  "citta": "Asti",
+  "regione": "Piemonte"
+ },
+ "Banca d'Alba": {
+  "ente": "Banca d'Alba",
+  "citta": "Alba",
+  "regione": "Piemonte"
+ },
+ "BCC Brescia": {
+  "ente": "BCC Brescia",
+  "citta": "Nave",
+  "regione": "Lombardia"
+ },
+ "Emil Banca": {
+  "ente": "Emil Banca",
+  "citta": "Bologna",
+  "regione": "Emilia-Romagna"
+ },
+ "Chianti Banca": {
+  "ente": "Chianti Banca",
+  "citta": "Monteriggioni",
+  "regione": "Toscana"
+ },
+ "BCC Agrobresciano": {
+  "ente": "BCC Agrobresciano",
+  "citta": "Ghedi",
+  "regione": "Lombardia"
+ },
+ "BCC Garda": {
+  "ente": "BCC Garda",
+  "citta": "Montichiari",
+  "regione": "Lombardia"
+ },
+ "Cassa Padana": {
+  "ente": "Cassa Padana",
+  "citta": "Leno",
+  "regione": "Lombardia"
+ },
+ "BTL Banca del Territorio Lombardo": {
+  "ente": "BTL Banca del Territorio Lombardo",
+  "citta": "Pompiano",
+  "regione": "Lombardia"
+ },
+ "BCC Treviglio": {
+  "ente": "BCC Treviglio",
+  "citta": "Treviglio",
+  "regione": "Lombardia"
+ },
+ "BCC Caravaggio Adda e Cremasco": {
+  "ente": "BCC Caravaggio Adda e Cremasco",
+  "citta": "Caravaggio",
+  "regione": "Lombardia"
+ },
+ "BCC Oglio e Serio": {
+  "ente": "BCC Oglio e Serio",
+  "citta": "Covo",
+  "regione": "Lombardia"
+ },
+ "BCC Bergamasca e Orobica": {
+  "ente": "BCC Bergamasca e Orobica",
+  "citta": "Zanica",
+  "regione": "Lombardia"
+ },
+ "BCC Brianza e Laghi": {
+  "ente": "BCC Brianza e Laghi",
+  "citta": "Alzate Brianza",
+  "regione": "Lombardia"
+ },
+ "BCC Cantù": {
+  "ente": "BCC Cantù",
+  "citta": "Cantù",
+  "regione": "Lombardia"
+ },
+ "BCC Barlassina": {
+  "ente": "BCC Barlassina",
+  "citta": "Barlassina",
+  "regione": "Lombardia"
+ },
+ "BCC Triuggio e Valle del Lambro": {
+  "ente": "BCC Triuggio e Valle del Lambro",
+  "citta": "Triuggio",
+  "regione": "Lombardia"
+ },
+ "BCC Busto Garolfo e Buguggiate": {
+  "ente": "BCC Busto Garolfo e Buguggiate",
+  "citta": "Busto Garolfo",
+  "regione": "Lombardia"
+ },
+ "BCC Binasco": {
+  "ente": "BCC Binasco",
+  "citta": "Binasco",
+  "regione": "Lombardia"
+ },
+ "Banca Centropadana": {
+  "ente": "Banca Centropadana",
+  "citta": "Lodi",
+  "regione": "Lombardia"
+ },
+ "Banca Cremasca e Mantovana": {
+  "ente": "Banca Cremasca e Mantovana",
+  "citta": "Crema",
+  "regione": "Lombardia"
+ },
+ "Credito Padano": {
+  "ente": "Credito Padano",
+  "citta": "Cremona",
+  "regione": "Lombardia"
+ },
+ "RivaBanca": {
+  "ente": "RivaBanca",
+  "citta": "Rivarolo Mantovano",
+  "regione": "Lombardia"
+ },
+ "BCC Laudense": {
+  "ente": "BCC Laudense",
+  "citta": "Lodi",
+  "regione": "Lombardia"
+ },
+ "Cassa Rurale Alto Garda Rovereto": {
+  "ente": "Cassa Rurale Alto Garda Rovereto",
+  "citta": "Riva del Garda",
+  "regione": "Trentino-Alto Adige"
+ },
+ "Cassa di Trento": {
+  "ente": "Cassa di Trento",
+  "citta": "Trento",
+  "regione": "Trentino-Alto Adige"
+ },
+ "Cassa Rurale Val di Non Rotaliana e Giovo": {
+  "ente": "Cassa Rurale Val di Non Rotaliana e Giovo",
+  "citta": "Cles",
+  "regione": "Trentino-Alto Adige"
+ },
+ "La Cassa Rurale": {
+  "ente": "La Cassa Rurale",
+  "citta": "Borgo Chiese",
+  "regione": "Trentino-Alto Adige"
+ },
+ "Cassa Rurale Vallagarina": {
+  "ente": "Cassa Rurale Vallagarina",
+  "citta": "Ala",
+  "regione": "Trentino-Alto Adige"
+ },
+ "Cassa Rurale Valsugana e Tesino": {
+  "ente": "Cassa Rurale Valsugana e Tesino",
+  "citta": "Borgo Valsugana",
+  "regione": "Trentino-Alto Adige"
+ },
+ "Cassa Rurale Alta Valsugana": {
+  "ente": "Cassa Rurale Alta Valsugana",
+  "citta": "Pergine Valsugana",
+  "regione": "Trentino-Alto Adige"
+ },
+ "Cassa Rurale Dolomiti": {
+  "ente": "Cassa Rurale Dolomiti",
+  "citta": "Moena",
+  "regione": "Trentino-Alto Adige"
+ },
+ "Banca per il Trentino-Alto Adige": {
+  "ente": "Banca per il Trentino-Alto Adige",
+  "citta": "Trento",
+  "regione": "Trentino-Alto Adige"
+ },
+ "CortinaBanca": {
+  "ente": "CortinaBanca",
+  "citta": "Cortina d'Ampezzo",
+  "regione": "Veneto"
+ },
+ "Banca Prealpi SanBiagio": {
+  "ente": "Banca Prealpi SanBiagio",
+  "citta": "Tarzo",
+  "regione": "Veneto"
+ },
+ "Banca della Marca": {
+  "ente": "Banca della Marca",
+  "citta": "Orsago",
+  "regione": "Veneto"
+ },
+ "CentroMarca Banca": {
+  "ente": "CentroMarca Banca",
+  "citta": "Treviso",
+  "regione": "Veneto"
+ },
+ "Banca Adria Colli Euganei": {
+  "ente": "Banca Adria Colli Euganei",
+  "citta": "Adria",
+  "regione": "Veneto"
+ },
+ "BCC Pordenonese e Monsile": {
+  "ente": "BCC Pordenonese e Monsile",
+  "citta": "Azzano Decimo",
+  "regione": "Friuli-Venezia Giulia"
+ },
+ "BCC Venezia Giulia": {
+  "ente": "BCC Venezia Giulia",
+  "citta": "Gorizia",
+  "regione": "Friuli-Venezia Giulia"
+ },
+ "Banca di Udine": {
+  "ente": "Banca di Udine",
+  "citta": "Udine",
+  "regione": "Friuli-Venezia Giulia"
+ },
+ "PrimaCassa": {
+  "ente": "PrimaCassa",
+  "citta": "Martignacco",
+  "regione": "Friuli-Venezia Giulia"
+ },
+ "ZKB Trieste Gorizia": {
+  "ente": "ZKB Trieste Gorizia",
+  "citta": "Trieste",
+  "regione": "Friuli-Venezia Giulia"
+ },
+ "Banca delle Terre Venete": {
+  "ente": "Banca delle Terre Venete",
+  "citta": "Vedelago",
+  "regione": "Veneto"
+ },
+ "Banca di Verona e Vicenza": {
+  "ente": "Banca di Verona e Vicenza",
+  "citta": "Fara Vicentino",
+  "regione": "Veneto"
+ },
+ "BCC Veneta": {
+  "ente": "BCC Veneta",
+  "citta": "Este",
+  "regione": "Veneto"
+ },
+ "Banca Veronese": {
+  "ente": "Banca Veronese",
+  "citta": "Concamarise",
+  "regione": "Veneto"
+ },
+ "Valpolicella Benaco Banca": {
+  "ente": "Valpolicella Benaco Banca",
+  "citta": "Marano di Valpolicella",
+  "regione": "Veneto"
+ },
+ "Banca Annia": {
+  "ente": "Banca Annia",
+  "citta": "Cartura",
+  "regione": "Veneto"
+ },
+ "Banca Patavina": {
+  "ente": "Banca Patavina",
+  "citta": "Sant'Elena",
+  "regione": "Veneto"
+ },
+ "BVR Banca Veneto Centrale": {
+  "ente": "BVR Banca Veneto Centrale",
+  "citta": "Longare",
+  "regione": "Veneto"
+ },
+ "Banca di Caraglio": {
+  "ente": "Banca di Caraglio",
+  "citta": "Caraglio",
+  "regione": "Piemonte"
+ },
+ "Bene Banca": {
+  "ente": "Bene Banca",
+  "citta": "Bene Vagienna",
+  "regione": "Piemonte"
+ },
+ "BCC Cherasco": {
+  "ente": "BCC Cherasco",
+  "citta": "Cherasco",
+  "regione": "Piemonte"
+ },
+ "Banca Alpi Marittime": {
+  "ente": "Banca Alpi Marittime",
+  "citta": "Carrù",
+  "regione": "Piemonte"
+ },
+ "BCC Casalgrasso e Sant'Albano Stura": {
+  "ente": "BCC Casalgrasso e Sant'Albano Stura",
+  "citta": "Sant'Albano Stura",
+  "regione": "Piemonte"
+ },
+ "Boves Banca": {
+  "ente": "Boves Banca",
+  "citta": "Boves",
+  "regione": "Piemonte"
+ },
+ "Banca Carige": {
+  "ente": "Banca Carige",
+  "citta": "Genova",
+  "regione": "Liguria"
+ },
+ "BCC Romagnolo": {
+  "ente": "BCC Romagnolo",
+  "citta": "Cesena",
+  "regione": "Emilia-Romagna"
+ },
+ "Banca Malatestiana": {
+  "ente": "Banca Malatestiana",
+  "citta": "Rimini",
+  "regione": "Emilia-Romagna"
+ },
+ "RivieraBanca": {
+  "ente": "RivieraBanca",
+  "citta": "Rimini",
+  "regione": "Emilia-Romagna"
+ },
+ "La BCC Ravennate Forlivese e Imolese": {
+  "ente": "La BCC Ravennate Forlivese e Imolese",
+  "citta": "Faenza",
+  "regione": "Emilia-Romagna"
+ },
+ "Banca Centro Emilia": {
+  "ente": "Banca Centro Emilia",
+  "citta": "Corporeno",
+  "regione": "Emilia-Romagna"
+ },
+ "BCC Felsinea": {
+  "ente": "BCC Felsinea",
+  "citta": "San Lazzaro di Savena",
+  "regione": "Emilia-Romagna"
+ },
+ "Banca Reggiana": {
+  "ente": "Banca Reggiana",
+  "citta": "Guastalla",
+  "regione": "Emilia-Romagna"
+ },
+ "Banca di Piacenza": {
+  "ente": "Banca di Piacenza",
+  "citta": "Piacenza",
+  "regione": "Emilia-Romagna"
+ },
+ "Cassa di Risparmio di Cento": {
+  "ente": "Cassa di Risparmio di Cento",
+  "citta": "Cento",
+  "regione": "Emilia-Romagna"
+ },
+ "Banca di Imola": {
+  "ente": "Banca di Imola",
+  "citta": "Imola",
+  "regione": "Emilia-Romagna"
+ },
+ "Cassa di Ravenna": {
+  "ente": "Cassa di Ravenna",
+  "citta": "Ravenna",
+  "regione": "Emilia-Romagna"
+ },
+ "Banca Alta Toscana": {
+  "ente": "Banca Alta Toscana",
+  "citta": "Quarrata",
+  "regione": "Toscana"
+ },
+ "BCC Pontassieve": {
+  "ente": "BCC Pontassieve",
+  "citta": "Pontassieve",
+  "regione": "Toscana"
+ },
+ "Banca Centro Toscana Umbria": {
+  "ente": "Banca Centro Toscana Umbria",
+  "citta": "Sovicille",
+  "regione": "Toscana"
+ },
+ "Banca Tema": {
+  "ente": "Banca Tema",
+  "citta": "Orbetello",
+  "regione": "Toscana"
+ },
+ "BCC Valdarno Fiorentino": {
+  "ente": "BCC Valdarno Fiorentino",
+  "citta": "Reggello",
+  "regione": "Toscana"
+ },
+ "Banco Fiorentino": {
+  "ente": "Banco Fiorentino",
+  "citta": "Firenzuola",
+  "regione": "Toscana"
+ },
+ "Banca di Pescia e Cascina": {
+  "ente": "Banca di Pescia e Cascina",
+  "citta": "Pescia",
+  "regione": "Toscana"
+ },
+ "BCC Castagneto Carducci": {
+  "ente": "BCC Castagneto Carducci",
+  "citta": "Castagneto Carducci",
+  "regione": "Toscana"
+ },
+ "Castagneto Banca 1910": {
+  "ente": "Castagneto Banca 1910",
+  "citta": "Castagneto Carducci",
+  "regione": "Toscana"
+ },
+ "Banca Versilia Lunigiana e Garfagnana": {
+  "ente": "Banca Versilia Lunigiana e Garfagnana",
+  "citta": "Pietrasanta",
+  "regione": "Toscana"
+ },
+ "Banca del Valdarno": {
+  "ente": "Banca del Valdarno",
+  "citta": "San Giovanni Valdarno",
+  "regione": "Toscana"
+ },
+ "Banca di Anghiari e Stia": {
+  "ente": "Banca di Anghiari e Stia",
+  "citta": "Anghiari",
+  "regione": "Toscana"
+ },
+ "BCC Umbria Velino": {
+  "ente": "BCC Umbria Velino",
+  "citta": "Moiano",
+  "regione": "Umbria"
+ },
+ "Banca di Ancona e Falconara Marittima": {
+  "ente": "Banca di Ancona e Falconara Marittima",
+  "citta": "Ancona",
+  "regione": "Marche"
+ },
+ "BCC Fano": {
+  "ente": "BCC Fano",
+  "citta": "Fano",
+  "regione": "Marche"
+ },
+ "BCC Pergola e Corinaldo": {
+  "ente": "BCC Pergola e Corinaldo",
+  "citta": "Pergola",
+  "regione": "Marche"
+ },
+ "Banca del Piceno": {
+  "ente": "Banca del Piceno",
+  "citta": "Acquaviva Picena",
+  "regione": "Marche"
+ },
+ "BCC Recanati e Colmurano": {
+  "ente": "BCC Recanati e Colmurano",
+  "citta": "Recanati",
+  "regione": "Marche"
+ },
+ "Banca dei Sibillini": {
+  "ente": "Banca dei Sibillini",
+  "citta": "Casavecchia",
+  "regione": "Marche"
+ },
+ "Banco Marchigiano": {
+  "ente": "Banco Marchigiano",
+  "citta": "Civitanova Marche",
+  "regione": "Marche"
+ },
+ "Banca di Pesaro": {
+  "ente": "Banca di Pesaro",
+  "citta": "Pesaro",
+  "regione": "Marche"
+ },
+ "BCC Metauro": {
+  "ente": "BCC Metauro",
+  "citta": "Terre Roveresche",
+  "regione": "Marche"
+ },
+ "BCC Abruzzese": {
+  "ente": "BCC Abruzzese",
+  "citta": "Cappelle sul Tavo",
+  "regione": "Abruzzo"
+ },
+ "BCC Castiglione Messer Raimondo e Pianella": {
+  "ente": "BCC Castiglione Messer Raimondo e Pianella",
+  "citta": "Castiglione Messer Raimondo",
+  "regione": "Abruzzo"
+ },
+ "Banca di Teramo": {
+  "ente": "Banca di Teramo",
+  "citta": "Teramo",
+  "regione": "Abruzzo"
+ },
+ "BCC Pratola Peligna": {
+  "ente": "BCC Pratola Peligna",
+  "citta": "Pratola Peligna",
+  "regione": "Abruzzo"
+ },
+ "Banca dell'Adriatico Teramano": {
+  "ente": "Banca dell'Adriatico Teramano",
+  "citta": "Teramo",
+  "regione": "Abruzzo"
+ },
+ "BCC Sangro Teatina": {
+  "ente": "BCC Sangro Teatina",
+  "citta": "Atessa",
+  "regione": "Abruzzo"
+ },
+ "Banca Centro Lazio": {
+  "ente": "Banca Centro Lazio",
+  "citta": "Palestrina",
+  "regione": "Lazio"
+ },
+ "BCC Colli Albani": {
+  "ente": "BCC Colli Albani",
+  "citta": "Genzano di Roma",
+  "regione": "Lazio"
+ },
+ "BCC Nettuno": {
+  "ente": "BCC Nettuno",
+  "citta": "Nettuno",
+  "regione": "Lazio"
+ },
+ "BCC Bellegra": {
+  "ente": "BCC Bellegra",
+  "citta": "Bellegra",
+  "regione": "Lazio"
+ },
+ "Banca Popolare del Frusinate": {
+  "ente": "Banca Popolare del Frusinate",
+  "citta": "Frosinone",
+  "regione": "Lazio"
+ },
+ "Banca Popolare Lazio": {
+  "ente": "Banca Popolare Lazio",
+  "citta": "Velletri",
+  "regione": "Lazio"
+ },
+ "Banca di Credito Popolare": {
+  "ente": "Banca di Credito Popolare",
+  "citta": "Torre del Greco",
+  "regione": "Campania"
+ },
+ "BCC Napoli": {
+  "ente": "BCC Napoli",
+  "citta": "Napoli",
+  "regione": "Campania"
+ },
+ "Banca Campania Centro": {
+  "ente": "Banca Campania Centro",
+  "citta": "Battipaglia",
+  "regione": "Campania"
+ },
+ "BCC Capaccio Paestum e Serino": {
+  "ente": "BCC Capaccio Paestum e Serino",
+  "citta": "Capaccio Paestum",
+  "regione": "Campania"
+ },
+ "BCC Terra di Lavoro": {
+  "ente": "BCC Terra di Lavoro",
+  "citta": "Casagiove",
+  "regione": "Campania"
+ },
+ "Banca Monte Pruno": {
+  "ente": "Banca Monte Pruno",
+  "citta": "Roscigno",
+  "regione": "Campania"
+ },
+ "BCC Magna Grecia": {
+  "ente": "BCC Magna Grecia",
+  "citta": "Vallo della Lucania",
+  "regione": "Campania"
+ },
+ "BCC Buccino Comuni Cilentani": {
+  "ente": "BCC Buccino Comuni Cilentani",
+  "citta": "Agropoli",
+  "regione": "Campania"
+ },
+ "BCC Scafati e Cetara": {
+  "ente": "BCC Scafati e Cetara",
+  "citta": "Scafati",
+  "regione": "Campania"
+ },
+ "BCC San Marco dei Cavoti": {
+  "ente": "BCC San Marco dei Cavoti",
+  "citta": "San Marco dei Cavoti",
+  "regione": "Campania"
+ },
+ "Banca Popolare Vesuviana": {
+  "ente": "Banca Popolare Vesuviana",
+  "citta": "San Giuseppe Vesuviano",
+  "regione": "Campania"
+ },
+ "Banca del Cilento": {
+  "ente": "Banca del Cilento",
+  "citta": "Vallo della Lucania",
+  "regione": "Campania"
+ },
+ "BCC San Marzano": {
+  "ente": "BCC San Marzano",
+  "citta": "San Marzano di San Giuseppe",
+  "regione": "Puglia"
+ },
+ "BCC Bari": {
+  "ente": "BCC Bari",
+  "citta": "Bari",
+  "regione": "Puglia"
+ },
+ "Banca Alta Murgia": {
+  "ente": "Banca Alta Murgia",
+  "citta": "Altamura",
+  "regione": "Puglia"
+ },
+ "BCC Cassano e Tolve": {
+  "ente": "BCC Cassano e Tolve",
+  "citta": "Cassano delle Murge",
+  "regione": "Puglia"
+ },
+ "BCC Santeramo": {
+  "ente": "BCC Santeramo",
+  "citta": "Santeramo in Colle",
+  "regione": "Puglia"
+ },
+ "BCC Putignano": {
+  "ente": "BCC Putignano",
+  "citta": "Putignano",
+  "regione": "Puglia"
+ },
+ "BCC Conversano": {
+  "ente": "BCC Conversano",
+  "citta": "Conversano",
+  "regione": "Puglia"
+ },
+ "BCC Locorotondo": {
+  "ente": "BCC Locorotondo",
+  "citta": "Locorotondo",
+  "regione": "Puglia"
+ },
+ "BCC Alberobello": {
+  "ente": "BCC Alberobello",
+  "citta": "Alberobello",
+  "regione": "Puglia"
+ },
+ "BCC Ostuni": {
+  "ente": "BCC Ostuni",
+  "citta": "Ostuni",
+  "regione": "Puglia"
+ },
+ "BCC Leverano": {
+  "ente": "BCC Leverano",
+  "citta": "Leverano",
+  "regione": "Puglia"
+ },
+ "BCC Terra d'Otranto": {
+  "ente": "BCC Terra d'Otranto",
+  "citta": "Carmiano",
+  "regione": "Puglia"
+ },
+ "BCC San Giovanni Rotondo": {
+  "ente": "BCC San Giovanni Rotondo",
+  "citta": "San Giovanni Rotondo",
+  "regione": "Puglia"
+ },
+ "BCC Appulo Lucana": {
+  "ente": "BCC Appulo Lucana",
+  "citta": "Spinazzola",
+  "regione": "Puglia"
+ },
+ "BCC Basilicata": {
+  "ente": "BCC Basilicata",
+  "citta": "Laurenzana",
+  "regione": "Basilicata"
+ },
+ "BCC Mediocrati": {
+  "ente": "BCC Mediocrati",
+  "citta": "Rende",
+  "regione": "Calabria"
+ },
+ "BCC Calabria Ulteriore": {
+  "ente": "BCC Calabria Ulteriore",
+  "citta": "Vibo Valentia",
+  "regione": "Calabria"
+ },
+ "Banca Don Rizzo": {
+  "ente": "Banca Don Rizzo",
+  "citta": "Alcamo",
+  "regione": "Sicilia"
+ },
+ "Banca Sicana": {
+  "ente": "Banca Sicana",
+  "citta": "Caltanissetta",
+  "regione": "Sicilia"
+ },
+ "BCC Pachino": {
+  "ente": "BCC Pachino",
+  "citta": "Pachino",
+  "regione": "Sicilia"
+ },
+ "BCC Toniolo e San Michele": {
+  "ente": "BCC Toniolo e San Michele",
+  "citta": "San Cataldo",
+  "regione": "Sicilia"
+ },
+ "BCC Etnea": {
+  "ente": "BCC Etnea",
+  "citta": "Catania",
+  "regione": "Sicilia"
+ },
+ "Banca Agricola Popolare di Sicilia": {
+  "ente": "Banca Agricola Popolare di Sicilia",
+  "citta": "Ragusa",
+  "regione": "Sicilia"
+ },
+ "Banca San Francesco": {
+  "ente": "Banca San Francesco",
+  "citta": "Canicattì",
+  "regione": "Sicilia"
+ },
+ "BCC La Riscossa di Regalbuto": {
+  "ente": "BCC La Riscossa di Regalbuto",
+  "citta": "Regalbuto",
+  "regione": "Sicilia"
+ },
+ "Banca Mutuo Soccorso": {
+  "ente": "Banca Mutuo Soccorso",
+  "citta": "Lercara Friddi",
+  "regione": "Sicilia"
+ },
+ "BCC Arborea": {
+  "ente": "BCC Arborea",
+  "citta": "Arborea",
+  "regione": "Sardegna"
+ },
+ "BCC Cagliari": {
+  "ente": "BCC Cagliari",
+  "citta": "Cagliari",
+  "regione": "Sardegna"
+ },
+ "Banco di Sardegna": {
+  "ente": "Banco di Sardegna",
+  "citta": "Sassari",
+  "regione": "Sardegna"
+ },
+ "Bibanca": {
+  "ente": "Bibanca",
+  "citta": "Sassari",
+  "regione": "Sardegna"
+ },
+ "Banca Macerata": {
+  "ente": "Banca Macerata",
+  "citta": "Macerata",
+  "regione": "Marche"
+ },
+ "Cassa di Risparmio di Fermo": {
+  "ente": "Cassa di Risparmio di Fermo",
+  "citta": "Fermo",
+  "regione": "Marche"
+ },
+ "Cassa di Risparmio di Bolzano": {
+  "ente": "Cassa di Risparmio di Bolzano",
+  "citta": "Bolzano",
+  "regione": "Trentino-Alto Adige"
+ },
+ "Raiffeisen Landesbank Südtirol": {
+  "ente": "Raiffeisen Landesbank Südtirol",
+  "citta": "Bolzano",
+  "regione": "Trentino-Alto Adige"
+ },
+ "Banca Popolare Valconca": {
+  "ente": "Banca Popolare Valconca",
+  "citta": "Morciano di Romagna",
+  "regione": "Emilia-Romagna"
+ },
+ "Banca Popolare di Cortona": {
+  "ente": "Banca Popolare di Cortona",
+  "citta": "Cortona",
+  "regione": "Toscana"
+ },
+ "Banca Popolare Etica": {
+  "ente": "Banca Popolare Etica",
+  "citta": "Padova",
+  "regione": "Veneto"
+ },
+ "Banca Popolare Sant'Angelo": {
+  "ente": "Banca Popolare Sant'Angelo",
+  "citta": "Licata",
+  "regione": "Sicilia"
+ },
+ "Mediocredito Trentino Alto Adige": {
+  "ente": "Mediocredito Trentino Alto Adige",
+  "citta": "Trento",
+  "regione": "Trentino-Alto Adige"
+ },
+ "Banca Ifis": {
+  "ente": "Banca Ifis",
+  "citta": "Venezia",
+  "regione": "Veneto"
+ },
+ "Banca Akros": {
+  "ente": "Banca Akros",
+  "citta": "Milano",
+  "regione": "Lombardia"
+ },
+ "Banca Aletti": {
+  "ente": "Banca Aletti",
+  "citta": "Milano",
+  "regione": "Lombardia"
+ },
+ "Credem Euromobiliare": {
+  "ente": "Credem Euromobiliare",
+  "citta": "Milano",
+  "regione": "Lombardia"
+ },
+ "Banca Galileo": {
+  "ente": "Banca Galileo",
+  "citta": "Milano",
+  "regione": "Lombardia"
+ },
+ "Banca Popolare di Lajatico": {
+  "ente": "Banca Popolare di Lajatico",
+  "citta": "Lajatico",
+  "regione": "Toscana"
+ },
+ "Cassa di Risparmio di Volterra": {
+  "ente": "Cassa di Risparmio di Volterra",
+  "citta": "Volterra",
+  "regione": "Toscana"
+ },
+ "Cassa Lombarda": {
+  "ente": "Cassa Lombarda",
+  "citta": "Milano",
+  "regione": "Lombardia"
+ },
+ "Banca Investis": {
+  "ente": "Banca Investis",
+  "citta": "Torino",
+  "regione": "Piemonte"
+ },
+ "Banca Consulia": {
+  "ente": "Banca Consulia",
+  "citta": "Milano",
+  "regione": "Lombardia"
+ },
+ "Guber Banca": {
+  "ente": "Guber Banca",
+  "citta": "Brescia",
+  "regione": "Lombardia"
+ },
+ "Banca CF+": {
+  "ente": "Banca CF+",
+  "citta": "Roma",
+  "regione": "Lazio"
+ },
+ "Banca Widiba": {
+  "ente": "Banca Widiba",
+  "citta": "Milano",
+  "regione": "Lombardia"
+ },
+ "Banca Ubae": {
+  "ente": "Banca Ubae",
+  "citta": "Roma",
+  "regione": "Lazio"
+ },
+ "Farmafactoring": {
+  "ente": "Farmafactoring",
+  "citta": "Milano",
+  "regione": "Lombardia"
+ },
+ "Solution Bank": {
+  "ente": "Solution Bank",
+  "citta": "Forlì",
+  "regione": "Emilia-Romagna"
+ },
+ "Banca Privata Leasing": {
+  "ente": "Banca Privata Leasing",
+  "citta": "Reggio Emilia",
+  "regione": "Emilia-Romagna"
+ },
+ "Banca Promos": {
+  "ente": "Banca Promos",
+  "citta": "Napoli",
+  "regione": "Campania"
+ },
+ "Banca Stabiese": {
+  "ente": "Banca Stabiese",
+  "citta": "Castellammare di Stabia",
+  "regione": "Campania"
+ },
+ "Banca Regionale di Sviluppo": {
+  "ente": "Banca Regionale di Sviluppo",
+  "citta": "Napoli",
+  "regione": "Campania"
+ },
+ "Banca del Sud": {
+  "ente": "Banca del Sud",
+  "citta": "Napoli",
+  "regione": "Campania"
  }
 }

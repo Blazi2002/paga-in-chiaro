@@ -1,0 +1,710 @@
+[
+{
+"n": "BCC Roma",
+"u": "https://www.bccroma.it/"
+},
+{
+"n": "BCC Milano",
+"u": "https://www.bccmilano.it/"
+},
+{
+"n": "Banca di Asti",
+"u": "https://www.bancadiasti.it/"
+},
+{
+"n": "Banca d'Alba",
+"u": "https://www.bancadalba.it/"
+},
+{
+"n": "BCC Brescia",
+"u": "https://www.bccbrescia.it/"
+},
+{
+"n": "Emil Banca",
+"u": "https://www.emilbanca.it/"
+},
+{
+"n": "Chianti Banca",
+"u": "https://www.chiantibanca.it/"
+},
+{
+"n": "BCC Agrobresciano",
+"u": "https://www.agrobresciano.it/"
+},
+{
+"n": "BCC Garda",
+"u": "https://www.bccgarda.it/"
+},
+{
+"n": "Cassa Padana",
+"u": "https://www.cassapadana.it/"
+},
+{
+"n": "BTL Banca del Territorio Lombardo",
+"u": "https://www.bancadelterritoriolombardo.it/"
+},
+{
+"n": "BCC Treviglio",
+"u": "https://www.bcctreviglio.it/"
+},
+{
+"n": "BCC Caravaggio Adda e Cremasco",
+"u": "https://www.bcccaravaggio.it/"
+},
+{
+"n": "BCC Oglio e Serio",
+"u": "https://www.bccoglioeserio.it/"
+},
+{
+"n": "BCC Bergamasca e Orobica",
+"u": "https://www.bergamascaorobica.it/"
+},
+{
+"n": "BCC Brianza e Laghi",
+"u": "https://www.brianzaelaghi.bcc.it/"
+},
+{
+"n": "BCC Cantù",
+"u": "https://www.cracantu.it/"
+},
+{
+"n": "BCC Barlassina",
+"u": "https://www.bccbarlassina.it/"
+},
+{
+"n": "BCC Triuggio e Valle del Lambro",
+"u": "https://www.bcctriuggio.it/"
+},
+{
+"n": "BCC Busto Garolfo e Buguggiate",
+"u": "https://www.bccbanca1897.it/"
+},
+{
+"n": "BCC Binasco",
+"u": "https://www.bccbinasco.it/"
+},
+{
+"n": "Banca Centropadana",
+"u": "https://www.centropadana.bcc.it/"
+},
+{
+"n": "Banca Cremasca e Mantovana",
+"u": "https://www.cremascamantovana.it/"
+},
+{
+"n": "Credito Padano",
+"u": "https://www.creditopadano.it/"
+},
+{
+"n": "RivaBanca",
+"u": "https://www.rivabanca.it/"
+},
+{
+"n": "BCC Laudense",
+"u": "https://www.laudense.bcc.it/"
+},
+{
+"n": "Cassa Rurale Alto Garda Rovereto",
+"u": "https://www.cr-altogardarovereto.it/"
+},
+{
+"n": "Cassa di Trento",
+"u": "https://www.cassaditrento.it/"
+},
+{
+"n": "Cassa Rurale Val di Non Rotaliana e Giovo",
+"u": "https://www.crvaldinonrotalianagiovo.it/"
+},
+{
+"n": "La Cassa Rurale",
+"u": "https://www.lacassarurale.it/"
+},
+{
+"n": "Cassa Rurale Vallagarina",
+"u": "https://www.crvallagarina.it/"
+},
+{
+"n": "Cassa Rurale Valsugana e Tesino",
+"u": "https://www.cr-valsuganatesino.it/"
+},
+{
+"n": "Cassa Rurale Alta Valsugana",
+"u": "https://www.cr-altavalsugana.net/"
+},
+{
+"n": "Cassa Rurale Dolomiti",
+"u": "https://www.crdolomiti.it/"
+},
+{
+"n": "Banca per il Trentino-Alto Adige",
+"u": "https://www.bancatrentinoaltoadige.bz/"
+},
+{
+"n": "CortinaBanca",
+"u": "https://www.cortinabanca.it/"
+},
+{
+"n": "Banca Prealpi SanBiagio",
+"u": "https://www.bancaprealpisanbiagio.it/"
+},
+{
+"n": "Banca della Marca",
+"u": "https://www.bancadellamarca.it/"
+},
+{
+"n": "CentroMarca Banca",
+"u": "https://www.cmb.bcc.it/"
+},
+{
+"n": "Banca Adria Colli Euganei",
+"u": "https://www.bancadriacollieuganei.it/"
+},
+{
+"n": "BCC Pordenonese e Monsile",
+"u": "https://www.bccpm.it/"
+},
+{
+"n": "BCC Venezia Giulia",
+"u": "https://www.bccveneziagiulia.it/"
+},
+{
+"n": "Banca di Udine",
+"u": "https://www.bancadiudine.it/"
+},
+{
+"n": "PrimaCassa",
+"u": "https://www.primacassa.it/"
+},
+{
+"n": "ZKB Trieste Gorizia",
+"u": "https://www.zkb.it/"
+},
+{
+"n": "Banca delle Terre Venete",
+"u": "https://www.bancaterrevenete.it/"
+},
+{
+"n": "Banca di Verona e Vicenza",
+"u": "https://www.bancaveronavicenza.it/"
+},
+{
+"n": "BCC Veneta",
+"u": "https://www.bccveneta.it/"
+},
+{
+"n": "Banca Veronese",
+"u": "https://www.bancaveronese.it/"
+},
+{
+"n": "Valpolicella Benaco Banca",
+"u": "https://www.valpolicellabenacobanca.it/"
+},
+{
+"n": "Banca Annia",
+"u": "https://www.bancaannia.it/"
+},
+{
+"n": "Banca Patavina",
+"u": "https://www.bancapatavina.it/"
+},
+{
+"n": "BVR Banca Veneto Centrale",
+"u": "https://www.bvrbanca.it/"
+},
+{
+"n": "Banca di Caraglio",
+"u": "https://www.bancadicaraglio.it/"
+},
+{
+"n": "Bene Banca",
+"u": "https://www.benebanca.it/"
+},
+{
+"n": "BCC Cherasco",
+"u": "https://www.bancadicherasco.it/"
+},
+{
+"n": "Banca Alpi Marittime",
+"u": "https://www.bancaalpimarittime.it/"
+},
+{
+"n": "BCC Casalgrasso e Sant'Albano Stura",
+"u": "https://www.banca8833.bcc.it/"
+},
+{
+"n": "Boves Banca",
+"u": "https://www.bancadiboves.it/"
+},
+{
+"n": "Banca Carige",
+"u": "https://www.carige.it/"
+},
+{
+"n": "BCC Romagnolo",
+"u": "https://www.ilromagnolo.bcc.it/"
+},
+{
+"n": "Banca Malatestiana",
+"u": "https://www.bancamalatestiana.it/"
+},
+{
+"n": "RivieraBanca",
+"u": "https://www.rivierabanca.it/"
+},
+{
+"n": "La BCC Ravennate Forlivese e Imolese",
+"u": "https://www.labcc.it/"
+},
+{
+"n": "Banca Centro Emilia",
+"u": "https://www.bancacentroemilia.it/"
+},
+{
+"n": "BCC Felsinea",
+"u": "https://www.bccfelsinea.it/"
+},
+{
+"n": "Banca Reggiana",
+"u": "https://www.bancareggiana.it/"
+},
+{
+"n": "Banca di Piacenza",
+"u": "https://www.bancadipiacenza.it/"
+},
+{
+"n": "Cassa di Risparmio di Cento",
+"u": "https://www.crcento.it/"
+},
+{
+"n": "Banca di Imola",
+"u": "https://www.bancadiimola.it/"
+},
+{
+"n": "Cassa di Ravenna",
+"u": "https://www.lacassa.com/"
+},
+{
+"n": "Banca Alta Toscana",
+"u": "https://www.bancaaltatoscana.it/"
+},
+{
+"n": "BCC Pontassieve",
+"u": "https://www.bccpontassieve.it/"
+},
+{
+"n": "Banca Centro Toscana Umbria",
+"u": "https://www.bancacentro.it/"
+},
+{
+"n": "Banca Tema",
+"u": "https://www.bancatema.bcc.it/"
+},
+{
+"n": "BCC Valdarno Fiorentino",
+"u": "https://www.bancodifiorentino.it/"
+},
+{
+"n": "Banco Fiorentino",
+"u": "https://www.bancofiorentino.it/"
+},
+{
+"n": "Banca di Pescia e Cascina",
+"u": "https://www.bancadipesciaecascina.it/"
+},
+{
+"n": "BCC Castagneto Carducci",
+"u": "https://www.bancacras.it/"
+},
+{
+"n": "Castagneto Banca 1910",
+"u": "https://www.castagnetobanca.it/"
+},
+{
+"n": "Banca Versilia Lunigiana e Garfagnana",
+"u": "https://www.bvlg.it/"
+},
+{
+"n": "Banca del Valdarno",
+"u": "https://www.bancadelvaldarno.it/"
+},
+{
+"n": "Banca di Anghiari e Stia",
+"u": "https://www.bancadianghiariestia.it/"
+},
+{
+"n": "BCC Umbria Velino",
+"u": "https://www.bccumbriaevelino.it/"
+},
+{
+"n": "Banca di Ancona e Falconara Marittima",
+"u": "https://www.bancadiancona.it/"
+},
+{
+"n": "BCC Fano",
+"u": "https://www.fano.bcc.it/"
+},
+{
+"n": "BCC Pergola e Corinaldo",
+"u": "https://www.pergolacorinaldo.bcc.it/"
+},
+{
+"n": "Banca del Piceno",
+"u": "https://www.bancadelpiceno.bcc.it/"
+},
+{
+"n": "BCC Recanati e Colmurano",
+"u": "https://www.recanati.bcc.it/"
+},
+{
+"n": "Banca dei Sibillini",
+"u": "https://www.bancadeisibillini.it/"
+},
+{
+"n": "Banco Marchigiano",
+"u": "https://www.bancomarchigiano.it/"
+},
+{
+"n": "Banca di Pesaro",
+"u": "https://www.pesaro.bcc.it/"
+},
+{
+"n": "BCC Metauro",
+"u": "https://www.metauro.bcc.it/"
+},
+{
+"n": "BCC Abruzzese",
+"u": "https://www.abruzzese.bcc.it/"
+},
+{
+"n": "BCC Castiglione Messer Raimondo e Pianella",
+"u": "https://www.cmrp.bcc.it/"
+},
+{
+"n": "Banca di Teramo",
+"u": "https://www.bccteramo.it/"
+},
+{
+"n": "BCC Pratola Peligna",
+"u": "https://www.bccpratolapeligna.it/"
+},
+{
+"n": "Banca dell'Adriatico Teramano",
+"u": "https://www.adriaticoteramano.it/"
+},
+{
+"n": "BCC Sangro Teatina",
+"u": "https://www.bccsangro.it/"
+},
+{
+"n": "Banca Centro Lazio",
+"u": "https://www.centrolazio.bcc.it/"
+},
+{
+"n": "BCC Colli Albani",
+"u": "https://www.collialbani.bcc.it/"
+},
+{
+"n": "BCC Nettuno",
+"u": "https://www.nettuno.bcc.it/"
+},
+{
+"n": "BCC Bellegra",
+"u": "https://www.bellegra.bcc.it/"
+},
+{
+"n": "Banca Popolare del Frusinate",
+"u": "https://www.bpf.it/"
+},
+{
+"n": "Banca Popolare Lazio",
+"u": "https://www.bplazio.it/"
+},
+{
+"n": "Banca di Credito Popolare",
+"u": "https://www.bcp.it/"
+},
+{
+"n": "BCC Napoli",
+"u": "https://www.bccnapoli.it/"
+},
+{
+"n": "Banca Campania Centro",
+"u": "https://www.bancacampaniacentro.it/"
+},
+{
+"n": "BCC Capaccio Paestum e Serino",
+"u": "https://www.bcccapacciopaestumeserino.it/"
+},
+{
+"n": "BCC Terra di Lavoro",
+"u": "https://www.bccterradilavoro.it/"
+},
+{
+"n": "Banca Monte Pruno",
+"u": "https://www.bccmontepruno.it/"
+},
+{
+"n": "BCC Magna Grecia",
+"u": "https://www.bccmagnagrecia.it/"
+},
+{
+"n": "BCC Buccino Comuni Cilentani",
+"u": "https://www.bccbuccinocomunicilentani.it/"
+},
+{
+"n": "BCC Scafati e Cetara",
+"u": "https://www.bccscafatiecetara.it/"
+},
+{
+"n": "BCC San Marco dei Cavoti",
+"u": "https://www.bccsanmarcocavoti.it/"
+},
+{
+"n": "Banca Popolare Vesuviana",
+"u": "https://www.popves.it/"
+},
+{
+"n": "Banca del Cilento",
+"u": "https://www.bancadelcilento.it/"
+},
+{
+"n": "BCC San Marzano",
+"u": "https://www.bccsanmarzano.it/"
+},
+{
+"n": "BCC Bari",
+"u": "https://www.bccbari.it/"
+},
+{
+"n": "Banca Alta Murgia",
+"u": "https://www.bccaltamurgia.it/"
+},
+{
+"n": "BCC Cassano e Tolve",
+"u": "https://www.bcccassanomurge.it/"
+},
+{
+"n": "BCC Santeramo",
+"u": "https://www.bccsanteramo.it/"
+},
+{
+"n": "BCC Putignano",
+"u": "https://www.bccputignano.it/"
+},
+{
+"n": "BCC Conversano",
+"u": "https://www.bccconversano.it/"
+},
+{
+"n": "BCC Locorotondo",
+"u": "https://www.bcclocorotondo.it/"
+},
+{
+"n": "BCC Alberobello",
+"u": "https://www.bccalberobello.it/"
+},
+{
+"n": "BCC Ostuni",
+"u": "https://www.bccostuni.it/"
+},
+{
+"n": "BCC Leverano",
+"u": "https://www.bccleverano.it/"
+},
+{
+"n": "BCC Terra d'Otranto",
+"u": "https://www.bccterradotranto.it/"
+},
+{
+"n": "BCC San Giovanni Rotondo",
+"u": "https://www.bccsangiovannirotondo.it/"
+},
+{
+"n": "BCC Appulo Lucana",
+"u": "https://www.appulolucana.it/"
+},
+{
+"n": "BCC Basilicata",
+"u": "https://www.bccbasilicata.it/"
+},
+{
+"n": "BCC Mediocrati",
+"u": "https://www.mediocrati.it/"
+},
+{
+"n": "BCC Calabria Ulteriore",
+"u": "https://www.bcccalabriaulteriore.it/"
+},
+{
+"n": "Banca Don Rizzo",
+"u": "https://www.bancadonrizzo.it/"
+},
+{
+"n": "Banca Sicana",
+"u": "https://www.bancasicana.it/"
+},
+{
+"n": "BCC Pachino",
+"u": "https://www.bccpachino.it/"
+},
+{
+"n": "BCC Toniolo e San Michele",
+"u": "https://www.bcctoniolo.it/"
+},
+{
+"n": "BCC Etnea",
+"u": "https://www.bccetnea.it/"
+},
+{
+"n": "Banca Agricola Popolare di Sicilia",
+"u": "https://www.bapr.it/"
+},
+{
+"n": "Banca San Francesco",
+"u": "https://www.bancasanfrancesco.it/"
+},
+{
+"n": "BCC La Riscossa di Regalbuto",
+"u": "https://www.bccregalbuto.it/"
+},
+{
+"n": "Banca Mutuo Soccorso",
+"u": "https://www.bccvalledeltorto.it/"
+},
+{
+"n": "BCC Arborea",
+"u": "https://www.bccarborea.it/"
+},
+{
+"n": "BCC Cagliari",
+"u": "https://www.bcccagliari.it/"
+},
+{
+"n": "Banco di Sardegna",
+"u": "https://www.bancosardegna.it/"
+},
+{
+"n": "Bibanca",
+"u": "https://www.bibanca.it/"
+},
+{
+"n": "Banca Macerata",
+"u": "https://www.bancamacerata.it/"
+},
+{
+"n": "Cassa di Risparmio di Fermo",
+"u": "https://www.carifermo.it/"
+},
+{
+"n": "Cassa di Risparmio di Bolzano",
+"u": "https://www.sparkasse.it/"
+},
+{
+"n": "Raiffeisen Landesbank Südtirol",
+"u": "https://www.raiffeisen.it/"
+},
+{
+"n": "Banca Popolare Valconca",
+"u": "https://www.bancavalconca.it/"
+},
+{
+"n": "Banca Popolare di Cortona",
+"u": "https://www.popcortona.it/"
+},
+{
+"n": "Banca Popolare Etica",
+"u": "https://www.bancaetica.it/"
+},
+{
+"n": "Banca Popolare Sant'Angelo",
+"u": "https://www.bancasantangelo.com/"
+},
+{
+"n": "Mediocredito Trentino Alto Adige",
+"u": "https://www.mediocredito.it/"
+},
+{
+"n": "Banca Ifis",
+"u": "https://www.bancaifis.it/"
+},
+{
+"n": "Banca Akros",
+"u": "https://www.bancaakros.it/"
+},
+{
+"n": "Banca Aletti",
+"u": "https://www.alettibank.it/"
+},
+{
+"n": "Credem Euromobiliare",
+"u": "https://www.credemeuromobiliarepb.it/"
+},
+{
+"n": "Banca Galileo",
+"u": "https://www.bancagalileo.it/"
+},
+{
+"n": "Banca Popolare di Lajatico",
+"u": "https://www.bplajatico.it/"
+},
+{
+"n": "Cassa di Risparmio di Volterra",
+"u": "https://www.crvolterra.it/"
+},
+{
+"n": "Cassa Lombarda",
+"u": "https://www.cassalombarda.it/"
+},
+{
+"n": "Banca Investis",
+"u": "https://www.bancainvestis.com/"
+},
+{
+"n": "Banca Consulia",
+"u": "https://www.bancaconsulia.it/"
+},
+{
+"n": "Guber Banca",
+"u": "https://www.guber.it/"
+},
+{
+"n": "Banca CF+",
+"u": "https://www.bancacfplus.it/"
+},
+{
+"n": "Banca Widiba",
+"u": "https://www.widiba.it/"
+},
+{
+"n": "Banca Ubae",
+"u": "https://www.bancaubae.it/"
+},
+{
+"n": "Farmafactoring",
+"u": "https://www.bff.com/"
+},
+{
+"n": "Solution Bank",
+"u": "https://www.solutionbank.it/"
+},
+{
+"n": "Banca Privata Leasing",
+"u": "https://www.bancaprivataleasing.it/"
+},
+{
+"n": "Banca Promos",
+"u": "https://www.bancapromos.it/"
+},
+{
+"n": "Banca Stabiese",
+"u": "https://www.bancastabiese.it/"
+},
+{
+"n": "Banca Regionale di Sviluppo",
+"u": "https://www.bancabrs.it/"
+},
+{
+"n": "Banca del Sud",
+"u": "https://www.bancadelsud.com/"
+}
+]
