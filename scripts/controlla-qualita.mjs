@@ -32,7 +32,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, appendFileSync } fr
 import { createHash } from 'node:crypto';
 import { confronta as confrontaCifra } from './verifica/misura-cifre.mjs';
 import { giudicaTutto as giudicaLuogo } from './verifica/misura-luoghi.mjs';
-import { problemi } from './stesso-annuncio.mjs';
+import { problemi, chiaveAnnuncio } from './stesso-annuncio.mjs';
 
 const leggi = (f) => JSON.parse(readFileSync(f, 'utf8'));
 const prova = process.argv.includes('--prova');
@@ -173,13 +173,19 @@ export function consolida(nuove, risultato, congelati, esclusi) {
 
 if (process.argv[1]?.endsWith('controlla-qualita.mjs')) {
   const jobs = leggi('data/jobs.json');
-  // prima di tutto: lo stesso annuncio sotto due aziende diverse, o una fonte nuova con gli annunci di un'altra (Christian, 24/12, 15:54). Ne basta uno
-  const stessi = problemi(jobs);
+  // prima di tutto: una fonte che porta gli annunci di un'altra (almeno 3 e almeno metà dei suoi) ferma tutto. Uno o due annunci uguali li ha già
+  // sospesi il giro; se qualcuno è rimasto si toglie qui, senza fermare gli altri (Christian, 24/12, 16:12)
+  const { blocchi: stessi, via } = problemi(jobs);
   if (stessi.length) {
-    const testo = [`### PUBBLICAZIONE BLOCCATA: lo stesso annuncio sotto aziende diverse (${stessi.length})`, ...stessi.slice(0, 20).map((x) => `- ${x.azienda}: ${x.titolo} (${x.tipo})`), 'Se sono davvero la stessa azienda o un gruppo che ripete i suoi annunci: sources/aziende-nomi.json (uguali, stessiAnnunci).'].join('\n');
+    const testo = [`### PUBBLICAZIONE BLOCCATA: una fonte porta gli annunci di un'altra azienda (${stessi.length})`, ...stessi.slice(0, 20).map((x) => `- ${x.azienda}: ${x.titolo} (${x.tipo})`), 'Se sono davvero la stessa azienda o lo stesso gruppo: sources/aziende-nomi.json (uguali, gruppi, stessiAnnunci).'].join('\n');
     console.error(testo); if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, testo + '\n');
     if (!prova) { const F = 'data/qualita/blocchi.json'; const b = existsSync(F) ? leggi(F) : []; b.push({ data: jobs.aggiornato, indicatori: ['stesso annuncio'], risultato: { 'stesso annuncio': { errori: stessi.length, annunci: jobs.annunci.length, soglia: 0 } }, colpevoli: { 'stesso annuncio': stessi } }); mkdirSync('data/qualita', { recursive: true }); writeFileSync(F, JSON.stringify(b, null, 1) + '\n'); }
     process.exit(1);
+  }
+  if (via.size && !prova) {
+    const righe = readFileSync('data/jobs.json', 'utf8').split('\n'); const riga = (r) => { try { return JSON.parse(r.replace(/,$/, '')); } catch { return null; } };
+    const tenute = righe.slice(1, -2).filter((r) => { const a = riga(r); return !a || !via.has(chiaveAnnuncio(a)); }).map((r) => r.replace(/,$/, ''));
+    writeFileSync('data/jobs.json', `${righe[0]}\n${tenute.join(',\n')}\n${righe.slice(-2).join('\n')}`); jobs.annunci = leggi('data/jobs.json').annunci; console.warn(`Stesso annuncio sotto due aziende: ${via.size} tolti prima di pubblicare`);
   }
   const soglie = existsSync(FILE_SOGLIE) ? leggi(FILE_SOGLIE) : { soglie: {} };
   const prima = existsSync(FILE_STATO) ? leggi(FILE_STATO) : {};

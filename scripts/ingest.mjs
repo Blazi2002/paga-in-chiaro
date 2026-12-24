@@ -29,7 +29,7 @@ import { pulisciDescrizione, dalLavoro } from '../src/settori-ai.js';
 import { linguaTesto, linguaTitolo, versioniTradotte } from '../src/lingua.js';
 import { applicaEsclusioni } from '../src/esclusioni.js';
 import { senzaRitirati, caricaRitirati } from './ritirati.mjs';
-import { stessoAnnuncio, opzioniStesso, FILE_STESSO } from './stesso-annuncio.mjs';
+import { stessoAnnuncio, opzioniStesso, chiaveAnnuncio, FILE_STESSO } from './stesso-annuncio.mjs';
 import { pulisciDatiPersonali } from '../src/normalizza.js';
 import { entita } from '../src/extract.js';
 import { aggiorna429 } from './regola429.mjs';
@@ -305,7 +305,7 @@ for (const g of grezzi) {
   // servono a rimisurare il metodo dei luoghi sul set di riferimento senza rileggere le fonti (decisione del 21/12)
   ingressiLuogo.set(r.annuncio.id, g._gia ? ingressiPrima[r.annuncio.id] : { c: g.luogo || '', d: pulisciPerLuogo(pulisciDatiPersonali(entita(String(g.testo || '')))), u: g.url || '', s: SEDI.has(g._az) ? SEDI.get(g._az) : '' });
   if (!g._gia && (r.annuncio.tramite || r.annuncio.internoAgenzia)) testiSenzaCitta.set(r.annuncio.id, improntaTesto(entita(g.testo || ''), [r.annuncio.citta, g.luogo, String(g.luogo || '').split(',')[0]]));
-  pubblicabili.push({ azienda: r.annuncio.azienda, tramite: r.annuncio.tramite, fonte: g._az, titolo: r.annuncio.titolo, luogo: g.luogo || r.annuncio.luogo, url: r.annuncio.url, testo: g.testo || '', cifra: `${r.annuncio.ral?.da}-${r.annuncio.ral?.a}` });
+  pubblicabili.push({ id: r.annuncio.id, azienda: r.annuncio.azienda, tramite: r.annuncio.tramite, cliente: r.annuncio.cliente, fonte: g._az, titolo: r.annuncio.titolo, luogo: g.luogo || r.annuncio.luogo, url: r.annuncio.url, testo: g.testo || '', cifra: `${r.annuncio.ral?.da}-${r.annuncio.ral?.a}` });
   // per le agenzie conta l'azienda cliente, se dichiarata: così l'annuncio dell'agenzia e quello dell'azienda coincidono
   const chiave = `${r.annuncio.cliente || r.annuncio.azienda}|${r.annuncio.titolo}|${r.annuncio.citta}`.toLowerCase().replace(/[^a-z0-9|]+/g, '');
   const base = !g._gia && soloFatti(registro, g._az) ? soloFattiAnnuncio(r.annuncio) : r.annuncio;
@@ -319,12 +319,16 @@ for (const g of grezzi) {
   annunci.push(nuovo);
 }
 
-// lo stesso annuncio sotto due aziende, o una fonte nuova con gli annunci di un'altra: lo dice qui, il cancello ferma la pubblicazione
+// lo stesso annuncio sotto due aziende (Christian, 24/12, 16:12): uno o due si sospendono qui; una fonte che ne porta almeno 3 e metà dei suoi
+// ferma la pubblicazione (lo fa il cancello, leggendo questo file); nello stesso gruppo resta l'azienda scritta nel testo
 {
   const prima = statsPrima.fonti ? new Set(statsPrima.fonti.filter((f) => f.letti > 0).map((f) => f.nome)) : null;
   const x = stessoAnnuncio(pubblicabili, { ...opzioniStesso(), fontiPrima: prima }); mkdirSync(join(root, 'data/qualita'), { recursive: true });
   writeFileSync(join(root, FILE_STESSO), JSON.stringify({ giorno: oggiRoma(), guardati: pubblicabili.length, ...x }, null, 1) + '\n');
-  if (x.coppie.length || x.nuove.length) console.warn(`⛔ Stesso annuncio sotto aziende diverse: ${x.coppie.length} coppie, ${x.nuove.length} fonti nuove`);
+  const via = new Set(x.sospesi.map(chiaveAnnuncio));
+  for (let i = annunci.length - 1; i >= 0; i--) if (via.has(chiaveAnnuncio(annunci[i]))) { motivoUscita.set(annunci[i].id, 'stesso annuncio sotto due aziende, sospeso'); annunci.splice(i, 1); }
+  if (x.sospesi.length) console.warn(`Stesso annuncio sotto due aziende: ${x.sospesi.length} sospesi`);
+  if (x.blocchi.length) console.warn(`⛔ Fonti con gli annunci di altre aziende: ${x.blocchi.map((b) => `${b.fonte} (${b.quanti} su ${b.su}, come ${b.uguale})`).join('; ')}`);
 }
 
 // in un rilancio senza testi i sospesi restano sospesi finché non si rileggono di notte

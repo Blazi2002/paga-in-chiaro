@@ -91,9 +91,16 @@ def main():
             r = ult["risultato"][i]
             colpa = ", ".join(f"{c.get('azienda')} – {c.get('titolo')} ({c.get('tipo') or 'sbagliato'})" for c in ult["colpevoli"].get(i, [])[:5])
             if i == "stesso annuncio":
-                out.append(f"- **Stesso annuncio sotto aziende diverse**: {n(r['errori'])} casi. {colpa}")
+                out.append(f"- **Una fonte porta gli annunci di un'altra azienda**: {colpa}")
                 continue
             out.append(f"- **{NOMI.get(i, i)}**: {r['errori']} errori su {r['annunci']} (soglia {pc(r['soglia'])}). {colpa}")
+        out.append("")
+
+    # uno o due annunci uguali sotto due aziende: sospesi, il giro è andato avanti (Christian, 24/12, 16:12)
+    stesso = leggi("data/qualita/stesso-annuncio.json", {})
+    if stesso.get("giorno") == oggi and stesso.get("sospesi"):
+        out.append(f"## Stesso annuncio sotto due aziende: {n(len(stesso['sospesi']))} sospesi\n")
+        out += [f"- {x.get('tramite') or x['azienda']}: [{x['titolo']}]({x['url']}) ({x['come']})" for x in stesso["sospesi"][:20]]
         out.append("")
 
     out.append("## Lavori\n")

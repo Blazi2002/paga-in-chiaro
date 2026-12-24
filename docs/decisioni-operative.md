@@ -528,3 +528,10 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - **Cloudflare il 29/12, repo privato il 2/1/2027**: GitHub dice che l'uso dei repo pubblici non consuma i 18 $ compresi, ma non dice cosa succede se il repo cambia a metà mese. Nel dubbio si aspetta il contatore a zero.
 - **Copia di prova su pages.dev** il 27/12, nascosta ai motori di ricerca. Il sito vero non si tocca.
 - **Stesso annuncio sotto due aziende**: il cancello ferma la pubblicazione se lo stesso annuncio (indirizzo o testo) compare sotto due aziende diverse, o se una fonte nuova porta annunci uguali a quelli di un'altra. Si guarda tutto quello che si è letto, prima di togliere i doppioni (scripts/stesso-annuncio.mjs). Le eccezioni si scrivono a mano in sources/aziende-nomi.json.
+
+## Decisioni del 24/12, 16:12: annunci doppi
+
+- **Uno o due annunci uguali sotto due aziende**: si sospendono solo quelli, il giro va avanti, e finiscono nel report della sera.
+- **Blocco totale** solo quando una fonte ne porta almeno 3 e almeno metà dei suoi, come nel caso di Amazon.
+- **Stesso gruppo** (elenco `gruppi` in sources/aziende-nomi.json): resta l'annuncio dell'azienda scritta nel testo; se non è chiaro, sospeso.
+- Sostituisce il blocco per un solo annuncio deciso alle 15:54.
