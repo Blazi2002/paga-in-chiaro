@@ -2,7 +2,19 @@
 // Il 21/12 la ricerca del lunedì aveva dato i 172 annunci di Amazon a 202 aziende. Si guarda tutto quello che si è letto, prima di togliere i
 // doppioni: dopo resterebbe un'azienda sola, magari quella sbagliata.
 import { createHash } from 'node:crypto';
-import { chiaveNome } from '../src/aziende.js';
+import { existsSync, readFileSync } from 'node:fs';
+import { canonico, chiaveNome } from '../src/aziende.js';
+
+export const FILE_STESSO = 'data/qualita/stesso-annuncio.json';
+export const opzioniStesso = (f = 'sources/aziende-nomi.json') => { const d = JSON.parse(readFileSync(f, 'utf8')); return { canone: canonico(d), ammesse: d.stessiAnnunci || [] }; };
+// per il cancello: quello che ha trovato la lettura di oggi, più un secondo sguardo a quello che sta per andare online
+export function problemi(jobs, opzioni = opzioniStesso(), file = FILE_STESSO) {
+  const letto = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null; const oggi = letto && letto.giorno >= jobs.aggiornato ? letto : { coppie: [], nuove: [] };
+  const online = stessoAnnuncio(jobs.annunci.map((a) => ({ ...a, fonte: a.tramite || a.azienda, cifra: `${a.ral?.da}-${a.ral?.a}` })), opzioni); const visti = new Map(); const doppi = [];
+  for (const a of jobs.annunci) { if (visti.has(a.id)) doppi.push({ aziende: [visti.get(a.id).azienda, a.azienda], come: 'stesso codice', quanti: 1, esempi: [{ titolo: a.titolo, url: [a.url] }] }); visti.set(a.id, a); }
+  return [...oggi.coppie, ...online.coppie, ...doppi].map((c) => ({ azienda: c.aziende.join(' e '), titolo: c.esempi[0]?.titolo || '', tipo: `${c.come}${c.quanti > 1 ? `, ${c.quanti} annunci` : ''}` }))
+    .concat(oggi.nuove.map((n) => ({ azienda: `${n.fonte}, fonte nuova`, titolo: `${n.quanti} annunci su ${n.su} uguali a quelli di ${n.uguale}`, tipo: 'fonte nuova' })));
+}
 
 const piano = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 // l'indirizzo senza i parametri che dicono solo da dove si arriva; gli altri possono essere il numero dell'annuncio

@@ -90,6 +90,9 @@ def main():
         for i in ult["indicatori"]:
             r = ult["risultato"][i]
             colpa = ", ".join(f"{c.get('azienda')} – {c.get('titolo')} ({c.get('tipo') or 'sbagliato'})" for c in ult["colpevoli"].get(i, [])[:5])
+            if i == "stesso annuncio":
+                out.append(f"- **Stesso annuncio sotto aziende diverse**: {n(r['errori'])} casi. {colpa}")
+                continue
             out.append(f"- **{NOMI.get(i, i)}**: {r['errori']} errori su {r['annunci']} (soglia {pc(r['soglia'])}). {colpa}")
         out.append("")
 
