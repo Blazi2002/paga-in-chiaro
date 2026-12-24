@@ -119,3 +119,13 @@ d={'2024':doc(['Ricavi  100  90'],[('2024',10e6)]),'2025':doc(['Ricavi  110  103
 c,f=azienda('x',a,d); print(json.dumps([c,f],ensure_ascii=False))`], { encoding: 'utf8' }); const [cifre, fuori] = JSON.parse(r);
   assert.ok(fuori.some((x) => x[0] === '2025' && x[1] === 'utile' && /ESEF/.test(x[2])), 'valore del file diverso da quello letto'); assert.ok(fuori.some((x) => x[0] === '2024' && x[1] === 'ricavi' && /anno|bilancio dopo/.test(x[2])), 'il bilancio dopo riporta un’altra cifra'); assert.deepEqual([cifre[2024].utile.v, cifre[2024].utile.prima, cifre[2024].utile.incrocio], [9e6, 10e6, 'rivisto']); assert.equal(cifre[2025].ricavi.v, 110e6);
 });
+test('100 euro: con una perdita il resto supera i 100 (24/12, Nexi 2025: 22,1 alle persone, 94,4 di perdita, 172,3 per il resto)', () => {
+  assert.equal(Math.round(B.resto(22.1, -94.4) * 10) / 10, 172.3); assert.equal(Math.round(B.resto(11.2, 19.7) * 10) / 10, 69.1);
+});
+test('cambio di perimetro: la frase non confronta gli anni prima dello stacco (24/12, Acea senza Acea Energia)', () => {
+  const b = D.aziende.acea; assert.equal(B.stacco(b), '2024'); const f = B.frase(b).join(' '); assert.ok(!/dal 2021/.test(f), f); assert.match(f, /(sul|al) 2024/);
+  for (const [k, x] of Object.entries(D.aziende)) for (const c of x.cambi || []) assert.ok(x.documenti[c.doc]?.pdf && c.p > 0, `${k}: il cambio ha il suo documento e la pagina`);
+});
+test('un salto oltre il 40% è riletto a mano o spiegato', () => {
+  for (const [k, b] of Object.entries(D.aziende)) assert.deepEqual(B.saltiDaRileggere(b), [], k);
+});

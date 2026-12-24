@@ -1,0 +1,93 @@
+{
+ "ente": "Infrastrutture Wireless Italiane S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Ricavi",
+   "^Ricavi  ",
+   ""
+  ],
+  "utile": [
+   "Risultato del periodo",
+   "^Risultato del periodo  ",
+   ""
+  ],
+  "personale": [
+   "Costi del personale",
+   "^Costi del personale",
+   ""
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^Totale Patrimonio netto  ",
+   ""
+  ],
+  "medi": [
+   "Numero medio dei dipendenti",
+   "Totale",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    1077163,
+    161
+   ],
+   "utile": [
+    360.8,
+    51,
+    null,
+    "mln"
+   ],
+   "personale": [
+    26742,
+    161
+   ],
+   "patrimonio": [
+    3478212,
+    160
+   ],
+   "medi": [
+    334.3,
+    201
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    1036036,
+    161,
+    "2025"
+   ],
+   "utile": [
+    353.8,
+    51,
+    "2025",
+    "mln"
+   ],
+   "personale": [
+    22821,
+    161,
+    "2025"
+   ],
+   "patrimonio": [
+    4082169,
+    160,
+    "2025"
+   ],
+   "medi": [
+    318.7,
+    201,
+    "2025"
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Bilancio integrato 2025",
+   "pdf": "https://www.inwit.it/wp-content/uploads/2026/04/inwit-bilancio-integrato-2025.pdf"
+  }
+ }
+}

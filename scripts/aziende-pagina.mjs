@@ -16,12 +16,12 @@ const rosso = (v) => (v < 0 ? ' neg' : '');
 
 // --- la striscia dei 100 euro: 100 righe, quante vanno alle persone, quante restano di utile
 export function striscia(b, y) {
-  const p = B.ogniCento(b, y, 'personale'); const u = B.ogniCento(b, y, 'utile'); if (p == null || u == null || p + Math.max(u, 0) > 100) return '';
+  const p = B.ogniCento(b, y, 'personale'); const u = B.ogniCento(b, y, 'utile'); if (p == null || u == null || b.capitalizzato || p + Math.max(u, 0) > 100) return '';
   const np = Math.round(p); const nu = Math.max(0, Math.round(u)); const banca = B.banca(b);
   const riga = (i) => `<i class="${i < np ? 'p' : i < np + nu ? 'u' : ''}" style="--i:${i}"></i>`;
   return `<section class="band nero cento"><div class="wrap"><h2>Ogni 100 € ${banca ? 'di proventi operativi' : 'incassati'} nel ${y}</h2>
     <div class="righe" role="img" aria-label="${N1(p)} euro alle persone, ${N1(u)} euro di utile">${Array.from({ length: 100 }, (_, i) => riga(i)).join('')}</div>
-    <dl class="chiave" style="--p:${Math.max(np, 1)};--u:${Math.max(nu, 1)}"><div class="p"><dd>${N1(p)} €</dd><dt>alle persone che ci lavorano, contributi compresi</dt></div><div class="u${rosso(u)}"><dd>${u < 0 ? '−' : ''}${N1(Math.abs(u))} €</dd><dt>${u < 0 ? 'di perdita: ha speso più di quanto ha incassato' : 'di utile, quello che resta alla fine'}</dt></div><div class="r"><dd>${N1(100 - Number(p.toFixed(1)) - Number(Math.max(u, 0).toFixed(1)))} €</dd><dt>${banca ? 'per tutto il resto: altre spese, rischi sui crediti, tasse' : 'per tutto il resto: materiali, fornitori, interessi, tasse'}</dt></div></dl></div></section>`;
+    <dl class="chiave" style="--p:${Math.max(np, 1)};--u:${Math.max(nu, 1)}"><div class="p"><dd>${N1(p)} €</dd><dt>alle persone che ci lavorano, contributi compresi</dt></div><div class="u${rosso(u)}"><dd>${u < 0 ? '−' : ''}${N1(Math.abs(u))} €</dd><dt>${u < 0 ? 'di perdita: ha speso più di quanto ha incassato' : 'di utile, quello che resta alla fine'}</dt></div><div class="r"><dd>${N1(B.resto(p, u))} €</dd><dt>${banca ? 'per tutto il resto: altre spese, rischi sui crediti, tasse' : 'per tutto il resto: materiali, fornitori, interessi, tasse'}</dt></div></dl></div></section>`;
 }
 
 function var1(b, quale, y, nome = 'sul') { const s = B.serie(b, quale); const a = s.at(-1); const p = s.at(-2); if (!a || a.anno !== y || !p || +a.anno - +p.anno !== 1) return ''; if (quale === 'utile' && (p.v <= 0 || a.v <= 0)) return `<p class="var">Nel ${p.anno}: ${esc(B.inParole(p.v))}</p>`; const x = B.variazione(p.v, a.v); return x == null ? '' : `<p class="var"><b>${B.pc(x)}</b> ${nome} ${p.anno}</p>`; }
@@ -29,7 +29,7 @@ const num = (g, dopo = '') => `<p class="num"><span>${g.n}</span>${g.u || dopo ?
 export function sei(b, y, prova = null) {
   const c = b.cifre[y]; const blocchi = []; const persone = B.serie(b, 'dipendenti').at(-1); const costo = B.costoPersona(b, y); const rp = B.ricaviPersona(b, y); const media = B.mediaPersone(b, y);
   const bl = (classe, t, corpo, spiega, v = '') => blocchi.push(`<div class="${classe}"><h3>${t}</h3>${corpo}${v}<p class="che-e">${spiega}</p></div>`);
-  if (c.ricavi) bl('primo', `${B.nomeRicavi(b)} <span>${y}</span>`, num(B.grande(c.ricavi.v), ' di €'), `${B.banca(b) ? 'Per una banca è la voce che somma interessi, commissioni e assicurazioni: il posto che nelle altre aziende hanno i ricavi.' : b.holding ? `${esc(b.ente)} è la holding delle attività italiane: le vendite dei prodotti sono nei conti di un’altra società.` : 'Quanto ha incassato vendendo prodotti e servizi.'}`, var1(b, 'ricavi', y));
+  if (c.ricavi) bl('primo', `${B.nomeRicavi(b)} <span>${y}</span>`, num(B.grande(c.ricavi.v), ' di €'), `${B.banca(b) ? 'Per una banca è la voce che somma interessi, commissioni e assicurazioni: il posto che nelle altre aziende hanno i ricavi.' : B.assicurazione(b) ? 'Per un’assicurazione è la parte dei premi che copre l’anno: il posto che nelle altre aziende hanno i ricavi.' : b.holding ? `${esc(b.ente)} è la holding delle attività italiane: le vendite dei prodotti sono nei conti di un’altra società.` : 'Quanto ha incassato vendendo prodotti e servizi.'}`, var1(b, 'ricavi', y));
   if (c.utile) { const x = B.ogniCento(b, y, 'utile'); const g = B.grande(c.utile.v); bl('mezzo', c.utile.v < 0 ? 'Perdita' : 'Utile', num(g, ' di €'), x == null ? 'Quello che resta dopo tutte le spese e le tasse.' : c.utile.v < 0 ? `Ha speso ${N1(Math.abs(x), 2)} € in più ogni 100 ${B.banca(b) ? 'di proventi' : 'incassati'}.` : `${N1(x, 2)} € ogni 100 ${B.banca(b) ? 'di proventi' : 'incassati'}.`, var1(b, 'utile', y)); }
   if (persone && persone.anno === y) bl('mezzo', 'Dipendenti', num({ n: numero(Math.round(persone.v)), u: '' }), `${esc(b.voci[B.anniDi(b, 'dipendenti').length ? 'dipendenti' : 'medi'])}${b.perimetro === 'gruppo' && !b.soloParte ? ', in tutto il gruppo, anche all’estero' : ''}.`, var1(b, 'dipendenti', y));
   else if (prova?.dipendenti) bl('mezzo', 'Dipendenti', num({ n: numero(prova.dipendenti), u: '' }), `${esc(prova.testo[0].toUpperCase() + prova.testo.slice(1))}: un insieme diverso da quello dei ricavi (<a href="${esc(prova.url)}" target="_blank" rel="noopener">fonte</a>).`);
@@ -51,7 +51,7 @@ export function graficoGrande(b) {
   return `<section class="band anni-b"><div class="wrap"><h2>${n === 2 ? 'Due anni a confronto' : `Gli ultimi ${n} anni`}</h2>
     <div class="scelte" role="group" aria-label="Cosa mostrare">${chiavi.map((k) => `<button type="button" data-q="${k}" aria-pressed="${k === q}">${k === 'ricavi' ? B.nomeRicavi(b) : NOMI[k]}</button>`).join('')}</div>
     <div class="colonne" id="colonne">${colonne(dati[q])}</div>
-    <p class="nota-anno" id="nota-anno" aria-live="polite">${nota(dati[q].at(-1))}</p>
+    <p class="nota-anno" id="nota-anno" aria-live="polite">${nota(dati[q].at(-1))}</p>${(b.cambi || []).map((x) => `<p class="cambio">${esc(x.testo)} <a href="${esc(b.documenti[x.doc].pdf)}#page=${x.p}" target="_blank" rel="noopener">${esc(b.documenti[x.doc].titolo)}, pagina ${x.p}</a>.</p>`).join('')}
     <script type="application/json" id="dati-anni">${JSON.stringify(dati).replace(/</g, '\\u003c')}</script></div></section>`;
 }
 // --- quanto offre: una riga per area, dal più basso al più alto

@@ -286,6 +286,208 @@
     "url": "https://www.deloitte.com/it/it/about/governance/corporate-responsibility-report/business-cr-report.html",
     "titolo": "Corporate Responsibility Report 2026"
    }
+  },
+  "reply": {
+   "nome": "Reply",
+   "nomi": [
+    "Reply"
+   ],
+   "marchi": [],
+   "settore": "Consulenza informatica e software",
+   "famiglia": "Informatica e telecomunicazioni",
+   "citta": "Torino",
+   "regione": "Piemonte",
+   "cf": "97579210010",
+   "lei": "815600DAEFB0388F3521"
+  },
+  "acea": {
+   "nome": "Acea",
+   "nomi": [
+    "Acea",
+    "Gruppo Acea"
+   ],
+   "marchi": [
+    "Areti"
+   ],
+   "settore": "Acqua, rifiuti ed elettricità",
+   "famiglia": "Energia",
+   "citta": "Roma",
+   "regione": "Lazio",
+   "cf": "05394801004",
+   "lei": "549300Q3448N041CTH56"
+  },
+  "nexi": {
+   "nome": "Nexi",
+   "nomi": [
+    "Nexi",
+    "Nexi Payments"
+   ],
+   "marchi": [
+    "Nets",
+    "SIA"
+   ],
+   "settore": "Pagamenti elettronici",
+   "famiglia": "Informatica e telecomunicazioni",
+   "citta": "Milano",
+   "regione": "Lombardia"
+  },
+  "iren": {
+   "nome": "Iren",
+   "nomi": [
+    "Iren",
+    "Gruppo Iren"
+   ],
+   "marchi": [
+    "IRETI",
+    "Amiat"
+   ],
+   "settore": "Elettricità, gas, acqua e rifiuti",
+   "famiglia": "Energia",
+   "citta": "Reggio Emilia",
+   "regione": "Emilia-Romagna",
+   "cf": "07129470014",
+   "lei": "8156001EBD33FD474E60"
+  },
+  "delonghi": {
+   "nome": "De’ Longhi",
+   "nomi": [
+    "De' Longhi",
+    "De’ Longhi",
+    "De'Longhi",
+    "De Longhi",
+    "De' Longhi Group"
+   ],
+   "marchi": [
+    "Kenwood",
+    "Braun",
+    "Ariete",
+    "Nutribullet",
+    "La Marzocco"
+   ],
+   "settore": "Macchine da caffè e piccoli elettrodomestici",
+   "famiglia": "Industria",
+   "citta": "Treviso",
+   "regione": "Veneto",
+   "cf": "11570840154",
+   "lei": "8156000E09A52C4F8A38"
+  },
+  "campari": {
+   "nome": "Campari",
+   "nomi": [
+    "Campari",
+    "Campari Group",
+    "Davide Campari-Milano"
+   ],
+   "marchi": [
+    "Aperol",
+    "Crodino",
+    "Averna",
+    "Cynar"
+   ],
+   "settore": "Aperitivi e liquori",
+   "famiglia": "Alimentare",
+   "citta": "Sesto San Giovanni",
+   "regione": "Lombardia",
+   "lei": "213800ED5AN2J56N6Z02"
+  },
+  "webuild": {
+   "nome": "Webuild",
+   "nomi": [
+    "Webuild",
+    "Webuild Group"
+   ],
+   "marchi": [
+    "Salini Impregilo",
+    "Astaldi"
+   ],
+   "settore": "Grandi opere e costruzioni",
+   "famiglia": "Costruzioni",
+   "citta": "Rozzano",
+   "regione": "Lombardia",
+   "cf": "00830660155",
+   "lei": "549300UKR289DF4UXQ47"
+  },
+  "italgas": {
+   "nome": "Italgas",
+   "nomi": [
+    "Italgas"
+   ],
+   "marchi": [
+    "2i Rete Gas"
+   ],
+   "settore": "Reti del gas",
+   "famiglia": "Energia",
+   "citta": "Milano",
+   "regione": "Lombardia",
+   "cf": "09540420966",
+   "lei": "815600F25FF44EF1FA76"
+  },
+  "inwit": {
+   "nome": "INWIT",
+   "nomi": [
+    "INWIT",
+    "Inwit",
+    "Infrastrutture Wireless Italiane"
+   ],
+   "marchi": [],
+   "settore": "Torri per la telefonia mobile",
+   "famiglia": "Informatica e telecomunicazioni",
+   "citta": "Milano",
+   "regione": "Lombardia",
+   "cf": "08936640963",
+   "lei": "81560066183FE361C071"
+  },
+  "a2a": {
+   "nome": "A2A",
+   "nomi": [
+    "A2A"
+   ],
+   "marchi": [
+    "Amsa",
+    "Unareti"
+   ],
+   "settore": "Elettricità, gas e rifiuti",
+   "famiglia": "Energia",
+   "citta": "Brescia",
+   "regione": "Lombardia",
+   "cf": "11957540153",
+   "lei": "81560076E3944316DB24"
+  },
+  "banco-bpm": {
+   "nome": "Banco BPM",
+   "nomi": [
+    "Banco BPM",
+    "Banco Bpm",
+    "Gruppo Banco BPM"
+   ],
+   "marchi": [
+    "Webank",
+    "Banca Akros",
+    "Anima"
+   ],
+   "settore": "Banca",
+   "famiglia": "Banche e assicurazioni",
+   "citta": "Milano",
+   "regione": "Lombardia",
+   "cf": "09722490969",
+   "lei": "815600E4E6DCD2D25E30"
+  },
+  "generali": {
+   "nome": "Generali",
+   "nomi": [
+    "Generali",
+    "Generali Italia",
+    "Assicurazioni Generali",
+    "Gruppo Generali"
+   ],
+   "marchi": [
+    "Alleanza Assicurazioni",
+    "Genertel"
+   ],
+   "settore": "Assicurazioni",
+   "famiglia": "Banche e assicurazioni",
+   "citta": "Trieste",
+   "regione": "Friuli Venezia Giulia"
   }
  }
 }

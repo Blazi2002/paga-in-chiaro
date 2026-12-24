@@ -1,0 +1,76 @@
+{
+ "ente": "Assicurazioni Generali S.p.A.",
+ "unita": "mln",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Ricavi assicurativi derivanti dai contratti di assicurazione emessi",
+   "Ricavi assicurativi derivanti dai contratti di",
+   ""
+  ],
+  "utile": [
+   "Utile consolidato, quota di terzi compresa",
+   "Utile .Perdita. Consolidato",
+   ""
+  ],
+  "patrimonio": [
+   "Patrimonio netto, quota di terzi compresa",
+   "1\\. PATRIMONIO NETTO",
+   ""
+  ],
+  "dipendenti": [
+   "Dipendenti al 31 dicembre",
+   "^Numero di dipendenti",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    56412,
+    218
+   ],
+   "utile": [
+    4663,
+    218
+   ],
+   "patrimonio": [
+    34788,
+    217
+   ],
+   "dipendenti": [
+    88249,
+    145
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    54132,
+    218,
+    "2025"
+   ],
+   "utile": [
+    4167,
+    218,
+    "2025"
+   ],
+   "patrimonio": [
+    33095,
+    217,
+    "2025"
+   ],
+   "dipendenti": [
+    86851,
+    145,
+    "2025"
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione annuale integrata 2025",
+   "pdf": "https://www.generali.com/doc/jcr:b569c750-290c-4868-9b6f-655e0349451c/Relazione%20Annuale%20Integrata%20e%20Bilancio%20Consolidato%202025_Gruppo%20Generali_finale_interattiva.2026-04-23-17-09-38.pdf/lang:it/Relazione_Annuale_Integrata_e_Bilancio_Consolidato_2025_Gruppo_Generali_finale_interattiva.pdf"
+  }
+ }
+}

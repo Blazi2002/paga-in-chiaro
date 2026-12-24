@@ -1,0 +1,180 @@
+{
+ "ente": "Reply S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Ricavi",
+   "^Ricavi  ",
+   "ifrs-full:Revenue"
+  ],
+  "utile": [
+   "Utile netto",
+   "^(Utile netto|Risultato (netto|del periodo|dell.esercizio))",
+   "ifrs-full:ProfitLoss"
+  ],
+  "personale": [
+   "Costo del personale",
+   "^Totale",
+   "ifrs-full:EmployeeBenefitsExpense"
+  ],
+  "patrimonio": [
+   "Patrimonio netto",
+   "^PATRIMONIO NETTO",
+   "ifrs-full:Equity"
+  ],
+  "dipendenti": [
+   "Dipendenti diretti a fine anno",
+   "^Numero di dipendenti",
+   ""
+  ],
+  "medi": [
+   "Numero medio dei dipendenti",
+   "numero medio dei dip",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    2449991
+   ],
+   "utile": [
+    252591
+   ],
+   "personale": [
+    1376509,
+    234
+   ],
+   "patrimonio": [
+    1490064
+   ],
+   "dipendenti": [
+    16624,
+    8
+   ],
+   "medi": [
+    16202,
+    234
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    2295938
+   ],
+   "utile": [
+    213768
+   ],
+   "personale": [
+    1237370,
+    249
+   ],
+   "patrimonio": [
+    1302960
+   ],
+   "dipendenti": [
+    15667,
+    9
+   ],
+   "medi": [
+    15244,
+    250
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    2117983
+   ],
+   "utile": [
+    188459
+   ],
+   "personale": [
+    1139331,
+    136
+   ],
+   "patrimonio": [
+    1116723
+   ],
+   "dipendenti": [
+    14798,
+    9
+   ],
+   "medi": [
+    14220,
+    137
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    1891114
+   ],
+   "utile": [
+    192184
+   ],
+   "personale": [
+    986744,
+    130
+   ],
+   "patrimonio": [
+    971869
+   ],
+   "dipendenti": [
+    13467,
+    9
+   ],
+   "medi": [
+    11862,
+    131
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    1483803,
+    168
+   ],
+   "utile": [
+    152408,
+    168
+   ],
+   "personale": [
+    759567,
+    126
+   ],
+   "patrimonio": [
+    815895,
+    96
+   ],
+   "dipendenti": [
+    10579,
+    7
+   ],
+   "medi": [
+    9704,
+    127
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione finanziaria annuale 2025",
+   "pdf": "https://www.reply.com/contents/REPLY_Bilancio_2025_ITA.pdf"
+  },
+  "2024": {
+   "titolo": "Relazione finanziaria annuale 2024",
+   "pdf": "https://www.reply.com/contents/REP24_Bilancio_IT_2024.pdf"
+  },
+  "2023": {
+   "titolo": "Relazione finanziaria annuale 2023",
+   "pdf": "https://www.reply.com/contents/REP23_Bilancio_ITA_2023.pdf"
+  },
+  "2022": {
+   "titolo": "Relazione finanziaria annuale 2022",
+   "pdf": "https://www.reply.com/contents/REP22-Bilancio_ITA_2022.pdf"
+  },
+  "2021": {
+   "titolo": "Relazione finanziaria annuale 2021",
+   "pdf": "https://www.reply.com/contents/Relazione_Finanziaria_Annuale_2021_(versione_PDF).pdf"
+  }
+ }
+}

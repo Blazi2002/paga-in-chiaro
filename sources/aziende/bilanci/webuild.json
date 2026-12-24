@@ -1,0 +1,155 @@
+{
+ "ente": "Webuild S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Totale ricavi e altri proventi",
+   "^Totale ricavi e altri proventi",
+   ""
+  ],
+  "utile": [
+   "Risultato netto dell'esercizio, quota di terzi compresa",
+   "^Risultato netto d",
+   ""
+  ],
+  "personale": [
+   "Costi del personale",
+   "^Costi del personale",
+   ""
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^Totale patrimonio netto  ",
+   ""
+  ],
+  "dipendenti": [
+   "Numero di dipendenti totali",
+   "^Numero di dipendenti totali",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    13569442,
+    285
+   ],
+   "utile": [
+    180921,
+    285
+   ],
+   "personale": [
+    2297510,
+    285
+   ],
+   "patrimonio": [
+    1797381,
+    284
+   ],
+   "dipendenti": [
+    40677,
+    189
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    11790489,
+    321
+   ],
+   "utile": [
+    205390,
+    321
+   ],
+   "personale": [
+    2100321,
+    321
+   ],
+   "patrimonio": [
+    1949342,
+    320
+   ],
+   "dipendenti": [
+    43573,
+    236
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    9951255,
+    266
+   ],
+   "utile": [
+    128386,
+    266
+   ],
+   "personale": [
+    1750377,
+    266
+   ],
+   "patrimonio": [
+    1690830,
+    265
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    8091153,
+    252
+   ],
+   "utile": [
+    16530,
+    252
+   ],
+   "personale": [
+    1447605,
+    252
+   ],
+   "patrimonio": [
+    1935074,
+    251
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    6420334,
+    312
+   ],
+   "utile": [
+    -278766,
+    312
+   ],
+   "personale": [
+    1101920,
+    312
+   ],
+   "patrimonio": [
+    1859599,
+    311
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione finanziaria annuale 2025",
+   "pdf": "https://media.webuildgroup.com/sites/default/files/2026-04/Relazione%20Finanziaria%20Annuale%2031.12.2025.pdf"
+  },
+  "2024": {
+   "titolo": "Relazione finanziaria annuale 2024",
+   "pdf": "https://media.webuildgroup.com/sites/default/files/2025-03/Relazione%20Finanziaria%20Annuale%2031.12.2024.pdf"
+  },
+  "2023": {
+   "titolo": "Relazione finanziaria annuale 2023",
+   "pdf": "https://media.webuildgroup.com/sites/default/files/2024-04/Relazione%20Finanziaria%20Annuale%2031.12.2023.pdf"
+  },
+  "2022": {
+   "titolo": "Relazione finanziaria annuale 2022",
+   "pdf": "https://media.webuildgroup.com/sites/default/files/2023-05/Relazione+Finanziaria+Annuale+31.12.2022.pdf"
+  },
+  "2021": {
+   "titolo": "Relazione finanziaria annuale 2021",
+   "pdf": "https://media.webuildgroup.com/sites/default/files/2023-06/Relazione%20Finanziaria%20Annuale%2031.12.2021_agg_.pdf"
+  }
+ }
+}

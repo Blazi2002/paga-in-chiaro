@@ -52,6 +52,7 @@ def pagina_di(q, valore, etichetta):
 
 def azienda(slug, a, d):
     cifre, fuori = {}, []
+    d = {y: {k: v for k, v in q.items() if k != 'esef' or y not in a.get('senzaEsef', {})} for y, q in d.items()}  # senzaEsef: anni in cui il file marcato è sbagliato (motivo scritto)
     for anno, voci in a['anni'].items():
         for voce, x in voci.items():
             x = list(x) + [None] * (5 - len(x)); v, pag, doc, un, modo = x; doc = doc or anno; cod = a['voci'][voce][2]; et = a['voci'][voce][1]
@@ -78,7 +79,7 @@ def azienda(slug, a, d):
             r = a.get('rivisti', {}).get(anno, {}).get(voce); z = d.get(str(int(doc) + 1), {}) if doc == anno else {}
             if r:
                 if not nel_pdf(d.get(r[2], {}), r[0], et, r[1]): fuori.append([anno, voce, 'valore rivisto non trovato']); continue
-                c.update(v=round(r[0] * m, 2), prima=round(v * m, 2), doc=r[2], p=r[1], incrocio='rivisto')
+                c.update(v=round(r[0] * (MOLT[r[3]] if len(r) > 3 else m), 2), prima=round(v * m, 2), doc=r[2], p=r[1], incrocio='rivisto')
             elif z:
                 e = dal_file(z, cod, anno, a['chiusura'])
                 if e is not None:
@@ -87,6 +88,7 @@ def azienda(slug, a, d):
                 elif modo == 'somma': c['incrocio'] = 'il bilancio dopo non la riporta'
                 else:
                     p = nel_pdf(z, v, et) or nel_pdf(z, v, r'^(Totale|Total|TOTALE)\b')
+                    if not p and m == 1e3: p = nel_pdf(z, round(v / 1e3), et)  # il bilancio dopo è scritto in milioni
                     if p: c['incrocio'] = 'uguale'
                     else:
                         t = ' '.join(r for _, r in righe_di(z))
@@ -112,6 +114,6 @@ if __name__ == '__main__':
         for y, x in docs.items():
             q = D.get(slug, {}).get(y, {}).get('pdf', {}); b = q.get('byte') if q.get('url') == x['pdf'] else vd.get(y, {}).get('byte') if vd.get(y, {}).get('pdf') == x['pdf'] else None
             if b: x['byte'] = b
-        vecchio['aziende'][slug] = {'ente': a['ente'], 'perimetro': a['perimetro'], 'chiusura': a['chiusura'], 'voci': {k: x[0] for k, x in a['voci'].items()}, 'documenti': {y: x for y, x in docs.items() if any(c['doc'] == y for l in cifre.values() for c in l.values())}, **{k: a[k] for k in ('soloParte', 'holding') if k in a}, 'cifre': cifre}
+        vecchio['aziende'][slug] = {'ente': a['ente'], 'perimetro': a['perimetro'], 'chiusura': a['chiusura'], 'voci': {k: x[0] for k, x in a['voci'].items()}, 'documenti': {y: x for y, x in docs.items() if any(c['doc'] == y for l in cifre.values() for c in l.values())}, **{k: a[k] for k in ('soloParte', 'holding', 'cambi', 'capitalizzato') if k in a}, 'cifre': cifre}
         tot += sum(len(x) for x in cifre.values()); print(slug, sum(len(x) for x in cifre.values()), 'cifre', 'FUORI: ' + '; '.join(' '.join(x) for x in fuori) if fuori else '', 'riviste:', sum(1 for x in cifre.values() for c in x.values() if c.get('incrocio') == 'rivisto'))
     json.dump({'verificato': OGGI, 'aziende': dict(sorted(vecchio['aziende'].items()))}, open(F, 'w'), ensure_ascii=False, indent=1); print(tot, 'cifre verificate')

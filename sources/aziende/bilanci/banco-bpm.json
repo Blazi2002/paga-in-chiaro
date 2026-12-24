@@ -1,0 +1,173 @@
+{
+ "ente": "Banco BPM S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Proventi operativi",
+   "^Proventi operativi  ",
+   ""
+  ],
+  "utile": [
+   "Utile d'esercizio, quota di terzi compresa",
+   "^330\\. Utile",
+   ""
+  ],
+  "personale": [
+   "Spese per il personale",
+   "^Spese per il personale",
+   ""
+  ],
+  "patrimonio": [
+   "Patrimonio netto consolidato",
+   "^Patrimonio netto consolidato",
+   ""
+  ],
+  "medi": [
+   "Numero medio dei dipendenti e altro personale",
+   "^Numero medio dei dip",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    5955.3,
+    22,
+    null,
+    "mln"
+   ],
+   "utile": [
+    2102783,
+    350
+   ],
+   "personale": [
+    1798067,
+    43
+   ],
+   "patrimonio": [
+    15585163,
+    42
+   ],
+   "medi": [
+    18327,
+    22
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    5703.5,
+    18,
+    null,
+    "mln"
+   ],
+   "utile": [
+    1920382,
+    372
+   ],
+   "personale": [
+    1745204,
+    43
+   ],
+   "patrimonio": [
+    14604012,
+    42
+   ],
+   "medi": [
+    18694,
+    18
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    5341.4,
+    18,
+    null,
+    "mln"
+   ],
+   "utile": [
+    1264431,
+    168
+   ],
+   "personale": [
+    1671952,
+    46
+   ],
+   "patrimonio": [
+    14038160,
+    45
+   ],
+   "medi": [
+    19011,
+    18
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    4674.0,
+    18,
+    "2023",
+    "mln"
+   ],
+   "utile": [
+    684261,
+    168,
+    "2023"
+   ],
+   "personale": [
+    1602406,
+    46,
+    "2023"
+   ],
+   "patrimonio": [
+    13016497,
+    45,
+    "2023"
+   ],
+   "medi": [
+    19278,
+    18,
+    "2023"
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    4510.7,
+    20,
+    null,
+    "mln"
+   ],
+   "utile": [
+    568784,
+    152
+   ],
+   "personale": [
+    1667799,
+    43
+   ],
+   "medi": [
+    19949,
+    20
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione finanziaria annuale 2025",
+   "pdf": "https://gruppo.bancobpm.it/media/dlm_uploads/Relazione-finanziaria-annuale-2025.pdf"
+  },
+  "2024": {
+   "titolo": "Relazione finanziaria annuale 2024",
+   "pdf": "https://gruppo.bancobpm.it/media/dlm_uploads/Relazioni-e-bilanci-esercizio-2024-1.pdf"
+  },
+  "2023": {
+   "titolo": "Relazione finanziaria annuale 2023",
+   "pdf": "https://gruppo.bancobpm.it/media/dlm_uploads/Relazione-finanziaria-annuale-al-31-dicembre-2023.pdf"
+  },
+  "2021": {
+   "titolo": "Relazione finanziaria annuale 2021",
+   "pdf": "https://gruppo.bancobpm.it/media/dlm_uploads/Relazione-finanziaria-annuale-2021.pdf"
+  }
+ }
+}

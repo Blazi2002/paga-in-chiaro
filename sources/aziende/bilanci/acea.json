@@ -1,0 +1,190 @@
+{
+ "ente": "Acea S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Ricavi netti consolidati",
+   "^Ricavi netti consolidati",
+   "ifrs-full:Revenue"
+  ],
+  "utile": [
+   "Risultato netto, quota di terzi compresa",
+   "^(Risultato|Utile).{0,30}netto|^Risultato netto",
+   "ifrs-full:ProfitLoss"
+  ],
+  "personale": [
+   "Costo del lavoro al lordo di quello capitalizzato",
+   "^Costo del lavoro al lordo",
+   ""
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^Totale patrimonio netto|^Patrimonio netto",
+   "ifrs-full:Equity"
+  ],
+  "medi": [
+   "Numero medio dei dipendenti",
+   "consistenza media del personale|^Totale",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    2899011,
+    292
+   ],
+   "utile": [
+    515352
+   ],
+   "personale": [
+    545.9,
+    21,
+    null,
+    "mln"
+   ],
+   "patrimonio": [
+    3173674
+   ],
+   "medi": [
+    8559,
+    296
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    4269855,
+    283
+   ],
+   "utile": [
+    372462
+   ],
+   "personale": [
+    530.4,
+    19,
+    null,
+    "mln"
+   ],
+   "patrimonio": [
+    2875567
+   ],
+   "medi": [
+    9223,
+    19
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    4649376,
+    189
+   ],
+   "utile": [
+    327443
+   ],
+   "personale": [
+    532.0,
+    27,
+    null,
+    "mln"
+   ],
+   "patrimonio": [
+    2823084
+   ],
+   "medi": [
+    10348,
+    26
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    5138245
+   ],
+   "utile": [
+    311160
+   ],
+   "personale": [
+    499.1,
+    28,
+    null,
+    "mln"
+   ],
+   "patrimonio": [
+    2755243
+   ],
+   "medi": [
+    10211,
+    28
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    3972044
+   ],
+   "utile": [
+    352340
+   ],
+   "personale": [
+    469.1,
+    27,
+    null,
+    "mln"
+   ],
+   "patrimonio": [
+    2516420
+   ],
+   "medi": [
+    9263,
+    27
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Bilancio consolidato 2025",
+   "pdf": "https://www.gruppo.acea.it/content/dam/acea-corporate/pdf/it/investitori/2026/bilanci/bilancio-consolidato-2025.pdf"
+  },
+  "2024": {
+   "titolo": "Bilancio consolidato 2024",
+   "pdf": "https://www.acea.it/content/dam/acea-corporate/pdf/it/governance/assemblea-degli-azionisti/2025/bilancio-consolidato-2024.pdf"
+  },
+  "2023": {
+   "titolo": "Bilancio consolidato 2023",
+   "pdf": "https://www.acea.it/content/dam/acea-corporate/pdf/it/governance/assemblea-degli-azionisti/12-2024/bilancio-consolidato-2023.pdf"
+  },
+  "2022": {
+   "titolo": "Bilancio consolidato 2022",
+   "pdf": "https://www.acea.it/content/dam/acea-corporate/pdf/it/governance/assemblea-degli-azionisti/2023/bilancio-consolidato-2022.pdf"
+  },
+  "2021": {
+   "titolo": "Bilancio consolidato 2021",
+   "pdf": "https://www.acea.it/content/dam/acea-corporate/pdf/it/governance/assemblea-degli-azionisti/2022/bilancio-consolidato-2021.pdf"
+  }
+ },
+ "rivisti": {
+  "2024": {
+   "personale": [
+    489.9,
+    21,
+    "2025",
+    "mln"
+   ],
+   "medi": [
+    8486,
+    296,
+    "2025"
+   ]
+  }
+ },
+ "cambi": [
+  {
+   "anno": "2024",
+   "testo": "Dal 2024 le cifre non contano più Acea Energia, messa in vendita: gli anni prima non si confrontano.",
+   "doc": "2025",
+   "p": 292,
+   "stacco": true
+  }
+ ],
+ "capitalizzato": true
+}

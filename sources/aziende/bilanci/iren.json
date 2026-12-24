@@ -1,0 +1,184 @@
+{
+ "ente": "Iren S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Totale ricavi",
+   "^Totale ricavi",
+   "ifrs-full:Revenue"
+  ],
+  "utile": [
+   "Risultato netto del periodo, quota di terzi compresa",
+   "^Risultato (netto )?del periodo",
+   "ifrs-full:ProfitLoss"
+  ],
+  "personale": [
+   "Costo del personale",
+   "^Costo del personale",
+   "ifrs-full:EmployeeBenefitsExpense"
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^(Totale )?patrimonio netto",
+   "ifrs-full:Equity"
+  ],
+  "dipendenti": [
+   "Dipendenti al 31 dicembre",
+   "in forza al Gruppo",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    6574057,
+    39
+   ],
+   "utile": [
+    316260,
+    39
+   ],
+   "personale": [
+    668532,
+    39
+   ],
+   "patrimonio": [
+    3710567,
+    307
+   ],
+   "dipendenti": [
+    11908,
+    236
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    6043125,
+    308
+   ],
+   "utile": [
+    303582,
+    308
+   ],
+   "personale": [
+    641605,
+    308
+   ],
+   "patrimonio": [
+    3343697,
+    307
+   ],
+   "dipendenti": [
+    11311,
+    236
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    6490381,
+    142
+   ],
+   "utile": [
+    282011,
+    142
+   ],
+   "personale": [
+    596391,
+    142
+   ],
+   "patrimonio": [
+    3241453
+   ],
+   "dipendenti": [
+    11004,
+    103
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    7863043,
+    140
+   ],
+   "utile": [
+    269946,
+    140
+   ],
+   "personale": [
+    531060,
+    140
+   ],
+   "patrimonio": [
+    3191154
+   ],
+   "dipendenti": [
+    10583,
+    103
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    4955871,
+    128
+   ],
+   "utile": [
+    333470,
+    128
+   ],
+   "personale": [
+    483498,
+    128
+   ],
+   "patrimonio": [
+    2950660,
+    43
+   ],
+   "dipendenti": [
+    9055,
+    93
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione annuale 2025",
+   "pdf": "https://www.gruppoiren.it/content/dam/iren/documents/it/investitori/result-center/2025/full-year/Iren_Relazione%20Annuale.pdf?view=yes/"
+  },
+  "2024": {
+   "titolo": "Relazione annuale 2024",
+   "pdf": "https://www.gruppoiren.it/content/dam/iren/documents/it/governance/assemblea/2025/Iren_Relazione%20Annuale%20Integrata%202024.pdf?view=yes/"
+  },
+  "2023": {
+   "titolo": "Relazione annuale 2023",
+   "pdf": "https://www.gruppoiren.it/content/dam/iren/documents/it/investitori/result-center/2023/fy/ITA_Relazione%20e%20Bilanci2023.pdf?view=yes/"
+  },
+  "2022": {
+   "titolo": "Relazione annuale 2022",
+   "pdf": "https://www.gruppoiren.it/content/dam/iren/documents/it/investitori/result-center/2022/fy/relazione_finanziaria/Bilancio%20finanziario%202022.pdf?view=yes/"
+  },
+  "2021": {
+   "titolo": "Relazione annuale 2021",
+   "pdf": "https://www.gruppoiren.it/content/dam/iren/documents/it/investitori/result-center/2021/fy/relazione_finanziaria/Bilancio%20Finanziario%20Italiano.pdf?view=yes/"
+  }
+ },
+ "rivisti": {
+  "2023": {
+   "utile": [
+    281829,
+    308,
+    "2024"
+   ],
+   "patrimonio": [
+    3244294,
+    307,
+    "2024"
+   ]
+  }
+ },
+ "rilette": {
+  "2022": {
+   "ricavi": "confermata nel bilancio 2023: prezzi dell’energia del 2022"
+  }
+ }
+}

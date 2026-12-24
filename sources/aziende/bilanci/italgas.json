@@ -1,0 +1,180 @@
+{
+ "ente": "Italgas S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Totale ricavi e altri proventi operativi",
+   "^Totale ricavi e altri proventi",
+   "ifrs-full:RevenueAndOperatingIncome"
+  ],
+  "utile": [
+   "Utile dell'esercizio, quota di terzi compresa",
+   "^Utile dell.esercizio",
+   "ifrs-full:ProfitLoss"
+  ],
+  "personale": [
+   "Costo lavoro",
+   "^Costo lavoro  ",
+   "ifrs-full:EmployeeBenefitsExpense"
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^TOTALE PATRIMONIO NETTO",
+   "ifrs-full:Equity"
+  ],
+  "medi": [
+   "Numero medio dei dipendenti a ruolo",
+   "^\\d",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    3589149,
+    188
+   ],
+   "utile": [
+    705795,
+    188
+   ],
+   "personale": [
+    401081,
+    188
+   ],
+   "patrimonio": [
+    4165951,
+    187
+   ],
+   "medi": [
+    5328,
+    263
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    2539436,
+    190
+   ],
+   "utile": [
+    507435,
+    190
+   ],
+   "personale": [
+    285133,
+    190
+   ],
+   "patrimonio": [
+    2793508,
+    189
+   ],
+   "medi": [
+    4338,
+    265
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    2638841
+   ],
+   "utile": [
+    467471,
+    250
+   ],
+   "personale": [
+    276800,
+    250
+   ],
+   "patrimonio": [
+    2600744,
+    249
+   ],
+   "medi": [
+    4256,
+    329
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    2312476
+   ],
+   "utile": [
+    436126,
+    258
+   ],
+   "personale": [
+    257492,
+    258
+   ],
+   "patrimonio": [
+    2390570,
+    257
+   ],
+   "medi": [
+    4397,
+    329,
+    "2023"
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    2163232
+   ],
+   "utile": [
+    383420,
+    223
+   ],
+   "personale": [
+    254580,
+    220
+   ],
+   "patrimonio": [
+    2142491,
+    219
+   ],
+   "medi": [
+    3937,
+    303
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione annuale integrata 2025",
+   "pdf": "https://www.italgas.it/wp-content/uploads/sites/2/2026/03/Relazione-Annuale-Integrata-2025.pdf"
+  },
+  "2024": {
+   "titolo": "Relazione annuale integrata 2024",
+   "pdf": "https://www.italgas.it/wp-content/uploads/sites/2/2025/03/Italgas-Relazione-Annuale-Integrata-2024.pdf"
+  },
+  "2023": {
+   "titolo": "Relazione annuale integrata 2023",
+   "pdf": "https://www.italgas.it/wp-content/uploads/sites/2/2024/04/Relazione-Annuale-Integrata-2023.pdf"
+  },
+  "2022": {
+   "titolo": "Relazione annuale integrata 2022",
+   "pdf": "https://www.italgas.it/wp-content/uploads/sites/2/2023/03/Relazione-Annuale-Integrata-2022_formato-PDF-non-ESEF.pdf"
+  },
+  "2021": {
+   "titolo": "Relazione annuale integrata 2021",
+   "pdf": "https://www.italgas.it/wp-content/uploads/sites/2/2022/04/Relazione-Annuale-Integrata-2021-formato-PDF.pdf"
+  }
+ },
+ "cambi": [
+  {
+   "anno": "2025",
+   "testo": "Nel 2025 è entrata 2i Rete Gas, comprata da Italgas.",
+   "doc": "2025",
+   "p": 263
+  }
+ ],
+ "rilette": {
+  "2025": {
+   "ricavi": "confermata alle pagine 188 e 263: dal 2025 c’è anche 2i Rete Gas",
+   "personale": "confermata alle pagine 188 e 263: dal 2025 c’è anche 2i Rete Gas",
+   "patrimonio": "confermata a pagina 187: aumento di capitale per 2i Rete Gas"
+  }
+ }
+}

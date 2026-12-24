@@ -1,0 +1,220 @@
+{
+ "ente": "Nexi S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Totale ricavi nella relazione sulla gestione",
+   "^Totale ricavi  ",
+   ""
+  ],
+  "utile": [
+   "Utile o perdita del periodo, quota di terzi compresa",
+   "^Utile ?.Perdita. del(l.eserc| periodo  )",
+   "ifrs-full:ProfitLoss"
+  ],
+  "personale": [
+   "Spese per il personale",
+   "^Spese per il personale",
+   "ifrs-full:EmployeeBenefitsExpense"
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^Totale Patrimonio Netto",
+   "ifrs-full:Equity"
+  ],
+  "dipendenti": [
+   "Dipendenti a fine anno",
+   "^Totale (dipendenti)?",
+   ""
+  ],
+  "medi": [
+   "Numero medio dei dipendenti",
+   "^Numero medio dei dip",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    3573,
+    26,
+    null,
+    "mln"
+   ],
+   "utile": [
+    -3373,
+    214,
+    null,
+    "mln"
+   ],
+   "personale": [
+    791,
+    214,
+    null,
+    "mln"
+   ],
+   "patrimonio": [
+    7081,
+    216,
+    null,
+    "mln"
+   ],
+   "dipendenti": [
+    9570,
+    152
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    3513,
+    24,
+    null,
+    "mln"
+   ],
+   "utile": [
+    171040
+   ],
+   "personale": [
+    945325,
+    194
+   ],
+   "patrimonio": [
+    10956948,
+    246
+   ],
+   "dipendenti": [
+    9230,
+    140
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    3331,
+    27,
+    null,
+    "mln"
+   ],
+   "utile": [
+    -1002761
+   ],
+   "personale": [
+    801725,
+    53
+   ],
+   "patrimonio": [
+    11297146,
+    107
+   ],
+   "dipendenti": [
+    10580,
+    39
+   ],
+   "medi": [
+    10464,
+    39
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    3228,
+    31,
+    null,
+    "mln"
+   ],
+   "utile": [
+    143048
+   ],
+   "personale": [
+    819030,
+    69
+   ],
+   "patrimonio": [
+    12237737,
+    122
+   ],
+   "dipendenti": [
+    10221,
+    51
+   ],
+   "medi": [
+    10135,
+    51
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    1752,
+    33,
+    null,
+    "mln"
+   ],
+   "utile": [
+    51725
+   ],
+   "patrimonio": [
+    12325391,
+    126
+   ],
+   "dipendenti": [
+    9929,
+    54
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione finanziaria annuale 2025",
+   "pdf": "https://www.nexigroup.com/content/dam/corp/downloads/investors/financial-statements/2025/IT-Nexi-Relazione-Annuale-Integrata-2025.pdf"
+  },
+  "2024": {
+   "titolo": "Relazione finanziaria annuale 2024",
+   "pdf": "https://www.nexigroup.com/content/dam/corp/downloads/investors/financial-statements/2024/2024-IT-relazione-annuale-integrata.pdf"
+  },
+  "2023": {
+   "titolo": "Relazione finanziaria annuale 2023",
+   "pdf": "https://www.nexigroup.com/content/dam/corp/downloads/investors/financial-statements/2023/2023-IT-bilancio.pdf"
+  },
+  "2022": {
+   "titolo": "Relazione finanziaria annuale 2022",
+   "pdf": "https://www.nexigroup.com/content/dam/corp/downloads/investors/financial-statements/2022/2022-IT-bilancio.pdf"
+  },
+  "2021": {
+   "titolo": "Relazione finanziaria annuale 2021",
+   "pdf": "https://www.nexigroup.com/content/dam/corp/downloads/investors/financial-statements/2021/2021-IT-bilancio.pdf"
+  }
+ },
+ "rivisti": {
+  "2024": {
+   "ricavi": [
+    3498,
+    26,
+    "2025",
+    "mln"
+   ],
+   "personale": [
+    953,
+    214,
+    "2025",
+    "mln"
+   ]
+  }
+ },
+ "senzaEsef": {
+  "2025": "le cifre marcate nel file sono mille volte più piccole di quelle scritte nel bilancio"
+ },
+ "rilette": {
+  "2022": {
+   "ricavi": "confermata nel bilancio 2023: dal 2022 ci sono per intero anche Nets e SIA"
+  }
+ },
+ "cambi": [
+  {
+   "anno": "2022",
+   "testo": "Dal 2022 ci sono per tutto l’anno anche Nets e SIA, unite a Nexi nel 2021.",
+   "doc": "2022",
+   "p": 31
+  }
+ ]
+}

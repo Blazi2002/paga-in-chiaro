@@ -72,11 +72,16 @@ export const inParole = (v) => { const g = grande(v); return `${g.n}${g.u ? ` ${
 
 // come si chiama la prima voce: le banche non hanno ricavi, hanno proventi operativi
 export const banca = (b) => /^(?:proventi|margine)/i.test(b.voci?.ricavi || '');
-export const nomeRicavi = (b) => (banca(b) ? 'Proventi operativi' : 'Ricavi');
+export const assicurazione = (b) => /^ricavi assicurativi/i.test(b.voci?.ricavi || '');
+export const nomeRicavi = (b) => (banca(b) ? 'Proventi operativi' : assicurazione(b) ? 'Ricavi assicurativi' : 'Ricavi');
 
+// anno da cui le cifre contano società diverse e non si confrontano con quelle prima (attività vendute)
+export const stacco = (b) => (b.cambi || []).filter((x) => x.stacco).map((x) => x.anno).sort().at(-1) || null;
+// il resto di 100 euro: con una perdita le spese superano l’incasso
+export const resto = (p, u) => 100 - Number(p.toFixed(1)) - Number(u.toFixed(1));
 // --- la frase grande: solo cifre verificate, pezzi che mancano se mancano i dati
 export function frase(b) {
-  const out = []; const u = serie(b, 'utile'); const r = serie(b, 'ricavi'); const d = serie(b, 'dipendenti'); const ultimo = r.at(-1)?.anno || u.at(-1)?.anno;
+  const out = []; const u = serie(b, 'utile'); const st = stacco(b); const r = serie(b, 'ricavi').filter((x) => !st || +x.anno >= +st); const d = serie(b, 'dipendenti'); const ultimo = r.at(-1)?.anno || u.at(-1)?.anno;
   if (u.length && u.at(-1).anno === ultimo) {
     const segno = u.at(-1).v >= 0; let k = 0; for (let i = u.length - 1; i >= 0 && u[i].v >= 0 === segno && (i === u.length - 1 || +u[i + 1].anno - +u[i].anno === 1); i--) k++;
     out.push(k === 2 && u.length === 2 ? `In ${segno ? 'utile' : 'perdita'} nel ${u[0].anno} e nel ${ultimo}.` : k > 1 ? `In ${segno ? 'utile' : 'perdita'} da ${k} anni.` : k < u.length ? `${segno ? 'In utile' : 'In perdita'} nel ${ultimo}, dopo ${segno ? 'una perdita' : 'un utile'} nel ${u.at(-2).anno}.` : `${segno ? 'In utile' : 'In perdita'} nel ${ultimo}.`);

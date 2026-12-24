@@ -1,0 +1,167 @@
+{
+ "ente": "De’ Longhi S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Totale ricavi netti consolidati",
+   "^Totale ricavi netti cons",
+   "ifrs-full:RevenueAndOperatingIncome"
+  ],
+  "utile": [
+   "Risultato netto consolidato",
+   "^Risultato netto consolidato|^Utile netto del periodo",
+   "ifrs-full:ProfitLoss"
+  ],
+  "personale": [
+   "Costo del lavoro",
+   "^Costo del lavoro",
+   "ifrs-full:EmployeeBenefitsExpense"
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^Totale patrimonio netto  ",
+   "ifrs-full:Equity"
+  ],
+  "medi": [
+   "Organico medio nell’anno",
+   "^Totale",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    3801458,
+    144
+   ],
+   "utile": [
+    341420,
+    144
+   ],
+   "personale": [
+    539538,
+    144
+   ],
+   "patrimonio": [
+    2224252,
+    147
+   ],
+   "medi": [
+    10553,
+    34
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    3497555,
+    137
+   ],
+   "utile": [
+    324950,
+    142
+   ],
+   "personale": [
+    484707,
+    137
+   ],
+   "patrimonio": [
+    2264393,
+    140
+   ],
+   "medi": [
+    10731,
+    31
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    3075904,
+    90
+   ],
+   "utile": [
+    250412,
+    95
+   ],
+   "personale": [
+    393246,
+    90
+   ],
+   "patrimonio": [
+    1811139,
+    93
+   ],
+   "medi": [
+    9926,
+    107
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    3158433,
+    83
+   ],
+   "utile": [
+    179843,
+    83
+   ],
+   "personale": [
+    356710,
+    83
+   ],
+   "patrimonio": [
+    1663391,
+    86
+   ],
+   "medi": [
+    9450,
+    99
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    3221587,
+    75
+   ],
+   "utile": [
+    311749,
+    75
+   ],
+   "personale": [
+    385972,
+    75
+   ],
+   "patrimonio": [
+    1570595,
+    78
+   ],
+   "medi": [
+    10069,
+    94
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione finanziaria annuale 2025",
+   "pdf": "https://www.delonghigroup.com/sites/default/files/Relazione%20finanziaria%20annuale%202025_copia%20di%20cortesia.pdf"
+  },
+  "2024": {
+   "titolo": "Relazione finanziaria annuale 2024",
+   "pdf": "https://www.delonghigroup.com/sites/default/files/Relazione%20finanziaria%20annuale%202024_copia_cortesia%20%285%29_0.pdf"
+  },
+  "2023": {
+   "titolo": "Relazione finanziaria annuale 2023",
+   "pdf": "https://www.delonghigroup.com/sites/default/files/Relazione%20finanziaria%20annuale%20al%2031.12.2023_copia%20di%20cortesia_0.pdf"
+  },
+  "2022": {
+   "titolo": "Relazione finanziaria annuale 2022",
+   "pdf": "https://www.delonghigroup.com/sites/default/files/Relazione%20finanziaria%20annuale%20al%2031-12-2022_copia%20di%20cortesia_0.pdf"
+  },
+  "2021": {
+   "titolo": "Relazione finanziaria annuale 2021",
+   "pdf": "https://www.delonghigroup.com/sites/default/files/Relazione%20Finanziaria%20Annuale%20al%2031%20dicembre%202021_0.pdf"
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ente": "A2A S.p.A.",
+ "unita": "mln",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Totale ricavi",
+   "^Totale ricavi",
+   ""
+  ],
+  "utile": [
+   "Risultato netto, quota di terzi compresa",
+   "^Risultato netto",
+   ""
+  ],
+  "personale": [
+   "Costi per il personale",
+   "^Costi per il personale",
+   ""
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^Totale patrimonio netto  ",
+   ""
+  ],
+  "dipendenti": [
+   "Dipendenti al 31 dicembre",
+   "dipendenti del Gruppo",
+   ""
+  ],
+  "medi": [
+   "Numero medio dei dipendenti",
+   "^Totale",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    14063,
+    10
+   ],
+   "utile": [
+    782,
+    10
+   ],
+   "personale": [
+    918,
+    10
+   ],
+   "patrimonio": [
+    6490,
+    9
+   ],
+   "dipendenti": [
+    14959,
+    126
+   ],
+   "medi": [
+    14879,
+    126
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    12857,
+    10,
+    "2025"
+   ],
+   "utile": [
+    892,
+    10,
+    "2025"
+   ],
+   "personale": [
+    892,
+    10,
+    "2025"
+   ],
+   "patrimonio": [
+    6092,
+    9,
+    "2025"
+   ],
+   "dipendenti": [
+    14777,
+    126,
+    "2025"
+   ],
+   "medi": [
+    14385,
+    126,
+    "2025"
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Bilancio consolidato 2025",
+   "pdf": "https://www.gruppoa2a.it/sites/default/files/2026-04/bilancio-consolidato-2025.pdf"
+  }
+ }
+}

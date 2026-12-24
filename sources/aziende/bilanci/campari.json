@@ -1,0 +1,154 @@
+{
+ "ente": "Davide Campari-Milano N.V.",
+ "unita": "mln",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Net sales (vendite nette)",
+   "^Net sales",
+   "ifrs-full:Revenue"
+  ],
+  "utile": [
+   "Profit for the period (utile netto)",
+   "^(Net )?Profit for the period",
+   "ifrs-full:ProfitLoss"
+  ],
+  "personale": [
+   "Total personnel costs (costo del personale)",
+   "^Total personnel costs",
+   ""
+  ],
+  "patrimonio": [
+   "Total equity (patrimonio netto)",
+   "^Group's equity|^Total equity",
+   "ifrs-full:Equity"
+  ],
+  "dipendenti": [
+   "Dipendenti al 31 dicembre",
+   "^employees",
+   ""
+  ],
+  "medi": [
+   "Numero medio dei dipendenti",
+   "average number of emp|^Total  ",
+   ""
+  ]
+ },
+ "anni": {
+  "2024": {
+   "ricavi": [
+    3069.7,
+    8
+   ],
+   "utile": [
+    192.6,
+    234
+   ],
+   "personale": [
+    649.7,
+    257
+   ],
+   "patrimonio": [
+    3855.3,
+    386
+   ],
+   "dipendenti": [
+    5254,
+    8
+   ],
+   "medi": [
+    5114,
+    326
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    2918.6,
+    7
+   ],
+   "utile": [
+    332.5,
+    120
+   ],
+   "personale": [
+    502.1,
+    143
+   ],
+   "patrimonio": [
+    2926.8,
+    249
+   ],
+   "dipendenti": [
+    4933,
+    7
+   ],
+   "medi": [
+    4764,
+    199
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    2697.6,
+    138
+   ],
+   "utile": [
+    331.5,
+    138
+   ],
+   "personale": [
+    444.2,
+    157
+   ],
+   "dipendenti": [
+    4350,
+    8
+   ],
+   "medi": [
+    4166,
+    215
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    2172.7,
+    113
+   ],
+   "utile": [
+    283.0,
+    113
+   ],
+   "personale": [
+    389.2,
+    146
+   ],
+   "dipendenti": [
+    3953,
+    8
+   ],
+   "medi": [
+    3842,
+    192
+   ]
+  }
+ },
+ "documenti": {
+  "2024": {
+   "titolo": "Annual report 2024",
+   "pdf": "https://www.camparigroup.com/sites/default/files/downloads/01.1%20Campari%20Group_Annual%20Report%20for%20the%20year%20ended%2031%20December%202024.pdf"
+  },
+  "2023": {
+   "titolo": "Annual report 2023",
+   "pdf": "https://www.camparigroup.com/sites/default/files/downloads/01.1%20Campari%20Group_Annual%20Report%20for%20the%20year%20ended%2031%20December%202023.pdf"
+  },
+  "2022": {
+   "titolo": "Annual report 2022",
+   "pdf": "https://www.camparigroup.com/sites/default/files/downloads/01.1%20Campari%20Group_Annual%20Report%20for%20the%20year%20ended%2031%20December%202022.pdf"
+  },
+  "2021": {
+   "titolo": "Annual report 2021",
+   "pdf": "https://www.camparigroup.com/sites/default/files/downloads/01.1%20Campari%20Group_Annual%20Report%20for%20the%20year%20ended%2031%20December%202021_0.pdf"
+  }
+ }
+}
