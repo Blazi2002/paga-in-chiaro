@@ -245,10 +245,16 @@
     "Risultato netto dell’esercizio, quota di terzi compresa"
    ],
    "dipendenti": [
-    753,
+    977,
     null,
     59,
-    "Dipendenti al 31 dicembre"
+    "Dipendenti al 31 dicembre, ZeroC compresa"
+   ],
+   "personale": [
+    61335144,
+    57367458,
+    59,
+    "Costo del personale"
    ]
   }
  },
@@ -404,12 +410,6 @@
     36500,
     172,
     "Utile dell’esercizio, quota di terzi compresa"
-   ],
-   "personale": [
-    23940,
-    18185,
-    172,
-    "Costi del personale"
    ],
    "medi": [
     606,
