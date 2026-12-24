@@ -112,6 +112,14 @@ const INIZIO_LAVORO = /\b(?:cosa farai|di cosa ti occuperai|ti occuperai d|si oc
 export function dalLavoro(testo) {
   const t = String(testo || ''); const i = t.search(INIZIO_LAVORO); return i > 300 ? t.slice(i) : t;
 }
+// Il modello aveva letto cookie, menu o "Chi siamo" al posto delle mansioni? (24/12: si rifanno solo questi titoli)
+// Sì se nei 500 caratteri di allora il lavoro non era ancora cominciato, oppure c'erano cookie o menu; e solo se ora il testo giusto c'è.
+const CORNICE = /\bcookies?\b|accetta tutti|skip to (?:main )?content|vai al contenuto|privacy policy|abilita javascript|enable javascript|torna (?:alla|all['’]) (?:home|elenco)/i;
+export function lettoMale(testo) {
+  const allora = pulisciDescrizione(testo); const ora = pulisciDescrizione(dalLavoro(testo)); if (ora.length < 80 || ora === allora) return null;
+  const inizio = allora.search(INIZIO_LAVORO); if (inizio >= 0 && inizio < 350 && !CORNICE.test(allora)) return null;
+  return { allora, ora, perche: CORNICE.test(allora) ? 'cookie o menu' : 'presentazione' };
+}
 export function pulisciDescrizione(testo, max = 500) {
   return String(testo || '')
     .replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, ' ')
