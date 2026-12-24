@@ -1,4 +1,5 @@
 // Sezione Aziende con i bilanci (Christian, 24/12/2026, 16:12): regole sulle cifre, aggiornamento, pagine, ricerca, annullamento
+import { anagraficaTutta, bilanciTutti } from '../scripts/bilanci/tutte.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
@@ -15,7 +16,7 @@ import { giudizio, applica } from '../scripts/bilanci/documenti.mjs';
 import { preparaSito } from '../scripts/prepara-sito.mjs';
 import { delGruppoEscluso } from '../src/gruppo-escluso.js';
 
-const D = JSON.parse(readFileSync('data/bilanci.json', 'utf8')); const ANA = JSON.parse(readFileSync('sources/aziende/anagrafica.json', 'utf8')).aziende; const OGGI = new Date('2026-12-24T12:00:00Z');
+const D = bilanciTutti(); const ANA = anagraficaTutta(); const OGGI = new Date('2026-12-24T12:00:00Z');
 const c = (v, altro = {}) => ({ v, doc: '2025', p: 10, letture: ['a occhio', 'pagina 10'], verificata: '2026-12-24', ...altro });
 const base = (altro = {}) => ({ ente: 'Prova S.p.A.', perimetro: 'gruppo', chiusura: '12-31', voci: { ricavi: 'Ricavi', utile: 'Utile netto', personale: 'Costo del personale', patrimonio: 'Patrimonio netto', dipendenti: 'Dipendenti al 31 dicembre', medi: 'Numero medio' }, documenti: { 2025: { titolo: 'Bilancio 2025', pdf: 'https://prova.it/2025.pdf' }, 2024: { titolo: 'Bilancio 2024', pdf: 'https://prova.it/2024.pdf' } },
   cifre: { 2024: { ricavi: c(9e8, { doc: '2024' }), utile: c(5e7, { doc: '2024' }), personale: c(2e8, { doc: '2024' }), dipendenti: c(4000, { doc: '2024' }) }, 2025: { ricavi: c(1e9), utile: c(6e7), personale: c(2.1e8), patrimonio: c(4e8), dipendenti: c(4024), medi: c(4010) } }, ...altro });

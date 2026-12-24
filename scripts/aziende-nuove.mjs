@@ -1,6 +1,7 @@
 // Sezione Aziende, seconda versione (Christian, 24/12, 16:12). Si accende con "aziende-nuove" in sources/sezioni.json; spenta, torna quella di prima:
 //   npm run sezione -- aziende-nuove spegni
 // Livello A: bilancio verificato, pagina fissa. Livello B: senza bilancio; pagina fissa se ha almeno 3 annunci, altrimenti scheda dai blocchi, fuori da Google.
+import { anagraficaTutta, bilanciTutti } from './bilanci/tutte.mjs';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { esc, numero, dataLunga } from '../src/ui.js';
 import { decodifica } from '../src/formato.js';
@@ -18,7 +19,7 @@ export const BLOCCHI_B = 64;
 export const bloccoDi = (s) => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h % BLOCCHI_B; };
 
 // tutte le aziende con quello che sappiamo di ognuna
-export function profili({ elenco = 'data/elenco.json', oggi = new Date(), bilanci = leggi('data/bilanci.json', { aziende: {} }), anagrafica = leggi('sources/aziende/anagrafica.json', { aziende: {} }).aziende, contestate = leggi('sources/aziende/contestate.json', []) } = {}) {
+export function profili({ elenco = 'data/elenco.json', oggi = new Date(), bilanci = bilanciTutti(), anagrafica = anagraficaTutta(), contestate = leggi('sources/aziende/contestate.json', []) } = {}) {
   const dati = decodifica(JSON.parse(readFileSync(elenco, 'utf8'))); const decisi = leggi('sources/aziende-nomi.json', {}); const per = new Map(perAzienda(dati.annunci, decisi).map((x) => [x.chiave, x])); const out = []; const fermate = []; const usate = new Set();
   for (const [slug, ana] of Object.entries(anagrafica)) {
     if (delGruppoEscluso(ana.nome, ...(ana.nomi || []), ...(ana.marchi || []))) continue; const kb = ana.bilancio || slug; let b = bilanci.aziende[kb]; let anno = null; let eta = null; let verificate = null;
