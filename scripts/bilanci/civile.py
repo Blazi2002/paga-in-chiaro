@@ -13,10 +13,9 @@ VOCI = {
     'ricavi': re.compile(r'^(?:A\)?\.?\s*)?1[).]?\s*(?:\(?\w?\)?\s*)?-?\s*ricavi (?:delle|da|per) vendite e (?:delle |da )?prestazioni|^ricavi delle vendite e delle prestazioni$|^totale ricavi delle vendite', re.I),
     'produzione': re.compile(r'^totale (?:del )?valore della produzione|^totale \(?a\)?$|^valore della produzione \(a\)$', re.I),
     'salari': re.compile(r'^(?:\w?9?\.?)?a\s?[).-]\s*salari e stipendi', re.I), 'oneri': re.compile(r'^(?:\w?9?\.?)?b\s?[).-]\s*oneri sociali', re.I),
-    'coltfr': re.compile(r'^(?:\w?9?\.?)?c\s?[).-].*(?:trattamento di fine rapporto)', re.I), 'quies': re.compile(r'^(?:\w?9?\.?)?d\s?[).-].*quiescenza', re.I), 'altripers': re.compile(r'^(?:\w?9?\.?)?e\s?[).-]\s*altri costi', re.I),
-    'cde': re.compile(r'^c\)?, d\)?, e\)? trattamento di fine rapporto', re.I),
+'cde': re.compile(r'^c\)?, ?d\)?,? ?(?:ed? ?)?e\)? trattamento di fine rapporto', re.I), 'coltfr': re.compile(r'^(?:\w?9?\.?)?c\s?[).-].*(?:trattamento di fine rapporto)', re.I), 'quies': re.compile(r'^(?:\w?9?\.?)?d\s?[).-].*quiescenza', re.I), 'altripers': re.compile(r'^(?:\w?9?\.?)?e\s?[).-]\s*altri costi', re.I),
     'personale': re.compile(r'^totale (?:dei )?costi (?:per il|del) personale|^totale (?:per il |del )?personale', re.I),
-    'utile': re.compile(r'^(?:\(?\d\d[).]?\s*)?-?\s*(?:utile|perdita|risultato)(?: ?[(/-]+ ?(?:perdita|perdite|utile)\)?)? (?:dell.|di |d.)\s?esercizio', re.I),
+    'utile': re.compile(r'^(?:\(?(?:\d\d|[IVX]{1,4}|[A-E])[).]?\s*)?[-–.)]*\s*(?:utile|perdita|risultato)(?: ?[(/-]+ ?(?:perdita|perdite|utile)\)?)? (?:dell.|di |d.)\s?esercizio', re.I),
     'patrimonio': re.compile(r'^totale (?:del )?patrimonio netto(?: \(?a\)?)?$', re.I),
     'attivo': re.compile(r'^totale (?:dell.)?\s?attivo', re.I), 'passivo': re.compile(r'^totale (?:del )?passivo', re.I),
 }
@@ -86,37 +85,56 @@ def anni(testo):
 
 
 def leggi(righe, passo):
-    """{voce: {anno: (valore, pagina)}} dai prospetti. passo: quanto può spostarsi il bordo di una colonna"""
-    col = None; fuori = {}; parte = None; utili = []
-    for p, pezzi in righe:
-        d = [(DATA.search(w), b) for w, a, b in pezzi if DATA.search(w) and len(w) < 24]
+    """{voce: {anno: (valore, pagina)}}: raccoglie tutte le righe con le etichette dello schema, poi sceglie il conto economico completo (ricavi, valore
+    della produzione, personale, utile vicini tra loro). Se due conti completi dello stesso anno sono diversi il documento è ambiguo: 'multipli'"""
+    col = None; H = []
+    for n, (p, pezzi) in enumerate(righe):
+        d = [(DATA.search(w), b) for w, a, b in pezzi if DATA.search(w) and len(w) < 26]
         if len(d) == 2 and not any(re.search(r'\d\.\d{3}', w) for w, _, _ in pezzi):
             y = [int(m.group(1) or m.group(2)) for m, _ in d]
-            if abs(y[0] - y[1]) == 1: col = [(y[0], d[0][1]), (y[1], d[1][1])]
-        et, num = dividi(pezzi)
-        t = et.lower()
-        if re.match(r'^(?:b\) )?passivo|^stato patrimoniale', t): parte = 'sp'
-        if re.match(r'^conto economico|^a\) valore della produzione', t): parte = 'ce'
-        if re.match(r'^rendiconto finanziario|^nota integrativa', t): parte = None
-        if not col or not num or len(num) > 3: continue
+            if abs(y[0] - y[1]) == 1: col = sorted([(y[0], d[0][1]), (y[1], d[1][1])], key=lambda c: c[1])
+        et, num = dividi(pezzi); t = et.lower()
+        if not col or not num or len(num) > 4: continue
         if len(num) == 3: num = num[-2:] if re.fullmatch(r'\d{1,2}', num[0][0]) else num[:2]
+        if len(num) == 4: num = num[:2]
         for v, rx in VOCI.items():
             if not rx.search(et): continue
-            if v == 'utile' and re.search(r'prima|ante|preced|portat|per azione|terzi', t): continue
-            val = {}
+            if v == 'utile' and re.search(r'prima|ante|preced|portat|per azione|terzi|complessiv|distribu|destina', t): continue
             if len(num) == 2: val = {col[0][0]: cifra(num[0][0]), col[1][0]: cifra(num[1][0])}
             else:
-                vic = min(col, key=lambda c: abs(c[1] - num[0][1]))
-                if abs(vic[1] - num[0][1]) <= passo: val = {vic[0]: cifra(num[0][0])}
-            if v == 'utile':
-                if parte in ('sp', 'ce'): utili.append((parte, val, p))
-                break
-            if v not in fuori: fuori[v] = {y: (x, p) for y, x in val.items()}
+                vic = min(col, key=lambda c: abs(c[1] - num[0][1])); val = {vic[0]: cifra(num[0][0])} if abs(vic[1] - num[0][1]) <= passo else {}
+            if val: H.append((n, p, v, val))
             break
-    for parte in ('sp', 'ce'):
-        for q, val, p in utili:
-            if q == parte and any(val.values()): fuori['utile_' + parte] = {y: (x, p) for y, x in val.items()}; break
-    return fuori
+    conti = []
+    for n, p, v, val in H:
+        if v != 'produzione': continue
+        q = {'produzione': (p, val)}; vic = [h for h in H if set(h[3]) & set(val) and abs(h[1] - p) <= 2]
+        for k, prima in (('ricavi', True), ('personale', False), ('utile', False)):
+            c = [h for h in vic if h[2] == k and (0 < n - h[0] < 60 if prima else 0 < h[0] - n < 130)]
+            if c: h = (max if prima else min)(c, key=lambda h: h[0]); q[k] = (h[1], h[3], h[0])
+        if 'personale' in q:
+            for k in ('salari', 'oneri', 'coltfr', 'quies', 'altripers', 'cde'):
+                c = [h for h in vic if h[2] == k and 0 < q['personale'][2] - h[0] < 14]
+                if c: q[k] = (c[-1][1], c[-1][3], c[-1][0])
+        conti.append((len([k for k in q if k in ('ricavi', 'produzione', 'personale', 'utile')]) + (0.5 if 'salari' in q else 0), max(val), q))
+    if not conti:
+        o = {}
+        for n, p, v, val in H:
+            if v in ('personale', 'ricavi'): o.setdefault(v, {y: (x, p) for y, x in val.items()})
+        return o
+    m = max(c[0] for c in conti); top = [c for c in conti if c[0] == m]; ya = max(c[1] for c in top); top = [c for c in top if c[1] == ya]; q = top[0][2]
+    o = {k: {y: (x, z[0]) for y, x in z[1].items()} for k, z in q.items()}
+    if len({c[2]['produzione'][1].get(ya) for c in top}) > 1: o['multipli'] = {ya: (len(top), 0)}
+    if 'utile' in q:
+        u = o['utile_ce'] = o.pop('utile'); conf = {}
+        for n, p, v, val in H:
+            if v == 'utile' and n != q['utile'][2] and p != q['utile'][0]:
+                for y, x in val.items():
+                    if y in u and abs(abs(x) - abs(u[y][0])) <= 1: conf[y] = (x, p)
+        o['utile_sp'] = conf
+    pn = [h for h in H if h[2] == 'patrimonio' and ya in h[3]]
+    if pn: h = min(pn, key=lambda h: abs(h[1] - q['produzione'][0])); o['patrimonio'] = {y: (x, h[1]) for y, x in h[3].items()}
+    return o
 
 
 def occupati(righe):
@@ -156,19 +174,19 @@ def bilancio(f):
     if 'produzione' not in a and 'personale' not in a: return {**o, 'no': 'non è lo schema del codice civile'}
     try: B = righe_b(f)
     except Exception as e: return {**o, 'no': f'seconda lettura non riuscita: {e}'}
-    b = leggi(B, 30); o['cifre'] = {}; o['scarti'] = []; anni_ = sorted({y for v in a.values() for y in v}, reverse=True)[:2]
+    b = leggi(B, 30); o['multipli'] = 'multipli' in a or 'multipli' in b; o['cifre'] = {}; o['scarti'] = []; anni_ = sorted({y for v in ('ricavi', 'produzione', 'utile_ce') for y in a.get(v, {})}, reverse=True)[:2]
     for y in anni_:
         x = lambda q, v: q.get(v, {}).get(y, (None, None))[0]; r = {}
         for v in ('ricavi', 'produzione', 'personale', 'patrimonio'):
             if x(a, v) is None and x(b, v) is None: continue
             if x(a, v) == x(b, v): r[v] = [x(a, v), a[v][y][1]]
             else: o['scarti'].append([y, v, x(a, v), x(b, v)])
-        uce = (x(a, 'utile_ce'), x(b, 'utile_ce')); usp = x(a, 'utile_sp')
-        if uce[0] is not None and uce[0] == uce[1] and (usp is None or abs(abs(usp) - abs(uce[0])) <= 1): r['utile'] = [uce[0], a['utile_ce'][y][1], usp is not None]
-        elif uce != (None, None): o['scarti'].append([y, 'utile', *uce, usp])
+        uce = (x(a, 'utile_ce'), x(b, 'utile_ce')); usp = (x(a, 'utile_sp'), x(b, 'utile_sp'))
+        if uce[0] is not None and uce[0] == uce[1]: r['utile'] = [uce[0], a['utile_ce'][y][1], usp[0] is not None and usp[1] is not None]
+        elif uce != (None, None): o['scarti'].append([y, 'utile', *uce])
         parti = [x(a, k) for k in ('salari', 'oneri', 'coltfr', 'quies', 'altripers')]; s = sum(k or 0 for k in parti)
         if 'personale' in r:
-            if parti[0] and abs(s - r['personale'][0]) <= 3: r['personale'].append(True)
+            if parti[0] and x(a, 'cde') is None and abs(s - r['personale'][0]) <= 3: r['personale'].append(True)
             elif parti[0] and x(a, 'cde') and abs((parti[0] or 0) + (parti[1] or 0) + x(a, 'cde') - r['personale'][0]) <= 3: r['personale'].append(True)
             else: r['personale'].append(False)
         if r: o['cifre'][str(y)] = r
