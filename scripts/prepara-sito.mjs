@@ -40,7 +40,7 @@ if (process.argv[1]?.endsWith('prepara-sito.mjs')) {
   const { togliSpente, togliConcorsi } = await import('./togli-spente.mjs');
   if (togliConcorsi()) console.log('inPA spenta: concorsi tolti dal sito');
   const tolti = togliSpente();
-  if (tolti) console.log(`tolti ${tolti} annunci di fonti spente`);
+  if (tolti) console.log(`tolti ${tolti} annunci di fonti spente o ritirati perché sbagliati`);
   const c = preparaSito(process.argv[2] || '_site');
   const n = (d) => readdirSync(d, { recursive: true }).length;
   console.log(`sito pronto in ${process.argv[2] || '_site'}: ${c.join(', ')} (${n(process.argv[2] || '_site')} voci)`);

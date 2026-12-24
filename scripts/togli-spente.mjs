@@ -5,6 +5,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { caricaRegistro, caricaDecisioni, voceRegistro, spenta } from './registro.mjs';
 import { scriviDatiSito } from './dati-sito.mjs';
 import { applicaEsclusioni } from '../src/esclusioni.js';
+import { senzaRitirati, caricaRitirati } from './ritirati.mjs';
 
 export function senzaSpente(annunci, registro, decisioni) {
   const memo = new Map();
@@ -16,7 +17,8 @@ export function senzaSpente(annunci, registro, decisioni) {
 export function togliSpente() {
   if (!existsSync('data/jobs.json')) return 0;
   const dati = JSON.parse(readFileSync('data/jobs.json', 'utf8'));
-  const restano = senzaSpente(dati.annunci, caricaRegistro(), caricaDecisioni());
+  // gli annunci che sappiamo sbagliati escono con la prima pubblicazione, senza aspettare il giro (Christian, 24/12)
+  const restano = senzaRitirati(senzaSpente(dati.annunci, caricaRegistro(), caricaDecisioni()), caricaRitirati());
   const tolti = dati.annunci.length - restano.length;
   if (!tolti) return 0;
   scriviDatiSito({ ...dati, annunci: restano });
