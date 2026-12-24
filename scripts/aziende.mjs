@@ -14,17 +14,17 @@ import { togliSezioni, sezioni } from './sezione.mjs';
 import { caricaViste, inAttesa, puoRestare } from './pagine-viste.mjs';
 
 const leggi = (f, se) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return se; } };
-const parola = (n, uno, tanti) => `${numero(n)} ${n === 1 ? uno : tanti}`;
-const cifra = (v) => euro(Math.round(v));
+export const parola = (n, uno, tanti) => `${numero(n)} ${n === 1 ? uno : tanti}`;
+export const cifra = (v) => euro(Math.round(v));
 export const titoloPagina = (nome) => `Lavorare in ${nome}: stipendi e annunci aperti`;
 const cercaDi = (nome) => `/?q=${encodeURIComponent(nome)}`;
 
 // --- cornice: da index.html, con gli indirizzi che partono dalla radice
-export function cornice(index) {
+export function cornice(index, attuale = '/aziende/') {
   const css = index.match(/<style>([\s\S]*?)<\/style>/)[1].replace(/url\(assets\//g, 'url(/assets/');
   const prendi = (re) => index.match(re)[0];
   const radice = (h) => h.replace(/href="#"/g, 'href="/"').replace(/href="#([\w-]+)"/g, 'href="/#$1"').replace(/href="(?!https?:|\/|#)([^"]+)"/g, 'href="/$1"');
-  const testata = radice(prendi(/<header class="band top nero">[\s\S]*?<\/header>/)).replace('<a href="/aziende/"', '<a aria-current="page" href="/aziende/"');
+  const testata = radice(prendi(/<header class="band top nero">[\s\S]*?<\/header>/)).replace(`<a href="${attuale}"`, `<a aria-current="page" href="${attuale}"`);
   const piede = radice(prendi(/<footer class="band">[\s\S]*?<\/footer>/)).replace(/\s*<p id="nota-inpa"[\s\S]*?<\/p>/, '');
   return { css, testata, piede };
 }
@@ -45,7 +45,7 @@ export const STILE = `
 const EMAIL = '<span class="email" data-u="pagainchiaro.contatti" data-d="gmail.com">pagainchiaro.contatti [chiocciola] gmail [punto] com</span>';
 const COMPONI = "for(const e of document.querySelectorAll('.email')){const a=document.createElement('a');const i=e.dataset.u+'\\u0040'+e.dataset.d;a.href='mail'+'to:'+i;a.textContent=i;e.replaceChildren(a)}";
 
-function documento({ titolo, descrizione, canonico, corpo, c, sito, script = '', noindex = false }) {
+export function documento({ titolo, descrizione, canonico, corpo, c, sito, script = '', stile = '/aziende/stile.css', dati = null, noindex = false }) {
   return `<!doctype html>
 <html lang="it">
 <head>
@@ -58,7 +58,7 @@ function documento({ titolo, descrizione, canonico, corpo, c, sito, script = '',
 <meta property="og:title" content="${esc(titolo)}"><meta property="og:description" content="${esc(descrizione)}"><meta property="og:type" content="website"><meta property="og:url" content="${sito}${canonico}"><meta property="og:image" content="${sito}/assets/condivisione.png">
 <link rel="preload" href="/assets/font/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/assets/icona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/icona-180.png">
-<link rel="stylesheet" href="/aziende/stile.css">
+<link rel="stylesheet" href="${stile}">${dati ? `\n<script type="application/ld+json">${JSON.stringify(dati).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
 <body>
 ${c.testata}
@@ -72,12 +72,12 @@ ${c.piede}
 
 // --- pagina di un'azienda
 const luogo = (a) => (a.posti ? `${numero(a.posti.length)} posti${quanteCitta(a.posti) > 1 ? ` in ${numero(quanteCitta(a.posti))} città` : a.citta ? `, ${a.citta}` : ''}` : a.sedi?.length > 1 ? `${numero(a.sedi.length)} città: ${a.sedi.slice(0, 3).map((s) => s.comune).join(', ')}${a.sedi.length > 3 ? ' e altre' : ''}` : a.citta ? `${a.citta}${a.provincia ? ` (${a.provincia})` : ''}` : a.regione || (a.modalita === 'Da remoto' ? 'Italia, da remoto' : 'sede nell’annuncio'));
-function voceRuolo(a) {
+function voceRuolo(a, chi) {
   const c = cifraGrande(a); const nomi = a.posti ? nomiPosti(a.posti) : null; const link = (url, testo) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(testo)}</a>`;
-  const piu = [luogo(a), a.partTime ? 'part-time' : '', a.contratto && !/^(?:Indeterminato|Stage)$/i.test(a.contratto) ? a.contratto.toLowerCase() : '', a.protette ? 'categorie protette' : ''].filter(Boolean).join(', ');
+  const piu = [chi ? `${a.tramite && a.cliente ? a.cliente : a.azienda}${a.tramite ? ', tramite agenzia' : ''}` : '', luogo(a), a.partTime ? 'part-time' : '', a.contratto && !/^(?:Indeterminato|Stage)$/i.test(a.contratto) ? a.contratto.toLowerCase() : '', a.protette ? 'categorie protette' : ''].filter(Boolean).join(', ');
   return `<li>${link(a.posti ? a.posti[0].url : a.url, a.titolo)}<b>${esc(c.testo)}</b><span class="sotto">${esc(piu)}</span><span class="sotto d">${esc(a.ral.minimoCcnl ? 'minimo del contratto' : a.ral.periodo === 'anno' ? (a.ral.tipo === 'non indicato' ? 'lordo non scritto' : a.compreso ? 'variabile compreso' : a.extra ? 'più variabile' : '') : a.stage ? 'al mese' : { mese: 'al mese', giorno: 'al giorno', ora: 'all’ora' }[a.ral.periodo] || '')}</span>${a.posti ? `<details><summary>Un link per ogni posto</summary><ul class="link-posti">${a.posti.map((p, i) => `<li>${link(p.url, nomi[i])}</li>`).join('')}</ul></details>` : ''}</li>`;
 }
-const elencoRuoli = (l, primi = 6) => `<ul class="ruoli">${l.slice(0, primi).map(voceRuolo).join('')}</ul>${l.length > primi ? `<details class="altri-r"><summary>${l.length - primi === 1 ? 'Un’altra scheda' : `Altre ${numero(l.length - primi)} schede`}</summary><ul class="ruoli">${l.slice(primi).map(voceRuolo).join('')}</ul></details>` : ''}`;
+export const elencoRuoli = (l, primi = 6, chi = false) => `<ul class="ruoli">${l.slice(0, primi).map((a) => voceRuolo(a, chi)).join('')}</ul>${l.length > primi ? `<details class="altri-r"><summary>${l.length - primi === 1 ? 'Un’altra scheda' : `Altre ${numero(l.length - primi)} schede`}</summary><ul class="ruoli">${l.slice(primi).map((a) => voceRuolo(a, chi)).join('')}</ul></details>` : ''}`;
 const voci = (l, primi, unita = '') => `<ul class="voci">${l.slice(0, primi).map((x) => `<li>${esc(x.nome)}<span>${numero(x.n)}${unita}</span></li>`).join('')}</ul>${l.length > primi ? `<details class="altri-r"><summary>Altre ${numero(l.length - primi)}</summary><ul class="voci">${l.slice(primi).map((x) => `<li>${esc(x.nome)}<span>${numero(x.n)}${unita}</span></li>`).join('')}</ul></details>` : ''}`;
 
 export function paginaAzienda(r, { aggiornato, dal, c, sito }) {
@@ -120,8 +120,8 @@ export const MIN_GOOGLE = 5;
 export const poca = (r) => r.n < MIN_GOOGLE && !r.tipico.basta;
 
 // --- pagina scesa sotto il minimo: per 60 giorni resta, senza Google (scripts/pagine-viste.mjs)
-export function paginaVuota({ titolo, h1, canonico, cerca, n = 0, altre, avviso = '', stile, c, sito }) {
-  const che = n ? `Al momento ${n === 1 ? 'c’è solo un annuncio' : `ci sono solo ${numero(n)} annunci`} con lo stipendio scritto: troppo pochi per questa pagina.` : 'Nessun annuncio al momento.';
+export function paginaVuota({ titolo, h1, canonico, cerca, n = 0, che = null, altre, avviso = '', stile, c, sito }) {
+  che ??= n ? `Al momento ${n === 1 ? 'c’è solo un annuncio' : `ci sono solo ${numero(n)} annunci`} con lo stipendio scritto: troppo pochi per questa pagina.` : 'Nessun annuncio al momento.';
   const corpo = `
 <main class="azp">
   <section class="band hero nero"><div class="wrap"><h1 class="az-nome">${esc(h1)}</h1><p class="che">${che}</p></div></section>

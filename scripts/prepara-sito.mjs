@@ -4,6 +4,7 @@
 import { scriviArrivi } from './arrivi.mjs';
 import { togliSezioni, sezioni } from './sezione.mjs';
 import { scriviAziende } from './aziende.mjs';
+import { scriviPagine } from './pagine-seo.mjs';
 import { mettiPagina, versioneScelta } from './torna-indietro.mjs';
 import { cpSync, existsSync, mkdirSync, rmSync, readdirSync, writeFileSync, readFileSync } from 'node:fs';
 
@@ -31,9 +32,13 @@ export function preparaSito(dest = '_site', versione = versioneScelta(), accese 
   // pagine delle aziende (24/12): solo con la sezione accesa. Se qualcosa va storto il sito esce lo stesso, senza la sezione.
   let aziende = [];
   if (accese.aziende === true && existsSync('data/elenco.json')) try { aziende = scriviAziende(dest, { sito: INDIRIZZO }); } catch (e) { console.log(`::warning::Sezione Aziende non preparata: ${e.message}`); rmSync(`${dest}/aziende`, { recursive: true, force: true }); }
-  for (const f of ['index.html', 'note-legali.html']) writeFileSync(`${dest}/${f}`, togliSezioni(readFileSync(`${dest}/${f}`, 'utf8'), { ...accese, aziende: aziende.length > 0 })); // npm run sezione
+  // pagine per Google: stessa regola
+  let pagine = [];
+  if (accese['pagine-google'] === true && existsSync('data/elenco.json')) try { pagine = scriviPagine(dest, { sito: INDIRIZZO, accese: { ...accese, aziende: aziende.length > 0 } }); } catch (e) { console.log(`::warning::Pagine per Google non preparate: ${e.message}`); for (const d of ['lavoro', 'stipendi']) rmSync(`${dest}/${d}`, { recursive: true, force: true }); }
+  for (const f of ['index.html', 'note-legali.html']) writeFileSync(`${dest}/${f}`, togliSezioni(readFileSync(`${dest}/${f}`, 'utf8'), { ...accese, aziende: aziende.length > 0, 'pagine-google': pagine.length > 0 })); // npm run sezione
+  if (pagine.length) copiati.push(`pagine per Google (${pagine.length})`);
   if (aziende.length) copiati.push(`aziende (${readdirSync(`${dest}/aziende`).length - 2} pagine, ${aziende.length} nella sitemap)`);
-  writeFileSync(`${dest}/sitemap.xml`, sitemap([...PAGINE, ...aziende]));
+  writeFileSync(`${dest}/sitemap.xml`, sitemap([...PAGINE, ...aziende, ...pagine]));
   scriviArrivi(dest); // indirizzi brevi /da/reddit…: fuori dalla sitemap
   // dominio attivo: file CNAME per GitHub Pages (con deploy da Actions il dominio va anche impostato nelle impostazioni Pages)
   if (SITO.dominioAttivo) writeFileSync(`${dest}/CNAME`, new URL(SITO.dominio).hostname + '\n');

@@ -657,5 +657,985 @@
    "nome": "ZURU",
    "vista": "2026-12-24"
   }
+ },
+ "lavoro": {
+  "abruzzo/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Abruzzo",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "bari/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Bari",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "bologna/finanza-e-amministrazione": {
+   "tipo": "citta",
+   "luogo": "Bologna",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "bologna/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Bologna",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "bologna/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Bologna",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "bologna/vendite-e-business": {
+   "tipo": "citta",
+   "luogo": "Bologna",
+   "area": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "bolzano-bozen/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Bolzano/Bozen",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "brescia/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Brescia",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "campania/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Campania",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/finanza-e-amministrazione": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/ingegneria-e-ricerca": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/logistica-e-magazzino": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/pulizie-e-servizi": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Pulizie e servizi",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/tech-e-it": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/tecnici-ed-edilizia": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Tecnici ed edilizia",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/vendite-e-business": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "firenze/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Firenze",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "firenze/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Firenze",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "friuli-venezia-giulia/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Friuli-Venezia Giulia",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "friuli-venezia-giulia/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Friuli-Venezia Giulia",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "genova/finanza-e-amministrazione": {
+   "tipo": "citta",
+   "luogo": "Genova",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "genova/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Genova",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "genova/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Genova",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "lazio/ingegneria-e-ricerca": {
+   "tipo": "regione",
+   "luogo": "Lazio",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "lazio/logistica-e-magazzino": {
+   "tipo": "regione",
+   "luogo": "Lazio",
+   "area": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "lazio/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Lazio",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "lazio/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Lazio",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "lazio/tecnici-ed-edilizia": {
+   "tipo": "regione",
+   "luogo": "Lazio",
+   "area": "Tecnici ed edilizia",
+   "vista": "2026-12-24"
+  },
+  "liguria/ingegneria-e-ricerca": {
+   "tipo": "regione",
+   "luogo": "Liguria",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "liguria/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Liguria",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "liguria/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Liguria",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "lombardia/assistenza-clienti": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Assistenza clienti",
+   "vista": "2026-12-24"
+  },
+  "lombardia/hr-e-paghe": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "HR e paghe",
+   "vista": "2026-12-24"
+  },
+  "lombardia/ingegneria-e-ricerca": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "lombardia/logistica-e-magazzino": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "lombardia/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "lombardia/produzione-e-operai": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Produzione e operai",
+   "vista": "2026-12-24"
+  },
+  "lombardia/pulizie-e-servizi": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Pulizie e servizi",
+   "vista": "2026-12-24"
+  },
+  "lombardia/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "lombardia/sanita-e-assistenza": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Sanità e assistenza",
+   "vista": "2026-12-24"
+  },
+  "lombardia/segreteria-e-uffici": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Segreteria e uffici",
+   "vista": "2026-12-24"
+  },
+  "lombardia/tecnici-ed-edilizia": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Tecnici ed edilizia",
+   "vista": "2026-12-24"
+  },
+  "lombardia/vendite-e-business": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "mantova/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Mantova",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "marche/finanza-e-amministrazione": {
+   "tipo": "regione",
+   "luogo": "Marche",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "marche/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Marche",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "marche/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Marche",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "marche/tech-e-it": {
+   "tipo": "regione",
+   "luogo": "Marche",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "milano/consulenza-e-progetti": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Consulenza e progetti",
+   "vista": "2026-12-24"
+  },
+  "milano/finanza-e-amministrazione": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "milano/hr-e-paghe": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "HR e paghe",
+   "vista": "2026-12-24"
+  },
+  "milano/ingegneria-e-ricerca": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "milano/legale-e-compliance": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Legale e compliance",
+   "vista": "2026-12-24"
+  },
+  "milano/logistica-e-magazzino": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "milano/marketing-e-design": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Marketing e design",
+   "vista": "2026-12-24"
+  },
+  "milano/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "milano/pulizie-e-servizi": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Pulizie e servizi",
+   "vista": "2026-12-24"
+  },
+  "milano/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "milano/sanita-e-assistenza": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Sanità e assistenza",
+   "vista": "2026-12-24"
+  },
+  "milano/segreteria-e-uffici": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Segreteria e uffici",
+   "vista": "2026-12-24"
+  },
+  "milano/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "milano/tecnici-ed-edilizia": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Tecnici ed edilizia",
+   "vista": "2026-12-24"
+  },
+  "milano/vendite-e-business": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "modena/ingegneria-e-ricerca": {
+   "tipo": "citta",
+   "luogo": "Modena",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "modena/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Modena",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "monza/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Monza",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "napoli/finanza-e-amministrazione": {
+   "tipo": "citta",
+   "luogo": "Napoli",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "napoli/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Napoli",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "parma/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Parma",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "parma/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Parma",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "parma/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Parma",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "piemonte/ingegneria-e-ricerca": {
+   "tipo": "regione",
+   "luogo": "Piemonte",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "piemonte/logistica-e-magazzino": {
+   "tipo": "regione",
+   "luogo": "Piemonte",
+   "area": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "piemonte/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Piemonte",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "piemonte/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Piemonte",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "piemonte/sanita-e-assistenza": {
+   "tipo": "regione",
+   "luogo": "Piemonte",
+   "area": "Sanità e assistenza",
+   "vista": "2026-12-24"
+  },
+  "piemonte/tecnici-ed-edilizia": {
+   "tipo": "regione",
+   "luogo": "Piemonte",
+   "area": "Tecnici ed edilizia",
+   "vista": "2026-12-24"
+  },
+  "prato/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Prato",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "puglia/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Puglia",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "ravenna/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Ravenna",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "reggio-nell-emilia/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Reggio nell'Emilia",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "rimini/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Rimini",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "roma/consulenza-e-progetti": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Consulenza e progetti",
+   "vista": "2026-12-24"
+  },
+  "roma/finanza-e-amministrazione": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "roma/hr-e-paghe": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "HR e paghe",
+   "vista": "2026-12-24"
+  },
+  "roma/ingegneria-e-ricerca": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "roma/legale-e-compliance": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Legale e compliance",
+   "vista": "2026-12-24"
+  },
+  "roma/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "roma/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "roma/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "roma/vendite-e-business": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "sardegna/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Sardegna",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "sardegna/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Sardegna",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "sicilia/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Sicilia",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "torino/consulenza-e-progetti": {
+   "tipo": "citta",
+   "luogo": "Torino",
+   "area": "Consulenza e progetti",
+   "vista": "2026-12-24"
+  },
+  "torino/finanza-e-amministrazione": {
+   "tipo": "citta",
+   "luogo": "Torino",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "torino/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Torino",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "torino/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Torino",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "torino/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Torino",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "torino/vendite-e-business": {
+   "tipo": "citta",
+   "luogo": "Torino",
+   "area": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "torri-di-quartesolo/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Torri di Quartesolo",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "toscana/finanza-e-amministrazione": {
+   "tipo": "regione",
+   "luogo": "Toscana",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "toscana/logistica-e-magazzino": {
+   "tipo": "regione",
+   "luogo": "Toscana",
+   "area": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "toscana/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Toscana",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "toscana/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Toscana",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "toscana/tech-e-it": {
+   "tipo": "regione",
+   "luogo": "Toscana",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "trentino-alto-adige/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Trentino-Alto Adige",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "trentino-alto-adige/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Trentino-Alto Adige",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "trentino-alto-adige/tech-e-it": {
+   "tipo": "regione",
+   "luogo": "Trentino-Alto Adige",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "trento/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Trento",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "trieste/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Trieste",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "umbria/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Umbria",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "veneto/finanza-e-amministrazione": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "veneto/ingegneria-e-ricerca": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "veneto/logistica-e-magazzino": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "veneto/marketing-e-design": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Marketing e design",
+   "vista": "2026-12-24"
+  },
+  "veneto/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "veneto/produzione-e-operai": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Produzione e operai",
+   "vista": "2026-12-24"
+  },
+  "veneto/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "veneto/tech-e-it": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "veneto/tecnici-ed-edilizia": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Tecnici ed edilizia",
+   "vista": "2026-12-24"
+  },
+  "veneto/vendite-e-business": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "venezia/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Venezia",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "verona/finanza-e-amministrazione": {
+   "tipo": "citta",
+   "luogo": "Verona",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  }
+ },
+ "stipendi": {
+  "assistenza-clienti": {
+   "tipo": "settore",
+   "nome": "Assistenza clienti",
+   "vista": "2026-12-24"
+  },
+  "bari": {
+   "tipo": "citta",
+   "nome": "Bari",
+   "vista": "2026-12-24"
+  },
+  "bergamo": {
+   "tipo": "citta",
+   "nome": "Bergamo",
+   "vista": "2026-12-24"
+  },
+  "bologna": {
+   "tipo": "citta",
+   "nome": "Bologna",
+   "vista": "2026-12-24"
+  },
+  "bolzano-bozen": {
+   "tipo": "citta",
+   "nome": "Bolzano/Bozen",
+   "vista": "2026-12-24"
+  },
+  "brescia": {
+   "tipo": "citta",
+   "nome": "Brescia",
+   "vista": "2026-12-24"
+  },
+  "consulenza-e-progetti": {
+   "tipo": "settore",
+   "nome": "Consulenza e progetti",
+   "vista": "2026-12-24"
+  },
+  "finanza-e-amministrazione": {
+   "tipo": "settore",
+   "nome": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "firenze": {
+   "tipo": "citta",
+   "nome": "Firenze",
+   "vista": "2026-12-24"
+  },
+  "fiumicino": {
+   "tipo": "citta",
+   "nome": "Fiumicino",
+   "vista": "2026-12-24"
+  },
+  "genova": {
+   "tipo": "citta",
+   "nome": "Genova",
+   "vista": "2026-12-24"
+  },
+  "hr-e-paghe": {
+   "tipo": "settore",
+   "nome": "HR e paghe",
+   "vista": "2026-12-24"
+  },
+  "ingegneria-e-ricerca": {
+   "tipo": "settore",
+   "nome": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "jesi": {
+   "tipo": "citta",
+   "nome": "Jesi",
+   "vista": "2026-12-24"
+  },
+  "legale-e-compliance": {
+   "tipo": "settore",
+   "nome": "Legale e compliance",
+   "vista": "2026-12-24"
+  },
+  "lodi": {
+   "tipo": "citta",
+   "nome": "Lodi",
+   "vista": "2026-12-24"
+  },
+  "logistica-e-magazzino": {
+   "tipo": "settore",
+   "nome": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "marketing-e-design": {
+   "tipo": "settore",
+   "nome": "Marketing e design",
+   "vista": "2026-12-24"
+  },
+  "milano": {
+   "tipo": "citta",
+   "nome": "Milano",
+   "vista": "2026-12-24"
+  },
+  "modena": {
+   "tipo": "citta",
+   "nome": "Modena",
+   "vista": "2026-12-24"
+  },
+  "monza": {
+   "tipo": "citta",
+   "nome": "Monza",
+   "vista": "2026-12-24"
+  },
+  "napoli": {
+   "tipo": "citta",
+   "nome": "Napoli",
+   "vista": "2026-12-24"
+  },
+  "negozi-e-supermercati": {
+   "tipo": "settore",
+   "nome": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "padova": {
+   "tipo": "citta",
+   "nome": "Padova",
+   "vista": "2026-12-24"
+  },
+  "parma": {
+   "tipo": "citta",
+   "nome": "Parma",
+   "vista": "2026-12-24"
+  },
+  "pavia": {
+   "tipo": "citta",
+   "nome": "Pavia",
+   "vista": "2026-12-24"
+  },
+  "produzione-e-operai": {
+   "tipo": "settore",
+   "nome": "Produzione e operai",
+   "vista": "2026-12-24"
+  },
+  "reggio-nell-emilia": {
+   "tipo": "citta",
+   "nome": "Reggio nell'Emilia",
+   "vista": "2026-12-24"
+  },
+  "ristorazione-e-turismo": {
+   "tipo": "settore",
+   "nome": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "roma": {
+   "tipo": "citta",
+   "nome": "Roma",
+   "vista": "2026-12-24"
+  },
+  "rozzano": {
+   "tipo": "citta",
+   "nome": "Rozzano",
+   "vista": "2026-12-24"
+  },
+  "salerno": {
+   "tipo": "citta",
+   "nome": "Salerno",
+   "vista": "2026-12-24"
+  },
+  "sanita-e-assistenza": {
+   "tipo": "settore",
+   "nome": "Sanità e assistenza",
+   "vista": "2026-12-24"
+  },
+  "segreteria-e-uffici": {
+   "tipo": "settore",
+   "nome": "Segreteria e uffici",
+   "vista": "2026-12-24"
+  },
+  "tech-e-it": {
+   "tipo": "settore",
+   "nome": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "tecnici-ed-edilizia": {
+   "tipo": "settore",
+   "nome": "Tecnici ed edilizia",
+   "vista": "2026-12-24"
+  },
+  "torino": {
+   "tipo": "citta",
+   "nome": "Torino",
+   "vista": "2026-12-24"
+  },
+  "trento": {
+   "tipo": "citta",
+   "nome": "Trento",
+   "vista": "2026-12-24"
+  },
+  "treviso": {
+   "tipo": "citta",
+   "nome": "Treviso",
+   "vista": "2026-12-24"
+  },
+  "trieste": {
+   "tipo": "citta",
+   "nome": "Trieste",
+   "vista": "2026-12-24"
+  },
+  "vendite-e-business": {
+   "tipo": "settore",
+   "nome": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "venezia": {
+   "tipo": "citta",
+   "nome": "Venezia",
+   "vista": "2026-12-24"
+  },
+  "verona": {
+   "tipo": "citta",
+   "nome": "Verona",
+   "vista": "2026-12-24"
+  },
+  "vicenza": {
+   "tipo": "citta",
+   "nome": "Vicenza",
+   "vista": "2026-12-24"
+  }
  }
 }

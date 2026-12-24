@@ -41,7 +41,7 @@ export function perAzienda(annunci, decisi = {}) {
 // Chi non scrive "lordo" si confronta con chi fa lo stesso mestiere in tutta Italia, non con gli altri ruoli dell'azienda.
 export function tipico(annunci, tutti = annunci) {
   const buoni = annunci.filter(entra); const v = new Set();
-  const unici = buoni.filter((a) => { const k = a.g != null ? `gruppo ${a.g}` : `${piano(a.titolo)}|${a.citta || a.regione || ''}|${a.ral.da}|${a.ral.a}`; if (v.has(k)) return false; v.add(k); return true; });
+  const unici = buoni.filter((a) => { const k = a.g != null ? `gruppo ${a.g}` : `${chiaveNome(a.cliente || a.azienda)}|${piano(a.titolo)}|${a.citta || a.regione || ''}|${a.ral.da}|${a.ral.a}`; if (v.has(k)) return false; v.add(k); return true; });
   const l = unici.filter((a) => {
     if (!senzaLordo(a)) return true; const x = MESTIERI.find((m) => diMestiere(a, m));
     return x ? plausibili([a], nelMestiere(tutti, x)).length > 0 : centro(a) >= PLAUSIBILE.min && centro(a) <= PLAUSIBILE.max;
