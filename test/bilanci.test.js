@@ -7,7 +7,7 @@ import { existsSync, mkdtempSync, readFileSync, readdirSync, statSync } from 'no
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import * as B from '../src/bilanci.js';
-import { cercaNomi, blocchi, distanza, mappa, classifiche, passa } from '../src/aziende-casa-browser.js';
+import { cercaNomi, blocchi, distanza, mappa, SOTTO, classifiche, passa } from '../src/aziende-casa-browser.js';
 import { tabella } from '../src/aziende-confronto-browser.js';
 import { profili, numeri, scriviNuove, indiceRicerca, indirizzo } from '../scripts/aziende-nuove.mjs';
 import { settore, settimane, nuoviMese, sei, graficoGrande } from '../scripts/aziende-pagina.mjs';
@@ -162,4 +162,11 @@ test('nessun gruppo oltre il 40% delle aziende con il bilancio (24/12), contate 
 });
 test('sitemap del sito: fuori le pagine con noindex, anche quelle della versione di prima (24/12)', async () => {
   const { soloVisibili } = await import('../scripts/prepara-sito.mjs'); const l = pagine.map((x) => `/aziende/${x}/`); const v = soloVisibili(DOVE, [...l, '/aziende/non-esiste/']); assert.ok(v.length > 100 && v.length < l.length); for (const x of v) assert.doesNotMatch(leggi(`${x.slice(1)}index.html`), /content="noindex"/);
+});
+
+test('mappa: con centinaia di aziende la riga in basso tiene solo le più grandi', () => {
+  const l = Array.from({ length: 300 }, (_, i) => ({ s: `a${i}`, n: `Azienda ${i}`, cr: i / 1000, y: 2025, p: 'gruppo', d: i }));
+  const h = mappa(l, 2025, {}, true);
+  assert.ok((h.match(/href="\/aziende\/a\d+\//g) || []).length <= SOTTO);
+  assert.ok(h.includes('a299/') && !h.includes('/aziende/a1/'));
 });

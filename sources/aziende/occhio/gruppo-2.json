@@ -30,7 +30,7 @@
    ]
   }
  },
- "Manutencoop Rekeep": {
+ "Rekeep": {
   "url": "https://www.rekeep.com/pdf/Bilancio-Rekeep-2025-IT.pdf",
   "settore": "Pulizie, manutenzioni e servizi per edifici",
   "famiglia": "Servizi",
@@ -343,11 +343,11 @@
     142,
     "Utile del gruppo, senza la quota di terzi"
    ],
-   "dipendenti": [
+   "medi": [
     3289,
     3331,
     215,
-    "Dipendenti"
+    "Numero medio dei dipendenti"
    ]
   }
  },
@@ -421,7 +421,7 @@
   "cambi": [
    {
     "anno": "2025",
-    "testo": "Nel 2025 sono entrate altre aziende: 115 persone in media.",
+    "testo": "Dal secondo semestre 2025 c’è anche Reti Gas North.",
     "doc": "2025",
     "p": 228,
     "acquisizione": true

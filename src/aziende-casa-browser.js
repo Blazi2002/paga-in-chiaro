@@ -55,10 +55,11 @@ export function classifiche(l, anno, filtro = {}, quanti = 8) {
 }
 
 // --- mappa: crescita dei ricavi in orizzontale, stipendio tipico offerto in verticale
+export const SOTTO = 24;
 export function mappa(l, anno, filtro = {}, larga = true) {
   const tutti = l.filter((x) => !x.h && x.cr != null && x.y === anno && x.p === 'gruppo' && passa(x, filtro)); if (!tutti.length) return '<p>Nessuna azienda con questi filtri ha ancora i ricavi di due anni verificati.</p>';
-  const su = tutti.filter((x) => x.st); const giu = tutti.filter((x) => !x.st); const W = larga ? 1180 : 380; const H = larga ? 600 : 560; const M = { l: larga ? 78 : 44, r: larga ? 30 : 14, t: 34, b: giu.length ? (larga ? 128 : 170) : 58 };
-  const xs = tutti.map((x) => x.cr); const passo = larga ? 0.05 : 0.1; const x0 = Math.min(0, Math.floor((Math.min(...xs) - 0.015) / passo) * passo); const x1 = Math.max(passo, Math.ceil((Math.max(...xs) + 0.015) / passo) * passo);
+  const su = tutti.filter((x) => x.st); const giu = tutti.filter((x) => !x.st).sort((a, b) => (b.d || 0) - (a.d || 0)).slice(0, SOTTO); /* con centinaia di aziende la riga in basso tiene le più grandi */ const W = larga ? 1180 : 380; const H = larga ? 600 : 560; const M = { l: larga ? 78 : 44, r: larga ? 30 : 14, t: 34, b: giu.length ? (larga ? 128 : 170) : 58 };
+  const xs = [...su, ...giu].map((x) => x.cr); const passo = larga ? 0.05 : 0.1; const x0 = Math.min(0, Math.floor((Math.min(...xs) - 0.015) / passo) * passo); const x1 = Math.max(passo, Math.ceil((Math.max(...xs) + 0.015) / passo) * passo);
   const ys = su.map((x) => x.st); const y0 = su.length ? Math.floor((Math.min(...ys) - 1500) / 5000) * 5000 : 20000; const y1 = su.length ? Math.ceil((Math.max(...ys) + 1500) / 5000) * 5000 : 40000; const X = (v) => M.l + ((v - x0) / (x1 - x0)) * (W - M.l - M.r); const Y = (v) => H - M.b - ((v - y0) / (y1 - y0)) * (H - M.t - M.b);
   const g = []; for (let v = x0; v <= x1 + 1e-9; v += passo) { const z = Math.abs(v) < 1e-9; g.push(`<line x1="${X(v).toFixed(1)}" x2="${X(v).toFixed(1)}" y1="${M.t}" y2="${H - M.b}"${z ? ' class="asse0"' : ''}/><text x="${X(v).toFixed(1)}" y="${H - M.b + 20}" text-anchor="middle">${z ? '0%' : pc(v)}</text>`); }
   if (su.length) for (let v = y0; v <= y1; v += y1 - y0 > 30000 ? 10000 : 5000) g.push(`<line x1="${M.l}" x2="${W - M.r}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}"/><text x="${M.l - 8}" y="${(Y(v) + 5).toFixed(1)}" text-anchor="end">${v / 1000}K</text>`);

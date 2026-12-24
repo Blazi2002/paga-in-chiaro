@@ -24,6 +24,7 @@ export const STILE2 = `
 .val{position:absolute;left:0;right:0;text-align:left;font-size:clamp(20px,4.1vw,56px);padding-bottom:9px;color:var(--ink);white-space:nowrap}.az2 .val small{display:block;font-size:clamp(12px,1.1vw,14.5px);margin:5px 0 0 1px;color:var(--grey);font-weight:400}.col .a{font-size:16px;font-weight:400;text-align:left;padding-top:10px;color:var(--grey)}.col[aria-pressed=true] .a{color:var(--ink);font-weight:680}
 .nota-anno{margin:18px 0 0;padding-top:12px;border-top:1px solid var(--line);min-height:52px}
 .classi li small{grid-column:1/-1;grid-row:2;color:var(--muted);font-size:14px}.nero .avviso{border-left:0;margin:22px 0 0;padding:12px 0;border-top:1px solid;border-bottom:1px solid;max-width:62ch}
+.fam{border-top:1px solid var(--line);margin-top:22px}.fam details{border-bottom:1px solid var(--line)}.fam summary{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:14px 0;cursor:pointer;font-family:var(--serif);font-weight:700;font-size:21px;list-style:none}.fam summary::-webkit-details-marker{display:none}.fam summary b{font-family:var(--sans);font-stretch:125%;font-weight:800}.fam ul{padding-bottom:22px!important}
 .cambio{margin:.6rem 0 0;font-size:.9rem;max-width:62ch}
 /* quanto offre */
 .offre .gigante{font-size:clamp(62px,13.5vw,176px);margin:18px 0 8px;white-space:nowrap}.offre .gigante .ev{letter-spacing:-.04em;font-weight:800;font-stretch:125%;margin-left:0}.uno-o{margin-top:36px}.uno-o h3{margin-bottom:12px}.uno-o>div+div{margin-top:44px}
