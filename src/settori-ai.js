@@ -226,6 +226,8 @@ export async function classificaGruppo(definizioni, voci, { chiave, fetchFn = fe
 export function spesaCumulata(storico = []) {
   return Number(storico.reduce((t, x) => t + (x.costoDollari || 0), 0).toFixed(4));
 }
+// quanto si può ancora spendere stanotte: il tetto vale per tutti i giri della stessa giornata, rilanci compresi (0,30 $, 24/12)
+export const restaStanotte = (tetto, storico = [], oggi = new Date().toISOString().slice(0, 10)) => Math.max(0, Number((tetto - spesaCumulata(storico.filter((x) => String(x.il).slice(0, 10) === oggi && x.notte))).toFixed(4)));
 export function riepilogoSpesa(storico = [], credito = {}, stanotte = null) {
   const totale = spesaCumulata(storico);
   const caricato = credito.caricato ?? 10;
@@ -236,7 +238,7 @@ export function riepilogoSpesa(storico = [], credito = {}, stanotte = null) {
   const righe = ['### Spesa AI (settori)',
     `- Spesa stimata dai token: **${fmt(totale)} $** su ${fmt(caricato)} $ caricati (resta circa ${fmt(Math.max(0, caricato - totale))} $)`];
   if (stanotte) righe.push(`- Stanotte: ${stanotte.titoli} titoli, ${fmt(stanotte.costoDollari)} $ (${stanotte.modello})`);
-  if (finito) righe.push('- ⚠️ **Credito finito**: il giro continua con le risposte già in cache; i titoli nuovi prendono il settore dalle regole. Ricaricare e aggiornare creditoAI.caricato.');
+  if (finito) righe.push('- ⚠️ **Credito finito**: il giro continua con le risposte già in cache; i titoli nuovi prendono il settore dalle regole e quelli dubbi restano sospesi. Ricaricare e aggiornare creditoAI.caricato.');
   else if (totale > soglia) righe.push(`- ⚠️ **Spesa oltre ${fmt(soglia)} $**: ricaricare prima che il credito finisca, poi aggiornare creditoAI.caricato in sources/regole.json.`);
   return { testo: righe.join('\n'), totale, avviso, finito };
 }
@@ -253,7 +255,7 @@ export const repartoUtile = (a) => (a.tramite ? null : a.reparto);
 
 // settore finale col sistema misto: forzato → titolo letto dal modello, se è sicuro → reparto → AI (con confidenza bassa: da guardare)
 // Se il titolo non è ancora stato classificato dall'AI (API ferma, credito finito) valgono le regole.
-export function settoreMisto({ forzato, daReparto, ai, regole = null }) {
+export function settoreMisto({ forzato, daReparto, ai, regole = null, dalTitolo = null }) {
   if (forzato) return { settore: forzato, metodo: 'regola' };
   // modifica B (22/12 08:00): se il titolo dice chiaramente il mestiere vale più del reparto scritto dall'azienda
   // ("Contabile" nel reparto "Security Services"). Il titolo lo legge il modello, non le regole a parole: su 65 casi
@@ -263,6 +265,8 @@ export function settoreMisto({ forzato, daReparto, ai, regole = null }) {
   if (ai && ai.confidenza !== 'bassa') return { settore: ai.settore, metodo: 'ai' };
   // modifica A (22/12 08:00): se il modello è incerto si usa comunque la sua risposta, non "Altro"; resta nella lista da guardare
   if (ai) return { settore: ai.settore, metodo: 'ai-bassa', daGuardare: true };
-  if (regole) return { settore: regole, metodo: 'regole', daGuardare: true };
-  return { settore: 'Altro', metodo: 'nessuno', daGuardare: true };
+  // senza la risposta dell'AI (credito finito, tetto della notte raggiunto, API ferma) decidono le regole, ma solo se basta il titolo;
+  // i titoli dubbi aspettano fuori dal sito (24/12). Il giro non si ferma mai per questo
+  if (dalTitolo && dalTitolo !== 'Altro') return { settore: regole || dalTitolo, metodo: 'regole', daGuardare: true };
+  return { settore: regole || 'Altro', metodo: regole ? 'regole' : 'nessuno', daGuardare: true, ...(dalTitolo ? { sospeso: true } : {}) };
 }

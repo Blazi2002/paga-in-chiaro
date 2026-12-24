@@ -111,7 +111,7 @@ jobs:
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: node scripts/settori-ai.mjs --max 4000 --spesa 0.5 --solo-nuovi
+        run: node scripts/settori-ai.mjs --max 4000 --spesa 0.3 --notte --solo-nuovi
       - name: Avviso credito AI (spesa oltre la soglia o credito finito)
         if: steps.ai.outputs.avviso == 'si'
         continue-on-error: true
@@ -124,7 +124,7 @@ jobs:
           if [ -z "$(gh issue list --state open --label credito-ai --json number --jq '.[].number')" ]; then
             gh label create credito-ai --color D93F0B --description "Spesa AI dei settori" 2>/dev/null || true
             if [ "$FINITO" = "si" ]; then T="⚠️ Credito AI finito: i titoli nuovi prendono il settore dalle regole"; else T="⚠️ Spesa AI a $SPESA \$: ricaricare il credito"; fi
-            gh issue create --label credito-ai --title "$T" --body "Spesa stimata dai token: $SPESA \$ (soglia e credito in sources/regole.json → creditoAI). Dopo la ricarica aggiornare creditoAI.caricato e chiudere questa segnalazione. Il giro notturno non si blocca: con il credito finito valgono le risposte in cache e le regole."
+            gh issue create --label credito-ai --title "$T" --body "Spesa stimata dai token: $SPESA \$ (soglia e credito in sources/regole.json → creditoAI). Dopo la ricarica aggiornare creditoAI.caricato e chiudere questa segnalazione. Il giro notturno non si blocca: con il credito finito valgono le risposte in cache e le regole, e i titoli dubbi restano sospesi."
           fi
       - name: Applica il metodo dei settori scelto (sources/regole.json → metodoSettori)
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'

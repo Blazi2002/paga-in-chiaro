@@ -79,5 +79,7 @@ Aggiornato a mano da Claude il 23/12/2026, 15:20. Solo voci ancora valide: quell
 - **Rheinmetall Italia**: letti il 24/12 i 1.439 annunci permessi da robots.txt, nessuno in Italia. Si ricontrolla dopo il lancio.
 - **Workable**: a 3 secondi il 24/12 ha risposto "troppe richieste" dopo 194 letture (manca Ali Professional). Dal 25/12 una ogni 6 secondi.
 - **Cifre, controllo alla cieca del 24/12** su 93 annunci mai letti: aziende accese il 23/12, 0 errori su 48; tutte le altre, 1 su 45 (1,84% pesato, limite 2%). Nessuna fascia mostrata come cifra unica. L'errore: Croce Rossa, compenso per 21 mesi mostrato come annuo. Regola aggiunta: il compenso per tutta la durata del contratto resta sospeso. Sugli stessi annunci non si ripete.
-- **Sezione Aziende**: pronta sul ramo `aziende`, 164 pagine, non pubblicata: aspetta il sì di Christian sulle immagini.
-- **Pagine per Google**: pronte sul ramo `pagine-google` (parte dal ramo `aziende`), spente: 170 pagine più due indici. Lavoro per città o regione e settore (almeno 8 schede di 3 aziende, niente regione se è quasi tutta una città) e Stipendi per settore e città. Niente JobPosting: Google lo ammette solo su pagine con un solo annuncio. Aspettano il sì di Christian.
+- **Blocchi**: 3 pagine di fila senza titolo e testo dell'annuncio fermano la piattaforma per tutto il giro (scripts/attese.mjs). Simulata su 32.598 pagine già lette: nessuna fonte buona fermata.
+- **Credito AI**: tetto di 0,30 $ a notte; una notte normale costa circa 0,20 $. Senza credito decidono le regole e i titoli dubbi aspettano fuori dal sito.
+- **Sezione Aziende**: online dal 24/12, 164 pagine (129 per Google). Si toglie con `npm run sezione -- aziende spegni`.
+- **Pagine per Google**: online dal 24/12, 126 per posto e settore e 44 di stipendi. Si tolgono con `npm run sezione -- pagine-google spegni`.

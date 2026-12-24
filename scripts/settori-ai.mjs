@@ -10,7 +10,7 @@
 // Scrive: data/settori-ai.json = { "<titolo normalizzato>": { settore, confidenza, modello, il } } (solo titoli, pubblici).
 // Senza ANTHROPIC_API_KEY non fa niente. La chiave sta solo nei secret di GitHub.
 import { readFileSync, writeFileSync, existsSync, appendFileSync } from 'node:fs';
-import { riepilogoSpesa, chiaveCache, pulisciDescrizione, dalLavoro, classificaGruppo, avvisiStabilita, costo, MODELLO, versioneDefinizioni, repartoUtile, blocchiDefinizioni, daRifare } from '../src/settori-ai.js';
+import { riepilogoSpesa, restaStanotte, chiaveCache, pulisciDescrizione, dalLavoro, classificaGruppo, avvisiStabilita, costo, MODELLO, versioneDefinizioni, repartoUtile, blocchiDefinizioni, daRifare } from '../src/settori-ai.js';
 import { normalizza } from '../src/normalizza.js';
 import { settoreForzato } from '../src/settori.js';
 import { settoreDaReparto } from '../src/reparti.js';
@@ -77,7 +77,10 @@ for (const a of target) {
 // prima i titoli mai classificati, poi quelli classificati con un altro modello o con definizioni vecchie
 // (finché non vengono rifatti, applica-settori usa la risposta vecchia: meglio delle sole regole)
 const lista = [...daFare.entries()].sort(([a], [b]) => Number(!!cache[a]) - Number(!!cache[b])).slice(0, max);
-const tetto = Number(arg('--spesa') || Infinity);
+// --notte: è il giro. Il tetto di spesa vale per tutta la notte, e si guarda prima di ogni chiamata quanto è costata l'ultima
+const NOTTE = process.argv.includes('--notte');
+const tetto = NOTTE ? restaStanotte(Number(arg('--spesa')), existsSync(FILE_USO) ? JSON.parse(readFileSync(FILE_USO, 'utf8')) : []) : Number(arg('--spesa') || Infinity);
+let ultima = 0;
 if (SOLO_NUOVI) console.log(`titoli con definizioni vecchie lasciati com'erano: ${rimandati}; risposte già pagate riusate: ${riusati}`);
 if (confermati || riusati) writeFileSync(FILE, JSON.stringify(cache, null, 0).replace(/},"/g, '},\n"') + '\n');
 console.log(`modello ${modello}, definizioni ${VERSIONE}; confermati senza rifarli (settore non toccato): ${confermati}; titoli da classificare: ${lista.length} (in cache: ${Object.keys(cache).length}; descrizioni disponibili: ${Object.keys(descr).length})`);
@@ -88,7 +91,7 @@ let creditoFinito = false;
 const uso = { input_tokens: 0, output_tokens: 0, cache_read_input_tokens: 0, cache_creation_input_tokens: 0, chiamate: 0 };
 const GRUPPO = 20;
 for (let i = 0; i < lista.length; i += GRUPPO) {
-  if (spesa >= tetto) { console.log(`tetto di spesa raggiunto (${tetto} $): ${lista.length - i} titoli restano per le prossime notti`); break; }
+  if (spesa + ultima > tetto || spesa >= tetto) { console.log(`tetto di spesa raggiunto (${tetto} $): ${lista.length - i} titoli restano per le prossime notti`); break; }
   const pezzo = lista.slice(i, i + GRUPPO);
   let ris;
   for (let tentativo = 0; tentativo < 3; tentativo++) {
@@ -102,9 +105,9 @@ for (let i = 0; i < lista.length; i += GRUPPO) {
       await new Promise((r) => setTimeout(r, 20000));
     }
   }
-  if (creditoFinito) { console.log('⚠️ credito AI finito: mi fermo; valgono le risposte in cache e, per i titoli nuovi, le regole'); break; }
+  if (creditoFinito) { console.log('⚠️ credito AI finito: mi fermo; valgono le risposte in cache e, per i titoli nuovi, le regole; quelli dubbi restano sospesi'); break; }
   if (!ris) { console.log('mi fermo: il modello non ha risposto'); break; }
-  spesa += costo(ris.uso, modelloUsato);
+  ultima = costo(ris.uso, modelloUsato); spesa += ultima;
   uso.chiamate++;
   for (const k of ['input_tokens', 'output_tokens', 'cache_read_input_tokens', 'cache_creation_input_tokens']) uso[k] += ris.uso?.[k] || 0;
   fatti += pezzo.length;
@@ -113,7 +116,7 @@ for (let i = 0; i < lista.length; i += GRUPPO) {
 }
 // registro della spesa reale, letta dall'uso di token restituito dall'API
 const storico = existsSync(FILE_USO) ? JSON.parse(readFileSync(FILE_USO, 'utf8')) : [];
-const voce = { il: new Date().toISOString(), modello: modelloUsato === modello ? modello : `${modello} → ${modelloUsato}`, versione: VERSIONE, file: FILE, titoli: fatti, ...uso, costoDollari: Number(spesa.toFixed(5)) };
+const voce = { il: new Date().toISOString(), modello: modelloUsato === modello ? modello : `${modello} → ${modelloUsato}`, versione: VERSIONE, file: FILE, ...(NOTTE ? { notte: true } : {}), titoli: fatti, ...uso, costoDollari: Number(spesa.toFixed(5)) };
 if (fatti || creditoFinito) storico.push(creditoFinito ? { ...voce, creditoFinito: true } : voce);
 writeFileSync(FILE_USO, JSON.stringify(storico, null, 1) + '\n');
 const conf = Object.values(cache).reduce((m, x) => ((m[x.confidenza] = (m[x.confidenza] || 0) + 1), m), {});

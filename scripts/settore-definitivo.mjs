@@ -2,7 +2,7 @@
 // Usato dal giro (prima del tetto) e da applica-settori (dopo le risposte nuove dell'AI). Il 22/12 il tetto si calcolava sul settore
 // provvisorio e gli annunci spostati dopo lo superavano: Produzione 38%, Logistica 21%, Pulizie 20% invece del 15%.
 import { readFileSync } from 'node:fs';
-import { settoreForzato } from '../src/settori.js';
+import { settoreForzato, trovaSettore } from '../src/settori.js';
 import { settoreDaReparto } from '../src/reparti.js';
 import { rispostaAI, settoreMisto, repartoUtile } from '../src/settori-ai.js';
 import { applicaTettoConTotale, applicaTetto, quotaDi } from './tetto.mjs';
@@ -17,7 +17,7 @@ function scegli(a, { metodo = 'regole', ai = {}, descrizione = '' } = {}) {
   if (a.settoreContenuto) return { settore: a.settoreContenuto, metodo: 'contenuto' };
   const forzato = settoreForzato(a.titolo); const daReparto = settoreDaReparto(repartoUtile(a));
   if (metodo === 'reparto') return { settore: forzato || daReparto || a.area };
-  return settoreMisto({ forzato, daReparto, ai: rispostaAI(ai, a, descrizione), regole: a.area });
+  return settoreMisto({ forzato, daReparto, ai: rispostaAI(ai, a, descrizione), regole: a.area, dalTitolo: trovaSettore(a.titolo) });
 }
 
 // toglie dalla lista gli annunci di agenzia oltre il tetto e dice quali

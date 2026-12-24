@@ -10,8 +10,10 @@
 // --pubblicato oggi: misura sul data/jobs.json di oggi invece che sul giorno del campione (la misura "dopo").
 // Tasso grezzo e pesato sugli strati (campo/testo × periodo), come per settori e luoghi.
 // Uso: node scripts/verifica/misura-cifre.mjs [--rif test/dati/cifre-riferimento.json] [--parte sviluppo|prova|tutto] [--errori] [--salva]
+// Limite del lancio: 2%, sul conteggio semplice e su quello pesato (Christian, 24/12, 13:42).
 import { readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
+const LIMITE = 0.02;
 
 const vicino = (x, y) => x != null && y != null && Math.abs(x - y) / Math.max(x, y) <= 0.01;
 // errori (contano tutti nel tasso): cifra, periodo, da_non_pubblicare, e l'etichetta lordo/netto sbagliata:
@@ -74,7 +76,7 @@ if (process.argv[1]?.endsWith('misura-cifre.mjs')) {
   for (const r of errati) for (const t of r.errori) perTipo[t] = (perTipo[t] || 0) + 1;
   const esclusi = rif.etichette.filter((e) => e.escluso).length;
   const secondari = righe.filter((r) => r.secondari.length).length;
-  const ris = { data: oggi ? jobs.aggiornato : rif.creato, campione: rif.creato, parte, annunci: righe.length, esclusi, errori: errati.length, grezzo: +(errati.length / righe.length).toFixed(4), pesato: +pesato.toFixed(4), perTipo, perStrato,
+  const ris = { data: oggi ? jobs.aggiornato : rif.creato, campione: rif.creato, parte, annunci: righe.length, esclusi, errori: errati.length, grezzo: +(errati.length / righe.length).toFixed(4), pesato: +pesato.toFixed(4), passa: errati.length / righe.length <= LIMITE && pesato <= LIMITE, perTipo, perStrato,
     lordoNonDetto: secondari };
   console.log(JSON.stringify(ris));
   if (process.argv.includes('--errori') && (parte !== 'prova' || rif.unaVolta)) for (const r of errati) console.log(r.n, r.strato, r.errori.join('+'), JSON.stringify(r.pub), '→ pagina:', JSON.stringify({ cifre: r.e.cifre, tipo: r.e.tipo, nota: r.e.nota }));
