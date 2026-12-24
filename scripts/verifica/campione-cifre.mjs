@@ -5,6 +5,8 @@
 // originale (salvata nel repository privato da verifica.yml) senza guardare la cifra pubblicata.
 // Uso: node scripts/verifica/campione-cifre.mjs [N] [seme] [--una-per-azienda]
 // --una-per-azienda (Christian, 22/12, 09:06): aziende tutte diverse, fuori anche gli annunci delle letture "pagine"; esce in campione-cifre-nuovo-<data>.json
+// --letti <file> (Christian, 24/12, 01:47): metà del campione dalle aziende accese da poco. Il file (privato) dice quali aziende e quali loro annunci
+// sono già stati letti a mano. Escono due campioni: aziende vecchie (tutte diverse) e, con --nuove, aziende nuove a turno, al massimo 9 annunci ciascuna.
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 
 const UNA = process.argv.includes('--una-per-azienda');
@@ -18,7 +20,17 @@ const MIN = UNA ? 6 : 10;
 const dati = JSON.parse(readFileSync('data/jobs.json', 'utf8'));
 const giaVisti = new Set(readdirSync('sources/verifica').filter((f) => f.startsWith('campione') && (UNA || !f.includes('-pagine-')))
   .flatMap((f) => (JSON.parse(readFileSync(`sources/verifica/${f}`, 'utf8')).campione || []).map((a) => a.id)));
-const annunci = dati.annunci.filter((a) => !giaVisti.has(a.id) && a.url);
+const LETTI = process.argv.includes('--letti') ? JSON.parse(readFileSync(process.argv[process.argv.indexOf('--letti') + 1], 'utf8')) : null; const NUOVE = process.argv.includes('--nuove');
+const recenti = new Set(LETTI?.aziende || []); const letti = new Set([...(LETTI?.ids || []), ...(LETTI?.url || [])]);
+const annunci = dati.annunci.filter((a) => !giaVisti.has(a.id) && a.url && (!LETTI || (recenti.has(a.azienda) === NUOVE && !letti.has(a.id) && !letti.has(a.url))));
+if (NUOVE) {
+  const per = {}; for (const a of mescola([...annunci])) (per[a.azienda] ||= []).push(a); const l = []; const testi = new Set();
+  for (let giro = 0; giro < 9 && l.length < N; giro++) for (const k of mescola(Object.keys(per))) { const a = per[k].find((x) => !testi.has(`${k}|${x.titolo.toLowerCase()}`)); if (!a || l.length >= N) continue; per[k].splice(per[k].indexOf(a), 1); testi.add(`${k}|${a.titolo.toLowerCase()}`); l.push(a); }
+  const stratoN = (a) => `${/campo/.test(a.ral?.dichiarata || '') ? 'campo' : 'testo'}-${a.ral?.periodo || 'anno'}`; const pesi = {}; for (const a of annunci) pesi[stratoN(a)] = (pesi[stratoN(a)] || 0) + 1;
+  const file = `sources/verifica/campione-cifre-accese-${dati.aggiornato}.json`;
+  writeFileSync(file, JSON.stringify({ creato: new Date().toISOString(), seme: SEME, totalePubblicato: annunci.length, nota: 'Aziende accese il 23/12, solo annunci mai letti a mano. Il campione non riporta la cifra pubblicata: le etichette si scrivono alla cieca dalla pagina originale.', pesi, campione: l.map((a, n) => ({ n: n + 1, id: a.id, strato: stratoN(a), fonte: a.fonte, gruppo: `${a.fonte}:${a.azienda}`, azienda: a.azienda, tramite: a.tramite || null, titolo: a.titolo, url: a.url })) }, null, 1) + '\n');
+  const c = {}; for (const a of l) c[a.azienda] = (c[a.azienda] || 0) + 1; console.log(file, l.length, 'su', annunci.length, 'mai letti', JSON.stringify(c)); process.exit(0);
+}
 const fonteDi = (a) => (a.tramite || a.fonte === 'agenzia' ? `agenzia:${a.tramite || a.azienda}` : `${a.fonte}:${a.azienda}`);
 const stratoDi = (a) => `${/campo/.test(a.ral?.dichiarata || '') ? 'campo' : 'testo'}-${a.ral?.periodo || 'anno'}`;
 
@@ -44,6 +56,10 @@ for (const s of strati.sort()) {
     if (g.length) { scelti.push({ ...g.shift(), strato: s }); presi++; }
     i++;
   }
+}
+// aziende diverse finite: con --letti si completa con un secondo e un terzo annuncio, prima delle aziende che ne hanno meno
+if (LETTI) for (let giro = 0; giro < 2; giro++) for (const [, l] of mescola(Object.entries(annunci.reduce((m, a) => ((m[nomeAzienda(a)] ||= []).push(a), m), {})))) {
+  if (scelti.length >= N) break; const presi = new Set(scelti.map((x) => x.id)); const a = mescola([...l]).find((x) => !presi.has(x.id) && strati.includes(stratoDi(x)) && !scelti.some((y) => y.azienda === x.azienda && y.titolo.toLowerCase() === x.titolo.toLowerCase())); if (a) scelti.push({ ...a, strato: stratoDi(a) });
 }
 mescola(scelti); // ordine casuale: le parti sviluppo (n dispari) e prova (n pari) si mescolano tra gli strati
 const out = scelti.map((a, n) => ({ n: n + 1, id: a.id, strato: a.strato, fonte: a.fonte, gruppo: fonteDi(a), azienda: a.azienda, tramite: a.tramite || null, titolo: a.titolo, url: a.url }));
