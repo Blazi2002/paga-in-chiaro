@@ -5,7 +5,8 @@ import { comuneEsatto, AMBIGUI } from '../src/geo.js';
 import { PROVINCE } from '../src/province.js';
 
 const piano = (t) => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’`]/g, "'").replace(/\s+/g, ' ').trim();
-const REGIONI = new Set([...new Set(Object.values(PROVINCE).map((p) => p[1]))].map(piano)); const NOMI_PROVINCE = new Set(Object.values(PROVINCE).map((p) => piano(p[0])));
+const REGIONI = new Set([...new Set(Object.values(PROVINCE).map((p) => p[1]))].map(piano).flatMap((r) => [r, r.replace(/-/g, ' ')])); // "Friuli Venezia Giulia" senza trattino
+const NOMI_PROVINCE = new Set(Object.values(PROVINCE).map((p) => piano(p[0])));
 // parole che dicono qualcosa del lavoro: un pezzo di titolo che le contiene non è mai solo un posto
 const DEL_LAVORO = /protett|68\/?-?99|full|part|time|\d ?h\b|\bore\b|junior|senior|sostituz|matern|stage|tirocin|apprend|week ?end|reparto|turn[oi]|notte|stagion|settore|area\b|addett|responsab|manager|specialist|assistant|engineer|developer|consult|analyst/i;
 const INDIRIZZO = /^(?:via|viale|corso|c\.so|piazza|p\.za|largo|strada|c\.c\.|centro commerciale|parco commerciale|outlet|aeroporto|stazione)\b/i;
@@ -47,7 +48,8 @@ export function titoloBase(titolo, a = {}) {
     const x = senzaCoda(` ${(pezzi[i + 1] || '').trim()}`.replace(/^ /, '§ '), a).replace(/^§ ?/, ''); // il segno davanti permette di togliere anche un pezzo che comincia col posto ("Area Lombardia Est")
     if (x && !/^(?:area|zona|regione|provincia|citt[aà])$/i.test(x)) out.push(pezzi[i], x);
   }
-  return out.join('').replace(/[\s,\-–|_:]+$/, '').trim() || t;
+  // mai una parentesi rimasta aperta: "Store Manager Trainee OVS SpA (Friuli" (24/12)
+  return out.join('').replace(/\s*\([^()]*$/, '').replace(/[\s,\-–|_:]+$/, '').trim() || t;
 }
 export const chiaveGruppo = (a) => [a.azienda, a.tramite || '', a.cliente || '', piano(titoloBase(a.titolo, a)).replace(/[^a-z0-9+#]+/g, ' ').trim(), a.ral?.da ?? '', a.ral?.a ?? '', a.ral?.periodo || '', a.contratto || '', a.partTime ? 'pt' : '', a.ral?.tempoPieno ? 'tp' : '', a.stage ? 's' : '', a.modalita || '', a.protette ? 'p' : '', a.extra ? 'v' : a.compreso ? 'vc' : '', a.area || ''].join('|');
 // [{ titolo, annunci: [indici] }], solo i gruppi con almeno due annunci

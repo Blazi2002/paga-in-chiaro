@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { normalizzaTitolo, pulisciDescrizione, dalLavoro, classificaGruppo, settoreMisto, richiesta } from '../src/settori-ai.js';
+import { normalizzaTitolo, pulisciDescrizione, dalLavoro, lettoMale, classificaGruppo, settoreMisto, richiesta } from '../src/settori-ai.js';
 
 test('titolo normalizzato: generi, parentesi e luoghi tra parentesi non contano', () => {
   assert.equal(normalizzaTitolo('Software Engineer (m/f/d)'), 'software engineer');
@@ -145,4 +145,11 @@ test('il modello legge il lavoro, non i cookie e la presentazione dell\'azienda 
   assert.match(pulisciDescrizione(dalLavoro(`${intro}\nCosa farai come parte del team? Analisi della normativa antiriciclaggio.`)), /^Cosa farai .*antiriciclaggio/);
   assert.equal(dalLavoro('Cerchiamo un contabile. Responsabilità: registrare fatture.'), 'Cerchiamo un contabile. Responsabilità: registrare fatture.');
   assert.equal(dalLavoro(intro), intro);
+});
+
+test('letto male: solo se allora il modello vedeva cookie o presentazione e ora c\'è il lavoro (24/12)', () => {
+  const azienda = 'Siamo un gruppo nato nel 1960, presente in 30 paesi con oltre mille negozi e una grande passione per le persone. '.repeat(6); const lavoro = 'Responsabilità: registrare le fatture dei fornitori, seguire i pagamenti e preparare le chiusure mensili insieme al team di amministrazione della sede.';
+  assert.equal(lettoMale(`${azienda}\n${lavoro}`).perche, 'presentazione'); assert.match(lettoMale(`${azienda}\n${lavoro}`).ora, /^Responsabilità: registrare/);
+  assert.equal(lettoMale(`Questo sito usa i cookie. Accetta tutti. ${'Menu Lavora con noi Sedi Contattaci. '.repeat(9)}\n${lavoro}`).perche, 'cookie o menu');
+  assert.equal(lettoMale(lavoro), null, 'il lavoro era già in cima'); assert.equal(lettoMale(`Cerchiamo un contabile per la sede di Milano. ${lavoro}`), null); assert.equal(lettoMale(azienda), null, 'senza mansioni riconoscibili non si rifà');
 });
