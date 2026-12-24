@@ -12,10 +12,12 @@ Aggiornato a mano da Claude il 23/12/2026, 15:20. Solo voci ancora valide: quell
 | entro il 28/12 | Lavori pesanti finché i minuti di GitHub sono gratis: aziende per Legal, scoperta Common Crawl (27/12), verifiche alla cieca |
 | 27/12 | Velocità del sito (scadenza 5/1); preparazione del passaggio a Cloudflare |
 | 28/12 | Settori su 100 annunci nuovi; tabella per canale; si riparla di TheirStack |
-| 29/12 | Sezione stage (scadenza 10/1) |
+| 3/1 | Sezione stage (scadenza 10/1) |
 | 3/1 | Prime pagine per Google pronte |
 | 4/1 | Primo campione nuovo alla cieca del mese |
-| 29/12 mattina | Cloudflare Pages, poi repo privato, statistiche del server (docs/passaggio-29-12.md) |
+| 27/12 | Copia di prova su pages.dev; inizio della nuova sezione Aziende (bozza entro il 30/12) |
+| 29/12 mattina | Il sito passa a Cloudflare Pages (docs/passaggio-29-12.md) |
+| 2/1 | Repo privato, a contatore di GitHub azzerato |
 | 15/1 | Da qui solo correzioni |
 | 18/1 | Lancio, se tutti i criteri sono veri |
 
