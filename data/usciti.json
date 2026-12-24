@@ -1,40 +1,92 @@
 {
- "data": "2026-12-23",
- "prima": 4178,
- "ora": 4428,
- "nuovi": 281,
- "usciti": 31,
+ "data": "2026-12-24",
+ "prima": 4428,
+ "ora": 4486,
+ "nuovi": 355,
+ "usciti": 297,
  "perCausa": {
-  "doppione di un annuncio da una fonte migliore": 13,
-  "tetto alle agenzie": 16,
-  "stesso posto già pubblicato in un'altra lingua": 1,
-  "stesso annuncio in più città: ora è una scheda sola": 1
+  "scartato: senza RAL": 99,
+  "non più alla fonte (scaduto o chiuso dall'azienda)": 98,
+  "tetto alle agenzie": 72,
+  "doppione di un annuncio da una fonte migliore": 23,
+  "cifra molto lontana dal ruolo, da leggere": 4,
+  "sospeso dal controllo delle cifre": 1
  },
  "principaliPerFonte": [
   {
+   "causa": "tetto alle agenzie",
+   "fonte": "Synergie",
+   "n": 70
+  },
+  {
+   "causa": "scartato: senza RAL",
+   "fonte": "GPI",
+   "n": 35
+  },
+  {
+   "causa": "scartato: senza RAL",
+   "fonte": "Kineton",
+   "n": 31
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "McDonald's Italia",
+   "n": 22
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "OVS",
+   "n": 19
+  },
+  {
+   "causa": "scartato: senza RAL",
+   "fonte": "Human Company",
+   "n": 18
+  },
+  {
+   "causa": "scartato: senza RAL",
+   "fonte": "Gruppo Barchetti",
+   "n": 15
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "Synergie",
+   "n": 14
+  },
+  {
+   "causa": "doppione di un annuncio da una fonte migliore",
+   "fonte": "McDonald's Italia",
+   "n": 10
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "Deloitte",
+   "n": 5
+  },
+  {
    "causa": "doppione di un annuncio da una fonte migliore",
    "fonte": "Synergie",
-   "n": 13
+   "n": 5
   },
   {
-   "causa": "tetto alle agenzie",
-   "fonte": "Synergie",
-   "n": 12
-  },
-  {
-   "causa": "stesso posto già pubblicato in un'altra lingua",
+   "causa": "doppione di un annuncio da una fonte migliore",
    "fonte": "IMA",
-   "n": 1
+   "n": 4
   },
   {
-   "causa": "stesso annuncio in più città: ora è una scheda sola",
-   "fonte": "Synergie",
-   "n": 1
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "Praesidium",
+   "n": 4
   },
   {
-   "causa": "tetto alle agenzie",
-   "fonte": "Tailor&Fox",
-   "n": 1
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "Amazon",
+   "n": 3
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "Rina",
+   "n": 3
   }
  ]
 }

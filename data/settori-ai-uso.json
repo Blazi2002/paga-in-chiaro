@@ -239,5 +239,18 @@
   "titoli": 1200,
   "nota": "giro bloccato dal cancello: risposte perse, spesa registrata a mano dal registro del giro",
   "costoDollari": 1.0145
+ },
+ {
+  "il": "2026-12-24T04:08:26.737Z",
+  "modello": "claude-sonnet-5-5",
+  "versione": "tjyrmh",
+  "file": "data/settori-ai.json",
+  "titoli": 222,
+  "input_tokens": 51633,
+  "output_tokens": 7397,
+  "cache_read_input_tokens": 85151,
+  "cache_creation_input_tokens": 7741,
+  "chiamate": 12,
+  "costoDollari": 0.2051
  }
 ]

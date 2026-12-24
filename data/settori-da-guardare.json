@@ -1,77 +1,17 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-24",
  "metodo": "misto",
  "annunci": [
   {
-   "id": "1dl9lw9",
-   "titolo": "Junior – Real Estate Specialist",
-   "azienda": "Deloitte",
+   "id": "1fow3yc",
+   "titolo": "International Manufacturing Capability & Workforce Manager",
+   "azienda": "D-Orbit",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "o2wl3r",
-   "titolo": "Experienced - Finance Transformation Data Governance FSI",
-   "azienda": "Deloitte",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1j2ugd5",
-   "titolo": "Categorie Protette - Experienced Sustainability",
-   "azienda": "Deloitte",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "u2whbf",
-   "titolo": "Junior - Energy & AI Infrastructure Analyst - NextHub Bari",
-   "azienda": "Deloitte",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "17ilhhv",
-   "titolo": "DCS Categorie protette - Junior Sustainability Analyst",
-   "azienda": "Deloitte",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "kj4g72",
-   "titolo": "Migration Officer - Progetto FAMI Settimo Piano",
-   "azienda": "Croce Rossa Italiana",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "4egl4o",
-   "titolo": "Internship in Acea",
-   "azienda": "Acea",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "n1ssv6",
-   "titolo": "DFCIS - Presale Contact Center",
-   "azienda": "Exprivia",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1ionf9k",
-   "titolo": "Specialista Area Staff - Categorie Protette (L. 68/99)",
-   "azienda": "Terna",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "13rpo0w",
-   "titolo": "Rappresentante Tecnico",
-   "azienda": "ITA Airways",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1urj6v4",
-   "titolo": "BUSINESS INTELLIGENCE E PRICING",
-   "azienda": "CNH",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "ovtana",
-   "titolo": "Systems Engineer I",
-   "azienda": "CNH",
+   "id": "143lxco",
+   "titolo": "Product Associate, Italy",
+   "azienda": "ION Group",
    "motivo": "confidenza bassa"
   },
   {
@@ -81,9 +21,21 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1fow3yc",
-   "titolo": "International Manufacturing Capability & Workforce Manager",
-   "azienda": "D-Orbit",
+   "id": "u4mic4",
+   "titolo": "Head of Digital Solutions",
+   "azienda": "Digital360",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1ionf9k",
+   "titolo": "Specialista Area Staff - Categorie Protette (L. 68/99)",
+   "azienda": "Terna",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "ovtana",
+   "titolo": "Systems Engineer I",
+   "azienda": "CNH",
    "motivo": "confidenza bassa"
   },
   {
@@ -117,68 +69,104 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "1j6akse",
+   "titolo": "Showroom Assistant (Stage curriculare)",
+   "azienda": "OVS",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "mb140o",
    "titolo": "Modellista",
    "azienda": "OVS",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "9nb810",
-   "titolo": "Genius - Consegnatore Ford - Verona",
-   "azienda": "Gruppo Barchetti",
+   "id": "1hlc8og",
+   "titolo": "International Graduate program - 3PO Copacking",
+   "azienda": "Ferrero",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "oz40cg",
-   "titolo": "ESPERTO DI PRODOTTO - CONSEGNATORE AUTO - Bolzano",
-   "azienda": "Gruppo Barchetti",
+   "id": "13rpo0w",
+   "titolo": "Rappresentante Tecnico",
+   "azienda": "ITA Airways",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "bs2idu",
-   "titolo": "Used Car Pricer (Senior)",
-   "azienda": "Gruppo Barchetti",
+   "id": "o2wl3r",
+   "titolo": "Experienced - Finance Transformation Data Governance FSI",
+   "azienda": "Deloitte",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1ai6kf2",
-   "titolo": "Service Manager",
-   "azienda": "GPI",
+   "id": "1dl9lw9",
+   "titolo": "Junior – Real Estate Specialist",
+   "azienda": "Deloitte",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "sdr3xp",
-   "titolo": "Addetto/a Fattoria Didattica per La Palagina",
-   "azienda": "Human Company",
+   "id": "1l1uofr",
+   "titolo": "Experienced - Financial Crime",
+   "azienda": "Deloitte",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "4o6u6z",
-   "titolo": "Addetto/a Centri Estivi per La Palagina",
-   "azienda": "Human Company",
+   "id": "17ilhhv",
+   "titolo": "DCS Categorie protette - Junior Sustainability Analyst",
+   "azienda": "Deloitte",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "a2x6bb",
-   "titolo": "Responsabile Area Customer per hu Altomincio Village",
-   "azienda": "Human Company",
+   "id": "1j2ugd5",
+   "titolo": "Categorie Protette - Experienced Sustainability",
+   "azienda": "Deloitte",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "5jtc9x",
-   "titolo": "REFERENTE CORPORATE DI hu Eraclea Mare",
-   "azienda": "Human Company",
+   "id": "u2whbf",
+   "titolo": "Junior - Energy & AI Infrastructure Analyst - NextHub Bari",
+   "azienda": "Deloitte",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "143lxco",
-   "titolo": "Product Associate, Italy",
-   "azienda": "ION Group",
+   "id": "kj4g72",
+   "titolo": "Migration Officer - Progetto FAMI Settimo Piano",
+   "azienda": "Croce Rossa Italiana",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "p5nbum",
-   "titolo": "ADDETTI/E ALL'INVENTARIO TURNI NOTTURNI | TARQUINIA",
+   "id": "4egl4o",
+   "titolo": "Internship in Acea",
+   "azienda": "Acea",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "n1ssv6",
+   "titolo": "DFCIS - Presale Contact Center",
+   "azienda": "Exprivia",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "125ajfs",
+   "titolo": "Real Estate Developement Senior Specialist",
+   "azienda": "MediaWorld",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "tst8qn",
+   "titolo": "Chief Operating Officer (COO)",
+   "azienda": "IMESA",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "80fjm0",
+   "titolo": "ADDETTO/A GOVERNANCE, INTERNAZIONALIZZAZIONE E QUALITÀ - STAGE",
+   "azienda": "Synergie",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1t1m8hm",
+   "titolo": "Opportunità in ambito Engineering – Categorie Protette (L.68/99)",
    "azienda": "Synergie",
    "motivo": "confidenza bassa"
   },
@@ -186,6 +174,12 @@
    "id": "1iyr8bq",
    "titolo": "Expansion Job Template",
    "azienda": "Enpal",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "p5nbum",
+   "titolo": "ADDETTI/E ALL'INVENTARIO TURNI NOTTURNI | TARQUINIA",
+   "azienda": "Synergie",
    "motivo": "confidenza bassa"
   },
   {
@@ -207,18 +201,6 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "gv8kee",
-   "titolo": "Real Estate, Asset & Lease Expert",
-   "azienda": "MediaWorld",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "anfxlc",
-   "titolo": "Junior Proposal Specialist - Deal Activation Area",
-   "azienda": "EY",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "1rte166",
    "titolo": "Head of Facility",
    "azienda": "Humanitas",
@@ -237,15 +219,27 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "aktt0g",
-   "titolo": "Expert Commercial Italy",
-   "azienda": "Webuild",
+   "id": "gv8kee",
+   "titolo": "Real Estate, Asset & Lease Expert",
+   "azienda": "MediaWorld",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1j1jxgw",
-   "titolo": "Manager, Legal Distributors & Emerging Markets",
-   "azienda": "Alfasigma",
+   "id": "anfxlc",
+   "titolo": "Junior Proposal Specialist - Deal Activation Area",
+   "azienda": "EY",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1nj1oga",
+   "titolo": "Global Network Footprint Internship",
+   "azienda": "Amplifon",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "aktt0g",
+   "titolo": "Expert Commercial Italy",
+   "azienda": "Webuild",
    "motivo": "confidenza bassa"
   },
   {
@@ -255,9 +249,21 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "1j1jxgw",
+   "titolo": "Manager, Legal Distributors & Emerging Markets",
+   "azienda": "Alfasigma",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "769ik4",
    "titolo": "Product Assortment Execution Internship",
    "azienda": "EssilorLuxottica",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "cy7dqa",
+   "titolo": "Global Network Footprint Manager",
+   "azienda": "Amplifon",
    "motivo": "confidenza bassa"
   },
   {
@@ -267,15 +273,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1skdpug",
-   "titolo": "International Prequalification Manager.",
-   "azienda": "Webuild",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "9kf40a",
    "titolo": "Specialist di Sala Operativa Territoriale-Colle di Tenda (Piemonte)_CON FRANCESE _TEMPO DETERMINATO",
    "azienda": "Anas",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1skdpug",
+   "titolo": "International Prequalification Manager.",
+   "azienda": "Webuild",
    "motivo": "confidenza bassa"
   },
   {
@@ -285,15 +291,21 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "xzwqjo",
-   "titolo": "AREA MANAGER – SETTORE SANITARIO",
-   "azienda": "Tailor&Fox",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "cvcz88",
    "titolo": "AI Transformation Manager",
    "azienda": "Satispay",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1pakbu8",
+   "titolo": "Customer Experience & Service Innovation Manager",
+   "azienda": "Telepass",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "xzwqjo",
+   "titolo": "AREA MANAGER – SETTORE SANITARIO",
+   "azienda": "Tailor&Fox",
    "motivo": "confidenza bassa"
   },
   {
@@ -309,6 +321,12 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "1mc0wgv",
+   "titolo": "Technical Coordinator (Infrastrutture / Sistemi Trasporto)",
+   "azienda": "ISS International",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "1g71bfa",
    "titolo": "Responsabile Planning",
    "azienda": "Webuild",
@@ -321,15 +339,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "e6y4wy",
-   "titolo": "Planning Analyst - Bid Services",
-   "azienda": "Webuild",
+   "id": "7y66s8",
+   "titolo": "Stage, Product Steward",
+   "azienda": "Alfasigma",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "8lwh8u",
-   "titolo": "People Data & AI Transformation - Roma/Milano",
-   "azienda": "EY",
+   "id": "e6y4wy",
+   "titolo": "Planning Analyst - Bid Services",
+   "azienda": "Webuild",
    "motivo": "confidenza bassa"
   },
   {
@@ -345,12 +363,6 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "7y66s8",
-   "titolo": "Stage, Product Steward",
-   "azienda": "Alfasigma",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "1vkem4o",
    "titolo": "Associate, Production Support",
    "azienda": "Alfasigma",
@@ -360,6 +372,12 @@
    "id": "1adcc1v",
    "titolo": "Multi Site Manager",
    "azienda": "Deliveroo",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "ufub8k",
+   "titolo": "Profili Tecnici_CATEGORIE PROTETTE ex Art. 18 L.68/99",
+   "azienda": "Anas",
    "motivo": "confidenza bassa"
   },
   {
@@ -375,15 +393,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "ufub8k",
-   "titolo": "Profili Tecnici_CATEGORIE PROTETTE ex Art. 18 L.68/99",
-   "azienda": "Anas",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "7u62pa",
-   "titolo": "Addetto/a servizi di supporto operativo L.68/99 - art. 14",
-   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "id": "18y7r9a",
+   "titolo": "Global Store Performance Internship",
+   "azienda": "Amplifon",
    "motivo": "confidenza bassa"
   },
   {
@@ -399,6 +411,12 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "7u62pa",
+   "titolo": "Addetto/a servizi di supporto operativo L.68/99 - art. 14",
+   "azienda": "Il Gabbiano Cooperativa Sociale",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "1rxcbv6",
    "titolo": "Sr. Associate, Production Support",
    "azienda": "Alfasigma",
@@ -411,6 +429,12 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "318dw8",
+   "titolo": "Operations sustainability Internship",
+   "azienda": "EssilorLuxottica",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "162hjkp",
    "titolo": "Tenders & Project Specialist",
    "azienda": "FAAC Technologies",
@@ -420,18 +444,6 @@
    "id": "5k56a0",
    "titolo": "Risk Analytics & Data Science Senior Consultant - Risk Consulting",
    "azienda": "EY",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1st3q04",
-   "titolo": "Profili di Supporto Tecnico - Categorie Protette",
-   "azienda": "Anas",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "318dw8",
-   "titolo": "Operations sustainability Internship",
-   "azienda": "EssilorLuxottica",
    "motivo": "confidenza bassa"
   },
   {
@@ -561,18 +573,6 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "oa9g5h",
-   "titolo": "IT Senior Real Estate Transactions Manager, EU Real Estate",
-   "azienda": "Amazon",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1vi65is",
-   "titolo": "Workforce Planning Data Analyst",
-   "azienda": "Unipol",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "1i8h4fw",
    "titolo": "Operations Lead",
    "azienda": "Tuidi",
@@ -600,6 +600,12 @@
    "id": "vabewl",
    "titolo": "Contract Renegotiation",
    "azienda": "INWIT",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "olwyjm",
+   "titolo": "Sr. Analyst , Global Operational Excellence",
+   "azienda": "Amazon",
    "motivo": "confidenza bassa"
   },
   {

@@ -1,10 +1,10 @@
 {
  "nota": "Soglie del cancello di qualità (scripts/controlla-qualita.mjs; regola di Christian del 21/12/2026). Dal 22/12 (21:02): tasso misurato nell'ultimo giro riuscito, sul set di riferimento di quel giro. Blocca da 2 annunci sbagliati in più. Possono solo scendere: le scrive il giro notturno; test/cricchetto.test.js blocca ogni aumento.",
- "aggiornate": "2026-12-23",
+ "aggiornate": "2026-12-24",
  "soglie": {
   "cifre": 0.0089,
-  "settori": 0.0314,
-  "luoghi": 0.0292,
+  "settori": 0.0191,
+  "luoghi": 0.0127,
   "modalita": 0,
   "contratto": 0,
   "orario": 0
