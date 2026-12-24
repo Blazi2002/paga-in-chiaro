@@ -11,13 +11,19 @@ DA, A = (sys.argv[3], sys.argv[4]) if len(sys.argv) > 4 else ('it,', 'it-')
 PAROLE = r"(bilanc|nota[-_ .%20]*integrativa|relazione[-_ .%20]*finanziaria|stato[-_ .%20]*per[-_ .%20]*stato|country[-_ .%20]*by[-_ .%20]*country|annual[-_ .%20]*report|relazione[-_ .%20]*annuale|rfa[-_ ]?20|fascicolo)"
 
 
+trovati = {}
+
+
+def salva(): json.dump(sorted(trovati), open('/tmp/indice.json', 'w')); print('salvati', len(trovati), flush=True)  # li stampa indice-pulito.mjs, senza chi è escluso
+
+
 def scarica(url):
     for t in range(4):
         time.sleep(1.5)
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=120) as r: return r.read()
         except urllib.error.HTTPError as e:
-            if e.code in (403, 429): sys.exit(f'Common Crawl risponde {e.code}: mi fermo e non insisto.')
+            if e.code in (403, 429): salva(); print(f'Common Crawl risponde {e.code}: mi fermo e non insisto.'); sys.exit(0)  # quello che c’è si tiene
             time.sleep(15 * 2 ** t)
         except Exception: time.sleep(15 * 2 ** t)
     sys.exit(f'{url}: troppi errori')
@@ -25,7 +31,7 @@ def scarica(url):
 
 if 'welcome to download our data via https' not in scarica(f'{DATI}/robots.txt').decode('utf8', 'replace'): sys.exit('il permesso nel robots.txt non c’è più: mi fermo')
 raccolte = [c['id'] for c in json.loads(scarica('https://index.commoncrawl.org/collinfo.json'))][:N]; print('raccolte', raccolte, flush=True)
-con = duckdb.connect(); con.execute("INSTALL httpfs; LOAD httpfs; SET threads=2; SET http_retries=3; SET memory_limit='10GB';"); trovati = {}
+con = duckdb.connect(); con.execute("INSTALL httpfs; LOAD httpfs; SET threads=2; SET http_retries=3; SET memory_limit='10GB';")
 try: con.execute(f"SET custom_user_agent='{UA}'")
 except Exception: pass
 for c in raccolte:
@@ -34,7 +40,7 @@ for c in raccolte:
 
     def est(i):
         if i not in estremi:
-            time.sleep(0.3); estremi[i] = con.execute("SELECT min(stats_min_value), max(stats_max_value) FROM parquet_metadata(?) WHERE path_in_schema='url_surtkey'", [file[i]]).fetchone()
+            time.sleep(2); estremi[i] = con.execute("SELECT min(stats_min_value), max(stats_max_value) FROM parquet_metadata(?) WHERE path_in_schema='url_surtkey'", [file[i]]).fetchone()
         return estremi[i]
     # i file non sono in ordine: di ognuno si legge solo il piede (da dove a dove va), poi si aprono quelli che toccano la zona cercata
     buoni = [i for i in range(len(file)) if est(i)[1] >= DA and est(i)[0] < A]; print('file da aprire', buoni, flush=True)
@@ -43,5 +49,6 @@ for c in raccolte:
         t = time.time(); r = con.execute("SELECT url FROM read_parquet(?) WHERE url_surtkey >= ? AND url_surtkey < ? AND fetch_status = 200 AND content_mime_detected = 'application/pdf' AND regexp_matches(lower(url_path), ?) AND regexp_matches(url_path, '202[4-6]')", [file[i], DA, A, PAROLE]).fetchall()
         for (u,) in r: trovati.setdefault(u, c)
         print(' ', i, len(r), 'indirizzi', round(time.time() - t), 's, in tutto', len(trovati), flush=True); time.sleep(1.5)
+    salva()
     if time.time() > FINE: print('tempo finito in', c); break
-json.dump(sorted(trovati), open('/tmp/indice.json', 'w')); print('salvati', len(trovati))  # li stampa indice-pulito.mjs, senza chi è escluso
+salva()
