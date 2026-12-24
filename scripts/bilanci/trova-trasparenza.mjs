@@ -19,7 +19,8 @@ async function ente(e) {
     try { const b = await scarica(u, { ms: 30000, prove: 0 }); n++; if (b.subarray(0, 5).toString() === '%PDF-') { continue; } h = b.toString('utf8'); } catch (x) { errore ||= String(x.message).replace(/https?:\S+|[\w.-]+\.\w{2,}/g, '').slice(0, 70); if (x.bloccata || x.rallentata || x.ferma || x.esclusa) break; continue; }
     for (const [v, t] of collega(h, u)) {
       const via = decodeURIComponent(v.pathname.replace(/%(?![0-9a-f]{2})/gi, '')); const s = `${via.split('/').slice(-2).join(' ')} ${t}`; const pdf = /\.pdf$/i.test(v.pathname);
-      if (pdf || /download|attachment|allegat|\/file/i.test(v.pathname + v.search)) { if (SI.test(s) && !NO.test(s)) { const y = [...s.matchAll(/20[12]\d/g)].map((m) => +m[0]).filter((x) => x >= 2015 && x <= 2026); docs.set(v.href, { u: v.href, t: t.slice(0, 90), y: y.length ? Math.max(...y.filter((x) => x < 2026), 0) || 2025 : null, pdf }); } if (pdf) continue; }
+      const inBilanci = /bilanci|bilancio/i.test(decodeURIComponent(u.replace(/%(?![0-9a-f]{2})/gi, ''))) && /20(?:2[4-6])/.test(s); // nella pagina dei bilanci basta l'anno
+      if (pdf || /download|attachment|allegat|\/files?\b|getfile|scarica|\/media\/|\/documenti\/|doc(?:ument)?id=/i.test(v.pathname + v.search)) { if ((SI.test(s) || inBilanci) && !NO.test(s)) { const y = [...s.matchAll(/20[12]\d/g)].map((m) => +m[0]).filter((x) => x >= 2015 && x <= 2026); docs.set(v.href, { u: v.href, t: t.slice(0, 90), y: y.length ? Math.max(...y.filter((x) => x < 2026), 0) || 2025 : null, pdf }); } if (pdf) continue; }
       const p = voto(`${via} ${t}`); if (p < 4 || liv >= 4 || viste.has(v.href)) continue; const d = dominioBase(v.host); if (d !== casa && d !== ospite) { if (!ospite && /trasparen/i.test(`${v.href} ${t}`)) ospite = d; else continue; } if (delGruppoEscluso(v.href)) continue; coda.push([p - liv * 0.5, v.href, liv + 1]);
     }
   }
