@@ -1,0 +1,6 @@
+// Simulazione senza aprire siti: la regola delle 3 pagine di fila sulle pagine già in cache. Quante volte avrebbe fermato una fonte che lavora bene?
+import { readFileSync } from 'node:fs'; import { giudica, statoNuovo, DI_FILA } from '../attese.mjs';
+const c = JSON.parse(readFileSync('data-cache/agenzie.json', 'utf8')); const per = new Map(); console.log('pagine', Object.keys(c).length);
+for (const [url, v] of Object.entries(c)) { const h = new URL(url).host; if (!per.has(h)) per.set(h, { s: statoNuovo(), n: 0, nulle: 0, corte: 0, max: 0, stop: 0, es: [] }); const x = per.get(h); x.n++; const g = v.grezzo; if (!g) x.nulle++;
+  const t = String(g?.testo || '').replace(/\s+/g, ' ').trim().length; if (g && t < 150) x.corte++; const e = giudica(x.s, { url, titolo: g?.titolo, testo: g?.testo, dati: Boolean(g && 'scade' in g) }); if (e === 'inattesa') { x.max = Math.max(x.max, x.s.n); if (x.s.n === DI_FILA) { x.stop++; if (x.es.length < 3) x.es.push(`${url.slice(-70)} | ${g ? `${g.titolo} (${t})` : 'nessun annuncio'}`); } } }
+for (const [h, x] of [...per].sort((a, b) => b[1].stop - a[1].stop || b[1].n - a[1].n)) if (x.max || x.nulle) console.log(`HOST ${h} pagine ${x.n} senza annuncio ${x.nulle} testo corto ${x.corte} fila massima ${x.max} fermate ${x.stop} ${x.es.join(' || ')}`);

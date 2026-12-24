@@ -76,6 +76,8 @@ export function scriviControlli(annunci, prec, extra = {}) {
   const fileVer = join(root, 'sources/elenchi-verificati.json');
   r.fonti.tagliate = elenchiTagliati(extra.fonti, existsSync(fileVer) ? JSON.parse(readFileSync(fileVer, 'utf8')).fonti : []);
   for (const f of r.fonti.tagliate) console.log(`${process.env.GITHUB_ACTIONS ? '::warning title=Elenco forse tagliato::' : ''}${f.nome}: ${f.motivo}`);
+  r.fonti.ferme = (extra.fonti || []).filter((f) => f.ferma).map((f) => ({ nome: f.nome, motivo: f.ferma }));
+  for (const f of r.fonti.ferme) console.log(`${process.env.GITHUB_ACTIONS ? '::warning title=Fonte fermata::' : ''}${f.nome}: ${f.motivo}`);
   r.quote = extra.quote || null;
   Object.assign(r, agenziePerSettore(annunci, extra.tetto));
   r.robotsCambiati = extra.robotsCambiati || [];

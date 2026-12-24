@@ -13,14 +13,16 @@ import { PROVINCE } from '../src/geo-dati.js';
 import { comuneEsatto, luogoDalTitolo } from '../src/geo.js';
 import { delGruppoEscluso } from '../src/gruppo-escluso.js';
 
-import { richiesta, leggiTesto, Bloccata, senzaSegreti, robotsConsente, ROBOTS, dettaglioErrore } from './rete.mjs';
+import { richiesta, leggiTesto, Bloccata, senzaSegreti, robotsConsente, ROBOTS, dettaglioErrore, pagina as paginaLetta } from './rete.mjs';
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function getJson(url, opzioni = {}) {
   const res = await richiesta(url, { metodo: opzioni.method, corpo: opzioni.body, intestazioni: opzioni.headers, accetta: 'application/json' });
   if (!res.ok) throw new Error(`HTTP ${res.status} su ${senzaSegreti(url)}`);
-  return res.json();
+  // al posto dei dati è arrivata una pagina: conta tra quelle senza quello che ci aspettiamo (24/12)
+  const t = await res.text(); try { return JSON.parse(t); } catch { paginaLetta({ url }); throw new Error(`risposta senza dati su ${senzaSegreti(url)}`); }
 }
+const daApi = (url, titolo, testo) => paginaLetta({ url, titolo, testo, dati: true });
 
 function periodoDa(stringa) {
   const s = String(stringa || '').toLowerCase();
@@ -157,6 +159,7 @@ export async function workable(az, { maxDettagli = 300 } = {}) {
     try {
       const det = await getJson(`https://apply.workable.com/api/v2/accounts/${az.slug}/jobs/${j.shortcode}`);
       testo = [det.description, det.requirements, det.benefits].map(htmlInTesto).filter(Boolean).join('\n');
+      daApi(`https://apply.workable.com/${j.shortcode}`, j.title, testo);
     } catch {
       // senza dettaglio l'annuncio resta senza testo e verrà scartato se non ha RAL
     }
@@ -216,6 +219,7 @@ export async function smartrecruiters(az, { maxDettagli = 300 } = {}) {
       const det = await getJson(j.ref || `https://api.smartrecruiters.com/v1/companies/${az.slug}/postings/${j.id}`);
       const s = det.jobAd?.sections || {};
       testo = ['jobDescription', 'qualifications', 'additionalInformation'].map((k) => htmlInTesto(s[k]?.text)).filter(Boolean).join('\n');
+      daApi(`https://api.smartrecruiters.com/${j.id}`, j.name, testo);
     } catch {
       // vedi Workable
     }
@@ -456,7 +460,7 @@ export async function personio(az) {
 export async function breezy(az) {
   const dati = await getJson(`https://${az.slug}.breezy.hr/json`);
   // l'elenco non ha il testo: per gli annunci con la cifra si legge la pagina, che dice anche contratto e orario (FAAC, Il Gabbiano: 23/12)
-  const testi = new Map(); for (const j of (dati || []).filter((x) => x.salary && x.url).slice(0, 80)) { try { const jp = jobPostingDa(await getTesto(j.url, 12000, 'text/html,application/xhtml+xml,*/*;q=0.8')); if (jp?.description) testi.set(j.id, { testo: htmlInTesto(jp.description), parziale: /part/i.test([jp.employmentType].flat().join(' ')) }); } catch (e) { if (e.bloccata) break; } }
+  const testi = new Map(); for (const j of (dati || []).filter((x) => x.salary && x.url).slice(0, 80)) { try { const jp = jobPostingDa(await getTesto(j.url, 12000, 'text/html,application/xhtml+xml,*/*;q=0.8')); daApi(j.url, jp?.title, htmlInTesto(jp?.description || '')); if (jp?.description) testi.set(j.id, { testo: htmlInTesto(jp.description), parziale: /part/i.test([jp.employmentType].flat().join(' ')) }); } catch (e) { if (e.bloccata) break; } }
   return (dati || []).map((j) => ({
     fonte: 'breezy',
     idEsterno: j.id,
@@ -581,7 +585,8 @@ export async function inrecruiting(az, { maxDettagli = 250 } = {}) {
   const out = [];
   for (const url of primi(link, maxDettagli, az.nome)) {
     try {
-      const x = paginaIntervieweb(await getTesto(url));
+      const html = await getTesto(url); const x = paginaIntervieweb(html);
+      paginaLetta({ url, titolo: x?.titolo, testo: x?.testo, dati: true, chiuso: DICE_CHIUSO.test(html.slice(0, 200000).toLowerCase()) });
       if (x?.titolo) {
         const { datore, ...campi } = x;
         // gruppi con più società (Schnell): in scheda il datore scritto nell'annuncio
@@ -641,8 +646,9 @@ export async function allibo(az, { maxDettagli = 250 } = {}) {
   for (const [id, v] of primi([...voci], maxDettagli, az.nome)) {
     const luogo = luogoAllibo(v.ListPlaces);
     try {
-      const testo = testoAllibo(await getTesto(`${id}&LN=IT`));
-      if (testo) out.push({ fonte: 'allibo', idEsterno: id.replace(/^.*\?/, ''), titolo: htmlInTesto(v.Title), azienda: az.nome, luogo, ...(luogo === 'Italia' && (v.ListPlaces || []).length > 1 ? { piuRegioni: true } : {}), url: `${id}&LN=IT`, testo });
+      const html = await getTesto(`${id}&LN=IT`); const testo = testoAllibo(html);
+      const { esito } = paginaLetta({ url: id, titolo: v.Title, testo, atteso: htmlInTesto(v.Title), pagina: htmlInTesto(html), chiuso: DICE_CHIUSO.test(html.toLowerCase()) });
+      if (testo && esito !== 'inattesa') out.push({ fonte: 'allibo', idEsterno: id.replace(/^.*\?/, ''), titolo: htmlInTesto(v.Title), azienda: az.nome, luogo, ...(luogo === 'Italia' && (v.ListPlaces || []).length > 1 ? { piuRegioni: true } : {}), url: `${id}&LN=IT`, testo });
     } catch { /* annuncio non leggibile: lo saltiamo */ }
     await pausa(300);
   }
@@ -725,6 +731,7 @@ export async function oracle(az, { maxDettagli = 400 } = {}) {
         const d = await getJson(`${base}/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22${r.Id}%22,siteNumber=${az.site}`);
         const x = d.items?.[0] || {};
         testo = [x.ExternalDescriptionStr, x.ExternalResponsibilitiesStr, x.ExternalQualificationsStr, x.CorporateDescriptionStr].map(htmlInTesto).filter(Boolean).join('\n') || testo;
+        daApi(`https://${az.host}/${r.Id}`, r.Title, testo);
       } catch {
         // resta la descrizione breve
       }
@@ -833,6 +840,8 @@ export async function avature(az, { maxDettagli = 150, cache = null } = {}) {
         testo = htmlInTesto(corpo).slice(0, 15000);
         luogo = (testo.match(/(?:Location|Sede|Luogo)\s*:?\s*([^\n]{2,80})/i) || [])[1] || '';
       }
+      const { esito } = paginaLetta({ url: v.url, titolo: v.titolo, testo, dati: Boolean(jp), atteso: v.titolo, pagina: htmlInTesto(html), chiuso: DICE_CHIUSO.test(html.slice(0, 200000).toLowerCase()) });
+      if (esito === 'inattesa') { testo = ''; luogo = ''; }
     } catch {
       // saltiamo il dettaglio
     }
@@ -1016,6 +1025,7 @@ export async function sitemap(az, ctx = {}) {
   let scaduti = 0;
   let erroriDiFila = 0;
   let protezioniDiFila = 0;
+  let ultimaBuona = null; const daRicordare = new Map(); // pagine senza annuncio: si ricordano come lette solo se dopo ne arriva una buona
   let bloccato = false;
   const max = Number(process.env.AGENZIE_MAX_NUOVI || az.maxNuovi || 2500);
   // tetto di tempo per agenzia: il resto lo leggiamo la notte dopo
@@ -1053,7 +1063,7 @@ export async function sitemap(az, ctx = {}) {
       if (html && paginaDiProtezione(html)) {
         // il sito ci chiede di fermarci: non insistiamo e non aggiriamo la protezione
         // una pagina di verifica certa ferma subito; una pagina quasi vuota può essere un annuncio sparito: tre di fila (23/12, 21:23)
-        if (++protezioniDiFila >= 3 || verificaCerta(html)) bloccato = true;
+        if (++protezioniDiFila >= 3 || verificaCerta(html) || paginaLetta({ url }).ferma) bloccato = true;
         if (c?.grezzo) out.push(c.grezzo);
         await pausa(Number(process.env.AGENZIE_PAUSA_MS || 0));
         continue;
@@ -1062,6 +1072,24 @@ export async function sitemap(az, ctx = {}) {
       // az.soloSe: segno che c'è solo negli annunci, quando il sito mette offerte e pagine dei servizi allo stesso livello (Digital360, 23/12:
       // la pagina di un servizio diventava "2.024 € al mese")
       if (html && !(az.soloSe && !new RegExp(az.soloSe, 'i').test(html))) grezzo = daPaginaAnnuncio(html, url, az);
+      if (html) {
+        // la regola generale (24/12): titolo e testo dell'annuncio ci sono? Quelle dubbie non si ricordano come lette: si riprovano la notte dopo
+        const x = grezzo || (az.soloSe ? daPaginaAnnuncio(html, url, az) : null);
+        const v = paginaLetta({ url, titolo: x?.titolo, testo: x?.testo, dati: Boolean(x && 'scade' in x && /JobPosting/.test(html)), estranea: !grezzo, chiuso: DICE_CHIUSO.test(html.slice(0, 200000).toLowerCase()) });
+        if (v.esito === 'inattesa') { // non si ricorda come letta: si riprova la notte dopo
+          // la pagina prima sembrava buona ma era la stessa pagina di blocco: si dimentica
+          if (ultimaBuona && v.dubbi.includes(ultimaBuona.url)) {
+            const { url: u, vecchia } = ultimaBuona; if (vecchia) cache.set(u, vecchia); else cache.delete(u);
+            const k = out.findIndex((x2) => x2.idEsterno === u); if (k >= 0) out.splice(k, 1, ...(vecchia?.grezzo ? [vecchia.grezzo] : [])); ultimaBuona = null;
+          }
+          if (c?.grezzo) { c.visto = oggi; out.push(c.grezzo); } else daRicordare.set(url, { lastmod, grezzo: null, v: VERSIONE_LETTORE, visto: oggi, ...(az.versioneCampi ? { vc: az.versioneCampi } : {}) });
+          if (v.ferma) { bloccato = true; daRicordare.clear(); }
+          continue;
+        }
+        if (v.esito === 'buona') ultimaBuona = { url, vecchia: c };
+        // dopo una pagina buona quelle senza annuncio erano davvero senza annuncio: si ricordano, così non si riaprono ogni notte
+        if (!v.dubbi.length) { for (const [u, x2] of daRicordare) cache.set(u, x2); daRicordare.clear(); }
+      }
       if (grezzo && az.elencoSedi) grezzo.elencoSedi = true; // il campo luogo è un elenco di città, tutte vere (Whitelab)
       c = { lastmod, grezzo, v: VERSIONE_LETTORE, ...(az.versioneCampi ? { vc: az.versioneCampi } : {}), ...(rileggiLuogo ? { rl: 1 } : {}), ...(rileggiContratto ? { cc: 1 } : {}) };
       // la pagina appena aperta dice già se l'annuncio è attivo: il controllo dei link non la riapre nella stessa notte (23/12)
