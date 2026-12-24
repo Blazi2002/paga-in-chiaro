@@ -46,3 +46,7 @@ test('riga fissa del report: posti e schede, HR e Legal con gli stage, nuovi e p
   assert.equal(riga([x('a', 'Torino'), x('b', 'Roma'), x('c', 'Roma', 'HR e paghe'), x('d', 'Roma', 'HR e paghe', true), x('e', 'Roma', 'Legale e compliance')], [x('a', 'Torino'), x('z', 'Roma')]),
     'Posti 4 (più 1 stage) · schede 3 · qualificati 2, 50% · Sud e isole 0, 0% · HR 2 (1 stage) · Legal 1 · nuovi oggi 4 · persi oggi 1');
 });
+test('titolo della scheda: regione senza trattino e mai una parentesi rimasta aperta (24/12)', () => {
+  assert.equal(titoloBase('Store Manager Trainee OVS SpA (Friuli Venezia Giulia)', { citta: 'Udine', regione: 'Friuli-Venezia Giulia', provincia: 'UD' }), 'Store Manager Trainee OVS SpA');
+  assert.equal(titoloBase('Addetto vendite (part time 24h)', { citta: 'Udine', regione: 'Friuli-Venezia Giulia' }), 'Addetto vendite (part time 24h)');
+});
