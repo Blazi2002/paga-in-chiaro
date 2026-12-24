@@ -1040,6 +1040,133 @@
     }
    }
   },
+  "buzzi": {
+   "ente": "Buzzi S.p.A.",
+   "perimetro": "gruppo",
+   "chiusura": "12-31",
+   "voci": {
+    "ricavi": "Ricavi netti",
+    "utile": "Utile dell'esercizio, quota di terzi compresa",
+    "personale": "Costi del personale",
+    "patrimonio": "Totale patrimonio netto",
+    "dipendenti": "Totale dipendenti a fine anno"
+   },
+   "documenti": {
+    "2025": {
+     "titolo": "Relazione finanziaria annuale 2025",
+     "pdf": "https://www.buzzi.com/documents/20143/403905/Relazione%20Finanziaria%20Annuale%202025.pdf/d578602d-2311-de28-5535-d3eaf7024a18",
+     "byte": 22499043
+    }
+   },
+   "cifre": {
+    "2025": {
+     "ricavi": {
+      "v": 4518779000.0,
+      "doc": "2025",
+      "letture": [
+       "a occhio",
+       "file ESEF"
+      ],
+      "verificata": "2026-12-24",
+      "p": 150
+     },
+     "utile": {
+      "v": 924062000.0,
+      "doc": "2025",
+      "letture": [
+       "a occhio",
+       "file ESEF"
+      ],
+      "verificata": "2026-12-24",
+      "p": 150
+     },
+     "personale": {
+      "v": 664292000.0,
+      "doc": "2025",
+      "p": 150,
+      "letture": [
+       "a occhio",
+       "file ESEF",
+       "pagina 150"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "patrimonio": {
+      "v": 7137748000.0,
+      "doc": "2025",
+      "letture": [
+       "a occhio",
+       "file ESEF"
+      ],
+      "verificata": "2026-12-24",
+      "p": 153
+     },
+     "dipendenti": {
+      "v": 10532,
+      "doc": "2025",
+      "p": 119,
+      "letture": [
+       "a occhio",
+       "pagina 119"
+      ],
+      "verificata": "2026-12-24"
+     }
+    },
+    "2024": {
+     "ricavi": {
+      "v": 4313037000.0,
+      "doc": "2025",
+      "letture": [
+       "a occhio",
+       "file ESEF"
+      ],
+      "verificata": "2026-12-24",
+      "p": 150
+     },
+     "utile": {
+      "v": 942472000.0,
+      "doc": "2025",
+      "letture": [
+       "a occhio",
+       "file ESEF"
+      ],
+      "verificata": "2026-12-24",
+      "p": 150
+     },
+     "personale": {
+      "v": 623294000.0,
+      "doc": "2025",
+      "p": 150,
+      "letture": [
+       "a occhio",
+       "file ESEF",
+       "pagina 150"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "patrimonio": {
+      "v": 6606063000.0,
+      "doc": "2025",
+      "letture": [
+       "a occhio",
+       "file ESEF"
+      ],
+      "verificata": "2026-12-24",
+      "p": 153
+     },
+     "dipendenti": {
+      "v": 10061,
+      "doc": "2025",
+      "p": 119,
+      "letture": [
+       "a occhio",
+       "pagina 119"
+      ],
+      "verificata": "2026-12-24"
+     }
+    }
+   }
+  },
   "campari": {
    "ente": "Davide Campari-Milano N.V.",
    "perimetro": "gruppo",
@@ -2923,6 +3050,563 @@
     }
    }
   },
+  "gruppo-fs-italiane": {
+   "ente": "Ferrovie dello Stato Italiane S.p.A.",
+   "perimetro": "gruppo",
+   "chiusura": "12-31",
+   "voci": {
+    "ricavi": "Ricavi e proventi",
+    "utile": "Risultato netto d'esercizio, quota di terzi compresa",
+    "personale": "Costo del personale",
+    "patrimonio": "Totale patrimonio netto consolidato",
+    "medi": "Organico medio"
+   },
+   "documenti": {
+    "2025": {
+     "titolo": "Relazione finanziaria annuale 2025",
+     "pdf": "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/investor-relations/relazioni-finanziarie/2026/22.05.2026_REPORT_INTEGRATO_FS2025.pdf",
+     "byte": 27482348
+    },
+    "2024": {
+     "titolo": "Relazione finanziaria annuale 2024",
+     "pdf": "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/investor-relations/2025_07_02_Report_Integrato_2024.pdf",
+     "byte": 34612607
+    },
+    "2023": {
+     "titolo": "Relazione finanziaria annuale 2023",
+     "pdf": "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/investor-relations/Gruppo_FS_Relazione_finanziaria_annuale_2023.pdf",
+     "byte": 18342328
+    },
+    "2022": {
+     "titolo": "Relazione finanziaria annuale 2022",
+     "pdf": "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/investor-relations/2022_Relazione_finanziaria_annuale_FS.pdf",
+     "byte": 64222812
+    },
+    "2021": {
+     "titolo": "Relazione finanziaria annuale 2021",
+     "pdf": "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/investor-relations/bilanci/bilancio-2021/Relazione-finanziaria-annuale-2021.pdf",
+     "byte": 65261348
+    }
+   },
+   "cifre": {
+    "2025": {
+     "ricavi": {
+      "v": 17254000000.0,
+      "doc": "2025",
+      "p": 312,
+      "letture": [
+       "a occhio",
+       "pagina 312"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "utile": {
+      "v": 30000000.0,
+      "doc": "2025",
+      "p": 312,
+      "letture": [
+       "a occhio",
+       "pagina 312"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "personale": {
+      "v": 6122000000.0,
+      "doc": "2025",
+      "p": 312,
+      "letture": [
+       "a occhio",
+       "pagina 312"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "patrimonio": {
+      "v": 41798000000.0,
+      "doc": "2025",
+      "p": 85,
+      "letture": [
+       "a occhio",
+       "pagina 85"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "medi": {
+      "v": 94518,
+      "doc": "2025",
+      "p": 343,
+      "letture": [
+       "a occhio",
+       "pagina 343"
+      ],
+      "verificata": "2026-12-24"
+     }
+    },
+    "2024": {
+     "ricavi": {
+      "v": 16529000000.0,
+      "doc": "2024",
+      "p": 314,
+      "letture": [
+       "a occhio",
+       "pagina 314"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "utile": {
+      "v": -208000000.0,
+      "doc": "2024",
+      "p": 314,
+      "letture": [
+       "a occhio",
+       "pagina 314"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "personale": {
+      "v": 5873000000.0,
+      "doc": "2024",
+      "p": 314,
+      "letture": [
+       "a occhio",
+       "pagina 314"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "patrimonio": {
+      "v": 41752000000.0,
+      "doc": "2024",
+      "p": 93,
+      "letture": [
+       "a occhio",
+       "pagina 93"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "medi": {
+      "v": 92573,
+      "doc": "2024",
+      "p": 351,
+      "letture": [
+       "a occhio",
+       "pagina 351"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     }
+    },
+    "2023": {
+     "ricavi": {
+      "v": 14804000000.0,
+      "doc": "2023",
+      "p": 99,
+      "letture": [
+       "a occhio",
+       "pagina 99"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "utile": {
+      "v": 100000000.0,
+      "doc": "2023",
+      "p": 102,
+      "letture": [
+       "a occhio",
+       "pagina 102"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "personale": {
+      "v": 5284000000.0,
+      "doc": "2023",
+      "p": 99,
+      "letture": [
+       "a occhio",
+       "pagina 99"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "patrimonio": {
+      "v": 42089000000.0,
+      "doc": "2023",
+      "p": 30,
+      "letture": [
+       "a occhio",
+       "pagina 30"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "medi": {
+      "v": 89398,
+      "doc": "2024",
+      "p": 351,
+      "letture": [
+       "a occhio",
+       "pagina 351"
+      ],
+      "verificata": "2026-12-24"
+     }
+    },
+    "2022": {
+     "ricavi": {
+      "v": 13664000000.0,
+      "doc": "2022",
+      "p": 278,
+      "letture": [
+       "a occhio",
+       "pagina 278"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "utile": {
+      "v": 202000000.0,
+      "doc": "2022",
+      "p": 278,
+      "letture": [
+       "a occhio",
+       "pagina 278"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "personale": {
+      "v": 4723000000.0,
+      "doc": "2022",
+      "p": 278,
+      "letture": [
+       "a occhio",
+       "pagina 278"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "patrimonio": {
+      "v": 42068000000.0,
+      "doc": "2022",
+      "p": 88,
+      "letture": [
+       "a occhio",
+       "pagina 88"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "medi": {
+      "v": 82998,
+      "doc": "2022",
+      "p": 203,
+      "letture": [
+       "a occhio",
+       "pagina 203"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     }
+    },
+    "2021": {
+     "ricavi": {
+      "v": 12242000000.0,
+      "doc": "2022",
+      "p": 278,
+      "letture": [
+       "a occhio",
+       "pagina 156"
+      ],
+      "verificata": "2026-12-24",
+      "prima": 12154000000.0,
+      "incrocio": "rivisto"
+     },
+     "utile": {
+      "v": 193000000.0,
+      "doc": "2021",
+      "p": 160,
+      "letture": [
+       "a occhio",
+       "pagina 160"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "personale": {
+      "v": 4764000000.0,
+      "doc": "2021",
+      "p": 156,
+      "letture": [
+       "a occhio",
+       "pagina 156"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "patrimonio": {
+      "v": 41546000000.0,
+      "doc": "2022",
+      "p": 88,
+      "letture": [
+       "a occhio",
+       "pagina 88"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "medi": {
+      "v": 81365,
+      "doc": "2021",
+      "p": 117,
+      "letture": [
+       "a occhio",
+       "pagina 117"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     }
+    }
+   }
+  },
+  "interpump": {
+   "ente": "Interpump Group S.p.A.",
+   "perimetro": "gruppo",
+   "chiusura": "12-31",
+   "voci": {
+    "ricavi": "Ricavi consolidati",
+    "utile": "Utile netto consolidato, quota di terzi compresa",
+    "patrimonio": "Patrimonio netto consolidato",
+    "medi": "Numero medio di dipendenti"
+   },
+   "documenti": {
+    "2025": {
+     "titolo": "Relazione finanziaria annuale 2025",
+     "pdf": "https://www.interpumpgroup.it/sites/default/files/documents/relazione_finanziaria_annuale_al_31_dicembre_2025_pdf.pdf",
+     "byte": 13221594
+    }
+   },
+   "cifre": {
+    "2025": {
+     "ricavi": {
+      "v": 2070684000.0,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "file ESEF",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "utile": {
+      "v": 209709000.0,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "file ESEF",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "patrimonio": {
+      "v": 2110101000.0,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "file ESEF",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "medi": {
+      "v": 9463,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     }
+    },
+    "2024": {
+     "ricavi": {
+      "v": 2078399000.0,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "file ESEF",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "utile": {
+      "v": 228470000.0,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "file ESEF",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "patrimonio": {
+      "v": 2019337000.0,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "file ESEF",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "medi": {
+      "v": 9310,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     }
+    },
+    "2023": {
+     "ricavi": {
+      "v": 2240039000.0,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "utile": {
+      "v": 277516000.0,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "patrimonio": {
+      "v": 1802904000.0,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "file ESEF",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "medi": {
+      "v": 9325,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     }
+    },
+    "2022": {
+     "ricavi": {
+      "v": 2077964000.0,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "utile": {
+      "v": 269749000.0,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "patrimonio": {
+      "v": 1566110000.0,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "medi": {
+      "v": 8721,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     }
+    },
+    "2021": {
+     "ricavi": {
+      "v": 1604255000.0,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "utile": {
+      "v": 198519000.0,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "patrimonio": {
+      "v": 1339664000.0,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "medi": {
+      "v": 8433,
+      "doc": "2025",
+      "p": 18,
+      "letture": [
+       "a occhio",
+       "pagina 18"
+      ],
+      "verificata": "2026-12-24"
+     }
+    }
+   }
+  },
   "intesa-sanpaolo": {
    "ente": "Intesa Sanpaolo S.p.A.",
    "perimetro": "gruppo",
@@ -4484,6 +5168,338 @@
     }
    }
   },
+  "monte-dei-paschi-di-siena": {
+   "ente": "Banca Monte dei Paschi di Siena S.p.A.",
+   "perimetro": "gruppo",
+   "chiusura": "12-31",
+   "voci": {
+    "ricavi": "Proventi operativi (nel bilancio: «Totale ricavi»)",
+    "utile": "Utile o perdita di esercizio, senza la quota di terzi",
+    "personale": "Spese per il personale",
+    "patrimonio": "Patrimonio netto di Gruppo, senza la quota di terzi",
+    "medi": "Numero medio dei dipendenti"
+   },
+   "documenti": {
+    "2025": {
+     "titolo": "Relazione finanziaria annuale 2025",
+     "pdf": "https://www.gruppomps.it/static/upload/rel/relazione-finanziaria-annuale-gmps-2025.pdf",
+     "byte": 18282718
+    },
+    "2024": {
+     "titolo": "Relazione finanziaria annuale 2024",
+     "pdf": "https://www.gruppomps.it/static/upload/rel/relazione-finanziaria-annuale-gmps-2024.pdf",
+     "byte": 18397556
+    },
+    "2023": {
+     "titolo": "Relazione finanziaria annuale 2023",
+     "pdf": "https://www.gruppomps.it/static/upload/rel/relazione_finanziaria_annuale_2023.pdf",
+     "byte": 21478110
+    },
+    "2022": {
+     "titolo": "Relazione finanziaria annuale 2022",
+     "pdf": "https://gruppomps.it/static/bilancio/relazione_finanziaria_annuale_gmps_2022.pdf",
+     "byte": 27715225
+    },
+    "2021": {
+     "titolo": "Relazione finanziaria annuale 2021",
+     "pdf": "https://www.gruppomps.it/static/upload/bil/bilancio_gmps_20211.pdf",
+     "byte": 19675751
+    }
+   },
+   "cambi": [
+    {
+     "anno": "2025",
+     "testo": "Nel 2025 è entrata Mediobanca: i suoi conti si sommano solo dalla fine di settembre.",
+     "doc": "2025",
+     "p": 1184
+    }
+   ],
+   "cifre": {
+    "2025": {
+     "ricavi": {
+      "v": 4956600000.0,
+      "doc": "2025",
+      "p": 13,
+      "letture": [
+       "a occhio",
+       "pagina 13"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "utile": {
+      "v": 2715700000.0,
+      "doc": "2025",
+      "p": 13,
+      "letture": [
+       "a occhio",
+       "pagina 13"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "personale": {
+      "v": 1520800000.0,
+      "doc": "2025",
+      "p": 53,
+      "letture": [
+       "a occhio",
+       "pagina 53"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "patrimonio": {
+      "v": 27961200000.0,
+      "doc": "2025",
+      "p": 14,
+      "letture": [
+       "a occhio",
+       "pagina 14"
+      ],
+      "verificata": "2026-12-24",
+      "riletta": "confermata alle pagine 14 e 999: dal 2025 c’è anche Mediobanca"
+     },
+     "medi": {
+      "v": 21209,
+      "doc": "2025",
+      "p": 551,
+      "letture": [
+       "a occhio",
+       "pagina 551"
+      ],
+      "verificata": "2026-12-24"
+     }
+    },
+    "2024": {
+     "ricavi": {
+      "v": 4033800000.0,
+      "doc": "2024",
+      "p": 13,
+      "letture": [
+       "a occhio",
+       "pagina 13"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "utile": {
+      "v": 1950800000.0,
+      "doc": "2024",
+      "p": 13,
+      "letture": [
+       "a occhio",
+       "pagina 13"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "personale": {
+      "v": 1228800000.0,
+      "doc": "2025",
+      "p": 53,
+      "letture": [
+       "a occhio",
+       "pagina 53"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "patrimonio": {
+      "v": 11649000000.0,
+      "doc": "2024",
+      "p": 13,
+      "letture": [
+       "a occhio",
+       "pagina 13"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "medi": {
+      "v": 15869,
+      "doc": "2024",
+      "p": 506,
+      "letture": [
+       "a occhio",
+       "pagina 506"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     }
+    },
+    "2023": {
+     "ricavi": {
+      "v": 3796800000.0,
+      "doc": "2023",
+      "p": 9,
+      "letture": [
+       "a occhio",
+       "pagina 9"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "utile": {
+      "v": 2051800000.0,
+      "doc": "2023",
+      "p": 9,
+      "letture": [
+       "a occhio",
+       "pagina 9"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "personale": {
+      "v": 1179600000.0,
+      "doc": "2023",
+      "p": 49,
+      "letture": [
+       "a occhio",
+       "pagina 49"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "patrimonio": {
+      "v": 9978500000.0,
+      "doc": "2023",
+      "p": 9,
+      "letture": [
+       "a occhio",
+       "pagina 9"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "medi": {
+      "v": 15797,
+      "doc": "2023",
+      "p": 331,
+      "letture": [
+       "a occhio",
+       "pagina 331"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     }
+    },
+    "2022": {
+     "ricavi": {
+      "v": 3119800000.0,
+      "doc": "2023",
+      "p": 9,
+      "letture": [
+       "a occhio",
+       "pagina 9"
+      ],
+      "verificata": "2026-12-24",
+      "prima": 3088500000.0,
+      "incrocio": "rivisto"
+     },
+     "utile": {
+      "v": -178400000.0,
+      "doc": "2023",
+      "p": 9,
+      "letture": [
+       "a occhio",
+       "pagina 9"
+      ],
+      "verificata": "2026-12-24",
+      "prima": -204700000.0,
+      "incrocio": "rivisto"
+     },
+     "personale": {
+      "v": 1393500000.0,
+      "doc": "2022",
+      "p": 55,
+      "letture": [
+       "a occhio",
+       "pagina 55"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "patrimonio": {
+      "v": 7860100000.0,
+      "doc": "2023",
+      "p": 9,
+      "letture": [
+       "a occhio",
+       "pagina 9"
+      ],
+      "verificata": "2026-12-24",
+      "prima": 7797600000.0,
+      "incrocio": "rivisto"
+     },
+     "medi": {
+      "v": 19782,
+      "doc": "2022",
+      "p": 373,
+      "letture": [
+       "a occhio",
+       "pagina 373"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     }
+    },
+    "2021": {
+     "ricavi": {
+      "v": 2979800000.0,
+      "doc": "2021",
+      "p": 8,
+      "letture": [
+       "a occhio",
+       "pagina 8"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "utile": {
+      "v": 309500000.0,
+      "doc": "2021",
+      "p": 8,
+      "letture": [
+       "a occhio",
+       "pagina 8"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "personale": {
+      "v": 1428000000.0,
+      "doc": "2021",
+      "p": 54,
+      "letture": [
+       "a occhio",
+       "pagina 54"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "patrimonio": {
+      "v": 6172700000.0,
+      "doc": "2021",
+      "p": 8,
+      "letture": [
+       "a occhio",
+       "pagina 8"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "medi": {
+      "v": 20309,
+      "doc": "2021",
+      "p": 362,
+      "letture": [
+       "a occhio",
+       "pagina 362"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     }
+    }
+   }
+  },
   "nexi": {
    "ente": "Nexi S.p.A.",
    "perimetro": "gruppo",
@@ -5169,6 +6185,315 @@
       ],
       "verificata": "2026-12-24",
       "incrocio": "il bilancio dopo non la riporta"
+     }
+    }
+   }
+  },
+  "piaggio": {
+   "ente": "Piaggio & C. S.p.A.",
+   "perimetro": "gruppo",
+   "chiusura": "12-31",
+   "voci": {
+    "ricavi": "Ricavi netti",
+    "utile": "Utile del periodo, quota di terzi compresa",
+    "patrimonio": "Totale patrimonio netto",
+    "dipendenti": "Dipendenti a fine esercizio",
+    "medi": "Organico medio"
+   },
+   "documenti": {
+    "2025": {
+     "titolo": "Relazione finanziaria annuale 2025",
+     "pdf": "https://www.piaggiogroup.com/sites/default/files/documents/Piaggio-BILANCIO_2025_ITA%20completo%20NO%20TAG_0.pdf",
+     "byte": 20084397
+    },
+    "2024": {
+     "titolo": "Relazione finanziaria annuale 2024",
+     "pdf": "https://www.piaggiogroup.com/sites/default/files/documents/Gruppo%20Piaggio%20-BILANCIO_2024_ITA_1.pdf",
+     "byte": 22440089
+    },
+    "2023": {
+     "titolo": "Relazione finanziaria annuale 2023",
+     "pdf": "https://www.piaggiogroup.com/sites/default/files/documents/gruppo_piaggio_bilancio_2023_0.pdf",
+     "byte": 22857664
+    },
+    "2022": {
+     "titolo": "Relazione finanziaria annuale 2022",
+     "pdf": "https://www.piaggiogroup.com/sites/default/files/documents/gruppo_piaggio_bilancio_2022_italiano.pdf",
+     "byte": 17507261
+    }
+   },
+   "cifre": {
+    "2025": {
+     "ricavi": {
+      "v": 1501900000.0,
+      "doc": "2025",
+      "p": 9,
+      "letture": [
+       "a occhio",
+       "pagina 9"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "utile": {
+      "v": 34009000.0,
+      "doc": "2025",
+      "p": 248,
+      "letture": [
+       "a occhio",
+       "pagina 248"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "patrimonio": {
+      "v": 396325000.0,
+      "doc": "2025",
+      "p": 251,
+      "letture": [
+       "a occhio",
+       "pagina 251"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "dipendenti": {
+      "v": 5502,
+      "doc": "2025",
+      "p": 9,
+      "letture": [
+       "a occhio",
+       "pagina 9"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "medi": {
+      "v": 5745.7,
+      "doc": "2025",
+      "p": 10,
+      "letture": [
+       "a occhio",
+       "pagina 10"
+      ],
+      "verificata": "2026-12-24"
+     }
+    },
+    "2024": {
+     "ricavi": {
+      "v": 1701300000.0,
+      "doc": "2024",
+      "p": 8,
+      "letture": [
+       "a occhio",
+       "pagina 8"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "utile": {
+      "v": 67225000.0,
+      "doc": "2024",
+      "p": 222,
+      "letture": [
+       "a occhio",
+       "pagina 222"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "patrimonio": {
+      "v": 418164000.0,
+      "doc": "2024",
+      "p": 225,
+      "letture": [
+       "a occhio",
+       "pagina 225"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "dipendenti": {
+      "v": 5721,
+      "doc": "2024",
+      "p": 8,
+      "letture": [
+       "a occhio",
+       "pagina 8"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "medi": {
+      "v": 6085.7,
+      "doc": "2025",
+      "p": 10,
+      "letture": [
+       "a occhio",
+       "pagina 10"
+      ],
+      "verificata": "2026-12-24"
+     }
+    },
+    "2023": {
+     "ricavi": {
+      "v": 1985100000.0,
+      "doc": "2024",
+      "p": 8,
+      "letture": [
+       "a occhio",
+       "pagina 8"
+      ],
+      "verificata": "2026-12-24",
+      "prima": 1994600000.0,
+      "incrocio": "rivisto"
+     },
+     "utile": {
+      "v": 91052000.0,
+      "doc": "2023",
+      "p": 190,
+      "letture": [
+       "a occhio",
+       "pagina 190"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "patrimonio": {
+      "v": 415971000.0,
+      "doc": "2023",
+      "p": 193,
+      "letture": [
+       "a occhio",
+       "pagina 193"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "dipendenti": {
+      "v": 5925,
+      "doc": "2023",
+      "p": 8,
+      "letture": [
+       "a occhio",
+       "pagina 8"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "medi": {
+      "v": 6232.0,
+      "doc": "2024",
+      "p": 9,
+      "letture": [
+       "a occhio",
+       "pagina 9"
+      ],
+      "verificata": "2026-12-24"
+     }
+    },
+    "2022": {
+     "ricavi": {
+      "v": 2087400000.0,
+      "doc": "2022",
+      "p": 9,
+      "letture": [
+       "a occhio",
+       "pagina 9"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "utile": {
+      "v": 84889000.0,
+      "doc": "2022",
+      "p": 185,
+      "letture": [
+       "a occhio",
+       "pagina 185"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "patrimonio": {
+      "v": 417811000.0,
+      "doc": "2022",
+      "p": 188,
+      "letture": [
+       "a occhio",
+       "pagina 188"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "dipendenti": {
+      "v": 5838,
+      "doc": "2022",
+      "p": 9,
+      "letture": [
+       "a occhio",
+       "pagina 9"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "medi": {
+      "v": 6387.6,
+      "doc": "2023",
+      "p": 9,
+      "letture": [
+       "a occhio",
+       "pagina 9"
+      ],
+      "verificata": "2026-12-24"
+     }
+    },
+    "2021": {
+     "ricavi": {
+      "v": 1668700000.0,
+      "doc": "2022",
+      "p": 9,
+      "letture": [
+       "a occhio",
+       "pagina 9"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "utile": {
+      "v": 60054000.0,
+      "doc": "2022",
+      "p": 185,
+      "letture": [
+       "a occhio",
+       "pagina 185"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "patrimonio": {
+      "v": 404086000.0,
+      "doc": "2022",
+      "p": 188,
+      "letture": [
+       "a occhio",
+       "pagina 188"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "dipendenti": {
+      "v": 5702,
+      "doc": "2022",
+      "p": 9,
+      "letture": [
+       "a occhio",
+       "pagina 9"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "medi": {
+      "v": 6159.2,
+      "doc": "2022",
+      "p": 10,
+      "letture": [
+       "a occhio",
+       "pagina 10"
+      ],
+      "verificata": "2026-12-24"
      }
     }
    }
@@ -6005,6 +7330,356 @@
       ],
       "verificata": "2026-12-24",
       "incrocio": "il bilancio dopo non la riporta"
+     }
+    }
+   }
+  },
+  "rai": {
+   "ente": "RAI Radiotelevisione italiana S.p.A.",
+   "perimetro": "societa",
+   "chiusura": "12-31",
+   "voci": {
+    "ricavi": "Totale ricavi di Rai S.p.A.",
+    "utile": "Risultato dell'esercizio di Rai S.p.A.",
+    "personale": "Costo del personale",
+    "patrimonio": "Totale patrimonio netto di Rai S.p.A.",
+    "dipendenti": "Dipendenti a tempo indeterminato al 31 dicembre",
+    "medi": "Numero medio dei dipendenti, tempo determinato compreso"
+   },
+   "documenti": {
+    "2025": {
+     "titolo": "Bilancio di esercizio 2025",
+     "pdf": "https://www.rai.it/dl/doc/1783578977794_Rai%20Bilancio%202025%20pubblicato.pdf",
+     "byte": 21425877
+    },
+    "2023": {
+     "titolo": "Bilancio di esercizio 2023",
+     "pdf": "https://www.rai.it/dl/doc/1730718029527_Bilancio%20Rai%202023.pdf",
+     "byte": 11944838
+    },
+    "2022": {
+     "titolo": "Bilancio di esercizio 2022",
+     "pdf": "https://www.rai.it/dl/doc/1689929296266_ITA%20RAI%20RFA%202022_vn%20libro.pdf",
+     "byte": 11401389
+    },
+    "2021": {
+     "titolo": "Bilancio di esercizio 2021",
+     "pdf": "https://www.rai.it/dl/doc/1659485467533_Bilancio%20Rai%202021%2002-08.pdf",
+     "byte": 7809847
+    }
+   },
+   "soloParte": [
+    "dipendenti"
+   ],
+   "cifre": {
+    "2025": {
+     "ricavi": {
+      "v": 2555500000.0,
+      "doc": "2025",
+      "p": 12,
+      "letture": [
+       "a occhio",
+       "pagina 12"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "utile": {
+      "v": -21169429,
+      "doc": "2025",
+      "p": 515,
+      "letture": [
+       "a occhio",
+       "pagina 515"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "personale": {
+      "v": 929800000.0,
+      "doc": "2025",
+      "p": 12,
+      "letture": [
+       "a occhio",
+       "pagina 12"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "patrimonio": {
+      "v": 576391316,
+      "doc": "2025",
+      "p": 514,
+      "letture": [
+       "a occhio",
+       "pagina 514"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "dipendenti": {
+      "v": 10933,
+      "doc": "2025",
+      "p": 12,
+      "letture": [
+       "a occhio",
+       "pagina 12"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "medi": {
+      "v": 10854,
+      "doc": "2025",
+      "p": 504,
+      "letture": [
+       "a occhio",
+       "pagina 504"
+      ],
+      "verificata": "2026-12-24"
+     }
+    },
+    "2024": {
+     "ricavi": {
+      "v": 2601900000.0,
+      "doc": "2025",
+      "p": 12,
+      "letture": [
+       "a occhio",
+       "pagina 12"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "utile": {
+      "v": -46993907,
+      "doc": "2025",
+      "p": 515,
+      "letture": [
+       "a occhio",
+       "pagina 515"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "personale": {
+      "v": 935700000.0,
+      "doc": "2025",
+      "p": 12,
+      "letture": [
+       "a occhio",
+       "pagina 12"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "patrimonio": {
+      "v": 597139125,
+      "doc": "2025",
+      "p": 514,
+      "letture": [
+       "a occhio",
+       "pagina 514"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "dipendenti": {
+      "v": 11075,
+      "doc": "2025",
+      "p": 12,
+      "letture": [
+       "a occhio",
+       "pagina 12"
+      ],
+      "verificata": "2026-12-24"
+     }
+    },
+    "2023": {
+     "ricavi": {
+      "v": 2513000000.0,
+      "doc": "2023",
+      "p": 14,
+      "letture": [
+       "a occhio",
+       "pagina 14"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "utile": {
+      "v": -39300000.0,
+      "doc": "2023",
+      "p": 14,
+      "letture": [
+       "a occhio",
+       "pagina 14"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "personale": {
+      "v": 958200000.0,
+      "doc": "2023",
+      "p": 14,
+      "letture": [
+       "a occhio",
+       "pagina 14"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "patrimonio": {
+      "v": 630102146,
+      "doc": "2023",
+      "p": 216,
+      "letture": [
+       "a occhio",
+       "pagina 216"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "dipendenti": {
+      "v": 11311,
+      "doc": "2023",
+      "p": 14,
+      "letture": [
+       "a occhio",
+       "pagina 14"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "medi": {
+      "v": 11164,
+      "doc": "2023",
+      "p": 206,
+      "letture": [
+       "a occhio",
+       "pagina 206"
+      ],
+      "verificata": "2026-12-24"
+     }
+    },
+    "2022": {
+     "ricavi": {
+      "v": 2539100000.0,
+      "doc": "2022",
+      "p": 14,
+      "letture": [
+       "a occhio",
+       "pagina 14"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "utile": {
+      "v": -29800000.0,
+      "doc": "2022",
+      "p": 14,
+      "letture": [
+       "a occhio",
+       "pagina 14"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "personale": {
+      "v": 909700000.0,
+      "doc": "2022",
+      "p": 14,
+      "letture": [
+       "a occhio",
+       "pagina 14"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "patrimonio": {
+      "v": 673905033,
+      "doc": "2022",
+      "p": 236,
+      "letture": [
+       "a occhio",
+       "pagina 236"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "dipendenti": {
+      "v": 11146,
+      "doc": "2022",
+      "p": 14,
+      "letture": [
+       "a occhio",
+       "pagina 14"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "medi": {
+      "v": 11177,
+      "doc": "2022",
+      "p": 226,
+      "letture": [
+       "a occhio",
+       "pagina 226"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     }
+    },
+    "2021": {
+     "ricavi": {
+      "v": 2516600000.0,
+      "doc": "2022",
+      "p": 14,
+      "letture": [
+       "a occhio",
+       "pagina 14"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "utile": {
+      "v": -30400000.0,
+      "doc": "2022",
+      "p": 14,
+      "letture": [
+       "a occhio",
+       "pagina 14"
+      ],
+      "verificata": "2026-12-24"
+     },
+     "personale": {
+      "v": 937400000.0,
+      "doc": "2021",
+      "p": 16,
+      "letture": [
+       "a occhio",
+       "pagina 16"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "patrimonio": {
+      "v": 657836704,
+      "doc": "2021",
+      "p": 199,
+      "letture": [
+       "a occhio",
+       "pagina 199"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "dipendenti": {
+      "v": 11386,
+      "doc": "2021",
+      "p": 16,
+      "letture": [
+       "a occhio",
+       "pagina 16"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
+     },
+     "medi": {
+      "v": 11437,
+      "doc": "2021",
+      "p": 189,
+      "letture": [
+       "a occhio",
+       "pagina 189"
+      ],
+      "verificata": "2026-12-24",
+      "incrocio": "uguale"
      }
     }
    }

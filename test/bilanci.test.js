@@ -129,3 +129,9 @@ test('cambio di perimetro: la frase non confronta gli anni prima dello stacco (2
 test('un salto oltre il 40% è riletto a mano o spiegato', () => {
   for (const [k, b] of Object.entries(D.aziende)) assert.deepEqual(B.saltiDaRileggere(b), [], k);
 });
+test('chi è escluso non entra nei bilanci: né nome, né marchi, né sito dei documenti (24/12)', () => {
+  const casa = (u) => new URL(u).host.replace(/^www\./, '').split('.').slice(-2)[0].replace(/-/g, ' '); const DOC = JSON.parse(readFileSync('sources/aziende/documenti.json', 'utf8'));
+  for (const [k, a] of Object.entries(ANA)) assert.ok(!delGruppoEscluso(k.replace(/-/g, ' '), a.nome, ...a.nomi, ...a.marchi), 'anagrafica: una voce da togliere');
+  for (const [k, l] of Object.entries(DOC)) assert.ok(!delGruppoEscluso(k.replace(/-/g, ' '), ...Object.values(l).flat().map(casa)), 'documenti: una voce da togliere');
+  for (const k of Object.keys(D.aziende)) assert.ok(!delGruppoEscluso(k.replace(/-/g, ' '), D.aziende[k].ente), 'bilanci: una voce da togliere');
+});

@@ -488,6 +488,107 @@
    "famiglia": "Banche e assicurazioni",
    "citta": "Trieste",
    "regione": "Friuli Venezia Giulia"
+  },
+  "gruppo-fs-italiane": {
+   "nome": "Ferrovie dello Stato",
+   "nomi": [
+    "Gruppo FS Italiane",
+    "Ferrovie dello Stato Italiane",
+    "FS Italiane"
+   ],
+   "marchi": [
+    "Trenitalia",
+    "RFI",
+    "Rete Ferroviaria Italiana",
+    "Anas",
+    "Italferr",
+    "Busitalia"
+   ],
+   "settore": "Treni, binari e strade",
+   "famiglia": "Trasporti e logistica",
+   "citta": "Roma",
+   "regione": "Lazio"
+  },
+  "monte-dei-paschi-di-siena": {
+   "nome": "Monte dei Paschi di Siena",
+   "nomi": [
+    "Monte dei Paschi di Siena",
+    "Banca Monte dei Paschi di Siena",
+    "Gruppo MPS",
+    "MPS"
+   ],
+   "marchi": [
+    "Mediobanca",
+    "Widiba"
+   ],
+   "settore": "Banca",
+   "famiglia": "Banche e assicurazioni",
+   "citta": "Siena",
+   "regione": "Toscana"
+  },
+  "piaggio": {
+   "nome": "Piaggio",
+   "nomi": [
+    "Piaggio",
+    "Gruppo Piaggio",
+    "Piaggio & C."
+   ],
+   "marchi": [
+    "Vespa",
+    "Aprilia",
+    "Moto Guzzi",
+    "Gilera"
+   ],
+   "settore": "Scooter e moto",
+   "famiglia": "Auto e moto",
+   "citta": "Pontedera",
+   "regione": "Toscana"
+  },
+  "interpump": {
+   "nome": "Interpump",
+   "nomi": [
+    "Interpump",
+    "Interpump Group"
+   ],
+   "marchi": [
+    "Walvoil",
+    "Inoxpa"
+   ],
+   "settore": "Pompe e componenti idraulici",
+   "famiglia": "Industria",
+   "citta": "Sant’Ilario d’Enza",
+   "regione": "Emilia-Romagna"
+  },
+  "buzzi": {
+   "nome": "Buzzi",
+   "nomi": [
+    "Buzzi",
+    "Buzzi Unicem"
+   ],
+   "marchi": [
+    "Dyckerhoff",
+    "Unical"
+   ],
+   "settore": "Cemento e calcestruzzo",
+   "famiglia": "Costruzioni",
+   "citta": "Casale Monferrato",
+   "regione": "Piemonte"
+  },
+  "rai": {
+   "nome": "Rai",
+   "nomi": [
+    "Rai",
+    "RAI"
+   ],
+   "marchi": [
+    "Rai Cinema",
+    "Rai Way",
+    "RaiPlay"
+   ],
+   "settore": "Radio e televisione",
+   "famiglia": "Media",
+   "citta": "Roma",
+   "regione": "Lazio"
   }
  }
 }

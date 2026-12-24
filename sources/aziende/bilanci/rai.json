@@ -1,0 +1,206 @@
+{
+ "ente": "RAI Radiotelevisione italiana S.p.A.",
+ "unita": "mln",
+ "perimetro": "societa",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Totale ricavi di Rai S.p.A.",
+   "^Ricavi  ",
+   ""
+  ],
+  "utile": [
+   "Risultato dell'esercizio di Rai S.p.A.",
+   "^Risultato dell.esercizio",
+   ""
+  ],
+  "personale": [
+   "Costo del personale",
+   "^Costo del personale",
+   ""
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto di Rai S.p.A.",
+   "^Totale patrimonio netto",
+   ""
+  ],
+  "dipendenti": [
+   "Dipendenti a tempo indeterminato al 31 dicembre",
+   "^Personale al 31 dic",
+   ""
+  ],
+  "medi": [
+   "Numero medio dei dipendenti, tempo determinato compreso",
+   "numero medio dei dip",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    2555.5,
+    12
+   ],
+   "utile": [
+    -21169429,
+    515,
+    null,
+    "eur"
+   ],
+   "personale": [
+    929.8,
+    12
+   ],
+   "patrimonio": [
+    576391316,
+    514,
+    null,
+    "eur"
+   ],
+   "dipendenti": [
+    10933,
+    12
+   ],
+   "medi": [
+    10854,
+    504
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    2601.9,
+    12,
+    "2025"
+   ],
+   "utile": [
+    -46993907,
+    515,
+    "2025",
+    "eur"
+   ],
+   "personale": [
+    935.7,
+    12,
+    "2025"
+   ],
+   "patrimonio": [
+    597139125,
+    514,
+    "2025",
+    "eur"
+   ],
+   "dipendenti": [
+    11075,
+    12,
+    "2025"
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    2513.0,
+    14
+   ],
+   "utile": [
+    -39.3,
+    14
+   ],
+   "personale": [
+    958.2,
+    14
+   ],
+   "patrimonio": [
+    630102146,
+    216,
+    null,
+    "eur"
+   ],
+   "dipendenti": [
+    11311,
+    14
+   ],
+   "medi": [
+    11164,
+    206
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    2539.1,
+    14
+   ],
+   "utile": [
+    -29.8,
+    14
+   ],
+   "personale": [
+    909.7,
+    14
+   ],
+   "patrimonio": [
+    673905033,
+    236,
+    null,
+    "eur"
+   ],
+   "dipendenti": [
+    11146,
+    14
+   ],
+   "medi": [
+    11177,
+    226
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    2516.6,
+    14,
+    "2022"
+   ],
+   "utile": [
+    -30.4,
+    14,
+    "2022"
+   ],
+   "personale": [
+    937.4,
+    16
+   ],
+   "patrimonio": [
+    657836704,
+    199,
+    null,
+    "eur"
+   ],
+   "dipendenti": [
+    11386,
+    16
+   ],
+   "medi": [
+    11437,
+    189
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Bilancio di esercizio 2025",
+   "pdf": "https://www.rai.it/dl/doc/1783578977794_Rai%20Bilancio%202025%20pubblicato.pdf"
+  },
+  "2023": {
+   "titolo": "Bilancio di esercizio 2023",
+   "pdf": "https://www.rai.it/dl/doc/1730718029527_Bilancio%20Rai%202023.pdf"
+  },
+  "2022": {
+   "titolo": "Bilancio di esercizio 2022",
+   "pdf": "https://www.rai.it/dl/doc/1689929296266_ITA%20RAI%20RFA%202022_vn%20libro.pdf"
+  },
+  "2021": {
+   "titolo": "Bilancio di esercizio 2021",
+   "pdf": "https://www.rai.it/dl/doc/1659485467533_Bilancio%20Rai%202021%2002-08.pdf"
+  }
+ },
+ "soloParte": [
+  "dipendenti"
+ ]
+}

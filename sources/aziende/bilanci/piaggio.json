@@ -1,0 +1,190 @@
+{
+ "ente": "Piaggio & C. S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Ricavi netti",
+   "^Ricavi netti",
+   ""
+  ],
+  "utile": [
+   "Utile del periodo, quota di terzi compresa",
+   "^Utile .perdita. del periodo",
+   ""
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^Totale patrimonio netto  ",
+   ""
+  ],
+  "dipendenti": [
+   "Dipendenti a fine esercizio",
+   "^Dipendenti a fine esercizio",
+   ""
+  ],
+  "medi": [
+   "Organico medio",
+   "^Organico medio|^Totale|^20\\d\\d",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    1501.9,
+    9,
+    null,
+    "mln"
+   ],
+   "utile": [
+    34009,
+    248
+   ],
+   "patrimonio": [
+    396325,
+    251
+   ],
+   "dipendenti": [
+    5502,
+    9
+   ],
+   "medi": [
+    5745.7,
+    10
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    1701.3,
+    8,
+    null,
+    "mln"
+   ],
+   "utile": [
+    67225,
+    222
+   ],
+   "patrimonio": [
+    418164,
+    225
+   ],
+   "dipendenti": [
+    5721,
+    8
+   ],
+   "medi": [
+    6085.7,
+    10,
+    "2025"
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    1994.6,
+    8,
+    null,
+    "mln"
+   ],
+   "utile": [
+    91052,
+    190
+   ],
+   "patrimonio": [
+    415971,
+    193
+   ],
+   "dipendenti": [
+    5925,
+    8
+   ],
+   "medi": [
+    6232.0,
+    9,
+    "2024"
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    2087.4,
+    9,
+    null,
+    "mln"
+   ],
+   "utile": [
+    84889,
+    185
+   ],
+   "patrimonio": [
+    417811,
+    188
+   ],
+   "dipendenti": [
+    5838,
+    9
+   ],
+   "medi": [
+    6387.6,
+    9,
+    "2023"
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    1668.7,
+    9,
+    "2022",
+    "mln"
+   ],
+   "utile": [
+    60054,
+    185,
+    "2022"
+   ],
+   "patrimonio": [
+    404086,
+    188,
+    "2022"
+   ],
+   "dipendenti": [
+    5702,
+    9,
+    "2022"
+   ],
+   "medi": [
+    6159.2,
+    10,
+    "2022"
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione finanziaria annuale 2025",
+   "pdf": "https://www.piaggiogroup.com/sites/default/files/documents/Piaggio-BILANCIO_2025_ITA%20completo%20NO%20TAG_0.pdf"
+  },
+  "2024": {
+   "titolo": "Relazione finanziaria annuale 2024",
+   "pdf": "https://www.piaggiogroup.com/sites/default/files/documents/Gruppo%20Piaggio%20-BILANCIO_2024_ITA_1.pdf"
+  },
+  "2023": {
+   "titolo": "Relazione finanziaria annuale 2023",
+   "pdf": "https://www.piaggiogroup.com/sites/default/files/documents/gruppo_piaggio_bilancio_2023_0.pdf"
+  },
+  "2022": {
+   "titolo": "Relazione finanziaria annuale 2022",
+   "pdf": "https://www.piaggiogroup.com/sites/default/files/documents/gruppo_piaggio_bilancio_2022_italiano.pdf"
+  }
+ },
+ "rivisti": {
+  "2023": {
+   "ricavi": [
+    1985.1,
+    8,
+    "2024",
+    "mln"
+   ]
+  }
+ }
+}

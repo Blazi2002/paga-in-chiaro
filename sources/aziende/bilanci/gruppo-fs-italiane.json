@@ -1,0 +1,178 @@
+{
+ "ente": "Ferrovie dello Stato Italiane S.p.A.",
+ "unita": "mln",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Ricavi e proventi",
+   "^(Totale )?Ricavi e proventi",
+   ""
+  ],
+  "utile": [
+   "Risultato netto d'esercizio, quota di terzi compresa",
+   "^Risultato netto d.esercizio|^Utile/\\(perdita\\) di eserc",
+   ""
+  ],
+  "personale": [
+   "Costo del personale",
+   "^Costo del personale",
+   ""
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto consolidato",
+   "^Totale patrimonio netto consolidato",
+   ""
+  ],
+  "medi": [
+   "Organico medio",
+   "^Totale|consistenza media",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    17254,
+    312
+   ],
+   "utile": [
+    30,
+    312
+   ],
+   "personale": [
+    6122,
+    312
+   ],
+   "patrimonio": [
+    41798,
+    85
+   ],
+   "medi": [
+    94518,
+    343
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    16529,
+    314
+   ],
+   "utile": [
+    -208,
+    314
+   ],
+   "personale": [
+    5873,
+    314
+   ],
+   "patrimonio": [
+    41752,
+    93
+   ],
+   "medi": [
+    92573,
+    351
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    14804,
+    99
+   ],
+   "utile": [
+    100,
+    102
+   ],
+   "personale": [
+    5284,
+    99
+   ],
+   "patrimonio": [
+    42089,
+    30
+   ],
+   "medi": [
+    89398,
+    351,
+    "2024"
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    13664,
+    278
+   ],
+   "utile": [
+    202,
+    278
+   ],
+   "personale": [
+    4723,
+    278
+   ],
+   "patrimonio": [
+    42068,
+    88
+   ],
+   "medi": [
+    82998,
+    203
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    12154,
+    156
+   ],
+   "utile": [
+    193,
+    160
+   ],
+   "personale": [
+    4764,
+    156
+   ],
+   "patrimonio": [
+    41546,
+    88,
+    "2022"
+   ],
+   "medi": [
+    81365,
+    117
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione finanziaria annuale 2025",
+   "pdf": "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/investor-relations/relazioni-finanziarie/2026/22.05.2026_REPORT_INTEGRATO_FS2025.pdf"
+  },
+  "2024": {
+   "titolo": "Relazione finanziaria annuale 2024",
+   "pdf": "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/investor-relations/2025_07_02_Report_Integrato_2024.pdf"
+  },
+  "2023": {
+   "titolo": "Relazione finanziaria annuale 2023",
+   "pdf": "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/investor-relations/Gruppo_FS_Relazione_finanziaria_annuale_2023.pdf"
+  },
+  "2022": {
+   "titolo": "Relazione finanziaria annuale 2022",
+   "pdf": "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/investor-relations/2022_Relazione_finanziaria_annuale_FS.pdf"
+  },
+  "2021": {
+   "titolo": "Relazione finanziaria annuale 2021",
+   "pdf": "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/investor-relations/bilanci/bilancio-2021/Relazione-finanziaria-annuale-2021.pdf"
+  }
+ },
+ "rivisti": {
+  "2021": {
+   "ricavi": [
+    12242,
+    278,
+    "2022"
+   ]
+  }
+ }
+}

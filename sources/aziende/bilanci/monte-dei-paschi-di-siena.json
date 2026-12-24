@@ -1,0 +1,200 @@
+{
+ "ente": "Banca Monte dei Paschi di Siena S.p.A.",
+ "unita": "mln",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Proventi operativi (nel bilancio: «Totale ricavi»)",
+   "^Totale Ricavi",
+   ""
+  ],
+  "utile": [
+   "Utile o perdita di esercizio, senza la quota di terzi",
+   "^Utile .Perdita. di esercizio di pertinenza della capogruppo",
+   ""
+  ],
+  "personale": [
+   "Spese per il personale",
+   "^a\\) spese per il personale",
+   ""
+  ],
+  "patrimonio": [
+   "Patrimonio netto di Gruppo, senza la quota di terzi",
+   "^Patrimonio netto di Gruppo",
+   ""
+  ],
+  "medi": [
+   "Numero medio dei dipendenti",
+   "^Personale dipendente",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    4956.6,
+    13
+   ],
+   "utile": [
+    2715.7,
+    13
+   ],
+   "personale": [
+    1520.8,
+    53
+   ],
+   "patrimonio": [
+    27961.2,
+    14
+   ],
+   "medi": [
+    21209,
+    551
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    4033.8,
+    13
+   ],
+   "utile": [
+    1950.8,
+    13
+   ],
+   "personale": [
+    1228.8,
+    53,
+    "2025"
+   ],
+   "patrimonio": [
+    11649.0,
+    13
+   ],
+   "medi": [
+    15869,
+    506
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    3796.8,
+    9
+   ],
+   "utile": [
+    2051.8,
+    9
+   ],
+   "personale": [
+    1179.6,
+    49
+   ],
+   "patrimonio": [
+    9978.5,
+    9
+   ],
+   "medi": [
+    15797,
+    331
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    3088.5,
+    9
+   ],
+   "utile": [
+    -204.7,
+    9
+   ],
+   "personale": [
+    1393.5,
+    55
+   ],
+   "patrimonio": [
+    7797.6,
+    9
+   ],
+   "medi": [
+    19782,
+    373
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    2979.8,
+    8
+   ],
+   "utile": [
+    309.5,
+    8
+   ],
+   "personale": [
+    1428.0,
+    54
+   ],
+   "patrimonio": [
+    6172.7,
+    8
+   ],
+   "medi": [
+    20309,
+    362
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione finanziaria annuale 2025",
+   "pdf": "https://www.gruppomps.it/static/upload/rel/relazione-finanziaria-annuale-gmps-2025.pdf"
+  },
+  "2024": {
+   "titolo": "Relazione finanziaria annuale 2024",
+   "pdf": "https://www.gruppomps.it/static/upload/rel/relazione-finanziaria-annuale-gmps-2024.pdf"
+  },
+  "2023": {
+   "titolo": "Relazione finanziaria annuale 2023",
+   "pdf": "https://www.gruppomps.it/static/upload/rel/relazione_finanziaria_annuale_2023.pdf"
+  },
+  "2022": {
+   "titolo": "Relazione finanziaria annuale 2022",
+   "pdf": "https://gruppomps.it/static/bilancio/relazione_finanziaria_annuale_gmps_2022.pdf"
+  },
+  "2021": {
+   "titolo": "Relazione finanziaria annuale 2021",
+   "pdf": "https://www.gruppomps.it/static/upload/bil/bilancio_gmps_20211.pdf"
+  }
+ },
+ "rivisti": {
+  "2022": {
+   "ricavi": [
+    3119.8,
+    9,
+    "2023"
+   ],
+   "utile": [
+    -178.4,
+    9,
+    "2023"
+   ],
+   "patrimonio": [
+    7860.1,
+    9,
+    "2023"
+   ]
+  }
+ },
+ "cambi": [
+  {
+   "anno": "2025",
+   "testo": "Nel 2025 è entrata Mediobanca: i suoi conti si sommano solo dalla fine di settembre.",
+   "doc": "2025",
+   "p": 1184
+  }
+ ],
+ "rilette": {
+  "2025": {
+   "patrimonio": "confermata alle pagine 14 e 999: dal 2025 c’è anche Mediobanca"
+  }
+ }
+}

@@ -2,9 +2,10 @@
 import { readFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { gzipSync } from 'node:zlib';
+import { delGruppoEscluso } from '../../src/gruppo-escluso.js';
 import { scarica, fileDi, stampa } from './rete.mjs';
 const D = JSON.parse(readFileSync(process.env.DOCUMENTI || 'sources/aziende/documenti.json', 'utf8')); const solo = process.argv[2]?.split(','); const out = {};
-await Promise.all(Object.entries(D).filter(([a]) => !solo || solo.includes(a)).map(async ([a, anni]) => {
+await Promise.all(Object.entries(D).filter(([a]) => (!solo || solo.includes(a)) && !delGruppoEscluso(a.replace(/-/g, ' '))).map(async ([a, anni]) => {
   for (const [anno, l] of Object.entries(anni)) for (const u of l) try {
     const b = await scarica(u, { ms: 300000, prove: 2 }); const tipo = b.subarray(0, 4).toString() === '%PDF' ? 'pdf' : b.subarray(0, 2).toString() === 'PK' || b.includes('nonFraction') ? 'esef' : null;
     if (!tipo) { console.log(a, anno, 'non è un bilancio', b.length, u); continue; }

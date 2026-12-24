@@ -1,0 +1,146 @@
+{
+ "ente": "Interpump Group S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Ricavi consolidati",
+   "^Ricavi",
+   "ifrs-full:Revenue"
+  ],
+  "utile": [
+   "Utile netto consolidato, quota di terzi compresa",
+   "^Utile netto consolidato",
+   "ifrs-full:ProfitLoss"
+  ],
+  "patrimonio": [
+   "Patrimonio netto consolidato",
+   "^(Totale )?Patrimonio netto",
+   "ifrs-full:Equity"
+  ],
+  "medi": [
+   "Numero medio di dipendenti",
+   "^Numero medio di dipendenti",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    2070684,
+    18,
+    "2025"
+   ],
+   "utile": [
+    209709,
+    18,
+    "2025"
+   ],
+   "patrimonio": [
+    2110101,
+    18,
+    "2025"
+   ],
+   "medi": [
+    9463,
+    18,
+    "2025"
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    2078399,
+    18,
+    "2025"
+   ],
+   "utile": [
+    228470,
+    18,
+    "2025"
+   ],
+   "patrimonio": [
+    2019337,
+    18,
+    "2025"
+   ],
+   "medi": [
+    9310,
+    18,
+    "2025"
+   ]
+  },
+  "2023": {
+   "ricavi": [
+    2240039,
+    18,
+    "2025"
+   ],
+   "utile": [
+    277516,
+    18,
+    "2025"
+   ],
+   "patrimonio": [
+    1802904,
+    18,
+    "2025"
+   ],
+   "medi": [
+    9325,
+    18,
+    "2025"
+   ]
+  },
+  "2022": {
+   "ricavi": [
+    2077964,
+    18,
+    "2025"
+   ],
+   "utile": [
+    269749,
+    18,
+    "2025"
+   ],
+   "patrimonio": [
+    1566110,
+    18,
+    "2025"
+   ],
+   "medi": [
+    8721,
+    18,
+    "2025"
+   ]
+  },
+  "2021": {
+   "ricavi": [
+    1604255,
+    18,
+    "2025"
+   ],
+   "utile": [
+    198519,
+    18,
+    "2025"
+   ],
+   "patrimonio": [
+    1339664,
+    18,
+    "2025"
+   ],
+   "medi": [
+    8433,
+    18,
+    "2025"
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione finanziaria annuale 2025",
+   "pdf": "https://www.interpumpgroup.it/sites/default/files/documents/relazione_finanziaria_annuale_al_31_dicembre_2025_pdf.pdf"
+  }
+ }
+}

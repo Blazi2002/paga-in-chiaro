@@ -103,7 +103,7 @@ export function settore(p, tutti) {
 // --- fonti: ogni cifra con anno, documento, pagina. È la parte che permette di controllarci
 function fonti(b) {
   const anni = Object.keys(b.cifre).sort().reverse(); const voci = B.VOCI.filter((v) => b.voci[v] && anni.some((y) => b.cifre[y][v]));
-  const v = (voce, c) => (['dipendenti', 'medi'].includes(voce) ? numero(c.v) : c.v % 1e6 === 0 || Math.abs(c.v) >= 1e11 ? `${numero(c.v / 1e6)} mln` : `${N1(c.v / 1e6, 3)} mln`);
+  const v = (voce, c) => (['dipendenti', 'medi'].includes(voce) ? (Number.isInteger(c.v) ? numero(c.v) : N1(c.v, 1)) : c.v % 1e6 === 0 || Math.abs(c.v) >= 1e11 ? `${numero(c.v / 1e6)} mln` : `${N1(c.v / 1e6, 3)} mln`);
   return `<div class="tab-f"><table><caption class="sr">Cifre e pagine dei bilanci</caption><thead><tr><th scope="col">Voce del bilancio</th>${anni.map((y) => `<th scope="col">${y}</th>`).join('')}</tr></thead><tbody>${voci.map((x) => `<tr><th scope="row">${esc(b.voci[x])}</th>${anni.map((y) => { const c = b.cifre[y][x]; if (!c) return '<td>non disponibile</td>'; const d = doc(b, c, y); return `<td><a href="${esc(pagina(d, c.p))}" target="_blank" rel="noopener">${v(x, c)}</a><small>${c.p ? `pag. ${c.p}` : 'prospetti'}${c.doc !== y ? `, bilancio ${c.doc}` : ''}${c.incrocio === 'rivisto' ? ', rivisto' : ''}</small></td>`; }).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 

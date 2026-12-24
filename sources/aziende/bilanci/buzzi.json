@@ -1,0 +1,87 @@
+{
+ "ente": "Buzzi S.p.A.",
+ "unita": "k",
+ "perimetro": "gruppo",
+ "chiusura": "12-31",
+ "voci": {
+  "ricavi": [
+   "Ricavi netti",
+   "^Ricavi netti",
+   "ifrs-full:Revenue"
+  ],
+  "utile": [
+   "Utile dell'esercizio, quota di terzi compresa",
+   "^Utile",
+   "ifrs-full:ProfitLoss"
+  ],
+  "personale": [
+   "Costi del personale",
+   "^Costi del personale",
+   "ifrs-full:EmployeeBenefitsExpense"
+  ],
+  "patrimonio": [
+   "Totale patrimonio netto",
+   "^Totale patrimonio netto",
+   "ifrs-full:Equity"
+  ],
+  "dipendenti": [
+   "Totale dipendenti a fine anno",
+   "^Totale dipendenti",
+   ""
+  ]
+ },
+ "anni": {
+  "2025": {
+   "ricavi": [
+    4518779
+   ],
+   "utile": [
+    924062
+   ],
+   "personale": [
+    664292,
+    150
+   ],
+   "patrimonio": [
+    7137748
+   ],
+   "dipendenti": [
+    10532,
+    119
+   ]
+  },
+  "2024": {
+   "ricavi": [
+    4313037,
+    null,
+    "2025"
+   ],
+   "utile": [
+    942472,
+    null,
+    "2025"
+   ],
+   "personale": [
+    623294,
+    150,
+    "2025"
+   ],
+   "patrimonio": [
+    6606063,
+    null,
+    "2025"
+   ],
+   "dipendenti": [
+    10061,
+    119,
+    "2025"
+   ]
+  }
+ },
+ "documenti": {
+  "2025": {
+   "titolo": "Relazione finanziaria annuale 2025",
+   "pdf": "https://www.buzzi.com/documents/20143/403905/Relazione%20Finanziaria%20Annuale%202025.pdf/d578602d-2311-de28-5535-d3eaf7024a18"
+  }
+ }
+}

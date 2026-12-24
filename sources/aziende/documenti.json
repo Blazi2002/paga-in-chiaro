@@ -376,5 +376,79 @@
   "2021": [
    "https://gruppo.bancobpm.it/media/dlm_uploads/Relazione-finanziaria-annuale-2021.pdf"
   ]
+ },
+ "buzzi": {
+  "2025": [
+   "https://www.buzzi.com/documents/20143/403905/Relazione%20Finanziaria%20Annuale%202025.pdf/d578602d-2311-de28-5535-d3eaf7024a18",
+   "https://www.buzzi.com/documents/20143/403905/Relazione%20Finanziaria%20Annuale.xbri/3eacd892-7346-d4a8-878b-e6786ec8ba6f"
+  ]
+ },
+ "piaggio": {
+  "2025": [
+   "https://www.piaggiogroup.com/sites/default/files/documents/Piaggio-BILANCIO_2025_ITA%20completo%20NO%20TAG_0.pdf"
+  ],
+  "2024": [
+   "https://www.piaggiogroup.com/sites/default/files/documents/Gruppo%20Piaggio%20-BILANCIO_2024_ITA_1.pdf"
+  ],
+  "2023": [
+   "https://www.piaggiogroup.com/sites/default/files/documents/gruppo_piaggio_bilancio_2023_0.pdf"
+  ],
+  "2022": [
+   "https://www.piaggiogroup.com/sites/default/files/documents/gruppo_piaggio_bilancio_2022_italiano.pdf"
+  ]
+ },
+ "interpump": {
+  "2025": [
+   "https://www.interpumpgroup.it/sites/default/files/documents/relazione_finanziaria_annuale_al_31_dicembre_2025_pdf.pdf",
+   "https://www.interpumpgroup.it/sites/default/files/documents/relazione_finanziaria_annuale_al_31_dicembre_2025_zip.zip"
+  ]
+ },
+ "rai": {
+  "2025": [
+   "https://www.rai.it/dl/doc/1783578977794_Rai%20Bilancio%202025%20pubblicato.pdf"
+  ],
+  "2023": [
+   "https://www.rai.it/dl/doc/1730718029527_Bilancio%20Rai%202023.pdf"
+  ],
+  "2022": [
+   "https://www.rai.it/dl/doc/1689929296266_ITA%20RAI%20RFA%202022_vn%20libro.pdf"
+  ],
+  "2021": [
+   "https://www.rai.it/dl/doc/1659485467533_Bilancio%20Rai%202021%2002-08.pdf"
+  ]
+ },
+ "gruppo-fs-italiane": {
+  "2025": [
+   "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/investor-relations/relazioni-finanziarie/2026/22.05.2026_REPORT_INTEGRATO_FS2025.pdf"
+  ],
+  "2024": [
+   "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/investor-relations/2025_07_02_Report_Integrato_2024.pdf"
+  ],
+  "2023": [
+   "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/investor-relations/Gruppo_FS_Relazione_finanziaria_annuale_2023.pdf"
+  ],
+  "2022": [
+   "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/investor-relations/2022_Relazione_finanziaria_annuale_FS.pdf"
+  ],
+  "2021": [
+   "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/investor-relations/bilanci/bilancio-2021/Relazione-finanziaria-annuale-2021.pdf"
+  ]
+ },
+ "monte-dei-paschi-di-siena": {
+  "2025": [
+   "https://www.gruppomps.it/static/upload/rel/relazione-finanziaria-annuale-gmps-2025.pdf"
+  ],
+  "2024": [
+   "https://www.gruppomps.it/static/upload/rel/relazione-finanziaria-annuale-gmps-2024.pdf"
+  ],
+  "2023": [
+   "https://www.gruppomps.it/static/upload/rel/relazione_finanziaria_annuale_2023.pdf"
+  ],
+  "2022": [
+   "https://gruppomps.it/static/bilancio/relazione_finanziaria_annuale_gmps_2022.pdf"
+  ],
+  "2021": [
+   "https://www.gruppomps.it/static/upload/bil/bilancio_gmps_20211.pdf"
+  ]
  }
 }

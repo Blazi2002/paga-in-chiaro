@@ -3,12 +3,14 @@
 import { gzipSync } from 'node:zlib';
 import { scarica, stampa } from './rete.mjs';
 import { dominioBase } from '../rete.mjs';
+import { delGruppoEscluso } from '../../src/gruppo-escluso.js';
 const PAGINA = /investor|investit|finanz|financ|bilanc|relazion|annual|report|risultat|result|document|archiv/i; const DOC = /\.(?:pdf|zip|xbri|xhtml)(?:$|[?/#])|\/file\/|download/i;
 const ANNO = /(?:19|20)\d\d/g; const SI = /annual|relazione[-_ %20]*finanziaria|bilanc|relazione[-_ %20]*annuale|integrat|esef|ixbrl|financial[-_ %20]*(?:report|statement)|consolidat|fascicolo|\brfa\b|xbri/i;
 const NO = /semestr|half|interim|trimestr|quarter|\bq[1-4]\b|[1-4]q|9m|nove mesi|resocont|remuner|governance|governo|corporate-gov|present|press|comunicat|transcript|notice|avviso|verbal|statut|parere|sindacal|collegio|assemblea|dividend|webcast|prospect|prospetto-inf|emtn|bond|green|policy|codice|ethic|sustainab|sostenib|dnf|non[-_ ]finanz|esg|tax|climat|30[-_.]?0?6|0?6[-_.]?30|giugno|june|marzo|settembre|march-31/i;
 const out = {};
 setTimeout(() => { console.log('tempo finito'); stampa(out, gzipSync); setTimeout(() => process.exit(0), 3000); }, Number(process.env.AZ_FINE || 6) * 60000).unref();
-await Promise.all(process.argv.slice(2).map(async (x) => {
+const permessa = (x) => { const [n, u] = x.split(/=(.*)/s); return !delGruppoEscluso(n.replace(/-/g, ' '), dominioBase(new URL(u).host).split('.')[0].replace(/-/g, ' ')); }; // chi è escluso non si apre nemmeno
+await Promise.all(process.argv.slice(2).filter(permessa).map(async (x) => {
   const i = x.indexOf('='); const nome = x.slice(0, i); const inizio = x.slice(i + 1); const casa = dominioBase(new URL(inizio).host); const viste = new Set(); const fila = [[inizio, 9]]; const docs = new Map(); let lette = 0; const note = [];
   while (fila.length && lette < 16) {
     fila.sort((a, b) => b[1] - a[1]); const [u] = fila.shift(); if (viste.has(u)) continue; viste.add(u); let h; try { h = String(await scarica(u, { nuovo: true, ms: 25000, prove: 0 })); lette++; } catch (e) { note.push(`${u.slice(0, 90)}: ${e.message.slice(0, 60)}`); if (e.bloccata || e.rallentata) break; continue; }
