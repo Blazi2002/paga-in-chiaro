@@ -81,3 +81,4 @@ Aggiornato a mano da Claude il 23/12/2026, 15:20. Solo voci ancora valide: quell
 - **Settori letti male**: 1.716 titoli, 860 rifatti (0,71 $), 145 cambi guardati a mano, 62 applicati. Restano 856 titoli, quasi tutti con risposta già sicura dal titolo.
 - **AI dei settori**: di notte si chiedono solo i titoli mai classificati (tetto 0,5 $); una modifica alle definizioni non rifà più gli altri.
 - **Sezione Aziende**: pronta sul ramo `aziende`, 164 pagine, non pubblicata: aspetta il sì di Christian sulle immagini.
+- **Pagine per Google**: pronte sul ramo `pagine-google` (parte dal ramo `aziende`), spente: 170 pagine più due indici. Lavoro per città o regione e settore (almeno 8 schede di 3 aziende, niente regione se è quasi tutta una città) e Stipendi per settore e città. Niente JobPosting: Google lo ammette solo su pagine con un solo annuncio. Aspettano il sì di Christian.
