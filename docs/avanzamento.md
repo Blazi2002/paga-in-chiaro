@@ -82,4 +82,4 @@ Aggiornato a mano da Claude il 23/12/2026, 15:20. Solo voci ancora valide: quell
 - **Blocchi**: 3 pagine di fila senza titolo e testo dell'annuncio fermano la piattaforma per tutto il giro (scripts/attese.mjs). Simulata su 32.598 pagine già lette: nessuna fonte buona fermata.
 - **Credito AI**: tetto di 0,30 $ a notte; una notte normale costa circa 0,20 $. Senza credito decidono le regole e i titoli dubbi aspettano fuori dal sito.
 - **Sezione Aziende**: online dal 24/12, 164 pagine (129 per Google). Si toglie con `npm run sezione -- aziende spegni`.
-- **Pagine per Google**: online dal 24/12, 126 per posto e settore e 44 di stipendi. Si tolgono con `npm run sezione -- pagine-google spegni`.
+- **Pagine per Google**: online dal 24/12, 125 per posto e settore e 44 di stipendi. Si tolgono con `npm run sezione -- pagine-google spegni`.
