@@ -1,5 +1,5 @@
 // Avvio: carica gli annunci, prepara le due sezioni e gestisce la navigazione.
-import { initCerca } from './cerca.js';
+import { initCerca, impostaAziende } from './cerca.js';
 import { initQuantoPaga } from './quanto-paga.js';
 import { initStipendioNetto } from './stipendio-netto.js';
 import { initControlla } from './controlla.js';
@@ -9,12 +9,15 @@ import { preparaConcorsi } from './concorsi.js';
 
 async function caricaDati() {
   if (window.__DATI__) return { dati: decodifica(window.__DATI__), stats: window.__STATS__ };
-  const [d, s, c] = await Promise.all([
+  const pagine = document.querySelector('meta[name=pagine-aziende]')?.content; // sezione Aziende accesa: link dal nome nelle schede
+  const [d, s, c, az] = await Promise.all([
     fetch('data/elenco.json').then((r) => r.json()).then(decodifica),
     fetch('data/stats.json').then((r) => r.json()).catch(() => null),
     // concorsi pubblici: file a parte; se manca, il sito funziona lo stesso
     fetch('data/concorsi-sito.json').then((r) => (r.ok ? r.json() : null)).catch(() => null),
+    pagine ? fetch(pagine).then((r) => (r.ok ? r.json() : null)).catch(() => null) : null,
   ]);
+  impostaAziende(az);
   return { dati: { ...d, annunci: [...d.annunci, ...preparaConcorsi(c)] }, stats: s };
 }
 
@@ -22,7 +25,7 @@ async function caricaDati() {
 function vista() {
   const v = location.hash.slice(1); const ora = $(`vista-${v}`) ? v : 'cerca';
   for (const x of document.querySelectorAll('[id^="vista-"]')) x.hidden = x.id !== `vista-${ora}`;
-  for (const a of document.querySelectorAll('nav a')) a.setAttribute('aria-current', a.getAttribute('href').slice(1) === (ora === 'cerca' ? '' : ora) ? 'page' : 'false');
+  for (const a of document.querySelectorAll('nav a')) a.setAttribute('aria-current', a.getAttribute('href').startsWith('#') && a.getAttribute('href').slice(1) === (ora === 'cerca' ? '' : ora) ? 'page' : 'false');
   document.dispatchEvent(new CustomEvent('vista', { detail: ora }));
 }
 

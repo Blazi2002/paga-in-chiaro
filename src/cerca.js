@@ -60,6 +60,10 @@ function perche(a, m) {
   return `<p class="perche"><b>Perché ${m.p}%:</b> ${esc(righe.join('; '))}.</p>`;
 }
 
+// nome dell'azienda → sua pagina (data/aziende.json), quando la sezione Aziende è accesa
+let PAGINE_AZIENDE = {};
+export const impostaAziende = (x) => { PAGINE_AZIENDE = x || {}; };
+const nomeAzienda = (n) => (Object.hasOwn(PAGINE_AZIENDE, n) ? `<a href="/aziende/${esc(PAGINE_AZIENDE[n])}/">${esc(n)}</a>` : esc(n));
 const nomeFonte = (f) => ({ agenzia: 'sito dell’agenzia per il lavoro', adzuna: 'Adzuna', jooble: 'Jooble', manuale: 'segnalazione verificata' })[f] || 'sito carriere dell’azienda';
 
 export const SOLO_FATTI = 'Cifra letta dall’annuncio ufficiale, apri il link per il testo completo.';
@@ -99,8 +103,8 @@ export function scheda(a, conSettore = false) {
     <p class="ral-sub">${esc(c.sotto)}</p>
     ${conSettore && a.area ? `<p class="set-tag">${esc(a.area)}</p>` : ''}
     <h3>${esc(a.titolo)}</h3>
-    <p class="az">${esc(a.tramite && a.cliente ? a.cliente : a.azienda)}</p>
-    ${a.tramite ? `<p class="via agenzia">Annuncio tramite agenzia: ${esc(a.tramite)}</p>` : ''}
+    <p class="az">${nomeAzienda(a.tramite && a.cliente ? a.cliente : a.azienda)}</p>
+    ${a.tramite ? `<p class="via agenzia">Annuncio tramite agenzia: ${nomeAzienda(a.tramite)}</p>` : ''}
     <p class="meta">${esc(meta)}</p>
     ${elencoPosti}
     ${ben ? `<ul class="ben">${ben}</ul>` : ''}

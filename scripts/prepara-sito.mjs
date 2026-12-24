@@ -2,7 +2,8 @@
 // Restano fuori le fonti, i documenti e gli script (le copie di pagine di terzi sono solo nel repository privato),
 // le fonti, i documenti e gli script: il sito non deve servire copie di pagine di terzi (note legali, 21/12).
 import { scriviArrivi } from './arrivi.mjs';
-import { togliSezioni } from './sezione.mjs';
+import { togliSezioni, sezioni } from './sezione.mjs';
+import { scriviAziende } from './aziende.mjs';
 import { mettiPagina, versioneScelta } from './torna-indietro.mjs';
 import { cpSync, existsSync, mkdirSync, rmSync, readdirSync, writeFileSync, readFileSync } from 'node:fs';
 
@@ -17,7 +18,7 @@ export function sitemap(pagine = PAGINE, oggi = new Date().toISOString().slice(0
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pagine.map((p) => `  <url><loc>${INDIRIZZO}${p}</loc><lastmod>${oggi}</lastmod></url>`).join('\n')}\n</urlset>\n`;
 }
 
-export function preparaSito(dest = '_site', versione = versioneScelta()) {
+export function preparaSito(dest = '_site', versione = versioneScelta(), accese = sezioni()) {
   rmSync(dest, { recursive: true, force: true });
   mkdirSync(`${dest}/data`, { recursive: true });
   const copiati = [];
@@ -27,8 +28,12 @@ export function preparaSito(dest = '_site', versione = versioneScelta()) {
     copiati.push(f);
   }
   if (versione !== 'nuova') mettiPagina(dest, versione); // npm run torna-indietro
-  writeFileSync(`${dest}/index.html`, togliSezioni(readFileSync(`${dest}/index.html`, 'utf8'))); // npm run sezione
-  writeFileSync(`${dest}/sitemap.xml`, sitemap());
+  // pagine delle aziende (24/12): solo con la sezione accesa. Se qualcosa va storto il sito esce lo stesso, senza la sezione.
+  let aziende = [];
+  if (accese.aziende === true && existsSync('data/elenco.json')) try { aziende = scriviAziende(dest, { sito: INDIRIZZO }); } catch (e) { console.log(`::warning::Sezione Aziende non preparata: ${e.message}`); rmSync(`${dest}/aziende`, { recursive: true, force: true }); }
+  for (const f of ['index.html', 'note-legali.html']) writeFileSync(`${dest}/${f}`, togliSezioni(readFileSync(`${dest}/${f}`, 'utf8'), { ...accese, aziende: aziende.length > 0 })); // npm run sezione
+  if (aziende.length) copiati.push(`aziende (${readdirSync(`${dest}/aziende`).length - 2} pagine, ${aziende.length} nella sitemap)`);
+  writeFileSync(`${dest}/sitemap.xml`, sitemap([...PAGINE, ...aziende]));
   scriviArrivi(dest); // indirizzi brevi /da/reddit…: fuori dalla sitemap
   // dominio attivo: file CNAME per GitHub Pages (con deploy da Actions il dominio va anche impostato nelle impostazioni Pages)
   if (SITO.dominioAttivo) writeFileSync(`${dest}/CNAME`, new URL(SITO.dominio).hostname + '\n');

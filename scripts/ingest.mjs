@@ -2,6 +2,7 @@
 // Uso: node scripts/ingest.mjs
 // Facoltativo: ADZUNA_APP_ID e ADZUNA_APP_KEY per aggiungere Adzuna.
 
+import { segnaDal } from './aziende.mjs';
 import { appendFileSync, readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -558,6 +559,8 @@ writeFileSync(join(root, 'data/stats.json'), JSON.stringify({
 
 console.log(`\nLetti ${grezzi.length}, in Italia ${italiaTotale}, pubblicati ${annunci.length} con RAL.`);
 console.log('Scartati:', scarti);
+
+segnaDal(annunci, oggi, join(root, 'data/aziende-dal.json')); // da quando seguiamo ogni azienda (pagine Aziende, 24/12)
 
 // ritmo tenuto e blocchi ricevuti, piattaforma per piattaforma (Christian, 23/12, 22:54)
 {
