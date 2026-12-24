@@ -156,7 +156,7 @@ def quanti(t):
 
 
 # tabelle che contano solo una parte delle persone o i movimenti dell'anno (24/12: Irisacqua, 72 uomini presi per 102 dipendenti)
-PARTE = re.compile(r'uomini|donne|maschi|femmin|sesso|genere|\bet[àa]\b|turn ?over|entrat[ei]|uscit[ei]|cessa|assunt|assunzion|part.?time|full.?time|infortun|formazion|laurea|diplom|titolo di studio|malatti|ore lavorate|interinal|somministra', re.I)
+PARTE = re.compile(r'uomini|donne|maschi|femmin|sesso|\bgenere\b|\bet[àa]\b|turn ?over|entrat[ei]|uscit[ei]|cessa|\bnuov[ei] assun|\bassunzion|part.?time|full.?time|infortun|\bformazion|\blaurea|diplom|titolo di studio|malatti|ore lavorate|interinal|somministra', re.I)
 
 
 def occupati(righe):
