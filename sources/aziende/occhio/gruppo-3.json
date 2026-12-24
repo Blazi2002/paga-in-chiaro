@@ -1,0 +1,276 @@
+{
+ "Arvedi": {
+  "url": "https://www.arvedi.it/fileadmin/user_upload/2026/Finarvedi_SPA_Bilancio_Consolidato_2025.pdf",
+  "settore": "Acciaio",
+  "famiglia": "Industria",
+  "ramo": "siderurgia",
+  "citta": "Cremona",
+  "regione": "Lombardia",
+  "ente": "Finarvedi S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    5516358,
+    5744235,
+    61,
+    "Totale ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    57873,
+    92400,
+    10,
+    "Risultato netto"
+   ],
+   "personale": [
+    418719,
+    401162,
+    61,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    6234,
+    6203,
+    91,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Humanitas": {
+  "url": "https://www.humanitas.it/wp-content/uploads/2026/06/Bilancio-2025-Humanitas-Mirasole-SpA.pdf",
+  "settore": "Ospedali",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "sanità",
+  "citta": "Rozzano",
+  "regione": "Lombardia",
+  "ente": "Humanitas Mirasole S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    661635021,
+    627023754,
+    5,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "personale": [
+    171763903,
+    163198906,
+    5,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    2940,
+    2850,
+    47,
+    "Organico medio"
+   ]
+  },
+  "perimetro": "societa"
+ },
+ "IEO": {
+  "url": "https://www.ieo.it/global-assets/2025_12_ieo_fascicolo_civilisitico.pdf",
+  "settore": "Ospedale oncologico",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "sanità",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Istituto Europeo di Oncologia S.r.l.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    324320,
+    304676,
+    14,
+    "Totale ricavi"
+   ],
+   "utile": [
+    4471,
+    5372,
+    14,
+    "Risultato netto d’esercizio"
+   ],
+   "dipendenti": [
+    1475,
+    1430,
+    19,
+    "Totale dipendenti al 31 dicembre"
+   ]
+  },
+  "perimetro": "societa"
+ },
+ "Angelini": {
+  "url": "https://www.angeliniindustries.com/media/osbh1xda/ar_ita_2610.pdf",
+  "settore": "Farmaci, igiene e meccanica",
+  "famiglia": "Industria",
+  "ramo": "farmaceutica",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Angelini Holding S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    1702140,
+    1626842,
+    172,
+    "Ricavi netti consolidati"
+   ],
+   "utile": [
+    127414,
+    155807,
+    53,
+    "Risultato netto, quota di terzi compresa"
+   ],
+   "dipendenti": [
+    3764,
+    3840,
+    162,
+    "Totale dipendenti"
+   ]
+  }
+ },
+ "Zignago Vetro": {
+  "url": "https://zignagovetro.com/wp-content/uploads/pdf-investitori/it/bilanci_e_prospetti/Bilancio_Consolidato_Integrato_2025-2025.pdf",
+  "settore": "Contenitori in vetro",
+  "famiglia": "Industria",
+  "ramo": "vetro",
+  "citta": "Fossalta di Portogruaro",
+  "regione": "Veneto",
+  "ente": "Zignago Vetro S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    596007,
+    615654,
+    15,
+    "Ricavi"
+   ],
+   "utile": [
+    27254,
+    51559,
+    15,
+    "Risultato netto consolidato, quota di terzi compresa"
+   ],
+   "personale": [
+    85519,
+    84758,
+    226,
+    "Costi del personale"
+   ],
+   "dipendenti": [
+    1639,
+    1653,
+    56,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Digital Value": {
+  "url": "https://www.digitalvalue.it/wp-content/uploads/2026/04/Relazione-Annuale-Integrata-2025.pdf",
+  "settore": "Informatica per le imprese",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Digital Value S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    640269,
+    815805,
+    130,
+    "Totale ricavi"
+   ],
+   "utile": [
+    11890,
+    35621,
+    130,
+    "Risultato del periodo, quota di terzi compresa"
+   ],
+   "personale": [
+    37211,
+    28718,
+    130,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    532,
+    null,
+    24,
+    "Organico al 31 dicembre"
+   ]
+  }
+ },
+ "Banca Profilo": {
+  "url": "https://www.bancaprofilo.it/wp-content/uploads/2026/05/Relazione-finanziaria-2025-Banca-Profilo.pdf",
+  "settore": "Banca",
+  "famiglia": "Banche e assicurazioni",
+  "ramo": "banca",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Banca Profilo S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    64609,
+    72806,
+    36,
+    "Totale ricavi netti"
+   ],
+   "utile": [
+    10003,
+    9286,
+    36,
+    "Utile dell’esercizio"
+   ],
+   "personale": [
+    27977,
+    32102,
+    36,
+    "Spese per il personale"
+   ],
+   "medi": [
+    197,
+    203,
+    154,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Somec": {
+  "url": "https://www.somecgruppo.com/wp-content/uploads/2026/05/2025-Bilancio-ENG.pdf",
+  "settore": "Vetrate e interni per navi e palazzi",
+  "famiglia": "Costruzioni",
+  "ramo": "costruzioni",
+  "citta": "San Vendemiano",
+  "regione": "Veneto",
+  "ente": "Somec S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "voci": {
+   "ricavi": [
+    370021,
+    382823,
+    154,
+    "Ricavi"
+   ],
+   "personale": [
+    69867,
+    67609,
+    154,
+    "Costi del personale"
+   ],
+   "dipendenti": [
+    995,
+    null,
+    124,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ }
+}
