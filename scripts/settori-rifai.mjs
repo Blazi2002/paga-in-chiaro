@@ -25,19 +25,22 @@ for (const g of grezzi) {
   if (a.tramite || settoreForzato(a.titolo)) continue; // le regole decidono da sole; per le agenzie il testo era già quello giusto
   const k = chiaveCache(a, ''); const x = cache[k]; if (!x || daFare.has(k)) continue;
   const m = lettoMale(g.testo); if (!m) continue;
-  if (x.rifatto) continue;
-  daFare.set(k, { titolo: a.titolo, descrizione: m.ora }); perche[m.perche] = (perche[m.perche] || 0) + 1; aziende[a.azienda] = (aziende[a.azienda] || 0) + 1;
+  if (x.rifatto || x.il >= '2026-12-24') continue; // dal 24/12 il modello legge già le mansioni
+  daFare.set(k, { titolo: a.titolo, descrizione: m.ora, perche: m.perche }); perche[m.perche] = (perche[m.perche] || 0) + 1; aziende[a.azienda] = (aziende[a.azienda] || 0) + 1;
 }
 console.log(`annunci pubblicati con il testo in cache: ${visti} su ${pubblicati.size}; titoli letti male: ${daFare.size} ${JSON.stringify(perche)}`);
 console.log(JSON.stringify(Object.entries(aziende).sort((a, b) => b[1] - a[1]).slice(0, 40)));
-if (process.argv.includes('--conta')) process.exit(0);
-const chiave = process.env.ANTHROPIC_API_KEY; if (!chiave) { console.log('manca la chiave: non faccio niente'); process.exit(0); }
+const chiave = process.env.ANTHROPIC_API_KEY; if (!chiave && !process.argv.includes('--conta')) { console.log('manca la chiave: non faccio niente'); process.exit(0); }
 const tetto = Math.min(1, Number(arg('--spesa') || 0.9)); const regole = JSON.parse(readFileSync('sources/regole.json', 'utf8')); const modello = regole.modelloSettori || MODELLO;
-const definizioni = readFileSync('docs/settori-definizioni.md', 'utf8'); const versione = versioneDefinizioni(definizioni); const lista = [...daFare]; const titoli = {}; let spesa = 0; let piuCaro = 0;
+const definizioni = readFileSync('docs/settori-definizioni.md', 'utf8'); const versione = versioneDefinizioni(definizioni); // il tetto non basta per tutti: prima chi aveva letto cookie, poi le risposte incerte ("Altro", confidenza bassa, media); quelle sicure già dal titolo per ultime
+const peso = (k, v) => (v.perche === 'cookie o menu' ? 0 : cache[k].settore === 'Altro' || cache[k].confidenza === 'bassa' ? 1 : cache[k].confidenza === 'media' ? 2 : 3);
+const lista = [...daFare].sort(([a, x], [b, y]) => peso(a, x) - peso(b, y)); const gradi = [0, 0, 0, 0]; for (const [k, v] of lista) gradi[peso(k, v)]++; console.log(`ordine: cookie ${gradi[0]}, incerte ${gradi[1]}, medie ${gradi[2]}, sicure ${gradi[3]}`)
+if (process.argv.includes('--conta')) process.exit(0);
+const titoli = {}; let spesa = 0; let piuCaro = 0;
 const uso = { input_tokens: 0, output_tokens: 0, cache_read_input_tokens: 0, cache_creation_input_tokens: 0, chiamate: 0 };
 for (let i = 0; i < lista.length; i += 20) {
   if (spesa + piuCaro * 1.2 > tetto) { console.log(`mi fermo prima del tetto di ${tetto} $: restano ${lista.length - i} titoli`); break; }
-  const pezzo = lista.slice(i, i + 20); let r; try { r = await classificaGruppo(definizioni, pezzo.map(([, v]) => v), { chiave, modello }); } catch (e) { console.log(`mi fermo: ${e.message.slice(0, 200)}`); break; }
+  const pezzo = lista.slice(i, i + 20); let r; try { r = await classificaGruppo(definizioni, pezzo.map(([, { titolo, descrizione }]) => ({ titolo, descrizione })), { chiave, modello }); } catch (e) { console.log(`mi fermo: ${e.message.slice(0, 200)}`); break; }
   const c = costo(r.uso, modello); spesa += c; piuCaro = Math.max(piuCaro, c); uso.chiamate++; for (const k of Object.keys(uso)) if (k !== 'chiamate') uso[k] += r.uso?.[k] || 0;
   pezzo.forEach(([k, v], j) => { titoli[k] = { titolo: v.titolo, prima: cache[k], dopo: { ...r.risultati[j], modello, versione, il: oggi, rifatto: true } }; });
 }
