@@ -249,7 +249,7 @@ const SOSPESI_PRIMA = new Map((daGuardarePrima.annunci || []).map((x) => [x.id, 
 const passatiPerFonte = {};
 const annunciGia = new Set(); // in un rilancio: annunci online presi come sono, senza testo
 const cacheGiro = (f) => (RILANCIO && existsSync(join(root, 'data-cache', f)) ? JSON.parse(readFileSync(join(root, 'data-cache', f), 'utf8')) : {});
-const descrizioniPrima = cacheGiro('descrizioni.json'); const ingressiPrima = cacheGiro('luoghi-ingressi.json');
+const inizi = new Map(); const descrizioniPrima = cacheGiro('descrizioni.json'); const ingressiPrima = cacheGiro('luoghi-ingressi.json');
 const visti = new Map(); // chiave -> posizione in annunci
 const annunci = [];
 let inItalia = 0;
@@ -295,6 +295,7 @@ for (const g of grezzi) {
   // inizio della descrizione, ripulito da dati personali: resta nella cache privata del giro (non nel repository)
   // e serve solo alla classificazione del settore (sistema misto del 20/12)
   descrizioni.set(r.annuncio.id, g._gia ? descrizioniPrima[r.annuncio.id]?.d || '' : pulisciDescrizione(r.annuncio.tramite ? g.testo : dalLavoro(g.testo)));
+  inizi.set(r.annuncio.id, g._gia ? descrizioniPrima[r.annuncio.id]?.p ?? descrizioniPrima[r.annuncio.id]?.d ?? '' : pulisciDescrizione(g.testo)); // per l'impronta del cancello
   if (!g._gia) testiInteri.set(r.annuncio.id, entita(String(g.testo || '')));
   // ingressi della scelta del luogo (campo della fonte, testo ripulito, indirizzo, sede unica): cache privata,
   // servono a rimisurare il metodo dei luoghi sul set di riferimento senza rileggere le fonti (decisione del 21/12)
@@ -492,7 +493,7 @@ writeFileSync(fileStorico, JSON.stringify(storico) + '\n');
 const compatto = (o) => JSON.stringify(o, (k, v) => (v === null || v === false ? undefined : v));
 writeFileSync(join(root, 'data-cache/luoghi-ingressi.json'), JSON.stringify(Object.fromEntries(annunci.map((a) => [a.id, ingressiLuogo.get(a.id)]).filter(([, v]) => v))));
 writeFileSync(join(root, 'data/variabile-da-leggere.json'), JSON.stringify({ aggiornato: new Date().toISOString().slice(0, 10), nota: 'Annunci pubblicati dove la cifra potrebbe comprendere premi, bonus, variabile o indennità: solo categoria e indirizzo, si leggono sulla pagina originale.', annunci: annunci.filter((a) => sospettiVariabile.has(a.id)).map((a) => ({ id: a.id, azienda: a.tramite || a.azienda, tipo: sospettiVariabile.get(a.id), variabileMostrato: Boolean(a.extra), url: a.url })) }, null, 1) + '\n');
-writeFileSync(join(root, 'data-cache/descrizioni.json'), JSON.stringify(Object.fromEntries(annunci.map((a) => [a.id, { t: a.titolo, d: descrizioni.get(a.id) || '' }]))));
+writeFileSync(join(root, 'data-cache/descrizioni.json'), JSON.stringify(Object.fromEntries(annunci.map((a) => [a.id, { t: a.titolo, d: descrizioni.get(a.id) || '', p: inizi.get(a.id) || '' }]))));
 // usciti oggi, per causa (annunci pubblicati ieri che oggi non ci sono)
 if (prec && !prec.esempio) {
   const oraIds = new Set(annunci.map((a) => a.id));

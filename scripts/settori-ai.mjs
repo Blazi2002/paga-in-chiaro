@@ -55,6 +55,10 @@ const max = Number(arg('--max') || 3000);
 let target = annunci;
 if (arg('--solo')) { const ids = new Set(JSON.parse(readFileSync(arg('--solo'), 'utf8')).campione.map((x) => x.id)); target = annunci.filter((a) => ids.has(a.id)); }
 
+// Christian, 24/12, 01:47: "Non rifare tutto". Con --solo-nuovi si chiedono solo i titoli mai classificati: una modifica alle definizioni non rifà più gli altri.
+const SOLO_NUOVI = process.argv.includes('--solo-nuovi'); let rimandati = 0;
+// risposte già pagate in un giro bloccato dal cancello: si riusano per i titoli nuovi, non si ripagano
+const PAGATE = 'data-cache/settori-ai-pagate.json'; const pagate = existsSync(PAGATE) ? JSON.parse(readFileSync(PAGATE, 'utf8')) : {}; let riusati = 0;
 const daFare = new Map();
 let confermati = 0; // risposte con definizioni vecchie ma settore non toccato: restano valide
 for (const a of target) {
@@ -66,13 +70,16 @@ for (const a of target) {
     if (cache[k].versione !== VERSIONE) { cache[k].versione = VERSIONE; confermati++; }
     continue;
   }
+  if (SOLO_NUOVI && cache[k]?.settore) { rimandati++; continue; }
+  if (!cache[k] && pagate[k]?.modello === modello) { cache[k] = pagate[k]; riusati++; continue; }
   daFare.set(k, { titolo: a.titolo, descrizione: pulisciDescrizione(descr[a.id]?.d || '') });
 }
 // prima i titoli mai classificati, poi quelli classificati con un altro modello o con definizioni vecchie
 // (finché non vengono rifatti, applica-settori usa la risposta vecchia: meglio delle sole regole)
 const lista = [...daFare.entries()].sort(([a], [b]) => Number(!!cache[a]) - Number(!!cache[b])).slice(0, max);
 const tetto = Number(arg('--spesa') || Infinity);
-if (confermati) writeFileSync(FILE, JSON.stringify(cache, null, 0).replace(/},"/g, '},\n"') + '\n');
+if (SOLO_NUOVI) console.log(`titoli con definizioni vecchie lasciati com'erano: ${rimandati}; risposte già pagate riusate: ${riusati}`);
+if (confermati || riusati) writeFileSync(FILE, JSON.stringify(cache, null, 0).replace(/},"/g, '},\n"') + '\n');
 console.log(`modello ${modello}, definizioni ${VERSIONE}; confermati senza rifarli (settore non toccato): ${confermati}; titoli da classificare: ${lista.length} (in cache: ${Object.keys(cache).length}; descrizioni disponibili: ${Object.keys(descr).length})`);
 let spesa = 0;
 let fatti = 0;

@@ -159,6 +159,10 @@ export function settoreForzato(titolo = '') {
   if (/\brisk\s*(?:&|and|e)\s*compliance (?:consultant|analyst|specialist|advisor)\b/i.test(t)) return 'Legale e compliance'; // 231, anticorruzione (BDO)
   if (/\binformation security\b|\bsicurezza (?:informatica|delle informazioni)\b/i.test(t)) return 'Tech e IT'; // anche la governance (CRIF)
   if (/\bsales operations?\b/i.test(t) && !/engineer|developer/i.test(t)) return 'Vendite e business';
+  // "IT Supply Chain and Logistics Associate Manager": è l'informatica che serve la logistica (Barilla, 24/12). Le parole subito dopo IT dicono per chi lavora
+  if (/^IT (?:supply chain|logistics?|order to cash|manufacturing|operations?|finance|sales|marketing|procurement|HR|quality|plant|business|solutions?)\b.*\b(?:manager|partner|analyst|specialist|lead|expert|coordinator)\b/i.test(t.trim()) && !/recruit|audit|account|\bsales (?:manager|specialist|representative)\b/i.test(t)) return 'Tech e IT';
+  // chi gestisce progetti, anche di data governance (Intesa Sanpaolo, 24/12; definizioni: project management → Consulenza e progetti)
+  if (/\bproject management\b(?: (?:specialist|officer|analyst|expert|office)\b|\s*(?:$|[-–(|]))/i.test(t) && !/^IT\b|engineer|ingegner|construction|cantier/i.test(t.trim())) return 'Consulenza e progetti';
   if (/\barmamento\b|\bprofil\w+ di supporto tecnico\b/i.test(t)) return 'Tecnici ed edilizia'; // armamento ferroviario (ATM), squadre su strada (Anas)
   if (/\baccise\b|\bindirect tax\b/i.test(t)) return 'Finanza e amministrazione'; // imposte (BDO, 23/12)
   if (/\b(?:infrastructure|network|system)s?\b[^|]*\b(?:system |systems |security |network )*(?:senior |junior )?engineer\b/i.test(t) && /\b(?:infrastructure (?:&|and) system|network (?:&|and) security)/i.test(t)) return 'Tech e IT';

@@ -22,3 +22,8 @@ test('spesa GitHub: ogni lavoro non necessario ha il freno, il giro della notte 
   const senza = new Set(['aggiorna.yml', 'rimuovi.yml', 'dominio.yml', 'verifica.yml']);
   for (const f of readdirSync('.github/workflows')) { const s = readFileSync(`.github/workflows/${f}`, 'utf8'); assert.equal(/minuti\.mjs --freno/.test(s), !senza.has(f), f); }
 });
+
+test('giro bloccato dal cancello: gli orari di riserva non lo rifanno, le risposte pagate restano, la spesa si registra (24/12)', () => {
+  const y = readFileSync('.github/workflows/aggiorna.yml', 'utf8'); assert.match(y, /"schedule" \] && git show origin\/main:data\/qualita\/blocchi\.json/); assert.match(y, /cp data\/settori-ai\.json data-cache\/settori-ai-pagate\.json/); assert.match(y, /git add data\/qualita\/blocchi\.json data\/settori-ai-uso\.json/);
+  assert.match(y, /settori-ai\.mjs --max 4000 --spesa 0\.5 --solo-nuovi/); assert.ok(y.indexOf('settori-ai-pagate') < y.indexOf('Salva la cache delle agenzie'), 'prima di salvare la cache');
+});
