@@ -1,10 +1,11 @@
 {
- "nota": "Nomi scritti in modi diversi. uguali: { nome giusto: [altri modi] } diventano una pagina sola. diverse: coppie di nomi simili che sono aziende diverse. Maiuscole, accenti e forme societarie (S.p.A., S.r.l.) si uniscono da soli. Una coppia simile non ancora decisa viene segnalata quando si prepara il sito, senza fermarlo.",
+ "nota": "Nomi scritti in modi diversi. uguali: { nome giusto: [altri modi] } diventano una pagina sola. diverse: coppie di nomi simili che sono aziende diverse. Maiuscole, accenti e forme societarie (S.p.A., S.r.l.) si uniscono da soli. Una coppia simile non ancora decisa viene segnalata quando si prepara il sito, senza fermarlo. stessiAnnunci: coppie di aziende dello stesso gruppo che pubblicano lo stesso annuncio, guardate a mano: senza, il cancello ferma la pubblicazione.",
  "uguali": {},
  "diverse": [
   [
    "Avio",
    "Avio Aero"
   ]
- ]
+ ],
+ "stessiAnnunci": []
 }

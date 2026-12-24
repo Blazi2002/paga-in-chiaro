@@ -522,3 +522,9 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - **Scoperta della domenica**: il 27/12 come previsto, da gennaio una domenica sì e una no (dal 10/1). Obiettivo: sotto i 15 $ in un mese normale.
 - **Se a fine mese mancano soldi** saltano nell'ordine: scoperta, prove, pubblicazioni non urgenti. Il giro della notte e le rimozioni mai.
 - **Dal 15/1 al 31/1**: niente lavori pesanti, il margine serve al lancio.
+
+## Decisioni del 24/12, 15:54
+
+- **Cloudflare il 29/12, repo privato il 2/1/2027**: GitHub dice che l'uso dei repo pubblici non consuma i 18 $ compresi, ma non dice cosa succede se il repo cambia a metà mese. Nel dubbio si aspetta il contatore a zero.
+- **Copia di prova su pages.dev** il 27/12, nascosta ai motori di ricerca. Il sito vero non si tocca.
+- **Stesso annuncio sotto due aziende**: il cancello ferma la pubblicazione se lo stesso annuncio (indirizzo o testo) compare sotto due aziende diverse, o se una fonte nuova porta annunci uguali a quelli di un'altra. Si guarda tutto quello che si è letto, prima di togliere i doppioni (scripts/stesso-annuncio.mjs). Le eccezioni si scrivono a mano in sources/aziende-nomi.json.

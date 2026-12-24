@@ -1,5 +1,5 @@
 {
   "nota": "Minimi dei test (test/cricchetto.test.js): numero di test e di controlli assert in test/*.test.js. Si alzano quando si aggiungono test, non si abbassano mai (regola del 21/12/2026).",
-  "test": 563,
-  "assert": 2346
+  "test": 569,
+  "assert": 2367
 }
