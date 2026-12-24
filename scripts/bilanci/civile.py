@@ -161,7 +161,7 @@ PARTE = re.compile(r'uomini|donne|maschi|femmin|sesso|\bgenere\b|\bet[àa]\b|tur
 
 def occupati(righe):
     """dipendenti: la tabella con le categorie e il totale, in verticale (una categoria per riga) o in orizzontale. Vale solo se la somma torna"""
-    R = [(p, re.sub(r'\s+', ' ', ' '.join(w for w, _, _ in r)).strip()) for p, r in righe]; trovate = []
+    R = [(p, re.sub(r'\((\d[\d.,]*)\)', r'-\1', re.sub(r'\s+', ' ', ' '.join(w for w, _, _ in r))).strip()) for p, r in righe]; trovate = []
     contesto = lambda i: ' '.join(x for _, x in R[max(0, i - 16):i]).lower()
     for i, (p, x) in enumerate(R):
         m = TOT.match(x); n = quanti(m.group(1)) if m else []
@@ -174,7 +174,8 @@ def occupati(righe):
                 else: salti += 1
                 k -= 1
             t = contesto(i); vicino = ' '.join(y for _, y in R[max(0, k - 1):i + 1])
-            if c and not PARTE.search(vicino) and re.search(r'numero medio|occupazion|organico|dipendenti|forza lavoro|personale in', t) and not re.search(r'salari|oneri sociali|compenso', ' '.join(y for _, y in R[max(0, i - 8):i]).lower()):
+            ufficiale = any(re.fullmatch(r'(?:n\.? ?medio|numero medio|organico medio)', y, re.I) for _, y in R[max(0, k):i])  # la tabella del formato ufficiale
+            if c and (ufficiale or not PARTE.search(vicino)) and re.search(r'numero medio|occupazion|organico|dipendenti|forza lavoro|personale in', t) and not re.search(r'salari|oneri sociali|compenso', ' '.join(y for _, y in R[max(0, i - 8):i]).lower()):
                 z = min(len(n), min(len(v) for v in c)); s = [sum(v[j] for v in c) for j in range(z)]; torna = [abs(s[j] - n[j]) <= 1.01 for j in range(z)]
                 an = re.findall(r'\b(20[12]\d)\b', ' '.join(y for _, y in R[max(0, k):i + 1])); trovate.append({'numeri': n, 'torna': torna, 'anni': an[:4], 'medio': bool(re.search(r'medi[oa]', t + x.lower())), 'p': p, 'v': (torna[0], bool(re.search('numero medio|organico medio|occupazion', t)), len(c))})
         m = re.match(r'^(?:numero medio|n\.? medio|dipendenti|media|organico medio|totale)[^\d]{0,25}((?:\d[\d.,]*|-)(?:\s+(?:\d[\d.,]*|-))+)$', x, re.I); n = quanti(m.group(1)) if m else []
