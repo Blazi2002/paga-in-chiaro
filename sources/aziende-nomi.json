@@ -1,0 +1,10 @@
+{
+ "nota": "Nomi scritti in modi diversi. uguali: { nome giusto: [altri modi] } diventano una pagina sola. diverse: coppie di nomi simili che sono aziende diverse. Maiuscole, accenti e forme societarie (S.p.A., S.r.l.) si uniscono da soli. Una coppia simile non ancora decisa viene segnalata quando si prepara il sito, senza fermarlo.",
+ "uguali": {},
+ "diverse": [
+  [
+   "Avio",
+   "Avio Aero"
+  ]
+ ]
+}

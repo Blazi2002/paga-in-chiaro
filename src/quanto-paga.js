@@ -22,7 +22,7 @@ export function trovaMestiere(testo, R2 = null) {
 }
 
 // un punto per ogni annuncio, a colonne: si vede dove stanno le offerte senza inventare curve
-function grafico(p, larga) {
+export function grafico(p, larga) {
   const w = larga ? 640 : 340; let r = larga ? 5.5 : 4.2; const v = p.valori; const giu = Math.floor(Math.min(p.min, ...v) / 5000) * 5000; const su = Math.max(giu + 20000, Math.ceil(Math.max(...v) / 5000) * 5000); const X = (x) => 8 + ((x - giu) / (su - giu)) * (w - 16);
   const passo = Math.max(1000, Math.round(((su - giu) * (2 * r + 1.5)) / (w - 16) / 500) * 500); const pile = {}; for (const x of v) { const k = Math.round(x / passo) * passo; pile[k] = (pile[k] || 0) + 1; }
   const alto = Math.max(...Object.values(pile)); if (alto > 14) r = larga ? 3.2 : 2.2; const dy = 2 * r + (alto > 14 ? 1 : 1.5); const perFila = alto > 14 ? Math.max(1, Math.floor((X(giu + passo) - X(giu)) / dy)) : 1; const h = Math.max(90, Math.ceil(alto / perFila) * dy + 34) + 30; const base = h - 26;
