@@ -15,7 +15,7 @@ async function ente(e) {
   const casa = dominioBase(new URL(e.u).host); const viste = new Set(); const coda = [[1, e.u, 0]]; const docs = new Map(); let ospite = null; let n = 0; let errore = null;
   while (coda.length && n < MAX && Date.now() < FINE) {
     coda.sort((x, y) => y[0] - x[0]); const [, u, liv] = coda.shift(); if (viste.has(u)) continue; viste.add(u); let h;
-    try { const b = await scarica(u, { ms: 30000, prove: 0 }); n++; if (b.subarray(0, 5).toString() === '%PDF-') { continue; } h = b.toString('utf8'); } catch (x) { errore ||= String(x.message).replace(/https?:\S+|[\w.-]+\.\w{2,}/g, '').slice(0, 30); if (x.bloccata || x.rallentata || x.ferma || x.esclusa) break; continue; }
+    try { const b = await scarica(u, { ms: 30000, prove: 0 }); n++; if (b.subarray(0, 5).toString() === '%PDF-') { continue; } h = b.toString('utf8'); } catch (x) { errore ||= String(x.message).replace(/https?:\S+|[\w.-]+\.\w{2,}/g, '').slice(0, 70); if (x.bloccata || x.rallentata || x.ferma || x.esclusa) break; continue; }
     for (const [v, t] of collega(h, u)) {
       const via = decodeURIComponent(v.pathname.replace(/%(?![0-9a-f]{2})/gi, '')); const s = `${via.split('/').slice(-2).join(' ')} ${t}`; const pdf = /\.pdf$/i.test(v.pathname);
       if (pdf || /download|attachment|allegat|\/file/i.test(v.pathname + v.search)) { if (SI.test(s) && !NO.test(s)) { const y = [...s.matchAll(/20[12]\d/g)].map((m) => +m[0]).filter((x) => x >= 2015 && x <= 2026); docs.set(v.href, { u: v.href, t: t.slice(0, 90), y: y.length ? Math.max(...y.filter((x) => x < 2026), 0) || 2025 : null, pdf }); } if (pdf) continue; }
