@@ -8,10 +8,8 @@ Aggiornato a mano da Claude il 23/12/2026, 15:20. Solo voci ancora valide: quell
 |---|---|
 | 23/12, 03:07 | Giro con tutte le correzioni del 22/12: settori, modalità, orario, cifre minime, tetto alle agenzie, traduzioni, annunci oltre 3 mesi |
 | 23/12 | Rheinmetall Italia (entro il 24/12), piattaforme solo per qualificati, HR, Legal e Sud |
-| 24/12 | Pagine per Google; primo giro con Workable a 3 secondi |
-| fino al 6/1 | Primi 10 annunci nuovi di GPI, Kineton, Bolton, Barchetti e Sirti letti a mano (`node scripts/osservate.mjs`) |
+| fino al 6/1 | Primi 10 annunci nuovi di Bolton, BDO, CRIF e Telepass letti a mano (`node scripts/osservate.mjs`) |
 | dopo il lancio | Workday: il 23/12 alle 10:26 di nuovo 429 alla prima richiesta (robots.txt di Menarini). Nessun altro tentativo fino ad allora |
-| 24/12, 10:13 | Conferma delle cifre su annunci mai visti (la più importante), poi quarto controllo dei concorsi |
 | 24–30/12 | Se i concorsi sono accesi: 20 nuovi al giorno controllati alla cieca |
 | entro il 28/12 | Lavori pesanti finché i minuti di GitHub sono gratis: aziende per Legal, scoperta Common Crawl (27/12), verifiche alla cieca |
 | 27/12 | Velocità del sito (scadenza 5/1); preparazione del passaggio a Cloudflare |
@@ -80,6 +78,7 @@ Aggiornato a mano da Claude il 23/12/2026, 15:20. Solo voci ancora valide: quell
 - **Allibo**: mostra un CAPTCHA al posto degli annunci. Bloccate per regola Human Company, GPI, Kineton, Gruppo Barchetti, Gifrab Italia e Sirti (99 annunci in meno). Il CAPTCHA con codice 200 ora si riconosce alla prima pagina.
 - **Settori letti male**: 1.716 titoli, 860 rifatti (0,71 $), 145 cambi guardati a mano, 62 applicati. Restano 856 titoli, quasi tutti con risposta già sicura dal titolo.
 - **AI dei settori**: di notte si chiedono solo i titoli mai classificati (tetto 0,5 $); una modifica alle definizioni non rifà più gli altri.
+- **Workable**: a 3 secondi il 24/12 ha risposto "troppe richieste" dopo 194 letture (manca Ali Professional). Dal 25/12 una ogni 6 secondi.
 - **Cifre, controllo alla cieca del 24/12** su 93 annunci mai letti: aziende accese il 23/12, 0 errori su 48; tutte le altre, 1 su 45 (1,84% pesato, limite 2%). Nessuna fascia mostrata come cifra unica. L'errore: Croce Rossa, compenso per 21 mesi mostrato come annuo. Regola aggiunta: il compenso per tutta la durata del contratto resta sospeso. Sugli stessi annunci non si ripete.
 - **Sezione Aziende**: pronta sul ramo `aziende`, 164 pagine, non pubblicata: aspetta il sì di Christian sulle immagini.
 - **Pagine per Google**: pronte sul ramo `pagine-google` (parte dal ramo `aziende`), spente: 170 pagine più due indici. Lavoro per città o regione e settore (almeno 8 schede di 3 aziende, niente regione se è quasi tutta una città) e Stipendi per settore e città. Niente JobPosting: Google lo ammette solo su pagine con un solo annuncio. Aspettano il sì di Christian.
