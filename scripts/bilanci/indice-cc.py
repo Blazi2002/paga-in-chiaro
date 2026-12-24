@@ -34,19 +34,15 @@ for c in raccolte:
 
     def est(i):
         if i not in estremi:
-            time.sleep(0.7); estremi[i] = con.execute("SELECT min(stats_min_value), max(stats_max_value) FROM parquet_metadata(?) WHERE path_in_schema='url_surtkey'", [file[i]]).fetchone()
+            time.sleep(0.3); estremi[i] = con.execute("SELECT min(stats_min_value), max(stats_max_value) FROM parquet_metadata(?) WHERE path_in_schema='url_surtkey'", [file[i]]).fetchone()
         return estremi[i]
-    # i file sono in ordine: si cerca il primo che arriva a DA, poi si va avanti finché si supera A
-    lo, hi = 0, len(file) - 1
-    while lo < hi:
-        m = (lo + hi) // 2
-        if est(m)[1] < DA: lo = m + 1
-        else: hi = m
-    i = lo; print('primo file', i, est(i), flush=True)
-    while i < len(file) and est(i)[0] < A and time.time() < FINE:
+    # i file non sono in ordine: di ognuno si legge solo il piede (da dove a dove va), poi si aprono quelli che toccano la zona cercata
+    buoni = [i for i in range(len(file)) if est(i)[1] >= DA and est(i)[0] < A]; print('file da aprire', buoni, flush=True)
+    for i in buoni:
+        if time.time() > FINE: break
         t = time.time(); r = con.execute("SELECT url FROM read_parquet(?) WHERE url_surtkey >= ? AND url_surtkey < ? AND fetch_status = 200 AND content_mime_detected = 'application/pdf' AND regexp_matches(lower(url_path), ?) AND regexp_matches(url_path, '202[4-6]')", [file[i], DA, A, PAROLE]).fetchall()
         for (u,) in r: trovati.setdefault(u, c)
-        print(' ', i, len(r), 'indirizzi', round(time.time() - t), 's, in tutto', len(trovati), flush=True); i += 1; time.sleep(1.5)
+        print(' ', i, len(r), 'indirizzi', round(time.time() - t), 's, in tutto', len(trovati), flush=True); time.sleep(1.5)
     if time.time() > FINE: print('tempo finito in', c); break
 print('@@INIZIO@@'); b = base64.b64encode(gzip.compress(json.dumps(sorted(trovati)).encode())).decode()
 for k in range(0, len(b), 2000): print(b[k:k + 2000])
