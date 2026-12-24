@@ -68,6 +68,21 @@ def in_sospeso(testo):
     return parti
 
 
+def aziende(oggi):
+    """sezione Aziende (Christian, 24/12, 20:05): complete, nuove oggi, tempo medio, errori nelle riletture, che cosa rallenta"""
+    lunghe, brevi = (leggi(f, {"aziende": {}})["aziende"] for f in ("data/bilanci.json", "data/bilanci-brevi.json"))
+    tutte = {**brevi, **lunghe}
+    nuove = [k for k, b in tutte.items() if min((c["verificata"] for l in b["cifre"].values() for c in l.values()), default="") == oggi]
+    g = next((x for x in leggi("data/aziende-lavoro.json", {"giorni": []})["giorni"] if x["data"] == oggi), None)
+    r = [f"Con i conti verificati: **{n(len(tutte))}** su 1.500 ({n(len(lunghe))} a cinque anni, {n(len(tutte) - len(lunghe))} brevi). Nuove oggi: **{n(len(nuove))}**."]
+    if g:
+        if g.get("minuti") and g.get("fatte"):
+            r.append(f"Tempo medio: {str(round(g['minuti'] / g['fatte'], 1)).replace('.', ',')} minuti per azienda, preparazione compresa. Rilette da zero: {n(g['rilette'])}; errori trovati: {n(g['errori'])}{' (' + g['quali'] + ')' if g.get('quali') else ''}.")
+        if g.get("rallenta"):
+            r.append(f"Che cosa rallenta: {g['rallenta']}")
+    return "\n".join(r)
+
+
 def main():
     jobs = leggi("data/jobs.json")
     oggi = jobs["aggiornato"]
@@ -124,6 +139,8 @@ def main():
     except (OSError, IndexError, subprocess.SubprocessError):
         out.append("\n**GitHub**: spesa non letta stasera.")
 
+    out.append("\n## Aziende\n")
+    out.append(aziende(oggi))
     out.append("\n## Entrati e usciti\n")
     u = leggi("data/usciti.json")
     if u and u.get("data") == oggi:
