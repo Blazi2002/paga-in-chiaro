@@ -2,12 +2,12 @@
  "giorni": [
   {
    "data": "2026-12-24",
-   "minuti": 165,
-   "fatte": 135,
-   "rilette": 72,
-   "errori": 2,
-   "quali": "Irisacqua, 72 uomini presi per 102 dipendenti; Ferretti, colonne 2024 e 2025 invertite sui dipendenti: corrette prima di andare online",
-   "rallenta": "325 bilanci pubblicati come scansione, senza testo; 270 siti pubblici senza bilanci o che non rispondono; per i gruppi quotati la lettura automatica non basta e si legge a occhio."
+   "minuti": 225,
+   "fatte": 184,
+   "rilette": 101,
+   "errori": 4,
+   "quali": "Irisacqua, 72 uomini presi per 102 dipendenti; Ferretti, colonne 2024 e 2025 invertite; Gruppo CAP, 753 dipendenti di una sola società al posto di 977; Volksbank, 1.317 al posto di 1.316: corrette tutte prima di andare online",
+   "rallenta": "Metà dei siti delle aziende private non ha un bilancio, blocca (403) o vieta la lettura; molti rapporti di sostenibilità dicono quante persone ma non quanto incassano; per i gruppi quotati si legge a occhio. Le banche si leggono da sole: schema uguale per tutte."
   }
  ]
 }
