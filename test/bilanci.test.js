@@ -194,3 +194,10 @@ test('società pubbliche: settore letto nel bilancio, e sotto i 100 dipendenti f
   const x = (d) => ({ s: 'z', n: 'Zeta', d, y: '2025', p: 'gruppo', cr: 0.5, ...(d < 100 ? { pl: 1 } : {}) }); assert.ok(!classifiche([x(60)], '2025').includes('Zeta')); assert.ok(classifiche([x(160)], '2025').includes('Zeta')); assert.ok(!mappa([x(60)], '2025').includes('Zeta'));
   assert.equal(numeri({ slug: 'z', nome: 'Z', anno: '2025', ana: {}, bilancio: { ...bil['azienda-pluriservizi-macerata'], cifre: { 2025: { dipendenti: { v: 60 } } } }, eta: {}, annunci: [] }, '2026-12-24').pl, 1);
 });
+
+test('ricavi e utile dal prospetto di bilancio, non dalla tabella riclassificata della relazione (24/12: Zignago Vetro 596 milioni gestionali, 444,8 di bilancio)', () => {
+  const D = bilanciTutti().aziende; const v = (s, k) => D[s].cifre['2025'][k].v;
+  assert.equal(v('zignago-vetro', 'ricavi'), 444837000); assert.equal(v('policlinico-gemelli', 'ricavi'), 1011764980); assert.equal(v('the-italian-sea-group', 'ricavi'), 282030000);
+  assert.equal(Math.round(v('santander-consumer-bank', 'personale') / 1e6), 108); assert.equal(v('banca-profilo', 'ricavi'), 63640000);
+  for (const [s, b] of Object.entries(D)) if (b.breve === 'banche') assert.equal(b.voci.ricavi, 'Margine di intermediazione', s);
+});
