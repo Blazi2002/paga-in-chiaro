@@ -13,3 +13,7 @@ test('dipendenti: tabella verticale, orizzontale, con decimali, per livelli e sc
   assert.equal(n('Il numero medio dei dipendenti è pari a 246 unità|x|x|x|x|x|x|il personale in forza risulta di 246 unità'), 246);
   assert.equal(py("T('Numero medio|Dirigenti 1|Impiegati 26|Totale Dipendenti 90')")?.torna[0] ?? false, false);
 });
+test('bilanci fotografati: le cifre si normalizzano, il numero della voce non è una cifra, quello dubbio non passa', () => {
+  const n = (l) => JSON.parse(execFileSync('python3', ['-c', `import sys,json\nsys.path.insert(0,'scripts/bilanci')\nimport scan as S\nprint(json.dumps([S.numero(x) for x in json.loads(sys.argv[1])]))`, JSON.stringify(l)]).toString());
+  assert.deepEqual(n(['1.234.567', '1,234,567', '(12.345)', '1. 234.567', '-3.400', '1)', '9.', '12.34.567', 'l2.345', '31']), ['1.234.567', '1.234.567', '(12.345)', '1.234.567', '(3.400)', null, null, null, null, '31']);
+});

@@ -82,17 +82,17 @@ def prova(r, atteso):
     if d < 50: return None, 'meno di 50 dipendenti'
     if any(v > 1.2 * d or 0.1 * d < v < 0.8 * d for v in o.get('altri', []) if v >= 30): return None, 'dipendenti: cifre diverse in punti diversi del documento'
     prod = 'produzione' in c and c['produzione'][0] > 1.15 * c['ricavi'][0]  # trasporti, ricerca, cultura: gran parte delle entrate sono contributi
-    out = {'_prod': prod}
+    out = {'_prod': prod}; due = ['Tesseract', 'RapidOCR'] if r.get('scansione') else ['pdftotext', 'MuPDF']  # le due letture indipendenti
     for a in y[:2]:
         k = r['cifre'][a]; z = {}
         if prod: k = {**k, 'ricavi': k.get('produzione')} if k.get('produzione') else {a_: b_ for a_, b_ in k.items() if a_ != 'ricavi'}
         for v in ('ricavi', 'utile', 'personale', 'patrimonio'):
             if v not in k or (v == 'utile' and not k[v][2]) or (v == 'personale' and not k[v][2]): continue
-            z[v] = [k[v][0] * m, k[v][1], ['pdftotext', 'MuPDF'] + ({'utile': ['uguale nel patrimonio netto'], 'personale': ['somma delle voci']}.get(v, []))]
+            z[v] = [k[v][0] * m, k[v][1], due + ({'utile': ['uguale nel patrimonio netto'], 'personale': ['somma delle voci']}.get(v, []))]
         out[a] = z
     if out[y0]['ricavi'][0] <= 0: return None, 'ricavi a zero'
-    out[y0]['medi' if o['medio'] else 'dipendenti'] = [d, o['p'], ['pdftotext', 'MuPDF', 'scritta in più pagine' if o.get('frase') else 'somma delle categorie']]
-    if len(o['numeri']) >= 2 and len(ay) >= 2 and len(o['torna']) > 1 and o['torna'][1 - j] and abs(ay[0] - ay[1]) == 1 and str(ay[1 - j]) in out and o['numeri'][1 - j] >= 1: out[str(ay[1 - j])]['medi' if o['medio'] else 'dipendenti'] = [o['numeri'][1 - j], o['p'], ['pdftotext', 'MuPDF', 'somma delle categorie']]
+    out[y0]['medi' if o['medio'] else 'dipendenti'] = [d, o['p'], [*due, 'scritta in più pagine' if o.get('frase') else 'somma delle categorie']]
+    if len(o['numeri']) >= 2 and len(ay) >= 2 and len(o['torna']) > 1 and o['torna'][1 - j] and abs(ay[0] - ay[1]) == 1 and str(ay[1 - j]) in out and o['numeri'][1 - j] >= 1: out[str(ay[1 - j])]['medi' if o['medio'] else 'dipendenti'] = [o['numeri'][1 - j], o['p'], [*due, 'somma delle categorie']]
     p = out[y0].get('personale')
     if p and not 12000 <= p[0] / d <= 160000: return None, f'costo a persona impossibile: {p[0] / d:.0f}'
     if not 3000 <= out[y0]['ricavi'][0] / d <= 2e7: return None, f'ricavi a persona impossibili: {out[y0]["ricavi"][0] / d:.0f}'
