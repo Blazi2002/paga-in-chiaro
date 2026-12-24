@@ -92,7 +92,7 @@ if __name__ == '__main__':
             except Exception as e: out[k] = None; print('no', k, str(e)[:80])
     else:
         for s, b in D.items():
-            if b.get('breve') != 'partecipate': continue
+            if not any(x['letture'] == ['pdftotext', 'MuPDF'] for l in b['cifre'].values() for x in l.values()): continue
             u = b['documenti'][max(b['documenti'])]['pdf']
             try: R = righe_b(file_di(u))
             except Exception as e: print('non letto', s, str(e)[:60]); continue
