@@ -4,7 +4,7 @@ cooperative. Due letture indipendenti con due programmi diversi, più i conti ch
  A) pdftotext, riga per riga;   B) MuPDF, parola per parola, con la colonna dell'anno decisa dalla posizione sulla pagina.
 Una cifra vale solo se A e B coincidono. Poi: utile uguale nel conto economico e nel patrimonio, personale uguale alla somma delle sue voci,
 dipendenti uguali alla somma delle categorie. Uso: civile.py <file.pdf> -> una riga JSON"""
-import json, re, subprocess, sys
+import json, os, re, subprocess, sys
 
 NUM = r'\(?-?\d{1,3}(?:\.\d{3})+\)?|\(?-?\d+\)?'
 NUMERO = re.compile(r'^\(?[-–−]?\s?\d{1,3}(?:\.\d{3})*(?:,\d{1,2})?\)?-?$|^\(?[-–−]?\d+(?:,\d{1,2})?\)?$')
@@ -192,7 +192,10 @@ def bilancio(f):
         if r: o['cifre'][str(y)] = r
     oa, ob = occupati(A), occupati(B)
     if oa and ob and oa['numeri'] == ob['numeri']: o['occupati'] = oa
-    elif oa or ob: o['scarti'].append(['occupati', oa and oa['numeri'], ob and ob['numeri']])
+    if 'occupati' not in o and os.environ.get('SPIA'):
+        R = [(p, re.sub(r'\s+', ' ', ' '.join(w for w, _, _ in r))) for p, r in A]; k = [i for i, (p, x) in enumerate(R) if re.search(r'numero medio|organico medio|dati sull.occupazione|consistenza (?:media|dell.organico|del personale)|(?:n\.|numero|totale)(?: \w+){0,2} dipendenti|forza lavoro|personale in (?:servizio|forza)|unit. lavorative', x, re.I)][:3]
+        o['spia'] = [[R[i][0], [y[:90] for _, y in R[i:i + 13]]] for i in k]
+    if 'occupati' not in o and (oa or ob): o['scarti'].append(['occupati', oa and oa['numeri'], ob and ob['numeri']])
     return o
 
 
