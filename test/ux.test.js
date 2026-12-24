@@ -1,4 +1,5 @@
 // Prima schermata, filtri e schede (Christian, 22/12/2026, 21:37)
+import { togliSezioni, sezioni } from '../scripts/sezione.mjs'; // una sezione spenta si toglie dalla pagina
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync, mkdtempSync } from 'node:fs';
@@ -46,7 +47,7 @@ test('la data sulla scheda è corta', () => { assert.equal(quanto('2025-12-24'),
 test('si torna alla pagina di prima con un comando: cambia la pagina, non i dati', (t) => {
   assert.ok(['nuova', ...Object.keys(VERSIONI)].includes(versioneScelta()));
   const nuovo = mkdtempSync(join(tmpdir(), 'nuovo-')); preparaSito(nuovo, 'nuova');
-  assert.equal(readFileSync(join(nuovo, 'index.html'), 'utf8'), html); assert.ok(existsSync(join(nuovo, 'src/ricerca.js')));
+  assert.equal(readFileSync(join(nuovo, 'index.html'), 'utf8'), togliSezioni(html, sezioni())); assert.ok(existsSync(join(nuovo, 'src/ricerca.js')));
   // il checkout di GitHub ha solo l'ultimo commit e i test non devono dipendere dalla rete: la prova completa si fa dove la versione c'è
   for (const [nome, sha] of Object.entries(VERSIONI)) assert.match(sha, /^[0-9a-f]{40}$/, nome);
   assert.ok(VERSIONI[PRIMA]); assert.equal(PRIMA, Object.keys(VERSIONI)[0]); assert.throws(() => mettiPagina(nuovo, 'inventata'), /sconosciuta/);
