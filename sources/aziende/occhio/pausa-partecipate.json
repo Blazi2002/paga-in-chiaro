@@ -1,0 +1,65 @@
+{
+ "nota": "Società pubbliche: dipendenti trovati a occhio il 24/12, da confermare con una seconda lettura. In pausa per il tetto del 40%.",
+ "documenti": {
+  "https://www.romagnacque.it/wp-content/uploads/2026/06/WEB_BILANCIO_ESERCIZIO_2025_SEGNALIBRI.pdf": {
+   "valore": 160,
+   "tipo": "dipendenti",
+   "p": 100
+  },
+  "https://www.ravennaholdingspa.it/file/pagine_contenuti/pagine_contenuti_allegati_18614.pdf": {
+   "valore": 190,
+   "tipo": "dipendenti",
+   "p": 81
+  },
+  "https://www.paviaacque.it/wp-content/uploads/2026/07/BilancioIntegrato2025_pubblicazione.pdf": {
+   "valore": 156,
+   "tipo": "dipendenti",
+   "p": 77
+  },
+  "https://cinecitta.com/wp-content/uploads/2026/07/bilancio-2025.pdf": {
+   "valore": 291,
+   "tipo": "dipendenti",
+   "p": 114
+  },
+  "https://www.aterprovinciadiroma.com/wordpress/wp-content/uploads/2026/01/ATER-fascicolo-di-bilancio-2024-rev.-29.07.2025-.pdf": {
+   "valore": 109,
+   "tipo": "dipendenti",
+   "p": 33
+  },
+  "https://www.picenambiente.it/download/bilancio-di-esercizio-2025-picenambiente-s-p-a/?wpdmdl=7773&refresh=6b2d758be3d3c1798141323": {
+   "valore": 264,
+   "tipo": "dipendenti",
+   "p": 110
+  },
+  "https://www.ravennaholdingspa.it/file/pagine_contenuti/pagine_contenuti_allegati_18721.pdf": {
+   "valore": 53.7,
+   "tipo": "medi",
+   "p": 63
+  },
+  "https://amministrazione-trasparente.sviluppocampania.it/images/Documenti/AltreRisorse/Bilanci/Bilancio_2025/Bilancio_311225_def_2.pdf": {
+   "valore": 150,
+   "tipo": "medi",
+   "p": 52
+  },
+  "https://www.atvo.it/assets/amministrazione_trasparente/bilancio-2025.pdf": {
+   "valore": 493,
+   "tipo": "medi",
+   "p": 14
+  },
+  "https://www.aimag.it/wp-content/uploads/2026/08/BilancioEconomico_AIMAG_2025_def.pdf": {
+   "valore": 514,
+   "tipo": "dipendenti",
+   "p": 178
+  },
+  "http://avm.avmspa.it/sites/default/files/bilancio%20avm%202024%20-%20no%20signed_low.pdf": {
+   "valore": 2988,
+   "tipo": "dipendenti",
+   "p": 30
+  },
+  "https://www.tivoliforma.it/sito/wp-content/uploads/2026/10/BILANCIO-AL-31.12.2025-COMPLETO-PER-DEPOSITO.pdf": {
+   "valore": 132,
+   "tipo": "?",
+   "p": 24
+  }
+ }
+}
