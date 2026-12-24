@@ -70,6 +70,7 @@ def prova(r, atteso):
     if not c['utile'][2]: return None, 'utile non confermato nel patrimonio'
     o = r.get('occupati')
     if not o: return None, 'dipendenti non trovati'
+    if o.get('frase'): o['torna'] = [True]
     ay = [int(a) for a in o['anni']]; j = 0
     if len(o['numeri']) >= 2 and len(ay) >= 2 and ay[0] < ay[1] and int(y0) in ay: j = 1
     if j >= len(o['torna']) or not o['torna'][j]: return None, 'la somma delle categorie di dipendenti non torna'
@@ -83,7 +84,7 @@ def prova(r, atteso):
             z[v] = [k[v][0] * m, k[v][1], ['pdftotext', 'MuPDF'] + ({'utile': ['uguale nel patrimonio netto'], 'personale': ['somma delle voci']}.get(v, []))]
         out[a] = z
     if out[y0]['ricavi'][0] <= 0: return None, 'ricavi a zero'
-    out[y0]['medi' if o['medio'] else 'dipendenti'] = [d, o['p'], ['pdftotext', 'MuPDF', 'somma delle categorie']]
+    out[y0]['medi' if o['medio'] else 'dipendenti'] = [d, o['p'], ['pdftotext', 'MuPDF', 'scritta in più pagine' if o.get('frase') else 'somma delle categorie']]
     if len(o['numeri']) >= 2 and len(ay) >= 2 and len(o['torna']) > 1 and o['torna'][1 - j] and abs(ay[0] - ay[1]) == 1 and str(ay[1 - j]) in out and o['numeri'][1 - j] >= 1: out[str(ay[1 - j])]['medi' if o['medio'] else 'dipendenti'] = [o['numeri'][1 - j], o['p'], ['pdftotext', 'MuPDF', 'somma delle categorie']]
     p = out[y0].get('personale')
     if p and not 12000 <= p[0] / d <= 160000: return None, f'costo a persona impossibile: {p[0] / d:.0f}'
