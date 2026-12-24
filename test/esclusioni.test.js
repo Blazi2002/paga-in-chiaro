@@ -49,7 +49,7 @@ test('chi è escluso non si apre mai: il controllo sta nella rete comune e nessu
   nonEscluso('https://www.leonardo.com/it/careers', finto); const rete = readFileSync('scripts/rete.mjs', 'utf8');
   for (const f of ['robotsConsente', 'richiesta']) assert.match(rete, new RegExp(`export async function ${f}\\([^)]*\\) \\{\\n  nonEscluso\\(url\\);`), `${f} controlla per prima cosa`);
   // chi può parlare con la rete senza passare di lì: solo servizi nostri, GitHub e archivi, mai siti di aziende
-  const liberi = ['scripts/rete.mjs', 'scripts/theirstack.mjs', 'scripts/passa-al-dominio.mjs', 'scripts/cc-parquet.py', 'scripts/minuti.mjs', 'scripts/controlla-dominio.mjs', 'scripts/controlla-cloudflare.mjs', 'scripts/immagini/genera.py', 'scripts/prova-online.mjs'];
+  const liberi = ['scripts/rete.mjs', 'scripts/theirstack.mjs', 'scripts/passa-al-dominio.mjs', 'scripts/cc-parquet.py', 'scripts/bilanci/indice-cc.py', 'scripts/minuti.mjs', 'scripts/controlla-dominio.mjs', 'scripts/controlla-cloudflare.mjs', 'scripts/immagini/genera.py', 'scripts/prova-online.mjs'];
   const file = (d) => readdirSync(d).flatMap((x) => { const p = `${d}/${x}`; return statSync(p).isDirectory() ? file(p) : /\.(mjs|js|py|sh)$/.test(p) ? [p] : []; });
   for (const f of file('scripts')) if (!liberi.includes(f)) assert.doesNotMatch(readFileSync(f, 'utf8'), /[^.\w]fetch\(|urllib\.request|\brequests\.(?:get|post)|https?\.(?:get|request)\(|\bcurl -|\bwget |playwright|puppeteer/, `${f} legge la rete senza il controllo comune`);
 });
