@@ -1,10 +1,11 @@
-// Quanto ci costa GitHub questo mese, da quando il repo è privato (Christian, 23/12/2026, 21:23: tetto 30 $ al mese; a 15 $ si fermano
-// esplorazioni, sonde e prove; a 22 $ avviso; il giro della notte ha la precedenza e non si ferma mai per questo).
-// GitHub conta ogni lavoro arrotondato al minuto intero e lo paga secondo la macchina; i primi 12 $ del mese sono compresi.
+// Quanto usiamo di GitHub questo mese, da quando il repo è privato (Christian, 24/12/2026, 14:56): GitHub Pro comprende 18 $ di minuti e il
+// budget extra è 0 $, quindi a 18 $ si fermerebbe tutto. A 13 $ si fermano esplorazioni, sonde e prove, a 15 $ avviso; il giro della notte ha la
+// precedenza. Per tenerla davvero le prove si fermano anche prima, se quello che resta non basta alle notti che mancano alla fine del mese.
+// GitHub conta ogni lavoro arrotondato al minuto intero e secondo la macchina; il primo del mese si riparte da zero.
 // È una stima dai tempi dei lavori: la cifra che vale è quella in GitHub → Settings → Billing.
 // Uso: node scripts/minuti.mjs --riga    stampa la riga del report
-//      node scripts/minuti.mjs --freno   per i lavori non necessari: esce con errore se si è arrivati alla soglia
-//      node scripts/minuti.mjs --salva   giro della notte: scrive data/minuti.json; in uscita avviso=si a 22 $
+//      node scripts/minuti.mjs --freno   per i lavori non necessari: esce con errore se è ora di fermarsi
+//      node scripts/minuti.mjs --salva   giro della notte: scrive data/minuti.json; in uscita avviso=si a 15 $
 import { appendFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 
 export const TARIFFE = [[/slim/, 0.002], [/arm/, 0.005], [/./, 0.006]]; // $ al minuto, docs.github.com, dicembre 2026
@@ -14,14 +15,15 @@ export function costoLavori(lavori) {
   for (const j of lavori) { if (j.conclusion === 'skipped' || !j.started_at || !j.completed_at) continue; const s = (Date.parse(j.completed_at) - Date.parse(j.started_at)) / 1000; const m = Math.max(1, Math.ceil(s / 60)); minuti += m; costo += m * tariffa(j.labels); }
   return { minuti, costo: +costo.toFixed(4) };
 }
-export function conto(giri, regole) {
-  const usati = giri.reduce((t, g) => t + g.costo, 0); const spesi = Math.max(0, usati - regole.compresi);
-  return { usati: +usati.toFixed(2), spesi: +spesi.toFixed(2), minuti: giri.reduce((t, g) => t + g.minuti, 0), freno: spesi >= regole.fermaProve, avviso: spesi >= regole.avviso };
+export const nottiCheMancano = (oggi) => { const [a, m, g] = oggi.split('-').map(Number); return new Date(Date.UTC(a, m, 0)).getUTCDate() - g; };
+export function conto(giri, regole, oggi = new Date().toISOString().slice(0, 10)) {
+  const usati = giri.reduce((t, g) => t + g.costo, 0); const riserva = nottiCheMancano(oggi) * regole.notte + regole.margine;
+  return { usati: +usati.toFixed(2), riserva: +riserva.toFixed(2), minuti: giri.reduce((t, g) => t + g.minuti, 0), freno: usati >= regole.fermaProve || usati + riserva > regole.tetto, avviso: usati >= regole.avviso };
 }
 const e = (x) => x.toFixed(2).replace('.', ',');
 export function riga(c, regole, privato) {
-  if (!privato) return `**GitHub**: spesi 0 $ su ${regole.tetto} (il repo è ancora pubblico, i minuti sono gratis).`;
-  return `${c.avviso ? '⚠️ ' : ''}**GitHub**: spesi ${e(c.spesi)} $ su ${regole.tetto}${c.spesi ? '' : ` (usati ${e(c.usati)} dei ${regole.compresi} $ gratuiti)`}${c.freno ? '. Esplorazioni, sonde e prove sono ferme fino a fine mese' : ''}.`;
+  if (!privato) return '**GitHub**: 0 $ (il repo è ancora pubblico, i minuti sono gratis).';
+  return `${c.avviso ? '⚠️ ' : ''}**GitHub**: usati ${e(c.usati)} $ dei ${regole.tetto} compresi${c.freno ? '. Esplorazioni, sonde e prove sono ferme fino a fine mese' : ''}.`;
 }
 
 const REPO = process.env.GITHUB_REPOSITORY || 'Blazi2002/paga-in-chiaro';
@@ -51,6 +53,6 @@ if (process.argv[1]?.endsWith('minuti.mjs')) {
     console.log(come === '--riga' ? (prima.riga || '**GitHub**: spesa non letta stasera.') : `Spesa di GitHub non letta: ${err.message}`); process.exit(come === '--freno' && prima.privato ? 1 : 0);
   }
   const r = riga(c, regole, m.privato); console.log(r);
-  if (come === '--salva') { writeFileSync(FILE, JSON.stringify({ aggiornato: new Date().toISOString(), privato: m.privato, mese: m.mese, ...c, riga: r, giri: m.giri }) + '\n'); if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `avviso=${c.avviso ? 'si' : 'no'}\nspesi=${c.spesi}\n`); }
-  if (come === '--freno' && c.freno) { console.log(`::error::Arrivati a ${e(c.spesi)} $: da ${regole.fermaProve} $ si fermano esplorazioni, sonde e prove. I minuti che restano servono al giro della notte.`); process.exit(1); }
+  if (come === '--salva') { writeFileSync(FILE, JSON.stringify({ aggiornato: new Date().toISOString(), privato: m.privato, mese: m.mese, ...c, riga: r, giri: m.giri }) + '\n'); if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `avviso=${c.avviso ? 'si' : 'no'}\nusati=${c.usati}\n`); }
+  if (come === '--freno' && c.freno) { console.log(`::error::Usati ${e(c.usati)} $ dei ${regole.tetto} compresi: esplorazioni, sonde e prove si fermano. Quello che resta serve al giro della notte.`); process.exit(1); }
 }

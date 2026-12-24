@@ -1,17 +1,23 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { costoLavori, conto, riga, tariffa, misura } from '../scripts/minuti.mjs';
+import { costoLavori, conto, nottiCheMancano, riga, tariffa, misura } from '../scripts/minuti.mjs';
 const R = JSON.parse(readFileSync('sources/regole.json', 'utf8')).spesaGitHub;
 const lavoro = (min, labels = ['ubuntu-latest'], altro = {}) => ({ started_at: '2027-01-02T02:00:00Z', completed_at: new Date(Date.parse('2027-01-02T02:00:00Z') + min * 60000).toISOString(), labels, conclusion: 'success', ...altro });
 test('spesa GitHub: minuti arrotondati per lavoro, tariffa della macchina, lavori saltati gratis', () => {
   assert.deepEqual(costoLavori([lavoro(90.2), lavoro(0.3, ['ubuntu-slim']), lavoro(0, [], { conclusion: 'skipped' })]), { minuti: 92, costo: 0.548 });
   assert.equal(tariffa(['ubuntu-24.04-arm']), 0.005); assert.equal(tariffa([]), 0.006);
 });
-test('spesa GitHub: i 12 $ compresi non contano, a 15 si fermano le prove, a 22 avviso (Christian, 23/12)', () => {
-  assert.deepEqual([R.tetto, R.fermaProve, R.avviso, R.compresi], [30, 15, 22, 12]);
-  const c = (x) => conto([{ costo: x, minuti: 1 }], R); assert.equal(c(11).spesi, 0); assert.ok(!c(26.9).freno); assert.ok(c(27).freno && !c(27).avviso); assert.ok(c(34).avviso);
-  assert.match(riga(c(16.5), R, true), /spesi 4,50 \$ su 30/); assert.match(riga(c(1), R, true), /spesi 0,00 \$ su 30 \(usati 1,00 dei 12 \$ gratuiti\)/); assert.match(riga(c(1), R, false), /spesi 0 \$ su 30/);
+test('spesa GitHub: 18 $ compresi e niente extra, a 13 si fermano le prove, a 15 avviso (Christian, 24/12, 14:56)', () => {
+  assert.deepEqual([R.tetto, R.fermaProve, R.avviso], [18, 13, 15]);
+  const c = (x, g = '2027-01-31') => conto([{ costo: x, minuti: 1 }], R, g); assert.ok(!c(12.9).freno); assert.ok(c(13).freno && !c(13).avviso); assert.ok(c(15).avviso);
+  assert.match(riga(c(4.5), R, true), /usati 4,50 \$ dei 18 compresi\./); assert.match(riga(c(13), R, true), /prove sono ferme/); assert.match(riga(c(15), R, true), /^⚠️/); assert.match(riga(c(1), R, false), /0 \$ \(il repo è ancora pubblico/);
+});
+test('spesa GitHub: il giro della notte ha sempre la precedenza, le prove si fermano prima se le notti che mancano non ci stanno', () => {
+  assert.equal(nottiCheMancano('2027-01-01'), 30); assert.equal(nottiCheMancano('2027-02-28'), 0);
+  const c = (x, g) => conto([{ costo: x, minuti: 1 }], R, g).freno; assert.ok(!c(3, '2027-01-02')); assert.ok(c(8, '2027-01-02'), '8 $ il 2 del mese: le altre 29 notti non ci starebbero'); assert.ok(!c(8, '2027-01-20'));
+  // chi si ferma quando glielo dicono arriva sempre a fine mese sotto i 18 $
+  for (let g = 1; g <= 31; g++) for (let x = 0; x < 13; x += 0.1) { const d = `2027-01-${String(g).padStart(2, '0')}`; if (!c(x, d)) assert.ok(x + nottiCheMancano(d) * R.notte < 18); }
 });
 test('spesa GitHub: prima del repo privato non si conta niente; dopo, i giri già contati non si richiedono', async () => {
   assert.deepEqual((await misura(R, {}, async () => ({ private: false }))).giri, {});

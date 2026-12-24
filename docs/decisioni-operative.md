@@ -505,3 +505,12 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
 - **Cifre**: un controllo su 100 annunci mai letti il 4/1 e uno il 15/1. Il limite del 2% vale sul conteggio semplice, non solo su quello pesato.
 - **Concorsi**: fermi fino a dopo il lancio.
 - **25 e 26 dicembre**: solo giro della notte e correzioni di errori. Niente novità.
+
+## Decisioni del 24/12, 14:56
+
+- **25 e 26 dicembre: non si tocca niente.** Si riparte il 27. Il giro della notte e il report della sera vanno da soli.
+- **Sezione Aziende da rifare**: da elenco di annunci a dashboard sulla solidità dell'azienda e su come ci si lavora. Quella attuale resta online finché la nuova non è pronta, poi la sostituisce agli stessi indirizzi. Richiesta completa, fonti e tappe in docs/aziende-dashboard.md.
+  - Niente voti di solidità, solo numeri spiegati. Zero cifre sbagliate su 40 aziende controllate a mano per pubblicare.
+  - Se il 10/1 non è pronta si lancia senza: il lancio non si sposta.
+- **GitHub Pro** al posto della carta con 30 $: l'abbonamento lo fa Christian entro il 28/12, budget extra a 0 $, si usano solo i 18 $ compresi. A 13 $ si fermano esplorazioni e prove, a 15 $ avviso, il giro della notte ha sempre la precedenza.
+- **Repo privato** il 29/12, dopo che il sito funziona su Cloudflare. Da privato: licenza "tutti i diritti riservati", tranne quelle delle librerie di altri.
