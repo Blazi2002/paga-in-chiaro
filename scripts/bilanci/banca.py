@@ -71,8 +71,8 @@ def medi(R):
             if len(c) >= 4 and re.search('^ ?total', e): break
         if all(k in c and c[k] for k in 'abc'):
             z = min(len(c[k]) for k in 'abc'); s = [c['a'][j] + c['b'][j] + c['c'][j] for j in range(z)]
-            ok = next((q for n, q in c.get('righe', []) if len(n) >= z and all(abs(n[j] - s[j]) <= 1.01 for j in range(z))), None)
-            if z >= 1: out.append({'numeri': s[:2], 'p': ok or p, 'torna': ok is not None, 'anni': an})
+            ok = next(((n, q) for n, q in c.get('righe', []) if len(n) >= z and all(abs(n[j] - s[j]) <= 1.01 for j in range(z))), None)  # vale il numero scritto, non la nostra somma (24/12: Volksbank 1.316, non 1.317)
+            if z >= 1: out.append({'numeri': (ok[0] if ok else s)[:2], 'p': ok[1] if ok else p, 'torna': ok is not None, 'anni': an})
     vis = []; return [x for x in out if not (x['numeri'] in vis or vis.append(x['numeri']))]
 
 
