@@ -2,7 +2,7 @@
 """Elenco dei bilanci in PDF pubblicati sui siti .it, dall'indice colonnare di Common Crawl: solo gli indirizzi, i documenti si leggono poi dal sito
 ufficiale con la rete educata. Stesse regole di scripts/cc-parquet.py: permesso scritto nel robots.txt, un file alla volta, pause.
 Uso: python3 scripts/bilanci/indice-cc.py [raccolte=3] [minuti=25] [inizio=it, fine=it-]"""
-import base64, gzip, json, sys, time, urllib.error, urllib.request
+import gzip, json, sys, time, urllib.error, urllib.request
 import duckdb
 
 UA = 'PagaInChiaroBot/1.0 (+https://pagainchiaro.it/; contatto: pagainchiaro.contatti@gmail.com)'
@@ -44,6 +44,4 @@ for c in raccolte:
         for (u,) in r: trovati.setdefault(u, c)
         print(' ', i, len(r), 'indirizzi', round(time.time() - t), 's, in tutto', len(trovati), flush=True); time.sleep(1.5)
     if time.time() > FINE: print('tempo finito in', c); break
-print('@@INIZIO@@'); b = base64.b64encode(gzip.compress(json.dumps(sorted(trovati)).encode())).decode()
-for k in range(0, len(b), 2000): print(b[k:k + 2000])
-print('@@FINE@@')
+json.dump(sorted(trovati), open('/tmp/indice.json', 'w')); print('salvati', len(trovati))  # li stampa indice-pulito.mjs, senza chi è escluso
