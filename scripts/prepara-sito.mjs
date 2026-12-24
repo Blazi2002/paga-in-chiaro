@@ -16,6 +16,8 @@ const SITO = JSON.parse(readFileSync(new URL('../sources/sito.json', import.meta
 export const INDIRIZZO = SITO.dominioAttivo ? SITO.dominio : SITO.attuale;
 export const DOMINIO = INDIRIZZO; // nome vecchio, stesso valore
 export const PAGINE = ['/', '/privacy.html', '/note-legali.html'];
+// nella sitemap mai una pagina che dice a Google di non guardarla (24/12)
+export const soloVisibili = (dest, l) => l.filter((p) => { const f = `${dest}${p}index.html`; return existsSync(f) && !/name="robots" content="noindex"/.test(readFileSync(f, 'utf8')); });
 export function sitemap(pagine = PAGINE, oggi = new Date().toISOString().slice(0, 10)) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pagine.map((p) => `  <url><loc>${INDIRIZZO}${p}</loc><lastmod>${oggi}</lastmod></url>`).join('\n')}\n</urlset>\n`;
 }
@@ -34,7 +36,7 @@ export function preparaSito(dest = '_site', versione = versioneScelta(), accese 
   let aziende = [];
   if (accese.aziende === true && existsSync('data/elenco.json')) try { aziende = scriviAziende(dest, { sito: INDIRIZZO }); } catch (e) { console.log(`::warning::Sezione Aziende non preparata: ${e.message}`); rmSync(`${dest}/aziende`, { recursive: true, force: true }); }
   // seconda versione (24/12, 16:12), sopra la prima: se è spenta o va storta restano le pagine di prima
-  if (aziende.length && accese['aziende-nuove'] === true) try { const r = scriviNuove(dest, { sito: INDIRIZZO }); aziende = [...new Set([...r.sitemap, ...aziende])]; console.log(`Aziende: livello A ${r.A}, livello B ${r.B}`); } catch (e) { console.log(`::warning::Aziende, seconda versione non preparata: ${e.message}`); rmSync(`${dest}/aziende`, { recursive: true, force: true }); rmSync(`${dest}/data/az`, { recursive: true, force: true }); aziende = scriviAziende(dest, { sito: INDIRIZZO }); }
+  if (aziende.length && accese['aziende-nuove'] === true) try { const r = scriviNuove(dest, { sito: INDIRIZZO }); aziende = soloVisibili(dest, [...new Set([...r.sitemap, ...aziende])]); console.log(`Aziende: livello A ${r.A}, livello B ${r.B}`); } catch (e) { console.log(`::warning::Aziende, seconda versione non preparata: ${e.message}`); rmSync(`${dest}/aziende`, { recursive: true, force: true }); rmSync(`${dest}/data/az`, { recursive: true, force: true }); aziende = scriviAziende(dest, { sito: INDIRIZZO }); }
   // pagine per Google: stessa regola
   let pagine = [];
   if (accese['pagine-google'] === true && existsSync('data/elenco.json')) try { pagine = scriviPagine(dest, { sito: INDIRIZZO, accese: { ...accese, aziende: aziende.length > 0 } }); } catch (e) { console.log(`::warning::Pagine per Google non preparate: ${e.message}`); for (const d of ['lavoro', 'stipendi']) rmSync(`${dest}/${d}`, { recursive: true, force: true }); }

@@ -160,3 +160,6 @@ test('schede brevi: due letture e una prova in più, un documento solo, almeno 5
 test('nessun gruppo oltre il 40% delle aziende con il bilancio (24/12), contate da 500 in su', () => {
   const t = Object.values(D.aziende); const g = {}; for (const a of Object.values(ANA)) if (a.gruppoCon?.slug) g[a.gruppoCon.slug] = (g[a.gruppoCon.slug] || 0) + 1; if (t.length >= 500) for (const [k, n] of Object.entries(g)) assert.ok(n / t.length <= 0.4, k);
 });
+test('sitemap del sito: fuori le pagine con noindex, anche quelle della versione di prima (24/12)', async () => {
+  const { soloVisibili } = await import('../scripts/prepara-sito.mjs'); const l = pagine.map((x) => `/aziende/${x}/`); const v = soloVisibili(DOVE, [...l, '/aziende/non-esiste/']); assert.ok(v.length > 100 && v.length < l.length); for (const x of v) assert.doesNotMatch(leggi(`${x.slice(1)}index.html`), /content="noindex"/);
+});
