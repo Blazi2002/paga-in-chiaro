@@ -32,10 +32,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Spesa di GitHub sotto la soglia? (a 15 $ i lavori non necessari si fermano, il giro della notte no)
+      - name: Spesa di GitHub sotto la soglia? (il giro della notte ha la precedenza)
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node scripts/minuti.mjs --freno
+        run: node scripts/minuti.mjs --freno pesante
       - run: node scripts/censisci.mjs "${{ inputs.solo }}"
         env:
           CENSIMENTO_MINUTI: ${{ inputs.minuti }}

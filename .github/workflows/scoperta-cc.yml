@@ -31,8 +31,12 @@ jobs:
   gia-partito:
     runs-on: ubuntu-24.04-arm
     outputs:
-      salta: ${{ steps.oggi.outputs.salta }}
+      salta: ${{ inputs.forza != true && (steps.turno.outputs.turno == 'no' && 'si') || steps.oggi.outputs.salta }}
     steps:
+      - uses: actions/checkout@v4
+      - name: È la domenica giusta? (da gennaio una sì e una no, ferma dal 15 al 31 gennaio)
+        id: turno
+        run: node scripts/minuti.mjs --turno-scoperta >> "$GITHUB_OUTPUT"
       - name: Già partito oggi?
         id: oggi
         env:
@@ -61,10 +65,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Spesa di GitHub sotto la soglia? (a 15 $ i lavori non necessari si fermano, il giro della notte no)
+      - name: Spesa di GitHub sotto la soglia? (la scoperta è la prima a saltare)
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node scripts/minuti.mjs --freno
+        run: node scripts/minuti.mjs --freno scoperta
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

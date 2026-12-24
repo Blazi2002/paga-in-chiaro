@@ -179,7 +179,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           T="⚠️ GitHub: usati ${{ steps.spesa.outputs.usati }} \$ su 18 ($(date -u +%Y-%m))"
-          [ -n "$(gh issue list --state all --search "GitHub: usati in:title $(date -u +%Y-%m)" --json number --jq '.[].number')" ] || gh issue create --title "$T" --body "Soglia di avviso a 15 dollari. Esplorazioni, sonde e prove sono già ferme. A 18 dollari GitHub ferma anche il giro della notte, perché il budget extra è 0."
+          [ -n "$(gh issue list --state all --search "GitHub: usati in:title $(date -u +%Y-%m)" --json number --jq '.[].number')" ] || gh issue create --title "$T" --body "Soglia di avviso a 15 dollari. Scoperta, prove e pubblicazioni non urgenti sono ferme. A 18 dollari GitHub ferma anche il giro della notte, perché il budget extra è 0."
       - name: Pagine uscite e ultimo giorno con abbastanza annunci (sotto il minimo restano 60 giorni)
         if: github.event_name != 'push' && steps.oggi.outputs.salta != 'si'
         continue-on-error: true

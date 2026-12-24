@@ -514,3 +514,11 @@ Approvato il 21/12: controlli automatici alle 5:07, un blocco di lavoro al giorn
   - Se il 10/1 non è pronta si lancia senza: il lancio non si sposta.
 - **GitHub Pro** al posto della carta con 30 $: l'abbonamento lo fa Christian entro il 28/12, budget extra a 0 $, si usano solo i 18 $ compresi. A 13 $ si fermano esplorazioni e prove, a 15 $ avviso, il giro della notte ha sempre la precedenza.
 - **Repo privato** il 29/12, dopo che il sito funziona su Cloudflare. Da privato: licenza "tutti i diritti riservati", tranne quelle delle librerie di altri.
+
+## Decisioni del 24/12, 15:28
+
+- **GitHub Pro** attivo dal 24/12, pagato tramite Apple. Il budget Actions a 0 $ lo controlla Christian entro il 28/12, insieme ai passaggi di Cloudflare.
+- **Ricerca del lunedì**: l'ultima il 28/12, finché è gratis, poi spenta.
+- **Scoperta della domenica**: il 27/12 come previsto, da gennaio una domenica sì e una no (dal 10/1). Obiettivo: sotto i 15 $ in un mese normale.
+- **Se a fine mese mancano soldi** saltano nell'ordine: scoperta, prove, pubblicazioni non urgenti. Il giro della notte e le rimozioni mai.
+- **Dal 15/1 al 31/1**: niente lavori pesanti, il margine serve al lancio.

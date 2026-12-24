@@ -41,10 +41,16 @@
   "spesaGitHub": {
     "nota": "Christian, 24/12/2026, 14:56. GitHub Pro: 3.000 minuti al mese compresi, cioè 18 $; budget extra a 0 $, quindi a 18 $ GitHub ferma tutto. In dollari usati nel mese. notte = quanto costa una notte (giro di 67 minuti, pubblicazione, orari di riserva): serve a tenere da parte le notti che mancano. privatoDal si scrive il giorno in cui il repo diventa privato.",
     "tetto": 18,
-    "fermaProve": 13,
     "avviso": 15,
     "notte": 0.37,
-    "margine": 1,
+    "ordine": "Christian, 24/12/2026, 15:28: se i soldi non bastano saltano nell'ordine scoperta, prove, pubblicazioni non urgenti. Il giro della notte e le rimozioni mai. ferma = dollari usati nel mese, margine = dollari da lasciare oltre alle notti che mancano.",
+    "saltano": {
+      "scoperta": { "ferma": 12, "margine": 2 },
+      "prove": { "ferma": 13, "margine": 1 },
+      "pubblicazioni": { "ferma": 15, "margine": 0.5 }
+    },
+    "lancio": { "dal": "2027-01-15", "al": "2027-01-31", "nota": "niente lavori pesanti: scoperta, esplorazioni, censimenti, confronti" },
+    "scopertaDal": "2027-01-10",
     "privatoDal": null
   }
 }

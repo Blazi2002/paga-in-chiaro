@@ -1,50 +1,38 @@
-// Prova i nomi in sources/candidati.json su tutti gli ATS supportati e
-// aggiunge a sources/aziende.json quelli che hanno annunci in Italia.
+// Cerca le aziende di sources/candidati.json sulle piattaforme dove ogni azienda ha un indirizzo suo, e scrive chi ha annunci in Italia
+// in data/scoperta/lunedi.json. È un elenco da guardare, non accende niente: per andare online serve il controllo di qualità di sempre.
+// Fino al 24/12 scriveva in sources/aziende.json e provava anche i lettori di un'azienda sola: quello di Amazon rispondeva a qualsiasi nome, e il
+// 21/12 decine di aziende risultavano con i 172 annunci di Amazon. Non sono andate online solo perché il salvataggio era fallito.
+// Workable e SmartRecruiters restano fuori: il primo si ferma dopo poche richieste e serve al giro della notte, il secondo lo vieta in robots.txt.
 // Uso: node scripts/scopri.mjs
-import { readFileSync, writeFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
-import { LETTORI } from './fonti.mjs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { inItalia } from '../src/extract.js';
+import { delGruppoEscluso } from '../src/gruppo-escluso.js';
 
-const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const fileAz = join(root, 'sources/aziende.json');
-const registro = JSON.parse(readFileSync(fileAz, 'utf8'));
-const { nomi } = JSON.parse(readFileSync(join(root, 'sources/candidati.json'), 'utf8'));
-const noti = new Set(registro.aziende.map((a) => `${a.ats}:${a.slug}`.toLowerCase()));
-const nomiNoti = new Set(registro.aziende.map((a) => a.nome.toLowerCase()));
-
-const slugDi = (nome) => {
-  const b = nome.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+export const PIATTAFORME_CON_NOME = ['greenhouse', 'lever', 'ashby', 'recruitee', 'teamtailor', 'personio', 'breezy', 'inrecruiting'];
+export const slugDi = (nome) => {
+  const b = nome.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   return [...new Set([b.replace(/[^a-z0-9]+/g, ''), b.replace(/[^a-z0-9]+/g, '-'), b.replace(/[^a-z0-9]+/g, '_')])];
 };
-
-let aggiunte = 0;
-for (const nome of nomi) {
-  if (nomiNoti.has(nome.toLowerCase())) continue;
-  let trovata = false;
-  for (const slug of slugDi(nome)) {
-    for (const [ats, lettore] of Object.entries(LETTORI)) {
-      for (const eu of ats === 'greenhouse' || ats === 'lever' ? [false, true] : [false]) {
-        if (trovata || noti.has(`${ats}:${slug}`)) continue;
+// lettori: { piattaforma: funzione }. Le piattaforme vanno insieme (siti diversi), ognuna al suo ritmo; la prima che risponde con annunci italiani vince
+export async function cerca(nomi, config, lettori, salva = () => {}) {
+  const noti = new Set(config.map((a) => `${a.ats}:${a.slug}`.toLowerCase())); const nomiNoti = new Set(config.map((a) => a.nome.toLowerCase())); const trovate = [];
+  await Promise.all(PIATTAFORME_CON_NOME.map(async (ats) => {
+    for (const nome of nomi) {
+      if (nomiNoti.has(nome.toLowerCase()) || delGruppoEscluso(nome) || trovate.some((t) => t.nome === nome)) continue;
+      for (const slug of slugDi(nome)) for (const eu of ats === 'greenhouse' || ats === 'lever' ? [false, true] : [false]) {
+        if (noti.has(`${ats}:${slug}`) || trovate.some((t) => t.nome === nome)) continue;
         try {
-          const lista = await lettore({ nome, slug, eu }, { maxDettagli: 0 });
-          const italia = lista.filter((g) => inItalia(g.luogo)).length;
-          if (italia > 0) {
-            registro.aziende.push({ nome, ats, slug, ...(eu ? { eu: true } : {}) });
-            noti.add(`${ats}:${slug}`);
-            trovata = true;
-            aggiunte++;
-            console.log(`+ ${nome}: ${ats}${eu ? ' (eu)' : ''} "${slug}", ${italia} annunci in Italia`);
-          }
-        } catch {
-          // non c'è su questo ATS
-        }
+          const italia = (await lettori[ats]({ nome, slug, eu }, { maxDettagli: 0 })).filter((g) => inItalia(g.luogo));
+          if (italia.length && !trovate.some((t) => t.nome === nome)) { trovate.push({ nome, ats, slug, ...(eu ? { eu: true } : {}), italia: italia.length, titoli: italia.slice(0, 3).map((g) => g.titolo) }); console.log(`+ ${nome}: ${ats} "${slug}", ${italia.length} annunci in Italia`); salva(trovate); }
+        } catch (e) { if (e.bloccata || e.rallentata || e.ferma) { console.log(`${ats}: ${e.message}. Piattaforma ferma.`); return; } /* altrimenti: non è su questa piattaforma */ }
       }
     }
-  }
-  if (!trovata) console.log(`- ${nome}: nessuna pagina carriere trovata`);
+  }));
+  return trovate;
 }
-
-writeFileSync(fileAz, JSON.stringify(registro, null, 2) + '\n');
-console.log(`\nAggiunte ${aggiunte} aziende.`);
+if (process.argv[1]?.endsWith('scopri.mjs')) {
+  const { LETTORI } = await import('./fonti.mjs'); mkdirSync('data/scoperta', { recursive: true });
+  const scrivi = (l) => writeFileSync('data/scoperta/lunedi.json', JSON.stringify({ nota: 'Da guardare a mano: niente va online da qui. Il nome può essere di un\'altra azienda.', il: new Date().toISOString().slice(0, 10), aziende: l }, null, 1) + '\n');
+  const l = await cerca(JSON.parse(readFileSync('sources/candidati.json', 'utf8')).nomi, JSON.parse(readFileSync('sources/aziende.json', 'utf8')).aziende, LETTORI, scrivi); scrivi(l);
+  console.log(`\nTrovate ${l.length} aziende da guardare.`); process.exit(0);
+}

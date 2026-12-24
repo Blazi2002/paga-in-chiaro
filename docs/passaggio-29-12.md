@@ -13,9 +13,9 @@ Cosa cambia nei testi del sito, cosa spegnere su Cloudflare e il testo per la pr
 
 ## Il punto che costa: i minuti di GitHub
 
-Da privato i giri si pagano a minuti. Deciso da Christian il 24/12, 14:56: **GitHub Pro, 3.000 minuti compresi (18 $ al mese), budget extra a 0 $**. A 13 $ si fermano esplorazioni e prove, a 15 $ arriva un avviso, il giro della notte ha la precedenza (scripts/minuti.mjs, riga nel report della sera).
+Da privato i giri si pagano a minuti. Deciso da Christian il 24/12, 14:56: **GitHub Pro, 3.000 minuti compresi (18 $ al mese), budget extra a 0 $**. Se i soldi non bastano saltano nell'ordine: scoperta (12 $), prove (13 $), pubblicazioni non urgenti (15 $, con un avviso). Il giro della notte e le rimozioni mai (scripts/minuti.mjs, riga nel report della sera).
 
-**A 18 $ GitHub ferma tutto, anche il giro della notte.** Per questo le prove si fermano anche prima dei 13 $, quando quello che resta non basta alle notti che mancano.
+**A 18 $ GitHub ferma tutto, anche il giro della notte.** Per questo ci si ferma anche prima di quelle cifre, quando quello che resta non basta alle notti che mancano.
 
 Stima del 24/12 dai tempi veri, mese di 31 giorni. Ogni lavoro è arrotondato al minuto; i test sono compresi.
 
@@ -25,11 +25,12 @@ Stima del 24/12 dai tempi veri, mese di 31 giorni. Ogni lavoro è arrotondato al
 | Orari di riserva | 3 al giorno, si fermano subito | 0,8 |
 | Pubblicazioni | 5 al giorno, 2 minuti l'una | 1,1 |
 | Controlli a campione e sonde | circa 40 lavori brevi | 0,5 |
-| **Mese normale** | circa 2.700 minuti | **12,8** |
-| Scoperta della domenica | 163 minuti a settimana | 3,5 |
-| Ricerca del lunedì | 348 minuti a settimana | 7,5 |
-| **Con tutte e due le ricerche ogni settimana** | circa 4.900 minuti | **23,8: non ci sta** |
+| **Mese normale, senza scoperta** | circa 2.700 minuti | **12,8** |
+| Scoperta, una domenica sì e una no | 163 minuti l'una, in media 2,2 al mese | 1,8 |
+| **Mese normale con la scoperta** | circa 3.000 minuti | **14,6** |
 | Mese di lavoro intenso, senza ricerche | 20 pubblicazioni al giorno | 16,0 |
+
+La ricerca del lunedì costava 7,5 $ al mese: si fa l'ultima volta il 28/12, finché è gratis, poi è spenta. Dal 15 al 31 gennaio niente lavori pesanti (scoperta, esplorazioni, censimenti).
 
 Se il giro della notte si allunga, ogni 10 minuti in più costano 1,6 $ al mese.
 
@@ -37,7 +38,7 @@ Se il giro della notte si allunga, ogni 10 minuti in più costano 1,6 $ al mese.
 
 ### Entro il 28/12 sera (circa 15 minuti, il sito non cambia)
 
-1. **GitHub Pro.** Foto in alto a destra → Settings → Billing and licensing: passa al piano **Pro**. Poi Budgets and alerts → New budget → Actions, importo **0 $**, con l'opzione che ferma l'uso al raggiungimento.
+1. ~~GitHub Pro~~: attivo dal 24/12, pagato tramite Apple. **Resta il budget**: foto in alto a destra → Settings → Billing and licensing → Budgets and alerts → Actions a **0 $**, con l'opzione che ferma l'uso al raggiungimento.
 2. **Token di Cloudflare per pubblicare.** dash.cloudflare.com → profilo → My Profile → API Tokens → Create Token → Create Custom Token. Nome `paga-in-chiaro pubblicazione`. Un solo permesso: Account → Cloudflare Pages → Edit. Continue to summary → Create Token. Copia il codice: si vede una volta sola.
 3. **Metterlo nei segreti di GitHub**, mai in chat. Repo paga-in-chiaro → Settings → Secrets and variables → Actions → New repository secret:
    - `CLOUDFLARE_API_TOKEN`: il codice del passo 2;
@@ -53,7 +54,7 @@ Se il giro della notte si allunga, ogni 10 minuti in più costano 1,6 $ al mese.
 9. **www.** DNS → Add record: Type `A`, Name `www`, contenuto `192.0.2.1`, nuvola arancione. Poi Rules → Redirect Rules → modello "Redirect from WWW to root" → Deploy.
 10. **Spegnere quello che Cloudflare aggiunge da solo**: Web Analytics, Network Error Logging, Email Address Obfuscation. Tabella con i menu in docs/passaggio-repo-privato.md.
 11. **Aprire il sito dal telefono e dal computer**: home, una ricerca, "Vai all'annuncio", privacy, note legali, www.pagainchiaro.it. Scrivere a Claude com'è andata.
-12. **Aspettare il via di Claude.** Controlla che tutto arrivi da Cloudflare, che niente sia stato aggiunto alle pagine, che una pubblicazione di prova arrivi online. **Se non è tutto verde, o se il piano Pro del passo 1 non è ancora attivo, ci si ferma qui: il repo resta pubblico.**
+12. **Aspettare il via di Claude.** Controlla che tutto arrivi da Cloudflare, che niente sia stato aggiunto alle pagine, che una pubblicazione di prova arrivi online. **Se non è tutto verde, o se il budget del passo 1 non è a 0 $, ci si ferma qui: il repo resta pubblico.**
 13. **Repo privato.** Repo paga-in-chiaro → Settings → in fondo, Danger Zone → Change visibility → Make private → conferma scrivendo il nome. GitHub Pages si spegne da solo.
 14. **Provare il giro della notte.** cron-job.org → "Paga in chiaro – giro notturno" → Test run: la risposta giusta è 204.
 15. **Statistiche** (anche un altro giorno): token `CLOUDFLARE_ANALYTICS_TOKEN`, passi in docs/passaggio-repo-privato.md.
