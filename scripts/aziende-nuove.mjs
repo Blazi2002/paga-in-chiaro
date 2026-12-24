@@ -33,8 +33,9 @@ export function profili({ elenco = 'data/elenco.json', oggi = new Date(), bilanc
 }
 const dip = (p) => (p.bilancio ? B.serie(p.bilancio, 'dipendenti').at(-1)?.v : null) ?? p.ana?.prova?.dipendenti ?? null;
 export function numeri(p, oggi) {
-  const b = p.bilancio; const y = p.anno; const s = b ? B.serie(b, 'ricavi') : []; const a = s.at(-1); const prima = s.at(-2); const via = p.eta?.fuori; const o = { s: p.slug, n: p.nome, f: p.ana?.famiglia, r: p.ana?.regione, d: dip(p) };
+  const b = B.soloProvate(p.bilancio); const y = p.anno; const s = b ? B.serie(b, 'ricavi') : []; const a = s.at(-1); const prima = s.at(-2); const via = p.eta?.fuori; const o = { s: p.slug, n: p.nome, f: p.ana?.famiglia, r: p.ana?.regione, d: dip(p) };
   if (b && !via) Object.assign(o, { y, p: b.perimetro, ri: b.cifre[y].ricavi?.v, cr: prima && +a.anno - +prima.anno === 1 ? B.variazione(prima.v, a.v) : null, ut: b.cifre[y].utile?.v, uc: B.ogniCento(b, y, 'utile'), co: B.costoPersona(b, y), rp: B.ricaviPersona(b, y), pn: b.cifre[y].patrimonio?.v, bk: B.banca(b) ? 1 : undefined, dn: b.soloParte ? 'solo a tempo indeterminato' : undefined }); if (o.cr > 0 && B.comprate(b, y)) o.aq = 1; if (via) o.vecchio = 1; if (b?.holding) o.h = 1;
+  if (b?.breve === 'partecipate' && !(o.d >= 100)) o.pl = 1; // società pubbliche sotto i 100 dipendenti: si cercano, ma fuori da classifiche e grafico (24/12)
   if (p.r) Object.assign(o, { na: p.r.n, nu: nuoviMese(p.annunci, oggi), st: p.r.tipico.basta ? Math.round(p.r.tipico.mediana) : null, ag: p.r.agenzia ? 1 : undefined });
   return Object.fromEntries(Object.entries(o).filter(([, v]) => v != null));
 }

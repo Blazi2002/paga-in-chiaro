@@ -83,8 +83,14 @@ export const stacco = (b) => (b.cambi || []).filter((x) => x.stacco).map((x) => 
 export const comprate = (b, anno) => (b.cambi || []).some((x) => x.acquisizione && x.anno === anno);
 // il resto di 100 euro: con una perdita le spese superano l’incasso
 export const resto = (p, u) => 100 - Number(p.toFixed(1)) - Number(u.toFixed(1));
+// una prova che non dipende da quale riga sceglie il lettore: somma che torna, stessa cifra altrove, lettura a occhio, etichetta messa dall'azienda.
+// Due programmi con la stessa regola sbagliano insieme: da soli non bastano per frasi, classifiche e grafico (24/12, 22:35)
+const PROGRAMMI = new Set(['pdftotext', 'MuPDF', 'Tesseract', 'RapidOCR']);
+export const provata = (c) => !Array.isArray(c?.letture) || c.letture.some((l) => !PROGRAMMI.has(l));
+export function soloProvate(b) { if (!b || Object.values(b.cifre).every((l) => Object.values(l).every(provata))) return b; return { ...b, cifre: Object.fromEntries(Object.entries(b.cifre).map(([y, l]) => [y, Object.fromEntries(Object.entries(l).filter(([, c]) => provata(c)))])) }; }
 // --- la frase grande: solo cifre verificate, pezzi che mancano se mancano i dati
-export function frase(b) {
+export function frase(tutto) {
+  const b = soloProvate(tutto);
   const out = []; const u = serie(b, 'utile'); const st = stacco(b); const r = serie(b, 'ricavi').filter((x) => !st || +x.anno >= +st); const d = serie(b, 'dipendenti'); const ultimo = r.at(-1)?.anno || u.at(-1)?.anno;
   if (u.length && u.at(-1).anno === ultimo) {
     const segno = u.at(-1).v >= 0; let k = 0; for (let i = u.length - 1; i >= 0 && u[i].v >= 0 === segno && (i === u.length - 1 || +u[i + 1].anno - +u[i].anno === 1); i--) k++;

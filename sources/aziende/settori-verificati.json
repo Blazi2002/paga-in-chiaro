@@ -1,0 +1,648 @@
+{
+ "nota": "Cosa fa davvero ogni società pubblica, letto nel suo bilancio (Christian, 24/12, 22:35). Vale più del codice ATECO e del nome.",
+ "verificato": "2026-12-24",
+ "aziende": {
+  "a-kr-e-a": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) 381100"
+  },
+  "acoset": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "Settore di attività prevalente (ATECO) DI ACQUA (360000)"
+  },
+  "acque-bresciane": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "Settore di attività prevalente (ATECO) 360000"
+  },
+  "acque-del-chiampo": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "La Società svolge il servizio secondo la modalità in house providing nel territorio degli enti che ne detengono il capitale sociale, in base"
+  },
+  "alea-ambiente": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) Raccolta di rifiuti non pericolosi (38.11.00)"
+  },
+  "alpi-acque": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "Per quanto in particolare riferibile alla Regolazione del SII la Società svolge l’attività in applicazione alle disposizioni contenute nei T"
+  },
+  "alto-trevigiano-servizi": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "Settore di attività prevalente (ATECO) 36.00.00"
+  },
+  "ambiente-servizi": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) (381100)"
+  },
+  "amg-energia": {
+   "settore": "Elettricità e gas",
+   "famiglia": "Energia",
+   "ramo": "energia",
+   "dal": "e/o dare luogo a rimborsi a o indennizzi a terzi, la società opera un continuo monitoraggio degli impianti, con procedure scritte e piani di"
+  },
+  "amiu": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) Raccolta di rifiuti non pericolosi (38.11.00)"
+  },
+  "ancona-international-airport": {
+   "settore": "Aeroporto",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "logistica e scali",
+   "dal": "Settore di attività prevalente (ATECO) TRASPORTO AEREO (522300)"
+  },
+  "andria-multiservice": {
+   "settore": "Pulizie e manutenzione di edifici pubblici",
+   "famiglia": "Servizi",
+   "ramo": "servizi agli edifici",
+   "dal": "Settore di attività prevalente (ATECO) Tutti gli altri servizi vari di supporto alle imprese n.c.a. (82.99.99)"
+  },
+  "anthea": {
+   "settore": "Manutenzione di verde ed edifici pubblici",
+   "famiglia": "Servizi",
+   "ramo": "servizi agli edifici",
+   "dal": "Settore di attività prevalente (ATECO) (81.30.00)"
+  },
+  "aset": {
+   "settore": "Rifiuti, acqua e altri servizi pubblici",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "altri servizi pubblici",
+   "dal": "Settore di attività prevalente (ATECO) 381100"
+  },
+  "asm-rovigo": {
+   "settore": "Farmacie, verde, parcheggi e cimiteri",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "Settore di attività prevalente (ATECO) 381100"
+  },
+  "asmiu": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) PERICOLOSI (381100)"
+  },
+  "aspes": {
+   "settore": "Farmacie e servizi per i Comuni",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "Settore di attività prevalente (ATECO) a prescrizione medica (47.73.10)"
+  },
+  "astea": {
+   "settore": "Acqua, energia e rifiuti",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "La Vostra Società, come ben sapete, opera prevalentemente nell'ambito della gestione di servizi pubblici. Ai sensi dell’articolo 2428 c.c. s"
+  },
+  "aster-agenzia-servizi-al-territorio": {
+   "settore": "Parcheggi e servizi per il Comune",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "Settore di attività prevalente (ATECO) 522150"
+  },
+  "asti-servizi-pubblici": {
+   "settore": "Rifiuti, acqua e trasporti",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "cui agli artt 4, 6 e14 del D.Lgs 175/2016 dimostrano la capacità della società di continuare a operare nel prevedibile futuro e secondo il p"
+  },
+  "atap": {
+   "settore": "Trasporti",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "Settore di attività prevalente (ATECO) 493102"
+  },
+  "auxilium-vitae-volterra": {
+   "settore": "Riabilitazione",
+   "famiglia": "Sanità e assistenza",
+   "ramo": "sanità",
+   "dal": "Settore di attività prevalente (ATECO) 861000"
+  },
+  "azienda-cuneese-dellacqua": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "Settore di attività prevalente (ATECO): 360000"
+  },
+  "azienda-meridionale-acque-messina": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "Settore di attività prevalente (ATECO): 360000 Raccolta, trattamento e fornitura di acqua"
+  },
+  "azienda-mobilita-e-trasporti-bari": {
+   "settore": "Trasporti",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "La Società ha come oggetto sociale principale “l’esercizio in concessione o sub concessione, appalto ed in ogni forma di linee di trasporto "
+  },
+  "azienda-multiservizi-comunali": {
+   "settore": "Parcheggi e servizi per il Comune",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "L’azione della società è stata orientata al miglioramento dell’efficienza operativa, alla modernizzazione dei servizi erogati alla cittadina"
+  },
+  "azienda-municipale-igiene-urbana-puglia": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) PERICOLOSI (381100)"
+  },
+  "azienda-pluriservizi-macerata": {
+   "settore": "Acqua e altri servizi pubblici",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "Attività svolte La Società svolge la propria attività nei seguenti settori: - Servizio Idrico Integrato (che identifica la captazione, l’add"
+  },
+  "azienda-provinciale-trasporti": {
+   "settore": "Trasporti",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "La società opera nel settore del trasporto pubblico. La società ha la sua sede principale a GORIZIA, che rappresenta anche la sua sede legal"
+  },
+  "azienda-speciale-casa-di-riposo-don-moschetta": {
+   "settore": "Casa di riposo",
+   "famiglia": "Sanità e assistenza",
+   "ramo": "assistenza",
+   "dal": "Settore di attività prevalente (ATECO) 873000"
+  },
+  "azienda-speciale-consortile-servizi-intercomunali": {
+   "settore": "Assistenza sociale",
+   "famiglia": "Sanità e assistenza",
+   "ramo": "assistenza",
+   "dal": "Settore di attività prevalente (ATECO) NON RESIDENZIALE N.C.A. (889909)"
+  },
+  "azienda-trasporti-funicolari-malcesine-monte-baldo": {
+   "settore": "Funivia",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "altri servizi pubblici",
+   "dal": "temporale, nonché alla luce delle specificità del settore di attività, caratterizzato da elevata incidenza degli investimenti in immobilizza"
+  },
+  "azimut": {
+   "settore": "Servizi per il Comune",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "nome e servizi descritti nel bilancio"
+  },
+  "bellunum": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) 381100"
+  },
+  "borsa-merci-telematica-italiana": {
+   "settore": "Borsa telematica dei prodotti agricoli",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "nome e servizi descritti nel bilancio"
+  },
+  "cadf": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "Settore di attività prevalente (ATECO): 360000"
+  },
+  "casa-di-cura-villa-esperia": {
+   "settore": "Casa di cura",
+   "famiglia": "Sanità e assistenza",
+   "ramo": "sanità",
+   "dal": "Settore di attività prevalente (ATECO): 861000"
+  },
+  "centro-marche-acque": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "Conseguentemente allo scopo di attuare l’oggetto sociale di CMA e, quindi, attuare la gestione del servizio idrico integrato nei territori d"
+  },
+  "como-acqua": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "La Società, in conformità alle norme legislative all’erogazione del Servizio Idrico Integrato; Bilancio Proposta e ai regolamenti vigenti in"
+  },
+  "conser-v-c-o": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "La Vostra Società svolge la propria attività nel settore della raccolta e smaltimento rifiuti. Ai sensi dell'art. 2428 si segnala che l'atti"
+  },
+  "consorzio-dei-comuni-per-lacquedotto-del-monferrato": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "Settore di attività prevalente (ATECO) 36"
+  },
+  "consorzio-interuniversitario-sistemi-integrati-per-laccesso": {
+   "settore": "Test d’accesso all’università",
+   "famiglia": "Scuola e formazione",
+   "ramo": "altri servizi pubblici",
+   "dal": "Settore di attività prevalente (ATECO) 856901"
+  },
+  "contarina": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) (38.11.00)"
+  },
+  "cremona-solidale": {
+   "settore": "Assistenza sociale",
+   "famiglia": "Sanità e assistenza",
+   "ramo": "assistenza",
+   "dal": "Settore di attività prevalente (ATECO) 873000"
+  },
+  "ctp": {
+   "settore": "Trasporti",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "Settore di attività prevalente (ATECO) 493102"
+  },
+  "eco-center": {
+   "settore": "Impianti per acque e rifiuti",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "La società ha per oggetto la costruzione, la compravendita, la manutenzione e/o la gestione di impianti e servizi ambientali. La società ino"
+  },
+  "ecoennaservizi": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore attività prevalente (ATECO): 381100"
+  },
+  "econet": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "La Vostra società, come ben sapete, svolge la propria attività nel settore della raccolta e trasporto rifiuti solidi urbani. Come ogni anno "
+  },
+  "edma-reti-gas": {
+   "settore": "Elettricità e gas",
+   "famiglia": "Energia",
+   "ramo": "energia",
+   "dal": "Oggetto sociale - Missione Edma Reti Gas svolge la propria attività nel contesto nazionale delle imprese energetiche, delle reti e mercati r"
+  },
+  "elettra-sincrotrone-trieste": {
+   "settore": "Ricerca scientifica",
+   "famiglia": "Servizi",
+   "ramo": "ricerca",
+   "dal": "Settore di attività prevalente (ATECO) sperimentale nel campo delle altre scienze naturali e dell'ingegneria n.c.a."
+  },
+  "euro-pa-service": {
+   "settore": "Manutenzione di edifici pubblici",
+   "famiglia": "Servizi",
+   "ramo": "servizi agli edifici",
+   "dal": "Settore di attività prevalente (ATECO) 811000"
+  },
+  "farmacie-comunali-riunite": {
+   "settore": "Farmacie e distribuzione di farmaci",
+   "famiglia": "Commercio",
+   "ramo": "farmacie",
+   "dal": "Settore di attività prevalente (ATECO) 46.46.1"
+  },
+  "fermo-asite": {
+   "settore": "Rifiuti, gas e altri servizi pubblici",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) 383200"
+  },
+  "ferrovie-appulo-lucane": {
+   "settore": "Trasporti",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "imputazione di entrate ed uscite per settore di attività esercitata (trasporto ferroviario, trasporto automobilistico, infrastruttura) nonch"
+  },
+  "fondazione-cresci-mo": {
+   "settore": "Scuole dell’infanzia",
+   "famiglia": "Scuola e formazione",
+   "ramo": "altri servizi pubblici",
+   "dal": "Settore di attività prevalente (ATECO) 851000"
+  },
+  "frz": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO): 381100"
+  },
+  "gestione-ambientale-integrata-dellastigiano": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) 381100"
+  },
+  "gestione-esercizio-acquedotti-lucchesi": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "La società ha operato in continuità ed in coerenza con i valori di riferimento fissati nella politica dei sistemi di gestione aziendale ovve"
+  },
+  "infocamere": {
+   "settore": "Informatica delle Camere di commercio",
+   "famiglia": "Informatica e telecomunicazioni",
+   "ramo": "informatica",
+   "dal": "Riclassificazione codice ATECO 2025 Il 2025 è stato caratterizzato dal completamento delle attività relative all'adozione della nuova classi"
+  },
+  "irisacqua": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "Nella politica delle assunzioni, la Società ha sempre operato sin dalla sua costituzione senza alcuna forma di discriminazione e nel pieno r"
+  },
+  "ismett": {
+   "settore": "Ospedale",
+   "famiglia": "Sanità e assistenza",
+   "ramo": "sanità",
+   "dal": "Settore di attività prevalente (ATECO) 861000"
+  },
+  "jesolo-patrimonio": {
+   "settore": "Illuminazione pubblica e servizi per il Comune",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "Settore di attività prevalente (ATECO) STRADALE E DI PISTE AEROPORTUALI (432103)"
+  },
+  "kyma-mobilita": {
+   "settore": "Trasporti",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "Il contratto in vigore è di durata triennale; la società che gestisce il depuratore è stata individuata mediante procedura negoziata effettu"
+  },
+  "lario-reti-holding": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "Occorre infatti ricordare che, nel passato, la società era operativa nella distribuzione del gas e nella vendita di energia e gas, attravers"
+  },
+  "lignano-sabbiadoro-gestioni": {
+   "settore": "Sport e tempo libero",
+   "famiglia": "Turismo",
+   "ramo": "cultura e sport",
+   "dal": "Settore di attività prevalente (ATECO) 932920"
+  },
+  "metellia-servizi": {
+   "settore": "Rifiuti e parcheggi",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "Settore di attività prevalente (ATECO)"
+  },
+  "minerva": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) 381100"
+  },
+  "molfetta-multiservizi": {
+   "settore": "Servizi per il Comune",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "Settore di attività prevalente (ATECO) 829999"
+  },
+  "multiservizi-caerite": {
+   "settore": "Farmacie e servizi per il Comune",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "Settore di attività prevalente (ATECO) 47.73.10"
+  },
+  "multiservizi-dei-castelli-di-marino": {
+   "settore": "Rifiuti e servizi per il Comune",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) Raccolta di rifiuti non pericolosi (38.11.00)"
+  },
+  "nuove-acque": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "Pertanto, la società iscrive in bilancio apposita “Riserva per operazioni di copertura dei flussi finanziari attesi” che accoglie le variazi"
+  },
+  "ospedale-p-pederzoli-casa-di-cura-privata": {
+   "settore": "Ospedale",
+   "famiglia": "Sanità e assistenza",
+   "ramo": "sanità",
+   "dal": "Settore di attività prevalente (ATECO) 861000"
+  },
+  "padania-acque": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "La Società da sempre opera sul territorio attuando tutto quanto previsto per garantire la conformità alla legislazione di settore ed alle no"
+  },
+  "paolo-ricci-servizi": {
+   "settore": "Assistenza sociale",
+   "famiglia": "Sanità e assistenza",
+   "ramo": "assistenza",
+   "dal": "Settore di attività prevalente (ATECO) 88.91.00"
+  },
+  "puglia-sviluppo": {
+   "settore": "Aiuti e finanziamenti alle imprese",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "in fase di conclusione. La società ha operato nella gestione degli strumenti finanziari a valere sul ciclo di Programmazione 2014-2020 e ha "
+  },
+  "ricerca-sul-sistema-energetico-rse": {
+   "settore": "Ricerca sull’energia",
+   "famiglia": "Servizi",
+   "ramo": "ricerca",
+   "dal": "RSE, in linea con le finalità previste dall’oggetto sociale, ha operato nell’ambito di programmi di ricerca a finanziamento pubblico naziona"
+  },
+  "salerno-solidale": {
+   "settore": "Assistenza sociale",
+   "famiglia": "Sanità e assistenza",
+   "ramo": "assistenza",
+   "dal": "Settore di attività prevalente (ATECO) 873000"
+  },
+  "san-giorgio-distribuzione-servizi": {
+   "settore": "Gas e rifiuti",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "Settore di attività prevalente (ATECO) pericolosi"
+  },
+  "sav-no": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) 381100"
+  },
+  "seab-servizi-energia-ambiente-bolzano": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) 381100"
+  },
+  "seris-servizi-educativi-e-della-ristorazione": {
+   "settore": "Mense scolastiche",
+   "famiglia": "Servizi",
+   "ramo": "ristorazione collettiva",
+   "dal": "Settore di attività prevalente (ATECO) 562910"
+  },
+  "servizi-ambientali-per-il-nord-barese": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Attività svolte La vostra Società, come a Voi ben noto, svolge la propria attività nel settore dello spazzamento, della raccolta e del trasp"
+  },
+  "servizi-ambientali-provincia-di-rieti": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) Raccolta di rifiuti non pericolosi (38.11.00)"
+  },
+  "servizi-in-comune": {
+   "settore": "Farmacie e servizi per il Comune",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "Settore di attività prevalente (ATECO) medicinali soggetti a prescrizione medica"
+  },
+  "servizi-integrati-bellunesi": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "Settore di attività prevalente (ATECO): 360000 Raccolta, trattamento e fornitura di acqua"
+  },
+  "servizi-intercomunali-per-lambiente": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "La società, operativa dal 6 febbraio 2004, è stata costituita a seguito di conferimento del ramo aziendale del"
+  },
+  "servizi-intercomunali-veronapianura": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) 382109"
+  },
+  "silfi-societa-illuminazione-firenze-e-servizi-smartcity": {
+   "settore": "Illuminazione pubblica",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "nome e servizi descritti nel bilancio"
+  },
+  "sis": {
+   "settore": "Servizi per il Comune",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "Attività svolte SIS S.r.l. opera come società strumentale dell'Ente locale controllante quale” Società a controllo pubblico” ai sensi del D."
+  },
+  "sistema": {
+   "settore": "Servizi per il Comune",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "Settore di attività prevalente (ATECO) combustibili ed energia (84.13.20)"
+  },
+  "socialteam": {
+   "settore": "Assistenza residenziale",
+   "famiglia": "Sanità e assistenza",
+   "ramo": "assistenza",
+   "dal": "Settore di attività prevalente (ATECO) 873000"
+  },
+  "societa-ferrovie-udine-cividale": {
+   "settore": "Trasporti",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "Settore di attività prevalente (ATECO) 491100"
+  },
+  "societa-per-lecologia-e-lambiente": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "gestionali, economici ed operativi dell’attività svolta dalla Società S.Ec.Am. S.p.A., al fine di tenere costantemente informati tutti gli E"
+  },
+  "societa-trasporti-provinciale-bari": {
+   "settore": "Trasporti",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "La Società, pur operando in un quadro regolato, mantiene un costante confronto con gli enti competenti e adotta tutte le misure gestionali e"
+  },
+  "societa-vicentina-trasporti": {
+   "settore": "Trasporti",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "Settore di attività prevalente (ATECO) 493102"
+  },
+  "soraris": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Attività svolte La vostra Società, svolge la propria attività nel settore della raccolta, trasporto e smaltimento dei rifiuti solidi ed assi"
+  },
+  "spezia-risorse": {
+   "settore": "Riscossione dei tributi",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "Settore di attività prevalente (ATECO) Servizi di gestione esattoriale per conto terzi (84.11.20)"
+  },
+  "start": {
+   "settore": "Trasporti",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "Settore di attività prevalente (ATECO) 493100"
+  },
+  "start-romagna": {
+   "settore": "Trasporti",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "Start Romagna è la società che gestisce il trasporto pubblico locale (TPL) dell’area romagnola, nei bacini di Rimini, Forlì-Cesena e Ravenna"
+  },
+  "tpl-linea": {
+   "settore": "Trasporti",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "Settore di attività prevalente (ATECO) (49.31.02)"
+  },
+  "trasporti-integrati-e-logistica": {
+   "settore": "Trasporti",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "La Società opera principalmente nel settore del trasporto passeggeri su gomma e nel corso del tempo si è sviluppata abbracciando una moltepl"
+  },
+  "trentino-trasporti": {
+   "settore": "Trasporti",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "Di seguito il dettaglio delle principali attività svolte: • abbonamenti UNITN – Gestione multi-operatore: nel 2025 si è svolta e conclusa po"
+  },
+  "trieste-trasporti": {
+   "settore": "Trasporti",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "Accanto all’attività principale, la società eroga servizi di noleggio con conducente mediante scuolabus e mezzi turistici, sulla base di con"
+  },
+  "umbra-acque": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "Settore di attività prevalente (ATECO) 36.00.00 - Raccolta, trattamento e fornitura di acqua www.umbraacque.com Umbra Acque S.p.A. C.F. e P."
+  },
+  "valle-camonica-servizi": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "Settore di attività prevalente (ATECO) 38.11.00"
+  },
+  "valore-citta-amcps": {
+   "settore": "Manutenzione di edifici e strade",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "Settore di attività prevalente (ATECO) 410000"
+  },
+  "velletri-servizi": {
+   "settore": "Farmacie e riscossione dei tributi",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "settore di attività prevalente (ATECO) COMMERCIO AL DETTAGLIO DI MEDICINALI SOGGETTI A PRESCRIZIONE MEDICA (477310) società in liquidazione "
+  }
+ }
+}

@@ -178,3 +178,19 @@ test('grafico degli anni: numeri grandi quanto la colonna, uguali per tutti, e c
   const css = readFileSync('scripts/aziende-stile.mjs', 'utf8'); assert.match(css, /\.colonne \.val\{font-stretch:100%;font-size:max\(12px,/);
   assert.match(readFileSync('.github/workflows/aggiorna.yml', 'utf8'), /npm test\n[\s\S]{0,1200}prepara-sito\.mjs \/tmp\/_prova[\s\S]{0,60}prova-grafici\.mjs \/tmp\/_prova/);
 });
+
+test('due programmi con la stessa regola non bastano: senza una prova diversa la cifra non entra in frasi e classifiche (24/12)', () => {
+  const c = (v, letture) => ({ v, doc: '2025', p: 1, letture, verificata: '2026-12-24' }); const due = ['pdftotext', 'MuPDF'];
+  assert.equal(B.provata(c(1, due)), false); assert.equal(B.provata(c(1, ['Tesseract', 'RapidOCR'])), false); assert.equal(B.provata(c(1, [...due, 'a occhio'])), true); assert.equal(B.provata({ v: 1 }), true);
+  const b = (l) => ({ perimetro: 'societa', chiusura: '12-31', voci: {}, documenti: {}, cifre: { 2024: { ricavi: c(1e7, l), utile: c(1e5, [...due, 'uguale nel patrimonio netto']) }, 2025: { ricavi: c(12e6, l), utile: c(2e5, [...due, 'uguale nel patrimonio netto']) } } });
+  assert.ok(!B.frase(b(due)).join(' ').includes('Ricavi')); assert.ok(B.frase(b([...due, 'a occhio'])).join(' ').includes('Ricavi +20%'));
+  const p = (l) => numeri({ slug: 'x', nome: 'X', anno: '2025', ana: {}, bilancio: b(l), eta: {}, annunci: [] }, '2026-12-24'); assert.equal(p(due).cr, undefined); assert.ok(p([...due, 'a occhio']).cr > 0.19);
+});
+
+test('società pubbliche: settore letto nel bilancio, e sotto i 100 dipendenti fuori da classifiche e grafico (24/12)', () => {
+  const v = JSON.parse(readFileSync('sources/aziende/settori-verificati.json', 'utf8')).aziende; const ana = anagraficaTutta(); const bil = bilanciTutti().aziende; const a = ana.aziende || ana;
+  for (const [s, b] of Object.entries(bil)) if (b.breve === 'partecipate') { assert.ok(v[s]?.dal, `${s}: settore non verificato`); assert.equal(a[s].settore, v[s].settore, s); assert.ok(!/^Servizi pubblici$/.test(a[s].settore), s); }
+  assert.match(a['azienda-pluriservizi-macerata'].settore, /Acqua/); assert.match(a['velletri-servizi'].settore, /Farmacie/);
+  const x = (d) => ({ s: 'z', n: 'Zeta', d, y: '2025', p: 'gruppo', cr: 0.5, ...(d < 100 ? { pl: 1 } : {}) }); assert.ok(!classifiche([x(60)], '2025').includes('Zeta')); assert.ok(classifiche([x(160)], '2025').includes('Zeta')); assert.ok(!mappa([x(60)], '2025').includes('Zeta'));
+  assert.equal(numeri({ slug: 'z', nome: 'Z', anno: '2025', ana: {}, bilancio: { ...bil['azienda-pluriservizi-macerata'], cifre: { 2025: { dipendenti: { v: 60 } } } }, eta: {}, annunci: [] }, '2026-12-24').pl, 1);
+});

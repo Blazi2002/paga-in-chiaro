@@ -26,6 +26,8 @@ for (const x of Object.values(J(esito).buoni)) {
   const ac = String(p?.ac || '').replace(/[\s.,-]*(?:s\.? ?p\.? ?a\.?|s\.? ?r\.? ?l\.?|scarl|s\.? ?c\.? ?p\.? ?a\.?)\s*$/i, '').trim(); const [ramo, settore, famiglia] = x.ramo || ['altri servizi pubblici', 'Servizi pubblici', 'Servizi'];
   B.aziende[s] = b; A.aziende[s] = { nome: x.nome, nomi: [...new Set([x.nome, conAnnunci.get(chiaveNome(x.nome))].filter(Boolean))], marchi: x.marchi || [], ...(ac && ac.length <= 14 && chiaveNome(ac) !== chiaveNome(x.nome) ? { sigle: [ac] } : {}), settore, famiglia, ramo, citta: citta.replace(/^./, (c) => c.toUpperCase()), regione, ...(x.cf ? { cf: x.cf } : {}), fonte };
 }
+// il settore letto a mano nel bilancio vale più del codice ATECO e del nome (24/12: Macerata e Velletri finivano in «Assistenza sociale»)
+for (const [s, v] of Object.entries(JSON.parse(readFileSync('sources/aziende/settori-verificati.json', 'utf8')).aziende)) if (A.aziende[s]) Object.assign(A.aziende[s], { settore: v.settore, famiglia: v.famiglia, ramo: v.ramo });
 const ord = (o) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => (a < b ? -1 : 1))); const righe = (o) => Object.entries(o).map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n');
 writeFileSync(FB, `{\n "verificato": "${oggi}",\n "aziende": {\n${righe(ord(B.aziende))}\n }\n}\n`); writeFileSync(FA, `{\n "nota": ${JSON.stringify(A.nota)},\n "aziende": {\n${righe(ord(A.aziende))}\n }\n}\n`);
 console.log(`${nuove} nuove, ${agg} aggiornate, ${Object.keys(B.aziende).length} in tutto; fuori: ${JSON.stringify(via)}`);

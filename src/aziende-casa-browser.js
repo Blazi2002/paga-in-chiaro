@@ -51,13 +51,13 @@ export const CLASSI = [
   { id: 'co', t: 'Chi spende di più per le persone', s: (y) => `Costo medio a persona nel ${y}, contributi e TFR compresi. Non è lo stipendio.`, v: (x) => x.co, come: K, bilancio: true },
 ];
 export function classifiche(l, anno, filtro = {}, quanti = 8) {
-  return CLASSI.map((c) => { const r = l.filter((x) => !x.h && c.v(x) != null && passa(x, filtro) && (!c.bilancio || (x.y === anno && x.p === 'gruppo'))).sort((a, b) => c.v(b) - c.v(a) || a.n.localeCompare(b.n, 'it')).slice(0, quanti); return r.length ? `<div><h3>${c.t}</h3><p class="small">${c.s(+anno)}</p><ol>${r.map((x) => `<li><a href="/aziende/${x.s}/">${esc(x.n)}</a>${c.id === 'cr' && x.aq ? '<small>anche per acquisizioni</small>' : ''}<b>${c.come(c.v(x))}</b></li>`).join('')}</ol></div>` : ''; }).join('') || '<p>Nessuna azienda con questi filtri ha ancora dati verificati.</p>';
+  return CLASSI.map((c) => { const r = l.filter((x) => !x.h && !x.pl && c.v(x) != null && passa(x, filtro) && (!c.bilancio || (x.y === anno && x.p === 'gruppo'))).sort((a, b) => c.v(b) - c.v(a) || a.n.localeCompare(b.n, 'it')).slice(0, quanti); return r.length ? `<div><h3>${c.t}</h3><p class="small">${c.s(+anno)}</p><ol>${r.map((x) => `<li><a href="/aziende/${x.s}/">${esc(x.n)}</a>${c.id === 'cr' && x.aq ? '<small>anche per acquisizioni</small>' : ''}<b>${c.come(c.v(x))}</b></li>`).join('')}</ol></div>` : ''; }).join('') || '<p>Nessuna azienda con questi filtri ha ancora dati verificati.</p>';
 }
 
 // --- mappa: crescita dei ricavi in orizzontale, stipendio tipico offerto in verticale
 export const SOTTO = 24;
 export function mappa(l, anno, filtro = {}, larga = true) {
-  const tutti = l.filter((x) => !x.h && x.cr != null && x.y === anno && x.p === 'gruppo' && passa(x, filtro)); if (!tutti.length) return '<p>Nessuna azienda con questi filtri ha ancora i ricavi di due anni verificati.</p>';
+  const tutti = l.filter((x) => !x.h && !x.pl && x.cr != null && x.y === anno && x.p === 'gruppo' && passa(x, filtro)); if (!tutti.length) return '<p>Nessuna azienda con questi filtri ha ancora i ricavi di due anni verificati.</p>';
   const su = tutti.filter((x) => x.st); const giu = tutti.filter((x) => !x.st).sort((a, b) => (b.d || 0) - (a.d || 0)).slice(0, SOTTO); /* con centinaia di aziende la riga in basso tiene le più grandi */ const W = larga ? 1180 : 380; const H = larga ? 600 : 560; const M = { l: larga ? 78 : 44, r: larga ? 30 : 14, t: 34, b: giu.length ? (larga ? 128 : 170) : 58 };
   const xs = [...su, ...giu].map((x) => x.cr); const passo = larga ? 0.05 : 0.1; const x0 = Math.min(0, Math.floor((Math.min(...xs) - 0.015) / passo) * passo); const x1 = Math.max(passo, Math.ceil((Math.max(...xs) + 0.015) / passo) * passo);
   const ys = su.map((x) => x.st); const y0 = su.length ? Math.floor((Math.min(...ys) - 1500) / 5000) * 5000 : 20000; const y1 = su.length ? Math.ceil((Math.max(...ys) + 1500) / 5000) * 5000 : 40000; const X = (v) => M.l + ((v - x0) / (x1 - x0)) * (W - M.l - M.r); const Y = (v) => H - M.b - ((v - y0) / (y1 - y0)) * (H - M.t - M.b);
