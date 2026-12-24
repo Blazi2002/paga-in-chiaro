@@ -135,3 +135,21 @@ test('chi è escluso non entra nei bilanci: né nome, né marchi, né sito dei d
   for (const [k, l] of Object.entries(DOC)) assert.ok(!delGruppoEscluso(k.replace(/-/g, ' '), ...Object.values(l).flat().map(casa)), 'documenti: una voce da togliere');
   for (const k of Object.keys(D.aziende)) assert.ok(!delGruppoEscluso(k.replace(/-/g, ' '), D.aziende[k].ente), 'bilanci: una voce da togliere');
 });
+test('ricerca: sigle e nomi comuni; se non c’è, le più vicine (24/12)', async () => {
+  const { cercaNomi, vicine, blocchi } = await import('../src/aziende-casa-browser.js'); const { siglaDi, indiceRicerca } = await import('../scripts/aziende-nuove.mjs'); const I = indiceRicerca(profili({ oggi: OGGI }).tutte); const es = Object.keys(I);
+  const primo = (t) => cercaNomi(t, blocchi(t, es).primo.flatMap((b) => I[b]))[0]?.[0];
+  assert.equal(primo('mps'), 'Monte dei Paschi di Siena'); assert.equal(primo('fs'), 'Ferrovie dello Stato'); assert.equal(primo('bpm'), 'Banco BPM'); assert.equal(primo('trenitalia'), 'Ferrovie dello Stato'); assert.equal(primo('monte paschi'), 'Monte dei Paschi di Siena');
+  assert.equal(siglaDi('Banca Popolare di Sondrio'), 'bps'); assert.equal(siglaDi('Leonardo'), '');
+  const b = blocchi('leonelli', es); const v = [...b.primo, ...b.dopo].flatMap((x) => I[x]); assert.ok(vicine('leonelli', v).some((x) => x[0] === 'Leonardo')); assert.deepEqual(vicine('zqxw', v), []);
+});
+test('simili: solo lo stesso ramo, altrimenti niente (24/12)', async () => {
+  const { similiDi } = await import('../scripts/aziende-nuove.mjs'); const t = profili({ oggi: OGGI }).tutte; const di = (s) => similiDi(t.find((x) => x.slug === s), t).map((x) => x.slug); assert.ok(di('banco-bpm').includes('intesa-sanpaolo')); assert.ok(!di('generali').includes('poste-italiane'));
+  for (const p of t) for (const x of similiDi(p, t)) assert.equal(t.find((y) => y.slug === x.slug).ana.ramo, p.ana.ramo); for (const a of Object.values(ANA)) assert.ok(a.ramo, a.nome);
+});
+test('classifiche: acquisizioni segnate, holding fuori anche dal grafico (24/12)', async () => {
+  const { classifiche, mappa } = await import('../src/aziende-casa-browser.js'); const num = JSON.parse(leggi('data/az/numeri.json')); const c = classifiche(num.l, num.anno); assert.match(c, /Italgas<\/a><small>anche per acquisizioni/); assert.match(c, /Monte dei Paschi di Siena<\/a><small>anche per acquisizioni/); assert.doesNotMatch(c + mappa(num.l, num.anno), /Ferrero/);
+  assert.match(leggi('aziende/ferrero/index.html'), /È una holding\./);
+});
+test('senza prova ufficiale della dimensione: noindex e fuori dalla sitemap (24/12)', () => {
+  for (const p of profili({ oggi: OGGI }).tutte) if (p.livello !== 'A' && !p.ana?.prova && pagine.includes(p.slug)) { assert.match(leggi(`aziende/${p.slug}/index.html`), /noindex/, p.slug); assert.ok(!TUTTO.quanta.sitemap.includes(`/aziende/${p.slug}/`), p.slug); }
+});

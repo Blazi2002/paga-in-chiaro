@@ -163,5 +163,14 @@
    "titolo": "Relazione finanziaria annuale 2021",
    "pdf": "https://www.delonghigroup.com/sites/default/files/Relazione%20Finanziaria%20Annuale%20al%2031%20dicembre%202021_0.pdf"
   }
- }
+ },
+ "cambi": [
+  {
+   "anno": "2025",
+   "testo": "La Marzocco c’è dal 1° marzo 2024: il 2025 è il primo anno intero.",
+   "doc": "2025",
+   "p": 21,
+   "acquisizione": true
+  }
+ ]
 }

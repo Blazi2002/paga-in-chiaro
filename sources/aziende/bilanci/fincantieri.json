@@ -207,5 +207,14 @@
   "2024": {
    "patrimonio": "confermata nel bilancio 2025: aumento di capitale del 2024"
   }
- }
+ },
+ "cambi": [
+  {
+   "anno": "2025",
+   "testo": "Nel 2025 è entrata WASS Submarine Systems.",
+   "doc": "2025",
+   "p": 19,
+   "acquisizione": true
+  }
+ ]
 }

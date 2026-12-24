@@ -185,5 +185,14 @@
  },
  "soloParte": [
   "dipendenti"
+ ],
+ "cambi": [
+  {
+   "anno": "2025",
+   "testo": "Dal 1° luglio 2025 c’è anche Goldenpoint.",
+   "doc": "2025",
+   "p": 203,
+   "acquisizione": true
+  }
  ]
 }

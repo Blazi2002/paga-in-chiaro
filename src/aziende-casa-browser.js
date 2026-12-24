@@ -29,8 +29,14 @@ export function cercaNomi(testo, voci, quanti = 7) {
   }
   return out.sort((a, b) => a[0] - b[0] || (b[1][4] || 0) - (a[1][4] || 0) || a[1][0].localeCompare(b[1][0], 'it')).slice(0, quanti).map((x) => x[1]);
 }
+// se non c'è: le più vicine per lettere in comune (coppie di lettere), mai nomi a caso
+const coppie = (t) => { const o = []; for (const w of t.split(' ')) for (let i = 0; i < w.length - 1; i++) o.push(w.slice(i, i + 2)); return o; };
+export function vicine(testo, voci, quante = 3) {
+  const a = coppie(piano(testo)); if (!a.length) return []; const quanto = (n) => { const b = coppie(piano(n)); const r = [...b]; let k = 0; for (const x of a) { const i = r.indexOf(x); if (i >= 0) { k++; r.splice(i, 1); } } return b.length ? (2 * k) / (a.length + b.length) : 0; };
+  return voci.map((v) => [Math.max(quanto(v[0]), ...piano(v[0]).split(' ').filter((w) => w.length > 3).map((w) => quanto(w) * 0.95), ...(v[3] || []).map((x) => quanto(x) * 0.95)), v]).filter((x) => x[0] >= 0.3).sort((x, y) => y[0] - x[0] || (y[1][4] || 0) - (x[1][4] || 0)).slice(0, quante).map((x) => x[1]);
+}
 // quali blocchi leggere: quello giusto e, se non trova niente, quelli di un errore nelle prime due lettere
-export function blocchi(testo, esistono) { const w = piano(testo).split(' ')[0]; const si = (l) => [...new Set(l)].filter((x) => x.length === 2 && esistono.includes(x)); return { primo: si([w.slice(0, 2)]), dopo: w.length < 4 ? [] : si([w[1] + w[0], w[0] + w[2], w[1] + w[2], ...esistono.filter((x) => x[0] === w[0])]).filter((x) => x !== w.slice(0, 2)).slice(0, 8) }; }
+export function blocchi(testo, esistono) { const w = piano(testo).split(' ')[0]; const si = (l) => [...new Set(l)].filter((x) => x.length === 2 && esistono.includes(x)); return { primo: si([w.slice(0, 2)]), dopo: w.length < 3 ? si(esistono.filter((x) => x[0] === w[0])).slice(0, 8) : si([w[1] + w[0], w[0] + w[2], w[1] + w[2], ...esistono.filter((x) => x[0] === w[0])]).filter((x) => x !== w.slice(0, 2)).slice(0, 8) }; }
 
 // --- filtri
 export const TAGLIE = [['g', 'oltre 50.000 persone', 50000, Infinity], ['m', 'da 10.000 a 50.000', 10000, 50000], ['p', 'da 1.000 a 10.000', 1000, 10000], ['s', 'da 250 a 1.000', 250, 1000]];
@@ -45,12 +51,12 @@ export const CLASSI = [
   { id: 'co', t: 'Chi spende di più per le persone', s: (y) => `Costo medio a persona nel ${y}, contributi e TFR compresi. Non è lo stipendio.`, v: (x) => x.co, come: K, bilancio: true },
 ];
 export function classifiche(l, anno, filtro = {}, quanti = 8) {
-  return CLASSI.map((c) => { const r = l.filter((x) => c.v(x) != null && passa(x, filtro) && (!c.bilancio || (x.y === anno && x.p === 'gruppo'))).sort((a, b) => c.v(b) - c.v(a) || a.n.localeCompare(b.n, 'it')).slice(0, quanti); return r.length ? `<div><h3>${c.t}</h3><p class="small">${c.s(+anno)}</p><ol>${r.map((x) => `<li><a href="/aziende/${x.s}/">${esc(x.n)}</a><b>${c.come(c.v(x))}</b></li>`).join('')}</ol></div>` : ''; }).join('') || '<p>Nessuna azienda con questi filtri ha ancora dati verificati.</p>';
+  return CLASSI.map((c) => { const r = l.filter((x) => !x.h && c.v(x) != null && passa(x, filtro) && (!c.bilancio || (x.y === anno && x.p === 'gruppo'))).sort((a, b) => c.v(b) - c.v(a) || a.n.localeCompare(b.n, 'it')).slice(0, quanti); return r.length ? `<div><h3>${c.t}</h3><p class="small">${c.s(+anno)}</p><ol>${r.map((x) => `<li><a href="/aziende/${x.s}/">${esc(x.n)}</a>${c.id === 'cr' && x.aq ? '<small>anche per acquisizioni</small>' : ''}<b>${c.come(c.v(x))}</b></li>`).join('')}</ol></div>` : ''; }).join('') || '<p>Nessuna azienda con questi filtri ha ancora dati verificati.</p>';
 }
 
 // --- mappa: crescita dei ricavi in orizzontale, stipendio tipico offerto in verticale
 export function mappa(l, anno, filtro = {}, larga = true) {
-  const tutti = l.filter((x) => x.cr != null && x.y === anno && x.p === 'gruppo' && passa(x, filtro)); if (!tutti.length) return '<p>Nessuna azienda con questi filtri ha ancora i ricavi di due anni verificati.</p>';
+  const tutti = l.filter((x) => !x.h && x.cr != null && x.y === anno && x.p === 'gruppo' && passa(x, filtro)); if (!tutti.length) return '<p>Nessuna azienda con questi filtri ha ancora i ricavi di due anni verificati.</p>';
   const su = tutti.filter((x) => x.st); const giu = tutti.filter((x) => !x.st); const W = larga ? 1180 : 380; const H = larga ? 600 : 560; const M = { l: larga ? 78 : 44, r: larga ? 30 : 14, t: 34, b: giu.length ? (larga ? 128 : 170) : 58 };
   const xs = tutti.map((x) => x.cr); const passo = larga ? 0.05 : 0.1; const x0 = Math.min(0, Math.floor((Math.min(...xs) - 0.015) / passo) * passo); const x1 = Math.max(passo, Math.ceil((Math.max(...xs) + 0.015) / passo) * passo);
   const ys = su.map((x) => x.st); const y0 = su.length ? Math.floor((Math.min(...ys) - 1500) / 5000) * 5000 : 20000; const y1 = su.length ? Math.ceil((Math.max(...ys) + 1500) / 5000) * 5000 : 40000; const X = (v) => M.l + ((v - x0) / (x1 - x0)) * (W - M.l - M.r); const Y = (v) => H - M.b - ((v - y0) / (y1 - y0)) * (H - M.t - M.b);
@@ -65,15 +71,15 @@ export function mappa(l, anno, filtro = {}, larga = true) {
   const p2 = giu.sort((a, b) => a.cr - b.cr).map((x) => punto(x, X(x.cr), yb, larga ? 5 : 4.5, sotto)).join('');
   return `<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="Crescita dei ricavi e stipendio offerto">${g.join('')}${giu.length ? `<line x1="${M.l}" x2="${W - M.r}" y1="${yb}" y2="${yb}"/>` : ''}${p1}${p2}</svg>`;
 }
-export const rigaMappa = (x) => `<b>${esc(x.n)}</b>: ricavi ${inParole(x.ri)} nel ${x.y}, ${pc(x.cr)} in un anno${x.st ? `; stipendio tipico <mark class="ev">${N(x.st)} €</mark>` : '; meno di 5 annunci con lo stipendio, qui non c’è la seconda cifra'}. <a href="/aziende/${x.s}/">Apri</a>`;
+export const rigaMappa = (x) => `<b>${esc(x.n)}</b>: ricavi ${inParole(x.ri)} nel ${x.y}, ${pc(x.cr)} in un anno${x.aq ? ', anche per acquisizioni' : ''}${x.st ? `; stipendio tipico <mark class="ev">${N(x.st)} €</mark>` : '; meno di 5 annunci con lo stipendio, qui non c’è la seconda cifra'}. <a href="/aziende/${x.s}/">Apri</a>`;
 
 if (typeof document !== 'undefined' && document.getElementById('cerca-az')) {
   const $ = (id) => document.getElementById(id); const q = $('cerca-az'); const s = $('sugg'); const esistono = q.dataset.blocchi.split(' '); const letti = new Map(); let ora = -1; let ultimo = 0;
   const leggi = (b) => { if (!letti.has(b)) letti.set(b, fetch(`/data/az/i/${b}.json`).then((r) => (r.ok ? r.json() : [])).catch(() => { letti.delete(b); return []; })); return letti.get(b); };
   const unisci = async (l) => { const m = new Map(); for (const v of (await Promise.all(l.map(leggi))).flat()) m.set(v[1], v); return [...m.values()]; };
-  const mostra = (l, testo) => { s.innerHTML = l.length ? l.map((v, i) => `<li role="option" id="s${i}" aria-selected="false"><a href="${esc(v[1])}" tabindex="-1"><b>${esc(v[0])}</b><span>${esc(v[2])}</span></a></li>`).join('') : `<li class="no">Nessuna azienda con “${esc(testo)}”. Per ora ci sono quelle con un bilancio controllato, o con annunci aperti e lo stipendio scritto.</li>`; s.hidden = false; q.setAttribute('aria-expanded', 'true'); ora = -1; };
+  const mostra = (l, testo, quasi = []) => { const righe = (r) => r.map((v, i) => `<li role="option" id="s${i}" aria-selected="false"><a href="${esc(v[1])}" tabindex="-1"><b>${esc(v[0])}</b><span>${esc(v[2])}</span></a></li>`).join(''); s.innerHTML = l.length ? righe(l) : `<li class="no">“${esc(testo)}” non c’è${quasi.length ? '. Le più vicine:' : ' ancora.'}</li>${righe(quasi)}`; s.hidden = false; q.setAttribute('aria-expanded', 'true'); ora = -1; };
   const chiudi = () => { s.hidden = true; q.setAttribute('aria-expanded', 'false'); };
-  const cerca = async () => { const n = ++ultimo; const t = q.value.trim(); if (piano(t).length < 2) return chiudi(); const b = blocchi(t, esistono); let r = cercaNomi(t, await unisci(b.primo)); if (!r.length && b.dopo.length) r = cercaNomi(t, await unisci(b.dopo)); if (n === ultimo) mostra(r, t); };
+  const cerca = async () => { const n = ++ultimo; const t = q.value.trim(); if (piano(t).length < 2) return chiudi(); const b = blocchi(t, esistono); let v = await unisci(b.primo); let r = cercaNomi(t, v); if (!r.length && b.dopo.length) { v = await unisci([...b.primo, ...b.dopo]); r = cercaNomi(t, v); } if (n === ultimo) mostra(r, t, r.length ? [] : vicine(t, v)); };
   const vai = (i) => { const l = [...s.querySelectorAll('[role=option]')]; if (!l.length) return; ora = (i + l.length) % l.length; l.forEach((x, k) => x.setAttribute('aria-selected', k === ora)); q.setAttribute('aria-activedescendant', `s${ora}`); };
   q.addEventListener('input', cerca); q.addEventListener('focus', () => { if (q.value) cerca(); });
   q.addEventListener('keydown', (e) => { if (e.key === 'ArrowDown') { e.preventDefault(); vai(ora + 1); } else if (e.key === 'ArrowUp') { e.preventDefault(); vai(ora - 1); } else if (e.key === 'Escape') chiudi(); });

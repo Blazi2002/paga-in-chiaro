@@ -33,19 +33,21 @@ export function profili({ elenco = 'data/elenco.json', oggi = new Date(), bilanc
 const dip = (p) => (p.bilancio ? B.serie(p.bilancio, 'dipendenti').at(-1)?.v : null) ?? p.ana?.prova?.dipendenti ?? null;
 export function numeri(p, oggi) {
   const b = p.bilancio; const y = p.anno; const s = b ? B.serie(b, 'ricavi') : []; const a = s.at(-1); const prima = s.at(-2); const via = p.eta?.fuori; const o = { s: p.slug, n: p.nome, f: p.ana?.famiglia, r: p.ana?.regione, d: dip(p) };
-  if (b && !via) Object.assign(o, { y, p: b.perimetro, ri: b.cifre[y].ricavi?.v, cr: prima && +a.anno - +prima.anno === 1 ? B.variazione(prima.v, a.v) : null, ut: b.cifre[y].utile?.v, uc: B.ogniCento(b, y, 'utile'), co: B.costoPersona(b, y), rp: B.ricaviPersona(b, y), pn: b.cifre[y].patrimonio?.v, bk: B.banca(b) ? 1 : undefined, dn: b.soloParte ? 'solo a tempo indeterminato' : undefined }); if (via) o.vecchio = 1;
+  if (b && !via) Object.assign(o, { y, p: b.perimetro, ri: b.cifre[y].ricavi?.v, cr: prima && +a.anno - +prima.anno === 1 ? B.variazione(prima.v, a.v) : null, ut: b.cifre[y].utile?.v, uc: B.ogniCento(b, y, 'utile'), co: B.costoPersona(b, y), rp: B.ricaviPersona(b, y), pn: b.cifre[y].patrimonio?.v, bk: B.banca(b) ? 1 : undefined, dn: b.soloParte ? 'solo a tempo indeterminato' : undefined }); if (o.cr > 0 && B.comprate(b, y)) o.aq = 1; if (via) o.vecchio = 1; if (b?.holding) o.h = 1;
   if (p.r) Object.assign(o, { na: p.r.n, nu: nuoviMese(p.annunci, oggi), st: p.r.tipico.basta ? Math.round(p.r.tipico.mediana) : null, ag: p.r.agenzia ? 1 : undefined });
   return Object.fromEntries(Object.entries(o).filter(([, v]) => v != null));
 }
 const pagFissa = (p) => p.livello === 'A' || (p.r && p.r.n >= MIN_PAGINA);
 export const indirizzo = (p) => (pagFissa(p) ? `/aziende/${p.slug}/` : p.ana ? `/aziende/scheda/?a=${p.slug}` : `/?q=${encodeURIComponent(p.nome)}`);
 const sotto = (p) => [p.ana?.settore, p.livello === 'A' ? `bilancio ${p.anno}` : '', p.r ? parola(p.r.n, 'annuncio', 'annunci') : ''].filter(Boolean).join(', ') || 'anagrafica';
-// blocchi della ricerca: ogni azienda sta sotto le prime due lettere di ogni parola del nome e dei marchi
-export function indiceRicerca(tutte) { const m = {}; for (const p of tutte) { const v = [p.nome, indirizzo(p), sotto(p), p.ana?.marchi || p.r?.nomi?.filter((n) => n !== p.nome) || [], Math.round(Math.log10((dip(p) || 0) + 1) * 10 + Math.min(20, p.r?.n || 0) / 4)]; for (const w of new Set([...piano(p.nome).split(' '), piano(p.nome).replace(/ /g, ''), ...piano((v[3] || []).join(' ')).split(' ')].filter((x) => x.length > 1).map((x) => x.slice(0, 2)))) (m[w] ||= []).push(v); } return m; }
-function similiDi(p, tutte) {
-  const che = (x) => [x.ana?.settore, x.r?.tipico.basta ? '' : '', dip(x) ? `${numero(Math.round(dip(x)))} persone` : x.r ? parola(x.r.n, 'annuncio', 'annunci') : ''].filter(Boolean).join(', '); const voce = (x) => ({ nome: x.nome, slug: x.slug, url: indirizzo(x), che: che(x), a: x.livello === 'A' });
-  if (p.ana) { const l = tutte.filter((x) => x !== p && x.ana); const d = dip(p) || 1; const lontano = (x) => Math.abs(Math.log((dip(x) || 1) / d)); return l.sort((a, b) => (b.ana.famiglia === p.ana.famiglia) - (a.ana.famiglia === p.ana.famiglia) || lontano(a) - lontano(b)).slice(0, 3).map(voce); }
-  const area = p.r.ruoli[0]?.area; return tutte.filter((x) => x !== p && x.r && pagFissa(x) && x.r.agenzia === p.r.agenzia && x.r.ruoli[0]?.area === area).sort((a, b) => Math.abs(a.r.n - p.r.n) - Math.abs(b.r.n - p.r.n)).slice(0, 3).map(voce);
+// la sigla che si ricava dal nome: Monte dei Paschi di Siena -> mps, Ferrovie dello Stato -> fs, Banca Popolare di Sondrio -> bps
+export function siglaDi(nome) { const w = String(nome).replace(/[.’']/g, ' ').split(/\s+/).filter((x) => /^[A-ZÀ-Ý0-9]/.test(x) && !/^(?:S|SPA|SRL|SCPA|NV|SA)$/i.test(x)); return w.length > 1 ? piano(w.map((x) => x[0]).join('')) : ''; }
+// blocchi della ricerca: ogni azienda sta sotto le prime due lettere di ogni parola del nome, delle sigle, dei marchi e degli altri nomi
+export function indiceRicerca(tutte) { const m = {}; for (const p of tutte) { const altri = [...new Set([...(p.ana?.sigle || []), siglaDi(p.nome), ...(p.ana?.marchi || []), ...(p.ana?.nomi || []), ...(p.r?.nomi || [])])].filter((n) => n && n !== p.nome); const v = [p.nome, indirizzo(p), sotto(p), altri, Math.round(Math.log10((dip(p) || 0) + 1) * 10 + Math.min(20, p.r?.n || 0) / 4)]; for (const w of new Set([...piano(p.nome).split(' '), piano(p.nome).replace(/ /g, ''), ...piano((v[3] || []).join(' ')).split(' ')].filter((x) => x.length > 1).map((x) => x.slice(0, 2)))) (m[w] ||= []).push(v); } return m; }
+// simili: solo lo stesso ramo (24/12). Se non ce n'è nessuna il blocco sparisce; per chi ha solo annunci il ramo non si conosce
+export function similiDi(p, tutte) {
+  if (!p.ana?.ramo) return []; const che = (x) => [x.ana.settore, dip(x) ? `${numero(Math.round(dip(x)))} persone` : x.r ? parola(x.r.n, 'annuncio', 'annunci') : ''].filter(Boolean).join(', ');
+  const d = dip(p) || 1; const lontano = (x) => Math.abs(Math.log((dip(x) || 1) / d)); return tutte.filter((x) => x !== p && x.ana?.ramo === p.ana.ramo).sort((a, b) => (b.livello === 'A') - (a.livello === 'A') || lontano(a) - lontano(b)).slice(0, 3).map((x) => ({ nome: x.nome, slug: x.slug, url: indirizzo(x), che: che(x), a: x.livello === 'A' }));
 }
 const opzioni = (l) => l.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join('');
 function casa(tutte, num, anno, blocchi, { aggiornato, c, sito }) {
@@ -72,7 +74,7 @@ export function scriviNuove(dest, { sito, oggi = new Date(), index = readFileSyn
   scrivi('/aziende/stile.css', c.css + STILE + STILE2); const sitemap = ['/aziende/']; const num = tutte.filter((p) => pagFissa(p) || p.ana).map((p) => numeri(p, aggiornato)); const conta = {}; for (const x of num) if (x.y) conta[x.y] = (conta[x.y] || 0) + 1; const anno = Object.entries(conta).sort((a, b) => b[1] - a[1] || b[0] - a[0])[0][0];
   const blocchiB = {}; for (const p of tutte) {
     const o = { tutti: tutte, simili: similiDi(p, tutte), aggiornato, c, sito };
-    if (pagFissa(p)) { const fuori = p.livello !== 'A' && poca(p.r); scrivi(`/aziende/${p.slug}/index.html`, paginaNuova(p, { ...o, noindex: fuori })); if (!fuori) sitemap.push(`/aziende/${p.slug}/`); }
+    if (pagFissa(p)) { const fuori = p.livello !== 'A' && (poca(p.r) || !p.ana?.prova); /* senza prova ufficiale della dimensione: visibile, ma non per Google (24/12) */ scrivi(`/aziende/${p.slug}/index.html`, paginaNuova(p, { ...o, noindex: fuori })); if (!fuori) sitemap.push(`/aziende/${p.slug}/`); }
     else if (p.ana) { const h = paginaNuova(p, { ...o, noindex: true }); (blocchiB[bloccoDi(p.slug)] ||= {})[p.slug] = { titolo: h.match(/<title>(.*?)<\/title>/)[1], corpo: h.match(/<main[\s\S]*<\/main>/)[0] }; }
   }
   for (const [k, v] of Object.entries(blocchiB)) scrivi(`/data/az/s/${k}.json`, JSON.stringify(v)); const indice = indiceRicerca(tutte); for (const [k, v] of Object.entries(indice)) scrivi(`/data/az/i/${k}.json`, JSON.stringify(v));

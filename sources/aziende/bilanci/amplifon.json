@@ -86,5 +86,14 @@
    "titolo": "Annual report 2025",
    "pdf": "https://corporate.amplifon.com/content/dam/amplifon/archive/media/investors/relazioni-finanziarie/2026/260409_Amplifon_REPORT_ITA_web.pdf"
   }
- }
+ },
+ "cambi": [
+  {
+   "anno": "2025",
+   "testo": "I ricavi del 2025 comprendono i negozi comprati durante l’anno.",
+   "doc": "2025",
+   "p": 30,
+   "acquisizione": true
+  }
+ ]
 }

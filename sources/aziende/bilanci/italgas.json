@@ -167,7 +167,8 @@
    "anno": "2025",
    "testo": "Nel 2025 è entrata 2i Rete Gas, comprata da Italgas.",
    "doc": "2025",
-   "p": 263
+   "p": 263,
+   "acquisizione": true
   }
  ],
  "rilette": {

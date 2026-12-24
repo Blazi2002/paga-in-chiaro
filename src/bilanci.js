@@ -77,6 +77,8 @@ export const nomeRicavi = (b) => (banca(b) ? 'Proventi operativi' : assicurazion
 
 // anno da cui le cifre contano società diverse e non si confrontano con quelle prima (attività vendute)
 export const stacco = (b) => (b.cambi || []).filter((x) => x.stacco).map((x) => x.anno).sort().at(-1) || null;
+// nell'ultimo anno sono entrate aziende comprate: la crescita non è tutta sua (24/12)
+export const comprate = (b, anno) => (b.cambi || []).some((x) => x.acquisizione && x.anno === anno);
 // il resto di 100 euro: con una perdita le spese superano l’incasso
 export const resto = (p, u) => 100 - Number(p.toFixed(1)) - Number(u.toFixed(1));
 // --- la frase grande: solo cifre verificate, pezzi che mancano se mancano i dati

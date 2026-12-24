@@ -50,7 +50,7 @@ export class Esclusa extends Error {
   constructor() { super('esclusa: indirizzo di chi è fuori dal progetto, non si apre'); this.esclusa = true; }
 }
 const decodificato = (url) => { try { return decodeURIComponent(url); } catch { return String(url); } };
-export function nonEscluso(url) { const u = new URL(url); if (delGruppoEscluso(u.host, decodificato(u.pathname + u.search))) throw new Esclusa(); }
+export function nonEscluso(url, controllo = delGruppoEscluso) { const u = new URL(url); if (controllo(u.host, decodificato(u.pathname + u.search))) throw new Esclusa(); }
 
 export const BLOCCHI = new Map(); // host -> motivo
 // piattaforme spente per intero (sources/regole.json): bloccate da subito, prima di qualsiasi richiesta

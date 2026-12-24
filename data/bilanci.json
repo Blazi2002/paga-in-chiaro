@@ -145,7 +145,16 @@
       "verificata": "2026-12-24"
      }
     }
-   }
+   },
+   "cambi": [
+    {
+     "anno": "2025",
+     "testo": "Dal 2025 c’è anche Duereti.",
+     "doc": "2025",
+     "p": 126,
+     "acquisizione": true
+    }
+   ]
   },
   "acea": {
    "ente": "Acea S.p.A.",
@@ -613,7 +622,16 @@
       "verificata": "2026-12-24"
      }
     }
-   }
+   },
+   "cambi": [
+    {
+     "anno": "2025",
+     "testo": "I ricavi del 2025 comprendono i negozi comprati durante l’anno.",
+     "doc": "2025",
+     "p": 30,
+     "acquisizione": true
+    }
+   ]
   },
   "ariston": {
    "ente": "Ariston Holding N.V.",
@@ -1038,7 +1056,16 @@
       "verificata": "2026-12-24"
      }
     }
-   }
+   },
+   "cambi": [
+    {
+     "anno": "2025",
+     "testo": "Dal secondo trimestre 2025 c’è anche Anima.",
+     "doc": "2025",
+     "p": 62,
+     "acquisizione": true
+    }
+   ]
   },
   "buzzi": {
    "ente": "Buzzi S.p.A.",
@@ -1165,7 +1192,16 @@
       "verificata": "2026-12-24"
      }
     }
-   }
+   },
+   "cambi": [
+    {
+     "anno": "2025",
+     "testo": "Nel 2025 è entrata Gulf Cement Company, negli Emirati.",
+     "doc": "2025",
+     "p": 15,
+     "acquisizione": true
+    }
+   ]
   },
   "campari": {
    "ente": "Davide Campari-Milano N.V.",
@@ -1777,7 +1813,16 @@
       "incrocio": "uguale"
      }
     }
-   }
+   },
+   "cambi": [
+    {
+     "anno": "2025",
+     "testo": "La Marzocco c’è dal 1° marzo 2024: il 2025 è il primo anno intero.",
+     "doc": "2025",
+     "p": 21,
+     "acquisizione": true
+    }
+   ]
   },
   "enel": {
    "ente": "Enel S.p.A.",
@@ -2944,7 +2989,16 @@
       "incrocio": "uguale"
      }
     }
-   }
+   },
+   "cambi": [
+    {
+     "anno": "2025",
+     "testo": "Nel 2025 è entrata WASS Submarine Systems.",
+     "doc": "2025",
+     "p": 19,
+     "acquisizione": true
+    }
+   ]
   },
   "generali": {
    "ente": "Assicurazioni Generali S.p.A.",
@@ -3605,7 +3659,16 @@
       "verificata": "2026-12-24"
      }
     }
-   }
+   },
+   "cambi": [
+    {
+     "anno": "2025",
+     "testo": "Nel 2025 sono entrate cinque aziende comprate, tra cui Padoan e Borghi Assali.",
+     "doc": "2025",
+     "p": 333,
+     "acquisizione": true
+    }
+   ]
   },
   "intesa-sanpaolo": {
    "ente": "Intesa Sanpaolo S.p.A.",
@@ -4449,7 +4512,16 @@
       "incrocio": "uguale"
      }
     }
-   }
+   },
+   "cambi": [
+    {
+     "anno": "2025",
+     "testo": "Dal 2025 ci sono anche le società del gruppo EGEA.",
+     "doc": "2025",
+     "p": 47,
+     "acquisizione": true
+    }
+   ]
   },
   "italgas": {
    "ente": "Italgas S.p.A.",
@@ -4494,7 +4566,8 @@
      "anno": "2025",
      "testo": "Nel 2025 è entrata 2i Rete Gas, comprata da Italgas.",
      "doc": "2025",
-     "p": 263
+     "p": 263,
+     "acquisizione": true
     }
    ],
    "cifre": {
@@ -5211,7 +5284,8 @@
      "anno": "2025",
      "testo": "Nel 2025 è entrata Mediobanca: i suoi conti si sommano solo dalla fine di settembre.",
      "doc": "2025",
-     "p": 1184
+     "p": 1184,
+     "acquisizione": true
     }
    ],
    "cifre": {
@@ -5544,7 +5618,8 @@
      "anno": "2022",
      "testo": "Dal 2022 ci sono per tutto l’anno anche Nets e SIA, unite a Nexi nel 2021.",
      "doc": "2022",
-     "p": 31
+     "p": 31,
+     "acquisizione": true
     }
    ],
    "cifre": {
@@ -6187,7 +6262,16 @@
       "incrocio": "il bilancio dopo non la riporta"
      }
     }
-   }
+   },
+   "cambi": [
+    {
+     "anno": "2025",
+     "testo": "Dal 1° luglio 2025 c’è anche Goldenpoint.",
+     "doc": "2025",
+     "p": 203,
+     "acquisizione": true
+    }
+   ]
   },
   "piaggio": {
    "ente": "Piaggio & C. S.p.A.",
@@ -7332,7 +7416,16 @@
       "incrocio": "il bilancio dopo non la riporta"
      }
     }
-   }
+   },
+   "cambi": [
+    {
+     "anno": "2025",
+     "testo": "Nel 2025 è entrata Channell, comprata a giugno.",
+     "doc": "2025",
+     "p": 286,
+     "acquisizione": true
+    }
+   ]
   },
   "rai": {
    "ente": "RAI Radiotelevisione italiana S.p.A.",

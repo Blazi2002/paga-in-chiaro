@@ -142,5 +142,14 @@
    "titolo": "Relazione finanziaria annuale 2025",
    "pdf": "https://www.interpumpgroup.it/sites/default/files/documents/relazione_finanziaria_annuale_al_31_dicembre_2025_pdf.pdf"
   }
- }
+ },
+ "cambi": [
+  {
+   "anno": "2025",
+   "testo": "Nel 2025 sono entrate cinque aziende comprate, tra cui Padoan e Borghi Assali.",
+   "doc": "2025",
+   "p": 333,
+   "acquisizione": true
+  }
+ ]
 }

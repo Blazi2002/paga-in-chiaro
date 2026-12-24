@@ -169,5 +169,14 @@
    "titolo": "Relazione finanziaria annuale 2021",
    "pdf": "https://gruppo.bancobpm.it/media/dlm_uploads/Relazione-finanziaria-annuale-2021.pdf"
   }
- }
+ },
+ "cambi": [
+  {
+   "anno": "2025",
+   "testo": "Dal secondo trimestre 2025 c’è anche Anima.",
+   "doc": "2025",
+   "p": 62,
+   "acquisizione": true
+  }
+ ]
 }

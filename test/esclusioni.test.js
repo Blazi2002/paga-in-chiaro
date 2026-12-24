@@ -42,3 +42,14 @@ test('esclusioni: il giro notturno e la ripubblicazione le applicano', () => {
   assert.match(readFileSync('scripts/ingest.mjs', 'utf8'), /applicaEsclusioni\(annunci/);
   assert.match(readFileSync('scripts/ripubblica.mjs', 'utf8'), /esclusoDa\(a, ESCLUSIONI\)/);
 });
+
+test('chi è escluso non si apre mai: il controllo sta nella rete comune e nessun programma legge siti per conto suo (24/12)', async () => {
+  const { nonEscluso } = await import('../scripts/rete.mjs'); const { readdirSync, statSync } = await import('node:fs'); const finto = (...t) => t.some((x) => /aziendafinta/.test(x)); // un nome inventato: quello vero non si scrive, nemmeno in codice
+  for (const u of ['https://www.aziendafinta.it/', 'https://jobs.esempio.it/aziendafinta-spa/1', 'https://www.esempio.it/?q=aziendafinta']) assert.throws(() => nonEscluso(u, finto), (e) => e.esclusa === true && !/aziendafinta/.test(e.message));
+  nonEscluso('https://www.leonardo.com/it/careers', finto); const rete = readFileSync('scripts/rete.mjs', 'utf8');
+  for (const f of ['robotsConsente', 'richiesta']) assert.match(rete, new RegExp(`export async function ${f}\\([^)]*\\) \\{\\n  nonEscluso\\(url\\);`), `${f} controlla per prima cosa`);
+  // chi può parlare con la rete senza passare di lì: solo servizi nostri, GitHub e archivi, mai siti di aziende
+  const liberi = ['scripts/rete.mjs', 'scripts/theirstack.mjs', 'scripts/passa-al-dominio.mjs', 'scripts/cc-parquet.py', 'scripts/minuti.mjs', 'scripts/controlla-dominio.mjs', 'scripts/controlla-cloudflare.mjs', 'scripts/immagini/genera.py', 'scripts/prova-online.mjs'];
+  const file = (d) => readdirSync(d).flatMap((x) => { const p = `${d}/${x}`; return statSync(p).isDirectory() ? file(p) : /\.(mjs|js|py|sh)$/.test(p) ? [p] : []; });
+  for (const f of file('scripts')) if (!liberi.includes(f)) assert.doesNotMatch(readFileSync(f, 'utf8'), /[^.\w]fetch\(|urllib\.request|\brequests\.(?:get|post)|https?\.(?:get|request)\(|\bcurl -|\bwget |playwright|puppeteer/, `${f} legge la rete senza il controllo comune`);
+});

@@ -180,5 +180,14 @@
   "2022": {
    "ricavi": "confermata nel bilancio 2023: prezzi dell’energia del 2022"
   }
- }
+ },
+ "cambi": [
+  {
+   "anno": "2025",
+   "testo": "Dal 2025 ci sono anche le società del gruppo EGEA.",
+   "doc": "2025",
+   "p": 47,
+   "acquisizione": true
+  }
+ ]
 }

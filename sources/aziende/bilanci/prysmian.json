@@ -189,5 +189,14 @@
    "titolo": "Relazione annuale integrata 2021",
    "pdf": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/_ANN_REP_ITA_2021_7.pdf"
   }
- }
+ },
+ "cambi": [
+  {
+   "anno": "2025",
+   "testo": "Nel 2025 è entrata Channell, comprata a giugno.",
+   "doc": "2025",
+   "p": 286,
+   "acquisizione": true
+  }
+ ]
 }

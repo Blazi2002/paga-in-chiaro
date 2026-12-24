@@ -17,7 +17,8 @@
    "famiglia": "Aerospazio e difesa",
    "citta": "Roma",
    "regione": "Lazio",
-   "lei": "529900X4EEX1U9LN3U39"
+   "lei": "529900X4EEX1U9LN3U39",
+   "ramo": "difesa"
   },
   "telespazio": {
    "nome": "Telespazio",
@@ -45,7 +46,8 @@
     "url": "https://www.leonardo.com/documents/15646808/28608810/Bilancio%20Integrato%202024.pdf?t=1741973485310",
     "p": 267,
     "titolo": "Bilancio integrato 2024 di Leonardo"
-   }
+   },
+   "ramo": "spazio"
   },
   "eni": {
    "nome": "Eni",
@@ -62,7 +64,8 @@
    "famiglia": "Energia",
    "citta": "Roma",
    "regione": "Lazio",
-   "cf": "00484960588"
+   "cf": "00484960588",
+   "ramo": "energia"
   },
   "enel": {
    "nome": "Enel",
@@ -79,7 +82,8 @@
    "citta": "Roma",
    "regione": "Lazio",
    "cf": "00811720580",
-   "lei": "WOCMU6HCI0OJWNPRZS33"
+   "lei": "WOCMU6HCI0OJWNPRZS33",
+   "ramo": "energia"
   },
   "poste-italiane": {
    "nome": "Poste Italiane",
@@ -97,7 +101,12 @@
    "citta": "Roma",
    "regione": "Lazio",
    "cf": "97103880585",
-   "lei": "815600354DEDBD0BA991"
+   "lei": "815600354DEDBD0BA991",
+   "ramo": "posta e logistica",
+   "sigle": [
+    "Poste",
+    "PT"
+   ]
   },
   "fincantieri": {
    "nome": "Fincantieri",
@@ -112,7 +121,8 @@
    "famiglia": "Industria",
    "citta": "Trieste",
    "regione": "Friuli-Venezia Giulia",
-   "cf": "00397130584"
+   "cf": "00397130584",
+   "ramo": "cantieri navali"
   },
   "prysmian": {
    "nome": "Prysmian",
@@ -127,7 +137,8 @@
    "famiglia": "Industria",
    "citta": "Milano",
    "regione": "Lombardia",
-   "cf": "04866320965"
+   "cf": "04866320965",
+   "ramo": "cavi"
   },
   "pirelli": {
    "nome": "Pirelli",
@@ -139,7 +150,8 @@
    "famiglia": "Industria",
    "citta": "Milano",
    "regione": "Lombardia",
-   "cf": "00860340157"
+   "cf": "00860340157",
+   "ramo": "gomma"
   },
   "amplifon": {
    "nome": "Amplifon",
@@ -155,7 +167,8 @@
    "citta": "Milano",
    "regione": "Lombardia",
    "cf": "04923960159",
-   "lei": "ZYXJDNVM2JI3VBM8G556"
+   "lei": "ZYXJDNVM2JI3VBM8G556",
+   "ramo": "apparecchi acustici"
   },
   "ovs": {
    "nome": "OVS",
@@ -174,7 +187,8 @@
    "citta": "Venezia",
    "regione": "Veneto",
    "cf": "04240010274",
-   "lei": "8156001A772766DCAA71"
+   "lei": "8156001A772766DCAA71",
+   "ramo": "abbigliamento"
   },
   "ariston-group": {
    "nome": "Ariston Group",
@@ -192,7 +206,8 @@
    "famiglia": "Industria",
    "citta": "Milano",
    "regione": "Lombardia",
-   "lei": "815600CC86D25A205563"
+   "lei": "815600CC86D25A205563",
+   "ramo": "elettrodomestici"
   },
   "intesa-sanpaolo": {
    "nome": "Intesa Sanpaolo",
@@ -210,7 +225,12 @@
    "citta": "Torino",
    "regione": "Piemonte",
    "cf": "00799960158",
-   "lei": "2W8N8UU78PMDQKZENC08"
+   "lei": "2W8N8UU78PMDQKZENC08",
+   "ramo": "banca",
+   "sigle": [
+    "ISP",
+    "Intesa"
+   ]
   },
   "ferrero": {
    "nome": "Ferrero",
@@ -234,7 +254,8 @@
     "testo": "persone al 31 agosto 2025 in Ferrero S.p.A. e nelle quattro società italiane che controlla",
     "url": "https://www.ferrero.com/it/it/news-media/comunicati-stampa/le-societa-del-gruppo-ferrero-in-italia-approvano-i-bilanci-civilistici",
     "titolo": "Comunicato ufficiale del 23 dicembre 2025"
-   }
+   },
+   "ramo": "alimentare"
   },
   "stellantis-europe": {
    "nome": "Stellantis Europe",
@@ -264,7 +285,8 @@
     "testo": "Quante persone ha la società italiana non è scritto in un documento che possiamo citare. Che sia grande sì: in un anno e mezzo, dice Stellantis, solo gli operai italiani in trasferta volontaria all’estero sono stati tra 600 e 2.600.",
     "url": "https://www.media.stellantis.com/it-it/corporate/statement/stellantis-italia-fake-news-su-operai-in-trasferta-in-polonia",
     "titolo": "comunicato ufficiale"
-   }
+   },
+   "ramo": "veicoli"
   },
   "deloitte": {
    "nome": "Deloitte",
@@ -285,7 +307,8 @@
     "testo": "persone nelle società italiane di Deloitte al 31 maggio 2026",
     "url": "https://www.deloitte.com/it/it/about/governance/corporate-responsibility-report/business-cr-report.html",
     "titolo": "Corporate Responsibility Report 2026"
-   }
+   },
+   "ramo": "consulenza"
   },
   "reply": {
    "nome": "Reply",
@@ -298,7 +321,8 @@
    "citta": "Torino",
    "regione": "Piemonte",
    "cf": "97579210010",
-   "lei": "815600DAEFB0388F3521"
+   "lei": "815600DAEFB0388F3521",
+   "ramo": "informatica"
   },
   "acea": {
    "nome": "Acea",
@@ -314,7 +338,8 @@
    "citta": "Roma",
    "regione": "Lazio",
    "cf": "05394801004",
-   "lei": "549300Q3448N041CTH56"
+   "lei": "549300Q3448N041CTH56",
+   "ramo": "energia"
   },
   "nexi": {
    "nome": "Nexi",
@@ -329,7 +354,8 @@
    "settore": "Pagamenti elettronici",
    "famiglia": "Informatica e telecomunicazioni",
    "citta": "Milano",
-   "regione": "Lombardia"
+   "regione": "Lombardia",
+   "ramo": "pagamenti"
   },
   "iren": {
    "nome": "Iren",
@@ -346,7 +372,8 @@
    "citta": "Reggio Emilia",
    "regione": "Emilia-Romagna",
    "cf": "07129470014",
-   "lei": "8156001EBD33FD474E60"
+   "lei": "8156001EBD33FD474E60",
+   "ramo": "energia"
   },
   "delonghi": {
    "nome": "De’ Longhi",
@@ -369,7 +396,8 @@
    "citta": "Treviso",
    "regione": "Veneto",
    "cf": "11570840154",
-   "lei": "8156000E09A52C4F8A38"
+   "lei": "8156000E09A52C4F8A38",
+   "ramo": "elettrodomestici"
   },
   "campari": {
    "nome": "Campari",
@@ -388,7 +416,8 @@
    "famiglia": "Alimentare",
    "citta": "Sesto San Giovanni",
    "regione": "Lombardia",
-   "lei": "213800ED5AN2J56N6Z02"
+   "lei": "213800ED5AN2J56N6Z02",
+   "ramo": "bevande"
   },
   "webuild": {
    "nome": "Webuild",
@@ -405,7 +434,8 @@
    "citta": "Rozzano",
    "regione": "Lombardia",
    "cf": "00830660155",
-   "lei": "549300UKR289DF4UXQ47"
+   "lei": "549300UKR289DF4UXQ47",
+   "ramo": "costruzioni"
   },
   "italgas": {
    "nome": "Italgas",
@@ -420,7 +450,8 @@
    "citta": "Milano",
    "regione": "Lombardia",
    "cf": "09540420966",
-   "lei": "815600F25FF44EF1FA76"
+   "lei": "815600F25FF44EF1FA76",
+   "ramo": "energia"
   },
   "inwit": {
    "nome": "INWIT",
@@ -435,7 +466,8 @@
    "citta": "Milano",
    "regione": "Lombardia",
    "cf": "08936640963",
-   "lei": "81560066183FE361C071"
+   "lei": "81560066183FE361C071",
+   "ramo": "telecomunicazioni"
   },
   "a2a": {
    "nome": "A2A",
@@ -451,7 +483,8 @@
    "citta": "Brescia",
    "regione": "Lombardia",
    "cf": "11957540153",
-   "lei": "81560076E3944316DB24"
+   "lei": "81560076E3944316DB24",
+   "ramo": "energia"
   },
   "banco-bpm": {
    "nome": "Banco BPM",
@@ -470,7 +503,12 @@
    "citta": "Milano",
    "regione": "Lombardia",
    "cf": "09722490969",
-   "lei": "815600E4E6DCD2D25E30"
+   "lei": "815600E4E6DCD2D25E30",
+   "ramo": "banca",
+   "sigle": [
+    "BPM",
+    "BBPM"
+   ]
   },
   "generali": {
    "nome": "Generali",
@@ -487,7 +525,8 @@
    "settore": "Assicurazioni",
    "famiglia": "Banche e assicurazioni",
    "citta": "Trieste",
-   "regione": "Friuli Venezia Giulia"
+   "regione": "Friuli Venezia Giulia",
+   "ramo": "assicurazioni"
   },
   "gruppo-fs-italiane": {
    "nome": "Ferrovie dello Stato",
@@ -507,7 +546,12 @@
    "settore": "Treni, binari e strade",
    "famiglia": "Trasporti e logistica",
    "citta": "Roma",
-   "regione": "Lazio"
+   "regione": "Lazio",
+   "ramo": "trasporti pubblici",
+   "sigle": [
+    "FS",
+    "FSI"
+   ]
   },
   "monte-dei-paschi-di-siena": {
    "nome": "Monte dei Paschi di Siena",
@@ -524,7 +568,12 @@
    "settore": "Banca",
    "famiglia": "Banche e assicurazioni",
    "citta": "Siena",
-   "regione": "Toscana"
+   "regione": "Toscana",
+   "ramo": "banca",
+   "sigle": [
+    "MPS",
+    "BMPS"
+   ]
   },
   "piaggio": {
    "nome": "Piaggio",
@@ -542,7 +591,8 @@
    "settore": "Scooter e moto",
    "famiglia": "Auto e moto",
    "citta": "Pontedera",
-   "regione": "Toscana"
+   "regione": "Toscana",
+   "ramo": "veicoli"
   },
   "interpump": {
    "nome": "Interpump",
@@ -557,7 +607,8 @@
    "settore": "Pompe e componenti idraulici",
    "famiglia": "Industria",
    "citta": "Sant’Ilario d’Enza",
-   "regione": "Emilia-Romagna"
+   "regione": "Emilia-Romagna",
+   "ramo": "meccanica"
   },
   "buzzi": {
    "nome": "Buzzi",
@@ -572,7 +623,8 @@
    "settore": "Cemento e calcestruzzo",
    "famiglia": "Costruzioni",
    "citta": "Casale Monferrato",
-   "regione": "Piemonte"
+   "regione": "Piemonte",
+   "ramo": "cemento"
   },
   "rai": {
    "nome": "Rai",
@@ -588,7 +640,8 @@
    "settore": "Radio e televisione",
    "famiglia": "Media",
    "citta": "Roma",
-   "regione": "Lazio"
+   "regione": "Lazio",
+   "ramo": "radio e televisione"
   }
  }
 }
