@@ -294,3 +294,14 @@ test('PA: la scheda mostra solo quello che il bando scrive (23/12, 19:21)', () =
   assert.equal(tempoScritto('Determinato', 'contratto di formazione e lavoro della durata di 12 mesi'), 'contratto di formazione e lavoro');
   assert.equal(tempoScritto('Determinato', 'selezione ex articolo 110 comma 1 del TUEL'), null); assert.equal(tempoScritto('Indeterminato', 'A TEMPO PIENO E INDET.'), 'tempo indeterminato'); assert.equal(tempoScritto('Determinato', 'A TEMPO DETERMINATO'), 'tempo determinato');
 });
+
+test('PA, quarto controllo (24/12): part-time scritto con gli spazi, scelta della sede dei vincitori, Molise regione', () => {
+  assert.deepEqual(orarioDelBando('RECLUTAMENTO DI N. 6 UNITÀ A TEMPO INDETERMINATO IN REGIME DI LAVORO PART – TIME AL 50% , 18 ORE SETTIMANALI'), { partTime: true, quota: 0.5 });
+  assert.deepEqual(orarioDelBando('FUNZIONARIO CONTABILE, A TEMPO DETERMINATO E PART- TIME'), { partTime: true, quota: null });
+  assert.equal(orarioDelBando('Assunzione a tempo pieno').partTime, false);
+  assert.equal(tipoBando('SCELTA AMMINISTRAZIONE – Concorso RIPAM per il reclutamento di n. 1.340 unità – Scelta sede vincitori'), 'vincitori');
+  assert.equal(tipoBando('CONCORSO PUBBLICO PER ESAMI, SEDE DI LAVORO A SCELTA'), 'concorso');
+  const l = luogoDelBando('Agenzia Regionale per la Protezione dell’Ambiente del Molise', 'ARPA MOLISE – CONCORSO', 'Molise', 'n. 6 unità da assegnare alle sedi dell’Arpa Molise.');
+  assert.deepEqual([l.sedi, l.daBando], [[], true]);
+  assert.equal(luogoDelBando('Comune di Molise', 'CONCORSO', 'Molise', '').sedi[0].comune, 'Molise');
+});

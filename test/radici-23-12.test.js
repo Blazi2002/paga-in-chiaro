@@ -88,3 +88,14 @@ test('giro del 24/12: "Hinterland Milano Ovest" è la provincia; IT che serve la
   for (const [t, x] of [['IT Supply Chain and Logistics Associate Manager', 'Tech e IT'], ['Data Governance Project Management Specialist', 'Consulenza e progetti'], ['Data Governance Project Management - Junior', 'Consulenza e progetti']]) assert.equal(settoreForzato(t), x, t);
   for (const t of ['Supply Chain and Logistics Manager', 'IT Sales Manager', 'Construction Project Management Specialist', 'IT Program & Project Management - Core Lending']) assert.ok(!['Tech e IT', 'Consulenza e progetti'].includes(settoreForzato(t)), t);
 });
+test('compenso per tutta la durata del contratto: non è una paga annua, resta sospeso (Croce Rossa, 24/12)', () => {
+  const r = (testo) => normalizza({ fonte: 'diretto', idEsterno: '1', titolo: 'Mediatore linguistico', azienda: 'X', luogo: 'Settimo Torinese, Italia', url: 'https://x.it/a', testo }).annuncio;
+  assert.match(r('Tipologia contratto: co.co.co. Compenso lordo: 20.146 euro per intera\u00a0durata contratto (01.01.27-30.09.28) - qualora il contratto dovesse decorrere da una data successiva').sospeso, /durata del contratto/);
+  assert.match(r("Compenso lordo 24.000 euro per l'intera durata dell'incarico.").sospeso, /durata del contratto/); assert.match(r('Compenso complessivo lordo: 30.000 euro per 18 mesi').sospeso, /durata del contratto/);
+  assert.ok(!r("RAL 25.000 euro. Disponibilità per l'intera durata del turno.").sospeso); assert.ok(!r('Durata contratto: 12 mesi. RAL: 25.000 euro lordi annui, contratto a termine.').sospeso);
+});
+test('part-time scritto con gli spazi intorno al trattino (24/12)', async () => {
+  const { tempoParziale } = await import('../src/extract.js');
+  assert.equal(tempoParziale('Addetto vendite PART – TIME', ''), true); assert.equal(tempoParziale('Addetto vendite', 'Offriamo contratto part - time 20 ore'), true);
+  assert.equal(tempoParziale('Addetto vendite', 'Contratto full - time'), tempoParziale('Addetto vendite', 'Contratto full-time'));
+});

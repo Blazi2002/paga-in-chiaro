@@ -32,7 +32,7 @@ test('un mestiere sta nel suo settore, non dove capita qualche annuncio', () => 
 test('come si dice il posto', () => { assert.deepEqual([['Ancona', 'citta'], ['Milano', 'citta'], ['Bolzano/Bozen', 'citta'], ['Lazio', 'regione'], ['Marche', 'regione'], ['Puglia', 'regione']].map(([luogo, tipo]) => inPosto({ luogo, tipo })), ['ad Ancona', 'a Milano', 'a Bolzano', 'nel Lazio', 'nelle Marche', 'in Puglia']); });
 test('le pagine scritte: titoli unici, canonical sul dominio, nessun JobPosting sugli elenchi, niente dati personali, link che esistono', () => {
   const d = mkdtempSync(join(tmpdir(), 'seo-')); const l = [...tanti(12), ...tanti(9, { citta: 'Bergamo', provincia: 'BG' }), ...tanti(9, { area: 'Legale e compliance' }), ...tanti(9, { azienda: 'Agenzia X', tramite: 'Agenzia X' })]; writeFileSync(join(d, 'e.json'), JSON.stringify(codifica(l, { aggiornato: '2026-12-24' })));
-  const s = join(d, 'sito'); const pagine = scriviPagine(s, { sito: 'https://pagainchiaro.it', elenco: join(d, 'e.json') }); assert.ok(pagine.length > 6); const titoli = new Set(); const descrizioni = new Set();
+  const s = join(d, 'sito'); const pagine = scriviPagine(s, { sito: 'https://pagainchiaro.it', elenco: join(d, 'e.json'), viste: {} }); assert.ok(pagine.length > 6); const titoli = new Set(); const descrizioni = new Set();
   for (const u of pagine) {
     const h = readFileSync(join(s, u, 'index.html'), 'utf8'); titoli.add(h.match(/<title>(.*?)<\/title>/)[1]); descrizioni.add(h.match(/name="description" content="(.*?)"/)[1]);
     assert.ok(h.includes(`<link rel="canonical" href="https://pagainchiaro.it${u}">`), u); assert.doesNotMatch(h, /JobPosting/, 'Google ammette JobPosting solo su pagine con un solo annuncio'); assert.doesNotMatch(h, /[\w.+-]+@[\w-]+\.[a-z]{2,}|\+39/i);
@@ -42,3 +42,11 @@ test('le pagine scritte: titoli unici, canonical sul dominio, nessun JobPosting 
   assert.equal(titoli.size, pagine.length); assert.equal(descrizioni.size, pagine.length); assert.match(readFileSync(join(s, 'lavoro/milano/tech-e-it/index.html'), 'utf8'), /Agenzia X, tramite agenzia/); assert.ok(readdirSync(join(s, 'lavoro')).includes('stile.css'));
 });
 test('sezione spenta: nessun link alle pagine', () => { assert.doesNotMatch(togliSezioni(readFileSync('index.html', 'utf8'), {}), /href="(?:lavoro|stipendi)\//); });
+
+test('combinazione scesa sotto il minimo: 60 giorni con "nessun annuncio al momento" e noindex, fuori da indici e sitemap (Christian, 24/12, 13:42)', () => {
+  const d = mkdtempSync(join(tmpdir(), 'seo-')); writeFileSync(join(d, 'e.json'), JSON.stringify(codifica([...tanti(12), ...tanti(3, { citta: 'Bergamo', provincia: 'BG' })], { aggiornato: '2027-01-10' }))); const s = join(d, 'sito');
+  const viste = { lavoro: { 'milano/tech-e-it': { tipo: 'citta', luogo: 'Milano', area: 'Tech e IT', vista: '2026-12-24' }, 'bergamo/tech-e-it': { tipo: 'citta', luogo: 'Bergamo', area: 'Tech e IT', vista: '2026-12-24' }, 'roma/tech-e-it': { tipo: 'citta', luogo: 'Roma', area: 'Tech e IT', vista: '2026-12-24' }, 'pisa/tech-e-it': { tipo: 'citta', luogo: 'Pisa', area: 'Tech e IT', vista: '2026-10-01' } }, stipendi: { bergamo: { tipo: 'citta', nome: 'Bergamo', vista: '2026-12-24' } } };
+  const pagine = scriviPagine(s, { sito: 'https://pagainchiaro.it', elenco: join(d, 'e.json'), viste, oggi: '2027-01-10' }); assert.doesNotMatch(pagine.join(), /bergamo|roma|pisa/);
+  const p = (u) => readFileSync(join(s, u, 'index.html'), 'utf8'); assert.match(p('lavoro/roma/tech-e-it'), /Nessun annuncio al momento\./); assert.match(p('lavoro/roma/tech-e-it'), /noindex/); assert.match(p('lavoro/bergamo/tech-e-it'), /ci sono solo 3 annunci/); assert.match(p('stipendi/bergamo'), /troppo pochi per calcolare/); assert.match(p('stipendi/bergamo'), /noindex/);
+  assert.doesNotMatch(p('lavoro/milano/tech-e-it'), /noindex/); assert.ok(!existsSync(join(s, 'lavoro/pisa')), 'dopo 60 giorni sparisce'); assert.doesNotMatch(p('lavoro'), /roma\/tech|bergamo\/tech/);
+});

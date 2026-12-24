@@ -6,8 +6,9 @@ import { esc, numero, dataLunga } from '../src/ui.js';
 import { decodifica } from '../src/formato.js';
 import { tipico } from '../src/aziende.js';
 import { grafico } from '../src/quanto-paga.js';
-import { pagineLavoro, pagineStipendi, perChiave, mestieriDi, quanteAziende, MIN_SCHEDE } from '../src/pagine.js';
-import { cornice, documento, elencoRuoli, STILE, cifra, parola } from './aziende.mjs';
+import { pagineLavoro, pagineStipendi, perChiave, mestieriDi, quanteAziende, aCitta, inRegione, MIN_SCHEDE } from '../src/pagine.js';
+import { cornice, documento, elencoRuoli, paginaVuota, STILE, cifra, parola } from './aziende.mjs';
+import { caricaViste, inAttesa } from './pagine-viste.mjs';
 import { togliSezioni, sezioni } from './sezione.mjs';
 
 const REGIONI_IN = { 'Lazio': 'nel Lazio', 'Piemonte': 'in Piemonte', 'Veneto': 'in Veneto', 'Marche': 'nelle Marche', 'Molise': 'in Molise', 'Abruzzo': 'in Abruzzo' };
@@ -68,7 +69,7 @@ export function paginaStipendi(p, { tutte, lavoro, aggiornato, lavori, c, sito }
 function indice({ titolo, h1, che, blocchi, canonico, descrizione, c, sito }) {
   return documento({ titolo, descrizione, canonico, c, sito, stile: '/lavoro/stile.css', corpo: `\n<main class="azp">${hero(h1, che)}<section class="band qp"><div class="wrap">${blocchi.filter((b) => b.voci.length).map((b) => `<div class="blocco-az"><h2>${esc(b.nome)}</h2><ul class="colonne">${b.voci.map(([u, t, d]) => `<li><a href="${u}">${esc(t)}</a> <span class="small">${esc(d)}</span></li>`).join('')}</ul></div>`).join('')}</div></section></main>` });
 }
-export function scriviPagine(dest, { sito, elenco = 'data/elenco.json', index = readFileSync('index.html', 'utf8'), accese = sezioni() } = {}) {
+export function scriviPagine(dest, { sito, elenco = 'data/elenco.json', index = readFileSync('index.html', 'utf8'), accese = sezioni(), viste = caricaViste(), oggi = new Date().toISOString().slice(0, 10) } = {}) {
   const dati = decodifica(JSON.parse(readFileSync(elenco, 'utf8'))); if (dati.esempio) return []; const aggiornato = dati.aggiornato; const lavori = dati.annunci.filter((a) => !a.stage && !a.pubblico);
   const html = togliSezioni(index, { ...accese, 'pagine-google': true }); const c = cornice(html, ''); const lavoro = pagineLavoro(dati.annunci); const stipendi = pagineStipendi(dati.annunci); const pagine = []; const perNome = (a, b) => a.localeCompare(b, 'it');
   const scrivi = (u, h) => { mkdirSync(`${dest}${u}`, { recursive: true }); writeFileSync(`${dest}${u}index.html`, h); pagine.push(u); };
@@ -79,6 +80,17 @@ export function scriviPagine(dest, { sito, elenco = 'data/elenco.json', index = 
     blocchi: [['settore', 'Settori'], ['citta', 'Città']].map(([k, nome]) => ({ nome, voci: stipendi.filter((p) => p.tipo === k).sort((a, b) => perNome(a.nome, b.nome)).map((p) => [`/stipendi/${p.slug}/`, p.nome, cifra(p.stato.mediana)]) })) }));
   for (const p of lavoro) scrivi(`/lavoro/${p.slug}/`, paginaLavoro(p, { ...base, tutte: lavoro, stipendi }));
   for (const p of stipendi) scrivi(`/stipendi/${p.slug}/`, paginaStipendi(p, { ...base, tutte: stipendi, lavoro }));
+  // scese sotto il minimo: 60 giorni con "nessun annuncio al momento" e noindex, fuori da indici e sitemap (Christian, 24/12, 13:42)
+  const vuota = (u, x) => { mkdirSync(`${dest}${u}`, { recursive: true }); writeFileSync(`${dest}${u}index.html`, paginaVuota({ ...x, canonico: u, stile: '/lavoro/stile.css', c, sito })); };
+  for (const v of inAttesa(viste, 'lavoro', new Set(lavoro.map((p) => p.slug)), oggi)) {
+    const n = lavori.filter((a) => a.area === v.area && (v.tipo === 'citta' ? aCitta(a, v.luogo) : inRegione(a, v.luogo))).length;
+    vuota(`/lavoro/${v.slug}/`, { titolo: `Lavoro ${inPosto(v)}, ${v.area}: annunci con lo stipendio`, h1: `Lavoro ${inPosto(v)}: ${v.area}`, cerca: cercaDi(v), n, ...(n >= MIN_SCHEDE ? { che: `Al momento ${numero(n)} annunci, da vedere con la ricerca.` } : {}), altre: ['/lavoro/', 'Tutti i posti e i settori'] });
+  }
+  for (const v of inAttesa(viste, 'stipendi', new Set(stipendi.map((p) => p.slug)), oggi)) {
+    const sett = v.tipo === 'settore'; const dove = sett ? '' : inPosto({ tipo: 'citta', luogo: v.nome }); const n = lavori.filter((a) => (sett ? a.area : a.citta) === v.nome).length;
+    vuota(`/stipendi/${v.slug}/`, { titolo: sett ? `Stipendi ${v.nome}: quanto offrono gli annunci` : `Stipendi ${dove}: quanto offrono gli annunci`, h1: sett ? `Stipendi: ${v.nome}` : `Stipendi ${dove}`, cerca: `/?${new URLSearchParams({ [sett ? 'settore' : 'citta']: v.nome })}`, n,
+      ...(n ? { che: n === 1 ? 'Al momento c’è un solo annuncio: non basta per calcolare lo stipendio tipico.' : `Al momento gli annunci sono ${numero(n)}: quelli con la RAL annua completa sono troppo pochi per calcolare lo stipendio tipico.` } : {}), altre: ['/stipendi/', 'Tutti gli stipendi'] });
+  }
   writeFileSync(`${dest}/lavoro/stile.css`, c.css + STILE + STILE_P);
   return pagine;
 }

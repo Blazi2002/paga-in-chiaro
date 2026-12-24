@@ -11,6 +11,7 @@ import { nomiPosti, quanteCitta } from '../src/gruppi.js';
 import { grafico } from '../src/quanto-paga.js';
 import { delGruppoEscluso } from '../src/gruppo-escluso.js';
 import { togliSezioni, sezioni } from './sezione.mjs';
+import { caricaViste, inAttesa, puoRestare } from './pagine-viste.mjs';
 
 const leggi = (f, se) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return se; } };
 export const parola = (n, uno, tanti) => `${numero(n)} ${n === 1 ? uno : tanti}`;
@@ -44,7 +45,7 @@ export const STILE = `
 const EMAIL = '<span class="email" data-u="pagainchiaro.contatti" data-d="gmail.com">pagainchiaro.contatti [chiocciola] gmail [punto] com</span>';
 const COMPONI = "for(const e of document.querySelectorAll('.email')){const a=document.createElement('a');const i=e.dataset.u+'\\u0040'+e.dataset.d;a.href='mail'+'to:'+i;a.textContent=i;e.replaceChildren(a)}";
 
-export function documento({ titolo, descrizione, canonico, corpo, c, sito, script = '', stile = '/aziende/stile.css', dati = null }) {
+export function documento({ titolo, descrizione, canonico, corpo, c, sito, script = '', stile = '/aziende/stile.css', dati = null, noindex = false }) {
   return `<!doctype html>
 <html lang="it">
 <head>
@@ -53,7 +54,7 @@ export function documento({ titolo, descrizione, canonico, corpo, c, sito, scrip
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(titolo)}</title>
 <meta name="description" content="${esc(descrizione)}">
-<link rel="canonical" href="${sito}${canonico}">
+<link rel="canonical" href="${sito}${canonico}">${noindex ? '\n<meta name="robots" content="noindex">' : ''}
 <meta property="og:title" content="${esc(titolo)}"><meta property="og:description" content="${esc(descrizione)}"><meta property="og:type" content="website"><meta property="og:url" content="${sito}${canonico}"><meta property="og:image" content="${sito}/assets/condivisione.png">
 <link rel="preload" href="/assets/font/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/assets/icona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/icona-180.png">
@@ -112,7 +113,24 @@ export function paginaAzienda(r, { aggiornato, dal, c, sito }) {
   </div></section>
 </main>`;
   const descrizione = `${parola(r.n, 'annuncio aperto', 'annunci aperti')} ${chi} con lo stipendio scritto${t.basta ? `: RAL tipica offerta ${cifra(t.mediana)}` : ''}. Ruoli, città${r.nStage ? ', stage' : ''} e benefit. Pagina non ufficiale, dati dagli annunci pubblici.`;
-  return documento({ titolo: titoloPagina(r.nome), descrizione, canonico: `/aziende/${r.slug}/`, corpo, c, sito });
+  return documento({ titolo: titoloPagina(r.nome), descrizione, canonico: `/aziende/${r.slug}/`, corpo, c, sito, noindex: poca(r) });
+}
+// Con meno di 5 annunci e senza lo stipendio tipico la pagina dice poco: si vede sul sito, ma resta fuori da Google e dalla sitemap (Christian, 24/12)
+export const MIN_GOOGLE = 5;
+export const poca = (r) => r.n < MIN_GOOGLE && !r.tipico.basta;
+
+// --- pagina scesa sotto il minimo: per 60 giorni resta, senza Google (scripts/pagine-viste.mjs)
+export function paginaVuota({ titolo, h1, canonico, cerca, n = 0, che = null, altre, avviso = '', stile, c, sito }) {
+  che ??= n ? `Al momento ${n === 1 ? 'c’è solo un annuncio' : `ci sono solo ${numero(n)} annunci`} con lo stipendio scritto: troppo pochi per questa pagina.` : 'Nessun annuncio al momento.';
+  const corpo = `
+<main class="azp">
+  <section class="band hero nero"><div class="wrap"><h1 class="az-nome">${esc(h1)}</h1><p class="che">${che}</p></div></section>
+  <section class="band qp"><div class="wrap">
+    <p class="spiega">La pagina si riempie da sola quando tornano abbastanza annunci con lo stipendio scritto.</p>
+    <p>${n ? `<a class="btn" href="${esc(cerca)}">${n === 1 ? 'Vedi l’annuncio' : 'Vedi gli annunci'}</a>` : '<a class="btn" href="/">Cerca tra tutti gli annunci</a>'}</p><p><a href="${altre[0]}">${esc(altre[1])}</a></p>${avviso}
+  </div></section>
+</main>`;
+  return documento({ titolo, descrizione: che, canonico, corpo, c, sito, noindex: true, ...(stile ? { stile } : {}) });
 }
 
 // --- elenco con la ricerca per nome (senza JavaScript resta l'elenco completo)
@@ -140,7 +158,7 @@ export function aggiornaDal(dal, nomi, oggi) { const out = { ...dal }; for (cons
 // chiamata dal giro della notte: il file sta in data/, quindi lo salva il giro
 export function segnaDal(annunci, oggi, f = 'data/aziende-dal.json') { const x = leggi(f, null); if (!x) return; writeFileSync(f, `${JSON.stringify({ ...x, dal: aggiornaDal(x.dal, new Set(annunci.map((a) => a.azienda)), oggi) }, null, 1)}\n`); }
 
-export function scriviAziende(dest, { sito, elenco = 'data/elenco.json', index = readFileSync('index.html', 'utf8') } = {}) {
+export function scriviAziende(dest, { sito, elenco = 'data/elenco.json', index = readFileSync('index.html', 'utf8'), viste = caricaViste(), oggi = new Date().toISOString().slice(0, 10) } = {}) {
   const dati = decodifica(JSON.parse(readFileSync(elenco, 'utf8'))); if (dati.esempio) return [];
   const decisi = leggi('sources/aziende-nomi.json', {}); const dal = leggi('data/aziende-dal.json', { dal: {} }).dal; const accese = { ...sezioni(), aziende: true };
   const c = cornice(togliSezioni(index, accese)); const tutte = perAzienda(dati.annunci, decisi).map((x) => riassunto(x, dati.annunci));
@@ -151,11 +169,16 @@ export function scriviAziende(dest, { sito, elenco = 'data/elenco.json', index =
     const primo = r.nomi.map((n) => dal[n]).filter(Boolean).sort()[0] || dati.aggiornato;
     mkdirSync(`${dest}/aziende/${r.slug}`, { recursive: true }); writeFileSync(`${dest}/aziende/${r.slug}/index.html`, paginaAzienda(r, { aggiornato: dati.aggiornato, dal: primo, c, sito }));
   }
+  for (const v of inAttesa(viste, 'aziende', new Set(grandi.map((r) => r.slug)), oggi)) {
+    if (!puoRestare(v.nome)) continue; const n = piccole.find((r) => r.slug === v.slug)?.n || 0;
+    const avviso = `<div class="avv"><p><b>Pagina non ufficiale, dati dagli annunci pubblici.</b> Rappresenti l’azienda o hai visto un errore? Scrivi a ${EMAIL}: correggiamo o togliamo entro 48 ore.</p></div>`;
+    mkdirSync(`${dest}/aziende/${v.slug}`, { recursive: true }); writeFileSync(`${dest}/aziende/${v.slug}/index.html`, paginaVuota({ titolo: titoloPagina(v.nome), h1: v.nome, canonico: `/aziende/${v.slug}/`, cerca: cercaDi(v.nome), n, altre: ['/aziende/', 'Tutte le aziende'], avviso, c, sito }));
+  }
   writeFileSync(`${dest}/aziende/index.html`, paginaElenco(grandi, piccole, { aggiornato: dati.aggiornato, c, sito }));
   // per i link dal nome dell'azienda nelle schede: nome com'è scritto nell'annuncio → indirizzo della pagina
   writeFileSync(`${dest}/data/aziende.json`, JSON.stringify(Object.fromEntries(grandi.flatMap((r) => r.nomi.map((n) => [n, r.slug])))));
-  return ['/aziende/', ...grandi.map((r) => `/aziende/${r.slug}/`)];
+  return ['/aziende/', ...grandi.filter((r) => !poca(r)).map((r) => `/aziende/${r.slug}/`)]; // quelle per la sitemap
 }
 if (process.argv[1]?.endsWith('aziende.mjs') && existsSync('data/elenco.json')) {
-  const p = scriviAziende(process.argv[2] || '_site', { sito: 'https://pagainchiaro.it' }); console.log(`${p.length} pagine`);
+  const p = scriviAziende(process.argv[2] || '_site', { sito: 'https://pagainchiaro.it' }); console.log(`${p.length} pagine nella sitemap`);
 }

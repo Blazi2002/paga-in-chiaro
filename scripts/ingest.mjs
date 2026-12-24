@@ -28,6 +28,7 @@ import { dettaglioErrore } from './rete.mjs';
 import { pulisciDescrizione, dalLavoro } from '../src/settori-ai.js';
 import { linguaTesto, linguaTitolo, versioniTradotte } from '../src/lingua.js';
 import { applicaEsclusioni } from '../src/esclusioni.js';
+import { senzaRitirati, caricaRitirati } from './ritirati.mjs';
 import { pulisciDatiPersonali } from '../src/normalizza.js';
 import { entita } from '../src/extract.js';
 import { aggiorna429 } from './regola429.mjs';
@@ -90,12 +91,12 @@ async function leggiFonte(nome, ats, fn, minuti = Number(process.env.MINUTI_PER_
       return;
     }
     grezzi.push(...lista.map((g) => ({ ...g, _az: nome })));
-    perFonte.push({ nome, ats, letti: lista.length, ...(TAGLI.has(nome) ? { tagliato: TAGLI.get(nome) } : {}), ...(AVVISI_LETTURA.has(nome) ? { errore: senzaSegreti(AVVISI_LETTURA.get(nome)) } : {}), ...(store.robots ? { robots: store.robots } : {}), ...(amm.nuova ? { nonRegistrata: true } : {}) });
+    perFonte.push({ nome, ats, letti: lista.length, ...(TAGLI.has(nome) ? { tagliato: TAGLI.get(nome) } : {}), ...(AVVISI_LETTURA.has(nome) ? { errore: senzaSegreti(AVVISI_LETTURA.get(nome)) } : {}), ...(store.robots ? { robots: store.robots } : {}), ...(store.ferma ? { ferma: store.ferma } : {}), ...(amm.nuova ? { nonRegistrata: true } : {}) });
     console.log(`✓ ${nome} (${ats}): ${lista.length} annunci${store.robots ? ' (alcuni percorsi vietati da robots.txt saltati)' : ''}`);
   } catch (e) {
     const blocco = store.bloccata || (e.bloccata ? e.message : null);
     const lenta = !blocco && (store.rallentata || (e.rallentata ? e.message : null));
-    perFonte.push({ nome, ats, letti: 0, errore: senzaSegreti(dettaglioErrore(e)), ...(blocco ? { bloccata: blocco } : {}), ...(lenta ? { rallentata: lenta } : {}), ...(store.robots ? { robots: store.robots } : {}) });
+    perFonte.push({ nome, ats, letti: 0, errore: senzaSegreti(dettaglioErrore(e)), ...(blocco ? { bloccata: blocco } : {}), ...(lenta ? { rallentata: lenta } : {}), ...(store.robots ? { robots: store.robots } : {}), ...(store.ferma ? { ferma: store.ferma } : {}) });
     console.warn(`${blocco ? '⛔' : '✗'} ${nome} (${ats}): ${dettaglioErrore(e)}`);
   }
 }
@@ -350,7 +351,11 @@ const chiusiOggi = [...motivoUscita].filter(([, m]) => m === 'link chiuso').map(
   const { tenuti, tolti } = applicaEsclusioni(annunci, existsSync(fileEscl) ? leggi('sources/esclusioni.json').esclusioni : []);
   if (tolti.length) console.log(`Esclusi su richiesta: ${tolti.length} annunci`);
   for (const t of tolti) motivoUscita.set(t.id ?? t.a?.id ?? t.annuncio?.id, 'escluso su richiesta');
-  annunci.splice(0, annunci.length, ...tenuti);
+  // ritirati a mano perché sbagliati: rientrano da soli quando il dato sbagliato è cambiato (sources/ritirati.json)
+  const giusti = senzaRitirati(tenuti, caricaRitirati()); const g = new Set(giusti.map((a) => a.id));
+  for (const a of tenuti) if (!g.has(a.id)) motivoUscita.set(a.id, 'ritirato: dato sbagliato');
+  if (giusti.length < tenuti.length) console.log(`Ritirati perché sbagliati: ${tenuti.length - giusti.length} annunci`);
+  annunci.splice(0, annunci.length, ...giusti);
 }
 
 // Lo stesso posto pubblicato in più lingue conta una volta (Christian, 22/12, 19:33): resta l'italiano, poi l'inglese

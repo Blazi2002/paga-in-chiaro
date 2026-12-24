@@ -128,6 +128,7 @@ const TOTALE_NON_SPIEGATO = /(?:\b(?:retribuzione|compenso|stipendio)\s+(?:annu\
 const TOTALE_CON_VARIABILE = /\b(?:TTC|TCC)\b|\btotal target (?:cash|compensation|earnings|pay)\b|\btotal cash\b/i;
 // "EUR 44,000 - 47,00": la seconda cifra della fascia è scritta male (G-P, 22/12); mostrare solo la prima la farebbe sembrare esatta
 const FASCIA_ROTTA = /^\s*(?:€|eur\b|euro\b)?\s*(?:-|–|—|a|to|e|and)\s*(?:€|eur\b|euro\b)?\s*\d{2,3}[.,]\d{1,2}(?![\d.,]|\s*(?:k\b|€|euro?\b|%))/i;
+const DURATA_INTERA = /^[^.\n]{0,25}\bper\s+(?:l['’]\s*)?(?:tutta\s+la|inter[ao]|la)\s+(?:durata|periodo)(?:\s+(?:del|della|di|dell['’]))?\s*(?:contratto|incarico|collaborazione|progetto)/i;
 const OBIETTIVI_RAGGIUNTI = /(?:assuming|based on|upon|with|at)\s+(?:a\s+|the\s+)?100\s*%\s*(?:of\s+)?(?:the\s+)?(?:target|achievement|objective|goal)|(?:al|con il|ipotizzando il)\s+(?:raggiungimento del\s+)?100\s*%\s*(?:degli|dei|di)\s+(?:obiettiv|target)/i;
 // voce diversa dallo stipendio a cui si riferisce "fino a"
 const ALTRA_VOCE_PRIMA = /(?:bonus|variabil\w*|variable|premi\w*|\bmbo\b|incentiv\w*|welfare|ticket|buon[io] past\w*|rimbors\w*|commission\w*|provvigion\w*|benefit\w*)[^.;\n]{0,30}$/i;
@@ -162,6 +163,8 @@ function esitoPosto(testo, p, ral) {
   // "The total compensation package, including gross annual salary, … variable components, will be in a range between € 56.000…"
   // (Ferrari): pacchetto totale con dentro la parte variabile, non è la RAL. Si guarda tutta la frase prima della cifra.
   const frase = testo.slice(Math.max(0, p.start - 260), p.start).split(/[.;\n]\s|\n/).at(-1);
+  // "Compenso lordo: 20.146 euro per intera durata contratto (01.01.27-30.09.28)": è il totale di 21 mesi, non la paga di un anno (Croce Rossa, 24/12)
+  if (DURATA_INTERA.test(testo.slice(p.end, p.end + 90)) || /\b(?:compenso|corrispettivo|importo)\s+(?:lordo\s+)?(?:complessivo|totale)(?:\s+lordo)?[^.\n]{0,40}$/i.test(testo.slice(Math.max(0, p.start - 80), p.start))) return { sospeso: 'compenso per tutta la durata del contratto, non annuo' };
   if (PACCHETTO.test(frase) && !/\b(?:ral|r\.a\.l|fiss[oa]|base)\b[^,]{0,40}$/i.test(frase)) return { sospeso: 'pacchetto totale con parte variabile, non RAL' };
   // "euro lordi 22.523,93 …: dal 1° al 12° mese: 80%" (Croce Rossa): è la cifra a regime, l'apprendista parte da meno
   if (/^[^\n]{0,90}\n?[^\n]{0,40}dal 1\s*[°ºo]?[^.%\n]{0,40}\b[5-9]\d\s*%/i.test(testo.slice(p.end, p.end + 160))) return { sospeso: 'cifra a regime: l\'apprendista parte da una percentuale' };

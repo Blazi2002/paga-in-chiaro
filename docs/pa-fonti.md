@@ -137,9 +137,21 @@ Il metro è in docs/decisioni-operative.md, "Concorsi pubblici". Qui le scelte p
 
 **Esito**: 3 annunci con un'informazione falsa su 60, limite 2; cifra 0 errori; 1 mancante. Non passa, nemmeno per gruppi. Il confronto automatico ne vedeva 1: gli altri due sono usciti guardando la scheda come la vede chi legge, quindi da ora le schede si guardano sempre tutte. Titoli da migliorare, non contati: "Operatore sociale" (era operatore sociale, psicologo), "Architetto" (architetto o ingegnere).
 
+## Quarto controllo (24/12): non passa, fermi fino a dopo il lancio
+
+60 bandi mai visti di 60 enti, 42 mai controllati. Regole e sorteggio salvati prima di leggere i bandi di oggi, etichette salvate prima del confronto. Quote: 16 sedi difficili, 14 part-time, 20 al Sud; cifra scritta dall'ente 8 su 10, tutte quelle disponibili.
+
+| Bando | Informazione falsa | Causa | Correzione |
+|---|---|---|---|
+| Arpa Molise, operatore tecnico | 23.340 € invece di 11.670 €; sede "Molise" | "PART – TIME" con gli spazi non era letto; il nome della regione preso per il comune di Molise | lette tutte le forme; Molise è un comune solo con la sigla accanto |
+| Comune di Belpasso, funzionario contabile | 28.496 € per un part-time senza ore | "PART- TIME" non era letto | senza ore scritte non esce |
+| RIPAM, funzionari economici Lazio | sembra aperto a tutti, ma è la scelta della sede per chi ha già vinto | tipo di avviso non previsto | "scelta amministrazione" e "scelta sede" fuori |
+
+**3 annunci sbagliati su 60, 2 sulla cifra. Limiti: 2 e zero.** Informazioni mancanti: 1, limite 6 (la casa per anziani di Arzignano: la sede è nel testo, la scheda dice "Sede da bando"). Le 8 cifre scritte dagli enti erano tutte giuste, e così i tipi di contratto e le scadenze. Con le correzioni i tre annunci non sbagliano più, ma non vale come conferma. I concorsi restano spenti fino a dopo il lancio (decisione di Christian, 23/12).
+
 ## Cosa manca per accendere
 
-1. Un controllo alla cieca passato. Il terzo no: per farne un quarto serve la decisione di Christian.
+1. Un controllo alla cieca passato. I primi quattro no: il prossimo dopo il lancio, se Christian lo decide.
 2. L'ok di Christian.
 3. Voce nel registro delle fonti e `attiva: true` in sources/pa/concorsi.json.
 4. In note-legali.html, sotto "Da dove vengono i dati", questo paragrafo (tolto finché i concorsi non sono online):

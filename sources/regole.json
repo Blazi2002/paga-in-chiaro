@@ -4,8 +4,8 @@
   "tettoPer": "settore",
   "quotaQualificati": 0.05,
   "intervalliPerHost": {
-    "apply.workable.com": 3000,
-    "jobs.workable.com": 3000
+    "apply.workable.com": 6000,
+    "jobs.workable.com": 6000
   },
   "quotaPerSettore": {
     "HR e paghe": 0.2,

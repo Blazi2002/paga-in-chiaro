@@ -1,0 +1,1641 @@
+{
+ "nota": "Pagine pubblicate e ultimo giorno in cui avevano abbastanza annunci. Sotto il minimo restano 60 giorni, senza Google. Lo scrive il giro.",
+ "aziende": {
+  "accor-italia": {
+   "nome": "Accor Italia",
+   "vista": "2026-12-24"
+  },
+  "acea": {
+   "nome": "Acea",
+   "vista": "2026-12-24"
+  },
+  "aeroporti-di-roma": {
+   "nome": "Aeroporti di Roma",
+   "vista": "2026-12-24"
+  },
+  "agile-lab": {
+   "nome": "Agile Lab",
+   "vista": "2026-12-24"
+  },
+  "agsm-aim": {
+   "nome": "AGSM AIM",
+   "vista": "2026-12-24"
+  },
+  "aldi-italia": {
+   "nome": "Aldi Italia",
+   "vista": "2026-12-24"
+  },
+  "alfasigma": {
+   "nome": "Alfasigma",
+   "vista": "2026-12-24"
+  },
+  "alpitour": {
+   "nome": "Alpitour",
+   "vista": "2026-12-24"
+  },
+  "amazon": {
+   "nome": "Amazon",
+   "vista": "2026-12-24"
+  },
+  "amplifon": {
+   "nome": "Amplifon",
+   "vista": "2026-12-24"
+  },
+  "anas": {
+   "nome": "Anas",
+   "vista": "2026-12-24"
+  },
+  "andplus": {
+   "nome": "Andplus",
+   "vista": "2026-12-24"
+  },
+  "apleona-italy": {
+   "nome": "Apleona Italy",
+   "vista": "2026-12-24"
+  },
+  "ariston-group": {
+   "nome": "Ariston Group",
+   "vista": "2026-12-24"
+  },
+  "atm-milano": {
+   "nome": "ATM Milano",
+   "vista": "2026-12-24"
+  },
+  "avio": {
+   "nome": "Avio",
+   "vista": "2026-12-24"
+  },
+  "awm": {
+   "nome": "AWM SRL",
+   "vista": "2026-12-24"
+  },
+  "axelera-ai": {
+   "nome": "Axelera AI",
+   "vista": "2026-12-24"
+  },
+  "axpo-italia": {
+   "nome": "Axpo Italia",
+   "vista": "2026-12-24"
+  },
+  "banca-profilo": {
+   "nome": "Banca Profilo",
+   "vista": "2026-12-24"
+  },
+  "banco-bpm": {
+   "nome": "Banco BPM",
+   "vista": "2026-12-24"
+  },
+  "barilla": {
+   "nome": "Barilla",
+   "vista": "2026-12-24"
+  },
+  "bauli": {
+   "nome": "Bauli",
+   "vista": "2026-12-24"
+  },
+  "bcg": {
+   "nome": "BCG",
+   "vista": "2026-12-24"
+  },
+  "bdo-italia": {
+   "nome": "BDO Italia",
+   "vista": "2026-12-24"
+  },
+  "boehringer-ingelheim-italia": {
+   "nome": "Boehringer Ingelheim Italia",
+   "vista": "2026-12-24"
+  },
+  "bolton-group": {
+   "nome": "Bolton Group",
+   "vista": "2026-12-24"
+  },
+  "brembo": {
+   "nome": "Brembo",
+   "vista": "2026-12-24"
+  },
+  "brico-center": {
+   "nome": "Brico Center",
+   "vista": "2026-12-24"
+  },
+  "brt": {
+   "nome": "BRT",
+   "vista": "2026-12-24"
+  },
+  "campari": {
+   "nome": "Campari",
+   "vista": "2026-12-24"
+  },
+  "capco": {
+   "nome": "Capco",
+   "vista": "2026-12-24"
+  },
+  "carel": {
+   "nome": "Carel",
+   "vista": "2026-12-24"
+  },
+  "carrefour": {
+   "nome": "Carrefour",
+   "vista": "2026-12-24"
+  },
+  "cassa-centrale-banca": {
+   "nome": "Cassa Centrale Banca",
+   "vista": "2026-12-24"
+  },
+  "centralreach": {
+   "nome": "CentralReach",
+   "vista": "2026-12-24"
+  },
+  "centro-cardiologico-monzino": {
+   "nome": "Centro Cardiologico Monzino",
+   "vista": "2026-12-24"
+  },
+  "chiesi": {
+   "nome": "Chiesi",
+   "vista": "2026-12-24"
+  },
+  "cigierre": {
+   "nome": "Cigierre",
+   "vista": "2026-12-24"
+  },
+  "cirrus-logic": {
+   "nome": "Cirrus Logic",
+   "vista": "2026-12-24"
+  },
+  "club-del-sole": {
+   "nome": "Club del Sole",
+   "vista": "2026-12-24"
+  },
+  "cnh": {
+   "nome": "CNH",
+   "vista": "2026-12-24"
+  },
+  "colnago": {
+   "nome": "Colnago",
+   "vista": "2026-12-24"
+  },
+  "compri": {
+   "nome": "Compri",
+   "vista": "2026-12-24"
+  },
+  "crif": {
+   "nome": "CRIF",
+   "vista": "2026-12-24"
+  },
+  "croce-rossa-italiana": {
+   "nome": "Croce Rossa Italiana",
+   "vista": "2026-12-24"
+  },
+  "d-orbit": {
+   "nome": "D-Orbit",
+   "vista": "2026-12-24"
+  },
+  "dandy": {
+   "nome": "Dandy",
+   "vista": "2026-12-24"
+  },
+  "deerns": {
+   "nome": "Deerns",
+   "vista": "2026-12-24"
+  },
+  "deliveroo": {
+   "nome": "Deliveroo",
+   "vista": "2026-12-24"
+  },
+  "deloitte": {
+   "nome": "Deloitte",
+   "vista": "2026-12-24"
+  },
+  "diasorin": {
+   "nome": "Diasorin",
+   "vista": "2026-12-24"
+  },
+  "digital360": {
+   "nome": "Digital360",
+   "vista": "2026-12-24"
+  },
+  "doctolib": {
+   "nome": "Doctolib",
+   "vista": "2026-12-24"
+  },
+  "dolce-e-gabbana": {
+   "nome": "Dolce & Gabbana",
+   "vista": "2026-12-24"
+  },
+  "dolomiti-energia": {
+   "nome": "Dolomiti Energia",
+   "vista": "2026-12-24"
+  },
+  "dos-design": {
+   "nome": "Dos Design",
+   "vista": "2026-12-24"
+  },
+  "dpway": {
+   "nome": "Dpway",
+   "vista": "2026-12-24"
+  },
+  "ducati": {
+   "nome": "Ducati",
+   "vista": "2026-12-24"
+  },
+  "enel": {
+   "nome": "Enel",
+   "vista": "2026-12-24"
+  },
+  "enpal": {
+   "nome": "Enpal",
+   "vista": "2026-12-24"
+  },
+  "equalis-cooperativa-sociale": {
+   "nome": "Equalis Cooperativa Sociale",
+   "vista": "2026-12-24"
+  },
+  "esselunga": {
+   "nome": "Esselunga",
+   "vista": "2026-12-24"
+  },
+  "essilorluxottica": {
+   "nome": "EssilorLuxottica",
+   "vista": "2026-12-24"
+  },
+  "experian": {
+   "nome": "Experian",
+   "vista": "2026-12-24"
+  },
+  "exprivia": {
+   "nome": "Exprivia",
+   "vista": "2026-12-24"
+  },
+  "ey": {
+   "nome": "EY",
+   "vista": "2026-12-24"
+  },
+  "faac-technologies": {
+   "nome": "FAAC Technologies",
+   "vista": "2026-12-24"
+  },
+  "ferrari": {
+   "nome": "Ferrari",
+   "vista": "2026-12-24"
+  },
+  "ferrero": {
+   "nome": "Ferrero",
+   "vista": "2026-12-24"
+  },
+  "finiper": {
+   "nome": "Finiper",
+   "vista": "2026-12-24"
+  },
+  "groupama-italia": {
+   "nome": "Groupama Italia",
+   "vista": "2026-12-24"
+  },
+  "gruppo-fs-italiane": {
+   "nome": "Gruppo FS Italiane",
+   "vista": "2026-12-24"
+  },
+  "gruppo-montenegro": {
+   "nome": "Gruppo Montenegro",
+   "vista": "2026-12-24"
+  },
+  "gruppo-pirola": {
+   "nome": "Gruppo Pirola",
+   "vista": "2026-12-24"
+  },
+  "huawei": {
+   "nome": "Huawei",
+   "vista": "2026-12-24"
+  },
+  "humanitas": {
+   "nome": "Humanitas",
+   "vista": "2026-12-24"
+  },
+  "il-gabbiano-cooperativa-sociale": {
+   "nome": "Il Gabbiano Cooperativa Sociale",
+   "vista": "2026-12-24"
+  },
+  "ima": {
+   "nome": "IMA",
+   "vista": "2026-12-24"
+  },
+  "imesa": {
+   "nome": "IMESA",
+   "vista": "2026-12-24"
+  },
+  "intella": {
+   "nome": "Intella",
+   "vista": "2026-12-24"
+  },
+  "intersystems": {
+   "nome": "InterSystems",
+   "vista": "2026-12-24"
+  },
+  "intesa-sanpaolo": {
+   "nome": "Intesa Sanpaolo",
+   "vista": "2026-12-24"
+  },
+  "inwit": {
+   "nome": "INWIT",
+   "vista": "2026-12-24"
+  },
+  "ion-group": {
+   "nome": "ION Group",
+   "vista": "2026-12-24"
+  },
+  "iss-international": {
+   "nome": "ISS International",
+   "vista": "2026-12-24"
+  },
+  "ita-airways": {
+   "nome": "ITA Airways",
+   "vista": "2026-12-24"
+  },
+  "jensen-hughes": {
+   "nome": "Jensen Hughes",
+   "vista": "2026-12-24"
+  },
+  "joivy": {
+   "nome": "Joivy",
+   "vista": "2026-12-24"
+  },
+  "jysk": {
+   "nome": "JYSK",
+   "vista": "2026-12-24"
+  },
+  "kampaay": {
+   "nome": "Kampaay",
+   "vista": "2026-12-24"
+  },
+  "kong": {
+   "nome": "Kong",
+   "vista": "2026-12-24"
+  },
+  "la-marzocco": {
+   "nome": "La Marzocco",
+   "vista": "2026-12-24"
+  },
+  "landor": {
+   "nome": "Landor",
+   "vista": "2026-12-24"
+  },
+  "lavazza": {
+   "nome": "Lavazza",
+   "vista": "2026-12-24"
+  },
+  "leaf-space": {
+   "nome": "Leaf Space",
+   "vista": "2026-12-24"
+  },
+  "legora": {
+   "nome": "Legora",
+   "vista": "2026-12-24"
+  },
+  "leroy-merlin": {
+   "nome": "Leroy Merlin",
+   "vista": "2026-12-24"
+  },
+  "lexroom": {
+   "nome": "Lexroom",
+   "vista": "2026-12-24"
+  },
+  "lungarno-collection": {
+   "nome": "Lungarno Collection",
+   "vista": "2026-12-24"
+  },
+  "lutech": {
+   "nome": "Lutech",
+   "vista": "2026-12-24"
+  },
+  "maggioli": {
+   "nome": "Maggioli",
+   "vista": "2026-12-24"
+  },
+  "mainstreaming": {
+   "nome": "Mainstreaming",
+   "vista": "2026-12-24"
+  },
+  "marsh-mclennan": {
+   "nome": "Marsh McLennan",
+   "vista": "2026-12-24"
+  },
+  "mcdonalds-italia": {
+   "nome": "McDonald's Italia",
+   "vista": "2026-12-24"
+  },
+  "mediaworld": {
+   "nome": "MediaWorld",
+   "vista": "2026-12-24"
+  },
+  "methode": {
+   "nome": "Méthode",
+   "vista": "2026-12-24"
+  },
+  "mia-platform": {
+   "nome": "Mia-Platform",
+   "vista": "2026-12-24"
+  },
+  "moltiply": {
+   "nome": "Moltiply",
+   "vista": "2026-12-24"
+  },
+  "moneyfarm": {
+   "nome": "Moneyfarm",
+   "vista": "2026-12-24"
+  },
+  "musixmatch": {
+   "nome": "Musixmatch",
+   "vista": "2026-12-24"
+  },
+  "nebuly": {
+   "nome": "Nebuly",
+   "vista": "2026-12-24"
+  },
+  "normal-italia": {
+   "nome": "Normal Italia",
+   "vista": "2026-12-24"
+  },
+  "obica-mozzarella-bar": {
+   "nome": "Obicà Mozzarella Bar",
+   "vista": "2026-12-24"
+  },
+  "objectway": {
+   "nome": "Objectway",
+   "vista": "2026-12-24"
+  },
+  "octopus-energy-italia": {
+   "nome": "Octopus Energy Italia",
+   "vista": "2026-12-24"
+  },
+  "ohb-italia": {
+   "nome": "OHB Italia",
+   "vista": "2026-12-24"
+  },
+  "omnishopper": {
+   "nome": "Omnishopper",
+   "vista": "2026-12-24"
+  },
+  "otb": {
+   "nome": "OTB",
+   "vista": "2026-12-24"
+  },
+  "ovs": {
+   "nome": "OVS",
+   "vista": "2026-12-24"
+  },
+  "pirelli": {
+   "nome": "Pirelli",
+   "vista": "2026-12-24"
+  },
+  "praesidium": {
+   "nome": "Praesidium",
+   "vista": "2026-12-24"
+  },
+  "prima": {
+   "nome": "Prima",
+   "vista": "2026-12-24"
+  },
+  "reale-mutua": {
+   "nome": "Reale Mutua",
+   "vista": "2026-12-24"
+  },
+  "recordati": {
+   "nome": "Recordati",
+   "vista": "2026-12-24"
+  },
+  "revolv-space": {
+   "nome": "Revolv Space",
+   "vista": "2026-12-24"
+  },
+  "rina": {
+   "nome": "Rina",
+   "vista": "2026-12-24"
+  },
+  "rinascente": {
+   "nome": "Rinascente",
+   "vista": "2026-12-24"
+  },
+  "rocco-forte-hotels": {
+   "nome": "Rocco Forte Hotels",
+   "vista": "2026-12-24"
+  },
+  "s2e": {
+   "nome": "S2E",
+   "vista": "2026-12-24"
+  },
+  "satispay": {
+   "nome": "Satispay",
+   "vista": "2026-12-24"
+  },
+  "schnell-group": {
+   "nome": "Schnell Group",
+   "vista": "2026-12-24"
+  },
+  "sd-worx": {
+   "nome": "SD Worx",
+   "vista": "2026-12-24"
+  },
+  "shopfully": {
+   "nome": "Shopfully",
+   "vista": "2026-12-24"
+  },
+  "sibill": {
+   "nome": "Sibill",
+   "vista": "2026-12-24"
+  },
+  "siemens-healthineers-italia": {
+   "nome": "Siemens Healthineers Italia",
+   "vista": "2026-12-24"
+  },
+  "sintesia-e-kanbanbox": {
+   "nome": "Sintesia e KanbanBOX",
+   "vista": "2026-12-24"
+  },
+  "stantup": {
+   "nome": "Stantup",
+   "vista": "2026-12-24"
+  },
+  "strategic-management-partners": {
+   "nome": "Strategic Management Partners",
+   "vista": "2026-12-24"
+  },
+  "studio-santagostino": {
+   "nome": "Studio Santagostino",
+   "vista": "2026-12-24"
+  },
+  "synergie": {
+   "nome": "Synergie",
+   "vista": "2026-12-24"
+  },
+  "tailor-e-fox": {
+   "nome": "Tailor&Fox",
+   "vista": "2026-12-24"
+  },
+  "target-italia": {
+   "nome": "Target Italia",
+   "vista": "2026-12-24"
+  },
+  "technital": {
+   "nome": "Technital",
+   "vista": "2026-12-24"
+  },
+  "technoprobe": {
+   "nome": "Technoprobe",
+   "vista": "2026-12-24"
+  },
+  "telepass": {
+   "nome": "Telepass",
+   "vista": "2026-12-24"
+  },
+  "telt": {
+   "nome": "TELT",
+   "vista": "2026-12-24"
+  },
+  "terna": {
+   "nome": "Terna",
+   "vista": "2026-12-24"
+  },
+  "tetra-pak-italia": {
+   "nome": "Tetra Pak Italia",
+   "vista": "2026-12-24"
+  },
+  "tods": {
+   "nome": "Tod's",
+   "vista": "2026-12-24"
+  },
+  "tsg-italia": {
+   "nome": "TSG Italia",
+   "vista": "2026-12-24"
+  },
+  "tuidi": {
+   "nome": "Tuidi",
+   "vista": "2026-12-24"
+  },
+  "unipol": {
+   "nome": "Unipol",
+   "vista": "2026-12-24"
+  },
+  "unobravo": {
+   "nome": "Unobravo",
+   "vista": "2026-12-24"
+  },
+  "var-group": {
+   "nome": "Var Group",
+   "vista": "2026-12-24"
+  },
+  "webuild": {
+   "nome": "Webuild",
+   "vista": "2026-12-24"
+  },
+  "weroad": {
+   "nome": "WeRoad",
+   "vista": "2026-12-24"
+  },
+  "willis-towers-watson": {
+   "nome": "Willis Towers Watson",
+   "vista": "2026-12-24"
+  },
+  "wpp-media": {
+   "nome": "WPP Media",
+   "vista": "2026-12-24"
+  },
+  "wsp-italy": {
+   "nome": "WSP Italy",
+   "vista": "2026-12-24"
+  },
+  "wurth-italia": {
+   "nome": "Würth Italia",
+   "vista": "2026-12-24"
+  },
+  "zucchetti": {
+   "nome": "Zucchetti",
+   "vista": "2026-12-24"
+  },
+  "zurich-italia": {
+   "nome": "Zurich Italia",
+   "vista": "2026-12-24"
+  },
+  "zuru": {
+   "nome": "ZURU",
+   "vista": "2026-12-24"
+  }
+ },
+ "lavoro": {
+  "abruzzo/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Abruzzo",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "bari/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Bari",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "bologna/finanza-e-amministrazione": {
+   "tipo": "citta",
+   "luogo": "Bologna",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "bologna/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Bologna",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "bologna/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Bologna",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "bologna/vendite-e-business": {
+   "tipo": "citta",
+   "luogo": "Bologna",
+   "area": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "bolzano-bozen/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Bolzano/Bozen",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "brescia/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Brescia",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "campania/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Campania",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/finanza-e-amministrazione": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/ingegneria-e-ricerca": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/logistica-e-magazzino": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/pulizie-e-servizi": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Pulizie e servizi",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/tech-e-it": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/tecnici-ed-edilizia": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Tecnici ed edilizia",
+   "vista": "2026-12-24"
+  },
+  "emilia-romagna/vendite-e-business": {
+   "tipo": "regione",
+   "luogo": "Emilia-Romagna",
+   "area": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "firenze/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Firenze",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "firenze/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Firenze",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "friuli-venezia-giulia/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Friuli-Venezia Giulia",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "friuli-venezia-giulia/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Friuli-Venezia Giulia",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "genova/finanza-e-amministrazione": {
+   "tipo": "citta",
+   "luogo": "Genova",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "genova/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Genova",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "genova/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Genova",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "lazio/ingegneria-e-ricerca": {
+   "tipo": "regione",
+   "luogo": "Lazio",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "lazio/logistica-e-magazzino": {
+   "tipo": "regione",
+   "luogo": "Lazio",
+   "area": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "lazio/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Lazio",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "lazio/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Lazio",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "lazio/tecnici-ed-edilizia": {
+   "tipo": "regione",
+   "luogo": "Lazio",
+   "area": "Tecnici ed edilizia",
+   "vista": "2026-12-24"
+  },
+  "liguria/ingegneria-e-ricerca": {
+   "tipo": "regione",
+   "luogo": "Liguria",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "liguria/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Liguria",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "liguria/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Liguria",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "lombardia/assistenza-clienti": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Assistenza clienti",
+   "vista": "2026-12-24"
+  },
+  "lombardia/hr-e-paghe": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "HR e paghe",
+   "vista": "2026-12-24"
+  },
+  "lombardia/ingegneria-e-ricerca": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "lombardia/logistica-e-magazzino": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "lombardia/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "lombardia/produzione-e-operai": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Produzione e operai",
+   "vista": "2026-12-24"
+  },
+  "lombardia/pulizie-e-servizi": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Pulizie e servizi",
+   "vista": "2026-12-24"
+  },
+  "lombardia/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "lombardia/sanita-e-assistenza": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Sanità e assistenza",
+   "vista": "2026-12-24"
+  },
+  "lombardia/segreteria-e-uffici": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Segreteria e uffici",
+   "vista": "2026-12-24"
+  },
+  "lombardia/tecnici-ed-edilizia": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Tecnici ed edilizia",
+   "vista": "2026-12-24"
+  },
+  "lombardia/vendite-e-business": {
+   "tipo": "regione",
+   "luogo": "Lombardia",
+   "area": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "mantova/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Mantova",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "marche/finanza-e-amministrazione": {
+   "tipo": "regione",
+   "luogo": "Marche",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "marche/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Marche",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "marche/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Marche",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "marche/tech-e-it": {
+   "tipo": "regione",
+   "luogo": "Marche",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "milano/consulenza-e-progetti": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Consulenza e progetti",
+   "vista": "2026-12-24"
+  },
+  "milano/finanza-e-amministrazione": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "milano/hr-e-paghe": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "HR e paghe",
+   "vista": "2026-12-24"
+  },
+  "milano/ingegneria-e-ricerca": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "milano/legale-e-compliance": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Legale e compliance",
+   "vista": "2026-12-24"
+  },
+  "milano/logistica-e-magazzino": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "milano/marketing-e-design": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Marketing e design",
+   "vista": "2026-12-24"
+  },
+  "milano/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "milano/pulizie-e-servizi": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Pulizie e servizi",
+   "vista": "2026-12-24"
+  },
+  "milano/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "milano/sanita-e-assistenza": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Sanità e assistenza",
+   "vista": "2026-12-24"
+  },
+  "milano/segreteria-e-uffici": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Segreteria e uffici",
+   "vista": "2026-12-24"
+  },
+  "milano/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "milano/tecnici-ed-edilizia": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Tecnici ed edilizia",
+   "vista": "2026-12-24"
+  },
+  "milano/vendite-e-business": {
+   "tipo": "citta",
+   "luogo": "Milano",
+   "area": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "modena/ingegneria-e-ricerca": {
+   "tipo": "citta",
+   "luogo": "Modena",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "modena/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Modena",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "monza/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Monza",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "napoli/finanza-e-amministrazione": {
+   "tipo": "citta",
+   "luogo": "Napoli",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "napoli/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Napoli",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "parma/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Parma",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "parma/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Parma",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "parma/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Parma",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "piemonte/ingegneria-e-ricerca": {
+   "tipo": "regione",
+   "luogo": "Piemonte",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "piemonte/logistica-e-magazzino": {
+   "tipo": "regione",
+   "luogo": "Piemonte",
+   "area": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "piemonte/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Piemonte",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "piemonte/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Piemonte",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "piemonte/sanita-e-assistenza": {
+   "tipo": "regione",
+   "luogo": "Piemonte",
+   "area": "Sanità e assistenza",
+   "vista": "2026-12-24"
+  },
+  "piemonte/tecnici-ed-edilizia": {
+   "tipo": "regione",
+   "luogo": "Piemonte",
+   "area": "Tecnici ed edilizia",
+   "vista": "2026-12-24"
+  },
+  "prato/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Prato",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "puglia/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Puglia",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "ravenna/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Ravenna",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "reggio-nell-emilia/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Reggio nell'Emilia",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "rimini/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Rimini",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "roma/consulenza-e-progetti": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Consulenza e progetti",
+   "vista": "2026-12-24"
+  },
+  "roma/finanza-e-amministrazione": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "roma/hr-e-paghe": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "HR e paghe",
+   "vista": "2026-12-24"
+  },
+  "roma/ingegneria-e-ricerca": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "roma/legale-e-compliance": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Legale e compliance",
+   "vista": "2026-12-24"
+  },
+  "roma/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "roma/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "roma/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "roma/vendite-e-business": {
+   "tipo": "citta",
+   "luogo": "Roma",
+   "area": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "sardegna/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Sardegna",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "sardegna/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Sardegna",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "sicilia/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Sicilia",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "torino/consulenza-e-progetti": {
+   "tipo": "citta",
+   "luogo": "Torino",
+   "area": "Consulenza e progetti",
+   "vista": "2026-12-24"
+  },
+  "torino/finanza-e-amministrazione": {
+   "tipo": "citta",
+   "luogo": "Torino",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "torino/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Torino",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "torino/ristorazione-e-turismo": {
+   "tipo": "citta",
+   "luogo": "Torino",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "torino/tech-e-it": {
+   "tipo": "citta",
+   "luogo": "Torino",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "torino/vendite-e-business": {
+   "tipo": "citta",
+   "luogo": "Torino",
+   "area": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "torri-di-quartesolo/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Torri di Quartesolo",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "toscana/finanza-e-amministrazione": {
+   "tipo": "regione",
+   "luogo": "Toscana",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "toscana/logistica-e-magazzino": {
+   "tipo": "regione",
+   "luogo": "Toscana",
+   "area": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "toscana/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Toscana",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "toscana/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Toscana",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "toscana/tech-e-it": {
+   "tipo": "regione",
+   "luogo": "Toscana",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "trentino-alto-adige/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Trentino-Alto Adige",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "trentino-alto-adige/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Trentino-Alto Adige",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "trentino-alto-adige/tech-e-it": {
+   "tipo": "regione",
+   "luogo": "Trentino-Alto Adige",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "trento/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Trento",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "trieste/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Trieste",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "umbria/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Umbria",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "veneto/finanza-e-amministrazione": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "veneto/ingegneria-e-ricerca": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "veneto/logistica-e-magazzino": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "veneto/marketing-e-design": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Marketing e design",
+   "vista": "2026-12-24"
+  },
+  "veneto/negozi-e-supermercati": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "veneto/produzione-e-operai": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Produzione e operai",
+   "vista": "2026-12-24"
+  },
+  "veneto/ristorazione-e-turismo": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "veneto/tech-e-it": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "veneto/tecnici-ed-edilizia": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Tecnici ed edilizia",
+   "vista": "2026-12-24"
+  },
+  "veneto/vendite-e-business": {
+   "tipo": "regione",
+   "luogo": "Veneto",
+   "area": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "venezia/negozi-e-supermercati": {
+   "tipo": "citta",
+   "luogo": "Venezia",
+   "area": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "verona/finanza-e-amministrazione": {
+   "tipo": "citta",
+   "luogo": "Verona",
+   "area": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  }
+ },
+ "stipendi": {
+  "assistenza-clienti": {
+   "tipo": "settore",
+   "nome": "Assistenza clienti",
+   "vista": "2026-12-24"
+  },
+  "bari": {
+   "tipo": "citta",
+   "nome": "Bari",
+   "vista": "2026-12-24"
+  },
+  "bergamo": {
+   "tipo": "citta",
+   "nome": "Bergamo",
+   "vista": "2026-12-24"
+  },
+  "bologna": {
+   "tipo": "citta",
+   "nome": "Bologna",
+   "vista": "2026-12-24"
+  },
+  "bolzano-bozen": {
+   "tipo": "citta",
+   "nome": "Bolzano/Bozen",
+   "vista": "2026-12-24"
+  },
+  "brescia": {
+   "tipo": "citta",
+   "nome": "Brescia",
+   "vista": "2026-12-24"
+  },
+  "consulenza-e-progetti": {
+   "tipo": "settore",
+   "nome": "Consulenza e progetti",
+   "vista": "2026-12-24"
+  },
+  "finanza-e-amministrazione": {
+   "tipo": "settore",
+   "nome": "Finanza e amministrazione",
+   "vista": "2026-12-24"
+  },
+  "firenze": {
+   "tipo": "citta",
+   "nome": "Firenze",
+   "vista": "2026-12-24"
+  },
+  "fiumicino": {
+   "tipo": "citta",
+   "nome": "Fiumicino",
+   "vista": "2026-12-24"
+  },
+  "genova": {
+   "tipo": "citta",
+   "nome": "Genova",
+   "vista": "2026-12-24"
+  },
+  "hr-e-paghe": {
+   "tipo": "settore",
+   "nome": "HR e paghe",
+   "vista": "2026-12-24"
+  },
+  "ingegneria-e-ricerca": {
+   "tipo": "settore",
+   "nome": "Ingegneria e R&D",
+   "vista": "2026-12-24"
+  },
+  "jesi": {
+   "tipo": "citta",
+   "nome": "Jesi",
+   "vista": "2026-12-24"
+  },
+  "legale-e-compliance": {
+   "tipo": "settore",
+   "nome": "Legale e compliance",
+   "vista": "2026-12-24"
+  },
+  "lodi": {
+   "tipo": "citta",
+   "nome": "Lodi",
+   "vista": "2026-12-24"
+  },
+  "logistica-e-magazzino": {
+   "tipo": "settore",
+   "nome": "Logistica e magazzino",
+   "vista": "2026-12-24"
+  },
+  "marketing-e-design": {
+   "tipo": "settore",
+   "nome": "Marketing e design",
+   "vista": "2026-12-24"
+  },
+  "milano": {
+   "tipo": "citta",
+   "nome": "Milano",
+   "vista": "2026-12-24"
+  },
+  "modena": {
+   "tipo": "citta",
+   "nome": "Modena",
+   "vista": "2026-12-24"
+  },
+  "monza": {
+   "tipo": "citta",
+   "nome": "Monza",
+   "vista": "2026-12-24"
+  },
+  "napoli": {
+   "tipo": "citta",
+   "nome": "Napoli",
+   "vista": "2026-12-24"
+  },
+  "negozi-e-supermercati": {
+   "tipo": "settore",
+   "nome": "Negozi e supermercati",
+   "vista": "2026-12-24"
+  },
+  "padova": {
+   "tipo": "citta",
+   "nome": "Padova",
+   "vista": "2026-12-24"
+  },
+  "parma": {
+   "tipo": "citta",
+   "nome": "Parma",
+   "vista": "2026-12-24"
+  },
+  "pavia": {
+   "tipo": "citta",
+   "nome": "Pavia",
+   "vista": "2026-12-24"
+  },
+  "produzione-e-operai": {
+   "tipo": "settore",
+   "nome": "Produzione e operai",
+   "vista": "2026-12-24"
+  },
+  "reggio-nell-emilia": {
+   "tipo": "citta",
+   "nome": "Reggio nell'Emilia",
+   "vista": "2026-12-24"
+  },
+  "ristorazione-e-turismo": {
+   "tipo": "settore",
+   "nome": "Ristorazione e turismo",
+   "vista": "2026-12-24"
+  },
+  "roma": {
+   "tipo": "citta",
+   "nome": "Roma",
+   "vista": "2026-12-24"
+  },
+  "rozzano": {
+   "tipo": "citta",
+   "nome": "Rozzano",
+   "vista": "2026-12-24"
+  },
+  "salerno": {
+   "tipo": "citta",
+   "nome": "Salerno",
+   "vista": "2026-12-24"
+  },
+  "sanita-e-assistenza": {
+   "tipo": "settore",
+   "nome": "Sanità e assistenza",
+   "vista": "2026-12-24"
+  },
+  "segreteria-e-uffici": {
+   "tipo": "settore",
+   "nome": "Segreteria e uffici",
+   "vista": "2026-12-24"
+  },
+  "tech-e-it": {
+   "tipo": "settore",
+   "nome": "Tech e IT",
+   "vista": "2026-12-24"
+  },
+  "tecnici-ed-edilizia": {
+   "tipo": "settore",
+   "nome": "Tecnici ed edilizia",
+   "vista": "2026-12-24"
+  },
+  "torino": {
+   "tipo": "citta",
+   "nome": "Torino",
+   "vista": "2026-12-24"
+  },
+  "trento": {
+   "tipo": "citta",
+   "nome": "Trento",
+   "vista": "2026-12-24"
+  },
+  "treviso": {
+   "tipo": "citta",
+   "nome": "Treviso",
+   "vista": "2026-12-24"
+  },
+  "trieste": {
+   "tipo": "citta",
+   "nome": "Trieste",
+   "vista": "2026-12-24"
+  },
+  "vendite-e-business": {
+   "tipo": "settore",
+   "nome": "Vendite e business",
+   "vista": "2026-12-24"
+  },
+  "venezia": {
+   "tipo": "citta",
+   "nome": "Venezia",
+   "vista": "2026-12-24"
+  },
+  "verona": {
+   "tipo": "citta",
+   "nome": "Verona",
+   "vista": "2026-12-24"
+  },
+  "vicenza": {
+   "tipo": "citta",
+   "nome": "Vicenza",
+   "vista": "2026-12-24"
+  }
+ }
+}

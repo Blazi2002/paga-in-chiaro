@@ -131,8 +131,12 @@ def main():
     out.append("| | Errore | Limite per il lancio | Si blocca da |\n|---|---:|---:|---:|\n" + "\n".join(qualita(stato, soglie)))
 
     parti = in_sospeso((RADICE / "docs/in-sospeso.md").read_text(encoding="utf-8"))
+    # fonti fermate stanotte perché le pagine non avevano titolo e testo dell'annuncio: blocco mai visto o sito rifatto (24/12)
+    ferme = [f["nome"] for f in (leggi("data/stats.json") or {}).get("fonti", []) if f.get("ferma")]
     for titolo in ("Bloccato", "Aspetta te"):
         voci = parti.get(titolo, [])
+        if titolo == "Bloccato" and ferme:
+            voci = [f"- **Fermate stanotte**: {', '.join(ferme[:6])}{f' e altre {len(ferme) - 6}' if len(ferme) > 6 else ''}. Tre pagine di fila senza titolo e testo dell'annuncio: sono da guardare."] + voci
         out.append(f"\n## {titolo}\n")
         out.append("\n".join(voci) if voci else "- Niente.")
     testo = "\n".join(out) + "\n"
