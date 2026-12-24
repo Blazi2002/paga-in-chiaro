@@ -61,7 +61,7 @@ test('tutte le cifre pubblicate passano il cancello, sono lette due volte e conf
 test('i conti delle pagine, rifatti da capo in un altro modo, danno gli stessi numeri', () => {
   const { tutte } = profili({ oggi: OGGI }); for (const p of tutte.filter((x) => x.bilancio)) { const x = numeri(p, '2026-12-24'); const y = p.anno; const g = D.aziende[p.ana.bilancio || p.slug].cifre; const u = g[y]; const a = g[+y - 1];
     const cent = (n, d) => Number((BigInt(Math.round(n * 100)) * 1000000n) / BigInt(Math.round(d * 100))) / 1e6; // interi, niente virgola mobile
-    if (a?.ricavi) assert.ok(Math.abs(x.cr - (cent(u.ricavi.v, a.ricavi.v) - 1)) < 2e-6, `${p.slug} crescita`); if (x.uc != null) assert.ok(Math.abs(x.uc / 100 - cent(Math.abs(u.utile.v), u.ricavi.v) * Math.sign(u.utile.v)) < 2e-6, `${p.slug} utile`); if (x.co) { const m = u.medi?.v ?? (u.dipendenti.v + a.dipendenti.v) / 2; assert.ok(Math.abs(x.co / 1e6 - cent(u.personale.v / 1e6, m)) < 1e-3 * x.co / 1e6 + 1e-6, `${p.slug} costo ${x.co}`); assert.ok(x.co >= 20000 && x.co <= 200000); } }
+    if (a?.ricavi) assert.ok(Math.abs(x.cr - (cent(u.ricavi.v, a.ricavi.v) - 1)) < 2e-6, `${p.slug} crescita`); if (x.uc != null) assert.ok(Math.abs(x.uc / 100 - cent(Math.abs(u.utile.v), u.ricavi.v) * Math.sign(u.utile.v)) < 2e-6, `${p.slug} utile`); if (x.co) { const m = u.medi?.v ?? (u.dipendenti.v + a.dipendenti.v) / 2; assert.ok(Math.abs(x.co - cent(u.personale.v, m)) < 0.51, `${p.slug} costo ${x.co}`); assert.ok(x.co >= 20000 && x.co <= 200000); } }
 });
 
 const DOVE = mkdtempSync(join(tmpdir(), 'az-')); const TUTTO = { quanta: scriviNuove(DOVE, { sito: 'https://pagainchiaro.it', oggi: OGGI }) }; const leggi = (p) => readFileSync(join(DOVE, p), 'utf8'); const pagine = readdirSync(join(DOVE, 'aziende')).filter((x) => existsSync(join(DOVE, 'aziende', x, 'index.html')));
@@ -153,4 +153,10 @@ test('classifiche: acquisizioni segnate, holding fuori anche dal grafico (24/12)
 });
 test('senza prova ufficiale della dimensione: noindex e fuori dalla sitemap (24/12)', () => {
   for (const p of profili({ oggi: OGGI }).tutte) if (p.livello !== 'A' && !p.ana?.prova && pagine.includes(p.slug)) { assert.match(leggi(`aziende/${p.slug}/index.html`), /noindex/, p.slug); assert.ok(!TUTTO.quanta.sitemap.includes(`/aziende/${p.slug}/`), p.slug); }
+});
+test('schede brevi: due letture e una prova in più, un documento solo, almeno 50 persone, mai mescolate con quelle a cinque anni (24/12)', () => {
+  for (const [k, b] of Object.entries(D.aziende)) if (b.breve) { const y = Object.keys(b.cifre).sort().at(-1); assert.ok(ANA[k]?.fonte === b.breve, k); assert.ok(Object.keys(b.cifre).length <= 2 && Object.keys(b.documenti).length === 1, k); const c = b.cifre[y]; const d = (c.medi || c.dipendenti)?.v; assert.ok(d >= 50, `${k}: ${d}`); assert.ok(c.ricavi && c.utile.letture.length >= 3, k); for (const l of Object.values(b.cifre)) for (const x of Object.values(l)) assert.ok(x.letture.includes('pdftotext') && x.letture.includes('MuPDF') || x.letture.length >= 2, k); }
+});
+test('nessun gruppo oltre il 40% delle aziende con il bilancio (24/12), contate da 500 in su', () => {
+  const t = Object.values(D.aziende); const g = {}; for (const a of Object.values(ANA)) if (a.gruppoCon?.slug) g[a.gruppoCon.slug] = (g[a.gruppoCon.slug] || 0) + 1; if (t.length >= 500) for (const [k, n] of Object.entries(g)) assert.ok(n / t.length <= 0.4, k);
 });

@@ -32,6 +32,7 @@ def nome(s):
             elif re.match(r"(?:l|d|dell|all|nell|sull|un)['’]", x, re.I): a_, b_ = re.split("['’]", x, maxsplit=1); out.append((a_.lower() if i else a_.capitalize()) + '’' + b_.capitalize())
             else: out.append('’'.join(y[:1].upper() + y[1:].lower() if len(y) > 1 or j else y for j, y in enumerate(re.split("['’]", x))))
         s = ' '.join(out)
+    s = re.sub(r'\b([Ss]ociet|[Cc]itt|[Mm]obilit|[Uu]niversit|[Qq]ualit|[Uu]tilit|[Aa]ttivit)a\b', r'\1à', s); s = re.sub(r'(?<=\s)(Dei|Del|Della|Delle|Degli|Dello|Di|E|Ed|Per|Il|La|Le|In|Con|Al|Alla|Da)(?=\s)', lambda m: m.group(1).lower(), s); s = re.sub(r"(?<=\s)(L|D|Dell|All|Nell)(?=['’])", lambda m: m.group(1).lower(), s)
     return re.sub(r"'", '’', s)
 
 

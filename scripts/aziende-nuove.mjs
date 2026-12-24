@@ -46,8 +46,9 @@ export function siglaDi(nome) { const w = String(nome).replace(/[.’']/g, ' ').
 // blocchi della ricerca: ogni azienda sta sotto le prime due lettere di ogni parola del nome, delle sigle, dei marchi e degli altri nomi
 export function indiceRicerca(tutte) { const m = {}; for (const p of tutte) { const altri = [...new Set([...(p.ana?.sigle || []), siglaDi(p.nome), ...(p.ana?.marchi || []), ...(p.ana?.nomi || []), ...(p.r?.nomi || [])])].filter((n) => n && n !== p.nome); const v = [p.nome, indirizzo(p), sotto(p), altri, Math.round(Math.log10((dip(p) || 0) + 1) * 10 + Math.min(20, p.r?.n || 0) / 4)]; for (const w of new Set([...piano(p.nome).split(' '), piano(p.nome).replace(/ /g, ''), ...piano((v[3] || []).join(' ')).split(' ')].filter((x) => x.length > 1).map((x) => x.slice(0, 2)))) (m[w] ||= []).push(v); } return m; }
 // simili: solo lo stesso ramo (24/12). Se non ce n'è nessuna il blocco sparisce; per chi ha solo annunci il ramo non si conosce
+const VARI = /^altri /; // raccoglie mestieri diversi: niente confronti
 export function similiDi(p, tutte) {
-  if (!p.ana?.ramo) return []; const che = (x) => [x.ana.settore, dip(x) ? `${numero(Math.round(dip(x)))} persone` : x.r ? parola(x.r.n, 'annuncio', 'annunci') : ''].filter(Boolean).join(', ');
+  if (!p.ana?.ramo || VARI.test(p.ana.ramo)) return []; const che = (x) => [x.ana.settore, dip(x) ? `${numero(Math.round(dip(x)))} persone` : x.r ? parola(x.r.n, 'annuncio', 'annunci') : ''].filter(Boolean).join(', ');
   const d = dip(p) || 1; const lontano = (x) => Math.abs(Math.log((dip(x) || 1) / d)); return tutte.filter((x) => x !== p && x.ana?.ramo === p.ana.ramo).sort((a, b) => (b.livello === 'A') - (a.livello === 'A') || lontano(a) - lontano(b)).slice(0, 3).map((x) => ({ nome: x.nome, slug: x.slug, url: indirizzo(x), che: che(x), a: x.livello === 'A' }));
 }
 const opzioni = (l) => l.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join('');

@@ -95,7 +95,7 @@ function lavora(r, annunci, fatti = []) {
 
 // --- rispetto al settore: solo con almeno 8 aziende confrontabili, stesso anno e stesso perimetro
 export function settore(p, tutti) {
-  if (!p.bilancio || p.bilancio.holding) return ''; const y = p.anno; const altri = tutti.filter((x) => x !== p && x.bilancio && x.ana.ramo === p.ana.ramo && !x.bilancio.holding && x.anno === y && x.bilancio.perimetro === p.bilancio.perimetro && !x.eta.fuori); if (altri.length + 1 < B.MIN_SETTORE) return '';
+  if (!p.bilancio || p.bilancio.holding || /^altri /.test(p.ana.ramo)) return ''; const y = p.anno; const altri = tutti.filter((x) => x !== p && x.bilancio && x.ana.ramo === p.ana.ramo && !x.bilancio.holding && x.anno === y && x.bilancio.perimetro === p.bilancio.perimetro && !x.eta.fuori); if (altri.length + 1 < B.MIN_SETTORE) return '';
   const tutte = [p, ...altri]; const righe = [['Ricavi', (x) => x.bilancio.cifre[y].ricavi?.v, B.inParole], ['Crescita dei ricavi in un anno', (x) => { const s = B.serie(x.bilancio, 'ricavi'); return s.length > 1 ? B.variazione(s.at(-2).v, s.at(-1).v) : null; }, B.pc], ['Stipendio tipico offerto', (x) => (x.r?.tipico.basta ? x.r.tipico.mediana : null), cifra]].map(([t, f, come]) => { const v = tutte.map(f).filter((n) => n != null); const mia = f(p); return v.length >= B.MIN_SETTORE && mia != null ? `<li><span>${t}</span><b>${come(mia)}</b><span>metà delle ${v.length} aziende sta sotto ${come(B.mediana(v))}</span></li>` : ''; }).filter(Boolean);
   return righe.length ? `<section class="band settore"><div class="wrap"><h2>Rispetto alle altre: ${esc(p.ana.ramo)}</h2><ul class="fatti">${righe.join('')}</ul></div></section>` : '';
 }
