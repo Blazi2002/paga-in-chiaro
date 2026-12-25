@@ -61,6 +61,24 @@ def ricavi(R, v, p):
     return None
 
 
+ALTRI = re.compile(r'^(?:\d+[.)] )?(?:altri (?:ricavi|proventi)|other (?:operating )?(?:income|revenue|proceeds))', re.I)
+
+
+def altri(R, v, p):
+    """(altri proventi, pagina, etichetta) scritti subito sotto le vendite, nella stessa colonna"""
+    t = testo(R)
+    for i, (q, x) in enumerate(t):
+        if q != p: continue
+        for u in (1, 1e3, 1e6):
+            b = colonna(R, i, v / u)
+            if b is None: continue
+            for j in range(i + 1, min(i + 4, len(R))):
+                w = in_colonna(R[j][1], b) if R[j][0] == p else None
+                if w is None: continue
+                return (w * u, q, t[j][1][:60]) if ALTRI.search(t[j][1]) and 0 < w < v / u * 0.5 else None
+    return None
+
+
 if __name__ == '__main__':
     D = {}
     for f in ('data/bilanci.json', 'data/bilanci-brevi.json'): D.update(json.load(open(f))['aziende'])
@@ -78,12 +96,13 @@ if __name__ == '__main__':
                 else: print('\n'.join(f'  U{q} {x[:130]}' for q, x in t if p - 1 <= q <= p + 1 and (T.search(x) or re.search('pertinenza|attribu|spettan|del gruppo', x, re.I)) and numeri(x) and not NO.search(x)))
             continue
         b = D[s]; y = max(b['cifre']); c = b['cifre'][y]; o = out[s] = {'anno': y}
-        for voce, fa in (('utile', utile), ('ricavi', ricavi)):
+        for voce, fa in (('utile', utile), ('ricavi', ricavi), ('altri', altri)):
+            nota, voce = voce, 'ricavi' if voce == 'altri' else voce
             if voce not in c or not c[voce].get('p'): continue
             try: f = file_di(b['documenti'][c[voce]['doc']]['pdf']); B = righe_b(f); A = righe_a(f)[0]
-            except Exception as e: o[voce] = f'non letto {str(e)[:50]}'; continue
+            except Exception as e: o[nota] = f'non letto {str(e)[:50]}'; continue
             x = fa(testo(B) if voce == 'utile' else B, c[voce]['v'], c[voce]['p']); z = fa(testo(A) if voce == 'utile' else A, c[voce]['v'], c[voce]['p'])
-            o[voce] = x if x and z and round(x[0]) == round(z[0]) else ['una lettura sola', x or z] if x or z else None
+            o[nota] = x if x and z and round(x[0]) == round(z[0]) else ['una lettura sola', x or z] if x or z else None
         print(s, json.dumps(o, ensure_ascii=False)[:400])
     if '--guarda' in sys.argv: sys.exit()
     print('@@INIZIO@@'); print(base64.b64encode(gzip.compress(json.dumps(out).encode())).decode()); print('@@FINE@@')
