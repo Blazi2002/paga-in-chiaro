@@ -1,0 +1,408 @@
+{
+ "Gesac": {
+  "url": "https://www.aeroportodinapoli.it/documents/44703/0/GESAC_Bilancio2025.pdf/b2289c3d-f819-9645-c7c4-9fb177da9013?download=true",
+  "settore": "Aeroporti di Napoli e Salerno",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "logistica e scali",
+  "citta": "Napoli",
+  "regione": "Campania",
+  "ente": "GE.S.A.C. S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    151400052,
+    154894081,
+    35,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    28644245,
+    39796076,
+    35,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    31039279,
+    29023901,
+    35,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    535,
+    null,
+    58,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "marchi": [
+   "Aeroporto di Capodichino"
+  ]
+ },
+ "Zètema": {
+  "url": "https://www.zetema.it/wp-content/uploads/2026/05/ZETEMA-Bilancio2025-Assemblea_signed.pdf",
+  "settore": "Musei e biblioteche di Roma",
+  "famiglia": "Turismo",
+  "ramo": "cultura e sport",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Zètema Progetto Cultura S.r.l.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    86336211,
+    70911818,
+    47,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    13993,
+    105584,
+    47,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    33533548,
+    31325399,
+    47,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    776,
+    null,
+    9,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Trentino Digitale": {
+  "url": "https://www.trentinodigitale.it/wp-content/uploads/2026/06/Bilancio-2025.pdf",
+  "settore": "Informatica del Trentino",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Trento",
+  "regione": "Trentino-Alto Adige",
+  "ente": "Trentino Digitale S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    57848789,
+    53803363,
+    83,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    851318,
+    685462,
+    84,
+    "Utile o perdita dell’esercizio"
+   ],
+   "medi": [
+    288,
+    293,
+    98,
+    "Organico medio"
+   ]
+  }
+ },
+ "BolognaFiere": {
+  "url": "https://bolognafiere.it/wp-content/uploads/2026/05/BolognaFiere-S.p.A._Relazione-finanziaria-annuale-2025.pdf",
+  "settore": "Fiere",
+  "famiglia": "Servizi",
+  "ramo": "fiere",
+  "citta": "Bologna",
+  "regione": "Emilia-Romagna",
+  "ente": "BolognaFiere S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    295222746,
+    261939223,
+    62,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    13430559,
+    3896342,
+    62,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    50480949,
+    46159081,
+    62,
+    "Costi per il personale"
+   ],
+   "medi": [
+    833,
+    763,
+    127,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "SMAT": {
+  "url": "https://www.smatorino.it/wp-content/uploads/2026/07/BILANCIO-SMAT-31-12-2025-en-GB.pdf",
+  "settore": "Acqua",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "acqua",
+  "citta": "Torino",
+  "regione": "Piemonte",
+  "ente": "Società Metropolitana Acque Torino S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    426471104,
+    376260329,
+    169,
+    "Revenue (ricavi)"
+   ],
+   "utile": [
+    50678832,
+    32670562,
+    169,
+    "Net profit for the year (utile)"
+   ],
+   "personale": [
+    77462710,
+    66087954,
+    169,
+    "Staff costs (costo del personale)"
+   ],
+   "dipendenti": [
+    1181,
+    1041,
+    126,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "ASTM": {
+  "url": "https://www.astm.it/wp-content/uploads/2026/04/BILANCIO-ASTM-2025-1.pdf",
+  "settore": "Autostrade e grandi opere",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "autostrade",
+  "citta": "Torino",
+  "regione": "Piemonte",
+  "ente": "ASTM S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    6186732,
+    6157631,
+    214,
+    "Totale ricavi"
+   ],
+   "utile": [
+    420781,
+    546824,
+    214,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    748579,
+    776174,
+    214,
+    "Costi per il personale"
+   ],
+   "medi": [
+    13528,
+    13306,
+    288,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "marchi": [
+   "Itinera",
+   "Autostrada Torino-Milano",
+   "EcoRodovias"
+  ]
+ },
+ "Amiat": {
+  "url": "https://www.amiat.it/content/dam/amiat/documents/societ%C3%A0-trasparente/bilanci/Amiat%20Fascicolo%20di%20bilancio%20al%2031%2012%202025%20signed%20COMPLETO.pdf?view=yes/",
+  "settore": "Rifiuti e igiene urbana",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "rifiuti",
+  "citta": "Torino",
+  "regione": "Piemonte",
+  "ente": "Amiat S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    224160858,
+    217635560,
+    34,
+    "Ricavi per beni e servizi"
+   ],
+   "utile": [
+    1052968,
+    3371366,
+    34,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    76411628,
+    75839378,
+    34,
+    "Costo del personale"
+   ],
+   "medi": [
+    1687,
+    null,
+    21,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Sport e Salute": {
+  "url": "https://www.sportesalute.eu/images/atrasparente/bilanci/Bilancio_di_esercizio_2025.pdf",
+  "settore": "Sport, impianti e scuola",
+  "famiglia": "Turismo",
+  "ramo": "cultura e sport",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Sport e Salute S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    182634411,
+    157561755,
+    70,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    13734206,
+    3940339,
+    70,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    43299478,
+    42401387,
+    70,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    573,
+    580,
+    135,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "marchi": [
+   "Foro Italico",
+   "Stadio Olimpico"
+  ]
+ },
+ "Autostrada del Brennero": {
+  "url": "https://www.autobrennero.it/media/4uwm10k5/bilancio_2025.pdf",
+  "settore": "Autostrada A22 Brennero-Modena",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "autostrade",
+  "citta": "Trento",
+  "regione": "Trentino-Alto Adige",
+  "ente": "Autostrada del Brennero S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    409803582,
+    405533924,
+    137,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    89062046,
+    97922796,
+    137,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    878,
+    null,
+    114,
+    "Dipendenti a tempo indeterminato al 31 dicembre"
+   ]
+  }
+ },
+ "SITAF": {
+  "url": "https://www.sitaf.it/wp-content/uploads/2026/04/SITAF-Bilancio-2025.pdf",
+  "settore": "Traforo del Frejus e autostrada A32",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "autostrade",
+  "citta": "Susa",
+  "regione": "Piemonte",
+  "ente": "SITAF S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    228196205,
+    227017082,
+    67,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    89692522,
+    97537306,
+    68,
+    "Utile o perdita dell’esercizio"
+   ],
+   "medi": [
+    281.16,
+    247.66,
+    46,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Viacqua": {
+  "url": "https://www.viacqua.it/downloadDoc.php?f=dca%5F3561%5F12%5FBE%5F2025%2Epdf&id=3561&r=5",
+  "settore": "Acqua",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "acqua",
+  "citta": "Vicenza",
+  "regione": "Veneto",
+  "ente": "Viacqua S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    77683305,
+    76382054,
+    78,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    15869402,
+    14073068,
+    80,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    375,
+    383,
+    62,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ }
+}

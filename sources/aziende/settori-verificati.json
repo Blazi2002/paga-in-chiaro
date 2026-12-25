@@ -14,6 +14,12 @@
    "ramo": "rifiuti",
    "dal": "Settore di attività prevalente (ATECO) 381100"
   },
+  "abc-napoli": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
   "acoset": {
    "settore": "Acqua",
    "famiglia": "Acqua e rifiuti",
@@ -67,6 +73,12 @@
    "famiglia": "Energia",
    "ramo": "energia",
    "dal": "e/o dare luogo a rimborsi a o indennizzi a terzi, la società opera un continuo monitoraggio degli impianti, con procedure scritte e piani di"
+  },
+  "amiat": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
   },
   "amiu": {
    "settore": "Rifiuti e igiene urbana",
@@ -134,6 +146,12 @@
    "ramo": "altri servizi pubblici",
    "dal": "cui agli artt 4, 6 e14 del D.Lgs 175/2016 dimostrano la capacità della società di continuare a operare nel prevedibile futuro e secondo il p"
   },
+  "astm": {
+   "settore": "Autostrade e grandi opere",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "autostrade",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
   "atap": {
    "settore": "Trasporti",
    "famiglia": "Trasporti e logistica",
@@ -144,6 +162,12 @@
    "settore": "Trasporto pubblico",
    "famiglia": "Trasporti e logistica",
    "ramo": "trasporto pubblico",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
+  "autostrada-del-brennero": {
+   "settore": "Autostrada A22 Brennero-Modena",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "autostrade",
    "dal": "attività descritta nel bilancio, letta il 25/12"
   },
   "autostrade-alto-adriatico": {
@@ -235,6 +259,12 @@
    "famiglia": "Acqua e rifiuti",
    "ramo": "rifiuti",
    "dal": "Settore di attività prevalente (ATECO) 381100"
+  },
+  "bolognafiere": {
+   "settore": "Fiere",
+   "famiglia": "Servizi",
+   "ramo": "fiere",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
   },
   "borsa-merci-telematica-italiana": {
    "settore": "Borsa telematica dei prodotti agricoli",
@@ -402,6 +432,12 @@
    "settore": "Rifiuti e igiene urbana",
    "famiglia": "Acqua e rifiuti",
    "ramo": "rifiuti",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
+  "gesac": {
+   "settore": "Aeroporti di Napoli e Salerno",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "logistica e scali",
    "dal": "attività descritta nel bilancio, letta il 25/12"
   },
   "gestione-ambientale-integrata-dellastigiano": {
@@ -662,6 +698,18 @@
    "ramo": "altri servizi pubblici",
    "dal": "Settore di attività prevalente (ATECO) combustibili ed energia (84.13.20)"
   },
+  "sitaf": {
+   "settore": "Traforo del Frejus e autostrada A32",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "autostrade",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
+  "smat": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
   "socialteam": {
    "settore": "Assistenza residenziale",
    "famiglia": "Sanità e assistenza",
@@ -704,6 +752,12 @@
    "ramo": "altri servizi pubblici",
    "dal": "Settore di attività prevalente (ATECO) Servizi di gestione esattoriale per conto terzi (84.11.20)"
   },
+  "sport-e-salute": {
+   "settore": "Sport, impianti e scuola",
+   "famiglia": "Turismo",
+   "ramo": "cultura e sport",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
   "start": {
    "settore": "Trasporti",
    "famiglia": "Trasporti e logistica",
@@ -740,6 +794,12 @@
    "ramo": "trasporto pubblico",
    "dal": "La Società opera principalmente nel settore del trasporto passeggeri su gomma e nel corso del tempo si è sviluppata abbracciando una moltepl"
   },
+  "trentino-digitale": {
+   "settore": "Informatica del Trentino",
+   "famiglia": "Informatica e telecomunicazioni",
+   "ramo": "informatica",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
   "trentino-trasporti": {
    "settore": "Trasporti",
    "famiglia": "Trasporti e logistica",
@@ -775,6 +835,24 @@
    "famiglia": "Servizi",
    "ramo": "altri servizi pubblici",
    "dal": "settore di attività prevalente (ATECO) COMMERCIO AL DETTAGLIO DI MEDICINALI SOGGETTI A PRESCRIZIONE MEDICA (477310) società in liquidazione "
+  },
+  "veronafiere": {
+   "settore": "Fiere",
+   "famiglia": "Servizi",
+   "ramo": "fiere",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
+  "viacqua": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
+  "zetema": {
+   "settore": "Musei e biblioteche di Roma",
+   "famiglia": "Turismo",
+   "ramo": "cultura e sport",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
   }
  }
 }
