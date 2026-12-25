@@ -66,6 +66,17 @@ if __name__ == '__main__':
     for f in ('data/bilanci.json', 'data/bilanci-brevi.json'): D.update(json.load(open(f))['aziende'])
     nomi = [s for s, b in D.items() if b['perimetro'] == 'gruppo'] if sys.argv[1] == 'tutte' else sys.argv[1].split(','); out = {}
     for s in nomi:
+        if '--guarda' in sys.argv: # le righe da leggere a occhio: dopo i ricavi, e gruppo/terzi vicino all'utile
+            b = D[s]; y = max(b['cifre']); c = b['cifre'][y]; print('==', s, y)
+            for voce in ('ricavi', 'utile'):
+                if not c.get(voce, {}).get('p'): continue
+                try: t = testo(righe_b(file_di(b['documenti'][c[voce]['doc']]['pdf'])))
+                except Exception as e: print('  non letto'); continue
+                v = c[voce]['v']; p = c[voce]['p']; pag = [x for q, x in t if q == p]
+                if voce == 'ricavi':
+                    i = next((i for i, x in enumerate(pag) if any(abs(n * u - v) < max(u, 1) * 1.01 for n in numeri(x) for u in (1, 1e3, 1e6) if n > 9)), None); print('\n'.join('  R ' + x[:120] for x in pag[i:i + 7]) if i is not None else '  R non trovata')
+                else: print('\n'.join(f'  U{q} {x[:130]}' for q, x in t if p - 1 <= q <= p + 1 and (T.search(x) or re.search('pertinenza|attribu|spettan|del gruppo', x, re.I)) and numeri(x) and not NO.search(x)))
+            continue
         b = D[s]; y = max(b['cifre']); c = b['cifre'][y]; o = out[s] = {'anno': y}
         for voce, fa in (('utile', utile), ('ricavi', ricavi)):
             if voce not in c or not c[voce].get('p'): continue
@@ -74,4 +85,5 @@ if __name__ == '__main__':
             x = fa(testo(B) if voce == 'utile' else B, c[voce]['v'], c[voce]['p']); z = fa(testo(A) if voce == 'utile' else A, c[voce]['v'], c[voce]['p'])
             o[voce] = x if x and z and round(x[0]) == round(z[0]) else ['una lettura sola', x or z] if x or z else None
         print(s, json.dumps(o, ensure_ascii=False)[:400])
+    if '--guarda' in sys.argv: sys.exit()
     print('@@INIZIO@@'); print(base64.b64encode(gzip.compress(json.dumps(out).encode())).decode()); print('@@FINE@@')

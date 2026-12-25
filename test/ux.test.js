@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { casaSenza } from '../scripts/pagine-proprie.mjs';
 import { preparaSito } from '../scripts/prepara-sito.mjs';
 import { PRIMA, VERSIONI, versioneScelta, mettiPagina, haVersione } from '../scripts/torna-indietro.mjs';
 import { numero, euro, quanto } from '../src/ui.js';
@@ -47,7 +48,7 @@ test('la data sulla scheda è corta', () => { assert.equal(quanto('2025-12-24'),
 test('si torna alla pagina di prima con un comando: cambia la pagina, non i dati', (t) => {
   assert.ok(['nuova', ...Object.keys(VERSIONI)].includes(versioneScelta()));
   const nuovo = mkdtempSync(join(tmpdir(), 'nuovo-')); preparaSito(nuovo, 'nuova');
-  assert.equal(readFileSync(join(nuovo, 'index.html'), 'utf8'), togliSezioni(html, sezioni())); assert.ok(existsSync(join(nuovo, 'src/ricerca.js')));
+  assert.equal(readFileSync(join(nuovo, 'index.html'), 'utf8'), casaSenza(togliSezioni(html, sezioni()))); assert.ok(existsSync(join(nuovo, 'src/ricerca.js')));
   // il checkout di GitHub ha solo l'ultimo commit e i test non devono dipendere dalla rete: la prova completa si fa dove la versione c'è
   for (const [nome, sha] of Object.entries(VERSIONI)) assert.match(sha, /^[0-9a-f]{40}$/, nome);
   assert.ok(VERSIONI[PRIMA]); assert.equal(PRIMA, Object.keys(VERSIONI)[0]); assert.throws(() => mettiPagina(nuovo, 'inventata'), /sconosciuta/);

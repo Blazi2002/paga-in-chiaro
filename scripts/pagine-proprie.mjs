@@ -51,11 +51,16 @@ export function paginaPropria(home, nome, sito, pezzo) {
 }
 
 const html = (d) => readdirSync(d, { withFileTypes: true }).flatMap((x) => { const p = join(d, x.name); return x.isDirectory() ? (['src', 'assets'].includes(x.name) ? [] : html(p)) : /\.html$|\/az\/s\/\d+\.json$/.test(p) ? [p] : []; });
+// la home pubblicata: le due sezioni tolte, il rinvio dei vecchi indirizzi messo, i collegamenti portati alle pagine nuove. Nient'altro
+export function casaSenza(home) {
+  let casa = home; for (const n of Object.keys(PROPRIE)) casa = casa.replace(sezione(casa, n)[0], ''); casa = casa.replace('</title>\n', `</title>\n${RINVIO}\n`);
+  if (!casa.includes(RINVIO)) throw new Error('rinvio dei vecchi indirizzi non messo');
+  return collega(casa);
+}
 export function scriviProprie(dest, { sito, accese }) {
   const nomi = Object.keys(PROPRIE).filter((n) => accese[n] === true); if (nomi.length !== Object.keys(PROPRIE).length) return []; // una sezione spenta: resta tutto nella home
   const home = readFileSync(`${dest}/index.html`, 'utf8'); const pezzi = { 'quanto-paga': pezzoPaga(), 'stipendio-netto': pezzoNetto() }; const pagine = nomi.map((n) => [n, paginaPropria(home, n, sito, pezzi[n])]);
-  let casa = home; for (const n of nomi) casa = casa.replace(sezione(casa, n)[0], ''); casa = casa.replace('</title>\n', `</title>\n${RINVIO}\n`);
-  if (!casa.includes(RINVIO)) throw new Error('rinvio dei vecchi indirizzi non messo');
+  const casa = casaSenza(home);
   writeFileSync(`${dest}/index.html`, casa); for (const [n, h] of pagine) { mkdirSync(`${dest}/${n}`, { recursive: true }); writeFileSync(`${dest}/${n}/index.html`, h); }
   for (const f of html(dest)) { const x = readFileSync(f, 'utf8'); const y = collega(x); if (y !== x) writeFileSync(f, y); }
   return nomi.map((n) => `/${n}/`);
