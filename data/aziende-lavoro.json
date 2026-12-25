@@ -11,11 +11,11 @@
   },
   {
    "data": "2026-12-25",
-   "minuti": 30,
-   "fatte": 14,
-   "rilette": 8,
-   "errori": 0,
-   "quali": "",
+   "minuti": 165,
+   "fatte": 61,
+   "rilette": 18,
+   "errori": 1,
+   "quali": "Autostrade Alto Adriatico, colonne 2025 e 2024 scambiate dal lettore: trovata prima di pubblicarla, lettore corretto, ricontrollate tutte le altre (183 giuste, 15 rilette a occhio)",
    "rallenta": "Metà dei siti di banche e aziende vieta la lettura o la blocca: su 177 banche locali 36 la vietano in robots.txt, 35 la bloccano, 27 indirizzi non esistono più. filings.xbrl.org si è fermato dopo 36 società su 103."
   }
  ]
