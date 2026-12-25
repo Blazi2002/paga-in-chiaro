@@ -35,7 +35,16 @@
     104,
     "Totale dipendenti"
    ]
-  }
+  },
+  "cambi": [
+   {
+    "anno": "2025",
+    "testo": "Nel 2025 è entrata Manifatture Tessili Bianchi, comprata ad aprile.",
+    "doc": "2025",
+    "p": 49,
+    "acquisizione": true
+   }
+  ]
  },
  "Pattern": {
   "url": "https://www.patterngroup.it/sites/default/files/document/2026-04/08%20-%20Fascicolo%20di%20Bilancio_0.pdf",
@@ -114,7 +123,16 @@
   },
   "rilette": {
    "ricavi": "confermata nella relazione sulla gestione 2025, pagina 17"
-  }
+  },
+  "cambi": [
+   {
+    "anno": "2025",
+    "testo": "I conti del 2025 non comprendono le stesse società del 2024.",
+    "doc": "2025",
+    "p": 37,
+    "acquisizione": true
+   }
+  ]
  },
  "Next Geosolutions": {
   "url": "https://www.nextgeo.eu/wp-content/uploads/2026/04/NGE-Fascicolo-Bilancio-Consolidato-2025-1-1.pdf",
@@ -388,6 +406,15 @@
     68,
     "Numero medio dei dipendenti"
    ]
-  }
+  },
+  "cambi": [
+   {
+    "anno": "2025",
+    "testo": "Nel 2025 è entrata G.I. General Impianti, comprata al 60%.",
+    "doc": "2025",
+    "p": 13,
+    "acquisizione": true
+   }
+  ]
  }
 }

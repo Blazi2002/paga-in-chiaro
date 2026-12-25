@@ -292,7 +292,16 @@
    "ricavi": "confermata nello stesso conto economico 2025 e 2024",
    "personale": "confermata",
    "medi": "confermata nella nota sul personale"
-  }
+  },
+  "cambi": [
+   {
+    "anno": "2025",
+    "testo": "Nel 2025 è entrata Credence ID, comprata al 51%.",
+    "doc": "2025",
+    "p": 29,
+    "acquisizione": true
+   }
+  ]
  },
  "Lindbergh": {
   "url": "https://lindberghspa.it/wp-content/uploads/2026/04/Lindbergh-investor-relation_13-04-2026-rev3_EN.pdf",
@@ -334,7 +343,16 @@
   "rilette": {
    "personale": "confermata a pagina 14",
    "medi": "confermata nella nota sul personale"
-  }
+  },
+  "cambi": [
+   {
+    "anno": "2025",
+    "testo": "Nel 2025 sono entrate altre società comprate nell’anno, tra cui ITR.",
+    "doc": "2025",
+    "p": 48,
+    "acquisizione": true
+   }
+  ]
  },
  "Casta Diva Group": {
   "url": "https://castadivagroup.com/wp-content/uploads/2026/06/Fascicolo-Consolidato-FY2025_Casta-Diva-Group-Spa_DEF_V3.pdf",
@@ -407,7 +425,16 @@
   },
   "rilette": {
    "dipendenti": "confermata: 274 e 170 nella tabella dell’organico"
-  }
+  },
+  "cambi": [
+   {
+    "anno": "2025",
+    "testo": "Nel 2025 è entrata K-Array, comprata al 51% il 1° aprile.",
+    "doc": "2025",
+    "p": 36,
+    "acquisizione": true
+   }
+  ]
  },
  "eVISO": {
   "url": "https://eviso.ai/wp-content/uploads/Fascicolo-di-Bilancio-consolidato-eVISO-SpA-30062026-2.pdf",

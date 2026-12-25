@@ -14,19 +14,11 @@
    "minuti": 195,
    "fatte": 91,
    "rilette": 38,
-   "errori": 2,
-   "quali": "Autostrade Alto Adriatico e Trentino Trasporti, 2025 e 2024 scambiati dal lettore: la prima fermata prima di uscire, la seconda era online dal 24/12 ed è stata corretta; lettore corretto e colonne ricontrollate su tutte le schede",
+   "errori": 3,
+   "quali": "Autostrade Alto Adriatico e Trentino Trasporti, 2025 e 2024 scambiati dal lettore (la prima fermata prima di uscire, la seconda corretta: era online dal 24/12); Kyma Mobilità, i dipendenti del 2025 accanto ai conti del 2024, ora tutto al 2025. Lettore corretto e colonne ricontrollate su tutte le schede",
    "rallenta": "Le aziende non quotate di solito mettono sul sito il rapporto di sostenibilità, con i dipendenti ma senza ricavi e utile. Le piccole società pubbliche rimaste sono quasi tutte sotto i 50 dipendenti: il terzo passaggio su 1.053 ne ha date 2. Rendono bene le quotate su Euronext Growth e le cooperative sociali.",
    "coda": 103,
-   "codaChe": "grandi società pubbliche, in lettura",
-   "scartate": {
-    "il sito non pubblica il bilancio": 760,
-    "il sito non risponde o l’indirizzo è cambiato": 440,
-    "il sito vieta la lettura automatica": 190,
-    "il sito blocca la lettura": 190,
-    "meno di 50 dipendenti": 215,
-    "nel bilancio non ci sono i dipendenti, o le due letture non coincidono": 330
-   }
+   "codaChe": "grandi società pubbliche, in lettura"
   }
  ]
 }
