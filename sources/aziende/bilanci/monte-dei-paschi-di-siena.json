@@ -10,8 +10,8 @@
    ""
   ],
   "utile": [
-   "Utile o perdita di esercizio, senza la quota di terzi",
-   "^Utile .Perdita. di esercizio di pertinenza della capogruppo",
+   "Utile o perdita di esercizio, quota di terzi compresa",
+   "^330\\. Utile .Perdita. di esercizio",
    ""
   ],
   "personale": [
@@ -37,8 +37,8 @@
     13
    ],
    "utile": [
-    2715.7,
-    13
+    2711.33,
+    341
    ],
    "personale": [
     1520.8,
@@ -59,8 +59,8 @@
     13
    ],
    "utile": [
-    1950.8,
-    13
+    1950.623,
+    310
    ],
    "personale": [
     1228.8,
@@ -82,8 +82,8 @@
     9
    ],
    "utile": [
-    2051.8,
-    9
+    2051.625,
+    133
    ],
    "personale": [
     1179.6,
@@ -104,8 +104,8 @@
     9
    ],
    "utile": [
-    -204.7,
-    9
+    -204.848,
+    204
    ],
    "personale": [
     1393.5,
@@ -126,8 +126,8 @@
     8
    ],
    "utile": [
-    309.5,
-    8
+    309.331,
+    152
    ],
    "personale": [
     1428.0,
@@ -173,8 +173,8 @@
     "2023"
    ],
    "utile": [
-    -178.4,
-    9,
+    -178.509,
+    133,
     "2023"
    ],
    "patrimonio": [

@@ -22,3 +22,13 @@ test('banche: schema della Banca d’Italia, margine con la somma delle voci, di
   const [c] = r[0]; assert.equal(c.cons, true); assert.deepEqual(c.v.margine, [109000, 98500]); assert.deepEqual(c.v.fv, [-1000, 500]); assert.deepEqual(c.v.utile, [9000, 8000]); assert.deepEqual(c.v.personale.map(Math.abs), [40000, 39000]);
   assert.deepEqual(r[1][0].numeri, [1316, 1269]); assert.equal(r[1][0].torna, true);
 });
+test('le due colonne dell’anno: intestazione con l’anno ripetuto, e una vecchia di un altro prospetto non vale (25/12: Autostrade Alto Adriatico, 2025 e 2024 scambiati)', () => {
+  const r = JSON.parse(execFileSync('python3', ['-c', `import sys,json
+sys.path.insert(0,'scripts/bilanci')
+import civile as C
+def R(p,*l): return [(p,[(w,x,x+40) for w,x in r]) for r in l]
+righe=R(3,[('31.12.2024',300),('31.12.2025',400)])+R(9,[('31.12.2025',200),('31.12.2025',300),('31.12.2024',400)],[('1) ricavi delle vendite e delle prestazioni',0),('236.271.568',300),('228.990.453',400)],[('Totale valore della produzione',0),('261.112.541',300),('246.430.531',400)],[('Totale costi per il personale',0),('56.198.869',300),('52.679.281',400)],[('21) utile dell\\'esercizio',0),('38.498.637',300),('22.847.472',400)])
+vecchie=[x for x in righe if not (x[0]==9 and len(x[1])==3 and '31.12' in x[1][0][0])]
+print(json.dumps([C.leggi(righe,60).get('ricavi'),C.leggi(vecchie,60)]))`]).toString());
+  assert.equal(r[0]['2025'][0], 236271568); assert.equal(r[0]['2024'][0], 228990453); assert.deepEqual(r[1], {}); // senza intestazione vicina non si indovina l'anno
+});

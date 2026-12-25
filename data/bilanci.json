@@ -5247,7 +5247,7 @@
    "chiusura": "12-31",
    "voci": {
     "ricavi": "Proventi operativi (nel bilancio: «Totale ricavi»)",
-    "utile": "Utile o perdita di esercizio, senza la quota di terzi",
+    "utile": "Utile o perdita di esercizio, quota di terzi compresa",
     "personale": "Spese per il personale",
     "patrimonio": "Patrimonio netto di Gruppo, senza la quota di terzi",
     "medi": "Numero medio dei dipendenti"
@@ -5301,14 +5301,15 @@
       "verificata": "2026-12-24"
      },
      "utile": {
-      "v": 2715700000.0,
+      "v": 2711330000,
       "doc": "2025",
-      "p": 13,
+      "p": 341,
       "letture": [
        "a occhio",
-       "pagina 13"
+       "pagina 341",
+       "utile del gruppo più quota di terzi, stessa pagina"
       ],
-      "verificata": "2026-12-24"
+      "verificata": "2026-12-25"
      },
      "personale": {
       "v": 1520800000.0,
@@ -5355,14 +5356,15 @@
       "incrocio": "uguale"
      },
      "utile": {
-      "v": 1950800000.0,
+      "v": 1950623000,
       "doc": "2024",
-      "p": 13,
+      "p": 310,
       "letture": [
        "a occhio",
-       "pagina 13"
+       "pagina 310",
+       "utile del gruppo più quota di terzi, stessa pagina"
       ],
-      "verificata": "2026-12-24",
+      "verificata": "2026-12-25",
       "incrocio": "uguale"
      },
      "personale": {
@@ -5411,14 +5413,15 @@
       "incrocio": "uguale"
      },
      "utile": {
-      "v": 2051800000.0,
+      "v": 2051625000,
       "doc": "2023",
-      "p": 9,
+      "p": 133,
       "letture": [
        "a occhio",
-       "pagina 9"
+       "pagina 133",
+       "utile del gruppo più quota di terzi, stessa pagina"
       ],
-      "verificata": "2026-12-24",
+      "verificata": "2026-12-25",
       "incrocio": "uguale"
      },
      "personale": {
@@ -5469,15 +5472,16 @@
       "incrocio": "rivisto"
      },
      "utile": {
-      "v": -178400000.0,
+      "v": -178509000,
       "doc": "2023",
-      "p": 9,
+      "p": 133,
       "letture": [
        "a occhio",
-       "pagina 9"
+       "pagina 133",
+       "utile del gruppo più quota di terzi, stessa pagina"
       ],
-      "verificata": "2026-12-24",
-      "prima": -204700000.0,
+      "verificata": "2026-12-25",
+      "prima": -204848000,
       "incrocio": "rivisto"
      },
      "personale": {
@@ -5528,14 +5532,15 @@
       "incrocio": "uguale"
      },
      "utile": {
-      "v": 309500000.0,
+      "v": 309331000,
       "doc": "2021",
-      "p": 8,
+      "p": 152,
       "letture": [
        "a occhio",
-       "pagina 8"
+       "pagina 152",
+       "utile del gruppo più quota di terzi, stessa pagina"
       ],
-      "verificata": "2026-12-24",
+      "verificata": "2026-12-25",
       "incrocio": "uguale"
      },
      "personale": {

@@ -201,3 +201,18 @@ test('ricavi e utile dal prospetto di bilancio, non dalla tabella riclassificata
   assert.equal(Math.round(v('santander-consumer-bank', 'personale') / 1e6), 108); assert.equal(v('banca-profilo', 'ricavi'), 63640000);
   for (const [s, b] of Object.entries(D)) if (b.breve === 'banche') assert.equal(b.voci.ricavi, 'Margine di intermediazione', s);
 });
+
+test('cifre diverse dai giornali: la parte del solo gruppo e gli altri proventi sono scritti nel riquadro grande, con la pagina (25/12)', () => {
+  const p = profili({ oggi: OGGI }).tutte.filter((x) => x.bilancio); const di = (s) => p.find((x) => x.slug === s); const m = di('mediaset'); const h = sei(m.bilancio, m.anno);
+  assert.match(h, /Compresa la parte dei soci di minoranza\. Quella del solo gruppo è 301 milioni di € \(<a href="[^"]+#page=288"/); assert.match(h, /Solo le vendite\. Con gli altri proventi \(38,1 milioni di €\) sono 4\.031 milioni di €/);
+  let n = 0; for (const { bilancio: b, anno: y, slug } of p) {
+    assert.doesNotMatch(b.voci.utile || '', /senza la quota di terzi/i, slug); const q = b.quota; if (!q || q.anno !== y) continue; n++;
+    if (q.utile) assert.ok(Math.abs(q.utile.gruppo + q.utile.terzi - b.cifre[y].utile.v) <= Math.max(1100, Math.abs(b.cifre[y].utile.v) * 6e-4, 1.1e5), `${slug}: gruppo e terzi non fanno l'utile`);
+    if (q.ricavi) assert.ok(q.ricavi.altri > 0 && Math.abs(q.ricavi.totale - q.ricavi.altri - b.cifre[y].ricavi.v) < 1100, slug);
+  }
+  assert.ok(n > 60); // una nota che non torna più non esce
+  const b = { ...m.bilancio, quota: { anno: m.anno, utile: { gruppo: 1e6, terzi: 1e6, p: 1 } } }; assert.deepEqual(B.note(b, m.anno), {});
+});
+test('nell’elenco delle aziende vengono prima le più grandi (25/12)', () => {
+  const casa = readFileSync('scripts/aziende-nuove.mjs', 'utf8'); assert.match(casa, /grandi\(A\.filter/); assert.match(casa, /prima quelle con più dipendenti/);
+});

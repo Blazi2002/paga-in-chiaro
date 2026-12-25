@@ -1,0 +1,623 @@
+{
+ "nota": "Utile del solo gruppo (senza i soci di minoranza) e altri proventi, con la pagina del bilancio: spiegano le cifre diverse da quelle dei giornali. Scritto da scripts/bilanci/quote-scrivi.py.",
+ "aziende": {
+  "a2a": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 750000000,
+    "terzi": 32000000,
+    "p": 10
+   }
+  },
+  "acciaierie-venete": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 15061000,
+    "terzi": 119000,
+    "p": 111
+   }
+  },
+  "acea": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 480579000,
+    "terzi": 34773000,
+    "p": 286
+   }
+  },
+  "aeffe": {
+   "anno": "2024",
+   "utile": {
+    "gruppo": 19328033,
+    "terzi": 134825,
+    "p": 121
+   },
+   "ricavi": {
+    "altri": 108427572,
+    "totale": 359226310,
+    "p": 15
+   }
+  },
+  "alerion": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 93274000,
+    "terzi": 684000,
+    "p": 43
+   }
+  },
+  "ansaldo-energia": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 21233000,
+    "terzi": -785000,
+    "p": 56
+   },
+   "ricavi": {
+    "altri": 23661000,
+    "totale": 1255881000,
+    "p": 56
+   }
+  },
+  "ariston": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 132400000,
+    "terzi": 100000,
+    "p": 205
+   }
+  },
+  "ascopiave": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 86845000,
+    "terzi": -11000,
+    "p": 172
+   }
+  },
+  "atm-milano": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 12839000,
+    "terzi": 356000,
+    "p": 94
+   }
+  },
+  "banca-cambiano": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 8254177,
+    "terzi": 721099,
+    "p": 64
+   }
+  },
+  "banca-popolare-del-lazio": {
+   "anno": "2024",
+   "utile": {
+    "gruppo": 19955259,
+    "terzi": 190926,
+    "p": 335
+   }
+  },
+  "banco-bpm": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 2081987000,
+    "terzi": 20796000,
+    "p": 350
+   }
+  },
+  "bonfiglioli": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 22072000,
+    "terzi": 24000,
+    "p": 37
+   }
+  },
+  "buzzi": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 921313000,
+    "terzi": 2749000,
+    "p": 150
+   }
+  },
+  "cairo-communication": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 39700000,
+    "terzi": 21700000,
+    "p": 23
+   },
+   "ricavi": {
+    "altri": 63300000,
+    "totale": 1062800000,
+    "p": 167
+   }
+  },
+  "campari": {
+   "anno": "2024",
+   "utile": {
+    "gruppo": 201600000,
+    "terzi": -9000000,
+    "p": 234
+   }
+  },
+  "cementir": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 206405000,
+    "terzi": 2497000,
+    "p": 277
+   }
+  },
+  "centro-marche-acque": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 4423034,
+    "terzi": 4932687,
+    "p": 41
+   }
+  },
+  "cy4gate": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": -9994542,
+    "terzi": 2000547,
+    "p": 104
+   },
+   "ricavi": {
+    "altri": 2409702,
+    "totale": 101543649,
+    "p": 104
+   }
+  },
+  "delonghi": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 316325000,
+    "terzi": 25095000,
+    "p": 144
+   }
+  },
+  "digital-value": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 13526000,
+    "terzi": -1636000,
+    "p": 130
+   }
+  },
+  "ei-towers": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 17590000,
+    "terzi": 147000,
+    "p": 25
+   }
+  },
+  "emak": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 13508000,
+    "terzi": 668000,
+    "p": 126
+   },
+   "ricavi": {
+    "altri": 5050000,
+    "totale": 617544000,
+    "p": 126
+   }
+  },
+  "enel": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 4225000000,
+    "terzi": 1356000000,
+    "p": 408
+   }
+  },
+  "eni": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 2608000000,
+    "terzi": 150000000,
+    "p": 86
+   },
+   "ricavi": {
+    "altri": 1478000000,
+    "totale": 83629000000,
+    "p": 89
+   }
+  },
+  "epta": {
+   "anno": "2024",
+   "utile": {
+    "gruppo": 51827000,
+    "terzi": -1582000,
+    "p": 86
+   }
+  },
+  "feralpi": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": -2187000,
+    "terzi": 2588000,
+    "p": 178
+   }
+  },
+  "ferretti": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 90007000,
+    "terzi": 97000,
+    "p": 17
+   }
+  },
+  "fincantieri": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 122999000,
+    "terzi": -5663000,
+    "p": 216
+   }
+  },
+  "garofalo-health-care": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 23408000,
+    "terzi": 159000,
+    "p": 242
+   }
+  },
+  "generali": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 4172000000,
+    "terzi": 491000000,
+    "p": 218
+   }
+  },
+  "gruppo-fs-italiane": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 35000000,
+    "terzi": -5000000,
+    "p": 312
+   }
+  },
+  "gvs": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 18431000,
+    "terzi": -17000,
+    "p": 179
+   }
+  },
+  "immsi": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 98000,
+    "terzi": 10647000,
+    "p": 238
+   }
+  },
+  "industrie-de-nora": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 82338000,
+    "terzi": 391000,
+    "p": 231
+   }
+  },
+  "interpump": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 208122000,
+    "terzi": 1587000,
+    "p": 26
+   }
+  },
+  "intesa-sanpaolo": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 9321000000,
+    "terzi": 20000000,
+    "p": 396
+   }
+  },
+  "iren": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 300546000,
+    "terzi": 15714000,
+    "p": 39
+   }
+  },
+  "italgas": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 672320000,
+    "terzi": 33475000,
+    "p": 188
+   }
+  },
+  "italmobiliare": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 55738000,
+    "terzi": 10932000,
+    "p": 351
+   }
+  },
+  "itinera": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 25533000,
+    "terzi": 17377000,
+    "p": 156
+   }
+  },
+  "landi-renzo": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": -21845000,
+    "terzi": 992000,
+    "p": 200
+   },
+   "ricavi": {
+    "altri": 787000,
+    "totale": 252109000,
+    "p": 200
+   }
+  },
+  "leonardo": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 1224000000,
+    "terzi": 110000000,
+    "p": 177
+   }
+  },
+  "marcolin": {
+   "anno": "2024",
+   "utile": {
+    "gruppo": 7446000,
+    "terzi": 600000,
+    "p": 60
+   }
+  },
+  "mediaset": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 300700000,
+    "terzi": 16300000,
+    "p": 288
+   },
+   "ricavi": {
+    "altri": 38100000,
+    "totale": 4031000000,
+    "p": 288
+   }
+  },
+  "mondadori": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 54030000,
+    "terzi": 803000,
+    "p": 266
+   }
+  },
+  "monte-dei-paschi-di-siena": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 2715707000,
+    "terzi": -4377000,
+    "p": 341
+   }
+  },
+  "mundys": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 329000000,
+    "terzi": 345000000,
+    "p": 212
+   }
+  },
+  "neodecortech": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 7325000,
+    "terzi": -31000,
+    "p": 74
+   }
+  },
+  "nexi": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": -3377000000,
+    "terzi": 4000000,
+    "p": 214
+   }
+  },
+  "orsero": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 29240000,
+    "terzi": 748000,
+    "p": 142
+   }
+  },
+  "ovs": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 48373000,
+    "terzi": 786000,
+    "p": 161
+   },
+   "ricavi": {
+    "altri": 99276000,
+    "totale": 1845297000,
+    "p": 161
+   }
+  },
+  "piovan": {
+   "anno": "2024",
+   "utile": {
+    "gruppo": 44512000,
+    "terzi": 1822000,
+    "p": 207
+   }
+  },
+  "pirelli": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 497527000,
+    "terzi": 33169000,
+    "p": 323
+   }
+  },
+  "policlinico-gemelli": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": -23792566,
+    "terzi": -133595,
+    "p": 40
+   }
+  },
+  "poste-italiane": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 2214000000,
+    "terzi": 21000000,
+    "p": 523
+   }
+  },
+  "prada": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 851936000,
+    "terzi": 2986000,
+    "p": 113
+   }
+  },
+  "prysmian": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 1270000000,
+    "terzi": 24000000,
+    "p": 400
+   }
+  },
+  "rekeep": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": -4408000,
+    "terzi": 985000,
+    "p": 97
+   }
+  },
+  "reply": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 250889000,
+    "terzi": 1702000,
+    "p": 203
+   },
+   "ricavi": {
+    "altri": 49471000,
+    "totale": 2499462000,
+    "p": 203
+   }
+  },
+  "sabaf": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 5180000,
+    "terzi": 1659000,
+    "p": 148
+   }
+  },
+  "sanlorenzo": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 107421000,
+    "terzi": 1726000,
+    "p": 268
+   }
+  },
+  "santander-consumer-bank": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 76816788,
+    "terzi": 58845318,
+    "p": 43
+   }
+  },
+  "sofidel": {
+   "anno": "2024",
+   "utile": {
+    "gruppo": 232796000,
+    "terzi": -13000,
+    "p": 73
+   }
+  },
+  "sogefi": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 10274000,
+    "terzi": 3062000,
+    "p": 142
+   }
+  },
+  "teamsystem": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": -37897000,
+    "terzi": 217000,
+    "p": 13
+   }
+  },
+  "technoprobe": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 97662000,
+    "terzi": 1183000,
+    "p": 135
+   }
+  },
+  "terna": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 1111500000,
+    "terzi": 2000000,
+    "p": 428
+   }
+  },
+  "veritas": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 11861478,
+    "terzi": -1171362,
+    "p": 168
+   }
+  },
+  "webuild": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 239847000,
+    "terzi": -58926000,
+    "p": 285
+   }
+  },
+  "zignago-vetro": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 27320000,
+    "terzi": -66000,
+    "p": 153
+   }
+  }
+ }
+}
