@@ -70,6 +70,15 @@ export const pc = (x) => { const v = x * 100; const a = Math.abs(v); return `${v
 export function grande(v) { const a = Math.abs(v); const s = v < 0 ? '−' : ''; if (a >= 1e9) return { n: s + N(a / 1e9, a >= 1e11 ? 0 : a < 1e10 ? 2 : 1), u: a < 1.005e9 ? 'miliardo' : 'miliardi' }; if (a >= 1e6) return { n: s + N(a / 1e6, a >= 1e8 ? 0 : 1), u: 'milioni' }; return { n: s + N(a), u: '' }; }
 export const inParole = (v) => { const g = grande(v); return `${g.n}${g.u ? ` ${g.u} di` : ''} €`; };
 
+// Perché la cifra non è quella dei giornali (25/12): la quota dei soci di minoranza e gli altri proventi, con la pagina del bilancio. Solo dove le
+// due cifre si leggono diverse e la somma torna; una nota che non torna più con la cifra pubblicata non esce.
+export function note(b, y) {
+  const q = b.quota; const c = b.cifre[y]; const o = {}; if (!q || q.anno !== y || !c) return o; const come = (v) => (v < 0 ? `una perdita di ${inParole(-v)}` : inParole(v)); const torna = (a, v) => Math.abs(a - v) <= Math.max(1.1e3, Math.abs(v) * 0.0006, Math.abs(v) >= 1e8 ? 1.1e5 : 0);
+  if (q.utile && c.utile && torna(q.utile.gruppo + q.utile.terzi, c.utile.v) && inParole(q.utile.gruppo) !== inParole(c.utile.v)) o.utile = { testo: `Compresa la parte dei soci di minoranza. Quella del solo gruppo è ${come(q.utile.gruppo)}`, p: q.utile.p };
+  if (q.ricavi && c.ricavi && torna(q.ricavi.totale - q.ricavi.altri, c.ricavi.v) && inParole(q.ricavi.totale) !== inParole(c.ricavi.v)) o.ricavi = { testo: `Solo le vendite. Con gli altri proventi (${inParole(q.ricavi.altri)}) sono ${inParole(q.ricavi.totale)}`, p: q.ricavi.p };
+  return o;
+}
+
 // come si chiama la prima voce: le banche non hanno ricavi, hanno proventi operativi
 export const banca = (b) => /^(?:proventi|margine)/i.test(b.voci?.ricavi || '');
 export const assicurazione = (b) => /^ricavi assicurativi/i.test(b.voci?.ricavi || '');
