@@ -148,7 +148,8 @@ test('simili: solo lo stesso ramo, altrimenti niente (24/12)', async () => {
   for (const p of t) for (const x of similiDi(p, t)) assert.equal(t.find((y) => y.slug === x.slug).ana.ramo, p.ana.ramo); for (const a of Object.values(ANA)) assert.ok(a.ramo, a.nome);
 });
 test('classifiche: acquisizioni segnate, holding fuori anche dal grafico (24/12)', async () => {
-  const { classifiche, mappa } = await import('../src/aziende-casa-browser.js'); const num = JSON.parse(leggi('data/az/numeri.json')); const c = classifiche(num.l, num.anno); assert.match(c, /Italgas<\/a><small>anche per acquisizioni/); assert.match(c, /Monte dei Paschi di Siena<\/a><small>anche per acquisizioni/); assert.doesNotMatch(c + mappa(num.l, num.anno), /Ferrero/);
+  const { classifiche, mappa } = await import('../src/aziende-casa-browser.js'); const num = JSON.parse(leggi('data/az/numeri.json')); const c = classifiche(num.l, num.anno); assert.match(c, /Italgas<\/a><small>anche per acquisizioni/); { const cresce = c.slice(c.indexOf('Chi cresce'), c.indexOf('Chi assume')); const di = [...cresce.matchAll(/\/aziende\/([\w-]+)\/">[^<]*<\/a>(<small>anche per acquisizioni<\/small>)?/g)]; assert.equal(di.length, 8); for (const [, k, segno] of di) assert.equal(!!segno, num.l.find((x) => x.s === k).aq === 1, `${k}: acquisizioni`); // ognuna in classifica, non solo due nomi (25/12: Monte dei Paschi è uscita dalle prime otto)
+    const solo = classifiche(num.l.filter((x) => x.s === 'monte-dei-paschi-di-siena'), num.anno); assert.match(solo, /Monte dei Paschi di Siena<\/a><small>anche per acquisizioni/); } assert.doesNotMatch(c + mappa(num.l, num.anno), /Ferrero/);
   assert.match(leggi('aziende/ferrero/index.html'), /È una holding\./);
 });
 test('senza prova ufficiale della dimensione: noindex e fuori dalla sitemap (24/12)', () => {

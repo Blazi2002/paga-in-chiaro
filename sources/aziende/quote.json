@@ -144,6 +144,14 @@
     "p": 234
    }
   },
+  "casta-diva-group": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": 618399,
+    "terzi": 92509,
+    "p": 4
+   }
+  },
   "cementir": {
    "anno": "2025",
    "utile": {
@@ -158,6 +166,14 @@
     "gruppo": 4423034,
     "terzi": 4932687,
     "p": 41
+   }
+  },
+  "cofle": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": -8631702,
+    "terzi": -681142,
+    "p": 25
    }
   },
   "cy4gate": {
@@ -255,6 +271,14 @@
     "p": 17
    }
   },
+  "fhp": {
+   "anno": "2024",
+   "utile": {
+    "gruppo": 11534552,
+    "terzi": 385511,
+    "p": 36
+   }
+  },
   "fincantieri": {
    "anno": "2025",
    "utile": {
@@ -277,6 +301,14 @@
     "gruppo": 4172000000,
     "terzi": 491000000,
     "p": 218
+   }
+  },
+  "growens": {
+   "anno": "2025",
+   "utile": {
+    "gruppo": -2255455,
+    "terzi": -92019,
+    "p": 70
    }
   },
   "gruppo-fs-italiane": {

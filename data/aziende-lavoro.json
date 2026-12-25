@@ -11,12 +11,22 @@
   },
   {
    "data": "2026-12-25",
-   "minuti": 165,
-   "fatte": 61,
-   "rilette": 18,
-   "errori": 1,
-   "quali": "Autostrade Alto Adriatico, colonne 2025 e 2024 scambiate dal lettore: trovata prima di pubblicarla, lettore corretto, ricontrollate tutte le altre (183 giuste, 15 rilette a occhio)",
-   "rallenta": "Metà dei siti di banche e aziende vieta la lettura o la blocca: su 177 banche locali 36 la vietano in robots.txt, 35 la bloccano, 27 indirizzi non esistono più. filings.xbrl.org si è fermato dopo 36 società su 103."
+   "minuti": 195,
+   "fatte": 91,
+   "rilette": 38,
+   "errori": 2,
+   "quali": "Autostrade Alto Adriatico e Trentino Trasporti, 2025 e 2024 scambiati dal lettore: la prima fermata prima di uscire, la seconda era online dal 24/12 ed è stata corretta; lettore corretto e colonne ricontrollate su tutte le schede",
+   "rallenta": "Le aziende non quotate di solito mettono sul sito il rapporto di sostenibilità, con i dipendenti ma senza ricavi e utile. Le piccole società pubbliche rimaste sono quasi tutte sotto i 50 dipendenti: il terzo passaggio su 1.053 ne ha date 2. Rendono bene le quotate su Euronext Growth e le cooperative sociali.",
+   "coda": 103,
+   "codaChe": "grandi società pubbliche, in lettura",
+   "scartate": {
+    "il sito non pubblica il bilancio": 760,
+    "il sito non risponde o l’indirizzo è cambiato": 440,
+    "il sito vieta la lettura automatica": 190,
+    "il sito blocca la lettura": 190,
+    "meno di 50 dipendenti": 215,
+    "nel bilancio non ci sono i dipendenti, o le due letture non coincidono": 330
+   }
   }
  ]
 }
