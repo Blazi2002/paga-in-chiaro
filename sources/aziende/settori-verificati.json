@@ -350,6 +350,12 @@
    "ramo": "ricerca",
    "dal": "Settore di attività prevalente (ATECO) sperimentale nel campo delle altre scienze naturali e dell'ingegneria n.c.a."
   },
+  "enit": {
+   "settore": "Promozione del turismo italiano",
+   "famiglia": "Turismo",
+   "ramo": "altri servizi pubblici",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
   "euro-pa-service": {
    "settore": "Manutenzione di edifici pubblici",
    "famiglia": "Servizi",

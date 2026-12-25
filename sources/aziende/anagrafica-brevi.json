@@ -104,6 +104,7 @@
   "elettra-sincrotrone-trieste": {"nome":"Elettra - Sincrotrone Trieste","nomi":["Elettra - Sincrotrone Trieste"],"marchi":[],"settore":"Ricerca scientifica","famiglia":"Servizi","ramo":"ricerca","citta":"Trieste","regione":"Friuli-Venezia Giulia","cf":"00697920320","fonte":"partecipate"},
   "emak": {"nome":"Emak","nomi":["Emak"],"marchi":[],"settore":"Macchine per il giardinaggio","famiglia":"Industria","ramo":"meccanica","citta":"Bagnolo in Piano","regione":"Emilia-Romagna","fonte":"occhio"},
   "energy": {"nome":"Energy","nomi":["Energy"],"marchi":[],"settore":"Batterie per il fotovoltaico","famiglia":"Energia","ramo":"energia","citta":"Rovereto","regione":"Trentino-Alto Adige","cf":"02284640220","fonte":"private"},
+  "enit": {"nome":"ENIT","nomi":["ENIT"],"marchi":[],"settore":"Promozione del turismo italiano","famiglia":"Turismo","ramo":"altri servizi pubblici","citta":"Roma","regione":"Lazio","fonte":"partecipate"},
   "epta": {"nome":"Epta","nomi":["Epta"],"marchi":[],"settore":"Refrigerazione per supermercati","famiglia":"Industria","ramo":"meccanica","citta":"Milano","regione":"Lombardia","fonte":"occhio"},
   "erredue": {"nome":"Erredue","nomi":["Erredue"],"marchi":[],"settore":"Generatori di gas e idrogeno","famiglia":"Industria","ramo":"meccanica","citta":"Livorno","regione":"Toscana","fonte":"private"},
   "esselunga": {"nome":"Esselunga","nomi":["Esselunga"],"marchi":[],"settore":"Supermercati","famiglia":"Commercio","ramo":"supermercati","citta":"Milano","regione":"Lombardia","fonte":"occhio"},
