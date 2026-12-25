@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Elenco dei bilanci in PDF pubblicati sui siti .it, dall'indice colonnare di Common Crawl: solo gli indirizzi, i documenti si leggono poi dal sito
 ufficiale con la rete educata. Stesse regole di scripts/cc-parquet.py: permesso scritto nel robots.txt, un file alla volta, pause.
-Uso: python3 scripts/bilanci/indice-cc.py [raccolte=3] [minuti=25] [inizio=it, fine=it-]"""
-import gzip, json, sys, time, urllib.error, urllib.request
+Uso: python3 scripts/bilanci/indice-cc.py [raccolte=3] [minuti=25] [inizio=it, fine=it-]; SALTA=3 parte dalla quarta raccolta"""
+import gzip, json, os, sys, time, urllib.error, urllib.request
 import duckdb
 
 UA = 'PagaInChiaroBot/1.0 (+https://pagainchiaro.it/; contatto: pagainchiaro.contatti@gmail.com)'
@@ -30,7 +30,7 @@ def scarica(url):
 
 
 if 'welcome to download our data via https' not in scarica(f'{DATI}/robots.txt').decode('utf8', 'replace'): sys.exit('il permesso nel robots.txt non c’è più: mi fermo')
-raccolte = [c['id'] for c in json.loads(scarica('https://index.commoncrawl.org/collinfo.json'))][:N]; print('raccolte', raccolte, flush=True)
+raccolte = [c['id'] for c in json.loads(scarica('https://index.commoncrawl.org/collinfo.json'))][int(os.environ.get('SALTA', 0)):][:N]; print('raccolte', raccolte, flush=True)
 con = duckdb.connect(); con.execute("INSTALL httpfs; LOAD httpfs; SET threads=2; SET http_retries=3; SET memory_limit='10GB';")
 try: con.execute(f"SET custom_user_agent='{UA}'")
 except Exception: pass

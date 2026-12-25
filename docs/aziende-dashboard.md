@@ -61,7 +61,9 @@ Il nome della cartella è quello già usato dagli annunci (`banco-bpm`, non `ban
 6. **Ogni 50 aziende 10 rilette da zero**: `rilettura.mjs nome,nome`. Conti del giorno in data/aziende-lavoro.json, per il report della sera.
 7. **Prima di pubblicare**: `npm test` e `node scripts/prova-grafici.mjs cartella` (gira anche nel giro di pubblicazione).
 
-Società pubbliche locali: in pausa, erano oltre il tetto del 40%. Le letture già fatte sono in sources/aziende/occhio/pausa-*.json.
+Società pubbliche locali: il tetto del 40% non vale più (25/12). Sotto i 100 dipendenti restano cercabili, fuori da classifiche e grafico. Le letture già fatte sono in sources/aziende/occhio/pausa-*.json.
+
+Lettura a occhio: `guarda.py` stampa le righe utili di ogni documento, `pagine.mjs` le pagine intere, `anni.py` controlla che ogni cifra stia sotto il suo anno. I bilanci sociali delle cooperative (stesso modello per tutte) li legge `sociale.py`: l’utile deve tornare in due tabelle e i dipendenti devono essere la somma dei contratti.
 
 ## Aggiornamento
 
