@@ -12,7 +12,7 @@ FORMA = re.compile(r"[\s,.-]*\b(?:s\.?\s?p\.?\s?a\.?|s\.?\s?r\.?\s?l\.?(?:\s?s\.
 
 
 # metà anno: sei mesi non sono un bilancio (25/12, Allcore al 30.06.2024)
-MEZZO = re.compile(r'semestr|half.?year|intermed|interim|(?<!\d)30[-_. ]?0?6[-_. ]?20\d\d|30[-_. ]?giugno|(?<![a-z])[1h][h1][-_ ]?20\d\d|june', re.I)
+MEZZO = re.compile(r'semestr|semi.?annual|half.?year|intermed|interim|(?<!\d)30[-_. ]?0?6[-_. ]?20\d\d|30[-_. ]?giugno|(?<![a-z])[1h][h1][-_ ]?20\d\d|june', re.I)
 
 
 def piano(s): return re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFD', str(s or '')).encode('ascii', 'ignore').decode().lower()).strip()

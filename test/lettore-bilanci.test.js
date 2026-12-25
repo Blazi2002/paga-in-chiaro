@@ -32,3 +32,8 @@ vecchie=[x for x in righe if not (x[0]==9 and len(x[1])==3 and '31.12' in x[1][0
 print(json.dumps([C.leggi(righe,60).get('ricavi'),C.leggi(vecchie,60)]))`]).toString());
   assert.equal(r[0]['2025'][0], 236271568); assert.equal(r[0]['2024'][0], 228990453); assert.deepEqual(r[1], {}); // senza intestazione vicina non si indovina l'anno
 });
+test('una relazione di metà anno non è un bilancio (25/12: Allcore al 30.06.2024)', () => {
+  const m = (u) => execFileSync('python3', ['-c', `import sys\nsys.path.insert(0,'scripts/bilanci')\nimport breve as B\nprint(bool(B.MEZZO.search(sys.argv[1])))`, u]).toString().trim();
+  for (const u of ['Relazione-finanziaria-al-30.06.2024-1.pdf', 'Bilancio-Consolidato-Intermedio-al-30-giugno-2026.pdf', 'BilancioIntermedioConsolidatoAl30062026.pdf', 'Semi-Annual-2026.pdf', 'half-year-report.pdf']) assert.equal(m(u), 'True', u);
+  for (const u of ['Bilancio-al-31.12.2025.pdf', 'Fascicolo-di-Bilancio-2025.pdf', 'bilancio_30_12_2025.pdf']) assert.equal(m(u), 'False', u);
+});

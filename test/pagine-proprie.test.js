@@ -16,7 +16,7 @@ test('pagine proprie: titolo, descrizione, canonical, sitemap, e il contenuto è
     const h = leggi(`${n}/index.html`); const titolo = /<title>([^<]*)/.exec(h)[1]; assert.ok(!titoli.has(titolo)); titoli.add(titolo);
     assert.ok(h.includes(`<link rel="canonical" href="https://pagainchiaro.it/${n}/">`)); assert.ok(h.includes(`<meta property="og:url" content="https://pagainchiaro.it/${n}/">`)); assert.ok(mappa.includes(`<loc>https://pagainchiaro.it/${n}/</loc>`));
     const d = /name="description" content="([^"]*)/.exec(h)[1]; assert.ok(d.length > 60 && d !== /name="description" content="([^"]*)/.exec(casa)[1]); assert.equal((h.match(/<h1/g) || []).length, 1);
-    assert.match(h, /<p class="frase">[\s\S]*?<mark class="ev">[\d.]+ €/); assert.ok(!h.includes('Caricamento')); assert.ok(!h.includes('id="vista-cerca"')); assert.ok(h.includes(`aria-current="page" href="/${n}/"`)); assert.doesNotMatch(h, /noindex/);
+    assert.match(h, /<p class="frase">[\s\S]*?<mark class="ev">[\d.]+ €/); assert.ok(!h.includes('Caricamento')); assert.ok(!h.includes('id="vista-cerca"')); assert.ok(h.includes(`aria-current="page" href="/${n}/"`)); assert.doesNotMatch(h, /noindex/); assert.match(h, new RegExp(`<form id="form-\\w+" action="/${n}/"`));
   }
   assert.ok(!casa.includes('id="vista-stipendio-netto"') && casa.includes('href="/stipendio-netto/"') && casa.includes('href="/quanto-paga/"'));
 });

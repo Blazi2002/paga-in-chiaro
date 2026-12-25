@@ -47,6 +47,7 @@ export function paginaPropria(home, nome, sito, pezzo) {
   metti(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage', name: t.titolo, url: `${sito}/${nome}/`, inLanguage: 'it-IT', description: t.descrizione, isPartOf: { '@type': 'WebSite', name: 'Paga in chiaro', url: `${sito}/` } })}</script>`);
   metti(new RegExp(`<div id="vista-${nome}" hidden>`), `<div id="vista-${nome}" data-pagina="1">`); metti(/<script type="module" src="src\/app\.js"><\/script>/, `<script type="module" src="${t.modulo}"></script>`);
   metti(new RegExp(`(id="${pezzo.id}"[^>]*>)<p>Caricamento</p>`), (m, a) => a + pezzo.primo); metti(/<\/div>\s*<footer class="band">/, () => `</div>\n${pezzo.sotto}\n<footer class="band">`);
+  h = h.replace(/<form id="(form-paga|form-netto2?)"/g, `<form id="$1" action="/${nome}/"`); // premuto prima che il modulo sia partito: resta qui, non va alla home
   h = h.replace(/\s*<p id="nota-inpa"[\s\S]*?<\/p>/, ''); h = collega(h); return h.replace(`href="/${nome}/">`, `aria-current="page" href="/${nome}/">`);
 }
 
