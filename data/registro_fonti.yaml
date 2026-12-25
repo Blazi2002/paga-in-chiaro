@@ -57,9 +57,11 @@
   annunci_italia: 701
   tasso_ral: ""
   verifica_manuale: ""
-  note: "2026-12-23: HTTP 429 (notte 1 di 3): saltata stanotte, la prossima a ritmo dimezzato. Ali Professional è un brand di Ali Lavoro (ALI - Agenzia per il lavoro S.p.A., P.IVA 04216420986), ricerca e selezione \"per azienda cliente\": agenzia (tipo_fonte agenzia, agenzia:true in sources/aziende.json, nel tetto del 25% per settore). Decisione di Christian del 2026-12-17."
+  note: "2026-12-25: HTTP 429 (notte 1 di 3): saltata stanotte, la prossima a ritmo dimezzato. 2026-12-23: HTTP 429 (notte 1 di 3): saltata stanotte, la prossima a ritmo dimezzato. Ali Professional è un brand di Ali Lavoro (ALI - Agenzia per il lavoro S.p.A., P.IVA 04216420986), ricerca e selezione \"per azienda cliente\": agenzia (tipo_fonte agenzia, agenzia:true in sources/aziende.json, nel tetto del 25% p"
   tipo_fonte: "agenzia"
   categoria: "Già collegate"
+  notti_429: 1
+  ultimo_429: "2026-12-25"
 - azienda: "ESW"
   gruppo: ""
   settore: ""

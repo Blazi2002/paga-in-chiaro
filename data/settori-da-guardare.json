@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-25",
  "metodo": "misto",
  "annunci": [
   {
@@ -9,39 +9,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "143lxco",
-   "titolo": "Product Associate, Italy",
-   "azienda": "ION Group",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "5gqe2w",
-   "titolo": "MARKET STEERING – SOST. MATERNITA'",
-   "azienda": "Ducati",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "u4mic4",
    "titolo": "Head of Digital Solutions",
    "azienda": "Digital360",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1ionf9k",
-   "titolo": "Specialista Area Staff - Categorie Protette (L. 68/99)",
-   "azienda": "Terna",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "ovtana",
-   "titolo": "Systems Engineer I",
-   "azienda": "CNH",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1kd0m8q",
-   "titolo": "WORK ANALYSIS SPECIALIST",
-   "azienda": "Pirelli",
+   "id": "5gqe2w",
+   "titolo": "MARKET STEERING – SOST. MATERNITA'",
+   "azienda": "Ducati",
    "motivo": "confidenza bassa"
   },
   {
@@ -53,12 +29,6 @@
   {
    "id": "1m33ld0",
    "titolo": "Junior Retail Operations Specialist",
-   "azienda": "OVS",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1m8dj7o",
-   "titolo": "Style Specialist (Stage curriculare)",
    "azienda": "OVS",
    "motivo": "confidenza bassa"
   },
@@ -75,21 +45,33 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "mb140o",
-   "titolo": "Modellista",
-   "azienda": "OVS",
+   "id": "1wfi5ui",
+   "titolo": "Responsabile dello Sviluppo della Rete",
+   "azienda": "CNH",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1jwv9hs",
+   "titolo": "Design Engineer",
+   "azienda": "CNH",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "ovtana",
+   "titolo": "Systems Engineer I",
+   "azienda": "CNH",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1kd0m8q",
+   "titolo": "WORK ANALYSIS SPECIALIST",
+   "azienda": "Pirelli",
    "motivo": "confidenza bassa"
   },
   {
    "id": "1hlc8og",
    "titolo": "International Graduate program - 3PO Copacking",
    "azienda": "Ferrero",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "13rpo0w",
-   "titolo": "Rappresentante Tecnico",
-   "azienda": "ITA Airways",
    "motivo": "confidenza bassa"
   },
   {
@@ -105,6 +87,18 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "u2whbf",
+   "titolo": "Junior - Energy & AI Infrastructure Analyst - NextHub Bari",
+   "azienda": "Deloitte",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1okkalz",
+   "titolo": "Junior - Team Safety - Internal Staff",
+   "azienda": "Deloitte",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "1l1uofr",
    "titolo": "Experienced - Financial Crime",
    "azienda": "Deloitte",
@@ -114,24 +108,6 @@
    "id": "17ilhhv",
    "titolo": "DCS Categorie protette - Junior Sustainability Analyst",
    "azienda": "Deloitte",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1j2ugd5",
-   "titolo": "Categorie Protette - Experienced Sustainability",
-   "azienda": "Deloitte",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "u2whbf",
-   "titolo": "Junior - Energy & AI Infrastructure Analyst - NextHub Bari",
-   "azienda": "Deloitte",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "kj4g72",
-   "titolo": "Migration Officer - Progetto FAMI Settimo Piano",
-   "azienda": "Croce Rossa Italiana",
    "motivo": "confidenza bassa"
   },
   {
@@ -153,12 +129,6 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "tst8qn",
-   "titolo": "Chief Operating Officer (COO)",
-   "azienda": "IMESA",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "80fjm0",
    "titolo": "ADDETTO/A GOVERNANCE, INTERNAZIONALIZZAZIONE E QUALITÀ - STAGE",
    "azienda": "Synergie",
@@ -171,21 +141,33 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1iyr8bq",
-   "titolo": "Expansion Job Template",
-   "azienda": "Enpal",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "p5nbum",
    "titolo": "ADDETTI/E ALL'INVENTARIO TURNI NOTTURNI | TARQUINIA",
    "azienda": "Synergie",
    "motivo": "confidenza bassa"
   },
   {
+   "id": "1iyr8bq",
+   "titolo": "Expansion Job Template",
+   "azienda": "Enpal",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "arwuce",
    "titolo": "Digital Signage Analyst Internship",
    "azienda": "EssilorLuxottica",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "gz684g",
+   "titolo": "Plant & Equipment Reporting and Performance Specialist",
+   "azienda": "Webuild",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1pr19s6",
+   "titolo": "Tech Market Intelligence Manager",
+   "azienda": "EY",
    "motivo": "confidenza bassa"
   },
   {
@@ -201,9 +183,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1rte166",
-   "titolo": "Head of Facility",
-   "azienda": "Humanitas",
+   "id": "gv8kee",
+   "titolo": "Real Estate, Asset & Lease Expert",
+   "azienda": "MediaWorld",
    "motivo": "confidenza bassa"
   },
   {
@@ -219,27 +201,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "gv8kee",
-   "titolo": "Real Estate, Asset & Lease Expert",
-   "azienda": "MediaWorld",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "anfxlc",
-   "titolo": "Junior Proposal Specialist - Deal Activation Area",
-   "azienda": "EY",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1nj1oga",
-   "titolo": "Global Network Footprint Internship",
-   "azienda": "Amplifon",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "aktt0g",
-   "titolo": "Expert Commercial Italy",
-   "azienda": "Webuild",
+   "id": "1ypnsby",
+   "titolo": "Design Engineer",
+   "azienda": "Brembo",
    "motivo": "confidenza bassa"
   },
   {
@@ -249,21 +213,33 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1j1jxgw",
-   "titolo": "Manager, Legal Distributors & Emerging Markets",
-   "azienda": "Alfasigma",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "769ik4",
    "titolo": "Product Assortment Execution Internship",
    "azienda": "EssilorLuxottica",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "cy7dqa",
-   "titolo": "Global Network Footprint Manager",
-   "azienda": "Amplifon",
+   "id": "1u87jn0",
+   "titolo": "Junior Marine Business Support Advisor",
+   "azienda": "Rina",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1j1jxgw",
+   "titolo": "Manager, Legal Distributors & Emerging Markets",
+   "azienda": "Alfasigma",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "nporuu",
+   "titolo": "R&D Process Excellence & Digital Solutions Senior Manager",
+   "azienda": "Chiesi",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "72jl14",
+   "titolo": "Manufacturing Engineering System",
+   "azienda": "EssilorLuxottica",
    "motivo": "confidenza bassa"
   },
   {
@@ -273,31 +249,19 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "9kf40a",
-   "titolo": "Specialist di Sala Operativa Territoriale-Colle di Tenda (Piemonte)_CON FRANCESE _TEMPO DETERMINATO",
-   "azienda": "Anas",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "1skdpug",
    "titolo": "International Prequalification Manager.",
    "azienda": "Webuild",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "7x3osw",
-   "titolo": "Digital Product Data Management Internship",
-   "azienda": "EssilorLuxottica",
+   "id": "9kf40a",
+   "titolo": "Specialist di Sala Operativa Territoriale-Colle di Tenda (Piemonte)_CON FRANCESE _TEMPO DETERMINATO",
+   "azienda": "Anas",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "cvcz88",
-   "titolo": "AI Transformation Manager",
-   "azienda": "Satispay",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1pakbu8",
+   "id": "15dgfwm",
    "titolo": "Customer Experience & Service Innovation Manager",
    "azienda": "Telepass",
    "motivo": "confidenza bassa"
@@ -333,33 +297,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "196uimp",
-   "titolo": "Digital Energy Specialist",
-   "azienda": "Octopus Energy Italia",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "7y66s8",
    "titolo": "Stage, Product Steward",
    "azienda": "Alfasigma",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "e6y4wy",
-   "titolo": "Planning Analyst - Bid Services",
-   "azienda": "Webuild",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "guoho8",
-   "titolo": "Digital Compliance Senior Consultant - Risk Consulting",
-   "azienda": "EY",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1uhz9mm",
-   "titolo": "ICT Risk & Governance Senior Manager - Digital Risk",
-   "azienda": "EY",
    "motivo": "confidenza bassa"
   },
   {
@@ -375,57 +315,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "ufub8k",
-   "titolo": "Profili Tecnici_CATEGORIE PROTETTE ex Art. 18 L.68/99",
-   "azienda": "Anas",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1qb9191",
-   "titolo": "Responsabile Tecnico di Area - Lombardia",
-   "azienda": "Brico Center",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "j7pzoc",
-   "titolo": "Customer Support & Operations Engineer",
-   "azienda": "Mainstreaming",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "18y7r9a",
-   "titolo": "Global Store Performance Internship",
-   "azienda": "Amplifon",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "17fiy38",
-   "titolo": "Digital, Data & Modeling Senior Project Manager",
-   "azienda": "Chiesi",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "9dz68c",
-   "titolo": "Design Admin Internship",
-   "azienda": "EssilorLuxottica",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "7u62pa",
-   "titolo": "Addetto/a servizi di supporto operativo L.68/99 - art. 14",
-   "azienda": "Il Gabbiano Cooperativa Sociale",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1rxcbv6",
-   "titolo": "Sr. Associate, Production Support",
-   "azienda": "Alfasigma",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "pox2k8",
-   "titolo": "SENIOR PLANNER",
-   "azienda": "Webuild",
+   "id": "1qtutua",
+   "titolo": "EY Parthenon - Senior Consultant Financial Restructuring",
+   "azienda": "EY",
    "motivo": "confidenza bassa"
   },
   {
@@ -435,33 +327,21 @@
    "motivo": "confidenza bassa"
   },
   {
+   "id": "1me0k9i",
+   "titolo": "Clinical Innovation Project Manager - Temporary",
+   "azienda": "Chiesi",
+   "motivo": "confidenza bassa"
+  },
+  {
    "id": "162hjkp",
    "titolo": "Tenders & Project Specialist",
    "azienda": "FAAC Technologies",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "5k56a0",
-   "titolo": "Risk Analytics & Data Science Senior Consultant - Risk Consulting",
-   "azienda": "EY",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "4ib5x8",
-   "titolo": "R&D Category Manager - Temporary",
-   "azienda": "Chiesi",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "34hiqa",
    "titolo": "R&D GRAPS Affiliate and Partnership Oversight Unit Head",
    "azienda": "Chiesi",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1i3lf20",
-   "titolo": "RSM Space Allocation Specialist",
-   "azienda": "EssilorLuxottica",
    "motivo": "confidenza bassa"
   },
   {
@@ -477,15 +357,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "7bp87x",
-   "titolo": "Technical Office Specialist",
-   "azienda": "Cigierre",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "qox310",
-   "titolo": "Facility Manager Equipment",
-   "azienda": "Cigierre",
+   "id": "qadl9y",
+   "titolo": "Plant Production System Specialist",
+   "azienda": "Brembo",
    "motivo": "confidenza bassa"
   },
   {
@@ -507,12 +381,6 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1113s6i",
-   "titolo": "Digital Sales & Customer Experience Specialist",
-   "azienda": "Unipol",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "1h71ppm",
    "titolo": "Fleet Service Authority Specialist",
    "azienda": "Unipol",
@@ -528,12 +396,6 @@
    "id": "1n16cpi",
    "titolo": "Fleet Allocation & BI Specialist",
    "azienda": "Unipol",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "2nrrrh",
-   "titolo": "Revenue Operations Specialist",
-   "azienda": "Sibill",
    "motivo": "confidenza bassa"
   },
   {
@@ -555,39 +417,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1mq9jom",
-   "titolo": "Responsabile Sociale",
-   "azienda": "Il Gabbiano Cooperativa Sociale",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1rh4uf8",
-   "titolo": "Technical Project Specialist",
-   "azienda": "Würth Italia",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "1mfld0m",
    "titolo": "OPERATIONS & BUSINESS PROCESS MANAGER",
    "azienda": "Studio Santagostino",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1i8h4fw",
-   "titolo": "Operations Lead",
-   "azienda": "Tuidi",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1w2eqka",
-   "titolo": "Installation, Commissioning & Product Quality Coordinator",
-   "azienda": "Schnell Group",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "n4vbeg",
-   "titolo": "Stage Assistente Site Manager - Sesto San Giovanni",
-   "azienda": "Apleona Italy",
+   "id": "oa9g5h",
+   "titolo": "IT Senior Real Estate Transactions Manager, EU Real Estate",
+   "azienda": "Amazon",
    "motivo": "confidenza bassa"
   },
   {
@@ -615,21 +453,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "u7t36d",
-   "titolo": "Energy Specialist",
-   "azienda": "Octopus Energy Italia",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1u3posw",
-   "titolo": "ICT Compliance Specialist",
-   "azienda": "Unipol",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "tiiuk2",
    "titolo": "Senior Technical Success Manager",
    "azienda": "Agile Lab",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "1ktngey",
+   "titolo": "Business Development Operations Intern",
+   "azienda": "Enpal",
    "motivo": "confidenza bassa"
   },
   {
@@ -639,27 +471,9 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "unrjaa",
-   "titolo": "Ground Operations Manager Ref.GOM_2026",
-   "azienda": "OHB Italia",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "1sw6gg5",
-   "titolo": "Energy Specialist",
-   "azienda": "Octopus Energy Italia",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "1sxqpwz",
    "titolo": "Technical Planner (categorie protette)",
    "azienda": "Var Group",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "evy7r5",
-   "titolo": "Digital Energy Specialist",
-   "azienda": "Octopus Energy Italia",
    "motivo": "confidenza bassa"
   }
  ]

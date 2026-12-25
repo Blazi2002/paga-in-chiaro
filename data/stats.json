@@ -1,161 +1,169 @@
 {
- "aggiornato": "2026-12-24",
- "letti": 18903,
- "inItalia": 10333,
- "rilancio": "2026-12-24T04:07:43.378Z",
- "conRal": 4486,
- "posti": 4284,
- "schede": 3087,
- "quotaConRal": 84,
+ "aggiornato": "2026-12-25",
+ "letti": 18424,
+ "inItalia": 9863,
+ "conRal": 4421,
+ "posti": 4216,
+ "schede": 3042,
+ "quotaConRal": 85,
  "chiusiAlControllo": 0,
  "quote": {
-  "azienda": 4051,
+  "azienda": 3986,
   "aggregatore": 0,
-  "agenzia": 435
+  "agenzia": 437
  },
  "quotePercento": {
-  "azienda": 90.3,
+  "azienda": 90.2,
   "aggregatore": 0,
-  "agenzia": 9.7
+  "agenzia": 9.9
  },
  "tettoAgenzie": {
   "quota": "per settore",
   "modo": "settore",
-  "agenzieLette": 3442,
-  "agenziePubblicate": 435,
+  "agenzieLette": 3339,
+  "agenziePubblicate": 437,
   "conCliente": 4,
   "perSettorePrima": {
    "Finanza e amministrazione": {
     "aziende": 325,
-    "agenzie": 188,
+    "agenzie": 185,
     "quota": 0.05,
     "maxAgenzie": 17
    },
-   "Vendite e business": {
-    "aziende": 235,
-    "agenzie": 106,
-    "quota": 0.05,
-    "maxAgenzie": 12
-   },
    "Ingegneria e R&D": {
-    "aziende": 364,
-    "agenzie": 288,
+    "aziende": 361,
+    "agenzie": 278,
     "quota": 0.05,
     "maxAgenzie": 19
    },
    "Produzione e operai": {
-    "aziende": 48,
-    "agenzie": 1080,
+    "aziende": 45,
+    "agenzie": 1048,
     "quota": 0.15,
-    "maxAgenzie": 8
+    "maxAgenzie": 7
    },
    "Tech e IT": {
-    "aziende": 700,
-    "agenzie": 61,
+    "aziende": 696,
+    "agenzie": 59,
     "quota": 0.05,
     "maxAgenzie": 36
    },
    "Tecnici ed edilizia": {
-    "aziende": 138,
-    "agenzie": 366,
+    "aziende": 148,
+    "agenzie": 351,
     "quota": 0.15,
-    "maxAgenzie": 24
+    "maxAgenzie": 26
    },
-   "Segreteria e uffici": {
-    "aziende": 43,
-    "agenzie": 82,
+   "Vendite e business": {
+    "aziende": 231,
+    "agenzie": 104,
     "quota": 0.05,
-    "maxAgenzie": 2
+    "maxAgenzie": 12
    },
    "Marketing e design": {
     "aziende": 113,
-    "agenzie": 32,
+    "agenzie": 31,
     "quota": 0.05,
     "maxAgenzie": 5
    },
-   "Negozi e supermercati": {
-    "aziende": 801,
-    "agenzie": 276,
-    "quota": 0.15,
-    "maxAgenzie": 141
-   },
-   "Logistica e magazzino": {
-    "aziende": 181,
-    "agenzie": 484,
-    "quota": 0.15,
-    "maxAgenzie": 31
-   },
-   "Consulenza e progetti": {
-    "aziende": 163,
-    "agenzie": 8,
-    "quota": 0.05,
-    "maxAgenzie": 8
-   },
-   "Pulizie e servizi": {
-    "aziende": 52,
-    "agenzie": 180,
-    "quota": 0.15,
-    "maxAgenzie": 9
-   },
-   "HR e paghe": {
-    "aziende": 99,
-    "agenzie": 49,
-    "quota": 0.2,
-    "maxAgenzie": 24
-   },
-   "Ristorazione e turismo": {
-    "aziende": 628,
-    "agenzie": 134,
-    "quota": 0.15,
-    "maxAgenzie": 110
-   },
-   "Assistenza clienti": {
-    "aziende": 21,
-    "agenzie": 23,
-    "quota": 0.15,
-    "maxAgenzie": 3
-   },
    "Legale e compliance": {
-    "aziende": 43,
+    "aziende": 42,
     "agenzie": 6,
     "quota": 0.2,
     "maxAgenzie": 6
    },
    "Sanità e assistenza": {
-    "aziende": 55,
-    "agenzie": 73,
+    "aziende": 52,
+    "agenzie": 71,
     "quota": 0.15,
     "maxAgenzie": 9
    },
-   "Altro": {
-    "aziende": 42,
-    "agenzie": 6,
+   "Negozi e supermercati": {
+    "aziende": 785,
+    "agenzie": 268,
     "quota": 0.15,
-    "maxAgenzie": 6
+    "maxAgenzie": 138
+   },
+   "Logistica e magazzino": {
+    "aziende": 179,
+    "agenzie": 464,
+    "quota": 0.15,
+    "maxAgenzie": 31
+   },
+   "Pulizie e servizi": {
+    "aziende": 53,
+    "agenzie": 177,
+    "quota": 0.15,
+    "maxAgenzie": 9
+   },
+   "HR e paghe": {
+    "aziende": 97,
+    "agenzie": 46,
+    "quota": 0.2,
+    "maxAgenzie": 24
+   },
+   "Ristorazione e turismo": {
+    "aziende": 630,
+    "agenzie": 132,
+    "quota": 0.15,
+    "maxAgenzie": 111
+   },
+   "Consulenza e progetti": {
+    "aziende": 150,
+    "agenzie": 9,
+    "quota": 0.05,
+    "maxAgenzie": 7
+   },
+   "Assistenza clienti": {
+    "aziende": 26,
+    "agenzie": 22,
+    "quota": 0.15,
+    "maxAgenzie": 4
+   },
+   "Segreteria e uffici": {
+    "aziende": 43,
+    "agenzie": 83,
+    "quota": 0.05,
+    "maxAgenzie": 2
+   },
+   "Altro": {
+    "aziende": 10,
+    "agenzie": 5,
+    "quota": 0.15,
+    "maxAgenzie": 1
    }
   },
   "perGruppo": [
    4,
-   394,
+   386,
    52,
    0
   ],
-  "conSettoreCliente": 394,
-  "massimoTotale": 450,
-  "toltiDopoISettori": 15
+  "conSettoreCliente": 386,
+  "massimoTotale": 442,
+  "toltiDopoISettori": 5
  },
- "fontiCambiate": [],
- "robotsCambiati": [],
- "vecchi": 667,
+ "fontiCambiate": [
+  {
+   "nome": "Ali Professional",
+   "motivo": "429, notte 1 di 3"
+  }
+ ],
+ "robotsCambiati": [
+  "careers.geaerospace.com",
+  "careers.siemens-healthineers.com",
+  "iongroup.com"
+ ],
+ "vecchi": 675,
  "scarti": {
-  "provvigioni o partita IVA": 54,
-  "fuori Italia": 8480,
-  "senza RAL": 1429,
-  "cifra non plausibile": 107,
-  "scaduto (data già passata)": 26,
-  "solo netto": 141,
-  "fuori Italia (lo dice il titolo)": 2,
+  "provvigioni o partita IVA": 52,
+  "senza RAL": 1200,
+  "fuori Italia": 8476,
+  "cifra non plausibile": 106,
   "candidatura spontanea": 5,
+  "fuori Italia (lo dice il titolo)": 2,
+  "scaduto (data già passata)": 23,
+  "solo netto": 138,
   "remoto non aperto all'Italia": 3,
   "cifra scartata a mano": 1
  },
@@ -227,10 +235,10 @@
    "url": "https://careers.ducati.com/job/view-job.php?id=606-tirocinio-apparel-ducati-retail-bologna&language=it"
   },
   {
-   "titolo": "Back Office & Quality Control Intern",
-   "fonte": "OTB",
-   "motivo": "solo netto",
-   "url": "https://careers.otb.net/job/Noventa-Vicentina-Back-Office-&-Quality-Control-Intern/1375867457/"
+   "titolo": "HR Talent Acquisition ed Employer Branding (Tirocinio curriculare)",
+   "fonte": "OVS",
+   "motivo": "cifra non plausibile",
+   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8886-hr-talent-acquisition-ed-employer-branding-tirocinio-curriculare-mestre&language=it"
   },
   {
    "titolo": "Footwear Materials R&D Intern",
@@ -239,16 +247,16 @@
    "url": "https://careers.otb.net/job/Marostica-Footwear-Materials-R&D-Intern/1374942157/"
   },
   {
+   "titolo": "Back Office & Quality Control Intern",
+   "fonte": "OTB",
+   "motivo": "solo netto",
+   "url": "https://careers.otb.net/job/Noventa-Vicentina-Back-Office-&-Quality-Control-Intern/1375867457/"
+  },
+  {
    "titolo": "Intern Orlatura",
    "fonte": "OTB",
    "motivo": "solo netto",
    "url": "https://careers.otb.net/job/Pianezze-Intern-Orlatura/1378611457/"
-  },
-  {
-   "titolo": "HR Talent Acquisition ed Employer Branding (Tirocinio curriculare)",
-   "fonte": "OVS",
-   "motivo": "cifra non plausibile",
-   "url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8886-hr-talent-acquisition-ed-employer-branding-tirocinio-curriculare-mestre&language=it"
   },
   {
    "titolo": "2027 Pathways Internship – MBA & Master of Engineering | Operations Leadership | Italy",
@@ -335,13 +343,13 @@
    "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/stage-backoffice-commerciale-366559"
   }
  ],
- "sospesi": 508,
+ "sospesi": 486,
  "sospesiPerFonte": [
   {
    "nome": "Synergie",
-   "sospesi": 461,
-   "totale": 4041,
-   "quota": 11.4
+   "sospesi": 438,
+   "totale": 3881,
+   "quota": 11.3
   },
   {
    "nome": "Humanitas",
@@ -360,6 +368,12 @@
    "sospesi": 5,
    "totale": 27,
    "quota": 18.5
+  },
+  {
+   "nome": "Croce Rossa Italiana",
+   "sospesi": 4,
+   "totale": 9,
+   "quota": 44.4
   },
   {
    "nome": "Var Group",
@@ -390,18 +404,6 @@
    "sospesi": 2,
    "totale": 32,
    "quota": 6.3
-  },
-  {
-   "nome": "Amplifon",
-   "sospesi": 2,
-   "totale": 63,
-   "quota": 3.2
-  },
-  {
-   "nome": "Amazon",
-   "sospesi": 2,
-   "totale": 161,
-   "quota": 1.2
   },
   {
    "nome": "Webuild",
@@ -440,12 +442,6 @@
    "quota": 100
   },
   {
-   "nome": "Croce Rossa Italiana",
-   "sospesi": 1,
-   "totale": 9,
-   "quota": 11.1
-  },
-  {
    "nome": "G-P",
    "sospesi": 1,
    "totale": 3,
@@ -480,13 +476,25 @@
    "sospesi": 1,
    "totale": 4,
    "quota": 25
+  },
+  {
+   "nome": "IMESA",
+   "sospesi": 1,
+   "totale": 8,
+   "quota": 12.5
+  },
+  {
+   "nome": "Amazon",
+   "sospesi": 1,
+   "totale": 160,
+   "quota": 0.6
   }
  ],
- "conExtra": 383,
+ "conExtra": 379,
  "avvio": {
   "evento": "workflow_dispatch",
-  "creato": "2026-12-24T04:05:21Z",
-  "iniziato": "2026-12-24T04:05:21Z",
+  "creato": "2026-12-25T02:07:11Z",
+  "iniziato": "2026-12-25T02:07:11Z",
   "minutiInCoda": 0
  },
  "fonti": [
@@ -556,17 +564,6 @@
    "letti": 2
   },
   {
-   "nome": "Foresea Technologies",
-   "ats": "lever",
-   "letti": 27
-  },
-  {
-   "nome": "AlfaDocs",
-   "ats": "workable",
-   "letti": 0,
-   "errore": "HTTP 404 su https://apply.workable.com/api/v3/accounts/alfadocs/jobs"
-  },
-  {
    "nome": "D-Orbit",
    "ats": "diretto",
    "letti": 15
@@ -587,9 +584,19 @@
    "letti": 4
   },
   {
-   "nome": "DiliTrust",
+   "nome": "Foresea Technologies",
    "ats": "lever",
-   "letti": 25
+   "letti": 27
+  },
+  {
+   "nome": "ION Group",
+   "ats": "diretto",
+   "letti": 13
+  },
+  {
+   "nome": "Centro Cardiologico Monzino",
+   "ats": "diretto",
+   "letti": 3
   },
   {
    "nome": "Carrefour",
@@ -597,9 +604,9 @@
    "letti": 115
   },
   {
-   "nome": "Accor Italia",
-   "ats": "diretto",
-   "letti": 52
+   "nome": "DiliTrust",
+   "ats": "lever",
+   "letti": 25
   },
   {
    "nome": "ESW",
@@ -607,19 +614,40 @@
    "letti": 1
   },
   {
+   "nome": "Accor Italia",
+   "ats": "diretto",
+   "letti": 52
+  },
+  {
+   "nome": "Andplus",
+   "ats": "diretto",
+   "letti": 3
+  },
+  {
+   "nome": "OHB Italia",
+   "ats": "diretto",
+   "letti": 29
+  },
+  {
+   "nome": "AlfaDocs",
+   "ats": "workable",
+   "letti": 0,
+   "errore": "HTTP 404 su https://apply.workable.com/api/v3/accounts/alfadocs/jobs"
+  },
+  {
+   "nome": "TIM",
+   "ats": "diretto",
+   "letti": 0
+  },
+  {
    "nome": "Unispace",
    "ats": "greenhouse",
    "letti": 5
   },
   {
-   "nome": "TIM",
-   "ats": "diretto",
-   "letti": 1
-  },
-  {
    "nome": "Satispay",
    "ats": "ashby",
-   "letti": 71
+   "letti": 70
   },
   {
    "nome": "Itinera",
@@ -627,9 +655,24 @@
    "letti": 4
   },
   {
-   "nome": "Centro Cardiologico Monzino",
+   "nome": "Siemens Healthineers Italia",
    "ats": "diretto",
-   "letti": 4
+   "letti": 9
+  },
+  {
+   "nome": "Experian",
+   "ats": "diretto",
+   "letti": 3
+  },
+  {
+   "nome": "Willis Towers Watson",
+   "ats": "diretto",
+   "letti": 5
+  },
+  {
+   "nome": "Prima",
+   "ats": "lever",
+   "letti": 86
   },
   {
    "nome": "Soho House",
@@ -638,49 +681,9 @@
    "errore": "robots.txt non raggiungibile: fetch failed — ENOTFOUND: getaddrinfo ENOTFOUND boards-api.eu.greenhouse.io"
   },
   {
-   "nome": "Munich Re Italia",
-   "ats": "diretto",
-   "letti": 1
-  },
-  {
-   "nome": "Siemens Healthineers Italia",
-   "ats": "diretto",
-   "letti": 9
-  },
-  {
-   "nome": "Willis Towers Watson",
-   "ats": "diretto",
-   "letti": 5
-  },
-  {
-   "nome": "Musixmatch",
-   "ats": "lever",
-   "letti": 6
-  },
-  {
    "nome": "Docebo",
    "ats": "ashby",
-   "letti": 35
-  },
-  {
-   "nome": "OHB Italia",
-   "ats": "diretto",
-   "letti": 29
-  },
-  {
-   "nome": "Experian",
-   "ats": "diretto",
-   "letti": 3
-  },
-  {
-   "nome": "Serenis",
-   "ats": "ashby",
-   "letti": 3
-  },
-  {
-   "nome": "Prima",
-   "ats": "lever",
-   "letti": 86
+   "letti": 34
   },
   {
    "nome": "Gruppo Pirola",
@@ -688,25 +691,40 @@
    "letti": 28
   },
   {
+   "nome": "Musixmatch",
+   "ats": "lever",
+   "letti": 6
+  },
+  {
+   "nome": "Serenis",
+   "ats": "ashby",
+   "letti": 3
+  },
+  {
+   "nome": "Munich Re Italia",
+   "ats": "diretto",
+   "letti": 1
+  },
+  {
    "nome": "Deliveroo",
    "ats": "greenhouse",
-   "letti": 185
+   "letti": 182
+  },
+  {
+   "nome": "Stantup",
+   "ats": "diretto",
+   "letti": 8
   },
   {
    "nome": "Qonto",
    "ats": "ashby",
-   "letti": 53
+   "letti": 52
   },
   {
    "nome": "Iliad",
    "ats": "teamtailor",
    "letti": 0,
    "saltata": "bloccata"
-  },
-  {
-   "nome": "Andplus",
-   "ats": "diretto",
-   "letti": 3
   },
   {
    "nome": "Nozomi Networks",
@@ -729,6 +747,11 @@
    "letti": 12
   },
   {
+   "nome": "Digital360",
+   "ats": "diretto",
+   "letti": 9
+  },
+  {
    "nome": "Avio Aero",
    "ats": "phenom",
    "letti": 1
@@ -741,7 +764,7 @@
   {
    "nome": "Gruppo FS Italiane",
    "ats": "diretto",
-   "letti": 3
+   "letti": 2
   },
   {
    "nome": "Cisco",
@@ -754,16 +777,6 @@
    "letti": 11
   },
   {
-   "nome": "L'Oréal Italia",
-   "ats": "radancy",
-   "letti": 18
-  },
-  {
-   "nome": "ION Group",
-   "ats": "diretto",
-   "letti": 13
-  },
-  {
    "nome": "BCG",
    "ats": "phenom",
    "letti": 64
@@ -771,7 +784,12 @@
   {
    "nome": "Marsh McLennan",
    "ats": "phenom",
-   "letti": 13
+   "letti": 7
+  },
+  {
+   "nome": "L'Oréal Italia",
+   "ats": "radancy",
+   "letti": 21
   },
   {
    "nome": "Ducati",
@@ -784,9 +802,9 @@
    "letti": 12
   },
   {
-   "nome": "Stantup",
+   "nome": "BDO Italia",
    "ats": "diretto",
-   "letti": 8
+   "letti": 38
   },
   {
    "nome": "McDonald's Italia",
@@ -794,24 +812,44 @@
    "letti": 331
   },
   {
-   "nome": "Moneyfarm",
-   "ats": "workable",
-   "letti": 6
-  },
-  {
-   "nome": "Digital360",
-   "ats": "diretto",
-   "letti": 9
-  },
-  {
    "nome": "Esselunga",
    "ats": "successfactors",
    "letti": 28
   },
   {
+   "nome": "EY",
+   "ats": "successfactors",
+   "letti": 148
+  },
+  {
+   "nome": "OVS",
+   "ats": "diretto",
+   "letti": 273
+  },
+  {
+   "nome": "Webuild",
+   "ats": "successfactors",
+   "letti": 81
+  },
+  {
+   "nome": "MediaWorld",
+   "ats": "successfactors",
+   "letti": 101
+  },
+  {
    "nome": "Humanitas",
    "ats": "successfactors",
    "letti": 146
+  },
+  {
+   "nome": "Lavazza",
+   "ats": "successfactors",
+   "letti": 8
+  },
+  {
+   "nome": "Barilla",
+   "ats": "successfactors",
+   "letti": 23
   },
   {
    "nome": "Campari",
@@ -824,6 +862,11 @@
    "letti": 17
   },
   {
+   "nome": "ITA Airways",
+   "ats": "successfactors",
+   "letti": 14
+  },
+  {
    "nome": "Recordati",
    "ats": "successfactors",
    "letti": 14
@@ -834,9 +877,19 @@
    "letti": 4
   },
   {
+   "nome": "EssilorLuxottica",
+   "ats": "successfactors",
+   "letti": 153
+  },
+  {
    "nome": "CNH",
    "ats": "successfactors",
    "letti": 78
+  },
+  {
+   "nome": "Moneyfarm",
+   "ats": "workable",
+   "letti": 6
   },
   {
    "nome": "Technoprobe",
@@ -859,6 +912,11 @@
    "letti": 16
   },
   {
+   "nome": "Dolce & Gabbana",
+   "ats": "successfactors",
+   "letti": 28
+  },
+  {
    "nome": "Cassa Centrale Banca",
    "ats": "successfactors",
    "letti": 11
@@ -877,6 +935,16 @@
    "nome": "Tod's",
    "ats": "successfactors",
    "letti": 13
+  },
+  {
+   "nome": "Diasorin",
+   "ats": "successfactors",
+   "letti": 82
+  },
+  {
+   "nome": "Boehringer Ingelheim Italia",
+   "ats": "successfactors",
+   "letti": 9
   },
   {
    "nome": "Intesa Sanpaolo",
@@ -904,41 +972,6 @@
    "letti": 8
   },
   {
-   "nome": "BDO Italia",
-   "ats": "diretto",
-   "letti": 36
-  },
-  {
-   "nome": "Webuild",
-   "ats": "successfactors",
-   "letti": 81
-  },
-  {
-   "nome": "OVS",
-   "ats": "diretto",
-   "letti": 273
-  },
-  {
-   "nome": "Ferrero",
-   "ats": "successfactors",
-   "letti": 413
-  },
-  {
-   "nome": "Amazon",
-   "ats": "amazon",
-   "letti": 165
-  },
-  {
-   "nome": "Boehringer Ingelheim Italia",
-   "ats": "successfactors",
-   "letti": 9
-  },
-  {
-   "nome": "Ariston Group",
-   "ats": "successfactors",
-   "letti": 148
-  },
-  {
    "nome": "Chiesi",
    "ats": "successfactors",
    "letti": 38
@@ -949,24 +982,29 @@
    "letti": 16
   },
   {
-   "nome": "Unipol",
-   "ats": "oracle",
-   "letti": 103
+   "nome": "CRIF",
+   "ats": "successfactors",
+   "letti": 34
   },
   {
-   "nome": "Lavazza",
+   "nome": "Telepass",
    "ats": "successfactors",
-   "letti": 8
+   "letti": 20
   },
   {
-   "nome": "Barilla",
+   "nome": "Ferrero",
    "ats": "successfactors",
-   "letti": 23
+   "letti": 414
   },
   {
-   "nome": "EssilorLuxottica",
+   "nome": "Ariston Group",
    "ats": "successfactors",
-   "letti": 153
+   "letti": 148
+  },
+  {
+   "nome": "Amazon",
+   "ats": "amazon",
+   "letti": 164
   },
   {
    "nome": "Aeroporti di Roma",
@@ -974,34 +1012,19 @@
    "letti": 14
   },
   {
-   "nome": "Dolce & Gabbana",
-   "ats": "successfactors",
-   "letti": 28
-  },
-  {
-   "nome": "Diasorin",
-   "ats": "successfactors",
-   "letti": 83
-  },
-  {
-   "nome": "MediaWorld",
-   "ats": "successfactors",
-   "letti": 101
-  },
-  {
-   "nome": "ITA Airways",
-   "ats": "successfactors",
-   "letti": 14
+   "nome": "Unipol",
+   "ats": "oracle",
+   "letti": 103
   },
   {
    "nome": "Datadog",
    "ats": "greenhouse",
-   "letti": 379
+   "letti": 375
   },
   {
    "nome": "Adyen",
    "ats": "greenhouse",
-   "letti": 196
+   "letti": 194
   },
   {
    "nome": "Var Group",
@@ -1009,9 +1032,9 @@
    "letti": 71
   },
   {
-   "nome": "Deloitte",
-   "ats": "avature",
-   "letti": 424
+   "nome": "INWIT",
+   "ats": "oracle",
+   "letti": 6
   },
   {
    "nome": "Retelit",
@@ -1019,19 +1042,29 @@
    "letti": 7
   },
   {
-   "nome": "INWIT",
-   "ats": "oracle",
-   "letti": 6
+   "nome": "Synergie",
+   "ats": "agenzia",
+   "letti": 4059
   },
   {
    "nome": "Axpo Italia",
    "ats": "teamtailor",
-   "letti": 436
+   "letti": 437
+  },
+  {
+   "nome": "Deloitte",
+   "ats": "avature",
+   "letti": 431
   },
   {
    "nome": "Leroy Merlin",
    "ats": "teamtailor",
-   "letti": 86
+   "letti": 81
+  },
+  {
+   "nome": "Groupama Italia",
+   "ats": "oracle",
+   "letti": 15
   },
   {
    "nome": "AGSM AIM",
@@ -1042,11 +1075,6 @@
    "nome": "Brico Center",
    "ats": "teamtailor",
    "letti": 43
-  },
-  {
-   "nome": "Cigierre",
-   "ats": "teamtailor",
-   "letti": 393
   },
   {
    "nome": "Airbnb",
@@ -1084,19 +1112,19 @@
    "saltata": "collegata"
   },
   {
-   "nome": "Groupama Italia",
-   "ats": "oracle",
-   "letti": 15
+   "nome": "Cigierre",
+   "ats": "teamtailor",
+   "letti": 393
   },
   {
    "nome": "Octopus Energy Italia",
    "ats": "lever",
-   "letti": 164
+   "letti": 162
   },
   {
    "nome": "WPP Media",
    "ats": "greenhouse",
-   "letti": 892
+   "letti": 897
   },
   {
    "nome": "Irideos",
@@ -1107,12 +1135,12 @@
   {
    "nome": "Lexroom",
    "ats": "ashby",
-   "letti": 57
+   "letti": 56
   },
   {
    "nome": "Dpway",
    "ats": "teamtailor",
-   "letti": 25
+   "letti": 26
   },
   {
    "nome": "Digital Pills",
@@ -1170,11 +1198,6 @@
    "letti": 4
   },
   {
-   "nome": "Telepass",
-   "ats": "successfactors",
-   "letti": 20
-  },
-  {
    "nome": "Reale Mutua",
    "ats": "oracle",
    "letti": 22
@@ -1202,7 +1225,7 @@
   {
    "nome": "Ashby",
    "ats": "ashby",
-   "letti": 58
+   "letti": 57
   },
   {
    "nome": "LemFi",
@@ -1267,7 +1290,7 @@
   {
    "nome": "Camunda",
    "ats": "ashby",
-   "letti": 47
+   "letti": 46
   },
   {
    "nome": "Tailor&Fox",
@@ -1282,7 +1305,7 @@
   {
    "nome": "Jensen Hughes",
    "ats": "greenhouse",
-   "letti": 174
+   "letti": 176
   },
   {
    "nome": "Deerns",
@@ -1298,6 +1321,11 @@
    "nome": "Obicà Mozzarella Bar",
    "ats": "teamtailor",
    "letti": 17
+  },
+  {
+   "nome": "Aldi Italia",
+   "ats": "successfactors",
+   "letti": 127
   },
   {
    "nome": "Il Gabbiano Cooperativa Sociale",
@@ -1333,11 +1361,6 @@
    "nome": "Praesidium",
    "ats": "teamtailor",
    "letti": 60
-  },
-  {
-   "nome": "CRIF",
-   "ats": "successfactors",
-   "letti": 34
   },
   {
    "nome": "Target Italia",
@@ -1387,7 +1410,7 @@
   {
    "nome": "RTB House",
    "ats": "greenhouse",
-   "letti": 60
+   "letti": 59
   },
   {
    "nome": "OneStream",
@@ -1400,9 +1423,10 @@
    "letti": 6
   },
   {
-   "nome": "Enel",
-   "ats": "avature",
-   "letti": 6
+   "nome": "Brembo",
+   "ats": "oracle",
+   "letti": 144,
+   "ferma": "fa-eonj-saasfaprod1.fa.ocs.oraclecloud.com: 3 pagine di fila senza titolo e testo dell'annuncio"
   },
   {
    "nome": "Bauli",
@@ -1410,9 +1434,24 @@
    "letti": 17
   },
   {
+   "nome": "Enel",
+   "ats": "avature",
+   "letti": 6
+  },
+  {
    "nome": "Croce Rossa Italiana",
    "ats": "inrecruiting",
    "letti": 17
+  },
+  {
+   "nome": "Amplifon",
+   "ats": "oracle",
+   "letti": 693
+  },
+  {
+   "nome": "Sintesia e KanbanBOX",
+   "ats": "inrecruiting",
+   "letti": 3
   },
   {
    "nome": "Schnell",
@@ -1420,8 +1459,8 @@
    "letti": 12
   },
   {
-   "nome": "Sintesia e KanbanBOX",
-   "ats": "inrecruiting",
+   "nome": "Omnishopper",
+   "ats": "teamtailor",
    "letti": 3
   },
   {
@@ -1430,27 +1469,9 @@
    "letti": 10
   },
   {
-   "nome": "Base.com",
-   "ats": "workable",
-   "letti": 0,
-   "errore": "rallentata: apply.workable.com (HTTP 429, Retry-After 0 s)",
-   "rallentata": "apply.workable.com: fermo fino al prossimo giro (429)"
-  },
-  {
-   "nome": "Omnishopper",
-   "ats": "teamtailor",
-   "letti": 3
-  },
-  {
-   "nome": "Ali Professional",
-   "ats": "workable",
-   "letti": 0,
-   "rallentata": "apply.workable.com: HTTP 429"
-  },
-  {
    "nome": "Sibill",
    "ats": "ashby",
-   "letti": 14
+   "letti": 15
   },
   {
    "nome": "Cirrus Logic",
@@ -1460,7 +1481,7 @@
   {
    "nome": "Capco",
    "ats": "greenhouse",
-   "letti": 653
+   "letti": 652
   },
   {
    "nome": "InterSystems",
@@ -1498,14 +1519,14 @@
    "letti": 35
   },
   {
+   "nome": "Tetra Pak Italia",
+   "ats": "successfactors",
+   "letti": 241
+  },
+  {
    "nome": "Lungarno Collection",
    "ats": "teamtailor",
    "letti": 28
-  },
-  {
-   "nome": "Tetra Pak Italia",
-   "ats": "successfactors",
-   "letti": 251
   },
   {
    "nome": "WSP Italy",
@@ -1515,12 +1536,12 @@
   {
    "nome": "Shopfully",
    "ats": "greenhouse",
-   "letti": 14
+   "letti": 15
   },
   {
    "nome": "Unobravo",
    "ats": "teamtailor",
-   "letti": 10
+   "letti": 9
   },
   {
    "nome": "G-P",
@@ -1533,14 +1554,14 @@
    "letti": 38
   },
   {
-   "nome": "Landor",
-   "ats": "greenhouse",
-   "letti": 63
-  },
-  {
    "nome": "Tuidi",
    "ats": "teamtailor",
    "letti": 5
+  },
+  {
+   "nome": "Landor",
+   "ats": "greenhouse",
+   "letti": 63
   },
   {
    "nome": "ePackPro",
@@ -1558,14 +1579,14 @@
    "letti": 95
   },
   {
-   "nome": "ZURU",
-   "ats": "ashby",
-   "letti": 87
-  },
-  {
    "nome": "Yokohama",
    "ats": "teamtailor",
    "letti": 6
+  },
+  {
+   "nome": "ZURU",
+   "ats": "ashby",
+   "letti": 87
   },
   {
    "nome": "Dandy",
@@ -1588,42 +1609,27 @@
    "letti": 2
   },
   {
-   "nome": "TransPerfect",
-   "ats": "recruitee",
-   "letti": 754
-  },
-  {
    "nome": "LCA Studio Legale",
    "ats": "inrecruiting",
    "letti": 6
   },
   {
+   "nome": "TransPerfect",
+   "ats": "recruitee",
+   "letti": 754
+  },
+  {
    "nome": "Huawei",
    "ats": "teamtailor",
-   "letti": 179
+   "letti": 176
   },
   {
-   "nome": "Brembo",
-   "ats": "oracle",
-   "letti": 145
-  },
-  {
-   "nome": "Aldi Italia",
-   "ats": "successfactors",
-   "letti": 127
-  },
-  {
-   "nome": "EY",
-   "ats": "successfactors",
-   "letti": 151
+   "nome": "Base.com",
+   "ats": "workable",
+   "letti": 9
   },
   {
    "nome": "Maggioli",
-   "ats": "inrecruiting",
-   "letti": 44
-  },
-  {
-   "nome": "Würth Italia",
    "ats": "inrecruiting",
    "letti": 43
   },
@@ -1633,9 +1639,9 @@
    "letti": 19
   },
   {
-   "nome": "Amplifon",
-   "ats": "oracle",
-   "letti": 688
+   "nome": "Würth Italia",
+   "ats": "inrecruiting",
+   "letti": 43
   },
   {
    "nome": "Zucchetti",
@@ -1648,19 +1654,10 @@
    "letti": 28
   },
   {
-   "nome": "Rinascente",
-   "ats": "inrecruiting",
-   "letti": 9
-  },
-  {
-   "nome": "Lutech",
-   "ats": "inrecruiting",
-   "letti": 59
-  },
-  {
-   "nome": "Carel",
-   "ats": "inrecruiting",
-   "letti": 28
+   "nome": "Ali Professional",
+   "ats": "workable",
+   "letti": 0,
+   "rallentata": "apply.workable.com: HTTP 429"
   },
   {
    "nome": "BRT",
@@ -1668,19 +1665,35 @@
    "letti": 21
   },
   {
+   "nome": "Carel",
+   "ats": "inrecruiting",
+   "letti": 28
+  },
+  {
+   "nome": "Rinascente",
+   "ats": "inrecruiting",
+   "letti": 8
+  },
+  {
+   "nome": "Lutech",
+   "ats": "inrecruiting",
+   "letti": 59
+  },
+  {
    "nome": "Frigel",
    "ats": "inrecruiting",
    "letti": 2
   },
   {
-   "nome": "La Marzocco",
-   "ats": "inrecruiting",
-   "letti": 14
+   "nome": "Human Company",
+   "ats": "allibo",
+   "letti": 0,
+   "saltata": "bloccata"
   },
   {
    "nome": "Normal Italia",
    "ats": "teamtailor",
-   "letti": 39
+   "letti": 44
   },
   {
    "nome": "Dolomiti Energia",
@@ -1688,29 +1701,28 @@
    "letti": 4
   },
   {
-   "nome": "TELT",
-   "ats": "inrecruiting",
-   "letti": 13
-  },
-  {
-   "nome": "Moltiply",
-   "ats": "inrecruiting",
-   "letti": 17
-  },
-  {
-   "nome": "Gruppo Barchetti",
+   "nome": "GPI",
    "ats": "allibo",
-   "letti": 28
+   "letti": 0,
+   "saltata": "bloccata"
   },
   {
    "nome": "Kineton",
    "ats": "allibo",
-   "letti": 38
+   "letti": 0,
+   "saltata": "bloccata"
   },
   {
-   "nome": "Human Company",
+   "nome": "Gruppo Barchetti",
    "ats": "allibo",
-   "letti": 57
+   "letti": 0,
+   "saltata": "bloccata"
+  },
+  {
+   "nome": "Gifrab Italia",
+   "ats": "allibo",
+   "letti": 0,
+   "saltata": "bloccata"
   },
   {
    "nome": "Banca Profilo",
@@ -1728,14 +1740,20 @@
    "letti": 11
   },
   {
-   "nome": "GPI",
-   "ats": "allibo",
-   "letti": 37
+   "nome": "La Marzocco",
+   "ats": "inrecruiting",
+   "letti": 14
   },
   {
    "nome": "Otovo",
    "ats": "recruitee",
-   "letti": 124
+   "letti": 126
+  },
+  {
+   "nome": "Sirti",
+   "ats": "allibo",
+   "letti": 0,
+   "saltata": "bloccata"
   },
   {
    "nome": "ISS International",
@@ -1743,31 +1761,26 @@
    "letti": 33
   },
   {
-   "nome": "Sirti",
-   "ats": "allibo",
-   "letti": 16
+   "nome": "TELT",
+   "ats": "inrecruiting",
+   "letti": 13
   },
   {
-   "nome": "Synergie",
-   "ats": "agenzia",
-   "letti": 4228
-  },
-  {
-   "nome": "Gifrab Italia",
-   "ats": "allibo",
-   "letti": 124
+   "nome": "Moltiply",
+   "ats": "inrecruiting",
+   "letti": 17
   },
   {
    "nome": "Moncler",
    "ats": "icims",
    "letti": 0,
-   "errore": "sitemap non letto dopo 3 tentativi: robots.txt non raggiungibile: fetch failed — UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 63.185.219.104:443, 63.190.46.16:443, 63.189.44.128:443, timeout: 10000ms)"
+   "errore": "sitemap non letto dopo 3 tentativi: robots.txt non raggiungibile: fetch failed — UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 63.190.46.16:443, 63.185.219.104:443, 63.189.44.128:443, timeout: 10000ms)"
   },
   {
    "nome": "AXA Italia",
    "ats": "jibe",
    "letti": 0,
-   "errore": "robots.txt non raggiungibile: fetch failed — UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 3.127.202.163:443, 63.180.113.140:443, 63.185.128.42:443, timeout: 10000ms)"
+   "errore": "robots.txt non raggiungibile: fetch failed — UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 51.102.67.248:443, 18.192.82.15:443, 3.77.28.71:443, timeout: 10000ms)"
   },
   {
    "nome": "Adzuna",

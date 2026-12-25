@@ -1,6 +1,228 @@
 {
- "aggiornato": "2026-12-24T04:07:43.517Z",
- "rilancio": true,
- "minuti": 1,
- "piattaforme": {}
+ "aggiornato": "2026-12-25T03:02:12.083Z",
+ "rilancio": false,
+ "minuti": 54,
+ "piattaforme": {
+  "inrecruiting": {
+   "richieste": 661,
+   "indirizzi": 24,
+   "minimoMs": 1152
+  },
+  "synergie-italia.it": {
+   "richieste": 598,
+   "indirizzi": 1,
+   "minimoMs": 1261
+  },
+  "teamtailor": {
+   "richieste": 461,
+   "indirizzi": 49,
+   "minimoMs": 1005
+  },
+  "successfactors": {
+   "richieste": 361,
+   "indirizzi": 39,
+   "minimoMs": 1116
+  },
+  "oracle": {
+   "richieste": 270,
+   "indirizzi": 8,
+   "minimoMs": 1211,
+   "blocchi": [
+    "fa-eonj-saasfaprod1.fa.ocs.oraclecloud.com: 3 pagine di fila senza titolo e testo dell'annuncio"
+   ]
+  },
+  "workable": {
+   "richieste": 198,
+   "indirizzi": 1,
+   "minimoMs": 6073,
+   "rallentamenti": [
+    "apply.workable.com: HTTP 429, Retry-After 0 s"
+   ]
+  },
+  "avature": {
+   "richieste": 102,
+   "indirizzi": 2,
+   "minimoMs": 1522
+  },
+  "arca24": {
+   "richieste": 86,
+   "indirizzi": 4,
+   "minimoMs": 1264
+  },
+  "mcdonalds.it": {
+   "richieste": 76,
+   "indirizzi": 1,
+   "minimoMs": 1032
+  },
+  "breezy": {
+   "richieste": 62,
+   "indirizzi": 6,
+   "minimoMs": 1042
+  },
+  "jysk.it": {
+   "richieste": 34,
+   "indirizzi": 1,
+   "minimoMs": 1202
+  },
+  "ashby": {
+   "richieste": 27,
+   "indirizzi": 1,
+   "minimoMs": 1012
+  },
+  "phenom": {
+   "richieste": 25,
+   "indirizzi": 4,
+   "minimoMs": 1094
+  },
+  "radancy": {
+   "richieste": 24,
+   "indirizzi": 1,
+   "minimoMs": 1011
+  },
+  "ohb-italia.it": {
+   "richieste": 24,
+   "indirizzi": 1,
+   "minimoMs": 2105
+  },
+  "greenhouse": {
+   "richieste": 23,
+   "indirizzi": 2,
+   "minimoMs": 1011
+  },
+  "sanofi.com": {
+   "richieste": 16,
+   "indirizzi": 1,
+   "minimoMs": 1011
+  },
+  "carrefour.it": {
+   "richieste": 12,
+   "indirizzi": 1,
+   "minimoMs": 1179
+  },
+  "apleona.com": {
+   "richieste": 12,
+   "indirizzi": 1,
+   "minimoMs": 1174
+  },
+  "recruitee": {
+   "richieste": 12,
+   "indirizzi": 6,
+   "minimoMs": 1131
+  },
+  "digital360.it": {
+   "richieste": 11,
+   "indirizzi": 1,
+   "minimoMs": 1052
+  },
+  "lever": {
+   "richieste": 10,
+   "indirizzi": 2,
+   "minimoMs": 1230
+  },
+  "siemens-healthineers.com": {
+   "richieste": 9,
+   "indirizzi": 1,
+   "minimoMs": 1151
+  },
+  "experian.com": {
+   "richieste": 7,
+   "indirizzi": 1,
+   "minimoMs": 1104
+  },
+  "intella.tech": {
+   "richieste": 6,
+   "indirizzi": 1,
+   "minimoMs": 1089
+  },
+  "icims": {
+   "richieste": 4,
+   "indirizzi": 1,
+   "minimoMs": 13478
+  },
+  "accor.com": {
+   "richieste": 4,
+   "indirizzi": 1,
+   "minimoMs": 1106
+  },
+  "factorial.it": {
+   "richieste": 4,
+   "indirizzi": 1,
+   "minimoMs": 2308
+  },
+  "gruppotim.it": {
+   "richieste": 4,
+   "indirizzi": 2,
+   "minimoMs": 1263
+  },
+  "gruppopirola.com": {
+   "richieste": 4,
+   "indirizzi": 1,
+   "minimoMs": 1951
+  },
+  "iongroup.com": {
+   "richieste": 4,
+   "indirizzi": 1,
+   "minimoMs": 2832
+  },
+  "munichre.com": {
+   "richieste": 4,
+   "indirizzi": 1,
+   "minimoMs": 1379
+  },
+  "jibe": {
+   "richieste": 4,
+   "indirizzi": 1,
+   "minimoMs": 13386
+  },
+  "itinera-spa.it": {
+   "richieste": 3,
+   "indirizzi": 1,
+   "minimoMs": 2654
+  },
+  "cardiologicomonzino.it": {
+   "richieste": 3,
+   "indirizzi": 1,
+   "minimoMs": 1166
+  },
+  "wtwco.com": {
+   "richieste": 3,
+   "indirizzi": 1,
+   "minimoMs": 7711
+  },
+  "amazon.jobs": {
+   "richieste": 3,
+   "indirizzi": 1,
+   "minimoMs": 1215
+  },
+  "nexi.it": {
+   "richieste": 2,
+   "indirizzi": 1,
+   "minimoMs": 2706
+  },
+  "stantup.it": {
+   "richieste": 2,
+   "indirizzi": 1,
+   "minimoMs": 6790
+  },
+  "andplus.it": {
+   "richieste": 2,
+   "indirizzi": 1,
+   "minimoMs": 4562
+  },
+  "bancaprofilo.it": {
+   "richieste": 2,
+   "indirizzi": 1,
+   "minimoMs": 2123
+  },
+  "technital.net": {
+   "richieste": 2,
+   "indirizzi": 1,
+   "minimoMs": 1704
+  },
+  "materolbia.com": {
+   "richieste": 2,
+   "indirizzi": 1,
+   "minimoMs": 1793
+  }
+ }
 }

@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-25",
+ "nota": "Annunci del set di riferimento sbagliati stanotte: contati nel tasso, poi sospesi. Il resto è stato pubblicato.",
+ "peggiorati": [],
+ "annunci": [
+  {
+   "id": "puzwh9",
+   "azienda": "Target Italia",
+   "titolo": "Merchandiser Elettronica di Consumo",
+   "errori": [
+    {
+     "indicatore": "luoghi",
+     "tipo": "omonimo"
+    }
+   ]
+  },
+  {
+   "id": "he7kt0",
+   "azienda": "Accor Italia",
+   "titolo": "Pastry Chef de Partie (M/F/NB)",
+   "errori": [
+    {
+     "indicatore": "contratto",
+     "tipo": "non indicato invece di Determinato"
+    }
+   ]
+  }
+ ]
+}

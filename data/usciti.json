@@ -1,92 +1,95 @@
 {
- "data": "2026-12-24",
- "prima": 4428,
- "ora": 4486,
- "nuovi": 355,
- "usciti": 297,
+ "data": "2026-12-25",
+ "prima": 4486,
+ "ora": 4421,
+ "nuovi": 50,
+ "usciti": 115,
  "perCausa": {
-  "scartato: senza RAL": 99,
-  "non più alla fonte (scaduto o chiuso dall'azienda)": 98,
-  "tetto alle agenzie": 72,
-  "doppione di un annuncio da una fonte migliore": 23,
-  "cifra molto lontana dal ruolo, da leggere": 4,
-  "sospeso dal controllo delle cifre": 1
+  "scartato: senza RAL": 55,
+  "non più alla fonte (scaduto o chiuso dall'azienda)": 33,
+  "doppione di un annuncio da una fonte migliore": 13,
+  "tetto alle agenzie": 5,
+  "sospeso dal controllo delle cifre": 3,
+  "fonte entrata solo per i settori qualificati": 2,
+  "cifra molto lontana dal ruolo, da leggere": 1,
+  "fonte in errore stanotte": 1,
+  "sbagliato nella verifica a mano, sospeso": 2
  },
  "principaliPerFonte": [
   {
-   "causa": "tetto alle agenzie",
-   "fonte": "Synergie",
-   "n": 70
-  },
-  {
    "causa": "scartato: senza RAL",
-   "fonte": "GPI",
-   "n": 35
-  },
-  {
-   "causa": "scartato: senza RAL",
-   "fonte": "Kineton",
-   "n": 31
-  },
-  {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "McDonald's Italia",
-   "n": 22
-  },
-  {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "OVS",
-   "n": 19
-  },
-  {
-   "causa": "scartato: senza RAL",
-   "fonte": "Human Company",
-   "n": 18
-  },
-  {
-   "causa": "scartato: senza RAL",
-   "fonte": "Gruppo Barchetti",
-   "n": 15
+   "fonte": "Amplifon",
+   "n": 55
   },
   {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
    "fonte": "Synergie",
-   "n": 14
-  },
-  {
-   "causa": "doppione di un annuncio da una fonte migliore",
-   "fonte": "McDonald's Italia",
-   "n": 10
+   "n": 9
   },
   {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Deloitte",
-   "n": 5
-  },
-  {
-   "causa": "doppione di un annuncio da una fonte migliore",
-   "fonte": "Synergie",
-   "n": 5
+   "fonte": "Leroy Merlin",
+   "n": 6
   },
   {
    "causa": "doppione di un annuncio da una fonte migliore",
    "fonte": "IMA",
-   "n": 4
+   "n": 5
   },
   {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Praesidium",
+   "fonte": "Marsh McLennan",
+   "n": 5
+  },
+  {
+   "causa": "doppione di un annuncio da una fonte migliore",
+   "fonte": "Telepass",
    "n": 4
   },
   {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Amazon",
+   "causa": "tetto alle agenzie",
+   "fonte": "Synergie",
+   "n": 4
+  },
+  {
+   "causa": "sospeso dal controllo delle cifre",
+   "fonte": "Croce Rossa Italiana",
    "n": 3
   },
   {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Rina",
+   "fonte": "Deliveroo",
    "n": 3
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "JYSK",
+   "n": 2
+  },
+  {
+   "causa": "doppione di un annuncio da una fonte migliore",
+   "fonte": "Technoprobe",
+   "n": 2
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "EY",
+   "n": 2
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "Centro Cardiologico Monzino",
+   "n": 1
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "Gruppo FS Italiane",
+   "n": 1
+  },
+  {
+   "causa": "cifra molto lontana dal ruolo, da leggere",
+   "fonte": "IMESA",
+   "n": 1
   }
  ]
 }
