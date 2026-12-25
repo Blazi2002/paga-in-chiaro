@@ -1,0 +1,423 @@
+{
+ "Coop Reno": {
+  "url": "https://www.coopreno.it/wp-content/uploads/2026/06/bilancio_civilistico_2026_def.pdf",
+  "settore": "Supermercati Coop",
+  "famiglia": "Commercio",
+  "ramo": "supermercati",
+  "citta": "San Giorgio di Piano",
+  "regione": "Emilia-Romagna",
+  "ente": "Coop Reno Società Cooperativa",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    178266298,
+    177882605,
+    18,
+    "Ricavi delle vendite"
+   ],
+   "utile": [
+    628581,
+    622753,
+    18,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    29370162,
+    28763849,
+    18,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    859,
+    null,
+    47,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "EOLO": {
+  "url": "https://www.eolo.it/dam/ngi-portal/legale/bilanci/Bilancio_31_03_2025.pdf",
+  "settore": "Internet senza fili",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "telecomunicazioni",
+  "citta": "Busto Arsizio",
+  "regione": "Lombardia",
+  "ente": "EOLO S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    240528601,
+    230115024,
+    18,
+    "Ricavi"
+   ],
+   "utile": [
+    -74591385,
+    -80464014,
+    18,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    37215575,
+    35591367,
+    18,
+    "Costo del personale"
+   ],
+   "medi": [
+    604,
+    null,
+    62,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "chiusura": "03-31"
+ },
+ "Fondazione Don Gnocchi": {
+  "url": "https://assets.ctfassets.net/3h9zedug72pl/51qLa8bm3xLilbuDTB9USa/fa88942fb266caacb7db68919a58a74e/Bilancio_DonGnocchi_2025.pdf",
+  "settore": "Riabilitazione e ospedali",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "sanità",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Fondazione Don Carlo Gnocchi",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    319874687,
+    310817683,
+    159,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    122577,
+    456221,
+    159,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    149984073,
+    149974750,
+    159,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    3986,
+    null,
+    12,
+    "Operatori dipendenti"
+   ]
+  }
+ },
+ "El.En.": {
+  "url": "https://www.elengroup.com/media/ElEn_Relazione_finanziaria_annuale_2025-2_MjCGTfW.pdf",
+  "settore": "Laser per medicina e industria",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Calenzano",
+  "regione": "Toscana",
+  "ente": "El.En. S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    590849,
+    565846,
+    22,
+    "Totale ricavi"
+   ],
+   "utile": [
+    44185,
+    52505,
+    22,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    107047,
+    98770,
+    22,
+    "Costi per il personale"
+   ],
+   "medi": [
+    1746,
+    2081,
+    247,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Fidia": {
+  "url": "http://www.fidia.it/wp-content/uploads/investor_relations/borsa/bilanci/2025/Relazione_finanziaria_annuale_2025.pdf",
+  "settore": "Macchine utensili e controlli numerici",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "San Mauro Torinese",
+  "regione": "Piemonte",
+  "ente": "Fidia S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    30529,
+    17486,
+    59,
+    "Vendite nette"
+   ],
+   "utile": [
+    1007,
+    -9496,
+    59,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    9575,
+    10643,
+    59,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    146,
+    159,
+    86,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "rilette": {
+   "ricavi": "confermata nel conto economico 2025 e in quello 2024"
+  }
+ },
+ "Philogen": {
+  "url": "https://www.philogen.com/cms-media/official-documents-financial-statements-541e09c7a417.pdf",
+  "settore": "Farmaci biotecnologici",
+  "famiglia": "Industria",
+  "ramo": "farmaceutica",
+  "citta": "Siena",
+  "regione": "Toscana",
+  "ente": "Philogen S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    314325,
+    73996,
+    53,
+    "Ricavi da contratti con i clienti"
+   ],
+   "utile": [
+    229681,
+    45292,
+    53,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    17885,
+    15623,
+    53,
+    "Costi per il personale"
+   ],
+   "medi": [
+    203,
+    176,
+    63,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "rilette": {
+   "ricavi": "confermata nella relazione 2025: nuovi contratti di licenza"
+  }
+ },
+ "RCS MediaGroup": {
+  "url": "https://www.rcsmediagroup.it/sites/default/files/relazioni_bilanci/RCS-Relazione-Finanziaria-Annuale-2024.pdf",
+  "settore": "Giornali: Corriere della Sera, Gazzetta dello Sport",
+  "famiglia": "Media",
+  "ramo": "editoria e media",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "RCS MediaGroup S.p.A.",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    458206209,
+    467530224,
+    288,
+    "Ricavi delle vendite"
+   ],
+   "utile": [
+    34049636,
+    45359324,
+    288,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    155505477,
+    150161119,
+    288,
+    "Costi per il personale"
+   ],
+   "medi": [
+    2908,
+    2955,
+    190,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "marchi": [
+   "Corriere della Sera",
+   "Gazzetta dello Sport",
+   "El Mundo"
+  ]
+ },
+ "Racing Force": {
+  "url": "https://www.racingforce.com/wp-content/uploads/2026/04/ITA-RF-GROUP-Consolidated-FS-2025-Opinion.pdf",
+  "settore": "Caschi e abbigliamento per piloti",
+  "famiglia": "Industria",
+  "ramo": "abbigliamento",
+  "citta": "Ronco Scrivia",
+  "regione": "Liguria",
+  "ente": "Racing Force S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    73110241,
+    65656026,
+    26,
+    "Ricavi"
+   ],
+   "utile": [
+    5426536,
+    5799071,
+    26,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    658,
+    573,
+    68,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "marchi": [
+   "OMP",
+   "Bell Helmets"
+  ]
+ },
+ "Antares Vision": {
+  "url": "https://antaresvisiongroup.b-cdn.net/wp-content/uploads/2024/01/AVG-Relazione-finanziaria-annuale-31.12.24-ITA-Fascicolo.pdf",
+  "settore": "Sistemi per controllare e tracciare i prodotti",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Travagliato",
+  "regione": "Lombardia",
+  "ente": "Antares Vision S.p.A.",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    207490695,
+    210019144,
+    203,
+    "Ricavi"
+   ],
+   "utile": [
+    -18714113,
+    -99883918,
+    203,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    90675013,
+    98070561,
+    203,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    1146,
+    1401,
+    168,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Unipol": {
+  "url": "https://www.unipol.com/sites/default/files/documents/2026-04/unipol_bilancio_consolidato_2025_it.pdf",
+  "settore": "Assicurazioni",
+  "famiglia": "Banche e assicurazioni",
+  "ramo": "assicurazioni",
+  "citta": "Bologna",
+  "regione": "Emilia-Romagna",
+  "ente": "Unipol Assicurazioni S.p.A.",
+  "unita": "mln",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    10066,
+    9810,
+    198,
+    "Ricavi assicurativi"
+   ],
+   "utile": [
+    1530,
+    1119,
+    198,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "dipendenti": [
+    13187,
+    12770,
+    69,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "marchi": [
+   "UnipolSai",
+   "Linear",
+   "UniSalute"
+  ]
+ },
+ "Fope": {
+  "url": "https://fopegroup.com/wp-content/uploads/2026/04/Consolidated-Financial-Statement-as-of-31-December-2025.pdf",
+  "settore": "Gioielli",
+  "famiglia": "Industria",
+  "ramo": "gioielli",
+  "citta": "Vicenza",
+  "regione": "Veneto",
+  "ente": "Fope S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    93578260,
+    73433504,
+    24,
+    "Net revenues (ricavi netti)"
+   ],
+   "utile": [
+    11448236,
+    8383788,
+    24,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    112,
+    null,
+    59,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ }
+}

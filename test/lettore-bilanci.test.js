@@ -47,3 +47,15 @@ print(json.dumps([a,b]))`, JSON.stringify([[3, '254 Totale lavoratori subordinat
   const [[v, d], [w, e]] = r; assert.equal(v.ricavi[2025][0], 8310625); assert.equal(v.utile[2024][0], 1120.84); assert.equal(v.personale[2025][0], 5100000); assert.equal(d[0], 254);
   assert.deepEqual(w.utile, {}); assert.equal(e, null); // una tabella sola non basta
 });
+test('bilanci sociali veri: gli anni sotto il titolo non sono cifre, il totale dei dipendenti è la somma dei contratti (25/12: Cristoforo, Stranaidea)', () => {
+  const r = JSON.parse(execFileSync('python3', ['-c', `import sys,json
+sys.path.insert(0,'scripts/bilanci')
+import sociale as S
+T=lambda l:[(p,[(w,0,0)]) for p,w in l]
+print(json.dumps([S.leggi(T(x)) for x in json.loads(sys.argv[1])]))`, JSON.stringify([
+    [[13, 'Totale 3.272 2.879 2.375'], [15, '2680 Totale dipendenti indeterminato 576 2104'], [15, '592 Totale dipendenti determinato 211 381'], [26, 'Valore della produzione'], [26, '2025 2024 2023'], [26, 'Valore della produzione (voce A del Conto'], [26, '100.262.935 81.111.956 60.454.177']],
+    [[29, '267 251 Totale dipendenti'], [33, '210 Totale dipendenti indeterminato 76 134'], [33, '57 Totale dipendenti determinato 2 55']],
+    [[15, '2680 Totale dipendenti indeterminato 576 2104'], [15, '592 Totale dipendenti determinato 211 381']],
+  ])]).toString());
+  assert.equal(r[0][0].ricavi[2025][0], 100262935); assert.equal(r[0][1][0], 3272); assert.equal(r[1][1][0], 267); assert.equal(r[2][1], null); // la somma da sola non è una prova
+});

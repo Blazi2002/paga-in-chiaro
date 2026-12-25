@@ -1,0 +1,672 @@
+{
+ "Iveco Group": {
+  "url": "https://www.ivecogroup.com/-/media/investors/shareholder_meetings/docs/agm_2026/2025_IvecoGroup_Annual_Report.pdf",
+  "settore": "Camion, autobus e motori",
+  "famiglia": "Auto e moto",
+  "ramo": "veicoli",
+  "citta": "Torino",
+  "regione": "Piemonte",
+  "ente": "Iveco Group N.V.",
+  "unita": "mln",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    13428,
+    14417,
+    277,
+    "Net revenues (ricavi netti)"
+   ],
+   "utile": [
+    289,
+    352,
+    277,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "dipendenti": [
+    35453,
+    36046,
+    103,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "marchi": [
+   "Iveco",
+   "FPT Industrial",
+   "Iveco Bus",
+   "Heuliez"
+  ]
+ },
+ "Marcegaglia Steel": {
+  "url": "https://www.publications.marcegaglia.com/wp-content/uploads/2023/07/Marcegaglia-Financial-Statement-2025.pdf",
+  "settore": "Lavorazione dell’acciaio",
+  "famiglia": "Industria",
+  "ramo": "siderurgia",
+  "citta": "Gazoldo degli Ippoliti",
+  "regione": "Lombardia",
+  "ente": "Marcegaglia Steel S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    6320572631,
+    6821878064,
+    148,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    64523401,
+    103446579,
+    150,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "dipendenti": [
+    6552,
+    6577,
+    179,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Cremonini": {
+  "url": "https://www.cremonini.com/wp-content/uploads/2026/07/Gruppo-Cremonini-Fascicolo-di-bilancio-31-dicembre-2025_ITA.pdf",
+  "settore": "Carne, distribuzione alimentare e ristorazione",
+  "famiglia": "Alimentare",
+  "ramo": "alimentare",
+  "citta": "Castelvetro di Modena",
+  "regione": "Emilia-Romagna",
+  "ente": "Cremonini S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    6333633,
+    5772907,
+    99,
+    "Ricavi"
+   ],
+   "utile": [
+    116216,
+    104697,
+    99,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    661087,
+    611039,
+    99,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    18256,
+    17418,
+    160,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "marchi": [
+   "Inalca",
+   "MARR",
+   "Chef Express",
+   "Roadhouse"
+  ]
+ },
+ "CIR": {
+  "url": "https://media.cirgroup.it/wp-content/uploads/2026/04/Fascicolo-di-bilancio-2025-CIR.pdf",
+  "settore": "Holding: residenze per anziani e componenti auto",
+  "famiglia": "Servizi",
+  "ramo": "altre holding",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "CIR S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    1800903,
+    1821084,
+    175,
+    "Ricavi"
+   ],
+   "utile": [
+    49254,
+    200102,
+    176,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    602074,
+    600634,
+    175,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    15073,
+    null,
+    116,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "marchi": [
+   "KOS",
+   "Sogefi"
+  ]
+ },
+ "KOS Care": {
+  "url": "https://www.kosgroup.com/assets/doc/societa-trasparente/kos-care-bilancio-2025.pdf",
+  "settore": "Residenze per anziani e riabilitazione",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "sanità",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "KOS Care S.r.l.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    484034999,
+    466637524,
+    36,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    19779682,
+    9736399,
+    37,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    188725672,
+    189868216,
+    36,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    5786,
+    5541,
+    80,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "marchi": [
+   "Anni Azzurri",
+   "Santo Stefano"
+  ]
+ },
+ "Juventus": {
+  "url": "https://www.juventus.com/images/image/private/fl_attachment/dev/q8evr3oz6uz0iiqmpu1j.pdf",
+  "settore": "Squadra di calcio",
+  "famiglia": "Servizi",
+  "ramo": "cultura e sport",
+  "citta": "Torino",
+  "regione": "Piemonte",
+  "ente": "Juventus Football Club S.p.A.",
+  "unita": "k",
+  "anno": "2026",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    474737,
+    529630,
+    147,
+    "Totale ricavi e proventi"
+   ],
+   "utile": [
+    -65997,
+    -58146,
+    147,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    552,
+    538,
+    93,
+    "Dipendenti al 30 giugno"
+   ]
+  },
+  "chiusura": "06-30"
+ },
+ "Edison": {
+  "url": "https://www.edison.it/sites/default/files/documents/relazione_finanziaria_integrata_annuale_2025_bilancio_consolidato_volume_2_1.pdf",
+  "settore": "Energia elettrica e gas",
+  "famiglia": "Energia",
+  "ramo": "energia",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Edison S.p.A.",
+  "unita": "mln",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    17739,
+    15387,
+    3,
+    "Ricavi di vendita"
+   ],
+   "utile": [
+    270,
+    446,
+    3,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    461,
+    453,
+    3,
+    "Costi per il personale"
+   ],
+   "medi": [
+    6118,
+    6094,
+    19,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Somec": {
+  "url": "https://www.somecgruppo.com/wp-content/uploads/2026/05/2025-Bilancio-ENG.pdf",
+  "settore": "Facciate, vetrate e interni per navi ed edifici",
+  "famiglia": "Costruzioni",
+  "ramo": "costruzioni",
+  "citta": "San Vendemiano",
+  "regione": "Veneto",
+  "ente": "Somec S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    365975,
+    377627,
+    20,
+    "Revenue from contracts with customers (ricavi da contratti con i clienti)"
+   ],
+   "utile": [
+    7079,
+    -460,
+    20,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    69427,
+    67101,
+    20,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    995,
+    1042,
+    124,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Altromercato": {
+  "url": "https://www.altromercato.it/wp-content/uploads/2026/02/BILANCIO_dESERCIZIO_AM-2024-2025-1-1.pdf",
+  "settore": "Commercio equo e solidale",
+  "famiglia": "Alimentare",
+  "ramo": "alimentare",
+  "citta": "Verona",
+  "regione": "Veneto",
+  "ente": "Altromercato Impresa Sociale Soc. Coop.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    45920,
+    34429,
+    12,
+    "Ricavi delle vendite"
+   ],
+   "utile": [
+    431,
+    147,
+    12,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    3500,
+    3250,
+    12,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    70,
+    null,
+    69,
+    "Dipendenti al 30 giugno"
+   ]
+  },
+  "chiusura": "06-30"
+ },
+ "Sparkasse Bolzano": {
+  "url": "https://www.sparkasse.it/media/13lfjq2i/bilancio-2025-final.pdf",
+  "settore": "Banca",
+  "famiglia": "Banche e assicurazioni",
+  "ramo": "banca",
+  "citta": "Bolzano",
+  "regione": "Trentino-Alto Adige",
+  "ente": "Cassa di Risparmio di Bolzano S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    415243,
+    429486,
+    264,
+    "Margine di intermediazione"
+   ],
+   "utile": [
+    87503,
+    117671,
+    264,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "dipendenti": [
+    2001,
+    1993,
+    180,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "CiviBank": {
+  "url": "https://www.civibank.it/media/njkp10ff/civibank-bilancio-e-relazioni-al-31-dicembre-2025.pdf",
+  "settore": "Banca",
+  "famiglia": "Banche e assicurazioni",
+  "ramo": "banca",
+  "citta": "Cividale del Friuli",
+  "regione": "Friuli-Venezia Giulia",
+  "ente": "Banca di Cividale S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    107927,
+    109483,
+    10,
+    "Margine di intermediazione"
+   ],
+   "utile": [
+    18083,
+    20033,
+    10,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    586,
+    null,
+    66,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Allcore": {
+  "url": "https://allcore.it/wp-content/uploads/2026/04/Bilancio-ALLCORE-consolidato-e-separato-al-31.12.2025-relazione-revisori-sindaci.pdf",
+  "settore": "Consulenza e servizi per le imprese",
+  "famiglia": "Consulenza",
+  "ramo": "consulenza",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Allcore S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    44313216,
+    43165180,
+    34,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    -62704,
+    1745091,
+    35,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "medi": [
+    146,
+    147.8,
+    60,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Cristoforo": {
+  "url": "https://www.coopcristoforo.it/wp-content/uploads/2026/09/Cristoforo-Bilancio-Sociale-2025.pdf",
+  "settore": "Cooperativa sociale: pulizie, mense, igiene urbana",
+  "famiglia": "Servizi",
+  "ramo": "servizi agli edifici",
+  "citta": "Pontassieve",
+  "regione": "Toscana",
+  "ente": "Cristoforo Società Cooperativa Sociale Onlus",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    100262935,
+    81111956,
+    26,
+    "Valore della produzione"
+   ],
+   "utile": [
+    3560889,
+    2091193,
+    25,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    62403776,
+    48013364,
+    26,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    3272,
+    2879,
+    13,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Banco Desio": {
+  "url": "https://www.bancodesio.it/sites/default/files/docs/Bilancio_Banco_Desio_2025.pdf",
+  "settore": "Banca",
+  "famiglia": "Banche e assicurazioni",
+  "ramo": "banca",
+  "citta": "Desio",
+  "regione": "Lombardia",
+  "ente": "Banco di Desio e della Brianza S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    596704,
+    596705,
+    269,
+    "Margine di intermediazione"
+   ],
+   "utile": [
+    127309,
+    126906,
+    268,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    234790,
+    235101,
+    269,
+    "Spese per il personale"
+   ],
+   "dipendenti": [
+    2495,
+    2535,
+    190,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Eukedos": {
+  "url": "https://www.eukedos.it/wp-content/uploads/2026/04/EUKEDOS_Relazione-Finanziaria-Annuale-2025.pdf",
+  "settore": "Residenze per anziani",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Firenze",
+  "regione": "Toscana",
+  "ente": "Eukedos S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    51639,
+    50471,
+    132,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    -749,
+    -524,
+    132,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    24397,
+    22010,
+    132,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    681,
+    713,
+    171,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Stranaidea": {
+  "url": "https://www.stranaidea.it/wp-content/uploads/2026/06/Stranaidea_Bilancio-Sociale-2025.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Torino",
+  "regione": "Piemonte",
+  "ente": "Stranaidea S.C.S. Impresa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    11173639,
+    11601418,
+    60,
+    "Valore della produzione"
+   ],
+   "utile": [
+    195782,
+    183550,
+    59,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    6420599,
+    5964001,
+    60,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    267,
+    251,
+    29,
+    "Totale dipendenti"
+   ]
+  }
+ },
+ "Progetto Emmaus": {
+  "url": "https://progettoemmaus.it/files/2026/05/Bilancio-Sociale-2025-Definitivo-18-maggio.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Alba",
+  "regione": "Piemonte",
+  "ente": "Progetto Emmaus Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    8870168,
+    7810625,
+    65,
+    "Valore della produzione"
+   ],
+   "utile": [
+    2680.44,
+    1120.84,
+    64,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    6667763,
+    5922732,
+    66,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    254,
+    null,
+    33,
+    "Totale dipendenti"
+   ]
+  }
+ },
+ "Esserci": {
+  "url": "https://www.esserci.net/wordpress/wp-content/uploads/2026/07/bilancio_sociale_Esserci_2025_completo.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Torino",
+  "regione": "Piemonte",
+  "ente": "Esserci S.C.S.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    9062143,
+    9017909,
+    76,
+    "Valore della produzione"
+   ],
+   "utile": [
+    9791.02,
+    29011.39,
+    75,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    5531046,
+    5535174,
+    76,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    247,
+    null,
+    45,
+    "Totale dipendenti"
+   ]
+  }
+ }
+}

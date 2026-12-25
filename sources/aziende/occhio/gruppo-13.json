@@ -1,0 +1,116 @@
+{
+ "Equita Group": {
+  "url": "https://www.equita.eu/static/upload/eg-/eg-bilancio-consolidato-2025--23032026-_vf.pdf",
+  "settore": "Banca d’investimento",
+  "famiglia": "Banche e assicurazioni",
+  "ramo": "banca",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Equita Group S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    111614130,
+    79092143,
+    56,
+    "Margine di intermediazione"
+   ],
+   "utile": [
+    24252549,
+    14041641,
+    56,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    55144498,
+    39040951,
+    56,
+    "Spese per il personale"
+   ],
+   "medi": [
+    197,
+    190,
+    118,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "rilette": {
+   "ricavi": "confermata nel conto economico e nel prospetto riclassificato 2025"
+  }
+ },
+ "Lavazza": {
+  "url": "https://www.lavazzagroup.com/content/dam/lavazza-corporate/bilanci/LavazzaGroupBilanci2025-IT.pdf",
+  "settore": "Caffè",
+  "famiglia": "Alimentare",
+  "ramo": "alimentare",
+  "citta": "Torino",
+  "regione": "Piemonte",
+  "ente": "Luigi Lavazza S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    2541197289,
+    2040244292,
+    81,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    73394650,
+    51230085,
+    81,
+    "Utile o perdita dell’esercizio"
+   ],
+   "medi": [
+    1829.8,
+    1856.4,
+    110,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "marchi": [
+   "Lavazza"
+  ]
+ },
+ "Rosetti Marino": {
+  "url": "https://www.rosetti.it/wp-content/uploads/2026/04/rosetti-marino-spa-fascicolo-di-bilancio-consolidato-al-31.12.2025.pdf",
+  "settore": "Piattaforme e impianti per l’energia",
+  "famiglia": "Industria",
+  "ramo": "ingegneria",
+  "citta": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "ente": "Rosetti Marino S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    738349,
+    579886,
+    22,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    36562,
+    30547,
+    22,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    80636,
+    77919,
+    22,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    1512,
+    1209,
+    57,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ }
+}

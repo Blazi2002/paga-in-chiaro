@@ -7,7 +7,7 @@ from civile import righe_a, righe_b
 
 N = r'-?\s?\d{1,3}(?:\.\d{3})*(?:,\d{1,2})?|-?\s?\d+(?:,\d{1,2})?'
 VOCI = {'ricavi': re.compile(r'^valore della produzione', re.I), 'personale': re.compile(r'^costo del (?:lavoro|personale)', re.I), 'utile': re.compile(r"^utile/perdita dell.esercizio|^risultato netto di esercizio", re.I)}
-OCC = re.compile(r'^(\d{1,3}(?:\.\d{3})|\d+)\s+totale (lavoratori subordinati|dipendenti(?: indeterminato| determinato)?)\b(?! .{0,10}cessaz)', re.I)
+OCC = re.compile(r'^(\d{1,3}(?:\.\d{3})|\d+)(?:\s+(?:\d{1,3}(?:\.\d{3})|\d+)){0,2}\s+totale (lavoratori subordinati|dipendenti(?: indeterminato| determinato)?)\b(?! .{0,10}cessaz)', re.I)
 
 
 def cifre(t):
@@ -30,7 +30,7 @@ def leggi(R):
             c = cifre(re.sub(r'voce totale \w\.?|b\.?\s?9', ' ', t[g.end():], flags=re.I))
             if len(c) < 2:  # etichetta su due righe: le cifre possono stare in quella dopo
                 c = cifre(T[i + 1][1]) if i + 1 < len(T) and T[i + 1][0] == p else c
-            if len(c) < min(2, len(anni)): continue
+            if len(c) < min(2, len(anni)) or all(2010 <= x <= 2040 for x in c): continue  # il titolo della tabella è seguito dagli anni, non dalle cifre
             if v == 'utile':
                 for a, x in zip(anni, c): due.setdefault(a, []).append((x, p))
             else:
@@ -42,6 +42,10 @@ def leggi(R):
     if tot and sub and tot[0] == sub[0]: d = tot
     elif tot and ind and tot[0] == ind[0] + (det[0] if det else 0): d = tot
     elif sub and ind and sub[0] == ind[0] + (det[0] if det else 0): d = sub
+    elif ind and det:  # il totale stampato altrove (tabella per mansione o frase) deve essere la somma dei contratti
+        s = ind[0] + det[0]; q = {f'{s}', f'{s:,}'.replace(',', '.')}
+        d = next(((s, p) for p, x in T if re.search(r'total|dipendent|lavorator', x, re.I) and q & set(re.findall(r'(?<![\d.,])\d[\d.]*\d(?![\d.,]*\d)', x))), None)
+    if not d and tot: d = next(((tot[0], p) for p, x in T if abs(p - tot[1]) <= 3 and re.match(r'totale\s+' + re.escape(f'{tot[0]}') + r'\b', x, re.I)), None)
     return out, d
 
 
