@@ -11,6 +11,10 @@ MINUSC = {'di', 'del', 'della', 'dei', 'delle', 'degli', 'dello', 'da', 'e', 'ed
 FORMA = re.compile(r"[\s,.-]*\b(?:s\.?\s?p\.?\s?a\.?|s\.?\s?r\.?\s?l\.?(?:\s?s\.?)?|s\.?\s?c\.?\s?(?:a\.?\s?)?r\.?\s?l\.?|s\.?\s?c\.?\s?p\.?\s?a\.?|soc(?:iet[aà]'?|\.)?\s?(?:coop(?:erativa|\.)?)?\s?(?:per azioni|a responsabilit[aà]'? limitata|a r\.?\s?l\.?|consortile|cooperativa|sociale|unipersonale|benefit|in house)+.*|unipersonale|con (?:unico socio|socio unico).*|a socio unico.*|in house.*|in liquidazione.*|societ[aà]'? benefit.*)\s*$", re.I)
 
 
+# metà anno: sei mesi non sono un bilancio (25/12, Allcore al 30.06.2024)
+MEZZO = re.compile(r'semestr|half.?year|intermed|interim|(?<!\d)30[-_. ]?0?6[-_. ]?20\d\d|30[-_. ]?giugno|(?<![a-z])[1h][h1][-_ ]?20\d\d|june', re.I)
+
+
 def piano(s): return re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFD', str(s or '')).encode('ascii', 'ignore').decode().lower()).strip()
 
 
@@ -108,7 +112,7 @@ def prova(r, atteso):
 if __name__ == '__main__':
     T, L = json.load(open(sys.argv[1])), json.load(open(sys.argv[2])); scarti = {}; buoni = {}; dove = {d['u']: (k, x) for k, x in T.items() for d in x['d']}
     for u, r in L.items():
-        k, x = dove.get(u, (None, {})); c, no = prova(r, x.get('cf')); prod = (c or {}).pop('_prod', False)
+        k, x = dove.get(u, (None, {})); c, no = prova(r, x.get('cf')) if not MEZZO.search(u) else (None, 'relazione di metà anno'); prod = (c or {}).pop('_prod', False)
         if no: scarti.setdefault(no.split(':')[0], []).append(u); continue
         n = nome(x.get('n') or r.get('nome')); g = ramo(r.get('ateco'), f"{x.get('n')} {r.get('nome')}"); citta, reg = luogo(r.get('sede')); chi = r.get('cf') or x.get('cf') or slug(n); y = max(c)
         if chi in buoni and (buoni[chi]['anno'], buoni[chi]['punti']) >= (y, len(c[y])): continue

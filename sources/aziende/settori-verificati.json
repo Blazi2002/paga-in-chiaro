@@ -2,6 +2,12 @@
  "nota": "Cosa fa davvero ogni società pubblica, letto nel suo bilancio (Christian, 24/12, 22:35). Vale più del codice ATECO e del nome.",
  "verificato": "2026-12-24",
  "aziende": {
+  "5t": {
+   "settore": "Traffico e trasporti di Torino, in digitale",
+   "famiglia": "Informatica e telecomunicazioni",
+   "ramo": "informatica",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
   "a-kr-e-a": {
    "settore": "Rifiuti e igiene urbana",
    "famiglia": "Acqua e rifiuti",
@@ -25,6 +31,12 @@
    "famiglia": "Acqua e rifiuti",
    "ramo": "acqua",
    "dal": "La Società svolge il servizio secondo la modalità in house providing nel territorio degli enti che ne detengono il capitale sociale, in base"
+  },
+  "adriafer": {
+   "settore": "Treni nel porto di Trieste",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "logistica e scali",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
   },
   "alea-ambiente": {
    "settore": "Rifiuti e igiene urbana",
@@ -128,11 +140,29 @@
    "ramo": "trasporto pubblico",
    "dal": "Settore di attività prevalente (ATECO) 493102"
   },
+  "atvo": {
+   "settore": "Trasporto pubblico",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
+  "autostrade-alto-adriatico": {
+   "settore": "Autostrade: A4 Venezia-Trieste, A23, A28",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "autostrade",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
   "auxilium-vitae-volterra": {
    "settore": "Riabilitazione",
    "famiglia": "Sanità e assistenza",
    "ramo": "sanità",
    "dal": "Settore di attività prevalente (ATECO) 861000"
+  },
+  "avm": {
+   "settore": "Vaporetti, autobus e parcheggi di Venezia",
+   "famiglia": "Trasporti e logistica",
+   "ramo": "trasporto pubblico",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
   },
   "azienda-cuneese-dellacqua": {
    "settore": "Acqua",
@@ -224,11 +254,23 @@
    "ramo": "sanità",
    "dal": "Settore di attività prevalente (ATECO): 861000"
   },
+  "casoria-ambiente": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
   "centro-marche-acque": {
    "settore": "Acqua",
    "famiglia": "Acqua e rifiuti",
    "ramo": "acqua",
    "dal": "Conseguentemente allo scopo di attuare l’oggetto sociale di CMA e, quindi, attuare la gestione del servizio idrico integrato nei territori d"
+  },
+  "cinecitta": {
+   "settore": "Studi per film e serie tv",
+   "famiglia": "Media",
+   "ramo": "cinema",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
   },
   "como-acqua": {
    "settore": "Acqua",
@@ -253,6 +295,12 @@
    "famiglia": "Scuola e formazione",
    "ramo": "altri servizi pubblici",
    "dal": "Settore di attività prevalente (ATECO) 856901"
+  },
+  "consorzio-venezia-nuova": {
+   "settore": "Il Mose di Venezia",
+   "famiglia": "Costruzioni",
+   "ramo": "costruzioni",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
   },
   "contarina": {
    "settore": "Rifiuti e igiene urbana",
@@ -332,11 +380,23 @@
    "ramo": "altri servizi pubblici",
    "dal": "Settore di attività prevalente (ATECO) 851000"
   },
+  "fondazione-musei-civici-di-venezia": {
+   "settore": "Musei",
+   "famiglia": "Turismo",
+   "ramo": "cultura e sport",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
   "frz": {
    "settore": "Rifiuti e igiene urbana",
    "famiglia": "Acqua e rifiuti",
    "ramo": "rifiuti",
    "dal": "Settore di attività prevalente (ATECO): 381100"
+  },
+  "g-eco": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
   },
   "gestione-ambientale-integrata-dellastigiano": {
    "settore": "Rifiuti e igiene urbana",
@@ -349,6 +409,12 @@
    "famiglia": "Acqua e rifiuti",
    "ramo": "acqua",
    "dal": "La società ha operato in continuità ed in coerenza con i valori di riferimento fissati nella politica dei sistemi di gestione aziendale ovve"
+  },
+  "igea": {
+   "settore": "Bonifica delle miniere dismesse",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
   },
   "infocamere": {
    "settore": "Informatica delle Camere di commercio",
@@ -391,6 +457,12 @@
    "famiglia": "Turismo",
    "ramo": "cultura e sport",
    "dal": "Settore di attività prevalente (ATECO) 932920"
+  },
+  "marche-teatro": {
+   "settore": "Teatro",
+   "famiglia": "Turismo",
+   "ramo": "cultura e sport",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
   },
   "metellia-servizi": {
    "settore": "Rifiuti e parcheggi",
@@ -446,17 +518,47 @@
    "ramo": "assistenza",
    "dal": "Settore di attività prevalente (ATECO) 88.91.00"
   },
+  "pavia-acque": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
+  "picenambiente": {
+   "settore": "Rifiuti e igiene urbana",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "rifiuti",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
   "puglia-sviluppo": {
    "settore": "Aiuti e finanziamenti alle imprese",
    "famiglia": "Servizi",
    "ramo": "altri servizi pubblici",
    "dal": "in fase di conclusione. La società ha operato nella gestione degli strumenti finanziari a valere sul ciclo di Programmazione 2014-2020 e ha "
   },
+  "ravenna-entrate": {
+   "settore": "Riscossione dei tributi",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
+  "ravenna-farmacie": {
+   "settore": "Farmacie comunali",
+   "famiglia": "Commercio",
+   "ramo": "farmacie",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
   "ricerca-sul-sistema-energetico-rse": {
    "settore": "Ricerca sull’energia",
    "famiglia": "Servizi",
    "ramo": "ricerca",
    "dal": "RSE, in linea con le finalità previste dall’oggetto sociale, ha operato nell’ambito di programmi di ricerca a finanziamento pubblico naziona"
+  },
+  "romagna-acque": {
+   "settore": "Acqua",
+   "famiglia": "Acqua e rifiuti",
+   "ramo": "acqua",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
   },
   "salerno-solidale": {
    "settore": "Assistenza sociale",
@@ -469,6 +571,12 @@
    "famiglia": "Servizi",
    "ramo": "altri servizi pubblici",
    "dal": "Settore di attività prevalente (ATECO) pericolosi"
+  },
+  "sardegna-it": {
+   "settore": "Informatica della Regione Sardegna",
+   "famiglia": "Informatica e telecomunicazioni",
+   "ramo": "informatica",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
   },
   "sav-no": {
    "settore": "Rifiuti e igiene urbana",
@@ -523,6 +631,12 @@
    "famiglia": "Acqua e rifiuti",
    "ramo": "rifiuti",
    "dal": "Settore di attività prevalente (ATECO) 382109"
+  },
+  "sigerico": {
+   "settore": "Parcheggi e riscossione dei tributi",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
   },
   "silfi-societa-illuminazione-firenze-e-servizi-smartcity": {
    "settore": "Illuminazione pubblica",
@@ -595,6 +709,18 @@
    "famiglia": "Trasporti e logistica",
    "ramo": "trasporto pubblico",
    "dal": "Start Romagna è la società che gestisce il trasporto pubblico locale (TPL) dell’area romagnola, nei bacini di Rimini, Forlì-Cesena e Ravenna"
+  },
+  "sviluppo-campania": {
+   "settore": "Aiuti e finanziamenti alle imprese",
+   "famiglia": "Servizi",
+   "ramo": "altri servizi pubblici",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
+  },
+  "tivoli-forma": {
+   "settore": "Corsi di formazione professionale",
+   "famiglia": "Scuola e formazione",
+   "ramo": "formazione",
+   "dal": "attività descritta nel bilancio, letta il 25/12"
   },
   "tpl-linea": {
    "settore": "Trasporti",
