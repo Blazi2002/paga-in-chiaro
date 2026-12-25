@@ -87,12 +87,20 @@ def anni(testo):
 def leggi(righe, passo):
     """{voce: {anno: (valore, pagina)}}: raccoglie tutte le righe con le etichette dello schema, poi sceglie il conto economico completo (ricavi, valore
     della produzione, personale, utile vicini tra loro). Se due conti completi dello stesso anno sono diversi il documento è ambiguo: 'multipli'"""
-    col = None; H = []
+    col = None; H = []; pc = 0
     for n, (p, pezzi) in enumerate(righe):
         d = [(DATA.search(w), b) for w, a, b in pezzi if DATA.search(w) and len(w) < 26]
+        # le colonne valgono per la pagina dell'intestazione e le tre dopo: un'intestazione vecchia di un altro prospetto scambia i due anni (25/12, Autostrade Alto Adriatico)
+        if col and p - pc > 3: col = None
+        if len(d) > 2 and not any(re.search(r'\d\.\d{3}', w) for w, _, _ in pezzi): # «31.12.2025 | 31.12.2025 | 31.12.2024»: colonne parziali e totali dello stesso anno
+            y = [int(m.group(1) or m.group(2)) for m, _ in d]; z = [y[0]]
+            for k in y[1:]:
+                if k != z[-1]: z.append(k)
+            if len(z) == 2 and abs(z[0] - z[1]) == 1: d = [[q for q, k in zip(d, y) if k == z[0]][-1], [q for q, k in zip(d, y) if k == z[1]][-1]]
+            else: col = None
         if len(d) == 2 and not any(re.search(r'\d\.\d{3}', w) for w, _, _ in pezzi):
             y = [int(m.group(1) or m.group(2)) for m, _ in d]
-            if abs(y[0] - y[1]) == 1: col = sorted([(y[0], d[0][1]), (y[1], d[1][1])], key=lambda c: c[1])
+            if abs(y[0] - y[1]) == 1: col = sorted([(y[0], d[0][1]), (y[1], d[1][1])], key=lambda c: c[1]); pc = p
         et, num = dividi(pezzi); t = et.lower()
         if not col or not num or len(num) > 4: continue
         if len(num) == 3: num = num[-2:] if re.fullmatch(r'\d{1,2}', num[0][0]) else num[:2]

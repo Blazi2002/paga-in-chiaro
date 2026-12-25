@@ -1,0 +1,773 @@
+{
+ "Romagna Acque": {
+  "url": "https://www.romagnacque.it/wp-content/uploads/2026/06/WEB_BILANCIO_ESERCIZIO_2025_SEGNALIBRI.pdf",
+  "settore": "Acqua",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "acqua",
+  "citta": "Forlì",
+  "regione": "Emilia-Romagna",
+  "ente": "Romagna Acque Società delle Fonti S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    55913759,
+    54981903,
+    48,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    10989719,
+    7918359,
+    49,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    9900588,
+    9636734,
+    48,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    160,
+    null,
+    100,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Pavia Acque": {
+  "url": "https://www.paviaacque.it/wp-content/uploads/2026/07/BilancioIntegrato2025_pubblicazione.pdf",
+  "settore": "Acqua",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "acqua",
+  "citta": "Pavia",
+  "regione": "Lombardia",
+  "ente": "Pavia Acque S.c.a r.l.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    88934880,
+    85413395,
+    111,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    5759993,
+    5139606,
+    112,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    9111260,
+    8670560,
+    111,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    156,
+    151,
+    77,
+    "Totale dipendenti"
+   ]
+  }
+ },
+ "Ravenna Farmacie": {
+  "url": "https://www.ravennaholdingspa.it/file/pagine_contenuti/pagine_contenuti_allegati_18614.pdf",
+  "settore": "Farmacie comunali",
+  "famiglia": "Commercio",
+  "ramo": "farmacie",
+  "citta": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "ente": "Ravenna Farmacie S.r.l.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    86944149,
+    80807523,
+    45,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    1111090,
+    676283,
+    45,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    9014988,
+    8833585,
+    45,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    192.76,
+    190.41,
+    81,
+    "Numero medio dei dipendenti, a tempo pieno"
+   ]
+  }
+ },
+ "Cinecittà": {
+  "url": "https://cinecitta.com/wp-content/uploads/2026/07/bilancio-2025.pdf",
+  "settore": "Studi per film e serie tv",
+  "famiglia": "Media",
+  "ramo": "cinema",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Cinecittà S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    88157868,
+    85556844,
+    82,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    1102011,
+    -11589429,
+    83,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    21499404,
+    22761124,
+    82,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    291,
+    null,
+    114,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "PicenAmbiente": {
+  "url": "https://www.picenambiente.it/download/bilancio-di-esercizio-2025-picenambiente-s-p-a/?wpdmdl=7773&refresh=6b2d758be3d3c1798141323",
+  "settore": "Rifiuti e igiene urbana",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "rifiuti",
+  "citta": "San Benedetto del Tronto",
+  "regione": "Marche",
+  "ente": "PicenAmbiente S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    31421533,
+    28883199,
+    15,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    1931717,
+    621578,
+    15,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    11633943,
+    11806652,
+    15,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    264,
+    238,
+    111,
+    "Totale personale dipendente"
+   ]
+  }
+ },
+ "Sviluppo Campania": {
+  "url": "https://amministrazione-trasparente.sviluppocampania.it/images/Documenti/AltreRisorse/Bilanci/Bilancio_2025/Bilancio_311225_def_2.pdf",
+  "settore": "Aiuti e finanziamenti alle imprese",
+  "famiglia": "Servizi",
+  "ramo": "altri servizi pubblici",
+  "citta": "Napoli",
+  "regione": "Campania",
+  "ente": "Sviluppo Campania S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    16009439,
+    15679914,
+    4,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    34256,
+    29310,
+    4,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    8609369,
+    7683800,
+    4,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    150,
+    null,
+    52,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "ATVO": {
+  "url": "https://www.atvo.it/assets/amministrazione_trasparente/bilancio-2025.pdf",
+  "settore": "Trasporto pubblico",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "trasporto pubblico",
+  "citta": "San Donà di Piave",
+  "regione": "Veneto",
+  "ente": "ATVO S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    52110372,
+    51767435,
+    41,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    233310,
+    855982,
+    42,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    27148058,
+    25372030,
+    41,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    493,
+    null,
+    213,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "AVM": {
+  "url": "http://avm.avmspa.it/sites/default/files/bilancio%20avm%202024%20-%20no%20signed_low.pdf",
+  "settore": "Vaporetti, autobus e parcheggi di Venezia",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "trasporto pubblico",
+  "citta": "Venezia",
+  "regione": "Veneto",
+  "ente": "Azienda Veneziana della Mobilità S.p.A.",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    288075977,
+    282243170,
+    82,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    2790849,
+    924035,
+    84,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    159354421,
+    151616392,
+    82,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    2988,
+    null,
+    30,
+    "Dipendenti del gruppo"
+   ]
+  },
+  "marchi": [
+   "Actv",
+   "Ve.La.",
+   "Vela"
+  ]
+ },
+ "Tivoli Forma": {
+  "url": "https://www.tivoliforma.it/sito/wp-content/uploads/2026/10/BILANCIO-AL-31.12.2025-COMPLETO-PER-DEPOSITO.pdf",
+  "settore": "Corsi di formazione professionale",
+  "famiglia": "Scuola e formazione",
+  "ramo": "formazione",
+  "citta": "Tivoli",
+  "regione": "Lazio",
+  "ente": "Tivoli Forma S.r.l.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    6890440,
+    6376893,
+    4,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    17346,
+    29355,
+    4,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    4038165,
+    3783264,
+    4,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    132,
+    null,
+    24,
+    "Totale dipendenti"
+   ]
+  }
+ },
+ "IGEA": {
+  "url": "https://igeaspa.it/wp-content/uploads/2017/07/DEF_Igea_bilancio_XBRL_2025.pdf",
+  "settore": "Bonifica delle miniere dismesse",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "rifiuti",
+  "citta": "Iglesias",
+  "regione": "Sardegna",
+  "ente": "IGEA S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    25539994,
+    20086460,
+    4,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    2513515,
+    587632,
+    4,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    12266641,
+    12188514,
+    4,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    208,
+    null,
+    32,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "G.Eco": {
+  "url": "https://www.sabb-spa.it/wp-content/uploads/2026/06/BILANCIO-31.12.2025_GECO-SRL.pdf",
+  "settore": "Rifiuti e igiene urbana",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "rifiuti",
+  "citta": "Treviglio",
+  "regione": "Lombardia",
+  "ente": "G.Eco S.r.l.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    40141279,
+    40943713,
+    30,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    903968,
+    1937967,
+    30,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    11943619,
+    12023416,
+    30,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    219,
+    null,
+    62,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Consorzio Venezia Nuova": {
+  "url": "https://mosevenezia.eu/wp-content/uploads/2026/05/CVN-fascicolo-bilancio-2025.pdf",
+  "settore": "Il Mose di Venezia",
+  "famiglia": "Costruzioni",
+  "ramo": "costruzioni",
+  "citta": "Venezia",
+  "regione": "Veneto",
+  "ente": "Consorzio Venezia Nuova",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    164530282,
+    193018819,
+    5,
+    "Totale valore della produzione"
+   ],
+   "utile": [
+    9035212,
+    972417,
+    5,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    9597862,
+    9799809,
+    5,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    105,
+    null,
+    12,
+    "Organico medio"
+   ]
+  }
+ },
+ "Adriafer": {
+  "url": "https://www.adriafer.com/wp-content/uploads/2026/07/1.ADRIAFER_BIL2025_18052026_signed.pdf",
+  "settore": "Treni nel porto di Trieste",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "logistica e scali",
+  "citta": "Trieste",
+  "regione": "Friuli Venezia Giulia",
+  "ente": "Adriafer S.r.l.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    21015109,
+    14338669,
+    4,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    18400,
+    -1518939,
+    4,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    9516081,
+    9093747,
+    4,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    138,
+    134,
+    29,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "ENIT": {
+  "url": "https://www.enit.it/storage/202605/20260527155542_enit%20spa_bilancio%20e%20nota%20integrativa%202025%20no%20firma.pdf",
+  "settore": "Promozione del turismo italiano",
+  "famiglia": "Turismo",
+  "ramo": "altri servizi pubblici",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "ENIT S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    44904883,
+    29512142,
+    6,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    7485526,
+    48596,
+    6,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    9161664,
+    8056662,
+    6,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    163,
+    null,
+    51,
+    "Totale dipendenti"
+   ]
+  },
+  "rilette": {
+   "ricavi": "confermata nello stesso conto economico: ricavi delle vendite 2024 e 2025"
+  }
+ },
+ "Sardegna IT": {
+  "url": "https://www.sardegnait.it/documenti/36_231_20260428142945.pdf",
+  "settore": "Informatica della Regione Sardegna",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Cagliari",
+  "regione": "Sardegna",
+  "ente": "Sardegna IT S.r.l.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    15943448,
+    14220654,
+    4,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    31600,
+    13768,
+    4,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    6370810,
+    6269224,
+    4,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    108,
+    null,
+    34,
+    "Dipendenti"
+   ]
+  }
+ },
+ "Autostrade Alto Adriatico": {
+  "url": "https://www.autostradealtoadriatico.it/wp-content/uploads/2026/07/SAAA-Bilancio-desercizio-al-31-dicembre-2025.pdf",
+  "settore": "Autostrade: A4 Venezia-Trieste, A23, A28",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "autostrade",
+  "citta": "Trieste",
+  "regione": "Friuli Venezia Giulia",
+  "ente": "Società Autostrade Alto Adriatico S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    236271568,
+    228990453,
+    157,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    38498637,
+    22847472,
+    157,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    631,
+    600,
+    109,
+    "Dipendenti al 31 dicembre"
+   ],
+   "personale": [
+    56198869,
+    52679281,
+    157,
+    "Totale costi per il personale"
+   ]
+  },
+  "marchi": [
+   "Autovie Venete"
+  ]
+ },
+ "5T": {
+  "url": "https://trasparenza.5t.torino.it/wp-content/uploads/2026/05/5T-Bil.-Cee-Rendiconto-finanziario-e-nota-integrativa-31.12.2025-2-3.pdf",
+  "settore": "Traffico e trasporti di Torino, in digitale",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Torino",
+  "regione": "Piemonte",
+  "ente": "5T S.r.l.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    9940088,
+    9574752,
+    4,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    312613,
+    557126,
+    4,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    5498745,
+    4991993,
+    4,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    81,
+    null,
+    35,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Marche Teatro": {
+  "url": "https://trasparenza.marcheteatro.it/wp-content/uploads/2026/05/Bilancio-CONSUNTIVO-2025-con-Nota-Integrativa.pdf",
+  "settore": "Teatro",
+  "famiglia": "Turismo",
+  "ramo": "cultura e sport",
+  "citta": "Ancona",
+  "regione": "Marche",
+  "ente": "Marche Teatro S.c.a r.l.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    6173327,
+    6497232,
+    3,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    8267,
+    2294,
+    3,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    2709601,
+    2855739,
+    3,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    61,
+    null,
+    35,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Ravenna Entrate": {
+  "url": "https://www.ravennaholdingspa.it/file/pagine_contenuti/pagine_contenuti_allegati_18721.pdf",
+  "settore": "Riscossione dei tributi",
+  "famiglia": "Servizi",
+  "ramo": "altri servizi pubblici",
+  "citta": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "ente": "Ravenna Entrate S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    7404497,
+    7712328,
+    37,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    106492,
+    525456,
+    37,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    2083935,
+    1926423,
+    37,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    53,
+    null,
+    27,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Casoria Ambiente": {
+  "url": "https://www.casoriambiente.eu/wp-content/uploads/2025/08/bilancio-cee-31.12.2024.pdf",
+  "settore": "Rifiuti e igiene urbana",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "rifiuti",
+  "citta": "Casoria",
+  "regione": "Campania",
+  "ente": "Casoria Ambiente S.p.A.",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    11532431,
+    11529560,
+    4,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    180337,
+    259757,
+    4,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    5638532,
+    6170728,
+    4,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    94,
+    104,
+    27,
+    "Organico medio"
+   ]
+  }
+ }
+}

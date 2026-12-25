@@ -1,0 +1,393 @@
+{
+ "Gentili Mosconi": {
+  "url": "https://www.gentilimosconi.it/wp-content/uploads/2026/04/3.-Gentili-Mosconi-Fascicolo-di-bilancio-2025.pdf",
+  "settore": "Tessuti stampati per la moda",
+  "famiglia": "Industria",
+  "ramo": "tessile",
+  "citta": "Casnate con Bernate",
+  "regione": "Lombardia",
+  "ente": "Gentili Mosconi S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    54117567,
+    41502811,
+    73,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    -733144,
+    719577,
+    75,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    13733644,
+    11228968,
+    73,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    235,
+    201,
+    104,
+    "Totale dipendenti"
+   ]
+  }
+ },
+ "Pattern": {
+  "url": "https://www.patterngroup.it/sites/default/files/document/2026-04/08%20-%20Fascicolo%20di%20Bilancio_0.pdf",
+  "settore": "Abiti per marchi di lusso",
+  "famiglia": "Industria",
+  "ramo": "abbigliamento",
+  "citta": "Collegno",
+  "regione": "Piemonte",
+  "ente": "Pattern S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    115374416,
+    125794367,
+    62,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    -2294341,
+    362791,
+    63,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    37606809,
+    36992511,
+    62,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    845,
+    845,
+    107,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Promotica": {
+  "url": "https://www.promotica.it/wp-content/uploads/2026/06/Bilancio-Promotica-2025_def_singole.pdf",
+  "settore": "Raccolte punti e fedeltà per i supermercati",
+  "famiglia": "Servizi",
+  "ramo": "pubblicità",
+  "citta": "Desenzano del Garda",
+  "regione": "Lombardia",
+  "ente": "Promotica S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    137443860,
+    96044253,
+    26,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    3852669,
+    1559357,
+    28,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    9274438,
+    8200021,
+    26,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    103,
+    null,
+    75,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "rilette": {
+   "ricavi": "confermata nella relazione sulla gestione 2025, pagina 17"
+  }
+ },
+ "Next Geosolutions": {
+  "url": "https://www.nextgeo.eu/wp-content/uploads/2026/04/NGE-Fascicolo-Bilancio-Consolidato-2025-1-1.pdf",
+  "settore": "Rilievi del fondale marino",
+  "famiglia": "Servizi",
+  "ramo": "ingegneria",
+  "citta": "Napoli",
+  "regione": "Campania",
+  "ente": "Next Geosolutions Europe S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    273023705,
+    301783073,
+    62,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    49905155,
+    43139723,
+    64,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    24159337,
+    14343538,
+    62,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    259,
+    168,
+    110,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "rilette": {
+   "medi": "confermata nella relazione 2025, pagina 49",
+   "personale": "confermata: più dipendenti per le società entrate nel 2025"
+  }
+ },
+ "Edil San Felice": {
+  "url": "https://www.edilsanfelice.it/wp-content/uploads/2026/04/ESF-RELAZIONE-FINANZIARIA-ANNUALE-AL-31-12-2025-1.pdf",
+  "settore": "Manutenzione di autostrade e aeroporti",
+  "famiglia": "Costruzioni",
+  "ramo": "costruzioni",
+  "citta": "Nola",
+  "regione": "Campania",
+  "ente": "Edil San Felice S.p.A. Società Benefit",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    52454584,
+    39226451,
+    54,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    7391858,
+    6543840,
+    55,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    15334575,
+    12633746,
+    54,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    320,
+    null,
+    99,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Vantea Smart": {
+  "url": "https://www.vantea.com/wp-content/uploads/2026/05/Vantea_SMART_Bilancio_Consolidato_Esercizio_2025_rev4.pdf",
+  "settore": "Informatica e cybersicurezza",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Vantea SMART S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    7974969,
+    9090895,
+    32,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    262061,
+    496982,
+    33,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    6794226,
+    6693864,
+    32,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    143,
+    151,
+    61,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Sicily by Car": {
+  "url": "https://group.sbc.it/public/inv/BilRel/20251231BilCons.pdf",
+  "settore": "Autonoleggio",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "noleggio auto",
+  "citta": "Palermo",
+  "regione": "Sicilia",
+  "ente": "Sicily by Car S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    152269393,
+    134996973,
+    25,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    -7185311,
+    2945452,
+    26,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    17716617,
+    15177315,
+    25,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    365,
+    352,
+    17,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "La Meridiana": {
+  "url": "https://cooplameridiana.it/wp-content/uploads/2026/07/Bilancio-2025-depositato.pdf",
+  "settore": "Case di riposo e assistenza",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Monza",
+  "regione": "Lombardia",
+  "ente": "La Meridiana Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    19006404,
+    18069064,
+    5,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    43391,
+    4028,
+    6,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    10176368,
+    9506258,
+    5,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    367,
+    350,
+    57,
+    "Dipendenti nell’anno"
+   ]
+  }
+ },
+ "Coprob": {
+  "url": "https://www.coprob.com/wp-content/uploads/2026/07/Relazione-Finanziaria-2025-Bilancio-desercizio-e-consolidato.pdf",
+  "settore": "Zucchero Italia Zuccheri",
+  "famiglia": "Alimentare",
+  "ramo": "alimentare",
+  "citta": "Minerbio",
+  "regione": "Emilia-Romagna",
+  "ente": "COPROB Cooperativa Produttori Bieticoli",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    129083600,
+    171141024,
+    67,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    -28109837,
+    226549,
+    68,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    19932666,
+    20553876,
+    67,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    328,
+    null,
+    113,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "marchi": [
+   "Italia Zuccheri",
+   "Nostrano"
+  ]
+ },
+ "Renovalo": {
+  "url": "https://www.renovalo.it/wp-content/uploads/2026/05/Fascicolo-di-Bilancio-consolidato-di-Gruppo-al-31.12.2025.pdf",
+  "settore": "Riqualificazione energetica di edifici",
+  "famiglia": "Costruzioni",
+  "ramo": "costruzioni",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Renovalo S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    37278510,
+    26903822,
+    34,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    -14320340,
+    603558,
+    35,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    12845436,
+    10701259,
+    34,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    252,
+    null,
+    68,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ }
+}
