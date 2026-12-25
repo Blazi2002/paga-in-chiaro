@@ -1,0 +1,746 @@
+{
+ "FHP": {
+  "url": "https://www.fhpgroup.it/wp-content/uploads/2025/10/FHP_Group_Bilancio_Consolidato_2024.pdf",
+  "settore": "Terminal portuali e treni merci",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "logistica e scali",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "FHP Holding Portuale S.p.A.",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    152722459,
+    153944936,
+    36,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    11920063,
+    4363452,
+    36,
+    "Utile dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    37773473,
+    34860468,
+    24,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    561,
+    554,
+    26,
+    "Totale dipendenti"
+   ]
+  }
+ },
+ "Comunità Papa Giovanni XXIII": {
+  "url": "https://www.apg23.org/wp-content/uploads/2026/06/Bilancio-Sociale-2025-Associazione-Onlus.pdf",
+  "settore": "Case famiglia e accoglienza",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Rimini",
+  "regione": "Emilia-Romagna",
+  "ente": "Associazione Comunità Papa Giovanni XXIII",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    31689054,
+    32134580,
+    51,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    39275,
+    286995,
+    51,
+    "Utile dell’esercizio"
+   ],
+   "personale": [
+    7970418,
+    7022437,
+    51,
+    "Costo del lavoro"
+   ],
+   "dipendenti": [
+    308,
+    null,
+    22,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Lotta contro l’emarginazione": {
+  "url": "https://www.cooplotta.org/wp-content/uploads/2026/05/BILANCIO-XBRL-2025-v.-15.5.2026.pdf",
+  "settore": "Assistenza sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Sesto San Giovanni",
+  "regione": "Lombardia",
+  "ente": "Cooperativa Lotta contro l’emarginazione Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    8957758,
+    8060368,
+    4,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    9484,
+    6332,
+    4,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    7142859,
+    6407722,
+    4,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    302,
+    288,
+    43,
+    "Lavoratori al 31 dicembre, soci compresi"
+   ]
+  }
+ },
+ "IAL Emilia-Romagna": {
+  "url": "https://www.ialemiliaromagna.it/wp-content/uploads/2026/04/BILANCIO-SOCIALE-2025-2.pdf",
+  "settore": "Corsi di formazione professionale",
+  "famiglia": "Scuola e formazione",
+  "ramo": "formazione",
+  "citta": "Bologna",
+  "regione": "Emilia-Romagna",
+  "ente": "IAL Innovazione Apprendimento Lavoro Emilia-Romagna S.r.l. Impresa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    17553753.74,
+    16826205.96,
+    96,
+    "Totale ricavi, contributi compresi"
+   ],
+   "utile": [
+    504164.64,
+    446983.13,
+    96,
+    "Risultato dell’esercizio"
+   ],
+   "dipendenti": [
+    212,
+    209,
+    31,
+    "Lavoratori dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Consorzio SIR": {
+  "url": "https://consorziosir.it/wp-content/uploads/2026/06/Bilancio-SIR-2025.pdf",
+  "settore": "Assistenza sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Consorzio SIR Solidarietà in Rete",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    10837228,
+    11229278,
+    3,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    88257,
+    25367,
+    4,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    3115485,
+    2933034,
+    4,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    80,
+    null,
+    22,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Cofle": {
+  "url": "https://www.cofle.com/wp-content/uploads/2026/06/Relazione-finanziaria-unitaria-2025-con-Relazione-Societa-di-Revisione-e-Relazione-Collegio-Sindacale.pdf",
+  "settore": "Cavi di comando per trattori e auto",
+  "famiglia": "Auto e moto",
+  "ramo": "componenti auto",
+  "citta": "Trezzo sull’Adda",
+  "regione": "Lombardia",
+  "ente": "Cofle S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    48569152,
+    59884097,
+    25,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    -9312844,
+    -5572035,
+    25,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "medi": [
+    469,
+    558,
+    49,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Growens": {
+  "url": "https://www.growens.io/wp-content/uploads/2026/04/20260414-Fascicolo-unico-al-31.12.2025.pdf",
+  "settore": "Software per creare email e pagine web",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Growens S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    77429039,
+    74460302,
+    70,
+    "Totale ricavi"
+   ],
+   "utile": [
+    -2347474,
+    -2535045,
+    70,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "dipendenti": [
+    141,
+    null,
+    37,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "marchi": [
+   "Beefree",
+   "Agile Telecom"
+  ]
+ },
+ "Matica Fintec": {
+  "url": "https://www.maticafintec.com/wp-content/uploads/2026/04/6.-MATICA-FINTEC-NI-BILANCIO-CONSOLIDATO-31.12.2025_FINAL.pdf",
+  "settore": "Macchine per stampare carte di credito e documenti",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Galliate",
+  "regione": "Piemonte",
+  "ente": "Matica Fintec S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    41079561,
+    21289484,
+    3,
+    "Ricavi delle vendite"
+   ],
+   "utile": [
+    840879,
+    2771956,
+    3,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    8673571,
+    5129272,
+    3,
+    "Costo del personale"
+   ],
+   "medi": [
+    171,
+    108,
+    38,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "rilette": {
+   "ricavi": "confermata nello stesso conto economico 2025 e 2024",
+   "personale": "confermata",
+   "medi": "confermata nella nota sul personale"
+  }
+ },
+ "Lindbergh": {
+  "url": "https://lindberghspa.it/wp-content/uploads/2026/04/Lindbergh-investor-relation_13-04-2026-rev3_EN.pdf",
+  "settore": "Logistica notturna e ricambi",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "logistica e scali",
+  "citta": "Pescarolo ed Uniti",
+  "regione": "Lombardia",
+  "ente": "Lindbergh S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    32357718,
+    23543952,
+    25,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    2611440,
+    17027,
+    25,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    10054817,
+    7136287,
+    25,
+    "Costi per il personale"
+   ],
+   "medi": [
+    289,
+    206,
+    67,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "rilette": {
+   "personale": "confermata a pagina 14",
+   "medi": "confermata nella nota sul personale"
+  }
+ },
+ "Casta Diva Group": {
+  "url": "https://castadivagroup.com/wp-content/uploads/2026/06/Fascicolo-Consolidato-FY2025_Casta-Diva-Group-Spa_DEF_V3.pdf",
+  "settore": "Eventi e spot pubblicitari",
+  "famiglia": "Media",
+  "ramo": "pubblicità",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Casta Diva Group S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    132924311,
+    121899537,
+    4,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    710908,
+    975417,
+    4,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    14674966,
+    13239176,
+    4,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    180,
+    171,
+    39,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Powersoft": {
+  "url": "https://www.powersoft.com/files/2026/04/Fascicolo-31.12.2025.pdf",
+  "settore": "Amplificatori audio",
+  "famiglia": "Industria",
+  "ramo": "elettronica",
+  "citta": "Scandicci",
+  "regione": "Toscana",
+  "ente": "Powersoft S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    92347154,
+    71413023,
+    32,
+    "Ricavi da contratti con i clienti"
+   ],
+   "utile": [
+    9925036,
+    12345678,
+    32,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    274,
+    170,
+    18,
+    "Organico a fine anno"
+   ]
+  },
+  "rilette": {
+   "dipendenti": "confermata: 274 e 170 nella tabella dell’organico"
+  }
+ },
+ "eVISO": {
+  "url": "https://eviso.ai/wp-content/uploads/Fascicolo-di-Bilancio-consolidato-eVISO-SpA-30062026-2.pdf",
+  "settore": "Vendita di elettricità e gas",
+  "famiglia": "Energia",
+  "ramo": "energia",
+  "citta": "Saluzzo",
+  "regione": "Piemonte",
+  "ente": "eVISO S.p.A.",
+  "unita": "k",
+  "anno": "2026",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    341259,
+    315891,
+    63,
+    "Totale ricavi"
+   ],
+   "utile": [
+    5208,
+    5026,
+    63,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    6641,
+    5830,
+    63,
+    "Costi per il personale"
+   ],
+   "medi": [
+    157,
+    134,
+    100,
+    "Organico medio"
+   ]
+  },
+  "chiusura": "06-30"
+ },
+ "SIT": {
+  "url": "https://www.sitcorporate.it/app/uploads/2026/10/SIT-2025-Annual-financial-report.pdf",
+  "settore": "Valvole e controlli per caldaie, contatori del gas",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Padova",
+  "regione": "Veneto",
+  "ente": "SIT S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    319096,
+    299538,
+    216,
+    "Revenues from sales and services (ricavi)"
+   ],
+   "utile": [
+    1345,
+    -31573,
+    216,
+    "Net profit (loss) for the year (utile o perdita)"
+   ],
+   "personale": [
+    69531,
+    72229,
+    216,
+    "Personnel expense (costo del personale)"
+   ],
+   "medi": [
+    2109,
+    1986,
+    282,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Fondazione AIRC": {
+  "url": "https://content.airc.it/uploads/AIRC_RELAZIONE-MISSIONE_2025.pdf",
+  "settore": "Raccolta fondi per la ricerca sul cancro",
+  "famiglia": "Servizi",
+  "ramo": "ricerca",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Fondazione AIRC per la ricerca sul cancro ETS",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    202878,
+    183304,
+    3,
+    "Totale proventi: donazioni, 5 per mille, lasciti"
+   ],
+   "utile": [
+    24573,
+    18728,
+    3,
+    "Risultato dell’esercizio"
+   ],
+   "dipendenti": [
+    181,
+    null,
+    28,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Doxee": {
+  "url": "https://doxee.com/wp-content/uploads/2026/04/FASCICOLO-DI-BILANCIO_GRUPPO_31.12.2025_Completo.pdf",
+  "settore": "Software per documenti e video personalizzati",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Modena",
+  "regione": "Emilia-Romagna",
+  "ente": "Doxee S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    31068856,
+    26473265,
+    45,
+    "Ricavi da contratti con clienti"
+   ],
+   "utile": [
+    350051,
+    -3671433,
+    45,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    12757441,
+    12380858,
+    45,
+    "Costi per benefici ai dipendenti"
+   ],
+   "dipendenti": [
+    149,
+    153,
+    36,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "KME Group": {
+  "url": "https://www.itkgroup.it/assets/files/tb/file/bilanci/2025/fascicolo_completo_kme_group_2025_esef.pdf",
+  "settore": "Prodotti in rame",
+  "famiglia": "Industria",
+  "ramo": "siderurgia",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "KME Group S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    1928645,
+    1540693,
+    313,
+    "Ricavi"
+   ],
+   "utile": [
+    -114669,
+    -70911,
+    313,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "medi": [
+    3603,
+    3309,
+    364,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Omer": {
+  "url": "https://omerspa.com/wp-content/uploads/2026/06/Annual_Financial_Report_2025_ENG.pdf",
+  "settore": "Componenti per treni e metropolitane",
+  "famiglia": "Industria",
+  "ramo": "veicoli",
+  "citta": "Carini",
+  "regione": "Sicilia",
+  "ente": "Omer S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    89845,
+    82359,
+    14,
+    "Revenue from sales (ricavi delle vendite)"
+   ],
+   "utile": [
+    10106,
+    11135,
+    14,
+    "Profit for the year (utile)"
+   ],
+   "personale": [
+    23205,
+    20545,
+    14,
+    "Labour costs (costo del lavoro)"
+   ],
+   "medi": [
+    282,
+    271,
+    69,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Cloudia Research": {
+  "url": "https://cloudiaresearch.com/wp-content/uploads/2025/04/CLOUDIA-Research-Spa-Bilancio-2024-rev.-07.04.2025_signed.pdf",
+  "settore": "Biotecnologie e studi clinici",
+  "famiglia": "Servizi",
+  "ramo": "ricerca",
+  "citta": "Pomezia",
+  "regione": "Lazio",
+  "ente": "Cloudia Research S.p.A.",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    6855709,
+    6055606,
+    18,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    730887,
+    646596,
+    18,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    5260767,
+    3978520,
+    18,
+    "Costi per il personale"
+   ],
+   "dipendenti": [
+    102,
+    72,
+    8,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "rilette": {
+   "dipendenti": "confermata nella relazione: da 72 a 102 unità"
+  }
+ },
+ "Tenax International": {
+  "url": "https://www.tenaxinternational.com/wp-content/uploads/2026/07/Fascicolo-di-Bilancio-al-31.12.2025.pdf",
+  "settore": "Spazzatrici stradali elettriche",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Reggio Emilia",
+  "regione": "Emilia-Romagna",
+  "ente": "Tenax International S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    14093869,
+    21715977,
+    71,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    -2060360,
+    92270,
+    72,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    3783010,
+    3931032,
+    71,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    68,
+    null,
+    94,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Solid World Group": {
+  "url": "https://solidworldgroup.it/wp-content/uploads/SOLDI-WORLD-GROUP-Spa-Bilancio-Consolidato-31.12.2025-1.pdf",
+  "settore": "Stampa 3D e software per progettare",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Treviso",
+  "regione": "Veneto",
+  "ente": "Solid World Group S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    57526824,
+    57845443,
+    21,
+    "Ricavi delle vendite"
+   ],
+   "utile": [
+    -2788781,
+    -1830770,
+    21,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    10738868,
+    11378407,
+    21,
+    "Costi per il personale"
+   ],
+   "medi": [
+    170,
+    null,
+    27,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ }
+}
