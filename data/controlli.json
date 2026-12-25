@@ -1,5 +1,5 @@
 {
- "totale": 4501,
+ "totale": 4428,
  "sospetti": [
   {
    "motivo": "sotto 10K annui, non part-time né stage",
@@ -22,11 +22,20 @@
   {
    "motivo": "dati strutturati e testo diversi",
    "azienda": "Synergie",
-   "titolo": "IMPIEGATO/A UFFICIO SOCI E SUPPORTO AMMINISTRATIVO",
-   "citta": "Molinella",
-   "cifra": "23000-28000 anno",
-   "annua": "23000-28000",
-   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/impiegatoa-ufficio-soci-e-supporto-amministrativo-370981"
+   "titolo": "ADDETTO/A SERVIZIO PULIZIE PT 20/H SETT SAN BONIFACIO (VR)",
+   "citta": "San Bonifacio",
+   "cifra": "1338.83-1338.83 mese",
+   "annua": "17405-17405",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-servizio-pulizie-pt-20h-sett-san-bonifacio-vr-370903"
+  },
+  {
+   "motivo": "dati strutturati e testo diversi",
+   "azienda": "Synergie",
+   "titolo": "Impiegato/a logistico/a",
+   "citta": "Campagnola Emilia",
+   "cifra": "25000-30000 anno",
+   "annua": "25000-30000",
+   "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/impiegatoa-logisticoa-370809"
   },
   {
    "motivo": "dati strutturati e testo diversi",
@@ -36,15 +45,6 @@
    "cifra": "22000-28000 anno",
    "annua": "22000-28000",
    "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-alla-macelleria-370677"
-  },
-  {
-   "motivo": "sopra 120K senza ruolo di vertice",
-   "azienda": "Marsh McLennan",
-   "titolo": "Oliver Wyman - Energy & Natural Resources - Engagament Manager (m/f/d) – Milan - Italy",
-   "citta": "Milano",
-   "cifra": "100000-125000 anno",
-   "annua": "100000-125000",
-   "url": "https://careers.marsh.com/eu/en/job/R_360960/Oliver-Wyman-Energy-Natural-Resources-Engagament-Manager-m-f-d-Milan-Italy"
   },
   {
    "motivo": "sopra 120K senza ruolo di vertice",
@@ -228,15 +228,6 @@
   },
   {
    "motivo": "sopra 120K senza ruolo di vertice",
-   "azienda": "Marsh McLennan",
-   "titolo": "Oliver Wyman – Engagement Manager (m/f/d) – Insurance and Asset Management – Milan, Italy",
-   "citta": "Milano",
-   "cifra": "100000-125000 anno",
-   "annua": "100000-125000",
-   "url": "https://careers.marsh.com/eu/en/job/R_369731/Oliver-Wyman-Engagement-Manager-m-f-d-Insurance-and-Asset-Management-Milan-Italy"
-  },
-  {
-   "motivo": "sopra 120K senza ruolo di vertice",
    "azienda": "Adyen",
    "titolo": "Partnership Manager Milan",
    "citta": "Milano",
@@ -292,22 +283,48 @@
  ],
  "cali": [
   {
-   "azienda": "Kineton",
-   "ieri": 31,
-   "oggi": 0
-  },
-  {
-   "azienda": "GPI",
-   "ieri": 35,
-   "oggi": 0
+   "azienda": "Amplifon",
+   "ieri": 61,
+   "oggi": 6
   }
  ],
- "senzaCitta": 146,
- "settoreAltro": 44,
+ "senzaCitta": 145,
+ "settoreAltro": 11,
  "fonti": {
   "bloccate": [],
   "robotsVieta": [],
-  "crollate": [],
+  "crollate": [
+   {
+    "nome": "Human Company",
+    "ieri": 57,
+    "oggi": 0,
+    "errore": null
+   },
+   {
+    "nome": "GPI",
+    "ieri": 37,
+    "oggi": 0,
+    "errore": null
+   },
+   {
+    "nome": "Kineton",
+    "ieri": 38,
+    "oggi": 0,
+    "errore": null
+   },
+   {
+    "nome": "Gruppo Barchetti",
+    "ieri": 28,
+    "oggi": 0,
+    "errore": null
+   },
+   {
+    "nome": "Gifrab Italia",
+    "ieri": 124,
+    "oggi": 0,
+    "errore": null
+   }
+  ],
   "saltate": [
    {
     "nome": "Bacheca Workable (Italia)",
@@ -378,6 +395,30 @@
     "stato": "esclusa"
    },
    {
+    "nome": "Human Company",
+    "stato": "bloccata"
+   },
+   {
+    "nome": "GPI",
+    "stato": "bloccata"
+   },
+   {
+    "nome": "Kineton",
+    "stato": "bloccata"
+   },
+   {
+    "nome": "Gruppo Barchetti",
+    "stato": "bloccata"
+   },
+   {
+    "nome": "Gifrab Italia",
+    "stato": "bloccata"
+   },
+   {
+    "nome": "Sirti",
+    "stato": "bloccata"
+   },
+   {
     "nome": "Adzuna",
     "stato": "bloccata"
    },
@@ -388,16 +429,16 @@
   ],
   "tagliate": [
    {
+    "nome": "Telepass",
+    "letti": 20,
+    "certo": false,
+    "motivo": "esattamente 20 annunci: forse è solo la prima pagina"
+   },
+   {
     "nome": "Groupama Italia",
     "letti": 15,
     "certo": false,
     "motivo": "esattamente 15 annunci: forse è solo la prima pagina"
-   },
-   {
-    "nome": "Dpway",
-    "letti": 25,
-    "certo": false,
-    "motivo": "esattamente 25 annunci: forse è solo la prima pagina"
    },
    {
     "nome": "Leaf Space",
@@ -406,168 +447,166 @@
     "motivo": "esattamente 10 annunci: forse è solo la prima pagina"
    },
    {
-    "nome": "Telepass",
-    "letti": 20,
-    "certo": false,
-    "motivo": "esattamente 20 annunci: forse è solo la prima pagina"
-   },
-   {
     "nome": "Equalis Cooperativa Sociale",
     "letti": 20,
     "certo": false,
     "motivo": "esattamente 20 annunci: forse è solo la prima pagina"
-   },
+   }
+  ],
+  "ferme": [
    {
-    "nome": "Unobravo",
-    "letti": 10,
-    "certo": false,
-    "motivo": "esattamente 10 annunci: forse è solo la prima pagina"
+    "nome": "Brembo",
+    "motivo": "fa-eonj-saasfaprod1.fa.ocs.oraclecloud.com: 3 pagine di fila senza titolo e testo dell'annuncio"
    }
   ]
  },
  "quote": {
-  "azienda": 4051,
+  "azienda": 3986,
   "aggregatore": 0,
-  "agenzia": 450
+  "agenzia": 442
  },
  "agenziePerSettore": [
   {
    "settore": "HR e paghe",
-   "aziende": 99,
+   "aziende": 97,
    "agenzie": 24,
-   "quota": 19.5,
-   "agenzieLette": 49
+   "quota": 19.8,
+   "agenzieLette": 46
   },
   {
    "settore": "Negozi e supermercati",
-   "aziende": 801,
-   "agenzie": 141,
+   "aziende": 785,
+   "agenzie": 138,
    "quota": 15,
-   "agenzieLette": 276
+   "agenzieLette": 268
   },
   {
    "settore": "Tecnici ed edilizia",
-   "aziende": 138,
-   "agenzie": 24,
-   "quota": 14.8,
-   "agenzieLette": 366
-  },
-  {
-   "settore": "Pulizie e servizi",
-   "aziende": 52,
-   "agenzie": 9,
-   "quota": 14.8,
-   "agenzieLette": 180
-  },
-  {
-   "settore": "Logistica e magazzino",
-   "aziende": 181,
-   "agenzie": 31,
-   "quota": 14.6,
-   "agenzieLette": 484
-  },
-  {
-   "settore": "Produzione e operai",
-   "aziende": 48,
-   "agenzie": 8,
-   "quota": 14.3,
-   "agenzieLette": 1080
+   "aziende": 148,
+   "agenzie": 26,
+   "quota": 14.9,
+   "agenzieLette": 351
   },
   {
    "settore": "Sanità e assistenza",
-   "aziende": 55,
+   "aziende": 52,
    "agenzie": 9,
-   "quota": 14.1,
-   "agenzieLette": 73
+   "quota": 14.8,
+   "agenzieLette": 71
   },
   {
-   "settore": "Ristorazione e turismo",
-   "aziende": 628,
-   "agenzie": 95,
-   "quota": 13.1,
-   "agenzieLette": 134
+   "settore": "Logistica e magazzino",
+   "aziende": 179,
+   "agenzie": 31,
+   "quota": 14.8,
+   "agenzieLette": 464
+  },
+  {
+   "settore": "Pulizie e servizi",
+   "aziende": 53,
+   "agenzie": 9,
+   "quota": 14.5,
+   "agenzieLette": 177
+  },
+  {
+   "settore": "Produzione e operai",
+   "aziende": 45,
+   "agenzie": 7,
+   "quota": 13.5,
+   "agenzieLette": 1048
   },
   {
    "settore": "Assistenza clienti",
-   "aziende": 21,
-   "agenzie": 3,
-   "quota": 12.5,
-   "agenzieLette": 23
+   "aziende": 26,
+   "agenzie": 4,
+   "quota": 13.3,
+   "agenzieLette": 22
   },
   {
    "settore": "Legale e compliance",
-   "aziende": 43,
+   "aziende": 42,
    "agenzie": 6,
-   "quota": 12.2,
+   "quota": 12.5,
    "agenzieLette": 6
   },
   {
+   "settore": "Ristorazione e turismo",
+   "aziende": 630,
+   "agenzie": 89,
+   "quota": 12.4,
+   "agenzieLette": 132
+  },
+  {
+   "settore": "Altro",
+   "aziende": 10,
+   "agenzie": 1,
+   "quota": 9.1,
+   "agenzieLette": 5
+  },
+  {
    "settore": "Ingegneria e R&D",
-   "aziende": 364,
+   "aziende": 361,
    "agenzie": 19,
    "quota": 5,
-   "agenzieLette": 288
+   "agenzieLette": 278
   },
   {
    "settore": "Finanza e amministrazione",
    "aziende": 325,
    "agenzie": 17,
    "quota": 5,
-   "agenzieLette": 188
+   "agenzieLette": 185
   },
   {
    "settore": "Tech e IT",
-   "aziende": 700,
+   "aziende": 696,
    "agenzie": 36,
    "quota": 4.9,
-   "agenzieLette": 61
+   "agenzieLette": 59
   },
   {
    "settore": "Vendite e business",
-   "aziende": 235,
+   "aziende": 231,
    "agenzie": 12,
    "quota": 4.9,
-   "agenzieLette": 106
+   "agenzieLette": 104
   },
   {
-   "settore": "Altro",
-   "aziende": 42,
-   "agenzie": 2,
+   "settore": "Consulenza e progetti",
+   "aziende": 150,
+   "agenzie": 7,
    "quota": 4.5,
-   "agenzieLette": 6
+   "agenzieLette": 9
   },
   {
    "settore": "Segreteria e uffici",
    "aziende": 43,
    "agenzie": 2,
    "quota": 4.4,
-   "agenzieLette": 82
+   "agenzieLette": 83
   },
   {
    "settore": "Marketing e design",
    "aziende": 113,
    "agenzie": 5,
    "quota": 4.2,
-   "agenzieLette": 32
-  },
-  {
-   "settore": "Consulenza e progetti",
-   "aziende": 163,
-   "agenzie": 7,
-   "quota": 4.1,
-   "agenzieLette": 8
+   "agenzieLette": 31
   }
  ],
  "settoriQuasiTuttiAgenzie": [],
- "robotsCambiati": [],
+ "robotsCambiati": [
+  "careers.geaerospace.com",
+  "careers.siemens-healthineers.com",
+  "iongroup.com"
+ ],
  "sospesi": {
-  "totale": 508,
+  "totale": 486,
   "perFonte": [
    {
     "nome": "Synergie",
-    "sospesi": 461,
-    "totale": 4041,
-    "quota": 11.4
+    "sospesi": 438,
+    "totale": 3881,
+    "quota": 11.3
    },
    {
     "nome": "Humanitas",
@@ -586,6 +625,12 @@
     "sospesi": 5,
     "totale": 27,
     "quota": 18.5
+   },
+   {
+    "nome": "Croce Rossa Italiana",
+    "sospesi": 4,
+    "totale": 9,
+    "quota": 44.4
    },
    {
     "nome": "Var Group",
@@ -616,18 +661,6 @@
     "sospesi": 2,
     "totale": 32,
     "quota": 6.3
-   },
-   {
-    "nome": "Amplifon",
-    "sospesi": 2,
-    "totale": 63,
-    "quota": 3.2
-   },
-   {
-    "nome": "Amazon",
-    "sospesi": 2,
-    "totale": 161,
-    "quota": 1.2
    },
    {
     "nome": "Webuild",
@@ -666,12 +699,6 @@
     "quota": 100
    },
    {
-    "nome": "Croce Rossa Italiana",
-    "sospesi": 1,
-    "totale": 9,
-    "quota": 11.1
-   },
-   {
     "nome": "G-P",
     "sospesi": 1,
     "totale": 3,
@@ -706,38 +733,50 @@
     "sospesi": 1,
     "totale": 4,
     "quota": 25
+   },
+   {
+    "nome": "IMESA",
+    "sospesi": 1,
+    "totale": 8,
+    "quota": 12.5
+   },
+   {
+    "nome": "Amazon",
+    "sospesi": 1,
+    "totale": 160,
+    "quota": 0.6
    }
   ]
  },
- "conExtra": 383,
+ "conExtra": 379,
  "campioneExtra": [
   {
-   "azienda": "Ingeteam",
-   "titolo": "Drives & Automation - Sales Area Manager",
-   "cifra": "65000-80000-anno",
+   "azienda": "Normal Italia",
+   "titolo": "Store Manager - Nola (NA), CC Vulcano Buono",
+   "cifra": "35800--anno",
    "dove": null,
-   "url": "https://ingeteam.teamtailor.com/jobs/8380517-drives-automation-sales-area-manager"
+   "url": "https://jobs.normal.it/jobs/8343624-store-manager-nola-na-cc-vulcano-buono"
   },
   {
-   "azienda": "EssilorLuxottica",
-   "titolo": "EMEA Quality Manager",
-   "cifra": "65000-80000-anno",
+   "azienda": "Unipol",
+   "titolo": "Strategy & Business Insights Lead",
+   "cifra": "55000-68000-anno",
    "dove": null,
-   "url": "https://careers.essilorluxottica.com/job/Agordo-EMEA-Quality-Manager/1462727933/"
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3379"
   },
   {
-   "azienda": "Cigierre",
-   "titolo": "Shift Manager Smashie - GENOVA WATERFRONT",
-   "cifra": "23698-28000-anno",
+   "azienda": "Telepass",
+   "titolo": "Key Account Manager Corporate Sales (B2B)",
+   "cifra": "45000-45000-anno",
    "dove": null,
-   "url": "https://lavoraconnoi.cigierre.com/jobs/8935062-shift-manager-smashie-genova-waterfront"
+   "url": "https://careers.telepass.com/job/Roma-Key-Account-Manager-Corporate-Sales-%28B2B%29/1152028455/"
   },
   {
-   "azienda": "Cigierre",
-   "titolo": "Responsabile di sala Old Wild West - Opportunità a Cerro Maggiore",
-   "cifra": "23698-28000-anno",
+   "azienda": "Tailor&Fox",
+   "titolo": "COMMERCIALE TECNICO – CARPENTERIA METALLICA",
+   "cifra": "25000-35000-anno",
    "dove": null,
-   "url": "https://lavoraconnoi.cigierre.com/jobs/8663306-responsabile-di-sala-old-wild-west-opportunita-a-cerro-maggiore"
+   "url": "https://tailorfox.teamtailor.com/jobs/8659683-commerciale-tecnico-carpenteria-metallica"
   },
   {
    "azienda": "Intesa Sanpaolo",
@@ -748,10 +787,10 @@
   },
   {
    "azienda": "Satispay",
-   "titolo": "Inside Business Developer B2B - Milano",
-   "cifra": "25000-37000-anno",
+   "titolo": "Sales Development Representative - Welfare, Napoli",
+   "cifra": "25000-32000-anno",
    "dove": null,
-   "url": "https://jobs.ashbyhq.com/satispay/5ee73f71-9077-47bd-9674-d9b94c7f8808"
+   "url": "https://jobs.ashbyhq.com/satispay/f4949d38-65a1-43e6-9c8d-bc93dd333d1e"
   },
   {
    "azienda": "Tailor&Fox",
@@ -762,17 +801,17 @@
   },
   {
    "azienda": "Intesa Sanpaolo",
-   "titolo": "Senior IT Project Management Officer (PMO)",
+   "titolo": "Senior SAS Platform Administrator",
    "cifra": "45000--anno",
    "dove": null,
-   "url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-Senior-IT-Project-Management-Officer-%28PMO%29/1467722233/"
+   "url": "https://jobs.intesasanpaolo.com/job/Torino-Senior-SAS-Platform-Administrator/1458815033/"
   },
   {
-   "azienda": "Var Group",
-   "titolo": "Sales Account Executive PA",
-   "cifra": "45000-50000-anno",
+   "azienda": "Cigierre",
+   "titolo": "Responsabile di sala Old Wild West - Opportunità a Siena",
+   "cifra": "23698-28000-anno",
    "dove": null,
-   "url": "https://www.careers.vargroup.com/jobs/8511918-sales-account-executive-pa"
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8511235-responsabile-di-sala-old-wild-west-opportunita-a-siena"
   },
   {
    "azienda": "Synergie",
@@ -783,38 +822,38 @@
   },
   {
    "azienda": "Tetra Pak Italia",
-   "titolo": "Future Talent - Quality Engineer",
-   "cifra": "34200-48855.14-anno",
+   "titolo": "Continuous Improvement Coordinator (WCM Coordinator)",
+   "cifra": "34200-48855-anno",
    "dove": null,
-   "url": "https://jobs.tetrapak.com/job/Sezzadio-Future-Talent-Quality-Engineer/1463431833/"
+   "url": "https://jobs.tetrapak.com/job/Sezzadio-Continuous-Improvement-Coordinator-%28WCM-Coordinator%29/1467227533/"
   },
   {
-   "azienda": "Deliveroo",
-   "titolo": "Business Development Manager - Bologna (12 months)",
-   "cifra": "17200-26000-anno",
+   "azienda": "Unipol",
+   "titolo": "Sales Manager | Area Milano e Brianza",
+   "cifra": "40000-48000-anno",
    "dove": null,
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8236405"
+   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3340"
   },
   {
    "azienda": "Intesa Sanpaolo",
-   "titolo": "Senior Middleware & Cloud Platform Engineer",
+   "titolo": "Senior System Engineer - Progettazione e Governance Soluzioni Contact Center",
    "cifra": "45000--anno",
    "dove": null,
-   "url": "https://jobs.intesasanpaolo.com/job/Torino-Senior-Middleware-&-Cloud-Platform-Engineer/1439059433/"
+   "url": "https://jobs.intesasanpaolo.com/job/Milano-Bologna-Senior-System-Engineer-Progettazione-e-Governance-Soluzioni-Contact-Center/1439071533/"
   },
   {
-   "azienda": "Moneyfarm",
-   "titolo": "Senior Data Engineer",
-   "cifra": "45000-65000-anno",
+   "azienda": "Leaf Space",
+   "titolo": "Mission Analysis & Flight Dynamics Engineer",
+   "cifra": "37000-50000-anno",
    "dove": null,
-   "url": "https://apply.workable.com/moneyfarm/j/5B34AEDBBF/"
+   "url": "https://leafspace.teamtailor.com/jobs/8167587-mission-analysis-flight-dynamics-engineer"
   },
   {
-   "azienda": "Normal Italia",
-   "titolo": "Store Manager - Vignate, CC Acquario",
-   "cifra": "35800--anno",
+   "azienda": "Würth Italia",
+   "titolo": "Sales Account Settore Automotive- Fano",
+   "cifra": "25000--anno",
    "dove": null,
-   "url": "https://jobs.normal.it/jobs/8822734-store-manager-vignate-cc-acquario"
+   "url": "https://wuerth.intervieweb.it/jobs/sales-account-settore-automotive-fano-743151/it/"
   },
   {
    "azienda": "OTB",
@@ -824,38 +863,38 @@
    "url": "https://careers.otb.net/job/Breganze-Junior-Business-Controller/1375609857/"
   },
   {
-   "azienda": "Unipol",
-   "titolo": "Specialista IT Service Management",
-   "cifra": "45000-53000-anno",
+   "azienda": "Cigierre",
+   "titolo": "Responsabile di cucina Pizzikotto - Opportunità a SAN GIOVANNI IN PERSICETO",
+   "cifra": "23698-28000-anno",
    "dove": null,
-   "url": "https://hdix.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/3296"
+   "url": "https://lavoraconnoi.cigierre.com/jobs/8615637-responsabile-di-cucina-pizzikotto-opportunita-a-san-giovanni-in-persiceto"
   },
   {
-   "azienda": "Webuild",
-   "titolo": "Proposal Manager",
-   "cifra": "100000-113000-anno",
+   "azienda": "Zurich Italia",
+   "titolo": "IT Business Analyst",
+   "cifra": "40000-45000-anno",
    "dove": null,
-   "url": "https://jobs.webuildgroup.com/job/Milano-Proposal-Manager/1456357733/"
-  },
-  {
-   "azienda": "Agile Lab",
-   "titolo": "Data Engineer IV (Remote)",
-   "cifra": "62000-78000-anno",
-   "dove": null,
-   "url": "https://careers.agilelab.it/jobs/3494895-data-engineer-iv-remote"
+   "url": "https://www.careers.zurich.com/job/Milan-IT-Business-Analyst/1374719457/"
   },
   {
    "azienda": "CNH",
-   "titolo": "Global P&S Purchasing PMO",
-   "cifra": "60000-92000-anno",
+   "titolo": "Capo ingegnere - Team telaio e accessori",
+   "cifra": "39000-47000-anno",
    "dove": null,
-   "url": "https://join.cnh.com/job/Torino-Global-P&S-Purchasing-PMO/1380972655/"
+   "url": "https://join.cnh.com/job/Modena-Capo-ingegnere-Team-telaio-e-accessori/1373373055/"
+  },
+  {
+   "azienda": "Lavazza",
+   "titolo": "ECS Strategy Manager",
+   "cifra": "70000-70000-anno",
+   "dove": null,
+   "url": "https://jobs.lavazza.com/job/Gutieres-ECS-Strategy-Manager-IT/1460284333/"
   }
  ],
  "avvio": {
   "evento": "workflow_dispatch",
-  "creato": "2026-12-24T04:05:21Z",
-  "iniziato": "2026-12-24T04:05:21Z",
+  "creato": "2026-12-25T02:07:11Z",
+  "iniziato": "2026-12-25T02:07:11Z",
   "minutiInCoda": 0
  }
 }
