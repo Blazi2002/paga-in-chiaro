@@ -37,3 +37,13 @@ test('una relazione di metà anno non è un bilancio (25/12: Allcore al 30.06.20
   for (const u of ['Relazione-finanziaria-al-30.06.2024-1.pdf', 'Bilancio-Consolidato-Intermedio-al-30-giugno-2026.pdf', 'BilancioIntermedioConsolidatoAl30062026.pdf', 'Semi-Annual-2026.pdf', 'half-year-report.pdf']) assert.equal(m(u), 'True', u);
   for (const u of ['Bilancio-al-31.12.2025.pdf', 'Fascicolo-di-Bilancio-2025.pdf', 'bilancio_30_12_2025.pdf']) assert.equal(m(u), 'False', u);
 });
+test('bilanci sociali col modello delle cooperative: utile uguale in due tabelle, dipendenti che tornano (25/12)', () => {
+  const r = JSON.parse(execFileSync('python3', ['-c', `import sys,json
+sys.path.insert(0,'scripts/bilanci')
+import sociale as S
+T=lambda l:[(p,[(w,0,0)]) for p,w in l]
+righe=json.loads(sys.argv[1]); a=S.leggi(T(righe)); b=S.leggi(T([x for x in righe if 'Risultato Netto' not in x[1] and 'indeterminato' not in x[1] and 'subordinati' not in x[1]]))
+print(json.dumps([a,b]))`, JSON.stringify([[3, '254 Totale lavoratori subordinati occupati anno di riferimento'], [4, '254 Totale dipendenti 242 Totale dipendenti'], [4, '159 Totale dipendenti indeterminato 68 91'], [9, '2025 2024 2023'], [9, "Utile/perdita dell'esercizio 2.680,44 € 1.120,84 € 1.392,00 €"], [9, 'Risultato Netto di Esercizio 2.680,44 € 1.120,84 € 1.392,00 €'], [9, 'Valore della produzione (Voce Totale A. del 8.310.625,00 7.810.625 7.561.468'], [9, 'Costo del lavoro (Totale voce B.9 Conto'], [9, '5.100.000,00 € 4.900.000,00 € 4.000.000,00 €']])]).toString());
+  const [[v, d], [w, e]] = r; assert.equal(v.ricavi[2025][0], 8310625); assert.equal(v.utile[2024][0], 1120.84); assert.equal(v.personale[2025][0], 5100000); assert.equal(d[0], 254);
+  assert.deepEqual(w.utile, {}); assert.equal(e, null); // una tabella sola non basta
+});
