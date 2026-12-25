@@ -63,6 +63,7 @@ def luogo(sede):
 def prova(r, atteso):
     """(cifre, motivo). atteso: codice fiscale dell'ente"""
     if r.get('no'): return None, r['no']
+    if 'cifre' not in r: return None, 'schema diverso: da leggere a occhio'
     if atteso and r.get('cf') and r['cf'] != atteso: return None, 'il documento è di un’altra società'
     if r.get('chiusura') and r['chiusura'] != '31-12': return None, 'esercizio che non chiude a dicembre'
     if r.get('multipli'): return None, 'più conti economici nello stesso documento'
