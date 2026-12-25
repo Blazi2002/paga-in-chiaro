@@ -1,0 +1,260 @@
+{
+ "Fidia Farmaceutici": {
+  "url": "https://www.fidiapharma.com/wp-content/uploads/2026/05/Fidia-Group-Consolidated-financial-statements-2025-with-auditor-report.pdf",
+  "settore": "Farmaci a base di acido ialuronico",
+  "famiglia": "Industria",
+  "ramo": "farmaceutica",
+  "citta": "Abano Terme",
+  "regione": "Veneto",
+  "ente": "Fidia Farmaceutici S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    538343,
+    510120,
+    35,
+    "Net revenue (ricavi netti)"
+   ],
+   "utile": [
+    39655,
+    42117,
+    35,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    126518,
+    121740,
+    12,
+    "Personnel expenses (costo del personale)"
+   ],
+   "dipendenti": [
+    1708,
+    1625,
+    69,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "RINA": {
+  "url": "https://scresources.rina.org/media/annual-report/Annual_Report_2025.pdf",
+  "settore": "Certificazioni e ingegneria",
+  "famiglia": "Servizi",
+  "ramo": "ingegneria",
+  "citta": "Genova",
+  "regione": "Liguria",
+  "ente": "RINA S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    1015794,
+    912735,
+    22,
+    "Revenues (ricavi)"
+   ],
+   "utile": [
+    39687,
+    30448,
+    22,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    447766,
+    392962,
+    22,
+    "Personnel costs (costo del personale)"
+   ],
+   "dipendenti": [
+    6729,
+    null,
+    20,
+    "Dipendenti"
+   ]
+  }
+ },
+ "CPL Concordia": {
+  "url": "https://www.cpl.it/wp-content/uploads/2026/06/Bilancio_2025.pdf",
+  "settore": "Impianti per gas ed energia",
+  "famiglia": "Energia",
+  "ramo": "energia",
+  "citta": "Concordia sulla Secchia",
+  "regione": "Emilia-Romagna",
+  "ente": "CPL Concordia Società Cooperativa",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    352508363,
+    333402394,
+    73,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    9054306,
+    5277090,
+    75,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    92130759,
+    84961530,
+    73,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    1735,
+    null,
+    149,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Cogne Acciai Speciali": {
+  "url": "https://www.cogne.com/_files/ugd/1b59e7_97607a262a1343fe975d7b24326812e6.pdf",
+  "settore": "Acciai inossidabili",
+  "famiglia": "Industria",
+  "ramo": "siderurgia",
+  "citta": "Aosta",
+  "regione": "Valle d’Aosta",
+  "ente": "Cogne Acciai Speciali S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    1024939,
+    900400,
+    26,
+    "Ricavi"
+   ],
+   "utile": [
+    -60927,
+    8094,
+    26,
+    "Utile o perdita dell’esercizio"
+   ],
+   "medi": [
+    2948,
+    3002,
+    87,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Grifal": {
+  "url": "https://www.grifal.it/wp-content/uploads/2026/06/GRIFAL-GROUP_Relazione_Finanziaria_Consolidata_31_12_25_WEB-1.pdf",
+  "settore": "Imballaggi in cartone ondulato",
+  "famiglia": "Industria",
+  "ramo": "carta",
+  "citta": "Cologno al Serio",
+  "regione": "Lombardia",
+  "ente": "Grifal S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    35405979,
+    37713564,
+    42,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    -3090017,
+    150260,
+    44,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    12066857,
+    11454735,
+    42,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    204,
+    null,
+    76,
+    "Totale dipendenti"
+   ]
+  }
+ },
+ "Aeroporto di Trieste": {
+  "url": "https://www.triesteairport.it/media/documents/Bilancio_dellesercizio_anno_2025_JCidftw.pdf",
+  "settore": "Aeroporto",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "logistica e scali",
+  "citta": "Ronchi dei Legionari",
+  "regione": "Friuli Venezia Giulia",
+  "ente": "Aeroporto Friuli Venezia Giulia S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    15765723,
+    14848840,
+    41,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    4868448,
+    4771168,
+    41,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    113,
+    115,
+    33,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Tessellis": {
+  "url": "https://www.tessellis.it/download/bilancio-2024-e-rendicontazione-consolidata-sulla-sostenibilita/?wpdmdl=19934&refresh=6b2dbbbcbdfea1798159292",
+  "settore": "Internet e telefonia: Tiscali e Linkem",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "telecomunicazioni",
+  "citta": "Cagliari",
+  "regione": "Sardegna",
+  "ente": "Tessellis S.p.A.",
+  "unita": "k",
+  "anno": "2024",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    216991,
+    231220,
+    94,
+    "Ricavi"
+   ],
+   "utile": [
+    -57929,
+    -62204,
+    94,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    35127,
+    37046,
+    94,
+    "Costi del personale"
+   ],
+   "dipendenti": [
+    974,
+    904,
+    125,
+    "Dipendenti al 31 dicembre, contati a tempo pieno"
+   ]
+  },
+  "marchi": [
+   "Tiscali",
+   "Linkem"
+  ]
+ }
+}
