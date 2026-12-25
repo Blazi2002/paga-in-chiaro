@@ -216,3 +216,9 @@ test('cifre diverse dai giornali: la parte del solo gruppo e gli altri proventi 
 test('nell’elenco delle aziende vengono prima le più grandi (25/12)', () => {
   const casa = readFileSync('scripts/aziende-nuove.mjs', 'utf8'); assert.match(casa, /grandi\(A\.filter/); assert.match(casa, /prima quelle con più dipendenti/);
 });
+test('report della sera: totale, nuove, in coda, scartate e perché, data prevista; se le fonti non bastano lo dice (25/12)', () => {
+  const py = (c) => execFileSync('python3', ['-c', `import sys\nsys.path.insert(0,'report')\nimport sera as S\nprint(${c})`]).toString().trim();
+  assert.match(py("S.previsione(500,['2026-12-24']*200+['2026-12-25']*100,'2026-12-25')"), /01\/01\/2027, al ritmo degli ultimi 2 giorni \(150 al giorno\)/);
+  assert.match(py("S.previsione(500,['2026-12-25']*100,'2026-12-25',300)"), /si arriva a circa 800: servono elenchi nuovi/); assert.match(py("S.previsione(1500,[],'2026-12-25')"), /ci sono/);
+  const t = readFileSync('report/sera.py', 'utf8'); for (const x of ['In coda:', 'Scartate finora:', 'Ancora possibili']) assert.ok(t.includes(x), x);
+});

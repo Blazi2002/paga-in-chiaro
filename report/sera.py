@@ -13,7 +13,7 @@ import subprocess
 import json
 import math
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -68,6 +68,29 @@ def in_sospeso(testo):
     return parti
 
 
+def previsione(fatte, date, oggi, possibili=None, obiettivo=1500):
+    """data prevista per le 1.500: il ritmo degli ultimi tre giorni di lavoro; se le fonti di oggi non bastano lo dice, senza date inventate"""
+    if fatte >= obiettivo:
+        return "Le 1.500 ci sono."
+    per = {}
+    for d in date:
+        if d and d <= oggi:
+            per[d] = per.get(d, 0) + 1
+    ultimi = sorted(per)[-3:]
+    ritmo = sum(per[d] for d in ultimi) / len(ultimi) if ultimi else 0
+    if possibili is not None and fatte + possibili < obiettivo:
+        return f"Data prevista per le 1.500: non si può ancora dire. Con le fonti di oggi si arriva a circa {n(fatte + possibili)}: servono elenchi nuovi."
+    if ritmo < 1:
+        return "Data prevista per le 1.500: non si può dire, negli ultimi giorni non ne sono entrate."
+    giorni = -(-(obiettivo - fatte) // ritmo)
+    quando = date_da(oggi) + timedelta(days=int(giorni))
+    return f"Data prevista per le 1.500: {quando.strftime('%d/%m/%Y')}, al ritmo degli ultimi {len(ultimi)} giorni ({n(round(ritmo))} al giorno)."
+
+
+def date_da(s):
+    return datetime.strptime(s, "%Y-%m-%d").date()
+
+
 def aziende(oggi):
     """sezione Aziende (Christian, 24/12, 20:05): complete, nuove oggi, tempo medio, errori nelle riletture, che cosa rallenta"""
     lunghe, brevi = (leggi(f, {"aziende": {}})["aziende"] for f in ("data/bilanci.json", "data/bilanci-brevi.json"))
@@ -78,8 +101,16 @@ def aziende(oggi):
     if g:
         if g.get("minuti") and g.get("fatte"):
             r.append(f"Tempo medio: {str(round(g['minuti'] / g['fatte'], 1)).replace('.', ',')} minuti per azienda, preparazione compresa. Rilette da zero: {n(g['rilette'])}; errori trovati: {n(g['errori'])}{' (' + g['quali'] + ')' if g.get('quali') else ''}.")
+        # in coda, scartate e perché, quante restano possibili (Christian, 25/12, 00:39)
+        if g.get("coda") is not None:
+            r.append(f"In coda: {n(g['coda'])}{' (' + g['codaChe'] + ')' if g.get('codaChe') else ''}.")
+        if g.get("scartate"):
+            r.append(f"Scartate finora: {n(sum(g['scartate'].values()))}. " + "; ".join(f"{k}: {n(v)}" for k, v in sorted(g["scartate"].items(), key=lambda z: -z[1])) + ".")
+        if g.get("possibili"):
+            r.append(f"Ancora possibili con le fonti di oggi: circa {n(g['possibili'])}{', ' + g['possibiliChe'] if g.get('possibiliChe') else ''}.")
         if g.get("rallenta"):
             r.append(f"Che cosa rallenta: {g['rallenta']}")
+    r.append(previsione(len(tutte), [min((c["verificata"] for l in b["cifre"].values() for c in l.values()), default="") for b in tutte.values()], oggi, (g or {}).get("possibili")))
     return "\n".join(r)
 
 
