@@ -11,7 +11,7 @@ export const STILE2 = `
 /* ogni 100 euro */
 .az2 .cento{padding-top:clamp(26px,3vw,40px);padding-bottom:clamp(36px,5vw,68px);border-top:1px solid var(--line)}.cento h2{font-size:clamp(21px,2.3vw,28px)}
 .righe{display:flex;height:clamp(110px,15vw,190px);margin:22px 0 0;align-items:stretch}.righe i{flex:1 1 0;position:relative}.righe i::before{content:"";position:absolute;inset:0 auto 0 0;width:1px;background:var(--line)}.righe .p::before{width:max(2px,34%);background:#fff}.righe .u::before{width:calc(100% + .5px);background:#fff}
-.chiave{display:flex;margin:14px 0 0;gap:0}.chiave div{padding-right:18px}.chiave .p{flex:0 0 calc(var(--p) * 1%)}.chiave .u{flex:0 0 max(190px,calc(var(--u) * 1%))}.chiave .r{flex:1 1 200px}.chiave dd{white-space:nowrap;font-size:clamp(26px,3.2vw,44px)}.chiave dt{font-size:14.5px;color:var(--grey);margin-top:7px;max-width:26ch}.chiave div{display:flex;flex-direction:column}.chiave .p,.chiave .u{min-width:150px}
+.chiave{display:flex;margin:14px 0 0;gap:0}.chiave div{padding-right:18px}.chiave .p{flex:0 1 calc(var(--p) * 1%)}.chiave .u{flex:0 0 max(190px,calc(var(--u) * 1%))}.chiave .r{flex:1 1 200px}.chiave dd{white-space:nowrap;font-size:clamp(26px,3.2vw,44px)}.chiave dt{font-size:14.5px;color:var(--grey);margin-top:7px;max-width:26ch}.chiave div{display:flex;flex-direction:column}.chiave .p,.chiave .u{min-width:150px}
 .neg{color:var(--av)}
 /* sei numeri: grandezze diverse, linee sottili */
 .sei{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-bottom:1px solid var(--line)}.sei>div{padding:18px 28px 26px 0;border-top:1px solid var(--line)}.sei h3{font-size:19px;margin:0 0 16px}.sei h3 span{font:400 15px var(--sans);letter-spacing:0;color:var(--grey);margin-left:6px}
