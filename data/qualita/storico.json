@@ -74,5 +74,18 @@
    "contratto"
   ],
   "sospesiNoti": 2
+ },
+ {
+  "data": "2026-12-26",
+  "cifre": 0.0089,
+  "settori": 0.0191,
+  "luoghi": 0.0127,
+  "modalita": 0,
+  "contratto": 0.0044,
+  "orario": 0,
+  "attenzione": [
+   "contratto"
+  ],
+  "sospesiNoti": 2
  }
 ]

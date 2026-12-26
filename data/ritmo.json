@@ -1,32 +1,32 @@
 {
- "aggiornato": "2026-12-25T03:02:12.083Z",
+ "aggiornato": "2026-12-26T03:00:21.149Z",
  "rilancio": false,
- "minuti": 54,
+ "minuti": 52,
  "piattaforme": {
   "inrecruiting": {
-   "richieste": 661,
+   "richieste": 658,
    "indirizzi": 24,
-   "minimoMs": 1152
+   "minimoMs": 1169
   },
   "synergie-italia.it": {
-   "richieste": 598,
+   "richieste": 654,
    "indirizzi": 1,
-   "minimoMs": 1261
+   "minimoMs": 1289
   },
   "teamtailor": {
-   "richieste": 461,
+   "richieste": 464,
    "indirizzi": 49,
-   "minimoMs": 1005
+   "minimoMs": 1003
   },
   "successfactors": {
-   "richieste": 361,
+   "richieste": 356,
    "indirizzi": 39,
-   "minimoMs": 1116
+   "minimoMs": 1123
   },
   "oracle": {
-   "richieste": 270,
+   "richieste": 268,
    "indirizzi": 8,
-   "minimoMs": 1211,
+   "minimoMs": 1224,
    "blocchi": [
     "fa-eonj-saasfaprod1.fa.ocs.oraclecloud.com: 3 pagine di fila senza titolo e testo dell'annuncio"
    ]
@@ -34,195 +34,195 @@
   "workable": {
    "richieste": 198,
    "indirizzi": 1,
-   "minimoMs": 6073,
+   "minimoMs": 6068,
    "rallentamenti": [
     "apply.workable.com: HTTP 429, Retry-After 0 s"
    ]
   },
   "avature": {
-   "richieste": 102,
+   "richieste": 95,
    "indirizzi": 2,
-   "minimoMs": 1522
+   "minimoMs": 1605
   },
   "arca24": {
-   "richieste": 86,
+   "richieste": 88,
    "indirizzi": 4,
-   "minimoMs": 1264
+   "minimoMs": 1256
   },
   "mcdonalds.it": {
-   "richieste": 76,
+   "richieste": 73,
    "indirizzi": 1,
-   "minimoMs": 1032
+   "minimoMs": 1030
   },
   "breezy": {
    "richieste": 62,
    "indirizzi": 6,
-   "minimoMs": 1042
+   "minimoMs": 1041
   },
   "jysk.it": {
-   "richieste": 34,
+   "richieste": 48,
    "indirizzi": 1,
-   "minimoMs": 1202
+   "minimoMs": 1117
+  },
+  "phenom": {
+   "richieste": 29,
+   "indirizzi": 4,
+   "minimoMs": 1090
   },
   "ashby": {
    "richieste": 27,
    "indirizzi": 1,
-   "minimoMs": 1012
-  },
-  "phenom": {
-   "richieste": 25,
-   "indirizzi": 4,
-   "minimoMs": 1094
-  },
-  "radancy": {
-   "richieste": 24,
-   "indirizzi": 1,
-   "minimoMs": 1011
+   "minimoMs": 1013
   },
   "ohb-italia.it": {
-   "richieste": 24,
+   "richieste": 25,
    "indirizzi": 1,
-   "minimoMs": 2105
+   "minimoMs": 2078
+  },
+  "radancy": {
+   "richieste": 23,
+   "indirizzi": 1,
+   "minimoMs": 1012
   },
   "greenhouse": {
    "richieste": 23,
    "indirizzi": 2,
-   "minimoMs": 1011
+   "minimoMs": 1042
   },
   "sanofi.com": {
    "richieste": 16,
    "indirizzi": 1,
-   "minimoMs": 1011
-  },
-  "carrefour.it": {
-   "richieste": 12,
-   "indirizzi": 1,
-   "minimoMs": 1179
+   "minimoMs": 1018
   },
   "apleona.com": {
    "richieste": 12,
    "indirizzi": 1,
-   "minimoMs": 1174
+   "minimoMs": 1163
   },
   "recruitee": {
    "richieste": 12,
    "indirizzi": 6,
-   "minimoMs": 1131
+   "minimoMs": 1188
   },
-  "digital360.it": {
+  "carrefour.it": {
    "richieste": 11,
    "indirizzi": 1,
-   "minimoMs": 1052
+   "minimoMs": 1192
   },
   "lever": {
    "richieste": 10,
    "indirizzi": 2,
-   "minimoMs": 1230
+   "minimoMs": 1074
+  },
+  "accor.com": {
+   "richieste": 6,
+   "indirizzi": 1,
+   "minimoMs": 1123
   },
   "siemens-healthineers.com": {
-   "richieste": 9,
+   "richieste": 6,
    "indirizzi": 1,
-   "minimoMs": 1151
-  },
-  "experian.com": {
-   "richieste": 7,
-   "indirizzi": 1,
-   "minimoMs": 1104
+   "minimoMs": 1134
   },
   "intella.tech": {
    "richieste": 6,
    "indirizzi": 1,
-   "minimoMs": 1089
+   "minimoMs": 1095
+  },
+  "experian.com": {
+   "richieste": 6,
+   "indirizzi": 1,
+   "minimoMs": 1109
   },
   "icims": {
    "richieste": 4,
    "indirizzi": 1,
-   "minimoMs": 13478
-  },
-  "accor.com": {
-   "richieste": 4,
-   "indirizzi": 1,
-   "minimoMs": 1106
+   "minimoMs": 13480
   },
   "factorial.it": {
    "richieste": 4,
    "indirizzi": 1,
-   "minimoMs": 2308
+   "minimoMs": 1834
   },
   "gruppotim.it": {
    "richieste": 4,
    "indirizzi": 2,
-   "minimoMs": 1263
+   "minimoMs": 1364
   },
   "gruppopirola.com": {
    "richieste": 4,
    "indirizzi": 1,
-   "minimoMs": 1951
+   "minimoMs": 1920
   },
   "iongroup.com": {
    "richieste": 4,
    "indirizzi": 1,
-   "minimoMs": 2832
+   "minimoMs": 1772
   },
   "munichre.com": {
    "richieste": 4,
    "indirizzi": 1,
-   "minimoMs": 1379
+   "minimoMs": 1135
   },
   "jibe": {
    "richieste": 4,
    "indirizzi": 1,
-   "minimoMs": 13386
+   "minimoMs": 13305
   },
   "itinera-spa.it": {
    "richieste": 3,
    "indirizzi": 1,
-   "minimoMs": 2654
+   "minimoMs": 2627
   },
-  "cardiologicomonzino.it": {
+  "stantup.it": {
    "richieste": 3,
    "indirizzi": 1,
-   "minimoMs": 1166
-  },
-  "wtwco.com": {
-   "richieste": 3,
-   "indirizzi": 1,
-   "minimoMs": 7711
+   "minimoMs": 5795
   },
   "amazon.jobs": {
    "richieste": 3,
    "indirizzi": 1,
-   "minimoMs": 1215
+   "minimoMs": 1389
   },
   "nexi.it": {
    "richieste": 2,
    "indirizzi": 1,
-   "minimoMs": 2706
+   "minimoMs": 2581
   },
-  "stantup.it": {
+  "cardiologicomonzino.it": {
    "richieste": 2,
    "indirizzi": 1,
-   "minimoMs": 6790
+   "minimoMs": 2820
+  },
+  "wtwco.com": {
+   "richieste": 2,
+   "indirizzi": 1,
+   "minimoMs": 7739
   },
   "andplus.it": {
    "richieste": 2,
    "indirizzi": 1,
-   "minimoMs": 4562
+   "minimoMs": 4398
+  },
+  "digital360.it": {
+   "richieste": 2,
+   "indirizzi": 1,
+   "minimoMs": 3900
   },
   "bancaprofilo.it": {
    "richieste": 2,
    "indirizzi": 1,
-   "minimoMs": 2123
+   "minimoMs": 2117
   },
   "technital.net": {
    "richieste": 2,
    "indirizzi": 1,
-   "minimoMs": 1704
+   "minimoMs": 1605
   },
   "materolbia.com": {
    "richieste": 2,
    "indirizzi": 1,
-   "minimoMs": 1793
+   "minimoMs": 1543
   }
  }
 }

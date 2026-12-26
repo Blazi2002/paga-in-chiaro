@@ -4462,4 +4462,15 @@
 "junior technical sales settore chimico | settore consulenza":{"settore":"Vendite e business","confidenza":"alta","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-25"},
 "supervisore lavori elettrostrumentale rovigo":{"settore":"Tecnici ed edilizia","confidenza":"media","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-25"},
 "senior field operator | iss international":{"settore":"Produzione e operai","confidenza":"media","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-25"},
-"accountant cost controller ravenna":{"settore":"Finanza e amministrazione","confidenza":"alta","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-25"}}
+"accountant cost controller ravenna":{"settore":"Finanza e amministrazione","confidenza":"alta","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-25"},
+"vehicle architect":{"settore":"Ingegneria e R&D","confidenza":"alta","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-26"},
+"experienced nexthub supply chain & network operations manufaturing":{"settore":"Tech e IT","confidenza":"media","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-26"},
+"operatore di produzione settore alimentare | settore alimentare":{"settore":"Produzione e operai","confidenza":"alta","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-26"},
+"addetti e al banco pescheria roma | annuncio 1xscphk":{"settore":"Negozi e supermercati","confidenza":"alta","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-26"},
+"addetto a vendite coop alleanza 3.0 | settore gdo":{"settore":"Negozi e supermercati","confidenza":"alta","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-26"},
+"tecnico installatore fibra ottica trasfertista | settore impianti":{"settore":"Tecnici ed edilizia","confidenza":"alta","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-26"},
+"stage banco gastronomia | settore gdo":{"settore":"Negozi e supermercati","confidenza":"alta","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-26"},
+"addetto a reparto macelleria supermercato foggia | settore grande distribuzione organizzata":{"settore":"Negozi e supermercati","confidenza":"alta","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-26"},
+"addetto a alla grocery part time 30 ore | settore gdo":{"settore":"Negozi e supermercati","confidenza":"alta","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-26"},
+"assistente di commessa | settore energetico":{"settore":"Consulenza e progetti","confidenza":"media","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-26"},
+"addetto a banco ortofrutta torre del greco | settore gdo":{"settore":"Negozi e supermercati","confidenza":"alta","modello":"claude-sonnet-5-5","versione":"tjyrmh","il":"2026-12-26"}}

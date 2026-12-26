@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25",
+ "aggiornato": "2026-12-26",
  "metodo": "misto",
  "annunci": [
   {
@@ -51,18 +51,6 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1jwv9hs",
-   "titolo": "Design Engineer",
-   "azienda": "CNH",
-   "motivo": "confidenza bassa"
-  },
-  {
-   "id": "ovtana",
-   "titolo": "Systems Engineer I",
-   "azienda": "CNH",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "1kd0m8q",
    "titolo": "WORK ANALYSIS SPECIALIST",
    "azienda": "Pirelli",
@@ -87,14 +75,14 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "u2whbf",
-   "titolo": "Junior - Energy & AI Infrastructure Analyst - NextHub Bari",
+   "id": "1okkalz",
+   "titolo": "Junior - Team Safety - Internal Staff",
    "azienda": "Deloitte",
    "motivo": "confidenza bassa"
   },
   {
-   "id": "1okkalz",
-   "titolo": "Junior - Team Safety - Internal Staff",
+   "id": "u2whbf",
+   "titolo": "Junior - Energy & AI Infrastructure Analyst - NextHub Bari",
    "azienda": "Deloitte",
    "motivo": "confidenza bassa"
   },
@@ -141,15 +129,15 @@
    "motivo": "confidenza bassa"
   },
   {
-   "id": "p5nbum",
-   "titolo": "ADDETTI/E ALL'INVENTARIO TURNI NOTTURNI | TARQUINIA",
-   "azienda": "Synergie",
-   "motivo": "confidenza bassa"
-  },
-  {
    "id": "1iyr8bq",
    "titolo": "Expansion Job Template",
    "azienda": "Enpal",
+   "motivo": "confidenza bassa"
+  },
+  {
+   "id": "p5nbum",
+   "titolo": "ADDETTI/E ALL'INVENTARIO TURNI NOTTURNI | TARQUINIA",
+   "azienda": "Synergie",
    "motivo": "confidenza bassa"
   },
   {

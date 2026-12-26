@@ -1,94 +1,89 @@
 {
- "data": "2026-12-25",
- "prima": 4486,
- "ora": 4421,
- "nuovi": 50,
- "usciti": 115,
+ "data": "2026-12-26",
+ "prima": 4421,
+ "ora": 4426,
+ "nuovi": 44,
+ "usciti": 39,
  "perCausa": {
-  "scartato: senza RAL": 55,
-  "non più alla fonte (scaduto o chiuso dall'azienda)": 33,
-  "doppione di un annuncio da una fonte migliore": 13,
-  "tetto alle agenzie": 5,
-  "sospeso dal controllo delle cifre": 3,
-  "fonte entrata solo per i settori qualificati": 2,
-  "cifra molto lontana dal ruolo, da leggere": 1,
-  "fonte in errore stanotte": 1,
-  "sbagliato nella verifica a mano, sospeso": 2
+  "non più alla fonte (scaduto o chiuso dall'azienda)": 21,
+  "doppione di un annuncio da una fonte migliore": 16,
+  "stesso posto già pubblicato in un'altra lingua": 1,
+  "scartato: senza RAL": 1
  },
  "principaliPerFonte": [
   {
-   "causa": "scartato: senza RAL",
-   "fonte": "Amplifon",
-   "n": 55
-  },
-  {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
    "fonte": "Synergie",
-   "n": 9
-  },
-  {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Leroy Merlin",
-   "n": 6
-  },
-  {
-   "causa": "doppione di un annuncio da una fonte migliore",
-   "fonte": "IMA",
-   "n": 5
-  },
-  {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Marsh McLennan",
-   "n": 5
+   "n": 13
   },
   {
    "causa": "doppione di un annuncio da una fonte migliore",
    "fonte": "Telepass",
+   "n": 5
+  },
+  {
+   "causa": "doppione di un annuncio da una fonte migliore",
+   "fonte": "IMA",
    "n": 4
   },
   {
-   "causa": "tetto alle agenzie",
-   "fonte": "Synergie",
-   "n": 4
-  },
-  {
-   "causa": "sospeso dal controllo delle cifre",
-   "fonte": "Croce Rossa Italiana",
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "Marsh McLennan",
    "n": 3
   },
   {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Deliveroo",
+   "fonte": "Rina",
    "n": 3
   },
   {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "JYSK",
+   "causa": "doppione di un annuncio da una fonte migliore",
+   "fonte": "CNH",
    "n": 2
+  },
+  {
+   "causa": "stesso posto già pubblicato in un'altra lingua",
+   "fonte": "CNH",
+   "n": 1
+  },
+  {
+   "causa": "doppione di un annuncio da una fonte migliore",
+   "fonte": "Tetra Pak Italia",
+   "n": 1
+  },
+  {
+   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
+   "fonte": "Humanitas",
+   "n": 1
+  },
+  {
+   "causa": "scartato: senza RAL",
+   "fonte": "Amplifon",
+   "n": 1
+  },
+  {
+   "causa": "doppione di un annuncio da una fonte migliore",
+   "fonte": "CRIF",
+   "n": 1
+  },
+  {
+   "causa": "doppione di un annuncio da una fonte migliore",
+   "fonte": "Humanitas",
+   "n": 1
   },
   {
    "causa": "doppione di un annuncio da una fonte migliore",
    "fonte": "Technoprobe",
-   "n": 2
+   "n": 1
   },
   {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "EY",
-   "n": 2
-  },
-  {
-   "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Centro Cardiologico Monzino",
+   "causa": "doppione di un annuncio da una fonte migliore",
+   "fonte": "BCG",
    "n": 1
   },
   {
    "causa": "non più alla fonte (scaduto o chiuso dall'azienda)",
-   "fonte": "Gruppo FS Italiane",
-   "n": 1
-  },
-  {
-   "causa": "cifra molto lontana dal ruolo, da leggere",
-   "fonte": "IMESA",
+   "fonte": "Würth Italia",
    "n": 1
   }
  ]
