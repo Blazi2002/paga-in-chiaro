@@ -116,7 +116,7 @@
   "regione": "Lazio"
  },
  "Banca di Asti": {
-  "ente": "Banca di Asti",
+  "ente": "Banca di Asti S.p.A.",
   "citta": "Asti",
   "regione": "Piemonte"
  },
@@ -151,13 +151,13 @@
   "regione": "Lombardia"
  },
  "Cassa Padana": {
-  "ente": "Cassa Padana",
+  "ente": "Cassa Padana Banca di Credito Cooperativo Società cooperativa",
   "citta": "Leno",
   "regione": "Lombardia"
  },
  "BTL Banca del Territorio Lombardo": {
-  "ente": "BTL Banca del Territorio Lombardo",
-  "citta": "Pompiano",
+  "ente": "BTL Banca del Territorio Lombardo Credito Cooperativo Società cooperativa",
+  "citta": "Brescia",
   "regione": "Lombardia"
  },
  "BCC Treviglio": {
@@ -246,17 +246,17 @@
   "regione": "Trentino-Alto Adige"
  },
  "Cassa Rurale Val di Non Rotaliana e Giovo": {
-  "ente": "Cassa Rurale Val di Non Rotaliana e Giovo",
+  "ente": "Cassa Rurale Val di Non - Rotaliana e Giovo Società cooperativa",
   "citta": "Cles",
   "regione": "Trentino-Alto Adige"
  },
  "La Cassa Rurale": {
-  "ente": "La Cassa Rurale",
+  "ente": "La Cassa Rurale - Credito Cooperativo Adamello Giudicarie Valsabbia Paganella Società cooperativa",
   "citta": "Borgo Chiese",
   "regione": "Trentino-Alto Adige"
  },
  "Cassa Rurale Vallagarina": {
-  "ente": "Cassa Rurale Vallagarina",
+  "ente": "Cassa Rurale Vallagarina Banca di Credito Cooperativo Società cooperativa",
   "citta": "Ala",
   "regione": "Trentino-Alto Adige"
  },
@@ -276,7 +276,7 @@
   "regione": "Trentino-Alto Adige"
  },
  "Banca per il Trentino-Alto Adige": {
-  "ente": "Banca per il Trentino-Alto Adige",
+  "ente": "Banca per il Trentino-Alto Adige - Credito Cooperativo Italiano Società cooperativa",
   "citta": "Trento",
   "regione": "Trentino-Alto Adige"
  },
@@ -301,7 +301,7 @@
   "regione": "Veneto"
  },
  "Banca Adria Colli Euganei": {
-  "ente": "Banca Adria Colli Euganei",
+  "ente": "Banca Adria Colli Euganei Credito Cooperativo Società cooperativa",
   "citta": "Adria",
   "regione": "Veneto"
  },
@@ -326,7 +326,7 @@
   "regione": "Friuli-Venezia Giulia"
  },
  "ZKB Trieste Gorizia": {
-  "ente": "ZKB Trieste Gorizia",
+  "ente": "ZKB Credito Cooperativo di Trieste e Gorizia Società cooperativa",
   "citta": "Trieste",
   "regione": "Friuli-Venezia Giulia"
  },
@@ -371,17 +371,17 @@
   "regione": "Veneto"
  },
  "Banca di Caraglio": {
-  "ente": "Banca di Caraglio",
+  "ente": "Banca di Caraglio, del Cuneese e della Riviera dei Fiori Credito Cooperativo Società cooperativa",
   "citta": "Caraglio",
   "regione": "Piemonte"
  },
  "Bene Banca": {
-  "ente": "Bene Banca",
+  "ente": "Bene Banca Credito Cooperativo di Bene Vagienna Società cooperativa",
   "citta": "Bene Vagienna",
   "regione": "Piemonte"
  },
  "BCC Cherasco": {
-  "ente": "BCC Cherasco",
+  "ente": "Banca di Credito Cooperativo di Cherasco Società cooperativa",
   "citta": "Cherasco",
   "regione": "Piemonte"
  },
@@ -426,12 +426,12 @@
   "regione": "Emilia-Romagna"
  },
  "Banca Centro Emilia": {
-  "ente": "Banca Centro Emilia",
-  "citta": "Corporeno",
+  "ente": "Banca Centro Emilia - Credito Cooperativo Società cooperativa",
+  "citta": "Cento",
   "regione": "Emilia-Romagna"
  },
  "BCC Felsinea": {
-  "ente": "BCC Felsinea",
+  "ente": "BCC Felsinea Banca di Credito Cooperativo Società cooperativa",
   "citta": "San Lazzaro di Savena",
   "regione": "Emilia-Romagna"
  },
@@ -501,7 +501,7 @@
   "regione": "Toscana"
  },
  "Castagneto Banca 1910": {
-  "ente": "Castagneto Banca 1910",
+  "ente": "Castagneto Banca 1910 Credito Cooperativo Società cooperativa",
   "citta": "Castagneto Carducci",
   "regione": "Toscana"
  },
@@ -556,7 +556,7 @@
   "regione": "Marche"
  },
  "Banco Marchigiano": {
-  "ente": "Banco Marchigiano",
+  "ente": "Banco Marchigiano Credito Cooperativo Società cooperativa",
   "citta": "Civitanova Marche",
   "regione": "Marche"
  },
@@ -656,7 +656,7 @@
   "regione": "Campania"
  },
  "Banca Monte Pruno": {
-  "ente": "Banca Monte Pruno",
+  "ente": "Banca Monte Pruno - Credito Cooperativo di Fisciano, Roscigno e Laurino Società cooperativa",
   "citta": "Roscigno",
   "regione": "Campania"
  },
@@ -691,7 +691,7 @@
   "regione": "Campania"
  },
  "BCC San Marzano": {
-  "ente": "BCC San Marzano",
+  "ente": "Banca di Credito Cooperativo di San Marzano di San Giuseppe S.c.p.A.",
   "citta": "San Marzano di San Giuseppe",
   "regione": "Puglia"
  },
@@ -706,7 +706,7 @@
   "regione": "Puglia"
  },
  "BCC Cassano e Tolve": {
-  "ente": "BCC Cassano e Tolve",
+  "ente": "Banca di Credito Cooperativo di Cassano delle Murge e Tolve Società cooperativa",
   "citta": "Cassano delle Murge",
   "regione": "Puglia"
  },
@@ -721,17 +721,17 @@
   "regione": "Puglia"
  },
  "BCC Conversano": {
-  "ente": "BCC Conversano",
+  "ente": "Banca di Credito Cooperativo di Conversano Società cooperativa",
   "citta": "Conversano",
   "regione": "Puglia"
  },
  "BCC Locorotondo": {
-  "ente": "BCC Locorotondo",
+  "ente": "Banca di Credito Cooperativo di Locorotondo Società cooperativa",
   "citta": "Locorotondo",
   "regione": "Puglia"
  },
  "BCC Alberobello": {
-  "ente": "BCC Alberobello",
+  "ente": "Banca di Credito Cooperativo di Alberobello, Sammichele e Monopoli Società cooperativa",
   "citta": "Alberobello",
   "regione": "Puglia"
  },
@@ -811,7 +811,7 @@
   "regione": "Sicilia"
  },
  "BCC La Riscossa di Regalbuto": {
-  "ente": "BCC La Riscossa di Regalbuto",
+  "ente": "Banca di Credito Cooperativo “La Riscossa” di Regalbuto Società cooperativa",
   "citta": "Regalbuto",
   "regione": "Sicilia"
  },
@@ -901,9 +901,9 @@
   "regione": "Lombardia"
  },
  "Credem Euromobiliare": {
-  "ente": "Credem Euromobiliare",
-  "citta": "Milano",
-  "regione": "Lombardia"
+  "ente": "Credem Euromobiliare Private Banking S.p.A.",
+  "citta": "Reggio Emilia",
+  "regione": "Emilia-Romagna"
  },
  "Banca Galileo": {
   "ente": "Banca Galileo",
@@ -951,7 +951,7 @@
   "regione": "Lombardia"
  },
  "Banca Ubae": {
-  "ente": "Banca Ubae",
+  "ente": "Banca UBAE S.p.A.",
   "citta": "Roma",
   "regione": "Lazio"
  },
@@ -989,5 +989,127 @@
   "ente": "Banca del Sud",
   "citta": "Napoli",
   "regione": "Campania"
+ },
+ "Allianz Bank": {
+  "ente": "Allianz Bank Financial Advisors S.p.A.",
+  "citta": "Milano",
+  "regione": "Lombardia"
+ },
+ "Banca Etica": {
+  "ente": "Banca Popolare Etica S.c.p.A.",
+  "citta": "Padova",
+  "regione": "Veneto"
+ },
+ "Banca 360 FVG": {
+  "ente": "Banca 360 Credito Cooperativo FVG Società cooperativa",
+  "citta": "Pordenone",
+  "regione": "Friuli-Venezia Giulia"
+ },
+ "Banca Territori del Monviso": {
+  "ente": "Banca Territori del Monviso - Credito Cooperativo di Casalgrasso e Sant’Albano Stura Società cooperativa",
+  "citta": "Sant'Albano Stura",
+  "regione": "Piemonte"
+ },
+ "Cassa di Risparmio di Savigliano": {
+  "ente": "Banca Cassa di Risparmio di Savigliano S.p.A.",
+  "citta": "Savigliano",
+  "regione": "Piemonte"
+ },
+ "Banca Lazio Nord": {
+  "ente": "Banca Lazio Nord Credito Cooperativo S.c.p.A.",
+  "citta": "Viterbo",
+  "regione": "Lazio"
+ },
+ "BancAnagni": {
+  "ente": "BancAnagni Credito Cooperativo Società cooperativa",
+  "citta": "Anagni",
+  "regione": "Lazio"
+ },
+ "BCC Abruzzi e Molise": {
+  "ente": "Banca di Credito Cooperativo Abruzzi e Molise Società cooperativa",
+  "citta": "Atessa",
+  "regione": "Abruzzo"
+ },
+ "BCC Aquara": {
+  "ente": "Banca di Credito Cooperativo di Aquara Società cooperativa",
+  "citta": "Aquara",
+  "regione": "Campania"
+ },
+ "BCC Castelli Romani e Tuscolo": {
+  "ente": "Banca di Credito Cooperativo dei Castelli Romani e del Tuscolo Società cooperativa",
+  "citta": "Rocca Priora",
+  "regione": "Lazio"
+ },
+ "BCC Centro Calabria": {
+  "ente": "Banca di Credito Cooperativo Centro Calabria Società cooperativa",
+  "citta": "Cropani",
+  "regione": "Calabria"
+ },
+ "BCC Romagna Occidentale": {
+  "ente": "Banca di Credito Cooperativo della Romagna Occidentale Società cooperativa",
+  "citta": "Castel Bolognese",
+  "regione": "Emilia-Romagna"
+ },
+ "Cassa Rurale FVG": {
+  "ente": "Cassa Rurale ed Artigiana del Friuli Venezia Giulia Società cooperativa",
+  "citta": "Gorizia",
+  "regione": "Friuli-Venezia Giulia"
+ },
+ "Cassa Rurale di Borgo San Giacomo": {
+  "ente": "Cassa Rurale ed Artigiana di Borgo San Giacomo Credito Cooperativo Società cooperativa",
+  "citta": "Borgo San Giacomo",
+  "regione": "Lombardia"
+ },
+ "Credem": {
+  "ente": "Credito Emiliano S.p.A.",
+  "citta": "Reggio Emilia",
+  "regione": "Emilia-Romagna"
+ },
+ "Credemfactor": {
+  "ente": "Credemfactor S.p.A.",
+  "citta": "Reggio Emilia",
+  "regione": "Emilia-Romagna",
+  "settore": "Factoring: anticipi sulle fatture"
+ },
+ "Credemleasing": {
+  "ente": "Credemleasing S.p.A.",
+  "citta": "Reggio Emilia",
+  "regione": "Emilia-Romagna",
+  "settore": "Leasing"
+ },
+ "Crédit Agricole Italia": {
+  "ente": "Crédit Agricole Italia S.p.A.",
+  "citta": "Parma",
+  "regione": "Emilia-Romagna"
+ },
+ "Sicilbanca": {
+  "ente": "Sicilbanca Credito Cooperativo Italiano Società cooperativa",
+  "citta": "Caltanissetta",
+  "regione": "Sicilia"
+ },
+ "BCC Valdostana": {
+  "ente": "Banca di Credito Cooperativo Valdostana Società cooperativa",
+  "citta": "Aosta",
+  "regione": "Valle d'Aosta"
+ },
+ "ViViBanca": {
+  "ente": "ViViBanca S.p.A.",
+  "citta": "Torino",
+  "regione": "Piemonte"
+ },
+ "Banca di Boves": {
+  "ente": "Banca di Boves Credito Cooperativo Società cooperativa",
+  "citta": "Boves",
+  "regione": "Piemonte"
+ },
+ "RomagnaBanca": {
+  "ente": "RomagnaBanca Credito Cooperativo Romagna Est e Sala di Cesenatico Società cooperativa",
+  "citta": "Bellaria-Igea Marina",
+  "regione": "Emilia-Romagna"
+ },
+ "Cassa Rurale Val di Fiemme": {
+  "ente": "Cassa Rurale Val di Fiemme Banca di Credito Cooperativo Società cooperativa",
+  "citta": "Cavalese",
+  "regione": "Trentino-Alto Adige"
  }
 }
