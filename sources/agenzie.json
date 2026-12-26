@@ -305,7 +305,8 @@
         "https://careers.marsh.com/eu/en/sitemap4.xml"
       ],
       "filtro": "/job/",
-      "soloItalia": true
+      "soloItalia": true,
+      "elencoInstabile": true
     },
     {
       "nome": "Dolce & Gabbana",

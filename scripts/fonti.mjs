@@ -1029,6 +1029,21 @@ export async function sitemap(az, ctx = {}) {
     return tenuti;
   }
   const out = [];
+  // az.elencoInstabile: l'elenco del sito perde annunci ancora aperti da una notte all'altra (Marsh, 26/12: 11, 6, 8 annunci, e tre pagine
+  // aperte che non c'erano più). Chi manca dall'elenco si riapre: se la pagina risponde e ha i dati dell'annuncio, resta. Quelle chiuse danno 410.
+  if (az.elencoInstabile) {
+    const host = new Set((az.sitemaps || []).map((u) => new URL(u).host)); let riaperte = 0;
+    for (const [url, c] of cache) {
+      if (voci.has(url) || !c?.grezzo || !filtro.test(url) || riaperte >= 60) continue;
+      try { if (!host.has(new URL(url).host)) continue; } catch { continue; }
+      riaperte++;
+      let html = '';
+      try { html = await getTesto(url, 12000, 'text/html,application/xhtml+xml,*/*;q=0.8'); } catch (e) { if (e.bloccata || e.rallentata || e.ferma) throw e; continue; }
+      if (!/JobPosting/.test(html) || DICE_CHIUSO.test(html.slice(0, 200000).toLowerCase()) || (c.grezzo.scade && c.grezzo.scade.slice(0, 10) < oggi)) continue;
+      c.visto = oggi; c.apertoIl = oggi; out.push(c.grezzo);
+    }
+    if (riaperte) console.log(`  ${az.nome}: ${riaperte} annunci spariti dall'elenco, ${out.length} hanno la pagina ancora aperta e restano`);
+  }
   let nuovi = 0;
   let nonLetti = 0; // pagine nuove rimaste fuori per tempo o per numero: si leggono la notte dopo
   let scaduti = 0;

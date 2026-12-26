@@ -1,0 +1,46 @@
+# Passaggio a Cloudflare Pages (docs/passaggio-29-12.md). "controllo" legge soltanto: i segreti ci sono, il token funziona.
+# "prova" pubblica una copia su un indirizzo pages.dev, chiusa ai motori di ricerca, e la confronta con il sito vero.
+# Il sito vero e il DNS non si toccano mai da qui.
+name: Cloudflare
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: controllo oppure prova
+        default: controllo
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: cloudflare
+  cancel-in-progress: false
+jobs:
+  cloudflare:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 30
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Spesa di GitHub sotto la soglia?
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/minuti.mjs --freno pesante
+      - run: node scripts/prepara-sito.mjs _site
+      - name: Segreti, token e limiti (sola lettura)
+        run: node scripts/copia-cloudflare.mjs controllo _site
+      - name: Copia di prova
+        if: inputs.modo == 'prova'
+        run: |
+          node scripts/copia-cloudflare.mjs chiudi _site _copia
+          node scripts/copia-cloudflare.mjs progetto
+          npx --yes wrangler@4 pages deploy _copia --project-name paga-in-chiaro --branch prova --commit-dirty=true | tail -5
+      - name: La copia è uguale al sito?
+        if: inputs.modo == 'prova'
+        run: node scripts/copia-cloudflare.mjs confronta _site

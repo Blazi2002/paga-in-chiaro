@@ -12,7 +12,7 @@ const buona = (i, coda = '') => `<html><body><h1>Impiegato amministrativo ${i}</
 // una pagina di blocco inventata: nessuna parola nota, nessun codice di errore, con un numero diverso ogni volta e lunga quanto un annuncio
 const MAI_VISTA = (n) => `<html><head><title>Portineria</title></head><body><h1>Un attimo di pazienza</h1><main><h1>Un attimo di pazienza</h1><p>${'Il guardiano sta contando le pecore prima di aprire il cancello del prato grande. '.repeat(6)} Biglietto ${n * 7919}.</p></main></body></html>`;
 const CORTA = () => `<html><body><div id="porta">Il cancello è chiuso, torna più tardi.</div>${'<i></i>'.repeat(400)}</body></html>`;
-const rete = async (rispondi, fn) => { const v = globalThis.fetch; const chieste = []; globalThis.fetch = async (u, o) => { if (String(u).endsWith('/robots.txt')) return new Response('', { status: 404 }); chieste.push(String(u)); return rispondi(String(u), o); }; const s = {}; try { await contesto.run(s, () => fn(chieste, s)); } finally { globalThis.fetch = v; PIATTAFORME_FERME.clear(); BLOCCHI.clear(); INATTESE.clear(); } };
+const rete = async (rispondi, fn) => { const v = globalThis.fetch; const chieste = []; globalThis.fetch = async (u, o) => { if (String(u).endsWith('/robots.txt')) return new Response('', { status: 404 }); chieste.push(String(u)); return rispondi(String(u), o); }; const s = {}; try { return await contesto.run(s, () => fn(chieste, s)); } finally { globalThis.fetch = v; PIATTAFORME_FERME.clear(); BLOCCHI.clear(); INATTESE.clear(); } };
 const mappa = (host, n) => `<urlset>${Array.from({ length: n }, (_, i) => `<url><loc>https://${host}/lavoro/impiegato-amministrativo-${i}</loc></url>`).join('')}</urlset>`;
 
 test('le pagine di prova non sono riconosciute dalle regole sui CAPTCHA: senza la regola generale passerebbero', () => {
@@ -32,6 +32,15 @@ test('annunci già letti le notti prima: se il sito si blocca restano, finché s
   await rete((u) => (u.endsWith('.xml') ? new Response(mappa(host, 6).replace(/<\/loc>/g, '</loc><lastmod>nuovo</lastmod>'), { headers: { 'content-type': 'text/xml' } }) : html(MAI_VISTA(3))), async (chieste) => {
     const l = await LETTORI.sitemap({ nome: 'Prova', sitemaps: [`https://${host}/a.xml`], filtro: '/lavoro/' }, { cache }); assert.ok(chieste.length <= 4); assert.deepEqual(l.map((g) => g.titolo).sort(), [0, 1, 2, 3, 4, 5].map((i) => `Impiegato ${i}`));
   });
+});
+test('un elenco che perde annunci ancora aperti: chi manca si riapre e resta, chi risponde 410 esce (Marsh, 26/12)', async () => {
+  const host = 'instabile.example'; const u = (i) => `https://${host}/lavoro/impiegato-amministrativo-${i}`;
+  const memoria = () => new Map(Array.from({ length: 4 }, (_, i) => [u(i), { lastmod: '', visto: '2026-12-22', v: 7, grezzo: { titolo: `Impiegato ${i}`, testo: FRASE, scade: null } }]));
+  const leggi = (az, cache) => rete((x) => (x.endsWith('.xml') ? new Response(mappa(host, 2), { headers: { 'content-type': 'text/xml' } })
+    : x === u(3) ? new Response('<html><body>Job expired</body></html>', { status: 410 }) : html(buona(2, '<script type="application/ld+json">{"@type":"JobPosting"}</script>'))), async () => LETTORI.sitemap({ nome: 'Prova', sitemaps: [`https://${host}/a.xml`], filtro: '/lavoro/', ...az }, { cache }));
+  const cache = memoria(); const l = await leggi({ elencoInstabile: true }, cache);
+  assert.equal(l.length, 3); assert.ok(l.some((g) => g.titolo === 'Impiegato 2')); assert.ok(!l.some((g) => g.titolo === 'Impiegato 3')); assert.notEqual(cache.get(u(2)).visto, '2026-12-22'); assert.equal(cache.get(u(3)).visto, '2026-12-22');
+  assert.equal((await leggi({}, memoria())).length, 2, 'le altre fonti restano come prima');
 });
 test('dove il titolo si conosce già dall’elenco (Allibo) bastano tre pagine senza quel titolo', async () => {
   const elenco = { ReturnCode: 0, Content: { WidgetData: { AdsList: Array.from({ length: 40 }, (_, i) => ({ Title: `Tecnico ${'abcdefghilmnopqrstuvz'[i % 20]}`, DetailLink: `https://joblink.allibo.com/ats1/job-offer.aspx?DM=1&ID=${i}`, ListPlaces: [] })) } } };

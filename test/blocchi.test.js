@@ -64,7 +64,7 @@ test('i blocchi di oggi valgono anche per i programmi lanciati dopo, quelli di i
 });
 test('nessuno script legge siti altrui senza passare da rete.mjs', () => {
   // servizi nostri o API a chiave, mai pagine di terzi
-  const AMMESSI = new Set(['scripts/rete.mjs', 'scripts/theirstack.mjs', 'scripts/passa-al-dominio.mjs', 'scripts/controlla-dominio.mjs', 'scripts/controlla-cloudflare.mjs', 'scripts/minuti.mjs']);
+  const AMMESSI = new Set(['scripts/rete.mjs', 'scripts/theirstack.mjs', 'scripts/passa-al-dominio.mjs', 'scripts/controlla-dominio.mjs', 'scripts/controlla-cloudflare.mjs', 'scripts/copia-cloudflare.mjs', 'scripts/minuti.mjs']);
   const gira = (d) => readdirSync(d).flatMap((x) => { const p = join(d, x); return statSync(p).isDirectory() ? gira(p) : [p]; });
   const fuori = gira('scripts').filter((p) => /\.(?:mjs|js|sh)$/.test(p) && !AMMESSI.has(p) && /\bfetch\(|\bcurl\s+-/.test(readFileSync(p, 'utf8').replace(/^\s*\/\/.*$/gm, ''))); assert.deepEqual(fuori, []);
 });
