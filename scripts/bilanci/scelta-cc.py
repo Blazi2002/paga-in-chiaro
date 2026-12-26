@@ -23,7 +23,7 @@ for u in l:
 base = lambda h: '.'.join(h.split('.')[-2:]); civ = [[] for _ in range(NG)]; soc = [[] for _ in range(NG)]; dom = {}; SO = re.compile('social', re.I)
 for h, x in sorted(G.items(), key=lambda z: base(z[0])):  # per sito: il bilancio più nuovo e il bilancio sociale più nuovo
     x.sort(reverse=True); k = dom.setdefault(base(h), len(dom) % NG)
-    for dove, l2 in ((civ, [u for _, u in x if not SO.search(unquote(u.split('/')[-1]))]), (soc, [u for _, u in x if SO.search(unquote(u.split('/')[-1]))])): dove[k] += l2[:1]
+    for dove, l2 in ((civ, [u for _, u in x if not SO.search(unquote(u.split('/')[-1]))]), (soc, [u for _, u in x if SO.search(unquote(u.split('/')[-1]))])): dove[k] += l2[1:4] if 'secondi' in sys.argv else l2[:1]  # secondi: i documenti che la prima scelta ha lasciato fuori
 print(len(l), 'indirizzi,', len(G), 'siti, bilanci', [len(o) for o in civ], 'sociali', [len(o) for o in soc])
 for i in range(NG): json.dump(civ[i], open(f'/tmp/az2/cc-c{i}.json', 'w')); json.dump(soc[i], open(f'/tmp/az2/cc-s{i}.json', 'w'))
 if 'segna' in sys.argv: json.dump(sorted(letti | set(G)), open(L, 'w'), indent=0)

@@ -1,0 +1,262 @@
+{
+ "Fondazione Piccinelli": {
+  "url": "https://www.rsapiccinelli.it/wp-content/uploads/2026/07/Bilancio_Sociale_31122025.pdf",
+  "settore": "Residenza per anziani",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Scanzorosciate",
+  "regione": "Lombardia",
+  "ente": "Fondazione Piero Piccinelli Casa Maria Consolatrice ETS",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    10262714.62,
+    10229910.3,
+    35,
+    "Totale proventi e ricavi, contributi compresi"
+   ],
+   "utile": [
+    -340123.4,
+    458193.37,
+    33,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    116,
+    118,
+    15,
+    "Dipendenti, in rapporto alle ore di lavoro"
+   ]
+  }
+ },
+ "Solidarietà Quadrifoglio": {
+  "url": "https://www.solidarietaquadrifoglio.it/wp-content/uploads/2026/06/solidarieta-quadrifoglio-bilancio-sociale-2025.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Colle di Val d’Elsa",
+  "regione": "Toscana",
+  "ente": "Solidarietà Quadrifoglio Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    16235887,
+    null,
+    44,
+    "Fatturato",
+    "stessa cifra a pagina 43"
+   ],
+   "utile": [
+    8611,
+    244322,
+    44,
+    "Utile o perdita dell’esercizio"
+   ],
+   "medi": [
+    632,
+    null,
+    29,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "ASSO Cesena": {
+  "url": "https://www.cooperativaasso.it/wp-content/uploads/2026/07/Cooperativa-ASSO-Bilancio_Sociale_2025.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Cesena",
+  "regione": "Emilia-Romagna",
+  "ente": "ASSO Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    13579834,
+    12680925,
+    17,
+    "Ricavi delle vendite e altri ricavi"
+   ],
+   "utile": [
+    187287,
+    null,
+    19,
+    "Utile o perdita dell’esercizio",
+    "due volte nella pagina, nel conto e nel patrimonio"
+   ],
+   "dipendenti": [
+    566,
+    568,
+    11,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "CREA Viareggio": {
+  "url": "https://coopcrea.it/wp-new/wp-content/uploads/2026/11/bilanciosociale_2025_DEF_per-deposito_compressed.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Viareggio",
+  "regione": "Toscana",
+  "ente": "C.RE.A. Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    6689637,
+    6101565,
+    34,
+    "Fatturato"
+   ],
+   "utile": [
+    69469,
+    62790,
+    34,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    250,
+    null,
+    15,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "La Cometa di San Lorenzo": {
+  "url": "https://www.lacometadisanlorenzo.it/images/documenti/Bilancio_sociale_2025.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Poirino",
+  "regione": "Piemonte",
+  "ente": "La Cometa di San Lorenzo Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    2356068,
+    2504987,
+    41,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    34257,
+    20037,
+    40,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    75,
+    null,
+    22,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Il Ponte Verona": {
+  "url": "https://www.ilpontecooperativasociale.it/wordpress/wp-content/uploads/2026/05/Bilancio-sociale-2025.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Verona",
+  "regione": "Veneto",
+  "ente": "Il Ponte Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    3935657,
+    3330741,
+    41,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    6962,
+    18188,
+    41,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    121,
+    null,
+    18,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Passaparola Cagliari": {
+  "url": "https://cooperativapassaparola.it/wp-content/uploads/2026/08/Bilancio-sociale-2025.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Cagliari",
+  "regione": "Sardegna",
+  "ente": "Passaparola Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    6728066,
+    5760474,
+    56,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    141714,
+    262637,
+    57,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    183,
+    null,
+    35,
+    "Occupati a fine anno"
+   ]
+  }
+ },
+ "Medtraining": {
+  "url": "https://www.medtraining.it/wp-content/uploads/2026/06/Bilancio-Sociale-2025-Medt.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Foggia",
+  "regione": "Puglia",
+  "ente": "Medtraining Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    6066998,
+    null,
+    15,
+    "Valore della produzione, contributi compresi",
+    "due volte nella pagina, anche come totale delle entrate"
+   ],
+   "utile": [
+    35693,
+    null,
+    24,
+    "Utile o perdita dell’esercizio",
+    "stessa cifra a pagina 15"
+   ],
+   "dipendenti": [
+    126,
+    null,
+    13,
+    "Dipendenti a fine anno"
+   ]
+  }
+ }
+}

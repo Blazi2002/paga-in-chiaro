@@ -11,7 +11,7 @@ for n in solo:
     except Exception as e: print('##', n, 'non letto', str(e)[:60]); continue
     for v in ('ricavi', 'utile'):
         if v not in a['voci']: continue
-        x, y, p, _ = a['voci'][v]; pag = {}
+        x, y, p, *_ = a['voci'][v]; pag = {}
         for q, t in R:
             if ha(t, x) and (y is None or ha(t, y)) and re.search(r'[a-z]{4}', t, re.I): pag.setdefault(q, t[:70])
         o = []

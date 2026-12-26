@@ -45,7 +45,7 @@ if __name__ == '__main__':
         try: R = righe(a['url'])
         except Exception as e: print('##', n, 'non letto', str(e)[:60]); continue
         o = esito[n] = {}
-        for v, (ora, prima, p, et) in a['voci'].items():
+        for v, (ora, prima, p, et, *_) in a['voci'].items():
             l = [(i, x) for i, (q, x) in enumerate(R) if q == p and ha(x, ora) and (prima is None or ha(x, prima))]
             buone = [x for i, x in l if v not in ET or re.search(ET[v], x, re.I) or re.search(ET[v], R[i - 1][1], re.I)]; o[v] = bool(buone)
             if not buone: print('NO', n, v, ora, prima, 'pagina', p, '| simili:', [x[:80] for q, x in R if q == p and ha(x, ora)][:2])

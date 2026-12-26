@@ -575,38 +575,6 @@
    ]
   }
  },
- "Fondazione Piccinelli": {
-  "url": "https://www.rsapiccinelli.it/wp-content/uploads/2026/07/Bilancio_Sociale_31122025.pdf",
-  "settore": "Residenza per anziani",
-  "famiglia": "Sanità e assistenza",
-  "ramo": "assistenza",
-  "citta": "Scanzorosciate",
-  "regione": "Lombardia",
-  "ente": "Fondazione Piero Piccinelli Casa Maria Consolatrice ETS",
-  "unita": "eur",
-  "anno": "2025",
-  "perimetro": "societa",
-  "voci": {
-   "ricavi": [
-    10262714.62,
-    10229910.3,
-    35,
-    "Totale proventi e ricavi, contributi compresi"
-   ],
-   "utile": [
-    -340123.4,
-    458193.37,
-    33,
-    "Utile o perdita dell’esercizio"
-   ],
-   "dipendenti": [
-    116,
-    118,
-    15,
-    "Dipendenti, in rapporto alle ore di lavoro"
-   ]
-  }
- },
  "Casa di Riposo Bongioni Lambertenghi": {
   "url": "https://rsavilladitirano.it/public/allegati/Bilancio-Sociale-2025.pdf",
   "settore": "Residenza per anziani",
