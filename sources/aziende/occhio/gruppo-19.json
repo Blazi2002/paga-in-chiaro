@@ -1,0 +1,206 @@
+{
+ "Idealservice": {
+  "url": "https://idealservice.it/d/bilancio-2024",
+  "settore": "Pulizie, rifiuti e servizi per edifici",
+  "famiglia": "Servizi",
+  "ramo": "servizi agli edifici",
+  "citta": "Pasian di Prato",
+  "regione": "Friuli-Venezia Giulia",
+  "ente": "Idealservice Società Cooperativa",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    174069139,
+    154311522,
+    21,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    4547263,
+    1520583,
+    22,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    92421587,
+    82848387,
+    21,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    4411,
+    null,
+    49,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Espe": {
+  "url": "https://www.espe.it/wp-content/uploads/2026/05/Fascicolo-di-bilancio-consolidato-al-31.12.2025.pdf",
+  "settore": "Impianti fotovoltaici, eolici e a biomasse",
+  "famiglia": "Energia",
+  "ramo": "energia",
+  "citta": "Grantorto",
+  "regione": "Veneto",
+  "ente": "ESPE S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    85076732,
+    50139264,
+    40,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    7771407,
+    3449618,
+    41,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    9689452,
+    5376834,
+    40,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    219,
+    99,
+    65,
+    "Dipendenti a fine anno"
+   ]
+  },
+  "rilette": {
+   "ricavi": "riletta a mano nel conto economico e a pagina 18",
+   "personale": "riletta a mano nel conto economico e a pagina 18",
+   "dipendenti": "riletta a mano, somma delle categorie"
+  }
+ },
+ "Adriacos": {
+  "url": "https://www.adriacos.it/media/2026/06/adriacos_bilancio_2025_1018.pdf?",
+  "settore": "Prodotti per l’agricoltura",
+  "famiglia": "Commercio",
+  "ramo": "commercio",
+  "citta": "Latisana",
+  "regione": "Friuli-Venezia Giulia",
+  "ente": "Adriacos S.p.A. Società Benefit",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    79671797,
+    56699885,
+    5,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    3469135,
+    2497194,
+    6,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    7440251,
+    5926742,
+    5,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    109,
+    null,
+    43,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "rilette": {
+   "ricavi": "riletta a mano nel conto economico"
+  }
+ },
+ "Energy Time": {
+  "url": "https://www.energytime.it/wp-content/uploads/2026/05/ENERGY-TIME-SPA-FASCICOLO-DI-BILANCIO-AL-31.12.2025.pdf",
+  "settore": "Impianti fotovoltaici",
+  "famiglia": "Energia",
+  "ramo": "energia",
+  "citta": "Campobasso",
+  "regione": "Molise",
+  "ente": "Energy Time S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    22842959,
+    14430160,
+    44,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    3006226,
+    1597086,
+    44,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    2022522,
+    1454639,
+    44,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    52,
+    null,
+    73,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "rilette": {
+   "ricavi": "riletta a mano nel conto economico"
+  }
+ },
+ "Banca Ubae": {
+  "url": "https://www.bancaubae.it/wp-content/uploads/2026/01/UBAE_Bilancio_24_IT.pdf",
+  "settore": "Banca",
+  "famiglia": "Banche e assicurazioni",
+  "ramo": "banca",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Banca UBAE S.p.A.",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    64529031,
+    44717216,
+    66,
+    "Margine di intermediazione"
+   ],
+   "utile": [
+    22561943,
+    23826408,
+    66,
+    "Utile dell’esercizio"
+   ],
+   "personale": [
+    21520974,
+    18381150,
+    66,
+    "Spese per il personale"
+   ],
+   "medi": [
+    160,
+    null,
+    130,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "rilette": {
+   "ricavi": "riletta a mano, stessa cifra a pagina 9"
+  }
+ }
+}
