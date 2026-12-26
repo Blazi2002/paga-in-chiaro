@@ -1,0 +1,250 @@
+{
+ "Snam": {
+  "url": "https://www.snam.it/content/dam/snam/pages-attachments-search/en/documenti/bilanci-annuali/2025/annual_report_2025.pdf",
+  "settore": "Trasporto e stoccaggio del gas",
+  "famiglia": "Energia",
+  "ramo": "energia",
+  "citta": "San Donato Milanese",
+  "regione": "Lombardia",
+  "ente": "Snam S.p.A.",
+  "unita": "mln",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    3852,
+    3548,
+    502,
+    "Ricavi"
+   ],
+   "utile": [
+    1267,
+    1257,
+    502,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "medi": [
+    3981,
+    3901,
+    596,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Sesa": {
+  "url": "https://sostenibilita.sesa.it/wp-content/uploads/2026/09/Relazione-Annuale-Integrata-2026.pdf",
+  "settore": "Informatica per le imprese",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Empoli",
+  "regione": "Toscana",
+  "ente": "Sesa S.p.A.",
+  "unita": "k",
+  "anno": "2026",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    3565285,
+    3214550,
+    182,
+    "Ricavi"
+   ],
+   "utile": [
+    80591,
+    67427,
+    182,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    395588,
+    358836,
+    182,
+    "Costi per il personale"
+   ],
+   "medi": [
+    6192,
+    6111,
+    219,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Anteo": {
+  "url": "https://www.anteocoop.it/wp-content/uploads/2025/08/Anteo-Coop-bilancio-31.12.2024.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Biella",
+  "regione": "Piemonte",
+  "ente": "Anteo Impresa Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    101326261,
+    91041737,
+    5,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    3809685,
+    5300012,
+    5,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    59477787,
+    53670548,
+    5,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    1935.26,
+    null,
+    20,
+    "Numero medio, in unità di lavoro a tempo pieno"
+   ]
+  }
+ },
+ "FNM": {
+  "url": "https://www.fnmgroup.it/wp-content/uploads/2025/04/Relazione-Finanziaria-31.12.24-FINALE_COMPLETO-2.pdf",
+  "settore": "Treni, autobus e autostrade",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "trasporto pubblico",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "FNM S.p.A.",
+  "unita": "k",
+  "anno": "2024",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    574789,
+    564560,
+    208,
+    "Ricavi delle vendite e prestazioni"
+   ],
+   "utile": [
+    59603,
+    81998,
+    208,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    183039,
+    163959,
+    208,
+    "Costi per il personale"
+   ],
+   "medi": [
+    2768,
+    2565,
+    303,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Fila": {
+  "url": "https://www.filagroup.it/wp-content/uploads/2026/04/relazione-finanziaria-annuale-al-31-dicembre-2025.pdf",
+  "settore": "Matite, colori e articoli per la scuola",
+  "famiglia": "Industria",
+  "ramo": "industria",
+  "citta": "Pero",
+  "regione": "Lombardia",
+  "ente": "F.I.L.A. Fabbrica Italiana Lapis ed Affini S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    572213,
+    612583,
+    189,
+    "Ricavi"
+   ],
+   "utile": [
+    16548,
+    80846,
+    189,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    130553,
+    135037,
+    189,
+    "Costo del lavoro"
+   ],
+   "dipendenti": [
+    2639,
+    3088,
+    156,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Mare Group": {
+  "url": "https://www.maregroup.it/wp-content/uploads/2026/04/Fascicolo-di-Bilancio-Consolidato-e-Separato-2025.pdf",
+  "settore": "Ingegneria e tecnologie digitali",
+  "famiglia": "Servizi",
+  "ramo": "ingegneria",
+  "citta": "Pomigliano d’Arco",
+  "regione": "Campania",
+  "ente": "Mare Engineering Group S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    53473,
+    36725,
+    55,
+    "Ricavi derivanti da contratti con clienti"
+   ],
+   "utile": [
+    -8341,
+    -296,
+    56,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "dipendenti": [
+    736,
+    338,
+    99,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Sara Assicurazioni": {
+  "url": "https://www.sara.it/sites/default/files/2026-04/sara_assicurazioni_bilancio_consolidato_2025.pdf",
+  "settore": "Assicurazioni",
+  "famiglia": "Banche e assicurazioni",
+  "ramo": "assicurazioni",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Sara Assicurazioni S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    799151060,
+    741387510,
+    157,
+    "Ricavi assicurativi"
+   ],
+   "utile": [
+    87395241,
+    76981736,
+    157,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "dipendenti": [
+    646,
+    642,
+    22,
+    "Dipendenti a fine anno"
+   ]
+  }
+ }
+}

@@ -4,9 +4,9 @@ Lo legge il report della sera. Solo cose aperte oggi, al massimo cinque righe pe
 
 ## Scadenze
 
-- **27/12, copia di prova su pages.dev**: tutto pronto. Segreti presenti, token provato oggi, 1.350 file circa su 20.000 consentiti.
-- **28/12 alle 13:07, ultima ricerca del lunedì**: pronta. Finita quella, l'orario si toglie.
-- **29/12 dopo le 9:30, passaggio a Cloudflare con te**: lista dei passi pronta, circa 40 minuti. Si parte solo se la copia di domani è uguale al sito e il giro della notte è buono.
+- **27/12, copia di prova su pages.dev**: pronta. Token provato oggi, 1.350 file su 20.000 consentiti.
+- **28/12, 13:07, ultima ricerca del lunedì**: pronta.
+- **29/12, dopo le 9:30, Cloudflare con te**: passi pronti, circa 40 minuti. Si parte solo se la copia di domani è uguale al sito.
 
 ## Bloccato
 

@@ -46,7 +46,10 @@ for c in raccolte:
     buoni = [i for i in range(len(file)) if est(i)[1] >= DA and est(i)[0] < A]; print('file da aprire', buoni, flush=True)
     for i in buoni:
         if time.time() > FINE: break
-        t = time.time(); r = con.execute("SELECT url FROM read_parquet(?) WHERE url_surtkey >= ? AND url_surtkey < ? AND fetch_status = 200 AND content_mime_detected = 'application/pdf' AND regexp_matches(lower(url_path), ?) AND regexp_matches(url_path, '202[4-6]')", [file[i], DA, A, PAROLE]).fetchall()
+        t = time.time()
+        try: r = con.execute("SELECT url FROM read_parquet(?) WHERE url_surtkey >= ? AND url_surtkey < ? AND fetch_status = 200 AND content_mime_detected = 'application/pdf' AND regexp_matches(lower(url_path), ?) AND regexp_matches(url_path, '202[4-6]')", [file[i], DA, A, PAROLE]).fetchall()
+        except Exception as e:  # il 26/12 un 403 qui ha buttato via tre ore di elenco: si salva quello che c'è e ci si ferma, senza insistere
+            salva(); print('Common Crawl non risponde più:', str(e)[:120].replace('\n', ' '), flush=True); sys.exit(0)
         for (u,) in r: trovati.setdefault(u, c)
         print(' ', i, len(r), 'indirizzi', round(time.time() - t), 's, in tutto', len(trovati), flush=True); time.sleep(1.5)
     salva()
