@@ -29,6 +29,27 @@
    },
    "possibili": 250,
    "possibiliChe": "senza contare gli elenchi nuovi (bilanci sociali delle cooperative, da cercare)"
+  },
+  {
+   "data": "2026-12-26",
+   "minuti": 50,
+   "fatte": 175,
+   "rilette": 29,
+   "errori": 0,
+   "quali": "Autostrade Alto Adriatico e Trentino Trasporti, 2025 e 2024 scambiati dal lettore (la prima fermata prima di uscire, la seconda corretta: era online dal 24/12); Kyma Mobilità, i dipendenti del 2025 accanto ai conti del 2024, ora tutto al 2025. Lettore corretto e colonne ricontrollate su tutte le schede",
+   "rallenta": "Le aziende non quotate di solito mettono sul sito il rapporto di sostenibilità, con i dipendenti ma senza ricavi e utile. Le piccole società pubbliche rimaste sono quasi tutte sotto i 50 dipendenti: il terzo passaggio su 1.053 ne ha date 2. Rendono bene le quotate su Euronext Growth e le cooperative sociali.",
+   "coda": 0,
+   "codaChe": "quotate del registro europeo ancora da leggere, banche, assicurazioni, bilanci già trovati da rileggere",
+   "scartate": {
+    "bilancio fotografato, senza il numero dei dipendenti o con due letture diverse": 844,
+    "il sito non risponde o l’indirizzo è cambiato": 624,
+    "sul sito non c’è il bilancio": 558,
+    "il sito vieta la lettura automatica": 259,
+    "il sito la blocca": 231,
+    "meno di 50 dipendenti": 137
+   },
+   "possibili": 250,
+   "possibiliChe": "senza contare gli elenchi nuovi (bilanci sociali delle cooperative, da cercare)"
   }
  ]
 }

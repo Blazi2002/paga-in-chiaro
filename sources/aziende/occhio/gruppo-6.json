@@ -174,7 +174,16 @@
   "rilette": {
    "medi": "confermata nella relazione 2025, pagina 49",
    "personale": "confermata: più dipendenti per le società entrate nel 2025"
-  }
+  },
+  "cambi": [
+   {
+    "anno": "2025",
+    "testo": "Nel 2025 il personale medio passa da 168 a 259: più lavoro, competenze portate all’interno e l’ingresso di Rana Subsea, comprata al 75,42%.",
+    "doc": "2025",
+    "p": 49,
+    "acquisizione": true
+   }
+  ]
  },
  "Edil San Felice": {
   "url": "https://www.edilsanfelice.it/wp-content/uploads/2026/04/ESF-RELAZIONE-FINANZIARIA-ANNUALE-AL-31-12-2025-1.pdf",

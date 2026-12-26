@@ -191,7 +191,15 @@
   },
   "rilette": {
    "ricavi": "confermata nel conto economico 2025 e in quello 2024"
-  }
+  },
+  "cambi": [
+   {
+    "anno": "2025",
+    "testo": "Nel 2025 le vendite di macchine ad alta velocità passano da 5,2 a 16,8 milioni.",
+    "doc": "2025",
+    "p": 21
+   }
+  ]
  },
  "Philogen": {
   "url": "https://www.philogen.com/cms-media/official-documents-financial-statements-541e09c7a417.pdf",
@@ -232,7 +240,15 @@
   },
   "rilette": {
    "ricavi": "confermata nella relazione 2025: nuovi contratti di licenza"
-  }
+  },
+  "cambi": [
+   {
+    "anno": "2025",
+    "testo": "Nel 2025 circa 300 milioni vengono dalla licenza del farmaco OncoACP3 a RayzeBio, firmata il 10 giugno. Non è una vendita che si ripete ogni anno.",
+    "doc": "2025",
+    "p": 29
+   }
+  ]
  },
  "RCS MediaGroup": {
   "url": "https://www.rcsmediagroup.it/sites/default/files/relazioni_bilanci/RCS-Relazione-Finanziaria-Annuale-2024.pdf",

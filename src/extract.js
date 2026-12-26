@@ -152,8 +152,11 @@ const PIVA = /(?:\b(?:in|con|titolar\w+ di|possesso di|apertura (?:di |della )?|
 // "a tempo indeterminato o determinato": l'annuncio non sceglie, e scrivere "Indeterminato" promette di più (Sirti, 23/12: 10 annunci su 16).
 // L'ordine inverso, "determinato o indeterminato", resta Determinato come prima.
 const TUTTI_E_DUE = /\bindeterminato\s*(?:\/|,?\s*(?:o|oppure|e\/o)\s)\s*(?:a )?(?:tempo |contratto (?:a tempo )?)?determinato\b/;
+// "tempo indeterminato/determinato full-time, finalizzato alla stabilizzazione" (Accor, 26/12): si stabilizza solo chi parte a termine
+const DA_STABILIZZARE = new RegExp(`${TUTTI_E_DUE.source}[^.;\\n]{0,40}(?:finalizzat|con prospettiv|in vista)[^.;\\n]{0,25}\\b(?:stabilizzazion|conferma|assunzione stabile)`);
 function contrattoIn(pezzo) {
   let t = pezzo;
+  if (DA_STABILIZZARE.test(t)) return 'Determinato';
   // "a tempo determinato per figure junior, indeterminato per figure middle/senior": dipende da chi si candida (Orion, 23/12)
   if (TUTTI_E_DUE.test(t) || /\bdeterminato\b[^.;\n]{0,50}\bper (?:figure|profili|risorse)\b[^.;\n]{0,40}\bindeterminato per\b/.test(t)) return null;
   if (DET.test(t)) t = t.replace(FUTURO, ' ');

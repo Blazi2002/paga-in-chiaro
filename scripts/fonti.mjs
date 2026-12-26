@@ -23,7 +23,14 @@ async function getJson(url, opzioni = {}) {
   if (Object.hasOwn(res, 'json')) return res.json(); // risposte finte delle prove
   const t = await res.text(); try { return JSON.parse(t); } catch { paginaLetta({ url }); throw new Error(`risposta senza dati su ${senzaSegreti(url)}`); }
 }
-const daApi = (url, titolo, testo) => paginaLetta({ url, titolo, testo, dati: true });
+// atteso: il titolo dell'elenco. Se il dettaglio riporta quel titolo ma il testo manca (Brembo, annunci esteri), è un annuncio vuoto e non un blocco
+const daApi = (url, titolo, testo, atteso) => paginaLetta({ url, titolo, testo, dati: true, ...(atteso ? { atteso, pagina: titolo || '' } : {}) });
+// Un dettaglio non letto non può restare muto: il 25/12 la fila di Oracle si è fermata per Brembo e 55 annunci di Amplifon sono usciti come "senza RAL"
+const nonLetti = new Map();
+function dettaglioPerso(nome, e) {
+  if (!(e?.ferma || e?.bloccata || e?.rallentata)) return;
+  nonLetti.set(nome, (nonLetti.get(nome) || 0) + 1); AVVISI_LETTURA.set(nome, `${nonLetti.get(nome)} annunci senza dettaglio: ${e.message}`);
+}
 
 function periodoDa(stringa) {
   const s = String(stringa || '').toLowerCase();
@@ -161,8 +168,8 @@ export async function workable(az, { maxDettagli = 300 } = {}) {
       const det = await getJson(`https://apply.workable.com/api/v2/accounts/${az.slug}/jobs/${j.shortcode}`);
       testo = [det.description, det.requirements, det.benefits].map(htmlInTesto).filter(Boolean).join('\n');
       daApi(`https://apply.workable.com/${j.shortcode}`, j.title, testo);
-    } catch {
-      // senza dettaglio l'annuncio resta senza testo e verrà scartato se non ha RAL
+    } catch (e) {
+      dettaglioPerso(az.nome, e); // senza dettaglio l'annuncio resta senza testo e verrà scartato se non ha RAL
     }
     out.push({
       fonte: 'workable',
@@ -221,8 +228,8 @@ export async function smartrecruiters(az, { maxDettagli = 300 } = {}) {
       const s = det.jobAd?.sections || {};
       testo = ['jobDescription', 'qualifications', 'additionalInformation'].map((k) => htmlInTesto(s[k]?.text)).filter(Boolean).join('\n');
       daApi(`https://api.smartrecruiters.com/${j.id}`, j.name, testo);
-    } catch {
-      // vedi Workable
+    } catch (e) {
+      dettaglioPerso(az.nome, e); // vedi Workable
     }
     out.push({
       fonte: 'smartrecruiters',
@@ -733,9 +740,9 @@ export async function oracle(az, { maxDettagli = 400 } = {}) {
         const d = await getJson(`${base}/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22${r.Id}%22,siteNumber=${az.site}`);
         const x = d.items?.[0] || {};
         testo = [x.ExternalDescriptionStr, x.ExternalResponsibilitiesStr, x.ExternalQualificationsStr, x.CorporateDescriptionStr].map(htmlInTesto).filter(Boolean).join('\n') || testo;
-        daApi(`https://${az.host}/${r.Id}`, r.Title, testo);
-      } catch {
-        // resta la descrizione breve
+        daApi(`https://${az.host}/${r.Id}`, x.Title, [x.ExternalDescriptionStr, x.ExternalResponsibilitiesStr, x.ExternalQualificationsStr].some(Boolean) ? testo : '', r.Title);
+      } catch (e) {
+        dettaglioPerso(az.nome, e); // resta la descrizione breve
       }
       await pausa(250);
     }

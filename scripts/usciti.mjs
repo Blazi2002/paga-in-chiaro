@@ -6,9 +6,10 @@
 
 export function causaUscita(a, motivoUscita, perFonte = []) {
   const m = motivoUscita.get(a.id);
-  if (m) return m;
   const fonte = a.tramite || a.azienda;
   const f = perFonte.find((x) => x.nome === fonte);
+  if (m === 'scartato: senza RAL' && f?.errore) return 'fonte in errore stanotte'; // il testo non è stato letto: non è l'azienda ad aver tolto la cifra
+  if (m) return m;
   if (!f) return 'fonte non letta stanotte';
   if (f.bloccata) return 'fonte bloccata (403, verifica anti-bot o CAPTCHA)';
   if (f.saltata) return `fonte spenta nel registro (${f.saltata})`;

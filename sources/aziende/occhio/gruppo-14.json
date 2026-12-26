@@ -1,0 +1,927 @@
+{
+ "Gestore dei Mercati Energetici": {
+  "url": "https://www.mercatoelettrico.org/Portals/0/Documents/it-IT/20260511BilancioGME2025.pdf",
+  "settore": "Borsa dell’energia",
+  "famiglia": "Energia",
+  "ramo": "energia",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Gestore dei Mercati Energetici S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    46113477773,
+    40506927031,
+    57,
+    "Valore della produzione"
+   ],
+   "utile": [
+    9997124,
+    10616892,
+    57,
+    "Utile o perdita dell’esercizio"
+   ],
+   "medi": [
+    122.6,
+    121,
+    83,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Sei Toscana": {
+  "url": "https://static.seitoscana.it/extra/50/Bilancio%20e%20Nota%20Integrativa%202025_g6od4.pdf",
+  "settore": "Rifiuti e igiene urbana",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "rifiuti",
+  "citta": "Siena",
+  "regione": "Toscana",
+  "ente": "Servizi Ecologici Integrati Toscana S.r.l.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    229448206,
+    222761959,
+    5,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    5758476,
+    7805573,
+    5,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    50147458,
+    49011910,
+    5,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    1097,
+    1069,
+    38,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "AMGA Legnano": {
+  "url": "https://www.amga.it/sites/default/files/AMGA%20Consolidato%202025.pdf",
+  "settore": "Acqua, gas, rifiuti e servizi per i comuni",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "rifiuti",
+  "citta": "Legnano",
+  "regione": "Lombardia",
+  "ente": "AMGA Legnano S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    74263666,
+    71922426,
+    7,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    4276155,
+    1237308,
+    7,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    23375152,
+    22518706,
+    72,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    440,
+    null,
+    71,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Intermonte": {
+  "url": "https://www.intermonte.it/static/upload/gru/gruppo-intermonte-bilancio-consolidato-al-31-12-2024.pdf",
+  "settore": "Banca d’investimento",
+  "famiglia": "Banche e assicurazioni",
+  "ramo": "banca",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Intermonte Partners SIM S.p.A.",
+  "unita": "mln",
+  "anno": "2024",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    40.0,
+    32.5,
+    7,
+    "Ricavi totali netti"
+   ],
+   "utile": [
+    6.6,
+    3.0,
+    7,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    21.8,
+    19.4,
+    7,
+    "Spese per il personale"
+   ],
+   "dipendenti": [
+    146,
+    139,
+    98,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "ASM Voghera": {
+  "url": "https://asmvoghera.it/wp-content/uploads/2025/07/Bilancio-anno-2024.pdf",
+  "settore": "Gas, acqua e rifiuti",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "rifiuti",
+  "citta": "Voghera",
+  "regione": "Lombardia",
+  "ente": "ASM Voghera S.p.A.",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    84272131,
+    82041570,
+    69,
+    "Ricavi netti"
+   ],
+   "utile": [
+    6891380,
+    3650050,
+    69,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    16648496,
+    15845628,
+    69,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    343,
+    340,
+    64,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Solid World Group": {
+  "url": "https://solidworldgroup.it/wp-content/uploads/SOLID-WORLD-GROUP-Spa-Bilancio-Separato-31.12.2025-1.pdf",
+  "settore": "Stampanti 3D e software per l’industria",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Treviso",
+  "regione": "Veneto",
+  "ente": "Solid World Group S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    34360710,
+    30727914,
+    6,
+    "Ricavi delle vendite"
+   ],
+   "utile": [
+    -419718,
+    -957538,
+    6,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    6716691,
+    6223725,
+    6,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    109,
+    null,
+    74,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Convergenze": {
+  "url": "https://convergenze.it/documenti-brr-download/17",
+  "settore": "Internet, telefono ed energia",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "telecomunicazioni",
+  "citta": "Capaccio Paestum",
+  "regione": "Campania",
+  "ente": "Convergenze S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    25663739,
+    26396383,
+    27,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    490810,
+    1253115,
+    27,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    3745183,
+    3475140,
+    27,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    102,
+    null,
+    60,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "EmiliAmbiente": {
+  "url": "https://www.emiliambiente.it/wp-content/uploads/2026/04/Bilancio-2025-approvato-Assemblea-210426.pdf",
+  "settore": "Acqua",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "acqua",
+  "citta": "Fidenza",
+  "regione": "Emilia-Romagna",
+  "ente": "EmiliAmbiente S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    22948,
+    20600,
+    85,
+    "Ricavi netti prestazioni servizi"
+   ],
+   "utile": [
+    3737,
+    3753,
+    85,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    3713,
+    3498,
+    85,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    60,
+    null,
+    46,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Infomobility": {
+  "url": "https://www.infomobility.pr.it/wp-content/uploads/2025/09/Bilancio-2024.pdf",
+  "settore": "Sosta e mobilità",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "trasporto pubblico",
+  "citta": "Parma",
+  "regione": "Emilia-Romagna",
+  "ente": "Infomobility S.p.A.",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    7896019,
+    7476209,
+    6,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    250017,
+    417096,
+    6,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    3627119,
+    3450512,
+    6,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    72,
+    null,
+    30,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Marche Teatro": {
+  "url": "https://www.marcheteatro.it/wp-content/uploads/2025/05/Bilancio-CONSUNTIVO-2024-con-Nota-Integrativa.pdf",
+  "settore": "Teatro",
+  "famiglia": "Turismo",
+  "ramo": "cultura e sport",
+  "citta": "Ancona",
+  "regione": "Marche",
+  "ente": "Marche Teatro S.c.a r.l.",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    6497232,
+    6234483,
+    3,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    2294,
+    291235,
+    3,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    2855739,
+    2705792,
+    3,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    60,
+    null,
+    34,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Terra di Lavoro": {
+  "url": "https://www.terradilavorospa.com/wp-content/uploads/2014/05/BILANCIO-CHIUSO-AL-31.12.2025.pdf",
+  "settore": "Manutenzioni e servizi per la Provincia",
+  "famiglia": "Servizi",
+  "ramo": "servizi agli edifici",
+  "citta": "Caserta",
+  "regione": "Campania",
+  "ente": "Terra di Lavoro S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    4465449,
+    3938748,
+    4,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    147613,
+    291141,
+    4,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    2458700,
+    2124212,
+    4,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    60,
+    null,
+    25,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Busitalia Sita Nord": {
+  "url": "http://www.fsbusitalia.it/content/dam/fsbusitalia/documenti/chi_siamo/bilanci/2025/Busitalia-Sita-Nord-Relazione-Finanziaria-Annuale-2024.pdf",
+  "settore": "Autobus",
+  "famiglia": "Trasporti e logistica",
+  "ramo": "trasporto pubblico",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Busitalia - Sita Nord S.r.l.",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    112923517,
+    110289687,
+    57,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    2224876,
+    6689108,
+    57,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    62136295,
+    59854790,
+    57,
+    "Costo del personale"
+   ],
+   "dipendenti": [
+    1237,
+    1209,
+    87,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Notartel": {
+  "url": "https://www.notartel.it/notartel/pdf/Notartel-Bilancio-2025.pdf",
+  "settore": "Informatica per i notai",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Notartel S.p.A. Società benefit",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    16143454,
+    14476331,
+    24,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    743902,
+    -28559,
+    24,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    6601521,
+    6230411,
+    24,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    79,
+    77,
+    55,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Simico": {
+  "url": "https://www.simico.it/wp-content/uploads/2026/09/SIMICO_Fascicolo-di-bilancio-al-31_12_2025.pdf_firmato-1.pdf",
+  "settore": "Opere per le Olimpiadi Milano Cortina",
+  "famiglia": "Costruzioni",
+  "ramo": "costruzioni",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Società Infrastrutture Milano Cortina 2020-2026 S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    13968488,
+    9167641,
+    64,
+    "Valore della produzione"
+   ],
+   "utile": [
+    3149354,
+    4436721,
+    64,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    5617316,
+    5352108,
+    64,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    68,
+    null,
+    47,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "rilette": {
+   "ricavi": "confermata anche nella tabella degli indici a pagina 59, con i due anni"
+  }
+ },
+ "Ecocerved": {
+  "url": "https://www.unioncamerelombardia.it/fileadmin/progetti/2025/Ecocerved/bilancio_2024_ecocerved.pdf?ADMCMD_prev=LIVE",
+  "settore": "Dati ambientali per le Camere di commercio",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Ecocerved S.c.a r.l.",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    13068870,
+    11917295,
+    10,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    184183,
+    180213,
+    10,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    182,
+    173,
+    40,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Icop": {
+  "url": "https://www.icop.it/wp-content/uploads/2025/04/bilancio_consolidato_2024_COMPLETO.pdf",
+  "settore": "Fondazioni e microtunnel",
+  "famiglia": "Costruzioni",
+  "ramo": "costruzioni",
+  "citta": "Basiliano",
+  "regione": "Friuli-Venezia Giulia",
+  "ente": "I.CO.P. S.p.A. Società benefit",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    187241627,
+    112199141,
+    64,
+    "Valore della produzione"
+   ],
+   "utile": [
+    18040590,
+    4918415,
+    64,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    22491662,
+    19756397,
+    64,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    355,
+    null,
+    44,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "rilette": {
+   "ricavi": "confermata a pagina 65 del bilancio consolidato, con la variazione del 66,9%"
+  }
+ },
+ "Unifarma": {
+  "url": "https://www.unifarma.it/wp-content/uploads/2023/02/Fascicolo-di-Bilancio-2025-Unifarma-spa-civilistico-e-consolidato.pdf",
+  "settore": "Distribuzione di farmaci",
+  "famiglia": "Commercio",
+  "ramo": "commercio",
+  "citta": "Fossano",
+  "regione": "Piemonte",
+  "ente": "Unifarma S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    521865059,
+    483196512,
+    29,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    4299553,
+    2796263,
+    31,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    18198742,
+    17804787,
+    29,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    441,
+    null,
+    44,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Ospedale Montecchi": {
+  "url": "http://ospedalemontecchi.it/wp-content/uploads/2026/10/Bilancio-Ospedale-Montecchi-2025.pdf",
+  "settore": "Ospedale privato convenzionato",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "sanità",
+  "citta": "Suzzara",
+  "regione": "Lombardia",
+  "ente": "Ospedale Montecchi S.r.l.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    41137299,
+    20416305,
+    4,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    52919,
+    36702,
+    4,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    9605461,
+    5004465,
+    4,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    241,
+    270,
+    20,
+    "Dipendenti al 31 dicembre"
+   ]
+  },
+  "rilette": {
+   "ricavi": "confermata nel conto economico 2025, con i due anni accanto"
+  }
+ },
+ "La Rondine": {
+  "url": "https://www.cooplarondine.it/wp-content/uploads/2026/07/BILANCIO-SOCIALE-2025.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Lanciano",
+  "regione": "Abruzzo",
+  "ente": "La Rondine Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    14610288,
+    12642440,
+    13,
+    "Valore della produzione"
+   ],
+   "utile": [
+    -2206975,
+    36247,
+    13,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    10712577,
+    8376813,
+    13,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    305.58,
+    286.2,
+    10,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Zanzar": {
+  "url": "https://zanzar.it/documents/report-2025/Zanzar_Annual_Report_2025.pdf",
+  "settore": "Zanzariere e tende",
+  "famiglia": "Industria",
+  "ramo": "industria",
+  "citta": "Grottaglie",
+  "regione": "Puglia",
+  "ente": "Zanzar S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    70702944,
+    72999712,
+    20,
+    "Ricavi delle vendite"
+   ],
+   "utile": [
+    917073,
+    6074375,
+    20,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    13987651,
+    13506592,
+    20,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    286,
+    null,
+    31,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Inter": {
+  "url": "https://www.inter.it/media/downloads/2026/2026_04_13_10_54_53CONSOLIDATO%20INTER%20FASCICOLO%20COMPLETO%2030.06.2025.pdf",
+  "settore": "Squadra di calcio",
+  "famiglia": "Turismo",
+  "ramo": "cultura e sport",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "F.C. Internazionale Milano S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    567012038,
+    473209291,
+    46,
+    "Valore della produzione"
+   ],
+   "utile": [
+    35398278,
+    -35745922,
+    47,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "medi": [
+    556,
+    507,
+    98,
+    "Numero medio dei dipendenti"
+   ]
+  },
+  "chiusura": "06-30"
+ },
+ "Acquirente Unico": {
+  "url": "https://www.acquirenteunico.it/sites/default/files/documenti/BILANCIO_AU_ESERCIZIO_2025_WEB.pdf",
+  "settore": "Energia per i clienti tutelati, sportello consumatori",
+  "famiglia": "Energia",
+  "ramo": "energia",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Acquirente Unico S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    1483671254,
+    2108359053,
+    66,
+    "Valore della produzione"
+   ],
+   "utile": [
+    730220,
+    205370,
+    66,
+    "Utile o perdita dell’esercizio"
+   ],
+   "medi": [
+    349.5,
+    null,
+    96,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Amiu Genova": {
+  "url": "https://trasparenza.amiu.genova.it/images/bilanci/1%20e%203.AMIU%20Genova%20-%20Fascicolo%20di%20bilancio%202025%20def.pdf",
+  "settore": "Rifiuti e igiene urbana",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "rifiuti",
+  "citta": "Genova",
+  "regione": "Liguria",
+  "ente": "Azienda Multiservizi e d’Igiene Urbana Genova S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    277156280,
+    200915891,
+    59,
+    "Valore della produzione"
+   ],
+   "utile": [
+    11739,
+    27050,
+    59,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    2019,
+    null,
+    41,
+    "Dipendenti al 31 dicembre"
+   ]
+  }
+ },
+ "Uniacque": {
+  "url": "https://www.uniacque.bg.it/export/sites/default/.galleries/documenti/2024_Bilancio_Uniacque.pdf",
+  "settore": "Acqua",
+  "famiglia": "Acqua e rifiuti",
+  "ramo": "acqua",
+  "citta": "Bergamo",
+  "regione": "Lombardia",
+  "ente": "Uniacque S.p.A.",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    128482881,
+    111615554,
+    11,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    17318259,
+    4636976,
+    13,
+    "Utile o perdita dell’esercizio"
+   ],
+   "medi": [
+    415.4,
+    415.23,
+    92,
+    "Dipendenti equivalenti a tempo pieno"
+   ]
+  }
+ },
+ "Fondazione Salesiani Formazione Nordest": {
+  "url": "https://fp.salesianinordest.it/uploads/0f5409d89c37669b9365f90e8b52cc99-BILANCIO_31.08.2025_%20Depositato%20CCIAA.PDF",
+  "settore": "Formazione professionale",
+  "famiglia": "Scuola e formazione",
+  "ramo": "formazione",
+  "citta": "Venezia",
+  "regione": "Veneto",
+  "ente": "Fondazione Salesiani per la Formazione Professionale Nordest – Impresa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    18162433,
+    16905144,
+    4,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    504421,
+    35455,
+    4,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    11540590,
+    11252200,
+    4,
+    "Totale costi per il personale"
+   ],
+   "dipendenti": [
+    266,
+    260,
+    28,
+    "Dipendenti al 31 agosto"
+   ]
+  },
+  "chiusura": "08-31"
+ }
+}

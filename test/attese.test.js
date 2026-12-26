@@ -49,3 +49,16 @@ test('non ferma chi lavora bene: annunci spariti, pagine isolate senza testo, lo
   assert.equal(giudica(s, { url: 'https://x.example/12', titolo: 'Cook', testo: 'x'.repeat(60), dati: true }), 'buona');
   assert.equal(giudica(s, { url: 'https://x.example/servizi/paghe', titolo: 'Servizio paghe', testo: FRASE + FRASE, estranea: true }), 'neutra');
 });
+test('Oracle, annunci col solo titolo (Brembo, 25/12): non è un blocco, e chi viene dopo sulla stessa piattaforma si legge', async () => {
+  const { AVVISI_LETTURA } = await import('../scripts/fonti.mjs'); const { causaUscita } = await import('../scripts/usciti.mjs');
+  const elenco = (h) => new Response(JSON.stringify({ items: [{ TotalJobsCount: 6, requisitionList: Array.from({ length: 6 }, (_, i) => ({ Id: `${h}${i}`, Title: `Quality Engineer ${i}`, PrimaryLocation: 'Milano, Italy', PrimaryLocationCountry: 'IT' })) }] }));
+  const dett = (u, testo) => { const i = decodeURIComponent(u).match(/Id="\w*?(\d)"/)[1]; return new Response(JSON.stringify({ items: [{ Title: `Quality Engineer ${i}`, ExternalDescriptionStr: testo }] })); };
+  await rete((u) => (u.includes('Requisitions?') ? elenco('9') : dett(u, u.includes('vuoti') ? null : `<p>${FRASE} RAL 35.000 - 40.000 €</p>`)), async (chieste, s) => {
+    await LETTORI.oracle({ nome: 'Vuoti', host: 'vuoti.oraclecloud.com', site: 'X' }); assert.ok(!s.ferma, 'nessuno stop'); assert.equal(chieste.length, 7);
+    const l = await LETTORI.oracle({ nome: 'Pieni', host: 'pieni.oraclecloud.com', site: 'X' }); assert.ok(l.every((g) => /35\.000/.test(g.testo))); assert.ok(!AVVISI_LETTURA.has('Pieni'));
+  });
+  // se invece la fila è ferma davvero, la fonte lo dice: gli annunci non risultano "senza RAL"
+  await rete((u) => (u.includes('Requisitions?') ? elenco('8') : html(MAI_VISTA(4))), async (_, s) => { await LETTORI.oracle({ nome: 'Fermi', host: 'fermi.oraclecloud.com', site: 'X' }); assert.match(s.ferma, /3 pagine di fila/); });
+  assert.match(AVVISI_LETTURA.get('Fermi'), /annunci senza dettaglio/);
+  assert.equal(causaUscita({ id: 'a', azienda: 'Fermi' }, new Map([['a', 'scartato: senza RAL']]), [{ nome: 'Fermi', letti: 6, errore: 'x' }]), 'fonte in errore stanotte');
+});

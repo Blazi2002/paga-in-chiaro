@@ -11,6 +11,8 @@ test('"a tempo indeterminato o determinato": il contratto resta non detto', () =
   for (const t of ['Contratto full-time a tempo indeterminato o determinato.', 'Tipologia di contratto: indeterminato/determinato', 'tempo indeterminato oppure tempo determinato'])
     assert.equal(trovaContratto(t), null, t);
   assert.equal(trovaContratto('Contratto a tempo indeterminato, full time'), 'Indeterminato');
+  // Accor, 26/12: "finalizzato alla stabilizzazione" vuol dire che si comincia a termine
+  assert.equal(trovaContratto('📑 Tipologia contrattuale: tempo indeterminato/determinato full-time, finalizzato alla stabilizzazione. Da definire in base all’esperienza'), 'Determinato');
   assert.equal(trovaContratto('Contratto a tempo determinato di 6 mesi, con prospettiva di inserimento a tempo indeterminato'), 'Determinato');
 });
 test('"Sede: Via Baggi, n. 28 – Bassano del Grappa (VI)" con campo "Vicenza": vale il comune scritto', () => {

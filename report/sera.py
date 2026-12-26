@@ -205,6 +205,11 @@ def main():
         voci = parti.get(titolo, [])
         if titolo == "Bloccato" and ferme:
             voci = [f"- **Fermate stanotte**: {', '.join(ferme[:6])}{f' e altre {len(ferme) - 6}' if len(ferme) > 6 else ''}. Tre pagine di fila senza titolo e testo dell'annuncio: sono da guardare."] + voci
+        # il 25/12 Amplifon è scesa da 61 a 6 per un nostro errore e il report non lo diceva
+        cali = (leggi("data/controlli.json") or {}).get("cali") or []
+        if titolo == "Bloccato" and cali:
+            elenco_cali = ", ".join(f"{c['azienda']} da {c['ieri']} a {c['oggi']}" for c in cali[:5])
+            voci = [f"- **Annunci crollati stanotte**: {elenco_cali}. Può essere un nostro errore di lettura: da controllare prima di dire che sono scaduti."] + voci
         out.append(f"\n## {titolo}\n")
         out.append("\n".join(voci) if voci else "- Niente.")
     testo = "\n".join(out) + "\n"

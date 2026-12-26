@@ -167,6 +167,10 @@ def quanti(t):
 PARTE = re.compile(r'uomini|donne|maschi|femmin|sesso|\bgenere\b|\bet[àa]\b|turn ?over|entrat[ei]|uscit[ei]|cessa|\bnuov[ei] assun|\bassunzion|part.?time|full.?time|infortun|\bformazion|\blaurea|diplom|titolo di studio|malatti|ore lavorate|interinal|somministra', re.I)
 
 
+# chi non è dipendente ma a volte sta nella stessa tabella: con queste righe il totale non vale (Socioculturale, 26/12: 3.222 invece di 3.131)
+ESTRANEI = re.compile(r'volontar|non lavorator|collaborator|liber[oi].?professionist|partit[ae] iva|stagist|tirocin|amministrator|autonomi\b|borsist|\bco\.? ?co\b', re.I)
+
+
 def occupati(righe):
     """dipendenti: la tabella con le categorie e il totale, in verticale (una categoria per riga) o in orizzontale. Vale solo se la somma torna"""
     R = [(p, re.sub(r'\((\d[\d.,]*)\)', r'-\1', re.sub(r'\s+', ' ', ' '.join(w for w, _, _ in r))).strip()) for p, r in righe]; trovate = []
@@ -174,16 +178,16 @@ def occupati(righe):
     for i, (p, x) in enumerate(R):
         m = TOT.match(x); n = quanti(m.group(1)) if m else []
         if n and 0 < n[0] < 200000:
-            c = []; salti = 0; k = i - 1
+            c = []; salti = 0; k = i - 1; altri = False
             while k >= 0 and i - k < 20 and salti < 3:
                 q = RIGA.match(re.sub(r'\s+(?:di cui|cui) .*$', '', R[k][1])); v = quanti(q.group(3)) if q else []
-                if v: c.append(v); salti = 0
+                if v: c.append(v); salti = 0; altri |= bool(ESTRANEI.search(q.group(0)) and v[0] > 0)
                 elif len(R[k][1]) < 4 or re.search('di cui', R[k][1], re.I): pass
                 else: salti += 1
                 k -= 1
             t = contesto(i); vicino = ' '.join(y for _, y in R[max(0, k - 1):i + 1])
             ufficiale = any(re.fullmatch(r'(?:n\.? ?medio|numero medio|organico medio)', y, re.I) for _, y in R[max(0, k):i])  # la tabella del formato ufficiale
-            if c and (ufficiale or not PARTE.search(vicino)) and re.search(r'numero medio|occupazion|organico|dipendenti|forza lavoro|personale in', t) and not re.search(r'salari|oneri sociali|compenso', ' '.join(y for _, y in R[max(0, i - 8):i]).lower()):
+            if c and not altri and (ufficiale or not PARTE.search(vicino)) and re.search(r'numero medio|occupazion|organico|dipendenti|forza lavoro|personale in', t) and not re.search(r'salari|oneri sociali|compenso', ' '.join(y for _, y in R[max(0, i - 8):i]).lower()):
                 z = min(len(n), min(len(v) for v in c)); s = [sum(v[j] for v in c) for j in range(z)]; torna = [abs(s[j] - n[j]) <= 1.01 for j in range(z)]
                 an = re.findall(r'\b(20[12]\d)\b', ' '.join(y for _, y in R[max(0, k):i + 1])); trovate.append({'numeri': n, 'torna': torna, 'anni': an[:4], 'medio': bool(re.search(r'medi[oa]', t + x.lower())), 'p': p, 'v': (torna[0], bool(re.search('numero medio|organico medio|occupazion', t)), len(c))})
         m = re.match(r'^(?:numero medio|n\.? medio|dipendenti|media|organico medio|totale)[^\d]{0,25}((?:\d[\d.,]*|-)(?:\s+(?:\d[\d.,]*|-))+)$', x, re.I); n = quanti(m.group(1)) if m else []
@@ -196,6 +200,7 @@ def occupati(righe):
             while k >= 0 and i - k < 18:
                 q = re.match(r'^(.*?[^\d\s.,/-].*?)\s((?:\d[\d.,]*|-)(?: [-–+]?\d[\d.,]*| -){1,3})$', R[k][1]); v = quanti(q.group(2)) if q else []
                 if len(v) != len(n): break
+                if ESTRANEI.search(q.group(1)) and v[0] > 0: c = []; break
                 c.append(v); k -= 1
             if len(c) >= 3 and not PARTE.search(' '.join(y for _, y in R[max(0, k - 2):i + 1])) and 0 < n[0] < 200000 and abs(sum(v[0] for v in c) - n[0]) <= 1.01: trovate.append({'numeri': n, 'torna': [abs(sum(v[j] for v in c) - n[j]) <= 1.01 for j in range(len(n))], 'anni': re.findall(r'\b(20[12]\d)\b', R[k][1])[:4] if k >= 0 else [], 'medio': 'medi' in contesto(i), 'p': p, 'v': (True, False, len(c))})
     f = {}

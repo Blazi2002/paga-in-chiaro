@@ -296,9 +296,9 @@
   "cambi": [
    {
     "anno": "2025",
-    "testo": "Nel 2025 è entrata Credence ID, comprata al 51%.",
+    "testo": "Nel 2025 sono entrate Panini, comprata al 100%, Corp Inc. e Disk.",
     "doc": "2025",
-    "p": 29,
+    "p": 27,
     "acquisizione": true
    }
   ]
@@ -417,10 +417,10 @@
     "Utile o perdita dell’esercizio"
    ],
    "dipendenti": [
-    274,
-    170,
+    264,
+    164,
     18,
-    "Organico a fine anno, amministratori e tirocinanti compresi"
+    "Dipendenti a fine anno"
    ]
   },
   "rilette": {
@@ -467,8 +467,8 @@
     "Costi per il personale"
    ],
    "medi": [
-    157,
-    134,
+    124,
+    108,
     100,
     "Organico medio"
    ]

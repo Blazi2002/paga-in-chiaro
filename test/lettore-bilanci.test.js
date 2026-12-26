@@ -59,3 +59,11 @@ print(json.dumps([S.leggi(T(x)) for x in json.loads(sys.argv[1])]))`, JSON.strin
   ])]).toString());
   assert.equal(r[0][0].ricavi[2025][0], 100262935); assert.equal(r[0][1][0], 3272); assert.equal(r[1][1][0], 267); assert.equal(r[2][1], null); // la somma da sola non è una prova
 });
+test('volontari, soci che non lavorano e collaboratori non sono dipendenti: quel totale non vale (Socioculturale, 26/12: 3.222 invece di 3.131)', () => {
+  const T = (righe) => py(`T(${JSON.stringify(righe)})`);
+  const soli = 'Dati sull’occupazione|ORGANICO 31/12/25 31/12/24|Lavoratori ordinari soci coop A 1770 1615|Lavoratori ordinari non soci coop A 1300 1230|Lavoratori ordinari non soci coop B 61 43|3131 2888';
+  assert.equal(T(soli).numeri[0], 3131);
+  assert.equal(T(soli.replace('|3131 2888', '|Soci volontari 10 15|Soci non lavoratori 80 79|3221 2982')), null);
+  assert.equal(T('Dati sull’occupazione|Organico medio 2025 2024|Quadri 6 6|Impiegati 96 79|Collaboratori 33 26|Totale 135 111'), null);
+  assert.equal(T('Dati sull’occupazione|Organico medio 2025 2024|Quadri 6 6|Impiegati 96 79|Collaboratori 0 0|Totale 102 85').numeri[0], 102);
+});

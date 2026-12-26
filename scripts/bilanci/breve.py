@@ -99,8 +99,9 @@ def prova(r, atteso):
     out[y0]['medi' if o['medio'] else 'dipendenti'] = [d, o['p'], [*due, 'scritta in più pagine' if o.get('frase') else 'somma delle categorie']]
     if len(o['numeri']) >= 2 and len(ay) >= 2 and len(o['torna']) > 1 and o['torna'][1 - j] and abs(ay[0] - ay[1]) == 1 and str(ay[1 - j]) in out and o['numeri'][1 - j] >= 1: out[str(ay[1 - j])]['medi' if o['medio'] else 'dipendenti'] = [o['numeri'][1 - j], o['p'], [*due, 'somma delle categorie']]
     p = out[y0].get('personale')
+    if m == 1000 and not p: return None, 'migliaia di euro senza il costo del personale che lo confermi'  # Il Nodo e Sassuolo, 26/12: moltiplicati per mille
     if p and not 12000 <= p[0] / d <= 160000: return None, f'costo a persona impossibile: {p[0] / d:.0f}'
-    if not 3000 <= out[y0]['ricavi'][0] / d <= 2e7: return None, f'ricavi a persona impossibili: {out[y0]["ricavi"][0] / d:.0f}'
+    if not 3000 <= out[y0]['ricavi'][0] / d <= (2e7 if p else 3e6): return None, f'ricavi a persona impossibili: {out[y0]["ricavi"][0] / d:.0f}'
     if abs(out[y0]['utile'][0]) > out[y0]['ricavi'][0]: return None, 'utile più grande dei ricavi'
     if p and p[0] > out[y0]['ricavi'][0]: return None, 'personale più grande dei ricavi'
     q = out.get(str(int(y0) - 1), {})
