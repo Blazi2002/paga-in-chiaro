@@ -1,0 +1,370 @@
+{
+ "Digital Bros": {
+  "url": "https://digitalbros-com.b-cdn.net/wp-content/uploads/2026/07/Digital-Bros-Consolidated-financial-Statements-as-of-June-30-2026.pdf",
+  "settore": "Videogiochi",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Digital Bros S.p.A.",
+  "unita": "k",
+  "anno": "2026",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    108455,
+    93620,
+    56,
+    "Ricavi netti"
+   ],
+   "utile": [
+    -6489,
+    -10704,
+    56,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    30629,
+    29951,
+    56,
+    "Costi del personale"
+   ],
+   "medi": [
+    281,
+    297,
+    51,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Gi Group": {
+  "url": "https://cdn.gigroupholding.com/2026/08/ANNUAL-REPORT-2025.pdf",
+  "settore": "Agenzia per il lavoro",
+  "famiglia": "Servizi",
+  "ramo": "servizi",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Gi Group Holding S.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    4686745,
+    4731169,
+    131,
+    "Ricavi da contratti con i clienti"
+   ],
+   "utile": [
+    21191,
+    27238,
+    131,
+    "Utile o perdita dell’esercizio, quota di terzi compresa"
+   ],
+   "medi": [
+    7767,
+    8063,
+    197,
+    "Numero medio dei dipendenti diretti, lavoratori in somministrazione esclusi"
+   ]
+  }
+ },
+ "Osai Automation": {
+  "url": "https://osai-as.com/wp-content/uploads/2026/04/BILANCIO-DI-ESERCIZIO-E-CONSOLIDATO-AL-31.12.2024-4.pdf",
+  "settore": "Macchine per l’elettronica e l’automazione",
+  "famiglia": "Industria",
+  "ramo": "meccanica",
+  "citta": "Parella",
+  "regione": "Piemonte",
+  "ente": "Osai Automation System S.p.A.",
+  "unita": "k",
+  "anno": "2024",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    30606,
+    37724,
+    23,
+    "Ricavi delle vendite"
+   ],
+   "utile": [
+    -7605,
+    -6157,
+    23,
+    "Utile o perdita dell’esercizio, quota di terzi esclusa"
+   ],
+   "personale": [
+    15255,
+    16892,
+    23,
+    "Costo per il personale"
+   ],
+   "medi": [
+    236,
+    232,
+    19,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Fondazione Carisma": {
+  "url": "https://www.fondazionecarisma.it/carismadmin/uploads/file/societa-trasparente/bilancio/bilancio-esercizio-2025-ets-runts.pdf",
+  "settore": "Residenza per anziani",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Bergamo",
+  "regione": "Lombardia",
+  "ente": "Fondazione Carisma ETS",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    31942282,
+    28078478,
+    8,
+    "Totale proventi e ricavi, contributi compresi"
+   ],
+   "utile": [
+    3762859,
+    1474019,
+    8,
+    "Avanzo o disavanzo dell’esercizio"
+   ],
+   "personale": [
+    13119169,
+    12239462,
+    8,
+    "Personale"
+   ],
+   "dipendenti": [
+    391,
+    null,
+    33,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Consorzio Cascina Clarabella": {
+  "url": "https://cascinaclarabella.it/wp-content/uploads/2026/06/dispari_2025_bilancio-di-esercizio.pdf",
+  "settore": "Cooperativa sociale: pulizie e servizi",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Corte Franca",
+  "regione": "Lombardia",
+  "ente": "Consorzio Cascina Clarabella Società cooperativa sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    4908713,
+    5001939,
+    4,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    151761,
+    -22319,
+    5,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    3421210,
+    3200266,
+    4,
+    "Totale costi per il personale"
+   ],
+   "medi": [
+    128,
+    null,
+    36,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Banca Etica": {
+  "url": "https://assets.bancaetica.it/Bilanci/Banca_Etica_Bilancio_Consolidato_2025.pdf",
+  "settore": "Banca",
+  "famiglia": "Banche e assicurazioni",
+  "ramo": "banca",
+  "citta": "Padova",
+  "regione": "Veneto",
+  "ente": "Banca Popolare Etica S.c.p.A.",
+  "unita": "k",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    110341,
+    126985,
+    164,
+    "Margine di intermediazione"
+   ],
+   "utile": [
+    12265,
+    16140,
+    164,
+    "Utile dell’esercizio, quota di terzi compresa"
+   ],
+   "personale": [
+    43400,
+    40625,
+    164,
+    "Spese per il personale"
+   ],
+   "medi": [
+    558,
+    533,
+    235,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "BCC Conversano": {
+  "url": "https://www.bccconversano.it/media/kcqltrca/bilancio-2024-bcc-conversano.pdf",
+  "settore": "Banca",
+  "famiglia": "Banche e assicurazioni",
+  "ramo": "banca",
+  "citta": "Conversano",
+  "regione": "Puglia",
+  "ente": "Banca di Credito Cooperativo di Conversano Società cooperativa",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    28048059,
+    28885563,
+    158,
+    "Margine di intermediazione"
+   ],
+   "utile": [
+    7022284,
+    4854656,
+    158,
+    "Utile dell’esercizio"
+   ],
+   "personale": [
+    8149655,
+    7342028,
+    158,
+    "Spese per il personale"
+   ],
+   "medi": [
+    75,
+    74,
+    294,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Banca Ubae": {
+  "url": "https://www.bancaubae.it/wp-content/uploads/2026/01/UBAE_Bilancio_24_IT.pdf",
+  "settore": "Banca",
+  "famiglia": "Banche e assicurazioni",
+  "ramo": "banca",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "ente": "Banca UBAE S.p.A.",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    64529031,
+    44717216,
+    66,
+    "Margine di intermediazione"
+   ],
+   "utile": [
+    22561943,
+    23826408,
+    66,
+    "Utile dell’esercizio"
+   ],
+   "personale": [
+    21520974,
+    18381150,
+    66,
+    "Spese per il personale"
+   ],
+   "medi": [
+    160,
+    null,
+    130,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Maps": {
+  "url": "https://mapsgroup.it/wp-content/uploads/2026/04/Bilancio-separato-MAPS-31-dicembre-2025.pdf",
+  "settore": "Software per sanità, energia e sostenibilità",
+  "famiglia": "Informatica e telecomunicazioni",
+  "ramo": "informatica",
+  "citta": "Parma",
+  "regione": "Emilia-Romagna",
+  "ente": "Maps S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    11790880,
+    12312781,
+    5,
+    "Ricavi"
+   ],
+   "utile": [
+    -723325,
+    544800,
+    6,
+    "Utile o perdita dell’esercizio"
+   ],
+   "personale": [
+    7646065,
+    7680430,
+    5,
+    "Costi del personale"
+   ],
+   "medi": [
+    119,
+    123,
+    38,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "Svas Biosana": {
+  "url": "https://svas.it/wp-content/uploads/2026/05/Fascicolo-bilancio-consolidato-2025_Svas-Biosana-Spa-x-Pwc.pdf",
+  "settore": "Dispositivi medici",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "farmaceutica",
+  "citta": "San Giuseppe Vesuviano",
+  "regione": "Campania",
+  "ente": "Svas Biosana S.p.A.",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "gruppo",
+  "voci": {
+   "ricavi": [
+    139112593,
+    120314867,
+    6,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    6767625,
+    5876742,
+    8,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    348,
+    327,
+    29,
+    "Dipendenti del gruppo"
+   ]
+  }
+ }
+}
