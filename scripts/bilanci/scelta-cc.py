@@ -5,7 +5,7 @@ l=json.load(open(sys.argv[1])); NG=int(sys.argv[2])
 R='/home/claude/paga-in-chiaro/'; vis=set()
 for f in glob.glob(R+'sources/aziende/siti-*.json'):
     for x in json.load(open(f)): vis.add(re.sub(r'^www\.','',urlparse(x['u'] if '//' in x['u'] else 'http://'+x['u']).netloc.lower()))
-L = R + 'data/scoperta/siti-letti-cc.json'; letti = set(json.load(open(L)))  # siti già letti nei giri passati: non si rileggono
+L = R + 'data/scoperta/siti-letti-cc.json'; letti = set() if 'tutti' in sys.argv else set(json.load(open(L)))  # siti già letti nei giri passati: non si rileggono
 on=set()
 for f in ('data/bilanci-brevi.json','data/bilanci.json'):
     for b in json.load(open(R+f))['aziende'].values():
