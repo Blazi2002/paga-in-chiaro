@@ -5,6 +5,7 @@ l=json.load(open(sys.argv[1])); NG=int(sys.argv[2])
 R='/home/claude/paga-in-chiaro/'; vis=set()
 for f in glob.glob(R+'sources/aziende/siti-*.json'):
     for x in json.load(open(f)): vis.add(re.sub(r'^www\.','',urlparse(x['u'] if '//' in x['u'] else 'http://'+x['u']).netloc.lower()))
+L = R + 'data/scoperta/siti-letti-cc.json'; letti = set(json.load(open(L)))  # siti già letti nei giri passati: non si rileggono
 on=set()
 for f in ('data/bilanci-brevi.json','data/bilanci.json'):
     for b in json.load(open(R+f))['aziende'].values():
@@ -14,7 +15,7 @@ NF=re.compile(r'preventiv|prevision|budget|semestr|trimestr|verbale|delibera|det
 G={}
 for u in l:
     p=urlparse(u); h=re.sub(r'^www\.','',p.netloc.lower()); f=unquote(p.path.split('/')[-1]); 
-    if h in vis or h in on or NO.search(h) or NF.search(f): continue
+    if h in vis or h in on or h in letti or NO.search(h) or NF.search(f): continue
     a=max([int(y) for y in re.findall(r'20(?:1\d|2[0-6])',f)] or [0]) or 0
     if a and a<2024: continue
     if not re.search(r'bilanc|nota.?integrativa|fascicolo|annual|relazione.{0,12}(finanz|annual)',f,re.I): continue
@@ -25,3 +26,4 @@ for h, x in sorted(G.items(), key=lambda z: base(z[0])):  # per sito: il bilanci
     for dove, l2 in ((civ, [u for _, u in x if not SO.search(unquote(u.split('/')[-1]))]), (soc, [u for _, u in x if SO.search(unquote(u.split('/')[-1]))])): dove[k] += l2[:1]
 print(len(l), 'indirizzi,', len(G), 'siti, bilanci', [len(o) for o in civ], 'sociali', [len(o) for o in soc])
 for i in range(NG): json.dump(civ[i], open(f'/tmp/az2/cc-c{i}.json', 'w')); json.dump(soc[i], open(f'/tmp/az2/cc-s{i}.json', 'w'))
+if 'segna' in sys.argv: json.dump(sorted(letti | set(G)), open(L, 'w'), indent=0)
