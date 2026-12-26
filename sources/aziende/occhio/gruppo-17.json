@@ -1,0 +1,706 @@
+{
+ "La Strada Milano": {
+  "url": "https://lastrada.it/wp-content/uploads/2026/07/BILANCIO-SOCIALE-2025-x-SITO.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "La Strada Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    3820106,
+    4070766,
+    37,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    69006,
+    51437,
+    37,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    79,
+    null,
+    16,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Serena Bergamo": {
+  "url": "https://serenacoop.it/wp-content/uploads/2026/06/Bilancio-Sociale-2025.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Bergamo",
+  "regione": "Lombardia",
+  "ente": "SER.e N.A. Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    10421445,
+    9527084,
+    43,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    88581,
+    94182,
+    42,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    466,
+    425,
+    12,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Confini": {
+  "url": "https://www.cooperativaconfini.it/wp-content/uploads/2025/06/Bilancio-Sociale-Confini_-Anno-2024_DEF.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Trieste",
+  "regione": "Friuli-Venezia Giulia",
+  "ente": "Confini Impresa Sociale Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    2668732,
+    2864635,
+    55,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    191400,
+    312671,
+    54,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    52,
+    null,
+    27,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "EOS Gravina": {
+  "url": "https://cooperativaeos.it/wp-content/uploads/2026/11/EOS_Bilancio_Sociale_2025_LOGO_CORRETTO.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Gravina in Puglia",
+  "regione": "Puglia",
+  "ente": "EOS Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    3258820,
+    2733071,
+    25,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    91159,
+    27453,
+    24,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    86,
+    null,
+    17,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Onyvà": {
+  "url": "https://www.cooponyva.it/wp-content/uploads/2026/07/Bilancio-Sociale-Onyva-2025-approvato-assemblea-26-Giugno-2026.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Modena",
+  "regione": "Emilia-Romagna",
+  "ente": "Onyvà Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    7322281,
+    7235173,
+    21,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    42537,
+    -16586,
+    20,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    139,
+    null,
+    16,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Il Germoglio Ferrara": {
+  "url": "https://www.ilgermoglio.fe.it/wp-content/uploads/2025/10/Bilancio-Sociale-2024-REV-12giugno.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Ferrara",
+  "regione": "Emilia-Romagna",
+  "ente": "Il Germoglio Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    5014270,
+    4625814,
+    40,
+    "Ricavi delle vendite e delle prestazioni"
+   ],
+   "utile": [
+    60603,
+    24913,
+    40,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    212,
+    208,
+    16,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Ninfea Sabaudia": {
+  "url": "https://www.ninfeasociale.it/wp-content/uploads/2026/05/Ninfea_Bilancio_Sociale_2025-5-26.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Sabaudia",
+  "regione": "Lazio",
+  "ente": "Ninfea Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    11859956,
+    10535294,
+    115,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    -123398,
+    163362,
+    115,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    329,
+    null,
+    39,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Centri Clinici NeMO": {
+  "url": "https://www.centrocliniconemo.it/wp-content/uploads/2026/06/Bilancio-Sociale-2025_Fondazione-Serena_web.pdf",
+  "settore": "Centri per le malattie neuromuscolari",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "sanità",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "ente": "Fondazione Serena ETS",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    21382537,
+    20864609,
+    111,
+    "Totale proventi e ricavi, contributi compresi"
+   ],
+   "utile": [
+    16702,
+    -587705,
+    102,
+    "Utile o perdita dell’esercizio"
+   ],
+   "medi": [
+    274,
+    null,
+    136,
+    "Numero medio dei dipendenti"
+   ]
+  }
+ },
+ "New Laser": {
+  "url": "https://www.cooperativanewlaser.it/pdf/bilanci-sociali/BILANCIO_SOCIALE_2024.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Silvi",
+  "regione": "Abruzzo",
+  "ente": "New Laser Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    3364053,
+    3065175,
+    26,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    162030,
+    172499,
+    25,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    178,
+    null,
+    16,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Orsa": {
+  "url": "https://www.novaeducazione.it/wp-content/uploads/2026/10/Bilancio_Sociale_Orsa_2025_definitivo.pdf",
+  "settore": "Asili nido e servizi educativi",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Bergamo",
+  "regione": "Lombardia",
+  "ente": "OR.S.A. Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    43386476,
+    41426631,
+    48,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    93645,
+    159688,
+    48,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    1815,
+    1603,
+    72,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Solidarietà Manerbiese": {
+  "url": "https://solidarietamanerbiese.it/wp-content/uploads/2026/06/Bilancio-Sociale-Aprile-2026-.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Manerbio",
+  "regione": "Lombardia",
+  "ente": "Solidarietà Manerbiese Società Cooperativa Sociale Onlus",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    3588479,
+    3743488,
+    38,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    33546.83,
+    15685.49,
+    37,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    75,
+    null,
+    23,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Fraternità Impronta": {
+  "url": "https://www.fraternita.coop/wp-content/uploads/2026/06/Bilancio_sociale_2025.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Ospitaletto",
+  "regione": "Lombardia",
+  "ente": "Fraternità Impronta Impresa Sociale Società Cooperativa Sociale Onlus",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    2611091,
+    2610240,
+    31,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    24314,
+    168961,
+    31,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    51,
+    null,
+    19,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Eureka Piacenza": {
+  "url": "https://www.eurekacoop.it/wp-content/uploads/2026/06/Bilancio-sociale-31.12.2025-per-sito-web.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Piacenza",
+  "regione": "Emilia-Romagna",
+  "ente": "Eureka Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    3871112,
+    3564641,
+    38,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    179020,
+    262404,
+    37,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    185,
+    null,
+    22,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "La Nuova Cooperativa": {
+  "url": "https://www.lanuovacooperativa.it/index_htm_files/LANUOVA_BILANCIO%20SOCIALE_2025.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Torino",
+  "regione": "Piemonte",
+  "ente": "La Nuova Cooperativa Società Cooperativa Sociale Impresa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    17376422,
+    16188619,
+    66,
+    "Fatturato"
+   ],
+   "utile": [
+    394911,
+    279607,
+    66,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    497,
+    null,
+    47,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Sentieri e Verbena": {
+  "url": "https://www.sentierieverbenasolidali.it/wp-content/uploads/2026/06/Bilancio-Sociale-2025.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Lavenone",
+  "regione": "Lombardia",
+  "ente": "Sentieri e Verbena Solidali Società Cooperativa Sociale Onlus",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    3324503,
+    3510028,
+    37,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    58794,
+    86562,
+    37,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    96,
+    null,
+    18,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "ASSCOR": {
+  "url": "https://www.asscor.it/wp-content/uploads/2025/09/BILANCIO-SOCIALE-2024-ASSCOR.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "ente": "Cooperativa Sociale A.S.S.CO.R. Società Cooperativa",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    25612432,
+    24761207,
+    27,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    132513,
+    -13005,
+    27,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    605,
+    null,
+    13,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "CEFF": {
+  "url": "https://www.ceff.it/wp-content/uploads/2025/10/Bilancio-sociale-2024-x-web.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Faenza",
+  "regione": "Emilia-Romagna",
+  "ente": "CEFF Francesco Bandini Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    3120259,
+    3204745,
+    30,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    41725,
+    3165,
+    30,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    89,
+    null,
+    18,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Fratello Sole": {
+  "url": "https://www.coopfratellosole.it/wp-content/uploads/2025/09/Cooperativa_Sociale_Fratello_Sole_Bilancio_Sociale_2024.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Irsina",
+  "regione": "Basilicata",
+  "ente": "Fratello Sole Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2024",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    3810619,
+    4059795,
+    29,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    -299923,
+    305989,
+    28,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    77,
+    null,
+    18,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Fondazione Piccinelli": {
+  "url": "https://www.rsapiccinelli.it/wp-content/uploads/2026/07/Bilancio_Sociale_31122025.pdf",
+  "settore": "Residenza per anziani",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Scanzorosciate",
+  "regione": "Lombardia",
+  "ente": "Fondazione Piero Piccinelli Casa Maria Consolatrice ETS",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    10262714.62,
+    10229910.3,
+    35,
+    "Totale proventi e ricavi, contributi compresi"
+   ],
+   "utile": [
+    -340123.4,
+    458193.37,
+    33,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    116,
+    118,
+    15,
+    "Dipendenti, in rapporto alle ore di lavoro"
+   ]
+  }
+ },
+ "Casa di Riposo Bongioni Lambertenghi": {
+  "url": "https://rsavilladitirano.it/public/allegati/Bilancio-Sociale-2025.pdf",
+  "settore": "Residenza per anziani",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Villa di Tirano",
+  "regione": "Lombardia",
+  "ente": "Fondazione Casa di Riposo Bongioni Lambertenghi Onlus",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    2604070,
+    2450029,
+    30,
+    "Totale proventi e ricavi, contributi compresi"
+   ],
+   "utile": [
+    -195101,
+    -193925,
+    29,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    62,
+    null,
+    23,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "LeGO": {
+  "url": "https://cooplego.it/wp-content/uploads/Bilancio-sociale-2025-cooplego.pdf",
+  "settore": "Cooperativa sociale",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "assistenza",
+  "citta": "Montevarchi",
+  "regione": "Toscana",
+  "ente": "L’inchiostro e Giovani Officina Sociale Società Cooperativa Sociale",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    6254463,
+    6877627,
+    47,
+    "Valore della produzione, contributi compresi"
+   ],
+   "utile": [
+    129214,
+    94000,
+    47,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    203,
+    null,
+    15,
+    "Dipendenti a fine anno"
+   ]
+  }
+ },
+ "Croce Bianca Bolzano": {
+  "url": "https://www.crocebianca.bz.it/smartedit/documents/content/sub/_published/croce-bianca_bilancio-sociale-2025.pdf",
+  "settore": "Soccorso e trasporto malati",
+  "famiglia": "Sanità e assistenza",
+  "ramo": "sanità",
+  "citta": "Bolzano",
+  "regione": "Trentino-Alto Adige",
+  "ente": "Associazione Provinciale di Soccorso Croce Bianca ODV",
+  "unita": "eur",
+  "anno": "2025",
+  "perimetro": "societa",
+  "voci": {
+   "ricavi": [
+    47935171,
+    45197718,
+    39,
+    "Totale proventi e ricavi, contributi compresi"
+   ],
+   "utile": [
+    50128,
+    30205,
+    39,
+    "Utile o perdita dell’esercizio"
+   ],
+   "dipendenti": [
+    540,
+    536,
+    53,
+    "Dipendenti a fine anno"
+   ]
+  }
+ }
+}

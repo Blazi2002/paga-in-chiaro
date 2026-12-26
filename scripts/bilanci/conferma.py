@@ -6,7 +6,7 @@ import hashlib, json, os, re, sys
 from urllib.parse import urlparse
 from civile import righe_b
 
-ET = {'ricavi': r'ricav|revenue|sales|proventi|produzione|premi|margine di intermediazione', 'utile': r'utile|risultato|perdita|profit|result|income|earning|avanzo', 'personale': r'personale|lavoro|personnel|staff|employee|labou?r|benefi|payroll', 'patrimonio': r'patrimonio|equity'}
+ET = {'ricavi': r'ricav|revenue|sales|proventi|produzione|premi|margine di intermediazione|fatturat', 'utile': r'utile|risultato|perdita|profit|result|income|earning|avanzo', 'personale': r'personale|lavoro|personnel|staff|employee|labou?r|benefi|payroll', 'patrimonio': r'patrimonio|equity'}
 
 
 def file_di(u):
