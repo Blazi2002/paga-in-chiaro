@@ -8,7 +8,7 @@ import duckdb
 UA = 'PagaInChiaroBot/1.0 (+https://pagainchiaro.it/; contatto: pagainchiaro.contatti@gmail.com)'
 DATI = 'https://data.commoncrawl.org'; N = int(sys.argv[1]) if len(sys.argv) > 1 else 3; FINE = time.time() + 60 * (int(sys.argv[2]) if len(sys.argv) > 2 else 25)
 DA, A = (sys.argv[3], sys.argv[4]) if len(sys.argv) > 4 else ('it,', 'it-')
-PAROLE = r"(bilanc|nota[-_ .%20]*integrativa|relazione[-_ .%20]*finanziaria|stato[-_ .%20]*per[-_ .%20]*stato|country[-_ .%20]*by[-_ .%20]*country|annual[-_ .%20]*report|relazione[-_ .%20]*annuale|rfa[-_ ]?20|fascicolo)"
+PAROLE = os.environ.get('PAROLE') or r"(bilanc|nota[-_ .%20]*integrativa|relazione[-_ .%20]*finanziaria|stato[-_ .%20]*per[-_ .%20]*stato|country[-_ .%20]*by[-_ .%20]*country|annual[-_ .%20]*report|relazione[-_ .%20]*annuale|rfa[-_ ]?20|fascicolo)"
 
 
 trovati = {}
