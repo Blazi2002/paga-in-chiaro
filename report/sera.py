@@ -201,6 +201,9 @@ def main():
     parti = in_sospeso((RADICE / "docs/in-sospeso.md").read_text(encoding="utf-8"))
     # fonti fermate stanotte perché le pagine non avevano titolo e testo dell'annuncio: blocco mai visto o sito rifatto (24/12)
     ferme = [f["nome"] for f in (leggi("data/stats.json") or {}).get("fonti", []) if f.get("ferma")]
+    # scadenze vicine: solo quando ce ne sono in docs/in-sospeso.md (chieste da Christian il 26/12, 12:56)
+    if parti.get("Scadenze"):
+        out.append("\n## Scadenze\n\n" + "\n".join(parti["Scadenze"]))
     for titolo in ("Bloccato", "Aspetta te"):
         voci = parti.get(titolo, [])
         if titolo == "Bloccato" and ferme:

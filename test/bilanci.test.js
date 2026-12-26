@@ -144,7 +144,7 @@ test('ricerca: sigle e nomi comuni; se non c’è, le più vicine (24/12)', asyn
   const b = blocchi('leonelli', es); const v = [...b.primo, ...b.dopo].flatMap((x) => I[x]); assert.ok(vicine('leonelli', v).some((x) => x[0] === 'Leonardo')); assert.deepEqual(vicine('zqxw', v), []);
 });
 test('simili: solo lo stesso ramo, altrimenti niente (24/12)', async () => {
-  const { similiDi } = await import('../scripts/aziende-nuove.mjs'); const t = profili({ oggi: OGGI }).tutte; const di = (s) => similiDi(t.find((x) => x.slug === s), t).map((x) => x.slug); assert.ok(di('banco-bpm').includes('intesa-sanpaolo')); assert.ok(!di('generali').includes('poste-italiane'));
+  const { similiDi } = await import('../scripts/aziende-nuove.mjs'); const t = profili({ oggi: OGGI }).tutte; const di = (s) => similiDi(t.find((x) => x.slug === s), t).map((x) => x.slug); { const dip = (k) => { const x = t.find((y) => y.slug === k); const l = D.aziende[k].cifre; const c = l[Object.keys(l).sort().at(-1)]; return x && (c.medi || c.dipendenti)?.v; }; const s = di('banco-bpm'); assert.equal(s.length, 3); assert.ok(s.every((k) => ANA[k].ramo === 'banca'), s.join()); /* le più vicine per dimensione: col crescere delle banche i nomi cambiano, la regola no (26/12) */ const lontano = (k) => Math.abs(Math.log(dip(k) / dip('banco-bpm'))); assert.deepEqual([...s].sort((a, b) => lontano(a) - lontano(b)), s); } assert.ok(!di('generali').includes('poste-italiane'));
   for (const p of t) for (const x of similiDi(p, t)) assert.equal(t.find((y) => y.slug === x.slug).ana.ramo, p.ana.ramo); for (const a of Object.values(ANA)) assert.ok(a.ramo, a.nome);
 });
 test('classifiche: acquisizioni segnate, holding fuori anche dal grafico (24/12)', async () => {

@@ -32,24 +32,24 @@
   },
   {
    "data": "2026-12-26",
-   "minuti": 50,
-   "fatte": 175,
-   "rilette": 29,
-   "errori": 0,
-   "quali": "Autostrade Alto Adriatico e Trentino Trasporti, 2025 e 2024 scambiati dal lettore (la prima fermata prima di uscire, la seconda corretta: era online dal 24/12); Kyma Mobilità, i dipendenti del 2025 accanto ai conti del 2024, ora tutto al 2025. Lettore corretto e colonne ricontrollate su tutte le schede",
-   "rallenta": "Le aziende non quotate di solito mettono sul sito il rapporto di sostenibilità, con i dipendenti ma senza ricavi e utile. Le piccole società pubbliche rimaste sono quasi tutte sotto i 50 dipendenti: il terzo passaggio su 1.053 ne ha date 2. Rendono bene le quotate su Euronext Growth e le cooperative sociali.",
-   "coda": 0,
-   "codaChe": "quotate del registro europeo ancora da leggere, banche, assicurazioni, bilanci già trovati da rileggere",
+   "minuti": 110,
+   "fatte": 214,
+   "rilette": 53,
+   "errori": 4,
+   "quali": "Socioculturale, 3.222 persone con volontari e soci che non lavorano al posto di 3.131 dipendenti; eVISO, 33 collaboratori contati come dipendenti; Powersoft, 8 amministratori e 2 tirocinanti; Spazio Aperto Servizi, un collaboratore. Erano online, corrette oggi: ora un totale con dentro chi non è dipendente non passa. Fermati prima di uscire Il Nodo e Sassuolo, moltiplicati per mille",
+   "rallenta": "L’elenco largo (5.900 siti .it con un bilancio) ha dato circa una scheda ogni 40 siti: quasi tutti sono piccoli, non scrivono quanti dipendenti hanno o pubblicano un bilancio sociale impaginato a mano. Le banche invece rendono: schema uguale per tutte, 40 in un’ora.",
+   "coda": 4816,
+   "codaChe": "siti con bilancio da riguardare per i documenti fotografati; più i siti .com, .org e .eu, elenco in arrivo",
    "scartate": {
     "bilancio fotografato, senza il numero dei dipendenti o con due letture diverse": 844,
     "il sito non risponde o l’indirizzo è cambiato": 624,
     "sul sito non c’è il bilancio": 558,
     "il sito vieta la lettura automatica": 259,
     "il sito la blocca": 231,
-    "meno di 50 dipendenti": 137
-   },
-   "possibili": 250,
-   "possibiliChe": "senza contare gli elenchi nuovi (bilanci sociali delle cooperative, da cercare)"
+    "meno di 50 dipendenti": 437,
+    "elenco largo: bilancio sociale impaginato a mano, senza il modello standard": 1038,
+    "elenco largo: numero dei dipendenti non trovato, circa": 290
+   }
   }
  ]
 }
